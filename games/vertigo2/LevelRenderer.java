@@ -675,7 +675,7 @@ final class LevelRenderer {
         Object var34 = null;
         PlayerAvatarRenderer var34_ref = null;
         Model var35 = null;
-        fc var36 = null;
+        SoftwareModelMesh var36 = null;
         Object var37 = null;
         PlayerAvatarRenderer var37_ref = null;
         String[] var38 = null;
@@ -989,7 +989,7 @@ final class LevelRenderer {
                         var36.field_T < 4096 &&
                         var36.field_w < 4096) {
                         var36.field_K = false;
-                        var36.a(this.field_s.field_e, DefaultTextWidgetRenderer.field_b);
+                        var36.drawTransformed(this.field_s.field_e, DefaultTextWidgetRenderer.field_b);
                       }
                     }
                   }

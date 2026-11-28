@@ -12,11 +12,11 @@ final class a {
     static String field_f;
     static int field_i;
 
-    final static he a(he param0, int[] param1, byte param2) {
-        he var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, int[] param1, byte param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         String[] var4 = null;
-        he stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -24,7 +24,7 @@ final class a {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new he(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_m = param0.field_m;
           var3.field_c = param0.field_c;
           var3.field_f = param0.field_f;

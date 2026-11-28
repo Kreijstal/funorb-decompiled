@@ -3,8 +3,8 @@
  */
 final class hh {
     static bb field_b;
-    static he[] field_d;
-    static he[] field_c;
+    static IndexedSprite[] field_d;
+    static IndexedSprite[] field_c;
     static GameAppletShell field_e;
     static int[] field_a;
 
@@ -30,7 +30,7 @@ final class hh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 10) {
-            field_c = (he[]) null;
+            field_c = (IndexedSprite[]) null;
           }
           stackIn_3_0 = fj.a(10, param1, 124, true);
           return stackIn_3_0;
@@ -49,7 +49,7 @@ final class hh {
     }
 
     static {
-        field_d = new he[9];
+        field_d = new IndexedSprite[9];
         field_b = new bb();
         field_e = null;
         field_a = new int[75];

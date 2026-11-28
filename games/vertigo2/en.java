@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class en {
-    static fc field_a;
+    static SoftwareModelMesh field_a;
     static String field_c;
     static String field_b;
 
@@ -168,7 +168,7 @@ final class en {
 
     static {
         field_c = "Accept rematch";
-        field_a = new fc(4096, 4096, 4096, false, true, false, false, 0, 0);
+        field_a = new SoftwareModelMesh(4096, 4096, 4096, false, true, false, false, 0, 0);
         field_b = "<col=ee9d32>Multiplayer</col>";
     }
 }

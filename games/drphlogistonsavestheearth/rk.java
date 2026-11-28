@@ -6,7 +6,7 @@ final class rk {
     static String field_f;
     static RgbSprite[] field_d;
     static FullscreenNoticeType field_b;
-    static he field_a;
+    static IndexedSprite field_a;
     static String field_c;
 
     static int bitwiseAnd(int param0, int param1) {

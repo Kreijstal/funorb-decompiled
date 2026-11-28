@@ -10,14 +10,14 @@ final class WhirlpoolHasher {
     private int field_g;
     static String field_e;
     static BitPacketBuffer field_p;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     private long[] field_h;
     private byte[] field_k;
     private long[] field_l;
     private long[] field_q;
     static int field_a;
     static String field_c;
-    static he field_o;
+    static IndexedSprite field_o;
     private byte[] field_m;
 
     final void updateBits(byte param0, byte[] param1, long param2) {
@@ -54,7 +54,7 @@ final class WhirlpoolHasher {
             var8 = param1[var5_int] << var6 & 255 | (param1[var5_int + 1] & 255) >>> 8 - var6;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_k[this.field_g] = (byte)GameAppletShell.a((int) this.field_k[this.field_g], var8 >>> var7);
+              this.field_k[this.field_g] = (byte)GameAppletShell.intOr((int) this.field_k[this.field_g], var8 >>> var7);
               this.field_g = this.field_g + 1;
               this.field_b = this.field_b + (8 - var7);
               if (512 == this.field_b) {
@@ -75,7 +75,7 @@ final class WhirlpoolHasher {
           }
           if (param2 > 0L) {
             var8Lifetime1 = 255 & param1[var5_int] << var6;
-            this.field_k[this.field_g] = (byte)GameAppletShell.a((int) this.field_k[this.field_g], var8Lifetime1 >>> var7);
+            this.field_k[this.field_g] = (byte)GameAppletShell.intOr((int) this.field_k[this.field_g], var8Lifetime1 >>> var7);
           } else {
             var8Lifetime1 = 0;
           }
@@ -181,7 +181,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          this.field_k[this.field_g] = (byte)GameAppletShell.a((int) this.field_k[this.field_g], 128 >>> rk.bitwiseAnd(7, this.field_b));
+          this.field_k[this.field_g] = (byte)GameAppletShell.intOr((int) this.field_k[this.field_g], 128 >>> rk.bitwiseAnd(7, this.field_b));
           this.field_g = this.field_g + 1;
           if (param1 > -94) {
             return;
@@ -325,7 +325,7 @@ final class WhirlpoolHasher {
           }
           var11 = param2.requestFullscreenEnter(param4, param5, param0, 0, param1);
           if (param3) {
-            field_o = (he) null;
+            field_o = (IndexedSprite) null;
           }
           while (var11.status == 0) {
             kk.sleepMillis(10L, true);

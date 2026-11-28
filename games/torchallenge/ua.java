@@ -3,7 +3,7 @@
  */
 final class ua {
     static String field_a;
-    static ge[] field_d;
+    static IndexedSprite[] field_d;
     static volatile boolean field_c;
     static String field_b;
 

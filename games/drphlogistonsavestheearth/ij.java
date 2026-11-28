@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ij {
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     static String field_c;
     static String field_a;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     static String field_b;
 
     public static void a(int param0) {
@@ -20,11 +20,11 @@ final class ij {
         }
     }
 
-    final static he[] a(String param0, byte param1, ResourceArchive param2, String param3) {
+    final static IndexedSprite[] a(String param0, byte param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        he[] stackIn_3_0 = null;
+        IndexedSprite[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

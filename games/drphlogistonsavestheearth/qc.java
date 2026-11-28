@@ -3,7 +3,7 @@
  */
 final class qc {
     static DefaultTextWidgetRenderer field_b;
-    static he field_a;
+    static IndexedSprite field_a;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

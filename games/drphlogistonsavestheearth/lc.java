@@ -3,17 +3,17 @@
  */
 final class lc extends IntrusiveNode {
     PlatformTask[] field_o;
-    static he field_s;
+    static IndexedSprite field_s;
     PlatformTask[] field_n;
     static int field_v;
     static int[] field_u;
     int field_l;
-    static he[] field_q;
+    static IndexedSprite[] field_q;
     int field_r;
     int[] field_p;
     static int field_m;
     int[] field_j;
-    static he[] field_i;
+    static IndexedSprite[] field_i;
     int[] field_w;
     static String field_k;
     static AccountRequestState field_h;
@@ -124,7 +124,7 @@ final class lc extends IntrusiveNode {
           }
           return '_';
         }
-        field_s = (he) null;
+        field_s = (IndexedSprite) null;
         var2Lifetime1 = param1;
         if (var2Lifetime1 != 32) {
           if (160 == var2Lifetime1) {

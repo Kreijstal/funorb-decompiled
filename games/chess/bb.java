@@ -8,18 +8,18 @@ final class bb {
     static IntrusiveDeque field_d;
     static String field_a;
 
-    final static void a(ResourceArchive param0, rk[] param1, ResourceArchive param2, byte param3, int[] param4) {
+    final static void a(ResourceArchive param0, IndexedSprite[] param1, ResourceArchive param2, byte param3, int[] param4) {
         RgbSprite[] dupTemp$0 = null;
         RgbSprite[] dupTemp$1 = null;
         RgbSprite[] dupTemp$2 = null;
         RgbSprite[] dupTemp$3 = null;
-        rk[] var5 = null;
+        IndexedSprite[] var5 = null;
         int[] var6 = null;
-        rk[] var6_array = null;
+        IndexedSprite[] var6_array = null;
         int var7_int = 0;
         int var18 = 0;
         int[] var19 = null;
-        rk[] var20 = null;
+        IndexedSprite[] var20 = null;
         int[] var21 = null;
         int[] var22 = null;
         int[] var23 = null;
@@ -54,7 +54,7 @@ final class bb {
           var5 = var20;
           ChessMatchState.field_g = var20.length;
           if (param1 != null) {
-            var6_array = new rk[ChessMatchState.field_g + param1.length];
+            var6_array = new IndexedSprite[ChessMatchState.field_g + param1.length];
             for (var7_int = 0; var7_int < ChessMatchState.field_g; var7_int++) {
               var6_array[var7_int] = var20[var7_int];
             }
@@ -445,7 +445,7 @@ final class bb {
         }
         if (param1 <= 1) {
           int[] var6 = (int[]) null;
-          bb.a((ResourceArchive) null, (rk[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
+          bb.a((ResourceArchive) null, (IndexedSprite[]) null, (ResourceArchive) null, (byte) -56, (int[]) null);
         }
         int var5 = tl.field_Fb.l(49) + tl.field_Fb.field_U;
         if (var5 > 640) {

@@ -44,10 +44,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
         this.setBounds(0, param2, -param1 + ArchiveRequest.field_x >> 1, -param2 + hn.field_t >> 1, param1);
     }
 
-    final static q[] a(int param0, byte param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] a(int param0, byte param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
-        q[] stackIn_5_0 = null;
-        q[] stackIn_7_0 = null;
+        IndexedSprite[] stackIn_5_0 = null;
+        IndexedSprite[] stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -60,7 +60,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             stackIn_7_0 = vl.d(-89);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (q[]) null;
+          stackIn_5_0 = (IndexedSprite[]) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,15 +87,15 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static q a(int param0) {
+    final static IndexedSprite a(int param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         int var2Lifetime1;
         if (param0 != 10) {
-          return (q) null;
+          return (IndexedSprite) null;
         }
-        q var4 = new q(14, 11, 2);
-        q var1 = var4;
+        IndexedSprite var4 = new IndexedSprite(14, 11, 2);
+        IndexedSprite var1 = var4;
         var4.field_i[1] = 65793;
         for (var2 = 0; var2 < 6; var2++) {
           KeyboardInput.a(var2 * 2 + 1, (byte) -75, 10 - var2, var1, 5 - var2, (byte) 1);

@@ -10,7 +10,7 @@ abstract class AwtRasterBuffer {
     int field_f;
     int[] field_e;
     static String field_b;
-    static he field_c;
+    static IndexedSprite field_c;
     int field_g;
 
     final static boolean b(int param0) {

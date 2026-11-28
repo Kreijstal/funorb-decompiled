@@ -6,7 +6,7 @@ final class ClientException extends RuntimeException {
     static int[] field_g;
     static String field_f;
     static RgbSprite[] field_e;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static int field_c;
     Throwable cause;
 
@@ -51,7 +51,7 @@ final class ClientException extends RuntimeException {
     static {
         field_f = "Create a free account to start using this feature";
         field_g = new int[8192];
-        field_b = new he[1];
+        field_b = new IndexedSprite[1];
         field_c = -1;
     }
 }

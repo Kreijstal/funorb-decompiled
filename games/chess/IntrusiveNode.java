@@ -10,7 +10,7 @@ class IntrusiveNode {
     IntrusiveNode previous;
     long key;
     static String[] field_i;
-    static rk field_g;
+    static IndexedSprite field_g;
 
     public static void a(byte param0) {
         field_g = null;

@@ -8,9 +8,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     static int field_P;
     private NameSuggestionListener field_R;
     static int field_O;
-    static he[] field_Q;
+    static IndexedSprite[] field_Q;
     private String[] field_J;
-    static he[] field_M;
+    static IndexedSprite[] field_M;
     static int field_N;
     static int[] field_L;
 
@@ -3221,7 +3221,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             try {
               if (param1 != 5929) {
-                field_Q = (he[]) null;
+                field_Q = (IndexedSprite[]) null;
               }
               var2_int = uj.field_j.availableBytes((byte) -122);
               if (var2_int > 0) {

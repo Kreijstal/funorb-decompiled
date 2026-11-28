@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he extends pe {
+final class IndexedSprite extends pe {
     int[] field_l;
     byte[] field_m;
 
@@ -195,7 +195,7 @@ final class he extends pe {
         }
     }
 
-    final RgbSprite b() {
+    final RgbSprite toRgbSprite() {
         int var3 = 0;
         int var1 = this.field_d * this.field_k;
         int[] var2 = new int[var1];
@@ -398,15 +398,15 @@ final class he extends pe {
           if (var5 <= 0) {
             return;
           }
-          he.blitIndexed(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var4, var3, var6, var5, var7, var8);
+          IndexedSprite.blitIndexed(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
 
-    final he a() {
+    final IndexedSprite a() {
         int var4 = 0;
         int var3 = 0;
-        he var1 = new he(this.field_d, this.field_k, this.field_l.length);
+        IndexedSprite var1 = new IndexedSprite(this.field_d, this.field_k, this.field_l.length);
         int var3Lifetime1;
         var1.field_h = this.field_h;
         var1.field_c = this.field_c;
@@ -452,9 +452,9 @@ final class he extends pe {
         this.field_h = var3Lifetime3;
     }
 
-    final he e() {
+    final IndexedSprite e() {
         int var3 = 0;
-        he var1 = new he(this.field_d, this.field_k, this.field_l.length);
+        IndexedSprite var1 = new IndexedSprite(this.field_d, this.field_k, this.field_l.length);
         int var3Lifetime1;
         var1.field_h = this.field_h;
         var1.field_c = this.field_c;
@@ -515,7 +515,7 @@ final class he extends pe {
           if (var5 <= 0) {
             return;
           }
-          he.blitPaletteReverse(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var4, var3, var6, var5, var7, var8);
+          IndexedSprite.blitPaletteReverse(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
@@ -566,7 +566,7 @@ final class he extends pe {
         this.field_h = var3Lifetime3;
     }
 
-    final void f() {
+    final void flipVertically() {
         int var3 = 0;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -628,7 +628,7 @@ final class he extends pe {
           if (var7 <= 0) {
             return;
           }
-          he.blitPaletteTinted(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var6, var5, var8, var7, var9, var10, param2, param3);
+          IndexedSprite.blitPaletteTinted(SoftwareRasterizer.field_l, this.field_m, this.field_l, 0, var6, var5, var8, var7, var9, var10, param2, param3);
           return;
         }
     }
@@ -738,10 +738,10 @@ final class he extends pe {
           var7 = var7 + var11 * var15Lifetime2;
           var14 = var14 + var15Lifetime2;
         }
-        he.blitIndexedScaled(SoftwareRasterizer.field_l, this.field_m, this.field_l, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
+        IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_l, this.field_m, this.field_l, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
-    final void g() {
+    final void flipHorizontally() {
         int var3 = 0;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -799,12 +799,12 @@ final class he extends pe {
           if (var6 <= 0) {
             return;
           }
-          he.blitIndexedAlpha(SoftwareRasterizer.field_l, this.field_m, this.field_l, var5, var4, var7, var6, var8, var9, param2);
+          IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_l, this.field_m, this.field_l, var5, var4, var7, var6, var8, var9, param2);
           return;
         }
     }
 
-    final void c() {
+    final void normalizeCanvas() {
         int var3 = 0;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -929,7 +929,7 @@ final class he extends pe {
           if (var5 <= 0) {
             return;
           }
-          he.blitIndexedSkipRuns(0, this.field_m, var4, var3, 0, SoftwareRasterizer.field_l, this.field_l, var6, var7, var8, 0, var5);
+          IndexedSprite.blitIndexedSkipRuns(0, this.field_m, var4, var3, 0, SoftwareRasterizer.field_l, this.field_l, var6, var7, var8, 0, var5);
           return;
         }
     }
@@ -975,12 +975,12 @@ final class he extends pe {
           if (var5 <= 0) {
             return;
           }
-          he.blitIndexedOpaque(SoftwareRasterizer.field_l, this.field_m, this.field_l, var4, var3, var6, var5, var7, var8);
+          IndexedSprite.blitIndexedOpaque(SoftwareRasterizer.field_l, this.field_m, this.field_l, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
 
-    he(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_h = param0;
         this.field_c = param1;
         this.field_a = param2;
@@ -1036,7 +1036,7 @@ final class he extends pe {
         this.field_f = this.field_f - var4;
     }
 
-    he(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_d = param0;
         this.field_h = param0;
         this.field_k = param1;

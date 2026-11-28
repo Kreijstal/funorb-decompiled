@@ -3,14 +3,14 @@
  */
 final class ph {
     static String field_i;
-    static he field_h;
+    static IndexedSprite field_h;
     static String[] field_f;
     static String field_d;
     static ResourceArchive field_b;
     static long[] field_g;
-    static he[][] field_c;
+    static IndexedSprite[][] field_c;
     static int field_e;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
 
     final static String a(String param0, byte param1, char param2, String param3) {
         StringBuilder discarded$0 = null;
@@ -92,7 +92,7 @@ final class ph {
         field_h = null;
         field_g = null;
         field_i = null;
-        field_c = (he[][]) null;
+        field_c = (IndexedSprite[][]) null;
         if (param0 == 1) {
           field_d = null;
           return;
@@ -100,7 +100,7 @@ final class ph {
     }
 
     static {
-        field_c = new he[3][];
+        field_c = new IndexedSprite[3][];
         field_g = new long[32];
         field_i = "log in or create a free account.";
         field_d = "to keep fullscreen or";

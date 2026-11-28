@@ -3,7 +3,7 @@
  */
 final class tb {
     private DualLinkNode field_e;
-    static q field_a;
+    static IndexedSprite field_a;
     static RgbSprite field_c;
     static int field_i;
     static int field_g;

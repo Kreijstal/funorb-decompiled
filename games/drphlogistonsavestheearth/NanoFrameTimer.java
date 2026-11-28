@@ -9,12 +9,12 @@ final class NanoFrameTimer extends FrameTimer {
     private long[] field_l;
     private int field_k;
     static FullscreenNoticeType field_e;
-    static he[] field_j;
-    static he[] field_d;
+    static IndexedSprite[] field_j;
+    static IndexedSprite[] field_d;
 
     final long getDelayMillis(int param0) {
         if (param0 != 1) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
           this.field_h = this.field_h + this.sampleElapsedNanos(false);
           if (this.field_h >= this.field_f) {
             return 0L;
@@ -112,7 +112,7 @@ final class NanoFrameTimer extends FrameTimer {
           }
           return;
         }
-        field_j = (he[]) null;
+        field_j = (IndexedSprite[]) null;
         this.field_g = 0L;
         if (this.field_f > this.field_h) {
           this.field_h = this.field_h + (-this.field_h + this.field_f);

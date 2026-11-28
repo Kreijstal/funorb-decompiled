@@ -3,9 +3,9 @@
  */
 final class sd {
     static String[] field_b;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     static LevelSession field_a;
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     static int field_e;
     private String field_f;
 

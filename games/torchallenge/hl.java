@@ -8,7 +8,7 @@ final class hl {
     static boolean[][] field_c;
     static String field_a;
 
-    final static void a(ge param0, boolean param1, int param2) {
+    final static void a(IndexedSprite param0, boolean param1, int param2) {
         int var11 = 0;
         int var3_int = 0;
         int var4 = 0;
@@ -172,7 +172,7 @@ final class hl {
 
     final static void a(int param0, int param1, String[] param2, String param3) {
         int var5 = 0;
-        ge var6 = null;
+        IndexedSprite var6 = null;
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;
         RuntimeException stackIn_15_0 = null;
@@ -186,8 +186,8 @@ final class hl {
         try {
           gj.field_a = hf.field_b;
           if (param0 != 0) {
-            var6 = (ge) null;
-            hl.a((ge) null, true, -103);
+            var6 = (IndexedSprite) null;
+            hl.a((IndexedSprite) null, true, -103);
           }
           if (255 == param1) {
             stackIn_10_0 = -114;

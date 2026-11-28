@@ -13,7 +13,7 @@ final class fi implements Runnable {
     private PlatformTask field_f;
     private java.net.URL field_d;
     private PlatformTask field_b;
-    static he[] field_e;
+    static IndexedSprite[] field_e;
 
     final static String a(int param0, byte param1, int param2, CharSequence[] param3) {
         int var6_int = 0;

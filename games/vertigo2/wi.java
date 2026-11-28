@@ -3,7 +3,7 @@
  */
 final class wi extends v {
     private String field_e;
-    static fc[][] field_j;
+    static SoftwareModelMesh[][] field_j;
     static int field_f;
     static UiPanel field_g;
     static go[] field_d;
@@ -13,7 +13,7 @@ final class wi extends v {
     public static void clearDeclaredStaticReferences(int param0) {
         field_d = null;
         int var1 = 81 / ((param0 + 3) / 49);
-        field_j = (fc[][]) null;
+        field_j = (SoftwareModelMesh[][]) null;
         field_g = null;
         field_h = null;
     }
@@ -49,7 +49,7 @@ final class wi extends v {
     static {
         field_d = new go[6];
         field_f = -1;
-        field_j = new fc[31][2];
+        field_j = new SoftwareModelMesh[31][2];
         field_h = new boolean[64];
     }
 }

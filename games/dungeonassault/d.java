@@ -4,7 +4,7 @@
 final class d {
     static String field_b;
     static int field_e;
-    static q[] field_c;
+    static IndexedSprite[] field_c;
     static ResourceArchive field_d;
     static String field_a;
     static ae field_g;

@@ -8,12 +8,12 @@ final class BufferedRandomAccessFile {
     private int field_j;
     static String field_i;
     private BoundedRandomAccessFile field_b;
-    static he[] field_p;
+    static IndexedSprite[] field_p;
     private long field_a;
     static String field_c;
     static int field_f;
     private long field_h;
-    static he field_d;
+    static IndexedSprite field_d;
     static String field_g;
     private long field_n;
     private long field_k;
@@ -509,7 +509,7 @@ final class BufferedRandomAccessFile {
               throw new ArrayIndexOutOfBoundsException(-param1.length + param2 + param0);
             }
             if (param3 > -95) {
-              field_p = (he[]) null;
+              field_p = (IndexedSprite[]) null;
             }
             if (this.field_k != -1L &&
               this.field_k <= this.field_a &&
@@ -651,7 +651,7 @@ final class BufferedRandomAccessFile {
     }
 
     static {
-        field_p = new he[1];
+        field_p = new IndexedSprite[1];
         field_i = "Score";
         field_c = "Email (Login):";
         field_g = "Play free version";

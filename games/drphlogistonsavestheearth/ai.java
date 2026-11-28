@@ -8,7 +8,7 @@ final class ai extends DualLinkNode {
     private int[][] field_u;
     static vh field_A;
     private String[] field_z;
-    static he[] field_y;
+    static IndexedSprite[] field_y;
     static String field_w;
     static boolean field_B;
     static String field_x;
@@ -142,7 +142,7 @@ final class ai extends DualLinkNode {
         int var2 = 83 % ((-66 - param0) / 46);
         if (this.field_D != null) {
           for (var3 = 0; this.field_D.length > var3; var3++) {
-            this.field_D[var3] = GameAppletShell.a(this.field_D[var3], 32768);
+            this.field_D[var3] = GameAppletShell.intOr(this.field_D[var3], 32768);
           }
         }
     }

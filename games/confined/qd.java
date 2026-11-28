@@ -5,7 +5,7 @@ final class qd {
     static int field_d;
     static String field_a;
     static RgbSprite[] field_c;
-    static bm[] field_b;
+    static IndexedSprite[] field_b;
 
     final static String a(char param0, int param1, byte param2) {
         int var4 = 0;

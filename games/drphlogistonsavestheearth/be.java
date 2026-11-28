@@ -128,7 +128,7 @@ final class be {
         }
     }
 
-    private final static he a(he param0, int param1, int param2, int param3, int param4) {
+    private final static IndexedSprite a(IndexedSprite param0, int param1, int param2, int param3, int param4) {
         return be.a(param0, param0.field_h << 3, param0.field_c << 3, param1 << 4, param2 << 4, param3, param4);
     }
 
@@ -154,9 +154,9 @@ final class be {
         }
     }
 
-    final static he[] a(he param0, int param1) {
+    final static IndexedSprite[] a(IndexedSprite param0, int param1) {
         int var3 = 0;
-        he[] var2 = new he[param1];
+        IndexedSprite[] var2 = new IndexedSprite[param1];
         for (var3 = 0; var3 < param1; var3++) {
           var2[var3] = param0;
         }
@@ -247,7 +247,7 @@ final class be {
         }
     }
 
-    private final static he a(he param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final static IndexedSprite a(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var9_int = 0;
         int incrementValue$8 = 0;
         int incrementValue$6 = 0;
@@ -258,7 +258,7 @@ final class be {
         int incrementValue$5 = 0;
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
-        he var7;
+        IndexedSprite var7;
         int var8;
         byte[] var9;
         byte[] var10;
@@ -297,7 +297,7 @@ final class be {
         int var45;
         int var46;
         int var47;
-        var7 = new he(param0.field_h * 2, param0.field_c * 2, param0.field_l.length);
+        var7 = new IndexedSprite(param0.field_h * 2, param0.field_c * 2, param0.field_l.length);
         var8 = var7.field_l.length;
         for (var9_int = 0; var9_int < var8; var9_int++) {
           var7.field_l[var9_int] = param0.field_l[var9_int];
@@ -816,9 +816,9 @@ final class be {
         field_a = null;
     }
 
-    final static he[] b(he param0, int param1) {
+    final static IndexedSprite[] b(IndexedSprite param0, int param1) {
         int var3 = 0;
-        he[] var2 = new he[param1];
+        IndexedSprite[] var2 = new IndexedSprite[param1];
         for (var3 = 0; var3 < param1; var3++) {
           var2[var3] = be.a(param0, param0.field_h, param0.field_c, var3 * 65536 / param1 & 65535, 4096);
         }
@@ -826,7 +826,7 @@ final class be {
         return var2;
     }
 
-    final static void a(he param0, int param1, double param2) {
+    final static void a(IndexedSprite param0, int param1, double param2) {
         int var7 = 0;
         int var8 = 0;
         double var9 = 0.0;
@@ -1022,12 +1022,12 @@ final class be {
         return;
     }
 
-    final static he a(he param0) {
+    final static IndexedSprite a(IndexedSprite param0) {
         int var4 = 0;
         int var3 = 0;
         int var3Lifetime1;
-        param0.c();
-        he var1 = new he(param0.field_h * 2, param0.field_c, param0.field_l.length);
+        param0.normalizeCanvas();
+        IndexedSprite var1 = new IndexedSprite(param0.field_h * 2, param0.field_c, param0.field_l.length);
         var1.field_h = param0.field_h * 2;
         var1.field_c = param0.field_c;
         var1.field_a = param0.field_a;

@@ -6,7 +6,7 @@ import java.util.*;
 final class bf {
     private int field_B;
     private PcmSampleStream field_q;
-    private he[] field_F;
+    private IndexedSprite[] field_F;
     private RgbSprite field_f;
     private int field_G;
     int field_m;
@@ -15,7 +15,7 @@ final class bf {
     private int field_E;
     private static int[] field_S;
     private int field_u;
-    static he[] field_v;
+    static IndexedSprite[] field_v;
     int field_O;
     int field_p;
     int field_I;
@@ -28,17 +28,17 @@ final class bf {
     private int field_K;
     private Random field_T;
     private int field_g;
-    private he[] field_n;
+    private IndexedSprite[] field_n;
     static bg field_h;
     private int field_M;
     private int field_c;
     double field_o;
     int field_w;
     double field_l;
-    private he[] field_y;
-    he field_D;
+    private IndexedSprite[] field_y;
+    IndexedSprite field_D;
     private int field_U;
-    private he[] field_r;
+    private IndexedSprite[] field_r;
     private int field_R;
     private int field_e;
     private int field_z;
@@ -225,10 +225,10 @@ final class bf {
     final boolean d(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
-        he[] var2 = null;
+        IndexedSprite[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        he var3_ref_he = null;
+        IndexedSprite var3_ref_he = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -239,7 +239,7 @@ final class bf {
             PacketBuffer.a(-1630758008, this.field_q);
           }
           if (param0 < 35) {
-            this.field_y = (he[]) null;
+            this.field_y = (IndexedSprite[]) null;
           }
           this.field_V = this.field_V + 1;
           this.field_e = this.field_e + 1;
@@ -406,7 +406,7 @@ final class bf {
         }
     }
 
-    private final void a(byte param0, he param1) {
+    private final void a(byte param0, IndexedSprite param1) {
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
@@ -994,11 +994,11 @@ final class bf {
     }
 
     final void j(int param0) {
-        he stackIn_52_1 = null;
+        IndexedSprite stackIn_52_1 = null;
         int stackIn_143_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
-        he var2 = null;
+        IndexedSprite var2 = null;
         RuntimeException var2_ref = null;
         int var3_int = 0;
         double var3 = 0.0;
@@ -1010,10 +1010,10 @@ final class bf {
         double var7_double = 0.0;
         int var7 = 0;
         int var8_int = 0;
-        he[] var8 = null;
+        IndexedSprite[] var8 = null;
         double var9_double = 0.0;
         int var9_int = 0;
-        he var9 = null;
+        IndexedSprite var9 = null;
         int[] var10_ref_int__ = null;
         int var10 = 0;
         int var11 = 0;
@@ -1107,7 +1107,7 @@ final class bf {
                 boolean decompiledFrameRemainder3 = true;
                 if (var11Lifetime1 < 128) {
                   var12 = (int)(Math.pow((double)var11Lifetime1, 1.5) / 8.0);
-                  var10_ref_int__[var11Lifetime1] = GameAppletShell.a(GameAppletShell.a(var8_int * var12 >> 8 << 8, var7 * var12 >> 8 << 16), var9_int * var12 >> 8);
+                  var10_ref_int__[var11Lifetime1] = GameAppletShell.intOr(GameAppletShell.intOr(var8_int * var12 >> 8 << 8, var7 * var12 >> 8 << 16), var9_int * var12 >> 8);
                   var11Lifetime1++;
                   if (var13 == 0) {
                     continue;
@@ -1958,7 +1958,7 @@ final class bf {
               decompiledFrameRemainder1 = !(!th.field_d[this.field_Q]);
             }
             if (decompiledFrameRemainder1) {
-              this.field_f = this.b((byte) 55).b();
+              this.field_f = this.b((byte) 55).toRgbSprite();
             }
             this.field_l = -1.0;
           }
@@ -2003,15 +2003,15 @@ final class bf {
         }
     }
 
-    final he b(byte param0) {
-        he stackIn_32_0 = null;
-        he stackIn_34_0 = null;
-        he stackIn_37_0 = null;
-        he stackIn_40_0 = null;
-        he stackIn_42_0 = null;
-        he stackIn_54_0 = null;
-        he stackIn_60_0 = null;
-        he stackIn_62_0 = null;
+    final IndexedSprite b(byte param0) {
+        IndexedSprite stackIn_32_0 = null;
+        IndexedSprite stackIn_34_0 = null;
+        IndexedSprite stackIn_37_0 = null;
+        IndexedSprite stackIn_40_0 = null;
+        IndexedSprite stackIn_42_0 = null;
+        IndexedSprite stackIn_54_0 = null;
+        IndexedSprite stackIn_60_0 = null;
+        IndexedSprite stackIn_62_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -2316,7 +2316,7 @@ final class bf {
     bf(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
-        he var7 = null;
+        IndexedSprite var7 = null;
         RuntimeException var7_ref = null;
         double var8 = 0.0;
         int var10 = 0;

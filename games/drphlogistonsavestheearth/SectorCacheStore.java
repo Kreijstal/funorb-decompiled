@@ -9,7 +9,7 @@ final class SectorCacheStore {
     private BufferedRandomAccessFile field_g;
     private BufferedRandomAccessFile field_c;
     private int field_a;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static RgbSprite field_b;
     static String field_h;
 

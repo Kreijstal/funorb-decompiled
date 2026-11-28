@@ -229,7 +229,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
-        rk[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
         RgbSprite var18 = null;
@@ -250,11 +250,11 @@ final class BufferedSocket implements Runnable {
         tk.field_a = (BitmapFont) ((Object) rc.a("commonui", 19131, "arezzo14bold", param3, param1));
         RgbSprite var17 = new RgbSprite(param2.getFileByName("button.gif", 30045, ""), (java.awt.Component) ((Object) DirectByteStorage.field_h));
         ValidationStatusIcon.a("dropdown", 8221, "commonui", param3);
-        rk[] var5 = qm.a(1, "commonui", "screen_options", param3);
-        UiWidget.field_s = new rk[4];
-        Bzip2State.field_e = new rk[4];
-        dn.field_g = new rk[4];
-        rk[][] var6 = new rk[][]{dn.field_g, UiWidget.field_s, Bzip2State.field_e};
+        IndexedSprite[] var5 = qm.a(1, "commonui", "screen_options", param3);
+        UiWidget.field_s = new IndexedSprite[4];
+        Bzip2State.field_e = new IndexedSprite[4];
+        dn.field_g = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{dn.field_g, UiWidget.field_s, Bzip2State.field_e};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;
@@ -272,7 +272,7 @@ final class BufferedSocket implements Runnable {
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            rk[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
               var14[var11_int] = ProgressDialog.a(true, var19[var11_int], var5[var9]);
             }

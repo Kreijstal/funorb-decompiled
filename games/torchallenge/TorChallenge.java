@@ -166,7 +166,7 @@ public final class TorChallenge extends GameClientBase {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            AccountServiceResult.field_h[3][0] = ProgressMessageDialog.field_xb.a();
+            AccountServiceResult.field_h[3][0] = ProgressMessageDialog.field_xb.toRgbSprite();
             ProgressMessageDialog.field_xb = null;
             we.field_m = new Sprite[4];
             we.field_m[0] = null;

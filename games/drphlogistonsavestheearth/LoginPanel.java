@@ -9,7 +9,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private String field_J;
     static int[] field_Q;
     static int field_R;
-    static he[] field_O;
+    static IndexedSprite[] field_O;
     private boolean field_U;
     private InteractiveWidget field_K;
     private boolean field_V;
@@ -77,7 +77,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     public final void onTextChanged(boolean param0, EditableTextField param1) {
         try {
           if (!param0) {
-            field_O = (he[]) null;
+            field_O = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

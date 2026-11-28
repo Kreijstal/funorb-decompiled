@@ -9,7 +9,7 @@ final class nc extends InteractiveWidget {
     static ac field_O;
     private static String field_N;
     static int[] field_L;
-    static he[] field_I;
+    static IndexedSprite[] field_I;
     static RgbSprite field_K;
 
     private nc(String param0, WidgetRenderer param1, WidgetEventListener param2) {

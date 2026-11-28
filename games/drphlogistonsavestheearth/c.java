@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class c {
-    static he[] field_a;
+    static IndexedSprite[] field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != -58) {
@@ -26,6 +26,6 @@ final class c {
     }
 
     static {
-        field_a = new he[5];
+        field_a = new IndexedSprite[5];
     }
 }

@@ -7,7 +7,7 @@ abstract class cm extends DualLinkNode {
     static FullscreenNoticeType field_t;
     static String[] field_r;
     static int field_u;
-    static rk field_s;
+    static IndexedSprite field_s;
     static SecondaryNodeHashTable field_v;
 
     abstract boolean g(int param0);

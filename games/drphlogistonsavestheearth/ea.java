@@ -4,7 +4,7 @@
 final class ea {
     static BufferedSocket field_a;
     static String field_b;
-    static he field_c;
+    static IndexedSprite field_c;
 
     final static void a(int param0, ResourceArchive param1) {
         RgbSprite var2 = null;

@@ -140,7 +140,7 @@ final class vh {
         }
     }
 
-    final static PalettedBitmapFont a(ge[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
+    final static PalettedBitmapFont a(IndexedSprite[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
         int var16_int = 0;
         byte[] array$0 = null;
         int var26 = 0;

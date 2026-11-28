@@ -8,7 +8,7 @@ final class nf extends DualLinkNode {
     static boolean field_A;
     static String[] field_C;
     private String[] field_z;
-    static q[] field_v;
+    static IndexedSprite[] field_v;
     private int[][] field_B;
     static String field_x;
     private int[] field_E;

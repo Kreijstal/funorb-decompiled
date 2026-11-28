@@ -12,7 +12,7 @@ public final class Chess extends NetworkGameClient {
     private int field_F;
     public static int field_G;
 
-    final static void configureSharedInterfaceResources(String[] args, String[] param1, byte[] param2, rk[] param3, ResourceArchive param4, int param5, int[] param6, byte[] param7, RgbSprite[][] param8, boolean param9, String[][] param10, ResourceArchive param11, int param12, ResourceArchive param13, int[] param14, RgbSprite[][] param15, String[][] param16, int param17, int param18) {
+    final static void configureSharedInterfaceResources(String[] args, String[] param1, byte[] param2, IndexedSprite[] param3, ResourceArchive param4, int param5, int[] param6, byte[] param7, RgbSprite[][] param8, boolean param9, String[][] param10, ResourceArchive param11, int param12, ResourceArchive param13, int[] param14, RgbSprite[][] param15, String[][] param16, int param17, int param18) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -631,7 +631,7 @@ public final class Chess extends NetworkGameClient {
         IntrusiveNode.field_g.field_a = 320 - IntrusiveNode.field_g.field_k / 2;
         GrowableIntArray.field_g.field_a = -(GrowableIntArray.field_g.field_k / 2) + 320;
         DelegatingCanvas.field_g.field_a = 320 - DelegatingCanvas.field_g.field_k / 2;
-        dc.field_n = new rk[12];
+        dc.field_n = new IndexedSprite[12];
         if (param0 != 16) {
           return;
         }
@@ -1018,12 +1018,12 @@ public final class Chess extends NetworkGameClient {
         jj.field_d = dm.a(0, hm.field_e, "", ByteStorage.field_b, "roman12");
         dm.a(0, mm.field_d, "font_prose_bold", bo.field_d, "");
         ArchiveIndex.field_n = ValidationStatusIcon.a("unachieved", 8221, "basic", hm.field_e);
-        ArchiveIndex.field_n.a();
+        ArchiveIndex.field_n.normalizeCanvas();
         ao.field_e = ValidationStatusIcon.a("orbcoin", 8221, "basic", hm.field_e);
-        ao.field_e.a();
+        ao.field_e.normalizeCanvas();
         me.field_c = qm.a(1, "", "achievements_large", mm.field_d);
         for (var2 = me.field_c.length - 1; 0 <= var2; var2--) {
-          me.field_c[var2].a();
+          me.field_c[var2].normalizeCanvas();
         }
         em.field_r = ai.a(27176, "frame", "", mm.field_d);
         if (param0 != 16231) {

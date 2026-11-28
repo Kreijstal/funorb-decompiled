@@ -8,7 +8,7 @@ final class Bzip2State {
     int[] field_t;
     byte[] field_k;
     static boolean field_l;
-    static rk[] field_e;
+    static IndexedSprite[] field_e;
     int field_F;
     int field_j;
     byte[][] field_c;

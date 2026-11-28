@@ -3,7 +3,7 @@
  */
 final class vj {
     static te field_a;
-    static ai[] field_d;
+    static IndexedSprite[] field_d;
     static String field_e;
     static String field_c;
     static String[] field_b;

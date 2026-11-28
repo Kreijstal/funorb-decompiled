@@ -7,7 +7,7 @@ final class gg {
     private Random field_r;
     static int field_b;
     static int[] field_f;
-    static he field_d;
+    static IndexedSprite field_d;
     static int[] field_n;
     private int field_j;
     private int field_e;
@@ -121,7 +121,7 @@ final class gg {
         var7 = 255 & param3;
         for (var8 = 0; var8 < 255; var8++) {
           var9 = (int)(Math.pow((double)var8, 1.5) / 16.0);
-          this.field_q[var8] = GameAppletShell.a(GameAppletShell.a(var9 * var6 >> 8 << 8, var5 * var9 >> 8 << 16), var9 * var7 >> 8);
+          this.field_q[var8] = GameAppletShell.intOr(GameAppletShell.intOr(var9 * var6 >> 8 << 8, var5 * var9 >> 8 << 16), var9 * var7 >> 8);
         }
         if (param2) {
           SoftwareRasterizer.addRadialGlow(this.field_a << 4, this.field_j << 4, 2 * this.field_c << 4, 254, this.field_q);

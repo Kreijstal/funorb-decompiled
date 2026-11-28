@@ -4,14 +4,14 @@
 import java.io.*;
 
 abstract class MouseWheelInput {
-    static he field_h;
-    static he[] field_a;
+    static IndexedSprite field_h;
+    static IndexedSprite[] field_a;
     static double[] field_b;
     static RgbSprite field_d;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     static boolean field_c;
     static PlatformTaskDispatcher field_e;
-    static he field_f;
+    static IndexedSprite field_f;
 
     final static int bitLength(int param0, byte param1) {
         int var2;

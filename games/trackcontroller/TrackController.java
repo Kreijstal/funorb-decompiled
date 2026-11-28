@@ -247,7 +247,7 @@ public final class TrackController extends GameShell {
               }
               var3Lifetime1 = NodeHashTable.field_g;
             }
-            ci.a(var3Lifetime1 + 1, -(var3Lifetime1 << 3) + 256, 16769381, false, false);
+            PixelBlockEffect.pixelate(var3Lifetime1 + 1, -(var3Lifetime1 << 3) + 256, 16769381, false, false);
           }
           if (!CachedArchiveSource.field_x) {
             kb.a(false, 4, 2);

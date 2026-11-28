@@ -4,7 +4,7 @@
 abstract class wh extends DualLinkNode {
     static int[] field_x;
     static boolean[] field_v;
-    static he[] field_u;
+    static IndexedSprite[] field_u;
     int field_w;
 
     final static boolean a(boolean param0) {

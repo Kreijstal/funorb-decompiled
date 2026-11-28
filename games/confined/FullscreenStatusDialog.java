@@ -185,8 +185,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_mb = null;
     }
 
-    final static bm o(int param0) {
-        bm var1 = new bm(kb.field_a, em.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], an.field_p);
+    final static IndexedSprite o(int param0) {
+        IndexedSprite var1 = new IndexedSprite(kb.field_a, em.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], an.field_p);
         StageDirector.clearIndexedSpriteDecodeBuffers(false);
         if (param0 >= 20) {
           return var1;

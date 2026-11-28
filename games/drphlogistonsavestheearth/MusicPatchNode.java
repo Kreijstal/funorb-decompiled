@@ -14,7 +14,7 @@ final class MusicPatchNode extends IntrusiveNode {
     int field_h;
     int field_x;
     static int field_B;
-    static he field_w;
+    static IndexedSprite field_w;
     MusicPatchEnvelope field_q;
     int field_z;
     int field_E;
@@ -25,7 +25,7 @@ final class MusicPatchNode extends IntrusiveNode {
     MusicPatch field_o;
     int field_s;
     int field_v;
-    static he[] field_y;
+    static IndexedSprite[] field_y;
     int field_r;
 
     public static void clearStaticReferences(byte param0) {
@@ -33,20 +33,20 @@ final class MusicPatchNode extends IntrusiveNode {
         field_y = null;
         field_p = null;
         if (param0 != -8) {
-          field_w = (he) null;
+          field_w = (IndexedSprite) null;
         }
     }
 
-    final static he a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite a(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
-        he stackIn_2_0 = null;
+        IndexedSprite stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -9671) {
-            stackIn_2_0 = (he) null;
+            stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
           if (fl.a(param3, param2, param0, (byte) -98)) {

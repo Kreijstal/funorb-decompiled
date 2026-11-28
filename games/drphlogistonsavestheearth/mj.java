@@ -3,7 +3,7 @@
  */
 class mj extends DefaultTextWidgetRenderer {
     static volatile int field_u;
-    static he[] field_w;
+    static IndexedSprite[] field_w;
     static RgbSprite field_v;
     static String field_t;
 

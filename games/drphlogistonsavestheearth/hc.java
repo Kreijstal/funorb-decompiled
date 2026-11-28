@@ -5,7 +5,7 @@ class hc extends of {
     private String field_z;
     private boolean field_ab;
     private int field_L;
-    static he[][] field_M;
+    static IndexedSprite[][] field_M;
     private int field_R;
     private RgbSprite field_kb;
     private String field_fb;
@@ -186,13 +186,13 @@ class hc extends of {
         if (param0 != -98) {
           return;
         }
-        field_M = (he[][]) null;
+        field_M = (IndexedSprite[][]) null;
         field_K = null;
     }
 
     final static boolean a(boolean param0) {
         if (!param0) {
-          field_M = (he[][]) null;
+          field_M = (IndexedSprite[][]) null;
           return true;
         }
         return true;
@@ -230,7 +230,7 @@ class hc extends of {
           }
         }
         if (param0 != -51) {
-          field_M = (he[][]) null;
+          field_M = (IndexedSprite[][]) null;
         }
     }
 
@@ -287,7 +287,7 @@ class hc extends of {
     }
 
     static {
-        field_M = new he[3][];
+        field_M = new IndexedSprite[3][];
         field_G = 1;
     }
 }

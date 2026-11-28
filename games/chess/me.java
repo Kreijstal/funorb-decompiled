@@ -6,7 +6,7 @@ final class me {
     static kd field_a;
     static IntrusiveDeque field_e;
     static hg field_b;
-    static rk[] field_c;
+    static IndexedSprite[] field_c;
 
     final static void a(String param0, int param1, TextLineMetrics param2, BitmapFont param3, byte param4) {
         int var7 = 0;

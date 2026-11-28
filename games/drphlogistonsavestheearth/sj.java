@@ -4,7 +4,7 @@
 final class sj {
     String field_e;
     boolean field_d;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static byte[][] field_c;
     static String field_b;
     static char field_g;

@@ -5,7 +5,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static IntrusiveDeque field_J;
     static String field_E;
     static int field_G;
-    static ai[] field_D;
+    static IndexedSprite[] field_D;
     static int field_H;
     static String field_F;
     static boolean field_I;
@@ -70,7 +70,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var2 = decompiledCaughtException;
             }
             if (param0 >= -120) {
-              field_D = (ai[]) null;
+              field_D = (IndexedSprite[]) null;
             }
             stackIn_22_0 = (null != param1.getParameter("tuhstatbut"));
             return stackIn_22_0;

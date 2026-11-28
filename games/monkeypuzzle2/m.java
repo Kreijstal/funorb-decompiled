@@ -4,7 +4,7 @@
 final class m extends IntrusiveNode {
     static int[] field_e;
     static Sprite[] field_i;
-    static ai field_k;
+    static IndexedSprite field_k;
     int field_g;
     static int field_h;
     int field_j;
@@ -257,7 +257,7 @@ final class m extends IntrusiveNode {
             return;
           }
           if (param0 != -106) {
-            field_k = (ai) null;
+            field_k = (IndexedSprite) null;
           }
           var4 = var15.readUnsignedByte((byte) 114);
           if (var4 != 0) {

@@ -7,7 +7,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     boolean field_y;
     volatile boolean field_u;
     static ql field_w;
-    static he field_D;
+    static IndexedSprite field_D;
     static sa field_z;
     static AwtRasterBuffer field_C;
     static int field_A;

@@ -12,14 +12,14 @@ final class MusicPatchEnvelope {
     byte[] field_a;
     static int field_e;
     int field_p;
-    static he field_b;
+    static IndexedSprite field_b;
     static f field_f;
     int field_l;
-    static he[] field_h;
-    static he[] field_r;
+    static IndexedSprite[] field_h;
+    static IndexedSprite[] field_r;
     int field_n;
     int field_g;
-    static he field_o;
+    static IndexedSprite field_o;
     private static String field_z;
 
     public static void clearStaticReferences(boolean param0) {

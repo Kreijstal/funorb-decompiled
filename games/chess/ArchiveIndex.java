@@ -13,7 +13,7 @@ final class ArchiveIndex {
     private int[] field_f;
     byte[][] field_t;
     int field_s;
-    static rk field_n;
+    static IndexedSprite field_n;
     int[][] field_h;
     IntHashTable[] field_j;
     private int[][] field_m;

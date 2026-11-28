@@ -3,7 +3,7 @@
  */
 final class b extends IntrusiveNode {
     static int field_h;
-    static he field_k;
+    static IndexedSprite field_k;
     int field_n;
     static sa field_i;
     static int field_m;

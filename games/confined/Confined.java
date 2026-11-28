@@ -1247,26 +1247,26 @@ public final class Confined extends NetworkGameClient {
         }
     }
 
-    final static bm[] g(byte param0) {
-        bm[] var1 = null;
+    final static IndexedSprite[] g(byte param0) {
+        IndexedSprite[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var3 = 0;
-        bm[] stackIn_12_0 = null;
+        IndexedSprite[] stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = field_J ? 1 : 0;
         try {
           if (param0 <= 35) {
             Confined.g((byte) 93);
           }
-          var1 = new bm[wc.field_hc];
+          var1 = new IndexedSprite[wc.field_hc];
           var2 = 0;
           do {
             if (!(var2 < wc.field_hc)) {
               StageDirector.clearIndexedSpriteDecodeBuffers(false);
               break;
             }
-            var1[var2] = new bm(kb.field_a, em.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], rj.field_f[var2], an.field_p);
+            var1[var2] = new IndexedSprite(kb.field_a, em.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], rj.field_f[var2], an.field_p);
             var2++;
           } while (var3 == 0);
           stackIn_12_0 = var1;

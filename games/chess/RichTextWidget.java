@@ -41,7 +41,7 @@ class RichTextWidget extends InteractiveWidget {
         this.rebuildHotspotBounds((byte) 49);
     }
 
-    final static void a(int param0, rk[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, rk param9) {
+    final static void a(int param0, IndexedSprite[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, IndexedSprite param9) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;

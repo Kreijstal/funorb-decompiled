@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kk {
-    static he[][] field_b;
+    static IndexedSprite[][] field_b;
     static String[] field_c;
     static int[] field_a;
     static String[] field_d;
@@ -64,17 +64,17 @@ final class kk {
           field_d = (String[]) null;
         }
         field_c = null;
-        field_b = (he[][]) null;
+        field_b = (IndexedSprite[][]) null;
     }
 
     final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var18 = null;
-        he[] var5 = null;
-        he[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var20 = null;
         int[][] var17 = null;
         int[][] var7 = null;
-        he[] var15 = null;
+        IndexedSprite[] var15 = null;
         RgbSprite var16 = null;
         RgbSprite var19 = null;
         RgbSprite var12 = null;
@@ -98,10 +98,10 @@ final class kk {
           var18 = new RgbSprite(param3.getFileByName("button.gif", "", 24874), (java.awt.Component) ((Object) DiskCacheWorker.field_g));
           eh.a("commonui", (byte) -45, param1, "dropdown");
           var5 = ij.a("screen_options", (byte) 113, param1, "commonui");
-          al.field_d = new he[4];
-          AccountRequestState.field_b = new he[4];
-          gd.field_b = new he[4];
-          var6 = new he[][]{al.field_d, AccountRequestState.field_b, gd.field_b};
+          al.field_d = new IndexedSprite[4];
+          AccountRequestState.field_b = new IndexedSprite[4];
+          gd.field_b = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{al.field_d, AccountRequestState.field_b, gd.field_b};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -115,7 +115,7 @@ final class kk {
           var20[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var15 = var6[var9];
-            he[] var10 = var15;
+            IndexedSprite[] var10 = var15;
             for (var11 = 0; var11 < var15.length; var11++) {
               var15[var11] = a.a(var5[var9], var20[var11], (byte) -122);
             }
@@ -158,7 +158,7 @@ final class kk {
     }
 
     static {
-        field_b = new he[2][];
+        field_b = new IndexedSprite[2][];
         field_d = new String[]{null, "to discard it and<nbsp>continue.", "to discard it and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue."};
     }
 }

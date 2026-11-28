@@ -297,10 +297,10 @@ abstract class b extends DualLinkNode {
         }
     }
 
-    final static ai[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
-        ai[] stackIn_7_0 = null;
+        IndexedSprite[] stackIn_7_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -308,7 +308,7 @@ abstract class b extends DualLinkNode {
         try {
           if (!wg.a(param3, param0, param2, -3)) {
             stackIn_2_0 = null;
-            return (ai[]) (stackIn_2_0);
+            return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param1 != 10) {
             field_l = (lg) null;

@@ -4068,6 +4068,14 @@
       "renamedSymbol": "M:GameApplet.clearClientResources(I)V"
     },
     {
+      "symbol": "M:fj.a(II)I",
+      "originalName": "a",
+      "to": "intOr",
+      "evidence": "Source-purpose review: Returns the bitwise OR of the two integer operands.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GameApplet.intOr(II)I"
+    },
+    {
       "symbol": "M:fj.a(Z)V",
       "originalName": "a",
       "to": "updateClient",
@@ -65005,7 +65013,7 @@
     },
     {
       "symbol": "L:fj.a(II)I#0",
-      "renamedSymbol": "L:GameApplet.a(II)I#0",
+      "renamedSymbol": "L:GameApplet.intOr(II)I#0",
       "originalName": "stackIn_1_0",
       "renamedName": "stackIn_1_0",
       "declaration": {
@@ -65016,7 +65024,7 @@
     },
     {
       "symbol": "L:fj.a(II)I#1",
-      "renamedSymbol": "L:GameApplet.a(II)I#1",
+      "renamedSymbol": "L:GameApplet.intOr(II)I#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -65027,7 +65035,7 @@
     },
     {
       "symbol": "L:fj.a(II)I#2",
-      "renamedSymbol": "L:GameApplet.a(II)I#2",
+      "renamedSymbol": "L:GameApplet.intOr(II)I#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -65038,7 +65046,7 @@
     },
     {
       "symbol": "L:fj.a(II)I#3",
-      "renamedSymbol": "L:GameApplet.a(II)I#3",
+      "renamedSymbol": "L:GameApplet.intOr(II)I#3",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -151960,9 +151968,9 @@
     },
     {
       "symbol": "M:fj.a(II)I",
-      "renamedSymbol": "M:GameApplet.a(II)I",
+      "renamedSymbol": "M:GameApplet.intOr(II)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "intOr",
       "declaration": {
         "file": "fj.java",
         "start": 26192,
@@ -182606,7 +182614,7 @@
     },
     {
       "symbol": "P:fj.a(II)I#0",
-      "renamedSymbol": "P:GameApplet.a(II)I#0",
+      "renamedSymbol": "P:GameApplet.intOr(II)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -182617,7 +182625,7 @@
     },
     {
       "symbol": "P:fj.a(II)I#1",
-      "renamedSymbol": "P:GameApplet.a(II)I#1",
+      "renamedSymbol": "P:GameApplet.intOr(II)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -256562,7 +256570,7 @@
       "original": "dd.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "53595cbcc2e6af8149ada9b8a3fbbeca88bc22964b9a39c660611631f22c6a21",
-      "outputSha256": "4e86e3ab98a13f55118cfc96a8643975ece3921c343d6fe923ddd9b8c0511215",
+      "outputSha256": "3c1cf034174756d2e58196910270467d1b90e36229feb8473e6f2e3906ac411b",
       "edits": [
         {
           "start": 50,
@@ -256621,6 +256629,13 @@
           "renamed": "GameApplet"
         },
         {
+          "start": 6327,
+          "end": 6328,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 6545,
           "end": 6546,
           "symbol": "M:dd.a(I)V",
@@ -256640,6 +256655,13 @@
           "symbol": "C:fj",
           "original": "fj",
           "renamed": "GameApplet"
+        },
+        {
+          "start": 7121,
+          "end": 7122,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 7524,
@@ -256675,6 +256697,13 @@
           "symbol": "C:fj",
           "original": "fj",
           "renamed": "GameApplet"
+        },
+        {
+          "start": 8929,
+          "end": 8930,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 8976,
@@ -264102,7 +264131,7 @@
       "original": "fj.java",
       "renamed": "GameApplet.java",
       "inputSha256": "d664685fcbf9293fc74e3b313825f3c518d7a62efff4482b388e7f5ba3be842a",
-      "outputSha256": "a1c76b14e8bd4033811c354ccf6bff65c3cde5bd5beeb47b32815258c72094a6",
+      "outputSha256": "0cecc948148f1f69e7cfa48095893e752de6fdbb8a7107d2b97f2cb4c6b38c1d",
       "edits": [
         {
           "start": 60,
@@ -264859,6 +264888,13 @@
           "symbol": "M:ma.a(Ljava/lang/Throwable;Ljava/lang/String;)Lac;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 26192,
+          "end": 26193,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 26634,
@@ -299092,7 +299128,7 @@
       "original": "ol.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "89d7f4c13ead635fa4a29f280b288f8ce44ac7bdb3537717f8e9f491e5b15138",
-      "outputSha256": "b5d7bc3dd6332bf56bcf6481bf1feeff59b79f2273e9d86ad3cf61f542cdd959",
+      "outputSha256": "623fa3696e2cde056f3439a871c5976bc3e38806aad82e2f62effa3ee3f043ac",
       "edits": [
         {
           "start": 50,
@@ -299478,6 +299514,13 @@
           "symbol": "C:fj",
           "original": "fj",
           "renamed": "GameApplet"
+        },
+        {
+          "start": 7959,
+          "end": 7960,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 7964,
@@ -324889,7 +324932,7 @@
       "original": "vd.java",
       "renamed": "vd.java",
       "inputSha256": "1f7a6506bff342ecb7fda1900910aee47337a109773878043c35228bc89ada15",
-      "outputSha256": "a1cf5c0c8df7c9a425f4f840696d7121538d3475bdebaeb1ed6b16090abb5493",
+      "outputSha256": "5c088c2abed1fc74b96d8487b7adb8b64e85083748449e22d4b0e3630e978380",
       "edits": [
         {
           "start": 80,
@@ -325149,6 +325192,13 @@
           "symbol": "C:fj",
           "original": "fj",
           "renamed": "GameApplet"
+        },
+        {
+          "start": 8922,
+          "end": 8923,
+          "symbol": "M:fj.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         }
       ]
     },
@@ -328260,10 +328310,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/36cardtrick"
     },
-    "rulesSha256": "4392c7a49015cc6ebeeeb86c6bd36b689f6bce0b7caf41801284cb9a55a866f5",
+    "rulesSha256": "a326ddb9e9f57fd051f71c254c633fdedbd4829555ca1b9a03d6676bc2e510b1",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "9b00eb3e786cad9d1609bd25c61e0bf6f08b492948e98a2e3642c56f4b17def5",
-    "outputTreeSha256": "22d2ff94f1bc9ac7ce4b85ec4d08eda4421a50321a9198e523ddfb7497839b40",
+    "outputTreeSha256": "da081af3251f75bae03f9c7c5d9619c7a2b73af1620af662d9037fb5f5afe5de",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -82,7 +82,7 @@ final class sj {
     }
 
     final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, int param4) {
-        ai[] var13 = null;
+        IndexedSprite[] var13 = null;
         Sprite var14 = null;
         Sprite[] var6 = null;
         int var7 = 0;
@@ -92,8 +92,8 @@ final class sj {
         Sprite[] array$0 = null;
         Sprite[] var17 = null;
         Sprite var11_ref_le = null;
-        ai[] var18 = null;
-        ai[] var9 = null;
+        IndexedSprite[] var18 = null;
+        IndexedSprite[] var9 = null;
         int[] var20 = null;
         int[] var19 = null;
         int[] var10 = null;
@@ -121,13 +121,13 @@ final class sj {
           var13 = DiskCacheWorker.a("", "jungle_background", param3, false);
           m.field_k = var13[0];
           m.field_k.b();
-          ib.field_b = var13[1].a();
+          ib.field_b = var13[1].toRgbSprite();
           ne.field_a = DiskCacheWorker.a("", "waterfall_background", param3, false);
           for (var6_int = 0; var6_int < ne.field_a.length; var6_int++) {
             ne.field_a[var6_int].b();
           }
           tj.field_a = ma.a(param3, "aztec_background", param4 + 16711680, "");
-          eg.field_d = new ai[4];
+          eg.field_d = new IndexedSprite[4];
           eg.field_d[0] = PasswordValidator.a("", param3, (byte) 118, "river_borders");
           eg.field_d[1] = PasswordValidator.a("", param3, (byte) 118, "jungle_borders");
           eg.field_d[2] = PasswordValidator.a("", param3, (byte) 118, "waterfall_borders");
@@ -265,7 +265,7 @@ final class sj {
           for (var9_intLifetime3 = 0; var9_intLifetime3 < 300; var9_intLifetime3++) {
             sc.field_h[var9_intLifetime3] = pf.a((byte) 125, 16);
           }
-          var18 = new ai[6];
+          var18 = new IndexedSprite[6];
           var9 = var18;
           var9[0] = PasswordValidator.a("", param3, (byte) 118, "keyboard_left");
           var9[1] = PasswordValidator.a("", param3, (byte) 118, "keyboard_right");

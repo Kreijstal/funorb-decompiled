@@ -4,7 +4,7 @@
 final class db {
     static sa field_d;
     static String field_g;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     int field_c;
     static RgbSprite field_e;
     static int field_a;

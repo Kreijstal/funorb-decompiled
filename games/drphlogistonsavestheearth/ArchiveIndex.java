@@ -16,7 +16,7 @@ final class ArchiveIndex {
     int[] field_d;
     int field_t;
     static String field_o;
-    static he field_e;
+    static IndexedSprite field_e;
     private int field_n;
     private int[][] field_a;
     int[] field_j;

@@ -7,7 +7,7 @@ final class vi {
     static String field_f;
     static int field_e;
     static int[] field_a;
-    static he field_g;
+    static IndexedSprite field_g;
     static int[] field_b;
     static String field_d;
 

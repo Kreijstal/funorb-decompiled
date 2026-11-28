@@ -3492,6 +3492,14 @@
       "renamedSymbol": "M:ArrayBlockSupport.copyObjectRange([Ljava/lang/Object;I[Ljava/lang/Object;II)V"
     },
     {
+      "symbol": "M:dk.a([SI[SII)V",
+      "originalName": "a",
+      "to": "copy",
+      "evidence": "Source-purpose review: Copies the requested short-array segment and handles overlapping ranges in either direction.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArrayBlockSupport.copy([SI[SII)V"
+    },
+    {
       "symbol": "M:dl.a(BLjava/awt/Component;)V",
       "originalName": "a",
       "to": "attach",
@@ -4986,6 +4994,14 @@
       "evidence": "Source-purpose review: Draws a single layer of the widget, using the caller’s origin and the widget’s renderer.",
       "confidence": "reviewed",
       "renamedSymbol": "M:UiWidget.drawWidget(IBII)V"
+    },
+    {
+      "symbol": "M:gm.a(II)I",
+      "originalName": "a",
+      "to": "intOr",
+      "evidence": "Source-purpose review: Returns the bitwise OR of the two integer operands.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:UiWidget.intOr(II)I"
     },
     {
       "symbol": "M:gm.a(IIB)V",
@@ -86652,7 +86668,7 @@
     },
     {
       "symbol": "L:gm.a(II)I#0",
-      "renamedSymbol": "L:UiWidget.a(II)I#0",
+      "renamedSymbol": "L:UiWidget.intOr(II)I#0",
       "originalName": "stackIn_1_0",
       "renamedName": "stackIn_1_0",
       "declaration": {
@@ -86663,7 +86679,7 @@
     },
     {
       "symbol": "L:gm.a(II)I#1",
-      "renamedSymbol": "L:UiWidget.a(II)I#1",
+      "renamedSymbol": "L:UiWidget.intOr(II)I#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -86674,7 +86690,7 @@
     },
     {
       "symbol": "L:gm.a(II)I#2",
-      "renamedSymbol": "L:UiWidget.a(II)I#2",
+      "renamedSymbol": "L:UiWidget.intOr(II)I#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -86685,7 +86701,7 @@
     },
     {
       "symbol": "L:gm.a(II)I#3",
-      "renamedSymbol": "L:UiWidget.a(II)I#3",
+      "renamedSymbol": "L:UiWidget.intOr(II)I#3",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -223008,9 +223024,9 @@
     },
     {
       "symbol": "M:dk.a([SI[SII)V",
-      "renamedSymbol": "M:ArrayBlockSupport.a([SI[SII)V",
+      "renamedSymbol": "M:ArrayBlockSupport.copy([SI[SII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "copy",
       "declaration": {
         "file": "dk.java",
         "start": 3706,
@@ -226770,9 +226786,9 @@
     },
     {
       "symbol": "M:gm.a(II)I",
-      "renamedSymbol": "M:UiWidget.a(II)I",
+      "renamedSymbol": "M:UiWidget.intOr(II)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "intOr",
       "declaration": {
         "file": "gm.java",
         "start": 30323,
@@ -259264,7 +259280,7 @@
     },
     {
       "symbol": "P:dk.a([SI[SII)V#0",
-      "renamedSymbol": "P:ArrayBlockSupport.a([SI[SII)V#0",
+      "renamedSymbol": "P:ArrayBlockSupport.copy([SI[SII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259275,7 +259291,7 @@
     },
     {
       "symbol": "P:dk.a([SI[SII)V#1",
-      "renamedSymbol": "P:ArrayBlockSupport.a([SI[SII)V#1",
+      "renamedSymbol": "P:ArrayBlockSupport.copy([SI[SII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259286,7 +259302,7 @@
     },
     {
       "symbol": "P:dk.a([SI[SII)V#2",
-      "renamedSymbol": "P:ArrayBlockSupport.a([SI[SII)V#2",
+      "renamedSymbol": "P:ArrayBlockSupport.copy([SI[SII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259297,7 +259313,7 @@
     },
     {
       "symbol": "P:dk.a([SI[SII)V#3",
-      "renamedSymbol": "P:ArrayBlockSupport.a([SI[SII)V#3",
+      "renamedSymbol": "P:ArrayBlockSupport.copy([SI[SII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -259308,7 +259324,7 @@
     },
     {
       "symbol": "P:dk.a([SI[SII)V#4",
-      "renamedSymbol": "P:ArrayBlockSupport.a([SI[SII)V#4",
+      "renamedSymbol": "P:ArrayBlockSupport.copy([SI[SII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -267932,7 +267948,7 @@
     },
     {
       "symbol": "P:gm.a(II)I#0",
-      "renamedSymbol": "P:UiWidget.a(II)I#0",
+      "renamedSymbol": "P:UiWidget.intOr(II)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267943,7 +267959,7 @@
     },
     {
       "symbol": "P:gm.a(II)I#1",
-      "renamedSymbol": "P:UiWidget.a(II)I#1",
+      "renamedSymbol": "P:UiWidget.intOr(II)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -323200,7 +323216,7 @@
       "original": "Torquing.java",
       "renamed": "Torquing.java",
       "inputSha256": "742b6d0e1c2e9f63f2a936a53bef0afab5a0766ce8f580bc98ea4a0992d727f5",
-      "outputSha256": "9ce30725234e22d47c11e0f801f971a49d0ee8162540891972e0860c793e4a22",
+      "outputSha256": "2a46db67b82e0c64b1d44a967f12361dee652d1325e10bdfbdca8e3e3a3e0693",
       "edits": [
         {
           "start": 74,
@@ -329179,6 +329195,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 38178,
+          "end": 38179,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 38183,
@@ -348991,7 +349014,7 @@
       "original": "dk.java",
       "renamed": "ArrayBlockSupport.java",
       "inputSha256": "ba8cc5202112506c3e736370263cff364a9781bd51d8d84919331266ea7acc45",
-      "outputSha256": "8a4b0d20cfd90a1bd12f619740b94f12ae43a048c129f84b8125aa4dfa5a252a",
+      "outputSha256": "2c39e506e10f6eb74a3576c302845ff38c71b4d348a0c736c889c293330046f5",
       "edits": [
         {
           "start": 50,
@@ -348999,6 +349022,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 3706,
+          "end": 3707,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 6588,
@@ -370642,7 +370672,7 @@
       "original": "gm.java",
       "renamed": "UiWidget.java",
       "inputSha256": "f590eb80ace29b1aff701d5fc4fbad45c6623f761f99be0825dd2387acd3239e",
-      "outputSha256": "41a42bcc18c7704bcecf49dd32836833144b7f8726d094f65843dd1120f65889",
+      "outputSha256": "105b378cf17a91b5558d0f43c1602d1a06d1653e82575aab8262f1fdb33257af",
       "edits": [
         {
           "start": 65,
@@ -371912,6 +371942,13 @@
           "renamed": "wrapThrowable"
         },
         {
+          "start": 30323,
+          "end": 30324,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 30762,
           "end": 30764,
           "symbol": "C:rb",
@@ -372767,7 +372804,7 @@
       "original": "gq.java",
       "renamed": "gq.java",
       "inputSha256": "7a52abac261e941ab12a76a79ed86dbf1d309e71045a7eb6ee6bd4a4232ef762",
-      "outputSha256": "3dd46cdbb75107421919e15330c813322deac7b13a3cd6bf055c8c99a8194026",
+      "outputSha256": "16cc7ef1aaf424644023fee0ec56ce44bd34ee5963a04ee08d707da0bc4f2a0e",
       "edits": [
         {
           "start": 283,
@@ -372805,6 +372842,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 4062,
+          "end": 4063,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 4067,
           "end": 4068,
           "symbol": "M:ie.a(II)I",
@@ -372817,6 +372861,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 4157,
+          "end": 4158,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 4162,
@@ -372833,6 +372884,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 4352,
+          "end": 4353,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 4360,
           "end": 4361,
           "symbol": "M:ie.a(II)I",
@@ -372845,6 +372903,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 4446,
+          "end": 4447,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 4455,
@@ -372861,6 +372926,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 4643,
+          "end": 4644,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 4652,
           "end": 4653,
           "symbol": "M:ie.a(II)I",
@@ -372873,6 +372945,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 4738,
+          "end": 4739,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 4746,
@@ -377785,7 +377864,7 @@
       "original": "hm.java",
       "renamed": "hm.java",
       "inputSha256": "dbb1e69eaa823a01dd6e627aff5943fc71eadf777320de6bbf0660c34d077d9a",
-      "outputSha256": "e28505dafba36439c9b5a248b5b35610fb2f5cc6ad0f9c18567ea56d49d21e26",
+      "outputSha256": "fc13173be2842c34b29153dca4ba3f2dc124ed89df671835c2509741a273e6de",
       "edits": [
         {
           "start": 1189,
@@ -378236,11 +378315,25 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 21710,
+          "end": 21711,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 21718,
           "end": 21720,
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 21721,
+          "end": 21722,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         }
       ]
     },
@@ -387422,7 +387515,7 @@
       "original": "ji.java",
       "renamed": "ji.java",
       "inputSha256": "6b4325d1423ef8ac5dd056ca39af28ffd3d78834ffa7185ed82fd35c640b7512",
-      "outputSha256": "364d7349987c85d15ba4884a84228ea9101d91a019d4b172f3399903144b04df",
+      "outputSha256": "dec972b60a62427e3a33581a455734b6c3a37d53c61da58e6ea90b828688cced",
       "edits": [
         {
           "start": 122,
@@ -387740,11 +387833,25 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 6898,
+          "end": 6899,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
+        },
+        {
           "start": 7007,
           "end": 7009,
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 7010,
+          "end": 7011,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 7078,
@@ -395687,7 +395794,7 @@
       "original": "kp.java",
       "renamed": "TextLineMetrics.java",
       "inputSha256": "9941e98083d72db7f855dfd1f0a1d8f74cd782bd0f354c4d934bd656a72ac3ee",
-      "outputSha256": "5979fa63267517cc6c4987a398e1d0b71d59475b93bba6a6f5c4ae6c1c3f63bd",
+      "outputSha256": "10e4d125d36b352f7a79babbd0dae0fbd05bdccbd6d1993f9d28546ebb602a35",
       "edits": [
         {
           "start": 50,
@@ -395865,11 +395972,25 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 3005,
+          "end": 3006,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 3007,
           "end": 3009,
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 3010,
+          "end": 3011,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 3408,
@@ -396298,7 +396419,7 @@
       "original": "la.java",
       "renamed": "ResourceArchive.java",
       "inputSha256": "ee06659186759775b25d4042adbbd168b3136a1c3042b63e9d38142e2713404c",
-      "outputSha256": "1027c1b77ac9ccd4a533d5c05a2d659c666b807e15791694554132e5b97f518b",
+      "outputSha256": "3b97af8703a9a7d3747b82222044a6a3f8111ac0d80e832fd855418d85822a5b",
       "edits": [
         {
           "start": 50,
@@ -397447,6 +397568,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 34206,
+          "end": 34207,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 34211,
@@ -408600,7 +408728,7 @@
       "original": "mj.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "79d878f08c5b2fb6c01a828056a775f47c7aad4b078789b21b1c951ffa3b6781",
-      "outputSha256": "359e7cc9d135ff4242dc5c47b2aff0f84ae3933c3b509f7abb90ee4c52039341",
+      "outputSha256": "16cfd638d0abf4fe72670576ee17fe30990fb032730084ec2fb467806f27a076",
       "edits": [
         {
           "start": 50,
@@ -408631,6 +408759,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 1648,
+          "end": 1649,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
+        },
+        {
           "start": 1866,
           "end": 1867,
           "symbol": "M:mj.b(B)V",
@@ -408650,6 +408785,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 2449,
+          "end": 2450,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 2853,
@@ -408692,6 +408834,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 4269,
+          "end": 4270,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 4319,
@@ -419736,7 +419885,7 @@
       "original": "p.java",
       "renamed": "p.java",
       "inputSha256": "51d30569093fc6b4e74df4e1204c774cf60e32540573943498117a0e81dcee56",
-      "outputSha256": "9c784ad8fb67b18ead3df1951160a80563da1560cebdfc02290b58702fe107d0",
+      "outputSha256": "aa7699d11ec8b527b37bc09313853f2830e6997af6a8f82b967f85c0512578fe",
       "edits": [
         {
           "start": 60,
@@ -419933,6 +420082,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 4991,
+          "end": 4992,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         }
       ]
     },
@@ -426439,7 +426595,7 @@
       "original": "pm.java",
       "renamed": "pm.java",
       "inputSha256": "5006206e369faaecf3d8658d80a633cf7360e592cfcf6d57b70b49dd56c578ac",
-      "outputSha256": "3d662f48c4d88c421be13ebc1ef67b1fa42f1f203344ae9666c71cbcd81d2b92",
+      "outputSha256": "101b137045a0081f18118f9ffe1300946beae10edb47439450e68757b93f46c5",
       "edits": [
         {
           "start": 61,
@@ -426603,11 +426759,25 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 2379,
+          "end": 2380,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
+        },
+        {
           "start": 2428,
           "end": 2430,
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 2431,
+          "end": 2432,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 2486,
@@ -426650,6 +426820,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 3050,
+          "end": 3051,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 3257,
@@ -428944,7 +429121,7 @@
       "original": "qi.java",
       "renamed": "qi.java",
       "inputSha256": "a8072190de45ba2287b01d24d82cde063e7a6b5f0a93d3baff828efc8e027c13",
-      "outputSha256": "c5db1b7854f604d23178828db553c5aecd57d85086abfee33f18652f0785fece",
+      "outputSha256": "70e7d45f23b09c1b1f775d73814b0baa4a470662a5456188221c7137f730be65",
       "edits": [
         {
           "start": 179,
@@ -428973,6 +429150,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 1003,
+          "end": 1004,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 1552,
@@ -438880,7 +439064,7 @@
       "original": "sd.java",
       "renamed": "sd.java",
       "inputSha256": "13e04512b06d7ea0b778f14659480cb8d08266a98ca491a4a4aaf5e01119ddd4",
-      "outputSha256": "b256d2c413bbbf98d74a80cb9ad0593d9e5d496c0e1dd4b7a33a55576bb71d4f",
+      "outputSha256": "0df6cb0c4aebf33d69ab256dfc622afe9d6df1c311a0fbac3e765ba6a78af223",
       "edits": [
         {
           "start": 864,
@@ -438948,6 +439132,13 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 3493,
+          "end": 3494,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
+        },
+        {
           "start": 3551,
           "end": 3553,
           "symbol": "C:dk",
@@ -438955,11 +439146,25 @@
           "renamed": "ArrayBlockSupport"
         },
         {
+          "start": 3554,
+          "end": 3555,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
+        },
+        {
           "start": 3612,
           "end": 3614,
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "ArrayBlockSupport"
+        },
+        {
+          "start": 3615,
+          "end": 3616,
+          "symbol": "M:dk.a([SI[SII)V",
+          "original": "a",
+          "renamed": "copy"
         },
         {
           "start": 4240,
@@ -443828,7 +444033,7 @@
       "original": "tb.java",
       "renamed": "TextHotspotBounds.java",
       "inputSha256": "0b516cae6867566dec90c795e1172b6b5054cfcd5f8440981a6ca012184bf7e5",
-      "outputSha256": "77c912b46301f191528e60eb5e56b495a056a350e686ef5f9c80c4bdbfb2d1e0",
+      "outputSha256": "3da7b361f53d1cf32f10d5c7cf6e1b90229879b9d4674a1929f827fcbf47180d",
       "edits": [
         {
           "start": 50,
@@ -443955,6 +444160,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 1563,
+          "end": 1564,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 1568,
@@ -449440,7 +449652,7 @@
       "original": "tl.java",
       "renamed": "tl.java",
       "inputSha256": "5e0da35dae2a270f6842c7f3020cb0bc5fd09983d52f6daa86822d2125e87756",
-      "outputSha256": "fbbd1017b33f87ebebfdfe01ed6308373f3ff9692b37370a315d80899d6548cf",
+      "outputSha256": "f5b1f7b93ea49d5343b10844dcf044d7daf3a2f74b1d09b6da13cb5b62763707",
       "edits": [
         {
           "start": 191,
@@ -449665,6 +449877,13 @@
           "symbol": "C:gm",
           "original": "gm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 5301,
+          "end": 5302,
+          "symbol": "M:gm.a(II)I",
+          "original": "a",
+          "renamed": "intOr"
         },
         {
           "start": 5306,
@@ -467496,10 +467715,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torquing"
     },
-    "rulesSha256": "7184a1d96e8b1a6c42891f5773b2258a0bca54c159c68bd0842957fb72c920ab",
+    "rulesSha256": "7515840dd2772458398794961f3cd2a523b1659af42bff15c964bd1c0c8d33d3",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "d5b607927334e94f96a23b7311ef60890204fe2a23d66a0571322079a17eec67",
-    "outputTreeSha256": "e88645f557fc0d14d47021fb2e37e28b2ab12428f1af4c641a74c09b2a85c0f3",
+    "outputTreeSha256": "5a8021d6c4615fa37b23a557cd24f3278e285a4915ec159fc515af7c6d441801",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

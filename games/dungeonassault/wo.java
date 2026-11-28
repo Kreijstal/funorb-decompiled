@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wo {
-    static q[] field_a;
+    static IndexedSprite[] field_a;
     static boolean field_c;
     static LoginPanel field_e;
     static int field_g;

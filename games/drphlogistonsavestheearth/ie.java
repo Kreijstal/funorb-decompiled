@@ -9,7 +9,7 @@ final class ie extends DefaultTextWidgetRenderer {
     private int field_w;
     private int field_A;
     static boolean field_B;
-    static he[] field_x;
+    static IndexedSprite[] field_x;
     private RgbSprite[] field_t;
     static boolean[] field_u;
 
@@ -153,7 +153,7 @@ final class ie extends DefaultTextWidgetRenderer {
     static {
         field_y = -1;
         field_C = null;
-        field_x = new he[1];
+        field_x = new IndexedSprite[1];
         field_B = true;
         field_u = new boolean[]{true, true, false, false, true, true, true, true, true, true, true, false, false, true, false};
     }

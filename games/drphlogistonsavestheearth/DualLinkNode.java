@@ -26,11 +26,11 @@ class DualLinkNode extends IntrusiveNode {
         return var2;
     }
 
-    final static he e(int param0) {
-        he var1 = new he(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], vi.field_b[0], gf.field_o[0], RichTextWidget.field_J[0], a.field_e[0], MouseInput.field_a);
+    final static IndexedSprite e(int param0) {
+        IndexedSprite var1 = new IndexedSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], vi.field_b[0], gf.field_o[0], RichTextWidget.field_J[0], a.field_e[0], MouseInput.field_a);
         Bzip2State.a((byte) -21);
         if (param0 != 7786) {
-          return (he) null;
+          return (IndexedSprite) null;
         }
         return var1;
     }
@@ -84,7 +84,7 @@ class DualLinkNode extends IntrusiveNode {
           field_o[var0Lifetime1] = 131072 * var0Lifetime1;
         }
         for (var0Lifetime2 = 128; var0Lifetime2 < 256; var0Lifetime2++) {
-          field_o[var0Lifetime2] = GameAppletShell.a(512 * (-128 + var0Lifetime2), 16711680);
+          field_o[var0Lifetime2] = GameAppletShell.intOr(512 * (-128 + var0Lifetime2), 16711680);
         }
         field_m = 0;
         field_q = "Skip";

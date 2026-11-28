@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class la {
-    static he field_a;
+    static IndexedSprite field_a;
     static int field_b;
 
     final static RgbSprite[] a(String param0, ResourceArchive param1, String param2, int param3) {
@@ -76,7 +76,7 @@ final class la {
         try {
           MusicPatch.field_h = param0;
           if (param1 != 2) {
-            field_a = (he) null;
+            field_a = (IndexedSprite) null;
           }
           SecondaryNodeDeque.field_d = param5;
           ue.field_a = param2;

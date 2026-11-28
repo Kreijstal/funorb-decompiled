@@ -12,7 +12,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
     private int field_H;
     static String field_E;
     private boolean field_C;
-    static he[] field_G;
+    static IndexedSprite[] field_G;
     public static boolean field_D;
 
     public final void init() {
@@ -23,20 +23,20 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final he[] a(he param0, byte param1) {
-        he[] var3 = null;
+    private final IndexedSprite[] a(IndexedSprite param0, byte param1) {
+        IndexedSprite[] var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        he[] stackIn_1_0 = null;
+        IndexedSprite[] stackIn_1_0 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new he[1];
+          var3 = new IndexedSprite[1];
           var4 = -95 / ((param1 - 56) / 32);
           var3[0] = be.a(param0);
-          var3[0].c();
+          var3[0].normalizeCanvas();
           stackIn_1_0 = var3;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -160,12 +160,12 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final he[] a(int param0, int param1, he param2) {
-        he[] var4 = null;
+    private final IndexedSprite[] a(int param0, int param1, IndexedSprite param2) {
+        IndexedSprite[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
         int var6 = 0;
-        he[] stackIn_11_0 = null;
+        IndexedSprite[] stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -173,9 +173,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         var6 = field_D ? 1 : 0;
         try {
           if (param0 != -1745) {
-            field_G = (he[]) null;
+            field_G = (IndexedSprite[]) null;
           }
-          var4 = new he[param1];
+          var4 = new IndexedSprite[param1];
           var5 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (param1 <= var5))) {
@@ -230,7 +230,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             ResourceArchive.showFullscreenFocusWarningIfDialogActive((byte) 72);
           }
           if (param0 != 35) {
-            this.a((he[]) null, 93, (he[]) null);
+            this.a((IndexedSprite[]) null, 93, (IndexedSprite[]) null);
           }
           stackIn_21_1 = (ArchiveSourceManager.field_l != null);
           this.serviceFramework(stackIn_21_1, 55);
@@ -417,7 +417,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               ol.a(false);
               break;
             }
-            di.field_b[var2_int].c();
+            di.field_b[var2_int].normalizeCanvas();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
@@ -803,19 +803,19 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final he[] a(he[] param0, int param1) {
-        he[] var3 = null;
+    private final IndexedSprite[] a(IndexedSprite[] param0, int param1) {
+        IndexedSprite[] var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var5 = 0;
-        he[] stackIn_11_0 = null;
+        IndexedSprite[] stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         var5 = field_D ? 1 : 0;
         try {
-          var3 = new he[param0.length];
+          var3 = new IndexedSprite[param0.length];
           if (param1 != 65793) {
             this.renderClientFrame(-112);
           }
@@ -825,7 +825,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             var3[var4] = param0[var4].e();
             stackIn_11_0 = var3;
             if (var5 == 0) {
-              ((he) (Object) stackIn_11_0[var4]).d();
+              ((IndexedSprite) (Object) stackIn_11_0[var4]).d();
               var4++;
               continue;
             }
@@ -849,7 +849,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final void a(int param0, he[] param1) {
+    private final void a(int param0, IndexedSprite[] param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;
@@ -867,7 +867,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             field_J = (RgbSprite) null;
           }
           while (param1.length > var3_int) {
-            param1[var3_int].c();
+            param1[var3_int].normalizeCanvas();
             var3_int++;
             if (var4 != 0) {
               return;
@@ -1194,7 +1194,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final void a(he[] param0, int param1, he[] param2) {
+    private final void a(IndexedSprite[] param0, int param1, IndexedSprite[] param2) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException stackIn_14_0 = null;
@@ -1257,7 +1257,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             param2.repaint();
           }
           if (param1 > -67) {
-            field_G = (he[]) null;
+            field_G = (IndexedSprite[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -1714,19 +1714,19 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         }
     }
 
-    private final he[] a(byte param0, he[] param1) {
-        he[] var3 = null;
+    private final IndexedSprite[] a(byte param0, IndexedSprite[] param1) {
+        IndexedSprite[] var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var5 = 0;
-        he[] stackIn_11_0 = null;
+        IndexedSprite[] stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         var5 = field_D ? 1 : 0;
         try {
-          var3 = new he[param1.length];
+          var3 = new IndexedSprite[param1.length];
           if (param0 != -105) {
             this.d(true);
           }
@@ -1794,15 +1794,15 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           DraggableWidgetContainer.field_S = ij.a("numbers", (byte) 111, kf.field_d, "");
           t.field_a = eh.a("", (byte) -65, kf.field_d, "claw");
           bb.field_b = t.field_a.e();
-          bb.field_b.g();
+          bb.field_b.flipHorizontally();
           la.field_a = t.field_a.e();
-          la.field_a.f();
+          la.field_a.flipVertically();
           MusicPatchEnvelope.field_o = bb.field_b.e();
-          MusicPatchEnvelope.field_o.f();
+          MusicPatchEnvelope.field_o.flipVertically();
           ek.field_m = eh.a("", (byte) -115, kf.field_d, "claw_h_bar");
           SocketArchiveNetworkClient.field_t = eh.a("", (byte) -57, kf.field_d, "claw_v_bar");
           tb.field_d = SocketArchiveNetworkClient.field_t.e();
-          tb.field_d.g();
+          tb.field_d.flipHorizontally();
           jl.field_h = eh.a("", (byte) -89, kf.field_d, "help_key_shift");
           wg.field_c = eh.a("", (byte) -49, kf.field_d, "help_key_ctrl");
           AwtRasterBuffer.field_c = eh.a("", (byte) -33, kf.field_d, "help_key_space");
@@ -1842,7 +1842,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         try {
           we.a(RichTextWidget.field_O, -105, 78.0f);
           ph.field_a = ij.a("alientripod", (byte) 69, kf.field_d, "");
-          af.field_e = new he[ph.field_a.length];
+          af.field_e = new IndexedSprite[ph.field_a.length];
           var2_int = 0;
           do {
             if (!(ph.field_a.length > var2_int)) {
@@ -1867,11 +1867,11 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               TextLineMetrics.field_i = ij.a("alienbattlecarrier_middle_arms", (byte) 90, kf.field_d, "");
               ImageProducerRasterBuffer.field_k = ij.a("alienbunker", (byte) 123, kf.field_d, "");
               ub.field_a = be.a(eh.a("", (byte) -111, kf.field_d, "alienbunker_rubble"), ImageProducerRasterBuffer.field_k.length);
-              ib.field_j = new he[ImageProducerRasterBuffer.field_k.length];
-              rh.field_l = new he[ImageProducerRasterBuffer.field_k.length];
+              ib.field_j = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
+              rh.field_l = new IndexedSprite[ImageProducerRasterBuffer.field_k.length];
               break;
             }
-            ph.field_a[var2_int].c();
+            ph.field_a[var2_int].normalizeCanvas();
             af.field_e[var2_int] = ph.field_a[var2_int].a();
             var2_int++;
           } while (var3 == 0);
@@ -1883,8 +1883,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               this.a(99, wk.field_m);
               break;
             }
-            ImageProducerRasterBuffer.field_k[var2_int].c();
-            ub.field_a[var2_int].c();
+            ImageProducerRasterBuffer.field_k[var2_int].normalizeCanvas();
+            ub.field_a[var2_int].normalizeCanvas();
             ib.field_j[var2_int] = ImageProducerRasterBuffer.field_k[var2_int].e();
             ib.field_j[var2_int].c(128);
             rh.field_l[var2_int] = ub.field_a[var2_int].e();
@@ -1905,7 +1905,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               jj.field_a = be.a(eh.a("", (byte) -110, kf.field_d, "aliencombattank_rubble"), LevelSession.field_db.length);
               break;
             }
-            LevelSession.field_db[var2_int].c();
+            LevelSession.field_db[var2_int].normalizeCanvas();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
@@ -1914,7 +1914,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               mk.field_e = ij.a("alienbattletank", (byte) 62, kf.field_d, "");
               break;
             }
-            jj.field_a[var2_int].c();
+            jj.field_a[var2_int].normalizeCanvas();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
@@ -1923,12 +1923,12 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               nc.field_I = be.a(eh.a("", (byte) -42, kf.field_d, "alienbattletank_rubble"), mk.field_e.length);
               break;
             }
-            mk.field_e[var2_int].c();
+            mk.field_e[var2_int].normalizeCanvas();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
           while (nc.field_I.length > var2_int) {
-            nc.field_I[var2_int].c();
+            nc.field_I[var2_int].normalizeCanvas();
             var2_int++;
             if (var3 != 0) {
               return;
@@ -1967,26 +1967,26 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.a(kk.field_b[1], 0, lf.field_e[1]);
           ResizableModalDialog.field_bb = ij.a("scenery_tile_mothership_docking_platform", (byte) 82, kf.field_d, "");
           sf.field_m = ij.a("scenery_tile_mothership_gun_turret_base", (byte) 83, kf.field_d, "");
-          sf.field_m[0].c();
+          sf.field_m[0].normalizeCanvas();
           lc.field_i = be.b(eh.a("", (byte) -26, kf.field_d, "scenery_tile_mothership_gun_turret"), 32);
-          ByteStorage.field_b = new he[1];
+          ByteStorage.field_b = new IndexedSprite[1];
           ByteStorage.field_b[0] = sf.field_m[0].e();
-          ByteStorage.field_b[0].f();
-          ByteStorage.field_b[0].c();
+          ByteStorage.field_b[0].flipVertically();
+          ByteStorage.field_b[0].normalizeCanvas();
           sj.field_f = sf.field_m;
           DropTargetWidgetContainer.field_I = be.b(eh.a("", (byte) -47, kf.field_d, "scenery_tile_mothership_missile_launcher"), 32);
           IntHashTable.field_g = this.a(-1745, 4, eh.a("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
           ValidatedTextField.field_W = ij.a("scenery_tile_mothership_gun_turret_broken", (byte) 114, kf.field_d, "");
-          tl.field_I = new he[1];
+          tl.field_I = new IndexedSprite[1];
           tl.field_I[0] = ValidatedTextField.field_W[0].e();
-          tl.field_I[0].f();
+          tl.field_I[0].flipVertically();
           eg.field_f = ValidatedTextField.field_W;
           le.field_b = ij.a("scenery_tile_smokestack", (byte) 114, kf.field_d, "");
           ck.field_k = ij.a("scenery_tile_smokestack_broken", (byte) 59, kf.field_d, "");
-          le.field_b[0].c();
-          ck.field_k[0].c();
-          PasswordValidator.field_v = new he[1];
-          ByteStorage.field_e = new he[1];
+          le.field_b[0].normalizeCanvas();
+          ck.field_k[0].normalizeCanvas();
+          PasswordValidator.field_v = new IndexedSprite[1];
+          ByteStorage.field_e = new IndexedSprite[1];
           PasswordValidator.field_v[0] = le.field_b[0].a();
           ByteStorage.field_e[0] = ck.field_k[0].a();
           this.a(124, DequeWidgetContainer.field_B[0]);
@@ -2218,7 +2218,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
         try {
           we.a(RichTextWidget.field_O, -103, 73.0f);
           bc.field_d = new RgbSprite(50, 300);
-          FullscreenFocusCanvas.field_f = new he(50, 300, 2);
+          FullscreenFocusCanvas.field_f = new IndexedSprite(50, 300, 2);
           var2_int = FullscreenFocusCanvas.field_f.field_d * 260;
           var3 = -1 + FullscreenFocusCanvas.field_f.field_m.length;
           var4 = var2_int;
@@ -2317,10 +2317,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NameSuggestionsPanel.field_Q = this.a(eh.a("", (byte) -82, kf.field_d, "scenery_tile_earth_9"), (byte) 118);
           r.field_e = this.a(eh.a("", (byte) -49, kf.field_d, "scenery_tile_earth_10"), (byte) 127);
           MatchingFieldValidator.field_s = ij.a("scenery_tile_earth_11", (byte) 99, kf.field_d, "");
-          MatchingFieldValidator.field_s[0].c();
-          pc.field_c = new he[1];
+          MatchingFieldValidator.field_s[0].normalizeCanvas();
+          pc.field_c = new IndexedSprite[1];
           pc.field_c[0] = MatchingFieldValidator.field_s[0].e();
-          pc.field_c[0].g();
+          pc.field_c[0].flipHorizontally();
           rh.field_f = this.a(eh.a("", (byte) -109, kf.field_d, "scenery_tile_earth_1_rubble"), (byte) -34);
           sd.field_d = this.a(eh.a("", (byte) -112, kf.field_d, "scenery_tile_earth_2_rubble"), (byte) 110);
           tb.field_b = this.a(eh.a("", (byte) -78, kf.field_d, "scenery_tile_earth_3_rubble"), (byte) -20);
@@ -2332,10 +2332,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ByteArrayPoolSupport.field_a = this.a(eh.a("", (byte) -61, kf.field_d, "scenery_tile_earth_9_rubble"), (byte) 103);
           rd.field_A = this.a(eh.a("", (byte) -29, kf.field_d, "scenery_tile_earth_10_rubble"), (byte) -77);
           NodeHashTableIterator.field_i = ij.a("scenery_tile_earth_11_rubble", (byte) 84, kf.field_d, "");
-          NodeHashTableIterator.field_i[0].c();
-          NodeHashTableIterator.field_h = new he[1];
+          NodeHashTableIterator.field_i[0].normalizeCanvas();
+          NodeHashTableIterator.field_h = new IndexedSprite[1];
           NodeHashTableIterator.field_h[0] = NodeHashTableIterator.field_i[0].e();
-          NodeHashTableIterator.field_h[0].g();
+          NodeHashTableIterator.field_h[0].flipHorizontally();
           dm.field_y = this.a(eh.a("", (byte) -69, kf.field_d, "scenery_tile_earth_1_fire_mask"), (byte) 105);
           wh.field_u = this.a(eh.a("", (byte) -31, kf.field_d, "scenery_tile_earth_2_fire_mask"), (byte) -120);
           PcmResampler.field_b = this.a(eh.a("", (byte) -68, kf.field_d, "scenery_tile_earth_3_fire_mask"), (byte) 17);
@@ -2347,14 +2347,14 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MusicPatchEnvelope.field_h = this.a(eh.a("", (byte) -53, kf.field_d, "scenery_tile_earth_9_fire_mask"), (byte) 119);
           StandardContentDialog.field_vb = this.a(eh.a("", (byte) -25, kf.field_d, "scenery_tile_earth_10_fire_mask"), (byte) -126);
           NanoFrameTimer.field_j = ij.a("scenery_tile_earth_11_fire_mask", (byte) 73, kf.field_d, "");
-          NanoFrameTimer.field_j[0].c();
-          SectorCacheStore.field_f = new he[1];
+          NanoFrameTimer.field_j[0].normalizeCanvas();
+          SectorCacheStore.field_f = new IndexedSprite[1];
           SectorCacheStore.field_f[0] = NanoFrameTimer.field_j[0].e();
-          SectorCacheStore.field_f[0].g();
+          SectorCacheStore.field_f[0].flipHorizontally();
           ImageProducerRasterBuffer.field_m = this.a(eh.a("", (byte) -30, kf.field_d, "scenery_tile_earth_bath_01"), (byte) -35);
           we.field_c = this.a(eh.a("", (byte) -107, kf.field_d, "scenery_tile_earth_bath_02"), (byte) -7);
           d.field_c = ij.a("scenery_tile_earth_bath_03", (byte) 115, kf.field_d, "");
-          d.field_c[0].c();
+          d.field_c[0].normalizeCanvas();
           ek.field_l = this.a(eh.a("", (byte) -89, kf.field_d, "scenery_tile_earth_bath_04"), (byte) -110);
           oj.field_g = this.a(eh.a("", (byte) -117, kf.field_d, "scenery_tile_earth_bath_05"), (byte) -24);
           mh.field_g = this.a(eh.a("", (byte) -58, kf.field_d, "scenery_tile_earth_bath_06"), (byte) 101);
@@ -2363,56 +2363,56 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NanoFrameTimer.field_d = this.a(eh.a("", (byte) -80, kf.field_d, "scenery_tile_earth_bath_09"), (byte) 23);
           ek.field_t = this.a(eh.a("", (byte) -59, kf.field_d, "scenery_tile_earth_bath_10"), (byte) 103);
           hh.field_c = ij.a("scenery_tile_earth_bath_11", (byte) 71, kf.field_d, "");
-          hh.field_c[0].c();
-          lk.field_m = new he[1];
+          hh.field_c[0].normalizeCanvas();
+          lk.field_m = new IndexedSprite[1];
           lk.field_m[0] = hh.field_c[0].e();
-          lk.field_m[0].g();
+          lk.field_m[0].flipHorizontally();
           IntrusiveNode.field_d = ij.a("scenery_tile_earth_bath_01_broken", (byte) 108, kf.field_d, "");
-          IntrusiveNode.field_d[0].c();
+          IntrusiveNode.field_d[0].normalizeCanvas();
           lc.field_q = ij.a("scenery_tile_earth_bath_02_broken", (byte) 92, kf.field_d, "");
-          lc.field_q[0].c();
+          lc.field_q[0].normalizeCanvas();
           ResizableModalDialog.field_V = ij.a("scenery_tile_earth_bath_03_broken", (byte) 86, kf.field_d, "");
-          ResizableModalDialog.field_V[0].c();
+          ResizableModalDialog.field_V[0].normalizeCanvas();
           ac.field_g = ij.a("scenery_tile_earth_bath_04_broken", (byte) 109, kf.field_d, "");
-          ac.field_g[0].c();
+          ac.field_g[0].normalizeCanvas();
           ArchiveSourceManager.field_k = this.a(eh.a("", (byte) -59, kf.field_d, "scenery_tile_earth_bath_05_broken"), (byte) -88);
           GameClientShell.field_x = ij.a("scenery_tile_earth_bath_06_broken", (byte) 80, kf.field_d, "");
-          GameClientShell.field_x[0].c();
+          GameClientShell.field_x[0].normalizeCanvas();
           qj.field_a = this.a(eh.a("", (byte) -81, kf.field_d, "scenery_tile_earth_bath_07_broken"), (byte) 102);
           AccountServiceResult.field_c = ij.a("scenery_tile_earth_bath_08_broken", (byte) 120, kf.field_d, "");
-          AccountServiceResult.field_c[0].c();
+          AccountServiceResult.field_c[0].normalizeCanvas();
           ck.field_d = this.a(eh.a("", (byte) -39, kf.field_d, "scenery_tile_earth_bath_09_broken"), (byte) 89);
           field_G = this.a(eh.a("", (byte) -71, kf.field_d, "scenery_tile_earth_bath_10_broken"), (byte) 7);
           RichTextWidget.field_S = ij.a("scenery_tile_earth_bath_11_broken", (byte) 61, kf.field_d, "");
-          RichTextWidget.field_S[0].c();
-          MatchingFieldValidator.field_p = new he[1];
+          RichTextWidget.field_S[0].normalizeCanvas();
+          MatchingFieldValidator.field_p = new IndexedSprite[1];
           MatchingFieldValidator.field_p[0] = hh.field_c[0].e();
-          MatchingFieldValidator.field_p[0].g();
+          MatchingFieldValidator.field_p[0].flipHorizontally();
           eb.field_a = ij.a("scenery_tile_earth_bath_01_fire_mask", (byte) 121, kf.field_d, "");
-          eb.field_a[0].c();
+          eb.field_a[0].normalizeCanvas();
           wb.field_b = ij.a("scenery_tile_earth_bath_02_fire_mask", (byte) 108, kf.field_d, "");
-          wb.field_b[0].c();
+          wb.field_b[0].normalizeCanvas();
           NetworkArchiveRequest.field_L = ij.a("scenery_tile_earth_bath_03_fire_mask", (byte) 75, kf.field_d, "");
-          NetworkArchiveRequest.field_L[0].c();
+          NetworkArchiveRequest.field_L[0].normalizeCanvas();
           ResizableModalDialog.field_Y = ij.a("scenery_tile_earth_bath_04_fire_mask", (byte) 106, kf.field_d, "");
-          ResizableModalDialog.field_Y[0].c();
+          ResizableModalDialog.field_Y[0].normalizeCanvas();
           oj.field_f = ij.a("scenery_tile_earth_bath_05_fire_mask", (byte) 114, kf.field_d, "");
-          oj.field_f[0].c();
+          oj.field_f[0].normalizeCanvas();
           ld.field_f = ij.a("scenery_tile_earth_bath_06_fire_mask", (byte) 60, kf.field_d, "");
-          ld.field_f[0].c();
+          ld.field_f[0].normalizeCanvas();
           SoundCache.field_g = this.a(eh.a("", (byte) -48, kf.field_d, "scenery_tile_earth_bath_07_fire_mask"), (byte) 101);
-          SoundCache.field_g[0].c();
+          SoundCache.field_g[0].normalizeCanvas();
           MusicPatchEnvelope.field_r = ij.a("scenery_tile_earth_bath_08_fire_mask", (byte) 62, kf.field_d, "");
-          MusicPatchEnvelope.field_r[0].c();
+          MusicPatchEnvelope.field_r[0].normalizeCanvas();
           SocketArchiveNetworkClient.field_n = ij.a("scenery_tile_earth_bath_09_fire_mask", (byte) 102, kf.field_d, "");
-          SocketArchiveNetworkClient.field_n[0].c();
+          SocketArchiveNetworkClient.field_n[0].normalizeCanvas();
           kj.field_g = ij.a("scenery_tile_earth_bath_10_fire_mask", (byte) 120, kf.field_d, "");
-          kj.field_g[0].c();
+          kj.field_g[0].normalizeCanvas();
           TextFieldValidator.field_k = ij.a("scenery_tile_earth_bath_11_fire_mask", (byte) 125, kf.field_d, "");
-          TextFieldValidator.field_k[0].c();
-          ij.field_e = new he[1];
+          TextFieldValidator.field_k[0].normalizeCanvas();
+          ij.field_e = new IndexedSprite[1];
           ij.field_e[0] = TextFieldValidator.field_k[0].e();
-          ij.field_e[0].g();
+          ij.field_e[0].flipHorizontally();
           vc.field_b = ij.a("scenery_tile_alien_1", (byte) 107, kf.field_d, "");
           ij.field_d = ij.a("scenery_tile_alien_2", (byte) 103, kf.field_d, "");
           db.field_b = ij.a("scenery_tile_alien_3", (byte) 112, kf.field_d, "");

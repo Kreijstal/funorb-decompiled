@@ -8,7 +8,7 @@ final class DirectByteStorage extends ByteStorage {
     static String field_c;
     static int field_i;
     static boolean field_f;
-    static rk field_g;
+    static IndexedSprite field_g;
 
     public static void a(byte param0) {
         RuntimeException decompiledCaughtException = null;
@@ -16,7 +16,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           field_g = null;
           if (param0 != -115) {
-            field_g = (rk) null;
+            field_g = (IndexedSprite) null;
           }
           field_e = null;
           field_h = null;

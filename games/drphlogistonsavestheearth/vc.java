@@ -8,7 +8,7 @@ final class vc {
     static String field_d;
     static byte[][] field_f;
     private static int[] field_a;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static int field_e;
 
     public static void clearStaticReferences(int param0) {
@@ -49,7 +49,7 @@ final class vc {
 
     final String a(byte param0) {
         if (param0 != -58) {
-          field_b = (he[]) null;
+          field_b = (IndexedSprite[]) null;
           return this.field_g;
         }
         return this.field_g;

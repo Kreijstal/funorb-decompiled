@@ -8,7 +8,7 @@ final class IsaacRandom {
     static String field_a;
     private int field_h;
     static java.util.zip.CRC32 field_b;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     private int[] field_m;
     static String field_g;
     private int field_k;
@@ -80,7 +80,7 @@ final class IsaacRandom {
             }
           }
           if (param0 != 4) {
-            field_d = (he[]) null;
+            field_d = (IndexedSprite[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -291,7 +291,7 @@ final class IsaacRandom {
         field_a = null;
         field_i = null;
         if (param0 != 1441320386) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
         field_j = null;
         field_b = null;
@@ -332,7 +332,7 @@ final class IsaacRandom {
         MidiPcmStream.field_I = new AccountRegistrationPanel();
         PcmOutputWorker.field_e.replaceContent(33, MidiPcmStream.field_I);
         if (param0) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
     }
 

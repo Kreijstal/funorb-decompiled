@@ -56,9 +56,9 @@ class DualLinkNode extends IntrusiveNode {
         field_j = null;
     }
 
-    final static ge a(byte param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite a(byte param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
-        ge stackIn_6_0 = null;
+        IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

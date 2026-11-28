@@ -233,10 +233,10 @@ final class pi {
         return this;
     }
 
-    final static q a(int param0, q param1, int[] param2) {
-        q var3 = null;
+    final static IndexedSprite a(int param0, IndexedSprite param1, int[] param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        q stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -247,7 +247,7 @@ final class pi {
           if (param0 != 1) {
             pi.clearStaticReferences(-117);
           }
-          var3 = new q(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_d = param1.field_d;
           var3.field_e = param1.field_e;
           var3.field_i = param2;
@@ -511,7 +511,7 @@ final class pi {
           }
           if (param1 != 100) {
             var8 = (int[]) null;
-            pi.a(-106, (q) null, (int[]) null);
+            pi.a(-106, (IndexedSprite) null, (int[]) null);
           }
           if (this.field_k != -2147483648) {
             param2.field_k = this.field_k;

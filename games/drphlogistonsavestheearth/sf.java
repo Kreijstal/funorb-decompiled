@@ -23,7 +23,7 @@ final class sf {
     int field_r;
     WidgetRenderer field_b;
     static int field_e;
-    static he[] field_m;
+    static IndexedSprite[] field_m;
 
     final void a(int param0, BitmapFont param1) {
         int var7_int = 0;

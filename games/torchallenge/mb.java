@@ -4,7 +4,7 @@
 final class mb {
     static Sprite field_e;
     static Sprite field_c;
-    static ge field_b;
+    static IndexedSprite field_b;
     static java.math.BigInteger field_a;
     static Sprite[] field_d;
     private static String field_z;

@@ -125,7 +125,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int[] array$1 = null;
         byte[] var1 = null;
         RuntimeException var1_ref = null;
-        ge[] var2 = null;
+        IndexedSprite[] var2 = null;
         PalettedBitmapFont var3 = null;
         int[] var4 = null;
         int var6 = 0;

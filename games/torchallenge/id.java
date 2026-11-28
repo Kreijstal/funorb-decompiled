@@ -36,7 +36,7 @@ final class id {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, ge[] param1, int param2) {
+    final static BinaryBitmapFont a(byte[] param0, IndexedSprite[] param1, int param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;

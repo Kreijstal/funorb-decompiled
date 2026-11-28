@@ -3,7 +3,7 @@
  */
 final class wg {
     private int field_l;
-    static he field_c;
+    static IndexedSprite field_c;
     private int field_m;
     private int field_t;
     private int field_p;

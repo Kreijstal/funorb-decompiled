@@ -42,24 +42,24 @@ final class wg {
         return true;
     }
 
-    final bn a(boolean param0, boolean param1, boolean param2, bn param3) {
-        bn var5 = null;
+    final ModelMesh a(boolean param0, boolean param1, boolean param2, ModelMesh param3) {
+        ModelMesh var5 = null;
         RuntimeException var5_ref = null;
-        bn stackIn_2_0 = null;
+        ModelMesh stackIn_2_0 = null;
         boolean stackIn_2_1 = false;
         boolean stackIn_2_2 = false;
         boolean stackIn_3_3;
-        bn stackIn_4_0 = null;
+        ModelMesh stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_2_0 = (bn) (param3);
+          stackIn_2_0 = (ModelMesh) (param3);
           stackIn_2_1 = param0;
           stackIn_2_2 = param2;
           stackIn_3_3 = !(param1);
-          var5 = ((bn) (Object) stackIn_2_0).a(stackIn_2_1, stackIn_2_2, stackIn_3_3);
+          var5 = ((ModelMesh) (Object) stackIn_2_0).a(stackIn_2_1, stackIn_2_2, stackIn_3_3);
           var5.a(jm.field_B, this.field_e, (ei) null, -1, 0, 0, param1);
           stackIn_4_0 = var5;
           return stackIn_4_0;

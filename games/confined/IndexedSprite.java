@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bm extends ld {
+final class IndexedSprite extends ld {
     int[] field_m;
     byte[] field_n;
 
@@ -108,10 +108,10 @@ final class bm extends ld {
           var5 <= 0) {
           return;
         }
-        bm.blitIndexed(SoftwareRasterizer.field_h, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_h, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    final void a() {
+    final void normalizeCanvas() {
         int var3 = 0;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -135,7 +135,7 @@ final class bm extends ld {
         this.field_e = 0;
     }
 
-    bm(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_i = param0;
         this.field_a = param1;
         this.field_c = param2;
@@ -172,7 +172,7 @@ final class bm extends ld {
         }
     }
 
-    bm(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_g = param0;
         this.field_i = param0;
         this.field_h = param1;
@@ -224,6 +224,6 @@ final class bm extends ld {
           var6 <= 0) {
           return;
         }
-        bm.blitIndexedAlpha(SoftwareRasterizer.field_h, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_h, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
     }
 }

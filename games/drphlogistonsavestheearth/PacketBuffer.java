@@ -4,8 +4,8 @@
 class PacketBuffer extends IntrusiveNode {
     byte[] payload;
     int position;
-    static he[] field_i;
-    static he field_k;
+    static IndexedSprite[] field_i;
+    static IndexedSprite field_k;
 
     final void backpatchIntLength(int param0, int param1) {
         this.payload[-4 + (this.position - param0)] = (byte)(param0 >> 24);
@@ -76,7 +76,7 @@ class PacketBuffer extends IntrusiveNode {
         this.position = this.position + 1;
         this.payload[fieldTemp$1] = (byte)param0;
         if (param1 != -17402) {
-          field_i = (he[]) null;
+          field_i = (IndexedSprite[]) null;
         }
     }
 
@@ -586,7 +586,7 @@ class PacketBuffer extends IntrusiveNode {
     final int readSignedSmart(int param0) {
         int var2 = this.payload[this.position] & 255;
         if (param0 != 2350) {
-          field_i = (he[]) null;
+          field_i = (IndexedSprite[]) null;
         }
         if (var2 < 128) {
           return -64 + this.readUnsignedByte(31760);
@@ -606,7 +606,7 @@ class PacketBuffer extends IntrusiveNode {
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param2 != 29211) {
-            field_i = (he[]) null;
+            field_i = (IndexedSprite[]) null;
           }
           for (var5_int = param1; param1 + param0 > var5_int; var5_int++) {
             fieldTemp$0 = this.position;

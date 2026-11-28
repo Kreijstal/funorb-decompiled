@@ -3,15 +3,15 @@
  */
 final class ki {
     static MusicTrack field_c;
-    static he field_b;
-    static he[] field_a;
+    static IndexedSprite field_b;
+    static IndexedSprite[] field_a;
 
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
         field_a = null;
         field_c = null;
         if (!param0) {
-          field_a = (he[]) null;
+          field_a = (IndexedSprite[]) null;
         }
     }
 
@@ -36,7 +36,7 @@ final class ki {
           var10 = (CharSequence) ((Object) param2);
           var3_int = ProgressDialog.a(var10, param1, 16752);
           if (param0 > -79) {
-            field_b = (he) null;
+            field_b = (IndexedSprite) null;
           }
           var4 = new String[var3_int + 1];
           var5 = 0;

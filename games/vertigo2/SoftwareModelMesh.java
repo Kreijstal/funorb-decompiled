@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc extends bn {
+final class SoftwareModelMesh extends ModelMesh {
     int[] field_C;
     byte[] field_eb;
     int[] field_u;
@@ -17,7 +17,7 @@ final class fc extends bn {
     private short field_db;
     int field_L;
     int field_W;
-    private static fc field_ab;
+    private static SoftwareModelMesh field_ab;
     int[] field_A;
     int[] field_E;
     byte[] field_H;
@@ -85,7 +85,7 @@ final class fc extends bn {
         return param0;
     }
 
-    final void a(int param0, int[] param1, int param2, int param3, int param4, boolean param5, int param6, int[] param7) {
+    final void applyMaskedGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5, int param6, int[] param7) {
         int var35_int = 0;
         int var42 = 0;
         int var9;
@@ -543,7 +543,7 @@ final class fc extends bn {
         }
     }
 
-    private final void c() {
+    private final void refreshFaceLighting() {
         int var4 = 0;
         int var3;
         int stackIn_5_0 = 0;
@@ -561,15 +561,15 @@ final class fc extends bn {
             if (this.field_bb[var4] != -1) {
               if (this.field_bb[var4] != -2) {
                 var2 = this.field_i[var4] & -131072;
-                this.field_i[var4] = var2 | fc.a(var1, var2 >> 17);
+                this.field_i[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
                 var2 = this.field_X[var4] & -131072;
-                this.field_X[var4] = var2 | fc.a(var1, var2 >> 17);
+                this.field_X[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
                 var2 = this.field_bb[var4] & -131072;
-                this.field_bb[var4] = var2 | fc.a(var1, var2 >> 17);
+                this.field_bb[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
               }
             } else {
               var2 = this.field_i[var4] & -131072;
-              this.field_i[var4] = var2 | fc.a(var1, var2 >> 17);
+              this.field_i[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
             }
           }
         }
@@ -810,7 +810,7 @@ final class fc extends bn {
         }
     }
 
-    private final bn a(boolean param0, boolean param1, fc param2, byte[] param3, short[] param4, int[] param5, int[] param6, int[] param7) {
+    private final ModelMesh a(boolean param0, boolean param1, SoftwareModelMesh param2, byte[] param3, short[] param4, int[] param5, int[] param6, int[] param7) {
         int var9;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -875,10 +875,10 @@ final class fc extends bn {
         param2.field_Y = this.field_Y;
         param2.field_t = this.field_t;
         param2.field_K = false;
-        return (bn) ((Object) param2);
+        return (ModelMesh) ((Object) param2);
     }
 
-    final bn a(boolean param0, boolean param1, boolean param2) {
+    final ModelMesh a(boolean param0, boolean param1, boolean param2) {
         if (!param0 &&
           field_h.length < this.field_w) {
           field_h = new byte[this.field_w + 100];
@@ -893,7 +893,7 @@ final class fc extends bn {
         return this.a(param0, param1, field_ab, field_h, field_m, field_hb, field_f, field_s);
     }
 
-    final void a(int[] param0, int[] param1) {
+    final void drawTransformed(int[] param0, int[] param1) {
         int stackIn_15_0 = 0;
         int stackIn_21_0 = 0;
         Throwable decompiledCaughtException = null;
@@ -1026,7 +1026,7 @@ final class fc extends bn {
         return;
     }
 
-    private final void c(int param0) {
+    private final void drawFace(int param0) {
         int var2;
         int var3;
         int var4;
@@ -1335,7 +1335,7 @@ final class fc extends bn {
                 break regionExit1;
               }
               if (param1 &&
-                this.a(RandomAccessCacheFile.field_h + TriangleRasterizer.field_l, SpriteState.field_E + TriangleRasterizer.field_e, field_cb[var9], field_cb[var10], field_cb[var11], var12, var13, var14_int)) {
+                this.isPointInTriangleBounds(RandomAccessCacheFile.field_h + TriangleRasterizer.field_l, SpriteState.field_E + TriangleRasterizer.field_e, field_cb[var9], field_cb[var10], field_cb[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = ec.field_C;
                 ec.field_C = ec.field_C + 1;
                 un.field_Mb[fieldTemp$13] = param2;
@@ -1391,7 +1391,7 @@ final class fc extends bn {
           sf.a(field_jb, (byte) 17, var7 - 1, 0, field_c);
           if (this.field_H == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
-              this.c(field_c[var8Lifetime2]);
+              this.drawFace(field_c[var8Lifetime2]);
             }
             return;
           }
@@ -1426,14 +1426,14 @@ final class fc extends bn {
                 var10Lifetime1 = stackIn_90_0;
                 var45 = field_U[var8Lifetime2];
                 for (var12Lifetime1 = 0; var12Lifetime1 < var10Lifetime1; var12Lifetime1++) {
-                  this.c(var45[var12Lifetime1]);
+                  this.drawFace(var45[var12Lifetime1]);
                 }
               }
               if (var9Lifetime1 > 64) {
                 var10Lifetime1 = field_j[var8Lifetime2] - 64 - 1;
                 var46 = field_y[var10Lifetime1];
                 for (var12Lifetime1 = 0; var12Lifetime1 < field_P[var10Lifetime1]; var12Lifetime1++) {
-                  this.c(var46[var12Lifetime1]);
+                  this.drawFace(var46[var12Lifetime1]);
                 }
               }
             }
@@ -1528,7 +1528,7 @@ final class fc extends bn {
             if (var11Lifetime2 > var8Lifetime3) {
               incrementValue$4 = var12Lifetime2;
               var12Lifetime2++;
-              this.c(var14[incrementValue$4]);
+              this.drawFace(var14[incrementValue$4]);
               if (var12Lifetime2 == var13Lifetime2 &&
                 var14 != field_G[11]) {
                 var12Lifetime2 = 0;
@@ -1549,7 +1549,7 @@ final class fc extends bn {
             if (var11Lifetime2 > var9Lifetime2) {
               incrementValue$5 = var12Lifetime2;
               var12Lifetime2++;
-              this.c(var14[incrementValue$5]);
+              this.drawFace(var14[incrementValue$5]);
               if (var12Lifetime2 == var13Lifetime2 &&
                 var14 != field_G[11]) {
                 var12Lifetime2 = 0;
@@ -1570,7 +1570,7 @@ final class fc extends bn {
             if (var11Lifetime2 > var10Lifetime2) {
               incrementValue$6 = var12Lifetime2;
               var12Lifetime2++;
-              this.c(var14[incrementValue$6]);
+              this.drawFace(var14[incrementValue$6]);
               if (var12Lifetime2 == var13Lifetime2 &&
                 var14 != field_G[11]) {
                 var12Lifetime2 = 0;
@@ -1592,14 +1592,14 @@ final class fc extends bn {
           var29 = 0;
           var19Lifetime1 = var29;
           while (var29 < var17Lifetime1) {
-            this.c(var49[var29]);
+            this.drawFace(var49[var29]);
             var29++;
           }
         }
         while (var11Lifetime2 != -1000) {
           incrementValue$3 = var12Lifetime2;
           var12Lifetime2++;
-          this.c(var14[incrementValue$3]);
+          this.drawFace(var14[incrementValue$3]);
           if (var12Lifetime2 == var13Lifetime2 &&
             var14 != field_G[11]) {
             var12Lifetime2 = 0;
@@ -1616,7 +1616,7 @@ final class fc extends bn {
         return;
     }
 
-    final void a(int param0, int[] param1, int param2, int param3, int param4, boolean param5) {
+    final void applyGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5) {
         int var7;
         int var8;
         int var9;
@@ -1832,13 +1832,13 @@ final class fc extends bn {
 
     final void b() {
         if (this.field_I) {
-          this.c();
+          this.refreshFaceLighting();
           this.field_I = false;
         }
         this.field_K = false;
     }
 
-    final void a(fc param0) {
+    final void a(SoftwareModelMesh param0) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -1910,7 +1910,7 @@ final class fc extends bn {
         return true;
     }
 
-    private final boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final boolean isPointInTriangleBounds(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param1 < param2 &&
           param1 < param3 &&
           param1 < param4) {
@@ -2004,7 +2004,7 @@ final class fc extends bn {
         return (param0 & 65408) + param1;
     }
 
-    private fc() {
+    private SoftwareModelMesh() {
         this.field_T = 0;
         this.field_L = 0;
         this.field_I = false;
@@ -2014,7 +2014,7 @@ final class fc extends bn {
         this.field_M = (byte) 0;
     }
 
-    fc(Model param0, int param1, int param2, int param3, int param4, int param5) {
+    SoftwareModelMesh(Model param0, int param1, int param2, int param3, int param4, int param5) {
         int dupTemp$1 = 0;
         int incrementValue$0 = 0;
         int var7;
@@ -2163,7 +2163,7 @@ final class fc extends bn {
               } else {
                 var19 = param0.field_j[var16];
                 var14 = param1 + (param3 * var19.field_a + param4 * var19.field_c + param5 * var19.field_d) / (var8 + var8 / 2);
-                this.field_i[var16] = fc.b(var14);
+                this.field_i[var16] = SoftwareModelMesh.b(var14);
                 this.field_bb[var16] = -1;
               }
             } else {
@@ -2174,7 +2174,7 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_o[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_i[var16] = fc.b(var14);
+              this.field_i[var16] = SoftwareModelMesh.b(var14);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_a[var16]] != null) {
                 var13 = param0.field_Q[this.field_a[var16]];
@@ -2182,7 +2182,7 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_a[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_X[var16] = fc.b(var14);
+              this.field_X[var16] = SoftwareModelMesh.b(var14);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_u[var16]] != null) {
                 var13 = param0.field_Q[this.field_u[var16]];
@@ -2190,7 +2190,7 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_u[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_bb[var16] = fc.b(var14);
+              this.field_bb[var16] = SoftwareModelMesh.b(var14);
             }
           } else {
             if (var10Lifetime2 != 0) {
@@ -2204,7 +2204,7 @@ final class fc extends bn {
               } else {
                 var18 = param0.field_j[var16];
                 var14 = param1 + (param3 * var18.field_a + param4 * var18.field_c + param5 * var18.field_d) / (var8 + var8 / 2) << 17;
-                this.field_i[var16] = var14 | fc.a(param0.field_c[var16] & 65535, var14 >> 17);
+                this.field_i[var16] = var14 | SoftwareModelMesh.a(param0.field_c[var16] & 65535, var14 >> 17);
                 this.field_bb[var16] = -1;
               }
             } else {
@@ -2216,7 +2216,7 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_o[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_i[var16] = var14 | fc.a(var15, var14 >> 17);
+              this.field_i[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_a[var16]] != null) {
                 var13 = param0.field_Q[this.field_a[var16]];
@@ -2224,7 +2224,7 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_a[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_X[var16] = var14 | fc.a(var15, var14 >> 17);
+              this.field_X[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_u[var16]] != null) {
                 var13 = param0.field_Q[this.field_u[var16]];
@@ -2232,14 +2232,14 @@ final class fc extends bn {
                 var13 = param0.field_B[this.field_u[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_bb[var16] = var14 | fc.a(var15, var14 >> 17);
+              this.field_bb[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
             }
           }
           var16++;
         }
     }
 
-    fc(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5, boolean param6, int param7, int param8) {
+    SoftwareModelMesh(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5, boolean param6, int param7, int param8) {
         this.field_T = 0;
         this.field_L = 0;
         this.field_I = false;
@@ -2277,14 +2277,14 @@ final class fc extends bn {
     }
 
     static {
-        field_ab = new fc();
+        field_ab = new SoftwareModelMesh();
         field_hb = new int[1];
         field_s = new int[1];
         field_f = new int[1];
         field_m = new short[1];
         field_h = new byte[1];
-        fc discarded$0 = new fc();
-        fc discarded$1 = new fc();
+        SoftwareModelMesh discarded$0 = new SoftwareModelMesh();
+        SoftwareModelMesh discarded$1 = new SoftwareModelMesh();
         field_Z = new boolean[4096];
         field_G = new int[12][4096];
         field_q = new int[4096];

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kf {
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     static int[] field_c;
     static ResourceArchive field_d;
     static AccountServiceResult field_a;
@@ -10,7 +10,7 @@ final class kf {
 
     final static void a(boolean param0, boolean param1, byte param2) {
         if (param2 >= -110) {
-          field_e = (he[]) null;
+          field_e = (IndexedSprite[]) null;
           if (param1) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_c, 0, 192);
             a.a((byte) -123, param1);

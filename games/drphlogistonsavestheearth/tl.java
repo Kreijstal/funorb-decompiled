@@ -3,13 +3,13 @@
  */
 final class tl extends InteractiveWidget {
     private GrowableIntArray field_M;
-    static he field_P;
-    static he[] field_I;
+    static IndexedSprite field_P;
+    static IndexedSprite[] field_I;
     static bb field_O;
     int field_K;
     private int field_N;
     static String field_J;
-    static he[] field_Q;
+    static IndexedSprite[] field_Q;
     int field_L;
 
     final int a(int param0, byte param1) {

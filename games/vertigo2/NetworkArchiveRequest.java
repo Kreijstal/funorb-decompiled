@@ -151,7 +151,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(fc param0, byte param1, fc param2, int param3, int param4, int param5, int param6, int param7, int param8, fc param9) {
+    final static void a(SoftwareModelMesh param0, byte param1, SoftwareModelMesh param2, int param3, int param4, int param5, int param6, int param7, int param8, SoftwareModelMesh param9) {
         byte fieldTemp$0 = 0;
         RuntimeException stackIn_86_0 = null;
         StringBuilder stackIn_86_1 = null;
@@ -161,14 +161,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         StringBuilder stackIn_92_1 = null;
         String stackIn_93_2 = null;
         RuntimeException decompiledCaughtException = null;
-        fc var10 = null;
+        SoftwareModelMesh var10 = null;
         int var10_int = 0;
         RuntimeException var10_ref = null;
         int var11 = 0;
-        fc var10Lifetime1;
-        fc var10Lifetime2;
-        fc var10Lifetime3;
-        fc var10Lifetime4;
+        SoftwareModelMesh var10Lifetime1;
+        SoftwareModelMesh var10Lifetime2;
+        SoftwareModelMesh var10Lifetime3;
+        SoftwareModelMesh var10Lifetime4;
         int var10_intLifetime1;
         int var10_intLifetime2;
         int var10_intLifetime3;

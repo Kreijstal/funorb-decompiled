@@ -144,7 +144,7 @@ final class p extends DualLinkNode {
         int var3 = Torquing.field_u;
         if (this.field_v != null) {
           for (var2 = 0; var2 < this.field_v.length; var2++) {
-            this.field_v[var2] = UiWidget.a(this.field_v[var2], 32768);
+            this.field_v[var2] = UiWidget.intOr(this.field_v[var2], 32768);
           }
         }
         if (param0 >= -28) {

@@ -6,10 +6,10 @@ final class ld {
     ql field_e;
     private int field_c;
     static long field_b;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static int[] field_h;
     private int field_g;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
 
     private final void a(int param0) {
         int var3 = 0;
@@ -57,7 +57,7 @@ final class ld {
         int[] var9;
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 < 22) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         var9 = new int[AccountRegistrationPanel.field_W.length];
         var8 = var9;
@@ -86,7 +86,7 @@ final class ld {
         }
     }
 
-    private final void a(he param0, int param1, int param2, int param3) {
+    private final void a(IndexedSprite param0, int param1, int param2, int param3) {
         int var5_int = 0;
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -175,7 +175,7 @@ final class ld {
         int var5;
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (!param1) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         var3 = ul.field_j[this.field_c][param0];
         if (this.field_c == 2 &&
@@ -211,7 +211,7 @@ final class ld {
         return ul.field_b[this.field_c];
     }
 
-    private final void a(boolean param0, he[] param1) {
+    private final void a(boolean param0, IndexedSprite[] param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -470,8 +470,8 @@ final class ld {
 
     private final void h(int param0) {
         if (param0 < 61) {
-          he var3 = (he) null;
-          this.a((he) null, 32, 19, -17);
+          IndexedSprite var3 = (IndexedSprite) null;
+          this.a((IndexedSprite) null, 32, 19, -17);
         }
         if (hl.field_d ||
           td.field_g[sd.field_a.levelNumber] < ul.field_d) {
@@ -568,7 +568,7 @@ final class ld {
           }
         }
         if (param0 >= -62) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         return param1 * ul.field_f[this.field_c] + ul.field_e[this.field_c];
     }
@@ -950,7 +950,7 @@ final class ld {
 
     private final void a(boolean param0) {
         if (!param0) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         if (0 == (!hl.field_d ? 1 : 0) ||
           td.field_g[sd.field_a.levelNumber] < ul.field_d) {
@@ -1051,7 +1051,7 @@ final class ld {
         var6 = ul.field_f[this.field_c];
         var7 = cb.field_b;
         if (!param0) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         var8 = ul.field_j[this.field_c][param2];
         var22 = hg.field_ob[var8];
@@ -1832,15 +1832,15 @@ final class ld {
 
     private final void b(boolean param0, byte param1) {
         int stackIn_5_0 = 0;
-        he stackIn_8_0 = null;
+        IndexedSprite stackIn_8_0 = null;
         int stackIn_13_0 = 0;
         int stackIn_51_0 = 0;
         int stackIn_60_0 = 0;
-        he stackIn_67_0 = null;
+        IndexedSprite stackIn_67_0 = null;
         int var4;
         int var5;
         int var6;
-        he var7;
+        IndexedSprite var7;
         int var8;
         int var9;
         int var10;
@@ -1851,7 +1851,7 @@ final class ld {
         int var15;
         Object var16;
         String var16_ref;
-        he var17_ref_he;
+        IndexedSprite var17_ref_he;
         int var17;
         int var18;
         int var19;
@@ -2024,7 +2024,7 @@ final class ld {
         int var5;
         int var6;
         int var7;
-        he var8;
+        IndexedSprite var8;
         RgbSprite var9;
         int var10;
         vb var11_ref_vb;
@@ -2194,7 +2194,7 @@ final class ld {
         field_f = null;
         field_d = null;
         if (param0 != 39) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
         field_h = null;
     }

@@ -7,10 +7,10 @@ final class ri {
     static IntrusiveDeque field_b;
     static ResourceArchive field_a;
 
-    final static ai a(ai param0, boolean param1, int[] param2) {
-        ai var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, boolean param1, int[] param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        ai stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -21,7 +21,7 @@ final class ri {
           if (!param1) {
             field_a = (ResourceArchive) null;
           }
-          var3 = new ai(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_d = param0.field_d;
           var3.field_l = param0.field_l;
           var3.field_c = param0.field_c;

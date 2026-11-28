@@ -5,7 +5,7 @@ final class wh {
     static sa field_b;
     static String[][] field_g;
     static String field_e;
-    static rk field_c;
+    static IndexedSprite field_c;
     static String[] field_a;
     static String field_d;
     static int field_f;
@@ -46,7 +46,7 @@ final class wh {
             }
           }
           if (param0 != -1) {
-            field_c = (rk) null;
+            field_c = (IndexedSprite) null;
           }
           stackIn_17_0 = var2_intLifetime1;
           return stackIn_17_0;

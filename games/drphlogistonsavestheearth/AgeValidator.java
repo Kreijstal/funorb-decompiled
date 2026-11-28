@@ -6,7 +6,7 @@ final class AgeValidator extends TextFieldValidator {
     static IntrusiveDeque field_t;
     static int[] field_s;
     static String field_r;
-    static he[] field_q;
+    static IndexedSprite[] field_q;
 
     final String getValidationMessage(byte param0, String param1) {
         RuntimeException var3 = null;

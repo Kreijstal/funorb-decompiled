@@ -260,6 +260,14 @@
       "renamedSymbol": "C:GameShell"
     },
     {
+      "symbol": "C:ci",
+      "originalName": "ci",
+      "to": "PixelBlockEffect",
+      "evidence": "Applies a block pixelation effect to the software framebuffer.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:PixelBlockEffect"
+    },
+    {
       "symbol": "C:cj",
       "originalName": "cj",
       "to": "RichTextLayout",
@@ -3658,6 +3666,14 @@
       "evidence": "Source-purpose review: Registers the fixed and variable lengths of common incoming packets.",
       "confidence": "reviewed",
       "renamedSymbol": "M:GameShell.initializePacketLengths(I)V"
+    },
+    {
+      "symbol": "M:ci.a(IIIZZ)V",
+      "originalName": "a",
+      "to": "pixelate",
+      "evidence": "Source-purpose review: Processes the software framebuffer in blocks of the requested size and fills clipped blocks with derived pixel colors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:PixelBlockEffect.pixelate(IIIZZ)V"
     },
     {
       "symbol": "M:cj.a(IILoh;ILjava/lang/String;)V",
@@ -11851,9 +11867,9 @@
     },
     {
       "symbol": "C:ci",
-      "renamedSymbol": "C:ci",
+      "renamedSymbol": "C:PixelBlockEffect",
       "originalName": "ci",
-      "renamedName": "ci",
+      "renamedName": "PixelBlockEffect",
       "declaration": {
         "file": "ci.java",
         "start": 50,
@@ -51099,7 +51115,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#0",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#0",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#0",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -51110,7 +51126,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#1",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#1",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#1",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -51121,7 +51137,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#10",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#10",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#10",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -51132,7 +51148,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#11",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#11",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#11",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -51143,7 +51159,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#12",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#12",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#12",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -51154,7 +51170,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#13",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#13",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#13",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -51165,7 +51181,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#14",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#14",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#14",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -51176,7 +51192,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#15",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#15",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#15",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -51187,7 +51203,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#16",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#16",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#16",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -51198,7 +51214,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#2",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#2",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#2",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -51209,7 +51225,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#3",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#3",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#3",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -51220,7 +51236,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#4",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#4",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#4",
       "originalName": "incrementValue$0",
       "renamedName": "incrementValue$0",
       "declaration": {
@@ -51231,7 +51247,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#5",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#5",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -51242,7 +51258,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#6",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#6",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -51253,7 +51269,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#7",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#7",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -51264,7 +51280,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#8",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#8",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#8",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -51275,7 +51291,7 @@
     },
     {
       "symbol": "L:ci.a(IIIZZ)V#9",
-      "renamedSymbol": "L:ci.a(IIIZZ)V#9",
+      "renamedSymbol": "L:PixelBlockEffect.pixelate(IIIZZ)V#9",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -153135,9 +153151,9 @@
     },
     {
       "symbol": "M:ci.a(IIIZZ)V",
-      "renamedSymbol": "M:ci.a(IIIZZ)V",
+      "renamedSymbol": "M:PixelBlockEffect.pixelate(IIIZZ)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pixelate",
       "declaration": {
         "file": "ci.java",
         "start": 77,
@@ -181471,7 +181487,7 @@
     },
     {
       "symbol": "P:ci.a(IIIZZ)V#0",
-      "renamedSymbol": "P:ci.a(IIIZZ)V#0",
+      "renamedSymbol": "P:PixelBlockEffect.pixelate(IIIZZ)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -181482,7 +181498,7 @@
     },
     {
       "symbol": "P:ci.a(IIIZZ)V#1",
-      "renamedSymbol": "P:ci.a(IIIZZ)V#1",
+      "renamedSymbol": "P:PixelBlockEffect.pixelate(IIIZZ)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -181493,7 +181509,7 @@
     },
     {
       "symbol": "P:ci.a(IIIZZ)V#2",
-      "renamedSymbol": "P:ci.a(IIIZZ)V#2",
+      "renamedSymbol": "P:PixelBlockEffect.pixelate(IIIZZ)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -181504,7 +181520,7 @@
     },
     {
       "symbol": "P:ci.a(IIIZZ)V#3",
-      "renamedSymbol": "P:ci.a(IIIZZ)V#3",
+      "renamedSymbol": "P:PixelBlockEffect.pixelate(IIIZZ)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -181515,7 +181531,7 @@
     },
     {
       "symbol": "P:ci.a(IIIZZ)V#4",
-      "renamedSymbol": "P:ci.a(IIIZZ)V#4",
+      "renamedSymbol": "P:PixelBlockEffect.pixelate(IIIZZ)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -227862,7 +227878,7 @@
       "original": "TrackController.java",
       "renamed": "TrackController.java",
       "inputSha256": "49d744ca886e6641bafaca916524c2cb5d5fa26126d63ff119698b88cb016b28",
-      "outputSha256": "ecb63ef895f8305f0bd6d0822aeaeb26852ca7fde298c96a2a0a76cc9704566b",
+      "outputSha256": "1c063fccc5ea26dbe1a74209098d72f1f404da24bdc6afd3dc8f2beb7a2f3090",
       "edits": [
         {
           "start": 100,
@@ -228507,6 +228523,20 @@
           "symbol": "C:id",
           "original": "id",
           "renamed": "NodeHashTable"
+        },
+        {
+          "start": 7871,
+          "end": 7873,
+          "symbol": "C:ci",
+          "original": "ci",
+          "renamed": "PixelBlockEffect"
+        },
+        {
+          "start": 7874,
+          "end": 7875,
+          "symbol": "M:ci.a(IIIZZ)V",
+          "original": "a",
+          "renamed": "pixelate"
         },
         {
           "start": 7976,
@@ -247870,10 +247900,24 @@
     },
     {
       "original": "ci.java",
-      "renamed": "ci.java",
+      "renamed": "PixelBlockEffect.java",
       "inputSha256": "f30a5adf6cdeb99c375af7ac6ec0d491f9bbfa32ec1f6e0cea22b0d471c3cdb9",
-      "outputSha256": "da9a561a459e479fbe4811816bdb8f8869ebb6477041833ffb59dd862a948c1b",
+      "outputSha256": "5ea88a1e1884766a314ebb696192b662650bd72947ab16609aef2672649f7d2a",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:ci",
+          "original": "ci",
+          "renamed": "PixelBlockEffect"
+        },
+        {
+          "start": 77,
+          "end": 78,
+          "symbol": "M:ci.a(IIIZZ)V",
+          "original": "a",
+          "renamed": "pixelate"
+        },
         {
           "start": 737,
           "end": 739,
@@ -352172,10 +352216,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/trackcontroller"
     },
-    "rulesSha256": "d46a0a294b90c409bfb54fcdf31484e6a3d649d9f909c07e817e0c5a65f7b957",
+    "rulesSha256": "510664b059a28ed8bdb7da1eb50ee930e8a3fab05bb9f5538adf006d7efc0571",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
-    "outputTreeSha256": "f3e7df7ac4c6f6735d1cb953a0ed34ac7be8c795d4755281d707bc5fd72ccc85",
+    "outputTreeSha256": "811585976cc76f0b8a2921ba7aa8927fb21d0b42414a890876dfacc2981437e0",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -3,10 +3,10 @@
  */
 abstract class ByteStorage {
     static String field_d;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static RgbSprite[] field_c;
     static int field_a;
-    static he[] field_e;
+    static IndexedSprite[] field_e;
 
     final static void a(byte param0) {
         if (null != ol.field_a) {

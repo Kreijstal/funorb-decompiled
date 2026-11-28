@@ -3,7 +3,7 @@
  */
 final class bg extends IntrusiveNode {
     int field_m;
-    static he[] field_t;
+    static IndexedSprite[] field_t;
     int field_i;
     static String field_q;
     int field_s;
@@ -20,7 +20,7 @@ final class bg extends IntrusiveNode {
     final static void a(boolean param0) {
         dd.a((byte) 123, nb.a(-100));
         if (param0) {
-          field_t = (he[]) null;
+          field_t = (IndexedSprite[]) null;
         }
     }
 

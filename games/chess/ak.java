@@ -142,7 +142,7 @@ final class ak extends IntrusiveNode {
         }
     }
 
-    final static void a(RgbSprite[][] param0, byte[] param1, int[] param2, ResourceArchive param3, byte[] param4, int param5, rk[] param6, int param7, String[] param8, String[][] param9, int[] param10, int param11, RgbSprite[][] param12, ResourceArchive param13, ResourceArchive param14, boolean param15, String[][] param16) {
+    final static void a(RgbSprite[][] param0, byte[] param1, int[] param2, ResourceArchive param3, byte[] param4, int param5, IndexedSprite[] param6, int param7, String[] param8, String[][] param9, int[] param10, int param11, RgbSprite[][] param12, ResourceArchive param13, ResourceArchive param14, boolean param15, String[][] param16) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

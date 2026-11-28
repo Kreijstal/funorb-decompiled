@@ -4,7 +4,7 @@
 final class mh {
     static ResourceArchive field_a;
     static int field_b;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     static String field_e;
     static int field_f;
     static int field_d;
@@ -31,7 +31,7 @@ final class mh {
         field_a = null;
         field_c = null;
         if (param0 != -9) {
-          field_g = (he[]) null;
+          field_g = (IndexedSprite[]) null;
           field_g = null;
           return;
         }

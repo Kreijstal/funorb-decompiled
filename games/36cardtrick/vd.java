@@ -236,7 +236,7 @@ final class vd extends DualLinkNode {
         int var2Lifetime1;
         if (this.field_m != null) {
           for (var2 = 0; var2 < this.field_m.length; var2++) {
-            this.field_m[var2] = GameApplet.a(this.field_m[var2], 32768);
+            this.field_m[var2] = GameApplet.intOr(this.field_m[var2], 32768);
           }
         }
         var2Lifetime1 = -85 % ((param0 - 62) / 63);

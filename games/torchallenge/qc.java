@@ -9,7 +9,7 @@ final class qc {
     static String field_e;
     static boolean field_j;
     static int[] field_h;
-    static ge field_c;
+    static IndexedSprite field_c;
     static String field_b;
     static vg[] field_a;
 

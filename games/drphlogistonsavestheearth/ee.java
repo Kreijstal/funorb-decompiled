@@ -5,7 +5,7 @@ final class ee {
     static RgbSprite[] field_c;
     static int field_a;
     static volatile int field_d;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
 
     public static void resetStaticState(int param0) {
         field_b = null;

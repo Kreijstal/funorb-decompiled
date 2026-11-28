@@ -4,8 +4,8 @@
 final class rg {
     static String field_b;
     static String field_d;
-    static he[] field_a;
-    static he[] field_c;
+    static IndexedSprite[] field_a;
+    static IndexedSprite[] field_c;
 
     final static void a(int param0) {
         d.field_d[93] = 43;
@@ -38,6 +38,6 @@ final class rg {
     static {
         field_b = "This password contains repeated characters, and would be easy to guess";
         field_d = "From only <%0>/month";
-        field_c = new he[1];
+        field_c = new IndexedSprite[1];
     }
 }

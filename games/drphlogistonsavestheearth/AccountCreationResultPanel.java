@@ -7,7 +7,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static String field_Db;
     static java.awt.Frame field_Gb;
     private boolean field_Hb;
-    static he[] field_Cb;
+    static IndexedSprite[] field_Cb;
     private AccountRegistrationPanel field_Ib;
     private boolean field_Eb;
 

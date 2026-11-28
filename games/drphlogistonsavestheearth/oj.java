@@ -4,12 +4,12 @@
 final class oj {
     static int[] field_e;
     static char[] field_h;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static double[] field_b;
     static double[] field_a;
-    static he[] field_g;
-    static he field_d;
-    static he[] field_c;
+    static IndexedSprite[] field_g;
+    static IndexedSprite field_d;
+    static IndexedSprite[] field_c;
 
     public static void clearStaticReferences(boolean param0) {
         field_a = null;
@@ -158,7 +158,7 @@ final class oj {
           }
           return (byte) var2;
         }
-        field_f = (he[]) null;
+        field_f = (IndexedSprite[]) null;
         if (param1 <= 0) {
           if (160 > param1) {
             if (param1 != 8364) {

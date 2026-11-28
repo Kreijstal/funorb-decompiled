@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class eh {
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static volatile boolean field_a;
 
     public static void clearStaticReferences(byte param0) {
@@ -18,12 +18,12 @@ final class eh {
         return bb.a((byte) -103);
     }
 
-    final static he a(String param0, byte param1, ResourceArchive param2, String param3) {
+    final static IndexedSprite a(String param0, byte param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         String var6 = null;
-        he stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

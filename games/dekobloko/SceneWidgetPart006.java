@@ -49,7 +49,7 @@ final class SceneWidgetPart006 extends SceneWidget {
         return integerLocal3;
     }
 
-    final static byte[] computeByteArray0773(int integerArgument1, byte[] byteArrayArgument2) {
+    final static byte[] copyBytes(int integerArgument1, byte[] byteArrayArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         byte[] byteArrayLocal3 = null;

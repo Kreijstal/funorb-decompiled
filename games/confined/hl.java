@@ -4,7 +4,7 @@
 final class hl implements TextureProvider {
     static String[] field_h;
     static String field_b;
-    private ma[] field_e;
+    private Texture[] field_e;
     private PrimaryNodeDeque field_f;
     private ResourceArchive field_a;
     private int field_g;
@@ -12,10 +12,10 @@ final class hl implements TextureProvider {
     private int field_d;
 
     public final int[] getTexturePixels(float param0, int param1, int param2) {
-        ma var8 = null;
+        Texture var8 = null;
         int var4 = -107 / ((param1 + 35) / 50);
-        ma var5 = this.field_e[param2];
-        ma var7 = var5;
+        Texture var5 = this.field_e[param2];
+        Texture var7 = var5;
         var7 = var5;
         if (var5 == null) {
           return null;
@@ -33,7 +33,7 @@ final class hl implements TextureProvider {
           return null;
         }
         if (this.field_c == 0) {
-          var8 = (ma) (this.field_f.removeLast((byte) 101));
+          var8 = (Texture) (this.field_f.removeLast((byte) 101));
           var8.a();
           this.field_f.addFirst(var5, -1);
           return var5.field_t;
@@ -164,10 +164,10 @@ final class hl implements TextureProvider {
           var10 = var11;
           var5 = var10;
           var6 = var12.length;
-          this.field_e = new ma[param0.getFileCapacity(0, (byte) -73)];
+          this.field_e = new Texture[param0.getFileCapacity(0, (byte) -73)];
           for (var7 = 0; var7 < var6; var7++) {
             var8 = new PacketBuffer(param0.getFile((byte) -2, 0, var12[var7]));
-            this.field_e[var12[var7]] = new ma(var8);
+            this.field_e[var12[var7]] = new Texture(var8);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

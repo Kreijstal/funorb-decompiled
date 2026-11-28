@@ -6,7 +6,7 @@ final class ByteArrayPoolSupport {
     static BitmapFont field_f;
     static String[] field_b;
     static MouseWheelInput field_e;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
     static RgbSprite field_c;
 
     final synchronized static byte[] acquireByteArray(int param0, int param1) {

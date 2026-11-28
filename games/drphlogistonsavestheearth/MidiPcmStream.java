@@ -846,10 +846,10 @@ final class MidiPcmStream extends PcmStream {
               if (var6Lifetime1Lifetime2 < 64) {
                 this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -2);
                 if (var8 != 0) {
-                  this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.a(this.field_C[var4Lifetime1Lifetime3], 1);
+                  this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 1);
                 }
               } else {
-                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.a(this.field_C[var4Lifetime1Lifetime3], 1);
+                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 1);
               }
               break;
             case 65:
@@ -857,10 +857,10 @@ final class MidiPcmStream extends PcmStream {
                 this.c(var4Lifetime1Lifetime3, -16596);
                 this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -3);
                 if (var8 != 0) {
-                  this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.a(this.field_C[var4Lifetime1Lifetime3], 2);
+                  this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 2);
                 }
               } else {
-                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.a(this.field_C[var4Lifetime1Lifetime3], 2);
+                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 2);
               }
               break;
             case 99:
@@ -904,7 +904,7 @@ final class MidiPcmStream extends PcmStream {
               break;
             case 81:
               if (64 <= var6Lifetime1Lifetime2) {
-                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.a(this.field_C[var4Lifetime1Lifetime3], 4);
+                this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 4);
                 if (var8 != 0) {
                   this.b(var4Lifetime1Lifetime3, 6798);
                   this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);

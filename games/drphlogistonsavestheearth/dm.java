@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class dm extends mj {
-    static he[] field_z;
+    static IndexedSprite[] field_z;
     static MusicTrack field_x;
     static ej[] field_B;
     static vi field_A;
-    static he[] field_y;
+    static IndexedSprite[] field_y;
 
     final String resolveDisplayText(int param0, UiWidget param1) {
         RuntimeException var3 = null;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GrowableIntArray {
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     private boolean field_b;
     static int[] field_e;
     private int field_a;
@@ -174,7 +174,7 @@ final class GrowableIntArray {
         field_e = null;
         field_c = null;
         if (param0 != 0) {
-          field_c = (he[]) null;
+          field_c = (IndexedSprite[]) null;
         }
     }
 

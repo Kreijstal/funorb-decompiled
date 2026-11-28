@@ -8,10 +8,10 @@ final class ek extends IntrusiveNode {
     int field_k;
     static int field_h;
     static String field_q;
-    static he[] field_l;
-    static he[] field_t;
+    static IndexedSprite[] field_l;
+    static IndexedSprite[] field_t;
     int field_o;
-    static he field_m;
+    static IndexedSprite field_m;
     int field_r;
     static int field_n;
     int field_u;

@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class ib {
-    static he[] field_r;
+    static IndexedSprite[] field_r;
     private int field_s;
     double field_p;
     int field_m;
@@ -21,9 +21,9 @@ final class ib {
     double field_k;
     double field_d;
     private int field_i;
-    he field_n;
-    static he[] field_j;
-    static he[] field_u;
+    IndexedSprite field_n;
+    static IndexedSprite[] field_j;
+    static IndexedSprite[] field_u;
     private boolean field_h;
 
     ib(double param0, double param1, boolean param2, boolean param3) {

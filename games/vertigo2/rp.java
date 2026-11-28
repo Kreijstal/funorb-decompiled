@@ -3,7 +3,7 @@
  */
 final class rp implements TextureProvider {
     private Sprite[] field_h;
-    private fc field_g;
+    private SoftwareModelMesh field_g;
     static ve field_f;
     static String field_b;
     static int field_a;
@@ -109,7 +109,7 @@ final class rp implements TextureProvider {
           this.field_h = EmailFormatValidator.a(var5, true, param1);
           var4 = TriangleRasterizer.field_o;
           TriangleRasterizer.setTextureProvider((TextureProvider) (this));
-          this.field_g = (fc) (th.a(param0, var5, -27911));
+          this.field_g = (SoftwareModelMesh) (th.a(param0, var5, -27911));
           TriangleRasterizer.setTextureProvider(var4);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "rp.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -132,7 +132,7 @@ final class rp implements TextureProvider {
           var4 = param0[1];
           param0[0] = 0;
           if (param1 != 28580) {
-            this.field_g = (fc) null;
+            this.field_g = (SoftwareModelMesh) null;
           }
           param0[1] = 0;
           var5 = param0[2];
@@ -140,7 +140,7 @@ final class rp implements TextureProvider {
           var6 = TriangleRasterizer.field_o;
           TriangleRasterizer.setTextureProvider((TextureProvider) (this));
           try {
-            this.field_g.a(param0, mb.field_w);
+            this.field_g.drawTransformed(param0, mb.field_w);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var7 = decompiledCaughtException;

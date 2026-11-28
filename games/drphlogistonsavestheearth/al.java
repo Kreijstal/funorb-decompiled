@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class al {
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     static fi field_e;
     static RgbSprite field_b;
-    static he field_c;
-    static he[] field_a;
+    static IndexedSprite field_c;
+    static IndexedSprite[] field_a;
     static int[] field_g;
     static int field_f;
 
@@ -102,7 +102,7 @@ final class al {
         var6 = "(" + DefaultTextWidgetRenderer.field_q + " " + gg.field_l + " " + ek.field_h + ") " + t.field_b;
         var1 = var6;
         if (param0 > -43) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
         if (gf.field_C > 0) {
           var1 = var6 + ":";
@@ -170,7 +170,7 @@ final class al {
     }
 
     static {
-        field_a = new he[4];
+        field_a = new IndexedSprite[4];
         field_g = new int[20];
     }
 }

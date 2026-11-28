@@ -930,7 +930,7 @@ public final class Vertigo2 extends GameShell {
           lb.clearStaticReferences((byte) -120);
           mj.clearStaticReferences(18641);
           l.clearStaticReferences(false);
-          fc.clearStaticReferences();
+          SoftwareModelMesh.clearStaticReferences();
           Model.clearStaticReferences();
           op.clearStaticReferences(0);
           LevelTile.clearLevelTileGlobals(false);

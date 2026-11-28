@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ne {
-    static ai[] field_a;
+    static IndexedSprite[] field_a;
     static FrameTimer field_c;
     static int field_b;
 

@@ -15,15 +15,15 @@ abstract class jc {
 
     abstract void a(int param0, int param1);
 
-    final static ge[] b(int param0) {
+    final static IndexedSprite[] b(int param0) {
         int var2 = 0;
         int var3 = TorChallenge.field_F ? 1 : 0;
-        ge[] var1 = new ge[vl.field_b];
+        IndexedSprite[] var1 = new IndexedSprite[vl.field_b];
         if (param0 >= -33) {
           field_j = (String[]) null;
         }
         for (var2 = 0; var2 < vl.field_b; var2++) {
-          var1[var2] = new ge(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], h.field_a[var2], WhirlpoolHasher.field_m);
+          var1[var2] = new IndexedSprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], h.field_a[var2], WhirlpoolHasher.field_m);
         }
         p.a(0);
         return var1;

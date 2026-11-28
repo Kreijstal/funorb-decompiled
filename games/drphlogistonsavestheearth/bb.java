@@ -7,7 +7,7 @@ final class bb {
     static String[] field_e;
     static String field_d;
     static int[] field_h;
-    static he field_b;
+    static IndexedSprite field_b;
     static int field_c;
     static java.awt.Frame field_a;
 

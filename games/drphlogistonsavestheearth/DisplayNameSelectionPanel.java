@@ -3,7 +3,7 @@
  */
 final class DisplayNameSelectionPanel extends DequeWidgetContainer implements NameSuggestionListener, WidgetActivationListener {
     static int field_J;
-    static he[] field_L;
+    static IndexedSprite[] field_L;
     private InteractiveWidget field_N;
     private ValidatedTextField field_M;
     static int field_K;
@@ -344,7 +344,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           PacketBuffer.a(-1630758008, PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param0, 100, 96, param1));
           if (param2 != -1321705304) {
-            field_L = (he[]) null;
+            field_L = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ah.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

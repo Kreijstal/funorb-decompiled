@@ -4,7 +4,7 @@
 final class jj {
     static RgbSprite field_c;
     static int field_b;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
     static AccountServiceResult field_d;
 
     public static void resetStaticState(int param0) {

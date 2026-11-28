@@ -7,7 +7,7 @@ class PacketBuffer extends IntrusiveNode {
     static String[] field_l;
     static fb field_i;
     static String field_q;
-    static q[] field_j;
+    static IndexedSprite[] field_j;
     static pp field_n;
     static int field_p;
     byte[] payload;
@@ -526,13 +526,13 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static q g(int param0) {
-        q stackIn_1_0 = null;
+    final static IndexedSprite g(int param0) {
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException decompiledCaughtException = null;
-        q var1 = null;
+        IndexedSprite var1 = null;
         RuntimeException var1_ref = null;
         try {
-          var1 = new q(ce.field_x, tb.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
+          var1 = new IndexedSprite(ce.field_x, tb.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], jn.field_k[0], ub.field_q[0], uo.field_b);
           sb.a(500);
           stackIn_1_0 = var1;
           return stackIn_1_0;
@@ -4693,7 +4693,7 @@ class PacketBuffer extends IntrusiveNode {
         var6 = DungeonAssault.field_K;
         try {
           if (param1 != 1) {
-            field_j = (q[]) null;
+            field_j = (IndexedSprite[]) null;
           }
           var5_int = param3;
           while (param2 + param3 > var5_int) {

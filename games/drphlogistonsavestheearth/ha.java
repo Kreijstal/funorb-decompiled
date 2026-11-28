@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ha {
-    static he field_b;
+    static IndexedSprite field_b;
     static int field_a;
     static int[] field_d;
     static String field_e;

@@ -5,8 +5,8 @@ final class le {
     static RgbSprite field_d;
     static MusicTrack field_e;
     static String[] field_a;
-    static he field_c;
-    static he[] field_b;
+    static IndexedSprite field_c;
+    static IndexedSprite[] field_b;
 
     public static void clearStaticReferences(boolean param0) {
         field_b = null;

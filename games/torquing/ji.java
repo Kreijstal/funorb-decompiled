@@ -195,10 +195,10 @@ final class ji {
             var36 = new short[var3];
             var26 = var36;
             var17 = var26;
-            ArrayBlockSupport.a(param0.field_A, 0, var36, 0, var2_intLifetime1);
+            ArrayBlockSupport.copy(param0.field_A, 0, var36, 0, var2_intLifetime1);
             param0.field_A = var17;
           }
-          ArrayBlockSupport.a(param0.field_m, 0, var37, 0, var2_intLifetime1);
+          ArrayBlockSupport.copy(param0.field_m, 0, var37, 0, var2_intLifetime1);
           param0.faceVertexC = var6;
           param0.faceVertexA = var4Lifetime1;
           param0.field_m = var7;

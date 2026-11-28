@@ -98,9 +98,9 @@ final class MovingLevelTile extends LevelTile {
 
     final void drawWithFaceAlpha(int param0, int[] param1, boolean param2, byte[] param3, boolean param4) {
         int stackIn_8_0 = 0;
-        fc[][] stackIn_30_0 = null;
+        SoftwareModelMesh[][] stackIn_30_0 = null;
         int stackIn_31_1 = 0;
-        fc[][] stackIn_37_0 = null;
+        SoftwareModelMesh[][] stackIn_37_0 = null;
         int stackIn_38_1 = 0;
         RuntimeException stackIn_46_0 = null;
         StringBuilder stackIn_46_1 = null;
@@ -111,13 +111,13 @@ final class MovingLevelTile extends LevelTile {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        fc var8 = null;
+        SoftwareModelMesh var8 = null;
         Object var9 = null;
         int var11 = 0;
         byte[] var12 = null;
         byte[] var13 = null;
         byte[] var14 = null;
-        fc var15 = null;
+        SoftwareModelMesh var15 = null;
         var11 = Vertigo2.field_L ? 1 : 0;
         try {
           var6_int = this.field_p;
@@ -179,21 +179,21 @@ final class MovingLevelTile extends LevelTile {
                 var9 = stackIn_30_0[stackIn_31_1][var7];
               }
             }
-            var12 = ((fc) (var9)).field_R;
-            ((fc) (var9)).field_R = param3;
-            ((fc) (var9)).a(param1, Bzip2State.field_q);
-            ((fc) (var9)).field_R = var12;
+            var12 = ((SoftwareModelMesh) (var9)).field_R;
+            ((SoftwareModelMesh) (var9)).field_R = param3;
+            ((SoftwareModelMesh) (var9)).drawTransformed(param1, Bzip2State.field_q);
+            ((SoftwareModelMesh) (var9)).field_R = var12;
           }
           if (this.field_f < 0) {
             var14 = var8.field_R;
             var8.field_R = param3;
-            var8.a(param1, Bzip2State.field_q);
+            var8.drawTransformed(param1, Bzip2State.field_q);
             var8.field_R = var14;
           } else {
-            var15 = (fc) (this.field_n.a(true, true, false, var8));
+            var15 = (SoftwareModelMesh) (this.field_n.a(true, true, false, var8));
             var13 = var15.field_R;
             var8.field_R = param3;
-            var15.a(param1, Bzip2State.field_q);
+            var15.drawTransformed(param1, Bzip2State.field_q);
             var15.field_R = var13;
           }
           return;

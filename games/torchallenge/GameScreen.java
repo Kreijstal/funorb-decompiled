@@ -21,7 +21,7 @@ final class GameScreen {
         try {
           var3_int = 0;
           if (param0 != 3) {
-            this.a((Sprite) null, -82, 70, true, 62, (ge) null);
+            this.a((Sprite) null, -82, 70, true, 62, (IndexedSprite) null);
           }
           if (this.screenId == 7) {
             var3_int = -1;
@@ -1270,7 +1270,7 @@ final class GameScreen {
         }
     }
 
-    private final void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, byte param7, Sprite param8, Sprite param9, int[] param10, int param11, int param12, ge param13, int param14, boolean param15) {
+    private final void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, byte param7, Sprite param8, Sprite param9, int[] param10, int param11, int param12, IndexedSprite param13, int param14, boolean param15) {
         RuntimeException stackIn_67_0 = null;
         StringBuilder stackIn_67_1 = null;
         String stackIn_68_2 = null;
@@ -1555,7 +1555,7 @@ final class GameScreen {
         }
     }
 
-    private final void a(byte param0, int[][] param1, int param2, ge param3, int param4, int param5, int[] param6, int[][] param7, int param8, Sprite param9, int param10, int[] param11, int param12, int param13, Sprite param14) {
+    private final void a(byte param0, int[][] param1, int param2, IndexedSprite param3, int param4, int param5, int[] param6, int[][] param7, int param8, Sprite param9, int param10, int[] param11, int param12, int param13, Sprite param14) {
         int stackIn_33_0 = 0;
         int stackIn_33_1 = 0;
         RuntimeException stackIn_83_0 = null;
@@ -2419,7 +2419,7 @@ final class GameScreen {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
-        ge var3 = null;
+        IndexedSprite var3 = null;
         Sprite var4 = null;
         int var5 = 0;
         Sprite var6 = null;
@@ -2449,14 +2449,14 @@ final class GameScreen {
         int[][] var30 = null;
         int var31 = 0;
         int var32 = 0;
-        ge var3Lifetime1;
+        IndexedSprite var3Lifetime1;
         Sprite var6Lifetime1;
         int[] var12Lifetime1;
         int[] var13Lifetime1;
         int[][] var16Lifetime1;
         int[] var17Lifetime1;
-        ge var3Lifetime2;
-        ge var3Lifetime3;
+        IndexedSprite var3Lifetime2;
+        IndexedSprite var3Lifetime3;
         Sprite var6Lifetime2;
         int[] var12Lifetime2;
         int[] var12Lifetime3;
@@ -2592,7 +2592,7 @@ final class GameScreen {
               var2_intLifetime2 = var2_intLifetime2 - 6 << 1;
             }
             var11Lifetime2 = RandomAccessCacheFile.field_e;
-            this.a((byte) 68, var30, var11Lifetime2, (ge) null, var8Lifetime2, var5Lifetime2, var13Lifetime2, var16Lifetime2, var15, var6Lifetime2, var7Lifetime2, var17Lifetime2, var20Lifetime1, var19Lifetime1, var4);
+            this.a((byte) 68, var30, var11Lifetime2, (IndexedSprite) null, var8Lifetime2, var5Lifetime2, var13Lifetime2, var16Lifetime2, var15, var6Lifetime2, var7Lifetime2, var17Lifetime2, var20Lifetime1, var19Lifetime1, var4);
             this.a(var2_intLifetime2, (byte) 0, false, 1);
             if (var32 == 0) {
               return;
@@ -3189,7 +3189,7 @@ final class GameScreen {
         try {
           if (param6 >= 0) {
             if (param2 == 0) {
-              this.a(CachedArchiveSource.field_t[param6], param7, param0, false, param4, (ge) null);
+              this.a(CachedArchiveSource.field_t[param6], param7, param0, false, param4, (IndexedSprite) null);
               if (var10 != 0) {
                 CachedArchiveSource.field_t[param6].drawTransparent(param0, param7);
               }
@@ -3208,7 +3208,7 @@ final class GameScreen {
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
-              this.a(CachedArchiveSource.field_t[param5], param7, param0, false, param4, (ge) null);
+              this.a(CachedArchiveSource.field_t[param5], param7, param0, false, param4, (IndexedSprite) null);
             }
           }
           param0 += 30;
@@ -3219,7 +3219,7 @@ final class GameScreen {
                 return;
               }
             }
-            this.a(CachedArchiveSource.field_t[param1], param7, param0, false, param4, (ge) null);
+            this.a(CachedArchiveSource.field_t[param1], param7, param0, false, param4, (IndexedSprite) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -4402,7 +4402,7 @@ final class GameScreen {
         }
     }
 
-    private final void a(Sprite param0, int[] param1, int param2, int param3, ge param4, int param5, int[] param6, int param7, Sprite param8, int param9, int param10, int[] param11, byte param12, boolean param13, int param14, int param15) {
+    private final void a(Sprite param0, int[] param1, int param2, int param3, IndexedSprite param4, int param5, int[] param6, int param7, Sprite param8, int param9, int param10, int[] param11, byte param12, boolean param13, int param14, int param15) {
         RuntimeException stackIn_57_0 = null;
         StringBuilder stackIn_57_1 = null;
         String stackIn_58_2 = null;
@@ -5298,7 +5298,7 @@ final class GameScreen {
         RuntimeException var8 = null;
         try {
           if (param5) {
-            this.a((Sprite) null, (int[]) null, -42, 68, (ge) null, -99, (int[]) null, 94, (Sprite) null, -113, 77, (int[]) null, (byte) -56, false, 38, 44);
+            this.a((Sprite) null, (int[]) null, -42, 68, (IndexedSprite) null, -99, (int[]) null, 94, (Sprite) null, -113, 77, (int[]) null, (byte) -56, false, 38, 44);
           }
           if (param2 >= 0) {
             ch.a(param2, param1, param4, param0, true, param3, param6);
@@ -6529,7 +6529,7 @@ final class GameScreen {
         }
     }
 
-    private final void a(Sprite param0, int param1, int param2, boolean param3, int param4, ge param5) {
+    private final void a(Sprite param0, int param1, int param2, boolean param3, int param4, IndexedSprite param5) {
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
         String stackIn_30_2 = null;

@@ -84,7 +84,7 @@ final class TextLineMetrics {
                   var10 = 65280 & var8;
                   var10 = 65280 & -(var10 >> 5) + (var10 >> 1);
                   var11 = (var8 & 255) >> 3;
-                  SoftwareRasterizer.field_e[var6_int] = UiWidget.a(UiWidget.a(var10, var9 << 16), var11);
+                  SoftwareRasterizer.field_e[var6_int] = UiWidget.intOr(UiWidget.intOr(var10, var9 << 16), var11);
                 }
                 var6_int++;
               }

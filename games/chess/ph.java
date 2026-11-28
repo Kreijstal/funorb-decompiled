@@ -6,7 +6,7 @@ import java.util.*;
 class ph extends dm {
     private long field_i;
     private String field_e;
-    static rk field_l;
+    static IndexedSprite field_l;
     static Random field_d;
     static boolean field_k;
     static jd field_g;

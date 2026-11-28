@@ -11,9 +11,9 @@ final class cd extends pk {
     static int field_p;
     boolean field_u;
     private boolean field_y;
-    private rk field_q;
-    private rk field_s;
-    private rk field_r;
+    private IndexedSprite field_q;
+    private IndexedSprite field_s;
+    private IndexedSprite field_r;
     private int field_n;
 
     final void c(byte param0) {
@@ -283,7 +283,7 @@ final class cd extends pk {
         }
     }
 
-    cd(int param0, int param1, rk param2, rk param3, rk param4, boolean param5, boolean param6) {
+    cd(int param0, int param1, IndexedSprite param2, IndexedSprite param3, IndexedSprite param4, boolean param5, boolean param6) {
         this.field_o = 1;
         this.field_w = false;
         this.field_u = false;

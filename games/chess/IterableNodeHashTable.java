@@ -99,7 +99,7 @@ final class IterableNodeHashTable implements Iterable {
         }
     }
 
-    final static void a(String[] args, int param1, byte param2, int param3, int[] param4, ResourceArchive param5, byte[] param6, RgbSprite[][] param7, int[] param8, boolean param9, rk[] param10, int param11, String[][] param12, RgbSprite[][] param13, String[][] param14, String[] param15, ResourceArchive param16, String[] param17, ResourceArchive param18, byte[] param19) {
+    final static void a(String[] args, int param1, byte param2, int param3, int[] param4, ResourceArchive param5, byte[] param6, RgbSprite[][] param7, int[] param8, boolean param9, IndexedSprite[] param10, int param11, String[][] param12, RgbSprite[][] param13, String[][] param14, String[] param15, ResourceArchive param16, String[] param17, ResourceArchive param18, byte[] param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

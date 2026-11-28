@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StandardContentDialog extends ContentTransitionDialog {
-    static he[] field_vb;
-    static he field_ub;
+    static IndexedSprite[] field_vb;
+    static IndexedSprite field_ub;
     static AudioOutput field_sb;
     static long field_rb;
     static int field_tb;

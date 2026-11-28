@@ -974,7 +974,7 @@ public final class SolKnight extends NetworkGameClient {
               } else {
                 vd.screens[kd.currentScreenIndex].d(582);
               }
-              ll.a(1 + NameSuggestionsPanel.field_H, 256, false, false);
+              PixelBlockEffect.a(1 + NameSuggestionsPanel.field_H, 256, false, false);
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16769381, NameSuggestionsPanel.field_H << 4);
             } else {
               if (ri.field_f != -1) {
@@ -982,7 +982,7 @@ public final class SolKnight extends NetworkGameClient {
               } else {
                 d.a(false, (byte) -48);
               }
-              ll.a(1 - NameSuggestionsPanel.field_H + 32, 256, false, false);
+              PixelBlockEffect.a(1 - NameSuggestionsPanel.field_H + 32, 256, false, false);
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 16769381, 32 - NameSuggestionsPanel.field_H << 4);
             }
           }

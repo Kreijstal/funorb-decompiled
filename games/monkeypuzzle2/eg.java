@@ -12,7 +12,7 @@ final class eg {
     static boolean[] field_k;
     static int field_c;
     static String field_h;
-    static ai[] field_d;
+    static IndexedSprite[] field_d;
 
     final static eg[] a(PlatformTaskDispatcher param0, boolean param1) {
         eg[] stackIn_4_0 = null;
@@ -97,7 +97,7 @@ final class eg {
         if (param1 == -1937866142) {
           return;
         }
-        field_d = (ai[]) null;
+        field_d = (IndexedSprite[]) null;
     }
 
     final static String a(String param0, int param1, String param2, String param3) {

@@ -3,7 +3,7 @@
  */
 final class lc extends IntrusiveNode {
     static boolean field_r;
-    static ge[] field_o;
+    static IndexedSprite[] field_o;
     byte[] field_q;
     static String field_m;
     static int[] field_n;
@@ -163,7 +163,7 @@ final class lc extends IntrusiveNode {
         field_p = (int[][]) null;
         field_k = (int[][][]) null;
         if (param0 != -75) {
-          field_o = (ge[]) null;
+          field_o = (IndexedSprite[]) null;
         }
         field_o = null;
     }

@@ -7,7 +7,7 @@ import java.util.*;
 abstract class FrameTimer {
     static String field_a;
     static RgbSprite field_g;
-    static bm[] field_d;
+    static IndexedSprite[] field_d;
     static Calendar field_c;
     static int[] field_f;
     static PcmSample field_e;

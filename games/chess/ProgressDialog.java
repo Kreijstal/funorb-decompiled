@@ -50,10 +50,10 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static rk a(boolean param0, int[] param1, rk param2) {
-        rk var3 = null;
+    final static IndexedSprite a(boolean param0, int[] param1, IndexedSprite param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        rk stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -61,7 +61,7 @@ final class ProgressDialog extends ResizableModalDialog {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new rk(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_p = param2.field_p;
           var3.field_m = param2.field_m;
           if (!param0) {
@@ -111,8 +111,8 @@ final class ProgressDialog extends ResizableModalDialog {
             }
           }
           if (param3 > -124) {
-            rk var6 = (rk) null;
-            ProgressDialog.a(true, (int[]) null, (rk) null);
+            IndexedSprite var6 = (IndexedSprite) null;
+            ProgressDialog.a(true, (int[]) null, (IndexedSprite) null);
           }
           this.field_hb.field_L = (int)(param1 / 100.0f * 65536.0f);
           this.field_ib = param0;

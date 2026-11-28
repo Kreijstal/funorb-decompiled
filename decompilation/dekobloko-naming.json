@@ -73825,7 +73825,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#0"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#0"
     },
     {
       "symbol": "L:jd.a(I[B)[B#1",
@@ -73833,7 +73833,7 @@
       "to": "runtimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#1"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#1"
     },
     {
       "symbol": "L:jd.a(I[B)[B#2",
@@ -73841,7 +73841,7 @@
       "to": "byteArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#2"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#2"
     },
     {
       "symbol": "L:jd.a(I[B)[B#3",
@@ -73849,7 +73849,7 @@
       "to": "stackByteArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#3"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#3"
     },
     {
       "symbol": "L:jd.a(I[B)[B#4",
@@ -73857,7 +73857,7 @@
       "to": "stackRuntimeExceptionLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#4"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#4"
     },
     {
       "symbol": "L:jd.a(I[B)[B#5",
@@ -73865,7 +73865,7 @@
       "to": "stackStringBuilderLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#5"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#5"
     },
     {
       "symbol": "L:jd.a(I[B)[B#6",
@@ -73873,7 +73873,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#6"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#6"
     },
     {
       "symbol": "L:jd.a(I[B)[B#7",
@@ -73881,7 +73881,7 @@
       "to": "caughtExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#7"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#7"
     },
     {
       "symbol": "L:jd.a(I[B)[B#8",
@@ -73889,7 +73889,7 @@
       "to": "caughtParameterLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#8"
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#8"
     },
     {
       "symbol": "L:jd.a(ZBII)I#0",
@@ -154678,10 +154678,10 @@
     {
       "symbol": "M:jd.a(I[B)[B",
       "originalName": "a",
-      "to": "computeByteArray0773",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:SceneWidgetPart006.computeByteArray0773(I[B)[B"
+      "to": "copyBytes",
+      "evidence": "Source-purpose review: Allocates a fresh byte array of the source length and copies the source bytes into it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SceneWidgetPart006.copyBytes(I[B)[B"
     },
     {
       "symbol": "M:jd.a(ZBII)I",
@@ -189649,7 +189649,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:SceneWidgetPart006.computeByteArray0773(I[B)[B#0"
+      "renamedSymbol": "P:SceneWidgetPart006.copyBytes(I[B)[B#0"
     },
     {
       "symbol": "P:jd.a(I[B)[B#1",
@@ -189657,7 +189657,7 @@
       "to": "byteArrayArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:SceneWidgetPart006.computeByteArray0773(I[B)[B#1"
+      "renamedSymbol": "P:SceneWidgetPart006.copyBytes(I[B)[B#1"
     },
     {
       "symbol": "P:jd.a(ZBII)I#0",
@@ -326211,7 +326211,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#0",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#0",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#0",
       "originalName": "var2_int",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -326222,7 +326222,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#1",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#1",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#1",
       "originalName": "var2",
       "renamedName": "runtimeExceptionLocal2",
       "declaration": {
@@ -326233,7 +326233,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#2",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#2",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#2",
       "originalName": "var3",
       "renamedName": "byteArrayLocal3",
       "declaration": {
@@ -326244,7 +326244,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#3",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#3",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#3",
       "originalName": "stackIn_1_0",
       "renamedName": "stackByteArrayLocal4",
       "declaration": {
@@ -326255,7 +326255,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#4",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#4",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#4",
       "originalName": "stackIn_4_0",
       "renamedName": "stackRuntimeExceptionLocal5",
       "declaration": {
@@ -326266,7 +326266,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#5",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#5",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#5",
       "originalName": "stackIn_4_1",
       "renamedName": "stackStringBuilderLocal6",
       "declaration": {
@@ -326277,7 +326277,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#6",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#6",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#6",
       "originalName": "stackIn_5_2",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -326288,7 +326288,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#7",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#7",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal8",
       "declaration": {
@@ -326299,7 +326299,7 @@
     },
     {
       "symbol": "L:jd.a(I[B)[B#8",
-      "renamedSymbol": "L:SceneWidgetPart006.computeByteArray0773(I[B)[B#8",
+      "renamedSymbol": "L:SceneWidgetPart006.copyBytes(I[B)[B#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal9",
       "declaration": {
@@ -441766,9 +441766,9 @@
     },
     {
       "symbol": "M:jd.a(I[B)[B",
-      "renamedSymbol": "M:SceneWidgetPart006.computeByteArray0773(I[B)[B",
+      "renamedSymbol": "M:SceneWidgetPart006.copyBytes(I[B)[B",
       "originalName": "a",
-      "renamedName": "computeByteArray0773",
+      "renamedName": "copyBytes",
       "declaration": {
         "file": "jd.java",
         "start": 1267,
@@ -491926,7 +491926,7 @@
     },
     {
       "symbol": "P:jd.a(I[B)[B#0",
-      "renamedSymbol": "P:SceneWidgetPart006.computeByteArray0773(I[B)[B#0",
+      "renamedSymbol": "P:SceneWidgetPart006.copyBytes(I[B)[B#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -491937,7 +491937,7 @@
     },
     {
       "symbol": "P:jd.a(I[B)[B#1",
-      "renamedSymbol": "P:SceneWidgetPart006.computeByteArray0773(I[B)[B#1",
+      "renamedSymbol": "P:SceneWidgetPart006.copyBytes(I[B)[B#1",
       "originalName": "param1",
       "renamedName": "byteArrayArgument2",
       "declaration": {
@@ -652467,7 +652467,7 @@
       "original": "cf.java",
       "renamed": "TextLayout.java",
       "inputSha256": "139f2a4cea4bcc406002679f50f461a2b2119344f1c8beb7f89f72c221436d8e",
-      "outputSha256": "9ae58ad0e517fd973319f93a59d5b93794b9b90c94a931f8ca615da99cd24bb0",
+      "outputSha256": "0dd9f073185a85bbc3071d2eb12c01619f4c083a68ae0a2acc392c5576da2d70",
       "edits": [
         {
           "start": 53,
@@ -653069,7 +653069,7 @@
           "end": 2197,
           "symbol": "M:jd.a(I[B)[B",
           "original": "a",
-          "renamed": "computeByteArray0773"
+          "renamed": "copyBytes"
         },
         {
           "start": 2201,
@@ -1013903,7 +1013903,7 @@
       "original": "jd.java",
       "renamed": "SceneWidgetPart006.java",
       "inputSha256": "071fcc69fe0bc4f240aaad77b05c18af7e7f8820f2589e20edb2775e7cb4d518",
-      "outputSha256": "030b9121ba844b919cfd8ee00576399e750033ef889ec1296bba7a1fd27678e7",
+      "outputSha256": "a3c960d55390a43286ed9f81c20dfa961e0107ce38b1c815b77112c9fdd45ea3",
       "edits": [
         {
           "start": 50,
@@ -1014386,7 +1014386,7 @@
           "end": 1268,
           "symbol": "M:jd.a(I[B)[B",
           "original": "a",
-          "renamed": "computeByteArray0773"
+          "renamed": "copyBytes"
         },
         {
           "start": 1273,
@@ -1508670,7 +1508670,7 @@
       "original": "qk.java",
       "renamed": "BufferedSocket.java",
       "inputSha256": "c263e2d064e0ef0ab29023a5138bca23cf7048a22257c7c5370ccdf25c07e65e",
-      "outputSha256": "e3930b893c84554d31282632747bfe14e12c60043c200c9da98d11902eac684a",
+      "outputSha256": "55ba3ca58c7c0f97971c221839e44f8e9406560b742f4c664ec3f9f23510e975",
       "edits": [
         {
           "start": 69,
@@ -1510770,7 +1510770,7 @@
           "end": 9781,
           "symbol": "M:jd.a(I[B)[B",
           "original": "a",
-          "renamed": "computeByteArray0773"
+          "renamed": "copyBytes"
         },
         {
           "start": 9785,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "e223e7db23e069b29129713f3ea958a42c63299137d5d1536e9bd8c3eb45e41b",
+    "rulesSha256": "3a91396fbda580943b8ad0f259d95c73942e523401fbe306214054bf416554c7",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "38ce43c2751da7c9886c5f9cb0fc8978b1f64a282c238926e23ce3ab5559e30c",
+    "outputTreeSha256": "d6b79516ea9b8ff3120d82d04293d402cb5414ce7c94ae38378aafd6ee270335",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

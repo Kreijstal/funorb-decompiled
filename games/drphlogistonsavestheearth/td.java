@@ -14,7 +14,7 @@ final class td {
     private int field_e;
     private int field_a;
     private boolean field_i;
-    private he[] field_d;
+    private IndexedSprite[] field_d;
     private int field_n;
     private int[] field_p;
     static String[] field_m;

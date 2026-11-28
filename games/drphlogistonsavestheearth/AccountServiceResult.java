@@ -3,10 +3,10 @@
  */
 final class AccountServiceResult {
     String message;
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     int statusCode;
     String[] suggestions;
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     boolean success;
     boolean field_d;
     static IntrusiveDeque field_f;

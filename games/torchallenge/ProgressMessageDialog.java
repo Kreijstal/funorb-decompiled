@@ -5,7 +5,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static String field_qb;
     private BitmapFont field_yb;
     static boolean[] field_pb;
-    static ge field_xb;
+    static IndexedSprite field_xb;
     static int[] field_rb;
     static int[] field_sb;
     private boolean field_ub;

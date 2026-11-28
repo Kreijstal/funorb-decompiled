@@ -118,7 +118,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var3 = 0;
         var3 = TorChallenge.field_F ? 1 : 0;
         try {
-          qf.field_e = new ge[8];
+          qf.field_e = new IndexedSprite[8];
           qf.field_e[1] = ua.field_d[1];
           qf.field_e[0] = ua.field_d[0];
           qf.field_e[3] = ua.field_d[3];

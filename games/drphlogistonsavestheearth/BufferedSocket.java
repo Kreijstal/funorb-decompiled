@@ -10,7 +10,7 @@ final class BufferedSocket implements Runnable {
     private PlatformTask field_m;
     private int field_f;
     static int field_c;
-    static he field_k;
+    static IndexedSprite field_k;
     private boolean field_n;
     private OutputStream field_b;
     private boolean field_i;
@@ -66,7 +66,7 @@ final class BufferedSocket implements Runnable {
           return;
         }
         if (param0 != -13) {
-          field_k = (he) null;
+          field_k = (IndexedSprite) null;
           if (this.field_i) {
             this.field_i = false;
             throw new IOException();

@@ -6,9 +6,9 @@ final class ArchiveSourceManager {
     static ResourceArchive field_a;
     static int field_h;
     private CachedArchiveSource[] field_e;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static boolean field_o;
-    static he[] field_k;
+    static IndexedSprite[] field_k;
     private DiskCacheWorker field_d;
     private PacketBuffer field_c;
     private java.math.BigInteger field_n;
@@ -158,7 +158,7 @@ final class ArchiveSourceManager {
           var5 = var4;
         }
         if (param0 != 64) {
-          field_f = (he[]) null;
+          field_f = (IndexedSprite[]) null;
         }
         if (65 != var5.length) {
           throw new RuntimeException();

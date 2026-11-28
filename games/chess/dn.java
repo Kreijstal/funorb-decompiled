@@ -4,7 +4,7 @@
 final class dn {
     static boolean field_b;
     static String field_d;
-    static rk[] field_g;
+    static IndexedSprite[] field_g;
     static int[] field_h;
     static String field_a;
     static jd field_f;

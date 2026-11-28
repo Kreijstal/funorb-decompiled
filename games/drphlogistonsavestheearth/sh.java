@@ -4,13 +4,13 @@
 final class sh {
     static boolean field_e;
     static IntrusiveDeque field_a;
-    static he[][] field_c;
+    static IndexedSprite[][] field_c;
     static RgbSprite field_b;
     static String field_d;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {
-        field_c = (he[][]) null;
+        field_c = (IndexedSprite[][]) null;
         if (param0 == 119) {
           field_b = null;
           field_d = null;
@@ -25,7 +25,7 @@ final class sh {
 
     static {
         field_z = "sh.A(";
-        field_c = new he[77][];
+        field_c = new IndexedSprite[77][];
         field_e = false;
         field_d = "Sound:";
     }

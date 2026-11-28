@@ -8,7 +8,7 @@ final class rd extends wh {
     static int field_D;
     static String field_E;
     static int field_F;
-    static he[] field_A;
+    static IndexedSprite[] field_A;
     static int field_z;
     static int[] field_y;
     static IntrusiveDeque field_C;
@@ -30,16 +30,16 @@ final class rd extends wh {
         return this.field_I;
     }
 
-    final static he[] a(int param0, boolean param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(int param0, boolean param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
-        he[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            stackIn_2_0 = (he[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           if (fl.a(param0, param3, param2, (byte) -98)) {

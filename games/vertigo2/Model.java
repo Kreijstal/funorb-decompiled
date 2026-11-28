@@ -261,8 +261,8 @@ final class Model extends sb {
         }
     }
 
-    final fc createModelMesh(int param0, int param1, int param2, int param3, int param4) {
-        return new fc(this, param0, param1, param2, param3, param4);
+    final SoftwareModelMesh createModelMesh(int param0, int param1, int param2, int param3, int param4) {
+        return new SoftwareModelMesh(this, param0, param1, param2, param3, param4);
     }
 
     final void clearGeometryCaches() {
@@ -301,7 +301,7 @@ final class Model extends sb {
           this.field_i = param0.field_i;
         }
         if (!param2) {
-          ArrayBlockSupport.a(param0.field_c, 0, this.field_c, 0, this.field_z);
+          ArrayBlockSupport.copy(param0.field_c, 0, this.field_c, 0, this.field_z);
         } else {
           this.field_c = param0.field_c;
         }
@@ -433,8 +433,8 @@ final class Model extends sb {
         return this.field_G - 1;
     }
 
-    final bn createModel(int param0, int param1, int param2, int param3, int param4) {
-        return (bn) ((Object) new fc(this, param0, param1, param2, param3, param4));
+    final ModelMesh createModel(int param0, int param1, int param2, int param3, int param4) {
+        return (ModelMesh) ((Object) new SoftwareModelMesh(this, param0, param1, param2, param3, param4));
     }
 
     final byte addTextureTriangle(short param0, short param1, short param2) {

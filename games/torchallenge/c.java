@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class c {
-    static ge[] field_d;
+    static IndexedSprite[] field_d;
     static volatile boolean field_a;
     static Sprite field_b;
     static Sprite[][][] field_c;
@@ -71,7 +71,7 @@ final class c {
             var12 = var12 + var14Lifetime2;
           }
           if (param5 < 51) {
-            field_d = (ge[]) null;
+            field_d = (IndexedSprite[]) null;
           }
           if (var11 > 0 &&
             var10 > 0) {

@@ -3,7 +3,7 @@
  */
 abstract class TextFieldValidator extends DebouncedFieldValidator implements TextFieldListener {
     private EditableTextField field_l;
-    static he[] field_k;
+    static IndexedSprite[] field_k;
     static GzipDecompressor field_i;
     static String field_h;
     static int field_o;
@@ -14,7 +14,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     public final void onTextSubmitted(EditableTextField param0, byte param1) {
         try {
           if (param1 != 83) {
-            field_k = (he[]) null;
+            field_k = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ei.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

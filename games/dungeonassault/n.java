@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class n {
-    static q field_e;
+    static IndexedSprite field_e;
     static RgbSprite field_b;
     static int[] field_f;
     static BitmapFont field_c;

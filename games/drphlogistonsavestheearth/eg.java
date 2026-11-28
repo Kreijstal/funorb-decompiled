@@ -10,7 +10,7 @@ final class eg {
     static String field_b;
     static String field_g;
     static RgbSprite field_d;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
 
     final static int a(int param0, int param1) {
         int var2 = 0;
@@ -21,7 +21,7 @@ final class eg {
         if (param0 == -17077) {
           return var3;
         }
-        field_f = (he[]) null;
+        field_f = (IndexedSprite[]) null;
         return var3;
     }
 

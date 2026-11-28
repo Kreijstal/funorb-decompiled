@@ -12,7 +12,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     static String field_U;
     NameSuggestionsPanel field_V;
     private ValidatedTextField field_P;
-    static he[] field_W;
+    static IndexedSprite[] field_W;
     private InteractiveWidget field_R;
     static int field_N;
     static String field_X;
@@ -519,6 +519,6 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     static {
         field_U = "Best";
         field_X = "Play the game without logging in just yet";
-        field_W = new he[3];
+        field_W = new IndexedSprite[3];
     }
 }

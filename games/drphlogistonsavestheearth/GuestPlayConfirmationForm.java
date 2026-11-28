@@ -9,8 +9,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static ResourceArchive field_P;
     static IntrusiveDeque field_O;
     static double[] field_N;
-    static he[] field_R;
-    static he[][] field_Q;
+    static IndexedSprite[] field_R;
+    static IndexedSprite[][] field_Q;
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
@@ -170,7 +170,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           field_R = null;
           field_K = null;
           field_N = null;
-          field_Q = (he[][]) null;
+          field_Q = (IndexedSprite[][]) null;
           field_P = null;
           return;
         }
@@ -180,7 +180,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_R = null;
         field_K = null;
         field_N = null;
-        field_Q = (he[][]) null;
+        field_Q = (IndexedSprite[][]) null;
         field_P = null;
     }
 
@@ -238,6 +238,6 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_K = "Cancel";
         field_O = new IntrusiveDeque();
         field_N = new double[]{0.0, 5.0, 8.0, 10.0, 10.0, 1.5, 0.0, 5.0, 4.5, 3.0, 1.5, 1.5, 0.0, 0.0, 0.0, 3.0, 3.0, 1.5, 1.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 5.0, 5.0, 8.0, 3.5, 5.0, 2.5, 0.0, 0.0, 0.0, 0.0, 8.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0};
-        field_Q = new he[77][];
+        field_Q = new IndexedSprite[77][];
     }
 }

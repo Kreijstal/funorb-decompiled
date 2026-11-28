@@ -7,7 +7,7 @@ final class LevelSession {
     private boolean field_U;
     boolean field_F;
     static db field_V;
-    static he[] field_db;
+    static IndexedSprite[] field_db;
     static java.applet.Applet field_K;
     private boolean field_ab;
     private boolean field_W;
@@ -756,7 +756,7 @@ final class LevelSession {
     private final void g(int param0) {
         int stackIn_11_0 = 0;
         int stackIn_24_1 = 0;
-        he stackIn_26_0 = null;
+        IndexedSprite stackIn_26_0 = null;
         int stackIn_26_1 = 0;
         int stackIn_26_2 = 0;
         int stackIn_40_0 = 0;
@@ -837,7 +837,7 @@ final class LevelSession {
             } else {
               stackIn_24_1 = 18;
             }
-            ((he) (Object) stackIn_26_0).e(-(stackIn_24_1 * var10_int) + 320, 438);
+            ((IndexedSprite) (Object) stackIn_26_0).e(-(stackIn_24_1 * var10_int) + 320, 438);
             var10_int++;
             continue;
           }
@@ -848,7 +848,7 @@ final class LevelSession {
           stackIn_26_1 = 161;
           stackIn_26_2 = 438;
         }
-        ((he) (Object) stackIn_26_0).e(stackIn_26_1, stackIn_26_2);
+        ((IndexedSprite) (Object) stackIn_26_0).e(stackIn_26_1, stackIn_26_2);
         if (this.field_w >= 0) {
           DraggableWidgetContainer.field_S[this.field_w].e(383, 438);
         }
@@ -971,12 +971,12 @@ final class LevelSession {
         int[] stackIn_20_4;
         int stackIn_36_0 = 0;
         int stackIn_36_1 = 0;
-        he var2 = null;
-        he[] var3_ref_he__ = null;
+        IndexedSprite var2 = null;
+        IndexedSprite[] var3_ref_he__ = null;
         int var3 = 0;
         int var4 = 0;
-        he var5 = null;
-        he var6 = null;
+        IndexedSprite var5 = null;
+        IndexedSprite var6 = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (0 >= this.field_fb) {
           var5 = ArchiveIndex.field_e;
@@ -2454,7 +2454,7 @@ final class LevelSession {
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (var3 >= 20))) {
           al.field_g[var3] = hi.a(640, 4, this.field_l);
-          stackOut_14_0 = ((he) (var2)).b(0, 0, al.field_g[var3], 305);
+          stackOut_14_0 = ((IndexedSprite) (var2)).b(0, 0, al.field_g[var3], 305);
           stackIn_20_0 = stackOut_14_0 ? 1 : 0;
           stackIn_15_0 = stackOut_14_0;
           if (var4 == 0) {

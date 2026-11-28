@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk extends hd {
+final class IndexedSprite extends hd {
     int[] field_o;
     byte[] field_p;
 
@@ -46,7 +46,7 @@ final class rk extends hd {
           var5 <= 0) {
           return;
         }
-        rk.blitIndexed(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var4, var3, var6, var5, var7, var8);
     }
 
     final void c(int param0, int param1, int param2, int param3) {
@@ -103,7 +103,7 @@ final class rk extends hd {
           var7 = var7 + var11 * var15Lifetime2;
           var14 = var14 + var15Lifetime2;
         }
-        rk.blitIndexedScaled(SoftwareRasterizer.field_d, this.field_p, this.field_o, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
+        IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_d, this.field_p, this.field_o, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
     final void c(int param0, int param1) {
@@ -177,7 +177,7 @@ final class rk extends hd {
         }
     }
 
-    final void a() {
+    final void normalizeCanvas() {
         int var3 = 0;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -419,7 +419,7 @@ final class rk extends hd {
           var7 <= 0) {
           return;
         }
-        rk.blitPaletteTinted(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var6, var5, var8, var7, var9, var10, param2, param3);
+        IndexedSprite.blitPaletteTinted(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var6, var5, var8, var7, var9, var10, param2, param3);
     }
 
     final boolean b(int param0, int param1, int param2, int param3) {
@@ -477,7 +477,7 @@ final class rk extends hd {
           var5 <= 0) {
           return;
         }
-        rk.blitIndexedOpaque(SoftwareRasterizer.field_d, this.field_p, this.field_o, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexedOpaque(SoftwareRasterizer.field_d, this.field_p, this.field_o, var4, var3, var6, var5, var7, var8);
     }
 
     private final static void blitIndexedScaled(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
@@ -506,7 +506,7 @@ final class rk extends hd {
         }
     }
 
-    rk(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_j = param0;
         this.field_i = param1;
         this.field_a = param2;
@@ -517,7 +517,7 @@ final class rk extends hd {
         this.field_o = param7;
     }
 
-    rk(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_k = param0;
         this.field_j = param0;
         this.field_h = param1;
@@ -569,6 +569,6 @@ final class rk extends hd {
           var6 <= 0) {
           return;
         }
-        rk.blitIndexedAlpha(SoftwareRasterizer.field_d, this.field_p, this.field_o, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_d, this.field_p, this.field_o, var5, var4, var7, var6, var8, var9, param2);
     }
 }

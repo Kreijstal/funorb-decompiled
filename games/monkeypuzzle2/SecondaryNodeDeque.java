@@ -8,7 +8,7 @@ final class SecondaryNodeDeque implements Iterable {
     static java.applet.Applet field_e;
     static String[] field_d;
     static int field_a;
-    static ai[] field_c;
+    static IndexedSprite[] field_c;
 
     public final Iterator iterator() {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
@@ -130,6 +130,6 @@ final class SecondaryNodeDeque implements Iterable {
     static {
         field_d = new String[255];
         field_a = 0;
-        field_c = new ai[4];
+        field_c = new IndexedSprite[4];
     }
 }

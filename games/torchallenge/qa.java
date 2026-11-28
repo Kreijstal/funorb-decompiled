@@ -14,11 +14,11 @@ final class qa {
     static int field_f;
     static ql field_g;
 
-    final static ge a(int[] param0, int param1, ge param2) {
-        ge var3 = null;
+    final static IndexedSprite a(int[] param0, int param1, IndexedSprite param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         LevelEntity var4 = null;
-        ge stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -26,7 +26,7 @@ final class qa {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new ge(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_f = param2.field_f;
           var3.field_e = param2.field_e;
           var3.field_d = param2.field_d;

@@ -12,7 +12,7 @@ final class jd {
     static ci field_b;
     static String field_h;
     static int[] field_i;
-    static rk[] field_c;
+    static IndexedSprite[] field_c;
 
     final void a(int param0, java.applet.Applet param1) {
         try {

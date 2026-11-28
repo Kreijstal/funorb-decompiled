@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bn extends sb {
+abstract class ModelMesh extends sb {
     private final void a(mb param0, ul param1, ul param2, int param3, int param4, boolean[] param5, boolean param6, boolean param7, int param8, int[] param9) {
         int var11;
         int var12;
@@ -142,24 +142,24 @@ abstract class bn extends sb {
                   if (var26 != -1) {
                     var31Lifetime1 = param8 & param0.field_u[var26];
                     if (var31Lifetime1 == 65535) {
-                      this.a(0, param0.field_p[var26], 0, 0, 0, param7);
+                      this.applyGroupTransform(0, param0.field_p[var26], 0, 0, 0, param7);
                     } else {
-                      this.a(0, param0.field_p[var26], 0, 0, 0, param7, var31Lifetime1, param9);
+                      this.applyMaskedGroupTransform(0, param0.field_p[var26], 0, 0, 0, param7, var31Lifetime1, param9);
                     }
                   }
                 } else {
                   var31Lifetime1 = param8 & param0.field_u[var21];
                   if (var31Lifetime1 == 65535) {
-                    this.a(0, param0.field_p[var21], 0, 0, 0, param7);
+                    this.applyGroupTransform(0, param0.field_p[var21], 0, 0, 0, param7);
                   } else {
-                    this.a(0, param0.field_p[var21], 0, 0, 0, param7, var31Lifetime1, param9);
+                    this.applyMaskedGroupTransform(0, param0.field_p[var21], 0, 0, 0, param7, var31Lifetime1, param9);
                   }
                 }
                 var31Lifetime2 = param8 & param0.field_u[var36];
                 if (var31Lifetime2 == 65535) {
-                  this.a(var17, param0.field_p[var36], var28, var29, var30, param7);
+                  this.applyGroupTransform(var17, param0.field_p[var36], var28, var29, var30, param7);
                 } else {
-                  this.a(var17, param0.field_p[var36], var28, var29, var30, param7, var31Lifetime2, param9);
+                  this.applyMaskedGroupTransform(var17, param0.field_p[var36], var28, var29, var30, param7, var31Lifetime2, param9);
                 }
               }
             }
@@ -176,26 +176,26 @@ abstract class bn extends sb {
             if (var13Lifetime1 != -1) {
               var14Lifetime1 = param8 & param0.field_u[var13Lifetime1];
               if (var14Lifetime1 == 65535) {
-                this.a(0, param0.field_p[var13Lifetime1], 0, 0, 0, param7);
+                this.applyGroupTransform(0, param0.field_p[var13Lifetime1], 0, 0, 0, param7);
               } else {
-                this.a(0, param0.field_p[var13Lifetime1], 0, 0, 0, param7, var14Lifetime1, param9);
+                this.applyMaskedGroupTransform(0, param0.field_p[var13Lifetime1], 0, 0, 0, param7, var14Lifetime1, param9);
               }
             }
             var14Lifetime1Lifetime1 = param8 & param0.field_u[var12Lifetime1];
             if (var14Lifetime1Lifetime1 == 65535) {
-              this.a(param0.field_r[var12Lifetime1], param0.field_p[var12Lifetime1], (int) param1.field_d[var11Lifetime1], (int) param1.field_n[var11Lifetime1], (int) param1.field_k[var11Lifetime1], param7);
+              this.applyGroupTransform(param0.field_r[var12Lifetime1], param0.field_p[var12Lifetime1], (int) param1.field_d[var11Lifetime1], (int) param1.field_n[var11Lifetime1], (int) param1.field_k[var11Lifetime1], param7);
             } else {
-              this.a(param0.field_r[var12Lifetime1], param0.field_p[var12Lifetime1], (int) param1.field_d[var11Lifetime1], (int) param1.field_n[var11Lifetime1], (int) param1.field_k[var11Lifetime1], param7, var14Lifetime1Lifetime1, param9);
+              this.applyMaskedGroupTransform(param0.field_r[var12Lifetime1], param0.field_p[var12Lifetime1], (int) param1.field_d[var11Lifetime1], (int) param1.field_n[var11Lifetime1], (int) param1.field_k[var11Lifetime1], param7, var14Lifetime1Lifetime1, param9);
             }
           }
         }
     }
 
-    abstract bn a(boolean param0, boolean param1, boolean param2);
+    abstract ModelMesh a(boolean param0, boolean param1, boolean param2);
 
     abstract boolean a();
 
-    bn() {
+    ModelMesh() {
     }
 
     final void a(ei param0, int param1, ei param2, int param3, int param4, int param5, boolean param6) {
@@ -218,9 +218,9 @@ abstract class bn extends sb {
         this.b();
     }
 
-    abstract void a(int param0, int[] param1, int param2, int param3, int param4, boolean param5, int param6, int[] param7);
+    abstract void applyMaskedGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5, int param6, int[] param7);
 
-    abstract void a(int param0, int[] param1, int param2, int param3, int param4, boolean param5);
+    abstract void applyGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5);
 
     abstract void b();
 }

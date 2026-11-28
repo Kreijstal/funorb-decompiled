@@ -6,7 +6,7 @@ final class nl extends IntrusiveNode {
     static PcmSample[] field_r;
     int field_h;
     int field_l;
-    static he[][] field_n;
+    static IndexedSprite[][] field_n;
     static int field_m;
     int field_q;
     int field_k;
@@ -34,7 +34,7 @@ final class nl extends IntrusiveNode {
     }
 
     public static void resetStaticState(byte param0) {
-        field_n = (he[][]) null;
+        field_n = (IndexedSprite[][]) null;
         if (param0 < -56) {
           field_o = null;
           field_i = null;
@@ -120,7 +120,7 @@ final class nl extends IntrusiveNode {
 
     static {
         field_r = new PcmSample[74];
-        field_n = new he[3][];
+        field_n = new IndexedSprite[3][];
         field_i = new String[]{"By rating", "By win percentage"};
         field_o = "To server list";
     }

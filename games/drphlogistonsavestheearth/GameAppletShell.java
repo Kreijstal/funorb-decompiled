@@ -15,7 +15,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public static int field_j;
     public static boolean field_b;
 
-    static int a(int param0, int param1) {
+    static int intOr(int param0, int param1) {
         int stackIn_1_0 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;

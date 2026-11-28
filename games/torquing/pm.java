@@ -80,8 +80,8 @@ final class pm extends IntrusiveNode {
             ArrayBlockSupport.copyIntRange(var16.faceVertexC, 0, var28, 0, var4);
             ArrayBlockSupport.copyByteRange(var16.field_j, 0, var29, 0, var4);
             ArrayBlockSupport.copyByteRange(var16.field_D, 0, var30, 0, var4);
-            ArrayBlockSupport.a(var16.field_m, 0, var31, 0, var4);
-            ArrayBlockSupport.a(var16.field_A, 0, var32, 0, var4);
+            ArrayBlockSupport.copy(var16.field_m, 0, var31, 0, var4);
+            ArrayBlockSupport.copy(var16.field_A, 0, var32, 0, var4);
             var16.faceVertexC = var8;
             var16.faceVertexB = var7;
             var16.field_m = var11;
@@ -98,7 +98,7 @@ final class pm extends IntrusiveNode {
               var25 = var34;
               var15 = var25;
               ArrayBlockSupport.copyByteRange(var13.field_u, 0, var33, 0, var4);
-              ArrayBlockSupport.a(var13.field_q, 0, var34, 0, var4);
+              ArrayBlockSupport.copy(var13.field_q, 0, var34, 0, var4);
               var13.field_u = var14;
               var13.field_q = var15;
             }

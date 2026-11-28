@@ -9,10 +9,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     int field_O;
     PacketBuffer field_K;
     static RgbSprite[] field_R;
-    static he[] field_Q;
+    static IndexedSprite[] field_Q;
     static sa field_P;
     static String field_I;
-    static he[] field_L;
+    static IndexedSprite[] field_L;
     static volatile boolean field_J;
     static char[] field_S;
     static double field_G;

@@ -4,12 +4,12 @@
 final class MatchingFieldValidator extends TextFieldValidator {
     static IntrusiveDeque field_x;
     private EditableTextField field_r;
-    static he[] field_p;
+    static IndexedSprite[] field_p;
     static int field_w;
     static String[] field_q;
-    static he[] field_s;
+    static IndexedSprite[] field_s;
     static int field_u;
-    static he field_v;
+    static IndexedSprite field_v;
     static int field_t;
 
     final vh getValidationStatus(int param0, String param1) {
@@ -154,7 +154,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static java.awt.Container b(boolean param0) {
         if (param0) {
-          field_v = (he) null;
+          field_v = (IndexedSprite) null;
           if (null == bb.field_a) {
             return (java.awt.Container) ((Object) nb.a(119));
           }

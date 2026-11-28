@@ -8,7 +8,7 @@ final class ac {
     static java.awt.Image field_h;
     static PcmStreamMixer field_b;
     static sj[] field_d;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     static int[] field_j;
     private ResourceArchive field_c;
     static int field_a;

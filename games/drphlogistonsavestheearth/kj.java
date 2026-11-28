@@ -11,7 +11,7 @@ final class kj {
     private int field_d;
     private boolean field_j;
     private int field_k;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     private int field_l;
     private int field_h;
 
@@ -23,7 +23,7 @@ final class kj {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 59) {
-            field_g = (he[]) null;
+            field_g = (IndexedSprite[]) null;
           }
           if (param0 != null &&
             param0.length() >= EmailFormatValidator.field_t &&

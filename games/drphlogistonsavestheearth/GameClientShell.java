@@ -14,7 +14,7 @@ abstract class GameClientShell extends GameAppletShell {
     private long field_w;
     static String field_B;
     private int field_p;
-    static he[] field_x;
+    static IndexedSprite[] field_x;
     private boolean field_y;
     private boolean field_t;
     private int field_A;

@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PcmResampler {
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     private int field_g;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     private int field_e;
     private int[][] field_a;
     static ModalDialogHost field_c;

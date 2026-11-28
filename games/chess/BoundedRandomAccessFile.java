@@ -135,15 +135,15 @@ final class BoundedRandomAccessFile {
         String stackIn_37_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var15 = null;
-        rk[] var16 = null;
+        IndexedSprite[] var16 = null;
         int[] var17 = null;
         try {
           if (param2 > -108) {
             BoundedRandomAccessFile.a((int[]) null, (String[]) null, 1, true, (ResourceArchive) null, (RgbSprite[][]) null, (String[][]) null, (ResourceArchive) null, (byte[]) null, 64, (ResourceArchive) null, (String[][]) null, (byte[]) null, -39, (RgbSprite[][]) null);
           }
           var17 = (int[]) null;
-          var16 = (rk[]) null;
-          ak.a(param5, param8, (int[]) null, param10, param12, param9, (rk[]) null, param13, param1, param11, param0, 22193, param14, param4, param7, param3, param6);
+          var16 = (IndexedSprite[]) null;
+          ak.a(param5, param8, (int[]) null, param10, param12, param9, (IndexedSprite[]) null, param13, param1, param11, param0, 22193, param14, param4, param7, param3, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

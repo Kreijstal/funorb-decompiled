@@ -283,7 +283,7 @@ final class BufferedSocket implements Runnable {
             stackByteArrayLocal5 = (byte[]) (byteArrayArgument1);
             return stackByteArrayLocal5;
           }
-          stackByteArrayLocal4 = SceneWidgetPart006.computeByteArray0773(0, byteArrayArgument1);
+          stackByteArrayLocal4 = SceneWidgetPart006.copyBytes(0, byteArrayArgument1);
           return stackByteArrayLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
           caughtExceptionLocal9 = caughtParameterLocal10;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class lf {
-    static he[][] field_e;
+    static IndexedSprite[][] field_e;
     static String field_f;
     static String field_d;
     static int field_b;
@@ -10,7 +10,7 @@ final class lf {
     static int field_c;
 
     public static void clearStaticReferences(int param0) {
-        field_e = (he[][]) null;
+        field_e = (IndexedSprite[][]) null;
         field_d = null;
         field_f = null;
         int var1 = 71 % ((param0 - 4) / 55);
@@ -59,7 +59,7 @@ final class lf {
     }
 
     static {
-        field_e = new he[2][];
+        field_e = new IndexedSprite[2][];
         field_c = 67;
         field_f = "Error connecting to server. Please try using a different server.";
         field_d = "Please check if address is correct";

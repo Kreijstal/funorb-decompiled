@@ -4,12 +4,12 @@
 import java.io.*;
 
 final class qj {
-    static he[] field_a;
+    static IndexedSprite[] field_a;
     static vi field_e;
     static sa field_b;
     static int[] field_d;
     static int field_c;
-    static he field_f;
+    static IndexedSprite field_f;
 
     final static void attachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
@@ -17,7 +17,7 @@ final class qj {
           param1.addKeyListener(ji.field_c);
           param1.addFocusListener(ji.field_c);
           if (param0 >= -18) {
-            field_f = (he) null;
+            field_f = (IndexedSprite) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "qj.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

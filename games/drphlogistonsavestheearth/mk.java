@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mk {
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     static String field_b;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     static String field_a;
     int[] field_h;
     bf[] field_c;
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     static String field_d;
 
     public static void clearStaticReferences(int param0) {
@@ -119,7 +119,7 @@ final class mk {
 
     static {
         field_b = "If you do nothing the game will revert to normal view in <%0> second.";
-        field_g = new he[8];
+        field_g = new IndexedSprite[8];
         field_a = "Cycle weapon";
         field_d = "Creating your account";
     }

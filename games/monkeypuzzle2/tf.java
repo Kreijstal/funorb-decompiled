@@ -4,7 +4,7 @@
 final class tf {
     static int field_b;
     static int[] field_c;
-    static ai[] field_a;
+    static IndexedSprite[] field_a;
 
     final static void a(byte param0, int param1, int param2) {
         fl.field_b = param1;
@@ -42,7 +42,7 @@ final class tf {
               JavaScriptBridge.callWithArguments(124, "updatelinks", param1, new Object[]{"serverlist", var3 + "toserverlist.ws"});
               JavaScriptBridge.callWithArguments(123, "updatelinks", param1, new Object[]{"options", var3 + "options.ws"});
               if (param0 >= -1) {
-                field_a = (ai[]) null;
+                field_a = (IndexedSprite[]) null;
               }
               JavaScriptBridge.callWithArguments(123, "updatelinks", param1, new Object[]{"terms", var3 + "terms.ws"});
               JavaScriptBridge.callWithArguments(121, "updatelinks", param1, new Object[]{"privacy", var3 + "privacy.ws"});

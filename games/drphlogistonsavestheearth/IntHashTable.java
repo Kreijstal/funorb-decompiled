@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntHashTable {
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     static int field_d;
     static String field_a;
     static RgbSprite field_b;
     private int[] field_f;
     static String field_c;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
 
     final int findIndex(int param0, int param1) {
         int var3;

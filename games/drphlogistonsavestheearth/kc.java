@@ -6,7 +6,7 @@ final class kc extends IntrusiveNode {
     static boolean field_k;
     static bb field_n;
     int field_m;
-    static he[] field_l;
+    static IndexedSprite[] field_l;
     static int[][] field_o;
     static int field_r;
     static RgbSprite field_p;
@@ -40,7 +40,7 @@ final class kc extends IntrusiveNode {
           ImageProducerRasterBuffer.a(param4, (byte) -124, param2, param5, param0, param3, param6, param1, SoftwareRasterizer.field_l);
           return;
         }
-        field_l = (he[]) null;
+        field_l = (IndexedSprite[]) null;
         if (param5 < param3) {
           if (param4 > param3) {
             ImageProducerRasterBuffer.a(param5, (byte) -124, param2, param4, param0, param3, param1, param6, SoftwareRasterizer.field_l);

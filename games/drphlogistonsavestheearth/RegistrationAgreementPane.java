@@ -12,15 +12,15 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     static int field_R;
     private InteractiveWidget field_L;
 
-    final static he[] k(int param0) {
+    final static IndexedSprite[] k(int param0) {
         int var2 = 0;
         int var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 24782) {
-          return (he[]) null;
+          return (IndexedSprite[]) null;
         }
-        he[] var1 = new he[ModalDialog.field_M];
+        IndexedSprite[] var1 = new IndexedSprite[ModalDialog.field_M];
         for (var2 = 0; var2 < ModalDialog.field_M; var2++) {
-          var1[var2] = new he(oe.field_b, field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], gf.field_o[var2], RichTextWidget.field_J[var2], a.field_e[var2], MouseInput.field_a);
+          var1[var2] = new IndexedSprite(oe.field_b, field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], gf.field_o[var2], RichTextWidget.field_J[var2], a.field_e[var2], MouseInput.field_a);
         }
         Bzip2State.a((byte) -21);
         return var1;

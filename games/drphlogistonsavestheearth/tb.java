@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tb {
-    static he field_d;
+    static IndexedSprite field_d;
     static int field_c;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static int field_a;
 
     final static void detachKeyboardListeners(int param0, java.awt.Component param1) {

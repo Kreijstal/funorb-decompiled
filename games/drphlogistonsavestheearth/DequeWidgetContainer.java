@@ -7,17 +7,17 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static String[] field_A;
     static boolean field_H;
     IntrusiveDeque field_I;
-    static he[] field_z;
+    static IndexedSprite[] field_z;
     static MouseInput field_G;
     static int field_E;
     static boolean field_C;
-    static he[][] field_B;
+    static IndexedSprite[][] field_B;
     static AccountRequestState field_D;
     static boolean field_F;
 
     public static void clearDeclaredStaticReferences(int param0) {
         field_A = null;
-        field_B = (he[][]) null;
+        field_B = (IndexedSprite[][]) null;
         field_G = null;
         field_D = null;
         int var1 = -31 % ((48 - param0) / 51);
@@ -513,7 +513,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var5 = 0;
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (param0 != 3) {
-          field_B = (he[][]) null;
+          field_B = (IndexedSprite[][]) null;
         }
         int var2 = 0;
         rh var3 = new rh(this.field_I);
@@ -555,7 +555,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var8 = new rh(this.field_I);
           var9 = (UiWidget) (var8.c(-1));
           if (param3 <= 63) {
-            field_z = (he[]) null;
+            field_z = (IndexedSprite[]) null;
           }
           while (var9 != null) {
             if (var9.isLinked(-1387)) {
@@ -679,7 +679,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         var5 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param0) {
-            field_z = (he[]) null;
+            field_z = (IndexedSprite[]) null;
           }
           var3 = new rh(this.field_I);
           var4 = (UiWidget) (var3.c(-1));
@@ -820,7 +820,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static {
         field_A = new String[16];
         field_H = true;
-        field_B = new he[3][];
+        field_B = new IndexedSprite[3][];
         field_G = new MouseInput();
         field_D = new AccountRequestState();
     }

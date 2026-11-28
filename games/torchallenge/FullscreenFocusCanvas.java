@@ -3,7 +3,7 @@
  */
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
     static boolean field_j;
-    static ge field_e;
+    static IndexedSprite field_e;
     static int[] field_h;
     java.awt.Frame field_d;
     volatile boolean field_i;

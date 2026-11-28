@@ -5,7 +5,7 @@ final class on {
     static PcmSample[][] field_b;
     static int[] field_e;
     static String field_d;
-    static fc field_a;
+    static SoftwareModelMesh field_a;
     static int field_c;
 
     final static boolean a(byte param0, int param1) {
@@ -137,7 +137,7 @@ final class on {
     static {
         field_d = "Hide lobby chat";
         field_b = new PcmSample[30][1];
-        field_a = new fc(4096, 4096, 4096, false, true, false, false, 0, 0);
+        field_a = new SoftwareModelMesh(4096, 4096, 4096, false, true, false, false, 0, 0);
         field_c = 0;
     }
 }

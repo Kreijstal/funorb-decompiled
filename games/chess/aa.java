@@ -59,7 +59,7 @@ final class aa {
     final void d(byte param0) {
         int stackIn_5_0 = 0;
         int stackIn_51_0;
-        rk[] stackIn_51_1;
+        IndexedSprite[] stackIn_51_1;
         int stackIn_51_2;
         int stackIn_51_3;
         int stackIn_51_4;
@@ -71,7 +71,7 @@ final class aa {
         boolean stackIn_52_10 = false;
         int stackIn_55_9 = 0;
         int stackIn_57_0;
-        rk[] stackIn_57_1;
+        IndexedSprite[] stackIn_57_1;
         int stackIn_57_2;
         int stackIn_57_3;
         int stackIn_57_4;
@@ -616,7 +616,7 @@ final class aa {
         String var4;
         int var5;
         int var6_int;
-        rk var6;
+        IndexedSprite var6;
         int var7;
         int var8;
         int var9;

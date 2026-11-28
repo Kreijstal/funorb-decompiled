@@ -6,12 +6,12 @@ import java.util.*;
 abstract class SingleChildWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static db field_A;
     UiWidget field_z;
-    static he[] field_G;
+    static IndexedSprite[] field_G;
     static RgbSprite field_F;
     static boolean[] field_C;
     static ResourceArchive field_E;
     static int field_B;
-    static he field_D;
+    static IndexedSprite field_D;
 
     void layoutChild(int param0) {
         if (param0 == 0) {
@@ -20,7 +20,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           return;
         }
-        field_G = (he[]) null;
+        field_G = (IndexedSprite[]) null;
         if (null != this.field_z) {
           this.field_z.refreshLayout((byte) 38);
         }
@@ -159,7 +159,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           this.field_l.paintWidget(true, param2 + 143, (UiWidget) (this), param3, param0);
         }
         if (param2 != -21) {
-          field_G = (he[]) null;
+          field_G = (IndexedSprite[]) null;
         }
         if (null != this.field_z) {
           this.field_z.drawWidget(this.field_o + param0, param1, (byte) -21, this.field_m + param3);
@@ -303,7 +303,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     final static void f(int param0) {
-        cj.field_h = new he[8];
+        cj.field_h = new IndexedSprite[8];
         cj.field_h[4] = PacketBuffer.field_k;
         cj.field_h[2] = MusicPatchEnvelope.field_b;
         cj.field_h[1] = NodeHashTableIterator.field_d;
@@ -326,7 +326,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            field_D = (he) null;
+            field_D = (IndexedSprite) null;
           }
           stackIn_7_0 = (null != this.field_z) && (!this.field_z.isFocused(true)) && (this.field_z.takeFocus(false, param1));
           return stackIn_7_0;

@@ -278,7 +278,7 @@ final class ro extends kl {
         }
     }
 
-    private final void a(q param0, int param1, byte param2, int param3, int param4) {
+    private final void a(IndexedSprite param0, int param1, byte param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;

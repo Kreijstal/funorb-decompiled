@@ -4,10 +4,10 @@
 class lk extends u {
     private long field_g;
     static String field_n;
-    static he[] field_m;
+    static IndexedSprite[] field_m;
     static String[] field_i;
     static volatile boolean field_j;
-    static he field_k;
+    static IndexedSprite field_k;
     static String field_l;
     private String field_h;
 
@@ -20,7 +20,7 @@ class lk extends u {
 
     final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, int param4) {
         if (param4 != 8) {
-          field_k = (he) null;
+          field_k = (IndexedSprite) null;
         }
         return AwtRasterBuffer.a(param1, param2, false, param0, true, param3);
     }
@@ -47,7 +47,7 @@ class lk extends u {
         field_k = null;
         field_m = null;
         if (param0 != -27996) {
-          field_k = (he) null;
+          field_k = (IndexedSprite) null;
         }
     }
 

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll {
+final class PixelBlockEffect {
     final static void a(int param0, int param1, boolean param2, boolean param3) {
-        ll.a(param0, param1, 0, param2, param3);
+        PixelBlockEffect.pixelate(param0, param1, 0, param2, param3);
     }
 
-    private final static void a(int param0, int param1, int param2, boolean param3, boolean param4) {
+    private final static void pixelate(int param0, int param1, int param2, boolean param3, boolean param4) {
         int var11 = 0;
         int var12 = 0;
         int var19 = 0;

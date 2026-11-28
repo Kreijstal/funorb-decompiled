@@ -6,8 +6,8 @@ abstract class ArchiveProvider {
     static int[] field_e;
     static int[] field_b;
     static gk field_c;
-    static he[] field_f;
-    static he[] field_a;
+    static IndexedSprite[] field_f;
+    static IndexedSprite[] field_a;
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 

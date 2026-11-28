@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class af {
-    static he[] field_e;
+    static IndexedSprite[] field_e;
     static int[] field_f;
     static ProgressDialog field_g;
     static String field_c;

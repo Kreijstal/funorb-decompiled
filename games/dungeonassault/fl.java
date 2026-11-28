@@ -87,9 +87,9 @@ final class fl extends IntrusiveNode {
         field_l = 29;
     }
 
-    final static q a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
-        q stackIn_6_0 = null;
+        IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

@@ -4,7 +4,7 @@
 import java.io.*;
 
 abstract class ArchiveNetworkClient {
-    static he field_e;
+    static IndexedSprite field_e;
     hl field_i;
     hl field_m;
     hl field_f;
@@ -37,7 +37,7 @@ abstract class ArchiveNetworkClient {
     public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 != 6) {
-          field_e = (he) null;
+          field_e = (IndexedSprite) null;
         }
     }
 

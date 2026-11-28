@@ -30,7 +30,7 @@ final class BlastEffectRenderer {
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
-        fc var6 = null;
+        SoftwareModelMesh var6 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
           if (this.field_f.a(-128)) {
@@ -54,8 +54,8 @@ final class BlastEffectRenderer {
           if (param1 != -926966430) {
             this.startBlastEffect(-104, -100, -78, -48, (int[][]) null, (byte) 69);
           }
-          var6 = (fc) (this.field_f.a(false, false, false, MusicPatchPcmStream.field_r.createModelMesh(110, 1560, 10, -10, -5)));
-          var6.a(param0, this.field_e);
+          var6 = (SoftwareModelMesh) (this.field_f.a(false, false, false, MusicPatchPcmStream.field_r.createModelMesh(110, 1560, 10, -10, -5)));
+          var6.drawTransformed(param0, this.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

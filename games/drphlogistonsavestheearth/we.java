@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class we {
-    static he field_g;
-    static he[] field_c;
+    static IndexedSprite field_g;
+    static IndexedSprite[] field_c;
     static int[] field_e;
     static int field_f;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static String field_d;
     static char[] field_a;
     static String field_h;
@@ -41,7 +41,7 @@ final class we {
     final static void a(String param0, int param1, float param2) {
         try {
           if (param1 >= -75) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
           oe.field_d = param2;
           rh.field_d = param0;

@@ -10,9 +10,9 @@ final class gi {
     static RgbSprite[] field_c;
     static String field_f;
 
-    final static rk a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite a(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
-        rk stackIn_6_0 = null;
+        IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

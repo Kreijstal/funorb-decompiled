@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q extends lo {
+final class IndexedSprite extends lo {
     byte[] field_j;
     int[] field_i;
 
@@ -59,7 +59,7 @@ final class q extends lo {
           var7 = var7 + var11 * var15Lifetime2;
           var14 = var14 + var15Lifetime2;
         }
-        q.blitIndexedScaled(SoftwareRasterizer.field_b, this.field_j, this.field_i, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
+        IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_b, this.field_j, this.field_i, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
     final void b(int param0, int param1) {
@@ -103,7 +103,7 @@ final class q extends lo {
           var5 <= 0) {
           return;
         }
-        q.blitPaletteReverse(SoftwareRasterizer.field_b, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitPaletteReverse(SoftwareRasterizer.field_b, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
     }
 
     final void a(int param0, int param1) {
@@ -147,7 +147,7 @@ final class q extends lo {
           var5 <= 0) {
           return;
         }
-        q.blitIndexed(SoftwareRasterizer.field_b, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_b, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
     }
 
     private final static void blitIndexed(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
@@ -253,10 +253,10 @@ final class q extends lo {
           var6 <= 0) {
           return;
         }
-        q.blitIndexedAlpha(SoftwareRasterizer.field_b, this.field_j, this.field_i, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_b, this.field_j, this.field_i, var5, var4, var7, var6, var8, var9, param2);
     }
 
-    final RgbSprite a() {
+    final RgbSprite toRgbSprite() {
         int var3 = 0;
         int var1 = this.field_h * this.field_e;
         int[] var2 = new int[var1];
@@ -266,9 +266,9 @@ final class q extends lo {
         return new RgbSprite(this.field_d, this.field_g, this.field_b, this.field_a, this.field_h, this.field_e, var2);
     }
 
-    final q c() {
+    final IndexedSprite c() {
         int var3 = 0;
-        q var1 = new q(this.field_h, this.field_e, this.field_i.length);
+        IndexedSprite var1 = new IndexedSprite(this.field_h, this.field_e, this.field_i.length);
         int var3Lifetime1;
         var1.field_d = this.field_d;
         var1.field_g = this.field_g;
@@ -314,10 +314,10 @@ final class q extends lo {
         }
     }
 
-    final q d() {
+    final IndexedSprite d() {
         int var4 = 0;
         int var3 = 0;
-        q var1 = new q(this.field_h, this.field_e, this.field_i.length);
+        IndexedSprite var1 = new IndexedSprite(this.field_h, this.field_e, this.field_i.length);
         int var3Lifetime1;
         var1.field_d = this.field_d;
         var1.field_g = this.field_g;
@@ -469,7 +469,7 @@ final class q extends lo {
         }
     }
 
-    q(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_d = param0;
         this.field_g = param1;
         this.field_b = param2;
@@ -480,7 +480,7 @@ final class q extends lo {
         this.field_i = param7;
     }
 
-    q(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_h = param0;
         this.field_d = param0;
         this.field_e = param1;

@@ -238,11 +238,11 @@ final class ChessMatchSession {
         int stackIn_8_4;
         int stackIn_8_5;
         int stackIn_9_6 = 0;
-        rk stackIn_11_0 = null;
+        IndexedSprite stackIn_11_0 = null;
         int stackIn_11_1 = 0;
         int stackIn_11_2 = 0;
         int stackIn_12_3 = 0;
-        rk stackIn_14_0 = null;
+        IndexedSprite stackIn_14_0 = null;
         int stackIn_14_1 = 0;
         int stackIn_14_2 = 0;
         int stackIn_15_3;
@@ -328,7 +328,7 @@ final class ChessMatchSession {
         stackIn_11_1 = var2;
         stackIn_11_2 = 169;
         stackIn_12_3 = (this.field_B.field_l == this.field_B.field_k) ? 0 : 3;
-        ((rk) (Object) stackIn_11_0).a(stackIn_11_1, stackIn_11_2 + stackIn_12_3);
+        ((IndexedSprite) (Object) stackIn_11_0).a(stackIn_11_1, stackIn_11_2 + stackIn_12_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
         ph.field_l.a(8, 173);
@@ -337,7 +337,7 @@ final class ChessMatchSession {
         stackIn_14_1 = var2;
         stackIn_14_2 = 111;
         stackIn_15_3 = (this.field_B.field_l != this.field_B.field_k) ? 0 : 3;
-        ((rk) (Object) stackIn_14_0).a(stackIn_14_1, stackIn_14_2 + stackIn_15_3);
+        ((IndexedSprite) (Object) stackIn_14_0).a(stackIn_14_1, stackIn_14_2 + stackIn_15_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
         ph.field_l.a(8, 115);

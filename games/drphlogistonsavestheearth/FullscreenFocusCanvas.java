@@ -5,7 +5,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static int[][] field_b;
     static String field_g;
     static String field_d;
-    static he field_f;
+    static IndexedSprite field_f;
     java.awt.Frame fullscreenFrame;
     static RgbSprite field_e;
     static int field_c;
@@ -823,7 +823,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           field_b = (int[][]) null;
           field_e = null;
           if (param0 != 25270) {
-            field_f = (he) null;
+            field_f = (IndexedSprite) null;
           }
           field_g = null;
           field_d = null;

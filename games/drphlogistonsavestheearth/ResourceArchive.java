@@ -12,7 +12,7 @@ final class ResourceArchive {
     private Object[][] field_a;
     static sa field_d;
     static double[] field_f;
-    static he[][] field_g;
+    static IndexedSprite[][] field_g;
 
     private final synchronized void loadPackedGroup(byte param0, int param1) {
         if (param0 != 109) {
@@ -418,7 +418,7 @@ final class ResourceArchive {
             }
           }
           if (param1 != -14080) {
-            field_g = (he[][]) null;
+            field_g = (IndexedSprite[][]) null;
           }
           if (var5 != null) {
             if (this.field_i == 1) {
@@ -568,7 +568,7 @@ final class ResourceArchive {
     }
 
     public static void clearStaticReferences(int param0) {
-        field_g = (he[][]) null;
+        field_g = (IndexedSprite[][]) null;
         if (param0 != 0) {
           return;
         }
@@ -1032,6 +1032,6 @@ final class ResourceArchive {
     static {
         field_d = new sa(15, 0, 1, 0);
         field_f = new double[2];
-        field_g = new he[77][];
+        field_g = new IndexedSprite[77][];
     }
 }

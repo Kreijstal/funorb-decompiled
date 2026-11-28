@@ -9,7 +9,7 @@ final class IntrusiveDeque {
     private IntrusiveNode iterationCursor;
     static int[] field_b;
     static int field_f;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
 
     final void addFirst(int param0, IntrusiveNode param1) {
         try {
@@ -157,7 +157,7 @@ final class IntrusiveDeque {
 
     final IntrusiveNode beginBackward(int param0) {
         if (param0 != 2850) {
-          field_g = (he[]) null;
+          field_g = (IndexedSprite[]) null;
         }
         IntrusiveNode var2 = this.sentinel.previous;
         if (this.sentinel == var2) {
@@ -188,7 +188,7 @@ final class IntrusiveDeque {
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         var1 = new RgbSprite[ModalDialog.field_M];
         if (param0 != -22) {
-          field_g = (he[]) null;
+          field_g = (IndexedSprite[]) null;
         }
         for (var2 = 0; ModalDialog.field_M > var2; var2++) {
           var3 = RichTextWidget.field_J[var2] * gf.field_o[var2];
@@ -209,7 +209,7 @@ final class IntrusiveDeque {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = GameAppletShell.a(rk.bitwiseAnd(255, (int) var15[var7]) << 24, MouseInput.field_a[rk.bitwiseAnd((int) var21[var7], 255)]);
+              var6_ref_int__[var7] = GameAppletShell.intOr(rk.bitwiseAnd(255, (int) var15[var7]) << 24, MouseInput.field_a[rk.bitwiseAnd((int) var21[var7], 255)]);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(oe.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], vi.field_b[var2], gf.field_o[var2], RichTextWidget.field_J[var2], var17));
           }

@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pc {
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     static int field_a;
     static String field_d;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
 
     public static void clearStaticReferences(int param0) {
         field_d = null;
@@ -20,7 +20,7 @@ final class pc {
         try {
           ValidatedTextField.a(false, param1, param2, (byte) -11);
           if (param0 > -39) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pc.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -39,7 +39,7 @@ final class pc {
         RuntimeException var3_ref = null;
         try {
           if (param0 >= -114) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
           param1 = ph.a(param1, (byte) 123, '_', "");
           var3 = ResourceArchive.reverseStringCodeUnits(param1, -113);
@@ -67,7 +67,7 @@ final class pc {
 
     static {
         field_a = 0;
-        field_b = new he[3];
+        field_b = new IndexedSprite[3];
         field_d = null;
     }
 }

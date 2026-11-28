@@ -17,7 +17,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private int field_l;
     private byte[] field_E;
     static String[] field_m;
-    static rk field_y;
+    static IndexedSprite field_y;
     static String[] field_A;
     static int field_p;
     private DiskCacheWorker field_f;

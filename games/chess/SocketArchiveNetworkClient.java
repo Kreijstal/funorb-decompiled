@@ -13,7 +13,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static String field_z;
     static int[] field_u;
     private BufferedSocket field_s;
-    static rk field_B;
+    static IndexedSprite field_B;
     static String field_x;
     static String field_A;
 

@@ -12,7 +12,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_S;
     static Sprite field_O;
     static vi field_W;
-    static ge[] field_V;
+    static IndexedSprite[] field_V;
     static FullscreenNoticeType field_P;
     static ResourceArchive field_cb;
     static int field_Q;

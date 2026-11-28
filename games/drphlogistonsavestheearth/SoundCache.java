@@ -6,7 +6,7 @@ final class SoundCache {
     private IntrusiveNodeHashTable field_e;
     static SoundCache field_c;
     private ResourceArchive field_h;
-    static he[] field_g;
+    static IndexedSprite[] field_g;
     static byte[] field_b;
     private ResourceArchive field_d;
     private IntrusiveNodeHashTable field_f;
@@ -20,7 +20,7 @@ final class SoundCache {
         if (param0 == -107) {
           return;
         }
-        field_g = (he[]) null;
+        field_g = (IndexedSprite[]) null;
     }
 
     private final PcmSample loadMusicSample(int param0, int param1, int[] param2, int param3) {
@@ -95,7 +95,7 @@ final class SoundCache {
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param0) {
-            field_g = (he[]) null;
+            field_g = (IndexedSprite[]) null;
           }
           uc.b();
           b.field_m = 11;

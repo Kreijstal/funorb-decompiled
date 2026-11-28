@@ -6,7 +6,7 @@ class RichTextWidget extends InteractiveWidget {
     private TextHotspotBounds field_P;
     private IntrusiveDeque field_Q;
     static String field_N;
-    static he[] field_S;
+    static IndexedSprite[] field_S;
     private String[] field_R;
     static int[] field_T;
     static RgbSprite field_L;

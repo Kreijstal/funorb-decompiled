@@ -4,7 +4,7 @@
 final class wi {
     static RgbSprite field_a;
     static BitmapFont field_e;
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     private int[] field_g;
     static java.applet.Applet field_d;
     static int[] field_f;

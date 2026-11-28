@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class eb {
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     static String[] field_d;
     static int[] field_b;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
     static byte[][] field_f;
     static RgbSprite[] field_e;
     static RgbSprite field_g;

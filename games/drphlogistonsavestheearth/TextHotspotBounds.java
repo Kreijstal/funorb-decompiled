@@ -2,12 +2,12 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class TextHotspotBounds extends IntrusiveNode {
-    static he field_m;
+    static IndexedSprite field_m;
     int field_o;
     int field_s;
     TextHotspotBounds field_k;
     static AccountRequestState field_q;
-    static he field_l;
+    static IndexedSprite field_l;
     int field_n;
     static String field_p;
     static int[] field_t;
@@ -112,7 +112,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   var11 = 65280 & var9;
                   var11 = 65280 & (var11 >> 1) - (var11 >> 5);
                   var12 = (255 & var9) >> 3;
-                  SoftwareRasterizer.field_l[var6_int] = GameAppletShell.a(GameAppletShell.a(var10 << 16, var11), var12);
+                  SoftwareRasterizer.field_l[var6_int] = GameAppletShell.intOr(GameAppletShell.intOr(var10 << 16, var11), var12);
                 }
                 var6_int++;
               }

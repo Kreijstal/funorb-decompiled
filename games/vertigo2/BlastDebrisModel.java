@@ -268,7 +268,7 @@ final class BlastDebrisModel extends LevelRenderable {
         RuntimeException decompiledCaughtException = null;
         Model var6 = null;
         RuntimeException var6_ref = null;
-        fc var10 = null;
+        SoftwareModelMesh var10 = null;
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param4) {
@@ -288,11 +288,11 @@ final class BlastDebrisModel extends LevelRenderable {
             var6 = PlayerState.field_q[var7];
           }
           mj.a(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
-          var10 = (fc) (this.field_f.a(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
+          var10 = (SoftwareModelMesh) (this.field_f.a(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
           if (param0 != -30) {
             return;
           }
-          var10.a(param1, this.field_m);
+          var10.drawTransformed(param1, this.field_m);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

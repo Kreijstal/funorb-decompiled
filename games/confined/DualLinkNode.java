@@ -56,10 +56,10 @@ class DualLinkNode extends IntrusiveNode {
         dn.field_b.replaceContent((UiWidget) (ki.field_b), (byte) -72);
     }
 
-    final static bm a(int[] param0, bm param1, int param2) {
-        bm var3 = null;
+    final static IndexedSprite a(int[] param0, IndexedSprite param1, int param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        bm stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -67,7 +67,7 @@ class DualLinkNode extends IntrusiveNode {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new bm(param2, 0, 0);
+          var3 = new IndexedSprite(param2, 0, 0);
           var3.field_e = param1.field_e;
           var3.field_m = param0;
           var3.field_a = param1.field_a;

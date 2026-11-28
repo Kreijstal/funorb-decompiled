@@ -321,12 +321,12 @@ final class qm {
         }
     }
 
-    final static rk[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        rk[] stackIn_2_0 = null;
-        rk[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -338,7 +338,7 @@ final class qm {
         try {
           var4_int = param3.getGroupIdByName(param1, 0);
           if (param0 != 1) {
-            stackIn_2_0 = (rk[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var5 = param3.getFileIdByName(param2, 7, var4_int);

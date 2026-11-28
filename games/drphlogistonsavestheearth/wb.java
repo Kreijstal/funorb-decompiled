@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wb {
-    static he[] field_a;
-    static he[] field_b;
+    static IndexedSprite[] field_a;
+    static IndexedSprite[] field_b;
     static java.security.SecureRandom field_c;
 
     final static void a(java.applet.Applet param0, int param1, int param2, int param3, String[] param4, int param5) {
@@ -96,6 +96,6 @@ final class wb {
     }
 
     static {
-        field_a = new he[1];
+        field_a = new IndexedSprite[1];
     }
 }

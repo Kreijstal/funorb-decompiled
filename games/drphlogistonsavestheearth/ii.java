@@ -3,7 +3,7 @@
  */
 final class ii {
     static int[] field_a;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

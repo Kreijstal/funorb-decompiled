@@ -13,7 +13,7 @@ final class uf {
     String field_g;
     static boolean field_i;
     static FullscreenNoticeType field_a;
-    static he[] field_j;
+    static IndexedSprite[] field_j;
 
     public static void clearStaticReferences(byte param0) {
         field_f = null;

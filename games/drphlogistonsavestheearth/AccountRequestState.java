@@ -4,9 +4,9 @@
 final class AccountRequestState {
     static long[] field_e;
     static long[][] field_c;
-    static he[] field_a;
-    static he[] field_b;
-    static he field_d;
+    static IndexedSprite[] field_a;
+    static IndexedSprite[] field_b;
+    static IndexedSprite field_d;
 
     final static void a(int param0, boolean param1) {
         FullscreenFocusCanvas.a((byte) -50, param1, false);

@@ -9,8 +9,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static String field_q;
     static RgbSprite field_s;
     private BufferedSocket field_r;
-    static he[] field_n;
-    static he field_t;
+    static IndexedSprite[] field_n;
+    static IndexedSprite field_t;
 
     final static RgbSprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
@@ -158,7 +158,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         SoftwareRasterizer.setClip(var1.field_j, var1.field_k, var1.field_o, var1.field_s);
         var1.field_i = null;
         if (param0 > -64) {
-          field_n = (he[]) null;
+          field_n = (IndexedSprite[]) null;
         }
         IntrusiveNodeHashTable.field_g.addLast(var1, 255);
     }

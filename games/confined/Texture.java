@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma extends IntrusiveNode {
+final class Texture extends IntrusiveNode {
     private int[] field_q;
     int[] field_t;
     private int[] field_m;
@@ -11,7 +11,7 @@ final class ma extends IntrusiveNode {
     private int[] field_p;
     boolean field_r;
 
-    private final static int a(int param0, double param1) {
+    private final static int applyGamma(int param0, double param1) {
         if (param1 == 1.0) {
           return param0;
         }
@@ -29,7 +29,7 @@ final class ma extends IntrusiveNode {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var4;
-        bm var6;
+        IndexedSprite var6;
         byte[] var7;
         int[] var8;
         int var9;
@@ -56,7 +56,7 @@ final class ma extends IntrusiveNode {
         this.field_t = new int[var4Lifetime1];
         for (var5 = 0; var5 < this.field_p.length; var5++) {
           var6 = kb.a(param2, (byte) 69, this.field_p[var5]);
-          var6.a();
+          var6.normalizeCanvas();
           var17 = var6.field_n;
           var15 = var17;
           var7 = var15;
@@ -76,7 +76,7 @@ final class ma extends IntrusiveNode {
             }
           }
           for (var10Lifetime1 = 0; var10Lifetime1 < var16.length; var10Lifetime1++) {
-            var8[var10Lifetime1] = ma.a(var16[var10Lifetime1], (double)param0);
+            var8[var10Lifetime1] = Texture.applyGamma(var16[var10Lifetime1], (double)param0);
           }
           if (var5 != 0) {
             var10Lifetime2 = this.field_q[var5 - 1];
@@ -127,7 +127,7 @@ final class ma extends IntrusiveNode {
         this.field_t = null;
     }
 
-    ma(PacketBuffer param0) {
+    Texture(PacketBuffer param0) {
         boolean stackIn_3_1 = false;
         int var2;
         int var3;

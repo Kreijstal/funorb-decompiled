@@ -6,8 +6,8 @@ import java.io.*;
 abstract class u {
     static IntrusiveDeque field_f;
     static String field_e;
-    static he[] field_a;
-    static he[] field_c;
+    static IndexedSprite[] field_a;
+    static IndexedSprite[] field_c;
     static vh field_b;
     static BitmapFont field_d;
 

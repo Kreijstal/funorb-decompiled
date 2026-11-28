@@ -10,7 +10,7 @@ final class ul {
     static RgbSprite field_c;
     static int field_a;
     static int[] field_f;
-    static he field_h;
+    static IndexedSprite field_h;
     static int[][] field_j;
     private static String field_z;
 

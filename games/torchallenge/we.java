@@ -9,7 +9,7 @@ final class we implements Runnable {
     static Sprite[] field_m;
     private PlatformTask field_g;
     private PlatformTask field_n;
-    static ge[] field_o;
+    static IndexedSprite[] field_o;
     static int field_f;
     static Sprite[][] field_e;
     private PlatformTaskDispatcher field_b;

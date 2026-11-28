@@ -13,7 +13,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_nb;
     static RgbSprite[] field_db;
     static ci field_ob;
-    static rk[] field_bb;
+    static IndexedSprite[] field_bb;
     private int field_mb;
     static int field_gb;
     private AlphaWidgetContainer field_kb;
@@ -66,7 +66,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0 < -4) {
             return super.advanceDialogAnimation((byte) -52);
           }
-          field_bb = (rk[]) null;
+          field_bb = (IndexedSprite[]) null;
           return super.advanceDialogAnimation((byte) -52);
         }
         if (sg.field_f == this.field_lb) {
@@ -78,7 +78,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_kb.field_R = 0;
             this.field_fb = 0;
             if (param0 >= -4) {
-              field_bb = (rk[]) null;
+              field_bb = (IndexedSprite[]) null;
               return super.advanceDialogAnimation((byte) -52);
             }
             return super.advanceDialogAnimation((byte) -52);
@@ -87,7 +87,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param0 < -4) {
             return super.advanceDialogAnimation((byte) -52);
           }
-          field_bb = (rk[]) null;
+          field_bb = (IndexedSprite[]) null;
           return super.advanceDialogAnimation((byte) -52);
         }
         if (cf.field_Tb == this.field_lb) {
@@ -99,20 +99,20 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             if (param0 < -4) {
               return super.advanceDialogAnimation((byte) -52);
             }
-            field_bb = (rk[]) null;
+            field_bb = (IndexedSprite[]) null;
             return super.advanceDialogAnimation((byte) -52);
           }
           this.field_kb.field_R = (this.field_fb << 8) / this.field_mb;
           if (param0 < -4) {
             return super.advanceDialogAnimation((byte) -52);
           }
-          field_bb = (rk[]) null;
+          field_bb = (IndexedSprite[]) null;
           return super.advanceDialogAnimation((byte) -52);
         }
         if (param0 < -4) {
           return super.advanceDialogAnimation((byte) -52);
         }
-        field_bb = (rk[]) null;
+        field_bb = (IndexedSprite[]) null;
         return super.advanceDialogAnimation((byte) -52);
     }
 

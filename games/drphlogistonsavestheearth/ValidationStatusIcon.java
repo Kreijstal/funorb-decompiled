@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class ValidationStatusIcon extends InteractiveWidget {
-    static he[] field_L;
+    static IndexedSprite[] field_L;
     static String field_K;
     static int field_O;
     private FieldValidator field_I;
@@ -178,7 +178,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static RgbSprite a(RgbSprite param0, int param1, int param2, he param3, int param4, boolean param5) {
+    final static RgbSprite a(RgbSprite param0, int param1, int param2, IndexedSprite param3, int param4, boolean param5) {
         RgbSprite stackIn_23_0 = null;
         RgbSprite stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
@@ -251,7 +251,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               continue;
             }
             var12--;
-            var11[var15Lifetime1] = GameAppletShell.a(param4, hi.a(255, 4, ContentTransitionDialog.field_nb) * param1);
+            var11[var15Lifetime1] = GameAppletShell.intOr(param4, hi.a(255, 4, ContentTransitionDialog.field_nb) * param1);
           }
           var15Lifetime2 = var6_int + 1;
           for (var16 = -var7 + 2; 0 > var16; var16++) {

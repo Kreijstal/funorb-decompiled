@@ -3,7 +3,7 @@
  */
 final class pg extends IntrusiveNode {
     int field_r;
-    static rk[] field_v;
+    static IndexedSprite[] field_v;
     int field_q;
     static int field_s;
     String[][] field_t;

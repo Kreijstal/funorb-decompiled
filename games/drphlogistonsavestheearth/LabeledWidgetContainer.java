@@ -8,10 +8,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_O;
     private int field_K;
     static vi field_H;
-    static he[] field_S;
+    static IndexedSprite[] field_S;
     static String field_J;
     private String field_L;
-    static he[] field_R;
+    static IndexedSprite[] field_R;
     static BitPacketBuffer field_N;
     static int field_M;
 
@@ -233,7 +233,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
 
     static {
         field_H = new vi();
-        field_R = new he[4];
+        field_R = new IndexedSprite[4];
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

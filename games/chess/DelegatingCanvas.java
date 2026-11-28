@@ -8,7 +8,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static int field_c;
     private java.awt.Component delegateComponent;
     static ci[] field_d;
-    static rk field_g;
+    static IndexedSprite field_g;
     static String[] field_b;
 
     final static CoverageBitmapFont a(byte[] param0, int param1) {

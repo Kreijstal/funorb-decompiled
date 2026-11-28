@@ -4,14 +4,14 @@
 abstract class FrameTimer {
     static String field_c;
     static String field_b;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
 
     abstract long getDelayMillis(int param0);
 
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
         if (!param0) {
-          field_a = (he[]) null;
+          field_a = (IndexedSprite[]) null;
         }
         field_c = null;
         field_a = null;
@@ -101,7 +101,7 @@ abstract class FrameTimer {
 
     final int waitAndCountTicks(long param0, int param1) {
         if (param1 != 1) {
-          field_a = (he[]) null;
+          field_a = (IndexedSprite[]) null;
         }
         long var4 = this.getDelayMillis(param1 + 0);
         if (0L < var4) {

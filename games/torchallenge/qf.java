@@ -7,7 +7,7 @@ final class qf {
     static BufferedSocket field_a;
     static String field_b;
     static int field_f;
-    static ge[] field_e;
+    static IndexedSprite[] field_e;
 
     final static boolean a(int param0, String param1) {
         int var3 = 0;

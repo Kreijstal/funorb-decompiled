@@ -45,11 +45,11 @@ final class th {
         field_a = null;
     }
 
-    final static bn a(boolean param0, int[] param1, int param2) {
+    final static ModelMesh a(boolean param0, int[] param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        bn stackIn_33_0 = null;
+        ModelMesh stackIn_33_0 = null;
         RuntimeException stackIn_36_0 = null;
         StringBuilder stackIn_36_1 = null;
         String stackIn_37_2 = null;

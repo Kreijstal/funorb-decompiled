@@ -12,12 +12,12 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    final static q[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        q[] stackIn_2_0 = null;
-        q[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -28,7 +28,7 @@ abstract class ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 15322) {
-            stackIn_2_0 = (q[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var4_int = param3.getGroupIdByName(param2, 1000);

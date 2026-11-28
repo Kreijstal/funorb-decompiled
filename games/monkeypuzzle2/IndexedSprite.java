@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai extends bh {
+final class IndexedSprite extends bh {
     int[] field_m;
     byte[] field_n;
 
@@ -46,12 +46,12 @@ final class ai extends bh {
           if (var5 <= 0) {
             return;
           }
-          ai.blitIndexed(SoftwareRasterizer.field_i, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
+          IndexedSprite.blitIndexed(SoftwareRasterizer.field_i, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
           return;
         }
     }
 
-    final Sprite a() {
+    final Sprite toRgbSprite() {
         int var3 = 0;
         int var1 = this.field_i * this.field_d;
         int[] var2 = new int[var1];
@@ -102,7 +102,7 @@ final class ai extends bh {
           if (var5 <= 0) {
             return;
           }
-          ai.blitIndexedSkipRuns(0, this.field_n, var4, var3, 0, SoftwareRasterizer.field_i, this.field_m, var6, var7, var8, 0, var5);
+          IndexedSprite.blitIndexedSkipRuns(0, this.field_n, var4, var3, 0, SoftwareRasterizer.field_i, this.field_m, var6, var7, var8, 0, var5);
           return;
         }
     }
@@ -297,7 +297,7 @@ final class ai extends bh {
           if (var6 <= 0) {
             return;
           }
-          ai.blitIndexedAlpha(SoftwareRasterizer.field_i, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
+          IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_i, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
           return;
         }
     }
@@ -369,12 +369,12 @@ final class ai extends bh {
           if (var6 <= 0) {
             return;
           }
-          ai.a(0, this.field_n, var5, var4, 0, SoftwareRasterizer.field_i, this.field_m, var7, var8, var9, 0, var6, param2);
+          IndexedSprite.a(0, this.field_n, var5, var4, 0, SoftwareRasterizer.field_i, this.field_m, var7, var8, var9, 0, var6, param2);
           return;
         }
     }
 
-    ai(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_c = param0;
         this.field_l = param1;
         this.field_a = param2;
@@ -435,7 +435,7 @@ final class ai extends bh {
         }
     }
 
-    ai(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_i = param0;
         this.field_c = param0;
         this.field_d = param1;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge extends jc {
+final class IndexedSprite extends jc {
     int[] field_l;
     byte[] field_k;
 
@@ -108,7 +108,7 @@ final class ge extends jc {
           var6 <= 0) {
           return;
         }
-        ge.blitIndexedAlpha(SoftwareRasterizer.pixels, this.field_k, this.field_l, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.pixels, this.field_k, this.field_l, var5, var4, var7, var6, var8, var9, param2);
     }
 
     private final static void blitPaletteTinted(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11) {
@@ -216,10 +216,10 @@ final class ge extends jc {
           var7 <= 0) {
           return;
         }
-        ge.blitPaletteTinted(SoftwareRasterizer.pixels, this.field_k, this.field_l, 0, var6, var5, var8, var7, var9, var10, param2, param3);
+        IndexedSprite.blitPaletteTinted(SoftwareRasterizer.pixels, this.field_k, this.field_l, 0, var6, var5, var8, var7, var9, var10, param2, param3);
     }
 
-    ge(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_e = param0;
         this.field_d = param1;
         this.field_f = param2;
@@ -230,7 +230,7 @@ final class ge extends jc {
         this.field_l = param7;
     }
 
-    ge(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_b = param0;
         this.field_e = param0;
         this.field_a = param1;
@@ -282,12 +282,12 @@ final class ge extends jc {
           var5 <= 0) {
           return;
         }
-        ge.blitIndexed(SoftwareRasterizer.pixels, this.field_k, this.field_l, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.pixels, this.field_k, this.field_l, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    final ge b() {
+    final IndexedSprite b() {
         int var3 = 0;
-        ge var1 = new ge(this.field_b, this.field_a, this.field_l.length);
+        IndexedSprite var1 = new IndexedSprite(this.field_b, this.field_a, this.field_l.length);
         int var3Lifetime1;
         var1.field_e = this.field_e;
         var1.field_d = this.field_d;
@@ -307,7 +307,7 @@ final class ge extends jc {
         return var1;
     }
 
-    final Sprite a() {
+    final Sprite toRgbSprite() {
         int var3 = 0;
         int var1 = this.field_b * this.field_a;
         int[] var2 = new int[var1];

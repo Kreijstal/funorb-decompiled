@@ -15,10 +15,10 @@ final class om extends IntrusiveNode {
         IntHashTable.a(false, false, 4);
     }
 
-    final static rk[] a(ResourceArchive param0, int param1, boolean param2, int param3) {
+    final static IndexedSprite[] a(ResourceArchive param0, int param1, boolean param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
-        rk[] stackIn_6_0 = null;
+        IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -26,7 +26,7 @@ final class om extends IntrusiveNode {
         try {
           if (!EmailFormatValidator.a(param1, param3, param0, (byte) 83)) {
             stackIn_2_0 = null;
-            return (rk[]) (stackIn_2_0);
+            return (IndexedSprite[]) (stackIn_2_0);
           }
           if (!param2) {
             om.a(-88, -113, -21, (byte) -38);

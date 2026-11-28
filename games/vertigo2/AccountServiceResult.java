@@ -3,7 +3,7 @@
  */
 final class AccountServiceResult {
     static int field_k;
-    static fc field_c;
+    static SoftwareModelMesh field_c;
     int statusCode;
     String[] suggestions;
     String message;
@@ -123,7 +123,7 @@ final class AccountServiceResult {
         field_k = 82;
         field_g = "Spectate <%0>'s game";
         field_d = new Model[2];
-        field_c = new fc(4096, 4096, 4096, false, true, false, false, 0, 0);
+        field_c = new SoftwareModelMesh(4096, 4096, 4096, false, true, false, false, 0, 0);
         field_f = "If you are not, please change your password to something more obscure!";
     }
 }

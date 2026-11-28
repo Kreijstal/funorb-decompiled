@@ -20,7 +20,7 @@ class UiWidget extends IntrusiveNode {
     WidgetRenderer field_l;
     String field_p;
     static hm field_j;
-    static he[] field_h;
+    static IndexedSprite[] field_h;
     boolean field_n;
 
     final boolean beginDebugTreeEntry(Hashtable param0, StringBuilder param1, int param2, int param3) {

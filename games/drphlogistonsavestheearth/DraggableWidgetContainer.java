@@ -17,7 +17,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static PlatformTaskDispatcher field_I;
     static wg field_V;
     static int field_Q;
-    static he[] field_S;
+    static IndexedSprite[] field_S;
     static LoginPanel field_O;
     static String field_R;
 
@@ -135,7 +135,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         try {
           sa.field_e = param0;
           if (param1 != 21914) {
-            field_S = (he[]) null;
+            field_S = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "pi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

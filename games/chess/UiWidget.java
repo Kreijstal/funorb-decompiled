@@ -23,7 +23,7 @@ class UiWidget extends IntrusiveNode {
     static int field_z;
     String field_j;
     TextLayout field_t;
-    static rk[] field_s;
+    static IndexedSprite[] field_s;
 
     boolean pointerPressed(int param0, int param1, int param2, byte param3, UiWidget param4, int param5, int param6) {
         RuntimeException var8 = null;

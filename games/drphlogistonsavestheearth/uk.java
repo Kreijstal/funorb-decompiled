@@ -4,12 +4,12 @@
 final class uk implements WidgetRenderer {
     static int field_g;
     static RgbSprite field_f;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     private BitmapFont field_c;
     private int field_a;
     static int field_e;
     private int field_d;
-    static he field_h;
+    static IndexedSprite field_h;
 
     final static void a(int param0) {
         int var7 = 0;
@@ -75,7 +75,7 @@ final class uk implements WidgetRenderer {
             }
           }
           if (param0 != -31114) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -110,7 +110,7 @@ final class uk implements WidgetRenderer {
         var11 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param1 < 94) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
           if (!param2.field_n &&
             !param2.isFocused(true)) {

@@ -6,7 +6,7 @@ final class th {
     static volatile int field_e;
     static ld[] field_a;
     static sf field_c;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
 
     final static void a(int param0, int param1, int param2, PcmSample param3) {
         if (param0 != -27610) {
@@ -309,6 +309,6 @@ final class th {
         field_e = 0;
         field_d = new boolean[]{false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, true, false, false, false, false, false, false, true, true, true, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true};
         field_a = new ld[13];
-        field_b = new he[1];
+        field_b = new IndexedSprite[1];
     }
 }

@@ -5,7 +5,7 @@ final class fb {
     static di[] field_d;
     static String field_b;
     static long field_c;
-    static q field_f;
+    static IndexedSprite field_f;
     static String field_e;
     static String field_g;
     static String field_a;

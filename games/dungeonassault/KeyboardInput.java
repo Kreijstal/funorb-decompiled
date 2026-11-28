@@ -80,7 +80,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void a(int param0, byte param1, int param2, q param3, int param4, byte param5) {
+    final static void a(int param0, byte param1, int param2, IndexedSprite param3, int param4, byte param5) {
         int incrementValue$1 = 0;
         int var6_int = 0;
         int var7 = 0;

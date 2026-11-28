@@ -55,7 +55,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var13 = var16;
             var6 = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6[var7] = UiWidget.a(ie.bitwiseAnd((int) var22[var7], 255) << 24, cq.field_y[ie.bitwiseAnd((int) var20[var7], 255)]);
+              var6[var7] = UiWidget.intOr(ie.bitwiseAnd((int) var22[var7], 255) << 24, cq.field_y[ie.bitwiseAnd((int) var20[var7], 255)]);
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(GuestPlayConfirmationForm.field_E, rh.field_d, PacketBuffer.field_o[var2], LabeledWidgetContainer.field_G[var2], vo.field_b[var2], PasswordValidator.field_o[var2], var16));
           }

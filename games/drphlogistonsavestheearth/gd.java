@@ -5,7 +5,7 @@ final class gd {
     static String[] field_d;
     static String field_e;
     static int field_a;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static int field_c;
 
     public static void clearStaticReferences(int param0) {
@@ -20,7 +20,7 @@ final class gd {
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
         try {
           if (param1 != 255) {
-            field_b = (he[]) null;
+            field_b = (IndexedSprite[]) null;
           }
           ce.field_a = param2;
           sb.field_g = param0;

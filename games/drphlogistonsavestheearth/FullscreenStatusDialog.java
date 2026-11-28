@@ -10,7 +10,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     static String field_jb;
     static int field_kb;
     static int field_gb;
-    static he[] field_lb;
+    static IndexedSprite[] field_lb;
 
     FullscreenStatusDialog(ModalDialogHost param0, FullscreenNoticeType param1) {
         super(param0, 200, 150);

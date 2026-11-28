@@ -4,14 +4,14 @@
 final class di {
     static String[] field_e;
     static int field_a;
-    static he[] field_b;
+    static IndexedSprite[] field_b;
     static int field_c;
     static int field_d;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != 27) {
-          field_b = (he[]) null;
+          field_b = (IndexedSprite[]) null;
           field_b = null;
           field_e = null;
           return;

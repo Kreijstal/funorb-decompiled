@@ -11,7 +11,7 @@ final class TextLineMetrics {
     static fg[] field_c;
     static int[] field_g;
     int field_e;
-    static he[] field_i;
+    static IndexedSprite[] field_i;
 
     final int findNearestCharacterIndex(int param0, int param1) {
         int var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;

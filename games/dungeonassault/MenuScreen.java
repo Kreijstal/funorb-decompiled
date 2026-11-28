@@ -290,7 +290,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final RgbSprite a(int param0, q param1) {
+    private final RgbSprite a(int param0, IndexedSprite param1) {
         RuntimeException var3 = null;
         RgbSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -301,7 +301,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           if (param0 != 120) {
             this.handleScreenKeyPress();
           }
-          stackIn_3_0 = this.a(param1.a(), 320);
+          stackIn_3_0 = this.a(param1.toRgbSprite(), 320);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -543,7 +543,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             var5_ref_cn = f.field_a;
             if (var4.field_r) {
               if (var4.field_i != u.field_P) {
-                tf.field_j = PacketBuffer.field_j[var4.field_i].a();
+                tf.field_j = PacketBuffer.field_j[var4.field_i].toRgbSprite();
                 u.field_P = var4.field_i;
               }
               var5_ref_cn = tf.field_j;

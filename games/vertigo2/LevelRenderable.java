@@ -18,7 +18,7 @@ abstract class LevelRenderable {
 
     abstract void drawRenderable(boolean param0, int[] param1, boolean param2, boolean param3);
 
-    fc buildClippedShadowMesh(Model param0, int param1, int param2, byte param3) {
+    SoftwareModelMesh buildClippedShadowMesh(Model param0, int param1, int param2, byte param3) {
         RuntimeException var5 = null;
         Object stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -31,7 +31,7 @@ abstract class LevelRenderable {
           }
           this.getShadowSurfaceHeight(false);
           stackIn_3_0 = null;
-          return (fc) (stackIn_3_0);
+          return (SoftwareModelMesh) (stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;

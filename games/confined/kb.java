@@ -5,11 +5,11 @@ final class kb {
     static int field_a;
     static int field_b;
 
-    final static bm a(ResourceArchive param0, byte param1, int param2) {
+    final static IndexedSprite a(ResourceArchive param0, byte param1, int param2) {
         RuntimeException var3 = null;
         Object stackIn_2_0 = null;
-        bm stackIn_5_0 = null;
-        bm stackIn_7_0 = null;
+        IndexedSprite stackIn_5_0 = null;
+        IndexedSprite stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -17,13 +17,13 @@ final class kb {
         try {
           if (!DirectByteStorage.a(param0, param2, (byte) 37)) {
             stackIn_2_0 = null;
-            return (bm) (stackIn_2_0);
+            return (IndexedSprite) (stackIn_2_0);
           }
           if (param1 > 22) {
             stackIn_7_0 = FullscreenStatusDialog.o(69);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (bm) null;
+          stackIn_5_0 = (IndexedSprite) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

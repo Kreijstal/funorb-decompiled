@@ -5,7 +5,7 @@ import java.io.*;
 
 final class BoundedRandomAccessFile {
     private long field_b;
-    static he[] field_c;
+    static IndexedSprite[] field_c;
     static long field_a;
     static int field_f;
     private long field_d;
@@ -180,7 +180,7 @@ final class BoundedRandomAccessFile {
 
     final static boolean a(byte param0) {
         if (param0 != 97) {
-          field_c = (he[]) null;
+          field_c = (IndexedSprite[]) null;
         }
         return sh.field_e;
     }

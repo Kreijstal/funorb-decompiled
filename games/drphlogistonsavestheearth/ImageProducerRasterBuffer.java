@@ -4,14 +4,14 @@
 import java.util.*;
 
 final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
-    static he field_o;
-    static he[] field_m;
-    static he[] field_n;
+    static IndexedSprite field_o;
+    static IndexedSprite[] field_m;
+    static IndexedSprite[] field_n;
     static int[] field_j;
     private java.awt.image.ImageConsumer field_p;
     static int[] field_l;
     private java.awt.image.ColorModel field_i;
-    static he[] field_k;
+    static IndexedSprite[] field_k;
 
     private final synchronized void publishPixelsToConsumer(int param0) {
         if (null != this.field_p) {
@@ -47,7 +47,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     final static boolean d(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
-          field_k = (he[]) null;
+          field_k = (IndexedSprite[]) null;
         }
         stackIn_6_0 = (null != hg.field_S) && (hg.field_S.getTopOpenDialog(param0 + 110) != null);
         return stackIn_6_0;
@@ -317,7 +317,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               param0 = 0;
             }
             if (param1 != -124) {
-              field_k = (he[]) null;
+              field_k = (IndexedSprite[]) null;
             }
             var15Lifetime1 = uc.field_g[param0];
             while (param3 > param0) {

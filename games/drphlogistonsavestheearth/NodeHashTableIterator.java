@@ -5,12 +5,12 @@ import java.util.*;
 
 final class NodeHashTableIterator implements Iterator {
     static String field_j;
-    static he field_d;
+    static IndexedSprite field_d;
     private IntrusiveNode nextNode;
     private IntrusiveNode lastReturned;
-    static he[] field_h;
+    static IndexedSprite[] field_h;
     static int field_g;
-    static he[] field_i;
+    static IndexedSprite[] field_i;
     static int field_e;
     private IterableNodeHashTable table;
     static String field_c;

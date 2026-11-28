@@ -586,7 +586,7 @@ final class hm extends am {
                 var3 = 255;
               }
             }
-            this.field_x[var6] = UiWidget.a(var4, UiWidget.a(var3 << 8, var2 << 16));
+            this.field_x[var6] = UiWidget.intOr(var4, UiWidget.intOr(var3 << 8, var2 << 16));
           }
         }
     }

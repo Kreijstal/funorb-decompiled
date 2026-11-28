@@ -822,12 +822,12 @@ final class StageDirector {
         }
     }
 
-    final static bm[] loadIndexedSpriteGroup(String param0, byte param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteGroup(String param0, byte param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        bm[] stackIn_2_0 = null;
-        bm[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -838,7 +838,7 @@ final class StageDirector {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 90) {
-            stackIn_2_0 = (bm[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var4_int = param3.getGroupIdByName(-118, param0);

@@ -5,7 +5,7 @@ final class d {
     static int[] field_d;
     static java.math.BigInteger field_a;
     static int field_b;
-    static he[] field_c;
+    static IndexedSprite[] field_c;
 
     public static void clearStaticReferences(byte param0) {
         field_c = null;

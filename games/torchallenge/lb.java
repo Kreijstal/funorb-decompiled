@@ -5,7 +5,7 @@ abstract class lb extends DualLinkNode {
     static int field_s;
     static boolean[] field_q;
     static String[] field_u;
-    static ge field_t;
+    static IndexedSprite field_t;
     int field_r;
     static int[] field_p;
 

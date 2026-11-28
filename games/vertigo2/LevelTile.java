@@ -150,9 +150,9 @@ class LevelTile extends LevelRenderable {
 
     void drawWithFaceAlpha(int param0, int[] param1, boolean param2, byte[] param3, boolean param4) {
         int stackIn_19_0 = 0;
-        fc[][] stackIn_44_0 = null;
+        SoftwareModelMesh[][] stackIn_44_0 = null;
         int stackIn_45_1 = 0;
-        fc[][] stackIn_49_0 = null;
+        SoftwareModelMesh[][] stackIn_49_0 = null;
         int stackIn_50_1 = 0;
         RuntimeException stackIn_95_0 = null;
         StringBuilder stackIn_95_1 = null;
@@ -163,10 +163,10 @@ class LevelTile extends LevelRenderable {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        fc var8 = null;
+        SoftwareModelMesh var8 = null;
         Object var9 = null;
         byte[] var10 = null;
-        fc var10_ref = null;
+        SoftwareModelMesh var10_ref = null;
         byte[] var11 = null;
         int var12 = 0;
         byte[] var10Lifetime1;
@@ -237,10 +237,10 @@ class LevelTile extends LevelRenderable {
           }
           if (null != var9 &&
             param1[1] < this.field_s) {
-            var10 = ((fc) (var9)).field_R;
-            ((fc) (var9)).field_R = param3;
-            ((fc) (var9)).a(param1, Bzip2State.field_q);
-            ((fc) (var9)).field_R = var10;
+            var10 = ((SoftwareModelMesh) (var9)).field_R;
+            ((SoftwareModelMesh) (var9)).field_R = param3;
+            ((SoftwareModelMesh) (var9)).drawTransformed(param1, Bzip2State.field_q);
+            ((SoftwareModelMesh) (var9)).field_R = var10;
           }
           boolean decompiledFrameRemainder0 = true;
           if (var6_int != 12 &&
@@ -252,17 +252,17 @@ class LevelTile extends LevelRenderable {
             var6_int != 30 &&
             var6_int != 29) {
             if (this.field_f >= 0) {
-              var10_ref = (fc) (this.field_n.a(true, true, false, var8));
+              var10_ref = (SoftwareModelMesh) (this.field_n.a(true, true, false, var8));
               var11 = var10_ref.field_R;
               var10_ref.field_R = param3;
-              var10_ref.a(param1, Bzip2State.field_q);
+              var10_ref.drawTransformed(param1, Bzip2State.field_q);
               var10_ref.field_R = var11;
               decompiledFrameRemainder0 = (var12 != 0);
             }
             if (decompiledFrameRemainder0) {
               var10Lifetime1 = var8.field_R;
               var8.field_R = param3;
-              var8.a(param1, Bzip2State.field_q);
+              var8.drawTransformed(param1, Bzip2State.field_q);
               var8.field_R = var10Lifetime1;
               if (var12 != 0) {
                 HuffmanCodec.field_e[2] = Bzip2State.field_q[2];
@@ -270,7 +270,7 @@ class LevelTile extends LevelRenderable {
                 HuffmanCodec.field_e[1] = Bzip2State.field_q[1];
                 var10Lifetime1 = var8.field_R;
                 var8.field_R = param3;
-                var8.a(param1, HuffmanCodec.field_e);
+                var8.drawTransformed(param1, HuffmanCodec.field_e);
                 var8.field_R = var10Lifetime1;
               }
             }
@@ -280,15 +280,15 @@ class LevelTile extends LevelRenderable {
             HuffmanCodec.field_e[1] = Bzip2State.field_q[1];
             var10Lifetime1 = var8.field_R;
             var8.field_R = param3;
-            var8.a(param1, HuffmanCodec.field_e);
+            var8.drawTransformed(param1, HuffmanCodec.field_e);
             var8.field_R = var10Lifetime1;
           }
           if (null != var9 &&
             this.field_s <= param1[1]) {
-            var10Lifetime2 = ((fc) (var9)).field_R;
-            ((fc) (var9)).field_R = param3;
-            ((fc) (var9)).a(param1, Bzip2State.field_q);
-            ((fc) (var9)).field_R = var10Lifetime2;
+            var10Lifetime2 = ((SoftwareModelMesh) (var9)).field_R;
+            ((SoftwareModelMesh) (var9)).field_R = param3;
+            ((SoftwareModelMesh) (var9)).drawTransformed(param1, Bzip2State.field_q);
+            ((SoftwareModelMesh) (var9)).field_R = var10Lifetime2;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -340,25 +340,25 @@ class LevelTile extends LevelRenderable {
         }
     }
 
-    final fc buildClippedShadowMesh(Model param0, int param1, int param2, byte param3) {
+    final SoftwareModelMesh buildClippedShadowMesh(Model param0, int param1, int param2, byte param3) {
         Object stackIn_8_0 = null;
-        fc stackIn_11_0 = null;
-        fc stackIn_41_0 = null;
+        SoftwareModelMesh stackIn_11_0 = null;
+        SoftwareModelMesh stackIn_41_0 = null;
         RuntimeException stackIn_45_0 = null;
         StringBuilder stackIn_45_1 = null;
         String stackIn_46_2 = null;
         RuntimeException decompiledCaughtException = null;
-        fc var5 = null;
+        SoftwareModelMesh var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        fc var9 = null;
-        fc var10 = null;
-        fc var11 = null;
-        fc var12 = null;
-        fc var13 = null;
-        fc var14 = null;
+        SoftwareModelMesh var9 = null;
+        SoftwareModelMesh var10 = null;
+        SoftwareModelMesh var11 = null;
+        SoftwareModelMesh var12 = null;
+        SoftwareModelMesh var13 = null;
+        SoftwareModelMesh var14 = null;
         int var15 = 0;
         int var16 = 0;
         var16 = Vertigo2.field_L ? 1 : 0;
@@ -366,10 +366,10 @@ class LevelTile extends LevelRenderable {
           if (param0.field_G < 4066 &&
             4096 > param0.field_z) {
             if (param3 >= -85) {
-              stackIn_11_0 = (fc) null;
+              stackIn_11_0 = (SoftwareModelMesh) null;
               return stackIn_11_0;
             }
-            var5 = new fc(param0, 110, 1560, 10, -10, -5);
+            var5 = new SoftwareModelMesh(param0, 110, 1560, 10, -10, -5);
             var6 = param1 - this.field_l;
             var7 = param2 - this.field_g;
             var8 = var5.f();
@@ -441,7 +441,7 @@ class LevelTile extends LevelRenderable {
             return stackIn_41_0;
           }
           stackIn_8_0 = null;
-          return (fc) (stackIn_8_0);
+          return (SoftwareModelMesh) (stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;

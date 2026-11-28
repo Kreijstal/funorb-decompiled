@@ -55,7 +55,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           nf.field_q[6] = 0;
           nf.field_q[1] = this.field_x;
           nf.field_q[8] = 0;
-          new fc(this.field_t, 110, 1560, 10, -10, -5).a(param1, nf.field_q);
+          new SoftwareModelMesh(this.field_t, 110, 1560, 10, -10, -5).drawTransformed(param1, nf.field_q);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

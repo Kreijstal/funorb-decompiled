@@ -8,8 +8,8 @@ final class PasswordValidator extends TextFieldValidator {
     static String field_p;
     private EditableTextField field_u;
     private EditableTextField field_w;
-    static he[] field_v;
-    static he[] field_s;
+    static IndexedSprite[] field_v;
+    static IndexedSprite[] field_s;
 
     final static boolean a(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
         RuntimeException var4 = null;
@@ -25,7 +25,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param3.ensureIndexLoaded(0) &&
             param3.tryLoadGroupByName(255, "commonui")) {
             if (param1 > -53) {
-              field_v = (he[]) null;
+              field_v = (IndexedSprite[]) null;
             }
             if (param2.ensureIndexLoaded(0) &&
               param2.tryLoadGroupByName(255, "commonui")) {
@@ -312,7 +312,7 @@ final class PasswordValidator extends TextFieldValidator {
         field_p = null;
         field_s = null;
         if (param0 != 0) {
-          field_s = (he[]) null;
+          field_s = (IndexedSprite[]) null;
         }
     }
 

@@ -27,7 +27,7 @@ final class lg {
     private int field_z;
     static RgbSprite field_u;
     static String field_m;
-    q field_v;
+    IndexedSprite field_v;
     static String field_l;
     private int field_A;
     static ModalDialogHost field_w;
@@ -303,7 +303,7 @@ final class lg {
         this.field_b = param4;
         this.field_j = param1;
         this.field_o = new Random(100L);
-        this.field_v = new q(param10, param11, 256);
+        this.field_v = new IndexedSprite(param10, param11, 256);
     }
 
     static {

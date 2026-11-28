@@ -3,7 +3,7 @@
  */
 final class ub {
     static int field_b;
-    static he[] field_a;
+    static IndexedSprite[] field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 > -117) {
@@ -29,7 +29,7 @@ final class ub {
           var2_long = 0L;
           var4 = param1.length();
           if (param0 < 42) {
-            field_a = (he[]) null;
+            field_a = (IndexedSprite[]) null;
           }
           for (var5 = 0; var5 < var4; var5++) {
             var2_long = var2_long * 37L;

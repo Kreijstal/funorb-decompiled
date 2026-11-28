@@ -4,7 +4,7 @@
 final class wk extends IntrusiveNode {
     static int field_i;
     static String field_h;
-    static he[] field_m;
+    static IndexedSprite[] field_m;
     int field_n;
     long field_k;
     static String field_l;
@@ -22,7 +22,7 @@ final class wk extends IntrusiveNode {
           field_l = null;
           return;
         }
-        field_m = (he[]) null;
+        field_m = (IndexedSprite[]) null;
         field_m = null;
         field_h = null;
         field_l = null;

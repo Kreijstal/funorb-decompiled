@@ -4,8 +4,8 @@
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
     private int field_I;
     private FieldValidator field_X;
-    static he[] field_W;
-    static he[] field_U;
+    static IndexedSprite[] field_W;
+    static IndexedSprite[] field_U;
 
     public static void n(int param0) {
         field_U = null;
@@ -78,7 +78,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
           }
           if (param0 != 46) {
-            field_U = (he[]) null;
+            field_U = (IndexedSprite[]) null;
           }
           if (var3 == 0 &&
             2 == NodeHashTableIterator.field_g) {
@@ -198,7 +198,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var3_int++;
           }
           if (param1 != -112) {
-            field_W = (he[]) null;
+            field_W = (IndexedSprite[]) null;
           }
           stackIn_14_0 = -1;
           return stackIn_14_0;
@@ -240,7 +240,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var2_intLifetime2 = param0.readUnsignedByte(31760);
           oh.field_d = oh.field_d + (var2_intLifetime2 >> 1);
           if (param1 <= 51) {
-            field_W = (he[]) null;
+            field_W = (IndexedSprite[]) null;
           }
           LevelSession.field_e = var2_intLifetime2 << 16 & 65536;
           LevelSession.field_e = LevelSession.field_e + param0.readUnsignedShort(-788751192);
@@ -344,7 +344,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param0 <= 66) {
-            field_U = (he[]) null;
+            field_U = (IndexedSprite[]) null;
           }
           var2_int = param1.length();
           if (var2_int == 0) {
@@ -418,7 +418,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static int m(int param0) {
         if (param0 != 12484) {
-          field_W = (he[]) null;
+          field_W = (IndexedSprite[]) null;
         }
         return th.field_e;
     }

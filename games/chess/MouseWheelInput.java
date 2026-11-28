@@ -4,7 +4,7 @@
 abstract class MouseWheelInput {
     static int field_b;
     static mk field_d;
-    static rk[] field_c;
+    static IndexedSprite[] field_c;
     static int field_a;
     static String[] field_f;
     static String field_e;

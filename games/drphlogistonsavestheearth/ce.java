@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ce {
-    static he field_b;
+    static IndexedSprite field_b;
     static String field_d;
     static String field_c;
     static ResourceArchive field_a;

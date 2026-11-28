@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class IntrusiveNode {
-    static he[] field_d;
+    static IndexedSprite[] field_d;
     static int field_f;
     static byte[][][] field_a;
     static int field_c;
@@ -37,7 +37,7 @@ class IntrusiveNode {
         field_a = (byte[][][]) null;
         field_d = null;
         if (param0 != 10589) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
     }
 

@@ -5,16 +5,16 @@ import java.io.*;
 
 abstract class ResizableModalDialog extends ModalDialog {
     private int field_cb;
-    static he[] field_Y;
+    static IndexedSprite[] field_Y;
     private int field_U;
     private int field_ab;
     private int field_X;
     static RgbSprite[] field_W;
     private int field_Z;
     private int field_eb;
-    static he[] field_V;
+    static IndexedSprite[] field_V;
     static int field_db;
-    static he[] field_bb;
+    static IndexedSprite[] field_bb;
 
     boolean snapDialogAnimation(int param0) {
         if (param0 != 0) {
@@ -100,7 +100,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var4 = new PrintWriter((Writer) ((Object) var15));
         param0.printStackTrace(var4);
         if (param1 != -36) {
-          field_bb = (he[]) null;
+          field_bb = (IndexedSprite[]) null;
         }
         var4.close();
         var5 = var15.toString();

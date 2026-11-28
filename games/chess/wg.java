@@ -4,11 +4,11 @@
 final class wg extends pk {
     private int field_s;
     private int field_u;
-    private rk field_n;
+    private IndexedSprite field_n;
     private boolean field_z;
     private RgbSprite field_o;
     private RgbSprite field_t;
-    private rk field_m;
+    private IndexedSprite field_m;
     private boolean field_v;
     static hg field_r;
     int field_y;
@@ -16,7 +16,7 @@ final class wg extends pk {
     static ResourceArchive field_q;
     int field_x;
     static int field_w;
-    private rk field_A;
+    private IndexedSprite field_A;
     static int field_B;
 
     final void a(int param0) {
@@ -401,7 +401,7 @@ final class wg extends pk {
         }
     }
 
-    wg(int param0, int param1, int param2, rk param3, rk param4, rk param5, RgbSprite param6, RgbSprite param7) {
+    wg(int param0, int param1, int param2, IndexedSprite param3, IndexedSprite param4, IndexedSprite param5, RgbSprite param6, RgbSprite param7) {
         this.field_s = 0;
         this.field_v = false;
         this.field_z = false;

@@ -3,15 +3,15 @@
  */
 final class rh {
     static String field_j;
-    static he[] field_l;
+    static IndexedSprite[] field_l;
     static String field_k;
     static int field_e;
     static RgbSprite field_b;
     static boolean field_i;
     static int field_a;
-    static he field_h;
+    static IndexedSprite field_h;
     private IntrusiveNode field_g;
-    static he[] field_f;
+    static IndexedSprite[] field_f;
     private IntrusiveDeque field_c;
     static String field_d;
 
@@ -40,7 +40,7 @@ final class rh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -67) {
-            field_l = (he[]) null;
+            field_l = (IndexedSprite[]) null;
           }
           if (param0 != null) {
             var3 = param0;

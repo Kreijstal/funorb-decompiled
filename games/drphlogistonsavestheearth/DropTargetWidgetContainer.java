@@ -3,10 +3,10 @@
  */
 final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static String[] field_K;
-    static he field_L;
-    static he[] field_I;
+    static IndexedSprite field_L;
+    static IndexedSprite[] field_I;
     static int field_J;
-    static he[] field_H;
+    static IndexedSprite[] field_H;
 
     final void pointerReleased(int param0, int param1, int param2, UiWidget param3, int param4, boolean param5) {
         DraggableWidgetContainer var7 = null;
@@ -98,7 +98,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         field_I = null;
         field_L = null;
         if (param0 != 7624) {
-          field_H = (he[]) null;
+          field_H = (IndexedSprite[]) null;
         }
     }
 

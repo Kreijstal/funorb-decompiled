@@ -32,12 +32,12 @@ class IntrusiveNode {
 
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var5 = null;
-        bm[] var6 = null;
-        bm[][] var7 = null;
+        IndexedSprite[] var6 = null;
+        IndexedSprite[][] var7 = null;
         int[][] var19 = null;
         int[][] var17 = null;
         int[][] var8 = null;
-        bm[] var15 = null;
+        IndexedSprite[] var15 = null;
         int var12_int = 0;
         RgbSprite var16 = null;
         RgbSprite var18 = null;
@@ -61,10 +61,10 @@ class IntrusiveNode {
           var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) fb.field_b));
           TunnelEntity.a(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
-          qm.field_B = new bm[4];
-          FrameTimer.field_d = new bm[4];
-          qd.field_b = new bm[4];
-          var7 = new bm[][]{qd.field_b, qm.field_B, FrameTimer.field_d};
+          qm.field_B = new IndexedSprite[4];
+          FrameTimer.field_d = new IndexedSprite[4];
+          qd.field_b = new IndexedSprite[4];
+          var7 = new IndexedSprite[][]{qd.field_b, qm.field_B, FrameTimer.field_d};
           var19 = new int[4][];
           var17 = var19;
           var8 = var17;
@@ -78,7 +78,7 @@ class IntrusiveNode {
           var19[3][var9Lifetime1] = 4767999;
           for (var10 = 0; var10 < 3; var10++) {
             var15 = var7[var10];
-            bm[] var11 = var15;
+            IndexedSprite[] var11 = var15;
             for (var12_int = 0; var15.length > var12_int; var12_int++) {
               var15[var12_int] = DualLinkNode.a(var19[var12_int], var6[var10], 0);
             }

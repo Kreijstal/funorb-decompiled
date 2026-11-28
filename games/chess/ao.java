@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ao {
-    static rk field_e;
+    static IndexedSprite field_e;
     boolean field_g;
     static String field_f;
     String field_h;

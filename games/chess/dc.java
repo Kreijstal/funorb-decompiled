@@ -8,7 +8,7 @@ final class dc extends IntrusiveNode {
     static ci field_s;
     static boolean field_m;
     int field_k;
-    static rk[] field_n;
+    static IndexedSprite[] field_n;
     int field_r;
     int field_l;
     int field_p;

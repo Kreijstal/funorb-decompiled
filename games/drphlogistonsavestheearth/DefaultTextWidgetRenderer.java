@@ -6,7 +6,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     private int field_i;
     int field_k;
     int field_a;
-    static he[][] field_f;
+    static IndexedSprite[][] field_f;
     int field_m;
     static int field_q;
     int field_d;
@@ -579,7 +579,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
 
     public static void clearStaticReferences(int param0) {
         field_s = null;
-        field_f = (he[][]) null;
+        field_f = (IndexedSprite[][]) null;
         field_h = null;
         field_n = (int[][]) null;
         field_e = null;
@@ -681,7 +681,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (param4 == -90) {
             return;
           }
-          field_f = (he[][]) null;
+          field_f = (IndexedSprite[][]) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -729,7 +729,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     static {
         field_q = -1;
         field_e = new String[]{"Move back to the previous menu level.", "Return to the top level of the menu.", "Auto-respond to the last thing in your chat window.", "Open the Quick Chat menu.", "Repeat the last thing you said.", "Close the Quick Chat menu."};
-        field_f = new he[9][2];
+        field_f = new IndexedSprite[9][2];
         field_h = " buildings): ";
         field_n = new int[][]{new int[]{0, 170, 650, 1050, 1500, 1700, 1800, 1900}, new int[]{0}, new int[]{0}, new int[]{0, 600, 1400}, new int[]{0}, new int[]{0}, new int[]{0, 300, 900}, new int[]{0}, new int[]{0}};
         field_s = "Waiting for levels";

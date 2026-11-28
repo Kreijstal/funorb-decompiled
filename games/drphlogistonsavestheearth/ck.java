@@ -10,11 +10,11 @@ final class ck {
     static boolean[] field_f;
     private double[] field_g;
     static RgbSprite field_l;
-    static he[] field_k;
+    static IndexedSprite[] field_k;
     static int field_c;
     private int[] field_a;
     private int[] field_i;
-    static he[] field_d;
+    static IndexedSprite[] field_d;
 
     final static void d(int param0) {
         if (!sg.field_a) {
@@ -26,7 +26,7 @@ final class ck {
         String var1 = gk.a(0);
         DraggableWidgetContainer.field_O = new LoginPanel(var1, (String) null, true, false, false);
         if (param0 <= 71) {
-          field_d = (he[]) null;
+          field_d = (IndexedSprite[]) null;
         }
         PcmResampler.field_c.showDialog((byte) -112, (UiWidget) (PcmOutputWorker.field_e));
         PcmOutputWorker.field_e.replaceContent(33, DraggableWidgetContainer.field_O);

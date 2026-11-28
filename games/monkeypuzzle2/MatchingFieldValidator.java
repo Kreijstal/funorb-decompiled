@@ -62,11 +62,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_o = null;
     }
 
-    final static ai a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
-        ai stackIn_5_0 = null;
-        ai stackIn_7_0 = null;
+        IndexedSprite stackIn_5_0 = null;
+        IndexedSprite stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -74,13 +74,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           if (!wg.a(param2, param0, param1, -3)) {
             stackIn_2_0 = null;
-            return (ai) (stackIn_2_0);
+            return (IndexedSprite) (stackIn_2_0);
           }
           if (param3 == 1896) {
             stackIn_7_0 = DraggableWidgetContainer.k(15090);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (ai) null;
+          stackIn_5_0 = (IndexedSprite) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

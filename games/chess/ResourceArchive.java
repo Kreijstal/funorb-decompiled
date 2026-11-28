@@ -650,8 +650,8 @@ final class ResourceArchive {
         cd stackIn_9_3;
         int stackIn_9_4;
         int stackIn_9_5;
-        rk stackIn_9_6;
-        rk stackIn_9_7;
+        IndexedSprite stackIn_9_6;
+        IndexedSprite stackIn_9_7;
         Object stackIn_9_8;
         cd stackIn_10_2 = null;
         cd stackIn_10_3 = null;
@@ -709,7 +709,7 @@ final class ResourceArchive {
               stackIn_14_3 = null;
               stackIn_14_10 = true;
             }
-            stackIn_9_0[stackIn_9_1] = new cd(stackIn_9_4, stackIn_9_5, stackIn_9_6, stackIn_9_7, (rk) (stackIn_9_8), stackIn_10_9, stackIn_14_10);
+            stackIn_9_0[stackIn_9_1] = new cd(stackIn_9_4, stackIn_9_5, stackIn_9_6, stackIn_9_7, (IndexedSprite) (stackIn_9_8), stackIn_10_9, stackIn_14_10);
           }
           var1_intLifetime1 = v.field_j.field_t + (v.field_j.field_H + 4);
           ak.field_m[7] = v.field_j.field_C + (200 + v.field_j.field_t) + var1_intLifetime1;

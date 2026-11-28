@@ -220,7 +220,7 @@ final class ah {
     }
 
     final static void a(boolean param0, int param1) {
-        ri.field_g = PacketBuffer.field_j[param1].a();
+        ri.field_g = PacketBuffer.field_j[param1].toRgbSprite();
         String var5 = ce.field_o[param1];
         int var3 = 40 + IntrusiveNode.field_c.stringWidth(var5);
         RgbSprite var4 = new RgbSprite(var3, 32);

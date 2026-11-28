@@ -979,7 +979,7 @@ public final class Torquing extends NetworkGameClient {
                 var24 = var62[var20];
                 var25 = var24 & 16711935;
                 var26 = var24 & 65280;
-                var19[var20] = UiWidget.a(ie.bitwiseAnd(65280 * var22 + var26 * var23, 16711865) >> 8, ie.bitwiseAnd(16711935, var25 * var23 + var22 * 16711935 >> 8));
+                var19[var20] = UiWidget.intOr(ie.bitwiseAnd(65280 * var22 + var26 * var23, 16711865) >> 8, ie.bitwiseAnd(16711935, var25 * var23 + var22 * 16711935 >> 8));
               }
             }
             tj.field_n[11].trimTransparentBorders();

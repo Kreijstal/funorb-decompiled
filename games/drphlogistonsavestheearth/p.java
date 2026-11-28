@@ -6,7 +6,7 @@ final class p {
     static String field_b;
     static int[] field_c;
     static sd field_d;
-    static he field_e;
+    static IndexedSprite field_e;
     static int field_f;
 
     final static String decodeCp1252String(int param0, byte param1, byte[] param2, int param3) {
@@ -204,7 +204,7 @@ final class p {
         field_a = null;
         field_c = null;
         if (param0 != -29912) {
-          field_e = (he) null;
+          field_e = (IndexedSprite) null;
         }
     }
 

@@ -8,9 +8,9 @@ final class cj {
     static String field_i;
     static RgbSprite field_d;
     static int field_b;
-    static he[] field_h;
-    static he field_e;
-    static he field_g;
+    static IndexedSprite[] field_h;
+    static IndexedSprite field_e;
+    static IndexedSprite field_g;
 
     final static void b(int param0) {
         if (!gf.field_G) {

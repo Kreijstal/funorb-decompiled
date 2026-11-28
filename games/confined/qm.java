@@ -5,7 +5,7 @@ final class qm extends db {
     static boolean[] field_C;
     static java.awt.Image field_z;
     static String field_A;
-    static bm[] field_B;
+    static IndexedSprite[] field_B;
     static int field_y;
 
     public static void clearStaticReferences(int param0) {

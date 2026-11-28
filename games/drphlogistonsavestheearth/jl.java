@@ -5,7 +5,7 @@ final class jl extends IntrusiveNode {
     static String field_i;
     int field_j;
     static sb field_k;
-    static he field_h;
+    static IndexedSprite field_h;
 
     final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4;
