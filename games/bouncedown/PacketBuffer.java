@@ -369,7 +369,7 @@ class PacketBuffer extends IntrusiveNode {
             field_j = (RgbSprite) null;
           }
           AccountRegistrationPanel.field_H = param2;
-          pg.a(param3 + 126);
+          pg.updateMenuFrameBounds(param3 + 126);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "wi.PA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

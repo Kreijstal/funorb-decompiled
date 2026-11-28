@@ -14,13 +14,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return (int)(1000000000L / LabeledWidgetContainer.field_H);
     }
 
-    final vf getValidationStatus(String param0, byte param1) {
+    final LoginPacketWriter getValidationStatus(String param0, byte param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        vf stackIn_5_0 = null;
-        vf stackIn_12_0 = null;
-        vf stackIn_17_0 = null;
+        LoginPacketWriter stackIn_5_0 = null;
+        LoginPacketWriter stackIn_12_0 = null;
+        LoginPacketWriter stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

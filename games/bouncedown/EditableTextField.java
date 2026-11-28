@@ -187,7 +187,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_G = var6;
               }
             }
-            this.field_L = fa.correctedCurrentTimeMillis(-55);
+            this.field_L = ClientClock.correctedCurrentTimeMillis(-55);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -214,7 +214,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_j = SpriteGeometry.field_m.field_e;
           this.setText(true, param0, true);
           this.field_H = true;
-          this.field_L = fa.correctedCurrentTimeMillis(-96);
+          this.field_L = ClientClock.correctedCurrentTimeMillis(-96);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ba.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -251,7 +251,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_L = fa.correctedCurrentTimeMillis(param3 + 14452);
+          this.field_L = ClientClock.correctedCurrentTimeMillis(param3 + 14452);
           if (param1 != 60 &&
             62 != param1) {
             if (param3 != -14565) {
@@ -493,7 +493,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_6_1 = var8_int;
           }
           this.moveCaret(stackIn_6_1, param4 ^ 28481);
-          var8_long = fa.correctedCurrentTimeMillis(-99);
+          var8_long = ClientClock.correctedCurrentTimeMillis(-99);
           stackIn_9_1 = !(var8_long - this.field_J >= 250L);
           this.field_C = stackIn_9_1;
           if (this.field_C) {
@@ -547,7 +547,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_G != this.field_K) {
               var8.paintSelection(param3, (UiWidget) (this), param1, this.field_G, this.field_K, (byte) 87);
             }
-            var6 = fa.correctedCurrentTimeMillis(-84);
+            var6 = ClientClock.correctedCurrentTimeMillis(-84);
             if ((-this.field_L + var6) % 1000L < 500L) {
               var8.paintCaret((UiWidget) (this), this.field_G, (byte) 65, param1, param3);
             }

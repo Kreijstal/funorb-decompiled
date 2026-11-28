@@ -32,7 +32,7 @@ final class PcmOutputWorker implements Runnable {
                   }
                 }
                 SecondaryNodeDeque.sleepMillis(10L, 19406);
-                pg.a((byte) -86, (Object) null, this.field_d);
+                pg.pumpAwtEventQueue((byte) -86, (Object) null, this.field_d);
               }
               decompiledRegionSelector0 = 0;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

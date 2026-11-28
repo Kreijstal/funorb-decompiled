@@ -3,7 +3,7 @@
  */
 final class mc {
     static String field_c;
-    static vf field_a;
+    static LoginPacketWriter field_a;
     static String field_d;
     static RgbSprite[] field_b;
 
@@ -40,6 +40,6 @@ final class mc {
 
     static {
         field_c = "Invalid Login or Password<br><br>For accounts created after the 24th of November 2010, please use your email address to log in.<br><br>Otherwise please log in with your username.";
-        field_a = new vf();
+        field_a = new LoginPacketWriter();
     }
 }

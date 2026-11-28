@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class b {
+final class GameLoginHandshake {
     static int field_a;
     static uf field_b;
     static String field_c;
 
-    final static int a(byte param0, int param1, String param2, String param3, boolean param4, boolean param5) {
+    final static int pollGameLogin(byte param0, int param1, String param2, String param3, boolean param4, boolean param5) {
         try {
           int stackIn_4_0 = 0;
           int stackIn_29_0 = 0;
@@ -71,7 +71,7 @@ final class b {
               IsaacRandom.pollIncomingPacketBytes(8, 3)) {
               qa.field_i = jc.field_g.readLong((byte) -121);
               jc.field_g.position = 0;
-              vf.a(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
+              LoginPacketWriter.writeLoginPacket(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
               CheckboxStyle.field_a = HuffmanDecoder.field_g;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -90,7 +90,7 @@ final class b {
                 }
                 else {
                   kc.a((byte) 18);
-                  fa.field_a = false;
+                  ClientClock.field_a = false;
                   stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
                 }
@@ -141,7 +141,7 @@ final class b {
               } else {
                 EmailFormatValidator.field_k.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
               }
-              fa.field_a = false;
+              ClientClock.field_a = false;
               if (var11 != null) {
                 DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.b(0), var11);
               }
@@ -176,8 +176,8 @@ final class b {
               va.isPacketPayloadAvailable(1)) {
               kc.a((byte) 18);
               if (wa.field_d == 7 &&
-                !fa.field_a) {
-                fa.field_a = true;
+                !ClientClock.field_a) {
+                ClientClock.field_a = true;
                 stackIn_81_0 = -1;
                 return stackIn_81_0;
               }
@@ -185,7 +185,7 @@ final class b {
                 wa.field_d = 3;
               }
               ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
-              fa.field_a = false;
+              ClientClock.field_a = false;
               stackIn_86_0 = wa.field_d;
               return stackIn_86_0;
             }
@@ -193,20 +193,20 @@ final class b {
               field_c = (String) null;
             }
             if (null == NodeHashTableIterator.field_a) {
-              if (fa.field_a) {
+              if (ClientClock.field_a) {
                 if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) -110) > 30000L) {
                   ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
                 } else {
                   ImageProducerRasterBuffer.field_o = Platform.field_k;
                 }
-                fa.field_a = false;
+                ClientClock.field_a = false;
                 stackIn_96_0 = 3;
                 return stackIn_96_0;
               }
               var6_intLifetime2 = ArchiveProvider.field_b;
               ArchiveProvider.field_b = wa.field_b;
               wa.field_b = var6_intLifetime2;
-              fa.field_a = true;
+              ClientClock.field_a = true;
             }
             stackIn_99_0 = -1;
             return stackIn_99_0;

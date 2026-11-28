@@ -18,15 +18,15 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final vf getValidationStatus(String param0, byte param1) {
+    final LoginPacketWriter getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        vf stackIn_2_0 = null;
-        vf stackIn_5_0 = null;
-        vf stackIn_10_0 = null;
-        vf stackIn_12_0 = null;
+        LoginPacketWriter stackIn_2_0 = null;
+        LoginPacketWriter stackIn_5_0 = null;
+        LoginPacketWriter stackIn_10_0 = null;
+        LoginPacketWriter stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -40,7 +40,7 @@ final class AgeValidator extends TextFieldValidator {
           var5 = (CharSequence) ((Object) param0);
           var3_int = gf.a(param1 - 44, var5);
           if (param1 != 54) {
-            stackIn_5_0 = (vf) null;
+            stackIn_5_0 = (LoginPacketWriter) null;
             return stackIn_5_0;
           }
           if (var3_int > 0 &&

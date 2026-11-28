@@ -16,20 +16,20 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != 66) {
           return (String) null;
         }
-        if (350L + this.field_d > fa.correctedCurrentTimeMillis(-96)) {
+        if (350L + this.field_d > ClientClock.correctedCurrentTimeMillis(-96)) {
           return null;
         }
         return this.evaluateValidationMessage(8335);
     }
 
-    public final vf getValidationStatus(byte param0) {
+    public final LoginPacketWriter getValidationStatus(byte param0) {
         if (this.hasMissingInput((byte) -62)) {
           return AsyncAssetDownload.field_l;
         }
         if (param0 < 121) {
           field_c = 111;
         }
-        if (!(fa.correctedCurrentTimeMillis(81) >= (this.field_d + 350L))) {
+        if (!(ClientClock.correctedCurrentTimeMillis(81) >= (this.field_d + 350L))) {
           return TextHotspotBounds.field_o;
         }
         return this.evaluateValidationStatus(-1);
@@ -43,7 +43,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    abstract vf evaluateValidationStatus(int param0);
+    abstract LoginPacketWriter evaluateValidationStatus(int param0);
 
     abstract String evaluateValidationMessage(int param0);
 
@@ -51,7 +51,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 <= 32) {
           this.getValidationMessage((byte) 37);
         }
-        this.field_d = fa.correctedCurrentTimeMillis(-85);
+        this.field_d = ClientClock.correctedCurrentTimeMillis(-85);
     }
 
     final static LoginCredentials createLoginCredentials(String param0, String param1, long param2, int param3, boolean param4) {

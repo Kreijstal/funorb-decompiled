@@ -171,7 +171,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           var2 = 0;
           if (QuickChatPhraseDefinition.field_u == 2) {
-            var3_long = fa.correctedCurrentTimeMillis(-23) - gd.field_a;
+            var3_long = ClientClock.correctedCurrentTimeMillis(-23) - gd.field_a;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -185,7 +185,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               if (var4 != cf.field_f.field_b) {
                 var5 = DirectByteStorage.field_f;
               } else {
-                var5 = ag.field_c;
+                var5 = AppletNavigation.field_c;
               }
             }
             var6 = DropTargetWidgetContainer.field_E[var3];
@@ -228,7 +228,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var7Lifetime1 = SectorCacheStore.measureMenuTextWidth(!(var4 < 0), var6, true);
             var8Lifetime1 = bi.field_h - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
-              var1_int = var1_int + hj.field_a;
+              var1_int = var1_int + SoftwareMeshFaceRenderer.field_a;
               if (cf.field_f.field_b != var4) {
                 stackIn_47_0 = MarkerSliderWidget.field_F;
               } else {
@@ -245,7 +245,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               var1_int = var1_int + GuestPlayConfirmationForm.field_D;
             } else {
               jc.field_h.drawString(var6, var8Lifetime1, TextLayout.field_d + var1_int, var5, -1);
-              var1_int = var1_int + (ConfirmedEmailAvailabilityValidator.field_m + hj.field_a + ViewportSizingController.field_j);
+              var1_int = var1_int + (ConfirmedEmailAvailabilityValidator.field_m + SoftwareMeshFaceRenderer.field_a + ViewportSizingController.field_j);
             }
           }
           return;
@@ -270,7 +270,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final static void a(int param0, int param1, int param2, byte param3) {
         IntrusiveDeque.field_a = param2;
         DirectByteStorage.field_f = param0;
-        ag.field_c = param1;
+        AppletNavigation.field_c = param1;
         if (param3 != 102) {
           field_O = 92;
         }

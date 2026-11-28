@@ -149,9 +149,9 @@ final class vb implements WidgetRenderer {
             } else {
               if (var9Lifetime1 == 248) {
                 ta.a((byte) -118, DiskCacheWorker.b(0));
-                ImageProducerRasterBuffer.field_o = vf.field_a;
+                ImageProducerRasterBuffer.field_o = LoginPacketWriter.field_a;
                 kc.a((byte) 18);
-                fa.field_a = false;
+                ClientClock.field_a = false;
                 stackIn_28_0 = var9Lifetime1;
                 return stackIn_28_0;
               }
@@ -178,7 +178,7 @@ final class vb implements WidgetRenderer {
                   bi.field_l[var13] = jc.field_g.readPrefixedString(true);
                 }
                 kc.a((byte) 18);
-                fa.field_a = false;
+                ClientClock.field_a = false;
                 stackIn_43_0 = 100 + var12;
                 return stackIn_43_0;
               }
@@ -195,24 +195,24 @@ final class vb implements WidgetRenderer {
               }
             }
             kc.a((byte) 18);
-            fa.field_a = false;
+            ClientClock.field_a = false;
             stackIn_52_0 = wa.field_d;
             return stackIn_52_0;
           }
           if (NodeHashTableIterator.field_a == null) {
-            if (fa.field_a) {
+            if (ClientClock.field_a) {
               if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) 76) > 30000L) {
                 ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
               } else {
                 ImageProducerRasterBuffer.field_o = Platform.field_k;
               }
-              fa.field_a = false;
+              ClientClock.field_a = false;
               stackIn_60_0 = 249;
               return stackIn_60_0;
             }
             var10Lifetime2 = ArchiveProvider.field_b;
             ArchiveProvider.field_b = wa.field_b;
-            fa.field_a = true;
+            ClientClock.field_a = true;
             wa.field_b = var10Lifetime2;
           }
           stackIn_63_0 = -1;

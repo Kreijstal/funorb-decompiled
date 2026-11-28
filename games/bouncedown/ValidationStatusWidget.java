@@ -9,7 +9,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        vf var6;
+        LoginPacketWriter var6;
         TextWidgetRenderer var8;
         int var9;
         int var10;
@@ -19,7 +19,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RgbSprite var14;
         RgbSprite var15;
         RgbSprite var16;
-        vf var6Lifetime1;
+        LoginPacketWriter var6Lifetime1;
         regionExit1: {
           regionExit2: {
             regionExit3: {
@@ -97,10 +97,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var7 = 0;
         var7 = Bounce.field_N;
         try {
-          if (CheckboxStyle.field_a != b.field_b) {
+          if (CheckboxStyle.field_a != GameLoginHandshake.field_b) {
             return false;
           }
-          var2_long = fa.correctedCurrentTimeMillis(-94);
+          var2_long = ClientClock.correctedCurrentTimeMillis(-94);
           if (0 != DiskCacheWorker.field_c &&
             TextLineMetrics.field_c < 0) {
             var4_ref_j = (DelayedIncomingPacket) (ih.field_w.beginForward((byte) -99));

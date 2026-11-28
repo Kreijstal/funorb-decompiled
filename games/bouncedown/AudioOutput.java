@@ -31,7 +31,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_h = fa.correctedCurrentTimeMillis(121) + 2000L;
+            this.field_h = ClientClock.correctedCurrentTimeMillis(121) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -164,7 +164,7 @@ class AudioOutput {
         if (this.field_t != null) {
           this.field_t.mixInto(param0, 0, param1);
         }
-        this.field_p = fa.correctedCurrentTimeMillis(-49);
+        this.field_p = ClientClock.correctedCurrentTimeMillis(-49);
     }
 
     int getQueuedFrames() throws Exception {
@@ -235,7 +235,7 @@ class AudioOutput {
           if (this.field_i) {
             return;
           }
-          var1 = fa.correctedCurrentTimeMillis(-114);
+          var1 = ClientClock.correctedCurrentTimeMillis(-114);
           try {
             if (var1 > this.field_p + 6000L) {
               this.field_p = var1 - 6000L;
@@ -243,7 +243,7 @@ class AudioOutput {
             while (var1 > this.field_p + 5000L) {
               this.skipFrames(256);
               this.field_p = this.field_p + (long)(256000 / field_r);
-              var1 = fa.correctedCurrentTimeMillis(-87);
+              var1 = ClientClock.correctedCurrentTimeMillis(-87);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_i = false;
         this.field_e = 32;
-        this.field_p = fa.correctedCurrentTimeMillis(-78);
+        this.field_p = ClientClock.correctedCurrentTimeMillis(-78);
         this.field_q = true;
         this.field_b = 0;
         this.field_c = new PcmStream[8];

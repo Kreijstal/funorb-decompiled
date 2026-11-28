@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ag {
+final class AppletNavigation {
     static String[] field_b;
     static QuickChatPhraseCache field_a;
     static int field_c;
@@ -80,7 +80,7 @@ final class ag {
         field_b = null;
         field_a = null;
         if (param0 != -1) {
-          ag.getTimedChatNotice(8);
+          AppletNavigation.getTimedChatNotice(8);
         }
     }
 

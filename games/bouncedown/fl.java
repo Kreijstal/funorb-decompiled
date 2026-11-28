@@ -12,7 +12,7 @@ final class fl {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearAppletSession(int param0, java.applet.Applet param1) {
         try {
           if (param0 != 8192) {
             field_b = (int[]) null;
@@ -24,7 +24,7 @@ final class fl {
         }
     }
 
-    final static SocialListEntry a(byte param0, String param1) {
+    final static SocialListEntry findSocialListEntryByDisplayName(byte param0, String param1) {
         String var2 = null;
         SocialListEntry var3 = null;
         String var4 = null;
@@ -80,7 +80,7 @@ final class fl {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbSprites(int param0, int param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;

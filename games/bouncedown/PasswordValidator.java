@@ -154,21 +154,21 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final vf getValidationStatus(String param0, byte param1) {
+    final LoginPacketWriter getValidationStatus(String param0, byte param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        vf stackIn_2_0 = null;
-        vf stackIn_5_0 = null;
-        vf stackIn_8_0 = null;
-        vf stackIn_12_0 = null;
+        LoginPacketWriter stackIn_2_0 = null;
+        LoginPacketWriter stackIn_5_0 = null;
+        LoginPacketWriter stackIn_8_0 = null;
+        LoginPacketWriter stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 54) {
-            stackIn_2_0 = (vf) null;
+            stackIn_2_0 = (LoginPacketWriter) null;
             return stackIn_2_0;
           }
           var3 = this.field_l.field_h.toLowerCase();

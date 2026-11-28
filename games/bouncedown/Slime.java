@@ -335,7 +335,7 @@ final class Slime {
                     qf.field_c = qf.field_c + 10000;
                   }
                   if (nb.field_e == 5) {
-                    dk.a(false, 3, 252);
+                    CredentialPacketEncoder.unlockAchievement(false, 3, 252);
                   }
                 }
               }
@@ -359,7 +359,7 @@ final class Slime {
                     qf.field_c = qf.field_c + 100000;
                   }
                   if (5 == GuestPlayConfirmationForm.field_C) {
-                    dk.a(false, 4, 251);
+                    CredentialPacketEncoder.unlockAchievement(false, 4, 251);
                   }
                 }
               }

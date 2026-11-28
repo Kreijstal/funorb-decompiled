@@ -4,7 +4,7 @@
 final class TextHotspotBounds extends IntrusiveNode {
     static String field_j;
     static String field_k;
-    static vf field_o;
+    static LoginPacketWriter field_o;
     static int field_m;
     int field_h;
     int field_q;
@@ -207,7 +207,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             }
             break;
           }
-          hj.bucketVisibleFacesByDepthWithIntGuard(stackIn_62_0 != 0, stackIn_62_1, param6, var8, var7_int);
+          SoftwareMeshFaceRenderer.bucketVisibleFacesByDepthWithIntGuard(stackIn_62_0 != 0, stackIn_62_1, param6, var8, var7_int);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -263,6 +263,6 @@ final class TextHotspotBounds extends IntrusiveNode {
     static {
         field_k = "This game has been updated! Please reload this page.";
         field_j = "Score - ";
-        field_o = new vf();
+        field_o = new LoginPacketWriter();
     }
 }

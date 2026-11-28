@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf {
+final class LoginPacketWriter {
     static String field_a;
 
-    public static void a(int param0) {
+    public static void clearAccountCreationErrorText(int param0) {
         field_a = null;
         if (param0 != 0) {
           LoginCredentials var2 = (LoginCredentials) null;
-          vf.a(1, (LoginCredentials) null, false, true, -94);
+          LoginPacketWriter.writeLoginPacket(1, (LoginCredentials) null, false, true, -94);
         }
     }
 
@@ -54,7 +54,7 @@ final class vf {
         }
     }
 
-    final static void a(int param0, LoginCredentials param1, boolean param2, boolean param3, int param4) {
+    final static void writeLoginPacket(int param0, LoginCredentials param1, boolean param2, boolean param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

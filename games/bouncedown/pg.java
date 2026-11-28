@@ -20,9 +20,9 @@ final class pg {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void updateMenuFrameBounds(int param0) {
         int var2 = 0;
-        int var1 = hj.a(24777);
+        int var1 = SoftwareMeshFaceRenderer.getOverlayWidth(24777);
         if (param0 == 0) {
           var2 = NameSuggestionsPanel.getMenuStackHeight(-21065);
           cf.field_g.drawNineSlice(LoginCredentialsFactory.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + AchievementDescriptions.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
@@ -31,7 +31,7 @@ final class pg {
         }
     }
 
-    final static boolean a(int param0, AccountRegistrationPanel param1, String param2, int param3, String param4, String param5, boolean param6) {
+    final static boolean beginAccountCreation(int param0, AccountRegistrationPanel param1, String param2, int param3, String param4, String param5, boolean param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_16_0 = null;
@@ -51,13 +51,13 @@ final class pg {
           var8 = new AccountCreationResultPanel(DisplayNameSelectionPanel.field_N, param1);
           DisplayNameSelectionPanel.field_N.showDialog(var8, false);
           if (param0 != 2) {
-            pg.a(103);
+            pg.updateMenuFrameBounds(103);
           }
           if (PacketBuffer.hasAppletStartupMarker((byte) 104)) {
             var8.showAccountCreationConnectionFailure((byte) -52);
             return true;
           }
-          je.field_a = param2;
+          ProxySocketConnectorFactory.field_a = param2;
           cg.field_a = param3;
           LoginPanel.field_L = null;
           DialWidget.field_B = qg.field_g;
@@ -97,7 +97,7 @@ final class pg {
         }
     }
 
-    final static void a(byte param0, Object param1, PlatformTaskDispatcher param2) {
+    final static void pumpAwtEventQueue(byte param0, Object param1, PlatformTaskDispatcher param2) {
         int var3_int = 0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;

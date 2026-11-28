@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj {
+final class SoftwareMeshFaceRenderer {
     static int field_a;
     static int field_b;
 
@@ -49,7 +49,7 @@ final class hj {
           var7 = var5_int - 10;
           AlphaWidgetContainer.k(0);
           if (param1 >= -127) {
-            hj.a(23);
+            SoftwareMeshFaceRenderer.getOverlayWidth(23);
           }
           if (param2.field_w > 0 &&
             null != param2.field_v) {
@@ -158,13 +158,13 @@ final class hj {
         }
     }
 
-    final static int a(int param0) {
+    final static int getOverlayWidth(int param0) {
         RuntimeException var1 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 24777) {
-            hj.bucketVisibleFacesByDepthWithIntGuard(false, -24, (LogoMesh) null, 13, 72);
+            SoftwareMeshFaceRenderer.bucketVisibleFacesByDepthWithIntGuard(false, -24, (LogoMesh) null, 13, 72);
           }
           stackIn_4_0 = -AchievementDescriptions.field_b + TextHotspotBounds.field_p;
           return stackIn_4_0;
@@ -224,7 +224,7 @@ final class hj {
           var7 = var5_int - 10;
           AlphaWidgetContainer.k(0);
           if (param1 >= -127) {
-            hj.a(23);
+            SoftwareMeshFaceRenderer.getOverlayWidth(23);
           }
           if (param2.field_w > 0 &&
             null != param2.field_v) {

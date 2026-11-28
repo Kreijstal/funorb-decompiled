@@ -41,7 +41,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     final void drawWidget(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        vf var8;
+        LoginPacketWriter var8;
         int var9;
         int var10;
         int var11;

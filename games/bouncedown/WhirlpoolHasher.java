@@ -164,7 +164,7 @@ final class WhirlpoolHasher {
         RuntimeException var1 = null;
         var2 = Bounce.field_N;
         try {
-          if (!fi.b(param0 + 21921)) {
+          if (!fi.hasActiveLoadingPanel(param0 + 21921)) {
             if (DialWidgetRenderer.field_f != null &&
               DialWidgetRenderer.field_f.focusLost) {
               QuickChatCommandType.exitFullscreenAndRestoreFocus(true);

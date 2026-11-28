@@ -71,7 +71,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         }
         var5 = var8.readUnsignedShort(-1640531527);
         try {
-          var9 = ag.field_a.getPhrase(var5, (byte) -127);
+          var9 = AppletNavigation.field_a.getPhrase(var5, (byte) -127);
           AlphaWidgetContainer.field_D = var9.formatPhrasePreview(99);
           if (!ArchiveIndex.field_i.equals(ja.field_b)) {
             stackIn_25_0 = var9.field_s;

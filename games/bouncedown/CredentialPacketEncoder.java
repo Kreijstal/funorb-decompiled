@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dk {
+final class CredentialPacketEncoder {
     static int field_a;
     static String field_b;
     static int field_c;
 
-    final static void a(int param0, int param1, PacketBuffer param2, int param3, java.math.BigInteger param4, java.math.BigInteger param5, byte[] param6) {
+    final static void writeEncryptedCredentialBlocks(int param0, int param1, PacketBuffer param2, int param3, java.math.BigInteger param4, java.math.BigInteger param5, byte[] param6) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -102,7 +102,7 @@ final class dk {
         field_b = null;
     }
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -157,7 +157,7 @@ final class dk {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void unlockAchievement(boolean param0, int param1, int param2) {
         if (param0) {
           field_a = 1;
         }

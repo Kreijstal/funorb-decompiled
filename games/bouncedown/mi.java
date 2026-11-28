@@ -4,7 +4,7 @@
 final class mi {
     private int field_a;
     int field_f;
-    static vf field_c;
+    static LoginPacketWriter field_c;
     private boolean field_g;
     int field_b;
     static boolean field_j;
@@ -489,6 +489,6 @@ final class mi {
     static {
         field_e = "Warning: if you quit, you will lose any game you are in the middle of!";
         field_j = false;
-        field_c = new vf();
+        field_c = new LoginPacketWriter();
     }
 }

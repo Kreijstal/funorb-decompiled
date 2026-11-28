@@ -79,7 +79,7 @@ final class ta {
             } else {
               ej.field_c = pg.field_d;
             }
-            ej.field_c = rk.a(true, new CharSequence[]{(CharSequence) ((Object) ej.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
+            ej.field_c = rk.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) ej.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
           }
           BouncedownMenuEntry.field_a.closeDialog(true);
           kb.b(808);

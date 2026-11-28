@@ -12,7 +12,7 @@ final class AsyncAssetDownload implements Runnable {
     private DataInputStream field_c;
     static String field_j;
     private PlatformTask field_h;
-    static vf field_l;
+    static LoginPacketWriter field_l;
     static String field_g;
     static String field_k;
     private PlatformTask field_n;
@@ -278,7 +278,7 @@ final class AsyncAssetDownload implements Runnable {
         field_k = "Account created successfully!";
         field_m = "Orb coins: <%0>";
         field_b = -1;
-        field_l = new vf();
+        field_l = new LoginPacketWriter();
     }
 
     @SuppressWarnings("unchecked")

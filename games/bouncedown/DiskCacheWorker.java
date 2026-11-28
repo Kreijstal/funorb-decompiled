@@ -62,7 +62,7 @@ final class DiskCacheWorker implements Runnable {
           }
           if (0 == var4 &&
             QuickChatPhraseDefinition.field_u == 2) {
-            var5 = fa.correctedCurrentTimeMillis(84) - gd.field_a;
+            var5 = ClientClock.correctedCurrentTimeMillis(84) - gd.field_a;
             var7 = (int)((-var5 + 10999L) / 1000L);
             if (0 >= var7) {
               EmailFormatValidator.a(true, -25698, 5);

@@ -183,7 +183,7 @@ final class BoundedRandomAccessFile {
           if (StandardContentDialog.field_P.status == 0) {
             return false;
           }
-          dupTemp$1 = fa.correctedCurrentTimeMillis(73);
+          dupTemp$1 = ClientClock.correctedCurrentTimeMillis(73);
           wa.field_e = dupTemp$1;
           EmailLoginCredentials.field_k = dupTemp$1;
           if (StandardContentDialog.field_P.status == 1) {

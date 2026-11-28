@@ -44,7 +44,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         try {
           var4_int = param1.getGroupIdByName(param0, param2);
           var5 = param1.getFileIdByName(var4_int, param3, 125);
-          stackIn_1_0 = fl.a(-69, var4_int, param1, var5);
+          stackIn_1_0 = fl.loadRgbSprites(-69, var4_int, param1, var5);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

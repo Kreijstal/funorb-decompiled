@@ -15,7 +15,7 @@ final class dl {
     final static boolean a(byte param0) {
         wb.field_b = true;
         if (param0 == -75) {
-          EmailFormatValidator.field_n = fa.correctedCurrentTimeMillis(110) + 15000L;
+          EmailFormatValidator.field_n = ClientClock.correctedCurrentTimeMillis(110) + 15000L;
           return ContentTransitionDialog.field_U == 11 ? true : false;
         }
         return false;

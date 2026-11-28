@@ -457,14 +457,14 @@ class UiWidget extends IntrusiveNode {
         while (true) {
           if (var4 < var5) {
             if (param2 <= -28) {
-              var11 = ag.getTimedChatNotice(-1);
+              var11 = AppletNavigation.getTimedChatNotice(-1);
               if (var11 != null) {
                 SpriteGeometry.field_m.drawTooltip(AsyncAssetDownload.field_b, var11, ContentTransitionDialog.field_Z, true);
               }
               return;
             }
             this.appendDebugProperties(88, (StringBuilder) null, (Hashtable) null, -53);
-            var10 = ag.getTimedChatNotice(-1);
+            var10 = AppletNavigation.getTimedChatNotice(-1);
             if (var10 != null) {
               SpriteGeometry.field_m.drawTooltip(AsyncAssetDownload.field_b, var10, ContentTransitionDialog.field_Z, true);
             }
@@ -473,7 +473,7 @@ class UiWidget extends IntrusiveNode {
           this.drawWidget(var5, param0, 85, param1);
           var5++;
           if (var6 != 0) {
-            var7 = ag.getTimedChatNotice(-1);
+            var7 = AppletNavigation.getTimedChatNotice(-1);
             if (var7 != null) {
               SpriteGeometry.field_m.drawTooltip(AsyncAssetDownload.field_b, var7, ContentTransitionDialog.field_Z, true);
             }

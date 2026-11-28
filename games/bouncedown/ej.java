@@ -82,7 +82,7 @@ final class ej {
           if (NodeHashTableIterator.field_a == null) {
             return false;
           }
-          if (CheckboxStyle.field_a == b.field_b) {
+          if (CheckboxStyle.field_a == GameLoginHandshake.field_b) {
             return true;
           }
           return false;
@@ -90,7 +90,7 @@ final class ej {
         if (NodeHashTableIterator.field_a == null) {
           return false;
         }
-        if (CheckboxStyle.field_a == b.field_b) {
+        if (CheckboxStyle.field_a == GameLoginHandshake.field_b) {
           return true;
         }
         return false;

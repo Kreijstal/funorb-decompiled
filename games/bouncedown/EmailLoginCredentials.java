@@ -43,13 +43,13 @@ final class EmailLoginCredentials extends LoginCredentials {
               var4 = var4 + GuestPlayConfirmationForm.field_D;
             } else {
               var6 = SectorCacheStore.measureMenuTextWidth(true, DropTargetWidgetContainer.field_E[var3_int], true);
-              var4 = var4 + hj.field_a;
+              var4 = var4 + SoftwareMeshFaceRenderer.field_a;
               var7 = bi.field_h - (var6 >> 1);
               if (AwtRasterBuffer.a(var4, -GameClient.field_z + var7, -78, (ConfirmedEmailAvailabilityValidator.field_m << 1) + ViewportSizingController.field_j, (GameClient.field_z << 1) + var6, param0, param2)) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
-              var4 = var4 + (ViewportSizingController.field_j + (ConfirmedEmailAvailabilityValidator.field_m << 1) + hj.field_a);
+              var4 = var4 + (ViewportSizingController.field_j + (ConfirmedEmailAvailabilityValidator.field_m << 1) + SoftwareMeshFaceRenderer.field_a);
             }
             var3_int++;
           }
@@ -116,7 +116,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           var4 = var3;
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = dk.a(-64, var6);
+            var7 = CredentialPacketEncoder.validateEmailDomainLabel(-64, var6);
             if (var7 != null) {
               stackIn_15_0 = var7;
               return stackIn_15_0;

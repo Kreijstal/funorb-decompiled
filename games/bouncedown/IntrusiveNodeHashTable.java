@@ -162,7 +162,7 @@ final class IntrusiveNodeHashTable {
           if (param5 != 82) {
             IntrusiveNodeHashTable.clearStaticReferences(1);
           }
-          hj.field_a = param2;
+          SoftwareMeshFaceRenderer.field_a = param2;
           le.field_a = param3;
           ConfirmedEmailAvailabilityValidator.field_m = param1;
           MarkerSliderWidget.field_F = param0;

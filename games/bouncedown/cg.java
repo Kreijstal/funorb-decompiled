@@ -84,7 +84,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 119, "create_unable");
                 if (null != var2) {
-                  vf.field_a = c.a(0, var2);
+                  LoginPacketWriter.field_a = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 110, "create_ineligible");
                 if (null != var2) {
@@ -1766,7 +1766,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 90, "waitingfor_graphics");
                 if (null != var2) {
-                  dk.field_b = c.a(param0 ^ -99, var2);
+                  CredentialPacketEncoder.field_b = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 126, "waitingfor_models");
                 if (null != var2) {
@@ -2268,7 +2268,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 94, "notyetachieved");
                 if (var2 != null) {
-                  b.field_c = c.a(param0 ^ -99, var2);
+                  GameLoginHandshake.field_c = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 109, "achieved");
                 if (var2 != null) {
@@ -2977,55 +2977,55 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 125, "subscription_cost_monthly,0");
                 if (null != var2) {
-                  ag.field_b[0] = c.a(param0 + 99, var2);
+                  AppletNavigation.field_b[0] = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 123, "subscription_cost_monthly,1");
                 if (null != var2) {
-                  ag.field_b[1] = c.a(0, var2);
+                  AppletNavigation.field_b[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "subscription_cost_monthly,2");
                 if (var2 != null) {
-                  ag.field_b[2] = c.a(0, var2);
+                  AppletNavigation.field_b[2] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 116, "subscription_cost_monthly,3");
                 if (var2 != null) {
-                  ag.field_b[3] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  AppletNavigation.field_b[3] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 103, "subscription_cost_monthly,4");
                 if (null != var2) {
-                  ag.field_b[4] = c.a(0, var2);
+                  AppletNavigation.field_b[4] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 93, "subscription_cost_monthly,5");
                 if (null != var2) {
-                  ag.field_b[5] = c.a(0, var2);
+                  AppletNavigation.field_b[5] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 121, "subscription_cost_monthly,6");
                 if (null != var2) {
-                  ag.field_b[6] = c.a(0, var2);
+                  AppletNavigation.field_b[6] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "subscription_cost_monthly,7");
                 if (null != var2) {
-                  ag.field_b[7] = c.a(0, var2);
+                  AppletNavigation.field_b[7] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 104, "subscription_cost_monthly,8");
                 if (var2 != null) {
-                  ag.field_b[8] = c.a(0, var2);
+                  AppletNavigation.field_b[8] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 102, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  ag.field_b[9] = c.a(0, var2);
+                  AppletNavigation.field_b[9] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 118, "subscription_cost_monthly,10");
                 if (null != var2) {
-                  ag.field_b[10] = c.a(0, var2);
+                  AppletNavigation.field_b[10] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 103, "subscription_cost_monthly,11");
                 if (var2 != null) {
-                  ag.field_b[11] = c.a(0, var2);
+                  AppletNavigation.field_b[11] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 108, "subscription_cost_monthly,12");
                 if (var2 != null) {
-                  ag.field_b[12] = c.a(0, var2);
+                  AppletNavigation.field_b[12] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 88, "sentence_separator");
                 if (null != var2) {

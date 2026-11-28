@@ -23,15 +23,15 @@ final class ByteArrayPoolSupport {
             field_a = (PlatformTaskDispatcher) null;
           }
           if (NodeHashTableIterator.field_a != null && (param0 < 0 ||
-            CheckboxStyle.field_a == b.field_b)) {
+            CheckboxStyle.field_a == GameLoginHandshake.field_b)) {
             if (0 == ReflectionCheck.field_p.position &&
-              fa.correctedCurrentTimeMillis(101) > (10000L + wa.field_e)) {
+              ClientClock.correctedCurrentTimeMillis(101) > (10000L + wa.field_e)) {
               ReflectionCheck.field_p.writeCipheredByte(true, param0);
             }
             if (0 < ReflectionCheck.field_p.position) {
               try {
                 NodeHashTableIterator.field_a.queueWrite(ReflectionCheck.field_p.position, ReflectionCheck.field_p.payload, 0, 0);
-                wa.field_e = fa.correctedCurrentTimeMillis(-76);
+                wa.field_e = ClientClock.correctedCurrentTimeMillis(-76);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -119,11 +119,11 @@ final class ByteArrayPoolSupport {
           field_a = (PlatformTaskDispatcher) null;
           if (100 != param1) {
             if (param1 == 5000 &&
-              hj.field_b > 0) {
-              fieldTemp$27 = hj.field_b - 1;
-              hj.field_b = hj.field_b - 1;
+              SoftwareMeshFaceRenderer.field_b > 0) {
+              fieldTemp$27 = SoftwareMeshFaceRenderer.field_b - 1;
+              SoftwareMeshFaceRenderer.field_b = SoftwareMeshFaceRenderer.field_b - 1;
               var2_ref_byte__ = SpriteButtonStyle.field_r[fieldTemp$27];
-              SpriteButtonStyle.field_r[hj.field_b] = null;
+              SpriteButtonStyle.field_r[SoftwareMeshFaceRenderer.field_b] = null;
               return var2_ref_byte__;
             }
             if (30000 == param1 &&
@@ -150,11 +150,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param1];
           }
-          if (dk.field_a > 0) {
-            fieldTemp$19 = dk.field_a - 1;
-            dk.field_a = dk.field_a - 1;
+          if (CredentialPacketEncoder.field_a > 0) {
+            fieldTemp$19 = CredentialPacketEncoder.field_a - 1;
+            CredentialPacketEncoder.field_a = CredentialPacketEncoder.field_a - 1;
             var2_ref_byte__Lifetime5 = NameCheckRequest.field_b[fieldTemp$19];
-            NameCheckRequest.field_b[dk.field_a] = null;
+            NameCheckRequest.field_b[CredentialPacketEncoder.field_a] = null;
             return var2_ref_byte__Lifetime5;
           }
           if (param1 != 5000) {
@@ -182,11 +182,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param1];
           }
-          if (hj.field_b > 0) {
-            fieldTemp$20 = hj.field_b - 1;
-            hj.field_b = hj.field_b - 1;
+          if (SoftwareMeshFaceRenderer.field_b > 0) {
+            fieldTemp$20 = SoftwareMeshFaceRenderer.field_b - 1;
+            SoftwareMeshFaceRenderer.field_b = SoftwareMeshFaceRenderer.field_b - 1;
             var2_ref_byte__Lifetime7 = SpriteButtonStyle.field_r[fieldTemp$20];
-            SpriteButtonStyle.field_r[hj.field_b] = null;
+            SpriteButtonStyle.field_r[SoftwareMeshFaceRenderer.field_b] = null;
             return var2_ref_byte__Lifetime7;
           }
           if (30000 == param1 &&
@@ -239,11 +239,11 @@ final class ByteArrayPoolSupport {
             }
             return new byte[param1];
           }
-          if (hj.field_b > 0) {
-            fieldTemp$5 = hj.field_b - 1;
-            hj.field_b = hj.field_b - 1;
+          if (SoftwareMeshFaceRenderer.field_b > 0) {
+            fieldTemp$5 = SoftwareMeshFaceRenderer.field_b - 1;
+            SoftwareMeshFaceRenderer.field_b = SoftwareMeshFaceRenderer.field_b - 1;
             var2_ref_byte__Lifetime1Lifetime1 = SpriteButtonStyle.field_r[fieldTemp$5];
-            SpriteButtonStyle.field_r[hj.field_b] = null;
+            SpriteButtonStyle.field_r[SoftwareMeshFaceRenderer.field_b] = null;
             return var2_ref_byte__Lifetime1Lifetime1;
           }
           if (30000 == param1 &&
@@ -270,19 +270,19 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param1];
         }
-        if (dk.field_a > 0) {
-          fieldTemp$18 = dk.field_a - 1;
-          dk.field_a = dk.field_a - 1;
+        if (CredentialPacketEncoder.field_a > 0) {
+          fieldTemp$18 = CredentialPacketEncoder.field_a - 1;
+          CredentialPacketEncoder.field_a = CredentialPacketEncoder.field_a - 1;
           var2_ref_byte__Lifetime2 = NameCheckRequest.field_b[fieldTemp$18];
-          NameCheckRequest.field_b[dk.field_a] = null;
+          NameCheckRequest.field_b[CredentialPacketEncoder.field_a] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (param1 == 5000) {
-          if (hj.field_b > 0) {
-            fieldTemp$17 = hj.field_b - 1;
-            hj.field_b = hj.field_b - 1;
+          if (SoftwareMeshFaceRenderer.field_b > 0) {
+            fieldTemp$17 = SoftwareMeshFaceRenderer.field_b - 1;
+            SoftwareMeshFaceRenderer.field_b = SoftwareMeshFaceRenderer.field_b - 1;
             var2_ref_byte__Lifetime3 = SpriteButtonStyle.field_r[fieldTemp$17];
-            SpriteButtonStyle.field_r[hj.field_b] = null;
+            SpriteButtonStyle.field_r[SoftwareMeshFaceRenderer.field_b] = null;
             return var2_ref_byte__Lifetime3;
           }
           if (30000 == param1 &&

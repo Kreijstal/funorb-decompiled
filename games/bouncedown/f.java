@@ -53,7 +53,7 @@ final class f {
           if (param1) {
             field_a = (AudioOutput) null;
           }
-          dk.a(param3.position, 0, param2, 0, param4, param0, param3.payload);
+          CredentialPacketEncoder.writeEncryptedCredentialBlocks(param3.position, 0, param2, 0, param4, param0, param3.payload);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "f.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

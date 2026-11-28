@@ -93,7 +93,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        vf var4 = null;
+        LoginPacketWriter var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -314,7 +314,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_J.field_h);
         } catch (NumberFormatException numberFormatException) {
         }
-        return pg.a(2, this, this.field_F.field_h, var2, this.field_B.field_h, this.field_A.field_h, this.field_G.field_z);
+        return pg.beginAccountCreation(2, this, this.field_F.field_h, var2, this.field_B.field_h, this.field_A.field_h, this.field_G.field_z);
     }
 
     final boolean handleKey(UiWidget param0, char param1, int param2, int param3) {

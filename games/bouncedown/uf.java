@@ -25,7 +25,7 @@ final class uf {
 
     final static String a(byte param0) {
         if (DialWidget.field_B == qg.field_g) {
-          return je.field_a;
+          return ProxySocketConnectorFactory.field_a;
         }
         if (param0 > -107) {
           uf.a(-94);
@@ -53,7 +53,7 @@ final class uf {
             return true;
           }
           if (Platform.field_e != this) {
-            return b.field_b == this ? true : false;
+            return GameLoginHandshake.field_b == this ? true : false;
           }
           return true;
         }
@@ -63,7 +63,7 @@ final class uf {
         if (Platform.field_e == this) {
           return true;
         }
-        if (b.field_b != this) {
+        if (GameLoginHandshake.field_b != this) {
           return false;
         }
         return true;

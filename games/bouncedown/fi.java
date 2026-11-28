@@ -13,7 +13,7 @@ final class fi {
         field_a = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasActiveLoadingPanel(int param0) {
         if (param0 != 21856) {
           fi.clearStaticReferences(93);
           if (null == MouseWheelInput.field_b) {

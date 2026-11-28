@@ -318,12 +318,12 @@ final class BouncedownMenuEntry {
             var4 = this.field_i + 1;
             QuickChatPhraseDefinition.field_w = 0;
             this.field_k.field_b = false;
-            l.field_c = l.field_c - fa.field_c;
+            l.field_c = l.field_c - ClientClock.field_c;
             bk.field_c = var4;
             ta.field_c = 1.0;
             PcmResampler.field_g = true;
             vk.field_b = 1;
-            fa.field_c = 0;
+            ClientClock.field_c = 0;
             if (MouseInputHandler.field_a) {
               var5 = LoginCredentialsFactory.field_d;
               synchronized (var5) {
@@ -826,7 +826,7 @@ final class BouncedownMenuEntry {
         if (12 == this.field_i) {
           ej.field_a.draw(-(ej.field_a.field_t / 2) + 320, -430 + this.field_g);
           discarded$1 = new RgbSprite(32, 32);
-          fa.field_b = -1;
+          ClientClock.field_b = -1;
           var7Lifetime3 = 140;
           var7Lifetime3Lifetime1 = 144;
           var8Lifetime4 = this.field_g - 318;
@@ -872,7 +872,7 @@ final class BouncedownMenuEntry {
                   DialogMessagePane.field_C <= var7Lifetime3Lifetime1 + 32 &&
                   var8Lifetime4 <= StripedProgressWidget.field_y &&
                   StripedProgressWidget.field_y <= var8Lifetime4 + 32) {
-                  fa.field_b = var11;
+                  ClientClock.field_b = var11;
                   var13Lifetime2 = 2;
                 }
                 if (PlayfieldPlatforms.field_a == var11) {
@@ -900,7 +900,7 @@ final class BouncedownMenuEntry {
                   if ((1 << var11 & var9Lifetime3) != 0) {
                     this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + this.field_g - 228, 16741888, NineSliceSprite.field_f, 400, 21641);
                   } else {
-                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + (-228 + this.field_g), 16711680, b.field_c, 400, 21641);
+                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + (-228 + this.field_g), 16711680, GameLoginHandshake.field_c, 400, 21641);
                   }
                   var14Lifetime1 = this.field_g + (-228 + 4 * WeightedObjectCache.field_f.field_s / 2);
                   if ((var9Lifetime3 & 1 << var11) == 0) {

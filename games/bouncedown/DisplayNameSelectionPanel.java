@@ -213,7 +213,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(FieldValidatorProvider param0, boolean param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        vf var4 = null;
+        LoginPacketWriter var4 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

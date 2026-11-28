@@ -23,15 +23,15 @@ public final class Bounce extends GameClient {
             AccountCreationResultPanel.field_pb = null;
             RichTextWidget.e((byte) -44);
           }
-          WhirlpoolHasher.field_c = fa.openStandardResourceArchive((byte) -76, 1);
-          IntrusiveNode.field_e = fa.openStandardResourceArchive((byte) -76, 2);
+          WhirlpoolHasher.field_c = ClientClock.openStandardResourceArchive((byte) -76, 1);
+          IntrusiveNode.field_e = ClientClock.openStandardResourceArchive((byte) -76, 2);
           if (param0 != -16) {
             this.renderClientFrame(-122);
           }
-          MidiPcmStream.field_D = fa.openStandardResourceArchive((byte) -76, 5);
-          SlimeCollisionSupport.field_e = fa.openStandardResourceArchive((byte) -76, 3);
-          ub.field_a = fa.openStandardResourceArchive((byte) -76, 4);
-          va.field_c = fa.openStandardResourceArchive((byte) -76, 6);
+          MidiPcmStream.field_D = ClientClock.openStandardResourceArchive((byte) -76, 5);
+          SlimeCollisionSupport.field_e = ClientClock.openStandardResourceArchive((byte) -76, 3);
+          ub.field_a = ClientClock.openStandardResourceArchive((byte) -76, 4);
+          va.field_c = ClientClock.openStandardResourceArchive((byte) -76, 6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,12 +112,12 @@ public final class Bounce extends GameClient {
           ob.clearStaticReferences(640);
           PacketBuffer.clearStaticReferences((byte) -127);
           MenuOverlay.clearStaticReferences(true);
-          dk.clearStaticReferences(true);
-          je.a(-23556);
+          CredentialPacketEncoder.clearStaticReferences(true);
+          ProxySocketConnectorFactory.clearRegistrationTextReference(-23556);
           mc.clearStaticReferences((byte) 47);
           pd.clearStaticReferences((byte) -119);
           SpriteArchiveLoader.clearSharedRenderBuffer(119);
-          b.resetStaticState(76);
+          GameLoginHandshake.resetStaticState(76);
           ChatMessage.clearStaticReferences(37);
           va.resetStaticState(2);
           ej.clearStaticReferences(-64);
@@ -179,7 +179,7 @@ public final class Bounce extends GameClient {
           IndexedSpriteState.clearStaticReferences(111);
           BouncedownMenuEntry.clearStaticReferences(-74);
           bk.clearStaticReferences(-23);
-          ag.clearSharedReferences(-1);
+          AppletNavigation.clearSharedReferences(-1);
           hd.clearStaticReferences(233);
           le.clearStaticReferences((byte) 90);
           gd.resetStaticState(255);
@@ -313,7 +313,7 @@ public final class Bounce extends GameClient {
           MatchingFieldValidator.clearStaticReferences((byte) -110);
           qc.clearStaticReferences(-96);
           TextHotspotBounds.a(true);
-          vf.a(0);
+          LoginPacketWriter.clearAccountCreationErrorText(0);
           DebouncedFieldValidator.clearValidatorSharedReferences((byte) -126);
           EmailValidationError.clearStaticReferences(0);
           this.field_r = null;
@@ -408,16 +408,16 @@ public final class Bounce extends GameClient {
           StandardContentDialog.field_cb = StandardContentDialog.field_cb + ViewportControllerSupport.field_a;
           if (hi.field_c >= 2) {
             if (LoginCredentials.field_a[32] &&
-              fa.field_c < 6000) {
+              ClientClock.field_c < 6000) {
               LeaderboardSubmission.field_n[0].field_j = 300.0;
               LeaderboardSubmission.field_n[0].field_q = 0.0;
-              fa.field_c = fa.field_c + 10;
+              ClientClock.field_c = ClientClock.field_c + 10;
               ta.field_c = ta.field_c + 0.01;
             }
             if (LoginCredentials.field_a[33] &&
-              fa.field_c > 0) {
+              ClientClock.field_c > 0) {
               LeaderboardSubmission.field_n[0].field_q = 0.0;
-              fa.field_c = fa.field_c - 10;
+              ClientClock.field_c = ClientClock.field_c - 10;
               LeaderboardSubmission.field_n[0].field_j = 300.0;
               ta.field_c = ta.field_c - 0.01;
             }
@@ -462,9 +462,9 @@ public final class Bounce extends GameClient {
             ta.field_c = ta.field_c + 0.001;
             if (LeaderboardSubmission.field_n[0].field_n > 0) {
               if (null == MusicPatchPcmStream.field_o ||
-                !(0 >= fa.field_c)) {
+                !(0 >= ClientClock.field_c)) {
                 qf.field_c = qf.field_c + 1;
-                fa.field_c = fa.field_c + 1;
+                ClientClock.field_c = ClientClock.field_c + 1;
                 if (!(3.0 > 5.0 * Math.random())) {
                   l.field_c = l.field_c - (ViewportControllerSupport.field_a - 1);
                   DefaultTextWidgetRenderer.field_e = DefaultTextWidgetRenderer.field_e + 1;
@@ -476,18 +476,18 @@ public final class Bounce extends GameClient {
                 }
               }
               if (MusicPatchPcmStream.field_o == null) {
-                if (fa.field_c == 1000) {
-                  dk.a(false, 0, 255);
+                if (ClientClock.field_c == 1000) {
+                  CredentialPacketEncoder.unlockAchievement(false, 0, 255);
                 }
-                if (fa.field_c == 2500) {
-                  dk.a(false, 1, 254);
+                if (ClientClock.field_c == 2500) {
+                  CredentialPacketEncoder.unlockAchievement(false, 1, 254);
                 }
-                if (fa.field_c == 4000) {
-                  dk.a(false, 2, 253);
+                if (ClientClock.field_c == 4000) {
+                  CredentialPacketEncoder.unlockAchievement(false, 2, 253);
                 }
-                if (5000 == fa.field_c &&
+                if (5000 == ClientClock.field_c &&
                   SectorCacheStore.isFeatureEnabled(0, (byte) 88)) {
-                  dk.a(false, 9, 246);
+                  CredentialPacketEncoder.unlockAchievement(false, 9, 246);
                 }
                 if (LeaderboardSubmission.field_n[0].field_o < 95.0 &&
                   LayeredWidgetStyle.field_f < 1000) {
@@ -506,21 +506,21 @@ public final class Bounce extends GameClient {
                 }
                 if (LayeredWidgetStyle.field_f == 1000) {
                   LayeredWidgetStyle.field_f = 1001;
-                  dk.a(false, 6, 249);
+                  CredentialPacketEncoder.unlockAchievement(false, 6, 249);
                 }
                 if (AgeValidator.field_l == 1000) {
                   AgeValidator.field_l = 1001;
-                  dk.a(false, 5, 250);
+                  CredentialPacketEncoder.unlockAchievement(false, 5, 250);
                 }
                 if (EmailLoginCredentials.field_f == 1000) {
                   EmailLoginCredentials.field_f = 1001;
-                  dk.a(false, 7, 248);
+                  CredentialPacketEncoder.unlockAchievement(false, 7, 248);
                 }
                 if (LayeredWidgetStyle.field_f == 1001 &&
                   AgeValidator.field_l == 1001 &&
                   EmailLoginCredentials.field_f == 1001) {
                   LayeredWidgetStyle.field_f = 1002;
-                  dk.a(false, 8, 247);
+                  CredentialPacketEncoder.unlockAchievement(false, 8, 247);
                 }
               }
             }
@@ -673,7 +673,7 @@ public final class Bounce extends GameClient {
           }
           if (decompiledNaturalLoopExit0) {
             stackIn_307_0 = 0;
-            stackIn_307_1 = fa.field_c;
+            stackIn_307_1 = ClientClock.field_c;
           }
           if ((stackIn_307_0 < stackIn_307_1 ||
             !(vk.field_b <= 1)) &&
@@ -695,7 +695,7 @@ public final class Bounce extends GameClient {
             MusicPatchPcmStream.field_o.field_n = -1 + vk.field_b;
             if (vk.field_b == 1) {
               LeaderboardSubmission.field_n[0].field_n = 0;
-              this.prepareSinglePlayerScoreSubmission(false, fa.field_c);
+              this.prepareSinglePlayerScoreSubmission(false, ClientClock.field_c);
               if (kb.field_a <= 0) {
                 MusicPatchPcmStream.field_o.field_n = 11;
                 MusicPatchPcmStream.field_o.field_e = true;
@@ -1216,12 +1216,12 @@ public final class Bounce extends GameClient {
             }
             if (null != ub.field_a && (!ub.field_a.ensureIndexLoaded(94) ||
               !ub.field_a.tryLoadAllGroups((byte) -101))) {
-              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(dk.field_b, ub.field_a, 130, fi.field_a), -86, 50.0f);
+              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(CredentialPacketEncoder.field_b, ub.field_a, 130, fi.field_a), -86, 50.0f);
               return;
             }
             if (DelayedIncomingPacket.field_j != null && (!DelayedIncomingPacket.field_j.ensureIndexLoaded(param1 - 3219) ||
               !DelayedIncomingPacket.field_j.tryLoadGroupByName("basic", false))) {
-              AgeValidator.setLoadingProgress(SocialListEntry.formatArchiveLoadingMessage((byte) -67, dk.field_b, fi.field_a, DelayedIncomingPacket.field_j, "basic"), -39, 60.0f);
+              AgeValidator.setLoadingProgress(SocialListEntry.formatArchiveLoadingMessage((byte) -67, CredentialPacketEncoder.field_b, fi.field_a, DelayedIncomingPacket.field_j, "basic"), -39, 60.0f);
               return;
             }
             if (va.field_c != null && (!va.field_c.ensureIndexLoaded(param1 - 3244) ||
@@ -1389,7 +1389,7 @@ public final class Bounce extends GameClient {
           SpriteArchiveLoader.loadSpriteByName("quitgame", ub.field_a, "", 0);
           SpriteArchiveLoader.loadSpriteByName("instruct", ub.field_a, "", 0);
           StandardContentDialog.a(ResourceArchive.field_e, 4, 16777215, 0, WeightedObjectCache.field_f, 240, (RgbSprite[]) null, 8, 320, 20, -35, 20, (RgbSprite[]) null, 320, 16741888, 14, (RgbSprite[]) null, 8, 20, 16697912, 0);
-          ag.field_c = 16777215;
+          AppletNavigation.field_c = 16777215;
           ub.field_a = null;
           DirectByteStorage.field_f = 16697912;
           IntrusiveDeque.field_a = 16741888;
@@ -1676,10 +1676,10 @@ public final class Bounce extends GameClient {
                 0 >= LeaderboardSubmission.field_n[0].field_n) {
                 wj.field_e = 1;
                 LogoMesh.field_q = 4;
-                if (SlimeCollisionSupport.field_a[0] / 2 > fa.field_c) {
+                if (SlimeCollisionSupport.field_a[0] / 2 > ClientClock.field_c) {
                   LogoMesh.field_q = 6;
                 }
-                if (SlimeCollisionSupport.field_a[0] < fa.field_c) {
+                if (SlimeCollisionSupport.field_a[0] < ClientClock.field_c) {
                   LogoMesh.field_q = 5;
                 }
               }
@@ -1692,7 +1692,7 @@ public final class Bounce extends GameClient {
                 5 == LogoMesh.field_q ||
                 6 == LogoMesh.field_q) {
                 QuickChatCommandType.field_b = null;
-                this.prepareSinglePlayerScoreSubmission(false, fa.field_c);
+                this.prepareSinglePlayerScoreSubmission(false, ClientClock.field_c);
               }
               LogoMesh.field_q = -1;
               var5_int = 0;
@@ -1795,10 +1795,10 @@ public final class Bounce extends GameClient {
               var5_int = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j + "100000");
               SoftwareRasterizer.fillRectangle(-4 - var5_int / 2 + 322, 451, 8 + (var5_int - 4), 26, 0);
               LoginNameValue.drawNineSlice(30, 449, ig.field_d, (byte) -100, var5_int + 8, -(var5_int / 2) + 316);
-              var6_int = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j + fa.field_c);
+              var6_int = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j + ClientClock.field_c);
               var7 = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j);
               WeightedObjectCache.field_f.drawString(TextHotspotBounds.field_j, 320 - var6_int / 2, 471, 16777215, -1);
-              WeightedObjectCache.field_f.drawString(Integer.toString(fa.field_c), var7 + (320 - var6_int / 2), 473, 16777215, -1);
+              WeightedObjectCache.field_f.drawString(Integer.toString(ClientClock.field_c), var7 + (320 - var6_int / 2), 473, 16777215, -1);
             }
           }
           var5_ref = (AchievementPopup) (LoginPanel.field_F.beginForward((byte) -48));
@@ -1850,7 +1850,7 @@ public final class Bounce extends GameClient {
               if (decompiledFrameRemainder0) {
                 TextLineMetrics.field_d = NetworkArchiveRequest.a(-77, 4);
                 MusicPatch.field_j = -1;
-                this.prepareSinglePlayerScoreSubmission(false, fa.field_c);
+                this.prepareSinglePlayerScoreSubmission(false, ClientClock.field_c);
                 decompiledFrameRemainder0 = (var9 != 0);
               }
             }
@@ -1866,7 +1866,7 @@ public final class Bounce extends GameClient {
               stackIn_320_1 = param0 ^ 0;
               stackIn_320_2 = false;
               stackIn_321_3 = (kb.field_a != 0);
-              stackIn_325_4 = (fa.field_c != 0);
+              stackIn_325_4 = (ClientClock.field_c != 0);
               ((BinaryBitmapFont) (Object) stackIn_320_0).drawCentred(LeaderboardSubmission.getPlayerCombinationLabel(stackIn_320_1, stackIn_320_2, stackIn_321_3, stackIn_325_4), 320, var7Lifetime2 + var8, 16777088, -1);
               stackIn_328_0 = this;
               stackIn_328_1 = EmailLoginCredentials.field_c;
@@ -1878,7 +1878,7 @@ public final class Bounce extends GameClient {
               stackIn_332_1 = 59;
               stackIn_332_2 = false;
               stackIn_333_3 = (kb.field_a != 0);
-              stackIn_337_4 = (0 != fa.field_c);
+              stackIn_337_4 = (0 != ClientClock.field_c);
               ((BinaryBitmapFont) (Object) stackIn_332_0).drawCentred(AchievementStatusRequest.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_332_1, stackIn_332_2, stackIn_333_3, stackIn_337_4), 320, 32 + (var7Lifetime2 + 3 * var8), 16777088, -1);
               stackIn_340_0 = this;
               stackIn_340_1 = ProgressDialog.field_T;
@@ -1887,15 +1887,15 @@ public final class Bounce extends GameClient {
               stackIn_341_4 = (qf.field_b == 1);
               discarded$1 = this.drawMenuOption(stackIn_340_1, stackIn_340_2, stackIn_340_3, stackIn_341_4, var8 / 2 + var7Lifetime2 + var8 * 4 + 32, (byte) 93, 13535232);
               stackIn_344_0 = var6;
-              stackIn_345_1 = (fa.field_c != 0);
+              stackIn_345_1 = (ClientClock.field_c != 0);
               stackIn_349_2 = (kb.field_a != 0);
-              ((BinaryBitmapFont) (Object) stackIn_344_0).drawCentred(rk.a(stackIn_345_1, stackIn_349_2, 4, false), 320, 64 + (var8 * 4 + var7Lifetime2), 16777088, -1);
+              ((BinaryBitmapFont) (Object) stackIn_344_0).drawCentred(rk.getDiscardConfirmationText(stackIn_345_1, stackIn_349_2, 4, false), 320, 64 + (var8 * 4 + var7Lifetime2), 16777088, -1);
             }
           }
           boolean decompiledSharedTail0 = !(RichTextWidget.d((byte) 119));
           if (!decompiledSharedTail0) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
-            SoftwareRasterizer.fillRectangle(-7 - hj.a(24777) / 2 + 320, 240 - (NameSuggestionsPanel.getMenuStackHeight(-21065) / 2 + 8), 14 + hj.a(24777), 16 + NameSuggestionsPanel.getMenuStackHeight(-21065), 0);
+            SoftwareRasterizer.fillRectangle(-7 - SoftwareMeshFaceRenderer.getOverlayWidth(24777) / 2 + 320, 240 - (NameSuggestionsPanel.getMenuStackHeight(-21065) / 2 + 8), 14 + SoftwareMeshFaceRenderer.getOverlayWidth(24777), 16 + NameSuggestionsPanel.getMenuStackHeight(-21065), 0);
             PacketBuffer.setMenuOverlayFrame(ig.field_d, 12, 12, (byte) -126);
             decompiledSharedTail0 = (var9 != 0);
           }

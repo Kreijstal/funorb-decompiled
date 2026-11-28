@@ -33,7 +33,7 @@ final class rk {
         }
     }
 
-    final static void a(int param0, String param1, boolean param2, boolean param3) {
+    final static void openLoginDialog(int param0, String param1, boolean param2, boolean param3) {
         try {
           ig.a(-92);
           DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);
@@ -48,7 +48,7 @@ final class rk {
         }
     }
 
-    final static String a(boolean param0, CharSequence[] param1) {
+    final static String concatenateText(boolean param0, CharSequence[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -77,7 +77,7 @@ final class rk {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, ResourceArchive param1, byte param2, int param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFont(ResourceArchive param0, ResourceArchive param1, byte param2, int param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_4_0 = null;
@@ -114,7 +114,7 @@ final class rk {
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getDiscardConfirmationText(boolean param0, boolean param1, int param2, boolean param3) {
         int var4;
         var4 = 0;
         if (param1) {
@@ -132,7 +132,7 @@ final class rk {
         return MarkerSliderRenderer.field_a[var4];
     }
 
-    final static void a(int param0, int param1, String param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {
+    final static void initializeArchiveNetwork(int param0, int param1, String param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {
         MatchingFieldValidator.field_l = param2;
         a.field_a = param4;
         if (param3 != 0) {

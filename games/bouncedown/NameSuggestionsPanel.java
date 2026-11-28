@@ -108,7 +108,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(ag.rewriteAppletNavigationUrl(param0, var2, false), "_top");
+              param0.getAppletContext().showDocument(AppletNavigation.rewriteAppletNavigationUrl(param0, var2, false), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

@@ -112,11 +112,11 @@ final class hf {
               var2.writeInt(Bzip2State.field_s, (byte) 40);
               AccountRequestState.field_a.queueWrite(13, var2.payload, 0, 0);
               ih.field_X = ih.field_X + 1;
-              GameClient.field_B = 30000L + fa.correctedCurrentTimeMillis(76);
+              GameClient.field_B = 30000L + ClientClock.correctedCurrentTimeMillis(76);
             }
             if (ih.field_X == 3) {
               if (AccountRequestState.field_a.availableBytes(0) <= 0) {
-                if (GameClient.field_B < fa.correctedCurrentTimeMillis(125)) {
+                if (GameClient.field_B < ClientClock.correctedCurrentTimeMillis(125)) {
                   stackIn_31_0 = qg.handleArchiveConnectionFailure(-23888, -2);
                   return stackIn_31_0;
                 }
@@ -168,7 +168,7 @@ final class hf {
         var2 = Bounce.field_N;
         try {
           stackIn_3_0 = DisplayNameSelectionPanel.field_N;
-          stackIn_3_1 = dk.field_c;
+          stackIn_3_1 = CredentialPacketEncoder.field_c;
           stackIn_4_2 = !(param0);
           ((ModalDialogHost) (Object) stackIn_3_0).processPointerInput(stackIn_3_1, stackIn_4_2, true, ee.field_b);
           DisplayNameSelectionPanel.field_N.advanceDialogs((byte) 111);

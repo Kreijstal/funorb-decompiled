@@ -11,12 +11,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     static int field_m;
     private boolean field_k;
 
-    final vf getValidationStatus(String param0, byte param1) {
+    final LoginPacketWriter getValidationStatus(String param0, byte param1) {
         NameCheckRequest var3 = null;
         RuntimeException var3_ref = null;
-        vf stackIn_3_0 = null;
-        vf stackIn_7_0 = null;
-        vf stackIn_12_0 = null;
+        LoginPacketWriter stackIn_3_0 = null;
+        LoginPacketWriter stackIn_7_0 = null;
+        LoginPacketWriter stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

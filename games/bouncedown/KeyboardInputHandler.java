@@ -57,7 +57,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (null != GzipDecompressor.field_c) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 && var2_int != 65535 &&
-              vf.isSupportedCp1252KeyCharacter(-13891, (char) var2_int)) {
+              LoginPacketWriter.isSupportedCp1252KeyCharacter(-13891, (char) var2_int)) {
               var3 = Bounce.field_F + 1 & 127;
               if (NineSliceSprite.field_a != var3) {
                 ModalDialogHost.field_A[Bounce.field_F] = -1;

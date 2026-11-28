@@ -42,20 +42,20 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final vf getValidationStatus(String param0, byte param1) {
+    final LoginPacketWriter getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        vf stackIn_2_0 = null;
+        LoginPacketWriter stackIn_2_0 = null;
         int stackIn_6_0 = 0;
-        vf stackIn_8_0 = null;
-        vf stackIn_10_0 = null;
+        LoginPacketWriter stackIn_8_0 = null;
+        LoginPacketWriter stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 54) {
-            stackIn_2_0 = (vf) null;
+            stackIn_2_0 = (LoginPacketWriter) null;
             return stackIn_2_0;
           }
           stackIn_6_0 = (null != DualLinkNodeHashTable.validateEmailAddress(param0, 4011)) ? 0 : 1;
@@ -322,7 +322,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
               stackIn_72_0[stackIn_72_1] = stackIn_75_2;
             }
-            gd.field_a = fa.correctedCurrentTimeMillis(109);
+            gd.field_a = ClientClock.correctedCurrentTimeMillis(109);
           }
           cf.field_f.field_f = CipherPacketBuffer.field_n.length;
           if (param1 != -25698) {
@@ -355,7 +355,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
             }
           }
-          AwtRasterBuffer.field_a = (hj.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * cf.field_f.field_f;
+          AwtRasterBuffer.field_a = (SoftwareMeshFaceRenderer.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * cf.field_f.field_f;
           TextHotspotBounds.field_p = var3_intLifetime1 + bi.field_h - (var3_intLifetime1 >> 1);
           AchievementDescriptions.field_b = bi.field_h - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < DropTargetWidgetContainer.field_E.length; var4Lifetime2++) {
@@ -375,14 +375,14 @@ final class EmailFormatValidator extends TextFieldValidator {
             var6Lifetime1 = IterableNodeHashTable.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = SectorCacheStore.measureMenuTextWidth(true, DropTargetWidgetContainer.field_E[var4Lifetime3], true);
-              var5Lifetime3 = var5Lifetime3 + hj.field_a;
+              var5Lifetime3 = var5Lifetime3 + SoftwareMeshFaceRenderer.field_a;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + bi.field_h;
               NetworkArchiveRequest.field_r[var4Lifetime3] = new int[4];
               NetworkArchiveRequest.field_r[var4Lifetime3][0] = -GameClient.field_z + var8Lifetime1;
               NetworkArchiveRequest.field_r[var4Lifetime3][1] = var5Lifetime3;
               NetworkArchiveRequest.field_r[var4Lifetime3][2] = (GameClient.field_z << 1) + var7Lifetime2;
               NetworkArchiveRequest.field_r[var4Lifetime3][3] = ViewportSizingController.field_j + (ConfirmedEmailAvailabilityValidator.field_m << 1);
-              var5Lifetime3 = var5Lifetime3 + (ViewportSizingController.field_j + (hj.field_a + (ConfirmedEmailAvailabilityValidator.field_m << 1)));
+              var5Lifetime3 = var5Lifetime3 + (ViewportSizingController.field_j + (SoftwareMeshFaceRenderer.field_a + (ConfirmedEmailAvailabilityValidator.field_m << 1)));
             } else {
               var5Lifetime3 = var5Lifetime3 + GuestPlayConfirmationForm.field_D;
             }

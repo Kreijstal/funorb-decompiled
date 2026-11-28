@@ -99,7 +99,7 @@ final class LoginMethodPreference {
 
     final static long getLoginRequestElapsedMillis(byte param0) {
         int var1 = -5 / ((param0 - 10) / 57);
-        return -EmailLoginCredentials.field_k + fa.correctedCurrentTimeMillis(-79);
+        return -EmailLoginCredentials.field_k + ClientClock.correctedCurrentTimeMillis(-79);
     }
 
     static {

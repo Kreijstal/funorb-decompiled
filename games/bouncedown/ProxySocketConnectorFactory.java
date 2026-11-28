@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class je {
+final class ProxySocketConnectorFactory {
     static String field_a;
 
-    final static SocketConnector a(int param0, byte param1, String param2) {
+    final static SocketConnector createProxySocketConnector(int param0, byte param1, String param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -35,11 +35,11 @@ final class je {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRegistrationTextReference(int param0) {
         field_a = null;
         if (param0 != -23556) {
           String var2 = (String) null;
-          je.a(-102, (byte) 6, (String) null);
+          ProxySocketConnectorFactory.createProxySocketConnector(-102, (byte) 6, (String) null);
         }
     }
 

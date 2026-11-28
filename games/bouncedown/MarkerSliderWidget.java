@@ -232,14 +232,14 @@ final class MarkerSliderWidget extends InteractiveWidget {
             if (var3_int != 0) {
               var1.readString(true);
             }
-            var5 = fl.a((byte) -128, var4_ref_String);
+            var5 = fl.findSocialListEntryByDisplayName((byte) -128, var4_ref_String);
             var6 = var1.readString(true);
             var7 = CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_String), 0);
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (var5 == null) {
-              var5 = fl.a((byte) -128, var6);
+              var5 = fl.findSocialListEntryByDisplayName((byte) -128, var6);
               if (var5 != null) {
                 ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -121);
               }

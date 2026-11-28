@@ -52,7 +52,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = fa.correctedCurrentTimeMillis(87);
+          var2_long = ClientClock.correctedCurrentTimeMillis(87);
           var4 = GzipDecompressor.field_a[ProgressMessageDialog.field_hb];
           GzipDecompressor.field_a[ProgressMessageDialog.field_hb] = var2_long;
           if (0L != var4 &&
@@ -188,7 +188,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             !FullscreenFocusCanvas.field_d) {
             HuffmanDecoder.field_b = true;
             if (ReflectionCheck.field_k &&
-              -jc.field_k + fa.correctedCurrentTimeMillis(125) > 1000L) {
+              -jc.field_k + ClientClock.correctedCurrentTimeMillis(125) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (var2.width < ImageProducerRasterBuffer.field_k) {
@@ -301,7 +301,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           GuestPlayConfirmationForm.field_H = true;
           HuffmanDecoder.field_b = true;
           AwtRasterBuffer.field_f = false;
-          jc.field_k = fa.correctedCurrentTimeMillis(-73);
+          jc.field_k = ClientClock.correctedCurrentTimeMillis(-73);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -709,7 +709,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (PlayfieldPlatforms.field_d != 0L) {
-                    stackIn_103_0 = compareLongs(PlayfieldPlatforms.field_d, fa.correctedCurrentTimeMillis(-42));
+                    stackIn_103_0 = compareLongs(PlayfieldPlatforms.field_d, ClientClock.correctedCurrentTimeMillis(-42));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_103_0 <= 0)) {
@@ -724,7 +724,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                   do {
                     if (!(var3 < LoadingTextLabels.field_c)) {
                       this.renderAppletFrame(1);
-                      pg.a((byte) -109, MusicPatchEnvelope.field_h, DebouncedFieldValidator.field_e);
+                      pg.pumpAwtEventQueue((byte) -109, MusicPatchEnvelope.field_h, DebouncedFieldValidator.field_e);
                       break;
                     }
                     this.processClientTick(-111);
@@ -819,7 +819,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           return;
         }
         try {
-          PlayfieldPlatforms.field_d = 4000L + fa.correctedCurrentTimeMillis(-81);
+          PlayfieldPlatforms.field_d = 4000L + ClientClock.correctedCurrentTimeMillis(-81);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "fj.stop()");
         }
@@ -833,7 +833,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         java.awt.Insets var6 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_long = fa.correctedCurrentTimeMillis(param0 + 102);
+          var2_long = ClientClock.correctedCurrentTimeMillis(param0 + 102);
           var4 = l.field_d[ConfirmedEmailAvailabilityValidator.field_q];
           l.field_d[ConfirmedEmailAvailabilityValidator.field_q] = var2_long;
           ConfirmedEmailAvailabilityValidator.field_q = param0 + ConfirmedEmailAvailabilityValidator.field_q & 31;
@@ -941,7 +941,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         try {
           if (this == og.field_c &&
             !FullscreenFocusCanvas.field_d) {
-            PlayfieldPlatforms.field_d = fa.correctedCurrentTimeMillis(112);
+            PlayfieldPlatforms.field_d = ClientClock.correctedCurrentTimeMillis(112);
             SecondaryNodeDeque.sleepMillis(5000L, 19406);
             ByteArrayPoolSupport.field_a = null;
             this.shutdownApplet(false, (byte) -57);

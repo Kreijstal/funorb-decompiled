@@ -91,7 +91,7 @@ final class BouncedownMenu {
             return stackIn_12_0;
           }
           if (!WhirlpoolHasher.field_i.ensureIndexLoaded(83)) {
-            stackIn_15_0 = dk.field_b;
+            stackIn_15_0 = CredentialPacketEncoder.field_b;
             return stackIn_15_0;
           }
           if (param0 != -26) {
@@ -213,14 +213,14 @@ final class BouncedownMenu {
             this.field_o = true;
           }
           if (0 != SectorCacheStore.field_e &&
-            -1 != fa.field_b) {
-            if (PlayfieldPlatforms.field_a == fa.field_b) {
+            -1 != ClientClock.field_b) {
+            if (PlayfieldPlatforms.field_a == ClientClock.field_b) {
               PlayfieldPlatforms.field_a = -1;
               if (var4 != 0) {
-                PlayfieldPlatforms.field_a = fa.field_b;
+                PlayfieldPlatforms.field_a = ClientClock.field_b;
               }
             } else {
-              PlayfieldPlatforms.field_a = fa.field_b;
+              PlayfieldPlatforms.field_a = ClientClock.field_b;
             }
           }
           stackIn_27_0 = (this.field_b) ? 0 : 1;

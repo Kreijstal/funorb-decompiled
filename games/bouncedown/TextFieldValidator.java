@@ -68,7 +68,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(String param0, byte param1);
 
-    final vf evaluateValidationStatus(int param0) {
+    final LoginPacketWriter evaluateValidationStatus(int param0) {
         if (param0 == -1) {
           return this.getValidationStatus(this.field_i.field_h, (byte) 54);
         }
@@ -76,7 +76,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_i.field_h, (byte) 54);
     }
 
-    abstract vf getValidationStatus(String param0, byte param1);
+    abstract LoginPacketWriter getValidationStatus(String param0, byte param1);
 
     TextFieldValidator(EditableTextField param0) {
         try {

@@ -121,7 +121,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             SecondaryNodeDeque.field_d = 0;
             LabeledWidgetContainer.field_B = param0.getX();
             SpriteArchiveLoader.field_b = param0.getY();
-            fa.correctedCurrentTimeMillis(-49);
+            ClientClock.correctedCurrentTimeMillis(-49);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ta.field_a = 1;
               c.field_c = 1;

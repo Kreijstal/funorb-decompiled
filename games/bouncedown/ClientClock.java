@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa {
+final class ClientClock {
     static int field_b;
     static int field_c;
     static boolean field_a;
@@ -25,7 +25,7 @@ final class fa {
         Boolean var1 = null;
         Boolean var1Lifetime1;
         if (param0 != 1) {
-          fa.correctedCurrentTimeMillis(-89);
+          ClientClock.correctedCurrentTimeMillis(-89);
           var1 = UiWidget.field_p;
           UiWidget.field_p = null;
           return var1;
