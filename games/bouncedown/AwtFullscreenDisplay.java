@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk {
+final class AwtFullscreenDisplay {
     private java.awt.DisplayMode field_a;
     private java.awt.GraphicsDevice field_b;
 
@@ -19,7 +19,7 @@ final class hk {
         return var2;
     }
 
-    public hk() throws Exception {
+    public AwtFullscreenDisplay() throws Exception {
         int var4 = 0;
         java.awt.GraphicsEnvironment var1;
         java.awt.GraphicsDevice[] var2;
@@ -40,7 +40,7 @@ final class hk {
             return;
           }
         }
-        throw hk.<RuntimeException>throwUnchecked(new Exception());
+        throw AwtFullscreenDisplay.<RuntimeException>throwUnchecked(new Exception());
     }
 
     public final void enter(java.awt.Frame param0, int param1, int param2, int param3, int param4) {
@@ -55,7 +55,7 @@ final class hk {
         }
         param0.setUndecorated(true);
         param0.enableInputMethods(false);
-        this.a(param0, -100);
+        this.setFullscreenWindow(param0, -100);
         if (0 == param4) {
           var6 = this.field_a.getRefreshRate();
           var7 = this.field_b.getDisplayModes();
@@ -79,7 +79,7 @@ final class hk {
         this.field_b.setDisplayMode(new java.awt.DisplayMode(param1, param2, param3, param4));
     }
 
-    private final void a(java.awt.Frame param0, int param1) {
+    private final void setFullscreenWindow(java.awt.Frame param0, int param1) {
         this.field_b.setFullScreenWindow((java.awt.Window) ((Object) param0));
         if (param1 >= -89) {
           this.field_b = (java.awt.GraphicsDevice) null;
@@ -94,7 +94,7 @@ final class hk {
           }
           this.field_a = null;
         }
-        this.a((java.awt.Frame) null, -125);
+        this.setFullscreenWindow((java.awt.Frame) null, -125);
     }
 
     @SuppressWarnings("unchecked")

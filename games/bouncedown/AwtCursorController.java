@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc {
+final class AwtCursorController {
     private java.awt.Robot field_a;
     private java.awt.Component field_b;
 
@@ -47,7 +47,7 @@ final class sc {
         }
     }
 
-    public sc() throws Exception {
+    public AwtCursorController() throws Exception {
         java.awt.Robot var2 = new java.awt.Robot();
         this.field_a = var2;
     }

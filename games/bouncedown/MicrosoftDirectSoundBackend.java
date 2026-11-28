@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh implements DirectSoundBackend {
+final class MicrosoftDirectSoundBackend implements DirectSoundBackend {
     private com.ms.directX.DSBufferDesc[] field_a;
     private com.ms.directX.DSCursors[] field_b;
 
-    public rh() throws Exception {
+    public MicrosoftDirectSoundBackend() throws Exception {
         int var1 = 0;
         int var1Lifetime1;
         this.field_a = new com.ms.directX.DSBufferDesc[2];
