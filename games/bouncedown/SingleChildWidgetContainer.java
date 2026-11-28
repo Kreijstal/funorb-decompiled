@@ -338,7 +338,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var5_int != 80) {
             return false;
           }
-          if (!ng.field_a[81]) {
+          if (!LoginCredentials.field_a[81]) {
             stackIn_13_0 = this.focusNextChild(true, param0);
           } else {
             stackIn_13_0 = this.focusPreviousChild(param0, param3 + 14675);

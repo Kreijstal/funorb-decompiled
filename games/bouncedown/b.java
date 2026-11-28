@@ -47,11 +47,11 @@ final class b {
                 var10 = (String) null;
                 DraggableWidgetContainer.field_E = DebouncedFieldValidator.a(param3, (String) null, l.field_b, 107, false);
               } else {
-                DraggableWidgetContainer.field_E = jl.a(param3, false, param0 + 7154, param2);
+                DraggableWidgetContainer.field_E = LoginCredentialsFactory.createCredentials(param3, false, param0 + 7154, param2);
               }
               hh.field_p.position = 0;
               hh.field_p.writeByte(14, (byte) 121);
-              hh.field_p.writeByte(DraggableWidgetContainer.field_E.b((byte) -101).field_a, (byte) 64);
+              hh.field_p.writeByte(DraggableWidgetContainer.field_E.getType((byte) -101).field_a, (byte) 64);
               ByteArrayPoolSupport.a(-1, true);
               pj.field_a = IsaacRandom.field_h;
             }
@@ -131,11 +131,11 @@ final class b {
               }
               ja.field_b = jc.field_g.readString(true);
               var12 = (CharSequence) ((Object) ja.field_b);
-              qe.field_e = CachedArchiveSource.a(var12, 0);
+              EmailLoginCredentials.field_e = CachedArchiveSource.a(var12, 0);
               nb.field_d = jc.field_g.readUnsignedByte((byte) -94);
               pj.field_a = field_b;
-              if (DraggableWidgetContainer.field_E.b((byte) -124) != BufferedRandomAccessFile.field_h) {
-                if (DraggableWidgetContainer.field_E.b((byte) -113) == pg.field_b) {
+              if (DraggableWidgetContainer.field_E.getType((byte) -124) != BufferedRandomAccessFile.field_h) {
+                if (DraggableWidgetContainer.field_E.getType((byte) -113) == pg.field_b) {
                   w.field_g.a(1, DiskCacheWorker.b(0));
                 }
               } else {

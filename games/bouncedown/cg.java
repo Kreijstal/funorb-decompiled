@@ -72,7 +72,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 127, "error_js5connect_full");
                 if (var2 != null) {
-                  jl.field_e = c.a(0, var2);
+                  LoginCredentialsFactory.field_e = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 86, "error_js5connect");
                 if (var2 != null) {
@@ -1886,7 +1886,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 113, "instructions");
                 if (var2 != null) {
-                  qe.field_j = c.a(0, var2);
+                  EmailLoginCredentials.field_j = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 89, "tutorial");
                 if (var2 != null) {
@@ -1942,7 +1942,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 85, "login_createaccount");
                 if (null != var2) {
-                  qe.field_c = c.a(param0 ^ -99, var2);
+                  EmailLoginCredentials.field_c = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.a((byte) 93, "tohighscores");
                 if (null != var2) {

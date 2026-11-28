@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ek extends ji {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static long field_f;
 
-    ek(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, boolean param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeBlendedRgbTriangle(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, boolean param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -342,9 +342,9 @@ final class ek extends ji {
         }
     }
 
-    final sb b(byte param0) {
+    final LoginCredentialType getType(byte param0) {
         if (param0 > -57) {
-          this.b((byte) 46);
+          this.getType((byte) 46);
         }
         return og.field_b;
     }
@@ -356,7 +356,7 @@ final class ek extends ji {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 0) {
-              ek.createMouseWheelInput(25);
+              AlternateUsernameLoginCredentials.createMouseWheelInput(25);
             }
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
             return stackIn_3_0;

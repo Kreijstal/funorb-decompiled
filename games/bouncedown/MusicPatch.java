@@ -30,15 +30,15 @@ final class MusicPatch extends IntrusiveNode {
           if (param0 != 255) {
             field_g = 35;
           }
-          jl.field_b = new int[260];
+          LoginCredentialsFactory.field_b = new int[260];
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
-            jl.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
+            LoginCredentialsFactory.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (jl.field_b.length > var5) {
-            jl.field_b[var5] = 255;
+          while (LoginCredentialsFactory.field_b.length > var5) {
+            LoginCredentialsFactory.field_b[var5] = 255;
             var5++;
           }
           return;

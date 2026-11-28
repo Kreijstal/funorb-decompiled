@@ -361,7 +361,7 @@ final class BufferedSocket implements Runnable {
         if (SocketConnector.field_a < 150) {
           bi.field_j.drawHalfSize(var3, var4);
         } else {
-          jl.field_c.drawWithOpacity(15 + var3, 10 + var4, var5);
+          LoginCredentialsFactory.field_c.drawWithOpacity(15 + var3, 10 + var4, var5);
         }
         var6 = -125 + SocketConnector.field_a;
         if (var6 > 0 &&

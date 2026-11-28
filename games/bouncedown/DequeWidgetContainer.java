@@ -357,7 +357,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var6 != 80) {
             return false;
           }
-          if (!ng.field_a[81]) {
+          if (!LoginCredentials.field_a[81]) {
             stackIn_15_0 = this.focusNextChild(param0, 19755);
           } else {
             stackIn_15_0 = this.focusPreviousChild((byte) -45, param0);

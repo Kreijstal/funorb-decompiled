@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qe extends ng {
+final class EmailLoginCredentials extends LoginCredentials {
     static String field_c;
     static String field_j;
     static int[] field_g;
@@ -12,14 +12,14 @@ final class qe extends ng {
     static String field_e;
     static int field_i;
 
-    final sb b(byte param0) {
+    final LoginCredentialType getType(byte param0) {
         if (param0 > -57) {
           field_c = (String) null;
         }
         return BufferedRandomAccessFile.field_h;
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findMenuActionAt(int param0, byte param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -36,7 +36,7 @@ final class qe extends ng {
           if (param1 >= -91) {
             field_j = (String) null;
           }
-          var4 = jl.field_a;
+          var4 = LoginCredentialsFactory.field_a;
           while (var3_int < DropTargetWidgetContainer.field_E.length) {
             var5 = IterableNodeHashTable.field_a[var3_int];
             if (var5 < 0) {
@@ -62,12 +62,12 @@ final class qe extends ng {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void updateDialogInput(byte param0, int param1) {
         hf.a(false);
         int var2 = 66 / ((13 - param0) / 36);
     }
 
-    final void a(boolean param0, PacketBuffer param1) {
+    final void writeToPacket(boolean param0, PacketBuffer param1) {
         try {
           param1.writePrefixedString(this.field_h, (byte) -67);
           if (param0) {
@@ -79,7 +79,7 @@ final class qe extends ng {
         }
     }
 
-    final static lj a(int param0, String param1) {
+    final static lj validateEmailDomain(int param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -138,7 +138,7 @@ final class qe extends ng {
         }
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, int param2, int param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFont(int param0, ResourceArchive param1, int param2, int param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
@@ -187,7 +187,7 @@ final class qe extends ng {
         }
     }
 
-    qe(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_h = param0;
           this.field_d = param1;
@@ -196,9 +196,9 @@ final class qe extends ng {
         }
     }
 
-    final static void c(int param0) {
+    final static void clearAwtFontAndImage(int param0) {
         if (param0 != 443111233) {
-          qe.a((byte) -62, -23);
+          EmailLoginCredentials.updateDialogInput((byte) -62, -23);
         }
         WhirlpoolHasher.field_a = null;
         nb.field_b = null;

@@ -36,13 +36,13 @@ final class ub {
           var3 = var2.field_s;
           var4 = var2.field_q;
           wa.a(true);
-          jl.field_c = new RgbSprite(var3, 3 * var4 / 4);
-          jl.field_c.bindAsRenderTarget();
+          LoginCredentialsFactory.field_c = new RgbSprite(var3, 3 * var4 / 4);
+          LoginCredentialsFactory.field_c.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          PasswordValidator.field_o = new RgbSprite(var3, var4 - jl.field_c.field_q);
+          PasswordValidator.field_o = new RgbSprite(var3, var4 - LoginCredentialsFactory.field_c.field_q);
           PasswordValidator.field_o.bindAsRenderTarget();
-          var2.drawOpaque(0, -jl.field_c.field_q);
-          PasswordValidator.field_o.field_p = jl.field_c.field_q;
+          var2.drawOpaque(0, -LoginCredentialsFactory.field_c.field_q);
+          PasswordValidator.field_o.field_p = LoginCredentialsFactory.field_c.field_q;
           ve.a(param0 ^ 100);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ub.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

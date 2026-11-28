@@ -168,7 +168,7 @@ final class BouncedownMenuEntry {
                     }
                     stackIn_99_0 = !(MouseInputHandler.field_a);
                     MouseInputHandler.field_a = stackIn_99_0;
-                    var5 = jl.field_d;
+                    var5 = LoginCredentialsFactory.field_d;
                     synchronized (var5) {
                       if (!MouseInputHandler.field_a) {
                         ld.field_l.stop(-22719);
@@ -181,7 +181,7 @@ final class BouncedownMenuEntry {
                         }
                         ((MidiPcmStream) (Object) stackIn_103_0).playTrack(stackIn_104_1, true, 123);
                       }
-                      jl.field_d.flushAndMarkDrainCheck();
+                      LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
                     }
                     break regionExit2;
                   case 7:
@@ -308,7 +308,7 @@ final class BouncedownMenuEntry {
               MarkerSliderRenderer.field_j = 0;
               GuestPlayConfirmationForm.field_C = 0;
               PasswordValidator.field_k = false;
-              qe.field_f = 0;
+              EmailLoginCredentials.field_f = 0;
               qf.field_c = 0;
               ve.field_a = 0;
             }
@@ -325,10 +325,10 @@ final class BouncedownMenuEntry {
             vk.field_b = 1;
             fa.field_c = 0;
             if (MouseInputHandler.field_a) {
-              var5 = jl.field_d;
+              var5 = LoginCredentialsFactory.field_d;
               synchronized (var5) {
                 ld.field_l.playTrack(wj.field_c, true, 89);
-                jl.field_d.flushAndMarkDrainCheck();
+                LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
               }
             }
             LogoMesh.field_q = -1;

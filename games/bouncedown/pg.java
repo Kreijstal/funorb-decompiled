@@ -4,7 +4,7 @@
 final class pg {
     static boolean field_c;
     static String field_d;
-    static sb field_b;
+    static LoginCredentialType field_b;
     static boolean[] field_a;
 
     public static void clearStaticReferences(boolean param0) {
@@ -25,7 +25,7 @@ final class pg {
         int var1 = hj.a(24777);
         if (param0 == 0) {
           var2 = NameSuggestionsPanel.a(-21065);
-          cf.field_g.drawNineSlice(jl.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + bb.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
+          cf.field_g.drawNineSlice(LoginCredentialsFactory.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + bb.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
           ValidatedTextField.l(6);
           return;
         }
@@ -121,7 +121,7 @@ final class pg {
             break;
           }
           if (param0 >= -85) {
-            field_b = (sb) null;
+            field_b = (LoginCredentialType) null;
           }
           try {
             if (param1 == null) {
@@ -157,6 +157,6 @@ final class pg {
     static {
         field_c = true;
         field_d = "You have 1 unread message!";
-        field_b = new sb(2);
+        field_b = new LoginCredentialType(2);
     }
 }

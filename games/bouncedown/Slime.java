@@ -651,22 +651,22 @@ final class Slime {
         var17 = Bounce.field_N;
         if (param13 < param9) {
           if (param9 < param10) {
-            ek.a(param4, SoftwareRasterizer.field_d, param11, param15, param6, param12, param1, param9, param5, false, param14, param0, param10, param13, param2, param8, param3);
+            AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param4, SoftwareRasterizer.field_d, param11, param15, param6, param12, param1, param9, param5, false, param14, param0, param10, param13, param2, param8, param3);
           } else {
             if (param13 >= param10) {
-              ek.a(param6, SoftwareRasterizer.field_d, param1, param14, param8, param3, param2, param13, param12, false, param0, param15, param9, param10, param11, param4, param5);
+              AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param6, SoftwareRasterizer.field_d, param1, param14, param8, param3, param2, param13, param12, false, param0, param15, param9, param10, param11, param4, param5);
             } else {
-              ek.a(param8, SoftwareRasterizer.field_d, param2, param14, param6, param3, param1, param10, param5, false, param15, param0, param9, param13, param11, param4, param12);
+              AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param8, SoftwareRasterizer.field_d, param2, param14, param6, param3, param1, param10, param5, false, param15, param0, param9, param13, param11, param4, param12);
             }
           }
         } else {
           if (param13 < param10) {
-            ek.a(param6, SoftwareRasterizer.field_d, param1, param15, param4, param12, param11, param13, param3, false, param0, param14, param10, param9, param2, param8, param5);
+            AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param6, SoftwareRasterizer.field_d, param1, param15, param4, param12, param11, param13, param3, false, param0, param14, param10, param9, param2, param8, param5);
           } else {
             if (param10 > param9) {
-              ek.a(param8, SoftwareRasterizer.field_d, param2, param0, param4, param5, param11, param10, param3, false, param15, param14, param13, param9, param1, param6, param12);
+              AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param8, SoftwareRasterizer.field_d, param2, param0, param4, param5, param11, param10, param3, false, param15, param14, param13, param9, param1, param6, param12);
             } else {
-              ek.a(param4, SoftwareRasterizer.field_d, param11, param0, param8, param5, param2, param9, param12, false, param14, param15, param13, param10, param1, param6, param3);
+              AlternateUsernameLoginCredentials.rasterizeBlendedRgbTriangle(param4, SoftwareRasterizer.field_d, param11, param0, param8, param5, param2, param9, param12, false, param14, param15, param13, param10, param1, param6, param3);
             }
           }
         }

@@ -16,7 +16,7 @@ class EditableTextField extends InteractiveWidget {
 
     private final void moveCaret(int param0, int param1) {
         this.field_G = param0;
-        if (!ng.field_a[81]) {
+        if (!LoginCredentials.field_a[81]) {
           this.field_K = this.field_G;
         }
         if (param1 != 102) {
@@ -309,24 +309,24 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(30483);
                     return true;
                   }
-                  if (ng.field_a[82] &&
+                  if (LoginCredentials.field_a[82] &&
                     param2 == 65) {
                     this.cutSelection((byte) 107);
                     return true;
                   }
-                  if (ng.field_a[82] &&
+                  if (LoginCredentials.field_a[82] &&
                     param2 == 66) {
                     this.copySelection((byte) 103);
                     return true;
                   }
-                  if (ng.field_a[82] &&
+                  if (LoginCredentials.field_a[82] &&
                     param2 == 67) {
                     this.pasteClipboardText((byte) -11);
                     return true;
                   }
                 } else {
                   if (this.field_G < this.field_h.length()) {
-                    if (ng.field_a[82]) {
+                    if (LoginCredentials.field_a[82]) {
                       stackIn_51_1 = this.findNextWordBoundary(param3 + 14657);
                     } else {
                       stackIn_51_1 = this.field_G + 1;
@@ -337,7 +337,7 @@ class EditableTextField extends InteractiveWidget {
                 }
               } else {
                 if (this.field_G > 0) {
-                  if (!ng.field_a[82]) {
+                  if (!LoginCredentials.field_a[82]) {
                     stackIn_44_1 = -1 + this.field_G;
                   } else {
                     stackIn_44_1 = this.findPreviousWordBoundary(param3 ^ -14565);

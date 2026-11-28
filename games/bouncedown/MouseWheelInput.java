@@ -30,7 +30,7 @@ abstract class MouseWheelInput {
           if (param3) {
             field_a = 78;
           }
-          stackIn_6_0 = ng.a((byte) -107);
+          stackIn_6_0 = LoginCredentials.createDecodedSpriteFrames((byte) -107);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

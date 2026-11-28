@@ -54,11 +54,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_d = fa.correctedCurrentTimeMillis(-85);
     }
 
-    final static ng a(String param0, String param1, long param2, int param3, boolean param4) {
+    final static LoginCredentials a(String param0, String param1, long param2, int param3, boolean param4) {
         RuntimeException var6 = null;
-        qe stackIn_5_0 = null;
-        ek stackIn_8_0 = null;
-        ji stackIn_10_0 = null;
+        EmailLoginCredentials stackIn_5_0 = null;
+        AlternateUsernameLoginCredentials stackIn_8_0 = null;
+        UsernameLoginCredentials stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -71,15 +71,15 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           }
           if (0L == param2 &&
             param1 != null) {
-            stackIn_5_0 = new qe(param1, param0);
-            return (ng) ((Object) stackIn_5_0);
+            stackIn_5_0 = new EmailLoginCredentials(param1, param0);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (!param4) {
-            stackIn_10_0 = new ji(param2, param0);
-            return (ng) ((Object) stackIn_10_0);
+            stackIn_10_0 = new UsernameLoginCredentials(param2, param0);
+            return (LoginCredentials) ((Object) stackIn_10_0);
           }
-          stackIn_8_0 = new ek(param2, param0);
-          return (ng) ((Object) stackIn_8_0);
+          stackIn_8_0 = new AlternateUsernameLoginCredentials(param2, param0);
+          return (LoginCredentials) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

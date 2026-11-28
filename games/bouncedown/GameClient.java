@@ -233,7 +233,7 @@ abstract class GameClient extends AppletShell {
                       ConfirmedEmailAvailabilityValidator.a(TextHotspotBounds.field_k, true, 5);
                     }
                   } else {
-                    ConfirmedEmailAvailabilityValidator.a(jl.field_e, true, 256);
+                    ConfirmedEmailAvailabilityValidator.a(LoginCredentialsFactory.field_e, true, 256);
                   }
                 } else {
                   ConfirmedEmailAvailabilityValidator.a(ub.field_d, true, 256);
@@ -292,7 +292,7 @@ abstract class GameClient extends AppletShell {
         if (sa.field_k == 3 &&
           LayeredButtonRenderer.areButtonAssetsReady(IntrusiveDequeCursor.field_e, LayeredWidgetStyle.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
           ee.a(IntrusiveDequeCursor.field_e, (byte) 106)) {
-          qe.c(443111233);
+          EmailLoginCredentials.clearAwtFontAndImage(443111233);
           pb.clearStaticReferences(16);
           WhirlpoolHasher.field_e = false;
           IntrusiveDequeCursor.field_c = NodeHashTableIterator.field_d;
@@ -439,7 +439,7 @@ abstract class GameClient extends AppletShell {
         WhirlpoolHasher.a(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
         rk.a(param3, this.field_q, this.field_r, 0, this.field_v, Slime.field_a, DebouncedFieldValidator.field_e, this.field_u, this.field_x);
         PacketBuffer.g(param5 - 8717);
-        AgeValidator.field_k = ek.createMouseWheelInput(0);
+        AgeValidator.field_k = AlternateUsernameLoginCredentials.createMouseWheelInput(0);
         l.a(0, MusicPatchEnvelope.field_h);
         FullscreenNoticeType.field_a = param0;
         QuickChatPhraseDefinition.field_n = param1;
@@ -735,7 +735,7 @@ abstract class GameClient extends AppletShell {
               BouncedownClientSupport.advanceLoginLogoAnimation((byte) -105);
             } else {
               if (0 != ContentTransitionDialog.field_U) {
-                qe.a((byte) -76, va.field_a);
+                EmailLoginCredentials.updateDialogInput((byte) -76, va.field_a);
               } else {
                 discarded$2 = this.processAccountUiActions(false, false, false);
               }

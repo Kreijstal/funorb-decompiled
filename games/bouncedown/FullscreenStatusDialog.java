@@ -30,7 +30,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             } else {
               var3 = of.field_a;
               this.field_m = this.field_m + 10;
-              if (ng.a(113)) {
+              if (LoginCredentials.shouldShowFullscreenFocusAdvice(113)) {
                 var3 = GuestPlayConfirmationForm.field_E;
                 this.field_m = this.field_m + 20;
               }

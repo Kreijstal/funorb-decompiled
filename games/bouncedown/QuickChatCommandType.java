@@ -106,7 +106,7 @@ final class QuickChatCommandType {
             }
             var14Lifetime2 = stackIn_15_0;
             var15 = param2 * var64[var13] + (param1 * var63[var13] + param5 * var65[var13]) >> 8;
-            stackIn_17_0 = jl.field_b;
+            stackIn_17_0 = LoginCredentialsFactory.field_b;
             if (var15 < 0) {
               stackIn_18_1 = -var15;
             } else {

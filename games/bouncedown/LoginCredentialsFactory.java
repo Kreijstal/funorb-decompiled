@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl {
+final class LoginCredentialsFactory {
     static IntrusiveDeque field_f;
     static Bounce field_h;
     static String field_e;
@@ -30,13 +30,13 @@ final class jl {
         field_b = null;
     }
 
-    final static ng a(String param0, boolean param1, int param2, String param3) {
+    final static LoginCredentials createCredentials(String param0, boolean param1, int param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        ng stackIn_2_0 = null;
-        ng stackIn_7_0 = null;
+        LoginCredentials stackIn_2_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -47,7 +47,7 @@ final class jl {
           var4_long = 0L;
           var6 = null;
           if (param2 != 7117) {
-            stackIn_2_0 = (ng) null;
+            stackIn_2_0 = (LoginCredentials) null;
             return stackIn_2_0;
           }
           if (param3.indexOf('@') != -1) {

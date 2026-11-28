@@ -18,7 +18,7 @@ final class ig {
 
     final static void a(int param0) {
         WidgetTheme.field_g = false;
-        ng.field_b = false;
+        LoginCredentials.field_b = false;
         NineSliceSprite.setPendingClientAction(115, -1);
         int var1 = -119 % ((-17 - param0) / 32);
         RichTextWidget.field_F = wj.field_a;

@@ -487,7 +487,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         RuntimeException decompiledCaughtException = null;
         try {
           va.field_f = param0;
-          ng.field_b = true;
+          LoginCredentials.field_b = true;
           BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, QuickChatPhraseDefinition.field_v, param1, WidgetTheme.field_g, va.field_f);
           if (param2 != -1) {
             return;

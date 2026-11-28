@@ -165,7 +165,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   var25Lifetime1 = param6.field_h[var23Lifetime2];
                   var26Lifetime1 = param6.field_E[var23Lifetime2];
                   QuickChatPhraseDefinition.field_m[var23Lifetime2] = var9 + (var18 * var26Lifetime1 + var12 * var24Lifetime1 + var25Lifetime1 * var15 >> 16);
-                  qe.field_g[var23Lifetime2] = (var25Lifetime1 * var16 + var13 * var24Lifetime1 + var19 * var26Lifetime1 >> 16) + var10;
+                  EmailLoginCredentials.field_g[var23Lifetime2] = (var25Lifetime1 * var16 + var13 * var24Lifetime1 + var19 * var26Lifetime1 >> 16) + var10;
                   nc.field_a[var23Lifetime2] = (var26Lifetime1 * var20 + (var17 * var25Lifetime1 + var24Lifetime1 * var14) >> 16) + var11;
                   var23Lifetime2++;
                   if (var31 != 0) {

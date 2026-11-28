@@ -228,7 +228,7 @@ final class ProxySocketConnector extends SocketConnector {
               var5 = 0;
               var2 = var5;
               while (var5 < 112) {
-                ng.field_a[var5] = false;
+                LoginCredentials.field_a[var5] = false;
                 var5++;
               }
               ProgressDialog.field_R = MusicPatch.field_g;
@@ -237,10 +237,10 @@ final class ProxySocketConnector extends SocketConnector {
                 var2 = SecondaryNodeDequeIterator.field_b[MusicPatch.field_g];
                 MusicPatch.field_g = 127 & 1 + MusicPatch.field_g;
                 if (var2 >= 0) {
-                  ng.field_a[var2] = true;
+                  LoginCredentials.field_a[var2] = true;
                   continue;
                 }
-                ng.field_a[~var2] = false;
+                LoginCredentials.field_a[~var2] = false;
               }
             }
             StandardContentDialog.field_bb = Bounce.field_F;

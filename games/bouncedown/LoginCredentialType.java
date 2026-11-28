@@ -3,14 +3,14 @@
  */
 import java.io.*;
 
-final class sb {
+final class LoginCredentialType {
     int field_a;
 
     public final String toString() {
         throw new IllegalStateException();
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, byte param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -60,7 +60,7 @@ final class sb {
             param0.writeBytes(0, true, 24, var11);
             if (param1 != 25) {
               var6 = (PacketBuffer) null;
-              sb.a((PacketBuffer) null, (byte) -47);
+              LoginCredentialType.writeClientRandomSeed((PacketBuffer) null, (byte) -47);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -82,7 +82,7 @@ final class sb {
         }
     }
 
-    sb(int param0) {
+    LoginCredentialType(int param0) {
         this.field_a = param0;
     }
 

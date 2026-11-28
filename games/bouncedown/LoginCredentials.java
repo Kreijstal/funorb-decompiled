@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ng {
+abstract class LoginCredentials {
     static boolean field_b;
     static boolean[] field_a;
 
-    final static RgbSprite[] a(byte param0) {
+    final static RgbSprite[] createDecodedSpriteFrames(byte param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;
@@ -29,18 +29,18 @@ abstract class ng {
         return var1;
     }
 
-    final static boolean a(int param0) {
+    final static boolean shouldShowFullscreenFocusAdvice(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 108) {
-          ng.clearStaticReferences(51);
+          LoginCredentials.clearStaticReferences(51);
         }
         stackIn_6_0 = (vd.field_b != null) && (vd.field_b.b((byte) 121));
         return stackIn_6_0;
     }
 
-    abstract sb b(byte param0);
+    abstract LoginCredentialType getType(byte param0);
 
-    final static void a(int param0, int param1, int param2) {
+    final static void preparePlayerResultsBuffers(int param0, int param1, int param2) {
         if (null == ChatMessage.field_e ||
           !(ChatMessage.field_e.length >= param2)) {
           ChatMessage.field_e = new int[param2 * 2];
@@ -54,7 +54,7 @@ abstract class ng {
           FullscreenStatusDialog.field_S = new int[param2 * 2];
         }
         if (param0 != -15936) {
-          ng.a((byte) -73);
+          LoginCredentials.createDecodedSpriteFrames((byte) -73);
         }
         if (ResourceArchive.field_i == null ||
           !(ResourceArchive.field_i.length >= param2)) {
@@ -83,7 +83,7 @@ abstract class ng {
         DialogMessagePane.field_A = -2147483648;
     }
 
-    abstract void a(boolean param0, PacketBuffer param1);
+    abstract void writeToPacket(boolean param0, PacketBuffer param1);
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 2) {
@@ -92,7 +92,7 @@ abstract class ng {
         field_a = null;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedDisplayNameCharacter(byte param0, char param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;

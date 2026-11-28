@@ -86,9 +86,9 @@ final class vd {
           MouseWheelInput.field_a = MouseWheelInput.field_a + (var2_intLifetime1 >> 6);
           TextLayout.field_b = TextLayout.field_b + (param1.readUnsignedByte((byte) -119) << 7);
           var2_intLifetime2 = param1.readUnsignedByte((byte) -119);
-          qe.field_i = (1 & var2_intLifetime2) << 16;
+          EmailLoginCredentials.field_i = (1 & var2_intLifetime2) << 16;
           TextLayout.field_b = TextLayout.field_b + (var2_intLifetime2 >> 1);
-          qe.field_i = qe.field_i + param1.readUnsignedShort(-1640531527);
+          EmailLoginCredentials.field_i = EmailLoginCredentials.field_i + param1.readUnsignedShort(-1640531527);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "vd.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

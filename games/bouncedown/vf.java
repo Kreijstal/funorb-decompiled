@@ -7,8 +7,8 @@ final class vf {
     public static void a(int param0) {
         field_a = null;
         if (param0 != 0) {
-          ng var2 = (ng) null;
-          vf.a(1, (ng) null, false, true, -94);
+          LoginCredentials var2 = (LoginCredentials) null;
+          vf.a(1, (LoginCredentials) null, false, true, -94);
         }
     }
 
@@ -54,7 +54,7 @@ final class vf {
         }
     }
 
-    final static void a(int param0, ng param1, boolean param2, boolean param3, int param4) {
+    final static void a(int param0, LoginCredentials param1, boolean param2, boolean param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -73,9 +73,9 @@ final class vf {
           lb.field_g.writeInt(tc.field_r[1], (byte) -105);
           lb.field_g.writeInt(tc.field_r[2], (byte) 74);
           lb.field_g.writeInt(tc.field_r[3], (byte) 87);
-          sb.a(lb.field_g, (byte) 25);
+          LoginCredentialType.writeClientRandomSeed(lb.field_g, (byte) 25);
           lb.field_g.writeShort(-750655096, param0);
-          param1.a(false, lb.field_g);
+          param1.writeToPacket(false, lb.field_g);
           hh.field_p.position = 0;
           if (!param2) {
             hh.field_p.writeByte(16, (byte) 105);

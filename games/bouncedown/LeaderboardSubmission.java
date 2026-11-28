@@ -83,13 +83,13 @@ final class LeaderboardSubmission extends IntrusiveNode {
             for (var6_int = 1; var6_int < var4; var6_int++) {
               SecondaryNodeDeque.field_c[var6_int] = var14.readString(true);
             }
-            ng.a(-15936, var5, var4);
+            LoginCredentials.preparePlayerResultsBuffers(-15936, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               vd.a((byte) 72, var14);
               if (var6_intLifetime1 != 0) {
-                BouncedownClientSupport.appendLeaderboardResult(DirectByteStorage.field_b, var6_intLifetime1, qe.field_i, 0, TextLayout.field_b, MouseWheelInput.field_a);
+                BouncedownClientSupport.appendLeaderboardResult(DirectByteStorage.field_b, var6_intLifetime1, EmailLoginCredentials.field_i, 0, TextLayout.field_b, MouseWheelInput.field_a);
               } else {
-                BouncedownClientSupport.appendLeaderboardResult(DirectByteStorage.field_b, var6_intLifetime1, qe.field_i, param0 ^ 1, TextLayout.field_b, MouseWheelInput.field_a);
+                BouncedownClientSupport.appendLeaderboardResult(DirectByteStorage.field_b, var6_intLifetime1, EmailLoginCredentials.field_i, param0 ^ 1, TextLayout.field_b, MouseWheelInput.field_a);
               }
             }
             DraggableWidgetContainer.a((byte) -125, var5);

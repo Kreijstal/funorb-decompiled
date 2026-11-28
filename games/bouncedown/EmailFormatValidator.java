@@ -367,10 +367,10 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             AwtRasterBuffer.field_a = stackIn_115_0 + stackIn_116_1;
           }
-          jl.field_a = uf.field_a - (AwtRasterBuffer.field_a >> 1);
+          LoginCredentialsFactory.field_a = uf.field_a - (AwtRasterBuffer.field_a >> 1);
           NetworkArchiveRequest.field_r = new int[DropTargetWidgetContainer.field_E.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = jl.field_a;
+          var5Lifetime3 = LoginCredentialsFactory.field_a;
           while (DropTargetWidgetContainer.field_E.length > var4Lifetime3) {
             var6Lifetime1 = IterableNodeHashTable.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
@@ -389,7 +389,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4Lifetime3++;
           }
           if (QuickChatPhraseDefinition.field_u != 2) {
-            cf.field_f.a(param0, -125, qe.a(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
+            cf.field_f.a(param0, -125, EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
           } else {
             cf.field_f.a(param0, 99, -1, -1);
           }

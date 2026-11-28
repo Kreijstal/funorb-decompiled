@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class og {
-    static sb field_b;
+    static LoginCredentialType field_b;
     static int field_a;
     static AppletShell field_c;
     private static String field_z;
@@ -17,7 +17,7 @@ final class og {
     static {
         field_z = "og.A(";
         field_a = 0;
-        field_b = new sb(0);
+        field_b = new LoginCredentialType(0);
         field_c = null;
     }
 }

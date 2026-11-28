@@ -118,7 +118,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var5_int = param3.getGroupIdByName(param4, false);
           var6 = param3.getFileIdByName(var5_int, param2, 1);
           if (param0 == -1) {
-            stackIn_4_0 = qe.a(39, param3, var5_int, var6, param1);
+            stackIn_4_0 = EmailLoginCredentials.loadBinaryBitmapFont(39, param3, var5_int, var6, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (BinaryBitmapFont) null;

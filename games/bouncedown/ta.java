@@ -64,7 +64,7 @@ final class ta {
         java.applet.Applet var3;
         var2 = Bounce.field_N;
         ej.field_c = null;
-        ng.field_b = false;
+        LoginCredentials.field_b = false;
         if (param0 <= 86) {
           var3 = (java.applet.Applet) null;
           ta.a((byte) -73, (java.applet.Applet) null);

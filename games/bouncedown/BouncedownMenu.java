@@ -262,7 +262,7 @@ final class BouncedownMenu {
                   break scanLoop1;
                 }
               }
-              this.field_c[11].field_f = qe.field_c;
+              this.field_c[11].field_f = EmailLoginCredentials.field_c;
               this.field_c[11].field_i = 14;
               this.field_c[10].field_f = hi.field_b;
               stackIn_69_0 = this.field_c[10];
@@ -297,7 +297,7 @@ final class BouncedownMenu {
                 }
               }
               if (jh.b(767564065)) {
-                this.field_g[1].field_f = qe.field_c;
+                this.field_g[1].field_f = EmailLoginCredentials.field_c;
                 this.field_g[1].field_i = 14;
                 this.field_g[0].field_i = 12;
                 this.field_g[0].field_f = hi.field_b;
@@ -668,7 +668,7 @@ final class BouncedownMenu {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         var2 = Bounce.field_N;
-        this.field_m = new BouncedownMenuEntry[]{new BouncedownMenuEntry(0, 22, c.field_b, 0, this), new BouncedownMenuEntry(1, 54, KeyboardInputHandler.field_b, 1, this), new BouncedownMenuEntry(2, 86, MusicPatchNode.field_m, 2, this), new BouncedownMenuEntry(3, 118, qe.field_j, 3, this), new BouncedownMenuEntry(4, 150, DiskArchiveRequest.field_u, 5, this), new BouncedownMenuEntry(5, 182, ob.field_b, 6, this), new BouncedownMenuEntry(6, 214, AppletShell.field_g, 7, this), new BouncedownMenuEntry(7, 246, bk.field_d, 4, this), new BouncedownMenuEntry(8, 278, kc.field_d, 8, this), new BouncedownMenuEntry(9, 310, wa.field_c, 9, this)};
+        this.field_m = new BouncedownMenuEntry[]{new BouncedownMenuEntry(0, 22, c.field_b, 0, this), new BouncedownMenuEntry(1, 54, KeyboardInputHandler.field_b, 1, this), new BouncedownMenuEntry(2, 86, MusicPatchNode.field_m, 2, this), new BouncedownMenuEntry(3, 118, EmailLoginCredentials.field_j, 3, this), new BouncedownMenuEntry(4, 150, DiskArchiveRequest.field_u, 5, this), new BouncedownMenuEntry(5, 182, ob.field_b, 6, this), new BouncedownMenuEntry(6, 214, AppletShell.field_g, 7, this), new BouncedownMenuEntry(7, 246, bk.field_d, 4, this), new BouncedownMenuEntry(8, 278, kc.field_d, 8, this), new BouncedownMenuEntry(9, 310, wa.field_c, 9, this)};
         this.field_c = new BouncedownMenuEntry[]{new BouncedownMenuEntry(0, -5, "", -1, this), new BouncedownMenuEntry(1, 23, "", -2, this), new BouncedownMenuEntry(2, 51, "", -3, this), new BouncedownMenuEntry(3, 79, "", -4, this), new BouncedownMenuEntry(4, 107, "", -5, this), new BouncedownMenuEntry(5, 135, "", -6, this), new BouncedownMenuEntry(6, 163, "", -7, this), new BouncedownMenuEntry(7, 191, "", -8, this), new BouncedownMenuEntry(8, 219, "", -9, this), new BouncedownMenuEntry(9, 247, "", -10, this), new BouncedownMenuEntry(10, 315, "", 11, this), new BouncedownMenuEntry(11, 347, hi.field_b, 10, this)};
         this.field_g = new BouncedownMenuEntry[]{new BouncedownMenuEntry(0, 310, hi.field_b, 12, this), new BouncedownMenuEntry(1, 347, bk.field_d, 4, this)};
         this.field_i = new BouncedownMenuEntry[]{new BouncedownMenuEntry(0, 347, hi.field_b, 13, this)};

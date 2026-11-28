@@ -128,7 +128,7 @@ final class DualLinkNodeHashTable {
             var4 = param0.substring(1 + var2_int);
             var5 = qd.a(var3, param1 - 3915);
             if (var5 == null) {
-              stackIn_15_0 = qe.a(param1 ^ 3924, var4);
+              stackIn_15_0 = EmailLoginCredentials.validateEmailDomain(param1 ^ 3924, var4);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;

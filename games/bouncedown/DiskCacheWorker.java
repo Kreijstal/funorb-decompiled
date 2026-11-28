@@ -42,7 +42,7 @@ final class DiskCacheWorker implements Runnable {
             }
             var2 = 1;
           }
-          cf.field_f.a(qe.a(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), qe.a(og.field_a, (byte) -125, rk.field_a), -798);
+          cf.field_f.a(EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), EmailLoginCredentials.findMenuActionAt(og.field_a, (byte) -125, rk.field_a), -798);
           if (cf.field_f.a(-1)) {
             var1_int = 1;
           }
@@ -127,10 +127,10 @@ final class DiskCacheWorker implements Runnable {
           var2 = var27.readUnsignedByte((byte) -91);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(-1640531527);
-            var4_ref_sa = (sa) (jl.field_f.beginForward((byte) -113));
+            var4_ref_sa = (sa) (LoginCredentialsFactory.field_f.beginForward((byte) -113));
             while (var4_ref_sa != null) {
               if (var3 != var4_ref_sa.field_n) {
-                var4_ref_sa = (sa) (jl.field_f.nextForward((byte) -65));
+                var4_ref_sa = (sa) (LoginCredentialsFactory.field_f.nextForward((byte) -65));
                 continue;
               }
               break;

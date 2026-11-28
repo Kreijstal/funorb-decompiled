@@ -185,7 +185,7 @@ final class BoundedRandomAccessFile {
           }
           dupTemp$1 = fa.correctedCurrentTimeMillis(73);
           wa.field_e = dupTemp$1;
-          qe.field_k = dupTemp$1;
+          EmailLoginCredentials.field_k = dupTemp$1;
           if (StandardContentDialog.field_P.status == 1) {
             try {
               NodeHashTableIterator.field_a = new BufferedSocket((java.net.Socket) (StandardContentDialog.field_P.result), pj.field_c);

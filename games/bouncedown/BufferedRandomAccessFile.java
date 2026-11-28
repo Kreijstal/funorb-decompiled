@@ -8,7 +8,7 @@ final class BufferedRandomAccessFile {
     private long field_k;
     private long field_i;
     private BoundedRandomAccessFile field_d;
-    static sb field_h;
+    static LoginCredentialType field_h;
     private byte[] field_j;
     private long field_c;
     private long field_b;
@@ -726,7 +726,7 @@ final class BufferedRandomAccessFile {
     }
 
     static {
-        field_h = new sb(3);
+        field_h = new LoginCredentialType(3);
         field_g = "Orb points: <%0>";
     }
 }

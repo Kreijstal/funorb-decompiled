@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ji extends ng {
+class UsernameLoginCredentials extends LoginCredentials {
     private String field_c;
     static QuickChatCommandType field_d;
     private long field_e;
 
-    sb b(byte param0) {
+    LoginCredentialType getType(byte param0) {
         if (param0 >= -57) {
-          return (sb) null;
+          return (LoginCredentialType) null;
         }
         return pg.field_b;
     }
@@ -18,7 +18,7 @@ class ji extends ng {
         int var1 = 39 / ((-41 - param0) / 51);
     }
 
-    final void a(boolean param0, PacketBuffer param1) {
+    final void writeToPacket(boolean param0, PacketBuffer param1) {
         try {
           if (param0) {
             this.field_c = (String) null;
@@ -30,7 +30,7 @@ class ji extends ng {
         }
     }
 
-    ji(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_e = param0;
           this.field_c = param1;

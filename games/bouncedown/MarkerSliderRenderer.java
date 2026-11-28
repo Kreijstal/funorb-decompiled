@@ -39,7 +39,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         EditableTextField.field_I = stackIn_5_0;
         WeightedCacheEntry.field_o = 127 & var3;
         DirectByteStorage.field_c = var8.readUnsignedByte((byte) -65);
-        ek.field_f = var8.readLong((byte) -121);
+        AlternateUsernameLoginCredentials.field_f = var8.readLong((byte) -121);
         if (2 != WeightedCacheEntry.field_o) {
           ImageProducerRasterBuffer.field_n = 0;
           MusicPatchPcmStream.field_n = 0;

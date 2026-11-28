@@ -63,7 +63,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             String var4 = (String) null;
             ConfirmedEmailAvailabilityValidator.a((String) null, false, -26);
           }
-          ng.field_b = false;
+          LoginCredentials.field_b = false;
           if (null != BouncedownMenuEntry.field_a &&
             BouncedownMenuEntry.field_a.field_D) {
             var3_int = 1;

@@ -7,7 +7,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     private boolean field_D;
     private int field_H;
     private int field_C;
-    static ng field_E;
+    static LoginCredentials field_E;
     private int field_G;
     private boolean field_F;
     private int field_B;
@@ -63,7 +63,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     public static void clearStaticReferences(int param0) {
         field_E = null;
         if (param0 > -107) {
-          field_E = (ng) null;
+          field_E = (LoginCredentials) null;
         }
     }
 
@@ -332,7 +332,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         try {
           Bounce.sortLeaderboardIndices(va.field_b, DisplayNameSelectionPanel.field_M, 22668, 0, w.field_d, param1, true);
           if (param0 != -125) {
-            field_E = (ng) null;
+            field_E = (LoginCredentials) null;
           }
           for (var2_int = 0; var2_int < DisplayNameSelectionPanel.field_M; var2_int++) {
             w.field_f[var2_int + param1] = var2_int;

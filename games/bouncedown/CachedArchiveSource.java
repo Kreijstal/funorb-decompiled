@@ -373,7 +373,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
-            if (ng.a((byte) -95, (char) var7)) {
+            if (LoginCredentials.isAllowedDisplayNameCharacter((byte) -95, (char) var7)) {
               var8 = hd.a(31400, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);

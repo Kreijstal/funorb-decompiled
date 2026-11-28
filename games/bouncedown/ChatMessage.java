@@ -54,7 +54,7 @@ final class ChatMessage {
         this.field_k = MusicPatchPcmStream.field_n;
         this.field_j = DirectByteStorage.field_c;
         this.field_c = ArchiveIndex.field_i;
-        this.field_g = ek.field_f;
+        this.field_g = AlternateUsernameLoginCredentials.field_f;
         this.field_a = ImageProducerRasterBuffer.field_n;
         this.field_h = WeightedCacheEntry.field_o;
         if (!param0) {

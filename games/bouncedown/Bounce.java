@@ -70,7 +70,7 @@ public final class Bounce extends GameClient {
             return true;
           }
           if (16777215 == param6 &&
-            ng.field_a[84] &&
+            LoginCredentials.field_a[84] &&
             param3) {
             return true;
           }
@@ -101,7 +101,7 @@ public final class Bounce extends GameClient {
           ab.clearStaticReferences((byte) -104);
           hi.a(false);
           PlayfieldPlatforms.clearStaticReferences(-24750);
-          jl.resetStaticState(87);
+          LoginCredentialsFactory.resetStaticState(87);
           GameClient.clearStaticReferences((byte) 115);
           ClientException.clearStaticReferences((byte) 72);
           AppletShell.e((byte) 118);
@@ -183,7 +183,7 @@ public final class Bounce extends GameClient {
           hd.clearStaticReferences(233);
           le.clearStaticReferences((byte) 90);
           gd.resetStaticState(255);
-          ng.clearStaticReferences(2);
+          LoginCredentials.clearStaticReferences(2);
           SpriteGeometry.clearStaticReferences(65);
           IsaacRandom.clearStaticReferences((byte) -30);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 68);
@@ -296,8 +296,8 @@ public final class Bounce extends GameClient {
           j.clearStaticReferences((byte) -87);
           DialogMessagePane.clearStaticReferences((byte) 28);
           ph.clearStaticReferences(0);
-          ji.clearStaticReferences((byte) 11);
-          qe.clearStaticReferences((byte) -86);
+          UsernameLoginCredentials.clearStaticReferences((byte) 11);
+          EmailLoginCredentials.clearStaticReferences((byte) -86);
           FullscreenNoticeType.clearStaticReferences(-65);
           bi.clearStaticReferences(false);
           gf.clearStaticReferences(false);
@@ -390,11 +390,11 @@ public final class Bounce extends GameClient {
           } else {
             this.field_K = 0;
           }
-          if (ng.field_a[98]) {
+          if (LoginCredentials.field_a[98]) {
             this.field_L = false;
             qf.field_b = 0;
           }
-          if (ng.field_a[99]) {
+          if (LoginCredentials.field_a[99]) {
             this.field_L = false;
             qf.field_b = 1;
           }
@@ -402,19 +402,19 @@ public final class Bounce extends GameClient {
           if (param0 >= -120) {
             return;
           }
-          if (ng.field_a[84]) {
+          if (LoginCredentials.field_a[84]) {
             this.field_L = false;
           }
           StandardContentDialog.field_cb = StandardContentDialog.field_cb + vd.field_a;
           if (hi.field_c >= 2) {
-            if (ng.field_a[32] &&
+            if (LoginCredentials.field_a[32] &&
               fa.field_c < 6000) {
               LeaderboardSubmission.field_n[0].field_j = 300.0;
               LeaderboardSubmission.field_n[0].field_q = 0.0;
               fa.field_c = fa.field_c + 10;
               ta.field_c = ta.field_c + 0.01;
             }
-            if (ng.field_a[33] &&
+            if (LoginCredentials.field_a[33] &&
               fa.field_c > 0) {
               LeaderboardSubmission.field_n[0].field_q = 0.0;
               fa.field_c = fa.field_c - 10;
@@ -500,8 +500,8 @@ public final class Bounce extends GameClient {
                   nb.field_a = nb.field_a + 1;
                 }
                 if (LeaderboardSubmission.field_n[0].field_d > 0.0 &&
-                  qe.field_f < 1000) {
-                  qe.field_f = qe.field_f + 1;
+                  EmailLoginCredentials.field_f < 1000) {
+                  EmailLoginCredentials.field_f = EmailLoginCredentials.field_f + 1;
                   ve.field_a = ve.field_a + 1;
                 }
                 if (LayeredWidgetStyle.field_f == 1000) {
@@ -512,13 +512,13 @@ public final class Bounce extends GameClient {
                   AgeValidator.field_l = 1001;
                   dk.a(false, 5, 250);
                 }
-                if (qe.field_f == 1000) {
-                  qe.field_f = 1001;
+                if (EmailLoginCredentials.field_f == 1000) {
+                  EmailLoginCredentials.field_f = 1001;
                   dk.a(false, 7, 248);
                 }
                 if (LayeredWidgetStyle.field_f == 1001 &&
                   AgeValidator.field_l == 1001 &&
-                  qe.field_f == 1001) {
+                  EmailLoginCredentials.field_f == 1001) {
                   LayeredWidgetStyle.field_f = 1002;
                   dk.a(false, 8, 247);
                 }
@@ -554,7 +554,7 @@ public final class Bounce extends GameClient {
             var2 = ResourceArchive.field_e;
             var3_int = var2.field_s + 200;
             var4 = 4 + var2.field_x + var2.field_F;
-            var5 = ResourceArchive.field_e.stringWidth(qe.field_c);
+            var5 = ResourceArchive.field_e.stringWidth(EmailLoginCredentials.field_c);
             var6 = 320 - var5 / 2;
             var7 = 3 * var4 + var3_int;
             if ((var6 - 8) < DialogMessagePane.field_C &&
@@ -593,7 +593,7 @@ public final class Bounce extends GameClient {
             if (lh.field_f == 70) {
               stackIn_233_0 = !(MouseInputHandler.field_a);
               MouseInputHandler.field_a = stackIn_233_0;
-              var2_ref = jl.field_d;
+              var2_ref = LoginCredentialsFactory.field_d;
               synchronized (var2_ref) {
                 boolean decompiledSharedTail0 = !(!MouseInputHandler.field_a);
                 if (!decompiledSharedTail0) {
@@ -609,7 +609,7 @@ public final class Bounce extends GameClient {
                   }
                   ((MidiPcmStream) (Object) stackIn_241_0).playTrack(stackIn_242_1, true, 54);
                 }
-                jl.field_d.flushAndMarkDrainCheck();
+                LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
               }
             }
             if (MusicPatchPcmStream.field_o != null &&
@@ -677,11 +677,11 @@ public final class Bounce extends GameClient {
           }
           if ((stackIn_307_0 < stackIn_307_1 ||
             !(vk.field_b <= 1)) &&
-            (ng.field_a[13] ||
+            (LoginCredentials.field_a[13] ||
             LogoMesh.field_q != -1 &&
             (SectorCacheStore.field_e != 0 ||
-            ng.field_a[83] ||
-            ng.field_a[84])) && (PcmResampler.field_g &&
+            LoginCredentials.field_a[83] ||
+            LoginCredentials.field_a[84])) && (PcmResampler.field_g &&
             MusicPatchPcmStream.field_o == null)) {
             PcmResampler.field_g = false;
             if (null == MusicPatchPcmStream.field_o) {
@@ -710,66 +710,66 @@ public final class Bounce extends GameClient {
             ta.field_c = 1.0;
             vk.field_b = 3;
             if (MouseInputHandler.field_a) {
-              var2_ref = jl.field_d;
+              var2_ref = LoginCredentialsFactory.field_d;
               synchronized (var2_ref) {
                 ld.field_l.playTrack(AccountCreationResultPanel.field_mb, true, 124);
-                jl.field_d.flushAndMarkDrainCheck();
+                LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
               }
             }
           }
           if (PcmResampler.field_g) {
             if (vk.field_b == 1) {
-              if (ng.field_a[96] ||
-                ng.field_a[EmailFormatValidator.field_m]) {
+              if (LoginCredentials.field_a[96] ||
+                LoginCredentials.field_a[EmailFormatValidator.field_m]) {
                 dupTemp$1 = LeaderboardSubmission.field_n[0];
                 dupTemp$1.field_c = dupTemp$1.field_c - 0.35;
               }
-              if (ng.field_a[97] ||
-                ng.field_a[ee.field_a]) {
+              if (LoginCredentials.field_a[97] ||
+                LoginCredentials.field_a[ee.field_a]) {
                 dupTemp$2 = LeaderboardSubmission.field_n[0];
                 dupTemp$2.field_c = dupTemp$2.field_c + 0.35;
               }
             }
             if (vk.field_b == 2) {
-              if (ng.field_a[EmailFormatValidator.field_m]) {
+              if (LoginCredentials.field_a[EmailFormatValidator.field_m]) {
                 dupTemp$3 = LeaderboardSubmission.field_n[0];
                 dupTemp$3.field_c = dupTemp$3.field_c - 0.35;
               }
-              if (ng.field_a[ee.field_a]) {
+              if (LoginCredentials.field_a[ee.field_a]) {
                 dupTemp$4 = LeaderboardSubmission.field_n[0];
                 dupTemp$4.field_c = dupTemp$4.field_c + 0.35;
               }
-              if (ng.field_a[96]) {
+              if (LoginCredentials.field_a[96]) {
                 dupTemp$5 = LeaderboardSubmission.field_n[1];
                 dupTemp$5.field_c = dupTemp$5.field_c - 0.35;
               }
-              if (ng.field_a[97]) {
+              if (LoginCredentials.field_a[97]) {
                 dupTemp$6 = LeaderboardSubmission.field_n[1];
                 dupTemp$6.field_c = dupTemp$6.field_c + 0.35;
               }
             }
             if (3 <= vk.field_b) {
-              if (ng.field_a[EmailFormatValidator.field_m]) {
+              if (LoginCredentials.field_a[EmailFormatValidator.field_m]) {
                 dupTemp$7 = LeaderboardSubmission.field_n[0];
                 dupTemp$7.field_c = dupTemp$7.field_c - 0.35;
               }
-              if (ng.field_a[ee.field_a]) {
+              if (LoginCredentials.field_a[ee.field_a]) {
                 dupTemp$8 = LeaderboardSubmission.field_n[0];
                 dupTemp$8.field_c = dupTemp$8.field_c + 0.35;
               }
-              if (ng.field_a[nb.field_g]) {
+              if (LoginCredentials.field_a[nb.field_g]) {
                 dupTemp$9 = LeaderboardSubmission.field_n[2];
                 dupTemp$9.field_c = dupTemp$9.field_c - 0.35;
               }
-              if (ng.field_a[ProgressDialog.field_S]) {
+              if (LoginCredentials.field_a[ProgressDialog.field_S]) {
                 dupTemp$10 = LeaderboardSubmission.field_n[2];
                 dupTemp$10.field_c = dupTemp$10.field_c + 0.35;
               }
-              if (ng.field_a[96]) {
+              if (LoginCredentials.field_a[96]) {
                 dupTemp$11 = LeaderboardSubmission.field_n[1];
                 dupTemp$11.field_c = dupTemp$11.field_c - 0.35;
               }
-              if (ng.field_a[97]) {
+              if (LoginCredentials.field_a[97]) {
                 dupTemp$12 = LeaderboardSubmission.field_n[1];
                 dupTemp$12.field_c = dupTemp$12.field_c + 0.35;
               }
@@ -880,7 +880,7 @@ public final class Bounce extends GameClient {
         var3 = field_N;
         try {
           f.field_a.serviceOutput();
-          jl.field_d.serviceOutput();
+          LoginCredentialsFactory.field_d.serviceOutput();
           stackIn_5_1 = (sj.field_f != null);
           this.serviceFramework(stackIn_5_1, -73);
           if (ModalDialog.field_z) {
@@ -1150,8 +1150,8 @@ public final class Bounce extends GameClient {
           if (null != f.field_a) {
             f.field_a.dispose();
           }
-          if (jl.field_d != null) {
-            jl.field_d.dispose();
+          if (LoginCredentialsFactory.field_d != null) {
+            LoginCredentialsFactory.field_d.dispose();
           }
           if (param0 != -111) {
             this.field_E = true;
@@ -1192,7 +1192,7 @@ public final class Bounce extends GameClient {
         var5 = field_N;
         try {
           SectorCacheStore.runFeatureFlagGuard(32459);
-          qe.a((byte) -37, va.field_a);
+          EmailLoginCredentials.updateDialogInput((byte) -37, va.field_a);
           if (SlimeCollisionSupport.field_e != null) {
             if (null != WhirlpoolHasher.field_c && (!WhirlpoolHasher.field_c.ensureIndexLoaded(-79) ||
               !WhirlpoolHasher.field_c.tryLoadAllGroups((byte) -41))) {
@@ -1300,7 +1300,7 @@ public final class Bounce extends GameClient {
                 LeaderboardSubmission.field_n[1] = new Slime();
                 LeaderboardSubmission.field_n[2] = new Slime();
                 TextHotspotBounds.a(50, (byte) 127);
-                jl.field_h = this;
+                LoginCredentialsFactory.field_h = this;
                 break;
               }
               PlayfieldPlatforms.field_c[PlayfieldPlatforms.field_b].respawnPlatform(42, 0, (double)(int)(Math.random() * 384.0 + 64.0));
@@ -1312,11 +1312,11 @@ public final class Bounce extends GameClient {
               this.field_E = true;
             }
             MusicPatchPcmStream.field_o = new BouncedownMenu();
-            var3_ref2 = jl.field_d;
+            var3_ref2 = LoginCredentialsFactory.field_d;
             synchronized (var3_ref2) {
               ld.field_l.setMasterVolume(DefaultTextWidgetRenderer.field_a / 2, 100);
               ld.field_l.playTrack(AccountCreationResultPanel.field_mb, true, 85);
-              jl.field_d.flushAndMarkDrainCheck();
+              LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
             }
             if (!jh.b(767564065)) {
               TextLineMetrics.field_d = NetworkArchiveRequest.a(-97, 4);
@@ -1406,7 +1406,7 @@ public final class Bounce extends GameClient {
         this.initializeFramework(9, 0, 10, 3, 7, 8764, false, 8);
         AudioOutput.configureAudio(22050, true, 10);
         f.field_a = AudioOutput.createOutput(DebouncedFieldValidator.field_e, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), 0, 512);
-        jl.field_d = AudioOutput.createOutput(DebouncedFieldValidator.field_e, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), 1, 22050);
+        LoginCredentialsFactory.field_d = AudioOutput.createOutput(DebouncedFieldValidator.field_e, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), 1, 22050);
         EmailFormatValidator.field_l = new PcmStreamMixer();
         f.field_a.setRootStream(EmailFormatValidator.field_l);
         bk.field_c = 1;
@@ -1418,7 +1418,7 @@ public final class Bounce extends GameClient {
         }
         try {
           ld.field_l.setChannelProgram((byte) 114, 128, 9);
-          jl.field_d.setRootStream(ld.field_l);
+          LoginCredentialsFactory.field_d.setRootStream(ld.field_l);
           ff.field_C = 0.0;
           WeightedCacheEntry.field_n = 0;
           this.a(true, false, 22422, false, false);
@@ -1729,10 +1729,10 @@ public final class Bounce extends GameClient {
                   }
                 }
                 if (MouseInputHandler.field_a) {
-                  var5 = jl.field_d;
+                  var5 = LoginCredentialsFactory.field_d;
                   synchronized (var5) {
                     ld.field_l.playTrack(AccountCreationResultPanel.field_mb, true, param0 ^ 98);
-                    jl.field_d.flushAndMarkDrainCheck();
+                    LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
                   }
                 }
                 break;
@@ -1869,7 +1869,7 @@ public final class Bounce extends GameClient {
               stackIn_325_4 = (fa.field_c != 0);
               ((BinaryBitmapFont) (Object) stackIn_320_0).drawCentred(LeaderboardSubmission.getPlayerCombinationLabel(stackIn_320_1, stackIn_320_2, stackIn_321_3, stackIn_325_4), 320, var7Lifetime2 + var8, 16777088, -1);
               stackIn_328_0 = this;
-              stackIn_328_1 = qe.field_c;
+              stackIn_328_1 = EmailLoginCredentials.field_c;
               stackIn_328_2 = this.field_L;
               stackIn_328_3 = 320;
               stackIn_329_4 = (qf.field_b == 0);

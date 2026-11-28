@@ -185,7 +185,7 @@ final class hf {
             stackIn_12_0 = 81;
             return stackIn_12_0;
           }
-          if (ng.field_b) {
+          if (LoginCredentials.field_b) {
             stackIn_15_0 = 3;
             return stackIn_15_0;
           }
