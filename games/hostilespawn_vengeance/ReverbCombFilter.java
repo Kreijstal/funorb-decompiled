@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oi {
+final class ReverbCombFilter {
     int field_b;
     int field_a;
     int[] field_c;
 
-    final void a() {
+    final void clear() {
         int var1 = 0;
         this.field_a = 0;
         for (var1 = 0; var1 < this.field_c.length; var1++) {
@@ -14,7 +14,7 @@ final class oi {
         }
     }
 
-    oi(int param0) {
+    ReverbCombFilter(int param0) {
         this.field_c = new int[param0];
     }
 }

@@ -279,29 +279,29 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (0 < RegistrationAgreementPane.field_K) {
             RegistrationAgreementPane.field_K = RegistrationAgreementPane.field_K - 1;
           }
-          var1_float = CrossfadingMidiPcmStream.field_v.j();
+          var1_float = CrossfadingMidiPcmStream.field_v.getStereoWidth();
           if (var1_float != GameCanvas.field_a) {
             CrossfadingMidiPcmStream.field_v.setStereoWidth(PcmOutputWorker.moveFloatTowardTarget((byte) -10, GameCanvas.field_a, var1_float, 0.07000000029802322f));
           }
-          var1_floatLifetime1 = CrossfadingMidiPcmStream.field_v.h();
+          var1_floatLifetime1 = CrossfadingMidiPcmStream.field_v.getInputGain();
           if (var1_floatLifetime1 != qm.field_O) {
-            CrossfadingMidiPcmStream.field_v.f(PcmOutputWorker.moveFloatTowardTarget((byte) -96, qm.field_O, var1_floatLifetime1, 0.07000000029802322f));
+            CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -96, qm.field_O, var1_floatLifetime1, 0.07000000029802322f));
           }
-          var1_floatLifetime2 = CrossfadingMidiPcmStream.field_v.f();
+          var1_floatLifetime2 = CrossfadingMidiPcmStream.field_v.getFeedbackGain();
           if (var1_floatLifetime2 != ea.field_d) {
-            CrossfadingMidiPcmStream.field_v.b(PcmOutputWorker.moveFloatTowardTarget((byte) -73, ea.field_d, var1_floatLifetime2, 0.009999999776482582f));
+            CrossfadingMidiPcmStream.field_v.setFeedbackGain(PcmOutputWorker.moveFloatTowardTarget((byte) -73, ea.field_d, var1_floatLifetime2, 0.009999999776482582f));
           }
-          var1_floatLifetime3 = CrossfadingMidiPcmStream.field_v.g();
+          var1_floatLifetime3 = CrossfadingMidiPcmStream.field_v.getDampingTimeMicros();
           if (var1_floatLifetime3 != UiWidget.field_w) {
-            CrossfadingMidiPcmStream.field_v.e(PcmOutputWorker.moveFloatTowardTarget((byte) -46, UiWidget.field_w, var1_floatLifetime3, 1.0f));
+            CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(PcmOutputWorker.moveFloatTowardTarget((byte) -46, UiWidget.field_w, var1_floatLifetime3, 1.0f));
           }
-          var1_floatLifetime4 = CrossfadingMidiPcmStream.field_v.k();
+          var1_floatLifetime4 = CrossfadingMidiPcmStream.field_v.getWetGain();
           if (an.field_n != var1_floatLifetime4) {
             CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -112, an.field_n, var1_floatLifetime4, 0.009999999776482582f));
           }
-          var1_floatLifetime5 = CrossfadingMidiPcmStream.field_v.e();
+          var1_floatLifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
           if (var1_floatLifetime5 != vb.field_Jb) {
-            CrossfadingMidiPcmStream.field_v.a(PcmOutputWorker.moveFloatTowardTarget((byte) -56, vb.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
+            CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -56, vb.field_Jb, var1_floatLifetime5, 0.009999999776482582f));
           }
           eb.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
           ik.field_b = false;

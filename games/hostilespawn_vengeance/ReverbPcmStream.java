@@ -7,16 +7,16 @@ final class ReverbPcmStream extends PcmStream {
     private float field_r;
     private float field_m;
     private float field_w;
-    private oi[] field_n;
+    private ReverbCombFilter[] field_n;
     private float field_l;
-    private oi[] field_y;
-    private sh[] field_z;
+    private ReverbCombFilter[] field_y;
+    private ReverbDelayBuffer[] field_z;
     private float field_v;
     private int[] field_u;
     private float field_x;
     private float field_p;
     private float field_o;
-    private sh[] field_t;
+    private ReverbDelayBuffer[] field_t;
 
     final PcmStream nextChildStream() {
         return null;
@@ -32,11 +32,11 @@ final class ReverbPcmStream extends PcmStream {
         }
     }
 
-    final synchronized float j() {
+    final synchronized float getStereoWidth() {
         return this.field_o;
     }
 
-    final synchronized float g() {
+    final synchronized float getDampingTimeMicros() {
         return this.field_p;
     }
 
@@ -45,10 +45,10 @@ final class ReverbPcmStream extends PcmStream {
         if (!AudioOutput.field_b) {
           if (this.field_n != null) {
             for (var1 = 0; var1 < 8; var1++) {
-              this.field_y[var1].a();
+              this.field_y[var1].clear();
             }
             for (var1 = 0; var1 < 4; var1++) {
-              this.field_t[var1].a();
+              this.field_t[var1].clear();
             }
             this.field_n = null;
             this.field_z = null;
@@ -57,47 +57,47 @@ final class ReverbPcmStream extends PcmStream {
         } else {
           if (this.field_n == null) {
             for (var1 = 0; var1 < 8; var1++) {
-              this.field_y[var1].a();
+              this.field_y[var1].clear();
             }
             for (var1 = 0; var1 < 4; var1++) {
-              this.field_t[var1].a();
+              this.field_t[var1].clear();
             }
-            this.field_n = new oi[8];
-            this.field_n[0] = new oi(1139 * AudioOutput.field_g / 44100);
-            this.field_n[1] = new oi(1211 * AudioOutput.field_g / 44100);
-            this.field_n[2] = new oi(1300 * AudioOutput.field_g / 44100);
-            this.field_n[3] = new oi(1379 * AudioOutput.field_g / 44100);
-            this.field_n[4] = new oi(1445 * AudioOutput.field_g / 44100);
-            this.field_n[5] = new oi(1514 * AudioOutput.field_g / 44100);
-            this.field_n[6] = new oi(1580 * AudioOutput.field_g / 44100);
-            this.field_n[7] = new oi(1640 * AudioOutput.field_g / 44100);
-            this.field_z = new sh[4];
-            this.field_z[0] = new sh(579 * AudioOutput.field_g / 44100);
-            this.field_z[1] = new sh(464 * AudioOutput.field_g / 44100);
-            this.field_z[2] = new sh(364 * AudioOutput.field_g / 44100);
-            this.field_z[3] = new sh(248 * AudioOutput.field_g / 44100);
+            this.field_n = new ReverbCombFilter[8];
+            this.field_n[0] = new ReverbCombFilter(1139 * AudioOutput.field_g / 44100);
+            this.field_n[1] = new ReverbCombFilter(1211 * AudioOutput.field_g / 44100);
+            this.field_n[2] = new ReverbCombFilter(1300 * AudioOutput.field_g / 44100);
+            this.field_n[3] = new ReverbCombFilter(1379 * AudioOutput.field_g / 44100);
+            this.field_n[4] = new ReverbCombFilter(1445 * AudioOutput.field_g / 44100);
+            this.field_n[5] = new ReverbCombFilter(1514 * AudioOutput.field_g / 44100);
+            this.field_n[6] = new ReverbCombFilter(1580 * AudioOutput.field_g / 44100);
+            this.field_n[7] = new ReverbCombFilter(1640 * AudioOutput.field_g / 44100);
+            this.field_z = new ReverbDelayBuffer[4];
+            this.field_z[0] = new ReverbDelayBuffer(579 * AudioOutput.field_g / 44100);
+            this.field_z[1] = new ReverbDelayBuffer(464 * AudioOutput.field_g / 44100);
+            this.field_z[2] = new ReverbDelayBuffer(364 * AudioOutput.field_g / 44100);
+            this.field_z[3] = new ReverbDelayBuffer(248 * AudioOutput.field_g / 44100);
             this.field_u = new int[512];
           }
         }
     }
 
-    final synchronized void a(float param0) {
+    final synchronized void setDryGain(float param0) {
         this.field_m = param0;
     }
 
-    final synchronized float f() {
+    final synchronized float getFeedbackGain() {
         return this.field_w;
     }
 
-    final synchronized float k() {
+    final synchronized float getWetGain() {
         return this.field_x;
     }
 
-    final synchronized void f(float param0) {
+    final synchronized void setInputGain(float param0) {
         this.field_v = param0;
     }
 
-    final synchronized float h() {
+    final synchronized float getInputGain() {
         return this.field_v;
     }
 
@@ -157,12 +157,12 @@ final class ReverbPcmStream extends PcmStream {
         int var20;
         int var21;
         int var22;
-        oi var23;
-        sh var24;
-        oi var25;
-        sh var26;
-        oi var27;
-        sh var28;
+        ReverbCombFilter var23;
+        ReverbDelayBuffer var24;
+        ReverbCombFilter var25;
+        ReverbDelayBuffer var26;
+        ReverbCombFilter var27;
+        ReverbDelayBuffer var28;
         int var6Lifetime1;
         int var6Lifetime2;
         int var6Lifetime3;
@@ -351,7 +351,7 @@ final class ReverbPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(float param0) {
+    final synchronized void setFeedbackGain(float param0) {
         this.field_w = param0;
     }
 
@@ -365,12 +365,12 @@ final class ReverbPcmStream extends PcmStream {
         this.field_r = (float)((double)this.field_x * Math.sqrt((double)(1.0f - this.field_o) * 0.5));
     }
 
-    final synchronized void e(float param0) {
+    final synchronized void setDampingTimeMicros(float param0) {
         this.field_p = param0;
         this.field_l = 1.0f - (float)Math.pow(0.5, 1000000.0 / (double)(this.field_p * (float)AudioOutput.field_g));
     }
 
-    final synchronized float e() {
+    final synchronized float getDryGain() {
         return this.field_m;
     }
 
@@ -381,29 +381,29 @@ final class ReverbPcmStream extends PcmStream {
     }
 
     ReverbPcmStream(PcmStream param0) {
-        this.field_y = new oi[8];
-        this.field_y[0] = new oi(1116 * AudioOutput.field_g / 44100);
-        this.field_y[1] = new oi(1188 * AudioOutput.field_g / 44100);
-        this.field_y[2] = new oi(1277 * AudioOutput.field_g / 44100);
-        this.field_y[3] = new oi(1356 * AudioOutput.field_g / 44100);
-        this.field_y[4] = new oi(1422 * AudioOutput.field_g / 44100);
-        this.field_y[5] = new oi(1491 * AudioOutput.field_g / 44100);
-        this.field_y[6] = new oi(1557 * AudioOutput.field_g / 44100);
-        this.field_y[7] = new oi(1617 * AudioOutput.field_g / 44100);
-        this.field_t = new sh[4];
-        this.field_t[0] = new sh(556 * AudioOutput.field_g / 44100);
-        this.field_t[1] = new sh(441 * AudioOutput.field_g / 44100);
-        this.field_t[2] = new sh(341 * AudioOutput.field_g / 44100);
-        this.field_t[3] = new sh(225 * AudioOutput.field_g / 44100);
+        this.field_y = new ReverbCombFilter[8];
+        this.field_y[0] = new ReverbCombFilter(1116 * AudioOutput.field_g / 44100);
+        this.field_y[1] = new ReverbCombFilter(1188 * AudioOutput.field_g / 44100);
+        this.field_y[2] = new ReverbCombFilter(1277 * AudioOutput.field_g / 44100);
+        this.field_y[3] = new ReverbCombFilter(1356 * AudioOutput.field_g / 44100);
+        this.field_y[4] = new ReverbCombFilter(1422 * AudioOutput.field_g / 44100);
+        this.field_y[5] = new ReverbCombFilter(1491 * AudioOutput.field_g / 44100);
+        this.field_y[6] = new ReverbCombFilter(1557 * AudioOutput.field_g / 44100);
+        this.field_y[7] = new ReverbCombFilter(1617 * AudioOutput.field_g / 44100);
+        this.field_t = new ReverbDelayBuffer[4];
+        this.field_t[0] = new ReverbDelayBuffer(556 * AudioOutput.field_g / 44100);
+        this.field_t[1] = new ReverbDelayBuffer(441 * AudioOutput.field_g / 44100);
+        this.field_t[2] = new ReverbDelayBuffer(341 * AudioOutput.field_g / 44100);
+        this.field_t[3] = new ReverbDelayBuffer(225 * AudioOutput.field_g / 44100);
         if (!AudioOutput.field_b) {
           this.field_u = new int[256];
         }
         this.configureReverbChannels();
-        this.f(0.04500000178813934f);
+        this.setInputGain(0.04500000178813934f);
         this.setWetGain(1.0f);
-        this.b(0.8399999737739563f);
-        this.a(1.0f);
-        this.e(7000.0f);
+        this.setFeedbackGain(0.8399999737739563f);
+        this.setDryGain(1.0f);
+        this.setDampingTimeMicros(7000.0f);
         this.setStereoWidth(1.0f);
         this.field_s = param0;
     }

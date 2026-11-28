@@ -2308,11 +2308,11 @@ public final class HostileSpawn extends NetworkGameClient {
             this.configureInterfaceThemeAndCursor(-15);
           }
           CrossfadingMidiPcmStream.field_v = new ReverbPcmStream(eh.field_c);
-          CrossfadingMidiPcmStream.field_v.f(0.5f);
-          CrossfadingMidiPcmStream.field_v.b(0.699999988079071f);
-          CrossfadingMidiPcmStream.field_v.e(30.0f);
+          CrossfadingMidiPcmStream.field_v.setInputGain(0.5f);
+          CrossfadingMidiPcmStream.field_v.setFeedbackGain(0.699999988079071f);
+          CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(30.0f);
           CrossfadingMidiPcmStream.field_v.setWetGain(0.4000000059604645f);
-          CrossfadingMidiPcmStream.field_v.a(0.6000000238418579f);
+          CrossfadingMidiPcmStream.field_v.setDryGain(0.6000000238418579f);
           CrossfadingMidiPcmStream.field_v.setStereoWidth(0.30000001192092896f);
           eb.field_e.setRootStream(CrossfadingMidiPcmStream.field_v);
           ValidationStatusIcon.field_O = ValidationStatusIcon.field_O / 4;

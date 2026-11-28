@@ -4602,32 +4602,32 @@ final class re {
         ea.field_d = 0.5f;
         GameCanvas.field_a = 0.30000001192092896f;
         an.field_n = 0.20000000298023224f;
-        var5 = CrossfadingMidiPcmStream.field_v.j();
+        var5 = CrossfadingMidiPcmStream.field_v.getStereoWidth();
         if (GameCanvas.field_a != var5) {
           CrossfadingMidiPcmStream.field_v.setStereoWidth(PcmOutputWorker.moveFloatTowardTarget((byte) -67, GameCanvas.field_a, var5, 0.07000000029802322f));
         }
-        var5Lifetime1 = CrossfadingMidiPcmStream.field_v.h();
+        var5Lifetime1 = CrossfadingMidiPcmStream.field_v.getInputGain();
         if (var5Lifetime1 != qm.field_O) {
-          CrossfadingMidiPcmStream.field_v.f(PcmOutputWorker.moveFloatTowardTarget((byte) -68, qm.field_O, var5Lifetime1, 0.07000000029802322f));
+          CrossfadingMidiPcmStream.field_v.setInputGain(PcmOutputWorker.moveFloatTowardTarget((byte) -68, qm.field_O, var5Lifetime1, 0.07000000029802322f));
         }
-        var5Lifetime2 = CrossfadingMidiPcmStream.field_v.f();
+        var5Lifetime2 = CrossfadingMidiPcmStream.field_v.getFeedbackGain();
         if (param3 != -99) {
           return;
         }
         if (var5Lifetime2 != ea.field_d) {
-          CrossfadingMidiPcmStream.field_v.b(PcmOutputWorker.moveFloatTowardTarget((byte) -54, ea.field_d, var5Lifetime2, 0.009999999776482582f));
+          CrossfadingMidiPcmStream.field_v.setFeedbackGain(PcmOutputWorker.moveFloatTowardTarget((byte) -54, ea.field_d, var5Lifetime2, 0.009999999776482582f));
         }
-        var5Lifetime3 = CrossfadingMidiPcmStream.field_v.g();
+        var5Lifetime3 = CrossfadingMidiPcmStream.field_v.getDampingTimeMicros();
         if (var5Lifetime3 != UiWidget.field_w) {
-          CrossfadingMidiPcmStream.field_v.e(PcmOutputWorker.moveFloatTowardTarget((byte) -40, UiWidget.field_w, var5Lifetime3, 1.0f));
+          CrossfadingMidiPcmStream.field_v.setDampingTimeMicros(PcmOutputWorker.moveFloatTowardTarget((byte) -40, UiWidget.field_w, var5Lifetime3, 1.0f));
         }
-        var5Lifetime4 = CrossfadingMidiPcmStream.field_v.k();
+        var5Lifetime4 = CrossfadingMidiPcmStream.field_v.getWetGain();
         if (an.field_n != var5Lifetime4) {
           CrossfadingMidiPcmStream.field_v.setWetGain(PcmOutputWorker.moveFloatTowardTarget((byte) -108, an.field_n, var5Lifetime4, 0.009999999776482582f));
         }
-        var5Lifetime5 = CrossfadingMidiPcmStream.field_v.e();
+        var5Lifetime5 = CrossfadingMidiPcmStream.field_v.getDryGain();
         if (vb.field_Jb != var5Lifetime5) {
-          CrossfadingMidiPcmStream.field_v.a(PcmOutputWorker.moveFloatTowardTarget((byte) -114, vb.field_Jb, var5Lifetime5, 0.009999999776482582f));
+          CrossfadingMidiPcmStream.field_v.setDryGain(PcmOutputWorker.moveFloatTowardTarget((byte) -114, vb.field_Jb, var5Lifetime5, 0.009999999776482582f));
         }
         fieldTemp$0 = ch.field_q + 1;
         ch.field_q = ch.field_q + 1;

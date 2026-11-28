@@ -1316,6 +1316,14 @@
       "renamedSymbol": "C:ClientLookupTables"
     },
     {
+      "symbol": "C:oi",
+      "originalName": "oi",
+      "to": "ReverbCombFilter",
+      "evidence": "Stores the circular delay and low-pass feedback sample for one of eight parallel comb filters per channel.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ReverbCombFilter"
+    },
+    {
       "symbol": "C:ok",
       "originalName": "ok",
       "to": "SynthesizerVoice",
@@ -1482,6 +1490,14 @@
       "evidence": "Loads the master archive index and manages the cached providers created from its entries.",
       "confidence": "reviewed",
       "renamedSymbol": "C:ArchiveSourceManager"
+    },
+    {
+      "symbol": "C:sh",
+      "originalName": "sh",
+      "to": "ReverbDelayBuffer",
+      "evidence": "Stores the circular delay used by one of four diffusion stages per channel. The matching Pool type has the same layout and role.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ReverbDelayBuffer"
     },
     {
       "symbol": "C:si",
@@ -5636,6 +5652,14 @@
       "renamedSymbol": "M:ResourceArchive.getGroupCapacity(I)I"
     },
     {
+      "symbol": "M:gd.a(F)V",
+      "originalName": "a",
+      "to": "setDryGain",
+      "evidence": "Source-purpose review: Sets the gain applied to the original sample when it is added to the processed output.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.setDryGain(F)V"
+    },
+    {
       "symbol": "M:gd.a(I[III)I",
       "originalName": "a",
       "to": "findCircularNegativePeak",
@@ -5650,6 +5674,14 @@
       "evidence": "Continue enumeration of immediate child PCM streams using the original cursor/voice traversal or paired-stream state. Preserve next-link read order,sentinel/null tests,skipped voice states,all global/guard paths and exceptional behavior. Complete original-body SHA256 8e3206f68e80879d581c5df2e63d30570ceaacfa4de14fa89bafaf5b71237483. Naming only. Complete original owning/supporting bodies,compiler-bound fields/calls,root constructor/wrapper and selected override families source-reviewed. Preserve all JVM argument widths and domains,operators/constants/diagnostic literals,int overflow,FP/cast order,shared aliases,partial mutations,allocation/call/exception ordering,visibility/modifiers and native/override bindings. No fields,parameters,locals,method bodies or intentional native/class-name-literal edits. Existing meaningful aliases remain unchanged;no whole-game runtime equivalence claim.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ReverbPcmStream.nextChildStream()LPcmStream;"
+    },
+    {
+      "symbol": "M:gd.b(F)V",
+      "originalName": "b",
+      "to": "setFeedbackGain",
+      "evidence": "Source-purpose review: Sets the gain applied to the damped comb-filter sample before feeding it back into the delay.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.setFeedbackGain(F)V"
     },
     {
       "symbol": "M:gd.b([III)V",
@@ -5700,12 +5732,76 @@
       "renamedSymbol": "M:ReverbPcmStream.setStereoWidth(F)V"
     },
     {
+      "symbol": "M:gd.e()F",
+      "originalName": "e",
+      "to": "getDryGain",
+      "evidence": "Source-purpose review: Reads the gain applied to the original sample in the output mix.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getDryGain()F"
+    },
+    {
+      "symbol": "M:gd.e(F)V",
+      "originalName": "e",
+      "to": "setDampingTimeMicros",
+      "evidence": "Source-purpose review: Sets the damping half-life in microseconds and calculates the per-sample damping coefficient.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.setDampingTimeMicros(F)V"
+    },
+    {
+      "symbol": "M:gd.f()F",
+      "originalName": "f",
+      "to": "getFeedbackGain",
+      "evidence": "Source-purpose review: Reads the comb-filter feedback gain.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getFeedbackGain()F"
+    },
+    {
+      "symbol": "M:gd.f(F)V",
+      "originalName": "f",
+      "to": "setInputGain",
+      "evidence": "Source-purpose review: Sets the input gain applied before the comb filters receive the sample.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.setInputGain(F)V"
+    },
+    {
+      "symbol": "M:gd.g()F",
+      "originalName": "g",
+      "to": "getDampingTimeMicros",
+      "evidence": "Source-purpose review: Reads the damping half-life in microseconds.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getDampingTimeMicros()F"
+    },
+    {
+      "symbol": "M:gd.h()F",
+      "originalName": "h",
+      "to": "getInputGain",
+      "evidence": "Source-purpose review: Reads the gain applied to the sample entering the comb filters.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getInputGain()F"
+    },
+    {
       "symbol": "M:gd.i()V",
       "originalName": "i",
       "to": "configureReverbChannels",
       "evidence": "Reconcile the reverb histories with the retained stereo flag:clear existing comb/allpass histories at the original transitions,drop or allocate second-channel arrays with exact sample-rate-scaled lengths,and replace the 256/512-int scratch buffer in original order. Complete original-body SHA256 83ae46875ecfe393a967d09598ec6736d821635720b24a8b233e775a54f6d4a1. Naming only. Entire original selected bodies and compiler-bound calls/fields were source-reviewed;support/owning PCM contracts and exact game-specific exceptional branches retained. Preserve all JVM widths/domains,original literals/operators,overflow,FP/casts,shared aliases,partial writes,allocation/call/exception order,visibility/modifiers,native and override bindings. No bodies,fields,parameters,locals or intentional native/class-name literals change. Existing meaningful aliases remain unchanged;no whole-game runtime equivalence claim.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ReverbPcmStream.configureReverbChannels()V"
+    },
+    {
+      "symbol": "M:gd.j()F",
+      "originalName": "j",
+      "to": "getStereoWidth",
+      "evidence": "Source-purpose review: Reads the stereo width used to derive the two output mix gains.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getStereoWidth()F"
+    },
+    {
+      "symbol": "M:gd.k()F",
+      "originalName": "k",
+      "to": "getWetGain",
+      "evidence": "Source-purpose review: Reads the gain for the processed signal in the reverb output mix.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbPcmStream.getWetGain()F"
     },
     {
       "symbol": "M:ge.c()V",
@@ -8428,6 +8524,14 @@
       "renamedSymbol": "M:oh.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:oi.a()V",
+      "originalName": "a",
+      "to": "clear",
+      "evidence": "Source-purpose review: Zeroes the damped feedback sample and all samples in the comb delay.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbCombFilter.clear()V"
+    },
+    {
       "symbol": "M:oj.g(B)V",
       "originalName": "g",
       "to": "clearStaticReferences",
@@ -9610,6 +9714,14 @@
       "evidence": "Source-purpose review: Polls active providers for pending work and advances their background operations.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ArchiveSourceManager.pollArchiveSources(I)V"
+    },
+    {
+      "symbol": "M:sh.a()V",
+      "originalName": "a",
+      "to": "clear",
+      "evidence": "Source-purpose review: Zeroes all samples in the diffusion delay.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ReverbDelayBuffer.clear()V"
     },
     {
       "symbol": "M:si.a()V",
@@ -15194,9 +15306,9 @@
     },
     {
       "symbol": "C:oi",
-      "renamedSymbol": "C:oi",
+      "renamedSymbol": "C:ReverbCombFilter",
       "originalName": "oi",
-      "renamedName": "oi",
+      "renamedName": "ReverbCombFilter",
       "declaration": {
         "file": "oi.java",
         "start": 50,
@@ -15799,9 +15911,9 @@
     },
     {
       "symbol": "C:sh",
-      "renamedSymbol": "C:sh",
+      "renamedSymbol": "C:ReverbDelayBuffer",
       "originalName": "sh",
-      "renamedName": "sh",
+      "renamedName": "ReverbDelayBuffer",
       "declaration": {
         "file": "sh.java",
         "start": 50,
@@ -25182,7 +25294,7 @@
     },
     {
       "symbol": "F:gd.field_n:[Loi;",
-      "renamedSymbol": "F:ReverbPcmStream.field_n:[Loi;",
+      "renamedSymbol": "F:ReverbPcmStream.field_n:[LReverbCombFilter;",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -25248,7 +25360,7 @@
     },
     {
       "symbol": "F:gd.field_t:[Lsh;",
-      "renamedSymbol": "F:ReverbPcmStream.field_t:[Lsh;",
+      "renamedSymbol": "F:ReverbPcmStream.field_t:[LReverbDelayBuffer;",
       "originalName": "field_t",
       "renamedName": "field_t",
       "declaration": {
@@ -25303,7 +25415,7 @@
     },
     {
       "symbol": "F:gd.field_y:[Loi;",
-      "renamedSymbol": "F:ReverbPcmStream.field_y:[Loi;",
+      "renamedSymbol": "F:ReverbPcmStream.field_y:[LReverbCombFilter;",
       "originalName": "field_y",
       "renamedName": "field_y",
       "declaration": {
@@ -25314,7 +25426,7 @@
     },
     {
       "symbol": "F:gd.field_z:[Lsh;",
-      "renamedSymbol": "F:ReverbPcmStream.field_z:[Lsh;",
+      "renamedSymbol": "F:ReverbPcmStream.field_z:[LReverbDelayBuffer;",
       "originalName": "field_z",
       "renamedName": "field_z",
       "declaration": {
@@ -36336,7 +36448,7 @@
     },
     {
       "symbol": "F:oi.field_a:I",
-      "renamedSymbol": "F:oi.field_a:I",
+      "renamedSymbol": "F:ReverbCombFilter.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -36347,7 +36459,7 @@
     },
     {
       "symbol": "F:oi.field_b:I",
-      "renamedSymbol": "F:oi.field_b:I",
+      "renamedSymbol": "F:ReverbCombFilter.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -36358,7 +36470,7 @@
     },
     {
       "symbol": "F:oi.field_c:[I",
-      "renamedSymbol": "F:oi.field_c:[I",
+      "renamedSymbol": "F:ReverbCombFilter.field_c:[I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -43046,7 +43158,7 @@
     },
     {
       "symbol": "F:sh.field_a:[I",
-      "renamedSymbol": "F:sh.field_a:[I",
+      "renamedSymbol": "F:ReverbDelayBuffer.field_a:[I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -43057,7 +43169,7 @@
     },
     {
       "symbol": "F:sh.field_b:I",
-      "renamedSymbol": "F:sh.field_b:I",
+      "renamedSymbol": "F:ReverbDelayBuffer.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -147854,7 +147966,7 @@
     },
     {
       "symbol": "L:oi.a()V#0",
-      "renamedSymbol": "L:oi.a()V#0",
+      "renamedSymbol": "L:ReverbCombFilter.clear()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -182361,7 +182473,7 @@
     },
     {
       "symbol": "L:sh.a()V#0",
-      "renamedSymbol": "L:sh.a()V#0",
+      "renamedSymbol": "L:ReverbDelayBuffer.clear()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -219035,9 +219147,9 @@
     },
     {
       "symbol": "M:gd.a(F)V",
-      "renamedSymbol": "M:ReverbPcmStream.a(F)V",
+      "renamedSymbol": "M:ReverbPcmStream.setDryGain(F)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setDryGain",
       "declaration": {
         "file": "gd.java",
         "start": 2472,
@@ -219068,9 +219180,9 @@
     },
     {
       "symbol": "M:gd.b(F)V",
-      "renamedSymbol": "M:ReverbPcmStream.b(F)V",
+      "renamedSymbol": "M:ReverbPcmStream.setFeedbackGain(F)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "setFeedbackGain",
       "declaration": {
         "file": "gd.java",
         "start": 12962,
@@ -219145,9 +219257,9 @@
     },
     {
       "symbol": "M:gd.e()F",
-      "renamedSymbol": "M:ReverbPcmStream.e()F",
+      "renamedSymbol": "M:ReverbPcmStream.getDryGain()F",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "getDryGain",
       "declaration": {
         "file": "gd.java",
         "start": 13574,
@@ -219156,9 +219268,9 @@
     },
     {
       "symbol": "M:gd.e(F)V",
-      "renamedSymbol": "M:ReverbPcmStream.e(F)V",
+      "renamedSymbol": "M:ReverbPcmStream.setDampingTimeMicros(F)V",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "setDampingTimeMicros",
       "declaration": {
         "file": "gd.java",
         "start": 13381,
@@ -219167,9 +219279,9 @@
     },
     {
       "symbol": "M:gd.f()F",
-      "renamedSymbol": "M:ReverbPcmStream.f()F",
+      "renamedSymbol": "M:ReverbPcmStream.getFeedbackGain()F",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "getFeedbackGain",
       "declaration": {
         "file": "gd.java",
         "start": 2557,
@@ -219178,9 +219290,9 @@
     },
     {
       "symbol": "M:gd.f(F)V",
-      "renamedSymbol": "M:ReverbPcmStream.f(F)V",
+      "renamedSymbol": "M:ReverbPcmStream.setInputGain(F)V",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "setInputGain",
       "declaration": {
         "file": "gd.java",
         "start": 2698,
@@ -219189,9 +219301,9 @@
     },
     {
       "symbol": "M:gd.g()F",
-      "renamedSymbol": "M:ReverbPcmStream.g()F",
+      "renamedSymbol": "M:ReverbPcmStream.getDampingTimeMicros()F",
       "originalName": "g",
-      "renamedName": "g",
+      "renamedName": "getDampingTimeMicros",
       "declaration": {
         "file": "gd.java",
         "start": 798,
@@ -219200,9 +219312,9 @@
     },
     {
       "symbol": "M:gd.h()F",
-      "renamedSymbol": "M:ReverbPcmStream.h()F",
+      "renamedSymbol": "M:ReverbPcmStream.getInputGain()F",
       "originalName": "h",
-      "renamedName": "h",
+      "renamedName": "getInputGain",
       "declaration": {
         "file": "gd.java",
         "start": 2783,
@@ -219222,9 +219334,9 @@
     },
     {
       "symbol": "M:gd.j()F",
-      "renamedSymbol": "M:ReverbPcmStream.j()F",
+      "renamedSymbol": "M:ReverbPcmStream.getStereoWidth()F",
       "originalName": "j",
-      "renamedName": "j",
+      "renamedName": "getStereoWidth",
       "declaration": {
         "file": "gd.java",
         "start": 727,
@@ -219233,9 +219345,9 @@
     },
     {
       "symbol": "M:gd.k()F",
-      "renamedSymbol": "M:ReverbPcmStream.k()F",
+      "renamedSymbol": "M:ReverbPcmStream.getWetGain()F",
       "originalName": "k",
-      "renamedName": "k",
+      "renamedName": "getWetGain",
       "declaration": {
         "file": "gd.java",
         "start": 2628,
@@ -228033,9 +228145,9 @@
     },
     {
       "symbol": "M:oi.<init>(I)V",
-      "renamedSymbol": "M:oi.<init>(I)V",
+      "renamedSymbol": "M:ReverbCombFilter.<init>(I)V",
       "originalName": "oi",
-      "renamedName": "oi",
+      "renamedName": "ReverbCombFilter",
       "declaration": {
         "file": "oi.java",
         "start": 294,
@@ -228044,9 +228156,9 @@
     },
     {
       "symbol": "M:oi.a()V",
-      "renamedSymbol": "M:oi.a()V",
+      "renamedSymbol": "M:ReverbCombFilter.clear()V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clear",
       "declaration": {
         "file": "oi.java",
         "start": 124,
@@ -233324,9 +233436,9 @@
     },
     {
       "symbol": "M:sh.<init>(I)V",
-      "renamedSymbol": "M:sh.<init>(I)V",
+      "renamedSymbol": "M:ReverbDelayBuffer.<init>(I)V",
       "originalName": "sh",
-      "renamedName": "sh",
+      "renamedName": "ReverbDelayBuffer",
       "declaration": {
         "file": "sh.java",
         "start": 251,
@@ -233335,9 +233447,9 @@
     },
     {
       "symbol": "M:sh.a()V",
-      "renamedSymbol": "M:sh.a()V",
+      "renamedSymbol": "M:ReverbDelayBuffer.clear()V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clear",
       "declaration": {
         "file": "sh.java",
         "start": 107,
@@ -261715,7 +261827,7 @@
     },
     {
       "symbol": "P:gd.a(F)V#0",
-      "renamedSymbol": "P:ReverbPcmStream.a(F)V#0",
+      "renamedSymbol": "P:ReverbPcmStream.setDryGain(F)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -261770,7 +261882,7 @@
     },
     {
       "symbol": "P:gd.b(F)V#0",
-      "renamedSymbol": "P:ReverbPcmStream.b(F)V#0",
+      "renamedSymbol": "P:ReverbPcmStream.setFeedbackGain(F)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -261847,7 +261959,7 @@
     },
     {
       "symbol": "P:gd.e(F)V#0",
-      "renamedSymbol": "P:ReverbPcmStream.e(F)V#0",
+      "renamedSymbol": "P:ReverbPcmStream.setDampingTimeMicros(F)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -261858,7 +261970,7 @@
     },
     {
       "symbol": "P:gd.f(F)V#0",
-      "renamedSymbol": "P:ReverbPcmStream.f(F)V#0",
+      "renamedSymbol": "P:ReverbPcmStream.setInputGain(F)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -283077,7 +283189,7 @@
     },
     {
       "symbol": "P:oi.<init>(I)V#0",
-      "renamedSymbol": "P:oi.<init>(I)V#0",
+      "renamedSymbol": "P:ReverbCombFilter.<init>(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -294682,7 +294794,7 @@
     },
     {
       "symbol": "P:sh.<init>(I)V#0",
-      "renamedSymbol": "P:sh.<init>(I)V#0",
+      "renamedSymbol": "P:ReverbDelayBuffer.<init>(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -307930,7 +308042,7 @@
       "original": "HostileSpawn.java",
       "renamed": "HostileSpawn.java",
       "inputSha256": "e34f4e6f51eddc91b33ad239bb24116efc0c7f813d7f3d9ecfde44d7543a6e3d",
-      "outputSha256": "d9d0cc573a6da6d8517e8207bbc6e653c6af45df876eb0c9e2de4be3e7183bc9",
+      "outputSha256": "629b62bc0bffb18cccf553ecf5ee7dcfe4546163e77cdd27dd668324db5f384f",
       "edits": [
         {
           "start": 78,
@@ -322928,6 +323040,13 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 95524,
+          "end": 95525,
+          "symbol": "M:gd.f(F)V",
+          "original": "f",
+          "renamed": "setInputGain"
+        },
+        {
           "start": 95543,
           "end": 95545,
           "symbol": "C:kd",
@@ -322935,11 +323054,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 95554,
+          "end": 95555,
+          "symbol": "M:gd.b(F)V",
+          "original": "b",
+          "renamed": "setFeedbackGain"
+        },
+        {
           "start": 95587,
           "end": 95589,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 95598,
+          "end": 95599,
+          "symbol": "M:gd.e(F)V",
+          "original": "e",
+          "renamed": "setDampingTimeMicros"
         },
         {
           "start": 95618,
@@ -322961,6 +323094,13 @@
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 95674,
+          "end": 95675,
+          "symbol": "M:gd.a(F)V",
+          "original": "a",
+          "renamed": "setDryGain"
         },
         {
           "start": 95708,
@@ -368099,7 +368239,7 @@
       "original": "gd.java",
       "renamed": "ReverbPcmStream.java",
       "inputSha256": "bb469f727dee39795dc9fa51ec34df85c20a5d569d768ba4a7c526016340590a",
-      "outputSha256": "a826e91e28d40cf109d841963c336394d9d9a4937d313583e1477d54850b55fa",
+      "outputSha256": "e15d4d5a75c7c8382d85534586b680cd6d60c8c5746d35c5f233039e6b8706af",
       "edits": [
         {
           "start": 50,
@@ -368121,6 +368261,34 @@
           "symbol": "C:tj",
           "original": "tj",
           "renamed": "PcmStream"
+        },
+        {
+          "start": 210,
+          "end": 212,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 263,
+          "end": 265,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 289,
+          "end": 291,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 450,
+          "end": 452,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
         },
         {
           "start": 475,
@@ -368165,6 +368333,20 @@
           "renamed": "skipFrames"
         },
         {
+          "start": 727,
+          "end": 728,
+          "symbol": "M:gd.j()F",
+          "original": "j",
+          "renamed": "getStereoWidth"
+        },
+        {
+          "start": 798,
+          "end": 799,
+          "symbol": "M:gd.g()F",
+          "original": "g",
+          "renamed": "getDampingTimeMicros"
+        },
+        {
           "start": 863,
           "end": 864,
           "symbol": "M:gd.i()V",
@@ -368179,11 +368361,60 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 1032,
+          "end": 1033,
+          "symbol": "M:oi.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 1131,
+          "end": 1132,
+          "symbol": "M:sh.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 1404,
+          "end": 1405,
+          "symbol": "M:oi.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 1503,
+          "end": 1504,
+          "symbol": "M:sh.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 1553,
+          "end": 1555,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 1594,
+          "end": 1596,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 1604,
           "end": 1606,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 1659,
+          "end": 1661,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 1669,
@@ -368193,11 +368424,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 1724,
+          "end": 1726,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 1734,
           "end": 1736,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 1789,
+          "end": 1791,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 1799,
@@ -368207,11 +368452,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 1854,
+          "end": 1856,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 1864,
           "end": 1866,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 1919,
+          "end": 1921,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 1929,
@@ -368221,11 +368480,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 1984,
+          "end": 1986,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 1994,
           "end": 1996,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 2049,
+          "end": 2051,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 2059,
@@ -368235,11 +368508,32 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 2111,
+          "end": 2113,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 2152,
+          "end": 2154,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
           "start": 2161,
           "end": 2163,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 2216,
+          "end": 2218,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
         },
         {
           "start": 2225,
@@ -368249,6 +368543,13 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 2280,
+          "end": 2282,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
           "start": 2289,
           "end": 2291,
           "symbol": "C:ug",
@@ -368256,11 +368557,53 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 2344,
+          "end": 2346,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
           "start": 2353,
           "end": 2355,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 2472,
+          "end": 2473,
+          "symbol": "M:gd.a(F)V",
+          "original": "a",
+          "renamed": "setDryGain"
+        },
+        {
+          "start": 2557,
+          "end": 2558,
+          "symbol": "M:gd.f()F",
+          "original": "f",
+          "renamed": "getFeedbackGain"
+        },
+        {
+          "start": 2628,
+          "end": 2629,
+          "symbol": "M:gd.k()F",
+          "original": "k",
+          "renamed": "getWetGain"
+        },
+        {
+          "start": 2698,
+          "end": 2699,
+          "symbol": "M:gd.f(F)V",
+          "original": "f",
+          "renamed": "setInputGain"
+        },
+        {
+          "start": 2783,
+          "end": 2784,
+          "symbol": "M:gd.h()F",
+          "original": "h",
+          "renamed": "getInputGain"
         },
         {
           "start": 2854,
@@ -368275,6 +368618,48 @@
           "symbol": "M:gd.b([III)V",
           "original": "b",
           "renamed": "mixInto"
+        },
+        {
+          "start": 4265,
+          "end": 4267,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 4283,
+          "end": 4285,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 4301,
+          "end": 4303,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 4319,
+          "end": 4321,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 4337,
+          "end": 4339,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 4355,
+          "end": 4357,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
         },
         {
           "start": 4633,
@@ -368375,6 +368760,13 @@
           "renamed": "clearInts"
         },
         {
+          "start": 12962,
+          "end": 12963,
+          "symbol": "M:gd.b(F)V",
+          "original": "b",
+          "renamed": "setFeedbackGain"
+        },
+        {
           "start": 13032,
           "end": 13033,
           "symbol": "M:gd.c()I",
@@ -368389,11 +368781,25 @@
           "renamed": "setWetGain"
         },
         {
+          "start": 13381,
+          "end": 13382,
+          "symbol": "M:gd.e(F)V",
+          "original": "e",
+          "renamed": "setDampingTimeMicros"
+        },
+        {
           "start": 13524,
           "end": 13526,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 13574,
+          "end": 13575,
+          "symbol": "M:gd.e()F",
+          "original": "e",
+          "renamed": "getDryGain"
         },
         {
           "start": 13644,
@@ -368417,11 +368823,32 @@
           "renamed": "PcmStream"
         },
         {
+          "start": 13953,
+          "end": 13955,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 13990,
+          "end": 13992,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 14000,
           "end": 14002,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14051,
+          "end": 14053,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 14061,
@@ -368431,11 +368858,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 14112,
+          "end": 14114,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 14122,
           "end": 14124,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14173,
+          "end": 14175,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 14183,
@@ -368445,11 +368886,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 14234,
+          "end": 14236,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 14244,
           "end": 14246,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14295,
+          "end": 14297,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 14305,
@@ -368459,11 +368914,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 14356,
+          "end": 14358,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
           "start": 14366,
           "end": 14368,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14417,
+          "end": 14419,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
         },
         {
           "start": 14427,
@@ -368473,11 +368942,32 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 14475,
+          "end": 14477,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 14512,
+          "end": 14514,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
           "start": 14521,
           "end": 14523,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14572,
+          "end": 14574,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
         },
         {
           "start": 14581,
@@ -368487,11 +368977,25 @@
           "renamed": "AudioOutput"
         },
         {
+          "start": 14632,
+          "end": 14634,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
           "start": 14641,
           "end": 14643,
           "symbol": "C:ug",
           "original": "ug",
           "renamed": "AudioOutput"
+        },
+        {
+          "start": 14692,
+          "end": 14694,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
         },
         {
           "start": 14701,
@@ -368515,11 +369019,39 @@
           "renamed": "configureReverbChannels"
         },
         {
+          "start": 14829,
+          "end": 14830,
+          "symbol": "M:gd.f(F)V",
+          "original": "f",
+          "renamed": "setInputGain"
+        },
+        {
           "start": 14867,
           "end": 14868,
           "symbol": "M:gd.c(F)V",
           "original": "c",
           "renamed": "setWetGain"
+        },
+        {
+          "start": 14889,
+          "end": 14890,
+          "symbol": "M:gd.b(F)V",
+          "original": "b",
+          "renamed": "setFeedbackGain"
+        },
+        {
+          "start": 14926,
+          "end": 14927,
+          "symbol": "M:gd.a(F)V",
+          "original": "a",
+          "renamed": "setDryGain"
+        },
+        {
+          "start": 14948,
+          "end": 14949,
+          "symbol": "M:gd.e(F)V",
+          "original": "e",
+          "renamed": "setDampingTimeMicros"
         },
         {
           "start": 14973,
@@ -416517,10 +417049,32 @@
     },
     {
       "original": "oi.java",
-      "renamed": "oi.java",
+      "renamed": "ReverbCombFilter.java",
       "inputSha256": "d974966224d015bee90b416d4ed58cb0d2869d8b752042d95f8fd87ad0018978",
-      "outputSha256": "d974966224d015bee90b416d4ed58cb0d2869d8b752042d95f8fd87ad0018978",
-      "edits": []
+      "outputSha256": "1f7207c70598770637ea335416303f91e9385658619e7484584443ad1985699e",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        },
+        {
+          "start": 124,
+          "end": 125,
+          "symbol": "M:oi.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 294,
+          "end": 296,
+          "symbol": "M:oi.<init>(I)V",
+          "original": "oi",
+          "renamed": "ReverbCombFilter"
+        }
+      ]
     },
     {
       "original": "oj.java",
@@ -432173,7 +432727,7 @@
       "original": "re.java",
       "renamed": "re.java",
       "inputSha256": "56c5d35b47521bb20f32cb9ef7116c2ae21625190fde51f47f8d4788280499c8",
-      "outputSha256": "4d3df12e61bbf9130e106501a84d097fcbcd3cd2474bc3e899d3da1867cb1cca",
+      "outputSha256": "affd05a5221af0a86cffed101ac147e445bc732d4c86bbcd40f822fc100ddcde",
       "edits": [
         {
           "start": 237,
@@ -437617,6 +438171,13 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 164170,
+          "end": 164171,
+          "symbol": "M:gd.j()F",
+          "original": "j",
+          "renamed": "getStereoWidth"
+        },
+        {
           "start": 164187,
           "end": 164189,
           "symbol": "C:vc",
@@ -437666,11 +438227,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 164336,
+          "end": 164337,
+          "symbol": "M:gd.h()F",
+          "original": "h",
+          "renamed": "getInputGain"
+        },
+        {
           "start": 164394,
           "end": 164396,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 164405,
+          "end": 164406,
+          "symbol": "M:gd.f(F)V",
+          "original": "f",
+          "renamed": "setInputGain"
         },
         {
           "start": 164407,
@@ -437694,11 +438269,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 164520,
+          "end": 164521,
+          "symbol": "M:gd.f()F",
+          "original": "f",
+          "renamed": "getFeedbackGain"
+        },
+        {
           "start": 164635,
           "end": 164637,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 164646,
+          "end": 164647,
+          "symbol": "M:gd.b(F)V",
+          "original": "b",
+          "renamed": "setFeedbackGain"
         },
         {
           "start": 164648,
@@ -437722,6 +438311,13 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 164762,
+          "end": 164763,
+          "symbol": "M:gd.g()F",
+          "original": "g",
+          "renamed": "getDampingTimeMicros"
+        },
+        {
           "start": 164796,
           "end": 164798,
           "symbol": "C:ag",
@@ -437734,6 +438330,13 @@
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 164831,
+          "end": 164832,
+          "symbol": "M:gd.e(F)V",
+          "original": "e",
+          "renamed": "setDampingTimeMicros"
         },
         {
           "start": 164833,
@@ -437762,6 +438365,13 @@
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 164930,
+          "end": 164931,
+          "symbol": "M:gd.k()F",
+          "original": "k",
+          "renamed": "getWetGain"
         },
         {
           "start": 164988,
@@ -437799,11 +438409,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 165116,
+          "end": 165117,
+          "symbol": "M:gd.e()F",
+          "original": "e",
+          "renamed": "getDryGain"
+        },
+        {
           "start": 165175,
           "end": 165177,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 165186,
+          "end": 165187,
+          "symbol": "M:gd.a(F)V",
+          "original": "a",
+          "renamed": "setDryGain"
         },
         {
           "start": 165188,
@@ -444486,10 +445110,32 @@
     },
     {
       "original": "sh.java",
-      "renamed": "sh.java",
+      "renamed": "ReverbDelayBuffer.java",
       "inputSha256": "bcc41fa802e7522cc684dd68822a26c585f280b23f712f40497e3c8ee76a2144",
-      "outputSha256": "bcc41fa802e7522cc684dd68822a26c585f280b23f712f40497e3c8ee76a2144",
-      "edits": []
+      "outputSha256": "4fcad822378ee17c7ae7c109a2fa5e0c7d824e1d562687746d7c82915acd4bac",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:sh",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "symbol": "M:sh.a()V",
+          "original": "a",
+          "renamed": "clear"
+        },
+        {
+          "start": 251,
+          "end": 253,
+          "symbol": "M:sh.<init>(I)V",
+          "original": "sh",
+          "renamed": "ReverbDelayBuffer"
+        }
+      ]
     },
     {
       "original": "si.java",
@@ -465131,7 +465777,7 @@
       "original": "wj.java",
       "renamed": "ValidationStatusIcon.java",
       "inputSha256": "446521b20edcd033dab4d5f42e85bec8436e981cee505d1554c82e8583f89fd8",
-      "outputSha256": "ee564ac1b85d9434aca26d74e987b09f0effc5022b2076831ca5e86dced243c8",
+      "outputSha256": "a5972ebb734272e7cdeaca2d07b2b52f077e15e667ca8f1c0193f03dae33309c",
       "edits": [
         {
           "start": 50,
@@ -465533,6 +466179,13 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 8716,
+          "end": 8717,
+          "symbol": "M:gd.j()F",
+          "original": "j",
+          "renamed": "getStereoWidth"
+        },
+        {
           "start": 8749,
           "end": 8751,
           "symbol": "C:vc",
@@ -465582,11 +466235,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 8908,
+          "end": 8909,
+          "symbol": "M:gd.h()F",
+          "original": "h",
+          "renamed": "getInputGain"
+        },
+        {
           "start": 8976,
           "end": 8978,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 8987,
+          "end": 8988,
+          "symbol": "M:gd.f(F)V",
+          "original": "f",
+          "renamed": "setInputGain"
         },
         {
           "start": 8989,
@@ -465610,11 +466277,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 9118,
+          "end": 9119,
+          "symbol": "M:gd.f()F",
+          "original": "f",
+          "renamed": "getFeedbackGain"
+        },
+        {
           "start": 9186,
           "end": 9188,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 9197,
+          "end": 9198,
+          "symbol": "M:gd.b(F)V",
+          "original": "b",
+          "renamed": "setFeedbackGain"
         },
         {
           "start": 9199,
@@ -465638,6 +466319,13 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 9329,
+          "end": 9330,
+          "symbol": "M:gd.g()F",
+          "original": "g",
+          "renamed": "getDampingTimeMicros"
+        },
+        {
           "start": 9371,
           "end": 9373,
           "symbol": "C:ag",
@@ -465650,6 +466338,13 @@
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 9408,
+          "end": 9409,
+          "symbol": "M:gd.e(F)V",
+          "original": "e",
+          "renamed": "setDampingTimeMicros"
         },
         {
           "start": 9410,
@@ -465678,6 +466373,13 @@
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 9523,
+          "end": 9524,
+          "symbol": "M:gd.k()F",
+          "original": "k",
+          "renamed": "getWetGain"
         },
         {
           "start": 9591,
@@ -465715,11 +466417,25 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 9735,
+          "end": 9736,
+          "symbol": "M:gd.e()F",
+          "original": "e",
+          "renamed": "getDryGain"
+        },
+        {
           "start": 9804,
           "end": 9806,
           "symbol": "C:kd",
           "original": "kd",
           "renamed": "CrossfadingMidiPcmStream"
+        },
+        {
+          "start": 9815,
+          "end": 9816,
+          "symbol": "M:gd.a(F)V",
+          "original": "a",
+          "renamed": "setDryGain"
         },
         {
           "start": 9817,
@@ -467606,10 +468322,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/hostilespawn_vengeance"
     },
-    "rulesSha256": "b81ab58b40617509ec3c50ef029e852f83f89b36108747853f46cd4a3512faed",
+    "rulesSha256": "5d46686b81eb5ef5422dd01fdd47318b4c898199d42fb5fdadb7088363b9cf1f",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "7c43a30e1a665109a7dd73ec74076bee6cd233bdeeb3ec9d66c47c942b6842c0",
-    "outputTreeSha256": "93534fa7204a3abae0aa1c1e8bbd2260df3f1f47f75117ed68156f08d66ccf31",
+    "outputTreeSha256": "a1df4a2878369d249fcafc092345289fff7fc8cd8e528bca22f61a7f73a182b6",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
