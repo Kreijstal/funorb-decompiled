@@ -444,7 +444,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
           ConfirmedEmailAvailabilityValidator.field_n = new int[EmailFormatValidator.field_p];
           ResourceArchive.field_g = new byte[EmailFormatValidator.field_p][];
           HuffmanDecoder.field_c = new int[EmailFormatValidator.field_p];
-          ph.field_c = new byte[EmailFormatValidator.field_p][];
+          LoginMethodPreference.field_c = new byte[EmailFormatValidator.field_p][];
           NameCheckRequest.field_i = new int[EmailFormatValidator.field_p];
           ih.field_V = new int[EmailFormatValidator.field_p];
           var17.position = param0.length + (-7 - 8 * EmailFormatValidator.field_p);
@@ -479,7 +479,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            ph.field_c[var4Lifetime5] = var20;
+            LoginMethodPreference.field_c[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

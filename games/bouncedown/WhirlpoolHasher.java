@@ -178,7 +178,7 @@ final class WhirlpoolHasher {
           MouseWheelInput.field_b.processPointerInput(GrowableIntArray.field_f, true, true, MusicPatchNode.field_t);
           MouseWheelInput.field_b.advanceDialogs((byte) 120);
           while (DisplayNameSelectionPanel.g((byte) -15)) {
-            MouseWheelInput.field_b.processKeyInput((byte) -90, lh.field_f, ResourceArchive.field_d);
+            MouseWheelInput.field_b.processKeyInput((byte) -90, ArchiveLoadStep.field_f, ResourceArchive.field_d);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -279,7 +279,7 @@ final class WhirlpoolHasher {
             TextFieldStyle.field_t = param2;
             ArchiveProvider.field_b = param1;
             RichTextLayout.field_s = param3;
-            pj.field_c = param11;
+            CheckboxStyle.field_c = param11;
             nb.field_f = param4;
             MenuOverlay.field_c = param13;
             fi.field_b = param9;
@@ -287,9 +287,9 @@ final class WhirlpoolHasher {
             cf.field_a = param10;
             EditableTextField.field_B = param5;
             ResourceArchive.field_h = param0;
-            if (pj.field_c.field_v != null) {
+            if (CheckboxStyle.field_c.field_v != null) {
               try {
-                gf.field_g = new BufferedRandomAccessFile(pj.field_c.field_v, 64, 0);
+                gf.field_g = new BufferedRandomAccessFile(CheckboxStyle.field_c.field_v, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

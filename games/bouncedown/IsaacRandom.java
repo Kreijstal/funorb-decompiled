@@ -234,7 +234,7 @@ final class IsaacRandom {
             if (var2_int < 0) {
               kc.a((byte) 18);
             } else {
-              if (ph.a((byte) -111) <= 30000L) {
+              if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) -111) <= 30000L) {
                 return false;
               }
               kc.a((byte) 18);

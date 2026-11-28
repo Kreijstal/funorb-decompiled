@@ -188,7 +188,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        ph var9 = null;
+        LoginMethodPreference var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {

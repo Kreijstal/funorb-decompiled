@@ -59,7 +59,7 @@ final class lb {
           var3 = param1.readBits(7, 12);
           var4 = new a[var3];
           for (var5 = 0; var3 > var5; var5++) {
-            if (!re.a(101, param1)) {
+            if (!re.readBooleanBit(101, param1)) {
               var6 = param1.readBits(7, InteractiveWidget.a(var5 - 1, -95));
               var4[var5] = var4[var6];
             } else {

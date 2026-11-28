@@ -717,12 +717,12 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    nl.field_c = ToggleButton.field_D.waitAndCountTicks(0, LabeledWidgetContainer.field_H);
+                    LoadingTextLabels.field_c = ToggleButton.field_D.waitAndCountTicks(0, LabeledWidgetContainer.field_H);
                     stackIn_103_0 = 0;
                   }
                   var3 = stackIn_103_0;
                   do {
-                    if (!(var3 < nl.field_c)) {
+                    if (!(var3 < LoadingTextLabels.field_c)) {
                       this.renderAppletFrame(1);
                       pg.a((byte) -109, MusicPatchEnvelope.field_h, DebouncedFieldValidator.field_e);
                       break;

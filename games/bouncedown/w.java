@@ -5,7 +5,7 @@ final class w {
     String field_a;
     String field_b;
     boolean field_e;
-    static ph field_g;
+    static LoginMethodPreference field_g;
     static RgbSprite[] field_c;
     static int field_d;
     static int[] field_f;
@@ -101,6 +101,6 @@ final class w {
     }
 
     static {
-        field_g = new ph("usename");
+        field_g = new LoginMethodPreference("usename");
     }
 }

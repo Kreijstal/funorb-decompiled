@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class LoadingTextLabels {
     static RgbSprite[] field_d;
     static String field_a;
     static String[] field_b;
@@ -14,7 +14,7 @@ final class nl {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void resumeOfflinePlay(byte param0) {
         if (pg.field_c) {
           int var1 = -119 / ((56 - param0) / 59);
           WhirlpoolHasher.field_e = true;

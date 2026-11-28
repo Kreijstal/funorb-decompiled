@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld extends IntrusiveNode {
+final class AchievementStatusRequest extends IntrusiveNode {
     static MidiPcmStream field_l;
     boolean field_g;
     int field_k;
@@ -9,7 +9,7 @@ final class ld extends IntrusiveNode {
     int[] field_i;
     static int[] field_j;
 
-    final static void b(byte param0) {
+    final static void readAccountServiceResponse(byte param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -78,7 +78,7 @@ final class ld extends IntrusiveNode {
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          ld.clearStaticReferences(false);
+          AchievementStatusRequest.clearStaticReferences(false);
           field_j = null;
           field_h = null;
           field_l = null;
@@ -89,7 +89,7 @@ final class ld extends IntrusiveNode {
         field_l = null;
     }
 
-    ld() {
+    AchievementStatusRequest() {
         this.field_g = false;
     }
 

@@ -13,7 +13,7 @@ final class qg extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int handleArchiveConnectionFailure(int param0, int param1) {
         int var3 = Bounce.field_N;
         ih.field_X = 0;
         if (param0 != -23888) {
@@ -48,7 +48,7 @@ final class qg extends IntrusiveNode {
         return -1;
     }
 
-    final static byte[] a(boolean param0, byte[] param1, int param2, CipherPacketBuffer param3) {
+    final static byte[] readPackedByteArray(boolean param0, byte[] param1, int param2, CipherPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

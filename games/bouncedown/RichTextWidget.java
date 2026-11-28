@@ -229,7 +229,7 @@ class RichTextWidget extends InteractiveWidget {
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             GzipDecompressor.field_a[var1_intLifetime1] = 0L;
           }
-          nl.field_c = 0;
+          LoadingTextLabels.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "vc.SA(" + param0 + ')');
         }

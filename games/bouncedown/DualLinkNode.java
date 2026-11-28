@@ -7,7 +7,7 @@ class DualLinkNode extends IntrusiveNode {
     static RgbSprite[] field_h;
     DualLinkNode field_i;
     long field_j;
-    static ph field_k;
+    static LoginMethodPreference field_k;
 
     public static void clearStaticReferences(byte param0) {
         field_g = null;
@@ -36,6 +36,6 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     static {
-        field_k = new ph("");
+        field_k = new LoginMethodPreference("");
     }
 }

@@ -58,7 +58,7 @@ final class rk {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            stackIn_4_0 = lh.a(-121, param1.length, param1, 0);
+            stackIn_4_0 = ArchiveLoadStep.concatenateTextRange(-121, param1.length, param1, 0);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

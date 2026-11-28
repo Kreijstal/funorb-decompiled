@@ -3,7 +3,7 @@
  */
 final class ArchiveLoadProgress {
     private int field_a;
-    private lh[] field_f;
+    private ArchiveLoadStep[] field_f;
     float field_g;
     String field_d;
     private int field_c;
@@ -16,18 +16,18 @@ final class ArchiveLoadProgress {
         field_b = null;
     }
 
-    private final void updateLoadingProgress(int param0, lh param1, int param2) {
+    private final void updateLoadingProgress(int param0, ArchiveLoadStep param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
-        lh var5 = null;
+        ArchiveLoadStep var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -126) {
-            var5 = (lh) null;
-            this.updateLoadingProgress(91, (lh) null, 26);
+            var5 = (ArchiveLoadStep) null;
+            this.updateLoadingProgress(91, (ArchiveLoadStep) null, 26);
           }
           var4_float = (float)(1 + this.field_a) + (float)param2 / 100.0f;
           this.field_g = var4_float * (float)this.field_c / (float)(this.field_h + 1);
@@ -52,9 +52,9 @@ final class ArchiveLoadProgress {
     }
 
     final boolean pollArchivePrerequisites(int param0) {
-        lh var2;
+        ArchiveLoadStep var2;
         int var3;
-        lh var4;
+        ArchiveLoadStep var4;
         var3 = Bounce.field_N;
         if (param0 != 0) {
           this.pollArchivePrerequisites(10);
@@ -104,7 +104,7 @@ final class ArchiveLoadProgress {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           var2_int = -90 % ((param1 + 48) / 34);
-          var3 = new CoverageBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, ih.field_V, NameCheckRequest.field_i, LeaderboardSubmission.field_k, ph.field_c);
+          var3 = new CoverageBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, ih.field_V, NameCheckRequest.field_i, LeaderboardSubmission.field_k, LoginMethodPreference.field_c);
           vb.a((byte) 122);
           stackIn_4_0 = var3;
           return stackIn_4_0;

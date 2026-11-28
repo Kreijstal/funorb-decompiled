@@ -97,7 +97,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var7 = 0;
         var7 = Bounce.field_N;
         try {
-          if (pj.field_a != b.field_b) {
+          if (CheckboxStyle.field_a != b.field_b) {
             return false;
           }
           var2_long = fa.correctedCurrentTimeMillis(-94);
@@ -132,7 +132,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               jc.field_g.position = 0;
               LeaderboardQueries.field_d = param1[TextLineMetrics.field_c];
             }
-            if (!va.b(1)) {
+            if (!va.isPacketPayloadAvailable(1)) {
               return false;
             }
             if (DiskCacheWorker.field_c == 0) {

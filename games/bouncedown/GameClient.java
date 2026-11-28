@@ -87,7 +87,7 @@ abstract class GameClient extends AppletShell {
                       LeaderboardSubmission.handleMultiplayerLeaderboardPacket(1);
                     }
                   } else {
-                    ld.b((byte) 120);
+                    AchievementStatusRequest.readAccountServiceResponse((byte) 120);
                   }
                 } else {
                   ConfirmedEmailAvailabilityValidator.b(false);
@@ -176,7 +176,7 @@ abstract class GameClient extends AppletShell {
             !(var3 >= IterableNodeHashTable.a((byte) 77))) {
             this.field_o = false;
             kc.a((byte) 18);
-            va.a(2);
+            va.returnToLobby(2);
             ConfirmedEmailAvailabilityValidator.a(PcmResampler.field_a, true, 2);
             Slime.evaluateDivisionGuard(-20);
             dl.field_b = true;
@@ -221,7 +221,7 @@ abstract class GameClient extends AppletShell {
             }
           } else {
             if (10 <= ContentTransitionDialog.field_U) {
-              va.a(2);
+              va.returnToLobby(2);
               if (cf.field_e == 3) {
                 ConfirmedEmailAvailabilityValidator.a(ub.field_c, true, 256);
               } else {
@@ -312,7 +312,7 @@ abstract class GameClient extends AppletShell {
             LayeredWidgetStyle.field_k = DequeWidgetContainer.h(-126);
             qc.field_c = ViewportSizingController.getLogoIntroOffset(0);
           }
-          pj.a(IntrusiveDequeCursor.field_e, qc.field_c, false, LayeredWidgetStyle.field_k);
+          CheckboxStyle.initializeStartupLogo(IntrusiveDequeCursor.field_e, qc.field_c, false, LayeredWidgetStyle.field_k);
           WhirlpoolHasher.field_i = null;
           IntrusiveDequeCursor.field_e = null;
           LayeredWidgetStyle.field_b = null;
@@ -396,7 +396,7 @@ abstract class GameClient extends AppletShell {
         if (!wb.field_b) {
           this.showErrorPage((byte) 93, "reconnect");
         }
-        va.a(2);
+        va.returnToLobby(2);
         ConfirmedEmailAvailabilityValidator.a(ImageProducerRasterBuffer.field_o, true, var2);
         dl.field_b = true;
         EmailFormatValidator.field_n = 15000L + fa.correctedCurrentTimeMillis(-61);
@@ -512,7 +512,7 @@ abstract class GameClient extends AppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = LeaderboardQuery.pollAccountCreation(AchievementDescriptions.getLoginNameForAccountFlow(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
+            var5_intLifetime1 = LeaderboardQuery.pollAccountCreation(AchievementDescriptions.getLoginNameForAccountFlow(-102), CheckboxStyle.isEmailUpdatesOptedIn((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
             if (-1 != var5_intLifetime1) {
               BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
               bi.field_l = null;
@@ -585,7 +585,7 @@ abstract class GameClient extends AppletShell {
               if (Bzip2State.field_v.pollDownloadComplete((byte) -53)) {
                 var12 = Bzip2State.field_v.getDownloadResult(11951);
                 if (var12 != null) {
-                  var7 = lh.decodeCp1252String(0, -3789, var12.position, var12.payload);
+                  var7 = ArchiveLoadStep.decodeCp1252String(0, -3789, var12.position, var12.payload);
                   MidiPcmStream.a((byte) 5, var7);
                 } else {
                   var9 = (String) null;
@@ -716,7 +716,7 @@ abstract class GameClient extends AppletShell {
 
     private final void readSessionCookieUpdate(byte param0) {
         String var2 = ByteArrayPoolSupport.a((byte) -54);
-        ph.a(var2, DiskCacheWorker.b(0), (byte) 51);
+        LoginMethodPreference.updateSessionCookie(var2, DiskCacheWorker.b(0), (byte) 51);
         if (param0 <= 99) {
           this.pollAccountUiActions(-59, true);
         }

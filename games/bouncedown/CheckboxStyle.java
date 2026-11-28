@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pj implements WidgetRenderer {
+final class CheckboxStyle implements WidgetRenderer {
     static uf field_a;
     static int field_b;
     static PlatformTaskDispatcher field_c;
 
-    final static void a(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
+    final static void initializeStartupLogo(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
         try {
           WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
           fd.preloadLogoAudio(param0, -1);
@@ -23,24 +23,24 @@ final class pj implements WidgetRenderer {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isEmailUpdatesOptedIn(byte param0) {
         if (param0 < 18) {
           return true;
         }
         return BouncedownClientSupport.field_a;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawMenuRoot(boolean param0, int param1) {
         DisplayNameSelectionPanel.field_N.drawAllLayers(0, 0, -56);
         if (param1 != 1) {
           CharSequence var3 = (CharSequence) null;
-          pj.a(true, 'ﾺ', (CharSequence) null);
+          CheckboxStyle.countCharacterOccurrences(true, 'ﾺ', (CharSequence) null);
         }
     }
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -4) {
-          pj.clearStaticReferences(-34);
+          CheckboxStyle.clearStaticReferences(-34);
         }
         field_c = null;
         field_a = null;
@@ -84,7 +84,7 @@ final class pj implements WidgetRenderer {
         }
     }
 
-    final static int a(boolean param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(boolean param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -100,7 +100,7 @@ final class pj implements WidgetRenderer {
           var3_int = 0;
           var4 = param2.length();
           if (param0) {
-            pj.a((byte) -103);
+            CheckboxStyle.isEmailUpdatesOptedIn((byte) -103);
           }
           for (var5 = 0; var5 < var4; var5++) {
             if (param2.charAt(var5) == param1) {

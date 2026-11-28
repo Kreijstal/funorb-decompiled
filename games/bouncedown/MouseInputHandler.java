@@ -120,7 +120,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (EmailFormatValidator.field_o != null) {
             SecondaryNodeDeque.field_d = 0;
             LabeledWidgetContainer.field_B = param0.getX();
-            nc.field_b = param0.getY();
+            SpriteArchiveLoader.field_b = param0.getY();
             fa.correctedCurrentTimeMillis(-49);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               ta.field_a = 1;

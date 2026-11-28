@@ -1778,7 +1778,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 96, "waitingfor_soundeffects");
                 if (null != var2) {
-                  nl.field_a = c.a(0, var2);
+                  LoadingTextLabels.field_a = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 92, "waitingfor_music");
                 if (var2 != null) {

@@ -3,7 +3,7 @@
  */
 final class TextLineMetrics {
     int field_b;
-    static ld field_d;
+    static AchievementStatusRequest field_d;
     int field_f;
     int[] field_a;
     static QuickChatCommandType field_e;

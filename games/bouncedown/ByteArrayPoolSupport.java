@@ -23,7 +23,7 @@ final class ByteArrayPoolSupport {
             field_a = (PlatformTaskDispatcher) null;
           }
           if (NodeHashTableIterator.field_a != null && (param0 < 0 ||
-            pj.field_a == b.field_b)) {
+            CheckboxStyle.field_a == b.field_b)) {
             if (0 == ReflectionCheck.field_p.position &&
               fa.correctedCurrentTimeMillis(101) > (10000L + wa.field_e)) {
               ReflectionCheck.field_p.writeCipheredByte(true, param0);

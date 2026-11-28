@@ -306,7 +306,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (StandardContentDialog.field_bb == NineSliceSprite.field_a) {
             return false;
           }
-          lh.field_f = ModalDialogHost.field_A[NineSliceSprite.field_a];
+          ArchiveLoadStep.field_f = ModalDialogHost.field_A[NineSliceSprite.field_a];
           ResourceArchive.field_d = fk.field_b[NineSliceSprite.field_a];
           if (param0 != -15) {
             field_N = (ModalDialogHost) null;

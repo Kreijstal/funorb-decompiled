@@ -94,7 +94,7 @@ final class hf {
             }
             if (ih.field_X == 1) {
               if (DiskArchiveRequest.field_q.status == 2) {
-                stackIn_14_0 = qg.a(-23888, -1);
+                stackIn_14_0 = qg.handleArchiveConnectionFailure(-23888, -1);
                 return stackIn_14_0;
               }
               if (DiskArchiveRequest.field_q.status == 1) {
@@ -117,13 +117,13 @@ final class hf {
             if (ih.field_X == 3) {
               if (AccountRequestState.field_a.availableBytes(0) <= 0) {
                 if (GameClient.field_B < fa.correctedCurrentTimeMillis(125)) {
-                  stackIn_31_0 = qg.a(-23888, -2);
+                  stackIn_31_0 = qg.handleArchiveConnectionFailure(-23888, -2);
                   return stackIn_31_0;
                 }
               } else {
                 var1_int = AccountRequestState.field_a.readSingleByte(0);
                 if (var1_int != 0) {
-                  stackIn_27_0 = qg.a(-23888, var1_int);
+                  stackIn_27_0 = qg.handleArchiveConnectionFailure(-23888, var1_int);
                   return stackIn_27_0;
                 }
                 ih.field_X = ih.field_X + 1;
@@ -142,7 +142,7 @@ final class hf {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return qg.a(-23888, -3);
+            return qg.handleArchiveConnectionFailure(-23888, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -173,7 +173,7 @@ final class hf {
           ((ModalDialogHost) (Object) stackIn_3_0).processPointerInput(stackIn_3_1, stackIn_4_2, true, ee.field_b);
           DisplayNameSelectionPanel.field_N.advanceDialogs((byte) 111);
           while (DisplayNameSelectionPanel.g((byte) -15)) {
-            DisplayNameSelectionPanel.field_N.processKeyInput((byte) -109, lh.field_f, ResourceArchive.field_d);
+            DisplayNameSelectionPanel.field_N.processKeyInput((byte) -109, ArchiveLoadStep.field_f, ResourceArchive.field_d);
           }
           if (IterableNodeHashTable.field_g != -1) {
             var1_int = IterableNodeHashTable.field_g;

@@ -201,7 +201,7 @@ final class LoginNameValue {
           ConfirmedEmailAvailabilityValidator.field_o = false;
           SectorCacheStore.field_e = ta.field_a;
           og.field_a = LabeledWidgetContainer.field_B;
-          rk.field_a = nc.field_b;
+          rk.field_a = SpriteArchiveLoader.field_b;
           if (param0 != -91) {
             LoginNameValue.restoreRasterTarget(108);
           }

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class LoginMethodPreference {
     private String field_d;
     private static long[] field_a;
     static RgbSprite field_b;
     static byte[][] field_c;
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginMethod(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -43,7 +43,7 @@ final class ph {
         field_c = (byte[][]) null;
     }
 
-    final void a(int param0, java.applet.Applet param1) {
+    final void saveLoginMethodCookie(int param0, java.applet.Applet param1) {
         try {
           EmailValidationError.writeBrowserCookie(param1, "jagex-last-login-method", this.field_d, (byte) 126, 31536000L);
           if (param0 != 1) {
@@ -54,7 +54,7 @@ final class ph {
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, byte param2) {
+    final static void updateSessionCookie(String param0, java.applet.Applet param1, byte param2) {
         try {
           String var3 = null;
           String var4 = null;
@@ -66,7 +66,7 @@ final class ph {
               var4 = param1.getParameter("cookiehost");
               var5 = var3 + "session=" + param0 + "; version=1; path=/; domain=" + var4;
               if (param2 <= 28) {
-                ph.clearStaticReferences(-77);
+                LoginMethodPreference.clearStaticReferences(-77);
               }
               if (param0.length() == 0) {
                 var5 = var5 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
@@ -89,7 +89,7 @@ final class ph {
         throw new IllegalStateException();
     }
 
-    ph(String param0) {
+    LoginMethodPreference(String param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
@@ -97,7 +97,7 @@ final class ph {
         }
     }
 
-    final static long a(byte param0) {
+    final static long getLoginRequestElapsedMillis(byte param0) {
         int var1 = -5 / ((param0 - 10) / 57);
         return -EmailLoginCredentials.field_k + fa.correctedCurrentTimeMillis(-79);
     }

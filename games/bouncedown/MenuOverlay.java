@@ -12,12 +12,12 @@ final class MenuOverlay {
         int var3Lifetime1;
         if (!param0) {
           SoftwareRasterizer.clearRaster();
-          pj.a(param0, 1);
+          CheckboxStyle.drawMenuRoot(param0, 1);
           var3 = -128 / ((param2 - 41) / 34);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, 192);
-        pj.a(param0, 1);
+        CheckboxStyle.drawMenuRoot(param0, 1);
         var3Lifetime1 = -128 / ((param2 - 41) / 34);
     }
 

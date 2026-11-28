@@ -37,7 +37,7 @@ final class DiskCacheWorker implements Runnable {
             if (cf.field_f.a(-1)) {
               var1_int = 1;
             }
-            if (13 != lh.field_f) {
+            if (13 != ArchiveLoadStep.field_f) {
               continue;
             }
             var2 = 1;

@@ -76,7 +76,7 @@ final class kc {
         var1 = new RgbSprite[EmailFormatValidator.field_p];
         for (var2 = 0; EmailFormatValidator.field_p > var2; var2++) {
           var3 = ih.field_V[var2] * NameCheckRequest.field_i[var2];
-          var21 = ph.field_c[var2];
+          var21 = LoginMethodPreference.field_c[var2];
           if (!FullscreenNoticeType.field_c[var2]) {
             var10 = new int[var3];
             var22 = var10;

@@ -21,7 +21,7 @@ final class ArchiveIndex {
     int[] field_q;
 
     final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], ph.field_c[0], LeaderboardSubmission.field_k);
+        IndexedSprite var1 = new IndexedSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], LoginMethodPreference.field_c[0], LeaderboardSubmission.field_k);
         if (param0 != -8964) {
           field_i = (String) null;
         }

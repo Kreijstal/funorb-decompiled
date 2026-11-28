@@ -126,7 +126,7 @@ final class NodeHashTableIterator implements Iterator {
           }
           DisplayNameSelectionPanel.field_A.setProgress(param0, param2, param1, 65536);
           SoftwareRasterizer.clearRaster();
-          pj.a(true, 1);
+          CheckboxStyle.drawMenuRoot(true, 1);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "dh.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

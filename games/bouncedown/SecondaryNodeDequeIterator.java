@@ -79,7 +79,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         var9 = Bounce.field_N;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = pj.a(false, param1, var10);
+          var3_int = CheckboxStyle.countCharacterOccurrences(false, param1, var10);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;

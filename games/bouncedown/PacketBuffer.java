@@ -675,7 +675,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var3 == 0) {
           return "";
         }
-        return lh.decodeCp1252String(var2, -3789, var3, this.payload);
+        return ArchiveLoadStep.decodeCp1252String(var2, -3789, var3, this.payload);
     }
 
     final void encryptXtea(int[] param0, int param1) {
@@ -967,7 +967,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var4 == 0) {
           return "";
         }
-        return lh.decodeCp1252String(var3, -3789, var4, this.payload);
+        return ArchiveLoadStep.decodeCp1252String(var3, -3789, var4, this.payload);
     }
 
     static {

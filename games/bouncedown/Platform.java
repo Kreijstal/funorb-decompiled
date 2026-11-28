@@ -56,7 +56,7 @@ final class Platform {
                     if (var3Lifetime4 > 1) {
                       var3Lifetime4 = 0;
                     }
-                    nl.field_d[var3Lifetime4].draw((int)((double)param1 + this.field_c - 64.0), -16 + (int)this.field_h);
+                    LoadingTextLabels.field_d[var3Lifetime4].draw((int)((double)param1 + this.field_c - 64.0), -16 + (int)this.field_h);
                   }
                   if (this.field_b == 0) {
                     var3Lifetime2 = 3 * this.field_g / 256;

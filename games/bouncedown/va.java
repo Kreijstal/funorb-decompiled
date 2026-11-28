@@ -23,7 +23,7 @@ final class va {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isPacketPayloadAvailable(int param0) {
         if (LeaderboardQueries.field_d == -1) {
           if (!IsaacRandom.pollIncomingPacketBytes(1, 3)) {
             return false;
@@ -42,7 +42,7 @@ final class va {
         return IsaacRandom.pollIncomingPacketBytes(LeaderboardQueries.field_d, 3);
     }
 
-    final static void a(int param0) {
+    final static void returnToLobby(int param0) {
         if (10 == ContentTransitionDialog.field_U) {
           DelayedIncomingPacket.prepareLobbyReturn((byte) 41);
           ContentTransitionDialog.field_U = 11;

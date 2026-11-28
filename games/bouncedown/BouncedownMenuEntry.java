@@ -163,7 +163,7 @@ final class BouncedownMenuEntry {
                       if (DefaultTextWidgetRenderer.field_a > 256) {
                         DefaultTextWidgetRenderer.field_a = 256;
                       }
-                      ld.field_l.setMasterVolume(DefaultTextWidgetRenderer.field_a / 2, 100);
+                      AchievementStatusRequest.field_l.setMasterVolume(DefaultTextWidgetRenderer.field_a / 2, 100);
                       break regionExit2;
                     }
                     stackIn_99_0 = !(MouseInputHandler.field_a);
@@ -171,9 +171,9 @@ final class BouncedownMenuEntry {
                     var5 = LoginCredentialsFactory.field_d;
                     synchronized (var5) {
                       if (!MouseInputHandler.field_a) {
-                        ld.field_l.stop(-22719);
+                        AchievementStatusRequest.field_l.stop(-22719);
                       } else {
-                        stackIn_103_0 = ld.field_l;
+                        stackIn_103_0 = AchievementStatusRequest.field_l;
                         if (PcmResampler.field_g) {
                           stackIn_104_1 = wj.field_c;
                         } else {
@@ -327,7 +327,7 @@ final class BouncedownMenuEntry {
             if (MouseInputHandler.field_a) {
               var5 = LoginCredentialsFactory.field_d;
               synchronized (var5) {
-                ld.field_l.playTrack(wj.field_c, true, 89);
+                AchievementStatusRequest.field_l.playTrack(wj.field_c, true, 89);
                 LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
               }
             }
@@ -583,7 +583,7 @@ final class BouncedownMenuEntry {
           this.field_l = this.field_l + 12 * this.drawShadowedBodyParagraph(480, 480, param1 - 16741889, 0, 12, 16777215, Bounce.field_A[14], 1, 80, this.field_l);
           this.field_l = this.field_l + 22;
           field_h[HuffmanDecoder.field_f / 8 % 4].draw(var10, var9 + this.field_l);
-          nl.field_d[0].draw(var10, this.field_l + var9 - nl.field_d[0].field_q);
+          LoadingTextLabels.field_d[0].draw(var10, this.field_l + var9 - LoadingTextLabels.field_d[0].field_q);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[15]) / 2) + (var4 + 60), 16741888, 480, 1, Bounce.field_A[15], this.field_l, 0, var5, param1 ^ 16726114, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, param1 ^ -16741889, 0, 12, 16777215, Bounce.field_A[16], 1, 80, this.field_l) * 12;

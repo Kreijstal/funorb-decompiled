@@ -27,7 +27,7 @@ final class mi {
         this.field_a = 0;
         this.field_h = 0;
         if (SectorCacheStore.field_e != 0) {
-          this.field_d = pj.field_b;
+          this.field_d = CheckboxStyle.field_b;
           this.field_b = param1;
           this.field_g = true;
           this.field_i = SectorCacheStore.field_e;
@@ -432,7 +432,7 @@ final class mi {
         this.field_a = 0;
         this.field_h = 0;
         if (0 == this.field_i &&
-          98 == lh.field_f) {
+          98 == ArchiveLoadStep.field_f) {
           if (this.field_b <= 0) {
             this.field_b = this.field_f;
           }
@@ -440,7 +440,7 @@ final class mi {
           this.field_b = this.field_b - 1;
         }
         if (0 == this.field_i) {
-          this.field_a = lh.field_f;
+          this.field_a = ArchiveLoadStep.field_f;
         }
         if (param0 < 58) {
           field_k = (RgbSprite) null;
@@ -448,7 +448,7 @@ final class mi {
         if (this.field_i != 0) {
           return;
         }
-        if (lh.field_f == 99) {
+        if (ArchiveLoadStep.field_f == 99) {
           this.field_b = this.field_b + 1;
           if (this.field_b >= this.field_f) {
             this.field_b = 0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailFormatValidator extends TextFieldValidator {
-    static ph field_k;
+    static LoginMethodPreference field_k;
     static PcmStreamMixer field_l;
     static long field_n;
     static int field_p;
@@ -402,7 +402,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     static {
-        field_k = new ph("email");
+        field_k = new LoginMethodPreference("email");
         field_m = 64;
         field_o = new MouseInputHandler();
         field_j = "to keep fullscreen or";

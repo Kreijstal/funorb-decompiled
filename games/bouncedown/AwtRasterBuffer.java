@@ -36,13 +36,13 @@ abstract class AwtRasterBuffer {
         }
         String var1 = uf.a((byte) -115);
         if (var1 == null) {
-          return new LoginNameValue(uf.a((byte) -115), lh.a(255));
+          return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
         }
         if (var1.indexOf('@') >= 0) {
           var1 = "";
-          return new LoginNameValue(uf.a((byte) -115), lh.a(255));
+          return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
         }
-        return new LoginNameValue(uf.a((byte) -115), lh.a(255));
+        return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
     }
 
     abstract void drawImage(int param0, int param1, java.awt.Graphics param2, int param3);

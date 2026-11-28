@@ -181,9 +181,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int[] var10 = null;
         AchievementSubmission var11 = null;
         CipherPacketBuffer var12 = null;
-        ld var13 = null;
+        AchievementStatusRequest var13 = null;
         int[] var14 = null;
-        ld var15 = null;
+        AchievementStatusRequest var15 = null;
         int[] var16 = null;
         var8 = Bounce.field_N;
         try {
@@ -204,7 +204,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(Slime.xorIntegers(param0, -1789));
             }
-            var15 = (ld) (QuickChatPhraseDefinition.field_r.beginForward((byte) -86));
+            var15 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -86));
             if (var15 == null) {
               kc.a((byte) 18);
               return;
@@ -229,7 +229,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             kc.a((byte) 18);
             return;
           }
-          var13 = (ld) (QuickChatPhraseDefinition.field_r.beginForward((byte) -118));
+          var13 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -118));
           if (var13 == null) {
             kc.a((byte) 18);
             return;

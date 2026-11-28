@@ -178,7 +178,7 @@ final class BoundedRandomAccessFile {
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == StandardContentDialog.field_P) {
-            StandardContentDialog.field_P = pj.field_c.requestDirectSocket(ResourceArchive.field_h, ArchiveProvider.field_b, 0);
+            StandardContentDialog.field_P = CheckboxStyle.field_c.requestDirectSocket(ResourceArchive.field_h, ArchiveProvider.field_b, 0);
           }
           if (StandardContentDialog.field_P.status == 0) {
             return false;
@@ -188,7 +188,7 @@ final class BoundedRandomAccessFile {
           EmailLoginCredentials.field_k = dupTemp$1;
           if (StandardContentDialog.field_P.status == 1) {
             try {
-              NodeHashTableIterator.field_a = new BufferedSocket((java.net.Socket) (StandardContentDialog.field_P.result), pj.field_c);
+              NodeHashTableIterator.field_a = new BufferedSocket((java.net.Socket) (StandardContentDialog.field_P.result), CheckboxStyle.field_c);
               var4 = jc.field_g;
               var5 = var4;
               ReflectionCheck.field_p.position = 0;
@@ -196,14 +196,14 @@ final class BoundedRandomAccessFile {
               SingleChildWidgetContainer.field_z = stackIn_13_0;
               SoundCache.field_f = stackIn_13_0;
               DebouncedFieldValidator.field_b = stackIn_13_0;
-              pj.field_a = ClientException.field_c;
+              CheckboxStyle.field_a = ClientException.field_c;
               var5.position = 0;
               AppletShell.a(fi.field_b, 6, cf.field_a, ReflectionCheck.field_p, MenuOverlay.field_c);
               ByteArrayPoolSupport.a(-1, true);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              pj.field_a = ModalDialog.field_C;
+              CheckboxStyle.field_a = ModalDialog.field_C;
               StandardContentDialog.field_P = null;
               if (param1 > 117) {
                 return true;
@@ -217,7 +217,7 @@ final class BoundedRandomAccessFile {
             }
             return true;
           }
-          pj.field_a = ModalDialog.field_C;
+          CheckboxStyle.field_a = ModalDialog.field_C;
           StandardContentDialog.field_P = null;
           if (param1 > 117) {
             return true;

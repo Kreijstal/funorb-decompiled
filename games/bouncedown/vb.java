@@ -83,7 +83,7 @@ final class vb implements WidgetRenderer {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
-          if (ClientException.field_c == pj.field_a) {
+          if (ClientException.field_c == CheckboxStyle.field_a) {
             UiWidget.field_p = null;
             ReflectionCheck.field_p.position = 0;
             if (param1 == null) {
@@ -136,16 +136,16 @@ final class vb implements WidgetRenderer {
               ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
             ByteArrayPoolSupport.a(-1, true);
-            pj.field_a = MusicPatch.field_q;
+            CheckboxStyle.field_a = MusicPatch.field_q;
           }
-          if (pj.field_a == MusicPatch.field_q &&
+          if (CheckboxStyle.field_a == MusicPatch.field_q &&
             IsaacRandom.pollIncomingPacketBytes(1, 3)) {
             var9Lifetime1 = jc.field_g.readUnsignedByte((byte) -84);
             jc.field_g.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               bi.field_l = new String[-100 + var9Lifetime1];
-              pj.field_a = kb.field_b;
+              CheckboxStyle.field_a = kb.field_b;
             } else {
               if (var9Lifetime1 == 248) {
                 ta.a((byte) -118, DiskCacheWorker.b(0));
@@ -156,7 +156,7 @@ final class vb implements WidgetRenderer {
                 return stackIn_28_0;
               }
               if (var9Lifetime1 != 99) {
-                pj.field_a = id.field_i;
+                CheckboxStyle.field_a = id.field_i;
                 LeaderboardQueries.field_d = -1;
                 wa.field_d = var9Lifetime1;
               } else {
@@ -167,7 +167,7 @@ final class vb implements WidgetRenderer {
             }
           }
           var9Lifetime2 = 71 / ((param2 + 45) / 32);
-          if (pj.field_a == kb.field_b) {
+          if (CheckboxStyle.field_a == kb.field_b) {
             var10Lifetime1 = 2;
             if (IsaacRandom.pollIncomingPacketBytes(var10Lifetime1, 3)) {
               var11 = jc.field_g.readUnsignedShort(-1640531527);
@@ -184,8 +184,8 @@ final class vb implements WidgetRenderer {
               }
             }
           }
-          if (id.field_i == pj.field_a &&
-            va.b(1)) {
+          if (id.field_i == CheckboxStyle.field_a &&
+            va.isPacketPayloadAvailable(1)) {
             if (255 != wa.field_d) {
               ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
             } else {
@@ -201,7 +201,7 @@ final class vb implements WidgetRenderer {
           }
           if (NodeHashTableIterator.field_a == null) {
             if (fa.field_a) {
-              if (ph.a((byte) 76) > 30000L) {
+              if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) 76) > 30000L) {
                 ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
               } else {
                 ImageProducerRasterBuffer.field_o = Platform.field_k;
@@ -301,7 +301,7 @@ final class vb implements WidgetRenderer {
 
     final static void a(byte param0) {
         ih.field_V = null;
-        ph.field_c = (byte[][]) null;
+        LoginMethodPreference.field_c = (byte[][]) null;
         ConfirmedEmailAvailabilityValidator.field_n = null;
         if (param0 != 122) {
           vb.clearStaticReferences(75);

@@ -42,7 +42,7 @@ final class b {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
-            if (ClientException.field_c == pj.field_a) {
+            if (ClientException.field_c == CheckboxStyle.field_a) {
               if (param5) {
                 var10 = (String) null;
                 DraggableWidgetContainer.field_E = DebouncedFieldValidator.createLoginCredentials(param3, (String) null, l.field_b, 107, false);
@@ -53,29 +53,29 @@ final class b {
               ReflectionCheck.field_p.writeByte(14, (byte) 121);
               ReflectionCheck.field_p.writeByte(DraggableWidgetContainer.field_E.getType((byte) -101).field_a, (byte) 64);
               ByteArrayPoolSupport.a(-1, true);
-              pj.field_a = IsaacRandom.field_h;
+              CheckboxStyle.field_a = IsaacRandom.field_h;
             }
-            if (IsaacRandom.field_h == pj.field_a &&
+            if (IsaacRandom.field_h == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_int = jc.field_g.readUnsignedByte((byte) -103);
               if (var6_int == 0) {
-                pj.field_a = qf.field_a;
+                CheckboxStyle.field_a = qf.field_a;
               } else {
                 LeaderboardQueries.field_d = -1;
                 wa.field_d = var6_int;
-                pj.field_a = WeightedCacheEntry.field_q;
+                CheckboxStyle.field_a = WeightedCacheEntry.field_q;
               }
               jc.field_g.position = 0;
             }
-            if (pj.field_a == qf.field_a &&
+            if (CheckboxStyle.field_a == qf.field_a &&
               IsaacRandom.pollIncomingPacketBytes(8, 3)) {
               qa.field_i = jc.field_g.readLong((byte) -121);
               jc.field_g.position = 0;
               vf.a(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
-              pj.field_a = HuffmanDecoder.field_g;
+              CheckboxStyle.field_a = HuffmanDecoder.field_g;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (HuffmanDecoder.field_g == pj.field_a &&
+            if (HuffmanDecoder.field_g == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_intLifetime1 = jc.field_g.readUnsignedByte((byte) -75);
               mc.field_d = null;
@@ -85,7 +85,7 @@ final class b {
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
                   LeaderboardQueries.field_d = -1;
-                  pj.field_a = WeightedCacheEntry.field_q;
+                  CheckboxStyle.field_a = WeightedCacheEntry.field_q;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -96,12 +96,12 @@ final class b {
                 }
               }
               if (decompiledFrameRemainder0) {
-                pj.field_a = Platform.field_e;
+                CheckboxStyle.field_a = Platform.field_e;
                 LeaderboardQueries.field_d = -1;
               }
             }
-            if (Platform.field_e == pj.field_a &&
-              va.b(1)) {
+            if (Platform.field_e == CheckboxStyle.field_a &&
+              va.isPacketPayloadAvailable(1)) {
               l.field_b = jc.field_g.readLong((byte) -121);
               hi.field_c = jc.field_g.readUnsignedByte((byte) -75);
               jc.field_g.readUnsignedByte((byte) -118);
@@ -133,13 +133,13 @@ final class b {
               var12 = (CharSequence) ((Object) ja.field_b);
               EmailLoginCredentials.field_e = CachedArchiveSource.normalizeDisplayName(var12, 0);
               nb.field_d = jc.field_g.readUnsignedByte((byte) -94);
-              pj.field_a = field_b;
+              CheckboxStyle.field_a = field_b;
               if (DraggableWidgetContainer.field_E.getType((byte) -124) != BufferedRandomAccessFile.field_h) {
                 if (DraggableWidgetContainer.field_E.getType((byte) -113) == pg.field_b) {
-                  w.field_g.a(1, DiskCacheWorker.b(0));
+                  w.field_g.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
                 }
               } else {
-                EmailFormatValidator.field_k.a(1, DiskCacheWorker.b(0));
+                EmailFormatValidator.field_k.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
               }
               fa.field_a = false;
               if (var11 != null) {
@@ -172,8 +172,8 @@ final class b {
               stackIn_74_0 = wa.field_d;
               return stackIn_74_0;
             }
-            if (WeightedCacheEntry.field_q == pj.field_a &&
-              va.b(1)) {
+            if (WeightedCacheEntry.field_q == CheckboxStyle.field_a &&
+              va.isPacketPayloadAvailable(1)) {
               kc.a((byte) 18);
               if (wa.field_d == 7 &&
                 !fa.field_a) {
@@ -194,7 +194,7 @@ final class b {
             }
             if (null == NodeHashTableIterator.field_a) {
               if (fa.field_a) {
-                if (ph.a((byte) -110) > 30000L) {
+                if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) -110) > 30000L) {
                   ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
                 } else {
                   ImageProducerRasterBuffer.field_o = Platform.field_k;

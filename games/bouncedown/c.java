@@ -59,7 +59,7 @@ final class c {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 0) {
-            stackIn_4_0 = lh.decodeCp1252String(0, -3789, param1.length, param1);
+            stackIn_4_0 = ArchiveLoadStep.decodeCp1252String(0, -3789, param1.length, param1);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

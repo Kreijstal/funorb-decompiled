@@ -4,7 +4,7 @@
 final class re {
     static RgbSprite field_a;
 
-    final static boolean a(int param0, CipherPacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, CipherPacketBuffer param1) {
         RuntimeException var2 = null;
         CipherPacketBuffer var3 = null;
         boolean stackIn_5_0 = false;
@@ -15,7 +15,7 @@ final class re {
         try {
           if (param0 <= 24) {
             var3 = (CipherPacketBuffer) null;
-            re.a(-18, (CipherPacketBuffer) null);
+            re.readBooleanBit(-18, (CipherPacketBuffer) null);
           }
           stackIn_5_0 = (1 == param1.readBits(7, 1));
           return stackIn_5_0;
@@ -33,7 +33,7 @@ final class re {
         }
     }
 
-    final static void a(byte param0, AchievementSubmission param1, int param2) {
+    final static void enqueueAchievementSubmission(byte param0, AchievementSubmission param1, int param2) {
         try {
           if (param0 != 109) {
             field_a = (RgbSprite) null;

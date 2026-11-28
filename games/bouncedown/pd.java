@@ -27,12 +27,12 @@ final class pd {
         NameCheckRequest.field_e = GrowableIntArray.field_e[param1];
         if (param0) {
           BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];
-          CipherPacketBuffer.field_l = nl.field_b[param1];
+          CipherPacketBuffer.field_l = LoadingTextLabels.field_b[param1];
           return;
         }
         field_a = (BufferedRandomAccessFile[]) null;
         BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];
-        CipherPacketBuffer.field_l = nl.field_b[param1];
+        CipherPacketBuffer.field_l = LoadingTextLabels.field_b[param1];
     }
 
     final static AccountServiceResult pollAccountNameCheck(int param0, String param1) {

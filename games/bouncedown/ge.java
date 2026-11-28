@@ -6,11 +6,11 @@ final class ge {
     static RgbSprite field_b;
     static int field_c;
 
-    final static ph[] b(int param0) {
+    final static LoginMethodPreference[] b(int param0) {
         if (param0 == 27579) {
-          return new ph[]{EmailFormatValidator.field_k, w.field_g, DualLinkNode.field_k};
+          return new LoginMethodPreference[]{EmailFormatValidator.field_k, w.field_g, DualLinkNode.field_k};
         }
-        return (ph[]) null;
+        return (LoginMethodPreference[]) null;
     }
 
     final static QuickChatCommandType[] a(boolean param0) {

@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nc {
+final class SpriteArchiveLoader {
     static int[] field_a;
     static volatile int field_b;
 
-    public static void a(int param0) {
+    public static void clearSharedRenderBuffer(int param0) {
         field_a = null;
         if (param0 < 84) {
           String var2 = (String) null;
-          nc.a((String) null, (ResourceArchive) null, (String) null, 120);
+          SpriteArchiveLoader.loadSpriteByName((String) null, (ResourceArchive) null, (String) null, 120);
         }
     }
 
-    final static RgbSprite a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static RgbSprite loadSpriteByName(String param0, ResourceArchive param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

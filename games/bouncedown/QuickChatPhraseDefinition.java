@@ -96,7 +96,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var4_int = 0;
         int var5 = Bounce.field_N;
         int var1 = ih.field_V[0] * NameCheckRequest.field_i[0];
-        byte[] var2 = ph.field_c[0];
+        byte[] var2 = LoginMethodPreference.field_c[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var2[var4_int])];

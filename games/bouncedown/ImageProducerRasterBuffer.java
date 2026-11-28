@@ -48,16 +48,16 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static ph a(java.applet.Applet param0, byte param1) {
+    final static LoginMethodPreference a(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        ph[] var3 = null;
+        LoginMethodPreference[] var3 = null;
         int var4 = 0;
-        ph var5 = null;
+        LoginMethodPreference var5 = null;
         int var6 = 0;
-        ph stackIn_4_0 = null;
-        ph stackIn_11_0 = null;
-        ph stackIn_14_0 = null;
+        LoginMethodPreference stackIn_4_0 = null;
+        LoginMethodPreference stackIn_11_0 = null;
+        LoginMethodPreference stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -80,7 +80,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.a(var2, 0)) {
+            if (!var5.matchesLoginMethod(var2, 0)) {
               var4++;
               continue;
             }

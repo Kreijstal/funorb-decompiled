@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class ArchiveLoadStep {
     int field_a;
     String field_e;
     String field_d;
@@ -70,15 +70,15 @@ final class lh {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isDisplayNameRequestPending(int param0) {
         if (param0 != 255) {
           CharSequence[] var2 = (CharSequence[]) null;
-          lh.a(-62, -97, (CharSequence[]) null, 63);
+          ArchiveLoadStep.concatenateTextRange(-62, -97, (CharSequence[]) null, 63);
         }
         return qg.field_g == RichTextWidget.field_F ? true : false;
     }
 
-    final static String a(int param0, int param1, CharSequence[] param2, int param3) {
+    final static String concatenateTextRange(int param0, int param1, CharSequence[] param2, int param3) {
         int var7_int = 0;
         int var8 = 0;
         StringBuilder discarded$0 = null;
@@ -153,7 +153,7 @@ final class lh {
         }
     }
 
-    private lh() throws Throwable {
+    private ArchiveLoadStep() throws Throwable {
         throw new Error();
     }
 
