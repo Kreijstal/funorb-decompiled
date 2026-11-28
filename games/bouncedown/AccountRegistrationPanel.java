@@ -107,7 +107,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return true;
           }
           var4 = var3.getValidationStatus((byte) 123);
-          if (var4 == a.field_e) {
+          if (var4 == MeshMaterial.field_e) {
             return false;
           }
           if (var4 == TextHotspotBounds.field_o) {

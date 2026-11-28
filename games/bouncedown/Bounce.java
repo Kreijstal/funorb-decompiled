@@ -30,7 +30,7 @@ public final class Bounce extends GameClient {
           }
           MidiPcmStream.field_D = ClientClock.openStandardResourceArchive((byte) -76, 5);
           SlimeCollisionSupport.field_e = ClientClock.openStandardResourceArchive((byte) -76, 3);
-          ub.field_a = ClientClock.openStandardResourceArchive((byte) -76, 4);
+          StartupLogoResources.field_a = ClientClock.openStandardResourceArchive((byte) -76, 4);
           va.field_c = ClientClock.openStandardResourceArchive((byte) -76, 6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -114,7 +114,7 @@ public final class Bounce extends GameClient {
           MenuOverlay.clearStaticReferences(true);
           CredentialPacketEncoder.clearStaticReferences(true);
           ProxySocketConnectorFactory.clearRegistrationTextReference(-23556);
-          mc.clearStaticReferences((byte) 47);
+          LoginScreenData.clearStaticReferences((byte) 47);
           pd.clearStaticReferences((byte) -119);
           SpriteArchiveLoader.clearSharedRenderBuffer(119);
           GameLoginHandshake.resetStaticState(76);
@@ -150,7 +150,7 @@ public final class Bounce extends GameClient {
           LoadingTextLabels.clearStaticReferences((byte) 94);
           hf.clearStaticReferences((byte) 124);
           c.clearStaticReferences((byte) 56);
-          l.a(3);
+          l.clearSharedClientReferences(3);
           ModalDialogHost.clearStaticReferences(-1);
           AccountCreationResultPanel.clearStaticReferences(false);
           ProgressDialog.n(260);
@@ -168,8 +168,8 @@ public final class Bounce extends GameClient {
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
-          wa.clearStaticReferences(-13268);
-          ub.clearStaticReferences((byte) -104);
+          RasterStateStack.clearStaticReferences(-13268);
+          StartupLogoResources.clearStaticReferences((byte) -104);
           mi.clearStaticReferences((byte) -122);
           fd.clearAudioAndLoginSharedReferences(false);
           NineSliceSprite.clearStaticText((byte) -59);
@@ -181,7 +181,7 @@ public final class Bounce extends GameClient {
           bk.clearStaticReferences(-23);
           AppletNavigation.clearSharedReferences(-1);
           hd.clearStaticReferences(233);
-          le.clearStaticReferences((byte) 90);
+          KeyboardListenerBinding.clearStaticReferences((byte) 90);
           gd.resetStaticState(255);
           LoginCredentials.clearStaticReferences(2);
           SpriteGeometry.clearStaticReferences(65);
@@ -199,7 +199,7 @@ public final class Bounce extends GameClient {
           il.clearStaticReferences((byte) 126);
           SoftwareRasterViewport.clearStaticReferences();
           ig.clearStaticReferences(1);
-          a.clearStaticReferences(249);
+          MeshMaterial.clearStaticReferences(249);
           LogoMesh.clearStaticReferences(-19800);
           if (param0 >= -98) {
             this.field_H = 17;
@@ -292,7 +292,7 @@ public final class Bounce extends GameClient {
           AccountRequestState.releaseStatics((byte) -114);
           AccountServiceResult.a((byte) -75);
           NameCheckRequest.clearStaticReferences((byte) -101);
-          uf.a(32578);
+          LoginHandshakeStage.clearChatMetadataAndChecksum(32578);
           DelayedIncomingPacket.clearStaticReferences((byte) -87);
           DialogMessagePane.clearStaticReferences((byte) 28);
           LoginMethodPreference.clearStaticReferences(0);
@@ -1214,9 +1214,9 @@ public final class Bounce extends GameClient {
               AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(AchievementSubmission.field_n, SlimeCollisionSupport.field_e, 130, vk.field_e), param1 - 3156, 40.0f);
               return;
             }
-            if (null != ub.field_a && (!ub.field_a.ensureIndexLoaded(94) ||
-              !ub.field_a.tryLoadAllGroups((byte) -101))) {
-              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(CredentialPacketEncoder.field_b, ub.field_a, 130, fi.field_a), -86, 50.0f);
+            if (null != StartupLogoResources.field_a && (!StartupLogoResources.field_a.ensureIndexLoaded(94) ||
+              !StartupLogoResources.field_a.tryLoadAllGroups((byte) -101))) {
+              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(CredentialPacketEncoder.field_b, StartupLogoResources.field_a, 130, fi.field_a), -86, 50.0f);
               return;
             }
             if (DelayedIncomingPacket.field_j != null && (!DelayedIncomingPacket.field_j.ensureIndexLoaded(param1 - 3219) ||
@@ -1276,7 +1276,7 @@ public final class Bounce extends GameClient {
             RichTextWidget.e((byte) -44);
             return;
           }
-          if (null == ub.field_a) {
+          if (null == StartupLogoResources.field_a) {
             PcmResampler.field_g = false;
             var3_int = 0;
             do {
@@ -1327,70 +1327,70 @@ public final class Bounce extends GameClient {
           }
           AgeValidator.setLoadingProgress(LeaderboardSubmission.field_i, -75, 99.0f);
           this.renderClientFrame(4);
-          ResourceArchive.field_e = DisplayNameSelectionPanel.a(param1 ^ -3135, va.field_c, "b12", ub.field_a, "");
-          SpriteButtonStyle.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", ub.field_a, "");
-          WeightedObjectCache.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", ub.field_a, "");
-          l.field_e = SpriteArchiveLoader.loadSpriteByName("title", ub.field_a, "", 0);
-          ej.field_a = SpriteArchiveLoader.loadSpriteByName("title_achievements", ub.field_a, "", param1 - 3134);
-          AccountRequestState.field_b = SpriteArchiveLoader.loadSpriteByName("title_highscores", ub.field_a, "", 0);
-          mi.field_k = SpriteArchiveLoader.loadSpriteByName("title_instructions", ub.field_a, "", 0);
-          ConfirmedEmailAvailabilityValidator.field_p = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -13, "frame");
-          ig.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 117, "frame_50");
-          jc.field_n = SpriteArchiveLoader.loadSpriteByName("welldone", ub.field_a, "", param1 ^ 3134);
-          LoginMethodPreference.field_b = SpriteArchiveLoader.loadSpriteByName("betterluck", ub.field_a, "", 0);
+          ResourceArchive.field_e = DisplayNameSelectionPanel.a(param1 ^ -3135, va.field_c, "b12", StartupLogoResources.field_a, "");
+          SpriteButtonStyle.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", StartupLogoResources.field_a, "");
+          WeightedObjectCache.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", StartupLogoResources.field_a, "");
+          l.field_e = SpriteArchiveLoader.loadSpriteByName("title", StartupLogoResources.field_a, "", 0);
+          ej.field_a = SpriteArchiveLoader.loadSpriteByName("title_achievements", StartupLogoResources.field_a, "", param1 - 3134);
+          AccountRequestState.field_b = SpriteArchiveLoader.loadSpriteByName("title_highscores", StartupLogoResources.field_a, "", 0);
+          mi.field_k = SpriteArchiveLoader.loadSpriteByName("title_instructions", StartupLogoResources.field_a, "", 0);
+          ConfirmedEmailAvailabilityValidator.field_p = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -13, "frame");
+          ig.field_d = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 117, "frame_50");
+          jc.field_n = SpriteArchiveLoader.loadSpriteByName("welldone", StartupLogoResources.field_a, "", param1 ^ 3134);
+          LoginMethodPreference.field_b = SpriteArchiveLoader.loadSpriteByName("betterluck", StartupLogoResources.field_a, "", 0);
           if (SectorCacheStore.isFeatureEnabled(0, (byte) 88)) {
-            RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("bg_halloween", ub.field_a, "", 0);
-            IntrusiveNodeHashTable.field_f = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 118, "bats");
+            RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("bg_halloween", StartupLogoResources.field_a, "", 0);
+            IntrusiveNodeHashTable.field_f = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 118, "bats");
             if (var5 != 0) {
-              RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("background", ub.field_a, "", 0);
+              RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("background", StartupLogoResources.field_a, "", 0);
             }
           } else {
-            RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("background", ub.field_a, "", 0);
+            RichTextLayout.field_q = SpriteArchiveLoader.loadSpriteByName("background", StartupLogoResources.field_a, "", 0);
           }
-          BufferedSocket.field_o = SpriteArchiveLoader.loadSpriteByName("wall", ub.field_a, "", param1 - 3134);
-          PacketBuffer.field_j = SpriteArchiveLoader.loadSpriteByName("topspikes", ub.field_a, "", param1 ^ 3134);
-          vb.field_m = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -68, "squish");
-          DropTargetWidgetContainer.field_A = SpriteArchiveLoader.loadSpriteByName("spikes", ub.field_a, "", param1 ^ 3134);
-          SpriteArchiveLoader.loadSpriteByName("scorebox", ub.field_a, "", 0);
-          hd.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -115, "pupils");
-          LoginPanel.field_G = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 111, "pops");
-          Platform.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 119, "players");
-          va.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -38, "newhighscore");
-          re.field_a = SpriteArchiveLoader.loadSpriteByName("plat1", ub.field_a, "", 0);
-          a.field_f = SpriteArchiveLoader.loadSpriteByName("plat1b", ub.field_a, "", 0);
-          DisplayNameSelectionPanel.field_F = SpriteArchiveLoader.loadSpriteByName("plat2", ub.field_a, "", 0);
-          ge.field_b = SpriteArchiveLoader.loadSpriteByName("eye", ub.field_a, "", 0);
-          wj.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -63, "mouths");
-          AchievementStatusRequest.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -116, "fire");
-          w.field_c = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -81, "burns");
-          kc.field_c = SpriteArchiveLoader.loadSpriteByName("plat0", ub.field_a, "", 0);
-          fd.field_n = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 125, "plat3");
-          BouncedownMenuEntry.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 117, "plat4");
-          MatchingFieldValidator.field_j = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 120, "plat4grw");
-          wb.field_e = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 10, "plat4shr");
-          LoadingTextLabels.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -15, "plat4spi");
-          SpriteArchiveLoader.loadSpriteByName("clickme", ub.field_a, "", param1 - 3134);
-          DualLinkNode.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 108, "achievements");
+          BufferedSocket.field_o = SpriteArchiveLoader.loadSpriteByName("wall", StartupLogoResources.field_a, "", param1 - 3134);
+          PacketBuffer.field_j = SpriteArchiveLoader.loadSpriteByName("topspikes", StartupLogoResources.field_a, "", param1 ^ 3134);
+          vb.field_m = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -68, "squish");
+          DropTargetWidgetContainer.field_A = SpriteArchiveLoader.loadSpriteByName("spikes", StartupLogoResources.field_a, "", param1 ^ 3134);
+          SpriteArchiveLoader.loadSpriteByName("scorebox", StartupLogoResources.field_a, "", 0);
+          hd.field_a = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -115, "pupils");
+          LoginPanel.field_G = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 111, "pops");
+          Platform.field_a = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 119, "players");
+          va.field_d = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -38, "newhighscore");
+          re.field_a = SpriteArchiveLoader.loadSpriteByName("plat1", StartupLogoResources.field_a, "", 0);
+          MeshMaterial.field_f = SpriteArchiveLoader.loadSpriteByName("plat1b", StartupLogoResources.field_a, "", 0);
+          DisplayNameSelectionPanel.field_F = SpriteArchiveLoader.loadSpriteByName("plat2", StartupLogoResources.field_a, "", 0);
+          ge.field_b = SpriteArchiveLoader.loadSpriteByName("eye", StartupLogoResources.field_a, "", 0);
+          wj.field_d = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -63, "mouths");
+          AchievementStatusRequest.field_h = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -116, "fire");
+          w.field_c = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -81, "burns");
+          kc.field_c = SpriteArchiveLoader.loadSpriteByName("plat0", StartupLogoResources.field_a, "", 0);
+          fd.field_n = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 125, "plat3");
+          BouncedownMenuEntry.field_h = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 117, "plat4");
+          MatchingFieldValidator.field_j = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 120, "plat4grw");
+          wb.field_e = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 10, "plat4shr");
+          LoadingTextLabels.field_d = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -15, "plat4spi");
+          SpriteArchiveLoader.loadSpriteByName("clickme", StartupLogoResources.field_a, "", param1 - 3134);
+          DualLinkNode.field_h = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 108, "achievements");
           cf.field_c = SpriteArchiveLoader.loadSpriteByName("unachieved", DelayedIncomingPacket.field_j, "basic", 0);
           SpriteArchiveLoader.loadSpriteByName("orbcoin", DelayedIncomingPacket.field_j, "basic", 0);
-          LeaderboardQueries.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "wins");
-          mc.field_b = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -94, "draw");
-          SpriteArchiveLoader.loadSpriteByName("instructions", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("highscorebutton", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("1player", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("2player", ub.field_a, "", param1 - 3134);
-          SpriteArchiveLoader.loadSpriteByName("3player", ub.field_a, "", param1 - 3134);
-          SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "arrows");
-          SpriteArchiveLoader.loadSpriteByName("fullscreen", ub.field_a, "", param1 ^ 3134);
-          SpriteArchiveLoader.loadSpriteByName("musicon", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("musicoff", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("soundon", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("soundoff", ub.field_a, "", param1 ^ 3134);
-          SpriteArchiveLoader.loadSpriteByName("quitgame", ub.field_a, "", 0);
-          SpriteArchiveLoader.loadSpriteByName("instruct", ub.field_a, "", 0);
+          LeaderboardQueries.field_a = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 114, "wins");
+          LoginScreenData.field_b = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -94, "draw");
+          SpriteArchiveLoader.loadSpriteByName("instructions", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("highscorebutton", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("1player", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("2player", StartupLogoResources.field_a, "", param1 - 3134);
+          SpriteArchiveLoader.loadSpriteByName("3player", StartupLogoResources.field_a, "", param1 - 3134);
+          SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) 114, "arrows");
+          SpriteArchiveLoader.loadSpriteByName("fullscreen", StartupLogoResources.field_a, "", param1 ^ 3134);
+          SpriteArchiveLoader.loadSpriteByName("musicon", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("musicoff", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("soundon", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("soundoff", StartupLogoResources.field_a, "", param1 ^ 3134);
+          SpriteArchiveLoader.loadSpriteByName("quitgame", StartupLogoResources.field_a, "", 0);
+          SpriteArchiveLoader.loadSpriteByName("instruct", StartupLogoResources.field_a, "", 0);
           StandardContentDialog.a(ResourceArchive.field_e, 4, 16777215, 0, WeightedObjectCache.field_f, 240, (RgbSprite[]) null, 8, 320, 20, -35, 20, (RgbSprite[]) null, 320, 16741888, 14, (RgbSprite[]) null, 8, 20, 16697912, 0);
           AppletNavigation.field_c = 16777215;
-          ub.field_a = null;
+          StartupLogoResources.field_a = null;
           DirectByteStorage.field_f = 16697912;
           IntrusiveDeque.field_a = 16741888;
           RichTextWidget.e((byte) -44);
@@ -1752,7 +1752,7 @@ public final class Bounce extends GameClient {
             }
             if (LogoMesh.field_q == 3) {
               var5_int = wj.field_e / 20 % 8;
-              mc.field_b[var5_int].b(320, 0, -741572379, 128, 240);
+              LoginScreenData.field_b[var5_int].b(320, 0, -741572379, 128, 240);
             }
             if (LogoMesh.field_q == 4) {
               jc.field_n.b(320, 0, -741572379, 128, 240);

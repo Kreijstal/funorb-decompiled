@@ -184,7 +184,7 @@ final class BoundedRandomAccessFile {
             return false;
           }
           dupTemp$1 = ClientClock.correctedCurrentTimeMillis(73);
-          wa.field_e = dupTemp$1;
+          RasterStateStack.field_e = dupTemp$1;
           EmailLoginCredentials.field_k = dupTemp$1;
           if (StandardContentDialog.field_P.status == 1) {
             try {

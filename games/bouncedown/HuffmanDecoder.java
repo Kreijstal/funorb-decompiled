@@ -8,7 +8,7 @@ final class HuffmanDecoder {
     static volatile boolean field_b;
     static int field_f;
     private int[] field_e;
-    static uf field_g;
+    static LoginHandshakeStage field_g;
     static PacketBuffer field_a;
     static String field_d;
 
@@ -20,7 +20,7 @@ final class HuffmanDecoder {
           field_c = null;
           return;
         }
-        field_g = (uf) null;
+        field_g = (LoginHandshakeStage) null;
         field_g = null;
         field_d = null;
         field_c = null;
@@ -368,7 +368,7 @@ final class HuffmanDecoder {
     static {
         field_f = 0;
         field_b = true;
-        field_g = new uf();
+        field_g = new LoginHandshakeStage();
         field_d = "Password: ";
     }
 }

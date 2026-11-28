@@ -174,17 +174,17 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_l.field_h.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_5_0 = a.field_e;
+            stackIn_5_0 = MeshMaterial.field_e;
             return stackIn_5_0;
           }
           if (!IsaacRandom.passesPasswordRestrictions(param1 - 177, var4, var3)) {
-            stackIn_8_0 = a.field_e;
+            stackIn_8_0 = MeshMaterial.field_e;
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(77, param0)) {
-            return mc.field_a;
+            return LoginScreenData.field_a;
           }
-          stackIn_12_0 = a.field_e;
+          stackIn_12_0 = MeshMaterial.field_e;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -42,7 +42,7 @@ final class PasswordFieldStyle extends TextFieldStyle {
           if (NodeHashTableIterator.field_a == null) {
             return false;
           }
-          if (CheckboxStyle.field_a.b(-80)) {
+          if (CheckboxStyle.field_a.isActiveLoginStage(-80)) {
             return true;
           }
           return false;
@@ -50,7 +50,7 @@ final class PasswordFieldStyle extends TextFieldStyle {
         if (NodeHashTableIterator.field_a == null) {
           return false;
         }
-        if (CheckboxStyle.field_a.b(-80)) {
+        if (CheckboxStyle.field_a.isActiveLoginStage(-80)) {
           return true;
         }
         return false;

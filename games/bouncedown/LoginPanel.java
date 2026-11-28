@@ -65,7 +65,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) -124);
           var10.beginBitAccess(8);
-          PacketBuffer.field_g = lb.a(98, var10);
+          PacketBuffer.field_g = lb.readMeshMaterials(98, var10);
           IndexedSpriteState.field_e = new int[var3][];
           DisplayNameSelectionPanel.field_G = new LogoMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {

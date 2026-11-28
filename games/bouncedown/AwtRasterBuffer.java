@@ -15,7 +15,7 @@ abstract class AwtRasterBuffer {
     final static void a(byte param0) {
         qa var1 = (qa) (DiskArchiveRequest.field_t.beginForward((byte) -71));
         if (var1 == null) {
-          kc.a((byte) 18);
+          kc.closeGameConnection((byte) 18);
           return;
         }
         CipherPacketBuffer var2 = jc.field_g;
@@ -34,15 +34,15 @@ abstract class AwtRasterBuffer {
         if (param0 != 30923) {
           return (LoginNameValue) null;
         }
-        String var1 = uf.a((byte) -115);
+        String var1 = LoginHandshakeStage.getLoginTextForState((byte) -115);
         if (var1 == null) {
-          return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
+          return new LoginNameValue(LoginHandshakeStage.getLoginTextForState((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
         }
         if (var1.indexOf('@') >= 0) {
           var1 = "";
-          return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
+          return new LoginNameValue(LoginHandshakeStage.getLoginTextForState((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
         }
-        return new LoginNameValue(uf.a((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
+        return new LoginNameValue(LoginHandshakeStage.getLoginTextForState((byte) -115), ArchiveLoadStep.isDisplayNameRequestPending(255));
     }
 
     abstract void drawImage(int param0, int param1, java.awt.Graphics param2, int param3);

@@ -25,17 +25,17 @@ final class ByteArrayPoolSupport {
           if (NodeHashTableIterator.field_a != null && (param0 < 0 ||
             CheckboxStyle.field_a == GameLoginHandshake.field_b)) {
             if (0 == ReflectionCheck.field_p.position &&
-              ClientClock.correctedCurrentTimeMillis(101) > (10000L + wa.field_e)) {
+              ClientClock.correctedCurrentTimeMillis(101) > (10000L + RasterStateStack.field_e)) {
               ReflectionCheck.field_p.writeCipheredByte(true, param0);
             }
             if (0 < ReflectionCheck.field_p.position) {
               try {
                 NodeHashTableIterator.field_a.queueWrite(ReflectionCheck.field_p.position, ReflectionCheck.field_p.payload, 0, 0);
-                wa.field_e = ClientClock.correctedCurrentTimeMillis(-76);
+                RasterStateStack.field_e = ClientClock.correctedCurrentTimeMillis(-76);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                kc.a((byte) 18);
+                kc.closeGameConnection((byte) 18);
               }
               ReflectionCheck.field_p.position = 0;
             }

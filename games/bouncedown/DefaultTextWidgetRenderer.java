@@ -395,7 +395,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               JavaScriptBridge.evaluate((byte) 91, param1, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (Throwable throwable) {
             }
-            kc.a(param1, 27477);
+            kc.updateBrowserNavigationLinks(param1, 27477);
           } catch (RuntimeException runtimeException) {
             throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "jd.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

@@ -65,10 +65,10 @@ final class Slime {
             LoginNameValue.drawNineSlice(160, -32 + var5, ConfirmedEmailAvailabilityValidator.field_p, (byte) -116, param2, 640 - param2);
             ResourceArchive.field_e.drawCentred(c.field_a, var4, var5 + 64, 16777215, -1);
             if (2 != field_a) {
-              SpriteButtonStyle.field_s.drawCentred(wa.field_a, var4, var5 + 64 + 24, 16744576, -1);
+              SpriteButtonStyle.field_s.drawCentred(RasterStateStack.field_a, var4, var5 + 64 + 24, 16744576, -1);
               SpriteButtonStyle.field_s.drawCentred(MusicPatchPcmStream.field_k, var4, 20 + var5 + 64 + 24, 16744576, -1);
             } else {
-              ResourceArchive.field_e.drawCentred(wa.field_a, var4, 18 + (var5 + 64), 16744576, -1);
+              ResourceArchive.field_e.drawCentred(RasterStateStack.field_a, var4, 18 + (var5 + 64), 16744576, -1);
               ResourceArchive.field_e.drawCentred(MusicPatchPcmStream.field_k, var4, 14 + (var5 + 64) + 18, 16744576, -1);
             }
           }

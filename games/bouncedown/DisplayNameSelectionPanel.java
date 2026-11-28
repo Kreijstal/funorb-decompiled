@@ -228,7 +228,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return true;
           }
           var4 = var3.getValidationStatus((byte) 127);
-          stackIn_8_0 = (var4 == mc.field_a);
+          stackIn_8_0 = (var4 == LoginScreenData.field_a);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

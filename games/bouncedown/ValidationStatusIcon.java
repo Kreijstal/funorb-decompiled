@@ -68,12 +68,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param2 >= 33) {
           if (TextHotspotBounds.field_o != var8 &&
             var8 != mi.field_c) {
-            if (a.field_e == var8) {
+            if (MeshMaterial.field_e == var8) {
               var20 = field_E[2];
               var20.drawAdditive(var5 - (var20.field_s >> 1), -(var20.field_q >> 1) + var6, 256);
               return;
             }
-            if (mc.field_a != var8) {
+            if (LoginScreenData.field_a != var8) {
               return;
             }
             var21 = field_E[1];
@@ -125,12 +125,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8 != mi.field_c) {
-          if (a.field_e == var8) {
+          if (MeshMaterial.field_e == var8) {
             var17 = field_E[2];
             var17.drawAdditive(var5 - (var17.field_s >> 1), -(var17.field_q >> 1) + var6, 256);
             return;
           }
-          if (mc.field_a != var8) {
+          if (LoginScreenData.field_a != var8) {
             return;
           }
           var18 = field_E[1];
@@ -172,7 +172,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var4Lifetime1;
         String var1Lifetime1;
         var5 = Bounce.field_N;
-        var7 = "(" + SingleChildWidgetContainer.field_z + " " + SoundCache.field_f + " " + DebouncedFieldValidator.field_b + ") " + wa.field_d;
+        var7 = "(" + SingleChildWidgetContainer.field_z + " " + SoundCache.field_f + " " + DebouncedFieldValidator.field_b + ") " + RasterStateStack.field_d;
         var1 = var7;
         if (param0 <= -104) {
           if (LeaderboardQueries.field_d <= 0) {
@@ -323,7 +323,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null == DialWidgetRenderer.field_f) {
             var2 = 3;
           } else {
-            l.a(param0 - 640, DialWidgetRenderer.field_f);
+            l.attachCanvasInputListeners(param0 - 640, DialWidgetRenderer.field_f);
             var2 = 2;
           }
         }

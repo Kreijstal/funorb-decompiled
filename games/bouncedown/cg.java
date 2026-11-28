@@ -64,11 +64,11 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 111, "error_js5crc");
                 if (var2 != null) {
-                  ub.field_c = c.a(param0 ^ -99, var2);
+                  StartupLogoResources.field_c = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 120, "error_js5io");
                 if (null != var2) {
-                  ub.field_d = c.a(param0 + 99, var2);
+                  StartupLogoResources.field_d = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 127, "error_js5connect_full");
                 if (var2 != null) {
@@ -1028,7 +1028,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 112, "invaliduserorpass");
                 if (var2 != null) {
-                  mc.field_c = c.a(param0 + 99, var2);
+                  LoginScreenData.field_c = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 109, "pleasetryagain");
                 if (var2 != null) {
@@ -1594,7 +1594,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 99, "create_alert_namelength");
                 if (null != var2) {
-                  ub.field_e = c.a(0, var2);
+                  StartupLogoResources.field_e = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 88, "create_alert_namechars");
                 if (null != var2) {
@@ -1938,7 +1938,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 90, "quit");
                 if (null != var2) {
-                  wa.field_c = c.a(0, var2);
+                  RasterStateStack.field_c = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 85, "login_createaccount");
                 if (null != var2) {
@@ -2712,7 +2712,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "fs_button_tryagain");
                 if (var2 != null) {
-                  wa.field_f = c.a(0, var2);
+                  RasterStateStack.field_f = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 90, "graphics_ui_fs_countdown");
                 if (var2 != null) {

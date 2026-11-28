@@ -10,7 +10,7 @@ final class MusicPatch extends IntrusiveNode {
     byte[] field_o;
     byte[] field_i;
     PcmSample[] field_k;
-    static uf field_q;
+    static LoginHandshakeStage field_q;
     byte[] field_r;
     static int field_g;
     static int field_j;
@@ -659,7 +659,7 @@ final class MusicPatch extends IntrusiveNode {
 
     static {
         field_h = "Age:";
-        field_q = new uf();
+        field_q = new LoginHandshakeStage();
         field_g = 0;
         field_j = -1;
     }

@@ -31,7 +31,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var4 = (CharSequence) ((Object) param0);
           if (!DialWidget.hasValidDisplayName((byte) 73, var4)) {
-            stackIn_5_0 = a.field_e;
+            stackIn_5_0 = MeshMaterial.field_e;
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -46,9 +46,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = mc.field_a;
+            stackIn_17_0 = LoginScreenData.field_a;
           } else {
-            stackIn_17_0 = a.field_e;
+            stackIn_17_0 = MeshMaterial.field_e;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -70,7 +70,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             break;
           }
           if (var3_ref == null) {
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           if (param0 != 1) {

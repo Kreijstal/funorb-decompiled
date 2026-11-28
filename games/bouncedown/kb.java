@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kb {
-    static uf field_b;
+    static LoginHandshakeStage field_b;
     static int field_a;
 
     public static void a(int param0) {
@@ -32,6 +32,6 @@ final class kb {
     }
 
     static {
-        field_b = new uf();
+        field_b = new LoginHandshakeStage();
     }
 }

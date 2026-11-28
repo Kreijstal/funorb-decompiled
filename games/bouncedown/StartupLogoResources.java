@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub {
+final class StartupLogoResources {
     static qc field_b;
     static String field_d;
     static ResourceArchive field_a;
@@ -24,7 +24,7 @@ final class ub {
         field_b = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLogoFinalFrame(byte param0, ResourceArchive param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -35,7 +35,7 @@ final class ub {
           var2 = new RgbSprite(param1.getFileByName("final_frame.jpg", "", -90), (java.awt.Component) ((Object) MusicPatchEnvelope.field_h));
           var3 = var2.field_s;
           var4 = var2.field_q;
-          wa.a(true);
+          RasterStateStack.pushRasterState(true);
           LoginCredentialsFactory.field_c = new RgbSprite(var3, 3 * var4 / 4);
           LoginCredentialsFactory.field_c.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

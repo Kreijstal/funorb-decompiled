@@ -60,7 +60,7 @@ final class ChatMessage {
         if (!param0) {
           this.field_f = null;
         } else {
-          this.field_f = uf.field_c;
+          this.field_f = LoginHandshakeStage.field_c;
         }
         this.field_d = EditableTextField.field_I;
     }

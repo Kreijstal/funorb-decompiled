@@ -112,7 +112,7 @@ class ih extends fd {
         var8 = Bounce.field_N;
         try {
           if (param1 == null) {
-            stackIn_3_0 = ub.field_e;
+            stackIn_3_0 = StartupLogoResources.field_e;
             return stackIn_3_0;
           }
           var3_int = param1.length();
@@ -121,12 +121,12 @@ class ih extends fd {
             var4 = CachedArchiveSource.normalizeDisplayName(param1, 0);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!f.a(var4.charAt(0), param2) &&
-                !f.a(var4.charAt(-1 + var4.length()), false)) {
+              if (!f.isAccountNameSeparator(var4.charAt(0), param2) &&
+                !f.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
                 var5 = 0;
                 for (var6 = 0; param1.length() > var6; var6++) {
                   var7 = param1.charAt(var6);
-                  if (!f.a((char) var7, false)) {
+                  if (!f.isAccountNameSeparator((char) var7, false)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -149,10 +149,10 @@ class ih extends fd {
               stackIn_18_0 = hi.field_a;
               return stackIn_18_0;
             }
-            stackIn_13_0 = ub.field_e;
+            stackIn_13_0 = StartupLogoResources.field_e;
             return stackIn_13_0;
           }
-          stackIn_8_0 = ub.field_e;
+          stackIn_8_0 = StartupLogoResources.field_e;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

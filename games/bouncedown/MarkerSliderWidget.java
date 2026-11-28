@@ -280,7 +280,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             if (param0 > -12) {
               return;
             }
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           if (null == NetworkArchiveRequest.field_q) {

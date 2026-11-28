@@ -4,7 +4,7 @@
 final class ClientException extends RuntimeException {
     Throwable field_e;
     String field_a;
-    static uf field_c;
+    static LoginHandshakeStage field_c;
     static IndexedSprite[] field_d;
     static EmailValidationError field_f;
     static String[] field_g;
@@ -27,7 +27,7 @@ final class ClientException extends RuntimeException {
     }
 
     static {
-        field_c = new uf();
+        field_c = new LoginHandshakeStage();
         field_g = new String[16];
         field_f = new EmailValidationError();
         field_b = "OK";

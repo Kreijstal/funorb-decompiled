@@ -163,7 +163,7 @@ final class IntrusiveNodeHashTable {
             IntrusiveNodeHashTable.clearStaticReferences(1);
           }
           SoftwareMeshFaceRenderer.field_a = param2;
-          le.field_a = param3;
+          KeyboardListenerBinding.field_a = param3;
           ConfirmedEmailAvailabilityValidator.field_m = param1;
           MarkerSliderWidget.field_F = param0;
           GameClient.field_z = param4;

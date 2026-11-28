@@ -19,7 +19,7 @@ final class QuickChatCommandType {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        a stackIn_39_0 = null;
+        MeshMaterial stackIn_39_0 = null;
         int stackIn_44_0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_53_0 = null;
@@ -36,7 +36,7 @@ final class QuickChatCommandType {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        a var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;

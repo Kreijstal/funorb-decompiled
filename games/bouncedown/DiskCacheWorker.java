@@ -136,7 +136,7 @@ final class DiskCacheWorker implements Runnable {
               break;
             }
             if (var4_ref_sa == null) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
               return;
             }
             var5 = var27.readUnsignedByte((byte) -105);
@@ -235,7 +235,7 @@ final class DiskCacheWorker implements Runnable {
               break;
             }
             if (var6 == null) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
               return;
             }
             var6.field_o = var4;
@@ -243,7 +243,7 @@ final class DiskCacheWorker implements Runnable {
             return;
           }
           ValidatedTextField.a((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.formatPacketDiagnostics(-105));
-          kc.a((byte) 18);
+          kc.closeGameConnection((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -274,8 +274,8 @@ final class DiskCacheWorker implements Runnable {
     }
 
     final static java.applet.Applet b(int param0) {
-        if (a.field_c != null) {
-          return a.field_c;
+        if (MeshMaterial.field_c != null) {
+          return MeshMaterial.field_c;
         }
         if (param0 != 0) {
           DiskCacheWorker.a(-98);

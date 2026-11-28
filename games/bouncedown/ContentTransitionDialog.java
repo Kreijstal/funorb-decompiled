@@ -69,10 +69,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_T = 0;
             return;
           }
-          if (ub.field_b == this.field_V) {
+          if (StartupLogoResources.field_b == this.field_V) {
             return;
           }
-          this.field_V = ub.field_b;
+          this.field_V = StartupLogoResources.field_b;
           this.field_T = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -139,9 +139,9 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          lb.a(param7, param12, -101, param15);
+          lb.configureOverlayFonts(param7, param12, -101, param15);
           ReflectionCheck.setSceneViewportBounds(param10, param6, param1, param13, 0);
-          l.a(param0, (byte) 127, param4);
+          l.setMenuCenter(param0, (byte) 127, param4);
           IntrusiveNodeHashTable.a(param3, param18, param9, param19, param17, (byte) 82);
           var21_int = 16 % ((0 - param11) / 41);
           SecondaryNodeDequeIterator.a(param16, 0, param14, param20);
@@ -194,7 +194,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (null == this.field_V) {
             return super.advanceDialogAnimation((byte) 21);
           }
-          if (ub.field_b != this.field_V) {
+          if (StartupLogoResources.field_b != this.field_V) {
             if (vb.field_g != this.field_V) {
               return super.advanceDialogAnimation((byte) 21);
             }
@@ -224,7 +224,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (null == this.field_V) {
           return super.advanceDialogAnimation((byte) 21);
         }
-        if (ub.field_b != this.field_V) {
+        if (StartupLogoResources.field_b != this.field_V) {
           if (vb.field_g != this.field_V) {
             return super.advanceDialogAnimation((byte) 21);
           }
@@ -256,7 +256,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         try {
-          le.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param0));
+          KeyboardListenerBinding.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param0));
           MusicPatchPcmStream.detachMouseListeners((java.awt.Component) ((Object) param0), (byte) -80);
           if (null != AgeValidator.field_k) {
             AgeValidator.field_k.detach(55, (java.awt.Component) ((Object) param0));
@@ -298,7 +298,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (ub.field_b == this.field_V) {
+        if (StartupLogoResources.field_b == this.field_V) {
           return;
         }
         this.field_T = 0;

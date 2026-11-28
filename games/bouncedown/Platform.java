@@ -6,7 +6,7 @@ final class Platform {
     double field_c;
     static String field_k;
     double field_h;
-    static uf field_e;
+    static LoginHandshakeStage field_e;
     int field_d;
     private int field_g;
     double field_j;
@@ -92,9 +92,9 @@ final class Platform {
             }
           } else {
             if (0 >= this.field_b) {
-              re.field_a.draw((int)(-64.0 + ((double)param1 + this.field_c)), -re.field_a.field_q + (int)this.field_h + a.field_f.field_q);
+              re.field_a.draw((int)(-64.0 + ((double)param1 + this.field_c)), -re.field_a.field_q + (int)this.field_h + MeshMaterial.field_f.field_q);
             } else {
-              a.field_f.draw((int)(-64.0 + (this.field_c + (double)param1)), (int)this.field_h);
+              MeshMaterial.field_f.draw((int)(-64.0 + (this.field_c + (double)param1)), (int)this.field_h);
             }
           }
         }
@@ -159,10 +159,10 @@ final class Platform {
               }
             }
           } else {
-            this.field_j = (double)(-re.field_a.field_q) + ((double)a.field_f.field_q + this.field_h);
+            this.field_j = (double)(-re.field_a.field_q) + ((double)MeshMaterial.field_f.field_q + this.field_h);
             if (0 < this.field_b) {
               this.field_b = this.field_b + 1;
-              this.field_j = (double)(-re.field_a.field_q) + (this.field_h + (double)a.field_f.field_q);
+              this.field_j = (double)(-re.field_a.field_q) + (this.field_h + (double)MeshMaterial.field_f.field_q);
               if (this.field_b >= 24) {
                 this.field_b = 0;
               }
@@ -175,7 +175,7 @@ final class Platform {
           }
         }
         if (param0 != -64) {
-          field_e = (uf) null;
+          field_e = (LoginHandshakeStage) null;
         }
     }
 
@@ -226,7 +226,7 @@ final class Platform {
 
     static {
         field_k = "Error connecting to server. Please try using a different server.";
-        field_e = new uf();
+        field_e = new LoginHandshakeStage();
         field_f = new String[]{"By rating", "By win percentage"};
         field_i = "Player names can be up to 12 letters, numbers and underscores";
     }

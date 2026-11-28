@@ -56,10 +56,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10 = var8.getTextOriginY(param1, (UiWidget) (this), (byte) 51) + (var8.getTextLayout((UiWidget) (this), 0).getLayoutHeight((byte) 14) >> 1);
         if (var6Lifetime1 != TextHotspotBounds.field_o &&
           var6Lifetime1 != mi.field_c) {
-          if (a.field_e == var6Lifetime1) {
+          if (MeshMaterial.field_e == var6Lifetime1) {
             var14 = ValidationStatusIcon.field_E[2];
             var14.drawAdditive(var9, var10 - (var14.field_q >> 1), 256);
-          } else if (mc.field_a == var6Lifetime1) {
+          } else if (LoginScreenData.field_a == var6Lifetime1) {
             var15 = ValidationStatusIcon.field_E[1];
             var15.drawAdditive(var9, -(var15.field_q >> 1) + var10, 256);
           }
@@ -114,8 +114,8 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
               SingleChildWidgetContainer.field_z = SoundCache.field_f;
               SoundCache.field_f = DebouncedFieldValidator.field_b;
-              DebouncedFieldValidator.field_b = wa.field_d;
-              wa.field_d = var4_ref_j.field_g;
+              DebouncedFieldValidator.field_b = RasterStateStack.field_d;
+              RasterStateStack.field_d = var4_ref_j.field_g;
               return true;
             }
           }
@@ -138,8 +138,8 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (DiskCacheWorker.field_c == 0) {
               SingleChildWidgetContainer.field_z = SoundCache.field_f;
               SoundCache.field_f = DebouncedFieldValidator.field_b;
-              DebouncedFieldValidator.field_b = wa.field_d;
-              wa.field_d = TextLineMetrics.field_c;
+              DebouncedFieldValidator.field_b = RasterStateStack.field_d;
+              RasterStateStack.field_d = TextLineMetrics.field_c;
               TextLineMetrics.field_c = -1;
               return true;
             }

@@ -223,9 +223,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               2 < var18.length) {
-              uf.field_b.reset();
-              uf.field_b.update(var5, 0, -2 + var18.length);
-              var6_int = (int)uf.field_b.getValue();
+              LoginHandshakeStage.field_b.reset();
+              LoginHandshakeStage.field_b.update(var5, 0, -2 + var18.length);
+              var6_int = (int)LoginHandshakeStage.field_b.getValue();
               if (this.field_s.field_j[param2] != var6_int) {
                 throw new RuntimeException();
               }
@@ -274,9 +274,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             2 < var18.length) {
-            uf.field_b.reset();
-            uf.field_b.update(var5, 0, var18.length - 2);
-            var6_int = (int)uf.field_b.getValue();
+            LoginHandshakeStage.field_b.reset();
+            LoginHandshakeStage.field_b.update(var5, 0, var18.length - 2);
+            var6_int = (int)LoginHandshakeStage.field_b.getValue();
             if (this.field_s.field_j[param2] != var6_int) {
               throw new RuntimeException();
             }
@@ -350,14 +350,14 @@ final class CachedArchiveSource extends ArchiveProvider {
           var2_int = param1;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (f.a(param0.charAt(var2_int), false)) {
+            if (f.isAccountNameSeparator(param0.charAt(var2_int), false)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (f.a(param0.charAt(-1 + var3), false)) {
+            if (f.isAccountNameSeparator(param0.charAt(-1 + var3), false)) {
               var3--;
               continue;
             }

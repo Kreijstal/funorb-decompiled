@@ -22,12 +22,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_l.getValidationStatus(param0, param1) == a.field_e) {
-            stackIn_3_0 = a.field_e;
+          if (this.field_l.getValidationStatus(param0, param1) == MeshMaterial.field_e) {
+            stackIn_3_0 = MeshMaterial.field_e;
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_j)) {
-            var3 = f.a(param0, param1 - 150);
+            var3 = f.getOrRequestNameCheck(param0, param1 - 150);
             if (!var3.isComplete(param1 ^ 990)) {
               stackIn_7_0 = mi.field_c;
               return stackIn_7_0;
@@ -36,9 +36,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_k = var3.getResult(123);
           }
           if (this.field_k) {
-            stackIn_12_0 = mc.field_a;
+            stackIn_12_0 = LoginScreenData.field_a;
           } else {
-            stackIn_12_0 = a.field_e;
+            stackIn_12_0 = MeshMaterial.field_e;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -71,7 +71,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               if (WidgetTheme.field_g) {
                 param0 = DisplayNameSelectionPanel.field_J;
               } else {
-                param0 = mc.field_c;
+                param0 = LoginScreenData.field_c;
               }
               param2 = 2;
               vk.field_c.setAccountAndClearPassword(190, ArchiveLoadProgress.field_b);
@@ -135,11 +135,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             var4 = (String) null;
             this.getValidationMessage((String) null, (byte) -81);
           }
-          if (this.field_l.getValidationStatus(param0, (byte) 54) == a.field_e) {
+          if (this.field_l.getValidationStatus(param0, (byte) 54) == MeshMaterial.field_e) {
             stackIn_4_0 = this.field_l.getValidationMessage(param0, (byte) -114);
             return stackIn_4_0;
           }
-          if (this.getValidationStatus(param0, (byte) 54) != a.field_e) {
+          if (this.getValidationStatus(param0, (byte) 54) != MeshMaterial.field_e) {
             return AsyncAssetDownload.field_g;
           }
           stackIn_8_0 = LabeledWidgetContainer.field_C;
@@ -182,7 +182,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (0 == var2) {
             var4 = (id) (AccountRequestState.field_d.beginForward((byte) -105));
             if (var4 == null) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
               return;
             }
             var5 = -var9.position + LeaderboardQueries.field_d;
@@ -209,7 +209,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 break;
               }
               if (var5_ref_jc == null) {
-                kc.a((byte) 18);
+                kc.closeGameConnection((byte) 18);
                 return;
               }
               var5_ref_jc.unlink(2);
@@ -217,7 +217,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             else {
               ValidatedTextField.a((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
             }
           }
           if (!param0) {

@@ -7,7 +7,7 @@ final class kc {
     static String field_b;
     static int field_a;
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void updateBrowserNavigationLinks(java.applet.Applet param0, int param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -55,7 +55,7 @@ final class kc {
         }
     }
 
-    final static RgbSprite[] a(boolean param0) {
+    final static RgbSprite[] createRgbSpritesFromDecodedSheet(boolean param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -114,7 +114,7 @@ final class kc {
         }
     }
 
-    final static void a(byte param0) {
+    final static void closeGameConnection(byte param0) {
         if (NodeHashTableIterator.field_a != null) {
           NodeHashTableIterator.field_a.close((byte) -70);
           NodeHashTableIterator.field_a = null;
@@ -123,7 +123,7 @@ final class kc {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        kc.a((java.applet.Applet) null, 67);
+        kc.updateBrowserNavigationLinks((java.applet.Applet) null, 67);
     }
 
     static {

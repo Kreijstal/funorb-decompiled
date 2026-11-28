@@ -99,7 +99,7 @@ final class LoginPacketWriter {
           if (param3) {
             var6 = var6 | 8;
           }
-          if (mc.field_d != null) {
+          if (LoginScreenData.field_d != null) {
             var6 = var6 | 16;
           }
           ReflectionCheck.field_p.writeByte(var6, (byte) 104);
@@ -108,10 +108,10 @@ final class LoginPacketWriter {
             var7 = "";
           }
           ReflectionCheck.field_p.writeString(-256, var7);
-          if (null != mc.field_d) {
-            ReflectionCheck.field_p.writePrefixedString(mc.field_d, (byte) -67);
+          if (null != LoginScreenData.field_d) {
+            ReflectionCheck.field_p.writePrefixedString(LoginScreenData.field_d, (byte) -67);
           }
-          f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+          f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
           ReflectionCheck.field_p.backpatchShortLength(-100, -var5_int + ReflectionCheck.field_p.position);
           ByteArrayPoolSupport.a(-1, true);
           return;

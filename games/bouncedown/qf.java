@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qf {
-    static uf field_a;
+    static LoginHandshakeStage field_a;
     static int field_c;
     static int field_b;
 
@@ -84,7 +84,7 @@ final class qf {
     }
 
     static {
-        field_a = new uf();
+        field_a = new LoginHandshakeStage();
         field_b = 0;
     }
 }

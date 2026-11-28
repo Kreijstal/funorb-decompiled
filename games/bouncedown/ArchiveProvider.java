@@ -38,15 +38,15 @@ abstract class ArchiveProvider {
           ContentTransitionDialog.a(MusicPatchEnvelope.field_h, (byte) 86);
         }
         DisplayNameSelectionPanel.l(8927);
-        mc.a(-660);
+        LoginScreenData.releaseMouseInput(-660);
         ReflectionCheck.closeClientCacheResources((byte) 48);
         if (!PasswordFieldStyle.hasActiveGameConnection(true)) {
-          kc.a(param0);
+          kc.closeGameConnection(param0);
           return;
         }
         ReflectionCheck.field_p.writeCipheredByte(true, 1);
         ByteArrayPoolSupport.a(0, true);
-        kc.a(param0);
+        kc.closeGameConnection(param0);
     }
 
     abstract ArchiveIndex loadIndex(int param0);

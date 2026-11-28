@@ -124,7 +124,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     final static void a(int param0) {
         SpriteGeometry.field_m = GzipDecompressor.a((byte) 67);
         DisplayNameSelectionPanel.field_N = new ModalDialogHost();
-        l.a(true, true, 43);
+        l.openLoginDialogWithOptions(true, true, 43);
         if (param0 < 72) {
           field_b = (DualLinkNodeHashTable) null;
           return;

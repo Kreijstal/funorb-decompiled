@@ -3,7 +3,7 @@
  */
 final class GameLoginHandshake {
     static int field_a;
-    static uf field_b;
+    static LoginHandshakeStage field_b;
     static String field_c;
 
     final static int pollGameLogin(byte param0, int param1, String param2, String param3, boolean param4, boolean param5) {
@@ -62,7 +62,7 @@ final class GameLoginHandshake {
                 CheckboxStyle.field_a = qf.field_a;
               } else {
                 LeaderboardQueries.field_d = -1;
-                wa.field_d = var6_int;
+                RasterStateStack.field_d = var6_int;
                 CheckboxStyle.field_a = WeightedCacheEntry.field_q;
               }
               jc.field_g.position = 0;
@@ -78,9 +78,9 @@ final class GameLoginHandshake {
             if (HuffmanDecoder.field_g == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_intLifetime1 = jc.field_g.readUnsignedByte((byte) -75);
-              mc.field_d = null;
+              LoginScreenData.field_d = null;
               jc.field_g.position = 0;
-              wa.field_d = var6_intLifetime1;
+              RasterStateStack.field_d = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
@@ -89,7 +89,7 @@ final class GameLoginHandshake {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  kc.a((byte) 18);
+                  kc.closeGameConnection((byte) 18);
                   ClientClock.field_a = false;
                   stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
@@ -169,24 +169,24 @@ final class GameLoginHandshake {
                 TextFieldStyle.field_r[var8Lifetime1] = TextFieldStyle.field_r[var8Lifetime1] + 50;
               }
               jc.field_g.setCipherSeed(TextFieldStyle.field_r, 98);
-              stackIn_74_0 = wa.field_d;
+              stackIn_74_0 = RasterStateStack.field_d;
               return stackIn_74_0;
             }
             if (WeightedCacheEntry.field_q == CheckboxStyle.field_a &&
               va.isPacketPayloadAvailable(1)) {
-              kc.a((byte) 18);
-              if (wa.field_d == 7 &&
+              kc.closeGameConnection((byte) 18);
+              if (RasterStateStack.field_d == 7 &&
                 !ClientClock.field_a) {
                 ClientClock.field_a = true;
                 stackIn_81_0 = -1;
                 return stackIn_81_0;
               }
-              if (wa.field_d == 7) {
-                wa.field_d = 3;
+              if (RasterStateStack.field_d == 7) {
+                RasterStateStack.field_d = 3;
               }
               ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
               ClientClock.field_a = false;
-              stackIn_86_0 = wa.field_d;
+              stackIn_86_0 = RasterStateStack.field_d;
               return stackIn_86_0;
             }
             if (param0 != -37) {
@@ -204,8 +204,8 @@ final class GameLoginHandshake {
                 return stackIn_96_0;
               }
               var6_intLifetime2 = ArchiveProvider.field_b;
-              ArchiveProvider.field_b = wa.field_b;
-              wa.field_b = var6_intLifetime2;
+              ArchiveProvider.field_b = RasterStateStack.field_b;
+              RasterStateStack.field_b = var6_intLifetime2;
               ClientClock.field_a = true;
             }
             stackIn_99_0 = -1;
@@ -244,7 +244,7 @@ final class GameLoginHandshake {
     }
 
     static {
-        field_b = new uf();
+        field_b = new LoginHandshakeStage();
         field_c = "Not yet achieved";
     }
 }

@@ -5,7 +5,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     int field_m;
     static int field_o;
     static int field_n;
-    static uf field_q;
+    static LoginHandshakeStage field_q;
     static String field_p;
 
     abstract Object getValue(int param0);
@@ -77,7 +77,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     }
 
     static {
-        field_q = new uf();
+        field_q = new LoginHandshakeStage();
         field_p = "Use this alternative as your account name";
     }
 }

@@ -71,7 +71,7 @@ final class QuickChatPhraseCache {
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          wa.a(true);
+          RasterStateStack.pushRasterState(true);
           SoftwareRasterizer.setRasterBuffer(param0.field_v, param0.field_t, param0.field_o);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

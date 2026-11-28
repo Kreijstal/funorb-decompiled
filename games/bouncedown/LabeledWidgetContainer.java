@@ -206,7 +206,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             var15 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -86));
             if (var15 == null) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
               return;
             }
             var15.field_g = true;
@@ -221,17 +221,17 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               var11.unlink(2);
               return;
             }
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           if (var2 != 2) {
             ValidatedTextField.a((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-106));
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           var13 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -118));
           if (var13 == null) {
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           var13.field_i = QuickChatCommandType.createResponseValueArray(-117);

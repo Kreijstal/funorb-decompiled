@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class LoginScreenData {
     static String field_c;
     static LoginPacketWriter field_a;
     static String field_d;
@@ -22,7 +22,7 @@ final class mc {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void releaseMouseInput(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;

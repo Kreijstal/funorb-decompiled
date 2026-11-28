@@ -21,8 +21,8 @@ final class qg extends IntrusiveNode {
         }
         DiskArchiveRequest.field_q = null;
         AccountRequestState.field_a = null;
-        int var2 = a.field_a;
-        a.field_a = fk.field_d;
+        int var2 = MeshMaterial.field_a;
+        MeshMaterial.field_a = fk.field_d;
         SocketArchiveNetworkClient.field_p.field_l = SocketArchiveNetworkClient.field_p.field_l + 1;
         if (param1 == 51) {
           SocketArchiveNetworkClient.field_p.field_d = 2;

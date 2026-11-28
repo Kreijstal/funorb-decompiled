@@ -35,15 +35,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_k instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_k)).getFieldValidator(true);
             if (var3 != null &&
-              var3.getValidationStatus((byte) 123) != mc.field_a) {
-              stackIn_8_0 = a.field_e;
+              var3.getValidationStatus((byte) 123) != LoginScreenData.field_a) {
+              stackIn_8_0 = MeshMaterial.field_e;
               return stackIn_8_0;
             }
           }
           if (!param0.equals(this.field_k.field_h)) {
-            stackIn_12_0 = a.field_e;
+            stackIn_12_0 = MeshMaterial.field_e;
           } else {
-            stackIn_12_0 = mc.field_a;
+            stackIn_12_0 = LoginScreenData.field_a;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -82,7 +82,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_k instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_k)).getFieldValidator(true);
             if (var3 != null) {
-              if (var3.getValidationStatus((byte) 125) == mc.field_a &&
+              if (var3.getValidationStatus((byte) 125) == LoginScreenData.field_a &&
                 !param0.equals(this.field_k.field_h)) {
                 stackIn_7_0 = AccountRequestState.field_c;
                 return stackIn_7_0;

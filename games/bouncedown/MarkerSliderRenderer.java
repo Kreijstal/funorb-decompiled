@@ -66,7 +66,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         }
         if (!param0) {
           AlphaWidgetContainer.field_D = AccountRequestState.a(80, -2808, var8);
-          uf.field_c = null;
+          LoginHandshakeStage.field_c = null;
           return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(-1640531527);
@@ -78,13 +78,13 @@ final class MarkerSliderRenderer implements WidgetRenderer {
           } else {
             stackIn_25_0 = null;
           }
-          uf.field_c = stackIn_25_0;
+          LoginHandshakeStage.field_c = stackIn_25_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           ValidatedTextField.a((Throwable) ((Object) var6), (byte) 100, "CC1");
           AlphaWidgetContainer.field_D = null;
-          uf.field_c = null;
+          LoginHandshakeStage.field_c = null;
           return new ChatMessage(param0);
         }
         return new ChatMessage(param0);

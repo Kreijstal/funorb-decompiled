@@ -338,7 +338,7 @@ final class BouncedownClientSupport {
           var2Lifetime58 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "arr");
           var3 = 44 % ((param1 - 23) / 59);
           if (var2Lifetime58 != null) {
-            wa.field_a = c.a(0, var2Lifetime58);
+            RasterStateStack.field_a = c.a(0, var2Lifetime58);
           }
           var2Lifetime59 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "keys");
           if (var2Lifetime59 != null) {

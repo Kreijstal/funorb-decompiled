@@ -9,24 +9,24 @@ final class l {
     static String field_a;
     static long[] field_d;
 
-    public static void a(int param0) {
+    public static void clearSharedClientReferences(int param0) {
         field_d = null;
         if (param0 != 3) {
           ChatMessage var2 = (ChatMessage) null;
-          l.a(-34, (ChatMessage) null);
+          l.appendChatMessageWithCategoryLimit(-34, (ChatMessage) null);
         }
         field_e = null;
         field_f = null;
         field_a = null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void openLoginDialogWithOptions(boolean param0, boolean param1, int param2) {
         int var3 = -30 % ((-40 - param2) / 41);
         String var4 = (String) null;
         rk.openLoginDialog(4, (String) null, param1, param0);
     }
 
-    final static void a(int param0, ChatMessage param1) {
+    final static void appendChatMessageWithCategoryLimit(int param0, ChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int incrementValue$2 = 0;
@@ -96,15 +96,15 @@ final class l {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void setMenuCenter(int param0, byte param1, int param2) {
         if (param1 < 126) {
           field_d = (long[]) null;
         }
         bi.field_h = param2;
-        uf.field_a = param0;
+        LoginHandshakeStage.field_a = param0;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void attachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         java.awt.Canvas var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -119,7 +119,7 @@ final class l {
           }
           if (param0 != 0) {
             var3 = (java.awt.Canvas) null;
-            l.a(-60, (java.awt.Canvas) null);
+            l.attachCanvasInputListeners(-60, (java.awt.Canvas) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

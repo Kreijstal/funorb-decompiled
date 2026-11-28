@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class a {
+final class MeshMaterial {
     int field_d;
     static RgbSprite field_f;
     static char[] field_b;
@@ -9,7 +9,7 @@ final class a {
     static LoginPacketWriter field_e;
     static int field_a;
 
-    final static StringBuilder a(int param0, char param1, int param2, StringBuilder param3) {
+    final static StringBuilder resizeAndPadText(int param0, char param1, int param2, StringBuilder param3) {
         int var5 = 0;
         int var4_int = 0;
         RuntimeException var4 = null;
@@ -49,7 +49,7 @@ final class a {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 249) {
-          a.clearStaticReferences(107);
+          MeshMaterial.clearStaticReferences(107);
         }
         field_c = null;
         field_b = null;

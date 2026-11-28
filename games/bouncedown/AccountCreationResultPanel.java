@@ -18,7 +18,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException var6 = null;
         try {
           if (this.field_nb) {
-            l.a(false, true, -100);
+            l.openLoginDialogWithOptions(false, true, -100);
             return;
           }
           DebouncedFieldValidator.startLoginAfterRegistration((byte) 125);

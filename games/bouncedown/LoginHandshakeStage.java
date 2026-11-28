@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class uf {
+final class LoginHandshakeStage {
     static java.util.zip.CRC32 field_b;
     static int field_a;
     static int[] field_c;
 
-    public static void a(int param0) {
+    public static void clearChatMetadataAndChecksum(int param0) {
         if (param0 != 32578) {
-          uf.a((byte) -121);
+          LoginHandshakeStage.getLoginTextForState((byte) -121);
           field_c = null;
           field_b = null;
           return;
@@ -23,12 +23,12 @@ final class uf {
         throw new IllegalStateException();
     }
 
-    final static String a(byte param0) {
+    final static String getLoginTextForState(byte param0) {
         if (DialWidget.field_B == qg.field_g) {
           return ProxySocketConnectorFactory.field_a;
         }
         if (param0 > -107) {
-          uf.a(-94);
+          LoginHandshakeStage.clearChatMetadataAndChecksum(-94);
           if (qg.field_g == RichTextWidget.field_F) {
             return StrongCacheEntry.field_t;
           }
@@ -46,7 +46,7 @@ final class uf {
         return ArchiveLoadProgress.field_b;
     }
 
-    final boolean b(int param0) {
+    final boolean isActiveLoginStage(int param0) {
         if (param0 > -15) {
           field_a = 89;
           if (HuffmanDecoder.field_g == this) {

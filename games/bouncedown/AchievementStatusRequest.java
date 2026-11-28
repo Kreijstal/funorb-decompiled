@@ -31,7 +31,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
           if (0 == var2) {
             var8 = (bi) (GameClient.field_n.beginForward((byte) -123));
             if (var8 == null) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
               return;
             }
             var4 = var9.readUnsignedByte((byte) -124);
@@ -46,12 +46,12 @@ final class AchievementStatusRequest extends IntrusiveNode {
               var8.unlink(2);
               return;
             }
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           if (var2 != 1) {
             ValidatedTextField.a((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-119));
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             return;
           }
           var3 = var9.readInt(-3);
@@ -67,7 +67,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
             var4_ref_gf.unlink(2);
             return;
           }
-          kc.a((byte) 18);
+          kc.closeGameConnection((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

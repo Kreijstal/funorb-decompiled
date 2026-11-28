@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class PacketBuffer extends IntrusiveNode {
-    static a[] field_g;
+    static MeshMaterial[] field_g;
     static RgbSprite field_j;
     int position;
     byte[] payload;
@@ -665,7 +665,7 @@ class PacketBuffer extends IntrusiveNode {
         int var3;
         var2 = this.position;
         if (!param0) {
-          field_g = (a[]) null;
+          field_g = (MeshMaterial[]) null;
         }
         do {
           fieldTemp$0 = this.position;
@@ -825,7 +825,7 @@ class PacketBuffer extends IntrusiveNode {
         int fieldTemp$1 = 0;
         try {
           if (param1 != -67) {
-            field_g = (a[]) null;
+            field_g = (MeshMaterial[]) null;
           }
           var3_int = param0.indexOf('\0');
           if (0 <= var3_int) {
@@ -937,7 +937,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final int readUnsignedByte(byte param0) {
         if (param0 >= -63) {
-          field_g = (a[]) null;
+          field_g = (MeshMaterial[]) null;
         }
         int fieldTemp$0 = this.position;
         this.position = this.position + 1;
@@ -961,7 +961,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
         } while (0 != this.payload[fieldTemp$1]);
         if (!param0) {
-          field_g = (a[]) null;
+          field_g = (MeshMaterial[]) null;
         }
         var4 = -var3 + (this.position - 1);
         if (var4 == 0) {

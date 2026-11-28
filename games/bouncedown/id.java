@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class id extends IntrusiveNode {
-    static uf field_i;
+    static LoginHandshakeStage field_i;
     static boolean field_g;
     int[] field_h;
 
     public static void clearStaticReferences(byte param0) {
         field_i = null;
         if (param0 != -72) {
-          field_i = (uf) null;
+          field_i = (LoginHandshakeStage) null;
         }
     }
 
@@ -18,6 +18,6 @@ final class id extends IntrusiveNode {
     }
 
     static {
-        field_i = new uf();
+        field_i = new LoginHandshakeStage();
     }
 }

@@ -90,7 +90,7 @@ final class fl {
         try {
           var4_int = 19 / ((65 - param0) / 57);
           if (c.a(param2, false, param1, param3)) {
-            return kc.a(true);
+            return kc.createRgbSpritesFromDecodedSheet(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

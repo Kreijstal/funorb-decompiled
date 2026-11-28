@@ -3,7 +3,7 @@
  */
 abstract class ModalDialog extends DequeWidgetContainer {
     static boolean field_z;
-    static uf field_C;
+    static LoginHandshakeStage field_C;
     static byte[][][] field_B;
     private ModalDialogHost field_E;
     boolean field_D;
@@ -239,6 +239,6 @@ abstract class ModalDialog extends DequeWidgetContainer {
     abstract void drawDialogBackground(int param0, int param1, int param2);
 
     static {
-        field_C = new uf();
+        field_C = new LoginHandshakeStage();
     }
 }

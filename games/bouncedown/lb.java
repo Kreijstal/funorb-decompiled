@@ -10,12 +10,12 @@ final class lb {
     int field_a;
     static PacketBuffer field_g;
 
-    final static void a(BitmapFont param0, int param1, int param2, BitmapFont param3) {
+    final static void configureOverlayFonts(BitmapFont param0, int param1, int param2, BitmapFont param3) {
         try {
           ResourceArchive.field_a = param1;
           jc.field_h = param0;
           EditableTextField.field_E = param3;
-          l.a(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
+          l.setMenuCenter(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
           int var4_int = -4 % ((param2 + 34) / 39);
           ReflectionCheck.setSceneViewportBounds(param0.field_x + param0.field_F, param3.field_F, param0.field_F, param3.field_F + param3.field_x, 0);
         } catch (RuntimeException runtimeException) {
@@ -33,15 +33,15 @@ final class lb {
         field_g = null;
     }
 
-    final static a[] a(int param0, CipherPacketBuffer param1) {
+    final static MeshMaterial[] readMeshMaterials(int param0, CipherPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         int var3 = 0;
-        a[] var4 = null;
-        a var6_ref_a = null;
+        MeshMaterial[] var4 = null;
+        MeshMaterial var6_ref_a = null;
         int var6 = 0;
         int var7 = 0;
-        a[] stackIn_14_0 = null;
+        MeshMaterial[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -57,13 +57,13 @@ final class lb {
             return null;
           }
           var3 = param1.readBits(7, 12);
-          var4 = new a[var3];
+          var4 = new MeshMaterial[var3];
           for (var5 = 0; var3 > var5; var5++) {
             if (!re.readBooleanBit(101, param1)) {
               var6 = param1.readBits(7, InteractiveWidget.a(var5 - 1, -95));
               var4[var5] = var4[var6];
             } else {
-              var6_ref_a = new a();
+              var6_ref_a = new MeshMaterial();
               param1.readBits(7, 24);
               param1.readBits(7, 24);
               var6_ref_a.field_d = param1.readBits(7, 24);

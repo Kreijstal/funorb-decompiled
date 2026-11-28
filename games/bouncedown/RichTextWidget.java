@@ -127,7 +127,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (null != param1.field_f) {
           }
-          l.a(-54, param1);
+          l.appendChatMessageWithCategoryLimit(-54, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

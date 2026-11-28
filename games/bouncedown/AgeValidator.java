@@ -34,7 +34,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!LayeredButtonRenderer.isDecimalInteger(var4, 10)) {
-            stackIn_2_0 = a.field_e;
+            stackIn_2_0 = MeshMaterial.field_e;
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
@@ -45,10 +45,10 @@ final class AgeValidator extends TextFieldValidator {
           }
           if (var3_int > 0 &&
             130 >= var3_int) {
-            stackIn_12_0 = mc.field_a;
+            stackIn_12_0 = LoginScreenData.field_a;
             return stackIn_12_0;
           }
-          stackIn_10_0 = a.field_e;
+          stackIn_10_0 = MeshMaterial.field_e;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -121,7 +121,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, (byte) 54) == a.field_e) {
+          if (this.getValidationStatus(param0, (byte) 54) == MeshMaterial.field_e) {
             stackIn_2_0 = kc.field_b;
             return stackIn_2_0;
           }

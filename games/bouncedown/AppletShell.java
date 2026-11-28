@@ -103,9 +103,9 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         if (SoundCache.field_h != null) {
           return null;
         }
-        if (null != a.field_c &&
-          a.field_c != this) {
-          return a.field_c.getCodeBase();
+        if (null != MeshMaterial.field_c &&
+          MeshMaterial.field_c != this) {
+          return MeshMaterial.field_c.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -260,21 +260,21 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             if (SoundCache.field_h != null) {
               var2 = SoundCache.field_h;
               if (var4 != 0) {
-                if (a.field_c == null) {
+                if (MeshMaterial.field_c == null) {
                   var2 = og.field_c;
-                  var2 = a.field_c;
+                  var2 = MeshMaterial.field_c;
                 } else {
-                  var2 = a.field_c;
+                  var2 = MeshMaterial.field_c;
                 }
               }
             } else {
-              if (a.field_c == null) {
+              if (MeshMaterial.field_c == null) {
                 var2 = og.field_c;
                 if (var4 != 0) {
-                  var2 = a.field_c;
+                  var2 = MeshMaterial.field_c;
                 }
               } else {
-                var2 = a.field_c;
+                var2 = MeshMaterial.field_c;
               }
             }
           }
@@ -340,7 +340,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          a.field_c = param0;
+          MeshMaterial.field_c = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -370,9 +370,9 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
-          if (a.field_c != null &&
-            a.field_c != this) {
-            stackIn_12_0 = a.field_c.getDocumentBase();
+          if (MeshMaterial.field_c != null &&
+            MeshMaterial.field_c != this) {
+            stackIn_12_0 = MeshMaterial.field_c.getDocumentBase();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getDocumentBase();
@@ -395,9 +395,9 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
-          if (a.field_c != null &&
-            this != a.field_c) {
-            stackIn_8_0 = a.field_c.getAppletContext();
+          if (MeshMaterial.field_c != null &&
+            this != MeshMaterial.field_c) {
+            stackIn_8_0 = MeshMaterial.field_c.getAppletContext();
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getAppletContext();
@@ -689,8 +689,8 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
               }
               if (decompiledFrameRemainder3) {
                 var1 = og.field_c;
-                if (a.field_c != null) {
-                  var1 = a.field_c;
+                if (MeshMaterial.field_c != null) {
+                  var1 = MeshMaterial.field_c;
                 }
                 var2_ref = PlatformTaskDispatcher.field_w;
                 if (null != var2_ref) {
@@ -766,8 +766,8 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             }
             FullscreenFocusCanvas.field_d = true;
           }
-          if (a.field_c != null) {
-            a.field_c.destroy();
+          if (MeshMaterial.field_c != null) {
+            MeshMaterial.field_c.destroy();
           }
           try {
             if (param1 >= -10) {
@@ -905,9 +905,9 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
-          if (null != a.field_c &&
-            this != a.field_c) {
-            stackIn_12_0 = a.field_c.getParameter(param0);
+          if (null != MeshMaterial.field_c &&
+            this != MeshMaterial.field_c) {
+            stackIn_12_0 = MeshMaterial.field_c.getParameter(param0);
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getParameter(param0);

@@ -107,7 +107,7 @@ final class vb implements WidgetRenderer {
               ReflectionCheck.field_p.writeByte(16, (byte) 94);
               ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 1;
               var9 = ReflectionCheck.field_p.position;
-              f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
               ReflectionCheck.field_p.backpatchByteLength(-var9 + ReflectionCheck.field_p.position, true);
             } else {
               var9 = 0;
@@ -132,7 +132,7 @@ final class vb implements WidgetRenderer {
                 var11_ref_StringLifetime4 = "";
               }
               ReflectionCheck.field_p.writeString(-256, var11_ref_StringLifetime4);
-              f.a(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
               ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
             ByteArrayPoolSupport.a(-1, true);
@@ -148,9 +148,9 @@ final class vb implements WidgetRenderer {
               CheckboxStyle.field_a = kb.field_b;
             } else {
               if (var9Lifetime1 == 248) {
-                ta.a((byte) -118, DiskCacheWorker.b(0));
+                ta.setAppletStartupMarker((byte) -118, DiskCacheWorker.b(0));
                 ImageProducerRasterBuffer.field_o = LoginPacketWriter.field_a;
-                kc.a((byte) 18);
+                kc.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;
                 stackIn_28_0 = var9Lifetime1;
                 return stackIn_28_0;
@@ -158,7 +158,7 @@ final class vb implements WidgetRenderer {
               if (var9Lifetime1 != 99) {
                 CheckboxStyle.field_a = id.field_i;
                 LeaderboardQueries.field_d = -1;
-                wa.field_d = var9Lifetime1;
+                RasterStateStack.field_d = var9Lifetime1;
               } else {
                 IsaacRandom.pollIncomingPacketBytes(BufferedRandomAccessFile.getAccountFlagResponseLength(false), 3);
                 UiWidget.field_p = new Boolean(ViewportSizingController.readAccountResponseFlag(jc.field_g, (byte) 87));
@@ -177,7 +177,7 @@ final class vb implements WidgetRenderer {
                 for (var13 = 0; var12 > var13; var13++) {
                   bi.field_l[var13] = jc.field_g.readPrefixedString(true);
                 }
-                kc.a((byte) 18);
+                kc.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;
                 stackIn_43_0 = 100 + var12;
                 return stackIn_43_0;
@@ -186,7 +186,7 @@ final class vb implements WidgetRenderer {
           }
           if (id.field_i == CheckboxStyle.field_a &&
             va.isPacketPayloadAvailable(1)) {
-            if (255 != wa.field_d) {
+            if (255 != RasterStateStack.field_d) {
               ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
             } else {
               var10_ref_String = jc.field_g.readNullableString((byte) 57);
@@ -194,9 +194,9 @@ final class vb implements WidgetRenderer {
                 DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.b(0), var10_ref_String);
               }
             }
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
             ClientClock.field_a = false;
-            stackIn_52_0 = wa.field_d;
+            stackIn_52_0 = RasterStateStack.field_d;
             return stackIn_52_0;
           }
           if (NodeHashTableIterator.field_a == null) {
@@ -211,9 +211,9 @@ final class vb implements WidgetRenderer {
               return stackIn_60_0;
             }
             var10Lifetime2 = ArchiveProvider.field_b;
-            ArchiveProvider.field_b = wa.field_b;
+            ArchiveProvider.field_b = RasterStateStack.field_b;
             ClientClock.field_a = true;
-            wa.field_b = var10Lifetime2;
+            RasterStateStack.field_b = var10Lifetime2;
           }
           stackIn_63_0 = -1;
           return stackIn_63_0;

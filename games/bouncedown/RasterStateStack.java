@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa {
+final class RasterStateStack {
     static String field_f;
     static int field_d;
     static String field_c;
@@ -13,14 +13,14 @@ final class wa {
         field_c = null;
         field_a = null;
         if (param0 != -13268) {
-          wa.clearStaticReferences(34);
+          RasterStateStack.clearStaticReferences(34);
           field_f = null;
           return;
         }
         field_f = null;
     }
 
-    final static void a(boolean param0) {
+    final static void pushRasterState(boolean param0) {
         RasterStateSnapshot var1 = null;
         if (param0) {
           var1 = (RasterStateSnapshot) (GuestPlayConfirmationForm.field_B.removeLast((byte) 123));

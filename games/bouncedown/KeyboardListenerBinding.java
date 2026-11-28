@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le {
+final class KeyboardListenerBinding {
     static NineSliceSprite field_a;
 
     final static void detachKeyboardListeners(int param0, java.awt.Component param1) {

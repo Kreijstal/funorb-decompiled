@@ -249,7 +249,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
           }
           var9Lifetime1 = var17.field_q;
-          wa.a(true);
+          RasterStateStack.pushRasterState(true);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);

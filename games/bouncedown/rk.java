@@ -134,7 +134,7 @@ final class rk {
 
     final static void initializeArchiveNetwork(int param0, int param1, String param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {
         MatchingFieldValidator.field_l = param2;
-        a.field_a = param4;
+        MeshMaterial.field_a = param4;
         if (param3 != 0) {
           return;
         }

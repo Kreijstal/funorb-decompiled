@@ -10,7 +10,7 @@ final class IsaacRandom {
     private int[] field_c;
     private int field_d;
     private int[] field_f;
-    static uf field_h;
+    static LoginHandshakeStage field_h;
     static IntrusiveDeque field_g;
 
     final int nextInt(byte param0) {
@@ -198,11 +198,11 @@ final class IsaacRandom {
 
     final static void showLoginDialog(boolean param0, int param1) {
         if (param1 == -1402584374) {
-          l.a(param0, false, param1 + 1402584396);
+          l.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
           return;
         }
         field_g = (IntrusiveDeque) null;
-        l.a(param0, false, param1 + 1402584396);
+        l.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
     }
 
     final static boolean pollIncomingPacketBytes(int param0, int param1) {
@@ -232,17 +232,17 @@ final class IsaacRandom {
               return true;
             }
             if (var2_int < 0) {
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
             } else {
               if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) -111) <= 30000L) {
                 return false;
               }
-              kc.a((byte) 18);
+              kc.closeGameConnection((byte) 18);
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            kc.a((byte) 18);
+            kc.closeGameConnection((byte) 18);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -535,7 +535,7 @@ final class IsaacRandom {
     }
 
     static {
-        field_h = new uf();
+        field_h = new LoginHandshakeStage();
         field_g = new IntrusiveDeque();
     }
 }

@@ -23,7 +23,7 @@ final class ReflectionCheck extends IntrusiveNode {
           if (param0 != 0) {
             ReflectionCheck.resetStaticState(true);
           }
-          mc.field_d = param1;
+          LoginScreenData.field_d = param1;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "hh.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

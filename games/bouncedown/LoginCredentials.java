@@ -111,7 +111,7 @@ abstract class LoginCredentials {
           if (DiskArchiveRequest.a(106, param1)) {
             return true;
           }
-          var6 = a.field_b;
+          var6 = MeshMaterial.field_b;
           var2 = var6;
           if (param0 != -95) {
             field_a = (boolean[]) null;

@@ -19,7 +19,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, (byte) 54) == a.field_e) {
+          if (this.getValidationStatus(param0, (byte) 54) == MeshMaterial.field_e) {
             stackIn_3_0 = AchievementSubmission.field_l;
             return stackIn_3_0;
           }
@@ -61,10 +61,10 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_6_0 = (null != DualLinkNodeHashTable.validateEmailAddress(param0, 4011)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
-            stackIn_10_0 = mc.field_a;
+            stackIn_10_0 = LoginScreenData.field_a;
             return stackIn_10_0;
           }
-          stackIn_8_0 = a.field_e;
+          stackIn_8_0 = MeshMaterial.field_e;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -229,7 +229,7 @@ final class EmailFormatValidator extends TextFieldValidator {
                 DropTargetWidgetContainer.field_E[var5] = ClientException.field_g[var5];
               }
               DropTargetWidgetContainer.field_E[-3 + var4] = "";
-              DropTargetWidgetContainer.field_E[var4 - 2] = wa.field_f;
+              DropTargetWidgetContainer.field_E[var4 - 2] = RasterStateStack.field_f;
               IterableNodeHashTable.field_a[-2 + var4] = 0;
               CipherPacketBuffer.field_n[0] = 3;
               DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
@@ -367,7 +367,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             AwtRasterBuffer.field_a = stackIn_115_0 + stackIn_116_1;
           }
-          LoginCredentialsFactory.field_a = uf.field_a - (AwtRasterBuffer.field_a >> 1);
+          LoginCredentialsFactory.field_a = LoginHandshakeStage.field_a - (AwtRasterBuffer.field_a >> 1);
           NetworkArchiveRequest.field_r = new int[DropTargetWidgetContainer.field_E.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = LoginCredentialsFactory.field_a;

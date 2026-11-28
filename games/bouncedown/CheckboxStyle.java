@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class CheckboxStyle implements WidgetRenderer {
-    static uf field_a;
+    static LoginHandshakeStage field_a;
     static int field_b;
     static PlatformTaskDispatcher field_c;
 
@@ -11,12 +11,12 @@ final class CheckboxStyle implements WidgetRenderer {
           WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
           fd.preloadLogoAudio(param0, -1);
           LoginPanel.a((byte) -116, param0);
-          ub.a((byte) -32, param0);
+          StartupLogoResources.loadLogoFinalFrame((byte) -32, param0);
           if (param2) {
-            field_a = (uf) null;
+            field_a = (LoginHandshakeStage) null;
           }
           MusicPatch.a(255);
-          ta.c(0);
+          ta.renderStartupLogoPreview(0);
           SocketConnector.field_a = -WidgetTheme.field_i + 0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "pj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

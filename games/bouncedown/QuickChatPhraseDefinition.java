@@ -181,12 +181,12 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               if (param2 != -33) {
                 field_v = (BitmapFont) null;
               }
-              if (!f.a(var4.charAt(0), false) &&
-                !f.a(var4.charAt(-1 + var4.length()), false)) {
+              if (!f.isAccountNameSeparator(var4.charAt(0), false) &&
+                !f.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (f.a((char) var7, false)) {
+                  if (f.isAccountNameSeparator((char) var7, false)) {
                     var5++;
                   } else {
                     var5 = 0;

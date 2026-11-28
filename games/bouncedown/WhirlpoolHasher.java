@@ -283,7 +283,7 @@ final class WhirlpoolHasher {
             nb.field_f = param4;
             MenuOverlay.field_c = param13;
             fi.field_b = param9;
-            wa.field_b = param8;
+            RasterStateStack.field_b = param8;
             cf.field_a = param10;
             EditableTextField.field_B = param5;
             ResourceArchive.field_h = param0;

@@ -8,7 +8,7 @@ final class ta {
     static String field_e;
     static String field_b;
 
-    final static void c(int param0) {
+    final static void renderStartupLogoPreview(int param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -33,7 +33,7 @@ final class ta {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         long var4 = 0L;
         NineSliceSprite.field_e = true;
         String var2 = "tuhstatbut";
@@ -58,7 +58,7 @@ final class ta {
         field_e = null;
     }
 
-    final static void b(int param0) {
+    final static void showPostLoginMenu(int param0) {
         int var1;
         int var2;
         java.applet.Applet var3;
@@ -67,7 +67,7 @@ final class ta {
         LoginCredentials.field_b = false;
         if (param0 <= 86) {
           var3 = (java.applet.Applet) null;
-          ta.a((byte) -73, (java.applet.Applet) null);
+          ta.setAppletStartupMarker((byte) -73, (java.applet.Applet) null);
         }
         if (WidgetTheme.field_g) {
           BouncedownMenuEntry.field_a.showConnectionFailure(1);

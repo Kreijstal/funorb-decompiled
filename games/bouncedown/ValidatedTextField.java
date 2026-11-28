@@ -232,7 +232,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               if (cf.field_f.field_b != var4) {
                 stackIn_47_0 = MarkerSliderWidget.field_F;
               } else {
-                stackIn_47_0 = le.field_a;
+                stackIn_47_0 = KeyboardListenerBinding.field_a;
               }
               var9 = stackIn_47_0;
               if (var9 != null) {

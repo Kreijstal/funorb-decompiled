@@ -4,7 +4,7 @@
 final class f {
     static AudioOutput field_a;
 
-    final static boolean a(byte param0, CharSequence param1, boolean param2) {
+    final static boolean isValidAccountName(byte param0, CharSequence param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -20,7 +20,7 @@ final class f {
           }
           if (param0 <= 94) {
             var5 = (CharSequence) null;
-            f.a((byte) -52, (CharSequence) null, true);
+            f.isValidAccountName((byte) -52, (CharSequence) null, true);
           }
           var3_int = 0;
           while (true) {
@@ -48,7 +48,7 @@ final class f {
         }
     }
 
-    final static void a(java.math.BigInteger param0, boolean param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
+    final static void writeEncryptedCredentialPayload(java.math.BigInteger param0, boolean param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
         try {
           if (param1) {
             field_a = (AudioOutput) null;
@@ -59,7 +59,7 @@ final class f {
         }
     }
 
-    final static NameCheckRequest a(String param0, int param1) {
+    final static NameCheckRequest getOrRequestNameCheck(String param0, int param1) {
         RuntimeException var2 = null;
         NameCheckRequest stackIn_2_0 = null;
         NameCheckRequest stackIn_7_0 = null;
@@ -101,7 +101,7 @@ final class f {
         field_a = null;
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAccountNameSeparator(char param0, boolean param1) {
         if (param1) {
           return true;
         }

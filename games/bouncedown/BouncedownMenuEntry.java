@@ -545,7 +545,7 @@ final class BouncedownMenuEntry {
           this.field_l = this.field_l + 24;
           var11 = HuffmanDecoder.field_f % 24;
           if (var11 <= 12) {
-            a.field_f.draw(var10, var9 + (this.field_l + re.field_a.field_q - a.field_f.field_q));
+            MeshMaterial.field_f.draw(var10, var9 + (this.field_l + re.field_a.field_q - MeshMaterial.field_f.field_q));
           } else {
             re.field_a.draw(var10, var9 + this.field_l);
           }
