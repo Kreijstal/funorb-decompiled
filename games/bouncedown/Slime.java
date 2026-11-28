@@ -56,14 +56,14 @@ final class Slime {
             SoftwareRasterizer.fillRectangle(2, -32 + (2 + var5), -4 + param2, 156, 0);
             LoginNameValue.drawNineSlice(160, var5 - 32, ConfirmedEmailAvailabilityValidator.field_p, (byte) -99, param2, 0);
             ResourceArchive.field_e.drawCentred(PcmResampler.field_f, var4, var5 + 64, 16777215, -1);
-            SpriteButtonStyle.field_s.drawCentred(KeyDisplayNames.field_b[EmailFormatValidator.field_m] + "<lt> <gt>" + KeyDisplayNames.field_b[ee.field_a], var4, 24 + var5 + 64, 11579647, -1);
+            SpriteButtonStyle.field_s.drawCentred(KeyDisplayNames.field_b[EmailFormatValidator.field_m] + "<lt> <gt>" + KeyDisplayNames.field_b[ClientReadinessChecks.field_a], var4, 24 + var5 + 64, 11579647, -1);
           }
           if (param0 == 1) {
             var4 = -1 + (-(param2 / 2) + 640);
             var5 = param2 / 2 + 32;
             SoftwareRasterizer.fillRectangle(640 - param2 + 2, var5 - 30, param2 - 4, 156, 0);
             LoginNameValue.drawNineSlice(160, -32 + var5, ConfirmedEmailAvailabilityValidator.field_p, (byte) -116, param2, 640 - param2);
-            ResourceArchive.field_e.drawCentred(c.field_a, var4, var5 + 64, 16777215, -1);
+            ResourceArchive.field_e.drawCentred(ClientResourceDecoders.field_a, var4, var5 + 64, 16777215, -1);
             if (2 != field_a) {
               SpriteButtonStyle.field_s.drawCentred(RasterStateStack.field_a, var4, var5 + 64 + 24, 16744576, -1);
               SpriteButtonStyle.field_s.drawCentred(MusicPatchPcmStream.field_k, var4, 20 + var5 + 64 + 24, 16744576, -1);
@@ -78,7 +78,7 @@ final class Slime {
             SoftwareRasterizer.fillRectangle(2, 2 + (var5 - 32), param2 - 4, 156, 0);
             LoginNameValue.drawNineSlice(160, -32 + var5, ConfirmedEmailAvailabilityValidator.field_p, (byte) -112, param2, 0);
             ResourceArchive.field_e.drawCentred(HighscoresMenuState.field_b, var4, var5 + 64, 16777215, -1);
-            SpriteButtonStyle.field_s.drawCentred(KeyDisplayNames.field_b[nb.field_g] + "<lt> <gt>" + KeyDisplayNames.field_b[ProgressDialog.field_S], var4, var5 + 64 + 24, 8454016, -1);
+            SpriteButtonStyle.field_s.drawCentred(KeyDisplayNames.field_b[UnreadMessageState.field_g] + "<lt> <gt>" + KeyDisplayNames.field_b[ProgressDialog.field_S], var4, var5 + 64 + 24, 8454016, -1);
           }
         }
         SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);
@@ -107,9 +107,9 @@ final class Slime {
             var12 = new RgbSprite(100, 100);
             var17 = var12;
             var12.bindAsRenderTarget();
-            hd.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 6.0 + this.field_c * 1.2), 0, -741572379, 96, (int)(this.field_q + (50.0 - this.field_e * 1.0 / 4.0)));
-            hd.field_a[param0].drawRotatedSprite((int)(1.2 * this.field_c + 50.0), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q));
-            hd.field_a[param0].drawRotatedSprite((int)(this.field_c * 1.2 + (50.0 + this.field_e / 5.0)), 0, -741572379, 85, (int)(this.field_q + (50.0 - 1.0 * this.field_e / 4.0)));
+            ArchiveNetworkStatus.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 6.0 + this.field_c * 1.2), 0, -741572379, 96, (int)(this.field_q + (50.0 - this.field_e * 1.0 / 4.0)));
+            ArchiveNetworkStatus.field_a[param0].drawRotatedSprite((int)(1.2 * this.field_c + 50.0), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q));
+            ArchiveNetworkStatus.field_a[param0].drawRotatedSprite((int)(this.field_c * 1.2 + (50.0 + this.field_e / 5.0)), 0, -741572379, 85, (int)(this.field_q + (50.0 - 1.0 * this.field_e / 4.0)));
             var6.bindAsRenderTarget();
             var17.drawWithIntensity(-1, 0, 0);
             var17.drawWithIntensity(1, 0, 0);
@@ -130,8 +130,8 @@ final class Slime {
             var13 = new RgbSprite(100, 100);
             var15 = var13;
             var15.bindAsRenderTarget();
-            hd.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 10.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(this.field_q + (-(1.0 * this.field_e / 4.0) + 50.0)));
-            hd.field_a[param0].drawRotatedSprite((int)(this.field_e / 10.0 + 50.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(-(this.field_e * 1.0 / 4.0) + 50.0 + this.field_q));
+            ArchiveNetworkStatus.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 10.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(this.field_q + (-(1.0 * this.field_e / 4.0) + 50.0)));
+            ArchiveNetworkStatus.field_a[param0].drawRotatedSprite((int)(this.field_e / 10.0 + 50.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(-(this.field_e * 1.0 / 4.0) + 50.0 + this.field_q));
             var6.bindAsRenderTarget();
             var15.drawWithIntensity(-1, 0, 0);
             var15.drawWithIntensity(1, 0, 0);
@@ -330,19 +330,19 @@ final class Slime {
                 }
                 if (LoginFormResources.field_b == 1 &&
                   null == MusicPatchPcmStream.field_o) {
-                  if (nb.field_e < 6) {
-                    nb.field_e = nb.field_e + 1;
+                  if (UnreadMessageState.field_e < 6) {
+                    UnreadMessageState.field_e = UnreadMessageState.field_e + 1;
                     DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c + 10000;
                   }
-                  if (nb.field_e == 5) {
+                  if (UnreadMessageState.field_e == 5) {
                     CredentialPacketEncoder.unlockAchievement(false, 3, 252);
                   }
                 }
               }
               if (-1 < this.field_t &&
                 param0[this.field_t].field_d != 1) {
-                DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c - nb.field_e * 10000;
-                nb.field_e = 0;
+                DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c - UnreadMessageState.field_e * 10000;
+                UnreadMessageState.field_e = 0;
               }
               if (this.field_t > -1 &&
                 param0[this.field_t].field_d == 2 &&

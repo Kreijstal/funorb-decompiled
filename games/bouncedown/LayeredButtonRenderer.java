@@ -446,10 +446,10 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
           HuffmanDecoder.field_c = new int[EmailFormatValidator.field_p];
           LoginMethodPreference.field_c = new byte[EmailFormatValidator.field_p][];
           NameCheckRequest.field_i = new int[EmailFormatValidator.field_p];
-          ih.field_V = new int[EmailFormatValidator.field_p];
+          InheritableRenderProperties.field_V = new int[EmailFormatValidator.field_p];
           var17.position = param0.length + (-7 - 8 * EmailFormatValidator.field_p);
           DropTargetWidgetContainer.field_C = var17.readUnsignedShort(-1640531527);
-          fk.field_e = var17.readUnsignedShort(param1 - 1640543433);
+          CacheSectorScratch.field_e = var17.readUnsignedShort(param1 - 1640543433);
           var3 = 1 + (var17.readUnsignedByte((byte) -105) & 255);
           for (var4 = 0; EmailFormatValidator.field_p > var4; var4++) {
             ConfirmedEmailAvailabilityValidator.field_n[var4] = var16.readUnsignedShort(-1640531527);
@@ -458,7 +458,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             HuffmanDecoder.field_c[var4Lifetime1] = var17.readUnsignedShort(-1640531527);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < EmailFormatValidator.field_p; var4Lifetime2++) {
-            ih.field_V[var4Lifetime2] = var17.readUnsignedShort(-1640531527);
+            InheritableRenderProperties.field_V[var4Lifetime2] = var17.readUnsignedShort(-1640531527);
           }
           for (var4Lifetime3 = 0; EmailFormatValidator.field_p > var4Lifetime3; var4Lifetime3++) {
             NameCheckRequest.field_i[var4Lifetime3] = var17.readUnsignedShort(param1 - 1640543433);
@@ -473,7 +473,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < EmailFormatValidator.field_p; var4Lifetime5++) {
-            var5 = ih.field_V[var4Lifetime5];
+            var5 = InheritableRenderProperties.field_V[var4Lifetime5];
             var6 = NameCheckRequest.field_i[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];

@@ -13,7 +13,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
     static RgbSprite[] field_m;
     private int field_h;
     private int field_i;
-    static qc field_g;
+    static ContentTransitionPhase field_g;
     private int field_f;
     private int field_p;
     private int field_e;
@@ -107,7 +107,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               ReflectionCheck.field_p.writeByte(16, (byte) 94);
               ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 1;
               var9 = ReflectionCheck.field_p.position;
-              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
+              AccountNameRequests.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, SocialListPriority.field_a);
               ReflectionCheck.field_p.backpatchByteLength(-var9 + ReflectionCheck.field_p.position, true);
             } else {
               var9 = 0;
@@ -127,12 +127,12 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               ReflectionCheck.field_p.writeByte(18, (byte) 105);
               ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 2;
               var10 = ReflectionCheck.field_p.position;
-              var11_ref_StringLifetime4 = Bzip2State.a(true, DiskCacheWorker.getActiveApplet(0));
+              var11_ref_StringLifetime4 = Bzip2State.readSavedAppletSettings(true, DiskCacheWorker.getActiveApplet(0));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
               ReflectionCheck.field_p.writeString(-256, var11_ref_StringLifetime4);
-              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
+              AccountNameRequests.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, SocialListPriority.field_a);
               ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
             ByteArrayPoolSupport.flushGamePackets(-1, true);
@@ -140,61 +140,61 @@ final class FlatCheckboxStyle implements WidgetRenderer {
           }
           if (CheckboxStyle.field_a == MusicPatch.field_q &&
             IsaacRandom.pollIncomingPacketBytes(1, 3)) {
-            var9Lifetime1 = jc.field_g.readUnsignedByte((byte) -84);
-            jc.field_g.position = 0;
+            var9Lifetime1 = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -84);
+            TaggedServerDataRequest.field_g.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               LoginMenuResources.field_l = new String[-100 + var9Lifetime1];
-              CheckboxStyle.field_a = kb.field_b;
+              CheckboxStyle.field_a = PostLoginMessageDialog.field_b;
             } else {
               if (var9Lifetime1 == 248) {
                 StartupLogoRenderer.setAppletStartupMarker((byte) -118, DiskCacheWorker.getActiveApplet(0));
                 ImageProducerRasterBuffer.field_o = LoginPacketWriter.field_a;
-                kc.closeGameConnection((byte) 18);
+                ClientConnectionSupport.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;
                 stackIn_28_0 = var9Lifetime1;
                 return stackIn_28_0;
               }
               if (var9Lifetime1 != 99) {
-                CheckboxStyle.field_a = id.field_i;
+                CheckboxStyle.field_a = PackedServerDataRequest.field_i;
                 LeaderboardQueries.field_d = -1;
                 RasterStateStack.field_d = var9Lifetime1;
               } else {
                 IsaacRandom.pollIncomingPacketBytes(BufferedRandomAccessFile.getAccountFlagResponseLength(false), 3);
-                UiWidget.field_p = new Boolean(ViewportSizingController.readAccountResponseFlag(jc.field_g, (byte) 87));
-                jc.field_g.position = 0;
+                UiWidget.field_p = new Boolean(ViewportSizingController.readAccountResponseFlag(TaggedServerDataRequest.field_g, (byte) 87));
+                TaggedServerDataRequest.field_g.position = 0;
               }
             }
           }
           var9Lifetime2 = 71 / ((param2 + 45) / 32);
-          if (CheckboxStyle.field_a == kb.field_b) {
+          if (CheckboxStyle.field_a == PostLoginMessageDialog.field_b) {
             var10Lifetime1 = 2;
             if (IsaacRandom.pollIncomingPacketBytes(var10Lifetime1, 3)) {
-              var11 = jc.field_g.readUnsignedShort(-1640531527);
-              jc.field_g.position = 0;
+              var11 = TaggedServerDataRequest.field_g.readUnsignedShort(-1640531527);
+              TaggedServerDataRequest.field_g.position = 0;
               if (IsaacRandom.pollIncomingPacketBytes(var11, 3)) {
                 var12 = LoginMenuResources.field_l.length;
                 for (var13 = 0; var12 > var13; var13++) {
-                  LoginMenuResources.field_l[var13] = jc.field_g.readPrefixedString(true);
+                  LoginMenuResources.field_l[var13] = TaggedServerDataRequest.field_g.readPrefixedString(true);
                 }
-                kc.closeGameConnection((byte) 18);
+                ClientConnectionSupport.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;
                 stackIn_43_0 = 100 + var12;
                 return stackIn_43_0;
               }
             }
           }
-          if (id.field_i == CheckboxStyle.field_a &&
+          if (PackedServerDataRequest.field_i == CheckboxStyle.field_a &&
             LobbyReconnectController.isPacketPayloadAvailable(1)) {
             if (255 != RasterStateStack.field_d) {
-              ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
+              ImageProducerRasterBuffer.field_o = TaggedServerDataRequest.field_g.readString(true);
             } else {
-              var10_ref_String = jc.field_g.readNullableString((byte) 57);
+              var10_ref_String = TaggedServerDataRequest.field_g.readNullableString((byte) 57);
               if (var10_ref_String != null) {
                 DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.getActiveApplet(0), var10_ref_String);
               }
             }
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             ClientClock.field_a = false;
             stackIn_52_0 = RasterStateStack.field_d;
             return stackIn_52_0;
@@ -300,7 +300,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
     }
 
     final static void clearDecodedSpriteSheet(byte param0) {
-        ih.field_V = null;
+        InheritableRenderProperties.field_V = null;
         LoginMethodPreference.field_c = (byte[][]) null;
         ConfirmedEmailAvailabilityValidator.field_n = null;
         if (param0 != 122) {
@@ -332,6 +332,6 @@ final class FlatCheckboxStyle implements WidgetRenderer {
 
     static {
         field_o = "Connection lost - attempting to reconnect";
-        field_g = new qc();
+        field_g = new ContentTransitionPhase();
     }
 }

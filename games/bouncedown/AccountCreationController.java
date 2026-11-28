@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pg {
+final class AccountCreationController {
     static boolean field_c;
     static String field_d;
     static LoginCredentialType field_b;
@@ -25,7 +25,7 @@ final class pg {
         int var1 = SoftwareMeshFaceRenderer.getOverlayWidth(24777);
         if (param0 == 0) {
           var2 = NameSuggestionsPanel.getMenuStackHeight(-21065);
-          cf.field_g.drawNineSlice(LoginCredentialsFactory.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + AchievementDescriptions.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
+          LeaderboardMenuState.field_g.drawNineSlice(LoginCredentialsFactory.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + AchievementDescriptions.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
           ValidatedTextField.drawLeaderboardMenu(6);
           return;
         }
@@ -51,14 +51,14 @@ final class pg {
           var8 = new AccountCreationResultPanel(DisplayNameSelectionPanel.field_N, param1);
           DisplayNameSelectionPanel.field_N.showDialog(var8, false);
           if (param0 != 2) {
-            pg.updateMenuFrameBounds(103);
+            AccountCreationController.updateMenuFrameBounds(103);
           }
           if (PacketBuffer.hasAppletStartupMarker((byte) 104)) {
             var8.showAccountCreationConnectionFailure((byte) -52);
             return true;
           }
           ProxySocketConnectorFactory.field_a = param2;
-          cg.field_a = param3;
+          ClientInterfaceTextResources.field_a = param3;
           LoginPanel.field_L = null;
           DialWidget.field_B = MultiplayerLeaderboardRequest.field_g;
           AccountServiceResponseHandler.field_b = param5;

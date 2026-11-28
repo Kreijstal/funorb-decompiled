@@ -36,10 +36,10 @@ final class LoginCredentialType {
             var11 = var7;
             var9 = var11;
             var2 = var9;
-            if (null != gf.field_g) {
+            if (null != DecimalInputParser.field_g) {
               try {
-                gf.field_g.seek((byte) 57, 0L);
-                gf.field_g.readFully(0, var10);
+                DecimalInputParser.field_g.seek((byte) 57, 0L);
+                DecimalInputParser.field_g.readFully(0, var10);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (0 == var11[var3_int]) {
                     continue;

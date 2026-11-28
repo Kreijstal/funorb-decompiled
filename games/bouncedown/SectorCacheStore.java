@@ -52,13 +52,13 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_f.seek((byte) 57, (long)(param1 * 6));
-              this.field_f.readFully(0, fk.field_c, 6, 11842);
+              this.field_f.readFully(0, CacheSectorScratch.field_c, 6, 11842);
               if (param0 < 98) {
                 var19 = (byte[]) null;
                 this.write(117, (byte) -44, 30, (byte[]) null);
               }
-              var4_int = ((255 & fk.field_c[0]) << 16) + ((fk.field_c[1] & 255) << 8) + (255 & fk.field_c[2]);
-              var5 = ((fk.field_c[4] & 255) << 8) + ((fk.field_c[3] << 16 & 16711680) + (255 & fk.field_c[5]));
+              var4_int = ((255 & CacheSectorScratch.field_c[0]) << 16) + ((CacheSectorScratch.field_c[1] & 255) << 8) + (255 & CacheSectorScratch.field_c[2]);
+              var5 = ((CacheSectorScratch.field_c[4] & 255) << 8) + ((CacheSectorScratch.field_c[3] << 16 & 16711680) + (255 & CacheSectorScratch.field_c[5]));
               if (0 > var4_int) {
                 return null;
               }
@@ -91,21 +91,21 @@ final class SectorCacheStore {
                     var9 = 512;
                   }
                   var14 = 8;
-                  this.field_b.readFully(0, fk.field_c, var9 + var14, 11842);
-                  var12 = (fk.field_c[5] << 8 & 65280) + (((fk.field_c[4] & 255) << 16) + (255 & fk.field_c[6]));
-                  var10 = (fk.field_c[1] & 255) + (65280 & fk.field_c[0] << 8);
-                  var13 = 255 & fk.field_c[7];
-                  var11 = ((255 & fk.field_c[2]) << 8) + (fk.field_c[3] & 255);
+                  this.field_b.readFully(0, CacheSectorScratch.field_c, var9 + var14, 11842);
+                  var12 = (CacheSectorScratch.field_c[5] << 8 & 65280) + (((CacheSectorScratch.field_c[4] & 255) << 16) + (255 & CacheSectorScratch.field_c[6]));
+                  var10 = (CacheSectorScratch.field_c[1] & 255) + (65280 & CacheSectorScratch.field_c[0] << 8);
+                  var13 = 255 & CacheSectorScratch.field_c[7];
+                  var11 = ((255 & CacheSectorScratch.field_c[2]) << 8) + (CacheSectorScratch.field_c[3] & 255);
                 } else {
                   if (var9 > 510) {
                     var9 = 510;
                   }
                   var14 = 10;
-                  this.field_b.readFully(0, fk.field_c, var14 + var9, 11842);
-                  var11 = (65280 & fk.field_c[4] << 8) + (fk.field_c[5] & 255);
-                  var12 = (fk.field_c[8] & 255) + ((255 & fk.field_c[6]) << 16) + (fk.field_c[7] << 8 & 65280);
-                  var13 = 255 & fk.field_c[9];
-                  var10 = (65280 & fk.field_c[2] << 8) + ((255 & fk.field_c[1]) << 16) + ((fk.field_c[0] << 24 & -16777216) + (fk.field_c[3] & 255));
+                  this.field_b.readFully(0, CacheSectorScratch.field_c, var14 + var9, 11842);
+                  var11 = (65280 & CacheSectorScratch.field_c[4] << 8) + (CacheSectorScratch.field_c[5] & 255);
+                  var12 = (CacheSectorScratch.field_c[8] & 255) + ((255 & CacheSectorScratch.field_c[6]) << 16) + (CacheSectorScratch.field_c[7] << 8 & 65280);
+                  var13 = 255 & CacheSectorScratch.field_c[9];
+                  var10 = (65280 & CacheSectorScratch.field_c[2] << 8) + ((255 & CacheSectorScratch.field_c[1]) << 16) + ((CacheSectorScratch.field_c[0] << 24 & -16777216) + (CacheSectorScratch.field_c[3] & 255));
                 }
                 if (var10 != param1) {
                   return null;
@@ -127,7 +127,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var16 < var15; var16++) {
                   incrementValue$0 = var7;
                   var7++;
-                  var6[incrementValue$0] = fk.field_c[var16];
+                  var6[incrementValue$0] = CacheSectorScratch.field_c[var16];
                 }
                 var8++;
                 var5 = var12;
@@ -200,7 +200,7 @@ final class SectorCacheStore {
             field_e = -88;
           }
           if (param0) {
-            stackIn_6_0 = jc.field_h.stringWidth(param1);
+            stackIn_6_0 = TaggedServerDataRequest.field_h.stringWidth(param1);
             return stackIn_6_0;
           }
           stackIn_4_0 = EditableTextField.field_E.stringWidth(param1);
@@ -249,8 +249,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_f.seek((byte) 57, (long)(6 * param4));
-                  this.field_f.readFully(0, fk.field_c, 6, param0 + 11842);
-                  var7_int = (16711680 & fk.field_c[3] << 16) + ((65280 & fk.field_c[4] << 8) + (255 & fk.field_c[5]));
+                  this.field_f.readFully(0, CacheSectorScratch.field_c, 6, param0 + 11842);
+                  var7_int = (16711680 & CacheSectorScratch.field_c[3] << 16) + ((65280 & CacheSectorScratch.field_c[4] << 8) + (255 & CacheSectorScratch.field_c[5]));
                   if (var7_int <= 0 ||
                     !((this.field_b.length(true) / 520L) >= (long)var7_int)) {
                     return false;
@@ -261,14 +261,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                fk.field_c[3] = (byte)(var7_int >> 16);
-                fk.field_c[2] = (byte)param2;
-                fk.field_c[4] = (byte)(var7_int >> 8);
-                fk.field_c[1] = (byte)(param2 >> 8);
-                fk.field_c[0] = (byte)(param2 >> 16);
-                fk.field_c[5] = (byte)var7_int;
+                CacheSectorScratch.field_c[3] = (byte)(var7_int >> 16);
+                CacheSectorScratch.field_c[2] = (byte)param2;
+                CacheSectorScratch.field_c[4] = (byte)(var7_int >> 8);
+                CacheSectorScratch.field_c[1] = (byte)(param2 >> 8);
+                CacheSectorScratch.field_c[0] = (byte)(param2 >> 16);
+                CacheSectorScratch.field_c[5] = (byte)var7_int;
                 this.field_f.seek((byte) 57, (long)(param4 * 6));
-                this.field_f.write(0, fk.field_c, 6, 0);
+                this.field_f.write(0, CacheSectorScratch.field_c, 6, 0);
                 var8 = 0;
                 var9 = param0;
                 scanLoop1: while (true) {
@@ -279,7 +279,7 @@ final class SectorCacheStore {
                       this.field_b.seek((byte) 57, (long)(var7_int * 520));
                       if (param4 > 65535) {
                         try {
-                          this.field_b.readFully(0, fk.field_c, 10, 11842);
+                          this.field_b.readFully(0, CacheSectorScratch.field_c, 10, 11842);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -289,13 +289,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var13 = 255 & fk.field_c[9];
-                        var12 = (fk.field_c[5] & 255) + ((fk.field_c[4] & 255) << 8);
-                        var11 = ((fk.field_c[2] & 255) << 8) + (-16777216 & fk.field_c[0] << 24) + (((255 & fk.field_c[1]) << 16) + (255 & fk.field_c[3]));
-                        var10 = ((255 & fk.field_c[6]) << 16) + (65280 & fk.field_c[7] << 8) + (255 & fk.field_c[8]);
+                        var13 = 255 & CacheSectorScratch.field_c[9];
+                        var12 = (CacheSectorScratch.field_c[5] & 255) + ((CacheSectorScratch.field_c[4] & 255) << 8);
+                        var11 = ((CacheSectorScratch.field_c[2] & 255) << 8) + (-16777216 & CacheSectorScratch.field_c[0] << 24) + (((255 & CacheSectorScratch.field_c[1]) << 16) + (255 & CacheSectorScratch.field_c[3]));
+                        var10 = ((255 & CacheSectorScratch.field_c[6]) << 16) + (65280 & CacheSectorScratch.field_c[7] << 8) + (255 & CacheSectorScratch.field_c[8]);
                       } else {
                         try {
-                          this.field_b.readFully(0, fk.field_c, 8, 11842);
+                          this.field_b.readFully(0, CacheSectorScratch.field_c, 8, 11842);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -305,10 +305,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (fk.field_c[5] << 8 & 65280) + (fk.field_c[4] << 16 & 16711680) + (255 & fk.field_c[6]);
-                        var12 = ((fk.field_c[2] & 255) << 8) + (fk.field_c[3] & 255);
-                        var11 = (65280 & fk.field_c[0] << 8) + (255 & fk.field_c[1]);
-                        var13 = 255 & fk.field_c[7];
+                        var10 = (CacheSectorScratch.field_c[5] << 8 & 65280) + (CacheSectorScratch.field_c[4] << 16 & 16711680) + (255 & CacheSectorScratch.field_c[6]);
+                        var12 = ((CacheSectorScratch.field_c[2] & 255) << 8) + (CacheSectorScratch.field_c[3] & 255);
+                        var11 = (65280 & CacheSectorScratch.field_c[0] << 8) + (255 & CacheSectorScratch.field_c[1]);
+                        var13 = 255 & CacheSectorScratch.field_c[7];
                       }
                       if ((var11 == param4 &&
                         var9 == var12 &&
@@ -335,18 +335,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param4 > 65535) {
-                      fk.field_c[4] = (byte)(var9 >> 8);
-                      fk.field_c[7] = (byte)(var10 >> 8);
-                      fk.field_c[3] = (byte)param4;
-                      fk.field_c[9] = (byte)this.field_a;
-                      fk.field_c[0] = (byte)(param4 >> 24);
-                      fk.field_c[1] = (byte)(param4 >> 16);
-                      fk.field_c[2] = (byte)(param4 >> 8);
-                      fk.field_c[8] = (byte)var10;
-                      fk.field_c[6] = (byte)(var10 >> 16);
-                      fk.field_c[5] = (byte)var9;
+                      CacheSectorScratch.field_c[4] = (byte)(var9 >> 8);
+                      CacheSectorScratch.field_c[7] = (byte)(var10 >> 8);
+                      CacheSectorScratch.field_c[3] = (byte)param4;
+                      CacheSectorScratch.field_c[9] = (byte)this.field_a;
+                      CacheSectorScratch.field_c[0] = (byte)(param4 >> 24);
+                      CacheSectorScratch.field_c[1] = (byte)(param4 >> 16);
+                      CacheSectorScratch.field_c[2] = (byte)(param4 >> 8);
+                      CacheSectorScratch.field_c[8] = (byte)var10;
+                      CacheSectorScratch.field_c[6] = (byte)(var10 >> 16);
+                      CacheSectorScratch.field_c[5] = (byte)var9;
                       this.field_b.seek((byte) 57, (long)(520 * var7_int));
-                      this.field_b.write(param0 ^ 0, fk.field_c, 10, 0);
+                      this.field_b.write(param0 ^ 0, CacheSectorScratch.field_c, 10, 0);
                       var11 = param2 - var8;
                       if (var11 > 510) {
                         var11 = 510;
@@ -354,16 +354,16 @@ final class SectorCacheStore {
                       this.field_b.write(0, param1, var11, var8);
                       var8 = var8 + var11;
                     } else {
-                      fk.field_c[7] = (byte)this.field_a;
-                      fk.field_c[0] = (byte)(param4 >> 8);
-                      fk.field_c[4] = (byte)(var10 >> 16);
-                      fk.field_c[1] = (byte)param4;
-                      fk.field_c[2] = (byte)(var9 >> 8);
-                      fk.field_c[3] = (byte)var9;
-                      fk.field_c[5] = (byte)(var10 >> 8);
-                      fk.field_c[6] = (byte)var10;
+                      CacheSectorScratch.field_c[7] = (byte)this.field_a;
+                      CacheSectorScratch.field_c[0] = (byte)(param4 >> 8);
+                      CacheSectorScratch.field_c[4] = (byte)(var10 >> 16);
+                      CacheSectorScratch.field_c[1] = (byte)param4;
+                      CacheSectorScratch.field_c[2] = (byte)(var9 >> 8);
+                      CacheSectorScratch.field_c[3] = (byte)var9;
+                      CacheSectorScratch.field_c[5] = (byte)(var10 >> 8);
+                      CacheSectorScratch.field_c[6] = (byte)var10;
                       this.field_b.seek((byte) 57, (long)(var7_int * 520));
-                      this.field_b.write(param0 ^ 0, fk.field_c, 8, 0);
+                      this.field_b.write(param0 ^ 0, CacheSectorScratch.field_c, 8, 0);
                       var11 = param2 - var8;
                       if (var11 > 512) {
                         var11 = 512;

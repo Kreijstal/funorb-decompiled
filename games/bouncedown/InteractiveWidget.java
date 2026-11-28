@@ -203,7 +203,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int integerBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StartupLogoResources {
-    static qc field_b;
+    static ContentTransitionPhase field_b;
     static String field_d;
     static ResourceArchive field_a;
     static String field_e;
@@ -17,7 +17,7 @@ final class StartupLogoResources {
           field_b = null;
           return;
         }
-        field_b = (qc) null;
+        field_b = (ContentTransitionPhase) null;
         field_c = null;
         field_d = null;
         field_e = null;
@@ -53,6 +53,6 @@ final class StartupLogoResources {
         field_d = "IO error - unable to communicate reliably with the data server. Please check any firewall/antivirus/filtering software.";
         field_e = "Names should contain a maximum of 12 characters";
         field_c = "CRC mismatch - unable to get a valid download. Please check any firewall/antivirus/filtering software.";
-        field_b = new qc();
+        field_b = new ContentTransitionPhase();
     }
 }

@@ -304,7 +304,7 @@ final class WidgetTheme {
           if (param1 < 123) {
             field_i = 109;
           }
-          stackIn_5_0 = (hf.findSocialListEntry(param0, true) != null);
+          stackIn_5_0 = (ArchiveConnectionHandshake.findSocialListEntry(param0, true) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

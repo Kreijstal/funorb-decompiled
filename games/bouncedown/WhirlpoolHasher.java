@@ -210,7 +210,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_f[var2] = hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[7 + var3], 255L), hf.bitwiseXor(hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(255L, (long)this.field_l[var3 + 5]) << 16, hf.bitwiseXor(hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(1095216660480L, (long)this.field_l[var3 + 3] << 32), hf.bitwiseXor(hf.bitwiseXor((long)this.field_l[var3] << 56, ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[1 + var3], 255L) << 48), ProxyAuthenticationRequiredException.bitwiseAnd(255L, (long)this.field_l[var3 + 2]) << 40)), ProxyAuthenticationRequiredException.bitwiseAnd(4278190080L, (long)this.field_l[4 + var3] << 24))), ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[6 + var3], 255L) << 8));
+          this.field_f[var2] = ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[7 + var3], 255L), ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(255L, (long)this.field_l[var3 + 5]) << 16, ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(1095216660480L, (long)this.field_l[var3 + 3] << 32), ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor((long)this.field_l[var3] << 56, ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[1 + var3], 255L) << 48), ProxyAuthenticationRequiredException.bitwiseAnd(255L, (long)this.field_l[var3 + 2]) << 40)), ProxyAuthenticationRequiredException.bitwiseAnd(4278190080L, (long)this.field_l[4 + var3] << 24))), ProxyAuthenticationRequiredException.bitwiseAnd((long)this.field_l[6 + var3], 255L) << 8));
           var2++;
           var3 += 8;
         }
@@ -218,7 +218,7 @@ final class WhirlpoolHasher {
           dupTemp$0 = this.field_n[var2Lifetime1];
           arrayValue$1 = this.field_f[var2Lifetime1];
           this.field_o[var2Lifetime1] = dupTemp$0;
-          this.field_k[var2Lifetime1] = hf.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_k[var2Lifetime1] = ArchiveConnectionHandshake.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -226,7 +226,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_h[var3Lifetime1] = hf.bitwiseXor(this.field_h[var3Lifetime1], QuickChatCommandType.field_a[var4][IntHashTable.bitwiseAnd((int)(this.field_o[IntHashTable.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
+              this.field_h[var3Lifetime1] = ArchiveConnectionHandshake.bitwiseXor(this.field_h[var3Lifetime1], QuickChatCommandType.field_a[var4][IntHashTable.bitwiseAnd((int)(this.field_o[IntHashTable.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -234,14 +234,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_o[var3Lifetime1Lifetime1] = this.field_h[var3Lifetime1Lifetime1];
           }
-          this.field_o[0] = hf.bitwiseXor(this.field_o[0], QuickChatCommandType.field_d[var2Lifetime2]);
+          this.field_o[0] = ArchiveConnectionHandshake.bitwiseXor(this.field_o[0], QuickChatCommandType.field_d[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_h[var3Lifetime1Lifetime2] = this.field_o[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_h[var3Lifetime1Lifetime2] = hf.bitwiseXor(this.field_h[var3Lifetime1Lifetime2], QuickChatCommandType.field_a[var7][IntHashTable.bitwiseAnd((int)(this.field_k[IntHashTable.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_h[var3Lifetime1Lifetime2] = ArchiveConnectionHandshake.bitwiseXor(this.field_h[var3Lifetime1Lifetime2], QuickChatCommandType.field_a[var7][IntHashTable.bitwiseAnd((int)(this.field_k[IntHashTable.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -255,7 +255,7 @@ final class WhirlpoolHasher {
           this.field_f = (long[]) null;
         }
         while (var2Lifetime3 < 8) {
-          this.field_n[var2Lifetime3] = hf.bitwiseXor(this.field_n[var2Lifetime3], hf.bitwiseXor(this.field_f[var2Lifetime3], this.field_k[var2Lifetime3]));
+          this.field_n[var2Lifetime3] = ArchiveConnectionHandshake.bitwiseXor(this.field_n[var2Lifetime3], ArchiveConnectionHandshake.bitwiseXor(this.field_f[var2Lifetime3], this.field_k[var2Lifetime3]));
           var2Lifetime3++;
         }
     }
@@ -274,22 +274,22 @@ final class WhirlpoolHasher {
             if (param6 != 25342) {
               WhirlpoolHasher.updateLoadingDialogInput((byte) 46);
             }
-            jc.field_g = new CipherPacketBuffer(param7);
+            TaggedServerDataRequest.field_g = new CipherPacketBuffer(param7);
             ReflectionCheck.field_p = new CipherPacketBuffer(param12);
             TextFieldStyle.field_t = param2;
             ArchiveProvider.field_b = param1;
             RichTextLayout.field_s = param3;
             CheckboxStyle.field_c = param11;
-            nb.field_f = param4;
+            UnreadMessageState.field_f = param4;
             MenuOverlay.field_c = param13;
             GraphicsLoadingStatus.field_b = param9;
             RasterStateStack.field_b = param8;
-            cf.field_a = param10;
+            LeaderboardMenuState.field_a = param10;
             EditableTextField.field_B = param5;
             ResourceArchive.field_h = param0;
             if (CheckboxStyle.field_c.field_v != null) {
               try {
-                gf.field_g = new BufferedRandomAccessFile(CheckboxStyle.field_c.field_v, 64, 0);
+                DecimalInputParser.field_g = new BufferedRandomAccessFile(CheckboxStyle.field_c.field_v, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

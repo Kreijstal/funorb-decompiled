@@ -47,7 +47,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverse(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_14_0 = false;
         RuntimeException stackIn_17_0 = null;
@@ -123,7 +123,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         this.field_x = null;
     }
 
-    final static Class a(String param0, int param1) throws ClassNotFoundException {
+    final static Class resolveJavaTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
         RuntimeException var2 = null;
         String var3 = null;
         Class stackIn_3_0 = null;
@@ -157,7 +157,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           }
           if (param1 != -1) {
             var3 = (String) null;
-            ModalDialogHost.a(-115, (String) null, (String) null);
+            ModalDialogHost.containsTextOrReverse(-115, (String) null, (String) null);
           }
           if (param0.equals("Z")) {
             stackIn_20_0 = Boolean.TYPE;

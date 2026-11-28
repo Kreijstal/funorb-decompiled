@@ -230,7 +230,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           param0.removeMouseMotionListener(EmailFormatValidator.field_o);
           param0.removeFocusListener(EmailFormatValidator.field_o);
-          c.field_c = 0;
+          ClientResourceDecoders.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ka.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

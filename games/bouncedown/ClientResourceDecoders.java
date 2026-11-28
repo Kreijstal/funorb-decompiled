@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
+final class ClientResourceDecoders {
     static volatile int field_c;
     static String field_d;
     static String field_b;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ig {
+final class LoginFlowState {
     static QuickChatCommandType field_c;
     static RgbSprite[] field_d;
     static QuickChatCommandType field_b;

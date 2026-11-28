@@ -73,9 +73,9 @@ final class LeaderboardPlayerRecord {
         var5 = Bounce.field_N;
         try {
           var2 = 70 % ((37 - param0) / 51);
-          var1_int = ja.field_c[0];
-          for (var3 = 1; ja.field_c.length > var3; var3++) {
-            var4 = ja.field_c[var3];
+          var1_int = SocialListPriority.field_c[0];
+          for (var3 = 1; SocialListPriority.field_c.length > var3; var3++) {
+            var4 = SocialListPriority.field_c[var3];
             ArrayBlockSupport.copyIntRange(FullscreenDisplayMode.field_c, var3 << 4, FullscreenDisplayMode.field_c, var1_int, var4);
             var1_int = var1_int + var4;
           }

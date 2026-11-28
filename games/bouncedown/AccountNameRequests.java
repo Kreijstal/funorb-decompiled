@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class AccountNameRequests {
     static AudioOutput field_a;
 
     final static boolean isValidAccountName(byte param0, CharSequence param1, boolean param2) {
@@ -20,14 +20,14 @@ final class f {
           }
           if (param0 <= 94) {
             var5 = (CharSequence) null;
-            f.isValidAccountName((byte) -52, (CharSequence) null, true);
+            AccountNameRequests.isValidAccountName((byte) -52, (CharSequence) null, true);
           }
           var3_int = 0;
           while (true) {
             if (param1.length() <= var3_int) {
               return true;
             }
-            if (DialogMessagePane.a(2, param1.charAt(var3_int))) {
+            if (DialogMessagePane.isAccountNameCharacter(2, param1.charAt(var3_int))) {
               var3_int++;
               continue;
             }
@@ -94,7 +94,7 @@ final class f {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -7355) {
-          f.clearStaticReferences(-56);
+          AccountNameRequests.clearStaticReferences(-56);
           field_a = null;
           return;
         }

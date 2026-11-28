@@ -44,8 +44,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = re.readBooleanBit(95, param0) ? 1 : 0;
-          var4 = re.readBooleanBit(38, param0) ? 1 : 0;
+          var3 = PackedBitInput.readBooleanBit(95, param0) ? 1 : 0;
+          var4 = PackedBitInput.readBooleanBit(38, param0) ? 1 : 0;
           var5 = new LogoMesh();
           var5.field_k = (short)param0.readBits(7, 16);
           var5.field_g = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_g, param0);
@@ -72,10 +72,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var5.field_B = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_B, param0);
             var5.field_b = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_b, param0);
           }
-          if (re.readBooleanBit(91, param0)) {
+          if (PackedBitInput.readBooleanBit(91, param0)) {
             var5.field_p = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_p, param0);
           }
-          if (re.readBooleanBit(106, param0)) {
+          if (PackedBitInput.readBooleanBit(106, param0)) {
             var5.field_v = MultiplayerLeaderboardRequest.readPackedByteArray(true, var5.field_v, 16, param0);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_v.length; var7++) {
@@ -179,7 +179,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return (byte) var2;
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedClientResources(boolean param0) {
         field_q = null;
         field_r = (int[][]) null;
         if (param0) {
@@ -200,13 +200,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {
+    final static void insertNodeBefore(IntrusiveNode param0, IntrusiveNode param1, int param2) {
         try {
           if (null != param1.field_f) {
             param1.unlink(2);
           }
           if (param2 != -17957) {
-            NetworkArchiveRequest.a(true);
+            NetworkArchiveRequest.clearSharedClientResources(true);
           }
           param1.field_f = param0.field_f;
           param1.field_c = param0;
@@ -217,14 +217,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static AchievementStatusRequest a(int param0, int param1) {
+    final static AchievementStatusRequest enqueueNumberedGameServiceRequest(int param0, int param1) {
         AchievementStatusRequest var2 = new AchievementStatusRequest();
         if (param0 >= -59) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          NetworkArchiveRequest.a((IntrusiveNode) null, (IntrusiveNode) null, 33);
+          NetworkArchiveRequest.insertNodeBefore((IntrusiveNode) null, (IntrusiveNode) null, 33);
         }
         QuickChatPhraseDefinition.field_r.addLast(1, var2);
-        IntrusiveDequeCursor.a(2, param1);
+        IntrusiveDequeCursor.writeNumberedGameServiceRequest(2, param1);
         return var2;
     }
 

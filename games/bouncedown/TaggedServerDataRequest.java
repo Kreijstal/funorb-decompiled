@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc extends IntrusiveNode {
+final class TaggedServerDataRequest extends IntrusiveNode {
     static RgbSprite field_n;
     static int field_i;
     static volatile long field_k;
@@ -32,7 +32,7 @@ final class jc extends IntrusiveNode {
         return DelayedIncomingPacket.openCachedResourceArchive(param1, (byte) -104, false, param0, param4, param2);
     }
 
-    private jc() throws Throwable {
+    private TaggedServerDataRequest() throws Throwable {
         throw new Error();
     }
 

@@ -79,15 +79,15 @@ final class SpriteButtonStyle extends DefaultTextWidgetRenderer {
     final static boolean isOfflineMode(int param0) {
         if (param0 != 767564065) {
           SpriteButtonStyle.clearStaticReferences(64);
-          return pg.field_c;
+          return AccountCreationController.field_c;
         }
-        return pg.field_c;
+        return AccountCreationController.field_c;
     }
 
     private SpriteButtonStyle(int param0, int param1, int param2) {
         this.field_q = param2;
         this.field_w = param0;
-        this.field_u = ih.field_T;
+        this.field_u = InheritableRenderProperties.field_T;
         this.field_b = QuickChatPhraseDefinition.field_v;
         this.field_v = param1;
     }

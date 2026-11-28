@@ -117,7 +117,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               AccountNameAvailabilityValidator.loadGameTextBytes((byte) 33, (String) null);
             }
             if (PlatformTaskDispatcher.field_a.startsWith("win") &&
-              DequeWidgetContainer.a(-29935, param2)) {
+              DequeWidgetContainer.openWebUrlOnWindows(-29935, param2)) {
               return;
             }
             try {
@@ -227,7 +227,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param0 != 48) {
             field_l = (String) null;
           }
-          stackIn_3_0 = ih.field_p.getFileByName("", param1, 16);
+          stackIn_3_0 = InheritableRenderProperties.field_p.getFileByName("", param1, 16);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

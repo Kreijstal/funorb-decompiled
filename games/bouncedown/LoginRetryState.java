@@ -13,7 +13,7 @@ final class LoginRetryState {
     }
 
     final static boolean scheduleLoginRetryAfterDisconnect(byte param0) {
-        wb.field_b = true;
+        AccountErrorFactory.field_b = true;
         if (param0 == -75) {
           EmailFormatValidator.field_n = ClientClock.correctedCurrentTimeMillis(110) + 15000L;
           return ContentTransitionDialog.field_U == 11 ? true : false;

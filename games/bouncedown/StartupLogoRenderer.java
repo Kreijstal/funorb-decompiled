@@ -72,17 +72,17 @@ final class StartupLogoRenderer {
         if (WidgetTheme.field_g) {
           BouncedownMenuEntry.field_a.showConnectionFailure(1);
         } else {
-          var1 = nb.field_d;
+          var1 = UnreadMessageState.field_d;
           if (var1 > 0) {
             if (var1 != 1) {
               AccountServiceResponseHandler.field_c = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DiskArchiveRequest.field_v, new String[]{Integer.toString(var1)}, (byte) -126);
             } else {
-              AccountServiceResponseHandler.field_c = pg.field_d;
+              AccountServiceResponseHandler.field_c = AccountCreationController.field_d;
             }
-            AccountServiceResponseHandler.field_c = rk.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) AccountServiceResponseHandler.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
+            AccountServiceResponseHandler.field_c = ClientStartupResources.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) AccountServiceResponseHandler.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
           }
           BouncedownMenuEntry.field_a.closeDialog(true);
-          kb.showUnreadMessagesDialog(808);
+          PostLoginMessageDialog.showUnreadMessagesDialog(808);
         }
     }
 

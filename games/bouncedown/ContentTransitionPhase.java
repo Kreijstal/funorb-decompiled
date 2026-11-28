@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qc {
+final class ContentTransitionPhase {
     static int field_c;
     static LeaderboardSubmission field_a;
     static String field_b;
@@ -10,7 +10,7 @@ final class qc {
         field_a = null;
         field_b = null;
         if (param0 >= -78) {
-          qc.clearStaticReferences(112);
+          ContentTransitionPhase.clearStaticReferences(112);
         }
     }
 
@@ -38,7 +38,7 @@ final class qc {
             if (param1 == 24) {
               return;
             }
-            qc.clearStaticReferences(69);
+            ContentTransitionPhase.clearStaticReferences(69);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -69,26 +69,26 @@ final class qc {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != gf.field_g) {
+          if (null != DecimalInputParser.field_g) {
             try {
-              gf.field_g.seek((byte) 57, 0L);
-              gf.field_g.write(0, jc.field_g.payload, 24, jc.field_g.position);
+              DecimalInputParser.field_g.seek((byte) 57, 0L);
+              DecimalInputParser.field_g.write(0, TaggedServerDataRequest.field_g.payload, 24, TaggedServerDataRequest.field_g.position);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
               if (param0 == -17184) {
-                jc.field_g.position = jc.field_g.position + 24;
+                TaggedServerDataRequest.field_g.position = TaggedServerDataRequest.field_g.position + 24;
                 return;
               }
               field_a = (LeaderboardSubmission) null;
-              jc.field_g.position = jc.field_g.position + 24;
+              TaggedServerDataRequest.field_g.position = TaggedServerDataRequest.field_g.position + 24;
               return;
             }
           }
           if (param0 != -17184) {
             field_a = (LeaderboardSubmission) null;
           }
-          jc.field_g.position = jc.field_g.position + 24;
+          TaggedServerDataRequest.field_g.position = TaggedServerDataRequest.field_g.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

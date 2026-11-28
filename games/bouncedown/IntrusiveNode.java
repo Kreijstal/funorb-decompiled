@@ -76,16 +76,16 @@ class IntrusiveNode {
             }
             if (param0) {
               var10.setColor(java.awt.Color.black);
-              var10.fillRect(0, 0, MidiNoteMask.field_i, jc.field_i);
+              var10.fillRect(0, 0, MidiNoteMask.field_i, TaggedServerDataRequest.field_i);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (nb.field_b == null) {
-                nb.field_b = MusicPatchEnvelope.field_h.createImage(304, 34);
+              if (UnreadMessageState.field_b == null) {
+                UnreadMessageState.field_b = MusicPatchEnvelope.field_h.createImage(304, 34);
               }
-              var11 = nb.field_b.getGraphics();
+              var11 = UnreadMessageState.field_b.getGraphics();
               var11.setColor(param1);
               var11.drawRect(0, 0, 303, 33);
               var11.fillRect(2, 2, param4 * 3, 30);
@@ -95,12 +95,12 @@ class IntrusiveNode {
               var11.setFont(WhirlpoolHasher.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param3, (-(param3.length() * 6) + 304) / 2, 22);
-              var10.drawImage(nb.field_b, -152 + MidiNoteMask.field_i / 2, jc.field_i / 2 - 18, (java.awt.image.ImageObserver) null);
+              var10.drawImage(UnreadMessageState.field_b, -152 + MidiNoteMask.field_i / 2, TaggedServerDataRequest.field_i / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;
               var8 = -152 + MidiNoteMask.field_i / 2;
-              var9 = jc.field_i / 2 - 18;
+              var9 = TaggedServerDataRequest.field_i / 2 - 18;
               var10.setColor(param1);
               var10.drawRect(var8, var9, 303, 33);
               var10.fillRect(2 + var8, 2 + var9, 3 * param4, 30);
@@ -116,7 +116,7 @@ class IntrusiveNode {
             }
             var10.setFont(WhirlpoolHasher.field_a);
             var10.setColor(java.awt.Color.white);
-            var10.drawString(RegistrationAgreementPane.field_D, MidiNoteMask.field_i / 2 - 6 * RegistrationAgreementPane.field_D.length() / 2, -26 + jc.field_i / 2);
+            var10.drawString(RegistrationAgreementPane.field_D, MidiNoteMask.field_i / 2 - 6 * RegistrationAgreementPane.field_D.length() / 2, -26 + TaggedServerDataRequest.field_i / 2);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

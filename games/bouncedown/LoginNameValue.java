@@ -193,15 +193,15 @@ final class LoginNameValue {
         Object var1 = null;
         var1 = EmailFormatValidator.field_o;
         synchronized (var1) {
-          RasterStateSnapshot.field_m = c.field_c;
+          RasterStateSnapshot.field_m = ClientResourceDecoders.field_c;
           SecondaryNodeDeque.field_d = SecondaryNodeDeque.field_d + 1;
           DialogMessagePane.field_C = DelegatingCanvas.field_a;
           StripedProgressWidget.field_y = DisplayNameSelectionPanel.field_H;
           MenuSelectionInput.field_j = ConfirmedEmailAvailabilityValidator.field_o;
           ConfirmedEmailAvailabilityValidator.field_o = false;
           SectorCacheStore.field_e = StartupLogoRenderer.field_a;
-          og.field_a = LabeledWidgetContainer.field_B;
-          rk.field_a = SpriteArchiveLoader.field_b;
+          AppletClientReference.field_a = LabeledWidgetContainer.field_B;
+          ClientStartupResources.field_a = SpriteArchiveLoader.field_b;
           if (param0 != -91) {
             LoginNameValue.restoreRasterTarget(108);
           }

@@ -67,16 +67,16 @@ final class DisplayNameSelectionFlow {
     final static void showDisplayNameSelectionPanel(int param0) {
         if (BouncedownMenuEntry.field_a != null) {
           BouncedownMenuEntry.field_a.closeDialog(true);
-          il.field_b = new DisplayNameSelectionPanel();
-          TextLayout.field_c.replaceContent(10768, il.field_b);
+          DialogTransitionSupport.field_b = new DisplayNameSelectionPanel();
+          TextLayout.field_c.replaceContent(10768, DialogTransitionSupport.field_b);
           if (param0 != 0) {
             field_b = 53;
             return;
           }
           return;
         }
-        il.field_b = new DisplayNameSelectionPanel();
-        TextLayout.field_c.replaceContent(10768, il.field_b);
+        DialogTransitionSupport.field_b = new DisplayNameSelectionPanel();
+        TextLayout.field_c.replaceContent(10768, DialogTransitionSupport.field_b);
         if (param0 == 0) {
           return;
         }

@@ -32,7 +32,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         if (param1 != 3904) {
           MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) 2);
         }
-        var8 = jc.field_g;
+        var8 = TaggedServerDataRequest.field_g;
         var2 = var8;
         var3 = var8.readUnsignedByte((byte) -90);
         stackIn_5_0 = ((128 & var3) != 0);
@@ -49,11 +49,11 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         }
         stackIn_11_0 = (1 != var8.readUnsignedByte((byte) -76)) ? 0 : 1;
         var4 = stackIn_11_0;
-        qc.field_b = var8.readString(true);
+        ContentTransitionPhase.field_b = var8.readString(true);
         if (var4 != 0) {
           ArchiveIndex.field_i = var8.readString(true);
         } else {
-          ArchiveIndex.field_i = qc.field_b;
+          ArchiveIndex.field_i = ContentTransitionPhase.field_b;
         }
         if (WeightedCacheEntry.field_o == 1) {
           var8.readUnsignedShort(-1640531527);
@@ -73,7 +73,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         try {
           var9 = AppletNavigation.field_a.getPhrase(var5, (byte) -127);
           AlphaWidgetContainer.field_D = var9.formatPhrasePreview(99);
-          if (!ArchiveIndex.field_i.equals(ja.field_b)) {
+          if (!ArchiveIndex.field_i.equals(SocialListPriority.field_b)) {
             stackIn_25_0 = var9.field_s;
           } else {
             stackIn_25_0 = null;

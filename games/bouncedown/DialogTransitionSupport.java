@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il {
+final class DialogTransitionSupport {
     static PcmSample[] field_a;
     static int[] field_d;
     static QuickChatCommandType field_c;
@@ -19,7 +19,7 @@ final class il {
           DualLinkNodeDeque.resetTooltipState(8192);
           if (param0 < 4) {
             var2 = (String) null;
-            il.replaceCharacterWithText((String) null, 'a', 12, (String) null);
+            DialogTransitionSupport.replaceCharacterWithText((String) null, 'a', 12, (String) null);
             return;
           }
           return;
@@ -32,7 +32,7 @@ final class il {
           return;
         }
         var2Lifetime1 = (String) null;
-        il.replaceCharacterWithText((String) null, 'a', 12, (String) null);
+        DialogTransitionSupport.replaceCharacterWithText((String) null, 'a', 12, (String) null);
     }
 
     final static String replaceCharacterWithText(String param0, char param1, int param2, String param3) {
@@ -60,7 +60,7 @@ final class il {
         try {
           var4_int = param0.length();
           if (param2 > -28) {
-            il.finishDialogTransitions(-112);
+            DialogTransitionSupport.finishDialogTransitions(-112);
           }
           var5 = param3.length();
           var6 = var4_int;

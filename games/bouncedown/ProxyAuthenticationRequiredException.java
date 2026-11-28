@@ -122,7 +122,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void prepareAndOpenLoginDialog(int param0) {
-        SpriteGeometry.field_m = GzipDecompressor.a((byte) 67);
+        SpriteGeometry.field_m = GzipDecompressor.getDefaultMenuStyle((byte) 67);
         DisplayNameSelectionPanel.field_N = new ModalDialogHost();
         ClientMenuSupport.openLoginDialogWithOptions(true, true, 43);
         if (param0 < 72) {
@@ -132,7 +132,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     }
 
     final static void resetToInitialLoginDialog(int param0) {
-        if (!pg.field_c) {
+        if (!AccountCreationController.field_c) {
           throw new IllegalStateException();
         }
         WhirlpoolHasher.field_e = true;

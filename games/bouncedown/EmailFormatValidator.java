@@ -324,7 +324,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             KeyDisplayNames.field_a = ClientClock.correctedCurrentTimeMillis(109);
           }
-          cf.field_f.field_f = CipherPacketBuffer.field_n.length;
+          LeaderboardMenuState.field_f.field_f = CipherPacketBuffer.field_n.length;
           if (param1 != -25698) {
             EmailFormatValidator.clearStaticReferences(-32);
           }
@@ -355,7 +355,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
             }
           }
-          AwtRasterBuffer.field_a = (SoftwareMeshFaceRenderer.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * cf.field_f.field_f;
+          AwtRasterBuffer.field_a = (SoftwareMeshFaceRenderer.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * LeaderboardMenuState.field_f.field_f;
           TextHotspotBounds.field_p = var3_intLifetime1 + LoginMenuResources.field_h - (var3_intLifetime1 >> 1);
           AchievementDescriptions.field_b = LoginMenuResources.field_h - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < DropTargetWidgetContainer.field_E.length; var4Lifetime2++) {
@@ -389,9 +389,9 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4Lifetime3++;
           }
           if (QuickChatPhraseDefinition.field_u != 2) {
-            cf.field_f.resetMenuSelection(param0, -125, EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
+            LeaderboardMenuState.field_f.resetMenuSelection(param0, -125, EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
           } else {
-            cf.field_f.resetMenuSelection(param0, 99, -1, -1);
+            LeaderboardMenuState.field_f.resetMenuSelection(param0, 99, -1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

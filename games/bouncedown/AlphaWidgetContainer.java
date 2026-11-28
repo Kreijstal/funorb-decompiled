@@ -96,7 +96,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var1_ref = null;
         var4 = Bounce.field_N;
         try {
-          var5 = ja.field_c;
+          var5 = SocialListPriority.field_c;
           var1 = var5;
           var2 = param0;
           var3 = var5.length;

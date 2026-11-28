@@ -82,7 +82,7 @@ abstract class TextLayout {
     }
 
     final static void resetDialogTransitionsAndTooltips(byte param0) {
-        il.finishDialogTransitions(6);
+        DialogTransitionSupport.finishDialogTransitions(6);
         if (param0 != -127) {
           field_b = -84;
         }
@@ -296,13 +296,13 @@ abstract class TextLayout {
         try {
           var5_int = 0;
           while (true) {
-            if (var5_int >= ja.field_c.length) {
+            if (var5_int >= SocialListPriority.field_c.length) {
               if (param2 >= -45) {
                 TextLayout.createWidgetFrameSprites(85, -86, -63, -63);
               }
               return;
             }
-            param3 = ja.field_c[var5_int];
+            param3 = SocialListPriority.field_c[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param3;

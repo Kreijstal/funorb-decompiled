@@ -117,7 +117,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = gf.parseDecimalInteger(10, var18);
+                                    var16_int = DecimalInputParser.parseDecimalInteger(10, var18);
                                     var4 = var4 + this.field_B[var16_int].field_a;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -374,7 +374,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_v = SecondaryNodeDeque.a(1, var7, 16);
+                                field_v = SecondaryNodeDeque.parseRadixInteger(1, var7, 16);
                               }
                             } else {
                               field_w = -1;
@@ -384,7 +384,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_w = SecondaryNodeDeque.a(1, var6, 16);
+                          field_w = SecondaryNodeDeque.parseRadixInteger(1, var6, 16);
                         }
                       } else {
                         field_C = -1;
@@ -394,21 +394,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_C = SecondaryNodeDeque.a(1, var5, 16);
+                    field_C = SecondaryNodeDeque.parseRadixInteger(1, var5, 16);
                   }
                 } else {
                   field_u = field_r;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_u = gf.parseDecimalInteger(10, var4);
+                field_u = DecimalInputParser.parseDecimalInteger(10, var4);
               }
             } else {
               field_J = field_I;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_J = SecondaryNodeDeque.a(1, var3, 16);
+            field_J = SecondaryNodeDeque.parseRadixInteger(1, var3, 16);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -486,7 +486,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = gf.parseDecimalInteger(10, var10);
+                                  var9_int = DecimalInputParser.parseDecimalInteger(10, var10);
                                   var4 = var4 + this.field_B[var9_int].field_a;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -706,7 +706,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = gf.parseDecimalInteger(10, var13);
+                                  var10 = DecimalInputParser.parseDecimalInteger(10, var13);
                                   var11_ref_li = this.field_B[var10];
                                   if (this.field_o == null) {
                                     stackIn_27_0 = var11_ref_li.field_d;

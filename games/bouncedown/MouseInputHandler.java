@@ -124,10 +124,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ClientClock.correctedCurrentTimeMillis(-49);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               StartupLogoRenderer.field_a = 1;
-              c.field_c = 1;
+              ClientResourceDecoders.field_c = 1;
             } else {
               StartupLogoRenderer.field_a = 2;
-              c.field_c = 2;
+              ClientResourceDecoders.field_c = 2;
             }
             var2_int = param0.getModifiers();
             if ((var2_int & 4) == 0) {
@@ -167,7 +167,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != EmailFormatValidator.field_o) {
             SecondaryNodeDeque.field_d = 0;
-            c.field_c = 0;
+            ClientResourceDecoders.field_c = 0;
             ConfirmedEmailAvailabilityValidator.field_o = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
@@ -206,7 +206,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null == EmailFormatValidator.field_o) {
             return;
           }
-          c.field_c = 0;
+          ClientResourceDecoders.field_c = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

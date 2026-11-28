@@ -23,7 +23,7 @@ final class ClientMenuSupport {
     final static void openLoginDialogWithOptions(boolean param0, boolean param1, int param2) {
         int var3 = -30 % ((-40 - param2) / 41);
         String var4 = (String) null;
-        rk.openLoginDialog(4, (String) null, param1, param0);
+        ClientStartupResources.openLoginDialog(4, (String) null, param1, param0);
     }
 
     final static void appendChatMessageWithCategoryLimit(int param0, ChatMessage param1) {

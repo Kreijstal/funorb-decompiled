@@ -58,7 +58,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static PcmStreamMixer h(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 >= -123) {
           return (PcmStreamMixer) null;
         }
@@ -255,7 +255,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean openWebUrlOnWindows(int param0, String param1) {
         int var3 = 0;
         String var2 = null;
         Exception var2_ref = null;

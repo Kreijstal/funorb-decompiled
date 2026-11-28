@@ -47,7 +47,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var4.setBounds(30, param2 + 84, -14 + this.field_k, 7, var5);
           this.addChild(var4, true);
           if (param2 != -4) {
-            DialogMessagePane.a(-89, 'ﾁ');
+            DialogMessagePane.isAccountNameCharacter(-89, 'ﾁ');
           }
           stackIn_3_0 = var4;
           return stackIn_3_0;
@@ -105,7 +105,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAccountNameCharacter(int param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -193,7 +193,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -215,8 +215,8 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           BouncedownClientSupport.field_c = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) -38, "frame_top");
           DirectByteStorage.field_d = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) 114, "frame_bottom");
           StartupAndLoginResources.field_m = SpriteArchiveLoader.loadSpriteByName("jagex_logo_grey", param0, "commonui", 0);
-          ih.field_T = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) 111, "button");
-          ValidationStatusIcon.field_E = ModalDialog.a("commonui", param0, false, "validation");
+          InheritableRenderProperties.field_T = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) 111, "button");
+          ValidationStatusIcon.field_E = ModalDialog.loadRgbSpriteFramesByName("commonui", param0, false, "validation");
           GzipDecompressor.field_d = (BitmapFont) ((Object) WeightedCacheEntry.loadNamedBitmapFont(param2, "arezzo12", 127, param0, "commonui"));
           FrameTimer.field_a = (BitmapFont) ((Object) WeightedCacheEntry.loadNamedBitmapFont(param2, "arezzo14", 122, param0, "commonui"));
           QuickChatPhraseDefinition.field_v = (BitmapFont) ((Object) WeightedCacheEntry.loadNamedBitmapFont(param2, "arezzo14bold", 117, param0, "commonui"));
@@ -224,7 +224,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             field_E = (EmailValidationError) null;
           }
           var17 = new RgbSprite(param3.getFileByName("button.gif", "", 124), (java.awt.Component) ((Object) MusicPatchEnvelope.field_h));
-          ValidationStatusWidget.a(param0, "dropdown", 28576, "commonui");
+          ValidationStatusWidget.loadIndexedSpriteByName(param0, "dropdown", 28576, "commonui");
           var5 = ToggleButton.loadIndexedSpritesByName("screen_options", param0, (byte) 124, "commonui");
           FullscreenStatusDialog.field_R = new IndexedSprite[4];
           ClientException.field_d = new IndexedSprite[4];
@@ -263,7 +263,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
           LoginNameValue.restoreRasterTarget(-125);
-          ih.field_T = new RgbSprite[]{var15, var12, var11};
+          InheritableRenderProperties.field_T = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "uc.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

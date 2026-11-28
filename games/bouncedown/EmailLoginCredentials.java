@@ -63,7 +63,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void updateDialogInput(byte param0, int param1) {
-        hf.pollAccountInterfaceAction(false);
+        ArchiveConnectionHandshake.pollAccountInterfaceAction(false);
         int var2 = 66 / ((13 - param0) / 36);
     }
 
@@ -122,7 +122,7 @@ final class EmailLoginCredentials extends LoginCredentials {
               return stackIn_15_0;
             }
           }
-          stackIn_18_0 = IntrusiveNodeHashTable.a(-58, var3[var3.length - 1]);
+          stackIn_18_0 = IntrusiveNodeHashTable.validateNumericAddressSuffix(-58, var3[var3.length - 1]);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -150,7 +150,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!c.loadIndexedSpriteSheet(param1, false, param2, param3)) {
+          if (!ClientResourceDecoders.loadIndexedSpriteSheet(param1, false, param2, param3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
@@ -201,7 +201,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           EmailLoginCredentials.updateDialogInput((byte) -62, -23);
         }
         WhirlpoolHasher.field_a = null;
-        nb.field_b = null;
+        UnreadMessageState.field_b = null;
     }
 
     static {

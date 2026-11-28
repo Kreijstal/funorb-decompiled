@@ -14,7 +14,7 @@ abstract class ArchiveProvider {
           }
           ViewportSizingController.field_k = LayeredWidgetStyle.createNameCheckRequest(2, "");
           ViewportSizingController.field_k.complete(false, (byte) -48);
-          DialogMessagePane.a(param2, 118, param3, param1);
+          DialogMessagePane.loadCommonInterfaceAssets(param2, 118, param3, param1);
           ProxyAuthenticationRequiredException.prepareAndOpenLoginDialog(param0 ^ 127);
           RichTextWidget.field_F = PanelSpriteFactory.field_a;
           DialWidget.field_B = PanelSpriteFactory.field_a;
@@ -41,12 +41,12 @@ abstract class ArchiveProvider {
         LoginScreenData.releaseMouseInput(-660);
         ReflectionCheck.closeClientCacheResources((byte) 48);
         if (!PasswordFieldStyle.hasActiveGameConnection(true)) {
-          kc.closeGameConnection(param0);
+          ClientConnectionSupport.closeGameConnection(param0);
           return;
         }
         ReflectionCheck.field_p.writeCipheredByte(true, 1);
         ByteArrayPoolSupport.flushGamePackets(0, true);
-        kc.closeGameConnection(param0);
+        ClientConnectionSupport.closeGameConnection(param0);
     }
 
     abstract ArchiveIndex loadIndex(int param0);

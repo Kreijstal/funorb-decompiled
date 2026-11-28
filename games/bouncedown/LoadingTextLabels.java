@@ -15,7 +15,7 @@ final class LoadingTextLabels {
     }
 
     final static void resumeOfflinePlay(byte param0) {
-        if (pg.field_c) {
+        if (AccountCreationController.field_c) {
           int var1 = -119 / ((56 - param0) / 59);
           WhirlpoolHasher.field_e = true;
           IsaacRandom.showLoginDialog(false, -1402584374);

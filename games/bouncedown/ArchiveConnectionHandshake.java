@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hf {
+final class ArchiveConnectionHandshake {
     static String field_a;
     static boolean field_b;
     static String field_c;
@@ -88,33 +88,33 @@ final class hf {
             return 4;
           }
           try {
-            if (ih.field_X == 0) {
+            if (InheritableRenderProperties.field_X == 0) {
               DiskArchiveRequest.field_q = RichTextWidget.field_G.requestDirectSocket(MatchingFieldValidator.field_l, MeshMaterial.field_a, 0);
-              ih.field_X = ih.field_X + 1;
+              InheritableRenderProperties.field_X = InheritableRenderProperties.field_X + 1;
             }
-            if (ih.field_X == 1) {
+            if (InheritableRenderProperties.field_X == 1) {
               if (DiskArchiveRequest.field_q.status == 2) {
                 stackIn_14_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, -1);
                 return stackIn_14_0;
               }
               if (DiskArchiveRequest.field_q.status == 1) {
-                ih.field_X = ih.field_X + 1;
+                InheritableRenderProperties.field_X = InheritableRenderProperties.field_X + 1;
               }
             }
             if (!param0) {
-              hf.pollAccountInterfaceAction(true);
+              ArchiveConnectionHandshake.pollAccountInterfaceAction(true);
             }
-            if (ih.field_X == 2) {
+            if (InheritableRenderProperties.field_X == 2) {
               AccountRequestState.field_a = new BufferedSocket((java.net.Socket) (DiskArchiveRequest.field_q.result), RichTextWidget.field_G);
               var2 = new PacketBuffer(13);
               AppletShell.writeConnectionHandshake(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, GraphicsLoadingStatus.field_c);
               var2.writeByte(15, (byte) 98);
               var2.writeInt(Bzip2State.field_s, (byte) 40);
               AccountRequestState.field_a.queueWrite(13, var2.payload, 0, 0);
-              ih.field_X = ih.field_X + 1;
+              InheritableRenderProperties.field_X = InheritableRenderProperties.field_X + 1;
               GameClient.field_B = 30000L + ClientClock.correctedCurrentTimeMillis(76);
             }
-            if (ih.field_X == 3) {
+            if (InheritableRenderProperties.field_X == 3) {
               if (AccountRequestState.field_a.availableBytes(0) <= 0) {
                 if (GameClient.field_B < ClientClock.correctedCurrentTimeMillis(125)) {
                   stackIn_31_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, -2);
@@ -126,15 +126,15 @@ final class hf {
                   stackIn_27_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, var1_int);
                   return stackIn_27_0;
                 }
-                ih.field_X = ih.field_X + 1;
+                InheritableRenderProperties.field_X = InheritableRenderProperties.field_X + 1;
               }
             }
-            if (ih.field_X != 4) {
+            if (InheritableRenderProperties.field_X != 4) {
               stackIn_36_0 = -1;
               return stackIn_36_0;
             }
             SocketArchiveNetworkClient.field_p.attachSocket((byte) -114, AccountRequestState.field_a, AchievementSubmission.field_p);
-            ih.field_X = 0;
+            InheritableRenderProperties.field_X = 0;
             DiskArchiveRequest.field_q = null;
             AccountRequestState.field_a = null;
             stackIn_34_0 = 0;
@@ -170,7 +170,7 @@ final class hf {
           stackIn_3_0 = DisplayNameSelectionPanel.field_N;
           stackIn_3_1 = CredentialPacketEncoder.field_c;
           stackIn_4_2 = !(param0);
-          ((ModalDialogHost) (Object) stackIn_3_0).processPointerInput(stackIn_3_1, stackIn_4_2, true, ee.field_b);
+          ((ModalDialogHost) (Object) stackIn_3_0).processPointerInput(stackIn_3_1, stackIn_4_2, true, ClientReadinessChecks.field_b);
           DisplayNameSelectionPanel.field_N.advanceDialogs((byte) 111);
           while (DisplayNameSelectionPanel.pollKeyEvent((byte) -15)) {
             DisplayNameSelectionPanel.field_N.processKeyInput((byte) -109, ArchiveLoadStep.field_f, ResourceArchive.field_d);

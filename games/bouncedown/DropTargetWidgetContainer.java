@@ -44,17 +44,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedDialogText(boolean param0) {
         field_B = null;
         field_F = null;
         field_E = null;
         field_A = null;
         if (!param0) {
-          DropTargetWidgetContainer.a(-39, 118L);
+          DropTargetWidgetContainer.formatCookieExpiryDate(-39, 118L);
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String formatCookieExpiryDate(int param0, long param1) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;

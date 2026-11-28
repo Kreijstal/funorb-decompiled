@@ -30,7 +30,7 @@ final class DialWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 73) {
-            stackIn_4_0 = f.isValidAccountName((byte) 108, param1, false);
+            stackIn_4_0 = AccountNameRequests.isValidAccountName((byte) 108, param1, false);
             return stackIn_4_0;
           }
           return true;

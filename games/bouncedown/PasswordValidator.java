@@ -116,11 +116,11 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = UiWidget.field_s;
             return stackIn_21_0;
           }
-          if (ModalDialogHost.a(128, var5, var6)) {
+          if (ModalDialogHost.containsTextOrReverse(128, var5, var6)) {
             stackIn_24_0 = StripedProgressWidget.field_J;
             return stackIn_24_0;
           }
-          if (ee.containsNameOrVariant(-1, var6, var5)) {
+          if (ClientReadinessChecks.containsNameOrVariant(-1, var6, var5)) {
             stackIn_28_0 = GameClient.field_t;
             return stackIn_28_0;
           }

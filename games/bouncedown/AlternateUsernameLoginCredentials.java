@@ -346,7 +346,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         if (param0 > -57) {
           this.getType((byte) 46);
         }
-        return og.field_b;
+        return AppletClientReference.field_b;
     }
 
     final static MouseWheelInput createMouseWheelInput(int param0) {

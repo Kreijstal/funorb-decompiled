@@ -219,7 +219,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
         String var4_ref_StringLifetime1;
         var8 = Bounce.field_N;
         try {
-          var1 = jc.field_g;
+          var1 = TaggedServerDataRequest.field_g;
           var2 = var1.readUnsignedByte((byte) -113);
           if (var2 == 0) {
             if (null == ProxyAuthenticationRequiredException.field_b) {
@@ -232,14 +232,14 @@ final class MarkerSliderWidget extends InteractiveWidget {
             if (var3_int != 0) {
               var1.readString(true);
             }
-            var5 = fl.findSocialListEntryByDisplayName((byte) -128, var4_ref_String);
+            var5 = SocialListLookup.findSocialListEntryByDisplayName((byte) -128, var4_ref_String);
             var6 = var1.readString(true);
             var7 = CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_String), 0);
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (var5 == null) {
-              var5 = fl.findSocialListEntryByDisplayName((byte) -128, var6);
+              var5 = SocialListLookup.findSocialListEntryByDisplayName((byte) -128, var6);
               if (var5 != null) {
                 ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -121);
               }
@@ -280,12 +280,12 @@ final class MarkerSliderWidget extends InteractiveWidget {
             if (param0 > -12) {
               return;
             }
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           if (null == NetworkArchiveRequest.field_q) {
             NetworkArchiveRequest.field_q = new DualLinkNodeHashTable(128);
-            kc.field_a = 0;
+            ClientConnectionSupport.field_a = 0;
           }
           var3Lifetime1 = var1.readString(true);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -293,9 +293,9 @@ final class MarkerSliderWidget extends InteractiveWidget {
           }
           var4_ref_StringLifetime1 = var1.readString(true);
           var5_ref = var1.readString(true);
-          var6_ref = hf.findSocialListEntry(var4_ref_StringLifetime1, true);
+          var6_ref = ArchiveConnectionHandshake.findSocialListEntry(var4_ref_StringLifetime1, true);
           if (null == var6_ref) {
-            var6_ref = hf.findSocialListEntry(var5_ref, true);
+            var6_ref = ArchiveConnectionHandshake.findSocialListEntry(var5_ref, true);
             if (var6_ref != null) {
               NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
             }
@@ -303,8 +303,8 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (var6_ref == null) {
             var6_ref = new SocialListEntry();
             NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
-            fieldTemp$1 = kc.field_a;
-            kc.field_a = kc.field_a + 1;
+            fieldTemp$1 = ClientConnectionSupport.field_a;
+            ClientConnectionSupport.field_a = ClientConnectionSupport.field_a + 1;
             var6_ref.field_mb = fieldTemp$1;
             SocketConnector.field_b.addLast(1, var6_ref);
           }
@@ -321,7 +321,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               if (var8 != 0) {
                 break scanLoop1;
               }
-              if (ja.hasHigherSocialListPriority(stackIn_62_0, 200, var6_ref)) {
+              if (SocialListPriority.hasHigherSocialListPriority(stackIn_62_0, 200, var6_ref)) {
                 var7_ref = (SocialListEntry) (SocketConnector.field_b.nextForward((byte) -114));
                 continue;
               }
@@ -330,7 +330,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             break;
           }
           if (stackIn_62_0 != null) {
-            NetworkArchiveRequest.a(var7_ref, var6_ref, -17957);
+            NetworkArchiveRequest.insertNodeBefore(var7_ref, var6_ref, -17957);
             if (var8 == 0) {
               return;
             }

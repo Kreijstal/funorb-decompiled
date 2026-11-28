@@ -208,7 +208,7 @@ final class MenuSelectionInput {
           return;
         }
         if (this.field_d <= 0) {
-          this.field_d = ig.field_a;
+          this.field_d = LoginFlowState.field_a;
         }
         this.field_d = this.field_d - 1;
         if (param2 == -798) {

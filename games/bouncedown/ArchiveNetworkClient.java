@@ -32,11 +32,11 @@ abstract class ArchiveNetworkClient {
         return this.getPriorityRequestCount(-8217) >= 20 ? true : false;
     }
 
-    final static void d(byte param0) {
+    final static void resetOpenLeaderboardView(byte param0) {
         if (param0 <= 37) {
           ArchiveNetworkClient.clearStaticReferences(-27);
         }
-        if (!RichTextWidget.d((byte) -96)) {
+        if (!RichTextWidget.isLeaderboardMenuOpen((byte) -96)) {
           return;
         }
         EmailFormatValidator.rebuildLeaderboardMenu(false, -25698, 4);

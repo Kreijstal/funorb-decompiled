@@ -237,7 +237,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_H != null) {
             this.field_H.field_j = (WidgetRenderer) ((Object) var6);
           }
-          this.field_I.field_q = hf.field_a;
+          this.field_I.field_q = ArchiveConnectionHandshake.field_a;
           if (null != this.field_H) {
             this.field_H.field_q = ClientTypeLists.field_a;
           }
@@ -423,8 +423,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
         boolean decompiledFrameRemainder0 = true;
         if (LeaderboardQuery.field_k >= 20 &&
-          hi.isAccountMenuAvailable((byte) -126) && (!(0 < nb.field_d) ||
-          cg.a(param0 + 31078))) {
+          AccountMenuAvailability.isAccountMenuAvailable((byte) -126) && (!(0 < UnreadMessageState.field_d) ||
+          ClientInterfaceTextResources.isDefaultMenuMode(param0 + 31078))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
         }

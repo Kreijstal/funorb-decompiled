@@ -69,7 +69,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (this.field_F != param4) {
             return;
           }
-          PcmResampler.a((byte) -10);
+          PcmResampler.showPostLoginMessageAndQueueMenuAction((byte) -10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

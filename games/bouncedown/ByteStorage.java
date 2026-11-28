@@ -83,7 +83,7 @@ abstract class ByteStorage {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = il.replaceCharacterWithText(param1, '_', -122, "");
+          param1 = DialogTransitionSupport.replaceCharacterWithText(param1, '_', -122, "");
           if (param2 != 8) {
             return true;
           }

@@ -35,7 +35,7 @@ final class ByteArrayPoolSupport {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                kc.closeGameConnection((byte) 18);
+                ClientConnectionSupport.closeGameConnection((byte) 18);
               }
               ReflectionCheck.field_p.position = 0;
             }
@@ -353,9 +353,9 @@ final class ByteArrayPoolSupport {
     final static String readInboundPacketString(byte param0) {
         if (param0 != -54) {
           ByteArrayPoolSupport.readInboundPacketString((byte) -57);
-          return jc.field_g.readString(true);
+          return TaggedServerDataRequest.field_g.readString(true);
         }
-        return jc.field_g.readString(true);
+        return TaggedServerDataRequest.field_g.readString(true);
     }
 
     static {

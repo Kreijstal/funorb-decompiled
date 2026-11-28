@@ -38,8 +38,8 @@ final class NineSliceSprite {
           if (null != FullscreenNoticeType.field_b) {
             FullscreenNoticeType.field_b.field_z.setNameSuggestions((byte) -124, param1);
           }
-          if (null != il.field_b) {
-            il.field_b.field_C.setNameSuggestions((byte) -112, param1);
+          if (null != DialogTransitionSupport.field_b) {
+            DialogTransitionSupport.field_b.field_C.setNameSuggestions((byte) -112, param1);
           }
           if (param0 == -29) {
             return;
@@ -105,7 +105,7 @@ final class NineSliceSprite {
                 var3 = Runtime.getRuntime();
                 var5 = (Object[]) null;
                 var4 = (Long) (var1.invoke((Object) (var3), (Object[]) null));
-                ja.field_d = (int)(var4.longValue() / 1048576L) + 1;
+                SocialListPriority.field_d = (int)(var4.longValue() / 1048576L) + 1;
                 return;
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

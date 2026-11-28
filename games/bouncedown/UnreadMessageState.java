@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class UnreadMessageState {
     static FullscreenNoticeType field_c;
     static int field_d;
     static int field_f;

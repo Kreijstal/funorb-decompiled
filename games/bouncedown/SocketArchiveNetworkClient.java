@@ -161,12 +161,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean shouldReconnectFromMenu(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -11) {
           SocketArchiveNetworkClient.clearStaticReferences((byte) 123);
         }
-        stackIn_7_0 = (ContentTransitionDialog.field_U >= 10) && (!pg.field_c) && (!AccountServiceResponseHandler.isAtAuthenticatedConnectionStage(-27));
+        stackIn_7_0 = (ContentTransitionDialog.field_U >= 10) && (!AccountCreationController.field_c) && (!AccountServiceResponseHandler.isAtAuthenticatedConnectionStage(-27));
         return stackIn_7_0;
     }
 

@@ -20,8 +20,8 @@ final class ArchiveIndex {
     int[] field_c;
     int[] field_q;
 
-    final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], LoginMethodPreference.field_c[0], LeaderboardSubmission.field_k);
+    final static IndexedSprite createFirstDecodedIndexedSprite(int param0) {
+        IndexedSprite var1 = new IndexedSprite(DropTargetWidgetContainer.field_C, CacheSectorScratch.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], InheritableRenderProperties.field_V[0], NameCheckRequest.field_i[0], LoginMethodPreference.field_c[0], LeaderboardSubmission.field_k);
         if (param0 != -8964) {
           field_i = (String) null;
         }
@@ -245,14 +245,14 @@ final class ArchiveIndex {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedArchiveText(int param0) {
         field_i = null;
         if (param0 != 6623) {
-          ArchiveIndex.b(-67);
+          ArchiveIndex.createFirstDecodedIndexedSprite(-67);
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean scheduleRetryForInterruptedSession(boolean param0) {
         if (param0) {
           return false;
         }
@@ -262,7 +262,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_b = nb.computeCrc32Prefix(param0, param0.length, (byte) 44);
+          this.field_b = UnreadMessageState.computeCrc32Prefix(param0, param0.length, (byte) 44);
           if (this.field_b != param1) {
             throw new RuntimeException();
           }

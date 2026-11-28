@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb {
+final class AccountErrorFactory {
     static boolean field_b;
     static RgbSprite[] field_e;
     static int[] field_c;

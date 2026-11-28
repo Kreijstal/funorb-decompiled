@@ -29,8 +29,8 @@ final class PcmResampler {
         return param0;
     }
 
-    final static void a(byte param0) {
-        kb.showUnreadMessagesDialog(808);
+    final static void showPostLoginMessageAndQueueMenuAction(byte param0) {
+        PostLoginMessageDialog.showUnreadMessagesDialog(808);
         NineSliceSprite.setPendingClientAction(param0 + 110, 4);
         if (param0 != -10) {
           field_a = (String) null;
@@ -163,7 +163,7 @@ final class PcmResampler {
         return;
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static RgbSprite loadFirstSpriteFrame(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -171,9 +171,9 @@ final class PcmResampler {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            PcmResampler.a((byte) -10);
+            PcmResampler.showPostLoginMessageAndQueueMenuAction((byte) -10);
           }
-          if (c.loadIndexedSpriteSheet(param1, false, param3, param2)) {
+          if (ClientResourceDecoders.loadIndexedSpriteSheet(param1, false, param3, param2)) {
             return QuickChatPhraseDefinition.createFirstDecodedSprite(true);
           }
           return null;

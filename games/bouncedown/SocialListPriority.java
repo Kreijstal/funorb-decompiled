@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ja {
+final class SocialListPriority {
     static java.math.BigInteger field_a;
     static int[] field_c;
     static int field_d;
@@ -15,7 +15,7 @@ final class ja {
           return;
         }
         SocialListEntry var2 = (SocialListEntry) null;
-        ja.hasHigherSocialListPriority((SocialListEntry) null, 3, (SocialListEntry) null);
+        SocialListPriority.hasHigherSocialListPriority((SocialListEntry) null, 3, (SocialListEntry) null);
         field_b = null;
         field_a = null;
         field_c = null;

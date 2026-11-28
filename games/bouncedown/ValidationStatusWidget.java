@@ -82,7 +82,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static boolean a(boolean param0, int[] param1) {
+    final static boolean readNextGamePacket(boolean param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
@@ -103,14 +103,14 @@ final class ValidationStatusWidget extends RichTextWidget {
           var2_long = ClientClock.correctedCurrentTimeMillis(-94);
           if (0 != DiskCacheWorker.field_c &&
             TextLineMetrics.field_c < 0) {
-            var4_ref_j = (DelayedIncomingPacket) (ih.field_w.beginForward((byte) -99));
+            var4_ref_j = (DelayedIncomingPacket) (InheritableRenderProperties.field_w.beginForward((byte) -99));
             if (var4_ref_j != null &&
               var4_ref_j.field_h < var2_long) {
               var4_ref_j.unlink(2);
               LeaderboardQueries.field_d = var4_ref_j.field_i.length;
-              jc.field_g.position = 0;
+              TaggedServerDataRequest.field_g.position = 0;
               for (var5_int = 0; LeaderboardQueries.field_d > var5_int; var5_int++) {
-                jc.field_g.payload[var5_int] = var4_ref_j.field_i[var5_int];
+                TaggedServerDataRequest.field_g.payload[var5_int] = var4_ref_j.field_i[var5_int];
               }
               SingleChildWidgetContainer.field_z = SoundCache.field_f;
               SoundCache.field_f = DebouncedFieldValidator.field_b;
@@ -124,12 +124,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           while (true) {
             if (TextLineMetrics.field_c < 0) {
-              jc.field_g.position = 0;
+              TaggedServerDataRequest.field_g.position = 0;
               if (!IsaacRandom.pollIncomingPacketBytes(1, 3)) {
                 return false;
               }
-              TextLineMetrics.field_c = jc.field_g.readCipheredByte((byte) 43);
-              jc.field_g.position = 0;
+              TextLineMetrics.field_c = TaggedServerDataRequest.field_g.readCipheredByte((byte) 43);
+              TaggedServerDataRequest.field_g.position = 0;
               LeaderboardQueries.field_d = param1[TextLineMetrics.field_c];
             }
             if (!LobbyReconnectController.isPacketPayloadAvailable(1)) {
@@ -152,9 +152,9 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
             var5 = new DelayedIncomingPacket((long)var4 + var2_long, TextLineMetrics.field_c, new byte[LeaderboardQueries.field_d]);
             for (var6 = 0; var6 < LeaderboardQueries.field_d; var6++) {
-              var5.field_i[var6] = jc.field_g.payload[var6];
+              var5.field_i[var6] = TaggedServerDataRequest.field_g.payload[var6];
             }
-            ih.field_w.addLast(1, var5);
+            InheritableRenderProperties.field_w.addLast(1, var5);
             TextLineMetrics.field_c = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -183,7 +183,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return false;
           }
           var4 = (int[]) null;
-          ValidationStatusWidget.a(true, (int[]) null);
+          ValidationStatusWidget.readNextGamePacket(true, (int[]) null);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -218,7 +218,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return null;
     }
 
-    final static IndexedSprite a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static IndexedSprite loadIndexedSpriteByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -235,7 +235,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           if (param2 != 28576) {
             var6 = (String) null;
-            ValidationStatusWidget.a((ResourceArchive) null, (String) null, 64, (String) null);
+            ValidationStatusWidget.loadIndexedSpriteByName((ResourceArchive) null, (String) null, 64, (String) null);
           }
           var4_int = param0.getGroupIdByName(param3, false);
           var5 = param0.getFileIdByName(var4_int, param1, 102);
@@ -276,7 +276,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean isLocalPlayerName(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CharSequence var3 = null;

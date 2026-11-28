@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee {
+final class ClientReadinessChecks {
     static boolean field_c;
     static int field_b;
     static int field_a;
@@ -43,7 +43,7 @@ final class ee {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = il.replaceCharacterWithText(param1, '_', param0 ^ 123, "");
+          param1 = DialogTransitionSupport.replaceCharacterWithText(param1, '_', param0 ^ 123, "");
           if (param0 != -1) {
             return false;
           }

@@ -156,10 +156,10 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = ModalDialogHost.a(var10[var17], -1);
+                      var12[var17] = ModalDialogHost.resolveJavaTypeDescriptor(var10[var17], -1);
                       var17++;
                     }
-                    var18.field_s[var5] = param3.requestDeclaredMethod(var8, ModalDialogHost.a(var20, -1), 8532, var12);
+                    var18.field_s[var5] = param3.requestDeclaredMethod(var8, ModalDialogHost.resolveJavaTypeDescriptor(var20, -1), 8532, var12);
                     var18.field_m[var5] = var21;
                   }
                 } else {
@@ -173,7 +173,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
                   }
                   var18.field_o[var5] = var6_int;
                   var18.field_l[var5] = var9;
-                  var18.field_n[var5] = param3.requestDeclaredField(var15, ModalDialogHost.a(var16, -1), (byte) 48);
+                  var18.field_n[var5] = param3.requestDeclaredField(var15, ModalDialogHost.resolveJavaTypeDescriptor(var16, -1), (byte) 48);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -317,10 +317,10 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 44) {
           DraggableWidgetContainer.clearStaticReferences(19);
         }
-        if (null == ja.field_b) {
+        if (null == SocialListPriority.field_b) {
           return "";
         }
-        return ja.field_b;
+        return SocialListPriority.field_b;
     }
 
     final static void sortLeaderboardRows(byte param0, int param1) {

@@ -13,7 +13,7 @@ final class FullscreenDisplayMode {
     final static void configureOverlayFonts(BitmapFont param0, int param1, int param2, BitmapFont param3) {
         try {
           ResourceArchive.field_a = param1;
-          jc.field_h = param0;
+          TaggedServerDataRequest.field_h = param0;
           EditableTextField.field_E = param3;
           ClientMenuSupport.setMenuCenter(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
           int var4_int = -4 % ((param2 + 34) / 39);
@@ -59,8 +59,8 @@ final class FullscreenDisplayMode {
           var3 = param1.readBits(7, 12);
           var4 = new MeshMaterial[var3];
           for (var5 = 0; var3 > var5; var5++) {
-            if (!re.readBooleanBit(101, param1)) {
-              var6 = param1.readBits(7, InteractiveWidget.a(var5 - 1, -95));
+            if (!PackedBitInput.readBooleanBit(101, param1)) {
+              var6 = param1.readBits(7, InteractiveWidget.integerBitLength(var5 - 1, -95));
               var4[var5] = var4[var6];
             } else {
               var6_ref_a = new MeshMaterial();

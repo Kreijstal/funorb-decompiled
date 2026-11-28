@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re {
+final class PackedBitInput {
     static RgbSprite field_a;
 
     final static boolean readBooleanBit(int param0, CipherPacketBuffer param1) {
@@ -15,7 +15,7 @@ final class re {
         try {
           if (param0 <= 24) {
             var3 = (CipherPacketBuffer) null;
-            re.readBooleanBit(-18, (CipherPacketBuffer) null);
+            PackedBitInput.readBooleanBit(-18, (CipherPacketBuffer) null);
           }
           stackIn_5_0 = (1 == param1.readBits(7, 1));
           return stackIn_5_0;
@@ -39,7 +39,7 @@ final class re {
             field_a = (RgbSprite) null;
           }
           IntrusiveNodeHashTable.field_d.addLast(1, param1);
-          NameCheckRequest.a(param1, param2, -22762);
+          NameCheckRequest.writeAchievementSubmission(param1, param2, -22762);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "re.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class id extends IntrusiveNode {
+final class PackedServerDataRequest extends IntrusiveNode {
     static LoginHandshakeStage field_i;
     static boolean field_g;
     int[] field_h;
@@ -13,7 +13,7 @@ final class id extends IntrusiveNode {
         }
     }
 
-    private id() throws Throwable {
+    private PackedServerDataRequest() throws Throwable {
         throw new Error();
     }
 

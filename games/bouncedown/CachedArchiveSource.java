@@ -350,14 +350,14 @@ final class CachedArchiveSource extends ArchiveProvider {
           var2_int = param1;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (f.isAccountNameSeparator(param0.charAt(var2_int), false)) {
+            if (AccountNameRequests.isAccountNameSeparator(param0.charAt(var2_int), false)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (f.isAccountNameSeparator(param0.charAt(-1 + var3), false)) {
+            if (AccountNameRequests.isAccountNameSeparator(param0.charAt(-1 + var3), false)) {
               var3--;
               continue;
             }
@@ -374,7 +374,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
             if (LoginCredentials.isAllowedDisplayNameCharacter((byte) -95, (char) var7)) {
-              var8 = hd.normalizeAccountNameCharacter(31400, (char) var7);
+              var8 = ArchiveNetworkStatus.normalizeAccountNameCharacter(31400, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
               }

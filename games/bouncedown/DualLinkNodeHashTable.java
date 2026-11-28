@@ -93,7 +93,7 @@ final class DualLinkNodeHashTable {
         if (param5 <= -125) {
           var8 = new AchievementSubmission(param0, param2, param3, param1, param7, param6);
           IntrusiveNodeHashTable.field_d.addLast(1, var8);
-          NameCheckRequest.a(var8, param4, -22762);
+          NameCheckRequest.writeAchievementSubmission(var8, param4, -22762);
           return var8;
         }
         return (AchievementSubmission) null;
@@ -227,7 +227,7 @@ final class DualLinkNodeHashTable {
 
     final static void showBlankLoginPanel(int param0) {
         String var2 = (String) null;
-        MidiPcmStream.a((String) null, "", -116);
+        MidiPcmStream.showPrefilledLoginForm((String) null, "", -116);
         if (param0 != 0) {
           DualLinkNodeHashTable.queueAchievementSubmission(97, -3, -125, -88, -110, (byte) -93, 42, -6);
         }

@@ -39,7 +39,7 @@ final class NameCheckRequest {
         return this.field_h;
     }
 
-    final static void a(AchievementSubmission param0, int param1, int param2) {
+    final static void writeAchievementSubmission(AchievementSubmission param0, int param1, int param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {

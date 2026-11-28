@@ -35,7 +35,7 @@ final class ViewportControllerSupport {
         RuntimeException var3_ref = null;
         var6 = Bounce.field_N;
         try {
-          var3 = ih.validateDisplayName(param2, param1, false);
+          var3 = InheritableRenderProperties.validateDisplayName(param2, param1, false);
           var4 = 68 / ((-7 - param0) / 57);
           if (var3 != null) {
             stackIn_3_0 = var3;
@@ -46,13 +46,13 @@ final class ViewportControllerSupport {
             if (param1.length() <= var5) {
               return null;
             }
-            if (DialogMessagePane.a(2, param1.charAt(var5))) {
+            if (DialogMessagePane.isAccountNameCharacter(2, param1.charAt(var5))) {
               var5++;
               continue;
             }
             break;
           }
-          stackIn_9_0 = wb.field_d;
+          stackIn_9_0 = AccountErrorFactory.field_d;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

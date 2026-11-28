@@ -208,7 +208,7 @@ final class ProxySocketConnector extends SocketConnector {
         throw ProxySocketConnector.<RuntimeException>throwUnchecked((Throwable) var7);
     }
 
-    final static void c(int param0) {
+    final static void drainKeyboardEventsToFrameState(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;

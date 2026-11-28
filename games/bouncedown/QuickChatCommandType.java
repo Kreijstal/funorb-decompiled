@@ -88,7 +88,7 @@ final class QuickChatCommandType {
           var8 = var42;
           var66 = new int[param0.field_d];
           var63 = DialogMessagePane.field_D;
-          var64 = ih.field_db;
+          var64 = InheritableRenderProperties.field_db;
           var65 = BouncedownMenuEntry.field_b;
           for (var13 = 0; var13 < param0.field_d; var13++) {
             var14 = param3 * var63[var13] + var64[var13] * param6 + var65[var13] * param4 >> 8;
@@ -305,7 +305,7 @@ final class QuickChatCommandType {
         field_d[0] = 0L;
         for (var0 = 1; 10 >= var0; var0++) {
             var1 = var0 * 8 - 8;
-            field_d[var0] = hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(255L, field_a[7][7 + var1]), hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[6][6 + var1], 65280L), hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[5][5 + var1], 16711680L), hf.bitwiseXor(hf.bitwiseXor(hf.bitwiseXor(hf.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[1][var1 + 1], 71776119061217280L), ProxyAuthenticationRequiredException.bitwiseAnd(-72057594037927936L, field_a[0][var1])), ProxyAuthenticationRequiredException.bitwiseAnd(280375465082880L, field_a[2][var1 + 2])), ProxyAuthenticationRequiredException.bitwiseAnd(1095216660480L, field_a[3][3 + var1])), ProxyAuthenticationRequiredException.bitwiseAnd(field_a[4][var1 + 4], 4278190080L)))));
+            field_d[var0] = ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(255L, field_a[7][7 + var1]), ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[6][6 + var1], 65280L), ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[5][5 + var1], 16711680L), ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor(ArchiveConnectionHandshake.bitwiseXor(ProxyAuthenticationRequiredException.bitwiseAnd(field_a[1][var1 + 1], 71776119061217280L), ProxyAuthenticationRequiredException.bitwiseAnd(-72057594037927936L, field_a[0][var1])), ProxyAuthenticationRequiredException.bitwiseAnd(280375465082880L, field_a[2][var1 + 2])), ProxyAuthenticationRequiredException.bitwiseAnd(1095216660480L, field_a[3][3 + var1])), ProxyAuthenticationRequiredException.bitwiseAnd(field_a[4][var1 + 4], 4278190080L)))));
         }
     }
 }

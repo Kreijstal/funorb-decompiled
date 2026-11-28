@@ -261,7 +261,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_A.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BouncedownMenu.field_j, new String[]{this.getLinkOpenMarkup((byte) 103), this.getLinkCloseMarkup(false)}, (byte) -126);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(this.field_B, c.field_d, var3, 120, 170);
+        var3 = var3 + this.addLabeledField(this.field_B, ClientResourceDecoders.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", ClientMenuSupport.field_a, 170, this.field_C, (byte) -123, 20, var3) + 5);
         var3 = var3 + this.addLabeledField(this.field_A, HuffmanDecoder.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(NameCheckRequest.field_d, DualLinkNodeDeque.field_c, var3, (byte) -121, this.field_E, 170) + 5);
@@ -314,7 +314,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_J.field_h);
         } catch (NumberFormatException numberFormatException) {
         }
-        return pg.beginAccountCreation(2, this, this.field_F.field_h, var2, this.field_B.field_h, this.field_A.field_h, this.field_G.field_z);
+        return AccountCreationController.beginAccountCreation(2, this, this.field_F.field_h, var2, this.field_B.field_h, this.field_A.field_h, this.field_G.field_z);
     }
 
     final boolean handleKey(UiWidget param0, char param1, int param2, int param3) {

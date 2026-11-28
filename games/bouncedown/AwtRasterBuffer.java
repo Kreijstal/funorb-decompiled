@@ -15,10 +15,10 @@ abstract class AwtRasterBuffer {
     final static void consumeQueuedFourWordResponse(byte param0) {
         AccountNameFormatter var1 = (AccountNameFormatter) (DiskArchiveRequest.field_t.beginForward((byte) -71));
         if (var1 == null) {
-          kc.closeGameConnection((byte) 18);
+          ClientConnectionSupport.closeGameConnection((byte) 18);
           return;
         }
-        CipherPacketBuffer var2 = jc.field_g;
+        CipherPacketBuffer var2 = TaggedServerDataRequest.field_g;
         var2.readInt(-3);
         var2.readInt(-3);
         var2.readInt(-3);

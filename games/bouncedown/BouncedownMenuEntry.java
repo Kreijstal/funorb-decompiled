@@ -213,7 +213,7 @@ final class BouncedownMenuEntry {
                       stackIn_130_1 = -1;
                     }
                     stackIn_129_0.field_n = stackIn_130_1;
-                    kb.field_a = 0;
+                    PostLoginMessageDialog.field_a = 0;
                     this.field_k.field_d = false;
                     this.field_k.field_e = false;
                     break regionExit2;
@@ -299,11 +299,11 @@ final class BouncedownMenuEntry {
               if (param0 != 0) {
                 return;
               }
-              nb.field_a = 0;
-              kb.field_a = 0;
+              UnreadMessageState.field_a = 0;
+              PostLoginMessageDialog.field_a = 0;
               LeaderboardQueries.field_f = null;
               AgeValidator.field_l = 0;
-              nb.field_e = 0;
+              UnreadMessageState.field_e = 0;
               LayeredWidgetStyle.field_f = 0;
               MarkerSliderRenderer.field_j = 0;
               GuestPlayConfirmationForm.field_C = 0;
@@ -380,7 +380,7 @@ final class BouncedownMenuEntry {
     }
 
     private final void drawShadedMenuPanel(int param0, int param1, int param2, int param3, int param4) {
-        LoginNameValue.drawNineSlice(param2, param0, ig.field_d, (byte) -87, param4, param1);
+        LoginNameValue.drawNineSlice(param2, param0, LoginFlowState.field_d, (byte) -87, param4, param1);
         SoftwareRasterizer.fillRectangleAlpha(4 + param1, param0 + param3, -8 + param4, param2 - 8, 0, 192);
     }
 
@@ -535,9 +535,9 @@ final class BouncedownMenuEntry {
           var8 = AppletShell.field_b;
           this.field_l = this.field_l - var8;
           var9 = 6;
-          var10 = 120 + (320 - kc.field_c.field_t / 2);
+          var10 = 120 + (320 - ClientConnectionSupport.field_c.field_t / 2);
           this.field_l = this.field_l + 8;
-          kc.field_c.draw(var10, var9 + this.field_l);
+          ClientConnectionSupport.field_c.draw(var10, var9 + this.field_l);
           this.field_l = this.field_l + this.drawOutlinedHeadingParagraph(60 + (var4 - ResourceArchive.field_e.stringWidth(Bounce.field_A[4]) / 2), 16741888, 480, 1, Bounce.field_A[4], this.field_l, 0, var5, param1 - 16721822, 20) * 20;
           if (Slime.field_a == 3) {
             this.field_l = this.field_l - 6;
@@ -545,9 +545,9 @@ final class BouncedownMenuEntry {
           this.field_l = this.field_l + 24;
           var11 = HuffmanDecoder.field_f % 24;
           if (var11 <= 12) {
-            MeshMaterial.field_f.draw(var10, var9 + (this.field_l + re.field_a.field_q - MeshMaterial.field_f.field_q));
+            MeshMaterial.field_f.draw(var10, var9 + (this.field_l + PackedBitInput.field_a.field_q - MeshMaterial.field_f.field_q));
           } else {
-            re.field_a.draw(var10, var9 + this.field_l);
+            PackedBitInput.field_a.draw(var10, var9 + this.field_l);
           }
           this.field_l = this.field_l + this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[5]) / 2) + var4 + 60, 16741888, 480, 1, Bounce.field_A[5], this.field_l, 0, var5, 20066, 20) * 20;
           this.field_l = this.field_l + 8;
@@ -577,7 +577,7 @@ final class BouncedownMenuEntry {
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, param1 - 16741889, 0, 12, 16777215, Bounce.field_A[12], 1, 80, this.field_l) * 12;
           this.field_l = this.field_l + 22;
-          wb.field_e[HuffmanDecoder.field_f / 8 % 3].draw(var10, this.field_l + var9);
+          AccountErrorFactory.field_e[HuffmanDecoder.field_f / 8 % 3].draw(var10, this.field_l + var9);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[13]) / 2) + 60 + var4, 16741888, 480, 1, Bounce.field_A[13], this.field_l, 0, var5, 20066, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + 12 * this.drawShadowedBodyParagraph(480, 480, param1 - 16741889, 0, 12, 16777215, Bounce.field_A[14], 1, 80, this.field_l);
@@ -640,7 +640,7 @@ final class BouncedownMenuEntry {
         }
         if (this.field_i == 10 &&
           !SpriteButtonStyle.isOfflineMode(767564065)) {
-          var19Lifetime1 = jc.field_m;
+          var19Lifetime1 = TaggedServerDataRequest.field_m;
           var6Lifetime1 = var19Lifetime1;
           var6Lifetime1 = var19Lifetime1;
           ResourceArchive.field_e.drawCentred(var19Lifetime1, -1 + var4Lifetime1, -70 + this.field_g, 0, 0);
@@ -830,8 +830,8 @@ final class BouncedownMenuEntry {
           var7Lifetime3 = 140;
           var7Lifetime3Lifetime1 = 144;
           var8Lifetime4 = this.field_g - 318;
-          if (0 < kb.field_a) {
-            stackIn_180_0 = kb.field_a;
+          if (0 < PostLoginMessageDialog.field_a) {
+            stackIn_180_0 = PostLoginMessageDialog.field_a;
           } else {
             if (!SpriteButtonStyle.isOfflineMode(767564065)) {
               stackIn_180_0 = TextHotspotBounds.field_g;
@@ -850,7 +850,7 @@ final class BouncedownMenuEntry {
           }
           var10Lifetime3 = -WeightedObjectCache.field_f.field_s + (-228 + this.field_g);
           this.drawShadedMenuPanel(var10Lifetime3 - 5, 75, 3 * WeightedObjectCache.field_f.field_s + 138, 4, 490);
-          if (kb.field_a <= 0) {
+          if (PostLoginMessageDialog.field_a <= 0) {
             var28 = Bounce.field_A[25];
             this.drawOutlinedCenteredText(-272 + this.field_g, 16777215, var28, 320, 21641);
           } else {
@@ -882,10 +882,10 @@ final class BouncedownMenuEntry {
                   SoftwareRasterizer.fillCircle(16 + var7Lifetime3Lifetime1, var8Lifetime4 + 16, 16, 0);
                 }
                 if ((var9Lifetime3 & 1 << var11) == 0) {
-                  if (kb.field_a > 0) {
+                  if (PostLoginMessageDialog.field_a > 0) {
                     break regionExit2;
                   }
-                  cf.field_c.drawDownscaledAreaAveraged(-var13Lifetime2 + var7Lifetime3Lifetime1, -var13Lifetime2 + var8Lifetime4, 32 + var13Lifetime2 * 2, var13Lifetime2 * 2 + 32);
+                  LeaderboardMenuState.field_c.drawDownscaledAreaAveraged(-var13Lifetime2 + var7Lifetime3Lifetime1, -var13Lifetime2 + var8Lifetime4, 32 + var13Lifetime2 * 2, var13Lifetime2 * 2 + 32);
                 } else {
                   DualLinkNode.field_h[var11].drawDownscaledAreaAveraged(var7Lifetime3Lifetime1 - var13Lifetime2, -var13Lifetime2 + var8Lifetime4, 32 + var13Lifetime2 * 2, 2 * var13Lifetime2 + 32);
                 }
@@ -904,7 +904,7 @@ final class BouncedownMenuEntry {
                   }
                   var14Lifetime1 = this.field_g + (-228 + 4 * WeightedObjectCache.field_f.field_s / 2);
                   if ((var9Lifetime3 & 1 << var11) == 0) {
-                    cf.field_c.draw(112, -36 + (1 + var14Lifetime1));
+                    LeaderboardMenuState.field_c.draw(112, -36 + (1 + var14Lifetime1));
                   } else {
                     DualLinkNode.field_h[var11].draw(112, 1 + (var14Lifetime1 - 36));
                   }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class AccountMenuAvailability {
     static String field_b;
     static String field_a;
     static int field_c;
@@ -10,7 +10,7 @@ final class hi {
         field_b = null;
         field_a = null;
         if (param0) {
-          hi.isAccountMenuAvailable((byte) 43);
+          AccountMenuAvailability.isAccountMenuAvailable((byte) 43);
         }
     }
 

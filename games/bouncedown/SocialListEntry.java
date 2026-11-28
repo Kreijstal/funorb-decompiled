@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SocialListEntry extends ih {
+final class SocialListEntry extends InheritableRenderProperties {
     int field_mb;
     static boolean field_nb;
     static PacketBuffer field_jb;
@@ -69,7 +69,7 @@ final class SocialListEntry extends ih {
     }
 
     SocialListEntry() {
-        super(0L, (ih) null);
+        super(0L, (InheritableRenderProperties) null);
     }
 
     final static String formatArchiveLoadingMessage(byte param0, String param1, String param2, ResourceArchive param3, String param4) {

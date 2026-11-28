@@ -17,7 +17,7 @@ final class IterableNodeHashTable implements Iterable {
         field_a = null;
         field_e = null;
         if (param0 != -1) {
-          IterableNodeHashTable.a((byte) -27);
+          IterableNodeHashTable.getPointerIdleTicks((byte) -27);
         }
     }
 
@@ -74,7 +74,7 @@ final class IterableNodeHashTable implements Iterable {
         throw new Error();
     }
 
-    final static int a(byte param0) {
+    final static int getPointerIdleTicks(byte param0) {
         if (param0 <= 1) {
           field_e = (IntrusiveDeque) null;
           return SecondaryNodeDeque.field_d;

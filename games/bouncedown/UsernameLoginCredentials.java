@@ -10,7 +10,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         if (param0 >= -57) {
           return (LoginCredentialType) null;
         }
-        return pg.field_b;
+        return AccountCreationController.field_b;
     }
 
     public static void clearStaticReferences(byte param0) {

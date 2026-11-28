@@ -363,13 +363,13 @@ class PacketBuffer extends IntrusiveNode {
 
     final static void setMenuOverlayFrame(RgbSprite[] param0, int param1, int param2, byte param3) {
         try {
-          cf.field_g = new NineSliceSprite(param0);
+          LeaderboardMenuState.field_g = new NineSliceSprite(param0);
           ArchiveProvider.field_a = param1;
           if (param3 != -126) {
             field_j = (RgbSprite) null;
           }
           AccountRegistrationPanel.field_H = param2;
-          pg.updateMenuFrameBounds(param3 + 126);
+          AccountCreationController.updateMenuFrameBounds(param3 + 126);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "wi.PA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

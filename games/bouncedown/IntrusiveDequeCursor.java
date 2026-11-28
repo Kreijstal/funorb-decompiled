@@ -105,7 +105,7 @@ final class IntrusiveDequeCursor {
         return var2;
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeNumberedGameServiceRequest(int param0, int param1) {
         CipherPacketBuffer var2 = ReflectionCheck.field_p;
         var2.writeCipheredByte(true, param1);
         var2.writeByte(1, (byte) 65);
@@ -179,7 +179,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static void d(int param0) {
+    final static void resetArchiveConnectionErrors(int param0) {
         SocketArchiveNetworkClient.field_p.field_l = 0;
         SocketArchiveNetworkClient.field_p.field_d = param0;
     }
@@ -198,7 +198,7 @@ final class IntrusiveDequeCursor {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
-          var2 = new BinaryBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, ih.field_V, NameCheckRequest.field_i, LoginMethodPreference.field_c);
+          var2 = new BinaryBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, InheritableRenderProperties.field_V, NameCheckRequest.field_i, LoginMethodPreference.field_c);
           FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
           if (param1 < 47) {
             field_b = 93;

@@ -32,16 +32,16 @@ final class Platform {
         var4 = this.field_d;
         if (var4 == 0) {
           if (this.field_b != 0) {
-            kc.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h - WeightedObjectCache.field_f.field_s * (this.field_b + 2));
+            ClientConnectionSupport.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h - WeightedObjectCache.field_f.field_s * (this.field_b + 2));
             var4 = param1 + (int)this.field_c;
             var5_int = -(WeightedObjectCache.field_f.field_s * (2 + this.field_b)) + (16 + ((int)this.field_h + 16));
             var5_int -= 64;
-            var6 = WeightedObjectCache.field_f.stringWidth(hf.field_c);
+            var6 = WeightedObjectCache.field_f.stringWidth(ArchiveConnectionHandshake.field_c);
             var7 = WeightedObjectCache.field_f.field_s;
-            CipherPacketBuffer.drawCenteredTextWithShadow(var4, hf.field_c, var5_int, 16744512, param0 + 7);
-            LoginNameValue.drawNineSlice(8 + (var7 + 16), var5_int - 27, ig.field_d, (byte) -82, 8 + (var6 + 8), -8 + var4 - var6 / 2);
+            CipherPacketBuffer.drawCenteredTextWithShadow(var4, ArchiveConnectionHandshake.field_c, var5_int, 16744512, param0 + 7);
+            LoginNameValue.drawNineSlice(8 + (var7 + 16), var5_int - 27, LoginFlowState.field_d, (byte) -82, 8 + (var6 + 8), -8 + var4 - var6 / 2);
           } else {
-            kc.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h);
+            ClientConnectionSupport.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h);
           }
         } else {
           if (var4 != 1) {
@@ -60,7 +60,7 @@ final class Platform {
                   }
                   if (this.field_b == 0) {
                     var3Lifetime2 = 3 * this.field_g / 256;
-                    wb.field_e[var3Lifetime2].draw((int)(this.field_c + (double)param1 - 64.0), (int)this.field_h);
+                    AccountErrorFactory.field_e[var3Lifetime2].draw((int)(this.field_c + (double)param1 - 64.0), (int)this.field_h);
                   }
                   if ((this.field_b == 1)) {
                     var3Lifetime3 = this.field_g * 3 / 256;
@@ -92,7 +92,7 @@ final class Platform {
             }
           } else {
             if (0 >= this.field_b) {
-              re.field_a.draw((int)(-64.0 + ((double)param1 + this.field_c)), -re.field_a.field_q + (int)this.field_h + MeshMaterial.field_f.field_q);
+              PackedBitInput.field_a.draw((int)(-64.0 + ((double)param1 + this.field_c)), -PackedBitInput.field_a.field_q + (int)this.field_h + MeshMaterial.field_f.field_q);
             } else {
               MeshMaterial.field_f.draw((int)(-64.0 + (this.field_c + (double)param1)), (int)this.field_h);
             }
@@ -159,10 +159,10 @@ final class Platform {
               }
             }
           } else {
-            this.field_j = (double)(-re.field_a.field_q) + ((double)MeshMaterial.field_f.field_q + this.field_h);
+            this.field_j = (double)(-PackedBitInput.field_a.field_q) + ((double)MeshMaterial.field_f.field_q + this.field_h);
             if (0 < this.field_b) {
               this.field_b = this.field_b + 1;
-              this.field_j = (double)(-re.field_a.field_q) + (this.field_h + (double)MeshMaterial.field_f.field_q);
+              this.field_j = (double)(-PackedBitInput.field_a.field_q) + (this.field_h + (double)MeshMaterial.field_f.field_q);
               if (this.field_b >= 24) {
                 this.field_b = 0;
               }
@@ -180,11 +180,11 @@ final class Platform {
     }
 
     final static void handleClearLoginFlagPacket(int param0) {
-        hf.field_b = false;
+        ArchiveConnectionHandshake.field_b = false;
         if (param0 != 16) {
           field_a = (RgbSprite[]) null;
         }
-        jc.field_g.readUnsignedByte((byte) -72);
+        TaggedServerDataRequest.field_g.readUnsignedByte((byte) -72);
     }
 
     final void respawnPlatform(int param0, int param1, double param2) {

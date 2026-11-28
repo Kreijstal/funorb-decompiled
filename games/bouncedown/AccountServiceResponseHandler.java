@@ -39,11 +39,11 @@ final class AccountServiceResponseHandler {
               SocketConnector.field_c = GzipDecompressor.createAccountSuggestionsResult(false, param1);
               return;
             }
-            SocketConnector.field_c = wb.createAccountErrorResult(param0, param3 - 254, param2);
+            SocketConnector.field_c = AccountErrorFactory.createAccountErrorResult(param0, param3 - 254, param2);
             return;
           }
           stackIn_8_0 = 5579;
-          stackIn_9_1 = !(13 <= cg.field_a);
+          stackIn_9_1 = !(13 <= ClientInterfaceTextResources.field_a);
           SocketConnector.field_c = LinkTextStyle.createAccountSuccessResult(stackIn_8_0, stackIn_9_1);
           var6 = (String[]) null;
           NineSliceSprite.updateNameSuggestions((byte) -29, (String[]) null);

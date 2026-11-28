@@ -210,7 +210,7 @@ final class IsaacRandom {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
-          if (param0 <= jc.field_g.position) {
+          if (param0 <= TaggedServerDataRequest.field_g.position) {
             return true;
           }
           if (NodeHashTableIterator.field_a == null) {
@@ -219,30 +219,30 @@ final class IsaacRandom {
           try {
             var2_int = NodeHashTableIterator.field_a.availableBytes(param1 ^ param1);
             if (0 < var2_int) {
-              if (-jc.field_g.position + param0 < var2_int) {
-                var2_int = -jc.field_g.position + param0;
+              if (-TaggedServerDataRequest.field_g.position + param0 < var2_int) {
+                var2_int = -TaggedServerDataRequest.field_g.position + param0;
               }
-              NodeHashTableIterator.field_a.readFully(jc.field_g.payload, true, var2_int, jc.field_g.position);
+              NodeHashTableIterator.field_a.readFully(TaggedServerDataRequest.field_g.payload, true, var2_int, TaggedServerDataRequest.field_g.position);
               EmailLoginCredentials.field_k = ClientClock.correctedCurrentTimeMillis(-96);
-              jc.field_g.position = jc.field_g.position + var2_int;
-              if (jc.field_g.position < param0) {
+              TaggedServerDataRequest.field_g.position = TaggedServerDataRequest.field_g.position + var2_int;
+              if (TaggedServerDataRequest.field_g.position < param0) {
                 return false;
               }
-              jc.field_g.position = 0;
+              TaggedServerDataRequest.field_g.position = 0;
               return true;
             }
             if (var2_int < 0) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
             } else {
               if (LoginMethodPreference.getLoginRequestElapsedMillis((byte) -111) <= 30000L) {
                 return false;
               }
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -276,10 +276,10 @@ final class IsaacRandom {
           if (param2.length() == 0) {
             return true;
           }
-          if (ModalDialogHost.a(128, param1, param2)) {
+          if (ModalDialogHost.containsTextOrReverse(128, param1, param2)) {
             return false;
           }
-          if (ee.containsNameOrVariant(-1, param2, param1)) {
+          if (ClientReadinessChecks.containsNameOrVariant(-1, param2, param1)) {
             return false;
           }
           if (!ByteStorage.containsNameOrReverse(param1, param2, (byte) 8)) {

@@ -165,7 +165,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
     abstract void clearClientResources(byte param0);
 
     public final void start() {
-        if (this != og.field_c ||
+        if (this != AppletClientReference.field_c ||
           FullscreenFocusCanvas.field_d) {
           return;
         }
@@ -184,11 +184,11 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         try {
-          if (og.field_c == this &&
+          if (AppletClientReference.field_c == this &&
             !FullscreenFocusCanvas.field_d) {
             HuffmanDecoder.field_b = true;
             if (ReflectionCheck.field_k &&
-              -jc.field_k + ClientClock.correctedCurrentTimeMillis(125) > 1000L) {
+              -TaggedServerDataRequest.field_k + ClientClock.correctedCurrentTimeMillis(125) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (var2.width < ImageProducerRasterBuffer.field_k) {
@@ -261,7 +261,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
               var2 = SoundCache.field_h;
               if (var4 != 0) {
                 if (MeshMaterial.field_c == null) {
-                  var2 = og.field_c;
+                  var2 = AppletClientReference.field_c;
                   var2 = MeshMaterial.field_c;
                 } else {
                   var2 = MeshMaterial.field_c;
@@ -269,7 +269,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
               }
             } else {
               if (MeshMaterial.field_c == null) {
-                var2 = og.field_c;
+                var2 = AppletClientReference.field_c;
                 if (var4 != 0) {
                   var2 = MeshMaterial.field_c;
                 }
@@ -284,7 +284,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           }
           MusicPatchEnvelope.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) MusicPatchEnvelope.field_h));
-          MusicPatchEnvelope.field_h.setSize(MidiNoteMask.field_i, jc.field_i);
+          MusicPatchEnvelope.field_h.setSize(MidiNoteMask.field_i, TaggedServerDataRequest.field_i);
           MusicPatchEnvelope.field_h.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == SoundCache.field_h);
           if (!decompiledSharedTail0) {
@@ -301,7 +301,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           GuestPlayConfirmationForm.field_H = true;
           HuffmanDecoder.field_b = true;
           AwtRasterBuffer.field_f = false;
-          jc.field_k = ClientClock.correctedCurrentTimeMillis(-73);
+          TaggedServerDataRequest.field_k = ClientClock.correctedCurrentTimeMillis(-73);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -526,7 +526,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           var9 = Bounce.field_N;
           try {
             try {
-              if (og.field_c != null) {
+              if (AppletClientReference.field_c != null) {
                 MusicPatchNode.field_g = MusicPatchNode.field_g + 1;
                 if (MusicPatchNode.field_g >= 3) {
                   this.showErrorPage((byte) 110, "alreadyloaded");
@@ -539,13 +539,13 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
               if (param3 < 2) {
                 this.initializeClient((byte) -74);
               }
-              jc.field_i = param5;
+              TaggedServerDataRequest.field_i = param5;
               AccountServiceResponseHandler.field_d = param5;
               MidiNoteMask.field_i = param6;
               ImageProducerRasterBuffer.field_k = param6;
               ReflectionCheckQueue.field_d = 0;
               NameSuggestionsPanel.field_E = param4;
-              og.field_c = this;
+              AppletClientReference.field_c = this;
               ResourceArchive.field_j = DiskCacheWorker.getActiveApplet(0);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param1, param2, true);
               DebouncedFieldValidator.field_e = dupTemp$0;
@@ -645,7 +645,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (LayeredButtonRenderer.isDecimalInteger((CharSequence) ((Object) var4), 10) &&
-                        !(gf.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(DecimalInputParser.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) 96, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -688,7 +688,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = og.field_c;
+                var1 = AppletClientReference.field_c;
                 if (MeshMaterial.field_c != null) {
                   var1 = MeshMaterial.field_c;
                 }
@@ -703,7 +703,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 }
                 NineSliceSprite.detectMaxHeapMegabytes(-117);
                 this.recreateAppletCanvas(12955);
-                SlimeCollisionSupport.field_d = LeaderboardPlayerRecord.createAwtRasterBuffer(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
+                SlimeCollisionSupport.field_d = LeaderboardPlayerRecord.createAwtRasterBuffer(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), TaggedServerDataRequest.field_i, (byte) 41);
                 this.initializeClient((byte) -6);
                 ToggleButton.field_D = ByteArrayPoolSupport.createFrameTimer(10000);
                 do {
@@ -724,7 +724,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                   do {
                     if (!(var3 < LoadingTextLabels.field_c)) {
                       this.renderAppletFrame(1);
-                      pg.pumpAwtEventQueue((byte) -109, MusicPatchEnvelope.field_h, DebouncedFieldValidator.field_e);
+                      AccountCreationController.pumpAwtEventQueue((byte) -109, MusicPatchEnvelope.field_h, DebouncedFieldValidator.field_e);
                       break;
                     }
                     this.processClientTick(-111);
@@ -814,7 +814,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
     }
 
     public final void stop() {
-        if (og.field_c != this ||
+        if (AppletClientReference.field_c != this ||
           FullscreenFocusCanvas.field_d) {
           return;
         }
@@ -840,12 +840,12 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           if (var4 != 0L &&
             var2_long > var4) {
           }
-          fieldTemp$1 = fl.field_a;
-          fl.field_a = fl.field_a + 1;
+          fieldTemp$1 = SocialListLookup.field_a;
+          SocialListLookup.field_a = SocialListLookup.field_a + 1;
           if (fieldTemp$1 > 50) {
             HuffmanDecoder.field_b = true;
-            fl.field_a = fl.field_a - 50;
-            MusicPatchEnvelope.field_h.setSize(MidiNoteMask.field_i, jc.field_i);
+            SocialListLookup.field_a = SocialListLookup.field_a - 50;
+            MusicPatchEnvelope.field_h.setSize(MidiNoteMask.field_i, TaggedServerDataRequest.field_i);
             MusicPatchEnvelope.field_h.setVisible(true);
             boolean decompiledSharedTail0 = (null != SoundCache.field_h &&
               null == IntrusiveNode.field_b);
@@ -939,7 +939,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == og.field_c &&
+          if (this == AppletClientReference.field_c &&
             !FullscreenFocusCanvas.field_d) {
             PlayfieldPlatforms.field_d = ClientClock.correctedCurrentTimeMillis(112);
             SecondaryNodeDeque.sleepMillis(5000L, 19406);

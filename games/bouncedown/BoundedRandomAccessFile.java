@@ -71,7 +71,7 @@ final class BoundedRandomAccessFile {
         if (param0 != 1) {
           return 83;
         }
-        return cg.field_a;
+        return ClientInterfaceTextResources.field_a;
     }
 
     final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
@@ -189,7 +189,7 @@ final class BoundedRandomAccessFile {
           if (StandardContentDialog.field_P.status == 1) {
             try {
               NodeHashTableIterator.field_a = new BufferedSocket((java.net.Socket) (StandardContentDialog.field_P.result), CheckboxStyle.field_c);
-              var4 = jc.field_g;
+              var4 = TaggedServerDataRequest.field_g;
               var5 = var4;
               ReflectionCheck.field_p.position = 0;
               stackIn_13_0 = (!param0) ? -1 : -2;
@@ -198,7 +198,7 @@ final class BoundedRandomAccessFile {
               DebouncedFieldValidator.field_b = stackIn_13_0;
               CheckboxStyle.field_a = ClientException.field_c;
               var5.position = 0;
-              AppletShell.writeConnectionHandshake(GraphicsLoadingStatus.field_b, 6, cf.field_a, ReflectionCheck.field_p, MenuOverlay.field_c);
+              AppletShell.writeConnectionHandshake(GraphicsLoadingStatus.field_b, 6, LeaderboardMenuState.field_a, ReflectionCheck.field_p, MenuOverlay.field_c);
               ByteArrayPoolSupport.flushGamePackets(-1, true);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

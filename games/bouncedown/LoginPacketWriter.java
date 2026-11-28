@@ -87,7 +87,7 @@ final class LoginPacketWriter {
             field_a = (String) null;
           }
           var5_int = ReflectionCheck.field_p.position;
-          ReflectionCheck.field_p.writeInt(nb.field_f, (byte) -128);
+          ReflectionCheck.field_p.writeInt(UnreadMessageState.field_f, (byte) -128);
           ReflectionCheck.field_p.writeLong(252186072, RichTextLayout.field_s);
           var6 = 0;
           if (EditableTextField.field_B) {
@@ -103,7 +103,7 @@ final class LoginPacketWriter {
             var6 = var6 | 16;
           }
           ReflectionCheck.field_p.writeByte(var6, (byte) 104);
-          var7 = Bzip2State.a(true, DiskCacheWorker.getActiveApplet(0));
+          var7 = Bzip2State.readSavedAppletSettings(true, DiskCacheWorker.getActiveApplet(0));
           if (var7 == null) {
             var7 = "";
           }
@@ -111,7 +111,7 @@ final class LoginPacketWriter {
           if (null != LoginScreenData.field_d) {
             ReflectionCheck.field_p.writePrefixedString(LoginScreenData.field_d, (byte) -67);
           }
-          f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
+          AccountNameRequests.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, SocialListPriority.field_a);
           ReflectionCheck.field_p.backpatchShortLength(-100, -var5_int + ReflectionCheck.field_p.position);
           ByteArrayPoolSupport.flushGamePackets(-1, true);
           return;

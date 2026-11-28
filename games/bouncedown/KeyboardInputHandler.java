@@ -61,7 +61,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var3 = Bounce.field_F + 1 & 127;
               if (NineSliceSprite.field_a != var3) {
                 ModalDialogHost.field_A[Bounce.field_F] = -1;
-                fk.field_b[Bounce.field_F] = (char)var2_int;
+                CacheSectorScratch.field_b[Bounce.field_F] = (char)var2_int;
                 Bounce.field_F = var3;
               }
             }
@@ -108,7 +108,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var3 = Bounce.field_F + 1 & 127;
             if (var3 != NineSliceSprite.field_a) {
               ModalDialogHost.field_A[Bounce.field_F] = var2_int;
-              fk.field_b[Bounce.field_F] = (char)0;
+              CacheSectorScratch.field_b[Bounce.field_F] = (char)0;
               Bounce.field_F = var3;
             }
           }

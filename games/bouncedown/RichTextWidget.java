@@ -92,12 +92,12 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean isLeaderboardMenuOpen(byte param0) {
         int var1 = 53 % ((param0 - 57) / 53);
         return IntrusiveDequeCursor.field_f;
     }
 
-    final static void a(int param0, ChatMessage param1) {
+    final static void appendUniqueChatMessage(int param0, ChatMessage param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;
@@ -109,7 +109,7 @@ class RichTextWidget extends InteractiveWidget {
         var4 = Bounce.field_N;
         try {
           if (param0 != -3) {
-            RichTextWidget.e((byte) -57);
+            RichTextWidget.resetFrameTimingAndInputHistory((byte) -57);
           }
           if (null == param1.field_i) {
             return;
@@ -152,7 +152,7 @@ class RichTextWidget extends InteractiveWidget {
         }
         if (param2 <= 33) {
           ChatMessage var9 = (ChatMessage) null;
-          RichTextWidget.a(-55, (ChatMessage) null);
+          RichTextWidget.appendUniqueChatMessage(-55, (ChatMessage) null);
         }
         TextWidgetRenderer var10 = (TextWidgetRenderer) ((Object) this.field_j);
         TextHotspotBounds var6 = this.field_E;
@@ -214,7 +214,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void e(byte param0) {
+    final static void resetFrameTimingAndInputHistory(byte param0) {
         int var1_int = 0;
         int var2 = Bounce.field_N;
         int var1_intLifetime1;

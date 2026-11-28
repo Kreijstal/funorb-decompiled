@@ -15,7 +15,7 @@ final class CheckboxStyle implements WidgetRenderer {
           if (param2) {
             field_a = (LoginHandshakeStage) null;
           }
-          MusicPatch.a(255);
+          MusicPatch.initializeLogoRasterization(255);
           StartupLogoRenderer.renderStartupLogoPreview(0);
           SocketConnector.field_a = -WidgetTheme.field_i + 0;
         } catch (RuntimeException runtimeException) {

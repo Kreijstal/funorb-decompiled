@@ -33,8 +33,8 @@ final class DiskCacheWorker implements Runnable {
           var3 = 115 % ((param0 - 53) / 58);
           var2 = 0;
           while (DisplayNameSelectionPanel.pollKeyEvent((byte) -15)) {
-            cf.field_f.handleMenuSelectionKey((byte) 110);
-            if (cf.field_f.hasSelectionActivationInput(-1)) {
+            LeaderboardMenuState.field_f.handleMenuSelectionKey((byte) 110);
+            if (LeaderboardMenuState.field_f.hasSelectionActivationInput(-1)) {
               var1_int = 1;
             }
             if (13 != ArchiveLoadStep.field_f) {
@@ -42,14 +42,14 @@ final class DiskCacheWorker implements Runnable {
             }
             var2 = 1;
           }
-          cf.field_f.updatePointerSelection(EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), EmailLoginCredentials.findMenuActionAt(og.field_a, (byte) -125, rk.field_a), -798);
-          if (cf.field_f.hasSelectionActivationInput(-1)) {
+          LeaderboardMenuState.field_f.updatePointerSelection(EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), EmailLoginCredentials.findMenuActionAt(AppletClientReference.field_a, (byte) -125, ClientStartupResources.field_a), -798);
+          if (LeaderboardMenuState.field_f.hasSelectionActivationInput(-1)) {
             var1_int = 1;
           }
           var4 = 0;
           if (var1_int != 0 &&
-            0 <= cf.field_f.field_b) {
-            var4 = CipherPacketBuffer.field_n[cf.field_f.field_b];
+            0 <= LeaderboardMenuState.field_f.field_b) {
+            var4 = CipherPacketBuffer.field_n[LeaderboardMenuState.field_f.field_b];
             if (var4 == 2 ||
               var4 == 5) {
               LabeledWidgetContainer.clearLeaderboardPanelState((byte) 105);
@@ -120,7 +120,7 @@ final class DiskCacheWorker implements Runnable {
         int var25Lifetime2;
         var26 = Bounce.field_N;
         try {
-          var27 = jc.field_g;
+          var27 = TaggedServerDataRequest.field_g;
           if (param0 != 1) {
             return;
           }
@@ -136,13 +136,13 @@ final class DiskCacheWorker implements Runnable {
               break;
             }
             if (var4_ref_sa == null) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               return;
             }
             var5 = var27.readUnsignedByte((byte) -105);
             if (var5 != 0) {
               var6_int = var4_ref_sa.field_g;
-              ArchiveNetworkClient.field_f[0].field_b = ja.field_b;
+              ArchiveNetworkClient.field_f[0].field_b = SocialListPriority.field_b;
               var7 = var4_ref_sa.field_m;
               ArchiveNetworkClient.field_f[0].field_a = null;
               ArchiveNetworkClient.field_f[0].field_e = false;
@@ -190,8 +190,8 @@ final class DiskCacheWorker implements Runnable {
                     }
                   }
                   if (var21 != null &&
-                    ValidationStatusWidget.a(var21, 126)) {
-                    var8[1][var13] = ja.field_b;
+                    ValidationStatusWidget.isLocalPlayerName(var21, 126)) {
+                    var8[1][var13] = SocialListPriority.field_b;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var27.position = var24;
@@ -235,7 +235,7 @@ final class DiskCacheWorker implements Runnable {
               break;
             }
             if (var6 == null) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               return;
             }
             var6.field_o = var4;
@@ -243,7 +243,7 @@ final class DiskCacheWorker implements Runnable {
             return;
           }
           ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.formatPacketDiagnostics(-105));
-          kc.closeGameConnection((byte) 18);
+          ClientConnectionSupport.closeGameConnection((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -280,7 +280,7 @@ final class DiskCacheWorker implements Runnable {
         if (param0 != 0) {
           DiskCacheWorker.handleLeaderboardResponsePacket(-98);
         }
-        return (java.applet.Applet) ((Object) og.field_c);
+        return (java.applet.Applet) ((Object) AppletClientReference.field_c);
     }
 
     private final void enqueue(DiskArchiveRequest param0, int param1) {

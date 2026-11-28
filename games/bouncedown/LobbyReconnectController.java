@@ -28,13 +28,13 @@ final class LobbyReconnectController {
           if (!IsaacRandom.pollIncomingPacketBytes(1, 3)) {
             return false;
           }
-          LeaderboardQueries.field_d = jc.field_g.readUnsignedByte((byte) -106);
-          jc.field_g.position = 0;
+          LeaderboardQueries.field_d = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -106);
+          TaggedServerDataRequest.field_g.position = 0;
         }
         if (param0 == ~LeaderboardQueries.field_d) {
           if (IsaacRandom.pollIncomingPacketBytes(2, param0 ^ 2)) {
-            LeaderboardQueries.field_d = jc.field_g.readUnsignedShort(-1640531527);
-            jc.field_g.position = 0;
+            LeaderboardQueries.field_d = TaggedServerDataRequest.field_g.readUnsignedShort(-1640531527);
+            TaggedServerDataRequest.field_g.position = 0;
             return IsaacRandom.pollIncomingPacketBytes(LeaderboardQueries.field_d, 3);
           }
           return false;
@@ -47,7 +47,7 @@ final class LobbyReconnectController {
           DelayedIncomingPacket.prepareLobbyReturn((byte) 41);
           ContentTransitionDialog.field_U = 11;
         } else {
-          if (!cg.a(param0 - 1)) {
+          if (!ClientInterfaceTextResources.isDefaultMenuMode(param0 - 1)) {
             DelayedIncomingPacket.prepareLobbyReturn((byte) 41);
             ContentTransitionDialog.field_U = 11;
           }

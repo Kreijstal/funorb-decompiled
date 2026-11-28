@@ -44,7 +44,7 @@ final class SoftwareMeshFaceRenderer {
         int var13Lifetime1;
         var19 = Bounce.field_N;
         try {
-          var5_int = wb.bitLength((byte) 100, (-param4 + param3) * 3);
+          var5_int = AccountErrorFactory.bitLength((byte) 100, (-param4 + param3) * 3);
           var6 = 3 * param4;
           var7 = var5_int - 10;
           AlphaWidgetContainer.clearMeshFaceBucketCounts(0);
@@ -83,7 +83,7 @@ final class SoftwareMeshFaceRenderer {
                     var14 = LinkTextStyle.field_c[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
-                      stackIn_33_0 = ja.field_c.length;
+                      stackIn_33_0 = SocialListPriority.field_c.length;
                       stackIn_33_1 = -1;
                       if (var7 < 0) {
                         stackIn_34_2 = var15 << -var7;
@@ -91,7 +91,7 @@ final class SoftwareMeshFaceRenderer {
                         stackIn_34_2 = var15 >> var7;
                       }
                       var16 = stackIn_33_0 + (stackIn_33_1 - stackIn_34_2);
-                      var17 = ja.field_c[var16];
+                      var17 = SocialListPriority.field_c[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -101,14 +101,14 @@ final class SoftwareMeshFaceRenderer {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = ja.field_c[var16];
+                          var17 = SocialListPriority.field_c[var16];
                           continue;
                         }
                         stackIn_45_0Lifetime1 = var16 << 4;
                         stackIn_45_1Lifetime1 = -var17;
                         var18 = stackIn_45_0Lifetime1 - stackIn_45_1Lifetime1;
                         FullscreenDisplayMode.field_c[var18] = var8;
-                        ja.field_c[var16] = 1 + var17;
+                        SocialListPriority.field_c[var16] = 1 + var17;
                         if (param2.field_w > 0 &&
                           null != param2.field_v) {
                           dupTemp$0 = param2.field_v[var8];
@@ -219,7 +219,7 @@ final class SoftwareMeshFaceRenderer {
         int var13Lifetime1;
         var19 = Bounce.field_N;
         try {
-          var5_int = wb.bitLength((byte) 100, (-param4 + param3) * 3);
+          var5_int = AccountErrorFactory.bitLength((byte) 100, (-param4 + param3) * 3);
           var6 = 3 * param4;
           var7 = var5_int - 10;
           AlphaWidgetContainer.clearMeshFaceBucketCounts(0);
@@ -258,7 +258,7 @@ final class SoftwareMeshFaceRenderer {
                     var14 = LinkTextStyle.field_c[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
-                      stackIn_33_0 = ja.field_c.length;
+                      stackIn_33_0 = SocialListPriority.field_c.length;
                       stackIn_33_1 = -1;
                       if (var7 < 0) {
                         stackIn_34_2 = var15 << -var7;
@@ -266,7 +266,7 @@ final class SoftwareMeshFaceRenderer {
                         stackIn_34_2 = var15 >> var7;
                       }
                       var16 = stackIn_33_0 + (stackIn_33_1 - stackIn_34_2);
-                      var17 = ja.field_c[var16];
+                      var17 = SocialListPriority.field_c[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -276,14 +276,14 @@ final class SoftwareMeshFaceRenderer {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = ja.field_c[var16];
+                          var17 = SocialListPriority.field_c[var16];
                           continue;
                         }
                         stackIn_45_0Lifetime1 = var16 << 4;
                         stackIn_45_1Lifetime1 = -var17;
                         var18 = stackIn_45_0Lifetime1 - stackIn_45_1Lifetime1;
                         FullscreenDisplayMode.field_c[var18] = var8;
-                        ja.field_c[var16] = 1 + var17;
+                        SocialListPriority.field_c[var16] = 1 + var17;
                         if (param2.field_w > 0 &&
                           null != param2.field_v) {
                           dupTemp$0 = param2.field_v[var8];

@@ -15,7 +15,7 @@ final class MusicPatch extends IntrusiveNode {
     static int field_g;
     static int field_j;
 
-    final static void a(int param0) {
+    final static void initializeLogoRasterization(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

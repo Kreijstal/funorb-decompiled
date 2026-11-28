@@ -21,7 +21,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (nb.field_c != param1) {
+          if (UnreadMessageState.field_c != param1) {
             if (param1 != FullscreenFocusCanvas.field_c) {
               if (param1 == LogoMesh.field_a) {
                 var3 = LeaderboardQueries.field_g;

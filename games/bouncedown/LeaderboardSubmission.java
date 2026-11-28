@@ -59,18 +59,18 @@ final class LeaderboardSubmission extends IntrusiveNode {
         var3 = null;
         var12 = Bounce.field_N;
         try {
-          var14 = jc.field_g;
+          var14 = TaggedServerDataRequest.field_g;
           var2 = var14.readUnsignedByte((byte) -77);
-          var3_ref = (MultiplayerLeaderboardRequest) (cf.field_b.beginForward((byte) -60));
+          var3_ref = (MultiplayerLeaderboardRequest) (LeaderboardMenuState.field_b.beginForward((byte) -60));
           while (var3_ref != null) {
             if (~var3_ref.field_h != ~var2) {
-              var3_ref = (MultiplayerLeaderboardRequest) (cf.field_b.nextForward((byte) -22));
+              var3_ref = (MultiplayerLeaderboardRequest) (LeaderboardMenuState.field_b.nextForward((byte) -22));
               continue;
             }
             break;
           }
           if (var3_ref == null) {
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           if (param0 != 1) {
@@ -79,7 +79,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
           var4 = var14.readUnsignedByte((byte) -127);
           if (var4 != 0) {
             var5 = var3_ref.field_i;
-            SecondaryNodeDeque.field_c[0] = ja.field_b;
+            SecondaryNodeDeque.field_c[0] = SocialListPriority.field_b;
             for (var6_int = 1; var6_int < var4; var6_int++) {
               SecondaryNodeDeque.field_c[var6_int] = var14.readString(true);
             }
@@ -105,7 +105,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
               var18[0][var10 * 4 + 1] = FullscreenStatusDialog.field_S[var11];
               var18[0][var10 * 4 + 2] = ResourceArchive.field_i[var11];
               var18[0][4 * var10 + 3] = DelegatingCanvas.field_c[var11];
-              if (ValidationStatusWidget.a(SecondaryNodeDeque.field_c[var11], param0 - 3) &&
+              if (ValidationStatusWidget.isLocalPlayerName(SecondaryNodeDeque.field_c[var11], param0 - 3) &&
                 ResourceArchive.field_i[var11] + FullscreenStatusDialog.field_S[var11] + DelegatingCanvas.field_c[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -123,7 +123,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
               var18[1][4 * var13 + 1] = FullscreenStatusDialog.field_S[var11Lifetime1];
               var18[1][4 * var13 + 2] = ResourceArchive.field_i[var11Lifetime1];
               var18[1][3 + 4 * var13] = DelegatingCanvas.field_c[var11Lifetime1];
-              if (ValidationStatusWidget.a(SecondaryNodeDeque.field_c[var11Lifetime1], -97) &&
+              if (ValidationStatusWidget.isLocalPlayerName(SecondaryNodeDeque.field_c[var11Lifetime1], -97) &&
                 FullscreenStatusDialog.field_S[var11Lifetime1] - (-ResourceArchive.field_i[var11Lifetime1] - DelegatingCanvas.field_c[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;

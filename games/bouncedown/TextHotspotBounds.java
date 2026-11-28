@@ -131,7 +131,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                 }
                 if (param2) {
                   AchievementStatusRequest.field_j[var23Lifetime2] = var27Lifetime1 >> GameClient.field_s;
-                  wb.field_c[var23Lifetime2] = var28Lifetime1 >> GameClient.field_s;
+                  AccountErrorFactory.field_c[var23Lifetime2] = var28Lifetime1 >> GameClient.field_s;
                   MatchingFieldValidator.field_n[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -152,7 +152,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   var24Lifetime1 = param6.field_G[var23Lifetime2];
                   var25Lifetime1 = param6.field_j[var23Lifetime2];
                   var26Lifetime1 = param6.field_A[var23Lifetime2];
-                  il.field_d[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var18 * var26Lifetime1 >> 16);
+                  DialogTransitionSupport.field_d[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var18 * var26Lifetime1 >> 16);
                   NameSuggestionsPanel.field_F[var23Lifetime2] = (var19 * var26Lifetime1 + var16 * var25Lifetime1 + var24Lifetime1 * var13 >> 16) + var10;
                   BufferedSocket.field_j[var23Lifetime2] = (var26Lifetime1 * var20 + var17 * var25Lifetime1 + var24Lifetime1 * var14 >> 16) + var11;
                   var24Lifetime1 = param6.field_c[var23Lifetime2];
@@ -160,7 +160,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   var26Lifetime1 = param6.field_r[var23Lifetime2];
                   DualLinkNodeDeque.field_f[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + (var15 * var25Lifetime1 + var18 * var26Lifetime1) >> 16);
                   AccountRegistrationPanel.field_I[var23Lifetime2] = (var26Lifetime1 * var19 + var16 * var25Lifetime1 + var24Lifetime1 * var13 >> 16) + var10;
-                  fl.field_b[var23Lifetime2] = (var20 * var26Lifetime1 + (var14 * var24Lifetime1 + var25Lifetime1 * var17) >> 16) + var11;
+                  SocialListLookup.field_b[var23Lifetime2] = (var20 * var26Lifetime1 + (var14 * var24Lifetime1 + var25Lifetime1 * var17) >> 16) + var11;
                   var24Lifetime1 = param6.field_z[var23Lifetime2];
                   var25Lifetime1 = param6.field_h[var23Lifetime2];
                   var26Lifetime1 = param6.field_E[var23Lifetime2];
@@ -197,7 +197,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                   var20 = param6.field_i[var18];
                   var21Lifetime2 = param6.field_x[var18];
                   DialogMessagePane.field_D[var18] = var9 * var19 - (-(var20 * var12) - var15 * var21Lifetime2) >> 16;
-                  ih.field_db[var18] = var20 * var13 + (var19 * var10 + var21Lifetime2 * var16) >> 16;
+                  InheritableRenderProperties.field_db[var18] = var20 * var13 + (var19 * var10 + var21Lifetime2 * var16) >> 16;
                   BouncedownMenuEntry.field_b[var18] = var11 * var19 + var14 * var20 + var21Lifetime2 * var17 >> 16;
                   var18++;
                 }

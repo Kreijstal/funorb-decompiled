@@ -58,7 +58,7 @@ final class SecondaryNodeDeque implements Iterable {
         return null;
     }
 
-    final static int a(int param0, CharSequence param1, int param2) {
+    final static int parseRadixInteger(int param0, CharSequence param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

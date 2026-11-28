@@ -37,7 +37,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
               }
               var7 = new SectorCacheStore(param3, AlphaWidgetContainer.field_C, LoginScreenController.field_a[param3], 2097152);
             }
-            var8 = ih.field_Q.getOrCreateArchiveSource(param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param3, -18023);
+            var8 = InheritableRenderProperties.field_Q.getOrCreateArchiveSource(param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param3, -18023);
             if (param0) {
               var8.prefetchAllGroups((byte) -124);
             }
@@ -107,10 +107,10 @@ final class DelayedIncomingPacket extends IntrusiveNode {
     }
 
     final static void prepareLobbyReturn(byte param0) {
-        ig.resetLoginFlow(-102);
+        LoginFlowState.resetLoginFlow(-102);
         WidgetTheme.field_g = true;
         int var1 = -119 % ((param0 + 35) / 46);
-        ee.field_c = true;
+        ClientReadinessChecks.field_c = true;
         DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);
         AppletShell.showLoginProgressDialog(false, FlatCheckboxStyle.field_o, -1);
     }

@@ -121,7 +121,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_t = this.field_m;
-            if (ja.field_d < this.field_a) {
+            if (SocialListPriority.field_d < this.field_a) {
               this.field_p = false;
             } else {
               this.applyAdaptiveSize(param0 ^ -43);
@@ -136,7 +136,7 @@ final class ViewportSizingController {
             }
           }
           if (MidiNoteMask.field_i == this.field_q &&
-            jc.field_i == this.field_n) {
+            TaggedServerDataRequest.field_i == this.field_n) {
             return;
           }
           this.field_b.resizeViewport(this.field_n, this.field_q, 125);
@@ -150,7 +150,7 @@ final class ViewportSizingController {
             return;
           }
           this.field_t = this.field_m;
-          if (ja.field_d < this.field_a) {
+          if (SocialListPriority.field_d < this.field_a) {
             this.field_p = false;
           } else {
             this.applyAdaptiveSize(param0 ^ -43);
@@ -167,14 +167,14 @@ final class ViewportSizingController {
         if (MidiNoteMask.field_i != this.field_q) {
           this.field_b.resizeViewport(this.field_n, this.field_q, 125);
         } else {
-          if (jc.field_i != this.field_n) {
+          if (TaggedServerDataRequest.field_i != this.field_n) {
             this.field_b.resizeViewport(this.field_n, this.field_q, 125);
           }
         }
     }
 
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
-        this.field_o = jc.field_i;
+        this.field_o = TaggedServerDataRequest.field_i;
         this.field_u = MidiNoteMask.field_i;
         this.field_b.resizeViewport(this.field_e, this.field_d, 18);
         AwtRasterBuffer.field_f = false;
@@ -230,7 +230,7 @@ final class ViewportSizingController {
           if (var2 != MidiNoteMask.field_i) {
             this.field_b.resizeViewport(var3, var2, 125);
           } else {
-            if (jc.field_i != var3) {
+            if (TaggedServerDataRequest.field_i != var3) {
               this.field_b.resizeViewport(var3, var2, 125);
             }
           }
@@ -246,7 +246,7 @@ final class ViewportSizingController {
           if (var2 != MidiNoteMask.field_i) {
             this.field_b.resizeViewport(var3, var2, 125);
           } else {
-            if (jc.field_i != var3) {
+            if (TaggedServerDataRequest.field_i != var3) {
               this.field_b.resizeViewport(var3, var2, 125);
             }
           }
@@ -266,7 +266,7 @@ final class ViewportSizingController {
         if (var2 != MidiNoteMask.field_i) {
           this.field_b.resizeViewport(var3, var2, 125);
         } else {
-          if (jc.field_i != var3) {
+          if (TaggedServerDataRequest.field_i != var3) {
             this.field_b.resizeViewport(var3, var2, 125);
           }
         }
@@ -312,9 +312,9 @@ final class ViewportSizingController {
     final static int getLogoIntroOffset(int param0) {
         if (param0 != 0) {
           ViewportSizingController.clearDeclaredStaticReferences(-21);
-          return ih.field_D;
+          return InheritableRenderProperties.field_D;
         }
-        return ih.field_D;
+        return InheritableRenderProperties.field_D;
     }
 
     final void setRequestedSize(byte param0, int param1, int param2) {
@@ -327,7 +327,7 @@ final class ViewportSizingController {
 
     final boolean canUseAdaptiveSize(byte param0) {
         int var2 = 63 % ((38 - param0) / 48);
-        if (this.field_a > ja.field_d) {
+        if (this.field_a > SocialListPriority.field_d) {
           return false;
         }
         if (TextHotspotBounds.field_m > 0) {

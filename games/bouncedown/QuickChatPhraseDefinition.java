@@ -95,13 +95,13 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     final static RgbSprite createFirstDecodedSprite(boolean param0) {
         int var4_int = 0;
         int var5 = Bounce.field_N;
-        int var1 = ih.field_V[0] * NameCheckRequest.field_i[0];
+        int var1 = InheritableRenderProperties.field_V[0] * NameCheckRequest.field_i[0];
         byte[] var2 = LoginMethodPreference.field_c[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], var3);
+        RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, CacheSectorScratch.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], InheritableRenderProperties.field_V[0], NameCheckRequest.field_i[0], var3);
         FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         if (!param0) {
           QuickChatPhraseDefinition.createLoginNameInput(-101);
@@ -181,12 +181,12 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               if (param2 != -33) {
                 field_v = (BitmapFont) null;
               }
-              if (!f.isAccountNameSeparator(var4.charAt(0), false) &&
-                !f.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
+              if (!AccountNameRequests.isAccountNameSeparator(var4.charAt(0), false) &&
+                !AccountNameRequests.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (f.isAccountNameSeparator((char) var7, false)) {
+                  if (AccountNameRequests.isAccountNameSeparator((char) var7, false)) {
                     var5++;
                   } else {
                     var5 = 0;

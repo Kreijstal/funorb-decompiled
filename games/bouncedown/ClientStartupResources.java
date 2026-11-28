@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk {
+final class ClientStartupResources {
     static int field_a;
 
     final static void resendPendingPlayerData(int param0, byte param1) {
@@ -35,7 +35,7 @@ final class rk {
 
     final static void openLoginDialog(int param0, String param1, boolean param2, boolean param3) {
         try {
-          ig.resetLoginFlow(-92);
+          LoginFlowState.resetLoginFlow(-92);
           DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);
           if (param0 != 4) {
             field_a = 22;
@@ -89,7 +89,7 @@ final class rk {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = -80 % ((51 - param2) / 48);
-          if (!c.loadIndexedSpriteSheet(param0, false, param4, param3)) {
+          if (!ClientResourceDecoders.loadIndexedSpriteSheet(param0, false, param4, param3)) {
             return null;
           }
           stackIn_4_0 = ArchiveLoadProgress.createBitmapFontFromDecodedGlyphs(param1.getFile(-127, param3, param4), 41);
@@ -144,10 +144,10 @@ final class rk {
           GraphicsLoadingStatus.field_c = param5;
           LeaderboardQueries.field_c = param1;
           Bzip2State.field_s = param7;
-          fk.field_d = param8;
+          CacheSectorScratch.field_d = param8;
           SocketArchiveNetworkClient.field_p = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           LabeledWidgetContainer.field_F = new DiskCacheWorker(param6);
-          ih.field_Q = new ArchiveSourceManager(SocketArchiveNetworkClient.field_p, LabeledWidgetContainer.field_F);
+          InheritableRenderProperties.field_Q = new ArchiveSourceManager(SocketArchiveNetworkClient.field_p, LabeledWidgetContainer.field_F);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "rk.C(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

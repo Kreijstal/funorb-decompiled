@@ -57,7 +57,7 @@ final class GameLoginHandshake {
             }
             if (IsaacRandom.field_h == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
-              var6_int = jc.field_g.readUnsignedByte((byte) -103);
+              var6_int = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -103);
               if (var6_int == 0) {
                 CheckboxStyle.field_a = DisplayNameSelectionFlow.field_a;
               } else {
@@ -65,21 +65,21 @@ final class GameLoginHandshake {
                 RasterStateStack.field_d = var6_int;
                 CheckboxStyle.field_a = WeightedCacheEntry.field_q;
               }
-              jc.field_g.position = 0;
+              TaggedServerDataRequest.field_g.position = 0;
             }
             if (CheckboxStyle.field_a == DisplayNameSelectionFlow.field_a &&
               IsaacRandom.pollIncomingPacketBytes(8, 3)) {
-              AccountNameFormatter.field_i = jc.field_g.readLong((byte) -121);
-              jc.field_g.position = 0;
+              AccountNameFormatter.field_i = TaggedServerDataRequest.field_g.readLong((byte) -121);
+              TaggedServerDataRequest.field_g.position = 0;
               LoginPacketWriter.writeLoginPacket(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
               CheckboxStyle.field_a = HuffmanDecoder.field_g;
             }
             boolean decompiledFrameRemainder0 = true;
             if (HuffmanDecoder.field_g == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
-              var6_intLifetime1 = jc.field_g.readUnsignedByte((byte) -75);
+              var6_intLifetime1 = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -75);
               LoginScreenData.field_d = null;
-              jc.field_g.position = 0;
+              TaggedServerDataRequest.field_g.position = 0;
               RasterStateStack.field_d = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
@@ -89,7 +89,7 @@ final class GameLoginHandshake {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  kc.closeGameConnection((byte) 18);
+                  ClientConnectionSupport.closeGameConnection((byte) 18);
                   ClientClock.field_a = false;
                   stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
@@ -102,40 +102,40 @@ final class GameLoginHandshake {
             }
             if (Platform.field_e == CheckboxStyle.field_a &&
               LobbyReconnectController.isPacketPayloadAvailable(1)) {
-              ClientMenuSupport.field_b = jc.field_g.readLong((byte) -121);
-              hi.field_c = jc.field_g.readUnsignedByte((byte) -75);
-              jc.field_g.readUnsignedByte((byte) -118);
-              TextHotspotBounds.field_m = jc.field_g.readUnsignedShort(-1640531527);
-              var11 = jc.field_g.readNullableString((byte) -95);
-              var7 = jc.field_g.readUnsignedByte((byte) -110);
+              ClientMenuSupport.field_b = TaggedServerDataRequest.field_g.readLong((byte) -121);
+              AccountMenuAvailability.field_c = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -75);
+              TaggedServerDataRequest.field_g.readUnsignedByte((byte) -118);
+              TextHotspotBounds.field_m = TaggedServerDataRequest.field_g.readUnsignedShort(-1640531527);
+              var11 = TaggedServerDataRequest.field_g.readNullableString((byte) -95);
+              var7 = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -110);
               if ((1 & var7) != 0) {
-                qc.appendCachedClientSeed(-17184);
+                ContentTransitionPhase.appendCachedClientSeed(-17184);
               }
               if (!param5) {
                 stackIn_43_0 = ((var7 & 8) != 0);
-                hf.field_b = stackIn_43_0;
+                ArchiveConnectionHandshake.field_b = stackIn_43_0;
                 stackIn_46_0 = ((4 & var7) != 0);
                 LoginFormResources.field_a = stackIn_46_0;
-                if (!hf.field_b) {
+                if (!ArchiveConnectionHandshake.field_b) {
                 }
               }
               if (TextFieldStyle.field_t) {
-                jc.field_g.readUnsignedByte((byte) -122);
-                jc.field_g.readUnsignedByte((byte) -108);
-                jc.field_g.readInt(-3);
-                BoundedRandomAccessFile.field_a = jc.field_g.readUnsignedShort(-1640531527);
+                TaggedServerDataRequest.field_g.readUnsignedByte((byte) -122);
+                TaggedServerDataRequest.field_g.readUnsignedByte((byte) -108);
+                TaggedServerDataRequest.field_g.readInt(-3);
+                BoundedRandomAccessFile.field_a = TaggedServerDataRequest.field_g.readUnsignedShort(-1640531527);
                 ReflectionCheck.field_q = new byte[BoundedRandomAccessFile.field_a];
                 for (var8 = 0; BoundedRandomAccessFile.field_a > var8; var8++) {
-                  ReflectionCheck.field_q[var8] = jc.field_g.readByte(96);
+                  ReflectionCheck.field_q[var8] = TaggedServerDataRequest.field_g.readByte(96);
                 }
               }
-              ja.field_b = jc.field_g.readString(true);
-              var12 = (CharSequence) ((Object) ja.field_b);
+              SocialListPriority.field_b = TaggedServerDataRequest.field_g.readString(true);
+              var12 = (CharSequence) ((Object) SocialListPriority.field_b);
               EmailLoginCredentials.field_e = CachedArchiveSource.normalizeDisplayName(var12, 0);
-              nb.field_d = jc.field_g.readUnsignedByte((byte) -94);
+              UnreadMessageState.field_d = TaggedServerDataRequest.field_g.readUnsignedByte((byte) -94);
               CheckboxStyle.field_a = field_b;
               if (DraggableWidgetContainer.field_E.getType((byte) -124) != BufferedRandomAccessFile.field_h) {
-                if (DraggableWidgetContainer.field_E.getType((byte) -113) == pg.field_b) {
+                if (DraggableWidgetContainer.field_E.getType((byte) -113) == AccountCreationController.field_b) {
                   LeaderboardPlayerRecord.field_g.saveLoginMethodCookie(1, DiskCacheWorker.getActiveApplet(0));
                 }
               } else {
@@ -168,13 +168,13 @@ final class GameLoginHandshake {
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 TextFieldStyle.field_r[var8Lifetime1] = TextFieldStyle.field_r[var8Lifetime1] + 50;
               }
-              jc.field_g.setCipherSeed(TextFieldStyle.field_r, 98);
+              TaggedServerDataRequest.field_g.setCipherSeed(TextFieldStyle.field_r, 98);
               stackIn_74_0 = RasterStateStack.field_d;
               return stackIn_74_0;
             }
             if (WeightedCacheEntry.field_q == CheckboxStyle.field_a &&
               LobbyReconnectController.isPacketPayloadAvailable(1)) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               if (RasterStateStack.field_d == 7 &&
                 !ClientClock.field_a) {
                 ClientClock.field_a = true;
@@ -184,7 +184,7 @@ final class GameLoginHandshake {
               if (RasterStateStack.field_d == 7) {
                 RasterStateStack.field_d = 3;
               }
-              ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
+              ImageProducerRasterBuffer.field_o = TaggedServerDataRequest.field_g.readString(true);
               ClientClock.field_a = false;
               stackIn_86_0 = RasterStateStack.field_d;
               return stackIn_86_0;

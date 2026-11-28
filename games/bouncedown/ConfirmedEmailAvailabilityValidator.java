@@ -27,7 +27,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_j)) {
-            var3 = f.getOrRequestNameCheck(param0, param1 - 150);
+            var3 = AccountNameRequests.getOrRequestNameCheck(param0, param1 - 150);
             if (!var3.isComplete(param1 ^ 990)) {
               stackIn_7_0 = MenuSelectionInput.field_c;
               return stackIn_7_0;
@@ -58,7 +58,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final static void showLoginFailure(String param0, boolean param1, int param2) {
         int var3_int = 0;
         try {
-          ee.field_c = false;
+          ClientReadinessChecks.field_c = false;
           if (!param1) {
             String var4 = (String) null;
             ConfirmedEmailAvailabilityValidator.showLoginFailure((String) null, false, -26);
@@ -81,7 +81,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               var3_int = 0;
             }
             if (var3_int != 0) {
-              if (ee.field_c) {
+              if (ClientReadinessChecks.field_c) {
                 param0 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(StartupLogoRenderer.field_b, new String[]{param0}, (byte) -126);
               }
               if (LobbyReconnectController.field_f) {
@@ -164,10 +164,10 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        id var4 = null;
+        PackedServerDataRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        jc var5_ref_jc = null;
+        TaggedServerDataRequest var5_ref_jc = null;
         int[] var6 = null;
         int var8 = 0;
         CipherPacketBuffer var9 = null;
@@ -176,13 +176,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         var8 = Bounce.field_N;
         try {
           boolean decompiledFrameRemainder0 = true;
-          var9 = jc.field_g;
+          var9 = TaggedServerDataRequest.field_g;
           var2 = var9.readUnsignedByte((byte) -118);
           var3 = var9.readUnsignedByte((byte) -113);
           if (0 == var2) {
-            var4 = (id) (AccountRequestState.field_d.beginForward((byte) -105));
+            var4 = (PackedServerDataRequest) (AccountRequestState.field_d.beginForward((byte) -105));
             if (var4 == null) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               return;
             }
             var5 = -var9.position + LeaderboardQueries.field_d;
@@ -199,17 +199,17 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             if (var2 == 1) {
               var4_int = var9.readSignedSmart(128);
-              var5_ref_jc = (jc) (IterableNodeHashTable.field_e.beginForward((byte) -53));
+              var5_ref_jc = (TaggedServerDataRequest) (IterableNodeHashTable.field_e.beginForward((byte) -53));
               while (var5_ref_jc != null) {
                 if (var3 != var5_ref_jc.field_l ||
                   var5_ref_jc.field_j != var4_int) {
-                  var5_ref_jc = (jc) (IterableNodeHashTable.field_e.nextForward((byte) 90));
+                  var5_ref_jc = (TaggedServerDataRequest) (IterableNodeHashTable.field_e.nextForward((byte) 90));
                   continue;
                 }
                 break;
               }
               if (var5_ref_jc == null) {
-                kc.closeGameConnection((byte) 18);
+                ClientConnectionSupport.closeGameConnection((byte) 18);
                 return;
               }
               var5_ref_jc.unlink(2);
@@ -217,7 +217,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             else {
               ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
             }
           }
           if (!param0) {

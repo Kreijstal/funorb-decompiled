@@ -142,7 +142,7 @@ final class BufferedRandomAccessFile {
                 continue;
               }
               var5++;
-              var8 = gf.parseDecimalInteger(10, (CharSequence) ((Object) var7_ref_String));
+              var8 = DecimalInputParser.parseDecimalInteger(10, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param1[var8].length() + var6_int - var5);
               continue;
             }
@@ -178,7 +178,7 @@ final class BufferedRandomAccessFile {
               continue;
             }
             var5Lifetime1++;
-            var10 = gf.parseDecimalInteger(10, (CharSequence) ((Object) var9));
+            var10 = DecimalInputParser.parseDecimalInteger(10, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param0.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(param1[var10]);
             var7 = var5Lifetime1;
@@ -327,7 +327,7 @@ final class BufferedRandomAccessFile {
           DialWidget.field_B = LeaderboardSubmission.field_p;
           if (param2 == 255) {
             stackIn_11_0 = 5579;
-            stackIn_12_1 = !(13 <= cg.field_a);
+            stackIn_12_1 = !(13 <= ClientInterfaceTextResources.field_a);
             LoginPanel.field_L = LinkTextStyle.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
           } else {
             if (param2 >= 100 &&
@@ -335,7 +335,7 @@ final class BufferedRandomAccessFile {
               LoginPanel.field_L = GzipDecompressor.createAccountSuggestionsResult(false, param1);
               return;
             }
-            LoginPanel.field_L = wb.createAccountErrorResult(param2, 1, param3);
+            LoginPanel.field_L = AccountErrorFactory.createAccountErrorResult(param2, 1, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -654,9 +654,9 @@ final class BufferedRandomAccessFile {
             var8 = NameCheckRequest.field_g[9] >> 2;
             var9 = NameCheckRequest.field_g[10] >> 2;
             var10_int = NameCheckRequest.field_g[11] >> 2;
-            var11 = var10_int * il.field_e[5] + (var8 * il.field_e[3] + il.field_e[4] * var9) >> 14;
-            var12 = il.field_e[6] * var8 + (var9 * il.field_e[7] + il.field_e[8] * var10_int) >> 14;
-            var13 = var10_int * il.field_e[11] + (var9 * il.field_e[10] + il.field_e[9] * var8) >> 14;
+            var11 = var10_int * DialogTransitionSupport.field_e[5] + (var8 * DialogTransitionSupport.field_e[3] + DialogTransitionSupport.field_e[4] * var9) >> 14;
+            var12 = DialogTransitionSupport.field_e[6] * var8 + (var9 * DialogTransitionSupport.field_e[7] + DialogTransitionSupport.field_e[8] * var10_int) >> 14;
+            var13 = var10_int * DialogTransitionSupport.field_e[11] + (var9 * DialogTransitionSupport.field_e[10] + DialogTransitionSupport.field_e[9] * var8) >> 14;
             var2[var3] = var13 * var7 + var12 * var6 + var5 * var11 >> 16;
           }
           var3Lifetime1 = NameCheckRequest.field_g[9] >> 8;
@@ -694,9 +694,9 @@ final class BufferedRandomAccessFile {
             var17 = DisplayNameSelectionPanel.field_G[var16];
             ResourceArchive.updateLogoPartRotation(var16, -1);
             for (var18 = 0; var18 < 3; var18++) {
-              il.field_e[var18] = il.field_e[var18] + IndexedSpriteState.field_e[var15][var18];
+              DialogTransitionSupport.field_e[var18] = DialogTransitionSupport.field_e[var18] + IndexedSpriteState.field_e[var15][var18];
             }
-            TextHotspotBounds.projectMeshAndBucketFaces(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
+            TextHotspotBounds.projectMeshAndBucketFaces(-99, false, false, NameCheckRequest.field_g, DialogTransitionSupport.field_e, true, var17);
             QuickChatCommandType.shadeAndRasterizeLogoMesh(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);
           }
           return;

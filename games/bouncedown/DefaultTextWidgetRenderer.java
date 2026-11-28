@@ -274,8 +274,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var5 = (byte[]) null;
             DefaultTextWidgetRenderer.whirlpoolDigest((byte[]) null, 124, -76, 56);
           }
-          if (c.loadIndexedSpriteSheet(param1, false, param0, param3)) {
-            stackIn_6_0 = ArchiveIndex.b(-8964);
+          if (ClientResourceDecoders.loadIndexedSpriteSheet(param1, false, param0, param3)) {
+            stackIn_6_0 = ArchiveIndex.createFirstDecodedIndexedSprite(-8964);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -388,14 +388,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (param0 != param2.length()) {
-                var5Lifetime6 = var7 + "; Expires=" + DropTargetWidgetContainer.a(-106, 94608000000L + ClientClock.correctedCurrentTimeMillis(81)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + DropTargetWidgetContainer.formatCookieExpiryDate(-106, 94608000000L + ClientClock.correctedCurrentTimeMillis(81)) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
               JavaScriptBridge.evaluate((byte) 91, param1, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (Throwable throwable) {
             }
-            kc.updateBrowserNavigationLinks(param1, 27477);
+            ClientConnectionSupport.updateBrowserNavigationLinks(param1, 27477);
           } catch (RuntimeException runtimeException) {
             throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "jd.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

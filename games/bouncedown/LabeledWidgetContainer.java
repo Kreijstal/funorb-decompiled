@@ -187,7 +187,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int[] var16 = null;
         var8 = Bounce.field_N;
         try {
-          var12 = jc.field_g;
+          var12 = TaggedServerDataRequest.field_g;
           if (param0 != 1790) {
             LabeledWidgetContainer.clearLeaderboardPanelState((byte) 109);
           }
@@ -206,7 +206,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             var15 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -86));
             if (var15 == null) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               return;
             }
             var15.field_g = true;
@@ -221,17 +221,17 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               var11.unlink(2);
               return;
             }
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           if (var2 != 2) {
             ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-106));
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           var13 = (AchievementStatusRequest) (QuickChatPhraseDefinition.field_r.beginForward((byte) -118));
           if (var13 == null) {
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           var13.field_i = QuickChatCommandType.createResponseValueArray(-117);

@@ -153,7 +153,7 @@ final class ArchiveSourceManager {
         return true;
     }
 
-    final static int a(GameClient param0, int param1, boolean param2) {
+    final static int pollAccountMenuActions(GameClient param0, int param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

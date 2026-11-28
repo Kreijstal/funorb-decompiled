@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl {
+final class SocialListLookup {
     static int[] field_b;
     static int field_a;
 
@@ -89,8 +89,8 @@ final class fl {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 19 / ((65 - param0) / 57);
-          if (c.loadIndexedSpriteSheet(param2, false, param1, param3)) {
-            return kc.createRgbSpritesFromDecodedSheet(true);
+          if (ClientResourceDecoders.loadIndexedSpriteSheet(param2, false, param1, param3)) {
+            return ClientConnectionSupport.createRgbSpritesFromDecodedSheet(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

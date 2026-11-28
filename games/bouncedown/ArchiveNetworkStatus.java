@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hd {
+final class ArchiveNetworkStatus {
     static RgbSprite[] field_a;
 
     final static int pollArchiveNetworkStatus(byte param0) {
-        ih.field_Q.pollArchiveSources(-16840);
+        InheritableRenderProperties.field_Q.pollArchiveSources(-16840);
         if (!SocketArchiveNetworkClient.field_p.pollNetwork((byte) 71)) {
-          return hf.pollArchiveNetworkConnection(true);
+          return ArchiveConnectionHandshake.pollArchiveNetworkConnection(true);
         }
         if (param0 > 34) {
           return 0;

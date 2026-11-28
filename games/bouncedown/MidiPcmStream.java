@@ -112,7 +112,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void showPrefilledLoginForm(String param0, String param1, int param2) {
         try {
           if (null != BouncedownMenuEntry.field_a) {
             BouncedownMenuEntry.field_a.closeDialog(true);
@@ -552,7 +552,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void checkCountryListUpdateGuard(byte param0, String param1) {
         try {
           int var2_int = 57 / ((param0 + 73) / 52);
         } catch (RuntimeException runtimeException) {

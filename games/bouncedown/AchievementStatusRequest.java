@@ -13,7 +13,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        gf var4_ref_gf = null;
+        DecimalInputParser var4_ref_gf = null;
         int var4 = 0;
         Object var5 = null;
         int var6 = 0;
@@ -23,7 +23,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var6 = Bounce.field_N;
         try {
-          var9 = jc.field_g;
+          var9 = TaggedServerDataRequest.field_g;
           if (param0 <= 36) {
             return;
           }
@@ -31,7 +31,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
           if (0 == var2) {
             var8 = (LoginMenuResources) (GameClient.field_n.beginForward((byte) -123));
             if (var8 == null) {
-              kc.closeGameConnection((byte) 18);
+              ClientConnectionSupport.closeGameConnection((byte) 18);
               return;
             }
             var4 = var9.readUnsignedByte((byte) -124);
@@ -46,19 +46,19 @@ final class AchievementStatusRequest extends IntrusiveNode {
               var8.unlink(2);
               return;
             }
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           if (var2 != 1) {
             ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-119));
-            kc.closeGameConnection((byte) 18);
+            ClientConnectionSupport.closeGameConnection((byte) 18);
             return;
           }
           var3 = var9.readInt(-3);
-          var4_ref_gf = (gf) (Slime.field_k.beginForward((byte) -92));
+          var4_ref_gf = (DecimalInputParser) (Slime.field_k.beginForward((byte) -92));
           while (var4_ref_gf != null) {
             if (var3 != var4_ref_gf.field_i) {
-              var4_ref_gf = (gf) (Slime.field_k.nextForward((byte) -73));
+              var4_ref_gf = (DecimalInputParser) (Slime.field_k.nextForward((byte) -73));
               continue;
             }
             break;
@@ -67,7 +67,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
             var4_ref_gf.unlink(2);
             return;
           }
-          kc.closeGameConnection((byte) 18);
+          ClientConnectionSupport.closeGameConnection((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

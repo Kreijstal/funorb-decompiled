@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class LeaderboardMenuState {
     static RgbSprite field_c;
     static NineSliceSprite field_g;
     static MenuSelectionInput field_f;

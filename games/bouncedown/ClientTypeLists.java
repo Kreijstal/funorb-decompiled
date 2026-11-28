@@ -15,10 +15,10 @@ final class ClientTypeLists {
 
     final static QuickChatCommandType[] listQuickChatCommandTypes(boolean param0) {
         if (param0) {
-          return new QuickChatCommandType[]{ig.field_c, NameCheckRequest.field_c, SocialListEntry.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, UsernameLoginCredentials.field_d, il.field_c, LobbyReconnectController.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, DialWidget.field_C};
+          return new QuickChatCommandType[]{LoginFlowState.field_c, NameCheckRequest.field_c, SocialListEntry.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, UsernameLoginCredentials.field_d, DialogTransitionSupport.field_c, LobbyReconnectController.field_e, LoginFlowState.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, DialWidget.field_C};
         }
         ClientTypeLists.listQuickChatCommandTypes(true);
-        return new QuickChatCommandType[]{ig.field_c, NameCheckRequest.field_c, SocialListEntry.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, UsernameLoginCredentials.field_d, il.field_c, LobbyReconnectController.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, DialWidget.field_C};
+        return new QuickChatCommandType[]{LoginFlowState.field_c, NameCheckRequest.field_c, SocialListEntry.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, UsernameLoginCredentials.field_d, DialogTransitionSupport.field_c, LobbyReconnectController.field_e, LoginFlowState.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, DialWidget.field_C};
     }
 
     public static void clearStaticReferences(int param0) {

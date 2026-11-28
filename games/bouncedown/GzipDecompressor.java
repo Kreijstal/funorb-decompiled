@@ -79,7 +79,7 @@ final class GzipDecompressor {
         }
     }
 
-    final static WidgetTheme a(byte param0) {
+    final static WidgetTheme getDefaultMenuStyle(byte param0) {
         if (null == SlimeCollisionSupport.field_b) {
           SlimeCollisionSupport.field_b = new WidgetTheme();
           SlimeCollisionSupport.field_b.installDefaultPainters(32, FrameTimer.field_a);

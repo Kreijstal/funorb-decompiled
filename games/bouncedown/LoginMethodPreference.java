@@ -74,7 +74,7 @@ final class LoginMethodPreference {
               JavaScriptBridge.evaluate((byte) 91, param1, "document.cookie=\"" + var5 + "\"");
             } catch (Throwable throwable) {
             }
-            kc.updateBrowserNavigationLinks(param1, 27477);
+            ClientConnectionSupport.updateBrowserNavigationLinks(param1, 27477);
           } catch (RuntimeException runtimeException) {
             throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ph.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

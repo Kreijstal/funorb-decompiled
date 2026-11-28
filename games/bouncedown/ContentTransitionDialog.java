@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ContentTransitionDialog extends ResizableModalDialog {
-    private qc field_V;
+    private ContentTransitionPhase field_V;
     static int field_U;
     static EmailValidationError field_R;
     private UiWidget field_X;
@@ -142,7 +142,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           FullscreenDisplayMode.configureOverlayFonts(param7, param12, -101, param15);
           ReflectionCheck.setSceneViewportBounds(param10, param6, param1, param13, 0);
           ClientMenuSupport.setMenuCenter(param0, (byte) 127, param4);
-          IntrusiveNodeHashTable.a(param3, param18, param9, param19, param17, (byte) 82);
+          IntrusiveNodeHashTable.configureMenuBordersAndSpacing(param3, param18, param9, param19, param17, (byte) 82);
           var21_int = 16 % ((0 - param11) / 41);
           SecondaryNodeDequeIterator.setOverlayLayoutContext(param16, 0, param14, param20);
           ValidatedTextField.setMenuTextColors(param2, param8, param5, (byte) 102);

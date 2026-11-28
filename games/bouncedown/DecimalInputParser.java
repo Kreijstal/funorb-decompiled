@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gf extends IntrusiveNode {
+final class DecimalInputParser extends IntrusiveNode {
     static String field_h;
     static BufferedRandomAccessFile field_g;
     int field_i;
@@ -43,7 +43,7 @@ final class gf extends IntrusiveNode {
         }
     }
 
-    private gf() throws Throwable {
+    private DecimalInputParser() throws Throwable {
         throw new Error();
     }
 

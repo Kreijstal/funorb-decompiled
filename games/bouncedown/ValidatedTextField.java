@@ -182,7 +182,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             if (var4 < 0) {
               var5 = IntrusiveDeque.field_a;
             } else {
-              if (var4 != cf.field_f.field_b) {
+              if (var4 != LeaderboardMenuState.field_f.field_b) {
                 var5 = DirectByteStorage.field_f;
               } else {
                 var5 = AppletNavigation.field_c;
@@ -229,7 +229,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var8Lifetime1 = LoginMenuResources.field_h - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               var1_int = var1_int + SoftwareMeshFaceRenderer.field_a;
-              if (cf.field_f.field_b != var4) {
+              if (LeaderboardMenuState.field_f.field_b != var4) {
                 stackIn_47_0 = MarkerSliderWidget.field_F;
               } else {
                 stackIn_47_0 = KeyboardListenerBinding.field_a;
@@ -244,7 +244,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               EditableTextField.field_E.drawString(var6, var8Lifetime1, FullscreenCanvasFactory.field_b + var1_int, var5, -1);
               var1_int = var1_int + GuestPlayConfirmationForm.field_D;
             } else {
-              jc.field_h.drawString(var6, var8Lifetime1, TextLayout.field_d + var1_int, var5, -1);
+              TaggedServerDataRequest.field_h.drawString(var6, var8Lifetime1, TextLayout.field_d + var1_int, var5, -1);
               var1_int = var1_int + (ConfirmedEmailAvailabilityValidator.field_m + SoftwareMeshFaceRenderer.field_a + ViewportSizingController.field_j);
             }
           }

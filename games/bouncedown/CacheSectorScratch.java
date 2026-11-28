@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk {
+final class CacheSectorScratch {
     static int field_a;
     static int field_e;
     static int field_d;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ih extends StartupAndLoginResources {
+class InheritableRenderProperties extends StartupAndLoginResources {
     private int field_W;
     private boolean field_x;
     private RgbSprite[] field_I;
@@ -56,7 +56,7 @@ class ih extends StartupAndLoginResources {
         field_P = null;
         field_p = null;
         if (param0 != -58) {
-          ih.clearDeclaredStaticReferences((byte) -127);
+          InheritableRenderProperties.clearDeclaredStaticReferences((byte) -127);
         }
         field_w = null;
         field_db = null;
@@ -72,7 +72,7 @@ class ih extends StartupAndLoginResources {
         try {
           var4 = (AchievementSubmission) (IntrusiveNodeHashTable.field_d.beginForward((byte) -107));
           while (var4 != null) {
-            NameCheckRequest.a(var4, param0, -22762);
+            NameCheckRequest.writeAchievementSubmission(var4, param0, -22762);
             var4 = (AchievementSubmission) (IntrusiveNodeHashTable.field_d.nextForward((byte) -127));
           }
           if (param1 != -1) {
@@ -80,7 +80,7 @@ class ih extends StartupAndLoginResources {
           }
           var2 = QuickChatPhraseDefinition.field_r.beginForward((byte) -59);
           while (var2 != null) {
-            IntrusiveDequeCursor.a(2, param0);
+            IntrusiveDequeCursor.writeNumberedGameServiceRequest(2, param0);
             var2 = QuickChatPhraseDefinition.field_r.nextForward((byte) -24);
           }
           return;
@@ -121,12 +121,12 @@ class ih extends StartupAndLoginResources {
             var4 = CachedArchiveSource.normalizeDisplayName(param1, 0);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!f.isAccountNameSeparator(var4.charAt(0), param2) &&
-                !f.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
+              if (!AccountNameRequests.isAccountNameSeparator(var4.charAt(0), param2) &&
+                !AccountNameRequests.isAccountNameSeparator(var4.charAt(-1 + var4.length()), false)) {
                 var5 = 0;
                 for (var6 = 0; param1.length() > var6; var6++) {
                   var7 = param1.charAt(var6);
-                  if (!f.isAccountNameSeparator((char) var7, false)) {
+                  if (!AccountNameRequests.isAccountNameSeparator((char) var7, false)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -138,15 +138,15 @@ class ih extends StartupAndLoginResources {
                   }
                 }
                 if (param2) {
-                  ih.clearDeclaredStaticReferences((byte) -38);
+                  InheritableRenderProperties.clearDeclaredStaticReferences((byte) -38);
                 }
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_35_0 = hi.field_a;
+                stackIn_35_0 = AccountMenuAvailability.field_a;
                 return stackIn_35_0;
               }
-              stackIn_18_0 = hi.field_a;
+              stackIn_18_0 = AccountMenuAvailability.field_a;
               return stackIn_18_0;
             }
             stackIn_13_0 = StartupLogoResources.field_e;
@@ -168,7 +168,7 @@ class ih extends StartupAndLoginResources {
         }
     }
 
-    private final void copySetPropertiesFrom(int param0, ih param1) {
+    private final void copySetPropertiesFrom(int param0, InheritableRenderProperties param1) {
         RuntimeException stackIn_95_0 = null;
         StringBuilder stackIn_95_1 = null;
         String stackIn_96_2 = null;
@@ -306,11 +306,11 @@ class ih extends StartupAndLoginResources {
         }
     }
 
-    ih(long param0, ih param1) {
+    InheritableRenderProperties(long param0, InheritableRenderProperties param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private ih(long param0, ih param1, int param2, int param3, int param4, int param5, String param6) {
+    private InheritableRenderProperties(long param0, InheritableRenderProperties param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_W = -2147483648;
         this.field_hb = -1;
         this.field_G = -1;

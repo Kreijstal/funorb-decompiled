@@ -278,7 +278,7 @@ class UiWidget extends IntrusiveNode {
                 this.handleWheel(param0, StripedProgressWidget.field_y, LobbyReconnectController.field_a, DialogMessagePane.field_C, param3, this, true);
               }
               if (SectorCacheStore.field_e != 0) {
-                if (!this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
+                if (!this.pointerPressed(SectorCacheStore.field_e, this, param0, AppletClientReference.field_a, 28455, ClientStartupResources.field_a, param3)) {
                   this.blur((byte) 114);
                 }
                 param2 = false;
@@ -300,7 +300,7 @@ class UiWidget extends IntrusiveNode {
           if (0 != LobbyReconnectController.field_a) {
             if (var5 == 0) {
               if (SectorCacheStore.field_e != 0 &&
-                this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
+                this.pointerPressed(SectorCacheStore.field_e, this, param0, AppletClientReference.field_a, 28455, ClientStartupResources.field_a, param3)) {
                 param2 = false;
               }
               if (0 != RasterStateSnapshot.field_m) {
@@ -337,7 +337,7 @@ class UiWidget extends IntrusiveNode {
             this.handleWheel(param0, StripedProgressWidget.field_y, LobbyReconnectController.field_a, DialogMessagePane.field_C, param3, this, true);
           }
           if (SectorCacheStore.field_e != 0) {
-            if (this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
+            if (this.pointerPressed(SectorCacheStore.field_e, this, param0, AppletClientReference.field_a, 28455, ClientStartupResources.field_a, param3)) {
               param2 = false;
             } else {
               if (var5 != 0) {

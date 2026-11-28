@@ -37,7 +37,7 @@ final class Bzip2State {
     int field_x;
     int[] field_H;
 
-    final static String a(boolean param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(boolean param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

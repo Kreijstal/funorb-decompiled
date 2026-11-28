@@ -86,7 +86,7 @@ final class ResourceArchive {
         if (param0 < 110) {
           field_g = (byte[][]) null;
         }
-        return ih.field_Q.loadMasterIndex(-125);
+        return InheritableRenderProperties.field_Q.loadMasterIndex(-125);
     }
 
     final int getFileCapacity(byte param0, int param1) {
@@ -635,7 +635,7 @@ final class ResourceArchive {
           var5 = 1;
           var4 = 1;
         }
-        il.field_e = BufferedRandomAccessFile.buildLogoRotationTransform(var2 * var4, false, var5 * var2);
+        DialogTransitionSupport.field_e = BufferedRandomAccessFile.buildLogoRotationTransform(var2 * var4, false, var5 * var2);
     }
 
     final synchronized boolean tryLoadFile(int param0, int param1, byte param2) {
@@ -872,7 +872,7 @@ final class ResourceArchive {
             stackIn_36_0 = var11_ref_RuntimeException;
             stackIn_36_1 = new StringBuilder();
             stackIn_37_2 = (param2 != null);
-            throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(nb.computeCrc32Prefix(var9, var9.length, (byte) -86)).append(" ").append(nb.computeCrc32Prefix(var9, -2 + var9.length, (byte) -82)).append(" ").append(this.field_l.field_j[param0]).append(" ").append(this.field_l.field_b).toString());
+            throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(UnreadMessageState.computeCrc32Prefix(var9, var9.length, (byte) -86)).append(" ").append(UnreadMessageState.computeCrc32Prefix(var9, -2 + var9.length, (byte) -82)).append(" ").append(this.field_l.field_j[param0]).append(" ").append(this.field_l.field_b).toString());
           }
           if (this.field_b) {
             this.field_o[param0] = null;

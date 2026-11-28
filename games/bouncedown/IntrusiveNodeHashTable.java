@@ -105,7 +105,7 @@ final class IntrusiveNodeHashTable {
         return this.next(-1);
     }
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError validateNumericAddressSuffix(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -126,7 +126,7 @@ final class IntrusiveNodeHashTable {
             if (var2_int <= var3) {
               if (param0 != -58) {
                 var6 = (NineSliceSprite) null;
-                IntrusiveNodeHashTable.a((NineSliceSprite) null, 104, 43, (NineSliceSprite) null, -71, (byte) 23);
+                IntrusiveNodeHashTable.configureMenuBordersAndSpacing((NineSliceSprite) null, 104, 43, (NineSliceSprite) null, -71, (byte) 23);
               }
               stackIn_14_0 = ContentTransitionDialog.field_R;
               return stackIn_14_0;
@@ -157,7 +157,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(NineSliceSprite param0, int param1, int param2, NineSliceSprite param3, int param4, byte param5) {
+    final static void configureMenuBordersAndSpacing(NineSliceSprite param0, int param1, int param2, NineSliceSprite param3, int param4, byte param5) {
         try {
           if (param5 != 82) {
             IntrusiveNodeHashTable.clearStaticReferences(1);

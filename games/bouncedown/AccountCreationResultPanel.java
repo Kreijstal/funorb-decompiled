@@ -45,7 +45,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(byte param0) {
-        this.showAccountCreationResult(-1, true, wb.createAccountErrorResult(248, param0 ^ -51, ih.field_P));
+        this.showAccountCreationResult(-1, true, AccountErrorFactory.createAccountErrorResult(248, param0 ^ -51, InheritableRenderProperties.field_P));
         if (param0 != -52) {
           AccountServiceResult var3 = (AccountServiceResult) null;
           this.showAccountCreationResult(28, false, (AccountServiceResult) null);
@@ -95,7 +95,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param1) {
                   AccountServiceResult.markCurrentAppletStartup((byte) -128);
                 }
-                var4 = ih.field_P;
+                var4 = InheritableRenderProperties.field_P;
                 this.field_nb = true;
               }
             } else {

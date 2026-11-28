@@ -15,14 +15,14 @@ final class MultiplayerLeaderboardRequest extends IntrusiveNode {
 
     final static int handleArchiveConnectionFailure(int param0, int param1) {
         int var3 = Bounce.field_N;
-        ih.field_X = 0;
+        InheritableRenderProperties.field_X = 0;
         if (param0 != -23888) {
           field_g = (AccountRequestState) null;
         }
         DiskArchiveRequest.field_q = null;
         AccountRequestState.field_a = null;
         int var2 = MeshMaterial.field_a;
-        MeshMaterial.field_a = fk.field_d;
+        MeshMaterial.field_a = CacheSectorScratch.field_d;
         SocketArchiveNetworkClient.field_p.field_l = SocketArchiveNetworkClient.field_p.field_l + 1;
         if (param1 == 51) {
           SocketArchiveNetworkClient.field_p.field_d = 2;
@@ -33,7 +33,7 @@ final class MultiplayerLeaderboardRequest extends IntrusiveNode {
             SocketArchiveNetworkClient.field_p.field_d = 1;
           }
         }
-        fk.field_d = var2;
+        CacheSectorScratch.field_d = var2;
         if (SocketArchiveNetworkClient.field_p.field_l >= 2 &&
           51 == param1) {
           return 2;
