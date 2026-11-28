@@ -22,7 +22,7 @@ final class rk {
           }
           var4 = (sa) (LoginCredentialsFactory.field_f.beginForward((byte) -58));
           while (var4 != null) {
-            ha.a(-17765, var4, param0);
+            AsyncAssetDownload.writeLeaderboardRequest(-17765, var4, param0);
             var4 = (sa) (LoginCredentialsFactory.field_f.nextForward((byte) -29));
           }
           return;
@@ -40,7 +40,7 @@ final class rk {
           if (param0 != 4) {
             field_a = 22;
           }
-          vk.field_c = new LoginPanel(gi.field_b, (String) null, WidgetTheme.field_g, param3, param2);
+          vk.field_c = new LoginPanel(ArchiveLoadProgress.field_b, (String) null, WidgetTheme.field_g, param3, param2);
           TextLayout.field_c = new StandardContentDialog(DisplayNameSelectionPanel.field_N, vk.field_c);
           DisplayNameSelectionPanel.field_N.showDialog(TextLayout.field_c, false);
         } catch (RuntimeException runtimeException) {
@@ -92,7 +92,7 @@ final class rk {
           if (!c.a(param0, false, param4, param3)) {
             return null;
           }
-          stackIn_4_0 = gi.a(param1.getFile(-127, param3, param4), 41);
+          stackIn_4_0 = ArchiveLoadProgress.createBitmapFontFromDecodedGlyphs(param1.getFile(-127, param3, param4), 41);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

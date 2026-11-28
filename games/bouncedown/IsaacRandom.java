@@ -264,7 +264,7 @@ final class IsaacRandom {
           if (NameSuggestionsPanel.containsNonAlphanumeric(param1, 60)) {
             return false;
           }
-          if (ab.a(param1, (byte) -12)) {
+          if (AchievementPopup.hasOnlyRepeatedCharacter(param1, (byte) -12)) {
             return false;
           }
           if (DualLinkNodeHashTable.hasInvalidPasswordLength(param1, 0)) {

@@ -176,7 +176,7 @@ final class QuickChatCommandType {
               var32 = var30 & 65280;
               var33 = 1157693184 & var32 * var28 >>> 8 | -1795227393 & var31 * var28 >>> 8;
               var33 = var33 + 65793 * var29;
-              gi.a(11, var23, var25, var26, var27, var33 >> 1 & 8355711, var22, var24);
+              ArchiveLoadProgress.drawFlatTriangle(11, var23, var25, var26, var27, var33 >> 1 & 8355711, var22, var24);
             } else {
               var28 = var56[var18];
               var29 = var56[var19];

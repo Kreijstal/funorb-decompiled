@@ -171,7 +171,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (param3 != 0) {
             MarkerSliderWidget.clearPanelSprite((byte) 70);
           }
-          gi.field_b = param2;
+          ArchiveLoadProgress.field_b = param2;
           SingleChildWidgetContainer.field_w = param0;
           AppletShell.a(param1, ProgressMessageDialog.field_jb, -1);
           return;

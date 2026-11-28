@@ -91,9 +91,9 @@ final class ValidationStatusWidget extends RichTextWidget {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        j var4_ref_j = null;
+        DelayedIncomingPacket var4_ref_j = null;
         int var4 = 0;
-        j var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = Bounce.field_N;
         try {
@@ -103,7 +103,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var2_long = fa.correctedCurrentTimeMillis(-94);
           if (0 != DiskCacheWorker.field_c &&
             TextLineMetrics.field_c < 0) {
-            var4_ref_j = (j) (ih.field_w.beginForward((byte) -99));
+            var4_ref_j = (DelayedIncomingPacket) (ih.field_w.beginForward((byte) -99));
             if (var4_ref_j != null &&
               var4_ref_j.field_h < var2_long) {
               var4_ref_j.unlink(2);
@@ -150,7 +150,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 var4 = 0;
               }
             }
-            var5 = new j((long)var4 + var2_long, TextLineMetrics.field_c, new byte[pe.field_d]);
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, TextLineMetrics.field_c, new byte[pe.field_d]);
             for (var6 = 0; var6 < pe.field_d; var6++) {
               var5.field_i[var6] = jc.field_g.payload[var6];
             }

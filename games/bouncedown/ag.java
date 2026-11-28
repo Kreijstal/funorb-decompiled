@@ -6,7 +6,7 @@ final class ag {
     static QuickChatPhraseCache field_a;
     static int field_c;
 
-    final static String b(int param0) {
+    final static String getTimedChatNotice(int param0) {
         if (FullscreenStatusDialog.field_P) {
           if (param0 != -1) {
             return (String) null;
@@ -28,7 +28,7 @@ final class ag {
         return null;
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, boolean param2) {
+    final static java.net.URL rewriteAppletNavigationUrl(java.applet.Applet param0, java.net.URL param1, boolean param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_10_0 = null;
@@ -54,7 +54,7 @@ final class ag {
             !ChatMessage.field_b.equals(param0.getParameter("session"))) {
             var4 = ChatMessage.field_b;
           }
-          stackIn_10_0 = bi.a(param1, (byte) -107, -1, (String) (var3), (String) (var4));
+          stackIn_10_0 = bi.rewriteAppletUrlPath(param1, (byte) -107, -1, (String) (var3), (String) (var4));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -76,11 +76,11 @@ final class ag {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSharedReferences(int param0) {
         field_b = null;
         field_a = null;
         if (param0 != -1) {
-          ag.b(8);
+          ag.getTimedChatNotice(8);
         }
     }
 

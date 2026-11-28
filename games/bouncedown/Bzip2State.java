@@ -3,7 +3,7 @@
  */
 final class Bzip2State {
     int field_C;
-    static ha field_v;
+    static AsyncAssetDownload field_v;
     boolean[] field_n;
     byte[][] field_e;
     int field_f;

@@ -24,7 +24,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final vf getValidationStatus(byte param0) {
         if (this.hasMissingInput((byte) -62)) {
-          return ha.field_l;
+          return AsyncAssetDownload.field_l;
         }
         if (param0 < 121) {
           field_c = 111;

@@ -26,7 +26,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param1 != -114) {
             EmailFormatValidator.a(false, -29, 82);
           }
-          stackIn_7_0 = ha.field_g;
+          stackIn_7_0 = AsyncAssetDownload.field_g;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -296,7 +296,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             IterableNodeHashTable.field_a[3] = 1;
             DropTargetWidgetContainer.field_E[4] = SpriteGeometry.field_u;
             DropTargetWidgetContainer.field_E[5] = "";
-            DropTargetWidgetContainer.field_E[3] = ab.field_g;
+            DropTargetWidgetContainer.field_E[3] = AchievementPopup.field_g;
             DropTargetWidgetContainer.field_E[2] = field_j;
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_67_0 = DropTargetWidgetContainer.field_E;

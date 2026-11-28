@@ -122,8 +122,8 @@ final class ByteArrayPoolSupport {
               hj.field_b > 0) {
               fieldTemp$27 = hj.field_b - 1;
               hj.field_b = hj.field_b - 1;
-              var2_ref_byte__ = jh.field_r[fieldTemp$27];
-              jh.field_r[hj.field_b] = null;
+              var2_ref_byte__ = SpriteButtonStyle.field_r[fieldTemp$27];
+              SpriteButtonStyle.field_r[hj.field_b] = null;
               return var2_ref_byte__;
             }
             if (30000 == param1 &&
@@ -185,8 +185,8 @@ final class ByteArrayPoolSupport {
           if (hj.field_b > 0) {
             fieldTemp$20 = hj.field_b - 1;
             hj.field_b = hj.field_b - 1;
-            var2_ref_byte__Lifetime7 = jh.field_r[fieldTemp$20];
-            jh.field_r[hj.field_b] = null;
+            var2_ref_byte__Lifetime7 = SpriteButtonStyle.field_r[fieldTemp$20];
+            SpriteButtonStyle.field_r[hj.field_b] = null;
             return var2_ref_byte__Lifetime7;
           }
           if (30000 == param1 &&
@@ -242,8 +242,8 @@ final class ByteArrayPoolSupport {
           if (hj.field_b > 0) {
             fieldTemp$5 = hj.field_b - 1;
             hj.field_b = hj.field_b - 1;
-            var2_ref_byte__Lifetime1Lifetime1 = jh.field_r[fieldTemp$5];
-            jh.field_r[hj.field_b] = null;
+            var2_ref_byte__Lifetime1Lifetime1 = SpriteButtonStyle.field_r[fieldTemp$5];
+            SpriteButtonStyle.field_r[hj.field_b] = null;
             return var2_ref_byte__Lifetime1Lifetime1;
           }
           if (30000 == param1 &&
@@ -281,8 +281,8 @@ final class ByteArrayPoolSupport {
           if (hj.field_b > 0) {
             fieldTemp$17 = hj.field_b - 1;
             hj.field_b = hj.field_b - 1;
-            var2_ref_byte__Lifetime3 = jh.field_r[fieldTemp$17];
-            jh.field_r[hj.field_b] = null;
+            var2_ref_byte__Lifetime3 = SpriteButtonStyle.field_r[fieldTemp$17];
+            SpriteButtonStyle.field_r[hj.field_b] = null;
             return var2_ref_byte__Lifetime3;
           }
           if (30000 == param1 &&

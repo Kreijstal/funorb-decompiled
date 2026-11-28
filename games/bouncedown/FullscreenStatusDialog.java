@@ -177,7 +177,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             field_N = (int[]) null;
           }
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_j = (WidgetRenderer) ((Object) new jh());
+          var4.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
           var5 = -6 + this.field_m;
           this.field_m = this.field_m + 38;
           var4.setBounds(30, 80, this.field_k - 30, 15, var5);

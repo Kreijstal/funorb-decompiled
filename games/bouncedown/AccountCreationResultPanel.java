@@ -87,7 +87,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             field_lb = 6;
           }
           if (param2.success) {
-            var4 = ha.field_k;
+            var4 = AsyncAssetDownload.field_k;
           } else {
             if (param2.suggestions == null) {
               var4 = param2.message;

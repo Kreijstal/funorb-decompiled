@@ -269,7 +269,7 @@ abstract class GameClient extends AppletShell {
           WhirlpoolHasher.field_i = jc.a(QuickChatPhraseDefinition.field_n, false, 1, 0, true);
           LayeredWidgetStyle.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
           IntrusiveDequeCursor.field_e = jc.a(b.field_a, false, 1, 0, true);
-          j.field_j = WhirlpoolHasher.field_i;
+          DelayedIncomingPacket.field_j = WhirlpoolHasher.field_i;
           sa.field_k = 2;
         }
         if (sa.field_k == 2) {
@@ -345,7 +345,7 @@ abstract class GameClient extends AppletShell {
         if (sa.field_k == 13) {
           var3Lifetime2 = 1;
           if (null != fb.field_lb) {
-            stackIn_132_0 = (!fb.field_lb.a(0)) ? 0 : 1;
+            stackIn_132_0 = (!fb.field_lb.pollArchivePrerequisites(0)) ? 0 : 1;
             var3Lifetime2 = stackIn_132_0;
             AgeValidator.setLoadingProgress(fb.field_lb.field_d, -94, fb.field_lb.field_g);
           }
@@ -580,10 +580,10 @@ abstract class GameClient extends AppletShell {
           if (var4 == 13) {
             try {
               if (Bzip2State.field_v == null) {
-                Bzip2State.field_v = new ha(DebouncedFieldValidator.field_e, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                Bzip2State.field_v = new AsyncAssetDownload(DebouncedFieldValidator.field_e, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (Bzip2State.field_v.a((byte) -53)) {
-                var12 = Bzip2State.field_v.a(11951);
+              if (Bzip2State.field_v.pollDownloadComplete((byte) -53)) {
+                var12 = Bzip2State.field_v.getDownloadResult(11951);
                 if (var12 != null) {
                   var7 = lh.decodeCp1252String(0, -3789, var12.position, var12.payload);
                   MidiPcmStream.a((byte) 5, var7);

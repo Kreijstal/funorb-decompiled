@@ -6,7 +6,7 @@ final class fb extends ih {
     static boolean field_nb;
     static PacketBuffer field_jb;
     String field_kb;
-    static gi field_lb;
+    static ArchiveLoadProgress field_lb;
     String field_ob;
     static QuickChatCommandType field_pb;
 

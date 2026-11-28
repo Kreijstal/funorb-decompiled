@@ -188,7 +188,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_E.field_q = ej.field_e;
         this.field_E.setFieldValidator(new AccountNameAvailabilityValidator(this.field_E), true);
         this.field_z.field_y = false;
-        this.field_z.field_j = (WidgetRenderer) ((Object) new jh());
+        this.field_z.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
         this.field_D.field_j = (WidgetRenderer) ((Object) new r());
         this.field_E.field_j = (WidgetRenderer) ((Object) new tc(10000536));
         int var3 = 20;

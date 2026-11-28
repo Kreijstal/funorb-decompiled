@@ -48,7 +48,7 @@ final class cg {
                 ValidationStatusIcon.field_D = param1;
                 var2 = AgeValidator.loadClientTextBytes((byte) 117, "loginm3");
                 if (var2 != null) {
-                  jh.field_t = c.a(param0 ^ -99, var2);
+                  SpriteButtonStyle.field_t = c.a(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 100, "loginm2");
                 if (null != var2) {
@@ -1486,7 +1486,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 101, "login_email");
                 if (null != var2) {
-                  ha.field_j = c.a(0, var2);
+                  AsyncAssetDownload.field_j = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 107, "login_username_tooltip");
                 if (null != var2) {
@@ -1666,11 +1666,11 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 104, "create_emailvalid");
                 if (null != var2) {
-                  ha.field_g = c.a(0, var2);
+                  AsyncAssetDownload.field_g = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 89, "create_account_success");
                 if (null != var2) {
-                  ha.field_k = c.a(0, var2);
+                  AsyncAssetDownload.field_k = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 96, "invalid_name");
                 if (null != var2) {
@@ -2280,7 +2280,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 92, "orbcoins");
                 if (null != var2) {
-                  ha.field_m = c.a(param0 + 99, var2);
+                  AsyncAssetDownload.field_m = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 115, "orbpoints_colon");
                 if (var2 != null) {
@@ -2664,7 +2664,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 95, "fs_button_cancel");
                 if (null != var2) {
-                  ab.field_g = c.a(0, var2);
+                  AchievementPopup.field_g = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 106, "fs_accept_aftercancel");
                 if (var2 != null) {

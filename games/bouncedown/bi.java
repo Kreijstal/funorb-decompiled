@@ -25,7 +25,7 @@ final class bi extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void notifyBrowserResize(int param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
@@ -42,7 +42,7 @@ final class bi extends IntrusiveNode {
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, byte param1, int param2, String param3, String param4) {
+    final static java.net.URL rewriteAppletUrlPath(java.net.URL param0, byte param1, int param2, String param3, String param4) {
         try {
           StringBuilder discarded$0 = null;
           StringBuilder discarded$1 = null;

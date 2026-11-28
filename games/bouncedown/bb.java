@@ -18,7 +18,7 @@ final class bb {
         if (RichTextWidget.field_F == qg.field_g) {
           return ViewportSizingController.field_k.getName((byte) -116);
         }
-        return gi.field_b;
+        return ArchiveLoadProgress.field_b;
     }
 
     public static void clearStaticReferences(byte param0) {

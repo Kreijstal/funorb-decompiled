@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi {
+final class ArchiveLoadProgress {
     private int field_a;
     private lh[] field_f;
     float field_g;
@@ -16,7 +16,7 @@ final class gi {
         field_b = null;
     }
 
-    private final void a(int param0, lh param1, int param2) {
+    private final void updateLoadingProgress(int param0, lh param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         lh var5 = null;
@@ -27,7 +27,7 @@ final class gi {
         try {
           if (param0 >= -126) {
             var5 = (lh) null;
-            this.a(91, (lh) null, 26);
+            this.updateLoadingProgress(91, (lh) null, 26);
           }
           var4_float = (float)(1 + this.field_a) + (float)param2 / 100.0f;
           this.field_g = var4_float * (float)this.field_c / (float)(this.field_h + 1);
@@ -51,36 +51,36 @@ final class gi {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean pollArchivePrerequisites(int param0) {
         lh var2;
         int var3;
         lh var4;
         var3 = Bounce.field_N;
         if (param0 != 0) {
-          this.a(10);
+          this.pollArchivePrerequisites(10);
         }
         while (this.field_a < this.field_h) {
           var4 = this.field_f[this.field_a];
           var2 = var4;
           if (!var4.field_c.ensureIndexLoaded(44)) {
-            this.a(-127, var4, 0);
+            this.updateLoadingProgress(-127, var4, 0);
             return false;
           }
           if (0 <= var4.field_a &&
             !var4.field_c.tryLoadGroup(var4.field_a, 84)) {
-            this.a(-128, var2, var4.field_c.getGroupLoadPercent(var4.field_a, 0));
+            this.updateLoadingProgress(-128, var2, var4.field_c.getGroupLoadPercent(var4.field_a, 0));
             return false;
           }
           if (null != var4.field_e &&
             !var4.field_c.tryLoadGroupByName(var4.field_e, false)) {
-            this.a(-127, var2, var4.field_c.getGroupLoadPercentByName(var4.field_e, (byte) -100));
+            this.updateLoadingProgress(-127, var2, var4.field_c.getGroupLoadPercentByName(var4.field_e, (byte) -100));
             return false;
           }
           if (var4.field_a < 0 &&
             var4.field_e == null &&
             var4.field_d != null &&
             !var4.field_c.tryLoadAllGroups((byte) -73)) {
-            this.a(-128, var2, var4.field_c.getArchiveLoadPercent(100));
+            this.updateLoadingProgress(-128, var2, var4.field_c.getArchiveLoadPercent(100));
             return false;
           }
           this.field_a = this.field_a + 1;
@@ -88,7 +88,7 @@ final class gi {
         return true;
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CoverageBitmapFont var3 = null;
@@ -122,7 +122,7 @@ final class gi {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8;
         int var9;
         var9 = Bounce.field_N;
@@ -150,7 +150,7 @@ final class gi {
         }
     }
 
-    private gi() throws Throwable {
+    private ArchiveLoadProgress() throws Throwable {
         throw new Error();
     }
 

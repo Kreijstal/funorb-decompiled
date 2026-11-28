@@ -301,7 +301,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (TextHotspotBounds.field_m <= 0) {
-          if (jh.b(param0 ^ 767564705)) {
+          if (SpriteButtonStyle.isOfflineMode(param0 ^ 767564705)) {
             var2 = 0;
             if (ViewportControllerSupport.field_b != null) {
               return;
@@ -318,7 +318,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             DialWidgetRenderer.field_f = FullscreenCanvasFactory.createFullscreenCanvas(0, 640, DebouncedFieldValidator.field_e, 127, 0, 480);
           } else {
             DialWidgetRenderer.field_f = ViewportControllerSupport.field_b.enterFullscreen((byte) 105);
-            bi.a(0, 2);
+            bi.notifyBrowserResize(0, 2);
           }
           if (null == DialWidgetRenderer.field_f) {
             var2 = 3;

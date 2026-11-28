@@ -184,7 +184,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        jh var6 = null;
+        SpriteButtonStyle var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -229,7 +229,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_I.field_j = (WidgetRenderer) ((Object) new tc(10000536));
           this.field_z.field_j = (WidgetRenderer) ((Object) new wg(10000536));
-          var6 = new jh();
+          var6 = new SpriteButtonStyle();
           this.field_D.field_j = (WidgetRenderer) ((Object) var6);
           if (null != this.field_K) {
             this.field_K.field_j = (WidgetRenderer) ((Object) var6);
@@ -263,7 +263,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               var8 = dl.field_a;
             }
           } else {
-            var8 = ha.field_j;
+            var8 = AsyncAssetDownload.field_j;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_i, this.field_k - 20, 25, this.field_I, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;

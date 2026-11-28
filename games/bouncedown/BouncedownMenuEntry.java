@@ -133,7 +133,7 @@ final class BouncedownMenuEntry {
                     this.field_k.field_e = true;
                     this.field_k.field_d = false;
                     this.field_k.field_l = false;
-                    if (jh.b(767564065)) {
+                    if (SpriteButtonStyle.isOfflineMode(767564065)) {
                       break regionExit2;
                     }
                     pe.field_f = pe.a(3, 10, 1, -16947, 13);
@@ -639,7 +639,7 @@ final class BouncedownMenuEntry {
           var5Lifetime1 = 16711680;
         }
         if (this.field_i == 10 &&
-          !jh.b(767564065)) {
+          !SpriteButtonStyle.isOfflineMode(767564065)) {
           var19Lifetime1 = jc.field_m;
           var6Lifetime1 = var19Lifetime1;
           var6Lifetime1 = var19Lifetime1;
@@ -692,7 +692,7 @@ final class BouncedownMenuEntry {
                 this.field_m != 1 ||
                 var6Lifetime1 != bk.field_d) && this.field_i != 14) {
                 if (this.field_i == 11 &&
-                  !jh.b(767564065)) {
+                  !SpriteButtonStyle.isOfflineMode(767564065)) {
                   var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(of.field_d[1]);
                   for (var8Lifetime3 = 0; var8Lifetime3 < 3; var8Lifetime3++) {
                     var4Lifetime1 = 320 + (48 + var7Lifetime2) * (var8Lifetime3 - 1);
@@ -833,7 +833,7 @@ final class BouncedownMenuEntry {
           if (0 < kb.field_a) {
             stackIn_180_0 = kb.field_a;
           } else {
-            if (!jh.b(767564065)) {
+            if (!SpriteButtonStyle.isOfflineMode(767564065)) {
               stackIn_180_0 = TextHotspotBounds.field_g;
             } else {
               stackIn_180_0 = 0;
@@ -915,7 +915,7 @@ final class BouncedownMenuEntry {
                   var14Lifetime1 = var14Lifetime1 + 20 * this.drawOutlinedHeadingParagraph(240 - var15 + 30, 8840959, 480, 1, bb.field_a[var11], var14Lifetime1, 0, -300 + (560 + var15 * 2), 20066, 20);
                   var14Lifetime1 += 10;
                   var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BufferedRandomAccessFile.field_g, new String[]{Integer.toString(PasswordValidator.field_j[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
-                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(ha.field_m, new String[]{Integer.toString(AlphaWidgetContainer.field_A[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
+                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(AsyncAssetDownload.field_m, new String[]{Integer.toString(AlphaWidgetContainer.field_A[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
                 }
                 var7Lifetime3Lifetime1 += 40;
               }
@@ -929,7 +929,7 @@ final class BouncedownMenuEntry {
             } else {
               WeightedObjectCache.field_f.drawParagraph(pd.field_b, 128, var11, 384, 256, 16741888, -1, 1, 0, 20);
             }
-            if (jh.b(767564065)) {
+            if (SpriteButtonStyle.isOfflineMode(767564065)) {
               var11 += 40;
             }
           }

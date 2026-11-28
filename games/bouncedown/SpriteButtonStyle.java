@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh extends DefaultTextWidgetRenderer {
+final class SpriteButtonStyle extends DefaultTextWidgetRenderer {
     private int field_q;
     private RgbSprite[] field_u;
     static String field_t;
@@ -63,7 +63,7 @@ final class jh extends DefaultTextWidgetRenderer {
         }
     }
 
-    public jh() {
+    public SpriteButtonStyle() {
         this(2188450, 2591221, 9543);
     }
 
@@ -76,15 +76,15 @@ final class jh extends DefaultTextWidgetRenderer {
         field_t = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isOfflineMode(int param0) {
         if (param0 != 767564065) {
-          jh.clearStaticReferences(64);
+          SpriteButtonStyle.clearStaticReferences(64);
           return pg.field_c;
         }
         return pg.field_c;
     }
 
-    private jh(int param0, int param1, int param2) {
+    private SpriteButtonStyle(int param0, int param1, int param2) {
         this.field_q = param2;
         this.field_w = param0;
         this.field_u = ih.field_T;

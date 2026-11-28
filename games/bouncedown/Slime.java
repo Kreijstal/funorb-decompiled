@@ -56,7 +56,7 @@ final class Slime {
             SoftwareRasterizer.fillRectangle(2, -32 + (2 + var5), -4 + param2, 156, 0);
             LoginNameValue.drawNineSlice(160, var5 - 32, ConfirmedEmailAvailabilityValidator.field_p, (byte) -99, param2, 0);
             ResourceArchive.field_e.drawCentred(PcmResampler.field_f, var4, var5 + 64, 16777215, -1);
-            jh.field_s.drawCentred(gd.field_b[EmailFormatValidator.field_m] + "<lt> <gt>" + gd.field_b[ee.field_a], var4, 24 + var5 + 64, 11579647, -1);
+            SpriteButtonStyle.field_s.drawCentred(gd.field_b[EmailFormatValidator.field_m] + "<lt> <gt>" + gd.field_b[ee.field_a], var4, 24 + var5 + 64, 11579647, -1);
           }
           if (param0 == 1) {
             var4 = -1 + (-(param2 / 2) + 640);
@@ -65,8 +65,8 @@ final class Slime {
             LoginNameValue.drawNineSlice(160, -32 + var5, ConfirmedEmailAvailabilityValidator.field_p, (byte) -116, param2, 640 - param2);
             ResourceArchive.field_e.drawCentred(c.field_a, var4, var5 + 64, 16777215, -1);
             if (2 != field_a) {
-              jh.field_s.drawCentred(wa.field_a, var4, var5 + 64 + 24, 16744576, -1);
-              jh.field_s.drawCentred(MusicPatchPcmStream.field_k, var4, 20 + var5 + 64 + 24, 16744576, -1);
+              SpriteButtonStyle.field_s.drawCentred(wa.field_a, var4, var5 + 64 + 24, 16744576, -1);
+              SpriteButtonStyle.field_s.drawCentred(MusicPatchPcmStream.field_k, var4, 20 + var5 + 64 + 24, 16744576, -1);
             } else {
               ResourceArchive.field_e.drawCentred(wa.field_a, var4, 18 + (var5 + 64), 16744576, -1);
               ResourceArchive.field_e.drawCentred(MusicPatchPcmStream.field_k, var4, 14 + (var5 + 64) + 18, 16744576, -1);
@@ -78,7 +78,7 @@ final class Slime {
             SoftwareRasterizer.fillRectangle(2, 2 + (var5 - 32), param2 - 4, 156, 0);
             LoginNameValue.drawNineSlice(160, -32 + var5, ConfirmedEmailAvailabilityValidator.field_p, (byte) -112, param2, 0);
             ResourceArchive.field_e.drawCentred(bk.field_b, var4, var5 + 64, 16777215, -1);
-            jh.field_s.drawCentred(gd.field_b[nb.field_g] + "<lt> <gt>" + gd.field_b[ProgressDialog.field_S], var4, var5 + 64 + 24, 8454016, -1);
+            SpriteButtonStyle.field_s.drawCentred(gd.field_b[nb.field_g] + "<lt> <gt>" + gd.field_b[ProgressDialog.field_S], var4, var5 + 64 + 24, 8454016, -1);
           }
         }
         SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);

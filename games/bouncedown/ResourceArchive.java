@@ -150,7 +150,7 @@ final class ResourceArchive {
                 FullscreenStatusDialog.field_P = true;
               }
             }
-            ha.field_b = DialWidgetRenderer.field_d;
+            AsyncAssetDownload.field_b = DialWidgetRenderer.field_d;
           }
           oc.field_b = param1;
           if (!FullscreenStatusDialog.field_P &&
@@ -158,7 +158,7 @@ final class ResourceArchive {
             mi.field_j) {
             ge.field_c = 0;
             ContentTransitionDialog.field_Z = DebouncedFieldValidator.field_c;
-            ha.field_b = DialWidgetRenderer.field_d;
+            AsyncAssetDownload.field_b = DialWidgetRenderer.field_d;
           }
           DebouncedFieldValidator.field_c = -1;
           if (param0 <= 20) {

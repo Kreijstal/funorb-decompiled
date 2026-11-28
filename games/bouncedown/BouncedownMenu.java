@@ -253,7 +253,7 @@ final class BouncedownMenu {
                 continue;
               }
             } else {
-              if (!jh.b(767564065)) {
+              if (!SpriteButtonStyle.isOfflineMode(767564065)) {
                 this.field_c[10].field_f = "";
                 this.field_c[10].field_i = 11;
                 this.field_c[11].field_f = hi.field_b;
@@ -296,7 +296,7 @@ final class BouncedownMenu {
                   break scanLoop2;
                 }
               }
-              if (jh.b(767564065)) {
+              if (SpriteButtonStyle.isOfflineMode(767564065)) {
                 this.field_g[1].field_f = EmailLoginCredentials.field_c;
                 this.field_g[1].field_i = 14;
                 this.field_g[0].field_i = 12;
@@ -408,7 +408,7 @@ final class BouncedownMenu {
             this.field_n = -1;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (jh.b(767564065)) {
+          if (SpriteButtonStyle.isOfflineMode(767564065)) {
             this.field_c[6].field_f = LayeredWidgetStyle.field_d;
             decompiledFrameRemainder0 = (var13 != 0);
           }
@@ -616,7 +616,7 @@ final class BouncedownMenu {
                       this.field_n = 0;
                     }
                     if (kb.field_a == 0 &&
-                      !jh.b(767564065)) {
+                      !SpriteButtonStyle.isOfflineMode(767564065)) {
                       this.field_n = 0;
                     }
                   }
@@ -632,7 +632,7 @@ final class BouncedownMenu {
                     this.field_n = 0;
                   }
                   if (kb.field_a == 0 &&
-                    !jh.b(767564065)) {
+                    !SpriteButtonStyle.isOfflineMode(767564065)) {
                     this.field_n = 0;
                   }
                 }
@@ -646,7 +646,7 @@ final class BouncedownMenu {
                 this.field_n = 0;
               }
               if (kb.field_a == 0 &&
-                !jh.b(767564065)) {
+                !SpriteButtonStyle.isOfflineMode(767564065)) {
                 this.field_n = 0;
               }
             }

@@ -44,11 +44,11 @@ final class va {
 
     final static void a(int param0) {
         if (10 == ContentTransitionDialog.field_U) {
-          j.c((byte) 41);
+          DelayedIncomingPacket.prepareLobbyReturn((byte) 41);
           ContentTransitionDialog.field_U = 11;
         } else {
           if (!cg.a(param0 - 1)) {
-            j.c((byte) 41);
+            DelayedIncomingPacket.prepareLobbyReturn((byte) 41);
             ContentTransitionDialog.field_U = 11;
           }
         }

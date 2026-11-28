@@ -26,10 +26,10 @@ final class jc extends IntrusiveNode {
 
     final static ResourceArchive a(int param0, boolean param1, int param2, int param3, boolean param4) {
         if (param3 == 0) {
-          return j.a(param1, (byte) -104, false, param0, param4, param2);
+          return DelayedIncomingPacket.openCachedResourceArchive(param1, (byte) -104, false, param0, param4, param2);
         }
         field_i = 4;
-        return j.a(param1, (byte) -104, false, param0, param4, param2);
+        return DelayedIncomingPacket.openCachedResourceArchive(param1, (byte) -104, false, param0, param4, param2);
     }
 
     private jc() throws Throwable {

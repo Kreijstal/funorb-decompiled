@@ -195,7 +195,7 @@ final class b {
             if (null == NodeHashTableIterator.field_a) {
               if (fa.field_a) {
                 if (ph.a((byte) -110) > 30000L) {
-                  ImageProducerRasterBuffer.field_o = jh.field_t;
+                  ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
                 } else {
                   ImageProducerRasterBuffer.field_o = Platform.field_k;
                 }

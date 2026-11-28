@@ -113,7 +113,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == TextHotspotBounds.field_o) {
             return false;
           }
-          if (var4 != ha.field_l) {
+          if (var4 != AsyncAssetDownload.field_l) {
             return true;
           }
           return false;
@@ -248,7 +248,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_E.setFieldValidator(new MatchingFieldValidator(this.field_E, this.field_A), true);
         this.field_J.setFieldValidator(new AgeValidator(this.field_J), true);
         this.field_D.field_y = false;
-        this.field_D.field_j = (WidgetRenderer) ((Object) new jh());
+        this.field_D.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
         this.field_K.field_j = (WidgetRenderer) ((Object) new r());
         this.field_F.field_j = (WidgetRenderer) ((Object) new tc(10000536));
         tc dupTemp$0 = new tc(10000536);

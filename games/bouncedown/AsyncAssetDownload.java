@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ha implements Runnable {
+final class AsyncAssetDownload implements Runnable {
     private PacketBuffer field_a;
     private int field_e;
     private PlatformTaskDispatcher field_i;
@@ -19,7 +19,7 @@ final class ha implements Runnable {
     static int field_b;
     static String field_m;
 
-    final static void a(int param0, boolean param1) {
+    final static void drawMenuOverlay(int param0, boolean param1) {
         of.a(true, param1, (byte) 95);
         int var2 = -40 / ((param0 - 64) / 51);
     }
@@ -43,7 +43,7 @@ final class ha implements Runnable {
               break;
             }
             if (this.field_a.position == this.field_a.payload.length) {
-              throw ha.<RuntimeException>throwUnchecked(new Exception("HG1: " + this.field_a.payload.length + " " + this.field_d));
+              throw AsyncAssetDownload.<RuntimeException>throwUnchecked(new Exception("HG1: " + this.field_a.payload.length + " " + this.field_d));
             }
             var1 = this;
             synchronized (var1) {
@@ -68,7 +68,7 @@ final class ha implements Runnable {
         }
     }
 
-    final PacketBuffer a(int param0) {
+    final PacketBuffer getDownloadResult(int param0) {
         if (this.field_e == 3) {
           return this.field_a;
         }
@@ -78,7 +78,7 @@ final class ha implements Runnable {
         return (PacketBuffer) null;
     }
 
-    final synchronized boolean a(byte param0) {
+    final synchronized boolean pollDownloadComplete(byte param0) {
         Throwable decompiledCaughtException = null;
         IOException var2 = null;
         OutputStream var3 = null;
@@ -186,7 +186,7 @@ final class ha implements Runnable {
         return false;
     }
 
-    final static void a(int param0, sa param1, int param2) {
+    final static void writeLeaderboardRequest(int param0, sa param1, int param2) {
         CipherPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;
@@ -204,7 +204,7 @@ final class ha implements Runnable {
           if (param0 == -17765) {
             return;
           }
-          ha.clearStaticReferences(true);
+          AsyncAssetDownload.clearStaticReferences(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -226,14 +226,14 @@ final class ha implements Runnable {
         field_j = null;
         field_l = null;
         if (param0) {
-          ha.clearStaticReferences(true);
+          AsyncAssetDownload.clearStaticReferences(true);
           field_m = null;
           return;
         }
         field_m = null;
     }
 
-    ha(PlatformTaskDispatcher param0, java.net.URL param1, int param2) {
+    AsyncAssetDownload(PlatformTaskDispatcher param0, java.net.URL param1, int param2) {
         try {
           this.field_i = param0;
           this.field_d = param1;

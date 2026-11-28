@@ -20,7 +20,7 @@ final class kc {
           try {
             try {
               var4 = param0.getCodeBase();
-              var3 = ag.a(param0, var4, false).getFile();
+              var3 = ag.rewriteAppletNavigationUrl(param0, var4, false).getFile();
               JavaScriptBridge.callWithArguments(true, new Object[]{"home", var3 + "home.ws"}, param0, "updatelinks");
               JavaScriptBridge.callWithArguments(true, new Object[]{"gamelist", var3 + "togamelist.ws"}, param0, "updatelinks");
               JavaScriptBridge.callWithArguments(true, new Object[]{"serverlist", var3 + "toserverlist.ws"}, param0, "updatelinks");

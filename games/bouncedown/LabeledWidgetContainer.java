@@ -259,7 +259,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(ag.a(param1, var2, false), "_top");
+              param1.getAppletContext().showDocument(ag.rewriteAppletNavigationUrl(param1, var2, false), "_top");
               var3 = -43 % ((param0 + 73) / 44);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

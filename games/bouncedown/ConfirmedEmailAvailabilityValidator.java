@@ -74,7 +74,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 param0 = mc.field_c;
               }
               param2 = 2;
-              vk.field_c.setAccountAndClearPassword(190, gi.field_b);
+              vk.field_c.setAccountAndClearPassword(190, ArchiveLoadProgress.field_b);
             }
             if (param2 == 10) {
               qf.a(0);
@@ -140,7 +140,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           if (this.getValidationStatus(param0, (byte) 54) != a.field_e) {
-            return ha.field_g;
+            return AsyncAssetDownload.field_g;
           }
           stackIn_8_0 = LabeledWidgetContainer.field_C;
           return stackIn_8_0;

@@ -37,10 +37,10 @@ final class fa {
 
     final static ResourceArchive a(byte param0, int param1) {
         if (param0 == -76) {
-          return j.a(false, (byte) -95, false, param1, true, 1);
+          return DelayedIncomingPacket.openCachedResourceArchive(false, (byte) -95, false, param1, true, 1);
         }
         field_b = 107;
-        return j.a(false, (byte) -95, false, param1, true, 1);
+        return DelayedIncomingPacket.openCachedResourceArchive(false, (byte) -95, false, param1, true, 1);
     }
 
     static {

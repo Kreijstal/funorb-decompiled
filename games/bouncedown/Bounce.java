@@ -98,14 +98,14 @@ public final class Bounce extends GameClient {
           Bounce.clearBouncedownGlobals((byte) -99);
           kc.clearStaticReferences(17345);
           KeyboardInputHandler.clearStaticReferences(-60);
-          ab.clearStaticReferences((byte) -104);
+          AchievementPopup.clearStaticReferences((byte) -104);
           hi.a(false);
           PlayfieldPlatforms.clearStaticReferences(-24750);
           LoginCredentialsFactory.resetStaticState(87);
           GameClient.clearStaticReferences((byte) 115);
           ClientException.clearStaticReferences((byte) 72);
           AppletShell.e((byte) 118);
-          ha.clearStaticReferences(false);
+          AsyncAssetDownload.clearStaticReferences(false);
           MouseWheelInput.a((byte) 53);
           SoftwareRasterizer.clearStaticReferences();
           ResourceArchive.clearStaticReferences(false);
@@ -125,7 +125,7 @@ public final class Bounce extends GameClient {
           pg.clearStaticReferences(false);
           FrameTimer.clearStaticReferences((byte) -112);
           AwtRasterBuffer.clearStaticReferences(-10);
-          gi.clearStaticReferences(72);
+          ArchiveLoadProgress.clearStaticReferences(72);
           FullscreenFocusCanvas.clearStaticReferences(false);
           ViewportSizingController.clearDeclaredStaticReferences(-19);
           MidiPcmStream.clearStaticReferences(-112);
@@ -179,7 +179,7 @@ public final class Bounce extends GameClient {
           IndexedSpriteState.clearStaticReferences(111);
           BouncedownMenuEntry.clearStaticReferences(-74);
           bk.clearStaticReferences(-23);
-          ag.a(-1);
+          ag.clearSharedReferences(-1);
           hd.clearStaticReferences(233);
           le.clearStaticReferences((byte) 90);
           gd.resetStaticState(255);
@@ -279,7 +279,7 @@ public final class Bounce extends GameClient {
           LeaderboardSubmission.clearStaticReferences((byte) -53);
           w.resetStaticState(62771140);
           qa.a(19108);
-          jh.clearStaticReferences(-1);
+          SpriteButtonStyle.clearStaticReferences(-1);
           r.clearStaticReferences((byte) 51);
           tc.clearStaticReferences(false);
           wg.clearStaticReferences(13922);
@@ -293,7 +293,7 @@ public final class Bounce extends GameClient {
           AccountServiceResult.a((byte) -75);
           NameCheckRequest.clearStaticReferences((byte) -101);
           uf.a(32578);
-          j.clearStaticReferences((byte) -87);
+          DelayedIncomingPacket.clearStaticReferences((byte) -87);
           DialogMessagePane.clearStaticReferences((byte) 28);
           ph.clearStaticReferences(0);
           UsernameLoginCredentials.clearStaticReferences((byte) 11);
@@ -1219,9 +1219,9 @@ public final class Bounce extends GameClient {
               AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(dk.field_b, ub.field_a, 130, fi.field_a), -86, 50.0f);
               return;
             }
-            if (j.field_j != null && (!j.field_j.ensureIndexLoaded(param1 - 3219) ||
-              !j.field_j.tryLoadGroupByName("basic", false))) {
-              AgeValidator.setLoadingProgress(fb.a((byte) -67, dk.field_b, fi.field_a, j.field_j, "basic"), -39, 60.0f);
+            if (DelayedIncomingPacket.field_j != null && (!DelayedIncomingPacket.field_j.ensureIndexLoaded(param1 - 3219) ||
+              !DelayedIncomingPacket.field_j.tryLoadGroupByName("basic", false))) {
+              AgeValidator.setLoadingProgress(fb.a((byte) -67, dk.field_b, fi.field_a, DelayedIncomingPacket.field_j, "basic"), -39, 60.0f);
               return;
             }
             if (va.field_c != null && (!va.field_c.ensureIndexLoaded(param1 - 3244) ||
@@ -1318,7 +1318,7 @@ public final class Bounce extends GameClient {
               ld.field_l.playTrack(AccountCreationResultPanel.field_mb, true, 85);
               LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
             }
-            if (!jh.b(767564065)) {
+            if (!SpriteButtonStyle.isOfflineMode(767564065)) {
               TextLineMetrics.field_d = NetworkArchiveRequest.a(-97, 4);
             }
             AwtRasterBuffer.field_c = true;
@@ -1328,7 +1328,7 @@ public final class Bounce extends GameClient {
           AgeValidator.setLoadingProgress(LeaderboardSubmission.field_i, -75, 99.0f);
           this.renderClientFrame(4);
           ResourceArchive.field_e = DisplayNameSelectionPanel.a(param1 ^ -3135, va.field_c, "b12", ub.field_a, "");
-          jh.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", ub.field_a, "");
+          SpriteButtonStyle.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", ub.field_a, "");
           WeightedObjectCache.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", ub.field_a, "");
           l.field_e = nc.a("title", ub.field_a, "", 0);
           ej.field_a = nc.a("title_achievements", ub.field_a, "", param1 - 3134);
@@ -1371,8 +1371,8 @@ public final class Bounce extends GameClient {
           nl.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -15, "plat4spi");
           nc.a("clickme", ub.field_a, "", param1 - 3134);
           DualLinkNode.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 108, "achievements");
-          cf.field_c = nc.a("unachieved", j.field_j, "basic", 0);
-          nc.a("orbcoin", j.field_j, "basic", 0);
+          cf.field_c = nc.a("unachieved", DelayedIncomingPacket.field_j, "basic", 0);
+          nc.a("orbcoin", DelayedIncomingPacket.field_j, "basic", 0);
           pe.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "wins");
           mc.field_b = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -94, "draw");
           nc.a("instructions", ub.field_a, "", 0);
@@ -1435,12 +1435,12 @@ public final class Bounce extends GameClient {
             this.initializeClient((byte) -116);
           }
           if (0 < param1 &&
-            !jh.b(767564065)) {
+            !SpriteButtonStyle.isOfflineMode(767564065)) {
             ValidatedTextField.field_O = param1;
             qc.field_a = ViewportSizingController.queueLeaderboardSubmission(new int[]{param1}, l.field_c, DefaultTextWidgetRenderer.field_e, ViewportControllerSupport.field_a, StandardContentDialog.field_cb, 3, 13, 65522, (byte) 98);
             pe.field_f = pe.a(3, 10, 1, -16947, 13);
           }
-          if (jh.b(767564065)) {
+          if (SpriteButtonStyle.isOfflineMode(767564065)) {
             qf.field_b = 0;
             MusicPatch.field_j = 0;
           }
@@ -1490,7 +1490,7 @@ public final class Bounce extends GameClient {
         int var4 = 0;
         int var5_int = 0;
         Object var5 = null;
-        ab var5_ref = null;
+        AchievementPopup var5_ref = null;
         int var6_int = 0;
         BinaryBitmapFont var6 = null;
         int var7 = 0;
@@ -1801,7 +1801,7 @@ public final class Bounce extends GameClient {
               WeightedObjectCache.field_f.drawString(Integer.toString(fa.field_c), var7 + (320 - var6_int / 2), 473, 16777215, -1);
             }
           }
-          var5_ref = (ab) (LoginPanel.field_F.beginForward((byte) -48));
+          var5_ref = (AchievementPopup) (LoginPanel.field_F.beginForward((byte) -48));
           if (var5_ref != null) {
             var7Lifetime1 = this.field_H;
             if (var7Lifetime1 < 80) {
@@ -1836,7 +1836,7 @@ public final class Bounce extends GameClient {
           if (-1 != MusicPatch.field_j) {
             if (MusicPatch.field_j == 2 ||
               MusicPatch.field_j == 3) {
-              if (jh.b(767564065)) {
+              if (SpriteButtonStyle.isOfflineMode(767564065)) {
                 if (MusicPatch.field_j == 3) {
                   MusicPatch.field_j = -1;
                   decompiledFrameRemainder0 = (var9 != 0);
@@ -1903,7 +1903,7 @@ public final class Bounce extends GameClient {
             (ArchiveIndex.a(false))) {
             stackIn_362_0 = 125;
             stackIn_363_1 = (null != DialWidgetRenderer.field_f);
-            ha.a(stackIn_362_0, stackIn_363_1);
+            AsyncAssetDownload.drawMenuOverlay(stackIn_362_0, stackIn_363_1);
           }
           LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -25971);
           return;

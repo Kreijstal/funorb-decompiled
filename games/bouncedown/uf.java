@@ -35,7 +35,7 @@ final class uf {
           if (!ViewportSizingController.field_k.isComplete(1000)) {
             return StrongCacheEntry.field_t;
           }
-          return gi.field_b;
+          return ArchiveLoadProgress.field_b;
         }
         if (qg.field_g == RichTextWidget.field_F) {
           return StrongCacheEntry.field_t;
@@ -43,7 +43,7 @@ final class uf {
         if (!ViewportSizingController.field_k.isComplete(1000)) {
           return StrongCacheEntry.field_t;
         }
-        return gi.field_b;
+        return ArchiveLoadProgress.field_b;
     }
 
     final boolean b(int param0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ab extends IntrusiveNode {
+final class AchievementPopup extends IntrusiveNode {
     static String field_g;
     int field_h;
 
@@ -12,11 +12,11 @@ final class ab extends IntrusiveNode {
         field_g = null;
     }
 
-    ab(int param0) {
+    AchievementPopup(int param0) {
         this.field_h = param0;
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasOnlyRepeatedCharacter(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

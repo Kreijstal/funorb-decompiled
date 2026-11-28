@@ -59,7 +59,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!j.a((char) var3, (byte) 56) &&
+            if (!DelayedIncomingPacket.isAsciiLetter((char) var3, (byte) 56) &&
               !MouseWheelInput.a(-49, (char) var3)) {
               return true;
             }
@@ -108,7 +108,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(ag.a(param0, var2, false), "_top");
+              param0.getAppletContext().showDocument(ag.rewriteAppletNavigationUrl(param0, var2, false), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

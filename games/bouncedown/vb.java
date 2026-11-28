@@ -202,7 +202,7 @@ final class vb implements WidgetRenderer {
           if (NodeHashTableIterator.field_a == null) {
             if (fa.field_a) {
               if (ph.a((byte) 76) > 30000L) {
-                ImageProducerRasterBuffer.field_o = jh.field_t;
+                ImageProducerRasterBuffer.field_o = SpriteButtonStyle.field_t;
               } else {
                 ImageProducerRasterBuffer.field_o = Platform.field_k;
               }

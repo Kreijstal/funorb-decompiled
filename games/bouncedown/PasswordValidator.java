@@ -104,7 +104,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_11_0 = (String) null;
             return stackIn_11_0;
           }
-          if (ab.a(var5, (byte) -12)) {
+          if (AchievementPopup.hasOnlyRepeatedCharacter(var5, (byte) -12)) {
             stackIn_14_0 = RichTextLayout.field_k;
             return stackIn_14_0;
           }

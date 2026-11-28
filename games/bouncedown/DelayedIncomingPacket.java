@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-final class j extends IntrusiveNode {
+final class DelayedIncomingPacket extends IntrusiveNode {
     long field_h;
     static ResourceArchive field_j;
     int field_g;
     byte[] field_i;
 
-    final static ResourceArchive a(boolean param0, byte param1, boolean param2, int param3, boolean param4, int param5) {
+    final static ResourceArchive openCachedResourceArchive(boolean param0, byte param1, boolean param2, int param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -62,9 +62,9 @@ final class j extends IntrusiveNode {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         if (param1 != 56) {
-          j.c((byte) -68);
+          DelayedIncomingPacket.prepareLobbyReturn((byte) -68);
           if (param0 < 65) {
             if (param0 < 97) {
               return false;
@@ -106,7 +106,7 @@ final class j extends IntrusiveNode {
         return false;
     }
 
-    final static void c(byte param0) {
+    final static void prepareLobbyReturn(byte param0) {
         ig.a(-102);
         WidgetTheme.field_g = true;
         int var1 = -119 % ((param0 + 35) / 46);
@@ -115,7 +115,7 @@ final class j extends IntrusiveNode {
         AppletShell.a(false, vb.field_o, -1);
     }
 
-    j(long param0, int param1, byte[] param2) {
+    DelayedIncomingPacket(long param0, int param1, byte[] param2) {
         try {
           this.field_h = param0;
           this.field_g = param1;

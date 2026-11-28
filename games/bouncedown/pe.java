@@ -25,7 +25,7 @@ final class pe {
         var5.field_g = param1;
         var5.field_m = param2;
         LoginCredentialsFactory.field_f.addLast(1, var5);
-        ha.a(-17765, var5, param0);
+        AsyncAssetDownload.writeLeaderboardRequest(-17765, var5, param0);
         if (param3 == -16947) {
           return var5;
         }

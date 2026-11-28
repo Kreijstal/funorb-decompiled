@@ -19,7 +19,7 @@ class tc extends DefaultTextWidgetRenderer {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(ag.a(param0, var2, false), "_top");
+              param0.getAppletContext().showDocument(ag.rewriteAppletNavigationUrl(param0, var2, false), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref2 = (Exception) (Object) decompiledCaughtException;

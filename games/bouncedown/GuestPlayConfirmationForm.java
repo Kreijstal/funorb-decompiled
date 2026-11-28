@@ -90,7 +90,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_z = new InteractiveWidget(ResourceArchive.field_m, (WidgetEventListener) null);
         this.field_A = new InteractiveWidget(AccountServiceResult.field_e, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(bi.field_i, (WidgetEventListener) null);
-        jh var1 = new jh();
+        SpriteButtonStyle var1 = new SpriteButtonStyle();
         this.field_z.field_j = (WidgetRenderer) ((Object) var1);
         this.field_A.field_j = (WidgetRenderer) ((Object) var1);
         this.field_F.field_j = (WidgetRenderer) ((Object) var1);
