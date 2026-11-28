@@ -220,7 +220,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (ib.field_k == 3 &&
-          MenuSelectionInput.a(BoundedRandomAccessFile.field_d, oa.field_l, kc.field_d, true) &&
+          MenuSelectionInput.areButtonAssetsReady(BoundedRandomAccessFile.field_d, oa.field_l, kc.field_d, true) &&
           BoundedRandomAccessFile.a(kc.field_d, 0)) {
           l.a((byte) -56);
           sd.clearStaticReferences((byte) -63);

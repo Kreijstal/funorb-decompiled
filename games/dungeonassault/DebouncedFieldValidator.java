@@ -34,7 +34,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           wf.field_x = am.field_g;
           jc.field_e = 0;
           o.field_i = new MenuSelectionInput(2);
-          o.field_i.a(false, param1, -1, f.a(hj.field_S, eh.field_h, 1));
+          o.field_i.initializeSelection(false, param1, -1, f.a(hj.field_S, eh.field_h, 1));
           return;
         }
         field_d = (ad) null;
@@ -42,7 +42,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         wf.field_x = am.field_g;
         jc.field_e = 0;
         o.field_i = new MenuSelectionInput(2);
-        o.field_i.a(false, param1, -1, f.a(hj.field_S, eh.field_h, 1));
+        o.field_i.initializeSelection(false, param1, -1, f.a(hj.field_S, eh.field_h, 1));
     }
 
     public final od getValidationStatus(byte param0) {

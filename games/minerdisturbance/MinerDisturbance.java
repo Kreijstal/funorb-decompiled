@@ -4766,7 +4766,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ha.a((byte) 28);
           d.a((byte) 109);
           h.b(true);
-          MenuSelectionInput.a(true);
+          MenuSelectionInput.clearStaticReferences(true);
           ig.b(119);
           ModalDialogHost.clearStaticReferences((byte) 112);
           AccountCreationResultPanel.discardDeclaredStaticReferences((byte) -42);

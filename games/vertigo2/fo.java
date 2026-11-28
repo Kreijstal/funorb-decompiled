@@ -143,7 +143,7 @@ final class fo {
             }
             gj.a((byte) 116, false, LevelRenderer.field_n, -1);
           }
-          this.field_a.a((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, no.field_e));
+          this.field_a.updatePointerSelection((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, no.field_e));
           if (this.field_a.selectedIndex != -1) {
             this.b(this.field_a.selectedIndex, true, 404);
           }
@@ -623,7 +623,7 @@ final class fo {
           discarded$0 = this.a(-63, 122);
         }
         if (NameSuggestionsPanel.field_Q[this.field_b]) {
-          this.field_a.a(1, true);
+          this.field_a.handleArrowNavigation(1, true);
           if (this.field_a.selectedIndex > -1 &&
             !this.b(this.field_a.selectedIndex, (byte) 58)) {
             if (this.field_a.isRightPressed(-98)) {
@@ -636,7 +636,7 @@ final class fo {
             }
           }
         } else {
-          this.field_a.d((byte) 37);
+          this.field_a.handleVerticalNavigation((byte) 37);
         }
 
     }
@@ -1262,7 +1262,7 @@ final class fo {
         var5 = NameSuggestionsPanel.field_O[this.field_b][param3];
         if (var5 != 21 &&
           var5 != 20 &&
-          this.field_a.a(84)) {
+          this.field_a.isActivationRequested(84)) {
           e.a(on.field_b[0][0], false);
         }
         if (FullscreenFocusCanvas.field_d.field_t >= 0) {
@@ -1276,20 +1276,20 @@ final class fo {
           if (0 != var8) {
             regionExit2: {
               if (var8 == 28) {
-                if (this.field_a.a(84)) {
+                if (this.field_a.isActivationRequested(84)) {
                   var8 = param2 ? 1 : 0;
                   gj.a((byte) 79, var8 != 0, LevelRenderer.field_n, -3);
                 }
               } else {
                 if (35 == var8) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
                     gj.a((byte) -60, var8 != 0, LevelRenderer.field_n, -7);
                   }
                   break regionExit1;
                 }
                 if (32 == var8) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     if (ag.b(49)) {
                       SoundCache.a(23);
                     } else {
@@ -1317,14 +1317,14 @@ final class fo {
                   break regionExit1;
                 }
                 if (33 == var8) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
                     gj.a((byte) -51, var8 != 0, LevelRenderer.field_n, -6);
                   }
                   break regionExit1;
                 }
                 if (var8 == 34) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     if (!ag.b(49)) {
                       var8 = param2 ? 1 : 0;
                       gj.a((byte) 124, var8 != 0, LevelRenderer.field_n, 21);
@@ -1346,7 +1346,7 @@ final class fo {
                   break regionExit1;
                 }
                 if (var8 == 1) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     if (ag.b(49)) {
                       var8 = 0;
                       MusicPatchPcmStream.a(true, (byte) 127, var8, param2, HuffmanCodec.field_g);
@@ -1358,14 +1358,14 @@ final class fo {
                   break regionExit1;
                 }
                 if (var8 == 2) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
                     gj.a((byte) -90, var8 != 0, LevelRenderer.field_n, -1);
                   }
                   break regionExit1;
                 }
                 if (7 == var8) {
-                  if (!(!this.field_a.a(84))) {
+                  if (!(!this.field_a.isActivationRequested(84))) {
                     if (this.field_b == 11) {
                       MouseWheelInput.field_a = false;
                       an.field_c = true;
@@ -1377,7 +1377,7 @@ final class fo {
                   break regionExit1;
                 }
                 if (var8 == 24) {
-                  if (this.field_a.a(84)) {
+                  if (this.field_a.isActivationRequested(84)) {
                     var8 = param2 ? 1 : 0;
                     gj.a((byte) 114, var8 != 0, LevelRenderer.field_n, 0);
                     SectorCacheStore.field_f = true;
@@ -1385,7 +1385,7 @@ final class fo {
                 } else {
                   if (var8 != 22) {
                     if (5 == var8) {
-                      if (!(!this.field_a.a(84))) {
+                      if (!(!this.field_a.isActivationRequested(84))) {
                         jq.field_b = 0;
                         var8 = param2 ? 1 : 0;
                         gj.a((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
@@ -1393,21 +1393,21 @@ final class fo {
                       break regionExit1;
                     }
                     if (var8 == 8) {
-                      if (this.field_a.a(84)) {
+                      if (this.field_a.isActivationRequested(84)) {
                         var8 = RegistrationAgreementPane.field_O;
                         var9Lifetime1 = param2 ? 1 : 0;
                         gj.a((byte) 46, var9Lifetime1 != 0, LevelRenderer.field_n, var8);
                       }
                     } else {
                       if (var8 == 4) {
-                        if (!(!this.field_a.a(84))) {
+                        if (!(!this.field_a.isActivationRequested(84))) {
                           var8 = param2 ? 1 : 0;
                           gj.a((byte) -90, var8 != 0, LevelRenderer.field_n, 6);
                         }
                         break regionExit1;
                       }
                       if (var8 == 3) {
-                        if (!(!this.field_a.a(84))) {
+                        if (!(!this.field_a.isActivationRequested(84))) {
                           if (9 != this.field_b) {
                             var8 = param2 ? 1 : 0;
                             gj.a((byte) -127, var8 != 0, LevelRenderer.field_n, 5);
@@ -1430,7 +1430,7 @@ final class fo {
                           var7 = 1;
                           TextHotspotBounds.b(31, 256);
                         }
-                        if (this.field_a.b((byte) 85)) {
+                        if (this.field_a.isPointerHeld((byte) 85)) {
                           var8 = this.b(param3, 26) - (-this.a(param3, 127) - GameShell.field_x) - 120 >> 1;
                           var9Lifetime1 = PacketBuffer.field_n - var8;
                           var10Lifetime1 = var9Lifetime1 * 256 / 120;
@@ -1456,7 +1456,7 @@ final class fo {
                           ti.b(10);
                         }
                         if ((var7 != 0)) {
-                          if (this.field_a.b((byte) 85) &&
+                          if (this.field_a.isPointerHeld((byte) 85) &&
                             ProxyAuthenticationRequiredException.field_f <= dc.field_O) {
                             break regionExit2;
                           }
@@ -1472,7 +1472,7 @@ final class fo {
                         if (this.field_a.isEndPressed(0)) {
                           hj.a(128, (byte) 124);
                         }
-                        if (this.field_a.b((byte) 85)) {
+                        if (this.field_a.isPointerHeld((byte) 85)) {
                           var8 = -120 + (this.b(param3, 49) + this.a(param3, 127)) + GameShell.field_x >> 1;
                           var9Lifetime1 = -var8 + PacketBuffer.field_n;
                           var10Lifetime1Lifetime1 = var9Lifetime1 * 128 / 120;
@@ -1501,7 +1501,7 @@ final class fo {
                         break regionExit1;
                       }
                       if (6 == var8) {
-                        if (!(!this.field_a.a(84))) {
+                        if (!(!this.field_a.isActivationRequested(84))) {
                           if (dc.field_L != null) {
                             cp.a((byte) 125);
                           } else {
@@ -1511,7 +1511,7 @@ final class fo {
                         break regionExit1;
                       }
                       if (var8 == 30) {
-                        if (!(!this.field_a.a(84))) {
+                        if (!(!this.field_a.isActivationRequested(84))) {
                           var8 = m.field_B;
                           var8++;
                           if (te.field_H.length <= var8) {
@@ -1523,7 +1523,7 @@ final class fo {
                       }
                       if (var8 != 9) {
                         if (var8 == 10) {
-                          if (!(!this.field_a.a(84))) {
+                          if (!(!this.field_a.isActivationRequested(84))) {
                             ln.field_d.a(-101);
                             var8 = param2 ? 1 : 0;
                             gj.a((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
@@ -1533,7 +1533,7 @@ final class fo {
                         if (var8 != 11) {
                           if (12 != var8) {
                             if (27 == var8) {
-                              if (this.field_a.a(84) ||
+                              if (this.field_a.isActivationRequested(84) ||
                                 param0) {
                                 if (null == ln.field_d) {
                                   stackIn_201_0 = AccountCreationResultPanel.field_pb;
@@ -1560,48 +1560,48 @@ final class fo {
                             } else {
                               if (13 != var8) {
                                 if (var8 == 14) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   nf.field_v = 0;
                                   break regionExit1;
                                 }
                                 if (var8 == 15) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   nf.field_v = 1;
                                   break regionExit1;
                                 }
                                 if (var8 == 16) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   nf.field_v = 2;
                                   break regionExit1;
                                 }
                                 if (var8 == 36) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   nf.field_v = 4;
                                   break regionExit1;
                                 }
                                 if (var8 == 17) {
-                                  if (!(!this.field_a.a(84))) {
+                                  if (!(!this.field_a.isActivationRequested(84))) {
                                     vl.field_k = 0;
                                   }
                                   break regionExit1;
                                 }
                                 if (var8 == 18) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   vl.field_k = 1;
                                   break regionExit1;
                                 }
                                 if (var8 == 23) {
-                                  if (!(!this.field_a.a(84))) {
+                                  if (!(!this.field_a.isActivationRequested(84))) {
                                     if (this.field_b == 10) {
                                       var12 = (String) null;
                                       ip.a((byte) -91, (String) null, 9);
@@ -1619,7 +1619,7 @@ final class fo {
                                   break regionExit1;
                                 }
                                 if (var8 == 25) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   if (!this.b(param3, (byte) 72)) {
@@ -1629,7 +1629,7 @@ final class fo {
                                   break regionExit1;
                                 }
                                 if (var8 == 26) {
-                                  if (!this.field_a.a(84)) {
+                                  if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
                                   if (!this.b(param3, (byte) 111)) {
@@ -1639,13 +1639,13 @@ final class fo {
                                   break regionExit1;
                                 }
                                 if (var8 == 19) {
-                                  if (!(!this.field_a.a(84))) {
+                                  if (!(!this.field_a.isActivationRequested(84))) {
                                     sf.a(LoginPanel.e((byte) -95), -115);
                                   }
                                   break regionExit1;
                                 }
                                 if (var8 == 29) {
-                                  if (!(!this.field_a.a(84))) {
+                                  if (!(!this.field_a.isActivationRequested(84))) {
                                     var8 = param2 ? 1 : 0;
                                     gj.a((byte) 54, var8 != 0, LevelRenderer.field_n, 17);
                                   }
@@ -1654,7 +1654,7 @@ final class fo {
                                 if (var8 != 31) {
                                   break regionExit1;
                                 }
-                                if (!this.field_a.a(84)) {
+                                if (!this.field_a.isActivationRequested(84)) {
                                   break regionExit1;
                                 }
                                 var8 = param2 ? 1 : 0;
@@ -1662,7 +1662,7 @@ final class fo {
                                 break regionExit2;
                               }
                             }
-                            if ((this.field_a.a(84) ||
+                            if ((this.field_a.isActivationRequested(84) ||
                               param0)) {
                               if (LevelRenderer.field_b) {
                                 var8 = param2 ? 1 : 0;
@@ -1674,20 +1674,20 @@ final class fo {
                             }
                             break regionExit1;
                           }
-                          if (this.field_a.a(84)) {
+                          if (this.field_a.isActivationRequested(84)) {
                             ln.field_d.b(-27588);
                             var8 = param2 ? 1 : 0;
                             gj.a((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         } else {
-                          if (this.field_a.a(84)) {
+                          if (this.field_a.isActivationRequested(84)) {
                             ln.field_d.b(true);
                             var8 = param2 ? 1 : 0;
                             gj.a((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         }
                       } else {
-                        if (this.field_a.a(84)) {
+                        if (this.field_a.isActivationRequested(84)) {
                           ln.field_d.a(2, param2);
                           an.field_c = true;
                           lc.field_d = false;
@@ -1695,7 +1695,7 @@ final class fo {
                       }
                     }
                   } else {
-                    if (this.field_a.a(84)) {
+                    if (this.field_a.isActivationRequested(84)) {
                       var8 = param2 ? 1 : 0;
                       gj.a((byte) -84, var8 != 0, LevelRenderer.field_n, 8);
                     }
@@ -1704,7 +1704,7 @@ final class fo {
               }
             }
           } else {
-            if (this.field_a.a(84)) {
+            if (this.field_a.isActivationRequested(84)) {
               jm.field_E = new PlayerState[1];
               jm.field_E[0] = new PlayerState(0, false, 0, false, false, false);
               lb.field_d = new LevelSimulation(0, jm.field_E, false, false);
@@ -1724,7 +1724,7 @@ final class fo {
         if (0 < this.field_a.selectedIndex) {
           param2 = this.field_a.selectedIndex;
         }
-        this.field_a.a(param1, this.a(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
+        this.field_a.initializeSelection(param1, this.a(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
         qc.field_t = -1;
         dc.field_O = ProxyAuthenticationRequiredException.field_f;
         ConfirmedEmailAvailabilityValidator.field_q = -1;

@@ -156,7 +156,7 @@ public final class Torquing extends NetworkGameClient {
           AudioService.clearStaticReferences(true);
           VolumeScaledPcmStream.clearStaticReferences(160);
           oi.a(0);
-          MenuSelectionInput.d(-98);
+          MenuSelectionInput.clearStaticReferences(-98);
           to.a(param0 ^ 29826);
           fn.a(false);
           ag.clearStaticReferences(18945);

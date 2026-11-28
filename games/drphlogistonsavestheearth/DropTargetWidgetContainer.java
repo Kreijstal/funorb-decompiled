@@ -420,9 +420,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var4Lifetime3++;
           }
           if (NodeHashTableIterator.field_g == 2) {
-            wg.field_k.a(-1, -1, param1, 49);
+            wg.field_k.initializeSelection(-1, -1, param1, 49);
           } else {
-            wg.field_k.a(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), param1, 63);
+            wg.field_k.initializeSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), param1, 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

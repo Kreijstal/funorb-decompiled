@@ -100,7 +100,7 @@ abstract class ue {
             var3 = var4;
           }
         }
-        this.field_b.a(param1 ^ 13879, param0, var3);
+        this.field_b.resetPointerSelection(param1 ^ 13879, param0, var3);
     }
 
     final static int a(int param0, int param1, int param2) {
@@ -129,7 +129,7 @@ abstract class ue {
             }
           }
         }
-        this.field_b.a(0, var3, var2);
+        this.field_b.updatePointerSelection(0, var3, var2);
         if (!this.a(121)) {
         }
     }
@@ -145,7 +145,7 @@ abstract class ue {
             }
             return;
           }
-          this.field_b.f(0);
+          this.field_b.handleVerticalNavigation(0);
         } while (!this.a(107));
         return;
     }

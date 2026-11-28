@@ -13,7 +13,7 @@ final class MenuSelectionInput {
     static int field_b;
     private int field_g;
 
-    final void a(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         this.field_e = 0;
         this.field_g = 0;
         int var2 = -114 / ((38 - param0) / 37);
@@ -46,7 +46,7 @@ final class MenuSelectionInput {
         return this.field_a == 103 ? true : false;
     }
 
-    final static void a(boolean param0) {
+    final static void buildBoardHitTestRaster(boolean param0) {
         int var1_int = 0;
         int var6 = 0;
         int var27 = 0;
@@ -159,7 +159,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3) {
+    final void initializeSelection(int param0, boolean param1, int param2, int param3) {
         this.field_i = param1 ? true : false;
         this.field_f = param0;
         if (!this.field_i) {
@@ -169,7 +169,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         int var4;
         var4 = 29 / ((param2 + 54) / 46);
         if (param1 >= this.field_h) {
@@ -223,7 +223,7 @@ final class MenuSelectionInput {
         return this.field_a == 97 ? true : false;
     }
 
-    final boolean e(int param0) {
+    final boolean isPreviousOptionRequested(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != 471859200) {
           return true;
@@ -232,7 +232,7 @@ final class MenuSelectionInput {
         return stackIn_7_0;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param1 < 84) {
           return;
         }
@@ -242,7 +242,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, byte param2, int param3) {
+    final static RgbSprite[] loadSpriteFrames(ResourceArchive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -270,7 +270,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean d(int param0) {
+    final boolean isActivationRequested(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 != 0) {
           field_j = -108;
@@ -284,7 +284,7 @@ final class MenuSelectionInput {
         return this.field_a == 96 ? true : false;
     }
 
-    final boolean b(boolean param0) {
+    final boolean isClickOrConfirmRequested(boolean param0) {
         boolean stackIn_8_0 = false;
         if (!param0) {
           return false;
@@ -293,7 +293,7 @@ final class MenuSelectionInput {
         return stackIn_8_0;
     }
 
-    final void b(byte param0) {
+    final void captureCurrentKey(byte param0) {
         int var2 = 6 / ((-65 - param0) / 52);
         this.field_e = 0;
         this.field_a = 0;
@@ -303,14 +303,14 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isPointerHeld(int param0) {
         if (param0 != -1) {
           field_b = 67;
         }
         return this.field_f != 0 ? true : false;
     }
 
-    final void c(byte param0) {
+    final void handleHorizontalNavigation(byte param0) {
         int var2;
         this.field_g = 0;
         this.field_e = 0;
@@ -337,7 +337,7 @@ final class MenuSelectionInput {
         var2 = 43 % ((43 - param0) / 41);
     }
 
-    final boolean b(int param0) {
+    final boolean isNextOptionRequested(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != -98) {
           return true;

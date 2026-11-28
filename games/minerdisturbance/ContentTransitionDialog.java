@@ -34,7 +34,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
                 return;
               }
               var3 = new java.net.URL(param0.getCodeBase(), param2);
-              var3 = MenuSelectionInput.a(105, param0, var3);
+              var3 = MenuSelectionInput.buildAppletNavigationUrl(105, param0, var3);
               Bzip2State.a(param0, var3.toString(), 11050, true);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

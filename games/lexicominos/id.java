@@ -318,9 +318,9 @@ class id extends DefaultTextWidgetRenderer {
             var5Lifetime3++;
           }
           if (ResourceArchive.field_a == 2) {
-            RichTextWidget.field_H.a(0, param1, -1, -1);
+            RichTextWidget.field_H.initializeSelection(0, param1, -1, -1);
           } else {
-            RichTextWidget.field_H.a(0, param1, MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), 0);
+            RichTextWidget.field_H.initializeSelection(0, param1, MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

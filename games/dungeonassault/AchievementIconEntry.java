@@ -308,8 +308,8 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (!param0) {
             return 0;
           }
-          o.field_i.a(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(hj.field_S, eh.field_h, 1));
-          if (o.field_i.c(50)) {
+          o.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(hj.field_S, eh.field_h, 1));
+          if (o.field_i.isActivationRequested(50)) {
             if (o.field_i.field_b == 0) {
               stackIn_64_0 = 3;
               return stackIn_64_0;
@@ -324,8 +324,8 @@ final class AchievementIconEntry extends IntrusiveNode {
               stackIn_84_0 = 0;
               return stackIn_84_0;
             }
-            o.field_i.a(0, (byte) -107);
-            if (o.field_i.c(-76)) {
+            o.field_i.handleArrowNavigation(0, (byte) -107);
+            if (o.field_i.isActivationRequested(-76)) {
               if (o.field_i.field_b == 0) {
                 stackIn_74_0 = 3;
                 return stackIn_74_0;

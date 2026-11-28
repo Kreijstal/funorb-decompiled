@@ -13,7 +13,7 @@ final class MenuSelectionInput {
     private int field_j;
     static IntrusiveDeque field_i;
 
-    final void a(int param0, byte param1) {
+    final void handleArrowNavigation(int param0, byte param1) {
         int var3;
         var3 = -25 % ((30 - param1) / 45);
         this.field_h = 0;
@@ -114,7 +114,7 @@ final class MenuSelectionInput {
         this.field_f = param0;
     }
 
-    final void d(int param0) {
+    final void handleHorizontalNavigation(int param0) {
         this.field_j = 0;
         this.field_c = 0;
         this.field_h = 0;
@@ -143,7 +143,7 @@ final class MenuSelectionInput {
         this.field_f = 0;
     }
 
-    final void f(int param0) {
+    final void captureCurrentKey(int param0) {
         this.field_h = 0;
         this.field_c = 0;
         if (param0 == 50) {
@@ -155,7 +155,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void c(int param0) {
+    final void handleVerticalNavigation(int param0) {
         int var2;
         int var2Lifetime1;
         this.field_j = 0;
@@ -224,7 +224,7 @@ final class MenuSelectionInput {
         var2Lifetime1 = -7 % ((-13 - param0) / 49);
     }
 
-    final boolean c(byte param0) {
+    final boolean isClickOrConfirmRequested(byte param0) {
         if (param0 != -82) {
           this.field_c = 13;
           if (0 != this.field_c) {
@@ -257,9 +257,9 @@ final class MenuSelectionInput {
         return this.field_h == 103 ? true : false;
     }
 
-    final boolean b(byte param0) {
+    final boolean isNextOptionRequested(byte param0) {
         if (param0 < 16) {
-          this.c((byte) -22);
+          this.isClickOrConfirmRequested((byte) -22);
           if (this.field_j == 1) {
             return true;
           }
@@ -289,7 +289,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final boolean e(int param0) {
+    final boolean isActivationRequested(int param0) {
         if (param0 != -748) {
           this.isRightPressed(-81);
           if (this.field_j != 0) {
@@ -312,7 +312,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void a(int param0, byte param1, boolean param2) {
+    final void resetPointerSelection(int param0, byte param1, boolean param2) {
         this.field_a = 0;
         this.field_g = param2 ? true : false;
         if (param1 != 3) {
@@ -329,7 +329,7 @@ final class MenuSelectionInput {
         this.field_f = param0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param1 >= this.field_e) {
           throw new IllegalArgumentException();
         }
@@ -517,7 +517,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean isPointerHeld(int param0) {
         if (param0 != -14164) {
           return true;
         }
@@ -532,7 +532,7 @@ final class MenuSelectionInput {
         return this.field_h == 102 ? true : false;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param1 != 100) {
           return;
         }
@@ -557,7 +557,7 @@ final class MenuSelectionInput {
         return this.field_h == 97 ? true : false;
     }
 
-    final boolean g(int param0) {
+    final boolean isPreviousOptionRequested(int param0) {
         if (param0 != -85) {
           return true;
         }
@@ -570,7 +570,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void initializeSelection(int param0, int param1, boolean param2, int param3) {
         this.field_a = 0;
         int var5 = -77 % ((param3 - 1) / 39);
         this.field_g = param2 ? true : false;

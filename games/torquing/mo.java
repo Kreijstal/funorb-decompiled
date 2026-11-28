@@ -235,8 +235,8 @@ final class mo extends am {
           if (!param1) {
             return 0;
           }
-          sd.field_s.a(true, n.a(n.field_t, false, k.field_e), n.a(wh.field_s, false, re.field_c));
-          if (sd.field_s.f((byte) -60)) {
+          sd.field_s.updatePointerSelection(true, n.a(n.field_t, false, k.field_e), n.a(wh.field_s, false, re.field_c));
+          if (sd.field_s.isClickOrConfirmRequested((byte) -60)) {
             if (sd.field_s.field_g == 0) {
               stackIn_63_0 = 3;
               return stackIn_63_0;
@@ -251,8 +251,8 @@ final class mo extends am {
               stackIn_81_0 = 0;
               return stackIn_81_0;
             }
-            sd.field_s.a((byte) 119, 0);
-            if (sd.field_s.f((byte) -60)) {
+            sd.field_s.handleArrowNavigation((byte) 119, 0);
+            if (sd.field_s.isClickOrConfirmRequested((byte) -60)) {
               if (0 == sd.field_s.field_g) {
                 stackIn_72_0 = 3;
                 return stackIn_72_0;

@@ -315,9 +315,9 @@ final class IntHashTable {
             var4Lifetime3++;
           }
           if (FrameTimer.field_f == 2) {
-            AccountRegistrationPanel.field_R.a(-1, -1, param1, 0);
+            AccountRegistrationPanel.field_R.initializeSelection(-1, -1, param1, 0);
           } else {
-            AccountRegistrationPanel.field_R.a(0, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b), param1, 0);
+            AccountRegistrationPanel.field_R.initializeSelection(0, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b), param1, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

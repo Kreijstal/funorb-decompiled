@@ -246,7 +246,7 @@ final class ByteArrayPoolSupport {
             param4 == param5 &&
             param0 == param6 &&
             param3 == param2) {
-            MenuSelectionCursor.a(param8, param6, param3, true, param4, param9);
+            MenuSelectionCursor.drawRasterLine(param8, param6, param3, true, param4, param9);
             return;
           }
           var11 = param8;
@@ -274,7 +274,7 @@ final class ByteArrayPoolSupport {
             var33 = var25 * var24;
             var34 = (var32 + var30 + var28 >> 12) + param8;
             var35 = (var29 + (var31 + var33) >> 12) + param4;
-            MenuSelectionCursor.a(var11, var34, var35, true, var12, param9);
+            MenuSelectionCursor.drawRasterLine(var11, var34, var35, true, var12, param9);
             var11 = var34;
             var12 = var35;
           }

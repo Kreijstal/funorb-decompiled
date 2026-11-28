@@ -510,8 +510,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.a(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
-            if (ArchiveRequest.field_w.c((byte) -82)) {
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
                 return stackIn_62_0;
@@ -522,8 +522,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               }
             }
             while (th.a(83)) {
-              ArchiveRequest.field_w.a(0, (byte) 123);
-              if (ArchiveRequest.field_w.c((byte) -82)) {
+              ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
+              if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {
                   stackIn_72_0 = 3;
                   return stackIn_72_0;
@@ -669,8 +669,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.a(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
-            if (ArchiveRequest.field_w.c((byte) -82)) {
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), DelegatingCanvas.a(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
                 return stackIn_62_0;
@@ -681,8 +681,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               }
             }
             while (th.a(83)) {
-              ArchiveRequest.field_w.a(0, (byte) 123);
-              if (ArchiveRequest.field_w.c((byte) -82)) {
+              ArchiveRequest.field_w.handleArrowNavigation(0, (byte) 123);
+              if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
                 if (ArchiveRequest.field_w.field_f == 0) {
                   stackIn_72_0 = 3;
                   return stackIn_72_0;

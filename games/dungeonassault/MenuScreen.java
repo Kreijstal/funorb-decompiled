@@ -69,7 +69,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           stackIn_10_0 = (!ve.a(false)) ? 0 : 12;
           gd.a(stackIn_10_0, 0, -2, false);
         } else {
-          this.field_x.d(0);
+          this.field_x.handleVerticalNavigation(0);
         }
     }
 
@@ -207,7 +207,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (param0 >= -101) {
           field_w = 68;
         }
-        if (this.field_x.c(31) &&
+        if (this.field_x.isActivationRequested(31) &&
           this.d(param1, -7228) &&
           rp.a(15204376, var4)) {
           AchievementIconEntry.a(var4, param1, param2, -28);
@@ -225,7 +225,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             var5 = 1;
             this.c(256, -2);
           }
-          if (this.field_x.b((byte) -48)) {
+          if (this.field_x.isPointerHeld((byte) -48)) {
             var6 = -120 + (this.e(param1, 82) + this.f(-77, param1)) + IterableNodeHashTable.field_b >> 1;
             var7 = hj.field_S - var6;
             var8 = 256 * var7 / 120;
@@ -250,7 +250,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             DebouncedFieldValidator.b((byte) 64);
             var5 = 1;
           }
-          if (var5 != 0 && (!this.field_x.b((byte) 127) ||
+          if (var5 != 0 && (!this.field_x.isPointerHeld((byte) 127) ||
             !(mo.field_a <= GuestPlayConfirmationForm.field_X))) {
             var6_ref_cf__ = eb.field_O;
             var7 = DraggableWidgetContainer.b(0, var6_ref_cf__.length);
@@ -266,7 +266,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             if (this.field_x.isEndPressed(false)) {
               SocketConnector.a(256, false);
             }
-            if (this.field_x.b((byte) -87)) {
+            if (this.field_x.isPointerHeld((byte) -87)) {
               var6 = -120 + (this.e(param1, 82) + (this.f(76, param1) + IterableNodeHashTable.field_b)) >> 1;
               var7 = hj.field_S - var6;
               var8 = 256 * var7 / 120;
@@ -816,7 +816,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (-1 != this.field_x.field_b) {
           var2 = this.field_x.field_b;
         }
-        this.field_x.a(false, param0, var2, this.a(eh.field_h, true, hj.field_S));
+        this.field_x.initializeSelection(false, param0, var2, this.a(eh.field_h, true, hj.field_S));
         GameAppletShell.field_f = -1;
         SocketConnector.field_g = null;
         fj.field_f = null;
@@ -978,7 +978,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             gd.a(g.field_Hb, 0, g.field_Hb, false);
           }
           if (!this.dispatchModalOrPointerInput()) {
-            this.field_x.a(-7734, this.a(AchievementIconEntry.field_k, true, SoundCache.field_c), this.a(eh.field_h, true, hj.field_S));
+            this.field_x.updatePointerSelection(-7734, this.a(AchievementIconEntry.field_k, true, SoundCache.field_c), this.a(eh.field_h, true, hj.field_S));
             if (this.field_x.field_b != -1) {
               this.a((byte) -112, this.field_x.field_b, true);
             }

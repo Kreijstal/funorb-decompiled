@@ -16,12 +16,12 @@ final class MenuSelectionInput {
     static String field_i;
     int field_m;
 
-    final void a(int param0, boolean param1) {
+    final void handleArrowNavigation(int param0, boolean param1) {
         this.field_b = 0;
         this.field_j = 0;
         if (0 != this.field_a) {
           if (!param1) {
-            this.a(-102, (byte) 70);
+            this.selectOption(-102, (byte) 70);
             if (this.field_a == 0 &&
               ji.field_a == 96) {
               if (this.field_k <= 0) {
@@ -112,7 +112,7 @@ final class MenuSelectionInput {
         } else {
           this.field_j = ji.field_a;
           if (!param1) {
-            this.a(-102, (byte) 70);
+            this.selectOption(-102, (byte) 70);
             if (this.field_a != 0) {
               if (this.field_a == 0 &&
                 97 == ji.field_a) {
@@ -227,7 +227,7 @@ final class MenuSelectionInput {
         this.field_k = param0;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (this.field_m <= param2) {
           throw new IllegalArgumentException();
         }
@@ -263,7 +263,7 @@ final class MenuSelectionInput {
                 }
               }
               if (param0 < 55) {
-                this.h(94);
+                this.handleVerticalNavigation(94);
               }
               return;
             }
@@ -273,7 +273,7 @@ final class MenuSelectionInput {
             if (!this.field_d &&
               !field_c) {
               if (param0 < 55) {
-                this.h(94);
+                this.handleVerticalNavigation(94);
               }
               return;
             }
@@ -283,13 +283,13 @@ final class MenuSelectionInput {
               this.field_d = true;
               this.field_k = param2;
               if (param0 < 55) {
-                this.h(94);
+                this.handleVerticalNavigation(94);
               }
               return;
             }
             if (!this.field_d) {
               if (param0 < 55) {
-                this.h(94);
+                this.handleVerticalNavigation(94);
               }
               return;
             }
@@ -332,7 +332,7 @@ final class MenuSelectionInput {
                 if (param0 >= 55) {
                   return;
                 }
-                this.h(94);
+                this.handleVerticalNavigation(94);
                 return;
               }
               boolean decompiledFrameRemainder1 = true;
@@ -350,7 +350,7 @@ final class MenuSelectionInput {
                   if (param0 >= 55) {
                     return;
                   }
-                  this.h(94);
+                  this.handleVerticalNavigation(94);
                   return;
                 }
               }
@@ -363,7 +363,7 @@ final class MenuSelectionInput {
                     if (param0 >= 55) {
                       return;
                     }
-                    this.h(94);
+                    this.handleVerticalNavigation(94);
                     return;
                   }
                   if (decompiledFrameRemainder0) {
@@ -376,7 +376,7 @@ final class MenuSelectionInput {
               }
             }
             if (param0 < 55) {
-              this.h(94);
+              this.handleVerticalNavigation(94);
             }
             return;
           }
@@ -393,7 +393,7 @@ final class MenuSelectionInput {
                 if (0 > param2) {
                   if (!this.field_d) {
                     if (param0 < 55) {
-                      this.h(94);
+                      this.handleVerticalNavigation(94);
                     }
                     return;
                   }
@@ -411,7 +411,7 @@ final class MenuSelectionInput {
               if (param0 >= 55) {
                 return;
               }
-              this.h(94);
+              this.handleVerticalNavigation(94);
               return;
             }
             this.field_a = 0;
@@ -447,10 +447,10 @@ final class MenuSelectionInput {
         if (param0 >= 55) {
           return;
         }
-        this.h(94);
+        this.handleVerticalNavigation(94);
     }
 
-    final void a(int param0, byte param1) {
+    final void selectOption(int param0, byte param1) {
         if (this.field_a == 0) {
           this.field_k = param0;
           this.field_d = false;
@@ -458,10 +458,10 @@ final class MenuSelectionInput {
         if (param1 < -78) {
           return;
         }
-        this.a(61, true);
+        this.handleArrowNavigation(61, true);
     }
 
-    public static void f(int param0) {
+    public static void clearMenuStaticReferences(int param0) {
         field_l = null;
         field_e = null;
         field_i = null;
@@ -470,7 +470,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void h(int param0) {
+    final void handleVerticalNavigation(int param0) {
         this.field_j = param0;
         this.field_b = 0;
         if (this.field_a == 0) {
@@ -497,7 +497,7 @@ final class MenuSelectionInput {
         this.field_d = false;
     }
 
-    final boolean b(int param0) {
+    final boolean isActivationRequested(int param0) {
         int var2 = -120 % ((45 - param0) / 57);
         if (this.field_b != 0) {
           return true;
@@ -516,7 +516,7 @@ final class MenuSelectionInput {
         return this.field_j == 102 ? true : false;
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3) {
+    final static boolean areButtonAssetsReady(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, boolean param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -536,7 +536,7 @@ final class MenuSelectionInput {
               return false;
             }
             if (!param3) {
-              MenuSelectionInput.f(-93);
+              MenuSelectionInput.clearMenuStaticReferences(-93);
             }
             if (param2.ensureIndexLoaded((byte) -125) &&
               param2.tryLoadGroupByName("button.gif", -101)) {
@@ -571,7 +571,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void c(int param0) {
+    final void handleHorizontalNavigation(int param0) {
         this.field_b = 0;
         this.field_j = 0;
         if (param0 > -2) {
@@ -601,7 +601,7 @@ final class MenuSelectionInput {
         this.field_d = false;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isPointerHeld(boolean param0) {
         if (param0) {
           return false;
         }
@@ -612,11 +612,11 @@ final class MenuSelectionInput {
         if (param0 == -23670) {
           return this.field_j == 97 ? true : false;
         }
-        this.a(23, 68, true, 121);
+        this.initializeSelection(23, 68, true, 121);
         return this.field_j == 97 ? true : false;
     }
 
-    final static int a(CharSequence param0, int param1) {
+    final static int parseDecimalInt(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -625,7 +625,7 @@ final class MenuSelectionInput {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -9816) {
-            MenuSelectionInput.a(83, 14, 100);
+            MenuSelectionInput.drawAnimatedTileMarker(83, 14, 100);
           }
           stackIn_3_0 = jc.a(10, 110, true, param0);
           return stackIn_3_0;
@@ -664,7 +664,7 @@ final class MenuSelectionInput {
         return this.field_j == 96 ? true : false;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void drawAnimatedTileMarker(int param0, int param1, int param2) {
         param0 = param0 * 16;
         param2 = param2 * 16;
         SoftwareRasterizer.saveClip(si.field_R);
@@ -675,10 +675,10 @@ final class MenuSelectionInput {
         if (param1 <= -63) {
           return;
         }
-        MenuSelectionInput.f(47);
+        MenuSelectionInput.clearMenuStaticReferences(47);
     }
 
-    final void i(int param0) {
+    final void captureCurrentKey(int param0) {
         this.field_b = 0;
         if (param0 == -13093) {
           this.field_j = 0;
@@ -687,27 +687,27 @@ final class MenuSelectionInput {
           }
           return;
         }
-        this.h(-126);
+        this.handleVerticalNavigation(-126);
         this.field_j = 0;
         if (this.field_a == 0) {
           this.field_j = ji.field_a;
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void initializeSelection(int param0, int param1, boolean param2, int param3) {
         this.field_a = 0;
         this.field_d = param2 ? true : false;
         if (!this.field_d) {
           this.field_k = param1;
           if (param3 >= -58) {
-            this.b(-3);
+            this.isActivationRequested(-3);
             return;
           }
           return;
         }
         this.field_k = param0;
         if (param3 >= -58) {
-          this.b(-3);
+          this.isActivationRequested(-3);
           return;
         }
     }

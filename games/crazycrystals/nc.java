@@ -83,12 +83,12 @@ final class nc extends ue {
 
     final boolean a(int param0) {
         if (0 == this.field_b.field_c &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           this.field_e = true;
           return true;
         }
         if (1 == this.field_b.field_c &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           this.field_g = true;
           return true;
         }
@@ -129,7 +129,7 @@ final class nc extends ue {
         }
         if (!this.field_h) {
           rk.a(0);
-          this.field_b.a(-1, true, -1);
+          this.field_b.resetPointerSelection(-1, true, -1);
           this.field_h = true;
         } else {
           this.field_e = false;

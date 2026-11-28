@@ -68,7 +68,7 @@ final class jj {
             field_a = (Sprite[]) null;
           }
           if (SpriteLoader.a(160, param1, param2, param3)) {
-            return MenuSelectionInput.b(true);
+            return MenuSelectionInput.createFirstDecodedSprite(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

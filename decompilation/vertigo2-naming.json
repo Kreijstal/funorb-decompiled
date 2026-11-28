@@ -13676,12 +13676,68 @@
       "renamedSymbol": "M:MenuSelectionCursor.isHomePressed(B)Z"
     },
     {
+      "symbol": "M:uj.a(BII)V",
+      "originalName": "a",
+      "to": "updatePointerSelection",
+      "evidence": "Source-purpose review: Processes press, hover, and available button-repeat state and updates the selected option.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.updatePointerSelection(BII)V"
+    },
+    {
+      "symbol": "M:uj.a(I)Z",
+      "originalName": "a",
+      "to": "isActivationRequested",
+      "evidence": "Source-purpose review: Tests for the menu activation button event, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isActivationRequested(I)Z"
+    },
+    {
+      "symbol": "M:uj.a(IIIZII)V",
+      "originalName": "a",
+      "to": "drawRasterLine",
+      "evidence": "Source-purpose review: Draws an integer raster line, with dedicated horizontal and vertical paths and incremental error for diagonal steps.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.drawRasterLine(IIIZII)V"
+    },
+    {
+      "symbol": "M:uj.a(IZ)V",
+      "originalName": "a",
+      "to": "handleArrowNavigation",
+      "evidence": "Source-purpose review: Captures and handles all four arrow keys, wrapping and applying the configured selection fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.handleArrowNavigation(IZ)V"
+    },
+    {
+      "symbol": "M:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "replaceLiteralOccurrences",
+      "evidence": "Source-purpose review: Finds non-overlapping occurrences of a literal key and appends the replacement text.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:uj.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionCursor.clearStaticReferences(Z)V"
+    },
+    {
+      "symbol": "M:uj.a(ZIIB)V",
+      "originalName": "a",
+      "to": "initializeSelection",
+      "evidence": "Source-purpose review: Initializes menu input mode and chooses the pointer selection or the supplied fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.initializeSelection(ZIIB)V"
+    },
+    {
+      "symbol": "M:uj.b(B)Z",
+      "originalName": "b",
+      "to": "isPointerHeld",
+      "evidence": "Source-purpose review: Tests whether a mouse button is currently held.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isPointerHeld(B)Z"
     },
     {
       "symbol": "M:uj.b(I)Z",
@@ -13692,12 +13748,28 @@
       "renamedSymbol": "M:MenuSelectionCursor.isLeftPressed(I)Z"
     },
     {
+      "symbol": "M:uj.c(B)Z",
+      "originalName": "c",
+      "to": "hasActiveClientOverlay",
+      "evidence": "Source-purpose review: Checks whether the dialog panel or the secondary client overlay is active.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.hasActiveClientOverlay(B)Z"
+    },
+    {
       "symbol": "M:uj.c(I)Z",
       "originalName": "c",
       "to": "isEndPressed",
       "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionCursor.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:uj.d(B)V",
+      "originalName": "d",
+      "to": "handleVerticalNavigation",
+      "evidence": "Source-purpose review: Captures Up and Down events and moves the selection with wrapping.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.handleVerticalNavigation(B)V"
     },
     {
       "symbol": "M:uj.d(I)Z",
@@ -240907,7 +240979,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#0",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#0",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#0",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -240918,7 +240990,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#1",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#1",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#1",
       "originalName": "stackIn_25_0",
       "renamedName": "stackIn_25_0",
       "declaration": {
@@ -240929,7 +241001,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#10",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#10",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#10",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -240940,7 +241012,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#11",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#11",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#11",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -240951,7 +241023,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#12",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#12",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#12",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -240962,7 +241034,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#13",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#13",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#13",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -240973,7 +241045,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#14",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#14",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#14",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -240984,7 +241056,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#15",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#15",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#15",
       "originalName": "var9Lifetime1",
       "renamedName": "var9Lifetime1",
       "declaration": {
@@ -240995,7 +241067,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#16",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#16",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#16",
       "originalName": "var9Lifetime2",
       "renamedName": "var9Lifetime2",
       "declaration": {
@@ -241006,7 +241078,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#17",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#17",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#17",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -241017,7 +241089,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#18",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#18",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#18",
       "originalName": "var10Lifetime2",
       "renamedName": "var10Lifetime2",
       "declaration": {
@@ -241028,7 +241100,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#19",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#19",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#19",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -241039,7 +241111,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#2",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#2",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#2",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -241050,7 +241122,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#3",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#3",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#3",
       "originalName": "var6_int",
       "renamedName": "var6_int",
       "declaration": {
@@ -241061,7 +241133,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#4",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#4",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -241072,7 +241144,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#5",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#5",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -241083,7 +241155,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#6",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#6",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#6",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -241094,7 +241166,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#7",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#7",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#7",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -241105,7 +241177,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#8",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#8",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#8",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -241116,7 +241188,7 @@
     },
     {
       "symbol": "L:uj.a(IIIZII)V#9",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IIIZII)V#9",
+      "renamedSymbol": "L:MenuSelectionCursor.drawRasterLine(IIIZII)V#9",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -241127,7 +241199,7 @@
     },
     {
       "symbol": "L:uj.a(IZ)V#0",
-      "renamedSymbol": "L:MenuSelectionCursor.a(IZ)V#0",
+      "renamedSymbol": "L:MenuSelectionCursor.handleArrowNavigation(IZ)V#0",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -241138,7 +241210,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "discarded$2",
       "renamedName": "discarded$2",
       "declaration": {
@@ -241149,7 +241221,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -241160,7 +241232,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#10",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -241171,7 +241243,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -241182,7 +241254,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#12",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -241193,7 +241265,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#13",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#13",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#13",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -241204,7 +241276,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#14",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#14",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#14",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -241215,7 +241287,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#15",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#15",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#15",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -241226,7 +241298,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#16",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#16",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#16",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -241237,7 +241309,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#17",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#17",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#17",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -241248,7 +241320,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#18",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#18",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#18",
       "originalName": "var9_int",
       "renamedName": "var9_int",
       "declaration": {
@@ -241259,7 +241331,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#19",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#19",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#19",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -241270,7 +241342,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -241281,7 +241353,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#20",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#20",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#20",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -241292,7 +241364,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#21",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#21",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#21",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -241303,7 +241375,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#22",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#22",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#22",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -241314,7 +241386,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#23",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#23",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#23",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -241325,7 +241397,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -241336,7 +241408,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#4",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -241347,7 +241419,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#5",
       "originalName": "stackIn_15_1",
       "renamedName": "stackIn_15_1",
       "declaration": {
@@ -241358,7 +241430,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_16_2",
       "renamedName": "stackIn_16_2",
       "declaration": {
@@ -241369,7 +241441,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -241380,7 +241452,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_19_2",
       "renamedName": "stackIn_19_2",
       "declaration": {
@@ -241391,7 +241463,7 @@
     },
     {
       "symbol": "L:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#9",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -295005,9 +295077,9 @@
     },
     {
       "symbol": "M:uj.a(BII)V",
-      "renamedSymbol": "M:MenuSelectionCursor.a(BII)V",
+      "renamedSymbol": "M:MenuSelectionCursor.updatePointerSelection(BII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelection",
       "declaration": {
         "file": "uj.java",
         "start": 2071,
@@ -295016,9 +295088,9 @@
     },
     {
       "symbol": "M:uj.a(I)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.a(I)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isActivationRequested(I)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isActivationRequested",
       "declaration": {
         "file": "uj.java",
         "start": 1541,
@@ -295027,9 +295099,9 @@
     },
     {
       "symbol": "M:uj.a(IIIZII)V",
-      "renamedSymbol": "M:MenuSelectionCursor.a(IIIZII)V",
+      "renamedSymbol": "M:MenuSelectionCursor.drawRasterLine(IIIZII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawRasterLine",
       "declaration": {
         "file": "uj.java",
         "start": 19524,
@@ -295038,9 +295110,9 @@
     },
     {
       "symbol": "M:uj.a(IZ)V",
-      "renamedSymbol": "M:MenuSelectionCursor.a(IZ)V",
+      "renamedSymbol": "M:MenuSelectionCursor.handleArrowNavigation(IZ)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "handleArrowNavigation",
       "declaration": {
         "file": "uj.java",
         "start": 10498,
@@ -295049,9 +295121,9 @@
     },
     {
       "symbol": "M:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "replaceLiteralOccurrences",
       "declaration": {
         "file": "uj.java",
         "start": 22753,
@@ -295071,9 +295143,9 @@
     },
     {
       "symbol": "M:uj.a(ZIIB)V",
-      "renamedSymbol": "M:MenuSelectionCursor.a(ZIIB)V",
+      "renamedSymbol": "M:MenuSelectionCursor.initializeSelection(ZIIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeSelection",
       "declaration": {
         "file": "uj.java",
         "start": 26202,
@@ -295082,9 +295154,9 @@
     },
     {
       "symbol": "M:uj.b(B)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.b(B)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isPointerHeld(B)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "isPointerHeld",
       "declaration": {
         "file": "uj.java",
         "start": 26742,
@@ -295104,9 +295176,9 @@
     },
     {
       "symbol": "M:uj.c(B)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.c(B)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.hasActiveClientOverlay(B)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "hasActiveClientOverlay",
       "declaration": {
         "file": "uj.java",
         "start": 382,
@@ -295126,9 +295198,9 @@
     },
     {
       "symbol": "M:uj.d(B)V",
-      "renamedSymbol": "M:MenuSelectionCursor.d(B)V",
+      "renamedSymbol": "M:MenuSelectionCursor.handleVerticalNavigation(B)V",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "handleVerticalNavigation",
       "declaration": {
         "file": "uj.java",
         "start": 769,
@@ -379463,7 +379535,7 @@
     },
     {
       "symbol": "P:uj.a(BII)V#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(BII)V#0",
+      "renamedSymbol": "P:MenuSelectionCursor.updatePointerSelection(BII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379474,7 +379546,7 @@
     },
     {
       "symbol": "P:uj.a(BII)V#1",
-      "renamedSymbol": "P:MenuSelectionCursor.a(BII)V#1",
+      "renamedSymbol": "P:MenuSelectionCursor.updatePointerSelection(BII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -379485,7 +379557,7 @@
     },
     {
       "symbol": "P:uj.a(BII)V#2",
-      "renamedSymbol": "P:MenuSelectionCursor.a(BII)V#2",
+      "renamedSymbol": "P:MenuSelectionCursor.updatePointerSelection(BII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -379496,7 +379568,7 @@
     },
     {
       "symbol": "P:uj.a(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isActivationRequested(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379507,7 +379579,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#0",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379518,7 +379590,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#1",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#1",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -379529,7 +379601,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#2",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#2",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -379540,7 +379612,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#3",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#3",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -379551,7 +379623,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#4",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#4",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -379562,7 +379634,7 @@
     },
     {
       "symbol": "P:uj.a(IIIZII)V#5",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IIIZII)V#5",
+      "renamedSymbol": "P:MenuSelectionCursor.drawRasterLine(IIIZII)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -379573,7 +379645,7 @@
     },
     {
       "symbol": "P:uj.a(IZ)V#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IZ)V#0",
+      "renamedSymbol": "P:MenuSelectionCursor.handleArrowNavigation(IZ)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379584,7 +379656,7 @@
     },
     {
       "symbol": "P:uj.a(IZ)V#1",
-      "renamedSymbol": "P:MenuSelectionCursor.a(IZ)V#1",
+      "renamedSymbol": "P:MenuSelectionCursor.handleArrowNavigation(IZ)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -379595,7 +379667,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379606,7 +379678,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -379617,7 +379689,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -379628,7 +379700,7 @@
     },
     {
       "symbol": "P:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "P:MenuSelectionCursor.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "P:MenuSelectionCursor.replaceLiteralOccurrences(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -379650,7 +379722,7 @@
     },
     {
       "symbol": "P:uj.a(ZIIB)V#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(ZIIB)V#0",
+      "renamedSymbol": "P:MenuSelectionCursor.initializeSelection(ZIIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379661,7 +379733,7 @@
     },
     {
       "symbol": "P:uj.a(ZIIB)V#1",
-      "renamedSymbol": "P:MenuSelectionCursor.a(ZIIB)V#1",
+      "renamedSymbol": "P:MenuSelectionCursor.initializeSelection(ZIIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -379672,7 +379744,7 @@
     },
     {
       "symbol": "P:uj.a(ZIIB)V#2",
-      "renamedSymbol": "P:MenuSelectionCursor.a(ZIIB)V#2",
+      "renamedSymbol": "P:MenuSelectionCursor.initializeSelection(ZIIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -379683,7 +379755,7 @@
     },
     {
       "symbol": "P:uj.a(ZIIB)V#3",
-      "renamedSymbol": "P:MenuSelectionCursor.a(ZIIB)V#3",
+      "renamedSymbol": "P:MenuSelectionCursor.initializeSelection(ZIIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -379694,7 +379766,7 @@
     },
     {
       "symbol": "P:uj.b(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.b(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isPointerHeld(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379716,7 +379788,7 @@
     },
     {
       "symbol": "P:uj.c(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.c(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.hasActiveClientOverlay(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379738,7 +379810,7 @@
     },
     {
       "symbol": "P:uj.d(B)V#0",
-      "renamedSymbol": "P:MenuSelectionCursor.d(B)V#0",
+      "renamedSymbol": "P:MenuSelectionCursor.handleVerticalNavigation(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -388740,7 +388812,7 @@
       "original": "Vertigo2.java",
       "renamed": "Vertigo2.java",
       "inputSha256": "0e67a564a5a14b1cf55576867caa09211b25073b113329d3352d2c6864116644",
-      "outputSha256": "56957da05ee5de7ae0f4425a1473c31cac1062a053ac1c93cdf276d524e8f8fd",
+      "outputSha256": "70facbd6d1eaf8d6f08c9c7990c027529a6ec469de7db5cc94062763815a2657",
       "edits": [
         {
           "start": 74,
@@ -396443,6 +396515,27 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 48059,
+          "end": 48060,
+          "symbol": "M:uj.d(B)V",
+          "original": "d",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 48101,
+          "end": 48102,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 48207,
+          "end": 48208,
+          "symbol": "M:uj.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 48221,
           "end": 48223,
           "symbol": "C:we",
@@ -396469,6 +396562,13 @@
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ModalDialogHost"
+        },
+        {
+          "start": 48319,
+          "end": 48320,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 48440,
@@ -412045,7 +412145,7 @@
       "original": "bl.java",
       "renamed": "bl.java",
       "inputSha256": "b0d7a3c49ee89756b69e14606fe4566fea46390f33821a7f53ce56422f73377f",
-      "outputSha256": "6a2dcdedba5aaf6387b0279b791c982be99c56cbd06bc706c7f354f24bb17282",
+      "outputSha256": "ee683e8084fd44ffb90363fa341019f0e25faaee9796d2dca5d4519dd3f242ad",
       "edits": [
         {
           "start": 436,
@@ -412524,6 +412624,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 13422,
+          "end": 13423,
+          "symbol": "M:uj.a(ZIIB)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
           "start": 13432,
           "end": 13434,
           "symbol": "C:fk",
@@ -412536,6 +412643,13 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 13531,
+          "end": 13532,
+          "symbol": "M:uj.a(ZIIB)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 13794,
@@ -435131,7 +435245,7 @@
       "original": "eh.java",
       "renamed": "eh.java",
       "inputSha256": "5b0ea81d83bb1b6bf1328c107cda6860c4bde546077c71fc105509092f6f1b52",
-      "outputSha256": "4042c98f82a5cfe563b50fcf9d0d567047dc2d3e53b69dec355dca2093840dd2",
+      "outputSha256": "4b99d1353854d24910067fb7585c7c961e5e489fd09848eafa27f68bc502135b",
       "edits": [
         {
           "start": 90,
@@ -435211,6 +435325,13 @@
           "renamed": "MenuSelectionCursor"
         },
         {
+          "start": 2961,
+          "end": 2962,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
+        },
+        {
           "start": 3805,
           "end": 3807,
           "symbol": "C:cj",
@@ -435258,6 +435379,13 @@
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 4318,
+          "end": 4319,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
         },
         {
           "start": 4966,
@@ -435309,6 +435437,13 @@
           "renamed": "MenuSelectionCursor"
         },
         {
+          "start": 5507,
+          "end": 5508,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
+        },
+        {
           "start": 5921,
           "end": 5923,
           "symbol": "C:cj",
@@ -435356,6 +435491,13 @@
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 6406,
+          "end": 6407,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
         },
         {
           "start": 8655,
@@ -448090,7 +448232,7 @@
       "original": "fo.java",
       "renamed": "fo.java",
       "inputSha256": "5f50aaf74f0b07432c4601cf64b9a7fa0aa45dee4a84376ce0004a07d180ae0e",
-      "outputSha256": "535740b04190c566bc4dd49772d9288f6227850da3ca4415944beb7985b38788",
+      "outputSha256": "160f05be85c7d964f09f7834f064bcdb22b6ba6eb55fba0ce8b08a8bebf310da",
       "edits": [
         {
           "start": 66,
@@ -448259,6 +448401,13 @@
           "symbol": "C:am",
           "original": "am",
           "renamed": "LevelRenderer"
+        },
+        {
+          "start": 4675,
+          "end": 4676,
+          "symbol": "M:uj.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 4700,
@@ -450049,6 +450198,13 @@
           "renamed": "NameSuggestionsPanel"
         },
         {
+          "start": 23638,
+          "end": 23639,
+          "symbol": "M:uj.a(IZ)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
+        },
+        {
           "start": 23677,
           "end": 23684,
           "symbol": "F:uj.field_c:I",
@@ -450117,6 +450273,13 @@
           "symbol": "F:uj.field_b:I",
           "original": "field_b",
           "renamed": "itemCount"
+        },
+        {
+          "start": 24133,
+          "end": 24134,
+          "symbol": "M:uj.d(B)V",
+          "original": "d",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 24690,
@@ -451143,6 +451306,13 @@
           "renamed": "NameSuggestionsPanel"
         },
         {
+          "start": 43489,
+          "end": 43490,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 43560,
           "end": 43562,
           "symbol": "C:qi",
@@ -451173,11 +451343,25 @@
           "kind": "label"
         },
         {
+          "start": 43865,
+          "end": 43866,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 43960,
           "end": 43962,
           "symbol": "C:am",
           "original": "am",
           "renamed": "LevelRenderer"
+        },
+        {
+          "start": 44090,
+          "end": 44091,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 44191,
@@ -451193,6 +451377,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 44346,
+          "end": 44347,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 44414,
@@ -451287,6 +451478,13 @@
           "kind": "label"
         },
         {
+          "start": 45586,
+          "end": 45587,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 45687,
           "end": 45689,
           "symbol": "C:am",
@@ -451300,6 +451498,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 45842,
+          "end": 45843,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 45984,
@@ -451380,6 +451585,13 @@
           "kind": "label"
         },
         {
+          "start": 46865,
+          "end": 46866,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 46965,
           "end": 46967,
           "symbol": "C:rq",
@@ -451409,6 +451621,13 @@
           "kind": "label"
         },
         {
+          "start": 47314,
+          "end": 47315,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 47415,
           "end": 47417,
           "symbol": "C:am",
@@ -451422,6 +451641,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 47569,
+          "end": 47570,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 47647,
@@ -451446,6 +451672,13 @@
           "kind": "label"
         },
         {
+          "start": 48014,
+          "end": 48015,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 48114,
           "end": 48116,
           "symbol": "C:am",
@@ -451458,6 +451691,13 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "SectorCacheStore"
+        },
+        {
+          "start": 48329,
+          "end": 48330,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 48477,
@@ -451475,6 +451715,13 @@
           "kind": "label"
         },
         {
+          "start": 48647,
+          "end": 48648,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 48687,
           "end": 48689,
           "symbol": "C:ue",
@@ -451487,6 +451734,13 @@
           "symbol": "C:am",
           "original": "am",
           "renamed": "LevelRenderer"
+        },
+        {
+          "start": 48970,
+          "end": 48971,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 49083,
@@ -451502,6 +451756,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 49266,
+          "end": 49267,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 49435,
@@ -451566,6 +451827,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TextHotspotBounds"
+        },
+        {
+          "start": 50236,
+          "end": 50237,
+          "symbol": "M:uj.b(B)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 50330,
@@ -451638,6 +451906,13 @@
           "renamed": "DelegatingCanvas"
         },
         {
+          "start": 51414,
+          "end": 51415,
+          "symbol": "M:uj.b(B)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 51458,
           "end": 51460,
           "symbol": "C:rg",
@@ -451682,6 +451957,13 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 52083,
+          "end": 52084,
+          "symbol": "M:uj.b(B)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 52184,
           "end": 52186,
           "symbol": "C:kd",
@@ -451718,6 +452000,13 @@
           "kind": "label"
         },
         {
+          "start": 53463,
+          "end": 53464,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 53634,
           "end": 53636,
           "symbol": "C:ig",
@@ -451731,6 +452020,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 53850,
+          "end": 53851,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 54089,
@@ -451748,6 +452044,13 @@
           "kind": "label"
         },
         {
+          "start": 54320,
+          "end": 54321,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 54484,
           "end": 54486,
           "symbol": "C:am",
@@ -451761,6 +452064,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 54770,
+          "end": 54771,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 54929,
@@ -451785,6 +452095,13 @@
           "renamed": "LevelRenderer"
         },
         {
+          "start": 56181,
+          "end": 56182,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 56232,
           "end": 56234,
           "symbol": "B:fo.a(ZBZI)V#1",
@@ -451799,6 +452116,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 56502,
+          "end": 56503,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 56553,
@@ -451817,6 +452141,13 @@
           "kind": "label"
         },
         {
+          "start": 56823,
+          "end": 56824,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 56874,
           "end": 56876,
           "symbol": "B:fo.a(ZBZI)V#1",
@@ -451831,6 +452162,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 57144,
+          "end": 57145,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 57195,
@@ -451849,12 +452187,26 @@
           "kind": "label"
         },
         {
+          "start": 57467,
+          "end": 57468,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 57605,
           "end": 57607,
           "symbol": "B:fo.a(ZBZI)V#0",
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 57745,
+          "end": 57746,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 57796,
@@ -451873,6 +452225,13 @@
           "kind": "label"
         },
         {
+          "start": 58068,
+          "end": 58069,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 58675,
           "end": 58677,
           "symbol": "B:fo.a(ZBZI)V#1",
@@ -451887,6 +452246,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 59055,
+          "end": 59056,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 59106,
@@ -451913,6 +452279,13 @@
           "kind": "label"
         },
         {
+          "start": 59539,
+          "end": 59540,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 59590,
           "end": 59592,
           "symbol": "B:fo.a(ZBZI)V#1",
@@ -451937,6 +452310,13 @@
           "kind": "label"
         },
         {
+          "start": 60026,
+          "end": 60027,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 60077,
           "end": 60079,
           "symbol": "C:ob",
@@ -451950,6 +452330,13 @@
           "original": "L3",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 60320,
+          "end": 60321,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 60452,
@@ -451975,6 +452362,13 @@
           "kind": "label"
         },
         {
+          "start": 60761,
+          "end": 60762,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 60810,
           "end": 60812,
           "symbol": "B:fo.a(ZBZI)V#0",
@@ -451996,6 +452390,13 @@
           "original": "L4",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 61130,
+          "end": 61131,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 61214,
@@ -452027,11 +452428,25 @@
           "kind": "label"
         },
         {
+          "start": 61671,
+          "end": 61672,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 61837,
           "end": 61839,
           "symbol": "C:am",
           "original": "am",
           "renamed": "LevelRenderer"
+        },
+        {
+          "start": 61958,
+          "end": 61959,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 62122,
@@ -452041,11 +452456,32 @@
           "renamed": "LevelRenderer"
         },
         {
+          "start": 62265,
+          "end": 62266,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 62552,
+          "end": 62553,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 62656,
           "end": 62658,
           "symbol": "C:am",
           "original": "am",
           "renamed": "LevelRenderer"
+        },
+        {
+          "start": 62810,
+          "end": 62811,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 62850,
@@ -452109,6 +452545,13 @@
           "symbol": "F:uj.field_c:I",
           "original": "field_c",
           "renamed": "selectedIndex"
+        },
+        {
+          "start": 63506,
+          "end": 63507,
+          "symbol": "M:uj.a(ZIIB)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 63528,
@@ -488789,7 +489232,7 @@
       "original": "lr.java",
       "renamed": "ValidationStatusIcon.java",
       "inputSha256": "3b85633bf40ad6d0229ee3a3cbb2d6b1889b7c7a25f0cc58d926f677d5a23ce2",
-      "outputSha256": "7cdbe8809d7591ba8f4fcc94533153f3a2b599b1ffca1a5beaa7136e581db4fb",
+      "outputSha256": "8d11df51cc31b582da375749211cd9d0cd2d9975b76ece4141504f5b6bee5f9f",
       "edits": [
         {
           "start": 50,
@@ -489499,11 +489942,32 @@
           "renamed": "NodeHashTableIterator"
         },
         {
+          "start": 13185,
+          "end": 13186,
+          "symbol": "M:uj.d(B)V",
+          "original": "d",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 13226,
+          "end": 13227,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 13293,
           "end": 13295,
           "symbol": "C:de",
           "original": "de",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 13406,
+          "end": 13407,
+          "symbol": "M:uj.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 13420,
@@ -489532,6 +489996,13 @@
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "ModalDialogHost"
+        },
+        {
+          "start": 13530,
+          "end": 13531,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 13656,
@@ -491037,7 +491508,7 @@
       "original": "mg.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "a77f2b115cbc2f811ac9bca64f675949cf0a4ecc282542416651544a33deb86b",
-      "outputSha256": "b389479e0a53f7ea9d8f11f08127eecc8a3e5cab96f9f3115ab41fc57926b1e9",
+      "outputSha256": "b02bbe3f644b22a1bde8ecc5205ab90b8ca7a78bc081fa0b2de6298e3c92bebf",
       "edits": [
         {
           "start": 50,
@@ -491542,6 +492013,13 @@
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 23732,
+          "end": 23733,
+          "symbol": "M:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceLiteralOccurrences"
         },
         {
           "start": 24030,
@@ -529739,7 +530217,7 @@
       "original": "rq.java",
       "renamed": "MusicPatchPcmStream.java",
       "inputSha256": "d3dc272bb7bb64433ecc1b37b80acaae3dbe41c09cf7e28f12e691266e2238b3",
-      "outputSha256": "0541848a3f9f67e21da9c2d3b954a3ef75a6553d912930e012bb408a4b137b7c",
+      "outputSha256": "076db239d00fd28d95cb9f6b9d60b2edb6b60a6a71f7156c65666ed3712b4744",
       "edits": [
         {
           "start": 50,
@@ -530706,6 +531184,13 @@
           "symbol": "C:dg",
           "original": "dg",
           "renamed": "ClientException"
+        },
+        {
+          "start": 15942,
+          "end": 15943,
+          "symbol": "M:uj.a(ZIIB)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 15952,
@@ -538635,7 +539120,7 @@
       "original": "tf.java",
       "renamed": "tf.java",
       "inputSha256": "31784b94035a522e9c8b56ee6dfce96c28d7e2d89c12bcdf3a1658b14f60fc17",
-      "outputSha256": "cd5462ebae5a04e9cb9edbfde4bdb9763184d0ac20574c58999e594bb0b17376",
+      "outputSha256": "df58fb36274070a72b1826c98a9089b29ceee7427f705cba35d2ecf8488138e5",
       "edits": [
         {
           "start": 77,
@@ -538706,6 +539191,13 @@
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 899,
+          "end": 900,
+          "symbol": "M:uj.c(B)Z",
+          "original": "c",
+          "renamed": "hasActiveClientOverlay"
         },
         {
           "start": 1090,
@@ -547964,7 +548456,7 @@
       "original": "uj.java",
       "renamed": "MenuSelectionCursor.java",
       "inputSha256": "b47e0bbb7aeef1db330b1641c999e8e5b3924e74095d8b4437315e4d33986a1c",
-      "outputSha256": "e914126669212534b597eb9a5a87410c97ad5b6bb43367521855a8f5fe2390a1",
+      "outputSha256": "f005effdd30f634c848e992ec784d29b9e60e91be6f6be41c845abec7d615610",
       "edits": [
         {
           "start": 50,
@@ -547988,11 +548480,25 @@
           "renamed": "selectedIndex"
         },
         {
+          "start": 382,
+          "end": 383,
+          "symbol": "M:uj.c(B)Z",
+          "original": "c",
+          "renamed": "hasActiveClientOverlay"
+        },
+        {
           "start": 438,
           "end": 440,
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 441,
+          "end": 442,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
         },
         {
           "start": 493,
@@ -548021,6 +548527,13 @@
           "symbol": "C:pm",
           "original": "pm",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 769,
+          "end": 770,
+          "symbol": "M:uj.d(B)V",
+          "original": "d",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 896,
@@ -548112,6 +548625,20 @@
           "symbol": "F:uj.field_c:I",
           "original": "field_c",
           "renamed": "selectedIndex"
+        },
+        {
+          "start": 1541,
+          "end": 1542,
+          "symbol": "M:uj.a(I)Z",
+          "original": "a",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 2071,
+          "end": 2072,
+          "symbol": "M:uj.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 2129,
@@ -548490,6 +549017,13 @@
           "symbol": "F:uj.field_c:I",
           "original": "field_c",
           "renamed": "selectedIndex"
+        },
+        {
+          "start": 10498,
+          "end": 10499,
+          "symbol": "M:uj.a(IZ)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
         },
         {
           "start": 10662,
@@ -549332,6 +549866,13 @@
           "renamed": "MenuSelectionCursor"
         },
         {
+          "start": 19225,
+          "end": 19226,
+          "symbol": "M:uj.c(B)Z",
+          "original": "c",
+          "renamed": "hasActiveClientOverlay"
+        },
+        {
           "start": 19316,
           "end": 19317,
           "symbol": "M:uj.d(I)Z",
@@ -549346,11 +549887,25 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 19524,
+          "end": 19525,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
+        },
+        {
           "start": 22581,
           "end": 22582,
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 22753,
+          "end": 22754,
+          "symbol": "M:uj.a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "replaceLiteralOccurrences"
         },
         {
           "start": 25673,
@@ -549372,6 +549927,13 @@
           "symbol": "M:uj.a(B)Z",
           "original": "a",
           "renamed": "isHomePressed"
+        },
+        {
+          "start": 26202,
+          "end": 26203,
+          "symbol": "M:uj.a(ZIIB)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 26328,
@@ -549407,6 +549969,13 @@
           "symbol": "F:uj.field_c:I",
           "original": "field_c",
           "renamed": "selectedIndex"
+        },
+        {
+          "start": 26742,
+          "end": 26743,
+          "symbol": "M:uj.b(B)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 26941,
@@ -555416,7 +555985,7 @@
       "original": "vc.java",
       "renamed": "ByteArrayPoolSupport.java",
       "inputSha256": "a45adf0a83aed53599569afda9bf2ba9a1fd941f2cc450b968e5d831138f07f8",
-      "outputSha256": "9457c53e393ec24423c7eca571a864d285babc60b8b9cffb2386f636d541d4ae",
+      "outputSha256": "81e1e84eb65e24881106a2fd2c3c3406879be6c3903e33ac66b0efaef472a230",
       "edits": [
         {
           "start": 50,
@@ -555734,11 +556303,25 @@
           "renamed": "MenuSelectionCursor"
         },
         {
+          "start": 8447,
+          "end": 8448,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
+        },
+        {
           "start": 9523,
           "end": 9525,
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 9526,
+          "end": 9527,
+          "symbol": "M:uj.a(IIIZII)V",
+          "original": "a",
+          "renamed": "drawRasterLine"
         },
         {
           "start": 9859,
@@ -572869,10 +573452,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/vertigo2"
     },
-    "rulesSha256": "748c1bd8965c9bd26eca1402cea28de1a53b016d75682c02e153d8f650078524",
+    "rulesSha256": "8092b00d7a97d1a35744198d1f30ce915e8c86ccf8040cb479cbeb8c1eb415e3",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
-    "outputTreeSha256": "bbde198fbf674af9065f55b3f9df271eef7cf01f0aa5962d9c408c010fde82d3",
+    "outputTreeSha256": "367c3befc442db8a897748ecd705c8958f718305218b4f511a8d3d1e6d504525",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -714,7 +714,7 @@ final class MenuScreen {
           var3 = 2;
         }
         if (this.field_h != 11) {
-          this.field_a.a(this.a(n.field_t, 126, k.field_e), (byte) 83, param1, var3);
+          this.field_a.initializeSelection(this.a(n.field_t, 126, k.field_e), (byte) 83, param1, var3);
         }
         this.field_i = 0;
         this.field_e = -1;
@@ -981,7 +981,7 @@ final class MenuScreen {
           this.field_j = wh.field_s;
           this.field_b = re.field_c;
         }
-        this.field_a.a(true, this.a(n.field_t, 88, k.field_e), this.a(wh.field_s, 126, re.field_c));
+        this.field_a.updatePointerSelection(true, this.a(n.field_t, 88, k.field_e), this.a(wh.field_s, 126, re.field_c));
         if (param0 != 60) {
           return;
         }
@@ -1728,7 +1728,7 @@ final class MenuScreen {
                               (decompiledFrameRemainder2) &&
                               (decompiledFrameRemainder1) &&
                               (decompiledFrameRemainder0)) {
-                              if (!this.field_a.c(-97) &&
+                              if (!this.field_a.isActivationRequested(-97) &&
                                 !param3) {
                                 break regionExit1;
                               }
@@ -1751,7 +1751,7 @@ final class MenuScreen {
                               (decompiledFrameRemainder3) &&
                               (decompiledFrameRemainder2) &&
                               (decompiledFrameRemainder1)) {
-                              if (!this.field_a.c(-97) &&
+                              if (!this.field_a.isActivationRequested(-97) &&
                                 !param3) {
                                 break regionExit2;
                               }
@@ -1783,7 +1783,7 @@ final class MenuScreen {
                             (decompiledFrameRemainder3) &&
                             (decompiledFrameRemainder2) &&
                             (decompiledFrameRemainder1)) {
-                            if (!this.field_a.c(-97) &&
+                            if (!this.field_a.isActivationRequested(-97) &&
                               !param3) {
                               break regionExit1;
                             }
@@ -1808,7 +1808,7 @@ final class MenuScreen {
                           (decompiledFrameRemainder3) &&
                           (decompiledFrameRemainder2) &&
                           (decompiledFrameRemainder1)) {
-                          if (!this.field_a.c(-97) &&
+                          if (!this.field_a.isActivationRequested(-97) &&
                             !param3) {
                             break regionExit2;
                           }
@@ -1854,7 +1854,7 @@ final class MenuScreen {
                         (decompiledFrameRemainder3) &&
                         (decompiledFrameRemainder2) &&
                         (decompiledFrameRemainder1)) {
-                        if (!this.field_a.c(-97) &&
+                        if (!this.field_a.isActivationRequested(-97) &&
                           !param3) {
                           break regionExit2;
                         }
@@ -1880,7 +1880,7 @@ final class MenuScreen {
                       (decompiledFrameRemainder3) &&
                       (decompiledFrameRemainder2) &&
                       (decompiledFrameRemainder1)) {
-                      if (!this.field_a.c(-97) &&
+                      if (!this.field_a.isActivationRequested(-97) &&
                         !param3) {
                         break regionExit2;
                       }
@@ -2027,7 +2027,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder2) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit2;
                 }
@@ -2074,7 +2074,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder3) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2094,11 +2094,11 @@ final class MenuScreen {
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder4) &&
                 (decompiledFrameRemainder1)) {
-                if (this.field_a.b(97)) {
+                if (this.field_a.isNextOptionRequested(97)) {
                   SceneMeshBatch.field_f = (SceneMeshBatch.field_f + 1) % 3;
                   DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
                 }
-                if (!this.field_a.b((byte) -108)) {
+                if (!this.field_a.isPreviousOptionRequested((byte) -108)) {
                   break regionExit2;
                 }
                 SceneMeshBatch.field_f = (2 + SceneMeshBatch.field_f) % 3;
@@ -2116,7 +2116,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder6) &&
                 (decompiledFrameRemainder5) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2141,7 +2141,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder7) &&
                 (decompiledFrameRemainder6) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2160,7 +2160,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder8) &&
                 (decompiledFrameRemainder7) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2179,7 +2179,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder9) &&
                 (decompiledFrameRemainder8) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2196,7 +2196,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder9) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit2;
                 }
@@ -2221,7 +2221,7 @@ final class MenuScreen {
                 (decompiledFrameRemainder11) &&
                 (decompiledFrameRemainder10) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2245,7 +2245,7 @@ final class MenuScreen {
               if ((decompiledFrameRemainder12) &&
                 (decompiledFrameRemainder11) &&
                 (decompiledFrameRemainder1)) {
-                if (!this.field_a.c(-97) &&
+                if (!this.field_a.isActivationRequested(-97) &&
                   !param3) {
                   break regionExit1;
                 }
@@ -2263,7 +2263,7 @@ final class MenuScreen {
                 if (this.field_a.isEndPressed((byte) 106)) {
                   bd.a(false, 160);
                 }
-                if (this.field_a.a((byte) -116)) {
+                if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime2 = n.field_t + (-152 - bp.field_b[this.field_h]);
                   if (var7_intLifetime2 > 0) {
                     if (var7_intLifetime2 >= 160) {
@@ -2310,7 +2310,7 @@ final class MenuScreen {
                 if (this.field_a.isEndPressed((byte) 106)) {
                   ea.b(-82, 160);
                 }
-                if (this.field_a.a((byte) -116)) {
+                if (this.field_a.isPointerHeld((byte) -116)) {
                   var7_intLifetime1 = n.field_t - 152 - bp.field_b[this.field_h];
                   if (0 < var7_intLifetime1) {
                     if (var7_intLifetime1 >= 160) {
@@ -2356,10 +2356,10 @@ final class MenuScreen {
                 }
                 DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
               }
-              if (!this.field_a.a((byte) -116)) {
+              if (!this.field_a.isPointerHeld((byte) -116)) {
                 break regionExit2;
               }
-              if (!this.field_a.f((byte) -60)) {
+              if (!this.field_a.isClickOrConfirmRequested((byte) -60)) {
                 break regionExit2;
               }
               var7 = hb.field_u[20];
@@ -2383,7 +2383,7 @@ final class MenuScreen {
                 break regionExit2;
               }
             }
-            if ((decompiledFrameCompleted0) && (this.field_a.c(-97) ||
+            if ((decompiledFrameCompleted0) && (this.field_a.isActivationRequested(-97) ||
               param3)) {
               this.field_c.transitionGameScreen(true, ProxyAuthenticationRequiredException.field_c[param0], 1, param1);
               DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
@@ -2764,7 +2764,7 @@ final class MenuScreen {
           }
           if (decompiledFrameRemainder1) {
             if ((4 == this.field_h) &&
-              (decompiledFrameRemainder1 = !(this.field_a.a((byte) -116)))) {
+              (decompiledFrameRemainder1 = !(this.field_a.isPointerHeld((byte) -116)))) {
               if ((104 == e.field_f) &&
                 (decompiledFrameRemainder1 = !(a.field_e <= 0))) {
                 a.field_e = a.field_e - 1;
@@ -2818,15 +2818,15 @@ final class MenuScreen {
                 if (e.field_f == 96) {
                   if (this.field_a.field_g != -1) {
                     if (!(2 <= this.field_a.field_g)) {
-                      this.field_a.a(-this.field_a.field_g + 1, -1);
+                      this.field_a.selectOption(-this.field_a.field_g + 1, -1);
                       if (var4 != 0) {
-                        this.field_a.a(1, -1);
+                        this.field_a.selectOption(1, -1);
                       }
                     }
                   } else {
-                    this.field_a.a(1, -1);
+                    this.field_a.selectOption(1, -1);
                   }
-                  this.field_a.b(true);
+                  this.field_a.captureCurrentKey(true);
                   decompiledRegionSelector0 = 1;
                   decompiledFrameRemainder2 = false;
                 }
@@ -2835,15 +2835,15 @@ final class MenuScreen {
                   if (decompiledFrameRemainder1) {
                     if (-1 != this.field_a.field_g) {
                       if (!(2 <= this.field_a.field_g)) {
-                        this.field_a.a(-this.field_a.field_g + 1, -1);
+                        this.field_a.selectOption(-this.field_a.field_g + 1, -1);
                         if (var4 != 0) {
-                          this.field_a.a(0, -1);
+                          this.field_a.selectOption(0, -1);
                         }
                       }
                     } else {
-                      this.field_a.a(0, -1);
+                      this.field_a.selectOption(0, -1);
                     }
-                    this.field_a.b(true);
+                    this.field_a.captureCurrentKey(true);
                     decompiledRegionSelector0 = 2;
                     decompiledFrameRemainder2 = false;
                   }
@@ -2853,31 +2853,31 @@ final class MenuScreen {
                 (decompiledFrameRemainder1)) {
                 boolean decompiledFrameRemainder0 = true;
                 if (this.field_a.field_g == 2) {
-                  this.field_a.a(WhirlpoolHasher.field_k, -1);
+                  this.field_a.selectOption(WhirlpoolHasher.field_k, -1);
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
                   if (this.field_a.field_g == -1) {
                     if (99 != e.field_f) {
-                      this.field_a.a(WhirlpoolHasher.field_k, -1);
+                      this.field_a.selectOption(WhirlpoolHasher.field_k, -1);
                       if (var4 != 0) {
-                        this.field_a.a(2, -1);
+                        this.field_a.selectOption(2, -1);
                         WhirlpoolHasher.field_k = this.field_a.field_g;
-                        this.field_a.a(2, -1);
+                        this.field_a.selectOption(2, -1);
                       }
                     } else {
-                      this.field_a.a(2, -1);
+                      this.field_a.selectOption(2, -1);
                       if (var4 != 0) {
                         WhirlpoolHasher.field_k = this.field_a.field_g;
-                        this.field_a.a(2, -1);
+                        this.field_a.selectOption(2, -1);
                       }
                     }
                   } else {
                     WhirlpoolHasher.field_k = this.field_a.field_g;
-                    this.field_a.a(2, -1);
+                    this.field_a.selectOption(2, -1);
                   }
                 }
-                this.field_a.b(true);
+                this.field_a.captureCurrentKey(true);
                 decompiledRegionSelector0 = 0;
                 decompiledFrameRemainder2 = false;
               }
@@ -2889,22 +2889,22 @@ final class MenuScreen {
             }
             var2Lifetime1 = this.field_a.field_g;
             if (!rf.field_x[this.field_h]) {
-              this.field_a.a(0);
+              this.field_a.handleVerticalNavigation(0);
               if (var4 != 0) {
-                this.field_a.a(false);
+                this.field_a.handleHorizontalNavigation(false);
               }
             } else {
-              this.field_a.a(false);
+              this.field_a.handleHorizontalNavigation(false);
             }
             if (~var2Lifetime1 != ~this.field_a.field_g &&
               !this.c(4, this.field_a.field_g)) {
               if (!rf.field_x[this.field_h]) {
-                this.field_a.a(0);
+                this.field_a.handleVerticalNavigation(0);
                 if (var4 != 0) {
-                  this.field_a.a(false);
+                  this.field_a.handleHorizontalNavigation(false);
                 }
               } else {
-                this.field_a.a(false);
+                this.field_a.handleHorizontalNavigation(false);
               }
             }
             decompiledRegionSelector0 = 3;

@@ -62,37 +62,37 @@ final class sg {
                 if (MouseInputHandler.field_b == 98) {
                   if (this.field_c.field_d != -1 &&
                     1 >= this.field_c.field_d) {
-                    this.field_c.a(2, 101);
+                    this.field_c.selectOption(2, 101);
                   } else {
-                    this.field_c.a(0, 91);
+                    this.field_c.selectOption(0, 91);
                   }
                 }
                 if (MouseInputHandler.field_b == 99) {
                   if (this.field_c.field_d == 2) {
-                    this.field_c.a(0, 91);
+                    this.field_c.selectOption(0, 91);
                   } else {
-                    this.field_c.a(2, 108);
+                    this.field_c.selectOption(2, 108);
                   }
                 }
                 if (MouseInputHandler.field_b == 96) {
                   if (1 > this.field_c.field_d) {
-                    this.field_c.a(1, 113);
+                    this.field_c.selectOption(1, 113);
                   } else {
                     if (this.field_c.field_d == 1) {
-                      this.field_c.a(0, 87);
+                      this.field_c.selectOption(0, 87);
                     }
                   }
                 }
                 if (97 == MouseInputHandler.field_b) {
                   if (this.field_c.field_d != 0) {
                     if (this.field_c.field_d < 2) {
-                      this.field_c.a(0, 89);
+                      this.field_c.selectOption(0, 89);
                     }
                   } else {
-                    this.field_c.a(1, 120);
+                    this.field_c.selectOption(1, 120);
                   }
                 }
-                this.field_c.b((byte) 24);
+                this.field_c.captureCurrentKey((byte) 24);
                 return;
               }
               if (this.field_d > 8 &&
@@ -100,24 +100,24 @@ final class sg {
                 if (98 == MouseInputHandler.field_b) {
                   if (this.field_c.field_d != -1 &&
                     this.field_c.field_d <= 2) {
-                    this.field_c.a(3, 126);
+                    this.field_c.selectOption(3, 126);
                   } else {
-                    this.field_c.a(1, 114);
+                    this.field_c.selectOption(1, 114);
                   }
                 }
                 if (MouseInputHandler.field_b == 99) {
                   if (this.field_c.field_d == 3) {
-                    this.field_c.a(1, param0 ^ -17167);
+                    this.field_c.selectOption(1, param0 ^ -17167);
                   } else {
-                    this.field_c.a(3, 88);
+                    this.field_c.selectOption(3, 88);
                   }
                 }
                 if (MouseInputHandler.field_b == 96) {
                   if (this.field_c.field_d < 1) {
-                    this.field_c.a(2, 97);
+                    this.field_c.selectOption(2, 97);
                   } else {
                     if (3 > this.field_c.field_d) {
-                      this.field_c.a(this.field_c.field_d - 1, 104);
+                      this.field_c.selectOption(this.field_c.field_d - 1, 104);
                     }
                   }
                 }
@@ -125,58 +125,58 @@ final class sg {
                   if (0 != this.field_c.field_d) {
                     if (this.field_c.field_d != 1) {
                       if (3 > this.field_c.field_d) {
-                        this.field_c.a(0, 90);
+                        this.field_c.selectOption(0, 90);
                       }
                     } else {
-                      this.field_c.a(2, param0 + 17344);
+                      this.field_c.selectOption(2, param0 + 17344);
                     }
                   } else {
-                    this.field_c.a(1, 121);
+                    this.field_c.selectOption(1, 121);
                   }
                 }
-                this.field_c.b((byte) 86);
+                this.field_c.captureCurrentKey((byte) 86);
                 return;
               }
-              this.field_c.a((byte) -123);
+              this.field_c.handleVerticalNavigation((byte) -123);
               return;
             }
             if (MouseInputHandler.field_b == 98) {
               if (this.field_c.field_d != -1 &&
                 this.field_c.field_d <= 1) {
-                this.field_c.a(2, 107);
+                this.field_c.selectOption(2, 107);
               } else {
-                this.field_c.a(1, param0 + 17376);
+                this.field_c.selectOption(1, param0 + 17376);
               }
             }
             if (MouseInputHandler.field_b == 99) {
               if (this.field_c.field_d != 2) {
-                this.field_c.a(2, param0 ^ -17213);
+                this.field_c.selectOption(2, param0 ^ -17213);
               } else {
-                this.field_c.a(1, 86);
+                this.field_c.selectOption(1, 86);
               }
             }
             if (96 == MouseInputHandler.field_b) {
               if (this.field_c.field_d < 1) {
-                this.field_c.a(1, 116);
+                this.field_c.selectOption(1, 116);
               } else {
                 if (1 == this.field_c.field_d) {
-                  this.field_c.a(0, 103);
+                  this.field_c.selectOption(0, 103);
                 }
               }
             }
             if (MouseInputHandler.field_b == 97) {
               if (0 == this.field_c.field_d) {
-                this.field_c.a(1, 109);
+                this.field_c.selectOption(1, 109);
               } else {
                 if (this.field_c.field_d < 2) {
-                  this.field_c.a(0, param0 + 17341);
+                  this.field_c.selectOption(0, param0 + 17341);
                 }
               }
             }
-            this.field_c.b((byte) -128);
+            this.field_c.captureCurrentKey((byte) -128);
             return;
           }
-          this.field_c.c((byte) 110);
+          this.field_c.handleHorizontalNavigation((byte) 110);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -388,7 +388,7 @@ final class sg {
           var4_int = qc.field_a[this.field_d][param2];
           if (var4_int != 1) {
             if (var4_int == 2) {
-              if (this.field_c.d(0)) {
+              if (this.field_c.isActivationRequested(0)) {
                 if (this.field_d >= 8 &&
                   11 >= this.field_d) {
                   this.field_k.a((byte) -51, param1, 0, 0);
@@ -399,13 +399,13 @@ final class sg {
             } else {
               if (var4_int != 14) {
                 if (5 == var4_int) {
-                  if (this.field_c.d(0)) {
+                  if (this.field_c.isActivationRequested(0)) {
                     this.field_k.a((byte) 98, param1, 1, 0);
                   }
                 } else {
                   if (16 != var4_int) {
                     if (var4_int == 17) {
-                      if (this.field_c.d(0)) {
+                      if (this.field_c.isActivationRequested(0)) {
                         if (this.field_d != 4) {
                           if (this.field_d != 13) {
                             if (this.field_d > 8 &&
@@ -425,7 +425,7 @@ final class sg {
                                 }
                               }
                               var8 = vg.field_d[-1 + this.field_d];
-                              var8.field_c.a(0, param1, var8.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
+                              var8.field_c.initializeSelection(0, param1, var8.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                             }
                           } else {
                             this.field_k.a((byte) 120, param1, 12, this.field_g);
@@ -438,22 +438,22 @@ final class sg {
                       if (var4_int != 13) {
                         if (var4_int != 6) {
                           if (var4_int == 19) {
-                            if (this.field_c.d(0)) {
+                            if (this.field_c.isActivationRequested(0)) {
                               this.field_k.a((byte) 116, param1, this.field_g, 14);
                             }
                           } else {
                             if (var4_int != 20) {
                               if (var4_int != 8) {
                                 if (var4_int == 15) {
-                                  if (this.field_c.d(0)) {
+                                  if (this.field_c.isActivationRequested(0)) {
                                     this.field_k.a((byte) -85, param1, 5, this.field_d);
                                   }
                                 } else {
                                   if (12 != var4_int) {
                                     if (var4_int != 11) {
                                       if (var4_int == 9) {
-                                        if (this.field_c.b(-98) ||
-                                          this.field_c.e(471859200)) {
+                                        if (this.field_c.isNextOptionRequested(-98) ||
+                                          this.field_c.isPreviousOptionRequested(471859200)) {
                                           tg.field_j = 32 / tg.field_j;
                                         }
                                       } else {
@@ -465,7 +465,7 @@ final class sg {
                                             if (this.field_c.isEndPressed(-104)) {
                                               MatchingFieldValidator.a(256, 92);
                                             }
-                                            if (this.field_c.c(-1)) {
+                                            if (this.field_c.isPointerHeld(-1)) {
                                               var4_int = this.a(bk.field_b, ResourceArchive.field_e, (byte) 95);
                                               if (0 <= var4_int) {
                                                 MatchingFieldValidator.a(var4_int, 107);
@@ -489,14 +489,14 @@ final class sg {
                                             if (7 != var4_int) {
                                               if (var4_int != 3) {
                                                 if (var4_int == 18) {
-                                                  if (this.field_c.d(0)) {
+                                                  if (this.field_c.isActivationRequested(0)) {
                                                     this.field_k.a((byte) 83, param1, 8, 14);
                                                   }
                                                 } else {
                                                   if (var4_int != 21) {
                                                     throw new IllegalStateException();
                                                   }
-                                                  if (this.field_c.d(0) &&
+                                                  if (this.field_c.isActivationRequested(0) &&
                                                     param1) {
                                                     var4_int = this.a(false, ProxyAuthenticationRequiredException.field_a, ef.field_a, -89);
                                                     if (var4_int != -1) {
@@ -521,7 +521,7 @@ final class sg {
                                                   }
                                                 }
                                               } else {
-                                                if (this.field_c.e(471859200)) {
+                                                if (this.field_c.isPreviousOptionRequested(471859200)) {
                                                   stackIn_257_0 = rg.field_b;
                                                   while (true) {
                                                     if (stackIn_257_0 == 0) {
@@ -534,7 +534,7 @@ final class sg {
                                                     stackIn_257_0 = rg.field_b;
                                                   }
                                                 }
-                                                if (this.field_c.b(-98)) {
+                                                if (this.field_c.isNextOptionRequested(-98)) {
                                                   stackIn_265_0 = rg.field_b;
                                                   while (true) {
                                                     rg.field_b = stackIn_265_0 + 1;
@@ -555,7 +555,7 @@ final class sg {
                                               if (this.field_c.isEndPressed(-104)) {
                                                 CrossfadingMidiPcmStream.field_n.setVolume(0, 256);
                                               }
-                                              if (this.field_c.c(-1)) {
+                                              if (this.field_c.isPointerHeld(-1)) {
                                                 var4_int = this.a(bk.field_b, ResourceArchive.field_e, (byte) 95);
                                                 if (var4_int >= 0) {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, var4_int);
@@ -578,7 +578,7 @@ final class sg {
                                             }
                                           }
                                         } else {
-                                          if (this.field_c.d(0)) {
+                                          if (this.field_c.isActivationRequested(0)) {
                                             if (null == ff.field_b) {
                                               var4_int = param1 ? 1 : 0;
                                               DiskCacheWorker.a(3 * KeyboardInputHandler.field_a.field_E >> 1, 4, 320, jh.field_b, 12, KeyboardInputHandler.field_a, 4, (byte) -33, nh.field_c, var4_int != 0, 1 + KeyboardInputHandler.field_a.field_E, 240);
@@ -589,7 +589,7 @@ final class sg {
                                         }
                                       }
                                     } else {
-                                      if (this.field_c.d(0)) {
+                                      if (this.field_c.isActivationRequested(0)) {
                                         IntHashTable.field_c.a((byte) 99, 4);
                                         BitPacketBuffer.field_o[2].setLoopCount(0);
                                         if (!AccountRequestState.a((byte) -118)) {
@@ -610,13 +610,13 @@ final class sg {
                                       }
                                     }
                                   } else {
-                                    if (this.field_c.d(0)) {
+                                    if (this.field_c.isActivationRequested(0)) {
                                       this.field_k.a((byte) -74, param1, -2, -2);
                                     }
                                   }
                                 }
                               } else {
-                                if (this.field_c.d(0)) {
+                                if (this.field_c.isActivationRequested(0)) {
                                   if (this.field_d != 2 &&
                                     this.field_d != 14) {
                                     this.field_k.a((byte) -126, param1, 3, this.field_d);
@@ -626,18 +626,18 @@ final class sg {
                                 }
                               }
                             } else {
-                              if (this.field_c.d(0)) {
+                              if (this.field_c.isActivationRequested(0)) {
                                 this.field_k.a((byte) -54, param1, 0, 0);
                               }
                             }
                           }
                         } else {
-                          if (this.field_c.d(0)) {
+                          if (this.field_c.isActivationRequested(0)) {
                             this.field_k.a((byte) -83, param1, -1, 2);
                           }
                         }
                       } else {
-                        if (this.field_c.d(0)) {
+                        if (this.field_c.isActivationRequested(0)) {
                           if (this.field_d != 5 &&
                             this.field_d != 1) {
                             if ((6 == this.field_d)) {
@@ -652,7 +652,7 @@ final class sg {
                       }
                     }
                   } else {
-                    if (this.field_c.d(0)) {
+                    if (this.field_c.isActivationRequested(0)) {
                       if (3 == this.field_d) {
                         this.field_k.a((byte) -47, param1, 4, this.field_g);
                       } else {
@@ -674,7 +674,7 @@ final class sg {
                               }
                             }
                             var7 = vg.field_d[this.field_d + 1];
-                            var7.field_c.a(0, param1, var7.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
+                            var7.field_c.initializeSelection(0, param1, var7.a(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                           }
                         } else {
                           this.field_k.a((byte) 119, param1, 13, this.field_g);
@@ -684,13 +684,13 @@ final class sg {
                   }
                 }
               } else {
-                if (this.field_c.d(0)) {
+                if (this.field_c.isActivationRequested(0)) {
                   this.field_k.a((byte) 118, param1, 0, 0);
                 }
               }
             }
           } else {
-            if (this.field_c.d(0)) {
+            if (this.field_c.isActivationRequested(0)) {
               if (TextLayout.field_a &&
                 !AccountRequestState.a((byte) -118)) {
                 if (!DraggableWidgetContainer.field_N.field_k) {
@@ -1097,7 +1097,7 @@ final class sg {
           if (this.field_d == 3) {
             var3_int = 1;
           }
-          this.field_c.a(0, param0, this.a(bk.field_b, ResourceArchive.field_e, 640), var3_int);
+          this.field_c.initializeSelection(0, param0, this.a(bk.field_b, ResourceArchive.field_e, 640), var3_int);
           this.field_h = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2007,7 +2007,7 @@ final class sg {
             }
             vg.field_d[14].field_g = this.field_d;
           }
-          this.field_c.a(this.a(ef.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.a(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
+          this.field_c.updatePointerSelection(this.a(ef.field_a, ProxyAuthenticationRequiredException.field_a, 640), this.a(bk.field_b, ResourceArchive.field_e, 640), param0 ^ 49);
           if (param0 != -88) {
             var4 = (java.awt.Component) null;
             sg.attachKeyboardListeners((java.awt.Component) null, -97);

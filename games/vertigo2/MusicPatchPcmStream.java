@@ -410,7 +410,7 @@ final class MusicPatchPcmStream extends PcmStream {
             sf.field_d = stackIn_36_0 + stackIn_37_1;
           }
           ui.field_d = -(sf.field_d >> 1) + kf.field_b;
-          kg.field_G.a(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
+          kg.field_G.initializeSelection(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

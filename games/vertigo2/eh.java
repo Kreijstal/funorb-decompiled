@@ -99,7 +99,7 @@ final class eh {
               var10 = WidgetContainer.field_D;
             }
           }
-          MenuSelectionCursor.a(var8, var9, var11, true, var10, param4);
+          MenuSelectionCursor.drawRasterLine(var8, var9, var11, true, var10, param4);
           return;
         }
         if (param1 > ib.field_a) {
@@ -135,7 +135,7 @@ final class eh {
               var10Lifetime1 = WidgetContainer.field_D;
             }
           }
-          MenuSelectionCursor.a(var8Lifetime1, var9Lifetime1, var11Lifetime1, true, var10Lifetime1, param4);
+          MenuSelectionCursor.drawRasterLine(var8Lifetime1, var9Lifetime1, var11Lifetime1, true, var10Lifetime1, param4);
           return;
         }
         var11Lifetime2 = param0;
@@ -165,7 +165,7 @@ final class eh {
                 var10Lifetime2 = WidgetContainer.field_D;
               }
             }
-            MenuSelectionCursor.a(var8Lifetime2, var9Lifetime2, var11Lifetime2, true, var10Lifetime2, param4);
+            MenuSelectionCursor.drawRasterLine(var8Lifetime2, var9Lifetime2, var11Lifetime2, true, var10Lifetime2, param4);
             return;
           }
           var10Lifetime2 = (ib.field_a * var12 >> 12) + var13;
@@ -189,7 +189,7 @@ final class eh {
             var10Lifetime2 = WidgetContainer.field_D;
           }
         }
-        MenuSelectionCursor.a(var8Lifetime2, var9Lifetime2, var11Lifetime2, true, var10Lifetime2, param4);
+        MenuSelectionCursor.drawRasterLine(var8Lifetime2, var9Lifetime2, var11Lifetime2, true, var10Lifetime2, param4);
         return;
     }
 

@@ -247,8 +247,8 @@ final class si {
             return stackIn_59_0;
           }
           if (param1) {
-            LoginPanel.field_G.b(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(kc.field_b, false, ag.field_f));
-            if (LoginPanel.field_G.b(-78)) {
+            LoginPanel.field_G.updatePointerSelection(109, ProxyAuthenticationRequiredException.a(ob.field_e, false, pb.field_d), ProxyAuthenticationRequiredException.a(kc.field_b, false, ag.field_f));
+            if (LoginPanel.field_G.isActivationRequested(-78)) {
               if (LoginPanel.field_G.field_k == 0) {
                 stackIn_64_0 = 3;
                 return stackIn_64_0;
@@ -260,8 +260,8 @@ final class si {
             }
             stackIn_70_0 = -97;
             while (SecondaryNodeDeque.b(stackIn_70_0)) {
-              LoginPanel.field_G.a(0, true);
-              if (LoginPanel.field_G.b(107)) {
+              LoginPanel.field_G.handleArrowNavigation(0, true);
+              if (LoginPanel.field_G.isActivationRequested(107)) {
                 if (LoginPanel.field_G.field_k == 0) {
                   stackIn_74_0 = 3;
                   return stackIn_74_0;

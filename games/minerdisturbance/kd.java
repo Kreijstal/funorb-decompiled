@@ -44,12 +44,12 @@ final class kd {
     }
 
     private final int b(int param0) {
-        this.field_c.b((byte) -34);
+        this.field_c.handleVerticalNavigation((byte) -34);
         if (param0 != 1) {
           String var3 = (String) null;
           this.a((byte) -68, -0.07744473218917847f, (Sprite) null, (int[]) null, (BitmapFont) null, -71, 72, (String) null, -74, -38);
         }
-        if (this.field_c.b(true)) {
+        if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
             this.c((byte) -127);
             return 3;
@@ -161,7 +161,7 @@ final class kd {
         this.field_n = IntrusiveNodeHashTable.field_g;
         this.field_s = 0;
         this.field_f = 0;
-        this.field_c.a(0, -1, this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
+        this.field_c.initializeSelection(0, -1, this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
         if (!param1) {
           kd.a(-19, (byte) -79);
         }
@@ -586,9 +586,9 @@ final class kd {
         if (!param0) {
           return 0;
         }
-        this.field_c.a(this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), this.a(wi.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
+        this.field_c.updatePointerSelection(this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), this.a(wi.field_w, 11852, GameAppletShell.field_e), param1 ^ -2);
         var4Lifetime1 = 0;
-        if (this.field_c.b(true)) {
+        if (this.field_c.isClickOrConfirmRequested(true)) {
           if (this.field_c.field_e == 0) {
             var4Lifetime1 = 1;
           }

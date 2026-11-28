@@ -162,8 +162,8 @@ final class ik {
             }
           }
           if (param1) {
-            ByteStorage.field_c.a((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
-            if (ByteStorage.field_c.c((byte) 49)) {
+            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;
                 return stackIn_58_0;
@@ -174,8 +174,8 @@ final class ik {
               }
             }
             while (DequeWidgetContainer.e((byte) -44)) {
-              ByteStorage.field_c.a(0, 0);
-              if (ByteStorage.field_c.c((byte) 79)) {
+              ByteStorage.field_c.handleArrowNavigation(0, 0);
+              if (ByteStorage.field_c.isActivationRequested((byte) 79)) {
                 if (ByteStorage.field_c.field_j == 0) {
                   stackIn_69_0 = 3;
                   return stackIn_69_0;
@@ -309,8 +309,8 @@ final class ik {
             }
           }
           if (param1) {
-            ByteStorage.field_c.a((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
-            if (ByteStorage.field_c.c((byte) 49)) {
+            ByteStorage.field_c.updatePointerSelection((byte) 34, pf.a(ph.field_d, -19503, ConfirmedEmailAvailabilityValidator.field_u), pf.a(AgeValidator.field_m, -19503, field_a));
+            if (ByteStorage.field_c.isActivationRequested((byte) 49)) {
               if (ByteStorage.field_c.field_j == 0) {
                 stackIn_58_0 = 3;
                 return stackIn_58_0;
@@ -321,8 +321,8 @@ final class ik {
               }
             }
             while (DequeWidgetContainer.e((byte) -44)) {
-              ByteStorage.field_c.a(0, 0);
-              if (ByteStorage.field_c.c((byte) 79)) {
+              ByteStorage.field_c.handleArrowNavigation(0, 0);
+              if (ByteStorage.field_c.isActivationRequested((byte) 79)) {
                 if (ByteStorage.field_c.field_j == 0) {
                   stackIn_69_0 = 3;
                   return stackIn_69_0;

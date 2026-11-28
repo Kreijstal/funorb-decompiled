@@ -15,9 +15,9 @@ final class MenuSelectionCursor {
     static String[] field_j;
     int selectedIndex;
 
-    final static boolean c(byte param0) {
+    final static boolean hasActiveClientOverlay(byte param0) {
         if (param0 != -87) {
-          MenuSelectionCursor.a(-74, 73, 75, true, 41, -1);
+          MenuSelectionCursor.drawRasterLine(-74, 73, 75, true, 41, -1);
           if (null == IntrusiveDeque.field_b) {
             return BufferedSocket.field_a ? true : false;
           }
@@ -32,7 +32,7 @@ final class MenuSelectionCursor {
         return true;
     }
 
-    final void d(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         this.field_i = 0;
         this.field_a = 0;
         if (this.field_l == 0) {
@@ -63,7 +63,7 @@ final class MenuSelectionCursor {
         this.selectedIndex = 0;
     }
 
-    final boolean a(int param0) {
+    final boolean isActivationRequested(int param0) {
         if (param0 != 84) {
           field_h = (String) null;
           if (0 != this.field_a) {
@@ -86,7 +86,7 @@ final class MenuSelectionCursor {
         return true;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void updatePointerSelection(byte param0, int param1, int param2) {
         if (this.itemCount <= param1) {
           throw new IllegalArgumentException();
         }
@@ -389,7 +389,7 @@ final class MenuSelectionCursor {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void handleArrowNavigation(int param0, boolean param1) {
         this.field_i = 0;
         this.field_a = 0;
         if (this.field_l != 0) {
@@ -698,7 +698,7 @@ final class MenuSelectionCursor {
         if (param0 == 0) {
           return this.field_i == 103 ? true : false;
         }
-        MenuSelectionCursor.c((byte) -98);
+        MenuSelectionCursor.hasActiveClientOverlay((byte) -98);
         return this.field_i == 103 ? true : false;
     }
 
@@ -710,7 +710,7 @@ final class MenuSelectionCursor {
         return this.field_i == 97 ? true : false;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
+    final static void drawRasterLine(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int stackIn_16_0 = 0;
         int stackIn_25_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -810,7 +810,7 @@ final class MenuSelectionCursor {
         }
     }
 
-    final static String a(String param0, String param1, int param2, String param3) {
+    final static String replaceLiteralOccurrences(String param0, String param1, int param2, String param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -909,7 +909,7 @@ final class MenuSelectionCursor {
         return 102 == this.field_i ? true : false;
     }
 
-    final void a(boolean param0, int param1, int param2, byte param3) {
+    final void initializeSelection(boolean param0, int param1, int param2, byte param3) {
         this.field_l = 0;
         if (param3 != 80) {
           this.itemCount = -66;
@@ -929,7 +929,7 @@ final class MenuSelectionCursor {
         this.selectedIndex = param1;
     }
 
-    final boolean b(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 == 85) {
           return this.field_l != 0 ? true : false;
         }

@@ -322,8 +322,8 @@ final class GzipDecompressor {
             }
           }
           if (param0) {
-            ea.field_a.a(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(pe.field_d, la.field_c, true), -104);
-            if (ea.field_a.g(0)) {
+            ea.field_a.updatePointerSelection(BufferedRandomAccessFile.a(LoginPanel.field_B, ResizableModalDialog.field_Q, true), BufferedRandomAccessFile.a(pe.field_d, la.field_c, true), -104);
+            if (ea.field_a.isClickOrConfirmRequested(0)) {
               if (ea.field_a.field_k == 0) {
                 stackIn_62_0 = 3;
                 return stackIn_62_0;
@@ -334,8 +334,8 @@ final class GzipDecompressor {
               }
             }
             while (LabeledWidgetContainer.e((byte) 93)) {
-              ea.field_a.b(0, param1 - 101);
-              if (ea.field_a.g(0)) {
+              ea.field_a.handleArrowNavigation(0, param1 - 101);
+              if (ea.field_a.isClickOrConfirmRequested(0)) {
                 if (ea.field_a.field_k == 0) {
                   stackIn_73_0 = 3;
                   return stackIn_73_0;

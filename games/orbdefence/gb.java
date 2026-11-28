@@ -403,9 +403,9 @@ final class gb {
             var4Lifetime3++;
           }
           if (kg.field_m == 2) {
-            ab.field_j.a(-1, -1, 0, param2);
+            ab.field_j.initializeSelection(-1, -1, 0, param2);
           } else {
-            ab.field_j.a(0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
+            ab.field_j.initializeSelection(0, DefaultTextWidgetRenderer.a(ua.field_a, (byte) 71, DiskCacheWorker.field_d), 0, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

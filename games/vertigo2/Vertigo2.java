@@ -1360,14 +1360,14 @@ public final class Vertigo2 extends GameShell {
           }
           var1_int = 0;
           while (NodeHashTableIterator.a(false)) {
-            kg.field_G.d((byte) 88);
-            if (!kg.field_G.a(84)) {
+            kg.field_G.handleVerticalNavigation((byte) 88);
+            if (!kg.field_G.isActivationRequested(84)) {
               continue;
             }
             var1_int = 1;
           }
-          kg.field_G.a((byte) -29, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), StripedProgressWidget.a(no.field_e, true, ModalDialogHost.field_N));
-          if (kg.field_G.a(84)) {
+          kg.field_G.updatePointerSelection((byte) -29, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), StripedProgressWidget.a(no.field_e, true, ModalDialogHost.field_N));
+          if (kg.field_G.isActivationRequested(84)) {
             var1_int = 1;
           }
           var2 = 0;

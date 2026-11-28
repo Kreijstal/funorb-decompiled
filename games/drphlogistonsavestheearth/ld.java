@@ -639,46 +639,46 @@ final class ld {
           if (di.field_c == 96) {
             if (this.field_e.field_f > 0) {
               if (3 != this.field_e.field_f) {
-                this.field_e.a(this.field_e.field_f - 1, 100);
+                this.field_e.selectOption(this.field_e.field_f - 1, 100);
               }
             } else {
-              this.field_e.a(2, 100);
+              this.field_e.selectOption(2, 100);
             }
           }
           if (97 == di.field_c) {
             if (2 > this.field_e.field_f) {
-              this.field_e.a(1 + this.field_e.field_f, param0 + 197);
+              this.field_e.selectOption(1 + this.field_e.field_f, param0 + 197);
             } else {
               if (this.field_e.field_f == 2) {
-                this.field_e.a(0, 100);
+                this.field_e.selectOption(0, 100);
               }
             }
           }
           if (di.field_c == 99) {
             if (this.field_e.field_f >= 0 &&
               this.field_e.field_f <= 2) {
-              this.field_e.a(3, 100);
+              this.field_e.selectOption(3, 100);
             } else {
-              this.field_e.a(pa.field_d, 100);
+              this.field_e.selectOption(pa.field_d, 100);
             }
           }
           if (di.field_c == 98) {
             if (this.field_e.field_f == 3) {
-              this.field_e.a(pa.field_d, 100);
+              this.field_e.selectOption(pa.field_d, 100);
             } else {
-              this.field_e.a(3, 100);
+              this.field_e.selectOption(3, 100);
             }
           }
-          this.field_e.f(50);
+          this.field_e.captureCurrentKey(50);
           return;
         }
         boolean decompiledFrameRemainder0 = true;
         if (this.field_c != 11) {
           if (this.field_c != 10) {
-            this.field_e.c(38);
+            this.field_e.handleVerticalNavigation(38);
           } else {
             if (this.field_e.field_f != -1) {
-              this.field_e.d(-1);
+              this.field_e.handleHorizontalNavigation(-1);
               if (0 > this.field_e.field_f) {
                 this.field_e.field_f = 0;
               }
@@ -796,7 +796,7 @@ final class ld {
             }
           }
         } else {
-          this.field_e.d(param0 ^ 96);
+          this.field_e.handleHorizontalNavigation(param0 ^ 96);
         }
         if (param0 != -97) {
           this.c(true);
@@ -820,7 +820,7 @@ final class ld {
         if (this.field_c == 3) {
           var3 = 1;
         }
-        this.field_e.a(var3, this.a(ob.field_g, false, ck.field_c), param0, 113);
+        this.field_e.initializeSelection(var3, this.a(ob.field_g, false, ck.field_c), param0, 113);
         if (param1 < 83) {
           field_b = -113L;
         }
@@ -942,7 +942,7 @@ final class ld {
     }
 
     private final void a(boolean param0, int param1) {
-        this.field_e.a(this.a(ob.field_g, false, ck.field_c), (byte) 3, param0);
+        this.field_e.resetPointerSelection(this.a(ob.field_g, false, ck.field_c), (byte) 3, param0);
         if (param1 != 0) {
           this.field_c = 106;
         }
@@ -1284,7 +1284,7 @@ final class ld {
           }
           r.field_d = IterableNodeHashTable.field_d;
         }
-        this.field_e.a(0, this.a(ob.field_g, false, ck.field_c), this.a(RegistrationAgreementPane.field_R, false, FullscreenStatusDialog.field_gb));
+        this.field_e.updatePointerSelection(0, this.a(ob.field_g, false, ck.field_c), this.a(RegistrationAgreementPane.field_R, false, FullscreenStatusDialog.field_gb));
         if (-1 != this.field_e.field_f) {
           this.a(this.field_e.field_f, 80, true);
         }
@@ -1370,13 +1370,13 @@ final class ld {
         var5 = ul.field_j[this.field_c][param0];
         if (var5 != 10 &&
           11 != var5 &&
-          this.field_e.e(param1 - 828)) {
+          this.field_e.isActivationRequested(param1 - 828)) {
           this.j(13);
         }
         boolean decompiledFrameRemainder0 = true;
         var7 = var5;
         if (var7 == 0) {
-          if (this.field_e.e(-748)) {
+          if (this.field_e.isActivationRequested(-748)) {
             if (WhirlpoolHasher.field_j >= 2 &&
               ck.field_f[82]) {
               if (null == nb.field_a) {
@@ -1399,12 +1399,12 @@ final class ld {
                 if (var7 != 3) {
                   if (4 != var7) {
                     if (var7 == 5) {
-                      if (this.field_e.e(-748)) {
+                      if (this.field_e.isActivationRequested(-748)) {
                         this.c(-109, param2);
                       }
                     } else {
                       if (var7 == 14) {
-                        if (this.field_e.e(-748)) {
+                        if (this.field_e.isActivationRequested(-748)) {
                           ek.a(param1 ^ -48, param2, 11);
                           ej.field_h = 0;
                           gf.field_D = 0;
@@ -1413,7 +1413,7 @@ final class ld {
                         }
                       } else {
                         if (var7 == 6) {
-                          if (this.field_e.e(param1 ^ -700)) {
+                          if (this.field_e.isActivationRequested(param1 ^ -700)) {
                             if (IterableNodeHashTable.field_d == 5) {
                               this.c(79, param2);
                             } else {
@@ -1424,25 +1424,25 @@ final class ld {
                           if (var7 != 7) {
                             if (var7 != 8) {
                               if (var7 == 35) {
-                                if (this.field_e.e(-748)) {
+                                if (this.field_e.isActivationRequested(-748)) {
                                   pa.field_d = 0;
                                 }
                               } else {
                                 if (var7 != 36) {
                                   if (37 == var7) {
-                                    if (this.field_e.e(-748)) {
+                                    if (this.field_e.isActivationRequested(-748)) {
                                       pa.field_d = 2;
                                     }
                                   } else {
                                     if (13 != var7) {
                                       if (9 == var7) {
-                                        if (this.field_e.e(param1 - 828)) {
+                                        if (this.field_e.isActivationRequested(param1 - 828)) {
                                           DrPhlogistonSavesTheEarth.a(nb.a(118), -119);
                                         }
                                       } else {
                                         if (var7 != 15) {
                                           if (var7 == 16) {
-                                            if (this.field_e.e(-748)) {
+                                            if (this.field_e.isActivationRequested(-748)) {
                                               var7 = sd.field_a.levelNumber;
                                               var8 = DefaultTextWidgetRenderer.field_n[var7].length;
                                               if (this.field_c == 6) {
@@ -1465,13 +1465,13 @@ final class ld {
                                             if (var7 != 17) {
                                               if (var7 != 18) {
                                                 if (19 == var7) {
-                                                  if (this.field_e.b((byte) 59)) {
+                                                  if (this.field_e.isNextOptionRequested((byte) 59)) {
                                                     sd.field_e = sd.field_e + 1;
                                                     if (2 < sd.field_e) {
                                                       sd.field_e = 0;
                                                     }
                                                   }
-                                                  if (this.field_e.g(-85)) {
+                                                  if (this.field_e.isPreviousOptionRequested(-85)) {
                                                     sd.field_e = sd.field_e - 1;
                                                     if (sd.field_e < 0) {
                                                       sd.field_e = 2;
@@ -1479,7 +1479,7 @@ final class ld {
                                                   }
                                                 } else {
                                                   if (var7 == 23) {
-                                                    if (this.field_e.e(param1 ^ -700)) {
+                                                    if (this.field_e.isActivationRequested(param1 ^ -700)) {
                                                       gf.field_b = 1;
                                                       al.a((byte) -40);
                                                       this.a((byte) -86);
@@ -1496,7 +1496,7 @@ final class ld {
                                                           lc.a(80, (byte) 24);
                                                           var6 = 1;
                                                         }
-                                                        if (this.field_e.a(-14164)) {
+                                                        if (this.field_e.isPointerHeld(-14164)) {
                                                           var7 = ck.field_c - 284;
                                                           if (var7 <= 0) {
                                                             lc.a(0, (byte) 24);
@@ -1532,12 +1532,12 @@ final class ld {
                                                         if (var7 != 11) {
                                                           switch (var7) {
                                                             case 26:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 this.a(0, param1 ^ 81);
                                                               }
                                                               break;
                                                             case 29:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 3 &&
                                                                   0 < hb.field_g) {
                                                                   this.a(3, 1);
@@ -1547,7 +1547,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 31:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 5 &&
                                                                   hb.field_g > 0) {
                                                                   this.a(5, 1);
@@ -1557,7 +1557,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 33:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 7) {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(7, param1 ^ 81);
@@ -1571,7 +1571,7 @@ final class ld {
                                                               break;
                                                             default:
                                                               if (34 == var7 &&
-                                                                this.field_e.e(-748)) {
+                                                                this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 8 &&
                                                                   hb.field_g > 0) {
                                                                   this.a(8, 1);
@@ -1581,7 +1581,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 32:
-                                                              if (this.field_e.e(param1 - 828)) {
+                                                              if (this.field_e.isActivationRequested(param1 - 828)) {
                                                                 if (gf.field_D >= 6) {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(6, 1);
@@ -1594,7 +1594,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 30:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 4 &&
                                                                   0 < hb.field_g) {
                                                                   this.a(4, param1 - 79);
@@ -1604,7 +1604,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 28:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D >= 2) {
                                                                   this.a(2, 1);
                                                                 } else {
@@ -1613,7 +1613,7 @@ final class ld {
                                                               }
                                                               break;
                                                             case 27:
-                                                              if (this.field_e.e(-748)) {
+                                                              if (this.field_e.isActivationRequested(-748)) {
                                                                 if (gf.field_D < 1) {
                                                                   ArchiveIndex.field_c = -50;
                                                                 } else {
@@ -1629,7 +1629,7 @@ final class ld {
                                                           if (this.field_e.isEndPressed(param1 + 33)) {
                                                             wk.a(80, 80);
                                                           }
-                                                          if (this.field_e.a(param1 ^ -14084)) {
+                                                          if (this.field_e.isPointerHeld(param1 ^ -14084)) {
                                                             var7 = -284 + ck.field_c;
                                                             if (var7 <= 0) {
                                                               wk.a(param1 + 0, 0);
@@ -1650,7 +1650,7 @@ final class ld {
                                                         }
                                                       }
                                                     } else {
-                                                      if (this.field_e.e(-748)) {
+                                                      if (this.field_e.isActivationRequested(-748)) {
                                                         gf.field_b = 2;
                                                         al.a((byte) -99);
                                                         this.a((byte) -82);
@@ -1659,13 +1659,13 @@ final class ld {
                                                   }
                                                 }
                                               } else {
-                                                if (this.field_e.b((byte) 86)) {
+                                                if (this.field_e.isNextOptionRequested((byte) 86)) {
                                                   hc.field_G = hc.field_G + 1;
                                                   if (2 < hc.field_G) {
                                                     hc.field_G = 0;
                                                   }
                                                 }
-                                                if (this.field_e.g(-85)) {
+                                                if (this.field_e.isPreviousOptionRequested(-85)) {
                                                   hc.field_G = hc.field_G - 1;
                                                   if (hc.field_G < 0) {
                                                     hc.field_G = 2;
@@ -1673,13 +1673,13 @@ final class ld {
                                                 }
                                               }
                                             } else {
-                                              if (this.field_e.e(-748)) {
+                                              if (this.field_e.isActivationRequested(-748)) {
                                                 hl.field_d = true;
                                               }
                                             }
                                           }
                                         } else {
-                                          if (this.field_e.e(-748)) {
+                                          if (this.field_e.isActivationRequested(-748)) {
                                             if (8 == sd.field_a.levelNumber) {
                                               sd.field_a.levelNumber = sd.field_a.levelNumber + 1;
                                               ek.a(-72, param2, 2);
@@ -1690,7 +1690,7 @@ final class ld {
                                         }
                                       }
                                     } else {
-                                      if (this.field_e.e(-748) &&
+                                      if (this.field_e.isActivationRequested(-748) &&
                                         oh.a(0)) {
                                         if (this.field_c != 4 &&
                                           this.field_c != 2 &&
@@ -1711,13 +1711,13 @@ final class ld {
                                     }
                                   }
                                 } else {
-                                  if (this.field_e.e(-748)) {
+                                  if (this.field_e.isActivationRequested(-748)) {
                                     pa.field_d = 1;
                                   }
                                 }
                               }
                             } else {
-                              if (this.field_e.e(-748)) {
+                              if (this.field_e.isActivationRequested(-748)) {
                                 var7_ref_jb = cb.field_b;
                                 var8_ref_String__ = new String[]{hg.field_ob[20], hg.field_ob[21], hg.field_ob[22]};
                                 var9 = var7_ref_jb.stringWidth(var8_ref_String__[1]);
@@ -1756,7 +1756,7 @@ final class ld {
                               }
                             }
                           } else {
-                            if (this.field_e.e(-748)) {
+                            if (this.field_e.isActivationRequested(-748)) {
                               if (!sd.field_a.C(31578)) {
                                 sd.field_a.d((byte) 120);
                               } else {
@@ -1770,7 +1770,7 @@ final class ld {
                       }
                     }
                   } else {
-                    if (this.field_e.e(-748)) {
+                    if (this.field_e.isActivationRequested(-748)) {
                       if (null != ArchiveSourceManager.field_l) {
                         ProxyAuthenticationRequiredException.a(true);
                       } else {
@@ -1779,7 +1779,7 @@ final class ld {
                     }
                   }
                 } else {
-                  if (this.field_e.e(-748)) {
+                  if (this.field_e.isActivationRequested(-748)) {
                     DirectByteStorage.field_g = 31;
                     lf.field_b = 0;
                     gf.field_b = 0;
@@ -1790,18 +1790,18 @@ final class ld {
                   }
                 }
               } else {
-                if (this.field_e.e(-748)) {
+                if (this.field_e.isActivationRequested(-748)) {
                   ek.a(param1 ^ -127, param2, 4);
                   IterableNodeHashTable.field_d = this.field_c;
                 }
               }
             } else {
-              if (this.field_e.e(-748)) {
+              if (this.field_e.isActivationRequested(-748)) {
                 ek.a(-85, param2, 2);
               }
             }
           } else {
-            if (this.field_e.e(-748)) {
+            if (this.field_e.isActivationRequested(-748)) {
               ek.a(-112, param2, -1);
               stackIn_71_0 = (hb.field_g > 0) ? 0 : 11;
               IterableNodeHashTable.field_d = stackIn_71_0;

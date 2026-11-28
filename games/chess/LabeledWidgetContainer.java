@@ -37,14 +37,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var1_int = 0;
           while (MusicPatch.d(18954)) {
-            nj.field_u.c((byte) 123);
-            if (!nj.field_u.d((byte) 66)) {
+            nj.field_u.handleVerticalNavigation((byte) 123);
+            if (!nj.field_u.isClickOrConfirmRequested((byte) 66)) {
               continue;
             }
             var1_int = 1;
           }
-          nj.field_u.a(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, ag.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b));
-          if (nj.field_u.d((byte) 55)) {
+          nj.field_u.updatePointerSelection(EditableTextField.a((byte) 107, TextHotspotBounds.field_m, ag.field_f), 99, EditableTextField.a((byte) 107, BufferedSocket.field_k, rf.field_b));
+          if (nj.field_u.isClickOrConfirmRequested((byte) 55)) {
             var1_int = 1;
           }
           if (!param0) {

@@ -15,7 +15,7 @@ final class MenuSelectionInput {
     static uj field_e;
     static int field_j;
 
-    final static void a(int param0) {
+    final static void detectMaximumHeapMiB(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;
@@ -78,7 +78,7 @@ final class MenuSelectionInput {
         field_a = null;
     }
 
-    final void e(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         this.field_k = 0;
         this.field_d = 0;
         if (this.field_b == 0) {
@@ -88,12 +88,12 @@ final class MenuSelectionInput {
               if (param0 == -74) {
                 return;
               }
-              this.a((byte) 14);
+              this.isActivationRequested((byte) 14);
               return;
             }
             if (RegistrationAgreementPane.field_K != 99) {
               if (param0 != -74) {
-                this.a((byte) 14);
+                this.isActivationRequested((byte) 14);
                 return;
               }
               return;
@@ -104,7 +104,7 @@ final class MenuSelectionInput {
             }
             this.field_g = false;
             if (param0 != -74) {
-              this.a((byte) 14);
+              this.isActivationRequested((byte) 14);
               return;
             }
             return;
@@ -118,7 +118,7 @@ final class MenuSelectionInput {
           }
           if (this.field_b != 0) {
             if (param0 != -74) {
-              this.a((byte) 14);
+              this.isActivationRequested((byte) 14);
               return;
             }
             return;
@@ -131,7 +131,7 @@ final class MenuSelectionInput {
             this.field_g = false;
           }
           if (param0 != -74) {
-            this.a((byte) 14);
+            this.isActivationRequested((byte) 14);
             return;
           }
           return;
@@ -147,7 +147,7 @@ final class MenuSelectionInput {
               this.field_g = false;
             }
             if (param0 != -74) {
-              this.a((byte) 14);
+              this.isActivationRequested((byte) 14);
               return;
             }
             return;
@@ -167,7 +167,7 @@ final class MenuSelectionInput {
           this.field_g = false;
         }
         if (param0 != -74) {
-          this.a((byte) 14);
+          this.isActivationRequested((byte) 14);
           return;
         }
     }
@@ -177,7 +177,7 @@ final class MenuSelectionInput {
         return this.field_k == 97 ? true : false;
     }
 
-    final boolean a(byte param0) {
+    final boolean isActivationRequested(byte param0) {
         if (param0 != -1) {
           this.field_h = -91;
           if (0 != this.field_d) {
@@ -200,7 +200,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasOpenModalDialog(int param0) {
         int var1 = 64 % ((-35 - param0) / 46);
         if (null == ConfirmedEmailAvailabilityValidator.field_n) {
           return false;
@@ -211,7 +211,7 @@ final class MenuSelectionInput {
         return false;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (this.field_b == 0) {
           this.field_h = param1;
           this.field_g = false;
@@ -227,7 +227,7 @@ final class MenuSelectionInput {
         field_f = (IntrusiveDeque) null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (this.field_i <= param2) {
           throw new IllegalArgumentException();
         }
@@ -305,7 +305,7 @@ final class MenuSelectionInput {
         return param0 | param1;
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void initializeSelection(int param0, int param1, int param2, boolean param3) {
         this.field_g = param3 ? true : false;
         this.field_b = param2;
         if (this.field_g) {
@@ -319,11 +319,11 @@ final class MenuSelectionInput {
         if (param0 >= 99) {
           return 96 == this.field_k ? true : false;
         }
-        this.d(58);
+        this.captureCurrentKey(58);
         return 96 == this.field_k ? true : false;
     }
 
-    final void d(byte param0) {
+    final void handleHorizontalNavigation(byte param0) {
         int var2;
         this.field_d = 0;
         this.field_k = 0;
@@ -353,12 +353,12 @@ final class MenuSelectionInput {
         this.field_h = 0;
     }
 
-    final boolean c(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         int var2 = 26 / ((81 - param0) / 35);
         return this.field_b != 0 ? true : false;
     }
 
-    final void b(int param0, int param1) {
+    final void handleArrowNavigation(int param0, int param1) {
         this.field_k = 0;
         this.field_d = 0;
         if (param0 != 27163) {
@@ -504,7 +504,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void d(int param0) {
+    final void captureCurrentKey(int param0) {
         this.field_d = param0;
         this.field_k = 0;
         if (this.field_b == 0) {

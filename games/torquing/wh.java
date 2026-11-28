@@ -30,7 +30,7 @@ final class wh extends am {
           discarded$3 = var5.append((char)(48 + var3 % 10));
           var3 = var3 / 10;
         } while (var3 > 0);
-        return MenuSelectionInput.a(var5.toString(), 31108);
+        return MenuSelectionInput.reverseString(var5.toString(), 31108);
     }
 
     final void a(PacketBuffer param0, int param1, int param2) {

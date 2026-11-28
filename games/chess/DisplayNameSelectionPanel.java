@@ -490,7 +490,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 }
               }
             }
-            var23 = MenuSelectionInput.a(var12.field_Mb, -26564, var20);
+            var23 = MenuSelectionInput.formatLobbyEventMessage(var12.field_Mb, -26564, var20);
             if (var23 != null) {
               var24_intLifetime1 = var12.field_Xb.field_xb.lineCount(var23, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Xb.field_eb = var12.field_Sb * 256 / ig.field_g;

@@ -290,8 +290,8 @@ abstract class TextLayout {
           var1_int = 0;
           var2 = 0;
           while (ge.b(-42)) {
-            DefaultTextWidgetRenderer.field_l.f(0);
-            if (DefaultTextWidgetRenderer.field_l.a(true)) {
+            DefaultTextWidgetRenderer.field_l.handleVerticalNavigation(0);
+            if (DefaultTextWidgetRenderer.field_l.isClickOrConfirmRequested(true)) {
               var1_int = 1;
             }
             if (WallTile.field_q != 13) {
@@ -299,8 +299,8 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          DefaultTextWidgetRenderer.field_l.a(0, SecondaryNodeDeque.a(-1013410975, to.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.a(-1013410975, qh.field_i, IsaacRandom.field_h));
-          if (DefaultTextWidgetRenderer.field_l.a(param0)) {
+          DefaultTextWidgetRenderer.field_l.updatePointerSelection(0, SecondaryNodeDeque.a(-1013410975, to.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.a(-1013410975, qh.field_i, IsaacRandom.field_h));
+          if (DefaultTextWidgetRenderer.field_l.isClickOrConfirmRequested(param0)) {
             var1_int = 1;
           }
           var3 = 0;

@@ -129,7 +129,7 @@ final class re extends ue {
           var2_int = this.field_b.field_c;
           if (var2_int >= 0 &&
             var2_int <= 4 &&
-            this.field_b.a(true)) {
+            this.field_b.isClickOrConfirmRequested(true)) {
             var3 = jl.field_c[var2_int];
             MouseInputHandler.field_b = (ue) ((Object) new da(this, var2_int, this.field_d[var2_int].field_d, var3));
             return true;
@@ -168,7 +168,7 @@ final class re extends ue {
           }
           if ((var2_int == 5 ||
             var2_int == 6) &&
-            this.field_b.g(-1)) {
+            this.field_b.isPointerHeld(-1)) {
             var3Lifetime1 = qh.field_i - 6 + (-this.field_d[var2_int].field_a + (-9 - this.field_r));
             if (var3Lifetime1 >= 0) {
               if (64 < var3Lifetime1) {
@@ -178,7 +178,7 @@ final class re extends ue {
               var3Lifetime1 = 0;
             }
             if (var2_int == 5 && (var3Lifetime1 != gi.field_m ||
-              this.field_b.a(true))) {
+              this.field_b.isClickOrConfirmRequested(true))) {
               gi.field_m = var3Lifetime1;
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
             }
@@ -188,7 +188,7 @@ final class re extends ue {
             }
           } else {
             if (5 == var2_int &&
-              this.field_b.a(true)) {
+              this.field_b.isClickOrConfirmRequested(true)) {
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
             }
           }
@@ -213,28 +213,28 @@ final class re extends ue {
             ia.a(-658435066, 64);
           }
           if (var2_int == 7 &&
-            this.field_b.a(true)) {
+            this.field_b.isClickOrConfirmRequested(true)) {
             qc.a(this.field_b.field_i, 0);
-            this.field_b.a(-1, true, -1);
+            this.field_b.resetPointerSelection(-1, true, -1);
             return true;
           }
           if (var2_int == 8 &&
-            this.field_b.a(true)) {
+            this.field_b.isClickOrConfirmRequested(true)) {
             MouseInputHandler.field_b = (ue) ((Object) new m(this, 8, MusicPatchEnvelope.field_h, 0, 70, false));
             return true;
           }
           if (var2_int == 9 &&
-            this.field_b.a(true)) {
+            this.field_b.isClickOrConfirmRequested(true)) {
             MouseInputHandler.field_b = (ue) ((Object) new m(this, 9, fq.field_G, 1, 25, false));
             return true;
           }
           if (10 == var2_int &&
-            this.field_b.a(true)) {
+            this.field_b.isClickOrConfirmRequested(true)) {
             MouseInputHandler.field_b = (ue) ((Object) new vn((m) null, this, false));
             return true;
           }
           if (var2_int == 11) {
-            if (!this.field_b.a(true)) {
+            if (!this.field_b.isClickOrConfirmRequested(true)) {
               return false;
             }
             q.a(false);

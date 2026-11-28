@@ -238,13 +238,13 @@ final class vn extends ue {
 
     final boolean a(int param0) {
         if (this.field_b.field_c == 0 &&
-          this.field_b.a(true) &&
+          this.field_b.isClickOrConfirmRequested(true) &&
           rc.a(-70)) {
           this.field_s = true;
           return true;
         }
         if (this.field_b.field_c == 1 &&
-          this.field_b.a(true) &&
+          this.field_b.isClickOrConfirmRequested(true) &&
           this.field_t != null) {
           this.field_p = true;
           return true;
@@ -255,7 +255,7 @@ final class vn extends ue {
         if (this.field_b.field_c != 2) {
           return false;
         }
-        if (!this.field_b.a(true)) {
+        if (!this.field_b.isClickOrConfirmRequested(true)) {
           return false;
         }
         if (this.field_n &&
@@ -395,7 +395,7 @@ final class vn extends ue {
             }
             if (!this.field_k) {
               rk.a(0);
-              this.field_b.a(-1, true, -1);
+              this.field_b.resetPointerSelection(-1, true, -1);
               this.field_k = true;
               return;
             }
@@ -478,12 +478,12 @@ final class vn extends ue {
               }
               this.field_b.field_i = false;
             }
-            this.field_b.a((byte) -124);
+            this.field_b.captureCurrentKey((byte) -124);
             if (this.a(112)) {
               return;
             }
           } while (WallTile.field_q != 13 &&
-            !this.field_b.a(true));
+            !this.field_b.isClickOrConfirmRequested(true));
           this.field_b.field_i = false;
           if (null != this.field_t) {
             this.field_p = true;

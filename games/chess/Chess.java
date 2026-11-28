@@ -710,7 +710,7 @@ public final class Chess extends NetworkGameClient {
           } else {
             stackIn_26_0 = wc.field_x;
           }
-          MenuSelectionInput.a(stackIn_26_0, -122);
+          MenuSelectionInput.drawMenuOverlay(stackIn_26_0, -122);
         } else {
           if (ug.a(param0) &&
             !ga.a(true)) {

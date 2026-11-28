@@ -30,7 +30,7 @@ final class PauseMenu extends MenuOverlay {
           return;
         }
         try {
-          this.field_e.a(157, gj.field_n, 26, (byte) 76, 325);
+          this.field_e.updatePointerSelectionFromBounds(157, gj.field_n, 26, (byte) 76, 325);
           discarded$0 = this.applyPauseMenuSelection((byte) 69);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "p.C(" + param0 + ')');
@@ -131,12 +131,12 @@ final class PauseMenu extends MenuOverlay {
             return true;
           }
           if (this.field_e.field_c == 0 &&
-            this.field_e.a(true)) {
+            this.field_e.isClickOrConfirmRequested(true)) {
             uh.field_p = null;
             return true;
           }
           if (this.field_e.field_c == 1 &&
-            this.field_e.a(true)) {
+            this.field_e.isClickOrConfirmRequested(true)) {
             hc.a(true, false);
             uh.field_p = null;
             return true;
@@ -168,7 +168,7 @@ final class PauseMenu extends MenuOverlay {
               gi.field_m = 64;
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
             }
-            if (this.field_e.g(param0 ^ -70)) {
+            if (this.field_e.isPointerHeld(param0 ^ -70)) {
               var2_int = -6 - this.field_g + qh.field_i;
               if (var2_int >= 0) {
                 if (var2_int > 64) {
@@ -177,13 +177,13 @@ final class PauseMenu extends MenuOverlay {
               } else {
                 var2_int = 0;
               }
-              if (this.field_e.a(true) ||
+              if (this.field_e.isClickOrConfirmRequested(true) ||
                 var2_int != gi.field_m) {
                 gi.field_m = var2_int;
                 TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
               }
             } else {
-              if (this.field_e.a(true)) {
+              if (this.field_e.isClickOrConfirmRequested(true)) {
                 TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
               }
             }
@@ -205,7 +205,7 @@ final class PauseMenu extends MenuOverlay {
               qd.field_r < 64) {
               ia.a(-658435066, 64);
             }
-            if (this.field_e.g(-1)) {
+            if (this.field_e.isPointerHeld(-1)) {
               var2_intLifetime1 = qh.field_i + (-6 - this.field_g);
               if (var2_intLifetime1 >= 0) {
                 if (var2_intLifetime1 > 64) {
@@ -220,20 +220,20 @@ final class PauseMenu extends MenuOverlay {
             }
           }
           if (qh.field_k == this.field_e.field_c &&
-            this.field_e.a(true)) {
+            this.field_e.isClickOrConfirmRequested(true)) {
             qc.a(this.field_e.field_i, 0);
-            this.field_e.a(param0 ^ -70, true, -1);
+            this.field_e.resetPointerSelection(param0 ^ -70, true, -1);
             return true;
           }
           if (rk.field_g == this.field_e.field_c &&
-            this.field_e.a(true)) {
+            this.field_e.isClickOrConfirmRequested(true)) {
             stackIn_87_0 = !(MouseWheelInput.field_j);
             MouseWheelInput.field_j = stackIn_87_0;
           }
           if (sj.field_c != this.field_e.field_c) {
             return false;
           }
-          if (!this.field_e.a(true)) {
+          if (!this.field_e.isClickOrConfirmRequested(true)) {
             return false;
           }
           uh.field_n = true;
@@ -258,7 +258,7 @@ final class PauseMenu extends MenuOverlay {
             uh.field_p = null;
             return true;
           }
-          this.field_e.f(0);
+          this.field_e.handleVerticalNavigation(0);
           stackIn_5_0 = this.applyPauseMenuSelection((byte) 69);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -293,7 +293,7 @@ final class PauseMenu extends MenuOverlay {
           sj.field_c = fieldTemp$7;
           gj.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
-          this.field_e.a(-1, param0, this.field_e.a((byte) -24, 26, qh.field_i, 325, gj.field_n, 157, IsaacRandom.field_h));
+          this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, qh.field_i, 325, gj.field_n, 157, IsaacRandom.field_h));
           var2_int = go.field_l.stringWidth(fa.field_m);
           var3 = go.field_l.stringWidth(cc.field_b);
           if (var3 > var2_int) {

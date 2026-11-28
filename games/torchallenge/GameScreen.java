@@ -38,7 +38,7 @@ final class GameScreen {
           if (this.screenId == 3) {
             var3_int = 2;
           }
-          this.field_k.a((byte) -121, param1, var3_int, this.a(param0 ^ -29803, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u));
+          this.field_k.initializeSelection((byte) -121, param1, var3_int, this.a(param0 ^ -29803, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u));
           this.field_b = -1;
           if (this.screenId == 7) {
             ArchiveRequest.a(param0 + 84, param1);
@@ -521,7 +521,7 @@ final class GameScreen {
             }
           }
           var2_intLifetime2 = this.field_k.field_j;
-          this.field_k.a((byte) 2, this.a(-29802, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u), this.a(param0 - 39306, AgeValidator.field_m, ik.field_a));
+          this.field_k.updatePointerSelection((byte) 2, this.a(-29802, ph.field_d, ConfirmedEmailAvailabilityValidator.field_u), this.a(param0 - 39306, AgeValidator.field_m, ik.field_a));
           if (this.field_k.field_j >= 0 &&
             var2_intLifetime2 != this.field_k.field_j) {
             DelegatingCanvas.field_f = false;
@@ -2207,48 +2207,48 @@ final class GameScreen {
             if (ModalDialog.field_J == 96) {
               boolean decompiledSharedTail0 = !(this.field_k.field_j <= 0);
               if (!decompiledSharedTail0) {
-                this.field_k.b(-127, 2);
+                this.field_k.selectOption(-127, 2);
                 decompiledSharedTail0 = (var6 != 0);
               }
               if ((decompiledSharedTail0) &&
                 (3 != this.field_k.field_j)) {
-                this.field_k.b(-124, -1 + this.field_k.field_j);
+                this.field_k.selectOption(-124, -1 + this.field_k.field_j);
               }
             }
             if (97 == ModalDialog.field_J) {
               if (this.field_k.field_j >= 2) {
                 if (this.field_k.field_j == 2) {
-                  this.field_k.b(-127, 0);
+                  this.field_k.selectOption(-127, 0);
                   if (var6 != 0) {
-                    this.field_k.b(-123, 1 + this.field_k.field_j);
+                    this.field_k.selectOption(-123, 1 + this.field_k.field_j);
                   }
                 }
               } else {
-                this.field_k.b(-123, 1 + this.field_k.field_j);
+                this.field_k.selectOption(-123, 1 + this.field_k.field_j);
               }
             }
             if (ModalDialog.field_J == 99) {
               if (!(this.field_k.field_j >= 0) ||
                 !(this.field_k.field_j <= 2)) {
-                this.field_k.b(-121, tj.field_b);
+                this.field_k.selectOption(-121, tj.field_b);
                 if (var6 != 0) {
-                  this.field_k.b(-121, 3);
+                  this.field_k.selectOption(-121, 3);
                 }
               } else {
-                this.field_k.b(-121, 3);
+                this.field_k.selectOption(-121, 3);
               }
             }
             if (ModalDialog.field_J == 98) {
               if (this.field_k.field_j == 3) {
-                this.field_k.b(-121, tj.field_b);
+                this.field_k.selectOption(-121, tj.field_b);
                 if (var6 != 0) {
-                  this.field_k.b(-124, 3);
+                  this.field_k.selectOption(-124, 3);
                 }
               } else {
-                this.field_k.b(-124, 3);
+                this.field_k.selectOption(-124, 3);
               }
             }
-            this.field_k.e(0);
+            this.field_k.captureCurrentKey(0);
             return;
           }
           if (3 == this.screenId) {
@@ -2259,25 +2259,25 @@ final class GameScreen {
             if ((var2_int != 0 ||
               var3 != 0) && (ModalDialog.field_J == 96 ||
               ModalDialog.field_J == 97)) {
-              this.field_k.a(0);
+              this.field_k.handleHorizontalNavigation(0);
               if (var2_int == 0 ||
                 this.field_k.field_j != 0) {
                 if (var3 == 0 ||
                   2 != this.field_k.field_j) {
-                  this.field_k.e(0);
+                  this.field_k.captureCurrentKey(0);
                   if (var6 == 0) {
                     return;
                   }
                 }
-                this.field_k.a(0);
+                this.field_k.handleHorizontalNavigation(0);
                 if (var6 == 0) {
                   return;
                 }
               }
-              this.field_k.a(0);
+              this.field_k.handleHorizontalNavigation(0);
               return;
             }
-            this.field_k.a(0);
+            this.field_k.handleHorizontalNavigation(0);
             return;
           }
           var2_int = TextLayout.field_d[this.screenId][20];
@@ -2290,7 +2290,7 @@ final class GameScreen {
             }
             var3 = TextLayout.field_d[this.screenId][0];
             if (var3 == 1) {
-              this.field_k.a(0);
+              this.field_k.handleHorizontalNavigation(0);
               if (ec.field_d != 96 &&
                 ec.field_d != 97) {
                 return;
@@ -2299,12 +2299,12 @@ final class GameScreen {
                 if (this.c(this.field_k.field_j, (byte) -115)) {
                   return;
                 }
-                this.field_k.a(0);
+                this.field_k.handleHorizontalNavigation(0);
               } while (var6 == 0);
               return;
             }
             if (0 != var3) {
-              this.field_k.b(15275);
+              this.field_k.handleVerticalNavigation(15275);
               if (ModalDialog.field_J != 98 &&
                 99 != ModalDialog.field_J) {
                 return;
@@ -2313,11 +2313,11 @@ final class GameScreen {
                 if (this.c(this.field_k.field_j, (byte) 25)) {
                   return;
                 }
-                this.field_k.b(15275);
+                this.field_k.handleVerticalNavigation(15275);
               } while (var6 == 0);
               return;
             }
-            this.field_k.b(15275);
+            this.field_k.handleVerticalNavigation(15275);
             if (ec.field_d != 98 &&
               ec.field_d != 99) {
               return;
@@ -2326,7 +2326,7 @@ final class GameScreen {
               if (this.c(this.field_k.field_j, (byte) -9)) {
                 return;
               }
-              this.field_k.b(15275);
+              this.field_k.handleVerticalNavigation(15275);
             } while (var6 == 0);
             return;
           }
@@ -2356,7 +2356,7 @@ final class GameScreen {
             if (ec.field_d == 98 ||
               ec.field_d == 99) {
               cf.field_b = var2_int;
-              GameApplet.screens[10].field_k.b(15275);
+              GameApplet.screens[10].field_k.handleVerticalNavigation(15275);
               if (GameApplet.screens[10].field_k.field_j >= 0 &&
                 !pa.field_s[ok.field_b][GameApplet.screens[10].field_k.field_j]) {
                 var3 = cj.a(94);
@@ -2393,12 +2393,12 @@ final class GameScreen {
           var4Lifetime1 = TextLayout.field_d[cf.field_b][0];
           if (var4Lifetime1 == 1 && (ec.field_d == 96 ||
             ec.field_d == 97)) {
-            this.field_k.a(0);
+            this.field_k.handleHorizontalNavigation(0);
             ec.field_d = -1;
           }
           if (var4Lifetime1 == 0 && (98 == ec.field_d ||
             ec.field_d == 99)) {
-            this.field_k.b(15275);
+            this.field_k.handleVerticalNavigation(15275);
             ec.field_d = -1;
           }
           if (cf.field_b == 10 &&
@@ -3375,7 +3375,7 @@ final class GameScreen {
         var12 = TorChallenge.field_F ? 1 : 0;
         try {
           var4_int = TextHotspotBounds.field_p[this.screenId][param1];
-          var5 = this.field_k.c((byte) 117) ? 1 : 0;
+          var5 = this.field_k.isActivationRequested((byte) 117) ? 1 : 0;
           if (param2 != 3) {
             this.a(98, -95, 10, 73, -4, true, (Sprite[]) null);
           }
@@ -3531,7 +3531,7 @@ final class GameScreen {
                                                 return;
                                               }
                                             } else {
-                                              if (this.field_k.c((byte) 90)) {
+                                              if (this.field_k.isActivationRequested((byte) 90)) {
                                                 be.a(8, (byte) -125, param0);
                                                 GameApplet.screens[9].a(param2 + 0, param0);
                                                 stackIn_212_0 = (UiComponent.field_o > 0) ? 0 : 7;
@@ -3570,7 +3570,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder3) &&
                                               (decompiledFrameRemainder2) &&
                                               (decompiledFrameRemainder1)) {
-                                              if (!this.field_k.c((byte) 64)) {
+                                              if (!this.field_k.isActivationRequested((byte) 64)) {
                                                 return;
                                               }
                                               boolean decompiledSharedTail0 = (rj.field_g == -1);
@@ -3609,7 +3609,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder4) &&
                                               (decompiledFrameRemainder3) &&
                                               (decompiledFrameRemainder2)) {
-                                              if (this.field_k.c((byte) 74)) {
+                                              if (this.field_k.isActivationRequested((byte) 74)) {
                                                 if (cd.field_o) {
                                                   if (GameClientBase.p(-69)) {
                                                     be.a(6, (byte) -110, param0);
@@ -3653,7 +3653,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder5) &&
                                               (decompiledFrameRemainder4) &&
                                               (decompiledFrameRemainder3)) {
-                                              if (!this.field_k.c((byte) 117)) {
+                                              if (!this.field_k.isActivationRequested((byte) 117)) {
                                                 return;
                                               }
                                               be.a(7, (byte) -118, param0);
@@ -3677,7 +3677,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder6) &&
                                               (decompiledFrameRemainder5) &&
                                               (decompiledFrameRemainder4)) {
-                                              if (!this.field_k.c((byte) 109)) {
+                                              if (!this.field_k.isActivationRequested((byte) 109)) {
                                                 return;
                                               }
                                               be.a(4, (byte) -127, param0);
@@ -3700,7 +3700,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder7) &&
                                               (decompiledFrameRemainder6) &&
                                               (decompiledFrameRemainder5)) {
-                                              if (!this.field_k.c((byte) 122)) {
+                                              if (!this.field_k.isActivationRequested((byte) 122)) {
                                                 return;
                                               }
                                               TextFieldValidator.field_j = 0;
@@ -3726,7 +3726,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder8) &&
                                               (decompiledFrameRemainder7) &&
                                               (decompiledFrameRemainder6)) {
-                                              if (!this.field_k.c((byte) 65)) {
+                                              if (!this.field_k.isActivationRequested((byte) 65)) {
                                                 return;
                                               }
                                               be.a(ConfirmedEmailAvailabilityValidator.field_v, (byte) -104, param0);
@@ -3746,7 +3746,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder9) &&
                                               (decompiledFrameRemainder8) &&
                                               (decompiledFrameRemainder7)) {
-                                              if (!this.field_k.c((byte) 41)) {
+                                              if (!this.field_k.isActivationRequested((byte) 41)) {
                                                 return;
                                               }
                                               be.a(2, (byte) -120, param0);
@@ -3774,7 +3774,7 @@ final class GameScreen {
                                                 vk.a(var8, (byte) 78);
                                                 var6Lifetime1 = 1;
                                               }
-                                              if (this.field_k.a((byte) -79)) {
+                                              if (this.field_k.isPointerHeld((byte) -79)) {
                                                 var9 = 9 + (128 + UiComponent.field_s);
                                                 var10 = (this.a(23, param1) - (-this.b(param1, 5826) + var9) >> 1) + UiComponent.field_s + 8;
                                                 var11 = var8 * (ConfirmedEmailAvailabilityValidator.field_u - var10 << 1) / 256;
@@ -3835,7 +3835,7 @@ final class GameScreen {
                                                 nb.b(var7, -1);
                                                 var6Lifetime1Lifetime1 = 1;
                                               }
-                                              if (this.field_k.a((byte) -105)) {
+                                              if (this.field_k.isPointerHeld((byte) -105)) {
                                                 var9 = 137 + UiComponent.field_s;
                                                 var10Lifetime1 = (this.a(-113, param1) + this.b(param1, param2 + 5823) - var9 >> 1) + (UiComponent.field_s + 8);
                                                 var11Lifetime1 = var7 * (ConfirmedEmailAvailabilityValidator.field_u - var10Lifetime1 << 1) / 256;
@@ -3882,7 +3882,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder12) &&
                                               (decompiledFrameRemainder11) &&
                                               (decompiledFrameRemainder10)) {
-                                              if (!this.field_k.c((byte) 98)) {
+                                              if (!this.field_k.isActivationRequested((byte) 98)) {
                                                 return;
                                               }
                                               if (null == gi.field_d) {
@@ -3904,7 +3904,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder13) &&
                                               (decompiledFrameRemainder12) &&
                                               (decompiledFrameRemainder11)) {
-                                              if (!this.field_k.c((byte) 42)) {
+                                              if (!this.field_k.isActivationRequested((byte) 42)) {
                                                 return;
                                               }
                                               boolean decompiledFrameRemainder0 = true;
@@ -3966,7 +3966,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder14) &&
                                               (decompiledFrameRemainder13) &&
                                               (decompiledFrameRemainder12)) {
-                                              if (!this.field_k.c((byte) 106)) {
+                                              if (!this.field_k.isActivationRequested((byte) 106)) {
                                                 return;
                                               }
                                               tj.field_b = 0;
@@ -3980,7 +3980,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder15) &&
                                               (decompiledFrameRemainder14) &&
                                               (decompiledFrameRemainder13)) {
-                                              if (!this.field_k.c((byte) 119)) {
+                                              if (!this.field_k.isActivationRequested((byte) 119)) {
                                                 return;
                                               }
                                               tj.field_b = 1;
@@ -3993,7 +3993,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder16) &&
                                               (decompiledFrameRemainder15) &&
                                               (decompiledFrameRemainder14)) {
-                                              if (!this.field_k.c((byte) 104)) {
+                                              if (!this.field_k.isActivationRequested((byte) 104)) {
                                                 return;
                                               }
                                               tj.field_b = 2;
@@ -4005,7 +4005,7 @@ final class GameScreen {
                                               (decompiledFrameRemainder17) &&
                                               (decompiledFrameRemainder16) &&
                                               (decompiledFrameRemainder15)) {
-                                              if (!this.field_k.c((byte) 37)) {
+                                              if (!this.field_k.isActivationRequested((byte) 37)) {
                                                 return;
                                               }
                                               if (this.screenId != 4 &&
@@ -4026,7 +4026,7 @@ final class GameScreen {
                                             if ((decompiledFrameRemainder18) &&
                                               (decompiledFrameRemainder17) &&
                                               (decompiledFrameRemainder16)) {
-                                              if (!this.field_k.c((byte) 67)) {
+                                              if (!this.field_k.isActivationRequested((byte) 67)) {
                                                 return;
                                               }
                                               if (!this.c(param1, (byte) -122)) {
@@ -4053,7 +4053,7 @@ final class GameScreen {
                                             }
                                             if ((decompiledFrameRemainder18) &&
                                               (decompiledFrameRemainder17)) {
-                                              if (!this.field_k.c((byte) 86)) {
+                                              if (!this.field_k.isActivationRequested((byte) 86)) {
                                                 return;
                                               }
                                               if (!this.c(param1, (byte) -127)) {
@@ -4079,7 +4079,7 @@ final class GameScreen {
                                               }
                                             }
                                             if (decompiledFrameRemainder18) {
-                                              if (!this.field_k.c((byte) 125)) {
+                                              if (!this.field_k.isActivationRequested((byte) 125)) {
                                                 return;
                                               }
                                               if (gi.field_d != null) {
@@ -4090,7 +4090,7 @@ final class GameScreen {
                                                 return;
                                               }
                                             }
-                                            if (this.field_k.c((byte) 99)) {
+                                            if (this.field_k.isActivationRequested((byte) 99)) {
                                               DraggableWidgetContainer.field_J = 0;
                                               o.a(0, true);
                                             }
@@ -4106,7 +4106,7 @@ final class GameScreen {
                                               return;
                                             }
                                           }
-                                          if (this.field_k.c((byte) 50)) {
+                                          if (this.field_k.isActivationRequested((byte) 50)) {
                                             DraggableWidgetContainer.field_J = 1;
                                             o.a(0, true);
                                           }
@@ -4122,7 +4122,7 @@ final class GameScreen {
                                             return;
                                           }
                                         }
-                                        if (this.field_k.c((byte) 110)) {
+                                        if (this.field_k.isActivationRequested((byte) 110)) {
                                           DraggableWidgetContainer.field_J = 2;
                                           o.a(0, true);
                                         }
@@ -4138,7 +4138,7 @@ final class GameScreen {
                                           return;
                                         }
                                       }
-                                      if (this.field_k.c((byte) 79)) {
+                                      if (this.field_k.isActivationRequested((byte) 79)) {
                                         DraggableWidgetContainer.field_J = 3;
                                         o.a(0, true);
                                       }
@@ -4154,7 +4154,7 @@ final class GameScreen {
                                         return;
                                       }
                                     }
-                                    if (this.field_k.c((byte) 43)) {
+                                    if (this.field_k.isActivationRequested((byte) 43)) {
                                       DraggableWidgetContainer.field_J = 4;
                                       o.a(0, true);
                                     }
@@ -4170,7 +4170,7 @@ final class GameScreen {
                                       return;
                                     }
                                   }
-                                  if (this.field_k.c((byte) 38)) {
+                                  if (this.field_k.isActivationRequested((byte) 38)) {
                                     DraggableWidgetContainer.field_J = 5;
                                     o.a(0, true);
                                   }
@@ -4186,7 +4186,7 @@ final class GameScreen {
                                     return;
                                   }
                                 }
-                                if (this.field_k.c((byte) 42)) {
+                                if (this.field_k.isActivationRequested((byte) 42)) {
                                   cf.field_b = 10;
                                   ok.field_b = 0;
                                   wl.d(335);
@@ -4213,7 +4213,7 @@ final class GameScreen {
                                   return;
                                 }
                               }
-                              if (this.field_k.c((byte) 84)) {
+                              if (this.field_k.isActivationRequested((byte) 84)) {
                                 cf.field_b = 10;
                                 ok.field_b = 1;
                                 wl.d(param2 + 332);
@@ -4240,7 +4240,7 @@ final class GameScreen {
                                 return;
                               }
                             }
-                            if (this.field_k.c((byte) 73)) {
+                            if (this.field_k.isActivationRequested((byte) 73)) {
                               ok.field_b = 2;
                               cf.field_b = 10;
                               wl.d(335);
@@ -4267,7 +4267,7 @@ final class GameScreen {
                               return;
                             }
                           }
-                          if (this.field_k.c((byte) 41)) {
+                          if (this.field_k.isActivationRequested((byte) 41)) {
                             stackIn_652_0 = !(bl.field_U);
                             bl.field_U = stackIn_652_0;
                             if (null != ji.field_m) {
@@ -4291,7 +4291,7 @@ final class GameScreen {
                             return;
                           }
                         }
-                        if (!this.field_k.c((byte) 94)) {
+                        if (!this.field_k.isActivationRequested((byte) 94)) {
                           return;
                         }
                         be.a(0, (byte) -113, param0);
@@ -4299,7 +4299,7 @@ final class GameScreen {
                           return;
                         }
                       }
-                      if (!this.field_k.c((byte) 92)) {
+                      if (!this.field_k.isActivationRequested((byte) 92)) {
                         return;
                       }
                       NodeHashTableIterator.field_a = true;
@@ -4307,7 +4307,7 @@ final class GameScreen {
                         return;
                       }
                     }
-                    if (!this.field_k.c((byte) 80)) {
+                    if (!this.field_k.isActivationRequested((byte) 80)) {
                       return;
                     }
                     be.a(10, (byte) -124, param0);
@@ -4317,7 +4317,7 @@ final class GameScreen {
                       return;
                     }
                   }
-                  if (!this.field_k.c((byte) 49)) {
+                  if (!this.field_k.isActivationRequested((byte) 49)) {
                     return;
                   }
                   a.field_c = 0;
@@ -4341,7 +4341,7 @@ final class GameScreen {
                     return;
                   }
                 }
-                if (!this.field_k.c((byte) 86)) {
+                if (!this.field_k.isActivationRequested((byte) 86)) {
                   return;
                 }
                 a.field_c = 1;
@@ -4365,7 +4365,7 @@ final class GameScreen {
                   return;
                 }
               }
-              if (!this.field_k.c((byte) 84)) {
+              if (!this.field_k.isActivationRequested((byte) 84)) {
                 return;
               }
               a.field_c = 2;
@@ -4389,7 +4389,7 @@ final class GameScreen {
                 return;
               }
             }
-            if (this.field_k.c((byte) 48)) {
+            if (this.field_k.isActivationRequested((byte) 48)) {
               DefaultTextWidgetRenderer.field_o = 13;
               PcmOutputWorker.activeScreenId = 13;
             }

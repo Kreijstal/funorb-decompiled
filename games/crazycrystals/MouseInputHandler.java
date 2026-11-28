@@ -611,9 +611,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             var4Lifetime3++;
           }
           if (2 == am.field_g) {
-            DefaultTextWidgetRenderer.field_l.a((byte) 41, param2, -1, -1);
+            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, -1, -1);
           } else {
-            DefaultTextWidgetRenderer.field_l.a((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, qh.field_i, IsaacRandom.field_h), 0);
+            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, qh.field_i, IsaacRandom.field_h), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

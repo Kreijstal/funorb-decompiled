@@ -35,7 +35,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               if (param0 != 13) {
                 field_u = (String) null;
               }
-              param1.getAppletContext().showDocument(MenuSelectionInput.a(110, param1, var2), "_top");
+              param1.getAppletContext().showDocument(MenuSelectionInput.buildAppletNavigationUrl(110, param1, var2), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

@@ -415,8 +415,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var2 = 0;
           while (MusicPatch.d(18954)) {
-            AccountRegistrationPanel.field_R.c((byte) -42);
-            if (AccountRegistrationPanel.field_R.d((byte) 101)) {
+            AccountRegistrationPanel.field_R.handleVerticalNavigation((byte) -42);
+            if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 101)) {
               var1_int = 1;
             }
             if (13 != vg.field_a) {
@@ -424,8 +424,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             var2 = 1;
           }
-          AccountRegistrationPanel.field_R.a(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, ag.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b));
-          if (AccountRegistrationPanel.field_R.d((byte) 124)) {
+          AccountRegistrationPanel.field_R.updatePointerSelection(SoundCache.findMenuActionAt(TextHotspotBounds.field_m, 1, ag.field_f), 99, SoundCache.findMenuActionAt(BufferedSocket.field_k, 1, rf.field_b));
+          if (AccountRegistrationPanel.field_R.isClickOrConfirmRequested((byte) 124)) {
             var1_int = 1;
           }
           var3 = 0;

@@ -303,9 +303,9 @@ final class AccountServiceResult {
             var4Lifetime3++;
           }
           if (SecondaryNodeDeque.field_a != 2) {
-            SoundCache.field_c.a(false, param2, 0, SoundCache.findMenuActionAt(la.field_c, pe.field_d, 95));
+            SoundCache.field_c.initializeSelection(false, param2, 0, SoundCache.findMenuActionAt(la.field_c, pe.field_d, 95));
           } else {
-            SoundCache.field_c.a(false, param2, -1, -1);
+            SoundCache.field_c.initializeSelection(false, param2, -1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

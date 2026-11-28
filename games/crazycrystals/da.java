@@ -421,36 +421,36 @@ final class da extends ue {
         }
         if (this.field_b.field_c >= 0 &&
           this.field_m > this.field_b.field_c &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           this.field_e = this.field_b.field_c;
           this.d(24902);
           return true;
         }
         if (this.field_b.field_c == this.field_m &&
-          this.field_b.a(true) &&
+          this.field_b.isClickOrConfirmRequested(true) &&
           this.field_e >= 0 &&
           this.f(this.field_e, 117)) {
           this.field_f = true;
           return true;
         }
         if (this.field_m + 1 == this.field_b.field_c &&
-          this.field_b.a(true) &&
+          this.field_b.isClickOrConfirmRequested(true) &&
           rc.a(-123)) {
           this.field_l = true;
           return true;
         }
         if (2 + this.field_m == this.field_b.field_c &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           this.field_k = true;
           return true;
         }
         if (this.field_b.field_c == 3 + this.field_m &&
-          this.field_b.c(96) &&
+          this.field_b.isActivationRequested(96) &&
           this.field_j > 6) {
           this.field_j = this.field_j - 1;
         }
         if (this.field_b.field_c == 4 + this.field_m &&
-          this.field_b.c(96) &&
+          this.field_b.isActivationRequested(96) &&
           this.field_j < this.c((byte) 98)) {
           this.field_j = this.field_j + 1;
           return false;
@@ -660,8 +660,8 @@ final class da extends ue {
             }
           }
           if (param0) {
-            AwtRasterBuffer.field_f.a(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, to.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, qh.field_i));
-            if (AwtRasterBuffer.field_f.a(true)) {
+            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, to.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, qh.field_i));
+            if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
               if (0 == AwtRasterBuffer.field_f.field_c) {
                 stackIn_59_0 = 3;
                 return stackIn_59_0;
@@ -672,8 +672,8 @@ final class da extends ue {
               }
             }
             while (ge.b(-83)) {
-              AwtRasterBuffer.field_f.a(0, (byte) 104);
-              if (AwtRasterBuffer.field_f.a(true)) {
+              AwtRasterBuffer.field_f.handleArrowNavigation(0, (byte) 104);
+              if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
                 if (AwtRasterBuffer.field_f.field_c == 0) {
                   stackIn_69_0 = 3;
                   return stackIn_69_0;
@@ -746,7 +746,7 @@ final class da extends ue {
           }
           if (!this.field_q) {
             rk.a(0);
-            this.field_b.a(-1, true, -1);
+            this.field_b.resetPointerSelection(-1, true, -1);
             this.field_q = true;
             return;
           }
@@ -760,7 +760,7 @@ final class da extends ue {
           StripedProgressWidget.field_x = StripedProgressWidget.field_x + 1;
         }
         this.field_n.c(-1);
-        if (!this.field_b.g(-1)) {
+        if (!this.field_b.isPointerHeld(-1)) {
           this.field_j = this.field_j + 3 * of.field_H;
           this.e(17832);
           while (ge.b(-35)) {
@@ -1018,7 +1018,7 @@ final class da extends ue {
             }
           }
         }
-        this.field_b.a(0, var3, var2);
+        this.field_b.updatePointerSelection(0, var3, var2);
         if (this.a(117)) {
           return;
         }

@@ -33,7 +33,7 @@ class DualNode extends HashNode {
         RuntimeException caughtExceptionLocal6 = null;
         try {
           if (byteArgument1 == 98) {
-            stackBooleanLocal2 = MenuSelectionInput.computeBoolean1519(true, charSequenceArgument2, true, 10);
+            stackBooleanLocal2 = MenuSelectionInput.isValidInteger(true, charSequenceArgument2, true, 10);
             return stackBooleanLocal2;
           }
           return false;

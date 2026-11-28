@@ -301,9 +301,9 @@ final class ka extends IntrusiveNode {
             var4Lifetime3++;
           }
           if (go.field_x != 2) {
-            kb.field_g.a(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
+            kb.field_g.initializeSelection(qd.a(16452, n.field_t, k.field_e), (byte) 52, param1, 0);
           } else {
-            kb.field_g.a(-1, (byte) 123, param1, -1);
+            kb.field_g.initializeSelection(-1, (byte) 123, param1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

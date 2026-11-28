@@ -119,8 +119,8 @@ final class mf {
           var1_int = 0;
           var2 = 0;
           while (ProxySocketConnector.b((byte) 47)) {
-            d.field_g.d(0);
-            if (d.field_g.c(-94)) {
+            d.field_g.handleVerticalNavigation(0);
+            if (d.field_g.isActivationRequested(-94)) {
               var1_int = 1;
             }
             if (mm.field_t != 13) {
@@ -128,8 +128,8 @@ final class mf {
             }
             var2 = 1;
           }
-          d.field_g.a(-7734, ab.a(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), ab.a(-776726687, hj.field_S, eh.field_h));
-          if (d.field_g.c(77)) {
+          d.field_g.updatePointerSelection(-7734, ab.a(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), ab.a(-776726687, hj.field_S, eh.field_h));
+          if (d.field_g.isActivationRequested(77)) {
             var1_int = 1;
           }
           if (param0 != 12210) {
@@ -156,7 +156,7 @@ final class mf {
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              MenuSelectionInput.a(true, 5, -1);
+              MenuSelectionInput.openMenuDialog(true, 5, -1);
             }
           }
           stackIn_29_0 = var3;

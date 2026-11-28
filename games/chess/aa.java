@@ -314,10 +314,10 @@ final class aa {
           if (IntrusiveDeque.field_f == 5) {
             this.e(-36);
             if (var4 != 0) {
-              this.field_e.c((byte) 127);
+              this.field_e.handleVerticalNavigation((byte) 127);
             }
           } else {
-            this.field_e.c((byte) 127);
+            this.field_e.handleVerticalNavigation((byte) 127);
           }
           decompiledFrameRemainder0 = (this.field_e.field_h != -1);
           if (decompiledFrameRemainder0) {
@@ -826,7 +826,7 @@ final class aa {
     }
 
     private final void e(int param0) {
-        if (!this.field_e.b(false) &&
+        if (!this.field_e.isPointerHeld(false) &&
           vg.field_a == 98) {
           do {
             this.field_e.field_h = this.field_e.field_h - 1;
@@ -836,7 +836,7 @@ final class aa {
           } while (ak.field_q[IntrusiveDeque.field_f][this.field_e.field_h] == 35);
           this.field_e.field_e = false;
         }
-        if (!this.field_e.b(false)) {
+        if (!this.field_e.isPointerHeld(false)) {
           if (vg.field_a != 99) {
           } else {
             do {
@@ -851,7 +851,7 @@ final class aa {
         if (param0 != -36) {
           field_i = -71;
         }
-        this.field_e.b((byte) -61);
+        this.field_e.captureCurrentKey((byte) -61);
     }
 
     private final void a(boolean param0, int param1, int param2) {
@@ -872,7 +872,7 @@ final class aa {
           field_f = -103;
         }
         var4 = ak.field_q[this.field_c][param2];
-        if (this.field_e.d((byte) 91) &&
+        if (this.field_e.isClickOrConfirmRequested((byte) 91) &&
           var4 != 14 &&
           var4 != 15 &&
           var4 != 32) {
@@ -1027,7 +1027,7 @@ final class aa {
                           (decompiledFrameRemainder2) &&
                           (decompiledFrameRemainder1) &&
                           (decompiledFrameRemainder0)) {
-                          if (!this.field_e.d((byte) 34)) {
+                          if (!this.field_e.isClickOrConfirmRequested((byte) 34)) {
                             break regionExit1;
                           }
                           qk.field_h = -3;
@@ -1055,7 +1055,7 @@ final class aa {
                           (decompiledFrameRemainder3) &&
                           (decompiledFrameRemainder2) &&
                           (decompiledFrameRemainder1)) {
-                          if (!this.field_e.d((byte) 34)) {
+                          if (!this.field_e.isClickOrConfirmRequested((byte) 34)) {
                             break regionExit2;
                           }
                           if (!PcmOutputWorker.a(-3)) {
@@ -1090,7 +1090,7 @@ final class aa {
                         (decompiledFrameRemainder3) &&
                         (decompiledFrameRemainder2) &&
                         (decompiledFrameRemainder1)) {
-                        if (!this.field_e.d((byte) 84)) {
+                        if (!this.field_e.isClickOrConfirmRequested((byte) 84)) {
                           break regionExit2;
                         }
                         var9 = param0 ? 1 : 0;
@@ -1119,7 +1119,7 @@ final class aa {
                       (decompiledFrameRemainder3) &&
                       (decompiledFrameRemainder2) &&
                       (decompiledFrameRemainder1)) {
-                      if (!this.field_e.d((byte) 35)) {
+                      if (!this.field_e.isClickOrConfirmRequested((byte) 35)) {
                         break regionExit2;
                       }
                       var9 = param0 ? 1 : 0;
@@ -1149,7 +1149,7 @@ final class aa {
                     (decompiledFrameRemainder3) &&
                     (decompiledFrameRemainder2) &&
                     (decompiledFrameRemainder1)) {
-                    if (!this.field_e.d((byte) 36)) {
+                    if (!this.field_e.isClickOrConfirmRequested((byte) 36)) {
                       break regionExit1;
                     }
                     var9 = param0 ? 1 : 0;
@@ -1179,7 +1179,7 @@ final class aa {
                   (decompiledFrameRemainder3) &&
                   (decompiledFrameRemainder2) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 101)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 101)) {
                     break regionExit1;
                   }
                   var9 = param0 ? 1 : 0;
@@ -1206,7 +1206,7 @@ final class aa {
                   (decompiledFrameRemainder4) &&
                   (decompiledFrameRemainder3) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 64)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 64)) {
                     break regionExit1;
                   }
                   var9Lifetime3 = param0 ? 1 : 0;
@@ -1232,7 +1232,7 @@ final class aa {
                   (decompiledFrameRemainder5) &&
                   (decompiledFrameRemainder4) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 40)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 40)) {
                     break regionExit1;
                   }
                   var9Lifetime2 = pg.field_s;
@@ -1258,7 +1258,7 @@ final class aa {
                   (decompiledFrameRemainder6) &&
                   (decompiledFrameRemainder5) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 101)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 101)) {
                     break regionExit2;
                   }
                   var9Lifetime1 = param0 ? 1 : 0;
@@ -1289,7 +1289,7 @@ final class aa {
                   if (this.field_e.isEndPressed(true)) {
                     an.a(80, (byte) 84);
                   }
-                  if (this.field_e.b(false)) {
+                  if (this.field_e.isPointerHeld(false)) {
                     MusicPatchPcmStream.field_q.c((byte) 57);
                     if (!MusicPatchPcmStream.field_q.field_d) {
                       if (MusicPatchPcmStream.field_q.field_i > BufferedSocket.field_k) {
@@ -1344,7 +1344,7 @@ final class aa {
                   if (this.field_e.isEndPressed(true)) {
                     rf.b(80, 80);
                   }
-                  if (this.field_e.b(false)) {
+                  if (this.field_e.isPointerHeld(false)) {
                     hg.field_b.c((byte) 90);
                     if (hg.field_b.field_d) {
                       rf.b(80, hg.field_b.field_x);
@@ -1395,7 +1395,7 @@ final class aa {
                   (decompiledFrameRemainder9) &&
                   (decompiledFrameRemainder8) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 111)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 111)) {
                     break regionExit2;
                   }
                   if (StripedProgressWidget.field_R != null) {
@@ -1422,10 +1422,10 @@ final class aa {
                   (decompiledFrameRemainder9) &&
                   (decompiledFrameRemainder1)) {
                   var6 = rn.field_b;
-                  if (this.field_e.c(84)) {
+                  if (this.field_e.isNextOptionRequested(84)) {
                     rn.field_b = rn.field_b + 1;
                   }
-                  if (this.field_e.e(0)) {
+                  if (this.field_e.isPreviousOptionRequested(0)) {
                     rn.field_b = rn.field_b - 1;
                   }
                   if (2 < rn.field_b) {
@@ -1453,7 +1453,7 @@ final class aa {
                   (decompiledFrameRemainder11) &&
                   (decompiledFrameRemainder10) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 99)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 99)) {
                     break regionExit1;
                   }
                   BufferedRandomAccessFile.field_q = true;
@@ -1473,7 +1473,7 @@ final class aa {
                   (decompiledFrameRemainder12) &&
                   (decompiledFrameRemainder11) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 63)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 63)) {
                     break regionExit1;
                   }
                   MatchingFieldValidator.field_p.h(28);
@@ -1491,7 +1491,7 @@ final class aa {
                   (decompiledFrameRemainder13) &&
                   (decompiledFrameRemainder12) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 92)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 92)) {
                     break regionExit2;
                   }
                   MatchingFieldValidator.field_p.b(true);
@@ -1507,7 +1507,7 @@ final class aa {
                   (decompiledFrameRemainder14) &&
                   (decompiledFrameRemainder13) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 92)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 92)) {
                     break regionExit1;
                   }
                   this.a(param1 + 9, param0);
@@ -1522,13 +1522,13 @@ final class aa {
                   (decompiledFrameRemainder15) &&
                   (decompiledFrameRemainder14) &&
                   (decompiledFrameRemainder1)) {
-                  if (this.field_e.e(0)) {
+                  if (this.field_e.isPreviousOptionRequested(0)) {
                     tk.field_e = tk.field_e - 1;
                     if (tk.field_e < 0) {
                       tk.field_e = -1 + cm.field_r.length;
                     }
                   }
-                  if (!this.field_e.c(84)) {
+                  if (!this.field_e.isNextOptionRequested(84)) {
                     break regionExit1;
                   }
                   tk.field_e = tk.field_e + 1;
@@ -1546,7 +1546,7 @@ final class aa {
                   (decompiledFrameRemainder16) &&
                   (decompiledFrameRemainder15) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 68)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 68)) {
                     break regionExit2;
                   }
                   if (this.field_c != 7) {
@@ -1569,7 +1569,7 @@ final class aa {
                   (decompiledFrameRemainder17) &&
                   (decompiledFrameRemainder16) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 116)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 116)) {
                     break regionExit2;
                   }
                   if (StripedProgressWidget.field_R != null) {
@@ -1584,7 +1584,7 @@ final class aa {
                   (decompiledFrameRemainder18) &&
                   (decompiledFrameRemainder17) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 123)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 123)) {
                     break regionExit2;
                   }
                   this.a((byte) 110, 5);
@@ -1595,7 +1595,7 @@ final class aa {
                 if ((decompiledFrameRemainder19) &&
                   (decompiledFrameRemainder18) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 119)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 119)) {
                     break regionExit1;
                   }
                   this.a((byte) 125, 4);
@@ -1605,7 +1605,7 @@ final class aa {
                 }
                 if ((decompiledFrameRemainder19) &&
                   (decompiledFrameRemainder1)) {
-                  if (!this.field_e.d((byte) 38)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 38)) {
                     break regionExit1;
                   }
                   this.a((byte) 112, 2);
@@ -1614,7 +1614,7 @@ final class aa {
                   }
                 }
                 if (decompiledFrameRemainder1) {
-                  if (!this.field_e.d((byte) 114)) {
+                  if (!this.field_e.isClickOrConfirmRequested((byte) 114)) {
                     break regionExit2;
                   }
                   this.a((byte) 118, 3);
@@ -1624,7 +1624,7 @@ final class aa {
                 }
               }
               if (decompiledFrameRemainder1) {
-                if (!this.field_e.d((byte) 43)) {
+                if (!this.field_e.isClickOrConfirmRequested((byte) 43)) {
                   break regionExit2;
                 }
                 MatchingFieldValidator.field_p.field_t.a(-1, false, -1);
@@ -1636,7 +1636,7 @@ final class aa {
             }
             if (decompiledFrameRemainder1) {
               if (this.field_e.field_e &&
-                !this.field_e.d((byte) 84)) {
+                !this.field_e.isClickOrConfirmRequested((byte) 84)) {
                 break regionExit2;
               }
               this.field_h = var4;
@@ -1749,7 +1749,7 @@ final class aa {
                 continue;
               }
             } else {
-              this.field_e.a(61, ak.field_k[this.field_c], ak.field_r[this.field_c], ak.field_y[this.field_c], ak.field_m[this.field_c]);
+              this.field_e.updatePointerSelectionFromBounds(61, ak.field_k[this.field_c], ak.field_r[this.field_c], ak.field_y[this.field_c], ak.field_m[this.field_c]);
             }
             if (-1 == this.field_e.field_h) {
               break;
@@ -1765,7 +1765,7 @@ final class aa {
         if (this.field_e.field_h != -1) {
           param2 = this.field_e.field_h;
         }
-        this.field_e.a(param2, this.a(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
+        this.field_e.initializeSelection(param2, this.a(BufferedSocket.field_k, (byte) -89, rf.field_b), param1, 0);
         if (param0 >= 92) {
           ad.field_a = -1;
           qf.field_e = -1;

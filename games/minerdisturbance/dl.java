@@ -133,8 +133,8 @@ final class dl {
           var1_int = 0;
           var2 = 0;
           while (mm.b((byte) 102)) {
-            pn.field_a.b((byte) 117);
-            if (pn.field_a.b(true)) {
+            pn.field_a.handleVerticalNavigation((byte) 117);
+            if (pn.field_a.isClickOrConfirmRequested(true)) {
               var1_int = 1;
             }
             if (13 != lj.field_t) {
@@ -142,8 +142,8 @@ final class dl {
             }
             var2 = 1;
           }
-          pn.field_a.a(sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), sj.a(wi.field_w, (byte) 124, GameAppletShell.field_e), -1);
-          if (pn.field_a.b(true)) {
+          pn.field_a.updatePointerSelection(sj.a(nk.field_w, (byte) 126, NodeHashTableIterator.field_e), sj.a(wi.field_w, (byte) 124, GameAppletShell.field_e), -1);
+          if (pn.field_a.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }
           var3 = 0;

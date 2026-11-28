@@ -1009,7 +1009,7 @@ public final class fleas extends NetworkGameClient {
           AudioOutput.clearStaticReferences();
           CrossfadingMidiPcmStream.resetStaticState(false);
           tj.clearStaticReferences(false);
-          MenuSelectionInput.f(param0 + 1);
+          MenuSelectionInput.clearMenuStaticReferences(param0 + 1);
           sa.clearStaticReferences((byte) 33);
           ue.resetStaticState(param0 - 6617886);
           pb.clearStaticReferences((byte) -120);

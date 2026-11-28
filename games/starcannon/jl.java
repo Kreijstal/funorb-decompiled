@@ -436,50 +436,50 @@ final class jl {
           if (lb.field_B == 96) {
             if (this.field_e.field_k > 0) {
               if (3 != this.field_e.field_k) {
-                this.field_e.a(-84, this.field_e.field_k - 1);
+                this.field_e.selectOption(-84, this.field_e.field_k - 1);
               }
             } else {
-              this.field_e.a(-96, 2);
+              this.field_e.selectOption(-96, 2);
             }
           }
           if (lb.field_B == 97) {
             if (this.field_e.field_k >= 2) {
               if (this.field_e.field_k == 2) {
-                this.field_e.a(127, 0);
+                this.field_e.selectOption(127, 0);
               }
             } else {
-              this.field_e.a(param0 - 169, this.field_e.field_k + 1);
+              this.field_e.selectOption(param0 - 169, this.field_e.field_k + 1);
             }
           }
           if (lb.field_B == 99) {
             if (this.field_e.field_k >= 0 &&
               2 >= this.field_e.field_k) {
-              this.field_e.a(-125, 3);
+              this.field_e.selectOption(-125, 3);
             } else {
-              this.field_e.a(param0 - 4, ji.field_a);
+              this.field_e.selectOption(param0 - 4, ji.field_a);
             }
           }
           if (lb.field_B == 98) {
             if (this.field_e.field_k == 3) {
-              this.field_e.a(param0 ^ -51, ji.field_a);
+              this.field_e.selectOption(param0 ^ -51, ji.field_a);
             } else {
-              this.field_e.a(param0 ^ 29, 3);
+              this.field_e.selectOption(param0 ^ 29, 3);
             }
           }
-          this.field_e.c((byte) 84);
+          this.field_e.captureCurrentKey((byte) 84);
           return;
         }
         if (3 != this.field_f) {
           if (this.field_f != 7 &&
             this.field_f != 5 &&
             2 != this.field_f) {
-            this.field_e.a(param0 - 101);
+            this.field_e.handleVerticalNavigation(param0 - 101);
             if (param0 != 101) {
               field_c = (String) null;
             }
             return;
           }
-          this.field_e.b((byte) 92);
+          this.field_e.handleHorizontalNavigation((byte) 92);
           return;
         }
         stackIn_30_0 = (we.field_k != 0) ? 0 : 1;
@@ -489,19 +489,19 @@ final class jl {
         if ((var2 != 0 ||
           var3 != 0) && (lb.field_B == 96 ||
           97 == lb.field_B)) {
-          this.field_e.b((byte) 92);
+          this.field_e.handleHorizontalNavigation((byte) 92);
           if (var2 == 0 ||
             this.field_e.field_k != 0) {
             if (var3 != 0 &&
               this.field_e.field_k == 2) {
-              this.field_e.b((byte) 92);
+              this.field_e.handleHorizontalNavigation((byte) 92);
               return;
             }
-            this.field_e.c((byte) 58);
+            this.field_e.captureCurrentKey((byte) 58);
             return;
           }
         }
-        this.field_e.b((byte) 92);
+        this.field_e.handleHorizontalNavigation((byte) 92);
         return;
     }
 
@@ -652,14 +652,14 @@ final class jl {
           if (var5 != 0) {
             if (var5 != 1) {
               if (var5 == 5) {
-                if (this.field_e.h(-84)) {
+                if (this.field_e.isActivationRequested(-84)) {
                   od.a(-116, 0, param1);
                   mj.a(255, 12, 0, 12, 50);
                 }
               } else {
                 if (var5 != 16) {
                   if (var5 == 14) {
-                    if (!(!this.field_e.h(-84))) {
+                    if (!(!this.field_e.isActivationRequested(-84))) {
                       od.a(-123, 4, param1);
                       ProgressDialog.field_cb = this.field_f;
                       mj.a(255, 12, 0, 12, 50);
@@ -667,7 +667,7 @@ final class jl {
                     break regionExit1;
                   }
                   if (var5 == 3) {
-                    if (!(!this.field_e.h(-84))) {
+                    if (!(!this.field_e.isActivationRequested(-84))) {
                       we.field_k = 0;
                       od.a(-112, 3, param1);
                       ProgressDialog.field_cb = this.field_f;
@@ -676,21 +676,21 @@ final class jl {
                     break regionExit1;
                   }
                   if (var5 == 6) {
-                    if (this.field_e.h(-84)) {
+                    if (this.field_e.isActivationRequested(-84)) {
                       od.a(-103, ProgressDialog.field_cb, param1);
                       mj.a(255, 12, 0, 12, 50);
                     }
                   } else {
                     if (var5 != 2) {
                       if (var5 == 19) {
-                        if (this.field_e.d(-1)) {
+                        if (this.field_e.isNextOptionRequested(-1)) {
                           WhirlpoolHasher.field_l = WhirlpoolHasher.field_l + 1;
                           if (WhirlpoolHasher.field_l == 3) {
                             WhirlpoolHasher.field_l = 0;
                           }
                           mj.a(255, 12, 0, 12, 50);
                         }
-                        if (this.field_e.b(-18433)) {
+                        if (this.field_e.isPreviousOptionRequested(-18433)) {
                           WhirlpoolHasher.field_l = WhirlpoolHasher.field_l - 1;
                           if (WhirlpoolHasher.field_l == -1) {
                             WhirlpoolHasher.field_l = 2;
@@ -699,14 +699,14 @@ final class jl {
                         }
                       } else {
                         if (var5 == 20) {
-                          if (this.field_e.d(-1)) {
+                          if (this.field_e.isNextOptionRequested(-1)) {
                             FullscreenFocusCanvas.field_d = FullscreenFocusCanvas.field_d + 1;
                             if (3 == FullscreenFocusCanvas.field_d) {
                               FullscreenFocusCanvas.field_d = 0;
                             }
                             mj.a(255, 12, 0, 12, 50);
                           }
-                          if (!(!this.field_e.b(-18433))) {
+                          if (!(!this.field_e.isPreviousOptionRequested(-18433))) {
                             FullscreenFocusCanvas.field_d = FullscreenFocusCanvas.field_d - 1;
                             if (FullscreenFocusCanvas.field_d == -1) {
                               FullscreenFocusCanvas.field_d = 2;
@@ -723,7 +723,7 @@ final class jl {
                           if (this.field_e.isEndPressed(-104)) {
                             nb.field_g = 64;
                           }
-                          if (this.field_e.c(0)) {
+                          if (this.field_e.isPointerHeld(0)) {
                             var6 = 9 + (64 + ArchiveIndex.field_e);
                             var7 = (this.a(param2, param0) + this.c((byte) 77, param0) - var6 >> 1) + ArchiveIndex.field_e + 8;
                             var8 = pe.field_d - var7;
@@ -761,7 +761,7 @@ final class jl {
                             if (this.field_e.isEndPressed(-104)) {
                               ByteArrayPoolSupport.field_b = 128;
                             }
-                            if (this.field_e.c(0)) {
+                            if (this.field_e.isPointerHeld(0)) {
                               var6 = 64 + (ArchiveIndex.field_e + 9);
                               var7 = 8 + ((-var6 + (this.a(true, param0) + this.c((byte) 123, param0)) >> 1) + ArchiveIndex.field_e);
                               var8 = -var7 + pe.field_d << 1;
@@ -793,7 +793,7 @@ final class jl {
                             break regionExit1;
                           }
                           if (var5 == 4) {
-                            if (this.field_e.h(-84)) {
+                            if (this.field_e.isActivationRequested(-84)) {
                               if (MenuSelectionInput.field_a == null) {
                                 var5 = param1 ? 1 : 0;
                                 NanoFrameTimer.a(240, 12, 22, jk.field_f, 18, 320, jk.field_f, 12, a.field_b, -11, 12, var5 != 0);
@@ -805,7 +805,7 @@ final class jl {
                           } else {
                             switch (var5) {
                               case 7:
-                                if (!this.field_e.h(-84)) {
+                                if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 if (MouseWheelSource.field_c >= 0) {
@@ -827,35 +827,35 @@ final class jl {
                                 mj.a(255, 12, 0, 12, 50);
                                 break;
                               case 9:
-                                if (!this.field_e.h(-84)) {
+                                if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 ji.field_a = 1;
                                 mj.a(255, 12, 0, 12, 50);
                                 break;
                               case 10:
-                                if (!this.field_e.h(-84)) {
+                                if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 ji.field_a = 2;
                                 mj.a(255, 12, 0, 12, 50);
                                 break;
                               case 17:
-                                if (this.field_e.h(-84) &&
+                                if (this.field_e.isActivationRequested(-84) &&
                                   this.b((byte) -118, param0)) {
                                   we.field_k = we.field_k - 1;
                                   mj.a(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 18:
-                                if (this.field_e.h(-84) &&
+                                if (this.field_e.isActivationRequested(-84) &&
                                   this.b((byte) -103, param0)) {
                                   we.field_k = we.field_k + 1;
                                   mj.a(255, 12, 0, 12, 50);
                                 }
                                 break;
                               case 11:
-                                if (!this.field_e.h(-84)) {
+                                if (!this.field_e.isActivationRequested(-84)) {
                                   break;
                                 }
                                 if (MenuSelectionInput.field_a != null) {
@@ -867,7 +867,7 @@ final class jl {
                               default:
                                 break;
                               case 21:
-                                if (this.field_e.h(-84)) {
+                                if (this.field_e.isActivationRequested(-84)) {
                                   if (MenuSelectionInput.field_a != null) {
                                     re.a(0);
                                   }
@@ -876,7 +876,7 @@ final class jl {
                                 }
                                 break;
                               case 15:
-                                if (this.field_e.h(-84)) {
+                                if (this.field_e.isActivationRequested(-84)) {
                                   if (this.field_f != 4 &&
                                     this.field_f != 2) {
                                     if (6 == this.field_f) {
@@ -889,7 +889,7 @@ final class jl {
                                 }
                                 break;
                               case 8:
-                                if (this.field_e.h(-84)) {
+                                if (this.field_e.isActivationRequested(-84)) {
                                   ji.field_a = 0;
                                   mj.a(255, 12, 0, 12, 50);
                                 }
@@ -899,14 +899,14 @@ final class jl {
                         }
                       }
                     } else {
-                      if (this.field_e.h(-84)) {
+                      if (this.field_e.isActivationRequested(-84)) {
                         od.a(-117, 2, param1);
                         mj.a(255, 12, 0, 12, 50);
                       }
                     }
                   }
                 } else {
-                  if (this.field_e.h(-84)) {
+                  if (this.field_e.isActivationRequested(-84)) {
                     od.a(-98, 7, param1);
                     DirectByteStorage.a(0, true);
                     ValidationStatusIcon.field_H = 0;
@@ -918,7 +918,7 @@ final class jl {
                 }
               }
             } else {
-              if (this.field_e.h(-84)) {
+              if (this.field_e.isActivationRequested(-84)) {
                 od.a(-126, -1, param1);
                 stackIn_72_0 = (u.field_d > 0) ? 0 : 7;
                 ProgressDialog.field_cb = stackIn_72_0;
@@ -929,7 +929,7 @@ final class jl {
               }
             }
           } else {
-            if (this.field_e.h(-84)) {
+            if (this.field_e.isActivationRequested(-84)) {
               j.field_a = null;
               m.field_f = null;
               od.a(-98, -1, param1);
@@ -1180,7 +1180,7 @@ final class jl {
         if (this.field_f == 3) {
           var3 = 2;
         }
-        this.field_e.a(false, param0, var3, this.a(pe.field_d, la.field_c, param1 ^ -24332));
+        this.field_e.initializeSelection(false, param0, var3, this.a(pe.field_d, la.field_c, param1 ^ -24332));
         this.field_g = -1;
         if (this.field_f == 2) {
           j.field_a = null;
@@ -1494,7 +1494,7 @@ final class jl {
           }
           od.a(param0 - 128, ProgressDialog.field_cb, false);
         }
-        this.field_e.a(this.a(LoginPanel.field_B, ResizableModalDialog.field_Q, -24332), this.a(pe.field_d, la.field_c, -24332), 126);
+        this.field_e.updatePointerSelection(this.a(LoginPanel.field_B, ResizableModalDialog.field_Q, -24332), this.a(pe.field_d, la.field_c, -24332), 126);
         stackIn_25_0Lifetime1 = 0;
         stackIn_25_1Lifetime1 = ~this.field_e.field_k;
         if (stackIn_25_0Lifetime1 != stackIn_25_1Lifetime1) {

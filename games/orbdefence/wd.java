@@ -149,8 +149,8 @@ final class wd {
             }
           }
           if (param0) {
-            ArchiveRequest.field_k.a(ka.a(24316, AccountCreationResultPanel.field_fb, bg.field_c), -1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d));
-            if (ArchiveRequest.field_k.a((byte) -1)) {
+            ArchiveRequest.field_k.updatePointerSelection(ka.a(24316, AccountCreationResultPanel.field_fb, bg.field_c), -1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d));
+            if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
               if (ArchiveRequest.field_k.field_h == 0) {
                 stackIn_60_0 = 3;
                 return stackIn_60_0;
@@ -161,8 +161,8 @@ final class wd {
               }
             }
             while (nf.e(32722)) {
-              ArchiveRequest.field_k.b(27163, 0);
-              if (ArchiveRequest.field_k.a((byte) -1)) {
+              ArchiveRequest.field_k.handleArrowNavigation(27163, 0);
+              if (ArchiveRequest.field_k.isActivationRequested((byte) -1)) {
                 if (ArchiveRequest.field_k.field_h == 0) {
                   stackIn_71_0 = 3;
                   return stackIn_71_0;

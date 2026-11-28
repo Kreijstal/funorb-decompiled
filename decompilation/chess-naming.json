@@ -9180,12 +9180,84 @@
       "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(I)Z"
     },
     {
+      "symbol": "M:of.a(III)V",
+      "originalName": "a",
+      "to": "updatePointerSelection",
+      "evidence": "Source-purpose review: Processes press, hover, and available button-repeat state and updates the selected option.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(III)V"
+    },
+    {
+      "symbol": "M:of.a(IIIII)V",
+      "originalName": "a",
+      "to": "updatePointerSelectionFromBounds",
+      "evidence": "Source-purpose review: Hit-tests the pressed and current pointer locations before updating menu selection.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V"
+    },
+    {
+      "symbol": "M:of.a(IIIIIII)I",
+      "originalName": "a",
+      "to": "findOptionAt",
+      "evidence": "Source-purpose review: Converts coordinates inside the menu rectangle to an option index and reports a miss outside it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.findOptionAt(IIIIIII)I"
+    },
+    {
+      "symbol": "M:of.a(IILjava/lang/String;)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "formatLobbyEventMessage",
+      "evidence": "Source-purpose review: Selects the localized message for a lobby event and substitutes the affected player name.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;"
+    },
+    {
+      "symbol": "M:of.a(IIZI)V",
+      "originalName": "a",
+      "to": "initializeSelection",
+      "evidence": "Source-purpose review: Initializes menu input mode and chooses the pointer selection or the supplied fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(IIZI)V"
+    },
+    {
+      "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
+      "originalName": "a",
+      "to": "hasTutorialStatsButtonMarker",
+      "evidence": "Source-purpose review: Checks whether the stats button marker is present in the client flag, cookie, or applet parameters.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z"
+    },
+    {
+      "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "removeIgnoredPlayer",
+      "evidence": "Source-purpose review: Validates the name, removes the matching ignore-list entry, and queues its removal packet.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:of.a(Z)Z",
       "originalName": "a",
       "to": "isEndPressed",
       "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionInput.isEndPressed(Z)Z"
+    },
+    {
+      "symbol": "M:of.a(ZI)V",
+      "originalName": "a",
+      "to": "drawMenuOverlay",
+      "evidence": "Source-purpose review: Delegates painting the dimmed raster backdrop and the active menu overlay.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.drawMenuOverlay(ZI)V"
+    },
+    {
+      "symbol": "M:of.b(B)V",
+      "originalName": "b",
+      "to": "captureCurrentKey",
+      "evidence": "Source-purpose review: Clears the current menu input flags and captures the keyboard event when a pointer button is inactive.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(B)V"
     },
     {
       "symbol": "M:of.b(I)Z",
@@ -9196,12 +9268,60 @@
       "renamedSymbol": "M:MenuSelectionInput.isRightPressed(I)Z"
     },
     {
+      "symbol": "M:of.b(Z)Z",
+      "originalName": "b",
+      "to": "isPointerHeld",
+      "evidence": "Source-purpose review: Tests whether a mouse button is currently held.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(Z)Z"
+    },
+    {
+      "symbol": "M:of.c(B)V",
+      "originalName": "c",
+      "to": "handleVerticalNavigation",
+      "evidence": "Source-purpose review: Captures Up and Down events and moves the selection with wrapping.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(B)V"
+    },
+    {
+      "symbol": "M:of.c(I)Z",
+      "originalName": "c",
+      "to": "isNextOptionRequested",
+      "evidence": "Source-purpose review: Tests for the primary menu button event, Right, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isNextOptionRequested(I)Z"
+    },
+    {
       "symbol": "M:of.c(Z)V",
       "originalName": "c",
       "to": "clearStaticReferences",
       "evidence": "Complete cleanup statement proof reviewed: 2 null writes to 2 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 b474e363a90b82948a9d79c844c4f30fddbaf395d6367665681610d866924329.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionInput.clearStaticReferences(Z)V"
+    },
+    {
+      "symbol": "M:of.d(B)Z",
+      "originalName": "d",
+      "to": "isClickOrConfirmRequested",
+      "evidence": "Source-purpose review: Tests for a newly captured button press, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isClickOrConfirmRequested(B)Z"
+    },
+    {
+      "symbol": "M:of.d(I)V",
+      "originalName": "d",
+      "to": "resetTooltipState",
+      "evidence": "Source-purpose review: Clears the current tooltip text, delay, visibility state, and stored coordinates.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.resetTooltipState(I)V"
+    },
+    {
+      "symbol": "M:of.e(I)Z",
+      "originalName": "e",
+      "to": "isPreviousOptionRequested",
+      "evidence": "Source-purpose review: Tests for the secondary menu button event or Left.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isPreviousOptionRequested(I)Z"
     },
     {
       "symbol": "M:og.a()V",
@@ -148968,7 +149088,7 @@
     },
     {
       "symbol": "L:of.a(IIIII)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(IIIII)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -148979,7 +149099,7 @@
     },
     {
       "symbol": "L:of.a(IIIII)V#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(IIIII)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#1",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -148990,7 +149110,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -149001,7 +149121,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -149012,7 +149132,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#10",
       "originalName": "stackIn_40_0",
       "renamedName": "stackIn_40_0",
       "declaration": {
@@ -149023,7 +149143,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#11",
       "originalName": "stackIn_44_0",
       "renamedName": "stackIn_44_0",
       "declaration": {
@@ -149034,7 +149154,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#12",
       "originalName": "stackIn_44_1",
       "renamedName": "stackIn_44_1",
       "declaration": {
@@ -149045,7 +149165,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#13",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#13",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#13",
       "originalName": "stackIn_45_2",
       "renamedName": "stackIn_45_2",
       "declaration": {
@@ -149056,7 +149176,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#14",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#14",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#14",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -149067,7 +149187,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#15",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#15",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#15",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -149078,7 +149198,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#16",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#16",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#16",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -149089,7 +149209,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#17",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#17",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#17",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -149100,7 +149220,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -149111,7 +149231,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#3",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -149122,7 +149242,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#4",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -149133,7 +149253,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#5",
       "originalName": "stackIn_21_0",
       "renamedName": "stackIn_21_0",
       "declaration": {
@@ -149144,7 +149264,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_25_0",
       "renamedName": "stackIn_25_0",
       "declaration": {
@@ -149155,7 +149275,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_28_0",
       "renamedName": "stackIn_28_0",
       "declaration": {
@@ -149166,7 +149286,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_32_0",
       "renamedName": "stackIn_32_0",
       "declaration": {
@@ -149177,7 +149297,7 @@
     },
     {
       "symbol": "L:of.a(IILjava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#9",
       "originalName": "stackIn_36_0",
       "renamedName": "stackIn_36_0",
       "declaration": {
@@ -149188,7 +149308,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -149199,7 +149319,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#1",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -149210,7 +149330,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#10",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#10",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#10",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -149221,7 +149341,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#11",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#11",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -149232,7 +149352,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#12",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#12",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#12",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -149243,7 +149363,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#13",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#13",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#13",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -149254,7 +149374,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#14",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#14",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#14",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -149265,7 +149385,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#15",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#15",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#15",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -149276,7 +149396,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#16",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#16",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#16",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -149287,7 +149407,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#17",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#17",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#17",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -149298,7 +149418,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#2",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#2",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -149309,7 +149429,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#3",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#3",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -149320,7 +149440,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#4",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#4",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -149331,7 +149451,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#5",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#5",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -149342,7 +149462,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#6",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#6",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#6",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -149353,7 +149473,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#7",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#7",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#7",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -149364,7 +149484,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#8",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#8",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#8",
       "originalName": "stackIn_22_0",
       "renamedName": "stackIn_22_0",
       "declaration": {
@@ -149375,7 +149495,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/applet/Applet;B)Z#9",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#9",
+      "renamedSymbol": "L:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#9",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -149386,7 +149506,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -149397,7 +149517,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -149408,7 +149528,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#10",
       "originalName": "stackIn_15_1",
       "renamedName": "stackIn_15_1",
       "declaration": {
@@ -149419,7 +149539,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#11",
       "originalName": "stackIn_16_2",
       "renamedName": "stackIn_16_2",
       "declaration": {
@@ -149430,7 +149550,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#12",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -149441,7 +149561,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#13",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#13",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#13",
       "originalName": "stackIn_19_2",
       "renamedName": "stackIn_19_2",
       "declaration": {
@@ -149452,7 +149572,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#14",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#14",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#14",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -149463,7 +149583,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#15",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#15",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -149474,7 +149594,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -149485,7 +149605,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -149496,7 +149616,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#4",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -149507,7 +149627,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#5",
       "originalName": "stackIn_2_0",
       "renamedName": "stackIn_2_0",
       "declaration": {
@@ -149518,7 +149638,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#6",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -149529,7 +149649,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#7",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -149540,7 +149660,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#8",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -149551,7 +149671,7 @@
     },
     {
       "symbol": "L:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#9",
       "originalName": "stackIn_15_0",
       "renamedName": "stackIn_15_0",
       "declaration": {
@@ -149562,7 +149682,7 @@
     },
     {
       "symbol": "L:of.a(ZI)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(ZI)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.drawMenuOverlay(ZI)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -149573,7 +149693,7 @@
     },
     {
       "symbol": "L:of.c(B)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.c(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.handleVerticalNavigation(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -149584,7 +149704,7 @@
     },
     {
       "symbol": "L:of.c(I)Z#0",
-      "renamedSymbol": "L:MenuSelectionInput.c(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isNextOptionRequested(I)Z#0",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -149595,7 +149715,7 @@
     },
     {
       "symbol": "L:of.d(B)Z#0",
-      "renamedSymbol": "L:MenuSelectionInput.d(B)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isClickOrConfirmRequested(B)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -149606,7 +149726,7 @@
     },
     {
       "symbol": "L:of.d(B)Z#1",
-      "renamedSymbol": "L:MenuSelectionInput.d(B)Z#1",
+      "renamedSymbol": "L:MenuSelectionInput.isClickOrConfirmRequested(B)Z#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -149617,7 +149737,7 @@
     },
     {
       "symbol": "L:of.e(I)Z#0",
-      "renamedSymbol": "L:MenuSelectionInput.e(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isPreviousOptionRequested(I)Z#0",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -228707,9 +228827,9 @@
     },
     {
       "symbol": "M:of.a(III)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(III)V",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelection",
       "declaration": {
         "file": "of.java",
         "start": 892,
@@ -228718,9 +228838,9 @@
     },
     {
       "symbol": "M:of.a(IIIII)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(IIIII)V",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelectionFromBounds",
       "declaration": {
         "file": "of.java",
         "start": 2227,
@@ -228729,9 +228849,9 @@
     },
     {
       "symbol": "M:of.a(IIIIIII)I",
-      "renamedSymbol": "M:MenuSelectionInput.a(IIIIIII)I",
+      "renamedSymbol": "M:MenuSelectionInput.findOptionAt(IIIIIII)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "findOptionAt",
       "declaration": {
         "file": "of.java",
         "start": 5402,
@@ -228740,9 +228860,9 @@
     },
     {
       "symbol": "M:of.a(IILjava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "formatLobbyEventMessage",
       "declaration": {
         "file": "of.java",
         "start": 10653,
@@ -228751,9 +228871,9 @@
     },
     {
       "symbol": "M:of.a(IIZI)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(IIZI)V",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(IIZI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeSelection",
       "declaration": {
         "file": "of.java",
         "start": 5772,
@@ -228762,9 +228882,9 @@
     },
     {
       "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
-      "renamedSymbol": "M:MenuSelectionInput.a(Ljava/applet/Applet;B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "hasTutorialStatsButtonMarker",
       "declaration": {
         "file": "of.java",
         "start": 6776,
@@ -228773,9 +228893,9 @@
     },
     {
       "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
-      "renamedSymbol": "M:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+      "renamedSymbol": "M:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "removeIgnoredPlayer",
       "declaration": {
         "file": "of.java",
         "start": 3009,
@@ -228795,9 +228915,9 @@
     },
     {
       "symbol": "M:of.a(ZI)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(ZI)V",
+      "renamedSymbol": "M:MenuSelectionInput.drawMenuOverlay(ZI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawMenuOverlay",
       "declaration": {
         "file": "of.java",
         "start": 10348,
@@ -228806,9 +228926,9 @@
     },
     {
       "symbol": "M:of.b(B)V",
-      "renamedSymbol": "M:MenuSelectionInput.b(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "captureCurrentKey",
       "declaration": {
         "file": "of.java",
         "start": 349,
@@ -228828,9 +228948,9 @@
     },
     {
       "symbol": "M:of.b(Z)Z",
-      "renamedSymbol": "M:MenuSelectionInput.b(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(Z)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "isPointerHeld",
       "declaration": {
         "file": "of.java",
         "start": 9679,
@@ -228839,9 +228959,9 @@
     },
     {
       "symbol": "M:of.c(B)V",
-      "renamedSymbol": "M:MenuSelectionInput.c(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(B)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "handleVerticalNavigation",
       "declaration": {
         "file": "of.java",
         "start": 6049,
@@ -228850,9 +228970,9 @@
     },
     {
       "symbol": "M:of.c(I)Z",
-      "renamedSymbol": "M:MenuSelectionInput.c(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isNextOptionRequested(I)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "isNextOptionRequested",
       "declaration": {
         "file": "of.java",
         "start": 604,
@@ -228872,9 +228992,9 @@
     },
     {
       "symbol": "M:of.d(B)Z",
-      "renamedSymbol": "M:MenuSelectionInput.d(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isClickOrConfirmRequested(B)Z",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "isClickOrConfirmRequested",
       "declaration": {
         "file": "of.java",
         "start": 9828,
@@ -228883,9 +229003,9 @@
     },
     {
       "symbol": "M:of.d(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.d(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.resetTooltipState(I)V",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "resetTooltipState",
       "declaration": {
         "file": "of.java",
         "start": 9450,
@@ -228894,9 +229014,9 @@
     },
     {
       "symbol": "M:of.e(I)Z",
-      "renamedSymbol": "M:MenuSelectionInput.e(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isPreviousOptionRequested(I)Z",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "isPreviousOptionRequested",
       "declaration": {
         "file": "of.java",
         "start": 2608,
@@ -286457,7 +286577,7 @@
     },
     {
       "symbol": "P:of.a(III)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286468,7 +286588,7 @@
     },
     {
       "symbol": "P:of.a(III)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286479,7 +286599,7 @@
     },
     {
       "symbol": "P:of.a(III)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286490,7 +286610,7 @@
     },
     {
       "symbol": "P:of.a(IIIII)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286501,7 +286621,7 @@
     },
     {
       "symbol": "P:of.a(IIIII)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286512,7 +286632,7 @@
     },
     {
       "symbol": "P:of.a(IIIII)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286523,7 +286643,7 @@
     },
     {
       "symbol": "P:of.a(IIIII)V#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -286534,7 +286654,7 @@
     },
     {
       "symbol": "P:of.a(IIIII)V#4",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#4",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -286545,7 +286665,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#0",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286556,7 +286676,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#1",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286567,7 +286687,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#2",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286578,7 +286698,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#3",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -286589,7 +286709,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#4",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#4",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -286600,7 +286720,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#5",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#5",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -286611,7 +286731,7 @@
     },
     {
       "symbol": "P:of.a(IIIIIII)I#6",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#6",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(IIIIIII)I#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -286622,7 +286742,7 @@
     },
     {
       "symbol": "P:of.a(IILjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286633,7 +286753,7 @@
     },
     {
       "symbol": "P:of.a(IILjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286644,7 +286764,7 @@
     },
     {
       "symbol": "P:of.a(IILjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:MenuSelectionInput.formatLobbyEventMessage(IILjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286655,7 +286775,7 @@
     },
     {
       "symbol": "P:of.a(IIZI)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIZI)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(IIZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286666,7 +286786,7 @@
     },
     {
       "symbol": "P:of.a(IIZI)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIZI)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(IIZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286677,7 +286797,7 @@
     },
     {
       "symbol": "P:of.a(IIZI)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIZI)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(IIZI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286688,7 +286808,7 @@
     },
     {
       "symbol": "P:of.a(IIZI)V#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIZI)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(IIZI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -286699,7 +286819,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/applet/Applet;B)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286710,7 +286830,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/applet/Applet;B)Z#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/applet/Applet;B)Z#1",
+      "renamedSymbol": "P:MenuSelectionInput.hasTutorialStatsButtonMarker(Ljava/applet/Applet;B)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286721,7 +286841,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286732,7 +286852,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286743,7 +286863,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
+      "renamedSymbol": "P:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -286754,7 +286874,7 @@
     },
     {
       "symbol": "P:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
+      "renamedSymbol": "P:MenuSelectionInput.removeIgnoredPlayer(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -286776,7 +286896,7 @@
     },
     {
       "symbol": "P:of.a(ZI)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(ZI)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.drawMenuOverlay(ZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286787,7 +286907,7 @@
     },
     {
       "symbol": "P:of.a(ZI)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(ZI)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.drawMenuOverlay(ZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286798,7 +286918,7 @@
     },
     {
       "symbol": "P:of.b(B)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.b(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.captureCurrentKey(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286820,7 +286940,7 @@
     },
     {
       "symbol": "P:of.b(Z)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.b(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isPointerHeld(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286831,7 +286951,7 @@
     },
     {
       "symbol": "P:of.c(B)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.c(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleVerticalNavigation(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286842,7 +286962,7 @@
     },
     {
       "symbol": "P:of.c(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.c(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isNextOptionRequested(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286864,7 +286984,7 @@
     },
     {
       "symbol": "P:of.d(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.d(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isClickOrConfirmRequested(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286875,7 +286995,7 @@
     },
     {
       "symbol": "P:of.d(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.d(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.resetTooltipState(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286886,7 +287006,7 @@
     },
     {
       "symbol": "P:of.e(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.e(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isPreviousOptionRequested(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -312080,7 +312200,7 @@
       "original": "Chess.java",
       "renamed": "Chess.java",
       "inputSha256": "22e458e5c1d7a1f7753a3ad1945478749461d47a737a36be621acbbdb3021d20",
-      "outputSha256": "c934454a192ecb5f4c9dbce44a5f71ed8610bc46fda972d471f3e3bf9f231e13",
+      "outputSha256": "311c637a7e9f77d9a420ff5f1d54939c32c91dd18b1ceeac0438a439564c3339",
       "edits": [
         {
           "start": 92,
@@ -314195,6 +314315,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 25174,
+          "end": 25175,
+          "symbol": "M:of.a(ZI)V",
+          "original": "a",
+          "renamed": "drawMenuOverlay"
         },
         {
           "start": 25283,
@@ -321623,7 +321750,7 @@
       "original": "aa.java",
       "renamed": "aa.java",
       "inputSha256": "02868b7603322447f766b001a81594cca196aad869ca5394e07922f788b14cde",
-      "outputSha256": "31eee60251a7abdf907d2ad0b05bb8c6140cd2152f47f3c9f3f316ab74c8e727",
+      "outputSha256": "4f3eb8876e624429d878ae68f7ea56ff5e56be3021ec2a0528a1a96ed202c833",
       "edits": [
         {
           "start": 241,
@@ -321959,6 +322086,20 @@
           "symbol": "C:jc",
           "original": "jc",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 9751,
+          "end": 9752,
+          "symbol": "M:of.c(B)V",
+          "original": "c",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 9824,
+          "end": 9825,
+          "symbol": "M:of.c(B)V",
+          "original": "c",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 10449,
@@ -322409,6 +322550,13 @@
           "renamed": "DefaultTextWidgetRenderer"
         },
         {
+          "start": 26346,
+          "end": 26347,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 26616,
           "end": 26618,
           "symbol": "C:jc",
@@ -322416,11 +322564,32 @@
           "renamed": "IntrusiveDeque"
         },
         {
+          "start": 26734,
+          "end": 26735,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 27035,
           "end": 27037,
           "symbol": "C:jc",
           "original": "jc",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 27226,
+          "end": 27227,
+          "symbol": "M:of.b(B)V",
+          "original": "b",
+          "renamed": "captureCurrentKey"
+        },
+        {
+          "start": 27736,
+          "end": 27737,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 27834,
@@ -322637,6 +322806,13 @@
           "kind": "label"
         },
         {
+          "start": 35086,
+          "end": 35087,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 35136,
           "end": 35138,
           "symbol": "B:aa.a(ZII)V#0",
@@ -322651,6 +322827,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 36525,
+          "end": 36526,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 36575,
@@ -322691,6 +322874,13 @@
           "kind": "label"
         },
         {
+          "start": 38363,
+          "end": 38364,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 38411,
           "end": 38413,
           "symbol": "B:aa.a(ZII)V#1",
@@ -322712,6 +322902,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 39761,
+          "end": 39762,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 39807,
@@ -322744,6 +322941,13 @@
           "kind": "label"
         },
         {
+          "start": 41142,
+          "end": 41143,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 41186,
           "end": 41188,
           "symbol": "B:aa.a(ZII)V#0",
@@ -322774,6 +322978,13 @@
           "kind": "label"
         },
         {
+          "start": 42462,
+          "end": 42463,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 42505,
           "end": 42507,
           "symbol": "B:aa.a(ZII)V#0",
@@ -322795,6 +323006,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 43670,
+          "end": 43671,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 43712,
@@ -322820,6 +323038,13 @@
           "kind": "label"
         },
         {
+          "start": 44846,
+          "end": 44847,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 44888,
           "end": 44890,
           "symbol": "B:aa.a(ZII)V#0",
@@ -322841,6 +323066,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 46006,
+          "end": 46007,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 46049,
@@ -322885,6 +323117,13 @@
           "symbol": "M:of.a(Z)Z",
           "original": "a",
           "renamed": "isEndPressed"
+        },
+        {
+          "start": 47330,
+          "end": 47331,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 47362,
@@ -323022,6 +323261,13 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 49544,
+          "end": 49545,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 49788,
           "end": 49790,
           "symbol": "C:hn",
@@ -323072,6 +323318,13 @@
           "kind": "label"
         },
         {
+          "start": 51646,
+          "end": 51647,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 51689,
           "end": 51691,
           "symbol": "B:aa.a(ZII)V#1",
@@ -323110,6 +323363,20 @@
           "kind": "label"
         },
         {
+          "start": 52712,
+          "end": 52713,
+          "symbol": "M:of.c(I)Z",
+          "original": "c",
+          "renamed": "isNextOptionRequested"
+        },
+        {
+          "start": 52825,
+          "end": 52826,
+          "symbol": "M:of.e(I)Z",
+          "original": "e",
+          "renamed": "isPreviousOptionRequested"
+        },
+        {
           "start": 53164,
           "end": 53166,
           "symbol": "B:aa.a(ZII)V#1",
@@ -323124,6 +323391,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 53910,
+          "end": 53911,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 53952,
@@ -323156,6 +323430,13 @@
           "kind": "label"
         },
         {
+          "start": 54726,
+          "end": 54727,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 54768,
           "end": 54770,
           "symbol": "B:aa.a(ZII)V#0",
@@ -323177,6 +323458,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 55454,
+          "end": 55455,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 55496,
@@ -323202,6 +323490,13 @@
           "kind": "label"
         },
         {
+          "start": 56099,
+          "end": 56100,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 56141,
           "end": 56143,
           "symbol": "B:aa.a(ZII)V#0",
@@ -323216,6 +323511,20 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 56701,
+          "end": 56702,
+          "symbol": "M:of.e(I)Z",
+          "original": "e",
+          "renamed": "isPreviousOptionRequested"
+        },
+        {
+          "start": 56937,
+          "end": 56938,
+          "symbol": "M:of.c(I)Z",
+          "original": "c",
+          "renamed": "isNextOptionRequested"
         },
         {
           "start": 56972,
@@ -323240,6 +323549,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 57625,
+          "end": 57626,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 57667,
@@ -323295,6 +323611,13 @@
           "kind": "label"
         },
         {
+          "start": 58497,
+          "end": 58498,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 58540,
           "end": 58542,
           "symbol": "B:aa.a(ZII)V#1",
@@ -323325,6 +323648,13 @@
           "kind": "label"
         },
         {
+          "start": 59040,
+          "end": 59041,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 59083,
           "end": 59085,
           "symbol": "B:aa.a(ZII)V#1",
@@ -323339,6 +323669,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 59439,
+          "end": 59440,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 59482,
@@ -323357,6 +323694,13 @@
           "kind": "label"
         },
         {
+          "start": 59788,
+          "end": 59789,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 59830,
           "end": 59832,
           "symbol": "B:aa.a(ZII)V#0",
@@ -323373,6 +323717,13 @@
           "kind": "label"
         },
         {
+          "start": 60084,
+          "end": 60085,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 60127,
           "end": 60129,
           "symbol": "B:aa.a(ZII)V#1",
@@ -323387,6 +323738,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 60393,
+          "end": 60394,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 60433,
@@ -323410,6 +323768,13 @@
           "original": "L3",
           "renamed": "regionExit2",
           "kind": "label"
+        },
+        {
+          "start": 60768,
+          "end": 60769,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 60806,
@@ -323519,6 +323884,13 @@
           "renamed": "MusicPatch"
         },
         {
+          "start": 64076,
+          "end": 64077,
+          "symbol": "M:of.a(IIIII)V",
+          "original": "a",
+          "renamed": "updatePointerSelectionFromBounds"
+        },
+        {
           "start": 64382,
           "end": 64384,
           "symbol": "C:qd",
@@ -323531,6 +323903,13 @@
           "symbol": "M:qe.a(DDZ)V",
           "original": "a",
           "renamed": "setCameraOrbit"
+        },
+        {
+          "start": 64617,
+          "end": 64618,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 64634,
@@ -327095,7 +327474,7 @@
       "original": "ai.java",
       "renamed": "ai.java",
       "inputSha256": "9d0c9aafbc6099af2af0a6fb6f7619f94ac1f968ef0da185a9090f6191680ef0",
-      "outputSha256": "63ec1f1b8708f2b7c0a66dae1842bef514fc708782d8a30e6be74d10f2e84d5b",
+      "outputSha256": "b771faaf3de8c013d0855a3c8cb8597ee8f126f7a1da67f762576bdf11f4f9b7",
       "edits": [
         {
           "start": 59,
@@ -327152,6 +327531,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 1956,
+          "end": 1957,
+          "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "removeIgnoredPlayer"
         },
         {
           "start": 2078,
@@ -338043,7 +338429,7 @@
       "original": "cg.java",
       "renamed": "cg.java",
       "inputSha256": "706de9f75cef9b4be099e2f080da2f3451ec6c5dacbb9ff727f73f998f1d2ccd",
-      "outputSha256": "e1ba96ad454bc25c4a5c7f1f8e0c8505c42fb5d4c3f248c71e0b3d09206e7ab5",
+      "outputSha256": "c61399018225ccf5456bbb81fdf9af685a9ed7ee3c981eb203728a354e232974",
       "edits": [
         {
           "start": 119,
@@ -338303,6 +338689,13 @@
           "symbol": "C:qd",
           "original": "qd",
           "renamed": "MusicPatchNode"
+        },
+        {
+          "start": 6540,
+          "end": 6541,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 6545,
@@ -346486,7 +346879,7 @@
       "original": "dh.java",
       "renamed": "dh.java",
       "inputSha256": "2f696162cf441d5723918c9d1e50c0546f55aec4cabfcf40a8c81fee74657c56",
-      "outputSha256": "fcf796fc6ca79012a2d7cf4e23eb9e005843940ba259ae4162ef2809320153bb",
+      "outputSha256": "793dfb44b73bc2c00c7a3ebe47b9a4c359a6a19e5423481ff47dc1abcc9ec0a6",
       "edits": [
         {
           "start": 413,
@@ -347306,6 +347699,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 21414,
+          "end": 21415,
+          "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "removeIgnoredPlayer"
         },
         {
           "start": 21536,
@@ -380452,7 +380852,7 @@
       "original": "jn.java",
       "renamed": "ValidationStatusIcon.java",
       "inputSha256": "2afa0551378fecaf4c464f91931cc04bab7ae3e0a8848a554f114e32c4aa39f3",
-      "outputSha256": "8ed90c849b58866e7c3fb91057571378ac0de3bca586e07823617dba08397c54",
+      "outputSha256": "1e65fb86de5fdf18a10608b33e5954b37abb48a19a7ea58032199d860dd0f9db",
       "edits": [
         {
           "start": 69,
@@ -381181,6 +381581,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 13763,
+          "end": 13764,
+          "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
+          "original": "a",
+          "renamed": "hasTutorialStatsButtonMarker"
         },
         {
           "start": 13765,
@@ -383294,7 +383701,7 @@
       "original": "kg.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "b91af0deb840df279e5ad390bf4164bf4c3a7372c2607308321ba8e106123cef",
-      "outputSha256": "1c3a8c12e8619f29dd8e29b628c1646a20427952648895e00851d9e4530dbde2",
+      "outputSha256": "cc044cd8d315eab11e87e3f9eb8a63c2e1a5f660a17a75cd015152bef89b3dfe",
       "edits": [
         {
           "start": 50,
@@ -383332,6 +383739,27 @@
           "renamed": "MusicPatch"
         },
         {
+          "start": 965,
+          "end": 966,
+          "symbol": "M:of.c(B)V",
+          "original": "c",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 1008,
+          "end": 1009,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 1121,
+          "end": 1122,
+          "symbol": "M:of.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 1123,
           "end": 1125,
           "symbol": "C:qn",
@@ -383358,6 +383786,13 @@
           "symbol": "C:hn",
           "original": "hn",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 1237,
+          "end": 1238,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 1502,
@@ -408139,7 +408574,7 @@
       "original": "of.java",
       "renamed": "MenuSelectionInput.java",
       "inputSha256": "eac74fd8b3651e2dfdfe0cfc63037d8ecc69ae821e439275ff7701633cd514ec",
-      "outputSha256": "c0e07fe4b275ac3ac202ab26709c64ba3ab452ead332f5e697cf4bba307d0e75",
+      "outputSha256": "e945a8bc72aa19bbfaaa27b5b522f12efb3e54add9b8883caa19f80c99f3544c",
       "edits": [
         {
           "start": 50,
@@ -408147,6 +408582,41 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 349,
+          "end": 350,
+          "symbol": "M:of.b(B)V",
+          "original": "b",
+          "renamed": "captureCurrentKey"
+        },
+        {
+          "start": 604,
+          "end": 605,
+          "symbol": "M:of.c(I)Z",
+          "original": "c",
+          "renamed": "isNextOptionRequested"
+        },
+        {
+          "start": 700,
+          "end": 701,
+          "symbol": "M:of.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
+          "start": 892,
+          "end": 893,
+          "symbol": "M:of.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
+          "start": 1167,
+          "end": 1168,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 1352,
@@ -408163,11 +408633,32 @@
           "renamed": "AlphaWidgetContainer"
         },
         {
+          "start": 2227,
+          "end": 2228,
+          "symbol": "M:of.a(IIIII)V",
+          "original": "a",
+          "renamed": "updatePointerSelectionFromBounds"
+        },
+        {
+          "start": 2315,
+          "end": 2316,
+          "symbol": "M:of.a(IIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
+        },
+        {
           "start": 2357,
           "end": 2359,
           "symbol": "C:hn",
           "original": "hn",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 2402,
+          "end": 2403,
+          "symbol": "M:of.a(IIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
         },
         {
           "start": 2453,
@@ -408177,11 +408668,39 @@
           "renamed": "TextHotspotBounds"
         },
         {
+          "start": 2517,
+          "end": 2518,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
+          "start": 2564,
+          "end": 2565,
+          "symbol": "M:of.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
+          "start": 2608,
+          "end": 2609,
+          "symbol": "M:of.e(I)Z",
+          "original": "e",
+          "renamed": "isPreviousOptionRequested"
+        },
+        {
           "start": 2842,
           "end": 2843,
           "symbol": "M:of.b(I)Z",
           "original": "b",
           "renamed": "isRightPressed"
+        },
+        {
+          "start": 3009,
+          "end": 3010,
+          "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "removeIgnoredPlayer"
         },
         {
           "start": 3113,
@@ -408296,6 +408815,41 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 5402,
+          "end": 5403,
+          "symbol": "M:of.a(IIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
+        },
+        {
+          "start": 5533,
+          "end": 5534,
+          "symbol": "M:of.c(I)Z",
+          "original": "c",
+          "renamed": "isNextOptionRequested"
+        },
+        {
+          "start": 5772,
+          "end": 5773,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
+          "start": 6049,
+          "end": 6050,
+          "symbol": "M:of.c(B)V",
+          "original": "c",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 6776,
+          "end": 6777,
+          "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
+          "original": "a",
+          "renamed": "hasTutorialStatsButtonMarker"
+        },
+        {
           "start": 7399,
           "end": 7401,
           "symbol": "C:ih",
@@ -408308,6 +408862,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 7563,
+          "end": 7564,
+          "symbol": "M:of.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "removeIgnoredPlayer"
         },
         {
           "start": 7686,
@@ -408345,6 +408906,13 @@
           "renamed": "isHomePressed"
         },
         {
+          "start": 9450,
+          "end": 9451,
+          "symbol": "M:of.d(I)V",
+          "original": "d",
+          "renamed": "resetTooltipState"
+        },
+        {
           "start": 9474,
           "end": 9476,
           "symbol": "C:uk",
@@ -408373,11 +408941,32 @@
           "renamed": "ModalDialogHost"
         },
         {
+          "start": 9679,
+          "end": 9680,
+          "symbol": "M:of.b(Z)Z",
+          "original": "b",
+          "renamed": "isPointerHeld"
+        },
+        {
+          "start": 9828,
+          "end": 9829,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 9997,
           "end": 9999,
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 10000,
+          "end": 10001,
+          "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
+          "original": "a",
+          "renamed": "hasTutorialStatsButtonMarker"
         },
         {
           "start": 10201,
@@ -408387,11 +408976,25 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 10348,
+          "end": 10349,
+          "symbol": "M:of.a(ZI)V",
+          "original": "a",
+          "renamed": "drawMenuOverlay"
+        },
+        {
           "start": 10485,
           "end": 10486,
           "symbol": "M:of.a(I)Z",
           "original": "a",
           "renamed": "isLeftPressed"
+        },
+        {
+          "start": 10653,
+          "end": 10654,
+          "symbol": "M:of.a(IILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatLobbyEventMessage"
         },
         {
           "start": 11420,
@@ -408434,6 +409037,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 11915,
+          "end": 11916,
+          "symbol": "M:of.a(Ljava/applet/Applet;B)Z",
+          "original": "a",
+          "renamed": "hasTutorialStatsButtonMarker"
         },
         {
           "start": 12024,
@@ -422446,7 +423056,7 @@
       "original": "qh.java",
       "renamed": "IntHashTable.java",
       "inputSha256": "d447dad99b860ee103c36d5bda3cc12d02d5cf16f1df07c782c895f37000a62e",
-      "outputSha256": "d77c9c6f1df33d1ec4d4e17b81fcc3b757317f251ef95bd19f4d335933497ef1",
+      "outputSha256": "204f79b83ee74344e960ca24d2ef8cbe48d753a0a877f2e1b8c97a1d4f37c424",
       "edits": [
         {
           "start": 50,
@@ -423016,11 +423626,25 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 12517,
+          "end": 12518,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
           "start": 12570,
           "end": 12572,
           "symbol": "C:ol",
           "original": "ol",
           "renamed": "AccountRegistrationPanel"
+        },
+        {
+          "start": 12581,
+          "end": 12582,
+          "symbol": "M:of.a(IIZI)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 12586,
@@ -428985,7 +429609,7 @@
       "original": "s.java",
       "renamed": "DisplayNameSelectionPanel.java",
       "inputSha256": "8de73a1cf0474b567c6d944855969de634d4017e661bd9c06cec021c3aeb38a8",
-      "outputSha256": "7f617954d8806c54e5f488bbc7e6e67e8310e1b4d90313ff64b288ce67e07625",
+      "outputSha256": "1cd7d1920a31aed1c0bdc4fa93faf1a72b8c38a33df53d9fd04411331dd0207d",
       "edits": [
         {
           "start": 50,
@@ -429959,6 +430583,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 18648,
+          "end": 18649,
+          "symbol": "M:of.a(IILjava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatLobbyEventMessage"
         },
         {
           "start": 18774,
@@ -432375,7 +433006,7 @@
       "original": "sh.java",
       "renamed": "sh.java",
       "inputSha256": "7832d973dbf1e193578460b4e446afa4cfa9af48b89ecb3918742b7526d65c2f",
-      "outputSha256": "f7ddb4f163eb0a6c3ec4763b66a895738f63e68a33645d8b263f61d925039858",
+      "outputSha256": "f6666d94a9b5d894f50d416db2d623cad2cee1a43add437680d0491f7d938442",
       "edits": [
         {
           "start": 85,
@@ -432441,6 +433072,13 @@
           "renamed": "MenuSelectionInput"
         },
         {
+          "start": 1271,
+          "end": 1272,
+          "symbol": "M:of.d(I)V",
+          "original": "d",
+          "renamed": "resetTooltipState"
+        },
+        {
           "start": 1327,
           "end": 1328,
           "symbol": "M:ch.l(I)V",
@@ -432453,6 +433091,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 1349,
+          "end": 1350,
+          "symbol": "M:of.d(I)V",
+          "original": "d",
+          "renamed": "resetTooltipState"
         },
         {
           "start": 1382,
@@ -451388,7 +452033,7 @@
       "original": "wf.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "003c3c0ae99610accc1e1879d918d137392f72aa52ea4599d58258587bf5ab26",
-      "outputSha256": "08d6ba83b6b076368bf7c9f140d61befb58b8fb87cbdb067af358d2351c4ccba",
+      "outputSha256": "8d5d547dd807fc7e054a86af10187b18a1d76edd6bc12d513eef3293790ef6a0",
       "edits": [
         {
           "start": 50,
@@ -452329,6 +452974,13 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 14829,
+          "end": 14830,
+          "symbol": "M:of.c(B)V",
+          "original": "c",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 14860,
           "end": 14862,
           "symbol": "C:ol",
@@ -452336,11 +452988,25 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 14871,
+          "end": 14872,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 15048,
           "end": 15050,
           "symbol": "C:ol",
           "original": "ol",
           "renamed": "AccountRegistrationPanel"
+        },
+        {
+          "start": 15059,
+          "end": 15060,
+          "symbol": "M:of.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 15061,
@@ -452390,6 +453056,13 @@
           "symbol": "C:ol",
           "original": "ol",
           "renamed": "AccountRegistrationPanel"
+        },
+        {
+          "start": 15157,
+          "end": 15158,
+          "symbol": "M:of.d(B)Z",
+          "original": "d",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 15275,
@@ -455800,10 +456473,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/chess"
     },
-    "rulesSha256": "7966c776afe801c2c169feaed656206311c559ab0782ff212cb160ccaab46b20",
+    "rulesSha256": "330619a3881036b12ab73a74a9cb155fc4cfcea3629d660fa23374500dedd3fc",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "5a55523b5fe369605ee71ac95590ed6ba3be73f5726fddf8dc9d044a752bb4c1",
-    "outputTreeSha256": "98aefbccd4764ddc184fac81712b7cd736c77f189a96636ec335f0b51d33f7ae",
+    "outputTreeSha256": "944004d9cbcec374e37dbf424e52e8c7a07c73be7f0f245d416a2c693d455285",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

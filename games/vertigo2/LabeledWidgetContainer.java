@@ -625,7 +625,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 }
                 if (var21 != null) {
                   var32 = "<col=A00000>" + (String) (var21);
-                  var33 = MenuSelectionCursor.a("<br>", "<br><col=A00000>", 0, var32);
+                  var33 = MenuSelectionCursor.replaceLiteralOccurrences("<br>", "<br><col=A00000>", 0, var32);
                   if (var20 == null) {
                     var20 = var33;
                   } else {

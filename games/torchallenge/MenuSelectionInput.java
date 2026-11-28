@@ -13,14 +13,14 @@ final class MenuSelectionInput {
     private int field_d;
     private boolean field_e;
 
-    final boolean a(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 > -46) {
           return false;
         }
         return 0 != this.field_i ? true : false;
     }
 
-    final static Sprite[] a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static Sprite[] loadSpriteFrames(int param0, int param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -50,7 +50,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean c(byte param0) {
+    final boolean isActivationRequested(byte param0) {
         if (param0 < 35) {
           return false;
         }
@@ -66,7 +66,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final static Sprite b(boolean param0) {
+    final static Sprite createFirstDecodedSprite(boolean param0) {
         int var4_int = 0;
         Sprite var4 = null;
         int var5 = TorChallenge.field_F ? 1 : 0;
@@ -92,7 +92,7 @@ final class MenuSelectionInput {
         return var4Lifetime1;
     }
 
-    final void b(int param0) {
+    final void handleVerticalNavigation(int param0) {
         this.field_d = 0;
         this.field_a = 0;
         if (param0 != 15275) {
@@ -130,7 +130,7 @@ final class MenuSelectionInput {
         return this.field_a == 103 ? true : false;
     }
 
-    final void b(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param0 < -119) {
           if (this.field_i == 0) {
             this.field_e = false;
@@ -145,7 +145,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0) {
+    final void handleHorizontalNavigation(int param0) {
         this.field_a = param0;
         this.field_d = 0;
         if (this.field_i == 0 &&
@@ -181,7 +181,7 @@ final class MenuSelectionInput {
         field_h = null;
     }
 
-    final void a(int param0, int param1) {
+    final void handleArrowNavigation(int param0, int param1) {
         this.field_d = 0;
         this.field_a = 0;
         if (this.field_i == 0 &&
@@ -216,7 +216,7 @@ final class MenuSelectionInput {
         this.field_e = false;
     }
 
-    final static void c(int param0) {
+    final static void releaseGameResources(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         ij.c((byte) -98);
@@ -244,7 +244,7 @@ final class MenuSelectionInput {
         ob.b(-95);
     }
 
-    final void e(int param0) {
+    final void captureCurrentKey(int param0) {
         this.field_a = 0;
         this.field_d = param0;
         if (this.field_i == 0) {
@@ -259,7 +259,7 @@ final class MenuSelectionInput {
         return this.field_a == 97 ? true : false;
     }
 
-    final void a(byte param0, boolean param1, int param2, int param3) {
+    final void initializeSelection(byte param0, boolean param1, int param2, int param3) {
         int var5 = 0;
         int var5Lifetime1;
         this.field_i = 0;
@@ -277,7 +277,7 @@ final class MenuSelectionInput {
         if (param0 == 8543) {
           return this.field_a == 102 ? true : false;
         }
-        this.c((byte) 30);
+        this.isActivationRequested((byte) 30);
         return this.field_a == 102 ? true : false;
     }
 
@@ -288,7 +288,7 @@ final class MenuSelectionInput {
         return this.field_a == 96 ? true : false;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void updatePointerSelection(byte param0, int param1, int param2) {
         if (this.field_b <= param1) {
           throw new IllegalArgumentException();
         }

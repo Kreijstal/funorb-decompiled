@@ -350,9 +350,9 @@ final class bl extends l {
             var4Lifetime3++;
           }
           if (TextFieldValidator.field_j != 2) {
-            ve.field_d.a(param0, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
+            ve.field_d.initializeSelection(param0, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
           } else {
-            ve.field_d.a(param0, -1, -1, (byte) 80);
+            ve.field_d.initializeSelection(param0, -1, -1, (byte) 80);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

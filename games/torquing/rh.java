@@ -267,7 +267,7 @@ final class rh {
           if (!param0) {
             field_a = (String) null;
           }
-          var3 = MenuSelectionInput.a(param2, 31108);
+          var3 = MenuSelectionInput.reverseString(param2, 31108);
           stackIn_7_0 = (-1 != param1.indexOf(param2)) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -39,7 +39,7 @@ final class tf extends wm {
         if (up.field_z != null) {
           return true;
         }
-        if (!MenuSelectionCursor.c((byte) -87)) {
+        if (!MenuSelectionCursor.hasActiveClientOverlay((byte) -87)) {
           return false;
         }
         return true;

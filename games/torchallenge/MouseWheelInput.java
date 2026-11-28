@@ -20,8 +20,8 @@ abstract class MouseWheelInput {
           var1_int = 0;
           var2 = param0 ? 1 : 0;
           while (DequeWidgetContainer.e((byte) 118)) {
-            DebouncedFieldValidator.field_c.b(15275);
-            if (DebouncedFieldValidator.field_c.c((byte) 40)) {
+            DebouncedFieldValidator.field_c.handleVerticalNavigation(15275);
+            if (DebouncedFieldValidator.field_c.isActivationRequested((byte) 40)) {
               var1_int = 1;
             }
             if (ModalDialog.field_J != 13) {
@@ -29,8 +29,8 @@ abstract class MouseWheelInput {
             }
             var2 = 1;
           }
-          DebouncedFieldValidator.field_c.a((byte) 124, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, ik.field_a, -39));
-          if (DebouncedFieldValidator.field_c.c((byte) 92)) {
+          DebouncedFieldValidator.field_c.updatePointerSelection((byte) 124, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, ik.field_a, -39));
+          if (DebouncedFieldValidator.field_c.isActivationRequested((byte) 92)) {
             var1_int = 1;
           }
           var3 = 0;

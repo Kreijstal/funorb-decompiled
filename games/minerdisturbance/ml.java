@@ -103,7 +103,7 @@ final class ml {
         boolean decompiledFrameRemainder0 = true;
         var5 = var3;
         if (var5 == 3) {
-          if (this.field_o.a((byte) 113)) {
+          if (this.field_o.isActivationRequested((byte) 113)) {
             if (kj.a(false) &&
               this.field_n != 0) {
               var4 = 8;
@@ -124,7 +124,7 @@ final class ml {
                           if (25 != var5) {
                             if (var5 != 1) {
                               if (var5 == 10) {
-                                if (this.field_o.a((byte) 113) &&
+                                if (this.field_o.isActivationRequested((byte) 113) &&
                                   this.field_k < 6 &&
                                   !this.a(117)) {
                                   this.field_g = this.field_k;
@@ -135,7 +135,7 @@ final class ml {
                                 if (var5 != 11) {
                                   if (var5 != 15) {
                                     if (0 == var5) {
-                                      if (this.field_o.a((byte) 15)) {
+                                      if (this.field_o.isActivationRequested((byte) 15)) {
                                         tk.field_a = true;
                                         if (0 == mc.field_w &&
                                           AlphaWidgetContainer.field_J != 2 &&
@@ -147,7 +147,7 @@ final class ml {
                                       }
                                     } else {
                                       if (var5 == 16) {
-                                        if (this.field_o.a((byte) 112)) {
+                                        if (this.field_o.isActivationRequested((byte) 112)) {
                                           ge.field_c = true;
                                           jf.field_b = this.field_n;
                                           if (8 == this.field_n) {
@@ -173,7 +173,7 @@ final class ml {
                                           if (this.field_o.isEndPressed(98)) {
                                             fc.a(256, (byte) 89);
                                           }
-                                          if (this.field_o.d((byte) 77)) {
+                                          if (this.field_o.isPointerHeld((byte) 77)) {
                                             var5 = 8;
                                             if (kb.field_c == 2) {
                                               var5 += 20;
@@ -197,7 +197,7 @@ final class ml {
                                           }
                                         } else {
                                           if (22 == var5) {
-                                            if (this.field_o.a((byte) -87)) {
+                                            if (this.field_o.isActivationRequested((byte) -87)) {
                                               tk.field_a = true;
                                               var4 = 10;
                                             }
@@ -208,7 +208,7 @@ final class ml {
                                                   if (var5 != 24 &&
                                                     var5 != 20) {
                                                     if (var5 == 4) {
-                                                      if (!(!this.field_o.a((byte) -45))) {
+                                                      if (!(!this.field_o.isActivationRequested((byte) -45))) {
                                                         MusicPatchEnvelope.a((byte) 73);
                                                         try {
                                                           SocketArchiveNetworkClient.a(13, RichTextLayout.c(param0 - 555));
@@ -220,7 +220,7 @@ final class ml {
                                                       }
                                                     } else {
                                                       if (var5 == 13) {
-                                                        if (!(!this.field_o.a((byte) -57))) {
+                                                        if (!(!this.field_o.isActivationRequested((byte) -57))) {
                                                           var4 = -1;
                                                           el.field_c = true;
                                                         }
@@ -232,7 +232,7 @@ final class ml {
                                                           if (this.field_o.isEndPressed(-64)) {
                                                             DraggableWidgetContainer.a(-107, 256);
                                                           }
-                                                          if (this.field_o.d((byte) 77)) {
+                                                          if (this.field_o.isPointerHeld((byte) 77)) {
                                                             var5 = 8;
                                                             if (kb.field_c == 2) {
                                                               var5 += 20;
@@ -266,7 +266,7 @@ final class ml {
                                                   }
                                                 }
                                                 if ((decompiledFrameRemainder0) &&
-                                                  (this.field_o.a((byte) 122))) {
+                                                  (this.field_o.isActivationRequested((byte) 122))) {
                                                   if (var3 != 20 &&
                                                     24 != var3 &&
                                                     0 < pj.field_a) {
@@ -308,13 +308,13 @@ final class ml {
                                                   }
                                                 }
                                               } else {
-                                                if (this.field_o.a((byte) 125)) {
+                                                if (this.field_o.isActivationRequested((byte) 125)) {
                                                   tk.field_a = true;
                                                   var4 = 9;
                                                 }
                                               }
                                             } else {
-                                              if (this.field_o.a((byte) -72)) {
+                                              if (this.field_o.isActivationRequested((byte) -72)) {
                                                 tk.field_a = true;
                                                 var4 = 11;
                                               }
@@ -324,7 +324,7 @@ final class ml {
                                       }
                                     }
                                   } else {
-                                    if (this.field_o.a((byte) -46)) {
+                                    if (this.field_o.isActivationRequested((byte) -46)) {
                                       var4 = 4;
                                       tk.field_a = true;
                                       stackIn_142_0 = wk.field_a;
@@ -333,7 +333,7 @@ final class ml {
                                     }
                                   }
                                 } else {
-                                  if (this.field_o.a((byte) -101) &&
+                                  if (this.field_o.isActivationRequested((byte) -101) &&
                                     this.field_k > 0 &&
                                     !this.a(121)) {
                                     this.field_g = this.field_k;
@@ -344,13 +344,13 @@ final class ml {
                                 }
                               }
                             } else {
-                              if (this.field_o.a((byte) 108)) {
+                              if (this.field_o.isActivationRequested((byte) 108)) {
                                 tk.field_a = true;
                                 var4 = 1;
                               }
                             }
                           } else {
-                            if (this.field_o.a((byte) 27) &&
+                            if (this.field_o.isActivationRequested((byte) 27) &&
                               !this.a(99)) {
                               this.d(3, -502);
                               this.field_i = (1 + this.field_i) % 2;
@@ -359,7 +359,7 @@ final class ml {
                             }
                           }
                         } else {
-                          if (this.field_o.a((byte) 126)) {
+                          if (this.field_o.isActivationRequested((byte) 126)) {
                             if (this.field_n != 5) {
                               var4 = (!kj.a(false)) ? 2 : 7;
                             } else {
@@ -370,7 +370,7 @@ final class ml {
                           }
                         }
                       } else {
-                        if (this.field_o.a((byte) 115) &&
+                        if (this.field_o.isActivationRequested((byte) 115) &&
                           !this.a(111) &&
                           this.field_f != 1) {
                           this.field_g = this.field_f;
@@ -379,7 +379,7 @@ final class ml {
                         }
                       }
                     } else {
-                      if (this.field_o.a((byte) 113) &&
+                      if (this.field_o.isActivationRequested((byte) 113) &&
                         !this.a(123) &&
                         this.field_f != 2) {
                         this.field_g = this.field_f;
@@ -388,12 +388,12 @@ final class ml {
                       }
                     }
                   } else {
-                    if (this.field_o.a((byte) 112)) {
+                    if (this.field_o.isActivationRequested((byte) 112)) {
                       kj.a(-62);
                     }
                   }
                 } else {
-                  if (this.field_o.a((byte) -9) &&
+                  if (this.field_o.isActivationRequested((byte) -9) &&
                     !this.a(param0 ^ 446) &&
                     this.field_f != 0) {
                     this.field_g = this.field_f;
@@ -402,7 +402,7 @@ final class ml {
                   }
                 }
               } else {
-                if (this.field_o.a((byte) 10)) {
+                if (this.field_o.isActivationRequested((byte) 10)) {
                   if (null != kf.field_d) {
                     MusicPatchEnvelope.a((byte) -122);
                   } else {
@@ -411,7 +411,7 @@ final class ml {
                 }
               }
             } else {
-              if (this.field_o.a((byte) 16)) {
+              if (this.field_o.isActivationRequested((byte) 16)) {
                 d.field_c = true;
                 if (sc.field_b) {
                   TextLineMetrics.a((byte) -125);
@@ -421,7 +421,7 @@ final class ml {
               }
             }
           } else {
-            if (this.field_o.a((byte) -3)) {
+            if (this.field_o.isActivationRequested((byte) -3)) {
               rj.a((byte) -38, 6);
               GzipDecompressor.field_b.s(param0 ^ 428);
               var4 = -1;
@@ -1149,21 +1149,21 @@ final class ml {
           var2 = stackIn_5_0;
           if (lj.field_t == 98 &&
             var2 != 0) {
-            this.field_o.c((byte) 126);
-            if (!(this.field_o.d((byte) 77))) {
+            this.field_o.captureCurrentKey((byte) 126);
+            if (!(this.field_o.isPointerHeld((byte) 77))) {
               if (this.field_o.field_e < 0) {
-                this.field_o.a(0, 0);
+                this.field_o.selectOption(0, 0);
               } else {
                 if (this.field_o.field_e == 3) {
-                  this.field_o.a(1, 0);
+                  this.field_o.selectOption(1, 0);
                 } else {
                   if (0 >= pj.field_a) {
-                    this.field_o.a(3, param0 ^ 1);
+                    this.field_o.selectOption(3, param0 ^ 1);
                   } else {
                     if (this.field_o.field_e >= 4) {
-                      this.field_o.a(3, 0);
+                      this.field_o.selectOption(3, 0);
                     } else {
-                      this.field_o.a(4, param0 ^ 1);
+                      this.field_o.selectOption(4, param0 ^ 1);
                     }
                   }
                 }
@@ -1175,15 +1175,15 @@ final class ml {
             if (lj.field_t == 98 &&
               1 == this.field_n &&
               this.field_k == 6) {
-              this.field_o.c((byte) 94);
-              if (!(this.field_o.d((byte) 77))) {
+              this.field_o.captureCurrentKey((byte) 94);
+              if (!(this.field_o.isPointerHeld((byte) 77))) {
                 if (this.field_o.field_e < 0) {
-                  this.field_o.a(0, 0);
+                  this.field_o.selectOption(0, 0);
                 } else {
                   if (3 >= this.field_o.field_e) {
-                    this.field_o.a(3, 0);
+                    this.field_o.selectOption(3, 0);
                   } else {
-                    this.field_o.a(this.field_o.field_e, 0);
+                    this.field_o.selectOption(this.field_o.field_e, 0);
                   }
                 }
               }
@@ -1192,19 +1192,19 @@ final class ml {
             else {
               if (lj.field_t == 99 &&
                 var2 != 0) {
-                this.field_o.c((byte) 93);
-                if (!(this.field_o.d((byte) 77))) {
+                this.field_o.captureCurrentKey((byte) 93);
+                if (!(this.field_o.isPointerHeld((byte) 77))) {
                   if (this.field_o.field_e == 4) {
-                    this.field_o.a(1, 0);
+                    this.field_o.selectOption(1, 0);
                   } else {
                     if (this.field_o.field_e < 3) {
-                      this.field_o.a(3, param0 - 1);
+                      this.field_o.selectOption(3, param0 - 1);
                     } else {
                       if ((this.field_o.field_e == 3)) {
                         if (pj.field_a <= 0) {
-                          this.field_o.a(1, param0 ^ 1);
+                          this.field_o.selectOption(1, param0 ^ 1);
                         } else {
-                          this.field_o.a(4, 0);
+                          this.field_o.selectOption(4, 0);
                         }
                       }
                     }
@@ -1216,22 +1216,22 @@ final class ml {
                 if (99 == lj.field_t &&
                   1 == this.field_n &&
                   6 == this.field_k) {
-                  this.field_o.c((byte) 118);
-                  if (!(this.field_o.d((byte) 77))) {
+                  this.field_o.captureCurrentKey((byte) 118);
+                  if (!(this.field_o.isPointerHeld((byte) 77))) {
                     if (this.field_o.field_e < 0) {
-                      this.field_o.a(3, 0);
+                      this.field_o.selectOption(3, 0);
                     } else {
                       if (this.field_o.field_e < 3) {
-                        this.field_o.a(this.field_o.field_e, 0);
+                        this.field_o.selectOption(this.field_o.field_e, 0);
                       } else {
-                        this.field_o.a(1, 0);
+                        this.field_o.selectOption(1, 0);
                       }
                     }
                   }
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  this.field_o.d(-4664);
+                  this.field_o.handleHorizontalNavigation(-4664);
                 }
               }
             }
@@ -1252,7 +1252,7 @@ final class ml {
             }
           }
         } else {
-          this.field_o.b((byte) -81);
+          this.field_o.handleVerticalNavigation((byte) -81);
         }
         if (param0 != 1) {
           field_d = 109;
@@ -1651,7 +1651,7 @@ final class ml {
         }
         stackIn_11_0 = this.field_o;
         stackIn_12_1 = (u.b(-4440) >= mk.b(117)) ? false : true;
-        ((MenuSelectionInput) (Object) stackIn_11_0).a(stackIn_12_1, param0, 116);
+        ((MenuSelectionInput) (Object) stackIn_11_0).resetPointerSelection(stackIn_12_1, param0, 116);
     }
 
     private final int a(int param0, int param1, int param2) {
@@ -1970,11 +1970,11 @@ final class ml {
         if (this.field_n != 11 &&
           this.field_b) {
           if (this.field_n != 6) {
-            this.field_o.a(this.field_q, this.field_m, 140, this.field_l, this.field_h + this.field_m);
+            this.field_o.updatePointerSelectionFromBounds(this.field_q, this.field_m, 140, this.field_l, this.field_h + this.field_m);
           } else {
             var2Lifetime1 = this.c(-21377, GameAppletShell.field_e, wi.field_w);
             var3 = this.c(-21377, NodeHashTableIterator.field_e, nk.field_w);
-            this.field_o.a(var3, var2Lifetime1, -1);
+            this.field_o.updatePointerSelection(var3, var2Lifetime1, -1);
           }
         } else {
           var2Lifetime1 = -1;
@@ -1982,7 +1982,7 @@ final class ml {
           if (this.field_n != 11) {
             var2Lifetime1 = this.a(640, wi.field_w, GameAppletShell.field_e);
             var3 = this.a(param0 - 8139, nk.field_w, NodeHashTableIterator.field_e);
-            this.field_o.a(var3, var2Lifetime1, param0 ^ -8780);
+            this.field_o.updatePointerSelection(var3, var2Lifetime1, param0 ^ -8780);
           } else {
             var4 = wk.field_a.a(true, 1);
             if (1 == var4) {

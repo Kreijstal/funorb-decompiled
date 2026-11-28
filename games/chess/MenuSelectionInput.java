@@ -15,7 +15,7 @@ final class MenuSelectionInput {
     static ci field_i;
     boolean field_e;
 
-    final void b(byte param0) {
+    final void captureCurrentKey(byte param0) {
         this.field_a = 0;
         if (param0 > -2) {
           return;
@@ -27,16 +27,16 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isNextOptionRequested(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != 84) {
-          this.a(61, -108, 32);
+          this.updatePointerSelection(61, -108, 32);
         }
         stackIn_9_0 = (this.field_l == 1) || (this.field_j == 97) || (this.field_j == 84) || (this.field_j == 83);
         return stackIn_9_0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param2 >= this.field_f) {
           throw new IllegalArgumentException();
         }
@@ -44,7 +44,7 @@ final class MenuSelectionInput {
           throw new IllegalArgumentException();
         }
         if (param1 != 99) {
-          this.b(false);
+          this.isPointerHeld(false);
         }
         this.field_l = 0;
         this.field_a = 0;
@@ -84,16 +84,16 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        int var6 = this.a(-1, param4, param2, param1, rf.field_b, BufferedSocket.field_k, param3);
-        int var7 = this.a(param0 - 62, param4, param2, param1, ag.field_f, TextHotspotBounds.field_m, param3);
+    final void updatePointerSelectionFromBounds(int param0, int param1, int param2, int param3, int param4) {
+        int var6 = this.findOptionAt(-1, param4, param2, param1, rf.field_b, BufferedSocket.field_k, param3);
+        int var7 = this.findOptionAt(param0 - 62, param4, param2, param1, ag.field_f, TextHotspotBounds.field_m, param3);
         if (param0 != 61) {
-          this.a(-57, 37, false, 100);
+          this.initializeSelection(-57, 37, false, 100);
         }
-        this.a(var7, 99, var6);
+        this.updatePointerSelection(var7, 99, var6);
     }
 
-    final boolean e(int param0) {
+    final boolean isPreviousOptionRequested(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != 0) {
           return false;
@@ -109,7 +109,7 @@ final class MenuSelectionInput {
         return this.field_j == 97 ? true : false;
     }
 
-    final static String a(String param0, int param1, String param2, int param3) {
+    final static String removeIgnoredPlayer(String param0, int param1, String param2, int param3) {
         RuntimeException var4 = null;
         BitPacketBuffer var5 = null;
         int var6 = 0;
@@ -172,9 +172,9 @@ final class MenuSelectionInput {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int findOptionAt(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param0 != -1) {
-          this.c(-39);
+          this.isNextOptionRequested(-39);
         }
         if (param3 <= param5 && param5 < param2 && param4 >= param1 &&
           param6 * this.field_f + param1 > param4) {
@@ -183,7 +183,7 @@ final class MenuSelectionInput {
         return -1;
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void initializeSelection(int param0, int param1, boolean param2, int param3) {
         this.field_c = param3;
         this.field_e = param2 ? true : false;
         if (!this.field_e) {
@@ -193,7 +193,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void c(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         int var2 = -119 % ((param0 - 78) / 32);
         this.field_l = 0;
         this.field_j = 0;
@@ -219,7 +219,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static boolean a(java.applet.Applet param0, byte param1) {
+    final static boolean hasTutorialStatsButtonMarker(java.applet.Applet param0, byte param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -243,7 +243,7 @@ final class MenuSelectionInput {
             try {
               if (param1 <= 61) {
                 var8 = (String) null;
-                MenuSelectionInput.a((String) null, 68, (String) null, 35);
+                MenuSelectionInput.removeIgnoredPlayer((String) null, 68, (String) null, 35);
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", param0));
@@ -287,7 +287,7 @@ final class MenuSelectionInput {
         return this.field_j == 102 ? true : false;
     }
 
-    final static void d(int param0) {
+    final static void resetTooltipState(int param0) {
         ChessBoardState.field_e = false;
         ei.field_u = 0;
         BoundedRandomAccessFile.field_j = null;
@@ -298,19 +298,19 @@ final class MenuSelectionInput {
         ModalDialogHost.field_S = -1;
     }
 
-    final boolean b(boolean param0) {
+    final boolean isPointerHeld(boolean param0) {
         if (param0) {
           return true;
         }
         return this.field_c != 0 ? true : false;
     }
 
-    final boolean d(byte param0) {
+    final boolean isClickOrConfirmRequested(byte param0) {
         java.applet.Applet var3;
         boolean stackIn_8_0 = false;
         if (param0 <= 31) {
           var3 = (java.applet.Applet) null;
-          MenuSelectionInput.a((java.applet.Applet) null, (byte) -89);
+          MenuSelectionInput.hasTutorialStatsButtonMarker((java.applet.Applet) null, (byte) -89);
         }
         stackIn_8_0 = (0 != this.field_a) || (this.field_j == 84) || (83 == this.field_j);
         return stackIn_8_0;
@@ -324,7 +324,7 @@ final class MenuSelectionInput {
         field_i = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawMenuOverlay(boolean param0, int param1) {
         int var2 = -11 % ((-59 - param1) / 63);
         cf.a(83, true, param0);
     }
@@ -336,7 +336,7 @@ final class MenuSelectionInput {
         return this.field_j == 96 ? true : false;
     }
 
-    final static String a(int param0, int param1, String param2) {
+    final static String formatLobbyEventMessage(int param0, int param1, String param2) {
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
         String stackIn_9_0 = null;
@@ -369,7 +369,7 @@ final class MenuSelectionInput {
           }
           if (param1 != -26564) {
             var4 = (java.applet.Applet) null;
-            MenuSelectionInput.a((java.applet.Applet) null, (byte) 31);
+            MenuSelectionInput.hasTutorialStatsButtonMarker((java.applet.Applet) null, (byte) 31);
           }
           if (param0 == 4) {
             stackIn_14_0 = MatchingFieldValidator.a(IterableNodeHashTable.field_b, new String[]{param2}, (byte) -79);

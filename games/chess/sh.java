@@ -49,11 +49,11 @@ final class sh {
           jh.field_e.snapAndPruneDialogs(10907);
         }
         if (null == mk.field_e) {
-          MenuSelectionInput.d(-103);
+          MenuSelectionInput.resetTooltipState(-103);
           return;
         }
         mk.field_e.freezeNormalProgressAnimation(-30336);
-        MenuSelectionInput.d(-103);
+        MenuSelectionInput.resetTooltipState(-103);
     }
 
     final static BinaryBitmapFont a(int param0, byte[] param1) {

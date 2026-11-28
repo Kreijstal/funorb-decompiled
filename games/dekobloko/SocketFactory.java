@@ -91,14 +91,14 @@ abstract class SocketFactory {
         try {
           integerLocal1 = booleanArgument1 ? 1 : 0;
           while (DualNodeDeque.computeBoolean0027(114)) {
-            AccountCreationResultPanel.mixedSupport116State0004.performAction1512(-38);
-            if (!AccountCreationResultPanel.mixedSupport116State0004.computeBoolean1520((byte) 114)) {
+            AccountCreationResultPanel.mixedSupport116State0004.handleVerticalNavigation(-38);
+            if (!AccountCreationResultPanel.mixedSupport116State0004.isActivationRequested((byte) 114)) {
               continue;
             }
             integerLocal1 = 1;
           }
-          AccountCreationResultPanel.mixedSupport116State0004.performAction1515(MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), -20563, MixedSupport101.computeInteger1269(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
-          if (AccountCreationResultPanel.mixedSupport116State0004.computeBoolean1520((byte) 114)) {
+          AccountCreationResultPanel.mixedSupport116State0004.updatePointerSelection(MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), -20563, MixedSupport101.computeInteger1269(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
+          if (AccountCreationResultPanel.mixedSupport116State0004.isActivationRequested((byte) 114)) {
             integerLocal1 = 1;
           }
           integerLocal3 = 0;

@@ -20,7 +20,7 @@ final class MenuSelectionInput {
     static ResourceArchive resourceArchiveState0021;
     static String stringState0513;
 
-    final void performAction1513(int integerArgument1, byte byteArgument2) {
+    final void selectOption(int integerArgument1, byte byteArgument2) {
         if (this.integerState0755 == 0) {
           this.integerState0754 = integerArgument1;
           this.booleanState0177 = true;
@@ -31,7 +31,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean computeBoolean1517(boolean booleanArgument1) {
+    final boolean isPointerHeld(boolean booleanArgument1) {
         if (!booleanArgument1) {
           MenuSelectionInput.clearStaticReferences(-70);
         }
@@ -45,7 +45,7 @@ final class MenuSelectionInput {
         return this.integerState0752 == 102 ? true : false;
     }
 
-    final void performAction1518(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
+    final void resetPointerSelection(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
         this.integerState0755 = 0;
         this.booleanState0178 = booleanArgument1 ? true : false;
         if (this.booleanState0178) {
@@ -68,7 +68,7 @@ final class MenuSelectionInput {
         return this.integerState0752 == 96 ? true : false;
     }
 
-    final void performAction1511(byte byteArgument1, int integerArgument2) {
+    final void handleArrowNavigation(byte byteArgument1, int integerArgument2) {
         if (byteArgument1 != 58) {
           this.integerState0754 = 111;
         }
@@ -111,7 +111,7 @@ final class MenuSelectionInput {
         return this.integerState0752 == 97 ? true : false;
     }
 
-    final void performAction1516(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
+    final void initializeSelection(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         this.booleanState0178 = booleanArgument4 ? true : false;
         this.integerState0755 = integerArgument2;
         if (this.booleanState0178) {
@@ -121,7 +121,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void performAction1512(int integerArgument1) {
+    final void handleVerticalNavigation(int integerArgument1) {
         this.booleanState0177 = false;
         this.integerState0749 = 0;
         if (integerArgument1 > -24) {
@@ -151,7 +151,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static boolean computeBoolean1519(boolean booleanArgument1, CharSequence charSequenceArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static boolean isValidInteger(boolean booleanArgument1, CharSequence charSequenceArgument2, boolean booleanArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -231,7 +231,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static int computeInteger1514(int integerArgument1, int integerArgument2) {
+    final static int lookupFixedPointSine(int integerArgument1, int integerArgument2) {
         if (integerArgument2 >= -52) {
           integerState0751 = -122;
         }
@@ -242,7 +242,7 @@ final class MenuSelectionInput {
         return integerArgument1 >= 6144 ? -MixedSupport097.integerArrayState0180[-integerArgument1 + 8192] : -MixedSupport097.integerArrayState0180[-4096 + integerArgument1];
     }
 
-    final void performAction1524(int integerArgument1) {
+    final void captureCurrentKey(int integerArgument1) {
         this.integerState0752 = 0;
         this.integerState0749 = integerArgument1;
         this.booleanState0177 = false;
@@ -264,7 +264,7 @@ final class MenuSelectionInput {
         stringState0513 = null;
     }
 
-    final void performAction1515(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final void updatePointerSelection(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (this.integerState0756 <= integerArgument1) {
           throw new IllegalArgumentException();
         }
@@ -311,7 +311,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean computeBoolean1520(byte byteArgument1) {
+    final boolean isActivationRequested(byte byteArgument1) {
         boolean stackBooleanLocal1 = false;
         if (byteArgument1 != 114) {
           return false;

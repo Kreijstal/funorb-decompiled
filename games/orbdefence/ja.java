@@ -41,62 +41,62 @@ final class ja {
           if (RegistrationAgreementPane.field_K == 96) {
             if (0 < this.field_f.field_h) {
               if (this.field_f.field_h != 3) {
-                this.field_f.a(0, this.field_f.field_h - 1);
+                this.field_f.selectOption(0, this.field_f.field_h - 1);
                 if (var3 != 0) {
-                  this.field_f.a(0, 2);
+                  this.field_f.selectOption(0, 2);
                 }
               }
             } else {
-              this.field_f.a(0, 2);
+              this.field_f.selectOption(0, 2);
             }
           }
           if (97 == RegistrationAgreementPane.field_K) {
             if (this.field_f.field_h >= 2) {
               if (this.field_f.field_h == 2) {
-                this.field_f.a(0, 0);
+                this.field_f.selectOption(0, 0);
                 if (var3 != 0) {
-                  this.field_f.a(0, this.field_f.field_h + 1);
+                  this.field_f.selectOption(0, this.field_f.field_h + 1);
                 }
               }
             } else {
-              this.field_f.a(0, this.field_f.field_h + 1);
+              this.field_f.selectOption(0, this.field_f.field_h + 1);
             }
           }
           if (RegistrationAgreementPane.field_K == 99) {
             if (!(this.field_f.field_h >= 0) ||
               !(this.field_f.field_h <= 2)) {
-              this.field_f.a(0, TextLayout.field_e);
+              this.field_f.selectOption(0, TextLayout.field_e);
               if (var3 != 0) {
-                this.field_f.a(0, 3);
+                this.field_f.selectOption(0, 3);
               }
             } else {
-              this.field_f.a(0, 3);
+              this.field_f.selectOption(0, 3);
             }
           }
           if (RegistrationAgreementPane.field_K == 98) {
             if (this.field_f.field_h == 3) {
-              this.field_f.a(0, TextLayout.field_e);
+              this.field_f.selectOption(0, TextLayout.field_e);
               if (var3 != 0) {
-                this.field_f.a(0, 3);
+                this.field_f.selectOption(0, 3);
               }
             } else {
-              this.field_f.a(0, 3);
+              this.field_f.selectOption(0, 3);
             }
           }
-          this.field_f.d(0);
+          this.field_f.captureCurrentKey(0);
           return;
         }
         if (param0 < 94) {
           return;
         }
         if (this.field_a == 3) {
-          this.field_f.d((byte) 101);
+          this.field_f.handleHorizontalNavigation((byte) 101);
           if (RegistrationAgreementPane.field_K != 96 &&
             97 != RegistrationAgreementPane.field_K) {
             return;
           }
           while (!this.e(this.field_f.field_h, -58)) {
-            this.field_f.d((byte) -123);
+            this.field_f.handleHorizontalNavigation((byte) -123);
             if (var3 == 0) {
               continue;
             }
@@ -105,14 +105,14 @@ final class ja {
           return;
         }
         if (this.field_a == 7) {
-          this.field_f.d((byte) -114);
+          this.field_f.handleHorizontalNavigation((byte) -114);
           return;
         }
-        this.field_f.e((byte) -74);
+        this.field_f.handleVerticalNavigation((byte) -74);
         if (RegistrationAgreementPane.field_K == 98 ||
           RegistrationAgreementPane.field_K == 99) {
           while (!this.e(this.field_f.field_h, -30)) {
-            this.field_f.e((byte) -74);
+            this.field_f.handleVerticalNavigation((byte) -74);
             if (var3 != 0) {
               break;
             }
@@ -311,7 +311,7 @@ final class ja {
         if (this.field_f.field_h != -1) {
           param1 = this.field_f.field_h;
         }
-        this.field_f.a(param1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param2);
+        this.field_f.initializeSelection(param1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param2);
         int var4 = 14 % ((param0 + 59) / 40);
     }
 
@@ -386,7 +386,7 @@ final class ja {
           break;
         }
         if (decompiledNaturalLoopExit0) {
-          this.field_f.a(this.a(bg.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a));
+          this.field_f.updatePointerSelection(this.a(bg.field_c, -21016, AccountCreationResultPanel.field_fb), -1, this.a(DiskCacheWorker.field_d, -21016, ua.field_a));
           stackIn_37_0 = this.field_f.field_h;
           stackIn_37_1 = -1;
         }
@@ -521,7 +521,7 @@ final class ja {
         int var6Lifetime3;
         var9 = OrbDefence.field_D ? 1 : 0;
         var4 = vh.field_q[this.field_a][param0];
-        if (this.field_f.a((byte) -1)) {
+        if (this.field_f.isActivationRequested((byte) -1)) {
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
           if ((var9 != 0) &&
             (~this.field_g != ~var4)) {
@@ -621,7 +621,7 @@ final class ja {
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3) &&
             (decompiledFrameRemainder2)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             rh.a((byte) -115, 8, param2);
@@ -650,7 +650,7 @@ final class ja {
             (decompiledFrameRemainder5) &&
             (decompiledFrameRemainder4) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             boolean decompiledFrameRemainder1 = true;
@@ -700,7 +700,7 @@ final class ja {
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder5) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
@@ -732,7 +732,7 @@ final class ja {
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder6) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             stackIn_86_0 = !(df.field_f);
@@ -758,7 +758,7 @@ final class ja {
             (decompiledFrameRemainder8) &&
             (decompiledFrameRemainder7) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
@@ -790,7 +790,7 @@ final class ja {
               TextFieldValidator.a(ee.field_b[var5], 2, false, 1, true, 2);
             }
             bl.field_p = var5;
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             if (ProxyAuthenticationRequiredException.field_e != 7) {
@@ -819,7 +819,7 @@ final class ja {
             (decompiledFrameRemainder10) &&
             (decompiledFrameRemainder9) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             rh.a((byte) 114, 7, param2);
@@ -844,7 +844,7 @@ final class ja {
             (decompiledFrameRemainder11) &&
             (decompiledFrameRemainder10) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             rh.a((byte) 110, 4, param2);
@@ -866,7 +866,7 @@ final class ja {
             (decompiledFrameRemainder12) &&
             (decompiledFrameRemainder11) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             na.field_a = 0;
@@ -888,7 +888,7 @@ final class ja {
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder12) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             rh.a((byte) -80, ProxyAuthenticationRequiredException.field_e, param2);
@@ -907,7 +907,7 @@ final class ja {
             (decompiledFrameRemainder14) &&
             (decompiledFrameRemainder13) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             rh.a((byte) -45, 2, param2);
@@ -941,7 +941,7 @@ final class ja {
               NetworkGameClient.b(!param1);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
-            if (!this.field_f.c((byte) 126)) {
+            if (!this.field_f.isPointerHeld((byte) 126)) {
               break regionExit1;
             }
             var6Lifetime3 = FrameTimer.field_c + 128 + 9;
@@ -996,7 +996,7 @@ final class ja {
             if (this.field_f.isRightPressed((byte) 125)) {
               MouseInputListener.b(2);
             }
-            if (!this.field_f.c((byte) -21)) {
+            if (!this.field_f.isPointerHeld((byte) -21)) {
               break regionExit1;
             }
             var6Lifetime2 = 9 + (FrameTimer.field_c + 128);
@@ -1030,7 +1030,7 @@ final class ja {
             (decompiledFrameRemainder17) &&
             (decompiledFrameRemainder16) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             if (null == PacketBuffer.field_k) {
@@ -1056,7 +1056,7 @@ final class ja {
               TextFieldValidator.a(ee.field_b[12], 2, false, 1, true, 2);
             }
             bl.field_p = 12;
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -1101,7 +1101,7 @@ final class ja {
             (decompiledFrameRemainder19) &&
             (decompiledFrameRemainder18) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             TextLayout.field_e = 0;
@@ -1114,7 +1114,7 @@ final class ja {
             (decompiledFrameRemainder20) &&
             (decompiledFrameRemainder19) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             TextLayout.field_e = 1;
@@ -1126,7 +1126,7 @@ final class ja {
             (decompiledFrameRemainder21) &&
             (decompiledFrameRemainder20) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             TextLayout.field_e = 2;
@@ -1137,7 +1137,7 @@ final class ja {
           if ((decompiledFrameRemainder22) &&
             (decompiledFrameRemainder21) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             if (this.field_a == 4 ||
@@ -1159,7 +1159,7 @@ final class ja {
           }
           if ((decompiledFrameRemainder22) &&
             (decompiledFrameRemainder3)) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             if (!this.e(param0, -114)) {
@@ -1175,7 +1175,7 @@ final class ja {
             }
           }
           if (decompiledFrameRemainder3) {
-            if (!this.field_f.a((byte) -1)) {
+            if (!this.field_f.isActivationRequested((byte) -1)) {
               break regionExit1;
             }
             if (!this.e(param0, 126)) {
@@ -1190,7 +1190,7 @@ final class ja {
               break regionExit1;
             }
           }
-          if (this.field_f.a((byte) -1)) {
+          if (this.field_f.isActivationRequested((byte) -1)) {
             if (PacketBuffer.field_k != null) {
               lb.a(!param1);
             }
@@ -1222,7 +1222,7 @@ final class ja {
         if (3 == this.field_a) {
           var3 = 2;
         }
-        this.field_f.a(var3, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param0);
+        this.field_f.initializeSelection(var3, this.a(DiskCacheWorker.field_d, -21016, ua.field_a), 0, param0);
         this.field_h = -1;
         if (this.field_a == 7) {
           vk.a(0, param0);

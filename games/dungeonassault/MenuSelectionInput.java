@@ -14,7 +14,7 @@ final class MenuSelectionInput {
     static String field_c;
     static String field_e;
 
-    final void d(int param0) {
+    final void handleVerticalNavigation(int param0) {
         this.field_d = 0;
         this.field_k = 0;
         if (this.field_g == 0 &&
@@ -55,7 +55,7 @@ final class MenuSelectionInput {
         field_a = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedLoadingText(int param0, int param1) {
         to.field_g = ResizableModalDialog.field_cb[param0];
         if (param1 != -5) {
           return;
@@ -64,7 +64,7 @@ final class MenuSelectionInput {
         ki.field_c = qh.field_R[param0];
     }
 
-    final void a(int param0, byte param1) {
+    final void handleArrowNavigation(int param0, byte param1) {
         this.field_d = 0;
         this.field_k = 0;
         if (this.field_g == 0 &&
@@ -98,7 +98,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         int var2 = -93 / ((param0 - 59) / 62);
         return this.field_g != 0 ? true : false;
     }
@@ -110,12 +110,12 @@ final class MenuSelectionInput {
 
     final boolean isLeftPressed(int param0) {
         if (param0 != 0) {
-          this.d(43);
+          this.handleVerticalNavigation(43);
         }
         return this.field_d == 96 ? true : false;
     }
 
-    final void a(boolean param0, boolean param1, int param2, int param3) {
+    final void initializeSelection(boolean param0, boolean param1, int param2, int param3) {
         this.field_f = param1 ? true : false;
         this.field_g = 0;
         if (this.field_f) {
@@ -130,12 +130,12 @@ final class MenuSelectionInput {
 
     final boolean isEndPressed(boolean param0) {
         if (param0) {
-          MenuSelectionInput.a(53, 54);
+          MenuSelectionInput.selectLocalizedLoadingText(53, 54);
         }
         return this.field_d == 103 ? true : false;
     }
 
-    final void b(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param1 != 3) {
           field_e = (String) null;
         }
@@ -145,7 +145,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void openMenuDialog(boolean param0, int param1, int param2) {
         int stackIn_32_0 = 0;
         int stackIn_35_0 = 0;
         String[] stackIn_42_0 = null;
@@ -442,9 +442,9 @@ final class MenuSelectionInput {
             var4Lifetime3++;
           }
           if (AccountNameAvailabilityValidator.field_t == 2) {
-            d.field_g.a(false, param0, -1, -1);
+            d.field_g.initializeSelection(false, param0, -1, -1);
           } else {
-            d.field_g.a(false, param0, 0, ab.a(-776726687, hj.field_S, eh.field_h));
+            d.field_g.initializeSelection(false, param0, 0, ab.a(-776726687, hj.field_S, eh.field_h));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -454,7 +454,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void e(int param0) {
+    final void captureCurrentKey(int param0) {
         this.field_d = 0;
         if (param0 < 88) {
           this.field_g = -80;
@@ -465,7 +465,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (param2 >= this.field_i) {
           throw new IllegalArgumentException();
         }
@@ -512,7 +512,7 @@ final class MenuSelectionInput {
 
     }
 
-    final boolean c(int param0) {
+    final boolean isActivationRequested(int param0) {
         int var2;
         boolean stackIn_6_0 = false;
         var2 = -24 / ((param0 + 29) / 40);

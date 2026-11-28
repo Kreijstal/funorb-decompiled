@@ -1167,7 +1167,7 @@ public final class Lexicominos extends NetworkGameClient {
           if (param0 != -83) {
             this.initializeClient(true);
           }
-          MenuSelectionInput.a(false);
+          MenuSelectionInput.buildBoardHitTestRaster(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

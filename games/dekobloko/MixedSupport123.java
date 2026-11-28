@@ -26,8 +26,8 @@ final class MixedSupport123 {
           integerLocal3 = 0;
           integerLocal5 = 0;
           while (DualNodeDeque.computeBoolean0027(52)) {
-            MixedSupport066.mixedSupport116State0001.performAction1512(-111);
-            if (MixedSupport066.mixedSupport116State0001.computeBoolean1520((byte) 114)) {
+            MixedSupport066.mixedSupport116State0001.handleVerticalNavigation(-111);
+            if (MixedSupport066.mixedSupport116State0001.isActivationRequested((byte) 114)) {
               integerLocal3 = 1;
             }
             if (MixedSupport146.integerState0931 != 13) {
@@ -35,8 +35,8 @@ final class MixedSupport123 {
             }
             integerLocal5 = 1;
           }
-          MixedSupport066.mixedSupport116State0001.performAction1515(MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), -20563, MixedSupport126.computeInteger1627(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
-          if (MixedSupport066.mixedSupport116State0001.computeBoolean1520((byte) 114)) {
+          MixedSupport066.mixedSupport116State0001.updatePointerSelection(MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), -20563, MixedSupport126.computeInteger1627(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
+          if (MixedSupport066.mixedSupport116State0001.isActivationRequested((byte) 114)) {
             integerLocal3 = 1;
           }
           integerLocal6 = 0;

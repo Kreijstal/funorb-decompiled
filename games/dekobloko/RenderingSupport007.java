@@ -215,7 +215,7 @@ final class RenderingSupport007 {
         }
         MixedSupport051.performAction0606(this, (byte) 95);
         while (DualNodeDeque.computeBoolean0027(-128)) {
-          this.mixedSupport116State0002.performAction1524(0);
+          this.mixedSupport116State0002.captureCurrentKey(0);
           if (MixedSupport146.integerState0931 == 13) {
             SceneWidgetPart008.performAction1129(115);
             SecondaryNodeHashTable.booleanState0121 = false;
@@ -226,21 +226,21 @@ final class RenderingSupport007 {
             MixedSupport146.integerState0931 == 98) &&
             0 < this.integerState0367) {
             this.performAction0887(integerArgument1 ^ -8255);
-            this.mixedSupport116State0002.performAction1513(1, (byte) -90);
+            this.mixedSupport116State0002.selectOption(1, (byte) -90);
             this.mixedSupport116State0002.booleanState0177 = false;
           }
           if ((MixedSupport146.integerState0931 == 97 ||
             MixedSupport146.integerState0931 == 99) &&
             3 > this.integerState0367) {
             this.performAction0888(87);
-            this.mixedSupport116State0002.performAction1513(1, (byte) -66);
+            this.mixedSupport116State0002.selectOption(1, (byte) -66);
             this.mixedSupport116State0002.booleanState0177 = false;
           }
           if (this.computeBoolean0855(false, (byte) -33)) {
             return;
           }
         }
-        this.mixedSupport116State0002.performAction1515(this.computeInteger0847(integerArgument1 ^ 2712, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(integerArgument1 ^ 2712, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         if (integerArgument1 != 2824) {
           this.integerState0371 = 44;
         }
@@ -256,7 +256,7 @@ final class RenderingSupport007 {
         integerLocal2 = 74 / ((71 - byteArgument1) / 39);
         do {
           if (!DualNodeDeque.computeBoolean0027(-119)) {
-            this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
             discarded$0 = this.computeBoolean0862(true, 1);
             return;
           }
@@ -267,34 +267,34 @@ final class RenderingSupport007 {
             return;
           }
           if (StandardContentDialog.computeBoolean1242(-30146)) {
-            this.mixedSupport116State0002.performAction1512(-38);
+            this.mixedSupport116State0002.handleVerticalNavigation(-38);
           } else {
-            this.mixedSupport116State0002.performAction1524(0);
+            this.mixedSupport116State0002.captureCurrentKey(0);
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport036.integerState0222 = (3 + MixedSupport036.integerState0222 - 1) % 3;
-              this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -79);
+              this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -79);
               SceneWidgetPart008.performAction1129(124);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport036.integerState0222 = (1 + MixedSupport036.integerState0222) % 3;
-              this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -81);
+              this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -81);
               SceneWidgetPart008.performAction1129(117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
               if (3 != this.mixedSupport116State0002.integerState0754) {
-                this.mixedSupport116State0002.performAction1513(3, (byte) -125);
+                this.mixedSupport116State0002.selectOption(3, (byte) -125);
               } else {
-                this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -103);
+                this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -103);
               }
             }
             if (99 == MixedSupport146.integerState0931) {
               if (this.mixedSupport116State0002.integerState0754 >= 0 &&
                 this.mixedSupport116State0002.integerState0754 < 3) {
-                this.mixedSupport116State0002.performAction1513(3, (byte) -95);
+                this.mixedSupport116State0002.selectOption(3, (byte) -95);
               } else {
-                this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -110);
+                this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -110);
               }
             }
           }
@@ -474,18 +474,18 @@ final class RenderingSupport007 {
           integerLocal1 = -1;
         }
         if ((integerLocal1 == 13 || !booleanArgument1) &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = false;
           ComponentContainer.renderingSupport007State0006.performAction0865(-1, booleanArgument1);
           SceneWidgetPart008.performAction1129(123);
           return true;
         }
         if (25 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           this.performAction0887(-11063);
         }
         if (integerLocal1 == 26) {
-          if (!this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          if (!this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
             return false;
           }
           this.performAction0888(-77);
@@ -560,7 +560,7 @@ final class RenderingSupport007 {
           cachedGameDomainSupport002Local1 = this.gameDomainSupport002ArrayState0001[integerLocal3];
           cachedGameDomainSupport002Local1.integerState0178 = cachedGameDomainSupport002Local1.integerState0178 + integerArgument1;
         }
-        this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         int integerLocal6 = 0;
         integerLocal5 = integerLocal6;
         while (this.mixedSupport116State0002.integerState0756 > integerLocal6) {
@@ -676,13 +676,13 @@ final class RenderingSupport007 {
           integerLocal2 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (integerLocal2 == 20 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 6, true);
           SceneWidgetPart008.performAction1129(124);
           return true;
         }
         if ((integerLocal2 == 13 || !booleanArgument2) &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -111);
           SceneWidgetPart008.performAction1129(integerArgument1 ^ -14836);
@@ -692,7 +692,7 @@ final class RenderingSupport007 {
           SceneWidgetPart005.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport019.integerState0114 = this.mixedSupport116State0002.integerState0754;
-          this.mixedSupport116State0002.performAction1513(MixedSupport019.integerState0114, (byte) -109);
+          this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -109);
           SceneWidgetPart008.performAction1129(125);
           return true;
         }
@@ -821,7 +821,7 @@ final class RenderingSupport007 {
         }
         do {
           if (!DualNodeDeque.computeBoolean0027(26)) {
-            this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(integerArgument1 + 272, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(integerArgument1 + 272, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
             discarded$1 = this.computeBoolean0870(-108, true);
             return;
           }
@@ -831,7 +831,7 @@ final class RenderingSupport007 {
             MixedSupport016.performAction0205(true);
             return;
           }
-          this.mixedSupport116State0002.performAction1512(-127);
+          this.mixedSupport116State0002.handleVerticalNavigation(-127);
         } while (!this.computeBoolean0870(-109, false));
         return;
     }
@@ -945,13 +945,13 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (20 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 4, true);
           SceneWidgetPart008.performAction1129(integerArgument1 + 37);
           return true;
         }
         if (integerLocal1 == 21 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart010.performAction1466(true);
           DebouncedFieldValidator.booleanState0006 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -104);
@@ -1029,34 +1029,34 @@ final class RenderingSupport007 {
             return;
           }
           if (StandardContentDialog.computeBoolean1242(-30146)) {
-            this.mixedSupport116State0002.performAction1512(-31);
+            this.mixedSupport116State0002.handleVerticalNavigation(-31);
           } else {
-            this.mixedSupport116State0002.performAction1524(integerArgument1 ^ -8622);
+            this.mixedSupport116State0002.captureCurrentKey(integerArgument1 ^ -8622);
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport019.integerState0114 = (MixedSupport019.integerState0114 + 1) % 2;
-              this.mixedSupport116State0002.performAction1513(MixedSupport019.integerState0114, (byte) -91);
+              this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -91);
               SceneWidgetPart008.performAction1129(126);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport019.integerState0114 = (MixedSupport019.integerState0114 + 1) % 2;
-              this.mixedSupport116State0002.performAction1513(MixedSupport019.integerState0114, (byte) -113);
+              this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -113);
               SceneWidgetPart008.performAction1129(integerArgument1 + 8601);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
               if (this.mixedSupport116State0002.integerState0754 == 2) {
-                this.mixedSupport116State0002.performAction1513(MixedSupport019.integerState0114, (byte) -69);
+                this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -69);
               } else {
-                this.mixedSupport116State0002.performAction1513(2, (byte) -98);
+                this.mixedSupport116State0002.selectOption(2, (byte) -98);
               }
             }
             if (MixedSupport146.integerState0931 == 99) {
               if (this.mixedSupport116State0002.integerState0754 >= 0 &&
                 2 > this.mixedSupport116State0002.integerState0754) {
-                this.mixedSupport116State0002.performAction1513(2, (byte) -109);
+                this.mixedSupport116State0002.selectOption(2, (byte) -109);
               } else {
-                this.mixedSupport116State0002.performAction1513(MixedSupport019.integerState0114, (byte) -101);
+                this.mixedSupport116State0002.selectOption(MixedSupport019.integerState0114, (byte) -101);
               }
             }
           }
@@ -1067,7 +1067,7 @@ final class RenderingSupport007 {
         if (integerArgument1 != -8622) {
           this.integerState0374 = 87;
         }
-        this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         boolean discarded$0 = this.computeBoolean0850(-14845, true);
     }
 
@@ -1103,7 +1103,7 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (20 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 5, true);
           SceneWidgetPart008.performAction1129(-72);
           return true;
@@ -1113,7 +1113,7 @@ final class RenderingSupport007 {
           3 == integerLocal1 ||
           13 == integerLocal1 ||
           !booleanArgument1) &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (integerLocal1 == 13) {
             LoginPanel.booleanState0066 = false;
           }
@@ -1618,7 +1618,7 @@ final class RenderingSupport007 {
         if (byteArgument1 != 39) {
           return;
         }
-        this.mixedSupport116State0002.performAction1512(-115);
+        this.mixedSupport116State0002.handleVerticalNavigation(-115);
         boolean discarded$0 = this.computeBoolean0890(-1);
     }
 
@@ -1772,7 +1772,7 @@ final class RenderingSupport007 {
     }
 
     final void performAction0865(int integerArgument1, boolean booleanArgument2) {
-        this.mixedSupport116State0002.performAction1518(booleanArgument2, 117, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590));
+        this.mixedSupport116State0002.resetPointerSelection(booleanArgument2, 117, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590));
         if (integerArgument1 != -1) {
           this.integerState0375 = -92;
         }
@@ -1787,7 +1787,7 @@ final class RenderingSupport007 {
         MixedSupport051.performAction0606(this, (byte) 95);
         do {
           if (!DualNodeDeque.computeBoolean0027(-124)) {
-            this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+            this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
             discarded$0 = this.computeBoolean0866(true, (byte) -76);
             return;
           }
@@ -1799,44 +1799,44 @@ final class RenderingSupport007 {
           }
           boolean frameRemainderLocal4 = true;
           if (StandardContentDialog.computeBoolean1242(-30146)) {
-            this.mixedSupport116State0002.performAction1512(-113);
+            this.mixedSupport116State0002.handleVerticalNavigation(-113);
           } else {
-            this.mixedSupport116State0002.performAction1524(0);
+            this.mixedSupport116State0002.captureCurrentKey(0);
             if (MixedSupport146.integerState0931 == 96) {
               MixedSupport036.integerState0222 = (-1 + (3 + MixedSupport036.integerState0222)) % 3;
-              this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -113);
+              this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -113);
               SceneWidgetPart008.performAction1129(4);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 97) {
               MixedSupport036.integerState0222 = (MixedSupport036.integerState0222 + 1) % 3;
-              this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -75);
+              this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -75);
               SceneWidgetPart008.performAction1129(-117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (MixedSupport146.integerState0931 == 98) {
               if (this.mixedSupport116State0002.integerState0754 >= 3) {
                 if (this.mixedSupport116State0002.integerState0754 == 3) {
-                  this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -113);
+                  this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -113);
                 } else {
-                  this.mixedSupport116State0002.performAction1513(this.mixedSupport116State0002.integerState0754 - 1, (byte) -110);
+                  this.mixedSupport116State0002.selectOption(this.mixedSupport116State0002.integerState0754 - 1, (byte) -110);
                 }
               } else {
-                this.mixedSupport116State0002.performAction1513(-1 + this.mixedSupport116State0002.integerState0756, (byte) -76);
+                this.mixedSupport116State0002.selectOption(-1 + this.mixedSupport116State0002.integerState0756, (byte) -76);
               }
             }
             if (MixedSupport146.integerState0931 == 99) {
               if (this.mixedSupport116State0002.integerState0754 >= 0 &&
                 -1 + this.mixedSupport116State0002.integerState0756 != this.mixedSupport116State0002.integerState0754) {
                 if (this.mixedSupport116State0002.integerState0754 >= 3) {
-                  this.mixedSupport116State0002.performAction1513(this.mixedSupport116State0002.integerState0754 + 1, (byte) -95);
+                  this.mixedSupport116State0002.selectOption(this.mixedSupport116State0002.integerState0754 + 1, (byte) -95);
                 } else {
-                  this.mixedSupport116State0002.performAction1513(3, (byte) -126);
+                  this.mixedSupport116State0002.selectOption(3, (byte) -126);
                 }
                 frameRemainderLocal4 = false;
               }
               else {
-                this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -123);
+                this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -123);
               }
             }
           }
@@ -1874,13 +1874,13 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (20 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 8, true);
           SceneWidgetPart008.performAction1129(-11);
           return true;
         }
         if ((integerLocal1 == 3 || integerLocal1 == 13 || !booleanArgument1) &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           MixedSupport043.booleanState0048 = false;
           if (integerLocal1 == 13) {
             LoginPanel.booleanState0066 = false;
@@ -1893,7 +1893,7 @@ final class RenderingSupport007 {
           SceneWidgetPart005.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport036.integerState0222 = this.mixedSupport116State0002.integerState0754;
-          this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -103);
+          this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -103);
           SceneWidgetPart008.performAction1129(119);
           return true;
         }
@@ -1982,13 +1982,13 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (17 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1325(integerArgument1 ^ -77);
           SceneWidgetPart008.performAction1129(-72);
           return true;
         }
         if (integerLocal1 == 18 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (MixedSupport043.booleanState0049) {
             MixedSupport121.performAction1600((byte) -46);
           }
@@ -2014,12 +2014,12 @@ final class RenderingSupport007 {
             RichTextWidget.performAction1363(false, (byte) -117);
             return;
           }
-          this.mixedSupport116State0002.performAction1512(-36);
+          this.mixedSupport116State0002.handleVerticalNavigation(-36);
           if (this.computeBoolean0867(false, 121)) {
             return;
           }
         }
-        this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), -20563, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         integerLocal3 = this.computeBoolean0867(true, 126) ? 1 : 0;
         if (integerArgument1 >= -78) {
           this.performAction0881((byte) -93);
@@ -2038,14 +2038,14 @@ final class RenderingSupport007 {
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         MixedSupport051.performAction0606(this, (byte) 95);
         while (DualNodeDeque.computeBoolean0027(-126)) {
-          this.mixedSupport116State0002.performAction1512(-118);
+          this.mixedSupport116State0002.handleVerticalNavigation(-118);
           integerLocal1 = this.computeBoolean0860(-1, false) ? 1 : 0;
           if (integerLocal1 == 0) {
             continue;
           }
           return;
         }
-        this.mixedSupport116State0002.performAction1515(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), byteArgument1 - 20467, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
+        this.mixedSupport116State0002.updatePointerSelection(this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), byteArgument1 - 20467, this.computeInteger0847(400, LoginPanel.integerState0276, TextLineMetrics.integerState0535));
         if (this.computeBoolean0860(-1, true)) {
           return;
         }
@@ -2076,32 +2076,32 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (integerLocal1 == 1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(120);
           BirthDateTextFields.performAction1277(false, false, true);
           return true;
         }
         if (integerLocal1 == 2 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(40);
           GameplayControls.performAction1752(booleanArgument2, (byte) -73);
           return true;
         }
         if (integerLocal1 == 3 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(-80);
           PlayerNameAvailabilityValidator.performAction0825(0, booleanArgument2);
           return true;
         }
         if (integerLocal1 == 4 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = true;
           MixedSupport033.renderingSupport007State0004 = InteractiveComponent.computeRenderingSupport0070464(booleanArgument2, this.booleanState0093, 640);
           SceneWidgetPart008.performAction1129(7);
           return true;
         }
         if (integerLocal1 == 5 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.showTutorialHint((byte) -68);
           MixedSupport016.performAction0205(true);
           SceneWidgetPart008.performAction1129(116);
@@ -2110,7 +2110,7 @@ final class RenderingSupport007 {
         integerLocal2 = -97 / ((integerArgument1 + 46) / 55);
         if (integerLocal1 == 6) {
           boolean frameRemainderLocal14 = true;
-          if (this.mixedSupport116State0002.computeBoolean1517(true)) {
+          if (this.mixedSupport116State0002.isPointerHeld(true)) {
             integerLocal3 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport101.stringState0434);
             integerLocal4 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport040.stringState0179);
             if (integerLocal4 > integerLocal3) {
@@ -2145,7 +2145,7 @@ final class RenderingSupport007 {
               }
             }
           } else {
-            if (this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+            if (this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
               MixedSupport062.performAction0737(93);
             }
           }
@@ -2169,7 +2169,7 @@ final class RenderingSupport007 {
           }
         }
         if (7 == integerLocal1) {
-          if (this.mixedSupport116State0002.computeBoolean1517(true)) {
+          if (this.mixedSupport116State0002.isPointerHeld(true)) {
             integerLocal9 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport101.stringState0434);
             integerLocal10 = DefaultTextWidgetRenderer.renderingSupport009State0001.stringWidth(MixedSupport040.stringState0179);
             if (integerLocal10 > integerLocal9) {
@@ -2213,7 +2213,7 @@ final class RenderingSupport007 {
           }
         }
         if (integerLocal1 == 8 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (MixedSupport020.fullscreenCanvasState0001 == null) {
             HuffmanCodec.performAction0823(2, booleanArgument2);
           } else {
@@ -2223,47 +2223,47 @@ final class RenderingSupport007 {
           return true;
         }
         if (integerLocal1 == 9 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = true;
           ContentTransitionDialog.renderingSupport007State0002 = NetworkSupport009.computeRenderingSupport0071183(booleanArgument2, 415);
           SceneWidgetPart008.performAction1129(-105);
           return true;
         }
         if (integerLocal1 == 10 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart007.booleanState0114 = true;
           MixedSupport020.renderingSupport007State0003 = MixedSupport105.computeRenderingSupport0071369(-108, booleanArgument2);
           SceneWidgetPart008.performAction1129(127);
           return true;
         }
         if (19 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           MixedSupport043.booleanState0048 = true;
           MixedSupport007.renderingSupport007State0001 = FullscreenStatusDialog.computeRenderingSupport0070696((byte) -80, booleanArgument2);
           SceneWidgetPart008.performAction1129(-14);
           return true;
         }
         if (11 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           BucketBoard.booleanState0109 = true;
           MixedSupport051.renderingSupport007State0005 = IterableNodeCollection.computeRenderingSupport0071657(MixedSupport088.integerArrayState0172, booleanArgument2, 0, -128);
           SceneWidgetPart008.performAction1129(114);
           return true;
         }
         if (12 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(-38);
           MixedSupport118.performAction1548(false);
           TextHotspotBounds.performAction1252((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
         }
         if (integerLocal1 == 13 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart008.performAction1129(13);
           MixedSupport016.performAction0205(true);
           return true;
         }
         if (integerLocal1 == 14 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1324((byte) 100);
           MixedSupport007.booleanState0005 = false;
           ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
@@ -2273,28 +2273,28 @@ final class RenderingSupport007 {
           return true;
         }
         if (integerLocal1 == 15 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1319(-62);
           MixedSupport016.performAction0205(true);
           SceneWidgetPart008.performAction1129(124);
           return true;
         }
         if (integerLocal1 == 16 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1334(-49);
           MixedSupport016.performAction0205(true);
           SceneWidgetPart008.performAction1129(-19);
           return true;
         }
         if (integerLocal1 == 17 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.performAction1325(-89);
           MixedSupport016.performAction0205(true);
           SceneWidgetPart008.performAction1129(122);
           return true;
         }
         if (integerLocal1 == 18 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (MixedSupport043.booleanState0049) {
             MixedSupport121.performAction1600((byte) -115);
           }
@@ -2335,7 +2335,7 @@ final class RenderingSupport007 {
     }
 
     final void performAction0851(int integerArgument1, boolean booleanArgument2, int integerArgument3) {
-        this.mixedSupport116State0002.performAction1516(integerArgument1, 0, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), booleanArgument2);
+        this.mixedSupport116State0002.initializeSelection(integerArgument1, 0, this.computeInteger0847(400, HashNode.integerState0069, MixedSupport101.integerState0590), booleanArgument2);
         if (integerArgument3 != -129) {
           this.performAction0888(53);
         }
@@ -2348,12 +2348,12 @@ final class RenderingSupport007 {
           integerLocal1 = this.gameDomainSupport002ArrayState0001[this.mixedSupport116State0002.integerState0754].integerState0179;
         }
         if (20 == integerLocal1 &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.performAction1167(false, 6, true);
           return true;
         }
         if ((integerLocal1 == 13 || !booleanArgument1) &&
-          this.mixedSupport116State0002.computeBoolean1520((byte) 114)) {
+          this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SceneWidgetPart007.booleanState0114 = false;
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
           SceneWidgetPart008.performAction1129(122);
@@ -2362,7 +2362,7 @@ final class RenderingSupport007 {
         if (booleanArgument1 && SceneWidgetPart005.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           MixedSupport036.integerState0222 = this.mixedSupport116State0002.integerState0754;
-          this.mixedSupport116State0002.performAction1513(MixedSupport036.integerState0222, (byte) -112);
+          this.mixedSupport116State0002.selectOption(MixedSupport036.integerState0222, (byte) -112);
           SceneWidgetPart008.performAction1129(integerArgument2 - 34);
           return true;
         }

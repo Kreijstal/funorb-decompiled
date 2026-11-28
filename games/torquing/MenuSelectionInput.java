@@ -14,7 +14,7 @@ final class MenuSelectionInput {
     int field_g;
     private int field_e;
 
-    final boolean f(byte param0) {
+    final boolean isClickOrConfirmRequested(byte param0) {
         if (param0 != -60) {
           this.isEndPressed((byte) 26);
           if (this.field_e != 0) {
@@ -37,7 +37,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void a(int param0) {
+    final void handleVerticalNavigation(int param0) {
         this.field_e = param0;
         this.field_h = 0;
         this.field_c = 0;
@@ -66,14 +66,14 @@ final class MenuSelectionInput {
         this.field_g = 0;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (param1 == ~this.field_b) {
           this.field_k = false;
           this.field_g = param0;
         }
     }
 
-    final void a(boolean param0) {
+    final void handleHorizontalNavigation(boolean param0) {
         this.field_e = 0;
         if (param0) {
           return;
@@ -105,9 +105,9 @@ final class MenuSelectionInput {
         this.field_g = 0;
     }
 
-    final boolean c(int param0) {
+    final boolean isActivationRequested(int param0) {
         if (param0 != -97) {
-          this.f((byte) -87);
+          this.isClickOrConfirmRequested((byte) -87);
           if (this.field_c != 0) {
             return true;
           }
@@ -128,7 +128,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void a(byte param0, int param1) {
+    final void handleArrowNavigation(byte param0, int param1) {
         this.field_c = 0;
         this.field_h = 0;
         this.field_e = 0;
@@ -368,7 +368,7 @@ final class MenuSelectionInput {
         return this.field_h == 102 ? true : false;
     }
 
-    final boolean b(byte param0) {
+    final boolean isPreviousOptionRequested(byte param0) {
         if (param0 != -108) {
           this.field_i = -104;
           if (this.field_c != 2) {
@@ -385,7 +385,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void b(boolean param0) {
+    final void captureCurrentKey(boolean param0) {
         this.field_c = 0;
         this.field_h = 0;
         if (!param0) {
@@ -404,7 +404,7 @@ final class MenuSelectionInput {
         this.field_h = e.field_f;
     }
 
-    final boolean b(int param0) {
+    final boolean isNextOptionRequested(int param0) {
         if (param0 < 81) {
           return true;
         }
@@ -428,16 +428,16 @@ final class MenuSelectionInput {
           return this.field_h == 97 ? true : false;
         }
         String var3 = (String) null;
-        MenuSelectionInput.a((String) null, -6);
+        MenuSelectionInput.reverseString((String) null, -6);
         return this.field_h == 97 ? true : false;
     }
 
-    public static void d(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_d = null;
         field_a = null;
         if (param0 != -98) {
           String var2 = (String) null;
-          MenuSelectionInput.a((String) null, 63);
+          MenuSelectionInput.reverseString((String) null, 63);
         }
     }
 
@@ -449,7 +449,7 @@ final class MenuSelectionInput {
         return this.field_h == 103 ? true : false;
     }
 
-    final boolean a(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 == -116) {
           return 0 != this.field_b ? true : false;
         }
@@ -457,7 +457,7 @@ final class MenuSelectionInput {
         return 0 != this.field_b ? true : false;
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void updatePointerSelection(boolean param0, int param1, int param2) {
         if (this.field_i <= param1) {
           throw new IllegalArgumentException();
         }
@@ -705,7 +705,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -744,7 +744,7 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, byte param1, boolean param2, int param3) {
+    final void initializeSelection(int param0, byte param1, boolean param2, int param3) {
         int var5 = -25 / ((param1 + 9) / 58);
         this.field_k = param2 ? true : false;
         this.field_b = 0;
@@ -759,7 +759,7 @@ final class MenuSelectionInput {
         if (param0 > 31) {
           return this.field_h == 96 ? true : false;
         }
-        this.a(81);
+        this.handleVerticalNavigation(81);
         return this.field_h == 96 ? true : false;
     }
 

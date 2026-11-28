@@ -368,9 +368,9 @@ abstract class ModalDialog extends ComponentContainer {
             integerLocal36++;
           }
           if (MixedSupport009.integerState0054 != 2) {
-            MixedSupport066.mixedSupport116State0001.performAction1516(0, 0, MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), booleanArgument3);
+            MixedSupport066.mixedSupport116State0001.initializeSelection(0, 0, MixedSupport126.computeInteger1627(HashNode.integerState0069, (byte) -81, MixedSupport101.integerState0590), booleanArgument3);
           } else {
-            MixedSupport066.mixedSupport116State0001.performAction1516(-1, 0, -1, booleanArgument3);
+            MixedSupport066.mixedSupport116State0001.initializeSelection(-1, 0, -1, booleanArgument3);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal43) {

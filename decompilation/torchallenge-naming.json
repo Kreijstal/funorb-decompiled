@@ -9956,6 +9956,54 @@
       "renamedSymbol": "M:BufferedCacheFile.clearStaticReferences(Z)V"
     },
     {
+      "symbol": "M:rl.a(B)Z",
+      "originalName": "a",
+      "to": "isPointerHeld",
+      "evidence": "Source-purpose review: Tests whether a mouse button is currently held.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(B)Z"
+    },
+    {
+      "symbol": "M:rl.a(BII)V",
+      "originalName": "a",
+      "to": "updatePointerSelection",
+      "evidence": "Source-purpose review: Processes press, hover, and available button-repeat state and updates the selected option.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(BII)V"
+    },
+    {
+      "symbol": "M:rl.a(BZII)V",
+      "originalName": "a",
+      "to": "initializeSelection",
+      "evidence": "Source-purpose review: Initializes menu input mode and chooses the pointer selection or the supplied fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(BZII)V"
+    },
+    {
+      "symbol": "M:rl.a(I)V",
+      "originalName": "a",
+      "to": "handleHorizontalNavigation",
+      "evidence": "Source-purpose review: Captures Left and Right events and moves the selection with wrapping.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleHorizontalNavigation(I)V"
+    },
+    {
+      "symbol": "M:rl.a(II)V",
+      "originalName": "a",
+      "to": "handleArrowNavigation",
+      "evidence": "Source-purpose review: Captures and handles all four arrow keys, wrapping and applying the configured selection fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleArrowNavigation(II)V"
+    },
+    {
+      "symbol": "M:rl.a(IILlj;B)[Lka;",
+      "originalName": "a",
+      "to": "loadSpriteFrames",
+      "evidence": "Source-purpose review: Loads the named archive coordinates into the sprite decoder and creates the frame array.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;"
+    },
+    {
       "symbol": "M:rl.a(Z)Z",
       "originalName": "a",
       "to": "isLeftPressed",
@@ -9972,12 +10020,60 @@
       "renamedSymbol": "M:MenuSelectionInput.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:rl.b(I)V",
+      "originalName": "b",
+      "to": "handleVerticalNavigation",
+      "evidence": "Source-purpose review: Captures Up and Down events and moves the selection with wrapping.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(I)V"
+    },
+    {
+      "symbol": "M:rl.b(II)V",
+      "originalName": "b",
+      "to": "selectOption",
+      "evidence": "Source-purpose review: Sets the supplied option and switches selection to keyboard mode when the selection guard permits it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.selectOption(II)V"
+    },
+    {
+      "symbol": "M:rl.b(Z)Lka;",
+      "originalName": "b",
+      "to": "createFirstDecodedSprite",
+      "evidence": "Source-purpose review: Converts the first decoded frame’s palette indexes to pixels and releases the decoder buffers.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;"
+    },
+    {
+      "symbol": "M:rl.c(B)Z",
+      "originalName": "c",
+      "to": "isActivationRequested",
+      "evidence": "Source-purpose review: Tests for the menu activation button event, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isActivationRequested(B)Z"
+    },
+    {
+      "symbol": "M:rl.c(I)V",
+      "originalName": "c",
+      "to": "releaseGameResources",
+      "evidence": "Source-purpose review: Runs the game shutdown helpers and tears down the optional active resource set.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.releaseGameResources(I)V"
+    },
+    {
       "symbol": "M:rl.d(I)Z",
       "originalName": "d",
       "to": "isEndPressed",
       "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:rl.e(I)V",
+      "originalName": "e",
+      "to": "captureCurrentKey",
+      "evidence": "Source-purpose review: Clears the current menu input flags and captures the keyboard event when a pointer button is inactive.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(I)V"
     },
     {
       "symbol": "M:rl.f(I)Z",
@@ -181838,7 +181934,7 @@
     },
     {
       "symbol": "L:rl.a(BZII)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(BZII)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.initializeSelection(BZII)V#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -181849,7 +181945,7 @@
     },
     {
       "symbol": "L:rl.a(BZII)V#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(BZII)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.initializeSelection(BZII)V#1",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -181860,7 +181956,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#0",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -181871,7 +181967,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#1",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#1",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -181882,7 +181978,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#2",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#2",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#2",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -181893,7 +181989,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#3",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#3",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#3",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -181904,7 +182000,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#4",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#4",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#4",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -181915,7 +182011,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#5",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#5",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -181926,7 +182022,7 @@
     },
     {
       "symbol": "L:rl.a(IILlj;B)[Lka;#6",
-      "renamedSymbol": "L:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#6",
+      "renamedSymbol": "L:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -181937,7 +182033,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#0",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#0",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -181948,7 +182044,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#1",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#1",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -181959,7 +182055,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#2",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#2",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -181970,7 +182066,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#3",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#3",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#3",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -181981,7 +182077,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#4",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#4",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#4",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -181992,7 +182088,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#5",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#5",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#5",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -182003,7 +182099,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#6",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#6",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#6",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -182014,7 +182110,7 @@
     },
     {
       "symbol": "L:rl.b(Z)Lka;#7",
-      "renamedSymbol": "L:MenuSelectionInput.b(Z)LSprite;#7",
+      "renamedSymbol": "L:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#7",
       "originalName": "var4_intLifetime1",
       "renamedName": "var4_intLifetime1",
       "declaration": {
@@ -182025,7 +182121,7 @@
     },
     {
       "symbol": "L:rl.c(I)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.c(I)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.releaseGameResources(I)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -182036,7 +182132,7 @@
     },
     {
       "symbol": "L:rl.c(I)V#1",
-      "renamedSymbol": "L:MenuSelectionInput.c(I)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.releaseGameResources(I)V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -228808,9 +228904,9 @@
     },
     {
       "symbol": "M:rl.a(B)Z",
-      "renamedSymbol": "M:MenuSelectionInput.a(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(B)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isPointerHeld",
       "declaration": {
         "file": "rl.java",
         "start": 310,
@@ -228819,9 +228915,9 @@
     },
     {
       "symbol": "M:rl.a(BII)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(BII)V",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(BII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelection",
       "declaration": {
         "file": "rl.java",
         "start": 7905,
@@ -228830,9 +228926,9 @@
     },
     {
       "symbol": "M:rl.a(BZII)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(BZII)V",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(BZII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeSelection",
       "declaration": {
         "file": "rl.java",
         "start": 7121,
@@ -228841,9 +228937,9 @@
     },
     {
       "symbol": "M:rl.a(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleHorizontalNavigation(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "handleHorizontalNavigation",
       "declaration": {
         "file": "rl.java",
         "start": 4316,
@@ -228852,9 +228948,9 @@
     },
     {
       "symbol": "M:rl.a(II)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(II)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleArrowNavigation(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "handleArrowNavigation",
       "declaration": {
         "file": "rl.java",
         "start": 5185,
@@ -228863,9 +228959,9 @@
     },
     {
       "symbol": "M:rl.a(IILlj;B)[Lka;",
-      "renamedSymbol": "M:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;",
+      "renamedSymbol": "M:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadSpriteFrames",
       "declaration": {
         "file": "rl.java",
         "start": 467,
@@ -228896,9 +228992,9 @@
     },
     {
       "symbol": "M:rl.b(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.b(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(I)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "handleVerticalNavigation",
       "declaration": {
         "file": "rl.java",
         "start": 3052,
@@ -228907,9 +229003,9 @@
     },
     {
       "symbol": "M:rl.b(II)V",
-      "renamedSymbol": "M:MenuSelectionInput.b(II)V",
+      "renamedSymbol": "M:MenuSelectionInput.selectOption(II)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "selectOption",
       "declaration": {
         "file": "rl.java",
         "start": 3957,
@@ -228918,9 +229014,9 @@
     },
     {
       "symbol": "M:rl.b(Z)Lka;",
-      "renamedSymbol": "M:MenuSelectionInput.b(Z)LSprite;",
+      "renamedSymbol": "M:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "createFirstDecodedSprite",
       "declaration": {
         "file": "rl.java",
         "start": 2022,
@@ -228929,9 +229025,9 @@
     },
     {
       "symbol": "M:rl.c(B)Z",
-      "renamedSymbol": "M:MenuSelectionInput.c(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isActivationRequested(B)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "isActivationRequested",
       "declaration": {
         "file": "rl.java",
         "start": 1695,
@@ -228940,9 +229036,9 @@
     },
     {
       "symbol": "M:rl.c(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.c(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.releaseGameResources(I)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "releaseGameResources",
       "declaration": {
         "file": "rl.java",
         "start": 6102,
@@ -228962,9 +229058,9 @@
     },
     {
       "symbol": "M:rl.e(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.e(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(I)V",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "captureCurrentKey",
       "declaration": {
         "file": "rl.java",
         "start": 6793,
@@ -291299,7 +291395,7 @@
     },
     {
       "symbol": "P:rl.a(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isPointerHeld(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291310,7 +291406,7 @@
     },
     {
       "symbol": "P:rl.a(BII)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(BII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(BII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291321,7 +291417,7 @@
     },
     {
       "symbol": "P:rl.a(BII)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(BII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(BII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -291332,7 +291428,7 @@
     },
     {
       "symbol": "P:rl.a(BII)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(BII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(BII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -291343,7 +291439,7 @@
     },
     {
       "symbol": "P:rl.a(BZII)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291354,7 +291450,7 @@
     },
     {
       "symbol": "P:rl.a(BZII)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -291365,7 +291461,7 @@
     },
     {
       "symbol": "P:rl.a(BZII)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -291376,7 +291472,7 @@
     },
     {
       "symbol": "P:rl.a(BZII)V#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -291387,7 +291483,7 @@
     },
     {
       "symbol": "P:rl.a(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleHorizontalNavigation(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291398,7 +291494,7 @@
     },
     {
       "symbol": "P:rl.a(II)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(II)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleArrowNavigation(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291409,7 +291505,7 @@
     },
     {
       "symbol": "P:rl.a(II)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(II)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.handleArrowNavigation(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -291420,7 +291516,7 @@
     },
     {
       "symbol": "P:rl.a(IILlj;B)[Lka;#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#0",
+      "renamedSymbol": "P:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291431,7 +291527,7 @@
     },
     {
       "symbol": "P:rl.a(IILlj;B)[Lka;#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#1",
+      "renamedSymbol": "P:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -291442,7 +291538,7 @@
     },
     {
       "symbol": "P:rl.a(IILlj;B)[Lka;#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#2",
+      "renamedSymbol": "P:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -291453,7 +291549,7 @@
     },
     {
       "symbol": "P:rl.a(IILlj;B)[Lka;#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(IILResourceArchive;B)[LSprite;#3",
+      "renamedSymbol": "P:MenuSelectionInput.loadSpriteFrames(IILResourceArchive;B)[LSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -291486,7 +291582,7 @@
     },
     {
       "symbol": "P:rl.b(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.b(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleVerticalNavigation(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291497,7 +291593,7 @@
     },
     {
       "symbol": "P:rl.b(II)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.b(II)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.selectOption(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291508,7 +291604,7 @@
     },
     {
       "symbol": "P:rl.b(II)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.b(II)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.selectOption(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -291519,7 +291615,7 @@
     },
     {
       "symbol": "P:rl.b(Z)Lka;#0",
-      "renamedSymbol": "P:MenuSelectionInput.b(Z)LSprite;#0",
+      "renamedSymbol": "P:MenuSelectionInput.createFirstDecodedSprite(Z)LSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291530,7 +291626,7 @@
     },
     {
       "symbol": "P:rl.c(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.c(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isActivationRequested(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291541,7 +291637,7 @@
     },
     {
       "symbol": "P:rl.c(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.c(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.releaseGameResources(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -291563,7 +291659,7 @@
     },
     {
       "symbol": "P:rl.e(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.e(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.captureCurrentKey(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301687,7 +301783,7 @@
       "original": "TorChallenge.java",
       "renamed": "TorChallenge.java",
       "inputSha256": "75ee103948c5b44b7d6c6b36d6bd8d90cc0cbf95e347b07e992ad199fc73c86c",
-      "outputSha256": "198adc009c851fd1231ab991c1561dead50ac115988ad140f7512c1033cf128c",
+      "outputSha256": "73e92019f7d64ca232954bcce4856a79f6c17ac416249a09dbb0f61105f81dd9",
       "edits": [
         {
           "start": 78,
@@ -312054,6 +312150,13 @@
           "symbol": "C:rl",
           "original": "rl",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 73434,
+          "end": 73435,
+          "symbol": "M:rl.c(I)V",
+          "original": "c",
+          "renamed": "releaseGameResources"
         },
         {
           "start": 73663,
@@ -351548,7 +351651,7 @@
       "original": "gj.java",
       "renamed": "gj.java",
       "inputSha256": "451f65d50d492b3b3f3bd31e99abda37bb507fb26268443a3405e480c5cf0911",
-      "outputSha256": "3315afdb806533a12cf0c1b3779f6aac446a2543a5eb01a5873d732676d6c1ed",
+      "outputSha256": "a3fff8ac3f14ab3bd9e653e77ed69f9cd2324347069eb46de0edb64db440636d",
       "edits": [
         {
           "start": 91,
@@ -352594,11 +352697,25 @@
           "renamed": "DebouncedFieldValidator"
         },
         {
+          "start": 14836,
+          "end": 14837,
+          "symbol": "M:rl.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
           "start": 14898,
           "end": 14900,
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 14909,
+          "end": 14910,
+          "symbol": "M:rl.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 14933,
@@ -361241,7 +361358,7 @@
       "original": "ik.java",
       "renamed": "ik.java",
       "inputSha256": "945f861a30795501e70a6a794c7f22775c1ea23b0528a04d3ed9bf3045436f90",
-      "outputSha256": "294dc42742f8fdbc263ed018891481e071ce7434d84481aa817335278c32cfd1",
+      "outputSha256": "7e89b56c89beb08569b9f0b4ad98f63642376d6e8f88a13893cc2067c568d2b9",
       "edits": [
         {
           "start": 338,
@@ -361713,6 +361830,13 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 4993,
+          "end": 4994,
+          "symbol": "M:rl.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 5031,
           "end": 5033,
           "symbol": "C:kc",
@@ -361732,6 +361856,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 5107,
+          "end": 5108,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 5141,
@@ -361762,11 +361893,25 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 5465,
+          "end": 5466,
+          "symbol": "M:rl.a(II)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
+        },
+        {
           "start": 5492,
           "end": 5494,
           "symbol": "C:of",
           "original": "of",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 5503,
+          "end": 5504,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 5539,
@@ -362175,6 +362320,13 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 11561,
+          "end": 11562,
+          "symbol": "M:rl.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 11599,
           "end": 11601,
           "symbol": "C:kc",
@@ -362194,6 +362346,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 11675,
+          "end": 11676,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 11709,
@@ -362224,11 +362383,25 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 12033,
+          "end": 12034,
+          "symbol": "M:rl.a(II)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
+        },
+        {
           "start": 12060,
           "end": 12062,
           "symbol": "C:of",
           "original": "of",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 12071,
+          "end": 12072,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 12107,
@@ -364066,7 +364239,7 @@
       "original": "jj.java",
       "renamed": "jj.java",
       "inputSha256": "b411a3f13a4d0c288cd84c123973fbdfe3200e1ff1abc9ab33c52dc6f13d7652",
-      "outputSha256": "18ef0ade3d10b3ea86ac35d4256e997c108439e1f2446bb1766c8302c0f0e23d",
+      "outputSha256": "fc3084d66af19df2b0b1529ca4a051c9d74bcd63b348f2b116cf07b11a048529",
       "edits": [
         {
           "start": 66,
@@ -364144,6 +364317,13 @@
           "symbol": "C:rl",
           "original": "rl",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 2052,
+          "end": 2053,
+          "symbol": "M:rl.b(Z)Lka;",
+          "original": "b",
+          "renamed": "createFirstDecodedSprite"
         },
         {
           "start": 2549,
@@ -384156,7 +384336,7 @@
       "original": "lk.java",
       "renamed": "SpriteLoader.java",
       "inputSha256": "f788f48e2e214825be6b768edadcc888674be7ca3bd468a53c07ee5d4f20ba7b",
-      "outputSha256": "119160506c1da3f5eaecc12694ab99501027cfd0130abe18b9113a378e56f99f",
+      "outputSha256": "73522cb4c62015d60fdccfa2fc775b1ddf144aaa71eb275a3f996bbdf417c888",
       "edits": [
         {
           "start": 50,
@@ -384241,6 +384421,13 @@
           "symbol": "C:rl",
           "original": "rl",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 2194,
+          "end": 2195,
+          "symbol": "M:rl.a(IILlj;B)[Lka;",
+          "original": "a",
+          "renamed": "loadSpriteFrames"
         },
         {
           "start": 3177,
@@ -398362,7 +398549,7 @@
       "original": "og.java",
       "renamed": "MouseWheelInput.java",
       "inputSha256": "d617cd00ab21d923775c567385e15e80aedd939d620d1c38333c5f2f25c358ae",
-      "outputSha256": "86c7652cbda65cd01769f66d2eec3f1a284aef6fc6ef8c5d4b81ea91c6d94865",
+      "outputSha256": "7064bafde719201942b56dcb45d0de362cc3fbfb503c90d9a0fb9f37a11b9fd6",
       "edits": [
         {
           "start": 53,
@@ -398386,11 +398573,25 @@
           "renamed": "DebouncedFieldValidator"
         },
         {
+          "start": 592,
+          "end": 593,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 618,
           "end": 620,
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 629,
+          "end": 630,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 703,
@@ -398405,6 +398606,13 @@
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 815,
+          "end": 816,
+          "symbol": "M:rl.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 829,
@@ -398440,6 +398648,13 @@
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 925,
+          "end": 926,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 1047,
@@ -407173,7 +407388,7 @@
       "original": "pd.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1fc4b6a63dfb1422e8f73d2aef6f3a3d86b163dd84b569f0812d5d481661368f",
-      "outputSha256": "5218768996e08119347dc727f57db37039fb0335b67593e12427a53649c1404f",
+      "outputSha256": "a48f62451e8336542228f6205f8ec599c938f5fc7a637176c93e18568884bd75",
       "edits": [
         {
           "start": 50,
@@ -407258,6 +407473,13 @@
           "symbol": "F:pd.field_e:I",
           "original": "field_e",
           "renamed": "screenId"
+        },
+        {
+          "start": 1122,
+          "end": 1123,
+          "symbol": "M:rl.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 1191,
@@ -408233,6 +408455,13 @@
           "symbol": "F:pd.field_e:I",
           "original": "field_e",
           "renamed": "screenId"
+        },
+        {
+          "start": 18274,
+          "end": 18275,
+          "symbol": "M:rl.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 18313,
@@ -411129,11 +411358,46 @@
           "renamed": "ModalDialog"
         },
         {
+          "start": 80258,
+          "end": 80259,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 80460,
+          "end": 80461,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
           "start": 80548,
           "end": 80549,
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 80688,
+          "end": 80689,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 80768,
+          "end": 80769,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 80893,
+          "end": 80894,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
         },
         {
           "start": 80974,
@@ -411143,11 +411407,60 @@
           "renamed": "ModalDialog"
         },
         {
+          "start": 81120,
+          "end": 81121,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 81205,
+          "end": 81206,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 81287,
+          "end": 81288,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
           "start": 81345,
           "end": 81346,
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 81440,
+          "end": 81441,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 81525,
+          "end": 81526,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 81607,
+          "end": 81608,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 81674,
+          "end": 81675,
+          "symbol": "M:rl.e(I)V",
+          "original": "e",
+          "renamed": "captureCurrentKey"
         },
         {
           "start": 81736,
@@ -411185,6 +411498,41 @@
           "renamed": "ModalDialog"
         },
         {
+          "start": 82092,
+          "end": 82093,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 82289,
+          "end": 82290,
+          "symbol": "M:rl.e(I)V",
+          "original": "e",
+          "renamed": "captureCurrentKey"
+        },
+        {
+          "start": 82425,
+          "end": 82426,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 82551,
+          "end": 82552,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 82618,
+          "end": 82619,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
           "start": 82677,
           "end": 82679,
           "symbol": "C:lg",
@@ -411220,6 +411568,27 @@
           "renamed": "screenId"
         },
         {
+          "start": 83010,
+          "end": 83011,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 83287,
+          "end": 83288,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 83420,
+          "end": 83421,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 83448,
           "end": 83449,
           "symbol": "C:b",
@@ -411232,6 +411601,27 @@
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 83697,
+          "end": 83698,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 83803,
+          "end": 83804,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
+          "start": 84064,
+          "end": 84065,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 84153,
@@ -411325,6 +411715,13 @@
           "renamed": "screens"
         },
         {
+          "start": 84959,
+          "end": 84960,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 84987,
           "end": 84989,
           "symbol": "C:ug",
@@ -411393,6 +411790,20 @@
           "symbol": "C:lg",
           "original": "lg",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 86065,
+          "end": 86066,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
+        },
+        {
+          "start": 86227,
+          "end": 86228,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 86717,
@@ -413012,6 +413423,13 @@
           "renamed": "screenId"
         },
         {
+          "start": 123384,
+          "end": 123385,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 123483,
           "end": 123485,
           "symbol": "C:ka",
@@ -413275,6 +413693,13 @@
           "kind": "label"
         },
         {
+          "start": 132442,
+          "end": 132443,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 132584,
           "end": 132586,
           "symbol": "C:ug",
@@ -413331,6 +413756,13 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 135234,
+          "end": 135235,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 135863,
           "end": 135865,
           "symbol": "C:ug",
@@ -413366,11 +413798,32 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 138024,
+          "end": 138025,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 138160,
           "end": 138161,
           "symbol": "C:d",
           "original": "d",
           "renamed": "GameClientBase"
+        },
+        {
+          "start": 141005,
+          "end": 141006,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 142712,
+          "end": 142713,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 142955,
@@ -413385,6 +413838,13 @@
           "symbol": "F:pd.field_e:I",
           "original": "field_e",
           "renamed": "screenId"
+        },
+        {
+          "start": 144349,
+          "end": 144350,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 144516,
@@ -413443,11 +413903,25 @@
           "renamed": "ContentTransitionDialog"
         },
         {
+          "start": 146177,
+          "end": 146178,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 146348,
           "end": 146350,
           "symbol": "C:kc",
           "original": "kc",
           "renamed": "ConfirmedEmailAvailabilityValidator"
+        },
+        {
+          "start": 147595,
+          "end": 147596,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 148991,
@@ -413462,6 +413936,13 @@
           "symbol": "M:rl.d(I)Z",
           "original": "d",
           "renamed": "isEndPressed"
+        },
+        {
+          "start": 149518,
+          "end": 149519,
+          "symbol": "M:rl.a(B)Z",
+          "original": "a",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 149601,
@@ -413520,6 +414001,13 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 153688,
+          "end": 153689,
+          "symbol": "M:rl.a(B)Z",
+          "original": "a",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 153767,
           "end": 153769,
           "symbol": "C:ee",
@@ -413562,11 +414050,25 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 156990,
+          "end": 156991,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 157230,
           "end": 157232,
           "symbol": "C:il",
           "original": "il",
           "renamed": "EmailFormatValidator"
+        },
+        {
+          "start": 158438,
+          "end": 158439,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 158692,
@@ -413639,6 +414141,34 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 162622,
+          "end": 162623,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 163553,
+          "end": 163554,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 164406,
+          "end": 164407,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 165181,
+          "end": 165182,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 165356,
           "end": 165363,
           "symbol": "F:pd.field_e:I",
@@ -413672,6 +414202,13 @@
           "symbol": "F:pd.field_e:I",
           "original": "field_e",
           "renamed": "screenId"
+        },
+        {
+          "start": 166519,
+          "end": 166520,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 166875,
@@ -413730,6 +414267,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 168202,
+          "end": 168203,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 168558,
           "end": 168560,
           "symbol": "C:ma",
@@ -413786,11 +414330,25 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 169805,
+          "end": 169806,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 170158,
           "end": 170160,
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 170473,
+          "end": 170474,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 170535,
@@ -413807,6 +414365,13 @@
           "renamed": "DraggableWidgetContainer"
         },
         {
+          "start": 171376,
+          "end": 171377,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 171436,
           "end": 171438,
           "symbol": "C:uk",
@@ -413819,6 +414384,13 @@
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 172247,
+          "end": 172248,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 172306,
@@ -413835,6 +414407,13 @@
           "renamed": "DraggableWidgetContainer"
         },
         {
+          "start": 173087,
+          "end": 173088,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 173143,
           "end": 173145,
           "symbol": "C:uk",
@@ -413847,6 +414426,13 @@
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 173894,
+          "end": 173895,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 173948,
@@ -413863,6 +414449,13 @@
           "renamed": "DraggableWidgetContainer"
         },
         {
+          "start": 174669,
+          "end": 174670,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 174721,
           "end": 174723,
           "symbol": "C:uk",
@@ -413875,6 +414468,13 @@
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 175412,
+          "end": 175413,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 175608,
@@ -413961,6 +414561,13 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 176813,
+          "end": 176814,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 177010,
           "end": 177012,
           "symbol": "C:ug",
@@ -414043,6 +414650,13 @@
           "symbol": "C:kc",
           "original": "kc",
           "renamed": "ConfirmedEmailAvailabilityValidator"
+        },
+        {
+          "start": 178151,
+          "end": 178152,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 178331,
@@ -414129,6 +414743,13 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 179417,
+          "end": 179418,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 179632,
           "end": 179634,
           "symbol": "C:ui",
@@ -414143,11 +414764,32 @@
           "renamed": "DebouncedFieldValidator"
         },
         {
+          "start": 180453,
+          "end": 180454,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 180749,
+          "end": 180750,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 180843,
           "end": 180845,
           "symbol": "C:md",
           "original": "md",
           "renamed": "NodeHashTableIterator"
+        },
+        {
+          "start": 181018,
+          "end": 181019,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 181174,
@@ -414162,6 +414804,13 @@
           "symbol": "C:kc",
           "original": "kc",
           "renamed": "ConfirmedEmailAvailabilityValidator"
+        },
+        {
+          "start": 181394,
+          "end": 181395,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 181513,
@@ -414185,6 +414834,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 182158,
+          "end": 182159,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 182274,
           "end": 182276,
           "symbol": "C:ma",
@@ -414206,6 +414862,13 @@
           "renamed": "TextFieldValidator"
         },
         {
+          "start": 182840,
+          "end": 182841,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 182943,
           "end": 182945,
           "symbol": "C:ma",
@@ -414225,6 +414888,13 @@
           "symbol": "C:ma",
           "original": "ma",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 183498,
+          "end": 183499,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
         },
         {
           "start": 183528,
@@ -445985,7 +446655,7 @@
       "original": "rl.java",
       "renamed": "MenuSelectionInput.java",
       "inputSha256": "7afd0378b0907c05e7d974d64d49094a6352a552230233955892029fb086a379",
-      "outputSha256": "edaac04423a91143adf5077e56f27ca433aba99e4d7d0bfdec41491297868850",
+      "outputSha256": "8a4923eb0a7e965b1420af9a84377b9c4a7337ed35bbf0f00cdcf17670dcad3f",
       "edits": [
         {
           "start": 50,
@@ -446002,11 +446672,25 @@
           "renamed": "Sprite"
         },
         {
+          "start": 310,
+          "end": 311,
+          "symbol": "M:rl.a(B)Z",
+          "original": "a",
+          "renamed": "isPointerHeld"
+        },
+        {
           "start": 462,
           "end": 464,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 467,
+          "end": 468,
+          "symbol": "M:rl.a(IILlj;B)[Lka;",
+          "original": "a",
+          "renamed": "loadSpriteFrames"
         },
         {
           "start": 493,
@@ -446037,11 +446721,25 @@
           "renamed": "wrapException"
         },
         {
+          "start": 1695,
+          "end": 1696,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 2019,
           "end": 2021,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 2022,
+          "end": 2023,
+          "symbol": "M:rl.b(Z)Lka;",
+          "original": "b",
+          "renamed": "createFirstDecodedSprite"
         },
         {
           "start": 2076,
@@ -446170,6 +446868,13 @@
           "renamed": "TextLayout"
         },
         {
+          "start": 3052,
+          "end": 3053,
+          "symbol": "M:rl.b(I)V",
+          "original": "b",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 3222,
           "end": 3223,
           "symbol": "C:b",
@@ -446196,6 +446901,20 @@
           "symbol": "M:rl.d(I)Z",
           "original": "d",
           "renamed": "isEndPressed"
+        },
+        {
+          "start": 3957,
+          "end": 3958,
+          "symbol": "M:rl.b(II)V",
+          "original": "b",
+          "renamed": "selectOption"
+        },
+        {
+          "start": 4316,
+          "end": 4317,
+          "symbol": "M:rl.a(I)V",
+          "original": "a",
+          "renamed": "handleHorizontalNavigation"
         },
         {
           "start": 4432,
@@ -446233,6 +446952,13 @@
           "renamed": "Sprite"
         },
         {
+          "start": 5185,
+          "end": 5186,
+          "symbol": "M:rl.a(II)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
+        },
+        {
           "start": 5308,
           "end": 5309,
           "symbol": "C:b",
@@ -446266,6 +446992,13 @@
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 6102,
+          "end": 6103,
+          "symbol": "M:rl.c(I)V",
+          "original": "c",
+          "renamed": "releaseGameResources"
         },
         {
           "start": 6213,
@@ -446303,6 +447036,13 @@
           "renamed": "WhirlpoolHasher"
         },
         {
+          "start": 6793,
+          "end": 6794,
+          "symbol": "M:rl.e(I)V",
+          "original": "e",
+          "renamed": "captureCurrentKey"
+        },
+        {
           "start": 6924,
           "end": 6925,
           "symbol": "C:b",
@@ -446317,6 +447057,13 @@
           "renamed": "isRightPressed"
         },
         {
+          "start": 7121,
+          "end": 7122,
+          "symbol": "M:rl.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
           "start": 7546,
           "end": 7547,
           "symbol": "M:rl.f(I)Z",
@@ -446324,11 +447071,25 @@
           "renamed": "isHomePressed"
         },
         {
+          "start": 7668,
+          "end": 7669,
+          "symbol": "M:rl.c(B)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 7758,
           "end": 7759,
           "symbol": "M:rl.a(Z)Z",
           "original": "a",
           "renamed": "isLeftPressed"
+        },
+        {
+          "start": 7905,
+          "end": 7906,
+          "symbol": "M:rl.a(BII)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 8202,
@@ -447681,7 +448442,7 @@
       "original": "sh.java",
       "renamed": "ArchiveRequest.java",
       "inputSha256": "0e6bf5f0d6b4222b92083c237095b1bb17f4fa904692967c68987d19ad92cf50",
-      "outputSha256": "ca8e92a1c1d7394fb036f9f70ba8361e5fe42115fd32d6678f5340f474e0b66d",
+      "outputSha256": "2bac1ffd9729ab526242f11a4c831bf33cf85e82eff40ed9737040e6e7dcfaa7",
       "edits": [
         {
           "start": 53,
@@ -447738,6 +448499,13 @@
           "symbol": "C:of",
           "original": "of",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 518,
+          "end": 519,
+          "symbol": "M:rl.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 570,
@@ -472906,10 +473674,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "9fb611070b9f7dc0254cedb68c49f46e1a145776efa8fd2832163db1bf5b5858",
+    "rulesSha256": "cb30ecf5c1c6fb603929ccaeefcf410fffb33769e02f99a4d5fb4ad51a100267",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "cc6808c9497e6befb2054605f7170a1fc4f84ef2563ed692fa9515d28f89138d",
+    "outputTreeSha256": "3bd56626b2390ffdae393f118fe5b2c1e579bb863a0cbf8c9e9261166708325b",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

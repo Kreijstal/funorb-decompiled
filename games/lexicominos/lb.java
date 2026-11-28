@@ -20,8 +20,8 @@ final class lb {
           var1_int = 0;
           var2 = 0;
           while (IterableNodeHashTable.a((byte) -72)) {
-            RichTextWidget.field_H.a((byte) -43);
-            if (RichTextWidget.field_H.b(true)) {
+            RichTextWidget.field_H.handleVerticalNavigation((byte) -43);
+            if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
               var1_int = 1;
             }
             if (13 != MouseInputHandler.field_b) {
@@ -29,8 +29,8 @@ final class lb {
             }
             var2 = 1;
           }
-          RichTextWidget.field_H.a(MusicPatchEnvelope.a(ef.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
-          if (RichTextWidget.field_H.b(true)) {
+          RichTextWidget.field_H.updatePointerSelection(MusicPatchEnvelope.a(ef.field_a, param0 + 59719, ProxyAuthenticationRequiredException.field_a), MusicPatchEnvelope.a(bk.field_b, 29532, ResourceArchive.field_e), param0 ^ -30202);
+          if (RichTextWidget.field_H.isClickOrConfirmRequested(true)) {
             var1_int = 1;
           }
           var3 = 0;

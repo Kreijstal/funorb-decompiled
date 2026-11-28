@@ -622,7 +622,7 @@ final class db extends DungeonAssaultScreen {
         if (super.dispatchModalOrPointerInput()) {
           return;
         }
-        this.field_w.a(-7734, this.a(AchievementIconEntry.field_k, SoundCache.field_c, (byte) -117), this.a(eh.field_h, hj.field_S, (byte) -117));
+        this.field_w.updatePointerSelection(-7734, this.a(AchievementIconEntry.field_k, SoundCache.field_c, (byte) -117), this.a(eh.field_h, hj.field_S, (byte) -117));
         if (param0 != -50) {
           this.field_w = (MenuSelectionInput) null;
         }
@@ -1076,7 +1076,7 @@ final class db extends DungeonAssaultScreen {
         if (param1 != -1) {
           field_u = (String) null;
         }
-        if (this.field_w.c(97) &&
+        if (this.field_w.isActivationRequested(97) &&
           sg.a(3, 3, param0) && rp.a(param1 ^ -15204377, var4)) {
           AchievementIconEntry.a(var4, param0, param2, -64);
         }
@@ -1095,7 +1095,7 @@ final class db extends DungeonAssaultScreen {
           this.field_b.b(false);
           return;
         }
-        this.field_w.d(0);
+        this.field_w.handleVerticalNavigation(0);
         if (this.field_w.field_b == -1) {
           return;
         }

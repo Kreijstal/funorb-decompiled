@@ -30,8 +30,8 @@ abstract class ua {
           var1_int = param0 ? 1 : 0;
           var2 = 0;
           while (NanoFrameTimer.a((byte) -13)) {
-            kb.field_g.a(0);
-            if (kb.field_g.f((byte) -60)) {
+            kb.field_g.handleVerticalNavigation(0);
+            if (kb.field_g.isClickOrConfirmRequested((byte) -60)) {
               var1_int = 1;
             }
             if (e.field_f != 13) {
@@ -39,8 +39,8 @@ abstract class ua {
             }
             var2 = 1;
           }
-          kb.field_g.a(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, wh.field_s, re.field_c));
-          if (kb.field_g.f((byte) -60)) {
+          kb.field_g.updatePointerSelection(true, qd.a(16452, n.field_t, k.field_e), qd.a(16452, wh.field_s, re.field_c));
+          if (kb.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }
           var3 = 0;

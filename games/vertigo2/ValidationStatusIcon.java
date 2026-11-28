@@ -367,8 +367,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var1_int = 0;
           var2 = 0;
           while (NodeHashTableIterator.a(false)) {
-            ve.field_d.d((byte) 81);
-            if (ve.field_d.a(84)) {
+            ve.field_d.handleVerticalNavigation((byte) 81);
+            if (ve.field_d.isActivationRequested(84)) {
               var1_int = 1;
             }
             if (DebouncedFieldValidator.field_f != 13) {
@@ -376,8 +376,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             var2 = 1;
           }
-          ve.field_d.a((byte) -29, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(no.field_e, 1282642017, ModalDialogHost.field_N));
-          if (ve.field_d.a(84)) {
+          ve.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(no.field_e, 1282642017, ModalDialogHost.field_N));
+          if (ve.field_d.isActivationRequested(84)) {
             var1_int = 1;
           }
           var3 = 0;

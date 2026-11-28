@@ -30,7 +30,7 @@ final class cf {
         RuntimeException var1 = null;
         var2 = OrbDefence.field_D ? 1 : 0;
         try {
-          if (!MenuSelectionInput.b(-107)) {
+          if (!MenuSelectionInput.hasOpenModalDialog(-107)) {
             if (PacketBuffer.field_k != null &&
               PacketBuffer.field_k.field_e) {
               lb.a(true);

@@ -1688,7 +1688,7 @@ public final class TorChallenge extends GameClientBase {
             ij.c((byte) -94);
           }
           var2_int = -126 / ((11 - param0) / 36);
-          MenuSelectionInput.c(-94);
+          MenuSelectionInput.releaseGameResources(-94);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

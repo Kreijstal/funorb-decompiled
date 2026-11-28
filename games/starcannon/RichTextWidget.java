@@ -93,9 +93,9 @@ class RichTextWidget extends InteractiveWidget {
               var3_int = (var8Lifetime2.field_x + 60) * IntrusiveDeque.field_a / ByteStorage.field_a;
               var4 = var3_int - 30;
               if (PasswordValidator.field_j) {
-                MenuSelectionInput.a(var4 * -256 / 30, 199, 245, 256 * (var8Lifetime2.field_x - var4) / 30, var8Lifetime2, (byte) -2);
+                MenuSelectionInput.drawSpriteWithHorizontalAlphaGradient(var4 * -256 / 30, 199, 245, 256 * (var8Lifetime2.field_x - var4) / 30, var8Lifetime2, (byte) -2);
               } else {
-                MenuSelectionInput.a(256 * (var8Lifetime2.field_x - var4) / 30, 199, 245, -256 * var4 / 30, var8Lifetime2, (byte) -2);
+                MenuSelectionInput.drawSpriteWithHorizontalAlphaGradient(256 * (var8Lifetime2.field_x - var4) / 30, 199, 245, -256 * var4 / 30, var8Lifetime2, (byte) -2);
               }
             }
           }

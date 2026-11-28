@@ -6348,12 +6348,76 @@
       "renamedSymbol": "M:ModelMesh.computeMeshBounds(I)V"
     },
     {
+      "symbol": "M:jh.a(B)V",
+      "originalName": "a",
+      "to": "captureCurrentKey",
+      "evidence": "Source-purpose review: Clears the current menu input flags and captures the keyboard event when a pointer button is inactive.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(B)V"
+    },
+    {
+      "symbol": "M:jh.a(BIIIIII)I",
+      "originalName": "a",
+      "to": "findOptionAt",
+      "evidence": "Source-purpose review: Converts coordinates inside the menu rectangle to an option index and reports a miss outside it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.findOptionAt(BIIIIII)I"
+    },
+    {
+      "symbol": "M:jh.a(BZII)V",
+      "originalName": "a",
+      "to": "initializeSelection",
+      "evidence": "Source-purpose review: Initializes menu input mode and chooses the pointer selection or the supplied fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(BZII)V"
+    },
+    {
       "symbol": "M:jh.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
       "evidence": "Source-purpose review: Clears 2 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionInput.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:jh.a(IB)V",
+      "originalName": "a",
+      "to": "handleArrowNavigation",
+      "evidence": "Source-purpose review: Captures and handles all four arrow keys, wrapping and applying the configured selection fallback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleArrowNavigation(IB)V"
+    },
+    {
+      "symbol": "M:jh.a(III)V",
+      "originalName": "a",
+      "to": "updatePointerSelection",
+      "evidence": "Source-purpose review: Processes press, hover, and available button-repeat state and updates the selected option.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(III)V"
+    },
+    {
+      "symbol": "M:jh.a(IIIBI)V",
+      "originalName": "a",
+      "to": "updatePointerSelectionFromBounds",
+      "evidence": "Source-purpose review: Hit-tests the pressed and current pointer locations before updating menu selection.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V"
+    },
+    {
+      "symbol": "M:jh.a(IZI)V",
+      "originalName": "a",
+      "to": "resetPointerSelection",
+      "evidence": "Source-purpose review: Clears the held button and sets the supplied pointer option when pointer mode is active.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.resetPointerSelection(IZI)V"
+    },
+    {
+      "symbol": "M:jh.a(Z)Z",
+      "originalName": "a",
+      "to": "isClickOrConfirmRequested",
+      "evidence": "Source-purpose review: Tests for a newly captured button press, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isClickOrConfirmRequested(Z)Z"
     },
     {
       "symbol": "M:jh.b(I)Z",
@@ -6372,6 +6436,14 @@
       "renamedSymbol": "M:MenuSelectionInput.isHomePressed(Z)Z"
     },
     {
+      "symbol": "M:jh.c(I)Z",
+      "originalName": "c",
+      "to": "isActivationRequested",
+      "evidence": "Source-purpose review: Tests for the menu activation button event, Enter, or Space.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isActivationRequested(I)Z"
+    },
+    {
       "symbol": "M:jh.d(I)Z",
       "originalName": "d",
       "to": "isLeftPressed",
@@ -6386,6 +6458,22 @@
       "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:jh.f(I)V",
+      "originalName": "f",
+      "to": "handleVerticalNavigation",
+      "evidence": "Source-purpose review: Captures Up and Down events and moves the selection with wrapping.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(I)V"
+    },
+    {
+      "symbol": "M:jh.g(I)Z",
+      "originalName": "g",
+      "to": "isPointerHeld",
+      "evidence": "Source-purpose review: Tests whether a mouse button is currently held.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(I)Z"
     },
     {
       "symbol": "M:ji.a(ILjava/awt/Component;)V",
@@ -112340,7 +112428,7 @@
     },
     {
       "symbol": "L:jh.a(B)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.captureCurrentKey(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -112351,7 +112439,7 @@
     },
     {
       "symbol": "L:jh.a(IIIBI)V#0",
-      "renamedSymbol": "L:MenuSelectionInput.a(IIIBI)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -112362,7 +112450,7 @@
     },
     {
       "symbol": "L:jh.a(IIIBI)V#1",
-      "renamedSymbol": "L:MenuSelectionInput.a(IIIBI)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#1",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -212946,9 +213034,9 @@
     },
     {
       "symbol": "M:jh.a(B)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.captureCurrentKey(B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "captureCurrentKey",
       "declaration": {
         "file": "jh.java",
         "start": 13668,
@@ -212957,9 +213045,9 @@
     },
     {
       "symbol": "M:jh.a(BIIIIII)I",
-      "renamedSymbol": "M:MenuSelectionInput.a(BIIIIII)I",
+      "renamedSymbol": "M:MenuSelectionInput.findOptionAt(BIIIIII)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "findOptionAt",
       "declaration": {
         "file": "jh.java",
         "start": 11371,
@@ -212968,9 +213056,9 @@
     },
     {
       "symbol": "M:jh.a(BZII)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(BZII)V",
+      "renamedSymbol": "M:MenuSelectionInput.initializeSelection(BZII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeSelection",
       "declaration": {
         "file": "jh.java",
         "start": 11044,
@@ -212990,9 +213078,9 @@
     },
     {
       "symbol": "M:jh.a(IB)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(IB)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleArrowNavigation(IB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "handleArrowNavigation",
       "declaration": {
         "file": "jh.java",
         "start": 325,
@@ -213001,9 +213089,9 @@
     },
     {
       "symbol": "M:jh.a(III)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(III)V",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelection(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelection",
       "declaration": {
         "file": "jh.java",
         "start": 6817,
@@ -213012,9 +213100,9 @@
     },
     {
       "symbol": "M:jh.a(IIIBI)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(IIIBI)V",
+      "renamedSymbol": "M:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updatePointerSelectionFromBounds",
       "declaration": {
         "file": "jh.java",
         "start": 6431,
@@ -213023,9 +213111,9 @@
     },
     {
       "symbol": "M:jh.a(IZI)V",
-      "renamedSymbol": "M:MenuSelectionInput.a(IZI)V",
+      "renamedSymbol": "M:MenuSelectionInput.resetPointerSelection(IZI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resetPointerSelection",
       "declaration": {
         "file": "jh.java",
         "start": 12212,
@@ -213034,9 +213122,9 @@
     },
     {
       "symbol": "M:jh.a(Z)Z",
-      "renamedSymbol": "M:MenuSelectionInput.a(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isClickOrConfirmRequested(Z)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isClickOrConfirmRequested",
       "declaration": {
         "file": "jh.java",
         "start": 14071,
@@ -213067,9 +213155,9 @@
     },
     {
       "symbol": "M:jh.c(I)Z",
-      "renamedSymbol": "M:MenuSelectionInput.c(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isActivationRequested(I)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "isActivationRequested",
       "declaration": {
         "file": "jh.java",
         "start": 5761,
@@ -213100,9 +213188,9 @@
     },
     {
       "symbol": "M:jh.f(I)V",
-      "renamedSymbol": "M:MenuSelectionInput.f(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.handleVerticalNavigation(I)V",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "handleVerticalNavigation",
       "declaration": {
         "file": "jh.java",
         "start": 12785,
@@ -213111,9 +213199,9 @@
     },
     {
       "symbol": "M:jh.g(I)Z",
-      "renamedSymbol": "M:MenuSelectionInput.g(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isPointerHeld(I)Z",
       "originalName": "g",
-      "renamedName": "g",
+      "renamedName": "isPointerHeld",
       "declaration": {
         "file": "jh.java",
         "start": 6283,
@@ -267220,7 +267308,7 @@
     },
     {
       "symbol": "P:jh.a(B)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.captureCurrentKey(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267231,7 +267319,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#0",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267242,7 +267330,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#1",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267253,7 +267341,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#2",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -267264,7 +267352,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#3",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -267275,7 +267363,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#4",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#4",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -267286,7 +267374,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#5",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#5",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -267297,7 +267385,7 @@
     },
     {
       "symbol": "P:jh.a(BIIIIII)I#6",
-      "renamedSymbol": "P:MenuSelectionInput.a(BIIIIII)I#6",
+      "renamedSymbol": "P:MenuSelectionInput.findOptionAt(BIIIIII)I#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -267308,7 +267396,7 @@
     },
     {
       "symbol": "P:jh.a(BZII)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267319,7 +267407,7 @@
     },
     {
       "symbol": "P:jh.a(BZII)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267330,7 +267418,7 @@
     },
     {
       "symbol": "P:jh.a(BZII)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -267341,7 +267429,7 @@
     },
     {
       "symbol": "P:jh.a(BZII)V#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(BZII)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.initializeSelection(BZII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -267363,7 +267451,7 @@
     },
     {
       "symbol": "P:jh.a(IB)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IB)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleArrowNavigation(IB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267374,7 +267462,7 @@
     },
     {
       "symbol": "P:jh.a(IB)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IB)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.handleArrowNavigation(IB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267385,7 +267473,7 @@
     },
     {
       "symbol": "P:jh.a(III)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267396,7 +267484,7 @@
     },
     {
       "symbol": "P:jh.a(III)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267407,7 +267495,7 @@
     },
     {
       "symbol": "P:jh.a(III)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(III)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelection(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -267418,7 +267506,7 @@
     },
     {
       "symbol": "P:jh.a(IIIBI)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIBI)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267429,7 +267517,7 @@
     },
     {
       "symbol": "P:jh.a(IIIBI)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIBI)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267440,7 +267528,7 @@
     },
     {
       "symbol": "P:jh.a(IIIBI)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIBI)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -267451,7 +267539,7 @@
     },
     {
       "symbol": "P:jh.a(IIIBI)V#3",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIBI)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -267462,7 +267550,7 @@
     },
     {
       "symbol": "P:jh.a(IIIBI)V#4",
-      "renamedSymbol": "P:MenuSelectionInput.a(IIIBI)V#4",
+      "renamedSymbol": "P:MenuSelectionInput.updatePointerSelectionFromBounds(IIIBI)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -267473,7 +267561,7 @@
     },
     {
       "symbol": "P:jh.a(IZI)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(IZI)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.resetPointerSelection(IZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267484,7 +267572,7 @@
     },
     {
       "symbol": "P:jh.a(IZI)V#1",
-      "renamedSymbol": "P:MenuSelectionInput.a(IZI)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.resetPointerSelection(IZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -267495,7 +267583,7 @@
     },
     {
       "symbol": "P:jh.a(IZI)V#2",
-      "renamedSymbol": "P:MenuSelectionInput.a(IZI)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.resetPointerSelection(IZI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -267506,7 +267594,7 @@
     },
     {
       "symbol": "P:jh.a(Z)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.a(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isClickOrConfirmRequested(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267539,7 +267627,7 @@
     },
     {
       "symbol": "P:jh.c(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.c(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isActivationRequested(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267572,7 +267660,7 @@
     },
     {
       "symbol": "P:jh.f(I)V#0",
-      "renamedSymbol": "P:MenuSelectionInput.f(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.handleVerticalNavigation(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -267583,7 +267671,7 @@
     },
     {
       "symbol": "P:jh.g(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionInput.g(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isPointerHeld(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -322257,7 +322345,7 @@
       "original": "a.java",
       "renamed": "MouseInputHandler.java",
       "inputSha256": "84d50a2d7110b35ada96aac7c3144347744d30a91edeaac2706a9cb4602b8d2c",
-      "outputSha256": "f6b5cc42528f5599791b9310a4dc074f3d5eb717bcaae393e5a6a8cd96ab12c1",
+      "outputSha256": "80f995372d2930e9aa818648364fd31b053712fd9fefb064a79798796a6a8fab",
       "edits": [
         {
           "start": 50,
@@ -323086,11 +323174,25 @@
           "renamed": "DefaultTextWidgetRenderer"
         },
         {
+          "start": 24612,
+          "end": 24613,
+          "symbol": "M:jh.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
           "start": 24673,
           "end": 24675,
           "symbol": "C:lb",
           "original": "lb",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 24684,
+          "end": 24685,
+          "symbol": "M:jh.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 24705,
@@ -337462,7 +337564,7 @@
       "original": "da.java",
       "renamed": "da.java",
       "inputSha256": "ed103909f4200ed3ba52ccef5e79b5d516f10511b138d8c188ed55783bef9bc8",
-      "outputSha256": "707f56c6be820fc6d5ba1e5b5c9a5198f037345d1640edac82c378d1fac4bb5b",
+      "outputSha256": "750ae986759993871517551852d28c90b3816539af0e14f842b2c57bd891d4c9",
       "edits": [
         {
           "start": 442,
@@ -337934,6 +338036,48 @@
           "renamed": "StripedProgressWidget"
         },
         {
+          "start": 12857,
+          "end": 12858,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 13048,
+          "end": 13049,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 13272,
+          "end": 13273,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 13450,
+          "end": 13451,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 13604,
+          "end": 13605,
+          "symbol": "M:jh.c(I)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 13775,
+          "end": 13776,
+          "symbol": "M:jh.c(I)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
           "start": 16503,
           "end": 16504,
           "symbol": "M:da.a(ZZ)I",
@@ -338165,6 +338309,13 @@
           "renamed": "AwtRasterBuffer"
         },
         {
+          "start": 19944,
+          "end": 19945,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 19949,
           "end": 19951,
           "symbol": "C:og",
@@ -338200,6 +338351,13 @@
           "renamed": "AwtRasterBuffer"
         },
         {
+          "start": 20043,
+          "end": 20044,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 20077,
           "end": 20079,
           "symbol": "C:bc",
@@ -338221,11 +338379,25 @@
           "renamed": "AwtRasterBuffer"
         },
         {
+          "start": 20389,
+          "end": 20390,
+          "symbol": "M:jh.a(IB)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
+        },
+        {
           "start": 20425,
           "end": 20427,
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "AwtRasterBuffer"
+        },
+        {
+          "start": 20436,
+          "end": 20437,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 20467,
@@ -338340,6 +338512,13 @@
           "renamed": "StripedProgressWidget"
         },
         {
+          "start": 22615,
+          "end": 22616,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
           "start": 22850,
           "end": 22852,
           "symbol": "C:co",
@@ -338359,6 +338538,13 @@
           "symbol": "C:co",
           "original": "co",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 22972,
+          "end": 22973,
+          "symbol": "M:jh.g(I)Z",
+          "original": "g",
+          "renamed": "isPointerHeld"
         },
         {
           "start": 23108,
@@ -338443,6 +338629,13 @@
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "WallTile"
+        },
+        {
+          "start": 32270,
+          "end": 32271,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 33030,
@@ -369813,7 +370006,7 @@
       "original": "ip.java",
       "renamed": "ip.java",
       "inputSha256": "f754b6a85e8e6fc6cff058add0401f1f87635e232998d5a76a6cf8de17e415c4",
-      "outputSha256": "164c72aea0ab3ab9963ef24252b6a095328004288d55a6b8c2213ae0d36f58a3",
+      "outputSha256": "ade8af8773179a1f8feee886b8502c8195f9acc9deecc82c163f6ff856014db3",
       "edits": [
         {
           "start": 64,
@@ -369954,6 +370147,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "AwtRasterBuffer"
+        },
+        {
+          "start": 2918,
+          "end": 2919,
+          "symbol": "M:jh.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
         },
         {
           "start": 2939,
@@ -371593,7 +371793,7 @@
       "original": "jh.java",
       "renamed": "MenuSelectionInput.java",
       "inputSha256": "748908247c1122cb29e0f41ff1225987ad02348b712a65dcc6e5a2788cae1721",
-      "outputSha256": "620393b4990328ab53b0e5987e886f7175d63388f7d3aece116348d935812491",
+      "outputSha256": "29a5d402d734976d6b18c3c01d5888ae548fe7e16fafad05e0006fd429b92f2b",
       "edits": [
         {
           "start": 50,
@@ -371601,6 +371801,13 @@
           "symbol": "C:jh",
           "original": "jh",
           "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 325,
+          "end": 326,
+          "symbol": "M:jh.a(IB)V",
+          "original": "a",
+          "renamed": "handleArrowNavigation"
         },
         {
           "start": 547,
@@ -371778,11 +371985,53 @@
           "renamed": "isLeftPressed"
         },
         {
+          "start": 5761,
+          "end": 5762,
+          "symbol": "M:jh.c(I)Z",
+          "original": "c",
+          "renamed": "isActivationRequested"
+        },
+        {
+          "start": 5820,
+          "end": 5821,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 6283,
+          "end": 6284,
+          "symbol": "M:jh.g(I)Z",
+          "original": "g",
+          "renamed": "isPointerHeld"
+        },
+        {
+          "start": 6431,
+          "end": 6432,
+          "symbol": "M:jh.a(IIIBI)V",
+          "original": "a",
+          "renamed": "updatePointerSelectionFromBounds"
+        },
+        {
+          "start": 6520,
+          "end": 6521,
+          "symbol": "M:jh.a(BIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
+        },
+        {
           "start": 6578,
           "end": 6580,
           "symbol": "C:bm",
           "original": "bm",
           "renamed": "IsaacRandom"
+        },
+        {
+          "start": 6615,
+          "end": 6616,
+          "symbol": "M:jh.a(BIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
         },
         {
           "start": 6673,
@@ -371792,11 +372041,25 @@
           "renamed": "ProfileDataRequest"
         },
         {
+          "start": 6699,
+          "end": 6700,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
           "start": 6786,
           "end": 6787,
           "symbol": "M:jh.b(Z)Z",
           "original": "b",
           "renamed": "isHomePressed"
+        },
+        {
+          "start": 6817,
+          "end": 6818,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 7139,
@@ -371890,11 +372153,39 @@
           "renamed": "DualLinkNode"
         },
         {
+          "start": 11044,
+          "end": 11045,
+          "symbol": "M:jh.a(BZII)V",
+          "original": "a",
+          "renamed": "initializeSelection"
+        },
+        {
+          "start": 11371,
+          "end": 11372,
+          "symbol": "M:jh.a(BIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
+        },
+        {
+          "start": 12212,
+          "end": 12213,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
           "start": 12585,
           "end": 12586,
           "symbol": "M:jh.b(I)Z",
           "original": "b",
           "renamed": "isRightPressed"
+        },
+        {
+          "start": 12785,
+          "end": 12786,
+          "symbol": "M:jh.f(I)V",
+          "original": "f",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 12927,
@@ -371925,6 +372216,13 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 13668,
+          "end": 13669,
+          "symbol": "M:jh.a(B)V",
+          "original": "a",
+          "renamed": "captureCurrentKey"
+        },
+        {
           "start": 13821,
           "end": 13823,
           "symbol": "C:pj",
@@ -371951,6 +372249,13 @@
           "symbol": "M:jh.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 14071,
+          "end": 14072,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 14381,
@@ -384497,7 +384802,7 @@
       "original": "m.java",
       "renamed": "m.java",
       "inputSha256": "b1ad71816ab407da2dd5082b7e646630c52245229cf8b9d7a91710ea124a83f9",
-      "outputSha256": "c9fd8861977f6a3d01bf1987a221996a71a68c9220b0a70ecdbafdd85f3e205f",
+      "outputSha256": "4a93ab47a498ee469ae7cab02e9b3d81a5f96db6eeed75cd83c43878e49d6a43",
       "edits": [
         {
           "start": 629,
@@ -384526,6 +384831,13 @@
           "symbol": "C:a",
           "original": "a",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 2418,
+          "end": 2419,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
         },
         {
           "start": 2959,
@@ -384570,11 +384882,25 @@
           "renamed": "WallTile"
         },
         {
+          "start": 4468,
+          "end": 4469,
+          "symbol": "M:jh.a(B)V",
+          "original": "a",
+          "renamed": "captureCurrentKey"
+        },
+        {
           "start": 4560,
           "end": 4562,
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "WallTile"
+        },
+        {
+          "start": 4604,
+          "end": 4605,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 4681,
@@ -384589,6 +384915,27 @@
           "symbol": "M:m.c(B)V",
           "original": "c",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 5362,
+          "end": 5363,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 5516,
+          "end": 5517,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 5678,
+          "end": 5679,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 5763,
@@ -389452,7 +389799,7 @@
       "original": "nc.java",
       "renamed": "nc.java",
       "inputSha256": "3354aaaa26948b15cee758102eeeadb444ce436b1e59b05747392fc387b48550",
-      "outputSha256": "97ab9da6572980e5ae76c891b32bd589378fa982ecff0302c215dde763882a3f",
+      "outputSha256": "e5de0864134897831993ee325fd061759eb7043071ce0416c30663d8c2687bda",
       "edits": [
         {
           "start": 276,
@@ -389574,11 +389921,32 @@
           "renamed": "drawCentred"
         },
         {
+          "start": 2678,
+          "end": 2679,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 2817,
+          "end": 2818,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 3289,
           "end": 3290,
           "symbol": "C:a",
           "original": "a",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 3868,
+          "end": 3869,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
         },
         {
           "start": 4337,
@@ -400683,7 +401051,7 @@
       "original": "p.java",
       "renamed": "PauseMenu.java",
       "inputSha256": "28768948ff0bac6a975e8d65503605160fa2f7afc7dd26c453e288012b073480",
-      "outputSha256": "c5b5a01ddac680d6b083f8bfaae7c7de069b6d62b120ad5fee4deaf77a8e9392",
+      "outputSha256": "4a2ed63316d402611bbf666c32cfbc165fdccc29ea873a323700ad47c1dd7eb1",
       "edits": [
         {
           "start": 50,
@@ -400754,6 +401122,13 @@
           "symbol": "M:p.a(Z)V",
           "original": "a",
           "renamed": "updateOverlayPointer"
+        },
+        {
+          "start": 773,
+          "end": 774,
+          "symbol": "M:jh.a(IIIBI)V",
+          "original": "a",
+          "renamed": "updatePointerSelectionFromBounds"
         },
         {
           "start": 842,
@@ -400910,6 +401285,20 @@
           "renamed": "applyPauseMenuSelection"
         },
         {
+          "start": 4625,
+          "end": 4626,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 4772,
+          "end": 4773,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 4954,
           "end": 4955,
           "symbol": "M:jh.d(I)Z",
@@ -400994,6 +401383,20 @@
           "renamed": "playSampleWithPan"
         },
         {
+          "start": 5900,
+          "end": 5901,
+          "symbol": "M:jh.g(I)Z",
+          "original": "g",
+          "renamed": "isPointerHeld"
+        },
+        {
+          "start": 6199,
+          "end": 6200,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 6307,
           "end": 6309,
           "symbol": "C:tb",
@@ -401006,6 +401409,13 @@
           "symbol": "M:tj.a(Lko;III)V",
           "original": "a",
           "renamed": "playSampleWithPan"
+        },
+        {
+          "start": 6432,
+          "end": 6433,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 6459,
@@ -401050,6 +401460,34 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 7143,
+          "end": 7144,
+          "symbol": "M:jh.g(I)Z",
+          "original": "g",
+          "renamed": "isPointerHeld"
+        },
+        {
+          "start": 7673,
+          "end": 7674,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 7752,
+          "end": 7753,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
+          "start": 7893,
+          "end": 7894,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 7933,
           "end": 7935,
           "symbol": "C:jm",
@@ -401062,6 +401500,13 @@
           "symbol": "C:jm",
           "original": "jm",
           "renamed": "MouseWheelInput"
+        },
+        {
+          "start": 8115,
+          "end": 8116,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 8448,
@@ -401083,6 +401528,13 @@
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "WallTile"
+        },
+        {
+          "start": 8895,
+          "end": 8896,
+          "symbol": "M:jh.f(I)V",
+          "original": "f",
+          "renamed": "handleVerticalNavigation"
         },
         {
           "start": 8930,
@@ -401195,6 +401647,20 @@
           "symbol": "C:jn",
           "original": "jn",
           "renamed": "PasswordValidator"
+        },
+        {
+          "start": 10097,
+          "end": 10098,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
+          "start": 10124,
+          "end": 10125,
+          "symbol": "M:jh.a(BIIIIII)I",
+          "original": "a",
+          "renamed": "findOptionAt"
         },
         {
           "start": 10176,
@@ -418215,7 +418681,7 @@
       "original": "re.java",
       "renamed": "re.java",
       "inputSha256": "fcd30da2308f240168584d9191a09c940c958843100a736da5c988508bd66406",
-      "outputSha256": "7162ec31fbc20bf266d5b587833058f998c9f10d6df59d9123174029bdc45680",
+      "outputSha256": "38959218bb6871370d092fd16b17346abb5e9da1a25a5646da86a81315ec7fea",
       "edits": [
         {
           "start": 146,
@@ -418295,6 +418761,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 4565,
+          "end": 4566,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 4629,
           "end": 4630,
           "symbol": "C:a",
@@ -418372,6 +418845,20 @@
           "renamed": "playSampleWithPan"
         },
         {
+          "start": 5858,
+          "end": 5859,
+          "symbol": "M:jh.g(I)Z",
+          "original": "g",
+          "renamed": "isPointerHeld"
+        },
+        {
+          "start": 6259,
+          "end": 6260,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 6327,
           "end": 6329,
           "symbol": "C:tb",
@@ -418384,6 +418871,13 @@
           "symbol": "M:tj.a(Lko;III)V",
           "original": "a",
           "renamed": "playSampleWithPan"
+        },
+        {
+          "start": 6616,
+          "end": 6617,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 6641,
@@ -418428,6 +418922,27 @@
           "renamed": "isEndPressed"
         },
         {
+          "start": 7376,
+          "end": 7377,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 7455,
+          "end": 7456,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
+          "start": 7565,
+          "end": 7566,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 7588,
           "end": 7589,
           "symbol": "C:a",
@@ -418442,6 +418957,13 @@
           "renamed": "MusicPatchEnvelope"
         },
         {
+          "start": 7751,
+          "end": 7752,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 7774,
           "end": 7775,
           "symbol": "C:a",
@@ -418449,11 +418971,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 7938,
+          "end": 7939,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 7961,
           "end": 7962,
           "symbol": "C:a",
           "original": "a",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 8119,
+          "end": 8120,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 8475,
@@ -427405,7 +427941,7 @@
       "original": "tb.java",
       "renamed": "TextLayout.java",
       "inputSha256": "30a1b24187f70819224fdf82788d06fe611ab639bb7a5e058d83b6abf829fa56",
-      "outputSha256": "123c69633458dc4a565ad2f1fea097d38da2c4e7abfa0a54f50987d810d3cc8a",
+      "outputSha256": "bf84e7bac80568fbc05be4d76275c76c7b62f3268aed7203d2116cebcefbaee0",
       "edits": [
         {
           "start": 53,
@@ -427940,11 +428476,25 @@
           "renamed": "DefaultTextWidgetRenderer"
         },
         {
+          "start": 9306,
+          "end": 9307,
+          "symbol": "M:jh.f(I)V",
+          "original": "f",
+          "renamed": "handleVerticalNavigation"
+        },
+        {
           "start": 9328,
           "end": 9330,
           "symbol": "C:lb",
           "original": "lb",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 9339,
+          "end": 9340,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 9408,
@@ -427959,6 +428509,13 @@
           "symbol": "C:lb",
           "original": "lb",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 9521,
+          "end": 9522,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
         },
         {
           "start": 9526,
@@ -427994,6 +428551,13 @@
           "symbol": "C:lb",
           "original": "lb",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 9638,
+          "end": 9639,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 9752,
@@ -436497,7 +437061,7 @@
       "original": "ue.java",
       "renamed": "ue.java",
       "inputSha256": "c2fc65572da21bdf8088414759d7244d781c18a6ebb66a62230ffd17f674e444",
-      "outputSha256": "8378e24ff6eeaa85cef0c677cde1be95c9a7dc51ce842633b6d8d69a887f71f4",
+      "outputSha256": "852179653434fda379e39347ba812ee54228a5201e04b77860662778bbde104d",
       "edits": [
         {
           "start": 62,
@@ -436652,6 +437216,27 @@
           "symbol": "M:md.d(II)V",
           "original": "d",
           "renamed": "writeCipheredByte"
+        },
+        {
+          "start": 2871,
+          "end": 2872,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
+          "start": 3693,
+          "end": 3694,
+          "symbol": "M:jh.a(III)V",
+          "original": "a",
+          "renamed": "updatePointerSelection"
+        },
+        {
+          "start": 4051,
+          "end": 4052,
+          "symbol": "M:jh.f(I)V",
+          "original": "f",
+          "renamed": "handleVerticalNavigation"
         }
       ]
     },
@@ -443571,7 +444156,7 @@
       "original": "vn.java",
       "renamed": "vn.java",
       "inputSha256": "4a6e432fb900c395d76c0bddd96857c8a3a256c5340c1f1d0bb1e60f8ab1efc2",
-      "outputSha256": "473d1fa69e482b67e9c66cd3dfad0167ee6bdb0e65fbdb7fa0287423e6bb17ad",
+      "outputSha256": "c8562beeeedb4fecb45317e0f8272a0333cebb6d4b1393ecade20ddc761be40d",
       "edits": [
         {
           "start": 789,
@@ -443891,6 +444476,27 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 8027,
+          "end": 8028,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 8189,
+          "end": 8190,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
+          "start": 8468,
+          "end": 8469,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
+        },
+        {
           "start": 8580,
           "end": 8582,
           "symbol": "C:dk",
@@ -443968,6 +444574,13 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 12222,
+          "end": 12223,
+          "symbol": "M:jh.a(IZI)V",
+          "original": "a",
+          "renamed": "resetPointerSelection"
+        },
+        {
           "start": 12572,
           "end": 12574,
           "symbol": "C:qb",
@@ -444038,11 +444651,25 @@
           "renamed": "WallTile"
         },
         {
+          "start": 14996,
+          "end": 14997,
+          "symbol": "M:jh.a(B)V",
+          "original": "a",
+          "renamed": "captureCurrentKey"
+        },
+        {
           "start": 15098,
           "end": 15100,
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "WallTile"
+        },
+        {
+          "start": 15144,
+          "end": 15145,
+          "symbol": "M:jh.a(Z)Z",
+          "original": "a",
+          "renamed": "isClickOrConfirmRequested"
         },
         {
           "start": 15420,
@@ -450561,10 +451188,10 @@
       "commit": "67141d635b7060c02e01505325a82243446974c0",
       "subdirectory": "games/crazycrystals"
     },
-    "rulesSha256": "a8f676b41ddb652ac91e0b22d322c5e51a883ee35dd69f4578fcbe2bf789febb",
+    "rulesSha256": "0512e50b3a08c848f7b91a02a8f9d7fd88cc0790da03782988443411f24a6126",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
-    "outputTreeSha256": "60ee43843540e314b05856f1c7cf3fadbd03aa276c12b1bf9f46016fd96427fb",
+    "outputTreeSha256": "0e96348822c5c3625fda035f90128992a3e9fa68e6c78adfeeb7899216b66caf",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

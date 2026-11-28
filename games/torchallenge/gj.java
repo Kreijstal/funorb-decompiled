@@ -384,9 +384,9 @@ final class gj {
             var4Lifetime3++;
           }
           if (2 == RandomAccessCacheFile.field_c) {
-            DebouncedFieldValidator.field_c.a((byte) -86, param2, -1, -1);
+            DebouncedFieldValidator.field_c.initializeSelection((byte) -86, param2, -1, -1);
           } else {
-            DebouncedFieldValidator.field_c.a((byte) 13, param2, 0, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
+            DebouncedFieldValidator.field_c.initializeSelection((byte) 13, param2, 0, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

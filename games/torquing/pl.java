@@ -112,7 +112,7 @@ final class pl extends am {
         ke.field_c = 0;
         mf.field_t = op.field_j;
         sd.field_s = new MenuSelectionInput(2);
-        sd.field_s.a(n.a(n.field_t, false, k.field_e), (byte) 75, param1, -1);
+        sd.field_s.initializeSelection(n.a(n.field_t, false, k.field_e), (byte) 75, param1, -1);
         int var2 = 38 % ((-34 - param0) / 60);
     }
 

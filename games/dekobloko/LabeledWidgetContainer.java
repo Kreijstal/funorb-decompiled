@@ -202,7 +202,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             MixedSupport003.integerState0018 = stackIntegerLocal5 + stackIntegerLocal6;
           }
           MixedSupport111.integerState0721 = MixedSupport070.integerState0402 - (MixedSupport003.integerState0018 >> 1);
-          AccountCreationResultPanel.mixedSupport116State0004.performAction1516(0, 0, MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
+          AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, MixedSupport101.computeInteger1269(MixedSupport101.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal22) {
           caughtExceptionLocal10 = caughtParameterLocal22;

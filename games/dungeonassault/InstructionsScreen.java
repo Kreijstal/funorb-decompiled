@@ -145,7 +145,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             }
             this.b(false, 240, ProgressMessageDialog.field_Jb.field_b);
           }
-          ProgressMessageDialog.field_Jb.a(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
+          ProgressMessageDialog.field_Jb.updatePointerSelection(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
           if (-1 != ProgressMessageDialog.field_Jb.field_b) {
             this.b(true, 240, ProgressMessageDialog.field_Jb.field_b);
           }
@@ -162,7 +162,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (ProgressMessageDialog.field_Jb.field_b != -1) {
           var2 = ProgressMessageDialog.field_Jb.field_b;
         }
-        ProgressMessageDialog.field_Jb.a(false, param0, var2, this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
+        ProgressMessageDialog.field_Jb.initializeSelection(false, param0, var2, this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
         this.field_D = new rh(58, 394, 80, 160, 255, 197376, 240);
         this.field_s = new rh(580, 394, 80, 160, 255, 197376, 240);
         this.field_w = new tf[ProgressMessageDialog.field_Jb.field_i];
@@ -384,7 +384,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         int var1Lifetime2;
         int var1Lifetime2Lifetime1;
         var2 = DungeonAssault.field_K;
-        if (!ProgressMessageDialog.field_Jb.b((byte) -84) &&
+        if (!ProgressMessageDialog.field_Jb.isPointerHeld((byte) -84) &&
           !ByteArrayPoolSupport.field_e) {
           if (96 == mm.field_t) {
             var1 = ProgressMessageDialog.field_Jb.field_b;
@@ -398,7 +398,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               }
               break;
             }
-            ProgressMessageDialog.field_Jb.b(var1, 3);
+            ProgressMessageDialog.field_Jb.selectOption(var1, 3);
           }
           if (mm.field_t == 97) {
             var1Lifetime1 = ProgressMessageDialog.field_Jb.field_b;
@@ -412,7 +412,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               }
               break;
             }
-            ProgressMessageDialog.field_Jb.b(var1Lifetime1, 3);
+            ProgressMessageDialog.field_Jb.selectOption(var1Lifetime1, 3);
           }
           if (6 == mo.field_e) {
             if (98 == mm.field_t) {
@@ -427,7 +427,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
                 }
                 break;
               }
-              ProgressMessageDialog.field_Jb.b(var1Lifetime2, 3);
+              ProgressMessageDialog.field_Jb.selectOption(var1Lifetime2, 3);
             }
             if (mm.field_t == 99) {
               var1Lifetime2Lifetime1 = ProgressMessageDialog.field_Jb.field_b;
@@ -444,11 +444,11 @@ final class InstructionsScreen extends DungeonAssaultScreen {
                 }
                 break;
               }
-              ProgressMessageDialog.field_Jb.b(var1Lifetime2Lifetime1, 3);
+              ProgressMessageDialog.field_Jb.selectOption(var1Lifetime2Lifetime1, 3);
             }
           }
         }
-        ProgressMessageDialog.field_Jb.e(107);
+        ProgressMessageDialog.field_Jb.captureCurrentKey(107);
         super.handleScreenKeyPress();
     }
 
@@ -519,7 +519,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           discarded$1 = this.a(false, 31);
         }
         var4 = ProgressMessageDialog.field_Fb[param2];
-        if (ProgressMessageDialog.field_Jb.c(param1 ^ 176) &&
+        if (ProgressMessageDialog.field_Jb.isActivationRequested(param1 ^ 176) &&
           MouseWheelInput.a(param2, (byte) -124)) {
           if (var4 == 27) {
             ByteArrayPoolSupport.field_e = false;

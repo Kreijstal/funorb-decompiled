@@ -76,7 +76,7 @@ final class m extends ue {
           }
           if (!this.field_o) {
             rk.a(0);
-            this.field_b.a(-1, true, -1);
+            this.field_b.resetPointerSelection(-1, true, -1);
             this.field_o = true;
             return;
           }
@@ -143,12 +143,12 @@ final class m extends ue {
               this.field_b.field_i = false;
             }
           }
-          this.field_b.a((byte) 57);
+          this.field_b.captureCurrentKey((byte) 57);
           if (this.a(106)) {
             return;
           }
         } while (WallTile.field_q != 13 &&
-          !this.field_b.a(true));
+          !this.field_b.isClickOrConfirmRequested(true));
         if (this.field_q &&
           mo.field_l == 0 &&
           MusicPatch.field_h < uo.field_o) {
@@ -180,18 +180,18 @@ final class m extends ue {
     final boolean a(int param0) {
         if (this.field_b.field_c >= 0 &&
           this.field_b.field_c <= 2 &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           al.field_c = this.field_b.field_c;
           return false;
         }
         if (this.field_b.field_c == 3 &&
-          this.field_b.a(true) &&
+          this.field_b.isClickOrConfirmRequested(true) &&
           rc.a(-59)) {
           this.field_f = true;
           return true;
         }
         if (4 == this.field_b.field_c &&
-          this.field_b.a(true)) {
+          this.field_b.isClickOrConfirmRequested(true)) {
           if (!this.field_q ||
             mo.field_l != 0 ||
             MusicPatch.field_h >= uo.field_o) {

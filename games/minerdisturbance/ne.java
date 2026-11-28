@@ -56,7 +56,7 @@ final class ne extends InteractiveWidget {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4);
-              param0.getAppletContext().showDocument(MenuSelectionInput.a(param1 - 30307, param0, var5), "_self");
+              param0.getAppletContext().showDocument(MenuSelectionInput.buildAppletNavigationUrl(param1 - 30307, param0, var5), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

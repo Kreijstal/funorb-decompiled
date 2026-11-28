@@ -30,7 +30,7 @@ final class AgeValidator extends TextFieldValidator {
             AgeValidator.resetStaticState((byte) -73);
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = MenuSelectionInput.a(var5, -9816);
+          var3_int = MenuSelectionInput.parseDecimalInt(var5, -9816);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return SocketConnector.field_b;

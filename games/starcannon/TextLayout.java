@@ -69,8 +69,8 @@ abstract class TextLayout {
           }
           var2 = 0;
           while (LabeledWidgetContainer.e((byte) -115)) {
-            SoundCache.field_c.a(0);
-            if (SoundCache.field_c.g(param0 - 31380)) {
+            SoundCache.field_c.handleVerticalNavigation(0);
+            if (SoundCache.field_c.isClickOrConfirmRequested(param0 - 31380)) {
               var1_int = 1;
             }
             if (13 != lb.field_B) {
@@ -78,8 +78,8 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          SoundCache.field_c.a(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(la.field_c, pe.field_d, param0 - 31284), -113);
-          if (SoundCache.field_c.g(0)) {
+          SoundCache.field_c.updatePointerSelection(SoundCache.findMenuActionAt(ResizableModalDialog.field_Q, LoginPanel.field_B, 100), SoundCache.findMenuActionAt(la.field_c, pe.field_d, param0 - 31284), -113);
+          if (SoundCache.field_c.isClickOrConfirmRequested(0)) {
             var1_int = 1;
           }
           var3 = 0;

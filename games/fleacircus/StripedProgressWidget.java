@@ -180,8 +180,8 @@ final class StripedProgressWidget extends UiComponent {
           var1_int = 0;
           var2 = 0;
           while (SecondaryNodeDeque.b(-113)) {
-            bk.field_a.h(0);
-            if (bk.field_a.b(-66)) {
+            bk.field_a.handleVerticalNavigation(0);
+            if (bk.field_a.isActivationRequested(-66)) {
               var1_int = 1;
             }
             if (ji.field_a != 13) {
@@ -189,8 +189,8 @@ final class StripedProgressWidget extends UiComponent {
             }
             var2 = 1;
           }
-          bk.field_a.b(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(ag.field_f, kc.field_b, 115));
-          if (bk.field_a.b(-46)) {
+          bk.field_a.updatePointerSelection(105, bg.a(pb.field_d, ob.field_e, 96), bg.a(ag.field_f, kc.field_b, 115));
+          if (bk.field_a.isActivationRequested(-46)) {
             var1_int = 1;
           }
           if (param0 != 10999) {

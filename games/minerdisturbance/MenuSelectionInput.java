@@ -25,11 +25,11 @@ final class MenuSelectionInput {
         if (param0 <= -16) {
           return 102 == this.field_g ? true : false;
         }
-        this.d(89);
+        this.handleHorizontalNavigation(89);
         return 102 == this.field_g ? true : false;
     }
 
-    final static java.net.URL a(int param0, java.applet.Applet param1, java.net.URL param2) {
+    final static java.net.URL buildAppletNavigationUrl(int param0, java.applet.Applet param1, java.net.URL param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;
@@ -77,17 +77,17 @@ final class MenuSelectionInput {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
-        int var6 = this.a(param0, param3, NodeHashTableIterator.field_e, param4, param1, 113, nk.field_w);
-        int var7 = this.a(param0, param3, GameAppletShell.field_e, param4, param1, 50, wi.field_w);
-        this.a(var6, var7, -1);
+    final void updatePointerSelectionFromBounds(int param0, int param1, int param2, int param3, int param4) {
+        int var6 = this.findOptionAt(param0, param3, NodeHashTableIterator.field_e, param4, param1, 113, nk.field_w);
+        int var7 = this.findOptionAt(param0, param3, GameAppletShell.field_e, param4, param1, 50, wi.field_w);
+        this.updatePointerSelection(var6, var7, -1);
         if (param2 == 140) {
           return;
         }
         this.isRightPressed((byte) -78);
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_f = null;
         field_c = null;
         field_h = null;
@@ -98,7 +98,7 @@ final class MenuSelectionInput {
           return;
         }
         java.net.URL var2 = (java.net.URL) null;
-        MenuSelectionInput.a(-84, (java.applet.Applet) null, (java.net.URL) null);
+        MenuSelectionInput.buildAppletNavigationUrl(-84, (java.applet.Applet) null, (java.net.URL) null);
         field_r = null;
     }
 
@@ -107,11 +107,11 @@ final class MenuSelectionInput {
           return this.field_g == 97 ? true : false;
         }
         java.net.URL var3 = (java.net.URL) null;
-        MenuSelectionInput.a(-85, (java.applet.Applet) null, (java.net.URL) null);
+        MenuSelectionInput.buildAppletNavigationUrl(-85, (java.applet.Applet) null, (java.net.URL) null);
         return this.field_g == 97 ? true : false;
     }
 
-    final void a(int param0, int param1, int param2, boolean param3) {
+    final void initializeSelection(int param0, int param1, int param2, boolean param3) {
         this.field_p = param0;
         this.field_d = param3 ? true : false;
         if (!this.field_d) {
@@ -121,14 +121,14 @@ final class MenuSelectionInput {
         this.field_e = param2;
     }
 
-    final void a(int param0, int param1) {
+    final void selectOption(int param0, int param1) {
         if (this.field_p == param1) {
           this.field_e = param0;
           this.field_d = false;
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isActivationRequested(byte param0) {
         int var2 = 77 / ((75 - param0) / 33);
         if (this.field_j != 0) {
           return true;
@@ -142,7 +142,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void resetPointerSelection(boolean param0, int param1, int param2) {
         this.field_d = param0 ? true : false;
         this.field_p = 0;
         if (this.field_d) {
@@ -159,7 +159,7 @@ final class MenuSelectionInput {
         this.field_p = 102;
     }
 
-    final boolean b(boolean param0) {
+    final boolean isClickOrConfirmRequested(boolean param0) {
         if (!param0) {
           this.isHomePressed(12);
           if (this.field_o != 0) {
@@ -182,7 +182,7 @@ final class MenuSelectionInput {
         return true;
     }
 
-    final void d(int param0) {
+    final void handleHorizontalNavigation(int param0) {
         this.field_o = 0;
         this.field_g = 0;
         this.field_j = 0;
@@ -221,7 +221,7 @@ final class MenuSelectionInput {
         return this.field_g == 96 ? true : false;
     }
 
-    final void b(byte param0) {
+    final void handleVerticalNavigation(byte param0) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -334,11 +334,11 @@ final class MenuSelectionInput {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isPointerHeld(byte param0) {
         if (param0 == 77) {
           return 0 != this.field_p ? true : false;
         }
-        this.c((byte) -76);
+        this.captureCurrentKey((byte) -76);
         return 0 != this.field_p ? true : false;
     }
 
@@ -348,7 +348,7 @@ final class MenuSelectionInput {
         this.field_i = param0;
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int findOptionAt(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param6 >= param4 &&
           param3 > param6 &&
           param0 <= param2 &&
@@ -358,16 +358,16 @@ final class MenuSelectionInput {
         if (param5 >= 34) {
           return -1;
         }
-        this.a(-46, 20, -121, 53, 72);
+        this.updatePointerSelectionFromBounds(-46, 20, -121, 53, 72);
         return -1;
     }
 
-    final void c(byte param0) {
+    final void captureCurrentKey(byte param0) {
         this.field_o = 0;
         this.field_g = 0;
         this.field_j = 0;
         if (param0 <= 80) {
-          this.a(false, 50, -65);
+          this.resetPointerSelection(false, 50, -65);
           if (this.field_p == 0) {
             this.field_g = lj.field_t;
             return;
@@ -380,7 +380,7 @@ final class MenuSelectionInput {
         this.field_g = lj.field_t;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         if (this.field_i <= param0) {
           throw new IllegalArgumentException();
         }
