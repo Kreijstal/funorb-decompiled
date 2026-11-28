@@ -196,7 +196,7 @@ final class oj extends RenderEffect {
         }
     }
 
-    final static void a(String param0, java.awt.Color param1, int param2, int param3, boolean param4) {
+    final static void drawStartupProgressBar(String param0, java.awt.Color param1, int param2, int param3, boolean param4) {
         String stackIn_25_2 = null;
         String stackIn_28_2 = null;
         Throwable decompiledCaughtException = null;
@@ -317,7 +317,7 @@ final class oj extends RenderEffect {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
         String stackIn_6_2 = null;
         try {
           jr.field_u = true;
@@ -327,7 +327,7 @@ final class oj extends RenderEffect {
           CrossfadingMidiPcmStream.a(var2, var3, var4, param1, 0);
           if (param0 != 26099) {
             java.awt.Color var6 = (java.awt.Color) null;
-            oj.a((String) null, (java.awt.Color) null, -128, 49, true);
+            oj.drawStartupProgressBar((String) null, (java.awt.Color) null, -128, 49, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

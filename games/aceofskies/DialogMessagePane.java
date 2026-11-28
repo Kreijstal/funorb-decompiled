@@ -28,7 +28,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     public static void h(int param0) {
         if (param0 > -55) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          DialogMessagePane.a((byte) -63, (java.applet.Applet) null);
+          DialogMessagePane.reloadAppletPage((byte) -63, (java.applet.Applet) null);
         }
         field_u = null;
     }
@@ -127,7 +127,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         this.field_v = param1;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(byte param0, java.applet.Applet param1) {
         try {
           String stackIn_12_2 = null;
           Throwable decompiledCaughtException = null;

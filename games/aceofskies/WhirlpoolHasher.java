@@ -73,7 +73,7 @@ final class WhirlpoolHasher {
           String var2 = param0.getParameter("username");
           if (var2 != null) {
             CharSequence var3 = (CharSequence) ((Object) var2);
-            if (AceOfSkies.a(var3, -119) != 0L) {
+            if (AceOfSkies.encodeBase37AccountName(var3, -119) != 0L) {
               return;
             }
           }

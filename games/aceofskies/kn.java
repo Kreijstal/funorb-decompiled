@@ -52,7 +52,7 @@ final class kn {
           if (var11.status != 2) {
             return var7;
           }
-          ke.a(param5 ^ 30691, param0, var7);
+          ke.exitFullscreenAndDisposeFrame(param5 ^ 30691, param0, var7);
           Object stackIn_42_0 = null;
           return (java.awt.Frame) (stackIn_42_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

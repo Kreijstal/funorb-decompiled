@@ -71,7 +71,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         int var1 = 41 / ((15 - param0) / 62);
     }
 
-    final static int a(int param0, boolean param1, int param2, CharSequence param3) {
+    final static int parseIntInRadix(int param0, boolean param1, int param2, CharSequence param3) {
         String stackIn_49_2 = null;
         try {
           if (param0 >= 2 &&

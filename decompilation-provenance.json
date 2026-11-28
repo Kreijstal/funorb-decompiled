@@ -416,17 +416,17 @@
       "inputTreeSha256": "e83d0f60847dedf785504d5703894944980b327ed81dff2305238ab5f59caf67",
       "sources": {
         "files": 545,
-        "sha256": "7cb1c44d0c733a2db42dbc04f492a541b0bfc9438ba556784162de612caa3804"
+        "sha256": "c8f1ef6a9761e671e6c133c97ada42e3fe28a532c55ae609e68e7f82bfc5aa45"
       },
       "dictionary": {
         "path": "decompilation/aceofskies-naming.json",
-        "sha256": "20d177df2a2a82e90803ff7b3f99e725d07a8c3e21201b306f36af8d307386f6"
+        "sha256": "284ec0320ea1daaa03e34b92f9e0645aaca34041dcb887bfa547dbaa7195b0c6"
       },
       "readingGuide": {
         "path": "games/aceofskies/README.md",
         "sha256": "fa5d636c6ea9e434c6d26fdcb004ae9d9668729f65197cdc8652702bddaa3886"
       },
-      "rulesSha256": "b6e6c861c6e5cd8622f2d8b5ee8eee3feebce085314708538ae08bb25b1e0b24",
+      "rulesSha256": "15100af3ebaab88a64c715d05461d01d5737e7e4b6c709b63c20998e432bf52e",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       },
@@ -11574,7 +11574,7 @@
         },
         "publishedSources": {
           "files": 545,
-          "sha256": "7cb1c44d0c733a2db42dbc04f492a541b0bfc9438ba556784162de612caa3804"
+          "sha256": "c8f1ef6a9761e671e6c133c97ada42e3fe28a532c55ae609e68e7f82bfc5aa45"
         }
       },
       "arcanistsmulti": {

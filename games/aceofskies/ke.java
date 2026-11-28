@@ -17,7 +17,7 @@ final class ke {
         }
     }
 
-    final static void a(int param0, SystemTaskService param1, java.awt.Frame param2) {
+    final static void exitFullscreenAndDisposeFrame(int param0, SystemTaskService param1, java.awt.Frame param2) {
         String stackIn_13_2 = null;
         String stackIn_16_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -39,7 +39,7 @@ final class ke {
             return;
           }
           java.awt.Frame var5 = (java.awt.Frame) null;
-          ke.a(32, (SystemTaskService) null, (java.awt.Frame) null);
+          ke.exitFullscreenAndDisposeFrame(32, (SystemTaskService) null, (java.awt.Frame) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

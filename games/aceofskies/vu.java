@@ -48,7 +48,7 @@ final class vu {
           for (int var6 = var2_int; var3 > var6; var6++) {
             int var7 = displayName.charAt(var6);
             if (jk.a((char) var7, -26024)) {
-              int var8 = rr.a((char) var7, (byte) -70);
+              int var8 = rr.normalizeAccountNameCharacter((char) var7, (byte) -70);
               if (var8 != 0) {
                 StringBuilder discarded$0 = var5.append((char) var8);
               }

@@ -15,7 +15,7 @@ final class bt {
         field_b = null;
     }
 
-    final static String a(boolean param0, long param1) {
+    final static String formatCookieExpiryDate(boolean param0, long param1) {
         qs.field_a.setTime(new Date(param1));
         int var3 = qs.field_a.get(7);
         int var4 = qs.field_a.get(5);

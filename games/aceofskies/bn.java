@@ -7,7 +7,7 @@ class bn {
 
     bn(OpenGlRenderer param0, byte[] param1, int param2) {
         this.field_a = param0;
-        this.field_b = (jaclib.memory.Buffer) ((Object) this.field_a.field_mb.a(param2, false));
+        this.field_b = (jaclib.memory.Buffer) ((Object) this.field_a.field_mb.allocate(param2, false));
         if (param1 != null) {
           this.field_b.a(param1, 0, 0, param2);
         }

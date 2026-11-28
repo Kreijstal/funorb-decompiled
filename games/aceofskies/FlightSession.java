@@ -3558,7 +3558,7 @@ final class FlightSession {
                   var26Lifetime1 = var26Lifetime1 * (-var22_ref3.remainingTicks + 400) / 15;
                 }
                 if (0 > var22_ref3.remainingTicks) {
-                  Pickup.powerchuteSprites[var22_ref3.pickupCode].a((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, var22_ref3.remainingTicks * 20, 0, -16777216 | 190 * var23Lifetime3 / 92 * 65793, 1);
+                  Pickup.powerchuteSprites[var22_ref3.pickupCode].drawRotated((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, var22_ref3.remainingTicks * 20, 0, -16777216 | 190 * var23Lifetime3 / 92 * 65793, 1);
                 } else {
                   Pickup.powerchuteSprites[var22_ref3.pickupCode].a((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, 20 * var22_ref3.remainingTicks);
                 }
@@ -3598,7 +3598,7 @@ final class FlightSession {
                   this.respawnInvulnerabilityTicks > 0) {
                   int var27Lifetime1 = -16777216;
                   var27Lifetime1 = var27Lifetime1 | 65793 * (int)(-Math.cos((double)this.respawnInvulnerabilityTicks * 3.141592653589793 / 5.0) * (double)this.respawnInvulnerabilityTicks + (double)this.respawnInvulnerabilityTicks);
-                  var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading), 3, var27Lifetime1, 1);
+                  var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].drawRotated((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading), 3, var27Lifetime1, 1);
                   decompiledFrameRemainder2 = ((var28));
                 }
                 if (decompiledFrameRemainder2) {
@@ -3608,8 +3608,8 @@ final class FlightSession {
                     int var27Lifetime1Lifetime1 = (var23_ref_md.bankOffset & 536870975) << 3;
                     int stackIn_144_0 = (var27Lifetime1Lifetime1 <= 255) ? (var27Lifetime1Lifetime1) : (511 - var27Lifetime1Lifetime1);
                     var27Lifetime1Lifetime1 = stackIn_144_0;
-                    var23_ref_md.definition.getSprites(-32275)[2].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(var23_ref_md.lifecyclePhase * 32) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
-                    var23_ref_md.definition.getSprites(obfuscationGuard ^ 132651706)[2].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(32 * var23_ref_md.lifecyclePhase) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
+                    var23_ref_md.definition.getSprites(-32275)[2].drawRotated((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(var23_ref_md.lifecyclePhase * 32) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
+                    var23_ref_md.definition.getSprites(obfuscationGuard ^ 132651706)[2].drawRotated((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(32 * var23_ref_md.lifecyclePhase) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
                     if (var28) {
                       var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading));
                     }

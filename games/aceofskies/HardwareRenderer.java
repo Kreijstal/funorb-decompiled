@@ -1512,7 +1512,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         if (param0 != -77) {
           this.h(86);
         }
-        return this.field_Qb.a(param1, param2);
+        return this.field_Qb.allocate(param1, param2);
     }
 
     abstract void b(byte param0);
@@ -1830,7 +1830,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     final void a(za param0) {
         try {
           this.field_Qb = ((gi) (param0)).field_h;
-          this.field_Q = this.field_Qb.a(32768, false);
+          this.field_Q = this.field_Qb.allocate(32768, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "bf.NA(" + (param0 != null ? "{...}" : "null") + ')');
         }

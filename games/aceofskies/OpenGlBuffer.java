@@ -233,7 +233,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     }
 
     final static void c(int param0) {
-        oj.a(param0 ^ 26099, EditableTextField.m(124));
+        oj.setAppletStartupMarker(param0 ^ 26099, EditableTextField.m(124));
         if (param0 != 0) {
           short[] var2 = (short[]) null;
           OpenGlBuffer.a((CipherPacketBuffer) null, (short[]) null, 101, 22);

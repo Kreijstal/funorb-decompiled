@@ -77,7 +77,7 @@ final class IterableNodeHashTable implements Iterable {
         String stackIn_19_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          String var2 = bg.a(param1, "jagex-last-login-method", (byte) -18);
+          String var2 = bg.getCookieValue(param1, "jagex-last-login-method", (byte) -18);
           if (var2 == null) {
             gu stackIn_3_0 = NetworkGameClient.field_t;
             return stackIn_3_0;

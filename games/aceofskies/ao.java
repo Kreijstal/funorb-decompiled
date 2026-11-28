@@ -67,7 +67,7 @@ abstract class ao {
         }
     }
 
-    final static String a(java.applet.Applet param0, boolean param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, boolean param1) {
         try {
           String stackIn_20_2 = null;
           Throwable decompiledCaughtException = null;

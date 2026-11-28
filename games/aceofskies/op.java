@@ -19,7 +19,7 @@ final class op {
             var6 = param2;
           } else {
             CharSequence var8 = (CharSequence) ((Object) param2);
-            var4_long = AceOfSkies.a(var8, -47);
+            var4_long = AceOfSkies.encodeBase37AccountName(var8, -47);
           }
           fn stackIn_6_0 = WhirlpoolHasher.a(param3, (String) (var6), param0, var4_long, true);
           return stackIn_6_0;

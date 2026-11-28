@@ -112,7 +112,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         jaggl.OpenGL.glEnd();
     }
 
-    final static void b(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         if (param1 > -87) {
           field_l = (int[]) null;
         }
@@ -124,7 +124,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         this.field_g.a((rt) null, 1);
         this.field_g.a(8448, -26625, 8448);
         if (param0 < 82) {
-          OpenGlRenderSprite.b(47, -9);
+          OpenGlRenderSprite.setTargetFrameRate(47, -9);
         }
         this.field_g.a(34168, 768, 34176, 1);
         this.field_g.a(770, 5890, 0, (byte) 113);

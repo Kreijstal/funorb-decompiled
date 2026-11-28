@@ -16,7 +16,7 @@ abstract class RenderSprite implements ColorBuffer {
 
     abstract int getFullWidth();
 
-    final void a(float param0, float param1, int param2, int param3, int param4, int param5, int param6) {
+    final void drawRotated(float param0, float param1, int param2, int param3, int param4, int param5, int param6) {
         this.a(param0, param1, (float)this.getFullWidth() / 2.0f, (float)this.getFullHeight() / 2.0f, param2, param3, param4, param5, param6);
     }
 

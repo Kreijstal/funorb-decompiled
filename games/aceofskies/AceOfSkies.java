@@ -141,7 +141,7 @@ public final class AceOfSkies extends NetworkGameClient {
                   }
                 } else {
                   po.activeMenuId = 0;
-                  OpenGlRenderSprite.b(50, -113);
+                  OpenGlRenderSprite.setTargetFrameRate(50, -113);
                 }
                 break;
               }
@@ -247,7 +247,7 @@ public final class AceOfSkies extends NetworkGameClient {
             var6 = var6 | 16;
           }
           q.outgoingPacket.writeByte(-1336879960, var6);
-          String var7 = ao.a(EditableTextField.m(114), false);
+          String var7 = ao.readSavedAppletSettings(EditableTextField.m(114), false);
           if (null == var7) {
             var7 = "";
           }
@@ -773,13 +773,13 @@ public final class AceOfSkies extends NetworkGameClient {
         }
     }
 
-    final static long a(CharSequence param0, int param1) {
+    final static long encodeBase37AccountName(CharSequence param0, int param1) {
         long stackIn_47_0 = 0L;
         String stackIn_52_2 = null;
         boolean var7 = (obfuscationControl);
         try {
           if (param1 > -12) {
-            AceOfSkies.a((CharSequence) null, -113);
+            AceOfSkies.encodeBase37AccountName((CharSequence) null, -113);
           }
           long var2_long = 0L;
           int var4 = param0.length();
@@ -1007,7 +1007,7 @@ public final class AceOfSkies extends NetworkGameClient {
         try {
           we.a(200);
           if (obfuscationGuard != 5883) {
-            AceOfSkies.a((CharSequence) null, -79);
+            AceOfSkies.encodeBase37AccountName((CharSequence) null, -79);
           }
           if (null != jf.field_a &&
             jf.field_a.field_b) {

@@ -163,7 +163,7 @@ final class gu {
         }
     }
 
-    final void a(java.applet.Applet param0, byte param1) {
+    final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           CrossfadingMidiPcmStream.a("jagex-last-login-method", this.field_b, 31536000L, param0, 0);
           int var3_int = 79 / ((param1 - 77) / 44);

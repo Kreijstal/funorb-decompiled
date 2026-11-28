@@ -53,7 +53,7 @@ final class rr {
         }
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         if (param1 == -70) {
           int var2 = param0;
           if (32 == var2) {
@@ -279,7 +279,7 @@ final class rr {
         return '_';
     }
 
-    final static void a(String param0, byte param1, java.applet.Applet param2) {
+    final static void writeAppletSessionCookie(String param0, byte param1, java.applet.Applet param2) {
         try {
           try {
             SoftwareDepthBuffer.field_d = param0;

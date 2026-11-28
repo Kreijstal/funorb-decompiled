@@ -13,7 +13,7 @@ final class np extends hh {
           if (param1 != 4) {
             np.b(49);
           }
-          int stackIn_3_0 = OpenGlIndexBuffer.a(param2, true, -127, param0);
+          int stackIn_3_0 = OpenGlIndexBuffer.parseIntInRadix(param2, true, -127, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

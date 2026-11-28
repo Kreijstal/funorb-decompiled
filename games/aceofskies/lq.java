@@ -4,7 +4,7 @@
 final class lq {
     static int field_a;
 
-    final static boolean a(java.applet.Applet param0, int param1) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
         try {
           String stackIn_25_2 = null;
           Throwable decompiledCaughtException = null;

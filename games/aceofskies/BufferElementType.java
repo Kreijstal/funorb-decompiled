@@ -40,12 +40,12 @@ final class BufferElementType {
 
     final static void a(boolean param0, java.applet.Applet param1) {
         try {
-          rr.a("", (byte) -112, param1);
+          rr.writeAppletSessionCookie("", (byte) -112, param1);
           if (!param0) {
             java.applet.Applet var3 = (java.applet.Applet) null;
             BufferElementType.a(true, (java.applet.Applet) null);
           }
-          DialogMessagePane.a((byte) 120, param1);
+          DialogMessagePane.reloadAppletPage((byte) 120, param1);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "la.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

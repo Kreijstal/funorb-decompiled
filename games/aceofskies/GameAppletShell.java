@@ -598,7 +598,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     Throwable var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                OpenGlCubeTexture.a(34069);
+                OpenGlCubeTexture.recordMaximumHeapMegabytes(34069);
                 this.b(-14829);
                 cl.field_fb = qd.a((java.awt.Component) ((Object) ci.field_f), true, ArchiveIndex.field_h, td.field_b);
                 this.initializeClient(28060);

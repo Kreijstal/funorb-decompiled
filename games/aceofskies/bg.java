@@ -34,7 +34,7 @@ final class bg {
         }
     }
 
-    final static String a(java.applet.Applet param0, String param1, byte param2) {
+    final static String getCookieValue(java.applet.Applet param0, String param1, byte param2) {
         try {
           String stackIn_18_2 = null;
           String stackIn_21_2 = null;

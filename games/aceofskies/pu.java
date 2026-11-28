@@ -18,7 +18,7 @@ final class pu {
               AceOfSkies.field_J = false;
               var3_int = true;
             }
-            oj.a(qn.b(-115), g.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
+            oj.drawStartupProgressBar(qn.b(-115), g.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
           } else if (!uk.a((byte) -5)) {
             SoftwareRasterizer.clearFramebuffer();
             qa.a(240, (byte) -4, 320);

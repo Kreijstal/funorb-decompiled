@@ -47,7 +47,7 @@ final class AircraftDefinition {
         if (param0 != 0) {
           return false;
         }
-        return lq.a(EditableTextField.m(116), 61);
+        return lq.isAppletStartupMarkerSet(EditableTextField.m(116), 61);
     }
 
     final RenderSprite[] getSprites(int obfuscationGuard) {

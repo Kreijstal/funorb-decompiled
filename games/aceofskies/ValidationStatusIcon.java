@@ -209,13 +209,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
               ca.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.a(-78) == SteeringMode.field_a) {
-                ViewportSizingController.field_k.a(EditableTextField.m(param2 + 113), (byte) 125);
+                ViewportSizingController.field_k.rememberLoginMethod(EditableTextField.m(param2 + 113), (byte) 125);
               } else if (AccountRequestState.field_a.a(-87) == ds.field_e) {
-                lp.field_f.a(EditableTextField.m(111), (byte) 8);
+                lp.field_f.rememberLoginMethod(EditableTextField.m(111), (byte) 8);
               }
               ld.field_d = false;
               if (var11 != null) {
-                sf.a((byte) -122, EditableTextField.m(123), var11);
+                sf.writeAppletSettingsCookie((byte) -122, EditableTextField.m(123), var11);
               }
               if (qr.field_a <= 0 &&
                 !g.field_k) {
@@ -227,7 +227,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.a(as.field_b, 28304)}, EditableTextField.m(119));
+                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.decodeBase37DisplayName(as.field_b, 28304)}, EditableTextField.m(119));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

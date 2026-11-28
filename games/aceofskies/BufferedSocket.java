@@ -162,7 +162,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String decodeBase37DisplayName(long param0, int param1) {
         int var11 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (0L >= param0) {
           return null;

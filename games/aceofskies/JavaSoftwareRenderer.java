@@ -319,7 +319,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void j() {
+    private final void resetClip() {
         this.field_z = 0;
         this.field_w = 0;
         this.field_k = this.field_f;
@@ -741,7 +741,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         for (int var1 = 0; var1 < this.field_A; var1++) {
           this.field_e[var1].a(false);
         }
-        this.j();
+        this.resetClip();
     }
 
     private final void d(int param0) {

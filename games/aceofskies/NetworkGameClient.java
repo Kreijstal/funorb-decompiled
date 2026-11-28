@@ -99,7 +99,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             q.outgoingPacket.writeCipheredOpcode(100, 17);
           }
           if (var4 == 11) {
-            DialogMessagePane.a((byte) 124, EditableTextField.m(107));
+            DialogMessagePane.reloadAppletPage((byte) 124, EditableTextField.m(107));
           }
           if (var4 == 12) {
             vi.a((byte) 103, ValidationStatusWidget.a(-1903710079), EditableTextField.m(107));
@@ -159,7 +159,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(byte param0) {
         String var2 = pl.b(111);
-        rr.a(var2, (byte) -108, EditableTextField.m(108));
+        rr.writeAppletSessionCookie(var2, (byte) -108, EditableTextField.m(108));
         int var3 = 64 % ((56 - param0) / 61);
     }
 
@@ -528,7 +528,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == SectorCacheStore.field_c &&
-          bu.a(uj.field_b, cf.field_f, oi.field_a, false) &&
+          bu.areStartupUiAssetsReady(uj.field_b, cf.field_f, oi.field_a, false) &&
           BufferedRandomAccessFile.a((byte) 15, cf.field_f)) {
           ArchiveIndex.a(true);
           om.c(5665);

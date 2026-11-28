@@ -13,12 +13,12 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
         }
     }
 
-    final static void a(int param0) {
+    final static void recordMaximumHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           try {
             if (param0 != 34069) {
-              OpenGlCubeTexture.a(-52);
+              OpenGlCubeTexture.recordMaximumHeapMegabytes(-52);
             }
             java.lang.reflect.Method var1 = Runtime.class.getMethod("maxMemory", new Class[]{});
             if (var1 == null) {

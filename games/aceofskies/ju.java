@@ -33,7 +33,7 @@ final class ju extends rt {
     final static String a(int param0, CharSequence param1) {
         String stackIn_9_2 = null;
         try {
-          String var2 = BufferedSocket.a(AceOfSkies.a(param1, -44), 28304);
+          String var2 = BufferedSocket.decodeBase37DisplayName(AceOfSkies.encodeBase37AccountName(param1, -44), 28304);
           if (var2 == null) {
             var2 = "";
           }

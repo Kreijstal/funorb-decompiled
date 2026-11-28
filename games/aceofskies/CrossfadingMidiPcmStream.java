@@ -254,7 +254,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               if (param2 < (long)param4) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + bt.a(false, 1000L * param2 + kh.correctedCurrentTimeMillis(-83)) + "; Max-Age=" + param2;
+                var7Lifetime4 = var9 + "; Expires=" + bt.formatCookieExpiryDate(false, 1000L * param2 + kh.correctedCurrentTimeMillis(-83)) + "; Max-Age=" + param2;
               }
               JavaScriptBridge.evaluate(param3, -7012, "document.cookie=\"" + var7Lifetime4 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
