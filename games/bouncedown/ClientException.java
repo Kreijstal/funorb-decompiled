@@ -5,7 +5,7 @@ final class ClientException extends RuntimeException {
     Throwable field_e;
     String field_a;
     static uf field_c;
-    static we[] field_d;
+    static IndexedSprite[] field_d;
     static lj field_f;
     static String[] field_g;
     static String field_b;

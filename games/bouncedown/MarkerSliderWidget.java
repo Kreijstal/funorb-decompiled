@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d extends InteractiveWidget {
+final class MarkerSliderWidget extends InteractiveWidget {
     static int field_B;
     static NineSliceSprite field_F;
     int field_C;
@@ -9,12 +9,12 @@ final class d extends InteractiveWidget {
     private GrowableIntArray field_D;
     int field_G;
 
-    public static void f(byte param0) {
+    public static void clearPanelSprite(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           if (param0 > -91) {
-            d.e((byte) 23);
+            MarkerSliderWidget.readSocialListUpdate((byte) 23);
           }
           field_F = null;
           return;
@@ -25,7 +25,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final int d(byte param0) {
+    final int getMarkerCount(byte param0) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -44,7 +44,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final int b(int param0, int param1) {
+    final int getMarker(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_7_0 = 0;
@@ -66,13 +66,13 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final int a(boolean param0) {
+    final int getRange(boolean param0) {
         RuntimeException var2 = null;
         int stackIn_4_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            d.f((byte) 69);
+            MarkerSliderWidget.clearPanelSprite((byte) 69);
           }
           stackIn_4_0 = this.field_E;
           return stackIn_4_0;
@@ -159,7 +159,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final static void a(String param0, boolean param1, String param2, int param3) {
+    final static void startLoginWithCredentials(String param0, boolean param1, String param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -169,7 +169,7 @@ final class d extends InteractiveWidget {
         RuntimeException var4 = null;
         try {
           if (param3 != 0) {
-            d.f((byte) 70);
+            MarkerSliderWidget.clearPanelSprite((byte) 70);
           }
           gi.field_b = param2;
           SingleChildWidgetContainer.field_w = param0;
@@ -195,7 +195,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    final static void e(byte param0) {
+    final static void readSocialListUpdate(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_11_0 = 0;
@@ -344,7 +344,7 @@ final class d extends InteractiveWidget {
         }
     }
 
-    private d() throws Throwable {
+    private MarkerSliderWidget() throws Throwable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

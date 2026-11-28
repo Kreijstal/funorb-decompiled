@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kh {
+final class QuickChatPhraseCache {
     private WeightedObjectCache field_a;
     private ResourceArchive field_c;
     private ResourceArchive field_b;
 
-    final QuickChatPhraseDefinition a(int param0, byte param1) {
+    final QuickChatPhraseDefinition getPhrase(int param0, byte param1) {
         byte[] var4 = null;
         QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_a.get((long)param0, 1872));
         if (var3 != null) {
@@ -33,11 +33,11 @@ final class kh {
         return var3;
     }
 
-    private kh() throws Throwable {
+    private QuickChatPhraseCache() throws Throwable {
         throw new Error();
     }
 
-    final static boolean a(PlatformTaskDispatcher param0, int param1) {
+    final static boolean isFullscreenAvailable(PlatformTaskDispatcher param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -64,7 +64,7 @@ final class kh {
         }
     }
 
-    final static void a(RgbSprite param0, int param1) {
+    final static void setSpriteRasterTarget(RgbSprite param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;

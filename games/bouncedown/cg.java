@@ -1298,7 +1298,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 93, "create");
                 if (var2 != null) {
-                  vg.field_l = c.a(0, var2);
+                  MarkerSliderRenderer.field_l = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 116, "create_pleasechooseapassword");
                 if (null != var2) {
@@ -2680,7 +2680,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 94, "fs_nonmember");
                 if (var2 != null) {
-                  vg.field_g = c.a(0, var2);
+                  MarkerSliderRenderer.field_g = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 101, "fs_button_close");
                 if (null != var2) {
@@ -2692,7 +2692,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 115, "fs_unavailable");
                 if (var2 != null) {
-                  vg.field_f = c.a(0, var2);
+                  MarkerSliderRenderer.field_f = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 95, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
@@ -2915,31 +2915,31 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 113, "mustlogin4,1");
                 if (var2 != null) {
-                  vg.field_a[1] = c.a(0, var2);
+                  MarkerSliderRenderer.field_a[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 93, "mustlogin4,2");
                 if (var2 != null) {
-                  vg.field_a[2] = c.a(0, var2);
+                  MarkerSliderRenderer.field_a[2] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 86, "mustlogin4,3");
                 if (null != var2) {
-                  vg.field_a[3] = c.a(0, var2);
+                  MarkerSliderRenderer.field_a[3] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 111, "mustlogin4,4");
                 if (null != var2) {
-                  vg.field_a[4] = c.a(param0 + 99, var2);
+                  MarkerSliderRenderer.field_a[4] = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.a((byte) 114, "mustlogin4,5");
                 if (var2 != null) {
-                  vg.field_a[5] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  MarkerSliderRenderer.field_a[5] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 119, "mustlogin4,6");
                 if (var2 != null) {
-                  vg.field_a[6] = c.a(0, var2);
+                  MarkerSliderRenderer.field_a[6] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 85, "mustlogin4,7");
                 if (var2 != null) {
-                  vg.field_a[7] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  MarkerSliderRenderer.field_a[7] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 124, "mustlogin_notloggedin");
                 if (var2 != null) {

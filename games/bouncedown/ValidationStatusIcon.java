@@ -85,17 +85,17 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10 = var22.field_o << 1;
           if (sj.field_c == null) {
             sj.field_c = new RgbSprite(var9, var10);
-            kh.a(sj.field_c, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
           } else {
             if (var9 > sj.field_c.field_s) {
               sj.field_c = new RgbSprite(var9, var10);
-              kh.a(sj.field_c, 1);
+              QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
             } else {
               if (var10 > sj.field_c.field_q) {
                 sj.field_c = new RgbSprite(var9, var10);
-                kh.a(sj.field_c, 1);
+                QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
               } else {
-                kh.a(sj.field_c, 1);
+                QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -113,11 +113,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (sj.field_c != null &&
             var9Lifetime1 <= sj.field_c.field_s &&
             var10Lifetime1 <= sj.field_c.field_q) {
-            kh.a(sj.field_c, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
             SoftwareRasterizer.clearRaster();
           } else {
             sj.field_c = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            kh.a(sj.field_c, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_t << 4, var15.field_o << 4, -this.field_F << 10, 4096);
           ve.a(-121);
@@ -144,11 +144,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (sj.field_c != null &&
           var9Lifetime2 <= sj.field_c.field_s &&
           var10Lifetime2 <= sj.field_c.field_q) {
-          kh.a(sj.field_c, 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
           SoftwareRasterizer.clearRaster();
         } else {
           sj.field_c = new RgbSprite(var9Lifetime2, var10Lifetime2);
-          kh.a(sj.field_c, 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(sj.field_c, 1);
         }
         var16.drawRotatedAboutBilinear(112, 144, var16.field_t << 4, var16.field_o << 4, -this.field_F << 10, 4096);
         ve.a(-121);
@@ -336,10 +336,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
         EmailFormatValidator.a(param1, -25698, var2);
     }
 
-    final static we[] a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static IndexedSprite[] a(int param0, int param1, ResourceArchive param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
-        we[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

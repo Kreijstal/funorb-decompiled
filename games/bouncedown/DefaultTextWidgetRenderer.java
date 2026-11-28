@@ -19,11 +19,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     int field_k;
     int field_d;
 
-    final static we a(int param0, int[] param1, we param2) {
-        we var3 = null;
+    final static IndexedSprite copyIndexedSpriteWithPalette(int param0, int[] param1, IndexedSprite param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        we stackIn_2_0 = null;
-        we stackIn_4_0 = null;
+        IndexedSprite stackIn_2_0 = null;
+        IndexedSprite stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -31,14 +31,14 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new we(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_a = param2.field_a;
           var3.field_b = param2.field_b;
           var3.field_i = param1;
           var3.field_h = param2.field_h;
           var3.field_g = param2.field_g;
           if (param0 != -30894) {
-            stackIn_2_0 = (we) null;
+            stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
           var3.field_d = param2.field_d;
@@ -174,7 +174,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           if (param2 != 65) {
             var13 = (String) null;
-            DefaultTextWidgetRenderer.a(-102, (java.applet.Applet) null, (String) null);
+            DefaultTextWidgetRenderer.persistSettingsCookie(-102, (java.applet.Applet) null, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,11 +260,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static we a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadIndexedSprite(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         byte[] var5 = null;
         Object stackIn_4_0 = null;
-        we stackIn_6_0 = null;
+        IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -279,7 +279,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
-          return (we) (stackIn_4_0);
+          return (IndexedSprite) (stackIn_4_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
@@ -363,7 +363,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1, String param2) {
+    final static void persistSettingsCookie(int param0, java.applet.Applet param1, String param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -807,7 +807,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static QuickChatCommandType a(int param0, int param1) {
+    final static QuickChatCommandType findQuickChatCommandType(int param0, int param1) {
         QuickChatCommandType[] var2;
         int var3;
         int var4;
@@ -839,7 +839,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param0 <= 126) {
             var6 = (String) null;
-            DefaultTextWidgetRenderer.a(40, (java.applet.Applet) null, (String) null);
+            DefaultTextWidgetRenderer.persistSettingsCookie(40, (java.applet.Applet) null, (String) null);
           }
           stackIn_3_0 = param1.field_o + (this.field_o + param1.field_i + (param2 + param3));
           return stackIn_3_0;

@@ -97,9 +97,9 @@ class RichTextWidget extends InteractiveWidget {
         return IntrusiveDequeCursor.field_f;
     }
 
-    final static void a(int param0, bl param1) {
+    final static void a(int param0, ChatMessage param1) {
         int var2_int = 0;
-        bl var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -151,8 +151,8 @@ class RichTextWidget extends InteractiveWidget {
           return;
         }
         if (param2 <= 33) {
-          bl var9 = (bl) null;
-          RichTextWidget.a(-55, (bl) null);
+          ChatMessage var9 = (ChatMessage) null;
+          RichTextWidget.a(-55, (ChatMessage) null);
         }
         TextWidgetRenderer var10 = (TextWidgetRenderer) ((Object) this.field_j);
         TextHotspotBounds var6 = this.field_E;

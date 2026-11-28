@@ -143,7 +143,7 @@ final class b {
               }
               fa.field_a = false;
               if (var11 != null) {
-                DefaultTextWidgetRenderer.a(0, DiskCacheWorker.b(0), var11);
+                DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.b(0), var11);
               }
               if (0 >= TextHotspotBounds.field_m &&
                 !vk.field_a) {

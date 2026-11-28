@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class tc extends DefaultTextWidgetRenderer {
-    static we[] field_s;
+    static IndexedSprite[] field_s;
     static boolean field_t;
     static String field_q;
     static int[] field_r;

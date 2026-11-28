@@ -15,7 +15,7 @@ final class ta {
         int var4 = Bounce.field_N;
         try {
           var1 = new RgbSprite(540, 140);
-          kh.a(var1, param0 + 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(var1, param0 + 1);
           qk.c();
           SoftwareRasterizer.clearRaster();
           SocketConnector.field_a = 0;

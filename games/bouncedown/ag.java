@@ -3,7 +3,7 @@
  */
 final class ag {
     static String[] field_b;
-    static kh field_a;
+    static QuickChatPhraseCache field_a;
     static int field_c;
 
     final static String b(int param0) {
@@ -50,9 +50,9 @@ final class ag {
           if (param2) {
             field_c = 112;
           }
-          if (null != bl.field_b &&
-            !bl.field_b.equals(param0.getParameter("session"))) {
-            var4 = bl.field_b;
+          if (null != ChatMessage.field_b &&
+            !ChatMessage.field_b.equals(param0.getParameter("session"))) {
+            var4 = ChatMessage.field_b;
           }
           stackIn_10_0 = bi.a(param1, (byte) -107, -1, (String) (var3), (String) (var4));
           return stackIn_10_0;

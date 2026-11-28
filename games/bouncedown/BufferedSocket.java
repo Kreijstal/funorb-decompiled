@@ -350,7 +350,7 @@ final class BufferedSocket implements Runnable {
         if (200 < SocketConnector.field_a) {
           var5 = (-SocketConnector.field_a + 250 << 8) / 50;
         }
-        kh.a(bi.field_j, 1);
+        QuickChatPhraseCache.setSpriteRasterTarget(bi.field_j, 1);
         qk.c();
         SoftwareRasterizer.clearRaster();
         BufferedRandomAccessFile.renderClientLogo(0);

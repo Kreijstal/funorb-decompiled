@@ -60,7 +60,7 @@ final class ph {
           String var4 = null;
           String var5 = null;
           try {
-            bl.field_b = param0;
+            ChatMessage.field_b = param0;
             try {
               var3 = param1.getParameter("cookieprefix");
               var4 = param1.getParameter("cookiehost");

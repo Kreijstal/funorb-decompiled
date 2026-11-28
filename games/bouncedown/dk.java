@@ -170,9 +170,9 @@ final class dk {
         LoginPanel.field_F.addLast(1, new ab(param1));
         if (!PasswordValidator.field_k) {
           if (jh.b(767564065)) {
-            IterableNodeHashTable.field_c.addLast(1, new ke(param1, param2, qf.field_c, vg.field_j, nb.field_a, ve.field_a));
+            IterableNodeHashTable.field_c.addLast(1, new ke(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, ve.field_a));
           } else {
-            DualLinkNodeHashTable.a(param1, vg.field_j, param2, qf.field_c, 4, (byte) -127, ve.field_a, nb.field_a);
+            DualLinkNodeHashTable.a(param1, MarkerSliderRenderer.field_j, param2, qf.field_c, 4, (byte) -127, ve.field_a, nb.field_a);
           }
         }
     }

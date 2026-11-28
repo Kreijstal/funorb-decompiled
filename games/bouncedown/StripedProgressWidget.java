@@ -66,7 +66,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param1 != -30578) {
           this.field_w = -85;
         }
-        kh.a(var14, 1);
+        QuickChatPhraseCache.setSpriteRasterTarget(var14, 1);
         int var5 = this.field_m >> 1;
         for (var6 = 0; var6 < this.field_m; var6++) {
           var7 = (var6 >> 1) * (2 * this.field_K - 1) % (this.field_K * 2);
@@ -184,7 +184,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           ve.a(-125);
           if (SoftwareRasterizer.field_g <= param1 + this.field_M.field_s) {
-            kh.a(this.field_B, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(this.field_B, 1);
             param0.draw(-this.field_w, 0);
             param0.draw(-this.field_w + 2 * this.field_K, 0);
             this.field_I.drawMultiply(0, 0);
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_B.draw(param1, param3);
           }
           if (SoftwareRasterizer.field_b >= var5_int - this.field_M.field_s) {
-            kh.a(this.field_B, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(this.field_B, 1);
             for (var7 = this.field_k - this.field_M.field_s + this.field_w; var7 > 2 * this.field_K; var7 = var7 - this.field_K * 2) {
             }
             param0.draw(-var7, 0);
@@ -250,7 +250,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Bounce.field_N;
         int var2 = this.field_m >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_m);
-        kh.a(var3, 1);
+        QuickChatPhraseCache.setSpriteRasterTarget(var3, 1);
         for (var4 = 0; var4 < this.field_m; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((-var4 + this.field_m) * var4);

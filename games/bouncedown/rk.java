@@ -129,7 +129,7 @@ final class rk {
         if (param3) {
           var4++;
         }
-        return vg.field_a[var4];
+        return MarkerSliderRenderer.field_a[var4];
     }
 
     final static void a(int param0, int param1, String param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, int param7, int param8) {

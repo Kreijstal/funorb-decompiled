@@ -116,7 +116,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (DualLinkNodeDeque.field_d == null) {
           DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(DualLinkNodeDeque.field_d, 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
@@ -133,7 +133,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (DualLinkNodeDeque.field_d.field_s < this.field_k) {
           DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(DualLinkNodeDeque.field_d, 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
@@ -150,7 +150,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (DualLinkNodeDeque.field_d.field_q < this.field_m) {
           DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(DualLinkNodeDeque.field_d, 1);
+          QuickChatPhraseCache.setSpriteRasterTarget(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
@@ -165,7 +165,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
-        kh.a(DualLinkNodeDeque.field_d, 1);
+        QuickChatPhraseCache.setSpriteRasterTarget(DualLinkNodeDeque.field_d, 1);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, -11, 0);
         if (param2 >= 33) {

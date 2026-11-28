@@ -118,7 +118,7 @@ public final class Bounce extends GameClient {
           pd.clearStaticReferences((byte) -119);
           nc.a(119);
           b.resetStaticState(76);
-          bl.clearStaticReferences(37);
+          ChatMessage.clearStaticReferences(37);
           va.resetStaticState(2);
           ej.clearStaticReferences(-64);
           bb.clearStaticReferences((byte) 25);
@@ -176,7 +176,7 @@ public final class Bounce extends GameClient {
           oc.clearStaticReferences(false);
           BitmapFont.clearStaticReferences();
           DualLinkNode.clearStaticReferences((byte) 115);
-          li.clearStaticReferences(111);
+          IndexedSpriteState.clearStaticReferences(111);
           BouncedownMenuEntry.clearStaticReferences(-74);
           bk.clearStaticReferences(-23);
           ag.a(-1);
@@ -222,7 +222,7 @@ public final class Bounce extends GameClient {
           vb.clearStaticReferences(119);
           LayeredButtonRenderer.clearStaticReferences(0);
           sj.clearStaticReferences((byte) 42);
-          vg.a(8);
+          MarkerSliderRenderer.clearStaticText(8);
           TextLayout.resetStaticState(19599);
           UiWidget.clearDeclaredStaticReferences((byte) 122);
           SingleChildWidgetContainer.clearDeclaredStaticReferences(127);
@@ -258,7 +258,7 @@ public final class Bounce extends GameClient {
           nb.clearStaticReferences(120);
           RegistrationAgreementPane.clearStaticReferences(true);
           fh.a(false);
-          d.f((byte) -112);
+          MarkerSliderWidget.clearPanelSprite((byte) -112);
           SoundFilter.clearStaticReferences();
           kb.a(-9192);
           RichTextLayout.resetDeclaredStaticState(60);
@@ -492,7 +492,7 @@ public final class Bounce extends GameClient {
                 if (LeaderboardSubmission.field_n[0].field_o < 95.0 &&
                   LayeredWidgetStyle.field_f < 1000) {
                   LayeredWidgetStyle.field_f = LayeredWidgetStyle.field_f + 1;
-                  vg.field_j = vg.field_j + 1;
+                  MarkerSliderRenderer.field_j = MarkerSliderRenderer.field_j + 1;
                 }
                 if (LeaderboardSubmission.field_n[0].field_o > 97.0 &&
                   1000 > AgeValidator.field_l) {

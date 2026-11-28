@@ -142,7 +142,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           IntrusiveDequeCursor.field_f = true;
           QuickChatPhraseDefinition.field_u = param2;
           if (QuickChatPhraseDefinition.field_u == 0) {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_g, 1, ResourceArchive.field_a);
+            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
             var4 = 3 + var3_int;
             DropTargetWidgetContainer.field_E = new String[var4];
             IterableNodeHashTable.field_a = new int[var4];
@@ -161,7 +161,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             IterableNodeHashTable.field_a[var4 - 1] = 1;
             CipherPacketBuffer.field_n[1] = 5;
           } else if (1 == QuickChatPhraseDefinition.field_u) {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_g, 1, ResourceArchive.field_a);
+            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
             var4 = var3_int + 2;
             DropTargetWidgetContainer.field_E = new String[var4];
             IterableNodeHashTable.field_a = new int[var4];
@@ -179,7 +179,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else if (2 != QuickChatPhraseDefinition.field_u) {
             if (QuickChatPhraseDefinition.field_u == 3) {
               if (DebouncedFieldValidator.field_e.privilegedTasksEnabled) {
-                var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_f, param1 + 25699, ResourceArchive.field_a);
+                var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_f, param1 + 25699, ResourceArchive.field_a);
               } else {
                 var3_int = r.a(EditableTextField.field_E, ClientException.field_g, ProxySocketConnector.field_f, param1 + 25699, ResourceArchive.field_a);
               }

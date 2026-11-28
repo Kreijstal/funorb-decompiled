@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg implements WidgetRenderer {
+final class MarkerSliderRenderer implements WidgetRenderer {
     private int field_b;
     private BitmapFont field_d;
     static String field_f;
@@ -15,7 +15,7 @@ final class vg implements WidgetRenderer {
     static String field_g;
     private int field_h;
 
-    final static bl a(boolean param0, int param1) {
+    final static ChatMessage readChatMessage(boolean param0, int param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_25_0 = null;
@@ -30,7 +30,7 @@ final class vg implements WidgetRenderer {
         QuickChatPhraseDefinition var9 = null;
         var7 = Bounce.field_N;
         if (param1 != 3904) {
-          vg.a((byte) 2);
+          MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) 2);
         }
         var8 = jc.field_g;
         var2 = var8;
@@ -67,11 +67,11 @@ final class vg implements WidgetRenderer {
         if (!param0) {
           AlphaWidgetContainer.field_D = AccountRequestState.a(80, -2808, var8);
           uf.field_c = null;
-          return new bl(param0);
+          return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(-1640531527);
         try {
-          var9 = ag.field_a.a(var5, (byte) -127);
+          var9 = ag.field_a.getPhrase(var5, (byte) -127);
           AlphaWidgetContainer.field_D = var9.formatPhrasePreview(99);
           if (!ArchiveIndex.field_i.equals(ja.field_b)) {
             stackIn_25_0 = var9.field_s;
@@ -85,12 +85,12 @@ final class vg implements WidgetRenderer {
           ValidatedTextField.a((Throwable) ((Object) var6), (byte) 100, "CC1");
           AlphaWidgetContainer.field_D = null;
           uf.field_c = null;
-          return new bl(param0);
+          return new ChatMessage(param0);
         }
-        return new bl(param0);
+        return new ChatMessage(param0);
     }
 
-    final static void a(byte param0) {
+    final static void writeReadyReflectionCheckResponses(byte param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -101,7 +101,7 @@ final class vg implements WidgetRenderer {
         try {
           var1 = hh.field_p;
           if (param0 != -17) {
-            vg.a((byte) -35);
+            MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) -35);
           }
           while (fb.e((byte) 102)) {
             var1.writeCipheredByte(true, 8);
@@ -127,7 +127,7 @@ final class vg implements WidgetRenderer {
         int var9 = 0;
         int var10 = 0;
         int var12 = 0;
-        d var13 = null;
+        MarkerSliderWidget var13 = null;
         UiWidget stackIn_4_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -135,12 +135,12 @@ final class vg implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         var12 = Bounce.field_N;
         try {
-          if (!(param1 instanceof d)) {
+          if (!(param1 instanceof MarkerSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param1);
           }
-          var13 = (d) (stackIn_4_0);
+          var13 = (MarkerSliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1.field_r + param4, param1.field_i + param0, param1.field_k, param1.field_m, this.field_b);
           if (var13 == null) {
           }
@@ -149,8 +149,8 @@ final class vg implements WidgetRenderer {
           var9 = param0 + param1.field_i + var13.field_G;
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_i);
           var10 = 8 / ((-60 - param2) / 56);
-          for (var11 = -1 + var13.d((byte) -116); var11 >= 0; var11--) {
-            SoftwareRasterizer.fillCircle(var8 + var13.b(87, var11) * var7 / var13.a(false), var9, this.field_h, this.field_c);
+          for (var11 = -1 + var13.getMarkerCount((byte) -116); var11 >= 0; var11--) {
+            SoftwareRasterizer.fillCircle(var8 + var13.getMarker(87, var11) * var7 / var13.getRange(false), var9, this.field_h, this.field_c);
           }
           if (this.field_d == null) {
             return;
@@ -171,7 +171,7 @@ final class vg implements WidgetRenderer {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticText(int param0) {
         field_g = null;
         if (param0 == 8) {
           field_l = null;
@@ -179,13 +179,13 @@ final class vg implements WidgetRenderer {
           field_a = null;
           return;
         }
-        vg.a((byte) -58);
+        MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) -58);
         field_l = null;
         field_f = null;
         field_a = null;
     }
 
-    vg(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkerSliderRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_e = param2;
           this.field_b = param4;

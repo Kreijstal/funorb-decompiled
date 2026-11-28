@@ -230,7 +230,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             if (var4 >= 0) {
               var1_int = var1_int + hj.field_a;
               if (cf.field_f.field_b != var4) {
-                stackIn_47_0 = d.field_F;
+                stackIn_47_0 = MarkerSliderWidget.field_F;
               } else {
                 stackIn_47_0 = le.field_a;
               }

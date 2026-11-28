@@ -12,8 +12,8 @@ final class l {
     public static void a(int param0) {
         field_d = null;
         if (param0 != 3) {
-          bl var2 = (bl) null;
-          l.a(-34, (bl) null);
+          ChatMessage var2 = (ChatMessage) null;
+          l.a(-34, (ChatMessage) null);
         }
         field_e = null;
         field_f = null;
@@ -26,7 +26,7 @@ final class l {
         rk.a(4, (String) null, param1, param0);
     }
 
-    final static void a(int param0, bl param1) {
+    final static void a(int param0, ChatMessage param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int incrementValue$2 = 0;
@@ -51,12 +51,12 @@ final class l {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < NineSliceSprite.field_c; var2_intLifetime1++) {
             if (param1.field_h == ProgressMessageDialog.field_cb[var2_intLifetime1].field_h) {
-              dupTemp$3 = ProgressMessageDialog.field_cb[var2_intLifetime1].a((byte) 78);
+              dupTemp$3 = ProgressMessageDialog.field_cb[var2_intLifetime1].getVisibilityLevel((byte) 78);
               AwtRasterBuffer.field_i[dupTemp$3] = AwtRasterBuffer.field_i[dupTemp$3] + 1;
             }
           }
           var3 = 98 / ((param0 - 45) / 34);
-          dupTemp$0 = param1.a((byte) -94);
+          dupTemp$0 = param1.getVisibilityLevel((byte) -94);
           AwtRasterBuffer.field_i[dupTemp$0] = AwtRasterBuffer.field_i[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           var6 = 0;
@@ -64,7 +64,7 @@ final class l {
           while (var6 < NineSliceSprite.field_c) {
             boolean decompiledFrameRemainder0 = true;
             if (param1.field_h == ProgressMessageDialog.field_cb[var6].field_h) {
-              var4 = ProgressMessageDialog.field_cb[var6].a((byte) 113);
+              var4 = ProgressMessageDialog.field_cb[var6].getVisibilityLevel((byte) 113);
               if (AwtRasterBuffer.field_i[var4] > ResizableModalDialog.field_G) {
                 AwtRasterBuffer.field_i[var4] = AwtRasterBuffer.field_i[var4] - 1;
                 decompiledFrameRemainder0 = false;

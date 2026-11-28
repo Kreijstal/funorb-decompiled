@@ -195,12 +195,12 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var17 = null;
-        we[] var5 = null;
-        we[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var19 = null;
         int[][] var16 = null;
         int[][] var7 = null;
-        we[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
         RgbSprite var18 = null;
@@ -226,10 +226,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var17 = new RgbSprite(param3.getFileByName("button.gif", "", 124), (java.awt.Component) ((Object) MusicPatchEnvelope.field_h));
           ValidationStatusWidget.a(param0, "dropdown", 28576, "commonui");
           var5 = ff.a("screen_options", param0, (byte) 124, "commonui");
-          FullscreenStatusDialog.field_R = new we[4];
-          ClientException.field_d = new we[4];
-          tc.field_s = new we[4];
-          var6 = new we[][]{ClientException.field_d, tc.field_s, FullscreenStatusDialog.field_R};
+          FullscreenStatusDialog.field_R = new IndexedSprite[4];
+          ClientException.field_d = new IndexedSprite[4];
+          tc.field_s = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ClientException.field_d, tc.field_s, FullscreenStatusDialog.field_R};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -243,9 +243,9 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            we[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var14.length > var11_int; var11_int++) {
-              var14[var11_int] = DefaultTextWidgetRenderer.a(-30894, var19[var11_int], var5[var9]);
+              var14[var11_int] = DefaultTextWidgetRenderer.copyIndexedSpriteWithPalette(-30894, var19[var11_int], var5[var9]);
             }
           }
           var9Lifetime1 = var17.field_q;

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class we extends li {
+final class IndexedSprite extends IndexedSpriteState {
     int[] field_i;
     byte[] field_j;
 
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;
@@ -46,10 +46,10 @@ final class we extends li {
           var6 <= 0) {
           return;
         }
-        we.blitIndexedAlpha(SoftwareRasterizer.field_d, this.field_j, this.field_i, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_d, this.field_j, this.field_i, var5, var4, var7, var6, var8, var9, param2);
     }
 
-    final void a(int param0, int param1) {
+    final void draw(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -90,10 +90,10 @@ final class we extends li {
           var5 <= 0) {
           return;
         }
-        we.blitIndexed(SoftwareRasterizer.field_d, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_d, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    we(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_a = param0;
         this.field_d = param1;
         this.field_b = param2;
@@ -166,7 +166,7 @@ final class we extends li {
         }
     }
 
-    we(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_g = param0;
         this.field_a = param0;
         this.field_h = param1;

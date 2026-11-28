@@ -29,7 +29,7 @@ final class AccountServiceResult {
 
     final static void a(int param0, String param1, String param2) {
         try {
-          d.a(param2, false, param1, 0);
+          MarkerSliderWidget.startLoginWithCredentials(param2, false, param1, 0);
           if (param0 != -8742) {
             AccountServiceResult.a((byte) -58);
           }

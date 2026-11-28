@@ -414,7 +414,7 @@ final class BouncedownClientSupport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
         try {
-          bl.field_e[DisplayNameSelectionPanel.field_M] = param1;
+          ChatMessage.field_e[DisplayNameSelectionPanel.field_M] = param1;
           w.field_f[DisplayNameSelectionPanel.field_M] = DisplayNameSelectionPanel.field_M;
           sj.field_j[DisplayNameSelectionPanel.field_M] = param2;
           if (param2 < va.field_b) {

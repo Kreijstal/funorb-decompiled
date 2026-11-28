@@ -284,7 +284,7 @@ class UiWidget extends IntrusiveNode {
                 param2 = false;
               }
               if (0 == n.field_m &&
-                0 != d.field_B) {
+                0 != MarkerSliderWidget.field_B) {
                 this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
                 var8 = NameSuggestionsPanel.field_A;
                 if (var8 != null) {
@@ -304,15 +304,15 @@ class UiWidget extends IntrusiveNode {
                 param2 = false;
               }
               if (0 != n.field_m) {
-                d.field_B = n.field_m;
+                MarkerSliderWidget.field_B = n.field_m;
                 if (!param1) {
                   return false;
                 }
                 ResourceArchive.updateTooltipState(73, this.getTooltipText(0));
                 return param2;
               }
-              if (0 == d.field_B) {
-                d.field_B = n.field_m;
+              if (0 == MarkerSliderWidget.field_B) {
+                MarkerSliderWidget.field_B = n.field_m;
                 if (!param1) {
                   return false;
                 }
@@ -327,7 +327,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 NameSuggestionsPanel.field_A = null;
               }
-              d.field_B = n.field_m;
+              MarkerSliderWidget.field_B = n.field_m;
               if (!param1) {
                 return false;
               }
@@ -345,7 +345,7 @@ class UiWidget extends IntrusiveNode {
                 if (var7 != 0) {
                   param2 = false;
                   if (0 == n.field_m &&
-                    0 != d.field_B) {
+                    0 != MarkerSliderWidget.field_B) {
                     this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
                     var10 = NameSuggestionsPanel.field_A;
                     if (var10 != null) {
@@ -354,14 +354,14 @@ class UiWidget extends IntrusiveNode {
                       }
                       NameSuggestionsPanel.field_A = null;
                     }
-                    d.field_B = n.field_m;
+                    MarkerSliderWidget.field_B = n.field_m;
                     if (!param1) {
                       return false;
                     }
                     ResourceArchive.updateTooltipState(73, this.getTooltipText(0));
                     return param2;
                   }
-                  d.field_B = n.field_m;
+                  MarkerSliderWidget.field_B = n.field_m;
                   if (!param1) {
                     return false;
                   }
@@ -372,7 +372,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
           if (0 == n.field_m &&
-            0 != d.field_B) {
+            0 != MarkerSliderWidget.field_B) {
             this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
             var11 = NameSuggestionsPanel.field_A;
             if (var11 != null) {
@@ -381,7 +381,7 @@ class UiWidget extends IntrusiveNode {
               }
               NameSuggestionsPanel.field_A = null;
             }
-            d.field_B = n.field_m;
+            MarkerSliderWidget.field_B = n.field_m;
             if (!param1) {
               return false;
             }
@@ -389,7 +389,7 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
         }
-        d.field_B = n.field_m;
+        MarkerSliderWidget.field_B = n.field_m;
         if (!param1) {
           return false;
         }

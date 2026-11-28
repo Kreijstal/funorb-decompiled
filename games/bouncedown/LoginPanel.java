@@ -66,7 +66,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var3 = var10.readUnsignedByte((byte) -124);
           var10.beginBitAccess(8);
           PacketBuffer.field_g = lb.a(98, var10);
-          li.field_e = new int[var3][];
+          IndexedSpriteState.field_e = new int[var3][];
           DisplayNameSelectionPanel.field_G = new LogoMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
             DisplayNameSelectionPanel.field_G[var4] = NetworkArchiveRequest.decodeLogoMesh(var8, (byte) -111);
@@ -79,7 +79,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var5.scaleVertices((byte) -26, 6, 6, 6, 1);
             var5.computeVertexBounds(true);
             var6 = new int[]{var5.field_n + var5.field_e >> 1, var5.field_N + var5.field_H >> 1, var5.field_D + var5.field_R >> 1};
-            li.field_e[var9] = var6;
+            IndexedSpriteState.field_e[var9] = var6;
             var5.translateVertices(-var6[1], 126, -var6[2], -var6[0]);
             var9++;
           }

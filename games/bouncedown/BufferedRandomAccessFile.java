@@ -694,7 +694,7 @@ final class BufferedRandomAccessFile {
             var17 = DisplayNameSelectionPanel.field_G[var16];
             ResourceArchive.updateLogoPartRotation(var16, -1);
             for (var18 = 0; var18 < 3; var18++) {
-              il.field_e[var18] = il.field_e[var18] + li.field_e[var15][var18];
+              il.field_e[var18] = il.field_e[var18] + IndexedSpriteState.field_e[var15][var18];
             }
             TextHotspotBounds.a(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
             QuickChatCommandType.shadeAndRasterizeLogoMesh(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);

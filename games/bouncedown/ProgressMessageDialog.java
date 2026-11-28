@@ -7,7 +7,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static int field_hb;
     private boolean field_eb;
     private boolean field_ib;
-    static bl[] field_cb;
+    static ChatMessage[] field_cb;
     private boolean field_P;
     static String field_jb;
     private boolean field_fb;

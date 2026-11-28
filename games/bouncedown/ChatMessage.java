@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bl {
+final class ChatMessage {
     int field_a;
     int field_h;
     private boolean field_d;
@@ -14,7 +14,7 @@ final class bl {
     static int[] field_e;
     private int field_j;
 
-    final static String b(int param0) {
+    final static String getLoginPassword(int param0) {
         if (param0 > -34) {
           field_e = (int[]) null;
         }
@@ -24,7 +24,7 @@ final class bl {
         return SingleChildWidgetContainer.field_w;
     }
 
-    final int a(byte param0) {
+    final int getVisibilityLevel(byte param0) {
         int var2;
         var2 = 35 % ((-36 - param0) / 53);
         if (!this.field_d && (this.field_h != 2 ||
@@ -49,7 +49,7 @@ final class bl {
         field_b = null;
     }
 
-    bl(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_i = AlphaWidgetContainer.field_D;
         this.field_k = MusicPatchPcmStream.field_n;
         this.field_j = DirectByteStorage.field_c;

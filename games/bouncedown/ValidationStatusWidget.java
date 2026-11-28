@@ -70,11 +70,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_K &&
             this.field_K.field_s >= var11 &&
             this.field_K.field_q >= var12) {
-            kh.a(this.field_K, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(this.field_K, 1);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_K = new RgbSprite(var11, var12);
-            kh.a(this.field_K, 1);
+            QuickChatPhraseCache.setSpriteRasterTarget(this.field_K, 1);
           }
           var16.drawRotatedAboutBilinear(112, 144, var16.field_t << 4, var16.field_o << 4, -this.field_L << 10, 4096);
           ve.a(-125);
@@ -218,12 +218,12 @@ final class ValidationStatusWidget extends RichTextWidget {
         return null;
     }
 
-    final static we a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static IndexedSprite a(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         String var6 = null;
-        we stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -239,7 +239,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           var4_int = param0.getGroupIdByName(param3, false);
           var5 = param0.getFileIdByName(var4_int, param1, 102);
-          stackIn_3_0 = DefaultTextWidgetRenderer.a(var4_int, param0, 8, var5);
+          stackIn_3_0 = DefaultTextWidgetRenderer.loadIndexedSprite(var4_int, param0, 8, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

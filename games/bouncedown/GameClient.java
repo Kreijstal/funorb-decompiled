@@ -30,7 +30,7 @@ abstract class GameClient extends AppletShell {
     final void dispatchCommonPacket(int param0) {
         boolean stackIn_35_0 = false;
         int var2;
-        bl var3;
+        ChatMessage var3;
         int var4;
         var4 = Bounce.field_N;
         var2 = wa.field_d;
@@ -58,7 +58,7 @@ abstract class GameClient extends AppletShell {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                d.e((byte) -94);
+                                MarkerSliderWidget.readSocialListUpdate((byte) -94);
                                 return;
                               }
                               if (var2 == 17) {
@@ -74,7 +74,7 @@ abstract class GameClient extends AppletShell {
                               return;
                             }
                             stackIn_35_0 = (var2 == 12);
-                            var3 = vg.a(stackIn_35_0, 3904);
+                            var3 = MarkerSliderRenderer.readChatMessage(stackIn_35_0, 3904);
                             RichTextWidget.a(param0 ^ 1, var3);
                           }
                         } else {
@@ -363,7 +363,7 @@ abstract class GameClient extends AppletShell {
           l.a(0, MusicPatchEnvelope.field_h);
         }
         if (ImageProducerRasterBuffer.field_m[8]) {
-          vg.a((byte) -17);
+          MarkerSliderRenderer.writeReadyReflectionCheckResponses((byte) -17);
         }
     }
 
@@ -381,7 +381,7 @@ abstract class GameClient extends AppletShell {
         if (dl.field_b) {
           return -1;
         }
-        int var2 = b.a((byte) -37, this.field_C, uf.a((byte) -112), bl.b(param0 - 50), this.field_p, true);
+        int var2 = b.a((byte) -37, this.field_C, uf.a((byte) -112), ChatMessage.getLoginPassword(param0 - 50), this.field_p, true);
         if (var2 == -1) {
           return -1;
         }
@@ -512,7 +512,7 @@ abstract class GameClient extends AppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = sa.a(bb.a(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, bl.b(-71));
+            var5_intLifetime1 = sa.a(bb.a(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
             if (-1 != var5_intLifetime1) {
               BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
               bi.field_l = null;
@@ -528,7 +528,7 @@ abstract class GameClient extends AppletShell {
             if (param0) {
               dl.field_b = false;
             } else {
-              var5_intLifetime2 = b.a((byte) -37, this.field_C, uf.a((byte) -108), bl.b(-95), this.field_p, false);
+              var5_intLifetime2 = b.a((byte) -37, this.field_C, uf.a((byte) -108), ChatMessage.getLoginPassword(-95), this.field_p, false);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   stackIn_29_0 = ImageProducerRasterBuffer.field_o;

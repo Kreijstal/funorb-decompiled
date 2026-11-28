@@ -41,9 +41,9 @@ abstract class ng {
     abstract sb b(byte param0);
 
     final static void a(int param0, int param1, int param2) {
-        if (null == bl.field_e ||
-          !(bl.field_e.length >= param2)) {
-          bl.field_e = new int[param2 * 2];
+        if (null == ChatMessage.field_e ||
+          !(ChatMessage.field_e.length >= param2)) {
+          ChatMessage.field_e = new int[param2 * 2];
         }
         if (null == sj.field_j ||
           !(sj.field_j.length >= param2)) {

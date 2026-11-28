@@ -113,7 +113,7 @@ final class WhirlpoolHasher {
         while (param0 != 0L) {
           var7 = param0;
           param0 = param0 / 37L;
-          var9 = li.field_c[(int)(-(37L * param0) + var7)];
+          var9 = IndexedSpriteState.field_c[(int)(-(37L * param0) + var7)];
           if (var9 == 95) {
             var10 = -1 + var6.length();
             var9 = 160;

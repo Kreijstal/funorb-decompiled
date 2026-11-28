@@ -305,7 +305,7 @@ final class BouncedownMenuEntry {
               AgeValidator.field_l = 0;
               nb.field_e = 0;
               LayeredWidgetStyle.field_f = 0;
-              vg.field_j = 0;
+              MarkerSliderRenderer.field_j = 0;
               GuestPlayConfirmationForm.field_C = 0;
               PasswordValidator.field_k = false;
               qe.field_f = 0;
@@ -607,7 +607,7 @@ final class BouncedownMenuEntry {
             var5Lifetime1 = 16777215;
           }
           if (this.field_i == 7 &&
-            !kh.a(DebouncedFieldValidator.field_e, 30256)) {
+            !QuickChatPhraseCache.isFullscreenAvailable(DebouncedFieldValidator.field_e, 30256)) {
             var5Lifetime1 = 8930338;
           }
         }
