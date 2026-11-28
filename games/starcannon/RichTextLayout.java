@@ -437,7 +437,7 @@ final class RichTextLayout extends TextLayout {
         if (null == NameSuggestionsPanel.field_B) {
           MenuSelectionInput.field_a = re.createFullscreenCanvas(0, nb.field_e, 0, true, 640, 480);
         } else {
-          MenuSelectionInput.field_a = NameSuggestionsPanel.field_B.a(2);
+          MenuSelectionInput.field_a = NameSuggestionsPanel.field_B.enterFullscreen(2);
           FullscreenNoticeType.a(2, (byte) 31);
         }
         if (MenuSelectionInput.field_a == null) {

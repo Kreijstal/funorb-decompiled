@@ -77,18 +77,18 @@ abstract class ArchiveNetworkClient {
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = gf.a((byte) -76, param2, param0);
+        RgbSprite dupTemp$0 = ViewportSizingController.a((byte) -76, param2, param0);
         var6[6] = dupTemp$0;
         var5[param4] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        RgbSprite dupTemp$1 = gf.a((byte) -76, param2, param3);
+        RgbSprite dupTemp$1 = ViewportSizingController.a((byte) -76, param2, param3);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param1 != 0) {
-          var6[4] = gf.a((byte) -76, 64, param1);
+          var6[4] = ViewportSizingController.a((byte) -76, 64, param1);
         }
         return var5;
     }

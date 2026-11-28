@@ -93,7 +93,7 @@ final class TBomberEvent extends SpecialEvent {
           if (null == qt.field_l) {
             kga.field_c = GameKeyHandler.a(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
-            kga.field_c = qt.field_l.c((byte) -91);
+            kga.field_c = qt.field_l.enterFullscreen((byte) -91);
             fga.a(2, (byte) -2);
           }
           if (kga.field_c == null) {

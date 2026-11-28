@@ -228,7 +228,7 @@ abstract class wh extends DualLinkNode {
           if (param2 < 96) {
             field_x = (int[]) null;
           }
-          TextHotspotBounds.field_q = wg.field_u;
+          TextHotspotBounds.field_q = ViewportSizingController.field_u;
           if (255 != param0) {
             if (param0 >= 100 &&
               param0 <= 105) {

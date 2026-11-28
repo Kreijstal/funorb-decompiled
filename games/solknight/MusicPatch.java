@@ -11,7 +11,7 @@ final class MusicPatch extends IntrusiveNode {
     byte[] field_r;
     byte[] field_p;
     PcmSample[] field_q;
-    static gl field_l;
+    static ViewportSizingController field_l;
     int field_j;
     short[] field_s;
 
@@ -63,9 +63,9 @@ final class MusicPatch extends IntrusiveNode {
               id.field_c.writeByte(param5 ^ -121, 14);
               id.field_c.writeByte(-127, MouseWheelInput.field_a.a(77).field_e);
               qf.a(param5 + 0, -1);
-              AccountRequestState.field_e = gl.field_s;
+              AccountRequestState.field_e = ViewportSizingController.field_s;
             }
-            if (AccountRequestState.field_e == gl.field_s &&
+            if (AccountRequestState.field_e == ViewportSizingController.field_s &&
               bf.c(81, 1)) {
               var6_int = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AlphaWidgetContainer.field_N.position = 0;

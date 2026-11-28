@@ -215,7 +215,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_chat_friends", -105);
                 if (var2 != null) {
-                  gg.field_g = ad.a(-29410, var2);
+                  ViewportSizingController.field_g = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_chat_off", -91);
                 if (null != var2) {
@@ -951,7 +951,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_needchanging2", -78);
                 if (var2 != null) {
-                  gg.field_l = ad.a(-29410, var2);
+                  ViewportSizingController.field_l = ad.a(-29410, var2);
                 }
                 var2 = cd.a("gameopt_mightchange", -107);
                 if (null != var2) {
@@ -1137,7 +1137,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("tocustomersupport", -102);
                 if (var2 != null) {
-                  gg.field_e = ad.a(-29410, var2);
+                  ViewportSizingController.field_e = ad.a(-29410, var2);
                 }
                 var2 = cd.a("changedisplayname", -104);
                 if (null != var2) {
@@ -1233,7 +1233,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("connectionrestored", -75);
                 if (null != var2) {
-                  gg.field_q = ad.a(-29410, var2);
+                  ViewportSizingController.field_q = ad.a(-29410, var2);
                 }
                 var2 = cd.a("warning_ifyouquit", -122);
                 if (null != var2) {
@@ -1741,7 +1741,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("create_alert_mismatch", -106);
                 if (null != var2) {
-                  gg.field_z = ad.a(-29410, var2);
+                  ViewportSizingController.field_z = ad.a(-29410, var2);
                 }
                 var2 = cd.a("create_passwordvalid", -100);
                 if (null != var2) {
@@ -2270,7 +2270,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("pressescforoptionsmenu_doesntpause_short", -123);
                 if (var2 != null) {
-                  gg.field_k = ad.a(-29410, var2);
+                  ViewportSizingController.field_k = ad.a(-29410, var2);
                 }
                 var2 = cd.a("powerups", -84);
                 if (var2 != null) {

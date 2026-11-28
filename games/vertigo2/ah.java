@@ -1436,7 +1436,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -78, "TIMEATTACK_UNLOCKLEVEL_MESSAGE");
                 if (var2 != null) {
-                  ar.field_a = in.a(0, var2);
+                  ViewportSizingController.field_a = in.a(0, var2);
                 }
                 var2 = en.a((byte) -123, "STARTINGGAME");
                 if (null != var2) {

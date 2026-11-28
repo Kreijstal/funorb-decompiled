@@ -933,7 +933,7 @@ final class ResourceArchive {
                   dh.field_d.a(false, ii.a(false));
                 }
               } else {
-                oe.field_l.a(false, ii.a(false));
+                ViewportSizingController.field_l.a(false, ii.a(false));
               }
               DequeCursor.field_e = false;
               if (var6 != null) {

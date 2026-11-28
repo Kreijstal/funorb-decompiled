@@ -52,7 +52,7 @@ final class i {
 
     final static void a(boolean param0, String param1, int param2, String param3) {
         try {
-          gg.field_a = param3;
+          ViewportSizingController.field_a = param3;
           pi.field_a = param1;
           MusicPatchNode.a(-1845, GuestPlayConfirmationForm.field_T, param0);
           if (param2 != -5136) {

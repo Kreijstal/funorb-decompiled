@@ -151,7 +151,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(21314) == ProxyAuthenticationRequiredException.field_a &&
                 !param0.equals(this.field_q.field_v)) {
-                stackIn_6_0 = gg.field_z;
+                stackIn_6_0 = ViewportSizingController.field_z;
                 return stackIn_6_0;
               }
               stackIn_8_0 = var3.getValidationMessage(false);
@@ -164,7 +164,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_q.field_v)) {
             return null;
           }
-          stackIn_14_0 = gg.field_z;
+          stackIn_14_0 = ViewportSizingController.field_z;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

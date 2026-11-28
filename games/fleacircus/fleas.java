@@ -586,7 +586,7 @@ public final class fleas extends NetworkGameClient {
                   MusicPatchEnvelope.field_a = kl.a(252, SocketConnector.field_g, "", "main_title");
                   fg.field_j = kl.a(252, SocketConnector.field_g, "", "achievements_title");
                   aj.field_v = kl.a(252, SocketConnector.field_g, "", "instructions_title");
-                  va.field_g = kl.a(252, SocketConnector.field_g, "", "highscores_title");
+                  ViewportSizingController.field_g = kl.a(252, SocketConnector.field_g, "", "highscores_title");
                   a.field_f = kl.a(252, SocketConnector.field_g, "", "selectlevel_title");
                   uh.field_k = kl.a(252, SocketConnector.field_g, "", "menu_box_420");
                   ek.field_c = kl.a(252, SocketConnector.field_g, "", "menu_box_480");
@@ -984,7 +984,7 @@ public final class fleas extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences((byte) -118);
           of.clearStaticReferences(71);
           FullscreenFocusCanvas.a(-29039);
-          va.b((byte) 126);
+          ViewportSizingController.b((byte) 126);
           SoundCache.clearStaticReferences(0);
           ArchiveNetworkClient.clearStaticReferences(5);
           DiskCacheWorker.a(105);
@@ -2580,9 +2580,9 @@ public final class fleas extends NetworkGameClient {
                 var9 = ge.field_a[var3Lifetime3];
                 var10 = var7Lifetime1 / 4;
                 if (var9 < 0) {
-                  va.field_t[var3Lifetime3] = kb.field_i % 2;
+                  ViewportSizingController.field_t[var3Lifetime3] = kb.field_i % 2;
                 } else {
-                  va.field_t[var3Lifetime3] = 2 + kb.field_i % 2;
+                  ViewportSizingController.field_t[var3Lifetime3] = 2 + kb.field_i % 2;
                 }
                 var12 = var9 / 4;
                 var11 = var8Lifetime1 / 4;

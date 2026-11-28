@@ -48,7 +48,7 @@ final class rj implements uj {
           gm.field_a = true;
           return;
         }
-        pl.field_h = param1;
+        ViewportSizingController.field_h = param1;
         var2 = param1;
         if (4 == var2) {
           ne.a(3, param0 ^ 70);

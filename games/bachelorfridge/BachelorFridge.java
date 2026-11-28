@@ -644,7 +644,7 @@ public final class BachelorFridge extends NetworkGameClient {
         RasterBuffer.releaseStatics(0);
         qha.releaseStatics(124);
         FullscreenFocusCanvas.a((byte) 36);
-        qe.releaseStatics((byte) 93);
+        ViewportSizingController.releaseStatics((byte) 93);
         GameMenuScreen.releaseStatics(true);
         da.releaseStatics(-47);
         mu.a(9072);

@@ -23,7 +23,7 @@ final class eh {
         if (param0 < 83) {
           field_o = (ed) null;
         }
-        stackIn_6_0 = (il.field_c != null) && (il.field_c.b(-108));
+        stackIn_6_0 = (il.field_c != null) && (il.field_c.canUseAdaptiveSize(-108));
         return stackIn_6_0;
     }
 

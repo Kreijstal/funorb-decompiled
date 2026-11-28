@@ -1289,7 +1289,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime166 = wm.a("lightningCannon", (byte) 126);
           if (var2Lifetime166 != null) {
-            wi.field_b = va.a(0, var2Lifetime166);
+            ViewportSizingController.field_b = va.a(0, var2Lifetime166);
           }
           var2Lifetime167 = wm.a("howToFireLightningCannon", (byte) 49);
           if (null != var2Lifetime167) {

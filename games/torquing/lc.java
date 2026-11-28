@@ -293,12 +293,12 @@ final class lc extends ro {
           var33 = rh.a((byte) -122, var32, var4, DebouncedFieldValidator.field_c);
           var1Lifetime2 = var33;
           ModalDialogHost.a(0, dd.field_c.field_x, var33, (byte) -58);
-          FullscreenNoticeType.field_e = new Sprite[m.field_n.length];
+          FullscreenNoticeType.field_e = new Sprite[ViewportSizingController.field_n.length];
           TriangleRasterizer.field_g = 30;
           var34 = var2;
           for (var9 = 0; var34.length > var9; var9++) {
             var10 = var34[var9];
-            if (m.field_n[var10] != null) {
+            if (ViewportSizingController.field_n[var10] != null) {
               var11_int = TriangleRasterizer.field_l[200];
               var12 = TriangleRasterizer.field_o[200];
               var13_ref_rm = MouseWheelInput.field_c[var10].field_l;
@@ -356,7 +356,7 @@ final class lc extends ro {
                 var36.drawRotatedAbout(var36.field_s << 3, var36.field_t << 3, var37.field_s << 3, var37.field_t << 3, 0, 2048);
                 FullscreenNoticeType.field_e[var10] = var37;
               }
-              var38 = rh.a((byte) 111, var1Lifetime2, var16_ref_t, m.field_n[var10]);
+              var38 = rh.a((byte) 111, var1Lifetime2, var16_ref_t, ViewportSizingController.field_n[var10]);
               var1Lifetime2 = var38;
               ModalDialogHost.a(0, dd.field_c.field_x, var38, (byte) -58);
             }

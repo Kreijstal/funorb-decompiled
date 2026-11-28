@@ -513,7 +513,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var6 == null) {
             return false;
           }
-          gf.a((byte) 106, var6);
+          ViewportSizingController.a((byte) 106, var6);
           var5 = 105 % ((69 - param2) / 55);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

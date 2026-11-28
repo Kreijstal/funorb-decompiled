@@ -16,7 +16,7 @@ final class sk {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(gf.a(3, var2, param0), "_top");
+              param0.getAppletContext().showDocument(ViewportSizingController.a(3, var2, param0), "_top");
               if (param1 == 12) {
                 return;
               }

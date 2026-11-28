@@ -8,7 +8,7 @@ final class ab {
     static im field_d;
     static int field_i;
     static String field_j;
-    static pj field_b;
+    static ViewportSizingController field_b;
     static String field_e;
     static String field_c;
     static String field_f;

@@ -139,7 +139,7 @@ final class MusicPatchNode extends IntrusiveNode {
               if (var4 == ai.field_i.field_h) {
                 stackIn_45_0 = sa.field_c;
               } else {
-                stackIn_45_0 = pj.field_q;
+                stackIn_45_0 = ViewportSizingController.field_q;
               }
               var9 = stackIn_45_0;
               var1_int = var1_int + FullscreenStatusDialog.field_ab;

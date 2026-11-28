@@ -115,7 +115,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_wb.setColours(2121792, 15016, 4210752);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_Fb, gg.field_q);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_Fb, ViewportSizingController.field_q);
         var2.addActionButton(15, 87, DiskArchiveRequest.field_y);
         if (param0 == 24528) {
           this.replaceContent(var2, 127);
@@ -176,7 +176,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   var6.addListenerButton((byte) -114, (WidgetEventListener) (this), rn.field_c);
                 }
               } else {
-                var6.addActionButton(9, 31, gg.field_e);
+                var6.addActionButton(9, 31, ViewportSizingController.field_e);
               }
             } else {
               var6.addActionButton(8, 101, SectorCacheStore.field_f);

@@ -96,9 +96,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (TranslucentSpriteLayer.field_i == null) {
             var6 = lp.b(20);
             var4 = var6.getSize();
-            AccountRegistrationPanel.field_D.a(var4.width, false, var4.height);
+            AccountRegistrationPanel.field_D.setRequestedSize(var4.width, false, var4.height);
           }
-          AccountRegistrationPanel.field_D.a((byte) -110);
+          AccountRegistrationPanel.field_D.updateViewport((byte) -110);
         }
         NetworkGameClient.m(param0 ^ -104);
         ProxySocketConnector.c(24417);

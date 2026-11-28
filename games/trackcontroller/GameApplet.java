@@ -860,11 +860,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var6_int = (int)(-var4 + var2_long);
             dh.field_p = (32000 + (var6_int >> 1)) / var6_int;
           }
-          fieldTemp$1 = gf.field_g;
-          gf.field_g = gf.field_g + 1;
+          fieldTemp$1 = ViewportSizingController.field_g;
+          ViewportSizingController.field_g = ViewportSizingController.field_g + 1;
           if (50 < fieldTemp$1) {
             vh.field_q = true;
-            gf.field_g = gf.field_g - 50;
+            ViewportSizingController.field_g = ViewportSizingController.field_g - 50;
             ki.field_f.setSize(AccountCreationResultPanel.field_pb, wf.field_b);
             ki.field_f.setVisible(true);
             if (null != ii.field_s &&

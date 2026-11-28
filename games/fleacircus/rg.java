@@ -95,7 +95,7 @@ final class rg extends ef {
             jd.field_o[var1_int] = 0;
             nb.field_b = 0;
             qg.field_c = 149;
-            va.field_t[var1_int] = 0;
+            ViewportSizingController.field_t[var1_int] = 0;
             IntrusiveNode.field_e[qg.field_a[var1_int] / 4][dh.field_b[var1_int] / 4] = 1;
           }
           return;

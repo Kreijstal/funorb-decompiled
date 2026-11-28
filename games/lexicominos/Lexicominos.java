@@ -312,7 +312,7 @@ public final class Lexicominos extends NetworkGameClient {
             }
             return stackIn_261_0;
           }
-          ModalDialog.a(param0 ^ -70, gf.field_q, 92.0f);
+          ModalDialog.a(param0 ^ -70, ViewportSizingController.field_q, 92.0f);
           this.renderClientFrame(18380);
           MusicPatchNode.field_n = df.a("", "bookbg", SectorCacheStore.field_d, (byte) -69);
           pa.field_a = df.a("", "leftpage", SectorCacheStore.field_d, (byte) -83);
@@ -950,7 +950,7 @@ public final class Lexicominos extends NetworkGameClient {
           AwtRasterBuffer.a(1);
           td.clearStaticReferences(0);
           FullscreenFocusCanvas.b(20);
-          gf.clearStaticReferences(-78);
+          ViewportSizingController.clearStaticReferences(-78);
           qk.a(false);
           AudioOutput.clearStaticReferences();
           SoundCache.clearStaticReferences((byte) -36);

@@ -101,7 +101,7 @@ final class uj {
             kj.field_k = param11;
             ContentTransitionDialog.field_Z = param12;
             rg.field_b = param5;
-            gf.field_o = param9;
+            ViewportSizingController.field_o = param9;
             uk.field_b = param3;
             if (!param8) {
               field_c = (rd) null;
@@ -109,11 +109,11 @@ final class uj {
             oc.field_i = param13;
             FullscreenNoticeType.field_c = param10;
             sb.field_a = param1;
-            if (null == gf.field_o.field_p) {
+            if (null == ViewportSizingController.field_o.field_p) {
               return;
             }
             try {
-              pl.field_b = new BufferedCacheFile(gf.field_o.field_p, 64, 0);
+              pl.field_b = new BufferedCacheFile(ViewportSizingController.field_o.field_p, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

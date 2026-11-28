@@ -313,7 +313,7 @@ abstract class ArchiveNetworkClient {
             }
           }
           ArchiveRequest.field_x = param5;
-          jb.field_a = param0;
+          ViewportSizingController.field_a = param0;
           ArchiveRequest.field_t = param2;
           DraggableWidgetContainer.field_C = new Sprite[param1.length];
           for (var7 = 0; param1.length > var7; var7++) {

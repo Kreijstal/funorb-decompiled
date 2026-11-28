@@ -30,7 +30,7 @@ final class wj {
           if (null == ab.field_b) {
             a.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
           } else {
-            a.field_b = ab.field_b.b(0);
+            a.field_b = ab.field_b.enterFullscreen(0);
             ig.a(2, 12);
           }
           if (null != a.field_b) {

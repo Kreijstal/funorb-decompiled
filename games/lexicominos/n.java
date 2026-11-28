@@ -114,7 +114,7 @@ final class n {
           if (param3 >= -94) {
             field_k = (AccountServiceResult) null;
           }
-          gf.a(param1.field_t + param2, param1.field_v, this.field_f, param1.field_j, param1.field_o + param4, (byte) 91);
+          ViewportSizingController.a(param1.field_t + param2, param1.field_v, this.field_f, param1.field_j, param1.field_o + param4, (byte) 91);
           if (null != this.field_j) {
             var6_int = this.field_i + (param1.field_t + param2);
             var7 = this.field_g + param1.field_o + param4;
@@ -230,7 +230,7 @@ final class n {
           if (null == MouseInputHandler.field_a) {
             return false;
           }
-          if (MouseInputHandler.field_a.a(0)) {
+          if (MouseInputHandler.field_a.canUseAdaptiveSize(0)) {
             return true;
           }
           return false;
@@ -238,7 +238,7 @@ final class n {
         if (null == MouseInputHandler.field_a) {
           return false;
         }
-        if (MouseInputHandler.field_a.a(0)) {
+        if (MouseInputHandler.field_a.canUseAdaptiveSize(0)) {
           return true;
         }
         return false;

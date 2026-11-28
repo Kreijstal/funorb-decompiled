@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRegistrationPanel extends WidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
-    static m field_D;
+    static ViewportSizingController field_D;
     NameSuggestionsPanel field_M;
     private RichTextWidget field_C;
     private ValidatedTextField field_K;
@@ -427,7 +427,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           return on.field_b;
         }
         if (param0 != 20) {
-          field_D = (m) null;
+          field_D = (ViewportSizingController) null;
           if (LevelCompletionUpdate.field_q.c(param0 ^ 496)) {
             return eo.field_a;
           }

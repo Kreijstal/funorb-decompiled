@@ -170,7 +170,7 @@ final class wb {
                 }
                 var2 = ha.a("error_js5io", (byte) 37);
                 if (var2 != null) {
-                  wi.field_q = va.a(param0 - 6, var2);
+                  ViewportSizingController.field_q = va.a(param0 - 6, var2);
                 }
                 var2 = ha.a("error_js5connect_full", (byte) 22);
                 if (null != var2) {

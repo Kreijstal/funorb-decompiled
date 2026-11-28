@@ -192,7 +192,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var4_ref_ml.success;
           }
           if (!this.nameAvailable) {
-            stackIn_14_0 = jb.field_p;
+            stackIn_14_0 = ViewportSizingController.field_p;
             return stackIn_14_0;
           }
           var4 = -120 / ((20 - param0) / 40);

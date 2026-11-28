@@ -15,7 +15,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static String field_J;
     static sa field_N;
     static PlatformTaskDispatcher field_I;
-    static wg field_V;
+    static ViewportSizingController field_V;
     static int field_Q;
     static IndexedSprite[] field_S;
     static LoginPanel field_O;

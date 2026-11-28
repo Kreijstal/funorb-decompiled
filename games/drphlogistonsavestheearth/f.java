@@ -133,7 +133,7 @@ final class f extends IntrusiveNode {
                 if (!fl.field_i) {
                 }
               }
-              if (wg.field_d) {
+              if (ViewportSizingController.field_d) {
                 LabeledWidgetContainer.field_N.readUnsignedByte(31760);
                 LabeledWidgetContainer.field_N.readUnsignedByte(31760);
                 LabeledWidgetContainer.field_N.readInt(-108);

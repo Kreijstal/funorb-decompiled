@@ -170,7 +170,7 @@ final class ui {
           if (param0 > -100) {
             ui.a(-32, -26, -60, -33, 84, -75, 106, 100, 13);
           }
-          stackIn_10_0 = (null != DiskCacheWorker.field_m) && (DiskCacheWorker.field_m.a(false));
+          stackIn_10_0 = (null != DiskCacheWorker.field_m) && (DiskCacheWorker.field_m.canUseAdaptiveSize(false));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -283,7 +283,7 @@ final class ui {
                   var4 = "[" + SpriteState.field_A + "] ";
                 }
                 if (gd.field_j != null) {
-                  boolean decompiledSharedTail0 = (!(ar.field_t) ||
+                  boolean decompiledSharedTail0 = (!(ViewportSizingController.field_t) ||
                     null == v.field_a);
                   if (!decompiledSharedTail0) {
                     var4 = "[" + v.field_a + "] ";

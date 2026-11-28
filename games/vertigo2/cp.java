@@ -90,7 +90,7 @@ final class cp {
         if (param0 <= 122) {
           field_a = (String) null;
           if (null != DiskCacheWorker.field_m) {
-            DiskCacheWorker.field_m.b((byte) 118);
+            DiskCacheWorker.field_m.restoreWindowedSize((byte) 118);
             DisplayNameSelectionPanel.field_F.requestFocus();
             return;
           }
@@ -101,7 +101,7 @@ final class cp {
           DisplayNameSelectionPanel.field_F.requestFocus();
           return;
         }
-        DiskCacheWorker.field_m.b((byte) 118);
+        DiskCacheWorker.field_m.restoreWindowedSize((byte) 118);
         DisplayNameSelectionPanel.field_F.requestFocus();
     }
 

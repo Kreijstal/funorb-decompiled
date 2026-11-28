@@ -263,7 +263,7 @@ final class NodeHashTableIterator implements Iterator {
                 }
                 return true;
               }
-              if (!ar.field_t) {
+              if (!ViewportSizingController.field_t) {
                 var31 = "[" + Vertigo2.a(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
                 var32 = var31 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var32);
@@ -292,7 +292,7 @@ final class NodeHashTableIterator implements Iterator {
             var7 = "[" + SpriteState.field_A + "] ";
           }
           if (gd.field_j != null) {
-            if (!ar.field_t) {
+            if (!ViewportSizingController.field_t) {
               var36 = "[" + Vertigo2.a(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
               var37 = var36 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var37);

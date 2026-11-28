@@ -1172,7 +1172,7 @@ public final class Transmogrify extends SessionGameApplet {
           RasterBuffer.clearStaticReferences((byte) 119);
           gg.c(127);
           FullscreenFocusCanvas.a(-1);
-          ea.clearStaticReferences((byte) 100);
+          ViewportSizingController.clearStaticReferences((byte) 100);
           mg.clearStaticReferences((byte) -28);
           SoundCache.clearStaticReferences(116);
           GameMenuScreen.clearStaticReferences((byte) -60);

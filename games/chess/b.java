@@ -240,7 +240,7 @@ final class b {
         }
         StripedProgressWidget.field_R = null;
         if (null != ProgressDialog.field_gb) {
-          ProgressDialog.field_gb.c((byte) -103);
+          ProgressDialog.field_gb.restoreWindowedSize((byte) -103);
         }
         DirectByteStorage.field_h.requestFocus();
     }
@@ -301,7 +301,7 @@ final class b {
           h.field_n = var17.readUnsignedShort(674914976);
           ArchiveNetworkClient.field_b = new int[h.field_n];
           FullscreenFocusCanvas.field_c = new int[h.field_n];
-          gg.field_y = new byte[h.field_n][];
+          ViewportSizingController.field_y = new byte[h.field_n][];
           in.field_c = new boolean[h.field_n];
           vk.field_d = new byte[h.field_n][];
           be.field_a = new int[h.field_n];
@@ -346,7 +346,7 @@ final class b {
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            gg.field_y[var4Lifetime5] = var21;
+            ViewportSizingController.field_y[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(-104);
             if ((1 & var11) == 0) {

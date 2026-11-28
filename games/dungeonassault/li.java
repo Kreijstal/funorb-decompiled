@@ -91,12 +91,12 @@ final class li {
             field_e = (String) null;
           }
           if (null == PackedBitSet.field_c) {
-            bn.field_f = new RgbSprite(256, 256);
+            ViewportSizingController.field_f = new RgbSprite(256, 256);
             PackedBitSet.field_c = new RgbSprite(316, 316);
             PackedBitSet.field_c.field_w = -16;
             PackedBitSet.field_c.field_A = -16;
           }
-          bn.field_f.bindAsRenderTarget();
+          ViewportSizingController.field_f.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var1_int = 0;
           for (var2 = 0; var2 < 7; var2++) {
@@ -109,9 +109,9 @@ final class li {
           }
           PackedBitSet.field_c.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
-          bn.field_f.drawSilhouette(16, 16, 8454143);
+          ViewportSizingController.field_f.drawSilhouette(16, 16, 8454143);
           SoftwareRasterizer.blurRectangle(8, 8, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
-          bn.field_f.drawSilhouette(16, 16, 0);
+          ViewportSizingController.field_f.drawSilhouette(16, 16, 0);
           SoftwareRasterizer.blurRectangle(4, 4, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
           jh.b();
           return;

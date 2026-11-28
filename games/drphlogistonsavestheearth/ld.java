@@ -900,7 +900,7 @@ final class ld {
         cb.field_b.drawString(mk.field_a, var5, var4 + var6, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 40;
-        wg.field_c.draw(50, var4);
+        ViewportSizingController.field_c.draw(50, var4);
         cb.field_b.drawString(SocketConnector.field_c, var5, var4 + var6, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 56;

@@ -129,13 +129,13 @@ final class wc extends IntrusiveNode {
         if ((fa.field_b & 1 << param1) != 0) {
           return true;
         }
-        if (m.field_w[param1] == -1) {
+        if (ViewportSizingController.field_w[param1] == -1) {
           return true;
         }
         if (param0) {
           wc.a(false, -49);
         }
-        if (!FramedPanelLayer.a(-22426, m.field_w[param1])) {
+        if (!FramedPanelLayer.a(-22426, ViewportSizingController.field_w[param1])) {
           return false;
         }
         return true;

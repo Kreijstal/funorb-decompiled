@@ -90,8 +90,8 @@ final class pd extends rj {
           if (param1 != -32) {
             field_B = (String) null;
           }
-          if (bn.field_j != null) {
-            bn.field_j.detach(false, (java.awt.Component) ((Object) param0));
+          if (ViewportSizingController.field_j != null) {
+            ViewportSizingController.field_j.detach(false, (java.awt.Component) ((Object) param0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

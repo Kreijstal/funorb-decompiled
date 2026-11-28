@@ -238,7 +238,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (null == DraggableWidgetContainer.field_V) {
             return false;
           }
-          if (DraggableWidgetContainer.field_V.a(-30292)) {
+          if (DraggableWidgetContainer.field_V.canUseAdaptiveSize(-30292)) {
             return true;
           }
           return false;
@@ -246,7 +246,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (null == DraggableWidgetContainer.field_V) {
           return false;
         }
-        if (DraggableWidgetContainer.field_V.a(-30292)) {
+        if (DraggableWidgetContainer.field_V.canUseAdaptiveSize(-30292)) {
           return true;
         }
         return false;

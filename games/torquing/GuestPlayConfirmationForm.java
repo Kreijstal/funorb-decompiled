@@ -159,7 +159,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
                 eh.c((byte) 90);
               }
             } else {
-              m.a(11);
+              ViewportSizingController.a(11);
             }
           } else {
             og.a(9);

@@ -2099,7 +2099,7 @@ public final class Main extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences(192);
           gf.clearStaticReferences((byte) 103);
           FullscreenFocusCanvas.clearStaticReferences((byte) 127);
-          bj.clearStaticReferences(-113);
+          ViewportSizingController.clearStaticReferences(-113);
           ah.clearStaticReferences(param0 ^ -38);
           uf.clearStaticReferences();
           re.clearStaticReferences(-4);

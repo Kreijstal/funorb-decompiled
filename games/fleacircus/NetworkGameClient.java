@@ -82,9 +82,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (ResourceArchive.field_p == null) {
             var6 = sk.a((byte) 60);
             var4 = var6.getSize();
-            aa.field_r.a(var4.width, 0, var4.height);
+            aa.field_r.setRequestedSize(var4.width, 0, var4.height);
           }
-          aa.field_r.a((byte) -37);
+          aa.field_r.updateViewport((byte) -37);
         }
         if (param1 <= 12) {
           this.field_n = (String) null;
@@ -226,7 +226,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           sd.clearStaticReferences((byte) -63);
           DropTargetWidgetContainer.field_I = MouseWheelInput.field_a;
           tb.field_c = false;
-          ContentTransitionDialog.a(kc.field_d, oa.field_l, va.field_m, (byte) 28, BoundedRandomAccessFile.field_d);
+          ContentTransitionDialog.a(kc.field_d, oa.field_l, ViewportSizingController.field_m, (byte) 28, BoundedRandomAccessFile.field_d);
           if (of.field_i ||
             null != IntrusiveNodeHashTable.field_d) {
             stackIn_100_0 = !(of.field_i);
@@ -716,7 +716,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 4) {
-            if (!va.field_m) {
+            if (!ViewportSizingController.field_m) {
               bh.field_t = 10;
               PcmResampler.field_f = true;
             } else {

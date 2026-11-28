@@ -99,7 +99,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), (byte) 33);
               return;
             }
-            var5.addListenerButton((WidgetEventListener) (this), true, bj.field_b);
+            var5.addListenerButton((WidgetEventListener) (this), true, ViewportSizingController.field_b);
           } else {
             if (!this.field_ub) {
               if (param0.statusCode != 5) {
@@ -109,7 +109,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(pg.field_f, 17, -14);
               }
             } else {
-              var5.addListenerButton((WidgetEventListener) (this), true, bj.field_b);
+              var5.addListenerButton((WidgetEventListener) (this), true, ViewportSizingController.field_b);
             }
             if (3 != param0.statusCode) {
               if (param0.statusCode == 6) {

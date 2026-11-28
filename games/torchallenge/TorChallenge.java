@@ -1039,12 +1039,12 @@ public final class TorChallenge extends GameClientBase {
                 bi.a(125);
                 LevelDecoder.b(2);
                 if (UiComponent.field_o <= 0) {
-                  cd.field_o = true;
+                  ViewportSizingController.field_o = true;
                   if (var4 != 0) {
-                    cd.field_o = false;
+                    ViewportSizingController.field_o = false;
                   }
                 } else {
-                  cd.field_o = false;
+                  ViewportSizingController.field_o = false;
                 }
                 if (5 == DefaultTextWidgetRenderer.field_o &&
                   eh.field_l == 0) {
@@ -1880,7 +1880,7 @@ public final class TorChallenge extends GameClientBase {
           RasterBuffer.clearStaticReferences(-15721);
           r.clearStaticReferences((byte) 96);
           FullscreenFocusCanvas.clearStaticReferences(0);
-          cd.clearStaticReferences((byte) 79);
+          ViewportSizingController.clearStaticReferences((byte) 79);
           SoundCache.clearStaticReferences(-26193);
           GameScreen.k(1);
           wl.b(10);

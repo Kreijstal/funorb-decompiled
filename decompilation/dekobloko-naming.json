@@ -2814,10 +2814,10 @@
     {
       "symbol": "C:tk",
       "originalName": "tk",
-      "to": "CallbackContract017",
-      "evidence": "Structural category: Callback and strategy interfaces (medium); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:CallbackContract017"
+      "to": "ViewportResizeListener",
+      "evidence": "Receives resize requests from the viewport sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ViewportResizeListener"
     },
     {
       "symbol": "C:tl",
@@ -22321,7 +22321,7 @@
       "to": "callbackContract017State0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:DisplayModeController.callbackContract017State0001:LCallbackContract017;"
+      "renamedSymbol": "F:DisplayModeController.callbackContract017State0001:LViewportResizeListener;"
     },
     {
       "symbol": "F:ri.field_u:I",
@@ -163950,10 +163950,10 @@
     {
       "symbol": "M:tk.a(III)V",
       "originalName": "a",
-      "to": "performAction1613",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:CallbackContract017.performAction1613(III)V"
+      "to": "resizeViewport",
+      "evidence": "Source-purpose review: Declares the callback that receives viewport resize requests from the sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(III)V"
     },
     {
       "symbol": "M:tl.a(Ljava/lang/String;B)Ljava/lang/String;",
@@ -216929,7 +216929,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#0"
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#0"
     },
     {
       "symbol": "P:tk.a(III)V#1",
@@ -216937,7 +216937,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#1"
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#1"
     },
     {
       "symbol": "P:tk.a(III)V#2",
@@ -216945,7 +216945,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#2"
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#2"
     },
     {
       "symbol": "P:tl.<init>(Lrk;Lrk;)V#0",
@@ -226452,9 +226452,9 @@
     },
     {
       "symbol": "C:tk",
-      "renamedSymbol": "C:CallbackContract017",
+      "renamedSymbol": "C:ViewportResizeListener",
       "originalName": "tk",
-      "renamedName": "CallbackContract017",
+      "renamedName": "ViewportResizeListener",
       "declaration": {
         "file": "tk.java",
         "start": 48,
@@ -253270,7 +253270,7 @@
     },
     {
       "symbol": "F:ri.field_t:Ltk;",
-      "renamedSymbol": "F:DisplayModeController.callbackContract017State0001:LCallbackContract017;",
+      "renamedSymbol": "F:DisplayModeController.callbackContract017State0001:LViewportResizeListener;",
       "originalName": "field_t",
       "renamedName": "callbackContract017State0001",
       "declaration": {
@@ -455967,9 +455967,9 @@
     },
     {
       "symbol": "M:tk.a(III)V",
-      "renamedSymbol": "M:CallbackContract017.performAction1613(III)V",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(III)V",
       "originalName": "a",
-      "renamedName": "performAction1613",
+      "renamedName": "resizeViewport",
       "declaration": {
         "file": "tk.java",
         "start": 78,
@@ -529491,7 +529491,7 @@
     },
     {
       "symbol": "P:tk.a(III)V#0",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#0",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -529502,7 +529502,7 @@
     },
     {
       "symbol": "P:tk.a(III)V#1",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#1",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -529513,7 +529513,7 @@
     },
     {
       "symbol": "P:tk.a(III)V#2",
-      "renamedSymbol": "P:CallbackContract017.performAction1613(III)V#2",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -1542978,7 +1542978,7 @@
       "original": "ri.java",
       "renamed": "DisplayModeController.java",
       "inputSha256": "f45193cb9c46933ca1f1a43d5916c38f30b82e2713dbcfd8ceafc8951b3dbaa3",
-      "outputSha256": "985ecd53f65fb8bb78d10c444120e534562b891e8b77a7d76e345078fa810eba",
+      "outputSha256": "d3625c40ead8cc37cc7f837c97b134eb36107daf6ff5bd9005e67b2868a1d4d5",
       "edits": [
         {
           "start": 50,
@@ -1543041,7 +1543041,7 @@
           "end": 249,
           "symbol": "C:tk",
           "original": "tk",
-          "renamed": "CallbackContract017"
+          "renamed": "ViewportResizeListener"
         },
         {
           "start": 250,
@@ -1544588,7 +1544588,7 @@
           "end": 4825,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 4838,
@@ -1544756,7 +1544756,7 @@
           "end": 5183,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 5196,
@@ -1545155,7 +1545155,7 @@
           "end": 6440,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 6453,
@@ -1545442,7 +1545442,7 @@
           "end": 7255,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 7263,
@@ -1545491,7 +1545491,7 @@
           "end": 7373,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 7381,
@@ -1545687,7 +1545687,7 @@
           "end": 7992,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 8000,
@@ -1545736,7 +1545736,7 @@
           "end": 8104,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 8112,
@@ -1545876,7 +1545876,7 @@
           "end": 8519,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 8527,
@@ -1546107,7 +1546107,7 @@
           "end": 9199,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 9207,
@@ -1546184,7 +1546184,7 @@
           "end": 9409,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 9417,
@@ -1546233,7 +1546233,7 @@
           "end": 9521,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 9529,
@@ -1547892,7 +1547892,7 @@
           "end": 13440,
           "symbol": "C:tk",
           "original": "tk",
-          "renamed": "CallbackContract017"
+          "renamed": "ViewportResizeListener"
         },
         {
           "start": 13462,
@@ -1548067,7 +1548067,7 @@
           "end": 14067,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 14080,
@@ -1548102,7 +1548102,7 @@
           "end": 14182,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 14195,
@@ -1643178,23 +1643178,23 @@
     },
     {
       "original": "tk.java",
-      "renamed": "CallbackContract017.java",
+      "renamed": "ViewportResizeListener.java",
       "inputSha256": "edddd24be81c5dab4d0e4757ecd9fe9152b8a38617ffb82f46b642595d27fa1e",
-      "outputSha256": "61524bec51600dc425e5f0f52858bb06ef0d1c4a761120a4ec2fcf0b5d634590",
+      "outputSha256": "6f514dcf55d26131bad5b7fd7800d52f3a335c62e9ce845b8e537394d088466f",
       "edits": [
         {
           "start": 48,
           "end": 50,
           "symbol": "C:tk",
           "original": "tk",
-          "renamed": "CallbackContract017"
+          "renamed": "ViewportResizeListener"
         },
         {
           "start": 78,
           "end": 79,
           "symbol": "M:tk.a(III)V",
           "original": "a",
-          "renamed": "performAction1613"
+          "renamed": "resizeViewport"
         },
         {
           "start": 84,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "df7081993690da5f2341328a815066b79c62be8bcdf5e89a5a9683229c4d6396",
+    "rulesSha256": "90795de4841e20e026aa8781a015413ca1ef1e38790596663c941f5fd5eb4137",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "2ee23053980f207e9969a116d1ba0abaafec282430ea66374c0a7ef54241d038",
+    "outputTreeSha256": "b5f507af90a1d656af9569923511bfe4658e28dd631719bd75f31a11b376c4b4",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

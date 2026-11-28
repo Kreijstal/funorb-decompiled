@@ -90,7 +90,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         if (param0 != 1633075718) {
           return (String) null;
         }
-        return gg.field_a;
+        return ViewportSizingController.field_a;
     }
 
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {

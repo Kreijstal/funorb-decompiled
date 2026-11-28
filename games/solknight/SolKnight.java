@@ -227,7 +227,7 @@ public final class SolKnight extends NetworkGameClient {
           wc.clearStaticReferences(false);
           FrameTimer.clearDeclaredStaticReferences(0);
           RasterBuffer.clearStaticReferences(0);
-          gl.clearStaticReferences((byte) 95);
+          ViewportSizingController.clearStaticReferences((byte) 95);
           SoundCache.clearStaticReferences((byte) 56);
           MenuScreen.clearStaticReferences((byte) 101);
           ek.clearStaticReferences(117);

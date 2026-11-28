@@ -72,7 +72,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final static RgbSprite[] a(int param0, int param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
-        var3[param1] = gf.a((byte) -76, 64, param0);
+        var3[param1] = ViewportSizingController.a((byte) -76, 64, param0);
         return var2;
     }
 

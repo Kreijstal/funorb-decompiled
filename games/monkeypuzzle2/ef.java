@@ -64,7 +64,7 @@ final class ef {
           }
           if (!ac.field_b &&
             AccountServiceResult.field_e > ByteStorage.field_a &&
-            oe.field_d) {
+            ViewportSizingController.field_d) {
             ByteStorage.field_a = 0;
             ByteArrayPoolSupport.field_a = GrowableIntArray.field_f;
             DropTargetWidgetContainer.field_G = PacketBuffer.field_e;

@@ -80,7 +80,7 @@ class bl {
             if (MouseInputHandler.field_a == null) {
               ff.field_b = sg.createFullscreenCanvas(0, 640, 480, 0, 0, jh.field_a);
             } else {
-              ff.field_b = MouseInputHandler.field_a.b((byte) -74);
+              ff.field_b = MouseInputHandler.field_a.enterFullscreen((byte) -74);
               ka.a(2, -27844);
             }
             if (null == ff.field_b) {
@@ -108,7 +108,7 @@ class bl {
                 ha.a(ff.field_b, (byte) 65);
               }
             } else {
-              ff.field_b = MouseInputHandler.field_a.b((byte) -74);
+              ff.field_b = MouseInputHandler.field_a.enterFullscreen((byte) -74);
               ka.a(2, -27844);
               if (null == ff.field_b) {
                 var2 = 3;

@@ -690,7 +690,7 @@ final class dh {
         if (param0 != 12) {
           return;
         }
-        gg.field_n = true;
+        ViewportSizingController.field_n = true;
     }
 
     dh(ci param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {

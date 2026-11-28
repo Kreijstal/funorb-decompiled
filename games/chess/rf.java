@@ -49,7 +49,7 @@ final class rf {
             }
             var1[var2] = new RgbSprite(cd.field_p, MouseWheelInput.field_a, be.field_a[var2], FullscreenFocusCanvas.field_c[var2], ArchiveNetworkClient.field_b[var2], b.field_c[var2], var22);
           } else {
-            var15 = gg.field_y[var2];
+            var15 = ViewportSizingController.field_y[var2];
             var11 = var15;
             var9 = var11;
             var5 = var9;

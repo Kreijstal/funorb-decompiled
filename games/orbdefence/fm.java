@@ -381,7 +381,7 @@ final class fm {
           if (param0.field_c != 0 ||
             0 != param0.field_f) {
             for (var3 = 0; var3 < BoundedRandomAccessFile.field_b; var3++) {
-              var4 = jk.field_d[var3];
+              var4 = ViewportSizingController.field_d[var3];
               if (var4.field_d == 2 &&
                 param0.field_c == var4.field_c &&
                 param0.field_f == var4.field_f) {

@@ -205,9 +205,9 @@ final class rf extends DefaultTextWidgetRenderer {
         if (PacketBuffer.field_k > 2) {
           PacketBuffer.field_k = 2;
         }
-        m.field_l = param0 & 3;
-        if (m.field_l > 2) {
-          m.field_l = 2;
+        ViewportSizingController.field_l = param0 & 3;
+        if (ViewportSizingController.field_l > 2) {
+          ViewportSizingController.field_l = 2;
         }
     }
 

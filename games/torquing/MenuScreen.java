@@ -1268,7 +1268,7 @@ final class MenuScreen {
         var12 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(var12 < k.field_b.length)))) {
-          var13 = m.field_q[var12];
+          var13 = ViewportSizingController.field_q[var12];
           stackOut_23_0 = wc.a(false, var13);
           stackIn_56_0 = stackOut_23_0 ? 1 : 0;
           stackIn_24_0 = stackOut_23_0;
@@ -1281,7 +1281,7 @@ final class MenuScreen {
                 decompiledFrameRemainder0 = !(param0);
                 if (decompiledFrameRemainder0) {
                   if (wp.field_w <= 0 &&
-                    m.field_y[var13]) {
+                    ViewportSizingController.field_y[var13]) {
                     LoginPanel.field_J.drawQuarterSize(var3, var4);
                   } else {
                     VolumeScaledPcmStream.field_o.drawQuarterSize(var3, var4);
@@ -1362,7 +1362,7 @@ final class MenuScreen {
           tj.field_n[var7].draw(256, 30 + var14);
           if (var19 != 0) {
             if (wp.field_w <= 0 &&
-              m.field_y[var7]) {
+              ViewportSizingController.field_y[var7]) {
               LoginPanel.field_J.draw(256, 30 + var14);
               VolumeScaledPcmStream.field_o.draw(256, 30 + var14);
             } else {
@@ -1371,7 +1371,7 @@ final class MenuScreen {
           }
         } else {
           if (wp.field_w <= 0 &&
-            m.field_y[var7]) {
+            ViewportSizingController.field_y[var7]) {
             LoginPanel.field_J.draw(256, 30 + var14);
             if (var19 != 0) {
               VolumeScaledPcmStream.field_o.draw(256, 30 + var14);

@@ -9,7 +9,7 @@ final class DisplayModeController {
     private int integerState0703;
     static String[] stringArrayState0038;
     private float floatState0004;
-    private CallbackContract017 callbackContract017State0001;
+    private ViewportResizeListener callbackContract017State0001;
     private int integerState0704;
     private int integerState0705;
     static String stringState0479;
@@ -143,7 +143,7 @@ final class DisplayModeController {
         if (integerArgument1 == 27134) {
           this.integerState0701 = MixedSupport090.integerState0548;
           this.integerState0702 = LabeledWidgetContainer.integerState0133;
-          this.callbackContract017State0001.performAction1613(-4328, this.integerState0709, this.integerState0699);
+          this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
           LoginCredentials.booleanState0086 = false;
           fullscreenCanvasLocal1 = InputAdapter003.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
           if (fullscreenCanvasLocal1 == null) {
@@ -154,7 +154,7 @@ final class DisplayModeController {
         DisplayModeController.computeBoolean1437(-14);
         this.integerState0701 = MixedSupport090.integerState0548;
         this.integerState0702 = LabeledWidgetContainer.integerState0133;
-        this.callbackContract017State0001.performAction1613(-4328, this.integerState0709, this.integerState0699);
+        this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
         LoginCredentials.booleanState0086 = false;
         fullscreenCanvasLocal2 = InputAdapter003.createFullscreenCanvas(this.integerState0699, GzipDecompressor.platformServiceState0003, 0, 0, 67, this.integerState0709);
         if (fullscreenCanvasLocal2 == null) {
@@ -199,7 +199,7 @@ final class DisplayModeController {
           MixedSupport090.integerState0548 == this.integerState0706) {
           return;
         }
-        this.callbackContract017State0001.performAction1613(-4328, this.integerState0706, this.integerState0703);
+        this.callbackContract017State0001.resizeViewport(-4328, this.integerState0706, this.integerState0703);
     }
 
     private final void applyRequestedSize(int integerArgument1) {
@@ -229,10 +229,10 @@ final class DisplayModeController {
             integerLocal2 = this.integerState0714;
             if (!(0.0f < this.floatState0004)) {
               if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
-                this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+                this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               } else {
                 if (MixedSupport090.integerState0548 != integerLocal2) {
-                  this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+                  this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
                 }
               }
               if (integerArgument1 != 60) {
@@ -252,10 +252,10 @@ final class DisplayModeController {
               integerLocal2 = (int)((float)integerLocal1 / this.floatState0004);
             }
             if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
-              this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+              this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             } else {
               if (MixedSupport090.integerState0548 != integerLocal2) {
-                this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+                this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               }
             }
             if (integerArgument1 != 60) {
@@ -270,7 +270,7 @@ final class DisplayModeController {
         if (!(0.0f < this.floatState0004)) {
           if (LabeledWidgetContainer.integerState0133 != integerLocal1 ||
             MixedSupport090.integerState0548 != integerLocal2) {
-            this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+            this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             if (integerArgument1 == 60) {
               if (this.integerState0704 <= 0) {
                 return;
@@ -290,17 +290,17 @@ final class DisplayModeController {
             integerLocal2 = (int)((float)integerLocal1 / this.floatState0004);
             if (LabeledWidgetContainer.integerState0133 != integerLocal1 ||
               MixedSupport090.integerState0548 != integerLocal2) {
-              this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+              this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             }
           } else {
             if (integerLocal1 > integerLocal5) {
               integerLocal1 = integerLocal5;
             }
             if (LabeledWidgetContainer.integerState0133 != integerLocal1) {
-              this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+              this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
             } else {
               if (MixedSupport090.integerState0548 != integerLocal2) {
-                this.callbackContract017State0001.performAction1613(-4328, integerLocal2, integerLocal1);
+                this.callbackContract017State0001.resizeViewport(-4328, integerLocal2, integerLocal1);
               }
             }
           }
@@ -418,7 +418,7 @@ final class DisplayModeController {
 
     final boolean canResize(int integerArgument1) {
         if (integerArgument1 != 0) {
-          this.callbackContract017State0001 = (CallbackContract017) null;
+          this.callbackContract017State0001 = (ViewportResizeListener) null;
           if (DualNodeDeque.integerState0015 < this.integerState0708) {
             return false;
           }
@@ -446,11 +446,11 @@ final class DisplayModeController {
 
     final void restorePreviousSize(byte byteArgument1) {
         if (byteArgument1 <= -49) {
-          this.callbackContract017State0001.performAction1613(-4328, this.integerState0701, this.integerState0702);
+          this.callbackContract017State0001.resizeViewport(-4328, this.integerState0701, this.integerState0702);
           return;
         }
         this.integerState0712 = -34;
-        this.callbackContract017State0001.performAction1613(-4328, this.integerState0701, this.integerState0702);
+        this.callbackContract017State0001.resizeViewport(-4328, this.integerState0701, this.integerState0702);
     }
 
     public static void clearStaticReferences(byte byteArgument1) {

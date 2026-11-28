@@ -3,7 +3,7 @@
  */
 final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static MouseInputHandler field_B;
-    static bj field_A;
+    static ViewportSizingController field_A;
 
     final static void j(int param0) {
         if (param0 != -9636) {
@@ -31,7 +31,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     public static void releaseDeclaredStaticReferences(int param0) {
         field_B = null;
         if (param0 != -21693) {
-          field_A = (bj) null;
+          field_A = (ViewportSizingController) null;
           field_A = null;
           return;
         }

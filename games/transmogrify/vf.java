@@ -7,7 +7,7 @@ final class vf {
 
     final static void a(byte param0, float param1, String param2) {
         try {
-          ea.field_n = param2;
+          ViewportSizingController.field_n = param2;
           int var3_int = -91 / ((param0 + 66) / 55);
           DelegatingCanvas.field_a = param1;
         } catch (RuntimeException runtimeException) {

@@ -3,7 +3,7 @@
  */
 final class ne {
     static int[][] field_a;
-    static jk field_b;
+    static ViewportSizingController field_b;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

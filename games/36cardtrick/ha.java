@@ -170,7 +170,7 @@ final class ha {
                 if (SoundCache.field_b) {
                 }
               }
-              if (bj.field_m) {
+              if (ViewportSizingController.field_m) {
                 EmailFormatValidator.field_j.readUnsignedByte(124);
                 EmailFormatValidator.field_j.readUnsignedByte(101);
                 EmailFormatValidator.field_j.readInt((byte) 125);

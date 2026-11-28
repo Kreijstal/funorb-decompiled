@@ -91,7 +91,7 @@ class DualLinkNode extends IntrusiveNode {
         le.field_b[2] = SoundCache.a(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
         le.field_b[3] = SoundCache.a(-27711, new String[][]{pp.field_E, np.field_C});
         le.field_b[4] = SoundCache.a(-27711, new String[][]{eg.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, le.field_c});
-        le.field_b[5] = SoundCache.a(-27711, new String[][]{bn.field_m, MusicPatchNode.field_q, ka.field_d});
+        le.field_b[5] = SoundCache.a(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
         le.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, le.field_c});
         le.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
         le.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});

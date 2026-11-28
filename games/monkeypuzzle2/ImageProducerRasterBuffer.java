@@ -228,7 +228,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           var5 = (m) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
           var3 = 65 / ((param1 + 27) / 57);
           while (var5 != null) {
-            oe.a(var5, param0, (byte) -95);
+            ViewportSizingController.a(var5, param0, (byte) -95);
             var5 = (m) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
           }
           return;

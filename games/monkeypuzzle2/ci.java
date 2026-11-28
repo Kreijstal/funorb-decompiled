@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ci {
-    static oe field_a;
+    static ViewportSizingController field_a;
     static int[] field_c;
     static int field_b;
     static Sprite field_d;

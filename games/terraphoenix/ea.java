@@ -84,7 +84,7 @@ final class ea implements WidgetActionListener {
         if (ab.field_b == null) {
           return false;
         }
-        if (!ab.field_b.c(7468)) {
+        if (!ab.field_b.canUseAdaptiveSize(7468)) {
           return false;
         }
         return true;

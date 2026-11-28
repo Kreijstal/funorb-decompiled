@@ -10,7 +10,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_r;
     static int field_t;
     int field_s;
-    static jb field_m;
+    static ViewportSizingController field_m;
     static int field_q;
 
     final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6, int param7) {

@@ -753,7 +753,7 @@ final class Archive {
             stackIn_38_0 = var11_ref_RuntimeException;
             stackIn_38_1 = new StringBuilder();
             stackIn_39_2 = (param1 != null);
-            throw MusicPatch.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(gl.computeCrc32Prefix(var9.length, var9, 125)).append(" ").append(gl.computeCrc32Prefix(var9.length - 2, var9, 125)).append(" ").append(this.field_g.field_b[param2]).append(" ").append(this.field_g.field_d).toString());
+            throw MusicPatch.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(ViewportSizingController.computeCrc32Prefix(var9.length, var9, 125)).append(" ").append(ViewportSizingController.computeCrc32Prefix(var9.length - 2, var9, 125)).append(" ").append(this.field_g.field_b[param2]).append(" ").append(this.field_g.field_d).toString());
           }
           if (this.field_h) {
             this.field_c[param2] = null;

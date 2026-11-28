@@ -102,7 +102,7 @@ final class fc extends DualLinkNode {
         if (!PcmResampler.field_f.a(0)) {
           return ProxySocketConnector.field_m;
         }
-        return pl.field_a;
+        return ViewportSizingController.field_a;
     }
 
     final String f(int param0) {

@@ -142,7 +142,7 @@ final class AccountServiceResult {
           var3 = 0;
           if (var1_int != 0 &&
             ai.field_i.field_h >= 0) {
-            var3 = pj.field_l[ai.field_i.field_h];
+            var3 = ViewportSizingController.field_l[ai.field_i.field_h];
             if (var3 == 2) {
               wf.c(25501);
               decompiledFrameRemainder0 = false;

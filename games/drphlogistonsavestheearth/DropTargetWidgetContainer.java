@@ -281,8 +281,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             lk.field_i = new String[var4];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, 0, lk.field_i, 0, var4);
-            wg.field_h = new String[var3_int + (-var4 - 1)];
-            ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, wg.field_h, 0, var3_int - var4 - 1);
+            ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
+            ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
             var3_int = ab.a(ol.field_h, a.a(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
             for (var5 = 0; var5 < var3_int; var5++) {
@@ -305,8 +305,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               stackIn_58_0 = PcmResampler.field_d.length;
             }
             var5 = stackIn_58_0;
-            if (wg.field_h.length >= MidiNoteMask.field_i.length) {
-              stackIn_61_0 = wg.field_h.length;
+            if (ViewportSizingController.field_h.length >= MidiNoteMask.field_i.length) {
+              stackIn_61_0 = ViewportSizingController.field_h.length;
             } else {
               stackIn_61_0 = MidiNoteMask.field_i.length;
             }
@@ -354,7 +354,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             aa.field_d = la.correctedCurrentTimeMillis(false);
           }
-          wg.field_k.field_e = TextLineMetrics.field_g.length;
+          ViewportSizingController.field_k.field_e = TextLineMetrics.field_g.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < sg.field_f.length; var4Lifetime1++) {
             stackIn_89_0 = sg.field_f[var4Lifetime1];
@@ -374,7 +374,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = wg.field_h;
+            var4_ref_String__Lifetime1 = ViewportSizingController.field_h;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = u.a(var12, false, true);
@@ -385,7 +385,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           }
           GameAppletShell.field_k = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + ji.field_f;
           SingleChildWidgetContainer.field_B = ji.field_f - (var3_intLifetime1 >> 1);
-          vi.field_e = wg.field_k.field_e * (MusicPatch.field_h + LoginPanel.field_N << 1);
+          vi.field_e = ViewportSizingController.field_k.field_e * (MusicPatch.field_h + LoginPanel.field_N << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < sg.field_f.length; var4Lifetime2++) {
             stackIn_113_0 = vi.field_e;
             if (0 > lg.field_a[var4Lifetime2]) {
@@ -420,9 +420,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var4Lifetime3++;
           }
           if (NodeHashTableIterator.field_g == 2) {
-            wg.field_k.initializeSelection(-1, -1, param1, 49);
+            ViewportSizingController.field_k.initializeSelection(-1, -1, param1, 49);
           } else {
-            wg.field_k.initializeSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), param1, 63);
+            ViewportSizingController.field_k.initializeSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), param1, 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

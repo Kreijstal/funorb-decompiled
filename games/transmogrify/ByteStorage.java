@@ -105,7 +105,7 @@ abstract class ByteStorage {
               var2 = 3;
             }
           } else {
-            ub.field_c = GameMenuScreen.field_b.d((byte) -18);
+            ub.field_c = GameMenuScreen.field_b.enterFullscreen((byte) -18);
             MusicPatchNode.a(-14226, 2);
             if (null != ub.field_c) {
               var2 = 2;

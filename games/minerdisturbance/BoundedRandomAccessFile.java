@@ -132,7 +132,7 @@ final class BoundedRandomAccessFile {
           if (CachedArchiveSource.field_o == null) {
             return false;
           }
-          if (CachedArchiveSource.field_o.d(-127)) {
+          if (CachedArchiveSource.field_o.canUseAdaptiveSize(-127)) {
             return true;
           }
           return false;
@@ -140,7 +140,7 @@ final class BoundedRandomAccessFile {
         if (CachedArchiveSource.field_o == null) {
           return false;
         }
-        if (CachedArchiveSource.field_o.d(-127)) {
+        if (CachedArchiveSource.field_o.canUseAdaptiveSize(-127)) {
           return true;
         }
         return false;

@@ -570,7 +570,7 @@ final class nk {
             var10 = ck.field_c[0].field_s;
             var11 = 320 - var10 / 2 - (var9 * 2 - var9 * var7);
             var12 = 405;
-            if (jk.field_j[var8] >= 0) {
+            if (ViewportSizingController.field_j[var8] >= 0) {
               ck.field_c[1].draw(var11, var12);
               if (~this.field_f == ~var8) {
                 SoftwareRasterizer.drawRectangleBorderAlpha(var11, var12, var10, var10, 3, 16777215, 128);
@@ -592,7 +592,7 @@ final class nk {
               ck.field_c[0].draw(var11, var12);
             }
             SoftwareRasterizer.setClip(var11 + 6, var12, var11 + 46, 46 + var12);
-            if (jk.field_j[var8] >= 3) {
+            if (ViewportSizingController.field_j[var8] >= 3) {
               var12 += 10;
               var11 += 10;
               hf.field_g[0 + 7 * var8].drawHalfSize(var11, var12);
@@ -625,7 +625,7 @@ final class nk {
                 var12 -= 8;
               }
               hf.field_g[7 * var8 + 1].drawHalfSize(var11, var12);
-            } else if (0 > jk.field_j[var8]) {
+            } else if (0 > ViewportSizingController.field_j[var8]) {
               DelegatingCanvas.field_d.drawQuarterSizeAveraged(10 + var11, var12 + 10);
             } else {
               var11 += 10;
@@ -930,7 +930,7 @@ final class nk {
           jd.field_c.drawString(EmailFormatValidator.field_n, 530, 420, 16777215, 0);
           jd.field_c.drawString(TextLineMetrics.field_d, 530, 440, 16777215, 0);
         }
-        if (var6 <= jk.field_j[var5]) {
+        if (var6 <= ViewportSizingController.field_j[var5]) {
           var14_int = 16777215;
           if (wf.field_c.field_e[0].b(true) < ui.field_a[var5][var6]) {
             var14_int = 16711680;
@@ -2179,81 +2179,81 @@ final class nk {
           0 != wf.field_c.field_x % 11) && wf.field_c.field_f.field_k > 0) {
           boolean decompiledFrameRemainder1 = true;
           if (!(wf.field_c.field_x >= 11) ||
-            !(jk.field_j[2] < 2)) {
+            !(ViewportSizingController.field_j[2] < 2)) {
             if (this.field_b >= 4 ||
               !(wf.field_c.field_x >= 22) ||
-              !(2 > jk.field_j[3])) {
+              !(2 > ViewportSizingController.field_j[3])) {
               if (this.field_b < 4 &&
                 wf.field_c.field_x >= 33 &&
-                2 > jk.field_j[4]) {
-                jk.field_j[4] = 2;
+                2 > ViewportSizingController.field_j[4]) {
+                ViewportSizingController.field_j[4] = 2;
                 this.field_m = 9;
                 decompiledFrameRemainder1 = (var19 != 0);
               }
               if (decompiledFrameRemainder1) {
                 if (4 <= this.field_b &&
                   wf.field_c.field_x >= 22 &&
-                  jk.field_j[5] < 2) {
-                  jk.field_j[5] = 2;
+                  ViewportSizingController.field_j[5] < 2) {
+                  ViewportSizingController.field_j[5] = 2;
                   this.field_m = 16;
                   decompiledFrameRemainder1 = (var19 != 0);
                 }
                 if (decompiledFrameRemainder1) {
                   if (wf.field_c.field_x >= 44 &&
-                    jk.field_j[0] < 4) {
+                    ViewportSizingController.field_j[0] < 4) {
                     this.field_m = 10;
-                    jk.field_j[0] = 4;
+                    ViewportSizingController.field_j[0] = 4;
                     decompiledFrameRemainder1 = (var19 != 0);
                   }
                   if (decompiledFrameRemainder1) {
                     if (!(wf.field_c.field_x >= 55) ||
-                      !(jk.field_j[1] < 4)) {
+                      !(ViewportSizingController.field_j[1] < 4)) {
                       if (wf.field_c.field_x >= 66 &&
-                        jk.field_j[2] < 4) {
+                        ViewportSizingController.field_j[2] < 4) {
                         this.field_m = 12;
-                        jk.field_j[2] = 4;
+                        ViewportSizingController.field_j[2] = 4;
                         decompiledFrameRemainder1 = (var19 != 0);
                       }
                       if (decompiledFrameRemainder1) {
                         if (this.field_b >= 4 ||
                           !(77 <= wf.field_c.field_x) ||
-                          !(jk.field_j[3] < 4)) {
+                          !(ViewportSizingController.field_j[3] < 4)) {
                           if (this.field_b < 4 &&
                             wf.field_c.field_x >= 88 &&
-                            jk.field_j[4] < 4) {
-                            jk.field_j[4] = 4;
+                            ViewportSizingController.field_j[4] < 4) {
+                            ViewportSizingController.field_j[4] = 4;
                             this.field_m = 14;
                             decompiledFrameRemainder1 = (var19 != 0);
                           }
                           if ((decompiledFrameRemainder1) &&
                             (decompiledFrameRemainder1 = !(4 > this.field_b)) &&
                             (decompiledFrameRemainder1 = !(wf.field_c.field_x < 77)) &&
-                            (decompiledFrameRemainder1 = !(jk.field_j[5] >= 4))) {
+                            (decompiledFrameRemainder1 = !(ViewportSizingController.field_j[5] >= 4))) {
                             this.field_m = 17;
-                            jk.field_j[5] = 4;
+                            ViewportSizingController.field_j[5] = 4;
                             decompiledFrameRemainder1 = (var19 != 0);
                           }
                         }
                         if (decompiledFrameRemainder1) {
-                          jk.field_j[3] = 4;
+                          ViewportSizingController.field_j[3] = 4;
                           this.field_m = 13;
                           if (var19 != 0) {
                             this.field_m = 11;
-                            jk.field_j[1] = 4;
+                            ViewportSizingController.field_j[1] = 4;
                             this.field_m = 8;
-                            jk.field_j[3] = 2;
-                            jk.field_j[2] = 2;
+                            ViewportSizingController.field_j[3] = 2;
+                            ViewportSizingController.field_j[2] = 2;
                             this.field_m = 7;
                           }
                         }
                       }
                     } else {
                       this.field_m = 11;
-                      jk.field_j[1] = 4;
+                      ViewportSizingController.field_j[1] = 4;
                       if (var19 != 0) {
                         this.field_m = 8;
-                        jk.field_j[3] = 2;
-                        jk.field_j[2] = 2;
+                        ViewportSizingController.field_j[3] = 2;
+                        ViewportSizingController.field_j[2] = 2;
                         this.field_m = 7;
                       }
                     }
@@ -2262,14 +2262,14 @@ final class nk {
               }
             } else {
               this.field_m = 8;
-              jk.field_j[3] = 2;
+              ViewportSizingController.field_j[3] = 2;
               if (var19 != 0) {
-                jk.field_j[2] = 2;
+                ViewportSizingController.field_j[2] = 2;
                 this.field_m = 7;
               }
             }
           } else {
-            jk.field_j[2] = 2;
+            ViewportSizingController.field_j[2] = 2;
             this.field_m = 7;
           }
           if (-1 != this.field_m) {
@@ -2288,14 +2288,14 @@ final class nk {
           2 <= AccountRequestState.field_d) {
           var3Lifetime1 = 0;
           while (true) {
-            if (jk.field_j.length > var3Lifetime1) {
-              jk.field_j[var3Lifetime1] = 4;
+            if (ViewportSizingController.field_j.length > var3Lifetime1) {
+              ViewportSizingController.field_j[var3Lifetime1] = 4;
               var3Lifetime1++;
               if (var19 == 0) {
                 continue;
               }
             } else {
-              jk.field_j[-1 + jk.field_j.length] = 0;
+              ViewportSizingController.field_j[-1 + ViewportSizingController.field_j.length] = 0;
               DirectByteStorage.field_d = true;
               this.field_s.a((byte) -6, 1000);
             }
@@ -2496,7 +2496,7 @@ final class nk {
                       var8Lifetime1 = 0;
                       if (var4Lifetime3Lifetime1 >= 0 &&
                         var4Lifetime3Lifetime1 < wf.field_c.field_f.field_i &&
-                        jk.field_j[this.field_f] >= 0) {
+                        ViewportSizingController.field_j[this.field_f] >= 0) {
                         if ((!this.a(var7_intLifetime1Lifetime1, param0 - 6076, var4Lifetime3Lifetime1) ||
                           this.field_f == 6 &&
                           this.a(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, (byte) -126) == 0) &&
@@ -2766,7 +2766,7 @@ final class nk {
                     }
                     SectorCacheStore.field_a = stackIn_498_0.field_g;
                     if (this.field_s == var9_ref_kb.field_p &&
-                      var9_ref_kb.field_F < jk.field_j[var9_ref_kb.field_C]) {
+                      var9_ref_kb.field_F < ViewportSizingController.field_j[var9_ref_kb.field_C]) {
                       var10 = ui.field_a[var9_ref_kb.field_C];
                       var11 = var10.length;
                       var12Lifetime1 = var9_ref_kb.field_F + 1;
@@ -2925,46 +2925,46 @@ final class nk {
         }
         if (16 == RegistrationAgreementPane.field_K &&
           this.field_f != 0 &&
-          jk.field_j[0] >= 0) {
+          ViewportSizingController.field_j[0] >= 0) {
           this.field_f = 0;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 17 &&
           this.field_f != 1 &&
-          jk.field_j[1] >= 0) {
+          ViewportSizingController.field_j[1] >= 0) {
           this.field_f = 1;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 18 &&
           this.field_f != 2 &&
-          0 <= jk.field_j[2]) {
+          0 <= ViewportSizingController.field_j[2]) {
           this.field_f = 2;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (19 == RegistrationAgreementPane.field_K &&
           this.field_b < 4 &&
           this.field_f != 3 &&
-          jk.field_j[3] >= 0) {
+          ViewportSizingController.field_j[3] >= 0) {
           this.field_f = 3;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 20 &&
           this.field_b < 4 &&
           this.field_f != 4 &&
-          jk.field_j[4] >= 0) {
+          ViewportSizingController.field_j[4] >= 0) {
           this.field_f = 4;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 19 &&
           this.field_b >= 4 &&
           this.field_f != 5 &&
-          jk.field_j[5] >= 0) {
+          ViewportSizingController.field_j[5] >= 0) {
           this.field_f = 5;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (20 == RegistrationAgreementPane.field_K &&
           this.field_b >= 4 &&
-          this.field_f != 6 && !(jk.field_j[6] < 0)) {
+          this.field_f != 6 && !(ViewportSizingController.field_j[6] < 0)) {
           this.field_f = 6;
           MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
@@ -3199,7 +3199,7 @@ final class nk {
         this.field_o = 0;
         TextLayout.field_f = 0;
         DropTargetWidgetContainer.field_C = 0;
-        jk.field_j = new int[]{2, 2, -1, -1, -1, -1, 0};
+        ViewportSizingController.field_j = new int[]{2, 2, -1, -1, -1, -1, 0};
         SocketArchiveNetworkClient.field_r = 0;
         nh.field_b = 0;
         this.field_c = 0;

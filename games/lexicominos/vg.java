@@ -23,7 +23,7 @@ final class vg {
                 return;
               }
               var4 = param1.getCodeBase();
-              var3 = gf.a(3, var4, param1).getFile();
+              var3 = ViewportSizingController.a(3, var4, param1).getFile();
               JavaScriptBridge.callWithArguments(param1, 22347, "updatelinks", new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments(param1, 22347, "updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments(param1, 22347, "updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"});

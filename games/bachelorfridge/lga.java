@@ -384,7 +384,7 @@ final class lga {
         kga.field_c.a(-6, DiveBomberEvent.field_r);
         kga.field_c = null;
         if (null != qt.field_l) {
-          qt.field_l.a(true);
+          qt.field_l.restoreWindowedSize(true);
         }
         if (param0 > 107) {
           TBomberAnimation.field_y.requestFocus();

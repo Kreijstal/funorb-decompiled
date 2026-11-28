@@ -105,7 +105,7 @@ final class GzipDecompressor {
         if (param0 == 5) {
           ub.field_c = null;
           if (GameMenuScreen.field_b != null) {
-            GameMenuScreen.field_b.c((byte) -126);
+            GameMenuScreen.field_b.restoreWindowedSize((byte) -126);
           }
           AchievementNotice.field_k.requestFocus();
           return;
@@ -114,7 +114,7 @@ final class GzipDecompressor {
         GzipDecompressor.a((ResourceArchive) null, (byte) 107);
         ub.field_c = null;
         if (GameMenuScreen.field_b != null) {
-          GameMenuScreen.field_b.c((byte) -126);
+          GameMenuScreen.field_b.restoreWindowedSize((byte) -126);
         }
         AchievementNotice.field_k.requestFocus();
     }

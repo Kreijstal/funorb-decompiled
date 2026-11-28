@@ -118,7 +118,7 @@ final class vd extends DualLinkNode {
             PasswordValidator.field_k = param6;
             BoundedRandomAccessFile.field_d = param3;
             AwtRasterBuffer.field_g = param9;
-            bj.field_m = param2;
+            ViewportSizingController.field_m = param2;
             RichTextWidget.field_F = param13;
             kj.field_t = param1;
             if (param5 < 44) {

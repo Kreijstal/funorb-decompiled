@@ -226,9 +226,9 @@ final class wl {
             sd.a(126);
             sd.b(-121);
             if (UiComponent.field_o <= 0) {
-              cd.field_o = true;
+              ViewportSizingController.field_o = true;
             } else {
-              cd.field_o = false;
+              ViewportSizingController.field_o = false;
             }
             o.a(6, true);
             return;
@@ -561,14 +561,14 @@ final class wl {
     final static void d(int param0) {
         if (!vc.field_e) {
           cj.field_g = 20;
-          cd.field_b = 0;
+          ViewportSizingController.field_b = 0;
           aa.field_f = 80;
           vc.field_e = true;
           fh.field_b = 1;
         }
-        cd.field_b = cd.field_b + 1;
-        kk.field_d = cd.field_b;
-        if (!(cd.field_b <= aa.field_f >> 1)) {
+        ViewportSizingController.field_b = ViewportSizingController.field_b + 1;
+        kk.field_d = ViewportSizingController.field_b;
+        if (!(ViewportSizingController.field_b <= aa.field_f >> 1)) {
           PcmOutputWorker.activeScreenId = 10;
           DefaultTextWidgetRenderer.field_o = 10;
           kk.field_d = kk.field_d - (aa.field_f >> 1);
@@ -577,8 +577,8 @@ final class wl {
         if (param0 != 335) {
           return;
         }
-        if (!(cd.field_b <= aa.field_f)) {
-          cd.field_b = 0;
+        if (!(ViewportSizingController.field_b <= aa.field_f)) {
+          ViewportSizingController.field_b = 0;
           cj.field_g = 0;
           kk.field_d = 0;
           vc.field_e = false;

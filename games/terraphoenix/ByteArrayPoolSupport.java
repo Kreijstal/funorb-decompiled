@@ -285,7 +285,7 @@ final class ByteArrayPoolSupport {
                   gd.field_a[incrementValue$3][var9] = param5;
                   incrementValue$4 = var6_int;
                   var6_int++;
-                  pj.a((byte) 95, true, param3, var15, incrementValue$4);
+                  ViewportSizingController.a((byte) 95, true, param3, var15, incrementValue$4);
                 } else {
                   var8++;
                   var6_int++;
@@ -300,7 +300,7 @@ final class ByteArrayPoolSupport {
                   gd.field_a[incrementValue$6][var9] = param5;
                   incrementValue$7 = var6_int;
                   var6_int++;
-                  pj.a((byte) 57, true, param3, var15Lifetime2, incrementValue$7);
+                  ViewportSizingController.a((byte) 57, true, param3, var15Lifetime2, incrementValue$7);
                 } else {
                   var8++;
                   var6_int++;
@@ -315,7 +315,7 @@ final class ByteArrayPoolSupport {
                   gd.field_a[incrementValue$9][var9] = param5;
                   incrementValue$10 = var6_int;
                   var6_int++;
-                  pj.a((byte) 50, true, param3, var15Lifetime3, incrementValue$10);
+                  ViewportSizingController.a((byte) 50, true, param3, var15Lifetime3, incrementValue$10);
                 } else {
                   var8++;
                   var6_int++;
@@ -330,7 +330,7 @@ final class ByteArrayPoolSupport {
                   gd.field_a[incrementValue$12][var9] = param5;
                   incrementValue$13 = var6_int;
                   var6_int++;
-                  pj.a((byte) 40, true, param3, var15Lifetime4, incrementValue$13);
+                  ViewportSizingController.a((byte) 40, true, param3, var15Lifetime4, incrementValue$13);
                 } else {
                   var6_int++;
                   var8++;
@@ -346,7 +346,7 @@ final class ByteArrayPoolSupport {
                 } else {
                   incrementValue$1 = var6_int;
                   var6_int++;
-                  pj.a((byte) 106, true, param3, var15Lifetime1, incrementValue$1);
+                  ViewportSizingController.a((byte) 106, true, param3, var15Lifetime1, incrementValue$1);
                 }
               }
               var9++;

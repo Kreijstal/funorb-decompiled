@@ -542,9 +542,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null == ImageProducerRasterBuffer.field_q) {
             var6 = fg.b((byte) -31);
             var4 = var6.getSize();
-            ie.field_c.a(var4.height, 1, var4.width);
+            ie.field_c.setRequestedSize(var4.height, 1, var4.width);
           }
-          ie.field_c.a(true);
+          ie.field_c.updateViewport(true);
         }
         sb.a(-113);
         GameAppletShell.b(false);

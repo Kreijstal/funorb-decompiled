@@ -574,7 +574,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences(-26389);
           vm.b((byte) 119);
           FullscreenFocusCanvas.clearStaticReferences(param0 ^ -45);
-          oa.clearStaticReferences(-98);
+          ViewportSizingController.clearStaticReferences(-98);
           PuzzleTile.clearPuzzleTileGlobals(100);
           AudioOutput.clearStaticReferences();
           MidiPcmStream.e(64);
@@ -1586,7 +1586,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             cf.field_f = VorbisSample.loadByName(ma.field_p, "initialset", "spider-crushed").decodeAllToPcm();
             lm.field_a = VorbisSample.loadByName(ma.field_p, "initialset", "spider-explode-into-sparks").decodeAllToPcm();
             jc.field_a = VorbisSample.loadByName(ma.field_p, "initialset", "safes-open").decodeAllToPcm();
-            oa.field_e = VorbisSample.loadByName(ma.field_p, "initialset", "key").decodeAllToPcm();
+            ViewportSizingController.field_e = VorbisSample.loadByName(ma.field_p, "initialset", "key").decodeAllToPcm();
             gk.field_j = VorbisSample.loadByName(ma.field_p, "initialset", "break-ledge").decodeAllToPcm();
             MouseWheelInput.field_k = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "bomb-explode").toPcmSample();
             DefaultTextWidgetRenderer.field_d = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "tile-explode").toPcmSample();

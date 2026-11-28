@@ -95,7 +95,7 @@ final class kg extends IntrusiveNode {
             var9 = (java.awt.Canvas) null;
             kg.a(-118, (byte) 38, -74, (java.awt.Canvas) null);
           }
-          stackIn_3_0 = jk.a(param3, param2, var8, param1, var7, param6, -23739);
+          stackIn_3_0 = ViewportSizingController.a(param3, param2, var8, param1, var7, param6, -23739);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

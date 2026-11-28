@@ -238,7 +238,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 eg.b(116);
                 this.d((byte) 114);
-                k.field_h = bn.a(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, eg.field_d);
+                k.field_h = ViewportSizingController.a(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, eg.field_d);
                 this.initializeGame((byte) -80);
                 o.field_o = fd.b((byte) 108);
                 do {

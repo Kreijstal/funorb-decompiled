@@ -159,7 +159,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         dj.a(param1, 5000, this.field_A, this.field_z, this.field_p, this.field_w, hc.field_d, this.field_F, this.field_r, this.field_s, param6, param0, (byte) -27, i.field_A);
         an.a(this.field_r, this.field_F, -69, this.field_z, this.field_p, hc.field_d, this.field_w, param1, i.field_A);
         uf.a(param6 ^ 5031);
-        bn.field_j = pm.createMouseWheelInput((byte) 109);
+        ViewportSizingController.field_j = pm.createMouseWheelInput((byte) 109);
         GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -126);
         MouseInput.field_a = param5;
         s.field_a = param7;
@@ -619,9 +619,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (RegistrationAgreementPane.field_R == null) {
             var6 = ua.a(0);
             var4 = var6.getSize();
-            il.field_c.a(var4.height, true, var4.width);
+            il.field_c.setRequestedSize(var4.height, true, var4.width);
           }
-          il.field_c.e(6731);
+          il.field_c.updateViewport(6731);
         }
         GrowableIntArray.b(94);
         ke.b(param1 + 74);
@@ -632,8 +632,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           AccountNameAvailabilityValidator.field_n != 11) {
           cp.f(-30208);
         }
-        if (bn.field_j != null) {
-          CombatState.field_r = bn.field_j.pollRotation(6);
+        if (ViewportSizingController.field_j != null) {
+          CombatState.field_r = ViewportSizingController.field_j.pollRotation(6);
         }
         if (SecondaryNodeDeque.a((byte) -120)) {
           var3 = 1200 * eg.c(1);

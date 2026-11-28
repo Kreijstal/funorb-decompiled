@@ -7,7 +7,7 @@ final class jk {
     static String field_b;
 
     final static void a(int param0, int param1, int param2) {
-        gf.field_q = param0;
+        ViewportSizingController.field_q = param0;
         if (param1 > -100) {
           jk.a(119, 19, 124);
           GuestPlayConfirmationForm.field_F = param2;

@@ -7,7 +7,7 @@ final class ng {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, PlatformTaskDispatcher param6, String param7, int param8) {
         try {
           AgeValidator.field_k = param1;
-          wi.field_c = param4;
+          ViewportSizingController.field_c = param4;
           ek.field_p = param6;
           Bzip2State.field_n = param7;
           tl.field_f = param3;

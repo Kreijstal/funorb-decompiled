@@ -871,8 +871,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             eh.field_f = null;
           }
           SoftwareRasterizer.saveClip(pk.field_i);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ArchiveRequest.field_t, jb.field_a);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ArchiveRequest.field_t, jb.field_a);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ArchiveRequest.field_t, ViewportSizingController.field_a);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ArchiveRequest.field_t, ViewportSizingController.field_a);
           if (null != tk.field_c) {
             tk.field_c.draw(0, 0);
           }

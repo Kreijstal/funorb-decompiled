@@ -6593,7 +6593,7 @@ final class LevelEntity {
           var4 = param0 - 8;
           if (param1 >= ~var4 &&
             var4 < 4) {
-            var3_int = MusicPatchEnvelope.field_d * cd.field_d[var4];
+            var3_int = MusicPatchEnvelope.field_d * ViewportSizingController.field_d[var4];
             qk.field_lb = qk.field_lb + 1;
             if (param0 == 11) {
               GzipDecoder.field_c[vj.field_c] = p.bitwiseOr(GzipDecoder.field_c[vj.field_c], 1 << -1 + ea.field_e);
@@ -7213,8 +7213,8 @@ final class LevelEntity {
               if (this.field_L == 14) {
                 var15 = -8 + this.type;
                 if (0 <= var15 &&
-                  var15 < cd.field_d.length) {
-                  var14_ref_String = Integer.toString(MusicPatchEnvelope.field_d * cd.field_d[var15]);
+                  var15 < ViewportSizingController.field_d.length) {
+                  var14_ref_String = Integer.toString(MusicPatchEnvelope.field_d * ViewportSizingController.field_d[var15]);
                   var16 = var4_int + (((Sprite) (var11)).fullWidth >> 1);
                   var17 = 24;
                   var18 = var6 + (((Sprite) (var11)).fullHeight >> 1) - ((var17 >> 1) - 6);

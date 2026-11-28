@@ -1859,7 +1859,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_graphics");
                 if (null != var2) {
-                  gf.field_q = ni.a((byte) -55, var2);
+                  ViewportSizingController.field_q = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_models");
                 if (var2 != null) {

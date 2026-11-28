@@ -219,7 +219,7 @@ final class lb {
               }
               if (99 == var9Lifetime1) {
                 re.c((byte) 33, ob.c((byte) -79));
-                ii.field_h = new Boolean(gn.a(0, sc.field_g));
+                ii.field_h = new Boolean(ViewportSizingController.a(0, sc.field_g));
                 sc.field_g.field_i = 0;
               } else {
                 rc.field_a = sj.field_c;

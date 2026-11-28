@@ -108,7 +108,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!FlirtAnimation.d(11154)) {
           return -1;
         }
-        if (qe.field_l) {
+        if (ViewportSizingController.field_l) {
           return -1;
         }
         var2 = mma.a(this.field_o, wk.a(true), 28, true, waa.a(true), this.field_p);
@@ -132,7 +132,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             ih.e(param0 ^ 1);
             ns.a(vt.field_m, -11, var2);
-            qe.field_l = true;
+            ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
         }
@@ -163,9 +163,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null == kga.field_c) {
             var6 = vw.a(-1334);
             var4 = var6.getSize();
-            qt.field_l.a(false, var4.width, var4.height);
+            qt.field_l.setRequestedSize(false, var4.width, var4.height);
           }
-          qt.field_l.b((byte) 106);
+          qt.field_l.updateViewport((byte) 106);
         }
         hi.a(116);
         WidgetTheme.b((byte) 117);
@@ -186,7 +186,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ih.e(10);
             ns.a(bja.field_m, -11, 2);
             MusicPatch.c((byte) -69);
-            qe.field_l = true;
+            ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
         }
@@ -246,7 +246,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               } else {
                 ns.a(mw.field_i, -11, 256);
               }
-              qe.field_l = true;
+              ViewportSizingController.field_l = true;
             }
           }
         }
@@ -254,7 +254,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           AttackUpAllAnimation.field_x != 0 ||
           FlirtAnimation.d(11154)) &&
           f.correctedCurrentTimeMillis((byte) 73) >= StandardContentDialog.field_hb) {
-          qe.field_l = false;
+          ViewportSizingController.field_l = false;
           if (-1 != AttackUpAllAnimation.field_x &&
             0 != AttackUpAllAnimation.field_x) {
             AttackUpAllAnimation.field_x = -1;
@@ -564,7 +564,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 }
               }
             } else {
-              qe.field_l = false;
+              ViewportSizingController.field_l = false;
             }
           }
           if (var4 == 4) {

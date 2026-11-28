@@ -363,7 +363,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return RaiderDefinition.field_E;
         }
         if (param1 == 33) {
-          return bn.field_h;
+          return ViewportSizingController.field_h;
         }
         if (param1 == 34) {
           return PlayerDungeonProfile.field_v;

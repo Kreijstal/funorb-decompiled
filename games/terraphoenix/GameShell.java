@@ -326,9 +326,9 @@ abstract class GameShell extends GameApplet {
           if (a.field_b == null) {
             var6 = FullscreenFocusCanvas.b(113);
             var4 = var6.getSize();
-            ab.field_b.a((byte) 63, var4.width, var4.height);
+            ab.field_b.setRequestedSize((byte) 63, var4.width, var4.height);
           }
-          ab.field_b.a((byte) 92);
+          ab.field_b.updateViewport((byte) 92);
         }
         SecondaryNodeDeque.b(1);
         GrowableIntArray.b(43);

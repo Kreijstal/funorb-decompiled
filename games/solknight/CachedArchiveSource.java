@@ -101,9 +101,9 @@ final class CachedArchiveSource extends ArchiveSource {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              gl.field_g.reset();
-              gl.field_g.update(var5, 0, -2 + var18.length);
-              var6_int = (int)gl.field_g.getValue();
+              ViewportSizingController.field_g.reset();
+              ViewportSizingController.field_g.update(var5, 0, -2 + var18.length);
+              var6_int = (int)ViewportSizingController.field_g.getValue();
               if (var6_int != this.field_j.field_b[param0]) {
                 throw new RuntimeException();
               }
@@ -151,9 +151,9 @@ final class CachedArchiveSource extends ArchiveSource {
         try {
           if (var5 != null &&
             2 < var18.length) {
-            gl.field_g.reset();
-            gl.field_g.update(var5, 0, var18.length - 2);
-            var6_int = (int)gl.field_g.getValue();
+            ViewportSizingController.field_g.reset();
+            ViewportSizingController.field_g.update(var5, 0, var18.length - 2);
+            var6_int = (int)ViewportSizingController.field_g.getValue();
             if (var6_int != this.field_j.field_b[param0]) {
               throw new RuntimeException();
             }

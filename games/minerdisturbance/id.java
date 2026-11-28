@@ -106,7 +106,7 @@ final class id {
         } else {
           this.field_a = null;
         }
-        this.field_f = pl.field_c;
+        this.field_f = ViewportSizingController.field_c;
         this.field_j = sa.field_u;
     }
 

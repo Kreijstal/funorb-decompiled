@@ -89,7 +89,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences(false);
           pd.clearStaticReferences((byte) 105);
           FullscreenFocusCanvas.clearStaticReferences((byte) -124);
-          oe.resetStaticState(-12248);
+          ViewportSizingController.resetStaticState(-12248);
           kk.clearStaticReferences((byte) -104);
           hj.c(1903697041);
           ArchiveNetworkClient.clearStaticReferences((byte) 126);
@@ -633,7 +633,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           if (null != BufferedRandomAccessFile.field_j) {
             ModalDialog.a(-9585, BufferedRandomAccessFile.field_j);
             BufferedRandomAccessFile.field_j = null;
-            oe.a((byte) 103);
+            ViewportSizingController.a((byte) 103);
           }
           hk.field_k = IsaacRandom.a(-92, 1);
           cl.field_a = IsaacRandom.a(-106, 2);
@@ -757,7 +757,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             fi.field_b = null;
             wi.field_d = null;
             cl.field_a = null;
-            oe.a((byte) 125);
+            ViewportSizingController.a((byte) 125);
             return false;
           }
           if (null != hk.field_k &&
@@ -767,7 +767,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             sj.a(ProgressMessageDialog.field_fb, TextFieldValidator.field_j, ri.field_a, hk.field_k, 0);
             ProgressMessageDialog.field_fb = null;
             hk.field_k = null;
-            oe.a((byte) 101);
+            ViewportSizingController.a((byte) 101);
             return false;
           }
           if (PasswordValidator.field_p != null) {
@@ -775,7 +775,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             this.renderClientFrame(-25976);
             v.a((byte) -121, PasswordValidator.field_p);
             PasswordValidator.field_p = null;
-            oe.a((byte) 109);
+            ViewportSizingController.a((byte) 109);
             return false;
           }
           ok.b(-29387);

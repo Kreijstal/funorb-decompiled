@@ -275,7 +275,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           var8 = wf.field_i;
           var9 = ei.a(ii.a(false), (byte) 125);
-          if (var9 != oe.field_l) {
+          if (var9 != ViewportSizingController.field_l) {
             if (dh.field_d == var9) {
               var8 = tj.field_e;
             }

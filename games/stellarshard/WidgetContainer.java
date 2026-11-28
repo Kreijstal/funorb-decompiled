@@ -2103,7 +2103,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(94, "create_username_unavailable");
                 if (var2 != null) {
-                  jb.field_p = GuestPlayConfirmationForm.a(0, var2);
+                  ViewportSizingController.field_p = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 112, "create_username_available");
                 if (var2 != null) {
@@ -2119,7 +2119,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(120, "create_alert_nameleadingspace");
                 if (var2 != null) {
-                  jb.field_h = GuestPlayConfirmationForm.a(0, var2);
+                  ViewportSizingController.field_h = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(115, "create_alert_doublespace");
                 if (var2 != null) {

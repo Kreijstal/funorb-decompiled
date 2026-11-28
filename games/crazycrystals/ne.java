@@ -7,7 +7,7 @@ final class ne {
     static String field_h;
     static int field_c;
     static String[] field_a;
-    static oa field_f;
+    static ViewportSizingController field_f;
     static RgbSprite field_e;
     static RgbSprite field_i;
     static boolean field_d;

@@ -120,7 +120,7 @@ final class tb extends InteractiveWidget {
         if (param0 < -84) {
           ImageProducerRasterBuffer.field_q = null;
           if (ie.field_c != null) {
-            ie.field_c.c(73);
+            ie.field_c.restoreWindowedSize(73);
           }
           GameAppletShell.field_h.requestFocus();
           return;
@@ -128,7 +128,7 @@ final class tb extends InteractiveWidget {
         tb.clearDeclaredStaticReferences((byte) -36);
         ImageProducerRasterBuffer.field_q = null;
         if (ie.field_c != null) {
-          ie.field_c.c(73);
+          ie.field_c.restoreWindowedSize(73);
         }
         GameAppletShell.field_h.requestFocus();
     }

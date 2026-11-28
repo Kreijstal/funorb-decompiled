@@ -2934,7 +2934,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "serviceunavailable");
                 if (var2 != null) {
-                  qe.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ViewportSizingController.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "createtouse");
                 if (var2 != null) {

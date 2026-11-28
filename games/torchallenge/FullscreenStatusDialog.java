@@ -62,7 +62,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (null == ArchiveIndex.field_h) {
             return false;
           }
-          if (ArchiveIndex.field_h.c(-1)) {
+          if (ArchiveIndex.field_h.canUseAdaptiveSize(-1)) {
             return true;
           }
           return false;
@@ -70,7 +70,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (null == ArchiveIndex.field_h) {
           return false;
         }
-        if (ArchiveIndex.field_h.c(-1)) {
+        if (ArchiveIndex.field_h.canUseAdaptiveSize(-1)) {
           return true;
         }
         return false;

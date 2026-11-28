@@ -101,9 +101,9 @@ final class rc extends kc {
               var10 = var12;
               var6 = var10;
               if (1 != var3) {
-                var7 = oe.field_o;
+                var7 = ViewportSizingController.field_o;
                 synchronized (var7) {
-                  oe.field_o.decompress(57, var12, var9);
+                  ViewportSizingController.field_o.decompress(57, var12, var9);
                 }
               } else {
                 Bzip2Decompressor.decompress(var12, var5_int, param0, var4, 9);

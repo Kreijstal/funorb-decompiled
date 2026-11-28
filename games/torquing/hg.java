@@ -315,43 +315,43 @@ final class hg {
           }
           var2Lifetime48 = da.a((byte) -54, "powerup_descriptions,0");
           if (null != var2Lifetime48) {
-            m.field_n[0] = SecondaryNodeDeque.a(var2Lifetime48, false);
+            ViewportSizingController.field_n[0] = SecondaryNodeDeque.a(var2Lifetime48, false);
           }
           var2Lifetime49 = da.a((byte) -71, "powerup_descriptions,1");
           if (null != var2Lifetime49) {
-            m.field_n[1] = SecondaryNodeDeque.a(var2Lifetime49, false);
+            ViewportSizingController.field_n[1] = SecondaryNodeDeque.a(var2Lifetime49, false);
           }
           var2Lifetime50 = da.a((byte) 118, "powerup_descriptions,2");
           if (var2Lifetime50 != null) {
-            m.field_n[2] = SecondaryNodeDeque.a(var2Lifetime50, false);
+            ViewportSizingController.field_n[2] = SecondaryNodeDeque.a(var2Lifetime50, false);
           }
           var2Lifetime51 = da.a((byte) 105, "powerup_descriptions,4");
           if (null != var2Lifetime51) {
-            m.field_n[4] = SecondaryNodeDeque.a(var2Lifetime51, false);
+            ViewportSizingController.field_n[4] = SecondaryNodeDeque.a(var2Lifetime51, false);
           }
           var2Lifetime52 = da.a((byte) -114, "powerup_descriptions,5");
           if (null != var2Lifetime52) {
-            m.field_n[5] = SecondaryNodeDeque.a(var2Lifetime52, false);
+            ViewportSizingController.field_n[5] = SecondaryNodeDeque.a(var2Lifetime52, false);
           }
           var2Lifetime53 = da.a((byte) 112, "powerup_descriptions,6");
           if (null != var2Lifetime53) {
-            m.field_n[6] = SecondaryNodeDeque.a(var2Lifetime53, false);
+            ViewportSizingController.field_n[6] = SecondaryNodeDeque.a(var2Lifetime53, false);
           }
           var2Lifetime54 = da.a((byte) -100, "powerup_descriptions,7");
           if (var2Lifetime54 != null) {
-            m.field_n[7] = SecondaryNodeDeque.a(var2Lifetime54, false);
+            ViewportSizingController.field_n[7] = SecondaryNodeDeque.a(var2Lifetime54, false);
           }
           var2Lifetime55 = da.a((byte) 119, "powerup_descriptions,8");
           if (var2Lifetime55 != null) {
-            m.field_n[8] = SecondaryNodeDeque.a(var2Lifetime55, false);
+            ViewportSizingController.field_n[8] = SecondaryNodeDeque.a(var2Lifetime55, false);
           }
           var2Lifetime56 = da.a((byte) 112, "powerup_descriptions,9");
           if (var2Lifetime56 != null) {
-            m.field_n[9] = SecondaryNodeDeque.a(var2Lifetime56, false);
+            ViewportSizingController.field_n[9] = SecondaryNodeDeque.a(var2Lifetime56, false);
           }
           var2Lifetime57 = da.a((byte) -29, "powerup_descriptions,18");
           if (var2Lifetime57 != null) {
-            m.field_n[18] = SecondaryNodeDeque.a(var2Lifetime57, false);
+            ViewportSizingController.field_n[18] = SecondaryNodeDeque.a(var2Lifetime57, false);
           }
           var2Lifetime58 = da.a((byte) -74, "surface_descriptions,0");
           if (null != var2Lifetime58) {

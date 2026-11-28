@@ -30,7 +30,7 @@ class IntrusiveNode {
         ResourceArchive.field_p.exitFullscreen(fg.field_q, 20401);
         ResourceArchive.field_p = null;
         if (aa.field_r != null) {
-          aa.field_r.a(-115);
+          aa.field_r.restoreWindowedSize(-115);
           ol.field_e.requestFocus();
           if (param0) {
             field_e = (int[][]) null;

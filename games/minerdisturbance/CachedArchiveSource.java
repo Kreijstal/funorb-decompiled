@@ -18,7 +18,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private ArchiveIndex field_w;
     private ArchiveNetworkClient field_j;
     private int field_u;
-    static pl field_o;
+    static ViewportSizingController field_o;
     private ArchiveRequest field_z;
     private boolean field_g;
     private IntrusiveDeque field_x;

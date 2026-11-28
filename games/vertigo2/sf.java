@@ -39,7 +39,7 @@ final class sf {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(ar.a(param0, var2, 0), "_top");
+              param0.getAppletContext().showDocument(ViewportSizingController.a(param0, var2, 0), "_top");
               if (param1 < -40) {
                 return;
               }

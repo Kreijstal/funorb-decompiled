@@ -164,7 +164,7 @@ final class fe extends ResultScenePhase {
           wp.field_b = new am(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
           SoundCache.field_h = new am(RawPcmStream.createForPlaybackRate(lm.field_a, 100, 0));
           pm.field_b = new am(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
-          so.field_g = new am(RawPcmStream.createForPlaybackRate(oa.field_e, 100, 0));
+          so.field_g = new am(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
           fn.field_h = new am(RawPcmStream.createForPlaybackRate(gk.field_j, 100, 0));
           FullscreenFocusCanvas.field_c = new am(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
           cn.field_e = new am(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));

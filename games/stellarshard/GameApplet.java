@@ -549,7 +549,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 <= 107) {
             GameApplet.b(-49);
           }
-          stackIn_10_0 = (TextHotspotBounds.field_m != null) && (TextHotspotBounds.field_m.d(2));
+          stackIn_10_0 = (TextHotspotBounds.field_m != null) && (TextHotspotBounds.field_m.canUseAdaptiveSize(2));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

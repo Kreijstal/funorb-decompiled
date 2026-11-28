@@ -166,7 +166,7 @@ final class ProxySocketConnector extends SocketConnector {
         dj.field_k.a(-3680, wh.field_c);
         dj.field_k = null;
         if (MusicPatch.field_l != null) {
-          MusicPatch.field_l.a(false);
+          MusicPatch.field_l.restoreWindowedSize(false);
         }
         EmailFormatValidator.field_q.requestFocus();
     }

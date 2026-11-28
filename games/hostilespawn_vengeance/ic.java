@@ -151,7 +151,7 @@ final class ic extends IntrusiveNode {
               return stackIn_18_0;
             }
           }
-          stackIn_21_0 = gn.a(var3[-1 + var3.length], false);
+          stackIn_21_0 = ViewportSizingController.a(var3[-1 + var3.length], false);
           return stackIn_21_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

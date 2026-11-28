@@ -79,11 +79,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&
-          gn.field_t > 0) {
-          fieldTemp$6 = gn.field_t - 1;
-          gn.field_t = gn.field_t - 1;
+          ViewportSizingController.field_t > 0) {
+          fieldTemp$6 = ViewportSizingController.field_t - 1;
+          ViewportSizingController.field_t = ViewportSizingController.field_t - 1;
           var2_ref_byte__Lifetime1 = MusicPatchEnvelope.field_i[fieldTemp$6];
-          MusicPatchEnvelope.field_i[gn.field_t] = null;
+          MusicPatchEnvelope.field_i[ViewportSizingController.field_t] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 == 30000 &&

@@ -658,7 +658,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                   if (var26Lifetime1 == 0) {
                     var24 = var34 + "<br>" + MatchingFieldValidator.a(FullscreenNoticeType.field_b, new String[]{(String) (var25)}, (byte) -83);
                   } else {
-                    var24 = var34 + "<br>" + gg.field_l + (String) (var25);
+                    var24 = var34 + "<br>" + ViewportSizingController.field_l + (String) (var25);
                   }
                 }
                 if (RichTextWidget.field_S == param1 &&

@@ -450,7 +450,7 @@ final class SoundCache {
             }
             NanoFrameTimer.a(var4, 0, 0, var3);
             bi.a(var4, -457, var41, var3);
-            gn.a(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
+            ViewportSizingController.a(var4, var8Lifetime1, var3, 101, var9Lifetime1, var42, var34);
             if (14 == ModalDialog.field_L ||
               tg.field_a &&
               ClientLookupTables.field_d != dn.field_i) {

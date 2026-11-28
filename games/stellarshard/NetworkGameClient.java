@@ -329,9 +329,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (null == RichTextLayout.field_f) {
             var6 = v.a(true);
             var4 = var6.getSize();
-            TextHotspotBounds.field_m.a((byte) 81, var4.width, var4.height);
+            TextHotspotBounds.field_m.setRequestedSize((byte) 81, var4.width, var4.height);
           }
-          TextHotspotBounds.field_m.b(0);
+          TextHotspotBounds.field_m.updateViewport(0);
         }
         FrameTimer.a(36);
         ValidationStatusIcon.g(256);

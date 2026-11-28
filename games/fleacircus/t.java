@@ -53,7 +53,7 @@ final class t {
         }
         MatchingFieldValidator.field_p.drawParagraph(ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var5]}, true), 170, var2 - 27, 300, 320, var3, var4, 1, 0, MatchingFieldValidator.field_p.field_H);
         var2 += 90;
-        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(va.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
+        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
         var2 += 40;
         MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true), 320, var2, var3, var4);
         int var7 = -113 % ((param0 - 12) / 34);
@@ -497,7 +497,7 @@ final class t {
             var2Lifetime1 = aj.field_v;
             var3 = ek.field_c;
           } else if (2 == var4) {
-            var2Lifetime1 = va.field_g;
+            var2Lifetime1 = ViewportSizingController.field_g;
             var3 = uh.field_k;
           } else if (4 != var4 &&
             var4 != 5) {

@@ -532,7 +532,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         if (param0 > -76) {
           return true;
         }
-        stackIn_6_0 = (ie.field_c != null) && (ie.field_c.b(28433));
+        stackIn_6_0 = (ie.field_c != null) && (ie.field_c.canUseAdaptiveSize(28433));
         return stackIn_6_0;
     }
 

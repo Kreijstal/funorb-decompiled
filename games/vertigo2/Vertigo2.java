@@ -25,7 +25,7 @@ public final class Vertigo2 extends GameShell {
             return;
           }
           ap.field_d = new bl(40, 100, 260, 300, DefaultTextWidgetRenderer.field_s, qr.field_h, IntrusiveNode.field_m, tb.field_d, pc.field_c);
-          ap.field_d.field_K = ar.field_a;
+          ap.field_d.field_K = ViewportSizingController.field_a;
           ap.field_d.field_J = 0;
           ap.field_d.field_F = 16777215;
           ap.field_d.field_y = new boolean[50];
@@ -854,7 +854,7 @@ public final class Vertigo2 extends GameShell {
           RasterBuffer.clearStaticReferences(-18390);
           th.clearStaticReferences((byte) -123);
           FullscreenFocusCanvas.clearStaticReferences(8462);
-          ar.clearStaticReferences(0);
+          ViewportSizingController.clearStaticReferences(0);
           wn.clearStaticReferences(23744);
           bl.clearStaticReferences((byte) -50);
           fo.clearStaticReferences((byte) 123);

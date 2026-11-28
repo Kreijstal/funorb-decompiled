@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class qt extends pu {
-    static qe field_l;
+    static ViewportSizingController field_l;
     static Sprite field_m;
     private static String field_z;
 
@@ -10,7 +10,7 @@ final class qt extends pu {
         field_l = null;
         field_m = null;
         if (param0 != -29205) {
-          field_l = (qe) null;
+          field_l = (ViewportSizingController) null;
         }
     }
 

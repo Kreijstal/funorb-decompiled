@@ -60,7 +60,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         EditableTextField.field_I = param3;
         jd.field_a = param1;
         ck.field_g = param2;
-        jk.b(SoftwareRasterizer.field_l / 2, SoftwareRasterizer.field_f / 2, param0 ^ 249);
+        ViewportSizingController.b(SoftwareRasterizer.field_l / 2, SoftwareRasterizer.field_f / 2, param0 ^ 249);
         if (param0 != 0) {
           return;
         }

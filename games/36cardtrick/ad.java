@@ -46,8 +46,8 @@ final class ad extends IntrusiveNode {
           this.field_r = param0;
           this.field_o = param6;
           this.field_k = param2;
-          fieldTemp$0 = bj.field_h;
-          bj.field_h = bj.field_h + 1;
+          fieldTemp$0 = ViewportSizingController.field_h;
+          ViewportSizingController.field_h = ViewportSizingController.field_h + 1;
           this.field_p = 65535 & fieldTemp$0;
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');

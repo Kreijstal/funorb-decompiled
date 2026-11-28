@@ -172,7 +172,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
     final void showConnectionFailure(int param0) {
         this.field_eb.setColours(4210752, 2121792, (byte) -33);
         int var3 = -36 % ((-22 - param0) / 60);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_gb, gf.field_a);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_gb, ViewportSizingController.field_a);
         var2.addActionButton(-17040, sg.field_e, 15);
         this.replaceContent(var2, -78);
     }

@@ -1587,7 +1587,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_age_tooltip", 0);
                 if (var2 != null) {
-                  va.field_k = ab.a(0, var2);
+                  ViewportSizingController.field_k = ab.a(0, var2);
                 }
                 var2 = ad.a("create_optin_news_tooltip", 0);
                 if (null != var2) {

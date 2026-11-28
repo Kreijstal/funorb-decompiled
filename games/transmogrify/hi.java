@@ -18,7 +18,7 @@ final class hi {
           var2 = (java.applet.Applet) null;
           hi.a(-99, 17L, (String) null, (String) null, (java.applet.Applet) null);
         }
-        stackIn_6_0 = (null != GameMenuScreen.field_b) && (GameMenuScreen.field_b.a(67));
+        stackIn_6_0 = (null != GameMenuScreen.field_b) && (GameMenuScreen.field_b.canUseAdaptiveSize(67));
         return stackIn_6_0;
     }
 

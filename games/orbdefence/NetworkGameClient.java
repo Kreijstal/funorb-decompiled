@@ -450,9 +450,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (PacketBuffer.field_k == null) {
             var6 = RegistrationAgreementPane.l(4);
             var4_ref_java_awt_Dimension = var6.getSize();
-            ne.field_b.a(14592, var4_ref_java_awt_Dimension.height, var4_ref_java_awt_Dimension.width);
+            ne.field_b.setRequestedSize(14592, var4_ref_java_awt_Dimension.height, var4_ref_java_awt_Dimension.width);
           }
-          ne.field_b.d((byte) 112);
+          ne.field_b.updateViewport((byte) 112);
         }
         ab.a(-128);
         PacketBuffer.d((byte) -107);

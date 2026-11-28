@@ -18,7 +18,7 @@ final class ck {
           if (null == MusicPatch.field_l) {
             dj.field_k = MusicPatchEnvelope.a(480, 0, wh.field_c, 640, (byte) -81, 0);
           } else {
-            dj.field_k = MusicPatch.field_l.b(false);
+            dj.field_k = MusicPatch.field_l.enterFullscreen(false);
             jh.a(2, param1 + 1);
           }
           if (null == dj.field_k) {

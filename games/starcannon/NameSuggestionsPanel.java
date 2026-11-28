@@ -7,7 +7,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     static boolean field_E;
     static int field_C;
     private InteractiveWidget[] field_y;
-    static bb field_B;
+    static ViewportSizingController field_B;
     private String[] field_z;
 
     final void setNameSuggestions(int param0, String[] param1) {

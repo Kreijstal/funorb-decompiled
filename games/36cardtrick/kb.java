@@ -15,7 +15,7 @@ final class kb {
           if (DropTargetWidgetContainer.field_A == null) {
             return false;
           }
-          if (DropTargetWidgetContainer.field_A.b(true)) {
+          if (DropTargetWidgetContainer.field_A.canUseAdaptiveSize(true)) {
             return true;
           }
           return false;
@@ -23,7 +23,7 @@ final class kb {
         if (DropTargetWidgetContainer.field_A == null) {
           return false;
         }
-        if (DropTargetWidgetContainer.field_A.b(true)) {
+        if (DropTargetWidgetContainer.field_A.canUseAdaptiveSize(true)) {
           return true;
         }
         return false;

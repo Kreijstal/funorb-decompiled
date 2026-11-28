@@ -33,7 +33,7 @@ final class kj {
         if (gg.field_m == null) {
           return false;
         }
-        if (gg.field_m.b(param0 - 99)) {
+        if (gg.field_m.canUseAdaptiveSize(param0 - 99)) {
           return true;
         }
         return false;

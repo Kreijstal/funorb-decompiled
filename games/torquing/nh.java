@@ -176,7 +176,7 @@ final class nh extends IntrusiveNode {
         if (param0 > -90) {
           field_l = (IndexedSprite) null;
         }
-        stackIn_6_0 = (null != AccountRegistrationPanel.field_D) && (AccountRegistrationPanel.field_D.c((byte) -19));
+        stackIn_6_0 = (null != AccountRegistrationPanel.field_D) && (AccountRegistrationPanel.field_D.canUseAdaptiveSize((byte) -19));
         return stackIn_6_0;
     }
 

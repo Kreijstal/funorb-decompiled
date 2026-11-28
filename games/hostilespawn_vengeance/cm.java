@@ -39,8 +39,8 @@ final class cm {
     final static void a(int param0, int param1, int param2) {
         ne var3 = new ne(param0, param2, param1, 0, 0, 0);
         if (!StandardContentDialog.p(3)) {
-          if (gn.field_k[param0] <= param2) {
-            gn.field_k[param0] = 1 + param2;
+          if (ViewportSizingController.field_k[param0] <= param2) {
+            ViewportSizingController.field_k[param0] = 1 + param2;
           }
           om.a(var3, 5, -119);
         } else {

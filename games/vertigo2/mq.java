@@ -414,7 +414,7 @@ final class mq extends DefaultTextWidgetRenderer {
             mq.a(true, -13, -58, 72, 60, -124);
           }
           nb.a(param11, param3, param15, (byte) -99);
-          ar.a(param13, (byte) 77, param14, param5, param18);
+          ViewportSizingController.a(param13, (byte) 77, param14, param5, param18);
           tn.a(param20, param8, 55);
           vd.a(param4, param9, 1516482162, param17, param12, param1);
           GameplayScreen.a(param2, param0, param19, -25220);

@@ -374,7 +374,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = gl.a(WhirlpoolHasher.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
+            var5_intLifetime1 = ViewportSizingController.a(WhirlpoolHasher.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
             if (-1 != var5_intLifetime1) {
               ff.a(var5_intLifetime1, -114, LabeledWidgetContainer.field_O, DiskArchiveRequest.field_v);
               LabeledWidgetContainer.field_O = null;
@@ -627,9 +627,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (null == dj.field_k) {
             var6 = GameKeyHandler.a((byte) 60);
             var4 = var6.getSize();
-            MusicPatch.field_l.a(var4.height, var4.width, param0 ^ 25192);
+            MusicPatch.field_l.setRequestedSize(var4.height, var4.width, param0 ^ 25192);
           }
-          MusicPatch.field_l.a(param0 ^ -3);
+          MusicPatch.field_l.updateViewport(param0 ^ -3);
         }
         MidiPcmStream.f(-11214);
         jh.b(param0 ^ -405);

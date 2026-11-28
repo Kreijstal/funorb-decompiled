@@ -1359,11 +1359,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_firstroom1b,0", false);
                 if (null != var2) {
-                  bn.field_m[0] = dj.a(var2, param1);
+                  ViewportSizingController.field_m[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("tutorial_firstroom1b,1", false);
                 if (var2 != null) {
-                  bn.field_m[1] = dj.a(var2, false);
+                  ViewportSizingController.field_m[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_firstroom2,1", false);
                 if (var2 != null) {
@@ -3135,7 +3135,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_instructions", param1);
                 if (var2 != null) {
-                  bn.field_q = dj.a(var2, false);
+                  ViewportSizingController.field_q = dj.a(var2, false);
                 }
                 var2 = gm.a("text_achievements", false);
                 if (null != var2) {

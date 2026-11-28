@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DiskCacheWorker implements Runnable {
-    static ar field_m;
+    static ViewportSizingController field_m;
     private ak field_e;
     static int field_b;
     static String field_n;
@@ -523,7 +523,7 @@ final class DiskCacheWorker implements Runnable {
           IterableNodeHashTable.field_b = new UiPanel(0L, fm.field_e);
           IterableNodeHashTable.field_b.a(ja.field_e, -104);
           var16 = gk.a(param3, "lobby", "button_mouseover", true);
-          ar.field_c = new kq(vf.field_B, var12, AccountRequestState.field_b, ja.field_e, 3, 2, Archive.field_j, 3, Archive.field_f);
+          ViewportSizingController.field_c = new kq(vf.field_B, var12, AccountRequestState.field_b, ja.field_e, 3, 2, Archive.field_j, 3, Archive.field_f);
           bq.field_B = new UiPanel(0L, ja.field_e);
           bq.field_B.field_bb = 1;
           bq.field_B.field_Y = 1;

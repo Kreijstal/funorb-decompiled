@@ -1143,7 +1143,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime207 = AlphaWidgetContainer.a(0, "LABEL_FLEASRESCUED");
           if (var2Lifetime207 != null) {
-            va.field_s = ab.a(0, var2Lifetime207);
+            ViewportSizingController.field_s = ab.a(0, var2Lifetime207);
           }
           var2Lifetime208 = AlphaWidgetContainer.a(0, "LABEL_SCORE");
           if (null != var2Lifetime208) {

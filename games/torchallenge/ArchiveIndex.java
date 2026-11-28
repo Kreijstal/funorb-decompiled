@@ -7,7 +7,7 @@ final class ArchiveIndex {
     static Sprite[] field_a;
     int[][] field_A;
     static double field_i;
-    static cd field_h;
+    static ViewportSizingController field_h;
     private int[] field_c;
     int field_k;
     int[] field_g;

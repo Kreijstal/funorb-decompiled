@@ -96,10 +96,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final static cd[] f(int param0) {
         if (param0 == 0) {
-          return new cd[]{oe.field_l, dh.field_d, jf.field_k};
+          return new cd[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
         }
         field_v = (int[]) null;
-        return new cd[]{oe.field_l, dh.field_d, jf.field_k};
+        return new cd[]{ViewportSizingController.field_l, dh.field_d, jf.field_k};
     }
 
     public static void b(byte param0) {

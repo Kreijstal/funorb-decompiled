@@ -110,7 +110,7 @@ final class GameScreen {
               DelegatingCanvas.field_e.writeInt(id.field_a.nextInt(), false);
               DelegatingCanvas.field_e.writePrefixedString((byte) 15, var7);
               DelegatingCanvas.field_e.writePrefixedString((byte) 70, var8);
-              DelegatingCanvas.field_e.writePrefixedString((byte) 73, cd.a(-98, (CharSequence) ((Object) param2)));
+              DelegatingCanvas.field_e.writePrefixedString((byte) 73, ViewportSizingController.a(-98, (CharSequence) ((Object) param2)));
               DelegatingCanvas.field_e.writeShort(param4, (byte) 106);
               DelegatingCanvas.field_e.writeByte(param1, (byte) 122);
               DelegatingCanvas.field_e.writeByte(var9, (byte) 122);
@@ -383,8 +383,8 @@ final class GameScreen {
             return;
           }
           if (0 == this.screenId &&
-            cd.field_o) {
-            cd.field_o = false;
+            ViewportSizingController.field_o) {
+            ViewportSizingController.field_o = false;
           }
           if (this.screenId == 13) {
             if (rj.field_g == -1) {
@@ -396,8 +396,8 @@ final class GameScreen {
             ai.b(0);
           }
           if (this.screenId == 7) {
-            if (cd.field_o) {
-              cd.field_o = false;
+            if (ViewportSizingController.field_o) {
+              ViewportSizingController.field_o = false;
             }
             stackIn_48_0 = 76;
             stackIn_49_1 = !(ResizableModalDialog.f((byte) -105));
@@ -467,7 +467,7 @@ final class GameScreen {
               } else if (this.screenId != 1) {
                 if (13 != this.screenId) {
                   if (this.screenId != 6) {
-                    if (!cd.field_o) {
+                    if (!ViewportSizingController.field_o) {
                       be.a(ConfirmedEmailAvailabilityValidator.field_v, (byte) -109, false);
                     } else {
                       if (GameClientBase.p(-91)) {
@@ -475,7 +475,7 @@ final class GameScreen {
                         decompiledFrameRemainder0 = false;
                       }
                       else {
-                        cd.field_o = false;
+                        ViewportSizingController.field_o = false;
                         be.a(7, (byte) -118, false);
                         if (GameClientBase.p(-81)) {
                           this.g((byte) -97);
@@ -995,12 +995,12 @@ final class GameScreen {
                         gh.field_x) {
                         o.a(7, true);
                         if (UiComponent.field_o > 0) {
-                          cd.field_o = false;
+                          ViewportSizingController.field_o = false;
                           if (var5 == 0) {
                             return;
                           }
                         }
-                        cd.field_o = true;
+                        ViewportSizingController.field_o = true;
                         if (var5 == 0) {
                           return;
                         }
@@ -1037,12 +1037,12 @@ final class GameScreen {
                           NodeHashTableIterator.field_a = false;
                           o.a(-1, true);
                           if (UiComponent.field_o <= 0) {
-                            cd.field_o = true;
+                            ViewportSizingController.field_o = true;
                             if (var5 != 0) {
-                              cd.field_o = false;
+                              ViewportSizingController.field_o = false;
                             }
                           } else {
-                            cd.field_o = false;
+                            ViewportSizingController.field_o = false;
                           }
                           if (!GameClientBase.p(-93) &&
                             eh.field_l != 0) {
@@ -1078,12 +1078,12 @@ final class GameScreen {
                           o.a(-1, true);
                           o.a(-1, true);
                           if (UiComponent.field_o > 0) {
-                            cd.field_o = false;
+                            ViewportSizingController.field_o = false;
                             if (var5 != 0) {
-                              cd.field_o = true;
+                              ViewportSizingController.field_o = true;
                             }
                           } else {
-                            cd.field_o = true;
+                            ViewportSizingController.field_o = true;
                           }
                           if (!GameClientBase.p(-116) &&
                             0 != eh.field_l) {
@@ -1965,7 +1965,7 @@ final class GameScreen {
           }
           if (var23 != 0 ||
             var28 != 0) {
-            ArchiveIndex.field_x.drawCentred(cd.field_p, 320, var14Lifetime2 + var16 + 4, 0, -1);
+            ArchiveIndex.field_x.drawCentred(ViewportSizingController.field_p, 320, var14Lifetime2 + var16 + 4, 0, -1);
           }
           var15 = var15 + var5;
           var8Lifetime3 = 128;
@@ -2895,7 +2895,7 @@ final class GameScreen {
             }
             if ((decompiledFrameRemainder0) &&
               (decompiledFrameCompleted0)) {
-              if (cd.field_b >= aa.field_f >> 1) {
+              if (ViewportSizingController.field_b >= aa.field_f >> 1) {
                 return;
               }
               if (null == oj.field_d) {
@@ -2933,7 +2933,7 @@ final class GameScreen {
                     continue;
                   }
                 } else {
-                  stackIn_222_0 = (-cd.field_b + (aa.field_f >> 1)) * 255 / (aa.field_f >> 1);
+                  stackIn_222_0 = (-ViewportSizingController.field_b + (aa.field_f >> 1)) * 255 / (aa.field_f >> 1);
                 }
                 break;
               }
@@ -3610,14 +3610,14 @@ final class GameScreen {
                                               (decompiledFrameRemainder3) &&
                                               (decompiledFrameRemainder2)) {
                                               if (this.field_k.isActivationRequested((byte) 74)) {
-                                                if (cd.field_o) {
+                                                if (ViewportSizingController.field_o) {
                                                   if (GameClientBase.p(-69)) {
                                                     be.a(6, (byte) -110, param0);
                                                     if (var12 == 0) {
                                                       return;
                                                     }
                                                   }
-                                                  cd.field_o = false;
+                                                  ViewportSizingController.field_o = false;
                                                   be.a(7, (byte) -115, param0);
                                                   if (var12 == 0) {
                                                     return;
@@ -3923,12 +3923,12 @@ final class GameScreen {
                                                 DirectByteStorage.a(true, true, true);
                                                 rc.c((byte) -82);
                                                 if (UiComponent.field_o > 0) {
-                                                  cd.field_o = false;
+                                                  ViewportSizingController.field_o = false;
                                                   if (var12 != 0) {
-                                                    cd.field_o = true;
+                                                    ViewportSizingController.field_o = true;
                                                   }
                                                 } else {
-                                                  cd.field_o = true;
+                                                  ViewportSizingController.field_o = true;
                                                 }
                                                 rc.field_r = null;
                                                 if (!GameClientBase.p(-73) &&
@@ -4771,15 +4771,15 @@ final class GameScreen {
           var5 = TextLayout.field_d[8][8];
           rj.a(2, 8, var5, ba.field_b, var4);
           FullscreenNoticeType.field_b = -1;
-          if (aa.field_f >> 2 <= cd.field_b) {
-            if (!(cd.field_b >= (aa.field_f >> 2)) ||
-              !(cd.field_b < aa.field_f >> 1)) {
-              if (!(aa.field_f >> 1 <= cd.field_b) ||
-                !(cd.field_b < (aa.field_f >> 2) * 3)) {
-                if (3 * (aa.field_f >> 2) > cd.field_b) {
+          if (aa.field_f >> 2 <= ViewportSizingController.field_b) {
+            if (!(ViewportSizingController.field_b >= (aa.field_f >> 2)) ||
+              !(ViewportSizingController.field_b < aa.field_f >> 1)) {
+              if (!(aa.field_f >> 1 <= ViewportSizingController.field_b) ||
+                !(ViewportSizingController.field_b < (aa.field_f >> 2) * 3)) {
+                if (3 * (aa.field_f >> 2) > ViewportSizingController.field_b) {
                   return;
                 }
-                this.a(-(3 * (aa.field_f >> 2)) + cd.field_b, -1, aa.field_f >> 2, -124);
+                this.a(-(3 * (aa.field_f >> 2)) + ViewportSizingController.field_b, -1, aa.field_f >> 2, -124);
                 if (var37 == 0) {
                   return;
                 }
@@ -4787,7 +4787,7 @@ final class GameScreen {
               var12 = ValidationStatusWidget.field_cb[0];
               var4 = ue.field_j[2];
               var3 = ue.field_j[1];
-              var7 = 255 * (-(aa.field_f >> 1) + cd.field_b) / (aa.field_f >> 2);
+              var7 = 255 * (-(aa.field_f >> 1) + ViewportSizingController.field_b) / (aa.field_f >> 2);
               var5 = ue.field_j[3];
               var2_int = ue.field_j[0];
               GzipDecoder.drawNineSlice(var12, var5, var4, (byte) -67, var3, var2_int);
@@ -4853,15 +4853,15 @@ final class GameScreen {
             }
             var20 = var11.fullHeight;
             var19 = var11.fullWidth;
-            var29 = (cd.field_b - (aa.field_f >> 2)) * (var17 - var13) / (aa.field_f >> 2) + var13;
-            var30 = (-(aa.field_f >> 2) + cd.field_b) * (-var14 + var18) / (aa.field_f >> 2) + var14;
-            var31 = (cd.field_b - (aa.field_f >> 2)) * (-var15 + var19) / (aa.field_f >> 2) + var15;
-            var32 = var16_int + (-(aa.field_f >> 2) + cd.field_b) * (-var16_int + var20) / (aa.field_f >> 2);
-            var35 = var23 - (-((-(aa.field_f >> 2) + cd.field_b) * (var27 - var23) / (aa.field_f >> 2)) + 2 * var8);
-            var34 = var8 + (cd.field_b - (aa.field_f >> 2)) * (var26 - var22) / (aa.field_f >> 2) + var22;
-            var33 = var8 + (cd.field_b - (aa.field_f >> 2)) * (var25 - var21) / (aa.field_f >> 2) + var21;
+            var29 = (ViewportSizingController.field_b - (aa.field_f >> 2)) * (var17 - var13) / (aa.field_f >> 2) + var13;
+            var30 = (-(aa.field_f >> 2) + ViewportSizingController.field_b) * (-var14 + var18) / (aa.field_f >> 2) + var14;
+            var31 = (ViewportSizingController.field_b - (aa.field_f >> 2)) * (-var15 + var19) / (aa.field_f >> 2) + var15;
+            var32 = var16_int + (-(aa.field_f >> 2) + ViewportSizingController.field_b) * (-var16_int + var20) / (aa.field_f >> 2);
+            var35 = var23 - (-((-(aa.field_f >> 2) + ViewportSizingController.field_b) * (var27 - var23) / (aa.field_f >> 2)) + 2 * var8);
+            var34 = var8 + (ViewportSizingController.field_b - (aa.field_f >> 2)) * (var26 - var22) / (aa.field_f >> 2) + var22;
+            var33 = var8 + (ViewportSizingController.field_b - (aa.field_f >> 2)) * (var25 - var21) / (aa.field_f >> 2) + var21;
             var12 = ValidationStatusWidget.field_cb[0];
-            var36 = -(2 * var8) + (var24 + (var28 - var24) * (-(aa.field_f >> 2) + cd.field_b) / (aa.field_f >> 2));
+            var36 = -(2 * var8) + (var24 + (var28 - var24) * (-(aa.field_f >> 2) + ViewportSizingController.field_b) / (aa.field_f >> 2));
             GzipDecoder.drawNineSlice(var12, var36 + 2 * var8, var8 * 2 + var35, (byte) 55, -var8 + var34, -var8 + var33);
             SoftwareRasterizer.saveClip(pf.field_g);
             SoftwareRasterizer.setClip(var33, var34, var35 + var33, var36 + var34);
@@ -4893,9 +4893,9 @@ final class GameScreen {
               var9 = var3 + var5;
               var12 = ValidationStatusWidget.field_cb[0];
               var11 = we.field_m[var13 + 1];
-              var10 = (-var3 + var9) * cd.field_b / (aa.field_f >> 2);
+              var10 = (-var3 + var9) * ViewportSizingController.field_b / (aa.field_f >> 2);
               var3 = var3 + var10;
-              var7 = 255 * (-cd.field_b + (aa.field_f >> 2)) / (aa.field_f >> 2);
+              var7 = 255 * (-ViewportSizingController.field_b + (aa.field_f >> 2)) / (aa.field_f >> 2);
               if (oj.field_d == null) {
                 oj.field_d = new Sprite(640, 480);
               }
@@ -4982,7 +4982,7 @@ final class GameScreen {
               var2_int = LabeledWidgetContainer.field_I[var13][0];
               var3 = LabeledWidgetContainer.field_I[var13][1];
               var6 = -1;
-              var6 = cd.field_b * 255 / (aa.field_f >> 2);
+              var6 = ViewportSizingController.field_b * 255 / (aa.field_f >> 2);
               var9 = var3 + var5;
               var12 = ValidationStatusWidget.field_cb[0];
               var11 = we.field_m[var13 + 1];
@@ -4997,7 +4997,7 @@ final class GameScreen {
               var2_int = TextLayout.field_d[8][1] + var13 * (TextLayout.field_d[8][5] + TextLayout.field_d[8][7]);
               var4 = TextLayout.field_d[8][7];
               var2_int = var2_int - (-var4 + var14 >> 1);
-              var10 = (-var3 + var9) * cd.field_b / (aa.field_f >> 2);
+              var10 = (-var3 + var9) * ViewportSizingController.field_b / (aa.field_f >> 2);
               var3 = var3 - (var15 - var5 >> 1);
               SoftwareRasterizer.saveClip(pf.field_g);
               var3 = var3 + var10;
@@ -5376,10 +5376,10 @@ final class GameScreen {
               this.b((byte) 46);
               SoftwareRasterizer.softenRaster();
               if (TorChallenge.field_F) {
-                cd.a(-1, -1, true, 119, false);
+                ViewportSizingController.a(-1, -1, true, 119, false);
               }
             } else {
-              cd.a(-1, -1, true, 119, false);
+              ViewportSizingController.a(-1, -1, true, 119, false);
             }
           }
           if (param0) {
@@ -5780,16 +5780,16 @@ final class GameScreen {
                             if (119 <= var11Lifetime2Lifetime4) {
                               var6Lifetime1Lifetime2 = var4 / 2 + var2_intLifetime1;
                               var7Lifetime1Lifetime2 = var3 + ph.field_m[1].fullHeight;
-                              if (cd.field_c != 30) {
-                                hf.updateTooltipTransitionWithIntGuard(-73, true, cd.field_c, AgeValidator.field_q, MatchingFieldValidator.field_v, false);
+                              if (ViewportSizingController.field_c != 30) {
+                                hf.updateTooltipTransitionWithIntGuard(-73, true, ViewportSizingController.field_c, AgeValidator.field_q, MatchingFieldValidator.field_v, false);
                               }
-                              SingleChildWidgetContainer.drawTooltipTransitionWithIntGuard(ec.field_a[5].fullHeight / 2 + var7Lifetime1Lifetime2, cd.field_c, var6Lifetime1Lifetime2, var4, MatchingFieldValidator.field_v, MatchingFieldValidator.field_v, 127, true);
+                              SingleChildWidgetContainer.drawTooltipTransitionWithIntGuard(ec.field_a[5].fullHeight / 2 + var7Lifetime1Lifetime2, ViewportSizingController.field_c, var6Lifetime1Lifetime2, var4, MatchingFieldValidator.field_v, MatchingFieldValidator.field_v, 127, true);
                             }
                             if (119 > var11Lifetime2Lifetime4 ||
                               var21 != 0) {
                               MatchingFieldValidator.field_v = ArchiveProvider.field_f;
                               AgeValidator.field_q = gh.field_y;
-                              cd.field_c = 1;
+                              ViewportSizingController.field_c = 1;
                             }
                             decompiledFrameRemainder0 = (var21 != 0);
                           }
@@ -6378,7 +6378,7 @@ final class GameScreen {
           if (ea.field_e - 6 >= 0) {
             var11 = 1;
           }
-          cd.a(var10, var11, param6, 126, param5);
+          ViewportSizingController.a(var10, var11, param6, 126, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

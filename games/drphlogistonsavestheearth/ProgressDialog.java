@@ -96,7 +96,7 @@ final class ProgressDialog extends ResizableModalDialog {
             if (0 > var4) {
               var5 = b.field_h;
             } else {
-              if (wg.field_k.field_f == var4) {
+              if (ViewportSizingController.field_k.field_f == var4) {
                 var5 = a.field_i;
               } else {
                 var5 = DequeWidgetContainer.field_E;
@@ -120,18 +120,18 @@ final class ProgressDialog extends ResizableModalDialog {
                 }
                 var6 = stackIn_26_0;
               }
-              if (MidiNoteMask.field_i.length <= wg.field_h.length) {
-                stackIn_30_0 = wg.field_h.length;
+              if (MidiNoteMask.field_i.length <= ViewportSizingController.field_h.length) {
+                stackIn_30_0 = ViewportSizingController.field_h.length;
               } else {
                 stackIn_30_0 = MidiNoteMask.field_i.length;
               }
               var8 = stackIn_30_0;
               if (7 + var7 <= var3 &&
                 var8 + 7 + var7 > var3) {
-                if (wg.field_h.length <= -7 + (var3 - var7)) {
+                if (ViewportSizingController.field_h.length <= -7 + (var3 - var7)) {
                   stackIn_35_0 = "";
                 } else {
-                  stackIn_35_0 = wg.field_h[-7 + var3 - var7];
+                  stackIn_35_0 = ViewportSizingController.field_h[-7 + var3 - var7];
                 }
                 var6 = stackIn_35_0;
               }
@@ -144,7 +144,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var7Lifetime1 = u.a(stackIn_41_0, stackIn_42_1, true);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + ji.field_f;
             if (var4 >= 0) {
-              if (wg.field_k.field_f != var4) {
+              if (ViewportSizingController.field_k.field_f != var4) {
                 stackIn_47_0 = ArchiveProvider.field_c;
               } else {
                 stackIn_47_0 = ue.field_a;

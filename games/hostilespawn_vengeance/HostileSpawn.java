@@ -1122,7 +1122,7 @@ public final class HostileSpawn extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences((byte) -102);
           ja.a(26);
           FullscreenFocusCanvas.clearStaticReferences((byte) -27);
-          gn.clearStaticReferences(-40);
+          ViewportSizingController.clearStaticReferences(-40);
           e.clearStaticReferences(param0 ^ 103);
           he.clearDeclaredStaticReferences(true);
           re.clearStaticReferences(83);
@@ -1952,8 +1952,8 @@ public final class HostileSpawn extends NetworkGameClient {
         RuntimeException var3 = null;
         try {
           if (ProxySocketFactory.field_h[param1].field_j) {
-            if (ProxySocketFactory.field_h[param1].field_h[0] > gn.field_k[param1]) {
-              gn.field_k[param1] = ProxySocketFactory.field_h[param1].field_h[0];
+            if (ProxySocketFactory.field_h[param1].field_h[0] > ViewportSizingController.field_k[param1]) {
+              ViewportSizingController.field_k[param1] = ProxySocketFactory.field_h[param1].field_h[0];
             }
             ProxySocketFactory.field_h[param1] = null;
           }

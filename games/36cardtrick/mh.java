@@ -22,7 +22,7 @@ class mh {
         var3 = Main.field_T;
         if (ArchiveIndex.field_c > param0) {
           if (DropTargetWidgetContainer.field_A != null) {
-            DiskCacheWorker.field_a = DropTargetWidgetContainer.field_A.c(-1);
+            DiskCacheWorker.field_a = DropTargetWidgetContainer.field_A.enterFullscreen(-1);
             vd.a(2, -1);
           } else {
             DiskCacheWorker.field_a = qa.createFullscreenCanvas(0, 480, 0, 17651, jk.field_a, 640);

@@ -70,10 +70,10 @@ final class DualLinkDequeIterator implements Iterator {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_36_0 = jb.field_h;
+                stackIn_36_0 = ViewportSizingController.field_h;
                 return stackIn_36_0;
               }
-              stackIn_21_0 = jb.field_h;
+              stackIn_21_0 = ViewportSizingController.field_h;
               return stackIn_21_0;
             }
             stackIn_16_0 = cg.field_b;

@@ -488,7 +488,7 @@ final class ChessMatchSession {
         var17Lifetime1 = var16Lifetime1 + 4;
         SoftwareRasterizer.fillRoundedRectangleAlpha(548, var16Lifetime1, 89, 50, 8, 65793, 64);
         SoftwareRasterizer.fillRoundedRectangleAlpha(552, var17Lifetime1, 81, 42, 8, 65793, 128);
-        jj.field_b.drawParagraph(gg.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, jj.field_b.field_C);
+        jj.field_b.drawParagraph(ViewportSizingController.field_k, 552, var17Lifetime1, 81, 42, 16777215, -1, 1, 1, jj.field_b.field_C);
         if (var3 != 0) {
           cl.field_g.bindAsRenderTarget();
           if (this.c(param0 + 131)) {

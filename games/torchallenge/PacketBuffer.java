@@ -240,10 +240,10 @@ class PacketBuffer extends IntrusiveNode {
               lh.field_u = id.field_b.readLong(-125);
               id.field_b.position = 0;
               DisplayNameSelectionPanel.a(param2, false, param1, TextLineMetrics.field_c, param0);
-              aj.field_c = cd.field_s;
+              aj.field_c = ViewportSizingController.field_s;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (cd.field_s == aj.field_c &&
+            if (ViewportSizingController.field_s == aj.field_c &&
               ProgressDialog.a((byte) 80, 1)) {
               var6_intLifetime1 = id.field_b.readUnsignedByte(-97);
               le.field_c = null;

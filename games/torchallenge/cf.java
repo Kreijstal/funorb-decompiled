@@ -16,7 +16,7 @@ final class cf {
         if (param0 != 668905488) {
           field_f = 71;
         }
-        stackIn_8_0 = (this == cd.field_s) || (this == le.field_a) || (qc.field_d == this);
+        stackIn_8_0 = (this == ViewportSizingController.field_s) || (this == le.field_a) || (qc.field_d == this);
         return stackIn_8_0;
     }
 

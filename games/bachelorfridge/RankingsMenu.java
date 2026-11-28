@@ -269,7 +269,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
             this.field_k.drawCentred(var6, 320, var3Lifetime4, 3518976, -1);
             return;
           }
-          var7 = qe.field_d;
+          var7 = ViewportSizingController.field_d;
           var3Lifetime5 = 95 + this.field_k.field_u + 253;
           this.field_k.drawCentred(var7, 320, var3Lifetime5, 3518976, -1);
           return;
@@ -286,7 +286,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           this.field_k.drawCentred(var9, 320, var3Lifetime2, 3518976, -1);
           return;
         }
-        String var10 = qe.field_d;
+        String var10 = ViewportSizingController.field_d;
         var3Lifetime3 = 95 + this.field_k.field_u + 253;
         this.field_k.drawCentred(var10, 320, var3Lifetime3, 3518976, -1);
     }

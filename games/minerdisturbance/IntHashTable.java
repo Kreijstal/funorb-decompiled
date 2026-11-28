@@ -44,7 +44,7 @@ final class IntHashTable {
                 param1 = PcmOutputWorker.field_a;
               }
               param2 = 2;
-              MidiPcmStream.field_D.setAccountAndClearPassword(pl.field_a, 69);
+              MidiPcmStream.field_D.setAccountAndClearPassword(ViewportSizingController.field_a, 69);
             }
             var3_int = 1;
             if (10 == param2) {

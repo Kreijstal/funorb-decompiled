@@ -328,7 +328,7 @@ public final class TrackController extends GameShell {
         oj.a((byte) -116);
         FrameTimer.clearStaticReferences(param0 ^ -6527);
         sk.clearStaticReferences((byte) 111);
-        gf.resetStaticState((byte) 46);
+        ViewportSizingController.resetStaticState((byte) 46);
         SoundCache.clearStaticReferences(-79);
         ActiveLevel.resetStaticState(-107);
         GameScreen.clearStaticReferences(-8381);

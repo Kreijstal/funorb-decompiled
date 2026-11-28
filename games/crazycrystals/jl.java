@@ -17,7 +17,7 @@ final class jl {
         if (null == ne.field_f) {
           return false;
         }
-        if (!ne.field_f.b(true)) {
+        if (!ne.field_f.canUseAdaptiveSize(true)) {
           return false;
         }
         return true;

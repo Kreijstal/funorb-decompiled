@@ -2877,7 +2877,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           RasterBuffer.b((byte) 82);
           fj.clearStaticReferences((byte) 59);
           FullscreenFocusCanvas.clearStaticReferences((byte) 88);
-          jb.clearStaticReferences(0);
+          ViewportSizingController.clearStaticReferences(0);
           vl.clearStaticReferences(-118);
           mb.clearStaticReferences(false);
           IntrusiveDeque.clearStaticReferences(true);

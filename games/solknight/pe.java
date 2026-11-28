@@ -13,7 +13,7 @@ abstract class pe extends DualLinkNode {
         if (null == MusicPatch.field_l) {
           return false;
         }
-        if (!MusicPatch.field_l.b((byte) -91)) {
+        if (!MusicPatch.field_l.canUseAdaptiveSize((byte) -91)) {
           return false;
         }
         return true;

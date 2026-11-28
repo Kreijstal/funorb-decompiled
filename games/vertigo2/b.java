@@ -588,7 +588,7 @@ final class b {
 
     b(UiPanel param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
-          this.field_n = new kq(ar.field_c);
+          this.field_n = new kq(ViewportSizingController.field_c);
           this.field_l = param0;
           this.field_e = param3;
           this.field_o = param1;

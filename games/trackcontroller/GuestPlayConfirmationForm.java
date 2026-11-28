@@ -1297,7 +1297,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "connectionrestored");
                 if (null != var2) {
-                  gf.field_a = ta.a(32200, var2);
+                  ViewportSizingController.field_a = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "warning_ifyouquit");
                 if (null != var2) {

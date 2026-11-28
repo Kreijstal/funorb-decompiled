@@ -554,9 +554,9 @@ abstract class GameShell extends GameApplet {
           if (AccountCreationResultPanel.field_rb == null) {
             var4_ref_java_awt_Container = PacketBuffer.c((byte) -128);
             var5 = var4_ref_java_awt_Container.getSize();
-            AsyncRequest.field_u.a(0, var5.width, var5.height);
+            AsyncRequest.field_u.setRequestedSize(0, var5.width, var5.height);
           }
-          AsyncRequest.field_u.b(true);
+          AsyncRequest.field_u.updateViewport(true);
         }
         ob.publishKeyState(16473);
         of.publishInputState((byte) 66);

@@ -112,21 +112,21 @@ final class CipherPacketBuffer extends PacketBuffer {
           while (true) {
             if (param1 <= var4) {
               if (param1 == var4) {
-                var5 = var5 + (pl.field_b[var4] & this.payload[var3]);
+                var5 = var5 + (ViewportSizingController.field_b[var4] & this.payload[var3]);
               }
               if (param1 != var4 ||
                 var6 != 0) {
-                var5 = var5 + (this.payload[var3] >> -param1 + var4 & pl.field_b[param1]);
+                var5 = var5 + (this.payload[var3] >> -param1 + var4 & ViewportSizingController.field_b[param1]);
               }
               return var5;
             }
             incrementValue$2 = var3;
             var3++;
-            var5 = var5 + ((this.payload[incrementValue$2] & pl.field_b[var4]) << -var4 + param1);
+            var5 = var5 + ((this.payload[incrementValue$2] & ViewportSizingController.field_b[var4]) << -var4 + param1);
             param1 = param1 - var4;
             var4 = 8;
             if (var6 != 0) {
-              var5 = var5 + (this.payload[var3] >> -param1 + var4 & pl.field_b[param1]);
+              var5 = var5 + (this.payload[var3] >> -param1 + var4 & ViewportSizingController.field_b[param1]);
               return var5;
             }
           }
@@ -139,21 +139,21 @@ final class CipherPacketBuffer extends PacketBuffer {
         while (true) {
           if (param1 <= var4Lifetime1) {
             if (param1 == var4Lifetime1) {
-              var5Lifetime1 = var5Lifetime1 + (pl.field_b[var4Lifetime1] & this.payload[var3Lifetime1]);
+              var5Lifetime1 = var5Lifetime1 + (ViewportSizingController.field_b[var4Lifetime1] & this.payload[var3Lifetime1]);
             }
             if (param1 != var4Lifetime1 ||
               var6 != 0) {
-              var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> -param1 + var4Lifetime1 & pl.field_b[param1]);
+              var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> -param1 + var4Lifetime1 & ViewportSizingController.field_b[param1]);
             }
             return var5Lifetime1;
           }
           incrementValue$3 = var3Lifetime1;
           var3Lifetime1++;
-          var5Lifetime1 = var5Lifetime1 + ((this.payload[incrementValue$3] & pl.field_b[var4Lifetime1]) << -var4Lifetime1 + param1);
+          var5Lifetime1 = var5Lifetime1 + ((this.payload[incrementValue$3] & ViewportSizingController.field_b[var4Lifetime1]) << -var4Lifetime1 + param1);
           param1 = param1 - var4Lifetime1;
           var4Lifetime1 = 8;
           if (var6 != 0) {
-            var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> -param1 + var4Lifetime1 & pl.field_b[param1]);
+            var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> -param1 + var4Lifetime1 & ViewportSizingController.field_b[param1]);
             return var5Lifetime1;
           }
         }
@@ -251,7 +251,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         int var5 = 0;
         var5 = MinerDisturbance.field_ab;
         if (param1 == 14) {
-          param0 = param0 & pl.field_b[param2];
+          param0 = param0 & ViewportSizingController.field_b[param2];
           while (true) {
             if (this.field_z >= param2) {
               if (param2 == this.field_z) {
@@ -287,7 +287,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           }
         }
         field_x = (Sprite) null;
-        param0 = param0 & pl.field_b[param2];
+        param0 = param0 & ViewportSizingController.field_b[param2];
         while (true) {
           if (this.field_z >= param2) {
             if (param2 == this.field_z) {

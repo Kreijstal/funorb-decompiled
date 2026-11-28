@@ -52,7 +52,7 @@ final class rf {
         if (null == AsyncRequest.field_u) {
           return false;
         }
-        if (AsyncRequest.field_u.a(32130)) {
+        if (AsyncRequest.field_u.canUseAdaptiveSize(32130)) {
           return true;
         }
         return false;

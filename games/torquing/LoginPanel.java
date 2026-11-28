@@ -480,7 +480,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.submitLogin((byte) 123);
           } else {
             if (param1 == this.field_D) {
-              m.a(11);
+              ViewportSizingController.a(11);
             } else {
               if (this.field_B == param1) {
                 if (this.field_G) {

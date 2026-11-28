@@ -1681,7 +1681,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("create_alert_passcontainsemail", (byte) -127);
                 if (null != var2) {
-                  bj.field_u = GzipInflater.a(var2, (byte) 125);
+                  ViewportSizingController.field_u = GzipInflater.a(var2, (byte) 125);
                 }
                 var2 = SectorCacheStore.a("create_alert_passcontainsname_partial", (byte) -127);
                 if (var2 != null) {
@@ -2156,7 +2156,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("cont", (byte) -127);
                 if (null != var2) {
-                  bj.field_b = GzipInflater.a(var2, (byte) 106);
+                  ViewportSizingController.field_b = GzipInflater.a(var2, (byte) 106);
                 }
                 var2 = SectorCacheStore.a("continue_spectating", (byte) -127);
                 if (null != var2) {
@@ -3393,9 +3393,9 @@ abstract class NetworkGameClient extends GameApplet {
             if (null == DiskCacheWorker.field_a) {
               var3 = ProgressMessageDialog.t(3);
               var4_ref_java_awt_Dimension = var3.getSize();
-              DropTargetWidgetContainer.field_A.a(var4_ref_java_awt_Dimension.height, (byte) 115, var4_ref_java_awt_Dimension.width);
+              DropTargetWidgetContainer.field_A.setRequestedSize(var4_ref_java_awt_Dimension.height, (byte) 115, var4_ref_java_awt_Dimension.width);
             }
-            DropTargetWidgetContainer.field_A.b(5718);
+            DropTargetWidgetContainer.field_A.updateViewport(5718);
           }
           i.a(-125);
           rf.c(-54);

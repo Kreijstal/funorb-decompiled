@@ -65,7 +65,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_K = param0;
-          this.field_F = new InteractiveWidget(bj.field_b, (WidgetEventListener) null);
+          this.field_F = new InteractiveWidget(ViewportSizingController.field_b, (WidgetEventListener) null);
           this.field_F.field_v = (WidgetRenderer) ((Object) new ki());
           var7 = re.a(WhirlpoolHasher.field_h, new String[]{this.getAgreementLinkOpeningTag(1), this.getAgreementLinkClosingTag((byte) -110)}, (byte) -50);
           var3 = 20;

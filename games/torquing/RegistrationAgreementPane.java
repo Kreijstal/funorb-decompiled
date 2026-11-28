@@ -192,7 +192,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           if (param1 != this.field_E) {
             return;
           }
-          m.c(-119);
+          ViewportSizingController.c(-119);
           this.field_C.closeDialog(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

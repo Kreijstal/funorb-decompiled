@@ -130,17 +130,17 @@ final class ja extends IntrusiveNode {
             for (var6 = 0; var6 < var5; var6++) {
               f.field_a[var6] = -1;
             }
-            pj.field_l = new int[2];
+            ViewportSizingController.field_l = new int[2];
             for (var6 = 0; var4 > var6; var6++) {
               rb.field_d[var6] = ModalDialog.field_F[var6];
             }
             rb.field_d[var5 - 3] = "";
             rb.field_d[var5 - 2] = BufferedRandomAccessFile.field_g;
             f.field_a[-2 + var5] = 0;
-            pj.field_l[0] = 4;
+            ViewportSizingController.field_l[0] = 4;
             rb.field_d[var5 - 1] = RasterBuffer.field_e;
             f.field_a[var5 - 1] = 1;
-            pj.field_l[1] = 5;
+            ViewportSizingController.field_l[1] = 5;
           } else if (pe.field_e == 1) {
             var4 = DebouncedFieldValidator.a(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
             var5 = 2 + var4;
@@ -149,14 +149,14 @@ final class ja extends IntrusiveNode {
             for (var6 = 0; var5 > var6; var6++) {
               f.field_a[var6] = -1;
             }
-            pj.field_l = new int[1];
+            ViewportSizingController.field_l = new int[1];
             for (var6 = 0; var4 > var6; var6++) {
               rb.field_d[var6] = ModalDialog.field_F[var6];
             }
             rb.field_d[-2 + var5] = "";
             rb.field_d[var5 - 1] = RasterBuffer.field_e;
             f.field_a[-1 + var5] = 0;
-            pj.field_l[0] = 5;
+            ViewportSizingController.field_l[0] = 5;
           } else if (2 != pe.field_e) {
             if (3 == pe.field_e) {
               if (DirectByteStorage.field_l.privilegedTasksEnabled) {
@@ -170,14 +170,14 @@ final class ja extends IntrusiveNode {
               for (var6 = 0; var6 < var5; var6++) {
                 f.field_a[var6] = -1;
               }
-              pj.field_l = new int[1];
+              ViewportSizingController.field_l = new int[1];
               for (var6 = 0; var6 < var4; var6++) {
                 rb.field_d[var6] = ModalDialog.field_F[var6];
               }
               rb.field_d[var5 - 2] = "";
               rb.field_d[-1 + var5] = RasterBuffer.field_e;
               f.field_a[var5 - 1] = 0;
-              pj.field_l[0] = 5;
+              ViewportSizingController.field_l[0] = 5;
             } else if (pe.field_e == 4) {
               var4 = DebouncedFieldValidator.a(CachedArchiveSource.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
               var5 = var4 + 2;
@@ -186,14 +186,14 @@ final class ja extends IntrusiveNode {
               for (var6 = 0; var5 > var6; var6++) {
                 f.field_a[var6] = -1;
               }
-              pj.field_l = new int[1];
+              ViewportSizingController.field_l = new int[1];
               for (var6 = 0; var6 < var4; var6++) {
                 rb.field_d[var6] = ModalDialog.field_F[var6];
               }
               rb.field_d[var5 - 2] = "";
               rb.field_d[-1 + var5] = RasterBuffer.field_e;
               f.field_a[-1 + var5] = 0;
-              pj.field_l[0] = 5;
+              ViewportSizingController.field_l[0] = 5;
             } else {
               if (5 != pe.field_e) {
                 throw new IllegalArgumentException();
@@ -205,17 +205,17 @@ final class ja extends IntrusiveNode {
               for (var6 = 0; var6 < var5; var6++) {
                 f.field_a[var6] = -1;
               }
-              pj.field_l = new int[2];
+              ViewportSizingController.field_l = new int[2];
               for (var6 = 0; var6 < var4; var6++) {
                 rb.field_d[var6] = ModalDialog.field_F[var6];
               }
               rb.field_d[var5 - 3] = "";
               rb.field_d[-2 + var5] = LevelEditor.field_h;
               f.field_a[var5 - 2] = 0;
-              pj.field_l[0] = 3;
+              ViewportSizingController.field_l[0] = 3;
               rb.field_d[-1 + var5] = RasterBuffer.field_e;
               f.field_a[var5 - 1] = 1;
-              pj.field_l[1] = 5;
+              ViewportSizingController.field_l[1] = 5;
             }
           } else {
             var4 = DebouncedFieldValidator.a(MessageKeys.a(new String[]{"<br><%0><br>"}, -1, DropTargetWidgetContainer.field_H), SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
@@ -269,16 +269,16 @@ final class ja extends IntrusiveNode {
               f.field_a[var9] = -1;
             }
             rb.field_d[0] = p.field_c;
-            pj.field_l = new int[2];
+            ViewportSizingController.field_l = new int[2];
             rb.field_d[1] = BattleUnit.field_o;
             f.field_a[1] = 0;
             f.field_a[3] = 1;
             rb.field_d[5] = "";
-            pj.field_l[1] = 2;
+            ViewportSizingController.field_l[1] = 2;
             rb.field_d[4] = ProxySocketConnector.field_h;
             rb.field_d[3] = q.field_Ob;
             rb.field_d[2] = ga.field_l;
-            pj.field_l[0] = 5;
+            ViewportSizingController.field_l[0] = 5;
             for (var9Lifetime2 = 0; var9Lifetime2 < var6; var9Lifetime2++) {
               stackIn_68_0 = rb.field_d;
               stackIn_68_1 = 6 + var9Lifetime2;
@@ -305,7 +305,7 @@ final class ja extends IntrusiveNode {
             }
             DropTargetWidgetContainer.field_I = ll.correctedCurrentTimeMillis(1000);
           }
-          ai.field_i.field_g = pj.field_l.length;
+          ai.field_i.field_g = ViewportSizingController.field_l.length;
           var4Lifetime1 = 0;
           for (var5Lifetime1 = 0; rb.field_d.length > var5Lifetime1; var5Lifetime1++) {
             stackIn_89_0 = 87;

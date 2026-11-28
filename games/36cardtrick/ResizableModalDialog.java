@@ -66,7 +66,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           gh.field_h.writeInt(-246, kb.field_e[1]);
           gh.field_h.writeInt(-246, kb.field_e[2]);
           gh.field_h.writeInt(-246, kb.field_e[3]);
-          bj.a(gh.field_h, -25);
+          ViewportSizingController.a(gh.field_h, -25);
           gh.field_h.writeShort(param0, 26040);
           param3.a(-1, gh.field_h);
           NetworkArchiveRequest.field_r.position = 0;
@@ -84,7 +84,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (RichTextWidget.field_F) {
             var7 = var7 | 1;
           }
-          if (bj.field_m) {
+          if (ViewportSizingController.field_m) {
             var7 = var7 | 4;
           }
           if (param4) {

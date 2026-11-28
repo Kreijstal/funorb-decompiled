@@ -22,7 +22,7 @@ final class db implements WidgetRenderer {
           mg.field_s = mg.field_s + 1;
           ei.field_a = b.field_k;
           p.field_a = dh.field_b;
-          oe.field_d = oh.field_b;
+          ViewportSizingController.field_d = oh.field_b;
           oh.field_b = false;
           kc.field_d = ke.field_g;
           qg.field_c = AccountServiceResult.field_d;

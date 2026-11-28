@@ -359,9 +359,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (AwtRasterBuffer.field_f == null) {
             var6 = hd.b(true);
             var4 = var6.getSize();
-            ci.field_a.a(-124, var4.width, var4.height);
+            ci.field_a.setRequestedSize(-124, var4.width, var4.height);
           }
-          ci.field_a.b(param0 ^ -73);
+          ci.field_a.updateViewport(param0 ^ -73);
         }
         kc.a((byte) 93);
         db.a(param0 - 99);
@@ -488,7 +488,7 @@ abstract class NetworkGameClient extends GameApplet {
               if (ec.field_a.tryLoadGroupByName(0, "")) {
                 ll.loadSharedInterfaceText(2, ec.field_a);
                 ec.field_a = null;
-                oe.a((byte) 119);
+                ViewportSizingController.a((byte) 119);
               }
             }
           }
@@ -523,7 +523,7 @@ abstract class NetworkGameClient extends GameApplet {
           fj.field_B = null;
           DebouncedFieldValidator.field_a = null;
           uc.a((java.applet.Applet) (this), 0);
-          oe.a((byte) 112);
+          ViewportSizingController.a((byte) 112);
           mc.field_a = 10;
         }
         if (mc.field_a == 10) {

@@ -574,9 +574,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
             }
           }
-          ri.field_a = oa.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
+          ri.field_a = ViewportSizingController.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
           gp.field_a = (field_a + SoundCache.field_c << 1) * DefaultTextWidgetRenderer.field_l.field_b;
-          FullscreenNoticeType.field_c = -(var3_intLifetime1 >> 1) + oa.field_b;
+          FullscreenNoticeType.field_c = -(var3_intLifetime1 >> 1) + ViewportSizingController.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < je.field_i.length; var4Lifetime2++) {
             stackIn_115_0 = gp.field_a;
             if (ub.field_b[var4Lifetime2] >= 0) {
@@ -598,7 +598,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = vm.measureSelectedFontTextWidthWithIntGuard(-112, true, je.field_i[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + field_a;
-              var8Lifetime1 = -(var7Lifetime2 >> 1) + oa.field_b;
+              var8Lifetime1 = -(var7Lifetime2 >> 1) + ViewportSizingController.field_b;
               cd.field_z[var4Lifetime3] = new int[4];
               cd.field_z[var4Lifetime3][0] = var8Lifetime1 - to.field_d;
               cd.field_z[var4Lifetime3][1] = var5Lifetime3;

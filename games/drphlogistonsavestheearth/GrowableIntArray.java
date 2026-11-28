@@ -92,7 +92,7 @@ final class GrowableIntArray {
           if (param3 != 105) {
             field_e = (int[]) null;
           }
-          lc.field_h = wg.field_u;
+          lc.field_h = ViewportSizingController.field_u;
           if (param0 == 255) {
             stackIn_7_0 = !(13 <= rd.field_z);
             kf.field_a = b.createAccountSuccessResult(stackIn_7_0, 93);

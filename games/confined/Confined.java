@@ -49,7 +49,7 @@ public final class Confined extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences((byte) -90);
           ad.clearStaticReferences((byte) -120);
           GameCanvas.clearStaticReferences((byte) -86);
-          wi.clearStaticReferences((byte) 12);
+          ViewportSizingController.clearStaticReferences((byte) 12);
           GameMenuDialog.clearStaticReferences(320);
           hl.clearStaticReferences(0);
           AudioOutput.clearStaticReferences();
@@ -412,7 +412,7 @@ public final class Confined extends NetworkGameClient {
                 break;
               }
               id.c(-1, 3);
-              wi.a(4, -127);
+              ViewportSizingController.a(4, -127);
               ud.a(5, 118);
               break;
             }

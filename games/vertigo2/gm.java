@@ -118,7 +118,7 @@ final class gm {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(ar.a(param0, var2, 0), "_top");
+              param0.getAppletContext().showDocument(ViewportSizingController.a(param0, var2, 0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref2 = (Exception) (Object) decompiledCaughtException;

@@ -15,10 +15,10 @@ final class il extends IntrusiveNode {
 
     final static boolean e(int param0) {
         if (param0 == -31391) {
-          return pl.field_h != 15 ? true : false;
+          return ViewportSizingController.field_h != 15 ? true : false;
         }
         field_t = (String[][]) null;
-        return pl.field_h != 15 ? true : false;
+        return ViewportSizingController.field_h != 15 ? true : false;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

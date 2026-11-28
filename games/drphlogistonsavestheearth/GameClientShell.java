@@ -36,9 +36,9 @@ abstract class GameClientShell extends GameAppletShell {
           if (null == ArchiveSourceManager.field_l) {
             var6 = MatchingFieldValidator.b(false);
             var4 = var6.getSize();
-            DraggableWidgetContainer.field_V.a(var4.height, var4.width, 2);
+            DraggableWidgetContainer.field_V.setRequestedSize(var4.height, var4.width, 2);
           }
-          DraggableWidgetContainer.field_V.a((byte) 123);
+          DraggableWidgetContainer.field_V.updateViewport((byte) 123);
         }
         GameAppletShell.b((byte) -81);
         FullscreenNoticeType.a(-116);

@@ -3,7 +3,7 @@
  */
 final class ie {
     static String field_a;
-    static gn field_c;
+    static ViewportSizingController field_c;
     static RgbSprite[] field_b;
     private static String field_z;
 

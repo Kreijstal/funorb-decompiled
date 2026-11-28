@@ -84,7 +84,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (param1.statusCode != 3) {
               if (param1.statusCode == 6) {
-                var5.addActionButton(9, 124, gg.field_e);
+                var5.addActionButton(9, 124, ViewportSizingController.field_e);
               }
             } else {
               var5.addActionButton(7, 30, ki.field_Q);

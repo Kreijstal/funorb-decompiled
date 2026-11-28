@@ -100,8 +100,8 @@ abstract class IndexedSpriteState {
             field_e = (String) null;
           }
           while (BoundedRandomAccessFile.field_b > var2_intLifetime1) {
-            if (param0.field_d == jk.field_d[var2_intLifetime1].field_d) {
-              dupTemp$3 = jk.field_d[var2_intLifetime1].b((byte) -63);
+            if (param0.field_d == ViewportSizingController.field_d[var2_intLifetime1].field_d) {
+              dupTemp$3 = ViewportSizingController.field_d[var2_intLifetime1].b((byte) -63);
               od.field_j[dupTemp$3] = od.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
@@ -111,8 +111,8 @@ abstract class IndexedSpriteState {
           var2_intLifetime2 = 0;
           for (var3 = 0; BoundedRandomAccessFile.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param0.field_d == jk.field_d[var3].field_d) {
-              var4 = jk.field_d[var3].b((byte) -25);
+            if (param0.field_d == ViewportSizingController.field_d[var3].field_d) {
+              var4 = ViewportSizingController.field_d[var3].b((byte) -25);
               if (df.field_b < od.field_j[var4]) {
                 od.field_j[var4] = od.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -121,13 +121,13 @@ abstract class IndexedSpriteState {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              jk.field_d[incrementValue$2] = jk.field_d[var3];
+              ViewportSizingController.field_d[incrementValue$2] = ViewportSizingController.field_d[var3];
             }
           }
           BoundedRandomAccessFile.field_b = var2_intLifetime2;
           fieldTemp$1 = BoundedRandomAccessFile.field_b;
           BoundedRandomAccessFile.field_b = BoundedRandomAccessFile.field_b + 1;
-          jk.field_d[fieldTemp$1] = param0;
+          ViewportSizingController.field_d[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

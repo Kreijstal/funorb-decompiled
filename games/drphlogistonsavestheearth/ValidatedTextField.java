@@ -50,8 +50,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           var1_int = 0;
           var2 = 0;
           while (th.a(46)) {
-            wg.field_k.handleVerticalNavigation(param0 - 5);
-            if (wg.field_k.isClickOrConfirmRequested((byte) -82)) {
+            ViewportSizingController.field_k.handleVerticalNavigation(param0 - 5);
+            if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
               var1_int = 1;
             }
             if (di.field_c != 13) {
@@ -59,14 +59,14 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
             var2 = 1;
           }
-          wg.field_k.updatePointerSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), ValidatedTextField.a(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
-          if (wg.field_k.isClickOrConfirmRequested((byte) -82)) {
+          ViewportSizingController.field_k.updatePointerSelection(0, ValidatedTextField.a(ob.field_g, (byte) -112, ck.field_c), ValidatedTextField.a(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
+          if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            wg.field_k.field_f >= 0) {
-            var3 = TextLineMetrics.field_g[wg.field_k.field_f];
+            ViewportSizingController.field_k.field_f >= 0) {
+            var3 = TextLineMetrics.field_g[ViewportSizingController.field_k.field_f];
             if (var3 == 2 ||
               5 == var3) {
               ch.c(3);
@@ -216,7 +216,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param0 != 19860) {
           return (AccountServiceResult) null;
         }
-        if (TextHotspotBounds.field_q != wg.field_u) {
+        if (TextHotspotBounds.field_q != ViewportSizingController.field_u) {
           return null;
         }
         TextHotspotBounds.field_q = DequeWidgetContainer.field_D;

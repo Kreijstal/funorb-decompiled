@@ -75,7 +75,7 @@ final class le {
           if (ModalDialog.field_N) {
             var6 = var6 | 1;
           }
-          if (wg.field_d) {
+          if (ViewportSizingController.field_d) {
             var6 = var6 | 4;
           }
           if (param1) {

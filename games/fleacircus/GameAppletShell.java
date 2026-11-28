@@ -286,12 +286,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ol.field_e.setVisible(true);
           if (var2 == cb.field_t) {
             var4 = cb.field_t.getInsets();
-            ol.field_e.setLocation(va.field_u + var4.left, rg.field_p + var4.top);
+            ol.field_e.setLocation(ViewportSizingController.field_u + var4.left, rg.field_p + var4.top);
             if (var5 != 0) {
-              ol.field_e.setLocation(va.field_u, rg.field_p);
+              ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
             }
           } else {
-            ol.field_e.setLocation(va.field_u, rg.field_p);
+            ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
           }
           ol.field_e.addFocusListener((java.awt.event.FocusListener) (this));
           ol.field_e.requestFocus();
@@ -346,7 +346,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               rg.field_p = 0;
               ki.field_a = param0;
               NanoFrameTimer.field_m = param0;
-              va.field_u = 0;
+              ViewportSizingController.field_u = 0;
               pf.field_c = this;
               tb.field_d = BoundedRandomAccessFile.getApplet((byte) -61);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param4, param1, true);
@@ -506,12 +506,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (cb.field_t != null &&
               null == ug.field_b) {
               var6 = cb.field_t.getInsets();
-              ol.field_e.setLocation(va.field_u + var6.left, rg.field_p + var6.top);
+              ol.field_e.setLocation(ViewportSizingController.field_u + var6.left, rg.field_p + var6.top);
               if (fleas.field_A) {
-                ol.field_e.setLocation(va.field_u, rg.field_p);
+                ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
               }
             } else {
-              ol.field_e.setLocation(va.field_u, rg.field_p);
+              ol.field_e.setLocation(ViewportSizingController.field_u, rg.field_p);
             }
           }
           this.renderClientFrame(true);

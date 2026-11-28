@@ -82,7 +82,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               } else {
                 if (var2 != 4) {
                   if (var2 == 5) {
-                    gg.b((byte) 84);
+                    ViewportSizingController.b((byte) 84);
                   } else {
                     if (var2 != 6) {
                       if (var2 == 7) {
@@ -407,9 +407,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null == StripedProgressWidget.field_R) {
             var6 = FullscreenFocusCanvas.a((byte) -110);
             var4_ref_java_awt_Dimension = var6.getSize();
-            ProgressDialog.field_gb.a(var4_ref_java_awt_Dimension.width, -83, var4_ref_java_awt_Dimension.height);
+            ProgressDialog.field_gb.setRequestedSize(var4_ref_java_awt_Dimension.width, -83, var4_ref_java_awt_Dimension.height);
           }
-          ProgressDialog.field_gb.a(0);
+          ProgressDialog.field_gb.updateViewport(0);
         }
         cb.a((byte) 12);
         fl.a(true);
@@ -508,7 +508,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (cf.field_Lb == 0 &&
           !nc.j(121)) {
-          gg.field_n = false;
+          ViewportSizingController.field_n = false;
         }
         if (0 == il.field_a &&
           oh.a(25331)) {

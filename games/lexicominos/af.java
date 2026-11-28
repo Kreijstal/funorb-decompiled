@@ -22,7 +22,7 @@ final class af {
           ff.field_b.exitFullscreen(false, jh.field_a);
           ff.field_b = null;
           if (null != MouseInputHandler.field_a) {
-            MouseInputHandler.field_a.a((byte) -110);
+            MouseInputHandler.field_a.restoreWindowedSize((byte) -110);
             CachedArchiveSource.field_y.requestFocus();
             return;
           }
@@ -36,7 +36,7 @@ final class af {
           CachedArchiveSource.field_y.requestFocus();
           return;
         }
-        MouseInputHandler.field_a.a((byte) -110);
+        MouseInputHandler.field_a.restoreWindowedSize((byte) -110);
         CachedArchiveSource.field_y.requestFocus();
     }
 

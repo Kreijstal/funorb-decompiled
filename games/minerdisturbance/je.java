@@ -435,7 +435,7 @@ final class je {
           return il.field_s;
         }
         if (field_T == 1) {
-          return pl.field_k;
+          return ViewportSizingController.field_k;
         }
         if (field_T == 2) {
           return SecondaryNodeDequeIterator.field_b;

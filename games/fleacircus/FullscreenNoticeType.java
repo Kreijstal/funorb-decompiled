@@ -208,9 +208,9 @@ final class FullscreenNoticeType {
             if (1 != jd.field_o[var9] &&
               cl.field_d[var9] == 0) {
               if (ModalDialog.field_H == 0) {
-                el.field_s[va.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
+                el.field_s[ViewportSizingController.field_t[var9]].draw(-2 + qg.field_a[var9], -2 + dh.field_b[var9]);
               } else {
-                el.field_s[va.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, dh.field_b[var9] - 2);
+                el.field_s[ViewportSizingController.field_t[var9]].drawFlippedVertical(qg.field_a[var9] - 2, dh.field_b[var9] - 2);
               }
             }
           }
@@ -253,7 +253,7 @@ final class FullscreenNoticeType {
           for (var9Lifetime3 = 0; var9Lifetime3 < nb.field_b; var9Lifetime3++) {
             if (1 == jd.field_o[var9Lifetime3]) {
               aj.field_t[5].draw(qg.field_a[var9Lifetime3] - 10, dh.field_b[var9Lifetime3] - 18);
-              el.field_s[va.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
+              el.field_s[ViewportSizingController.field_t[var9Lifetime3]].draw(qg.field_a[var9Lifetime3] - 2, dh.field_b[var9Lifetime3] - 2);
             }
           }
           if (ab.field_b == -1) {
@@ -355,7 +355,7 @@ final class FullscreenNoticeType {
           var11Lifetime2 = 100 % ((param0 - 66) / 60);
           var10 = ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
           var12 = ModalDialog.a(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_f)}, true);
-          var13 = ModalDialog.a(va.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
+          var13 = ModalDialog.a(ViewportSizingController.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
           var15 = ModalDialog.a(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
           var16 = ve.field_d;

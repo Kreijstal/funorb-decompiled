@@ -123,7 +123,7 @@ final class MusicPatch extends IntrusiveNode {
             bk.field_e = param3;
             DiskCacheWorker.field_f = param4;
             a.field_d = param6;
-            va.field_m = param7;
+            ViewportSizingController.field_m = param7;
             InteractiveWidget.field_E = param2;
             ab.field_d = param5;
             EditableTextField.field_P = param11;

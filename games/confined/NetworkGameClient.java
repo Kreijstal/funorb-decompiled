@@ -53,7 +53,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -215) {
           this.attemptReconnect(63);
         }
-        var2 = DynamicLight.a(true, this.field_v, wi.c(38), this.field_t, mc.a(param0 ^ -199), (byte) -91);
+        var2 = DynamicLight.a(true, this.field_v, ViewportSizingController.c(38), this.field_t, mc.a(param0 ^ -199), (byte) -91);
         if (var2 == -1) {
           return -1;
         }
@@ -130,9 +130,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null == dn.field_d) {
             var6 = wg.b((byte) -62);
             var4 = var6.getSize();
-            gg.field_m.a(var4.width, (byte) 73, var4.height);
+            gg.field_m.setRequestedSize(var4.width, (byte) 73, var4.height);
           }
-          gg.field_m.d((byte) -44);
+          gg.field_m.updateViewport((byte) -44);
         }
         MatchingFieldValidator.c((byte) -84);
         nh.b(false);
@@ -203,7 +203,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 fh.a(256, (byte) -1, FrameTimer.field_a);
               } else {
                 if (ch.field_c == 4) {
-                  fh.a(256, (byte) -1, wi.field_q);
+                  fh.a(256, (byte) -1, ViewportSizingController.field_q);
                 } else {
                   if (ch.field_c == 2) {
                     fh.a(256, (byte) -1, jc.field_a);
@@ -763,7 +763,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), va.b(8), wi.c(22), hk.a(-1));
+            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), va.b(8), ViewportSizingController.c(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
               ud.a(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -777,7 +777,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               a.a((byte) -26);
             }
             if (!param0) {
-              var5_intLifetime2 = DynamicLight.a(false, this.field_v, wi.c(-123), this.field_t, mc.a(16), (byte) -89);
+              var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.c(-123), this.field_t, mc.a(16), (byte) -89);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
                   fh.a(var5_intLifetime2, (byte) -1, PasswordValidator.field_k);

@@ -852,7 +852,7 @@ final class re {
         int var3;
         int var4;
         var5 = HostileSpawn.field_I ? 1 : 0;
-        if (10 == gn.field_k[0] &&
+        if (10 == ViewportSizingController.field_k[0] &&
           null != this.field_w[0][10]) {
           stackIn_5_0 = 11;
         } else {
@@ -884,7 +884,7 @@ final class re {
             if (!ib.a((byte) -72)) {
               break scanLoop1;
             }
-            if (gn.field_k[1] == 10 &&
+            if (ViewportSizingController.field_k[1] == 10 &&
               null != this.field_w[1][10]) {
               stackIn_19_0 = 11;
             } else {
@@ -1898,7 +1898,7 @@ final class re {
                   }
                   if (decompiledFrameCompleted1) {
                     this.field_j = 1;
-                    gn.field_k[0] = 0;
+                    ViewportSizingController.field_k[0] = 0;
                     this.field_s = 0;
                     break regionExit1;
                   }
@@ -2316,7 +2316,7 @@ final class re {
               stackIn_9_0 = var5;
               if (stackIn_9_0 < var4) {
                 stackIn_25_0 = -11;
-                stackIn_25_1 = ~gn.field_k[var5];
+                stackIn_25_1 = ~ViewportSizingController.field_k[var5];
                 if (var9 == 0) {
                   if (stackIn_25_0 == stackIn_25_1 &&
                     this.field_w[var5][10] != null) {
@@ -2365,7 +2365,7 @@ final class re {
               stackIn_35_0 = var5Lifetime1;
               if (stackIn_35_0 > var6Lifetime1) {
                 stackIn_64_0 = -11;
-                stackIn_64_1 = ~gn.field_k[var6Lifetime1];
+                stackIn_64_1 = ~ViewportSizingController.field_k[var6Lifetime1];
                 if (var9 == 0) {
                   if (stackIn_64_0 == stackIn_64_1 &&
                     this.field_w[var6Lifetime1][10] != null) {
@@ -2381,7 +2381,7 @@ final class re {
                     stackIn_45_0 = stackOut_44_0;
                     if (!stackIn_45_0) {
                       this.field_w[var6Lifetime1][var8].field_nb = null;
-                      if (var8 <= gn.field_k[var6Lifetime1]) {
+                      if (var8 <= ViewportSizingController.field_k[var6Lifetime1]) {
                         this.field_w[var6Lifetime1][var8].field_Y = CipherPacketBuffer.field_y;
                       }
                       this.field_w[var6Lifetime1][var8].field_T = 8421376;
@@ -2643,7 +2643,7 @@ final class re {
           this.field_d == 17) {
           var6 = 256;
         }
-        gn.a(param1, param4, param2, var6, param0, (byte) 74);
+        ViewportSizingController.a(param1, param4, param2, var6, param0, (byte) 74);
     }
 
     private final void a(int param0, byte param1) {
@@ -2776,7 +2776,7 @@ final class re {
         rl.field_c = -1;
         var4_int = 0;
         while (2 > var4_int) {
-          if (gn.field_k[var4_int] == 10) {
+          if (ViewportSizingController.field_k[var4_int] == 10) {
             ln.field_b[var4_int] = true;
           }
           var4_int++;
@@ -2797,14 +2797,14 @@ final class re {
         var6 = 0;
         var7 = 3;
         var8 = 10;
-        if (gn.field_k[0] == 10) {
+        if (ViewportSizingController.field_k[0] == 10) {
           var8++;
         }
         var9 = 1;
         if (ib.a((byte) -72)) {
           var9 = 2;
           var8 += 10;
-          if (gn.field_k[1] == 10) {
+          if (ViewportSizingController.field_k[1] == 10) {
             var8++;
           }
         }
@@ -2821,7 +2821,7 @@ final class re {
             if (var14 != 0) {
               return;
             }
-            stackIn_24_0 = (gn.field_k[var10] == 10) ? 11 : 10;
+            stackIn_24_0 = (ViewportSizingController.field_k[var10] == 10) ? 11 : 10;
             var11 = stackIn_24_0;
             var12_ref_le = new le(-1L, (le) null);
             var12_ref_le.field_L = 22;
@@ -2857,7 +2857,7 @@ final class re {
               if (stackIn_19_0 > stackIn_19_1) {
                 var13.field_fb = VolumeRampingMidiPcmStream.field_fb[var10][var12].toUpperCase();
                 stackIn_33_0 = var13;
-                stackIn_34_1 = !(gn.field_k[var10] < var12);
+                stackIn_34_1 = !(ViewportSizingController.field_k[var10] < var12);
                 stackIn_33_0.field_jb = stackIn_34_1;
                 var13.field_T = 8421376;
               } else {

@@ -405,7 +405,7 @@ public final class OrbDefence extends NetworkGameClient {
         RasterBuffer.resetStaticState((byte) -27);
         l.clearStaticReferences(124);
         FullscreenFocusCanvas.clearStaticReferences(29967);
-        jk.clearStaticReferences((byte) 65);
+        ViewportSizingController.clearStaticReferences((byte) 65);
         SoundCache.clearStaticReferences(13461);
         ja.clearStaticReferences(-92);
         nk.clearStaticReferences((byte) 15);

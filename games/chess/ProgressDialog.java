@@ -8,7 +8,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private String field_fb;
     private boolean field_bb;
     private String field_ib;
-    static gg field_gb;
+    static ViewportSizingController field_gb;
     private boolean field_cb;
 
     final void drawDialogBackground(int param0, int param1, int param2) {

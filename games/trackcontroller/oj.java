@@ -261,7 +261,7 @@ final class oj {
             field_b = (java.security.SecureRandom) null;
           }
           if (AsyncRequest.field_u != null) {
-            AsyncRequest.field_u.b(6391);
+            AsyncRequest.field_u.restoreWindowedSize(6391);
           }
           ki.field_f.requestFocus();
           return;

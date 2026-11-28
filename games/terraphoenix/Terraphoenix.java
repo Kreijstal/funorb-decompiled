@@ -1840,7 +1840,7 @@ public final class Terraphoenix extends GameShell {
         int var7Lifetime2;
         var8 = field_V;
         try {
-          pj.field_t = 0;
+          ViewportSizingController.field_t = 0;
           this.field_Db = false;
           RandomAccessCacheFile.field_b = 0;
           this.field_pb = this.a(param0, 126);
@@ -2274,7 +2274,7 @@ public final class Terraphoenix extends GameShell {
               if (var12 == var8) {
                 this.field_xb = var11;
               }
-              pj.field_t = 0;
+              ViewportSizingController.field_t = 0;
               RandomAccessCacheFile.field_b = 0;
               discarded$0 = this.a(ProgressMessageDialog.field_ib, -23);
               var13 = this.a(ProgressMessageDialog.field_ib, -26);
@@ -2711,7 +2711,7 @@ public final class Terraphoenix extends GameShell {
             stackIn_13_1 = 1 & param0;
             if (var6 == 0) {
               if (stackIn_13_0 < stackIn_13_1) {
-                param1[pj.field_t] = (byte)ResizableModalDialog.bitwiseOr((int) param1[pj.field_t], 1 << RandomAccessCacheFile.field_b);
+                param1[ViewportSizingController.field_t] = (byte)ResizableModalDialog.bitwiseOr((int) param1[ViewportSizingController.field_t], 1 << RandomAccessCacheFile.field_b);
               }
               param2--;
               RandomAccessCacheFile.field_b = RandomAccessCacheFile.field_b + 1;
@@ -2719,7 +2719,7 @@ public final class Terraphoenix extends GameShell {
               if (RandomAccessCacheFile.field_b < 8) {
                 continue;
               }
-              pj.field_t = pj.field_t + 1;
+              ViewportSizingController.field_t = ViewportSizingController.field_t + 1;
               RandomAccessCacheFile.field_b = 0;
               continue;
             }
@@ -4297,7 +4297,7 @@ public final class Terraphoenix extends GameShell {
           RasterBuffer.clearStaticReferences((byte) -116);
           wg.clearStaticReferences((byte) 113);
           FullscreenFocusCanvas.clearStaticReferences(-8917);
-          pj.clearStaticReferences(126);
+          ViewportSizingController.clearStaticReferences(126);
           wj.clearStaticReferences((byte) 24);
           nc.clearStaticReferences(1);
           vl.clearStaticReferences(-1);
@@ -6797,7 +6797,7 @@ public final class Terraphoenix extends GameShell {
           var5 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (param1 <= 0))) {
-            stackIn_16_0 = ~(param0[pj.field_t] & 1 << RandomAccessCacheFile.field_b);
+            stackIn_16_0 = ~(param0[ViewportSizingController.field_t] & 1 << RandomAccessCacheFile.field_b);
             if (var6 == 0) {
               if (stackIn_16_0 < -1) {
                 var4_int = var4_int | 1 << var5;
@@ -6809,7 +6809,7 @@ public final class Terraphoenix extends GameShell {
                 continue;
               }
               RandomAccessCacheFile.field_b = 0;
-              pj.field_t = pj.field_t + 1;
+              ViewportSizingController.field_t = ViewportSizingController.field_t + 1;
               continue;
             }
             break;
@@ -7510,7 +7510,7 @@ public final class Terraphoenix extends GameShell {
         int var3Lifetime1;
         var4 = field_V;
         try {
-          pj.field_t = 0;
+          ViewportSizingController.field_t = 0;
           var2 = new byte[123];
           RandomAccessCacheFile.field_b = 0;
           this.a(this.field_pb, -128, var2);

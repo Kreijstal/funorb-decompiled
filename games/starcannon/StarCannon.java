@@ -3220,7 +3220,7 @@ public final class StarCannon extends NetworkGameClient {
         AwtRasterBuffer.clearDeclaredStaticReferences(-124);
         cg.clearStaticReferences(89);
         FullscreenFocusCanvas.a(-1);
-        bb.clearStaticReferences(2);
+        ViewportSizingController.clearStaticReferences(2);
         bf.resetStaticState(15415);
         d.a(32);
         jl.clearStaticReferences(0);

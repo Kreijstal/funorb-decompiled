@@ -15,7 +15,7 @@ final class hb {
           var2 = (n.b((byte) 127)) ? 0 : 1;
         } else {
           if (null != ne.field_b) {
-            PacketBuffer.field_k = ne.field_b.c(126);
+            PacketBuffer.field_k = ne.field_b.enterFullscreen(126);
             RasterBuffer.a(17489, 2);
           } else {
             PacketBuffer.field_k = wd.a(480, (byte) 109, 0, 0, wc.field_c, 640);

@@ -183,8 +183,8 @@ final class GzipDecompressor {
             field_c = 72;
           }
           im.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 94);
-          if (bn.field_j != null) {
-            bn.field_j.attach((byte) 123, (java.awt.Component) ((Object) param0));
+          if (ViewportSizingController.field_j != null) {
+            ViewportSizingController.field_j.attach((byte) 123, (java.awt.Component) ((Object) param0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

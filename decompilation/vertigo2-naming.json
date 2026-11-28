@@ -372,6 +372,14 @@
       "renamedSymbol": "C:LevelRenderer"
     },
     {
+      "symbol": "C:ar",
+      "originalName": "ar",
+      "to": "ViewportSizingController",
+      "evidence": "Owns the requested and active viewport dimensions and applies adaptive resizing through the viewport callback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ViewportSizingController"
+    },
+    {
       "symbol": "C:bd",
       "originalName": "bd",
       "to": "WhirlpoolHasher",
@@ -930,6 +938,14 @@
       "evidence": "BufferedRandomAccessFile source-purpose review: concrete private file/buffer state,all instance bodies,typed constructors and IO callers;preserve existing behavior and full primitive parameter domains.",
       "confidence": "reviewed",
       "renamedSymbol": "C:BufferedRandomAccessFile"
+    },
+    {
+      "symbol": "C:io",
+      "originalName": "io",
+      "to": "ViewportResizeListener",
+      "evidence": "Receives resize requests from the viewport sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ViewportResizeListener"
     },
     {
       "symbol": "C:iq",
@@ -2692,12 +2708,60 @@
       "renamedSymbol": "M:aq.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:ar.a(B)V",
+      "originalName": "a",
+      "to": "applyAdaptiveSize",
+      "evidence": "Source-purpose review: Applies the configured viewport bounds and aspect ratio and requests a resize when the dimensions change.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V"
+    },
+    {
+      "symbol": "M:ar.a(I)V",
+      "originalName": "a",
+      "to": "updateViewport",
+      "evidence": "Source-purpose review: Updates the windowed viewport, choosing adaptive sizing or restoring the configured fixed dimensions.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.updateViewport(I)V"
+    },
+    {
+      "symbol": "M:ar.a(III)V",
+      "originalName": "a",
+      "to": "setRequestedSize",
+      "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V"
+    },
+    {
+      "symbol": "M:ar.a(Z)Z",
+      "originalName": "a",
+      "to": "canUseAdaptiveSize",
+      "evidence": "Source-purpose review: Checks the heap and client mode conditions for adaptive viewport sizing.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.canUseAdaptiveSize(Z)Z"
+    },
+    {
+      "symbol": "M:ar.b(B)V",
+      "originalName": "b",
+      "to": "restoreWindowedSize",
+      "evidence": "Source-purpose review: Requests the viewport dimensions saved before fullscreen entry.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(B)V"
+    },
+    {
       "symbol": "M:ar.b(I)Lch;",
       "originalName": "b",
       "to": "pollAccountCreationResult",
       "evidence": "Complete source declaration/body, five-field DTO instance contract, boolean constructor and all account-result panel instance methods reviewed, with exact account-created success label. Success wrong int!=-2956 calls gi.a(nullCharSequence,U+FFF8,-37) before allocation/flag copy. Error allocates false and writes message, then false-guard fn.g(-82) call, then status. Suggestion allocates false before int!=-11 String cleanup and caller-array alias. Poller idle throw precedes wrong-int helper ar.a(117,91,7,99,-65), then ready consumption on both branches; preserve helper failures. UI handled write precedes int>=-45 GameplayScreen static-reference cleanup and full result processing; all source guards, callbacks, state, message/button choices and secondary transitions remain exact. Identifier edits only; retain caller array/object identity, defaults, original guard domains, all operators/branches and failure behavior.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ar.pollAccountCreationResult(I)LAccountServiceResult;"
+      "renamedSymbol": "M:ViewportSizingController.pollAccountCreationResult(I)LAccountServiceResult;"
+    },
+    {
+      "symbol": "M:ar.c(B)Lqi;",
+      "originalName": "c",
+      "to": "enterFullscreen",
+      "evidence": "Source-purpose review: Saves the current viewport dimensions, requests fullscreen dimensions, and restores the saved size if canvas creation fails.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.enterFullscreen(B)LFullscreenFocusCanvas;"
     },
     {
       "symbol": "M:ar.c(I)V",
@@ -2705,7 +2769,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ar.clearStaticReferences(I)V"
+      "renamedSymbol": "M:ViewportSizingController.clearStaticReferences(I)V"
     },
     {
       "symbol": "M:as.a(I)V",
@@ -7666,6 +7730,14 @@
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
       "renamedSymbol": "M:in.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:io.a(III)V",
+      "originalName": "a",
+      "to": "resizeViewport",
+      "evidence": "Source-purpose review: Declares the callback that receives viewport resize requests from the sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(III)V"
     },
     {
       "symbol": "M:ip.a(I)V",
@@ -15879,9 +15951,9 @@
     },
     {
       "symbol": "C:ar",
-      "renamedSymbol": "C:ar",
+      "renamedSymbol": "C:ViewportSizingController",
       "originalName": "ar",
-      "renamedName": "ar",
+      "renamedName": "ViewportSizingController",
       "declaration": {
         "file": "ar.java",
         "start": 50,
@@ -17507,9 +17579,9 @@
     },
     {
       "symbol": "C:io",
-      "renamedSymbol": "C:io",
+      "renamedSymbol": "C:ViewportResizeListener",
       "originalName": "io",
-      "renamedName": "io",
+      "renamedName": "ViewportResizeListener",
       "declaration": {
         "file": "io.java",
         "start": 48,
@@ -22358,7 +22430,7 @@
     },
     {
       "symbol": "F:ar.field_a:Ljava/lang/String;",
-      "renamedSymbol": "F:ar.field_a:Ljava/lang/String;",
+      "renamedSymbol": "F:ViewportSizingController.field_a:Ljava/lang/String;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -22369,7 +22441,7 @@
     },
     {
       "symbol": "F:ar.field_b:Z",
-      "renamedSymbol": "F:ar.field_b:Z",
+      "renamedSymbol": "F:ViewportSizingController.field_b:Z",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -22380,7 +22452,7 @@
     },
     {
       "symbol": "F:ar.field_c:Lkq;",
-      "renamedSymbol": "F:ar.field_c:Lkq;",
+      "renamedSymbol": "F:ViewportSizingController.field_c:Lkq;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -22391,7 +22463,7 @@
     },
     {
       "symbol": "F:ar.field_d:I",
-      "renamedSymbol": "F:ar.field_d:I",
+      "renamedSymbol": "F:ViewportSizingController.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -22402,7 +22474,7 @@
     },
     {
       "symbol": "F:ar.field_e:I",
-      "renamedSymbol": "F:ar.field_e:I",
+      "renamedSymbol": "F:ViewportSizingController.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -22413,7 +22485,7 @@
     },
     {
       "symbol": "F:ar.field_f:I",
-      "renamedSymbol": "F:ar.field_f:I",
+      "renamedSymbol": "F:ViewportSizingController.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -22424,7 +22496,7 @@
     },
     {
       "symbol": "F:ar.field_g:I",
-      "renamedSymbol": "F:ar.field_g:I",
+      "renamedSymbol": "F:ViewportSizingController.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -22435,7 +22507,7 @@
     },
     {
       "symbol": "F:ar.field_h:I",
-      "renamedSymbol": "F:ar.field_h:I",
+      "renamedSymbol": "F:ViewportSizingController.field_h:I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -22446,7 +22518,7 @@
     },
     {
       "symbol": "F:ar.field_i:I",
-      "renamedSymbol": "F:ar.field_i:I",
+      "renamedSymbol": "F:ViewportSizingController.field_i:I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -22457,7 +22529,7 @@
     },
     {
       "symbol": "F:ar.field_j:I",
-      "renamedSymbol": "F:ar.field_j:I",
+      "renamedSymbol": "F:ViewportSizingController.field_j:I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -22468,7 +22540,7 @@
     },
     {
       "symbol": "F:ar.field_k:F",
-      "renamedSymbol": "F:ar.field_k:F",
+      "renamedSymbol": "F:ViewportSizingController.field_k:F",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -22479,7 +22551,7 @@
     },
     {
       "symbol": "F:ar.field_l:I",
-      "renamedSymbol": "F:ar.field_l:I",
+      "renamedSymbol": "F:ViewportSizingController.field_l:I",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -22490,7 +22562,7 @@
     },
     {
       "symbol": "F:ar.field_m:I",
-      "renamedSymbol": "F:ar.field_m:I",
+      "renamedSymbol": "F:ViewportSizingController.field_m:I",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -22501,7 +22573,7 @@
     },
     {
       "symbol": "F:ar.field_n:I",
-      "renamedSymbol": "F:ar.field_n:I",
+      "renamedSymbol": "F:ViewportSizingController.field_n:I",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -22512,7 +22584,7 @@
     },
     {
       "symbol": "F:ar.field_o:I",
-      "renamedSymbol": "F:ar.field_o:I",
+      "renamedSymbol": "F:ViewportSizingController.field_o:I",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -22523,7 +22595,7 @@
     },
     {
       "symbol": "F:ar.field_p:I",
-      "renamedSymbol": "F:ar.field_p:I",
+      "renamedSymbol": "F:ViewportSizingController.field_p:I",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -22534,7 +22606,7 @@
     },
     {
       "symbol": "F:ar.field_q:I",
-      "renamedSymbol": "F:ar.field_q:I",
+      "renamedSymbol": "F:ViewportSizingController.field_q:I",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -22545,7 +22617,7 @@
     },
     {
       "symbol": "F:ar.field_r:I",
-      "renamedSymbol": "F:ar.field_r:I",
+      "renamedSymbol": "F:ViewportSizingController.field_r:I",
       "originalName": "field_r",
       "renamedName": "field_r",
       "declaration": {
@@ -22556,7 +22628,7 @@
     },
     {
       "symbol": "F:ar.field_s:Lio;",
-      "renamedSymbol": "F:ar.field_s:Lio;",
+      "renamedSymbol": "F:ViewportSizingController.field_s:LViewportResizeListener;",
       "originalName": "field_s",
       "renamedName": "field_s",
       "declaration": {
@@ -22567,7 +22639,7 @@
     },
     {
       "symbol": "F:ar.field_t:Z",
-      "renamedSymbol": "F:ar.field_t:Z",
+      "renamedSymbol": "F:ViewportSizingController.field_t:Z",
       "originalName": "field_t",
       "renamedName": "field_t",
       "declaration": {
@@ -22578,7 +22650,7 @@
     },
     {
       "symbol": "F:ar.field_u:I",
-      "renamedSymbol": "F:ar.field_u:I",
+      "renamedSymbol": "F:ViewportSizingController.field_u:I",
       "originalName": "field_u",
       "renamedName": "field_u",
       "declaration": {
@@ -53642,7 +53714,7 @@
     },
     {
       "symbol": "F:t.field_m:Lar;",
-      "renamedSymbol": "F:DiskCacheWorker.field_m:Lar;",
+      "renamedSymbol": "F:DiskCacheWorker.field_m:LViewportSizingController;",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -73310,7 +73382,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#0",
-      "renamedSymbol": "L:ar.a(B)V#0",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73321,7 +73393,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#1",
-      "renamedSymbol": "L:ar.a(B)V#1",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73332,7 +73404,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#2",
-      "renamedSymbol": "L:ar.a(B)V#2",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -73343,7 +73415,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#3",
-      "renamedSymbol": "L:ar.a(B)V#3",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -73354,7 +73426,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#4",
-      "renamedSymbol": "L:ar.a(B)V#4",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -73365,7 +73437,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#5",
-      "renamedSymbol": "L:ar.a(B)V#5",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#5",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -73376,7 +73448,7 @@
     },
     {
       "symbol": "L:ar.a(B)V#6",
-      "renamedSymbol": "L:ar.a(B)V#6",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#6",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -73387,7 +73459,7 @@
     },
     {
       "symbol": "L:ar.a(I)V#0",
-      "renamedSymbol": "L:ar.a(I)V#0",
+      "renamedSymbol": "L:ViewportSizingController.updateViewport(I)V#0",
       "originalName": "fieldTemp$0",
       "renamedName": "fieldTemp$0",
       "declaration": {
@@ -73398,7 +73470,7 @@
     },
     {
       "symbol": "L:ar.a(IBIII)V#0",
-      "renamedSymbol": "L:ar.a(IBIII)V#0",
+      "renamedSymbol": "L:ViewportSizingController.a(IBIII)V#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -73409,7 +73481,7 @@
     },
     {
       "symbol": "L:ar.a(II)V#0",
-      "renamedSymbol": "L:ar.a(II)V#0",
+      "renamedSymbol": "L:ViewportSizingController.a(II)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -73420,7 +73492,7 @@
     },
     {
       "symbol": "L:ar.a(II)V#1",
-      "renamedSymbol": "L:ar.a(II)V#1",
+      "renamedSymbol": "L:ViewportSizingController.a(II)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73431,7 +73503,7 @@
     },
     {
       "symbol": "L:ar.a(II)V#2",
-      "renamedSymbol": "L:ar.a(II)V#2",
+      "renamedSymbol": "L:ViewportSizingController.a(II)V#2",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -73442,7 +73514,7 @@
     },
     {
       "symbol": "L:ar.a(II)V#3",
-      "renamedSymbol": "L:ar.a(II)V#3",
+      "renamedSymbol": "L:ViewportSizingController.a(II)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73453,7 +73525,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73464,7 +73536,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -73475,7 +73547,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#10",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#10",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -73486,7 +73558,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
       "originalName": "stackIn_2_0",
       "renamedName": "stackIn_2_0",
       "declaration": {
@@ -73497,7 +73569,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#3",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#3",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#3",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -73508,7 +73580,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#4",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#4",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#4",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -73519,7 +73591,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#5",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#5",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#5",
       "originalName": "stackIn_14_1",
       "renamedName": "stackIn_14_1",
       "declaration": {
@@ -73530,7 +73602,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#6",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#6",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#6",
       "originalName": "stackIn_15_2",
       "renamedName": "stackIn_15_2",
       "declaration": {
@@ -73541,7 +73613,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#7",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#7",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#7",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -73552,7 +73624,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#8",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#8",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#8",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -73563,7 +73635,7 @@
     },
     {
       "symbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#9",
-      "renamedSymbol": "L:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#9",
+      "renamedSymbol": "L:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -73574,7 +73646,7 @@
     },
     {
       "symbol": "L:ar.c(B)Lqi;#0",
-      "renamedSymbol": "L:ar.c(B)LFullscreenFocusCanvas;#0",
+      "renamedSymbol": "L:ViewportSizingController.enterFullscreen(B)LFullscreenFocusCanvas;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73585,7 +73657,7 @@
     },
     {
       "symbol": "L:ar.c(B)Lqi;#1",
-      "renamedSymbol": "L:ar.c(B)LFullscreenFocusCanvas;#1",
+      "renamedSymbol": "L:ViewportSizingController.enterFullscreen(B)LFullscreenFocusCanvas;#1",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -264160,9 +264232,9 @@
     },
     {
       "symbol": "M:ar.<init>()V",
-      "renamedSymbol": "M:ar.<init>()V",
+      "renamedSymbol": "M:ViewportSizingController.<init>()V",
       "originalName": "ar",
-      "renamedName": "ar",
+      "renamedName": "ViewportSizingController",
       "declaration": {
         "file": "ar.java",
         "start": 9370,
@@ -264171,9 +264243,9 @@
     },
     {
       "symbol": "M:ar.a(B)V",
-      "renamedSymbol": "M:ar.a(B)V",
+      "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "applyAdaptiveSize",
       "declaration": {
         "file": "ar.java",
         "start": 5793,
@@ -264182,9 +264254,9 @@
     },
     {
       "symbol": "M:ar.a(I)V",
-      "renamedSymbol": "M:ar.a(I)V",
+      "renamedSymbol": "M:ViewportSizingController.updateViewport(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updateViewport",
       "declaration": {
         "file": "ar.java",
         "start": 604,
@@ -264193,7 +264265,7 @@
     },
     {
       "symbol": "M:ar.a(IBIII)V",
-      "renamedSymbol": "M:ar.a(IBIII)V",
+      "renamedSymbol": "M:ViewportSizingController.a(IBIII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -264204,7 +264276,7 @@
     },
     {
       "symbol": "M:ar.a(II)V",
-      "renamedSymbol": "M:ar.a(II)V",
+      "renamedSymbol": "M:ViewportSizingController.a(II)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -264215,9 +264287,9 @@
     },
     {
       "symbol": "M:ar.a(III)V",
-      "renamedSymbol": "M:ar.a(III)V",
+      "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setRequestedSize",
       "declaration": {
         "file": "ar.java",
         "start": 5593,
@@ -264226,7 +264298,7 @@
     },
     {
       "symbol": "M:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;",
-      "renamedSymbol": "M:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;",
+      "renamedSymbol": "M:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -264237,9 +264309,9 @@
     },
     {
       "symbol": "M:ar.a(Z)Z",
-      "renamedSymbol": "M:ar.a(Z)Z",
+      "renamedSymbol": "M:ViewportSizingController.canUseAdaptiveSize(Z)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "canUseAdaptiveSize",
       "declaration": {
         "file": "ar.java",
         "start": 8945,
@@ -264248,9 +264320,9 @@
     },
     {
       "symbol": "M:ar.b(B)V",
-      "renamedSymbol": "M:ar.b(B)V",
+      "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "restoreWindowedSize",
       "declaration": {
         "file": "ar.java",
         "start": 4646,
@@ -264259,7 +264331,7 @@
     },
     {
       "symbol": "M:ar.b(I)Lch;",
-      "renamedSymbol": "M:ar.pollAccountCreationResult(I)LAccountServiceResult;",
+      "renamedSymbol": "M:ViewportSizingController.pollAccountCreationResult(I)LAccountServiceResult;",
       "originalName": "b",
       "renamedName": "pollAccountCreationResult",
       "declaration": {
@@ -264270,9 +264342,9 @@
     },
     {
       "symbol": "M:ar.c(B)Lqi;",
-      "renamedSymbol": "M:ar.c(B)LFullscreenFocusCanvas;",
+      "renamedSymbol": "M:ViewportSizingController.enterFullscreen(B)LFullscreenFocusCanvas;",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "enterFullscreen",
       "declaration": {
         "file": "ar.java",
         "start": 4827,
@@ -264281,7 +264353,7 @@
     },
     {
       "symbol": "M:ar.c(I)V",
-      "renamedSymbol": "M:ar.clearStaticReferences(I)V",
+      "renamedSymbol": "M:ViewportSizingController.clearStaticReferences(I)V",
       "originalName": "c",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -277393,9 +277465,9 @@
     },
     {
       "symbol": "M:io.a(III)V",
-      "renamedSymbol": "M:io.a(III)V",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resizeViewport",
       "declaration": {
         "file": "io.java",
         "start": 78,
@@ -302176,7 +302248,7 @@
     },
     {
       "symbol": "P:ar.a(B)V#0",
-      "renamedSymbol": "P:ar.a(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.applyAdaptiveSize(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302187,7 +302259,7 @@
     },
     {
       "symbol": "P:ar.a(I)V#0",
-      "renamedSymbol": "P:ar.a(I)V#0",
+      "renamedSymbol": "P:ViewportSizingController.updateViewport(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302198,7 +302270,7 @@
     },
     {
       "symbol": "P:ar.a(IBIII)V#0",
-      "renamedSymbol": "P:ar.a(IBIII)V#0",
+      "renamedSymbol": "P:ViewportSizingController.a(IBIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302209,7 +302281,7 @@
     },
     {
       "symbol": "P:ar.a(IBIII)V#1",
-      "renamedSymbol": "P:ar.a(IBIII)V#1",
+      "renamedSymbol": "P:ViewportSizingController.a(IBIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302220,7 +302292,7 @@
     },
     {
       "symbol": "P:ar.a(IBIII)V#2",
-      "renamedSymbol": "P:ar.a(IBIII)V#2",
+      "renamedSymbol": "P:ViewportSizingController.a(IBIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302231,7 +302303,7 @@
     },
     {
       "symbol": "P:ar.a(IBIII)V#3",
-      "renamedSymbol": "P:ar.a(IBIII)V#3",
+      "renamedSymbol": "P:ViewportSizingController.a(IBIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -302242,7 +302314,7 @@
     },
     {
       "symbol": "P:ar.a(IBIII)V#4",
-      "renamedSymbol": "P:ar.a(IBIII)V#4",
+      "renamedSymbol": "P:ViewportSizingController.a(IBIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -302253,7 +302325,7 @@
     },
     {
       "symbol": "P:ar.a(II)V#0",
-      "renamedSymbol": "P:ar.a(II)V#0",
+      "renamedSymbol": "P:ViewportSizingController.a(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302264,7 +302336,7 @@
     },
     {
       "symbol": "P:ar.a(II)V#1",
-      "renamedSymbol": "P:ar.a(II)V#1",
+      "renamedSymbol": "P:ViewportSizingController.a(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302275,7 +302347,7 @@
     },
     {
       "symbol": "P:ar.a(III)V#0",
-      "renamedSymbol": "P:ar.a(III)V#0",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302286,7 +302358,7 @@
     },
     {
       "symbol": "P:ar.a(III)V#1",
-      "renamedSymbol": "P:ar.a(III)V#1",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302297,7 +302369,7 @@
     },
     {
       "symbol": "P:ar.a(III)V#2",
-      "renamedSymbol": "P:ar.a(III)V#2",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302308,7 +302380,7 @@
     },
     {
       "symbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
-      "renamedSymbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
+      "renamedSymbol": "P:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302319,7 +302391,7 @@
     },
     {
       "symbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
-      "renamedSymbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
+      "renamedSymbol": "P:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302330,7 +302402,7 @@
     },
     {
       "symbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
-      "renamedSymbol": "P:ar.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
+      "renamedSymbol": "P:ViewportSizingController.a(Ljava/applet/Applet;Ljava/net/URL;I)Ljava/net/URL;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302341,7 +302413,7 @@
     },
     {
       "symbol": "P:ar.a(Z)Z#0",
-      "renamedSymbol": "P:ar.a(Z)Z#0",
+      "renamedSymbol": "P:ViewportSizingController.canUseAdaptiveSize(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302352,7 +302424,7 @@
     },
     {
       "symbol": "P:ar.b(B)V#0",
-      "renamedSymbol": "P:ar.b(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.restoreWindowedSize(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302363,7 +302435,7 @@
     },
     {
       "symbol": "P:ar.b(I)Lch;#0",
-      "renamedSymbol": "P:ar.pollAccountCreationResult(I)LAccountServiceResult;#0",
+      "renamedSymbol": "P:ViewportSizingController.pollAccountCreationResult(I)LAccountServiceResult;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302374,7 +302446,7 @@
     },
     {
       "symbol": "P:ar.c(B)Lqi;#0",
-      "renamedSymbol": "P:ar.c(B)LFullscreenFocusCanvas;#0",
+      "renamedSymbol": "P:ViewportSizingController.enterFullscreen(B)LFullscreenFocusCanvas;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302385,7 +302457,7 @@
     },
     {
       "symbol": "P:ar.c(I)V#0",
-      "renamedSymbol": "P:ar.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:ViewportSizingController.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -336166,7 +336238,7 @@
     },
     {
       "symbol": "P:io.a(III)V#0",
-      "renamedSymbol": "P:io.a(III)V#0",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -336177,7 +336249,7 @@
     },
     {
       "symbol": "P:io.a(III)V#1",
-      "renamedSymbol": "P:io.a(III)V#1",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -336188,7 +336260,7 @@
     },
     {
       "symbol": "P:io.a(III)V#2",
-      "renamedSymbol": "P:io.a(III)V#2",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -388860,7 +388932,7 @@
       "original": "Vertigo2.java",
       "renamed": "Vertigo2.java",
       "inputSha256": "0e67a564a5a14b1cf55576867caa09211b25073b113329d3352d2c6864116644",
-      "outputSha256": "9c0b3d392dcd47af858517093e27ceb84ee5367835133a1cdef511939d6d25ea",
+      "outputSha256": "b214800ccb609096f8c6fa84012d1711b52140526583a0d0a335f0a77df93aa3",
       "edits": [
         {
           "start": 74,
@@ -388896,6 +388968,13 @@
           "symbol": "C:li",
           "original": "li",
           "renamed": "IntrusiveNode"
+        },
+        {
+          "start": 813,
+          "end": 815,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 1339,
@@ -393656,6 +393735,13 @@
           "symbol": "M:qi.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 34764,
+          "end": 34766,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 34767,
@@ -399516,7 +399602,7 @@
       "original": "ah.java",
       "renamed": "ah.java",
       "inputSha256": "7f3d91c053c59e0ca3434903a059a62df51a7dcc09853c37d3864a057b7f9190",
-      "outputSha256": "fff8cc7629888fb7b442cd55ec25c7be3a9f1ee656c18339755324f5b075eb38",
+      "outputSha256": "6464eab50b18786da65ca2e12e79a1115f78d3800f24eb4e9afd5d3d5b8ea182",
       "edits": [
         {
           "start": 198,
@@ -400315,6 +400401,13 @@
           "symbol": "C:ke",
           "original": "ke",
           "renamed": "HuffmanCodec"
+        },
+        {
+          "start": 58289,
+          "end": 58291,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 58609,
@@ -406321,10 +406414,45 @@
     },
     {
       "original": "ar.java",
-      "renamed": "ar.java",
+      "renamed": "ViewportSizingController.java",
       "inputSha256": "fc830eadff8c90305037f8b6b566e54d0e560113ef00cba620a2fc841a0445fe",
-      "outputSha256": "1be940fac11feff0b1fed2685900d4cc3dd0f76725e8fadc50e764d46efa1627",
+      "outputSha256": "a4a046436fc69dfb4e448fe64adddbfb61eed21389d9084e9a871f06a724590c",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "symbol": "C:io",
+          "original": "io",
+          "renamed": "ViewportResizeListener"
+        },
+        {
+          "start": 604,
+          "end": 605,
+          "symbol": "M:ar.a(I)V",
+          "original": "a",
+          "renamed": "updateViewport"
+        },
+        {
+          "start": 1178,
+          "end": 1179,
+          "symbol": "M:ar.a(B)V",
+          "original": "a",
+          "renamed": "applyAdaptiveSize"
+        },
+        {
+          "start": 1564,
+          "end": 1565,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
         {
           "start": 1698,
           "end": 1700,
@@ -406403,6 +406531,13 @@
           "renamed": "position"
         },
         {
+          "start": 2217,
+          "end": 2219,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 2266,
           "end": 2267,
           "symbol": "M:ed.f(II)V",
@@ -406452,11 +406587,39 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 4646,
+          "end": 4647,
+          "symbol": "M:ar.b(B)V",
+          "original": "b",
+          "renamed": "restoreWindowedSize"
+        },
+        {
+          "start": 4684,
+          "end": 4685,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
+          "start": 4760,
+          "end": 4762,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 4824,
           "end": 4826,
           "symbol": "C:qi",
           "original": "qi",
           "renamed": "FullscreenFocusCanvas"
+        },
+        {
+          "start": 4827,
+          "end": 4828,
+          "symbol": "M:ar.c(B)Lqi;",
+          "original": "c",
+          "renamed": "enterFullscreen"
         },
         {
           "start": 4852,
@@ -406471,6 +406634,13 @@
           "symbol": "C:qi",
           "original": "qi",
           "renamed": "FullscreenFocusCanvas"
+        },
+        {
+          "start": 4985,
+          "end": 4986,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
         },
         {
           "start": 5039,
@@ -406494,6 +406664,13 @@
           "renamed": "createFullscreenFocusCanvas"
         },
         {
+          "start": 5262,
+          "end": 5263,
+          "symbol": "M:ar.b(B)V",
+          "original": "b",
+          "renamed": "restoreWindowedSize"
+        },
+        {
           "start": 5371,
           "end": 5373,
           "symbol": "C:id",
@@ -406506,6 +406683,62 @@
           "symbol": "M:id.a(IIBILjj;I)Lqi;",
           "original": "a",
           "renamed": "createFullscreenFocusCanvas"
+        },
+        {
+          "start": 5526,
+          "end": 5527,
+          "symbol": "M:ar.b(B)V",
+          "original": "b",
+          "renamed": "restoreWindowedSize"
+        },
+        {
+          "start": 5593,
+          "end": 5594,
+          "symbol": "M:ar.a(III)V",
+          "original": "a",
+          "renamed": "setRequestedSize"
+        },
+        {
+          "start": 5793,
+          "end": 5794,
+          "symbol": "M:ar.a(B)V",
+          "original": "a",
+          "renamed": "applyAdaptiveSize"
+        },
+        {
+          "start": 6086,
+          "end": 6087,
+          "symbol": "M:ar.a(Z)Z",
+          "original": "a",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
+          "start": 7210,
+          "end": 7211,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
+          "start": 7339,
+          "end": 7340,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
+          "start": 8403,
+          "end": 8404,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
+          "start": 8502,
+          "end": 8503,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
         },
         {
           "start": 8812,
@@ -406522,6 +406755,27 @@
           "renamed": "GrowableIntArray"
         },
         {
+          "start": 8945,
+          "end": 8946,
+          "symbol": "M:ar.a(Z)Z",
+          "original": "a",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
+          "start": 9002,
+          "end": 9003,
+          "symbol": "M:ar.a(I)V",
+          "original": "a",
+          "renamed": "updateViewport"
+        },
+        {
+          "start": 9370,
+          "end": 9372,
+          "symbol": "M:ar.<init>()V",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 9445,
           "end": 9447,
           "symbol": "C:ch",
@@ -406534,6 +406788,13 @@
           "symbol": "M:ar.b(I)Lch;",
           "original": "b",
           "renamed": "pollAccountCreationResult"
+        },
+        {
+          "start": 9596,
+          "end": 9598,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 9659,
@@ -406591,7 +406852,7 @@
       "original": "b.java",
       "renamed": "b.java",
       "inputSha256": "ee4c5d2cb85ff7a133d47571bff9ff1293ad78f9f97f4b89746963aacc975afc",
-      "outputSha256": "6ce15ad5058e1f64280e0f8f610987890e7730d56260bbe1af6210f7ed74f860",
+      "outputSha256": "67927a8370955b5abb75190c46b3aa16711fd28b6ffbe4d7b99ca5120bc1a74e",
       "edits": [
         {
           "start": 58,
@@ -406907,6 +407168,13 @@
           "symbol": "C:cr",
           "original": "cr",
           "renamed": "UiPanel"
+        },
+        {
+          "start": 18526,
+          "end": 18528,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 18876,
@@ -420465,7 +420733,7 @@
       "original": "cp.java",
       "renamed": "cp.java",
       "inputSha256": "b8eef8aaafa9bb84ae2104fdfcabce59825221417c14848e4cd9613c298aa32a",
-      "outputSha256": "e3873dd6f533fdaa7562f0b9b8c45a9c29206fcb6a9ec108c34729810952b411",
+      "outputSha256": "37c0416a09ec1d9180b50e7a765304962f58c5f020c479db2c08b6802196655f",
       "edits": [
         {
           "start": 300,
@@ -420517,6 +420785,13 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 2571,
+          "end": 2572,
+          "symbol": "M:ar.b(B)V",
+          "original": "b",
+          "renamed": "restoreWindowedSize"
+        },
+        {
           "start": 2598,
           "end": 2600,
           "symbol": "C:ne",
@@ -420550,6 +420825,13 @@
           "symbol": "C:t",
           "original": "t",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 2838,
+          "end": 2839,
+          "symbol": "M:ar.b(B)V",
+          "original": "b",
+          "renamed": "restoreWindowedSize"
         },
         {
           "start": 2861,
@@ -454131,7 +454413,7 @@
       "original": "fq.java",
       "renamed": "IndexedSpriteState.java",
       "inputSha256": "a5f5febe16559501f1610ddc7dfa19ec0c62207b7b973d028bde03626686303f",
-      "outputSha256": "f1ee00523a9b2ea5205a1c8e99f6b75fe39d58620d5cc01245758b59e82813a4",
+      "outputSha256": "f730935f1b7dd494db37204cc8178bca02b55ecab2a0a3e5b40f750215ddd0bc",
       "edits": [
         {
           "start": 53,
@@ -454160,6 +454442,13 @@
           "symbol": "M:fq.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 1238,
+          "end": 1240,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 2070,
@@ -455846,7 +456135,7 @@
       "original": "gf.java",
       "renamed": "NodeHashTableIterator.java",
       "inputSha256": "1583fd4338bd58bd14eda036dfede3e6485cef7199ac6fd8a59b3560f91d76a8",
-      "outputSha256": "6700c926f6ca90e5704b671aa73a38d98d5e827ccc062f2577467cef3be18565",
+      "outputSha256": "c7ec27e02da6f7fc75a11da88560119ddb76e605a755c1ef77e3488e24800175",
       "edits": [
         {
           "start": 71,
@@ -456402,6 +456691,13 @@
           "renamed": "SpriteState"
         },
         {
+          "start": 7552,
+          "end": 7554,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 7763,
           "end": 7765,
           "symbol": "C:cg",
@@ -456554,6 +456850,13 @@
           "symbol": "C:fb",
           "original": "fb",
           "renamed": "SpriteState"
+        },
+        {
+          "start": 8943,
+          "end": 8945,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 9148,
@@ -456778,7 +457081,7 @@
       "original": "gg.java",
       "renamed": "gg.java",
       "inputSha256": "fc6dc9930671ed6e99504e85e7742789db74998397ce2edaf0bbf1f50cb95568",
-      "outputSha256": "018bd5e5e6d90f3956a5f064b939bdfadea3a73370b62fc8b75eddcc6f395724",
+      "outputSha256": "6669da6d5324caf417f3f7df4816e0280de5a0d53fad50c4d544f83e6a73de80",
       "edits": [
         {
           "start": 61,
@@ -456807,6 +457110,13 @@
           "symbol": "C:li",
           "original": "li",
           "renamed": "IntrusiveNode"
+        },
+        {
+          "start": 796,
+          "end": 798,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 1948,
@@ -458107,7 +458417,7 @@
       "original": "gm.java",
       "renamed": "gm.java",
       "inputSha256": "3990e0f180e2f1426785a97ed631485f6a0e5f847572bb6432b1c0ce4998be33",
-      "outputSha256": "44bd61d462302da220fe0582b2455505f15c90231462c7e7f2d2cfdfc769379c",
+      "outputSha256": "bfdc0758a7876b565b30802d683c68edc9a31b944283d648ab44f991b18312eb",
       "edits": [
         {
           "start": 1167,
@@ -458192,6 +458502,13 @@
           "symbol": "C:ne",
           "original": "ne",
           "renamed": "DisplayNameSelectionPanel"
+        },
+        {
+          "start": 4450,
+          "end": 4452,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 5430,
@@ -468447,7 +468764,7 @@
       "original": "ig.java",
       "renamed": "SocketConnector.java",
       "inputSha256": "457a48022f5bf80ff9aa0f750f383bd9aff26c14d4a8cec7c82f790dc74870bf",
-      "outputSha256": "32ba455849fc0bebeec76ee1b1d021a01eafaaa71a75655908d59074b45443de",
+      "outputSha256": "4acf31bf7932eba042a339315b5ef9fe721b844a46d5df08845c79d18cd21432",
       "edits": [
         {
           "start": 72,
@@ -468527,6 +468844,13 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 1414,
+          "end": 1415,
+          "symbol": "M:ar.c(B)Lqi;",
+          "original": "c",
+          "renamed": "enterFullscreen"
+        },
+        {
           "start": 1439,
           "end": 1441,
           "symbol": "C:nm",
@@ -468574,6 +468898,13 @@
           "symbol": "C:t",
           "original": "t",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 2445,
+          "end": 2446,
+          "symbol": "M:ar.c(B)Lqi;",
+          "original": "c",
+          "renamed": "enterFullscreen"
         },
         {
           "start": 2472,
@@ -469755,10 +470086,25 @@
     },
     {
       "original": "io.java",
-      "renamed": "io.java",
+      "renamed": "ViewportResizeListener.java",
       "inputSha256": "de6007331ed86eec1a672dc506269f5f74736b27bd9ee9d3085fa82c27320db0",
-      "outputSha256": "de6007331ed86eec1a672dc506269f5f74736b27bd9ee9d3085fa82c27320db0",
-      "edits": []
+      "outputSha256": "2010edf4815f19406c390925b7ec0261c7d171267967ec268a7393091d9da4cf",
+      "edits": [
+        {
+          "start": 48,
+          "end": 50,
+          "symbol": "C:io",
+          "original": "io",
+          "renamed": "ViewportResizeListener"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "symbol": "M:io.a(III)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        }
+      ]
     },
     {
       "original": "ip.java",
@@ -477267,7 +477613,7 @@
       "original": "kd.java",
       "renamed": "GameShell.java",
       "inputSha256": "83b921cd5f93d27a77d64dfea9b9233263c723b78a7d85233d98fee8f5d8e391",
-      "outputSha256": "a153f9decabfafb98ab68f1a10d4a31f38916af46538a460aff2f615c80455d5",
+      "outputSha256": "5b62452970ea00739f40ef4882c70fbbe337774b7da5ba43e11eb8884d823262",
       "edits": [
         {
           "start": 53,
@@ -477333,11 +477679,25 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 1247,
+          "end": 1248,
+          "symbol": "M:ar.a(III)V",
+          "original": "a",
+          "renamed": "setRequestedSize"
+        },
+        {
           "start": 1306,
           "end": 1307,
           "symbol": "C:t",
           "original": "t",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 1316,
+          "end": 1317,
+          "symbol": "M:ar.a(I)V",
+          "original": "a",
+          "renamed": "updateViewport"
         },
         {
           "start": 1543,
@@ -491829,7 +492189,7 @@
       "original": "mg.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "a77f2b115cbc2f811ac9bca64f675949cf0a4ecc282542416651544a33deb86b",
-      "outputSha256": "b02bbe3f644b22a1bde8ecc5205ab90b8ca7a78bc081fa0b2de6298e3c92bebf",
+      "outputSha256": "636ca96948dcf13abf4d515da95a5b0bbd0c3dba6c5023ff8b1910872dac1731",
       "edits": [
         {
           "start": 50,
@@ -492355,6 +492715,13 @@
           "symbol": "C:kr",
           "original": "kr",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 25599,
+          "end": 25601,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 26189,
@@ -496683,7 +497050,7 @@
       "original": "mq.java",
       "renamed": "mq.java",
       "inputSha256": "30ce2c78aabd785dada5927bd5e727d3252d1722e549907a9905a5c630fd18f0",
-      "outputSha256": "9b932ac0be6acc5a842e1d279b96615e49e3043bede3b926f23928d604b7d874",
+      "outputSha256": "9c2d45049934dbf4293283f507b96b2eeeea498bf4a38d229889b54839a667b9",
       "edits": [
         {
           "start": 61,
@@ -497097,6 +497464,13 @@
           "symbol": "C:cc",
           "original": "cc",
           "renamed": "BitmapFont"
+        },
+        {
+          "start": 15162,
+          "end": 15164,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 15331,
@@ -497576,7 +497950,7 @@
       "original": "nb.java",
       "renamed": "nb.java",
       "inputSha256": "6afdb525973b8f049f605a0b87b865765031794987be17842c9c094504cdc885",
-      "outputSha256": "4382f587557c123e658b879eca352389fe679adfc524e0d569108784eba5b704",
+      "outputSha256": "9b74fefb9f35fd21e3340d5d0dda662cdf358838f30272fd83ea537649dbd9a8",
       "edits": [
         {
           "start": 61,
@@ -497619,6 +497993,13 @@
           "symbol": "C:bi",
           "original": "bi",
           "renamed": "SoftwareRasterizer"
+        },
+        {
+          "start": 592,
+          "end": 594,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 780,
@@ -505580,7 +505961,7 @@
       "original": "oe.java",
       "renamed": "AccountCreationResultPanel.java",
       "inputSha256": "4154b9666971b52a6d658fa4107ef6df1e94125575c6f4e0dea4017e7deb3b06",
-      "outputSha256": "7d4eaa052160bc956fbfd3391a6fdc04e534e77dcceff7d0555dc8da1619af92",
+      "outputSha256": "1201b4b777a27ed8f7fc74b2f2df4f436f270cba8b36668cdbabd23e7bc15392",
       "edits": [
         {
           "start": 50,
@@ -505749,6 +506130,13 @@
           "symbol": "C:ch",
           "original": "ch",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 3456,
+          "end": 3458,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 3459,
@@ -511775,7 +512163,7 @@
       "original": "op.java",
       "renamed": "op.java",
       "inputSha256": "908add51a14374e293456644d98ea1f2296a5f40cde38ef27cd5c36e274b8ea8",
-      "outputSha256": "d0fa167a1ad7b24ace63221b2d6b58091ca346faf7e832ea372dc99ed961bf0e",
+      "outputSha256": "fa66b7f9c18763deba709a2de11b0b16589fed31f96e3912e46d28094435bc48",
       "edits": [
         {
           "start": 144,
@@ -511811,6 +512199,13 @@
           "symbol": "M:op.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 3170,
+          "end": 3172,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 3231,
@@ -512986,7 +513381,7 @@
       "original": "pd.java",
       "renamed": "pd.java",
       "inputSha256": "c928fc92bc2543f2126436bb2e37c3b7c80e5bf9f9d2061fb3db4c26e329853d",
-      "outputSha256": "576efa290b4d2537c17627985bc1f1c08680438917ea21b2cacdfbf638740c2c",
+      "outputSha256": "de2475c2d22578648d463f03286d0c5c7ffb0beb3e9eaa5e2d23e64f0f4457b7",
       "edits": [
         {
           "start": 119,
@@ -513043,6 +513438,13 @@
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2514,
+          "end": 2516,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 3437,
@@ -533325,7 +533727,7 @@
       "original": "sf.java",
       "renamed": "sf.java",
       "inputSha256": "688133c21b33da5a5c4f7a95716a96b1d213df9c3aeab1316533dad44f74b700",
-      "outputSha256": "d2ac7e65db7736a0962d914a3f9d4121eeb77e422aceb81527edf78c673e1745",
+      "outputSha256": "11bbf328477c7b30801a346eadd9bcf211454453f87e188c268106d45036cad9",
       "edits": [
         {
           "start": 66,
@@ -533361,6 +533763,13 @@
           "symbol": "M:kr.b(I)Z",
           "original": "b",
           "renamed": "loadMasterIndex"
+        },
+        {
+          "start": 1232,
+          "end": 1234,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 2166,
@@ -536607,7 +537016,7 @@
       "original": "t.java",
       "renamed": "DiskCacheWorker.java",
       "inputSha256": "ad4e4a35f58e3f9eaa435dcfd79a13de4edcd505dadfb0bd482952ed578c0e5d",
-      "outputSha256": "958cf2ac38f09e2d1aa608552240a25d95a477eaf5bcb86bd2fa027a230db87e",
+      "outputSha256": "d028cc4245b4a95c726cefbdcb236c7ddd05d9beae772424c7d74561937582d1",
       "edits": [
         {
           "start": 50,
@@ -536615,6 +537024,13 @@
           "symbol": "C:t",
           "original": "t",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 85,
+          "end": 87,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 444,
@@ -537938,6 +538354,13 @@
           "symbol": "C:el",
           "original": "el",
           "renamed": "IterableNodeHashTable"
+        },
+        {
+          "start": 19115,
+          "end": 19117,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 19154,
@@ -548513,7 +548936,7 @@
       "original": "ui.java",
       "renamed": "ui.java",
       "inputSha256": "4f6c4cef41ed8a352a7db794b6351fe1e5e2812c350dc2e2df74025e5f4d76a5",
-      "outputSha256": "7177426714ebe7a1ec17ce9242a79a99981bab065eeb5273eb21a21912ec070e",
+      "outputSha256": "fde966f0a4dce00c0e6fde4ed5159c0a5af5f4f1a0696af8c3369e2ef94348fd",
       "edits": [
         {
           "start": 85,
@@ -548744,6 +549167,13 @@
           "renamed": "DiskCacheWorker"
         },
         {
+          "start": 6855,
+          "end": 6856,
+          "symbol": "M:ar.a(Z)Z",
+          "original": "a",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
           "start": 7100,
           "end": 7101,
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
@@ -548938,6 +549368,13 @@
           "symbol": "C:fb",
           "original": "fb",
           "renamed": "SpriteState"
+        },
+        {
+          "start": 10782,
+          "end": 10784,
+          "symbol": "C:ar",
+          "original": "ar",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 11510,
@@ -574144,10 +574581,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/vertigo2"
     },
-    "rulesSha256": "4a010a83c27569b8dcfb11e32ae4c24826a46548d9fd0d145c44ff9cc390c0c1",
+    "rulesSha256": "68fd518d2402e55945129e1b8111f4f2ebd903f84b8f32a974b88ff0ed533f7e",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
-    "outputTreeSha256": "29d1132ee2d94179851441f7fdcab63b364c64efdcecf73b5e469798224b1d1d",
+    "outputTreeSha256": "bd96236a9af41ce8dfc9184b8468b7aeccfd1ac2de1859ba2034b76279ff87d6",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

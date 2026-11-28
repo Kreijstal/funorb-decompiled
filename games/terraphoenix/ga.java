@@ -238,7 +238,7 @@ final class ga {
         a.field_b.a(DirectByteStorage.field_l, 4);
         a.field_b = null;
         if (ab.field_b != null) {
-          ab.field_b.a(101);
+          ab.field_b.restoreWindowedSize(101);
         }
         DisplayNameSelectionPanel.field_G.requestFocus();
     }

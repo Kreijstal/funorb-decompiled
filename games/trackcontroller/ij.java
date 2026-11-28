@@ -476,7 +476,7 @@ final class ij implements WidgetRenderer {
           if (param0 < 48) {
             field_j = (ba) null;
           }
-          MovingBlock.field_q = gf.field_q - (oi.field_b >> 1);
+          MovingBlock.field_q = ViewportSizingController.field_q - (oi.field_b >> 1);
           ud.field_a = new int[LabeledWidgetContainer.field_I.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = MovingBlock.field_q;

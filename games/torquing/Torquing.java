@@ -70,7 +70,7 @@ public final class Torquing extends NetworkGameClient {
             if (AccountRegistrationPanel.field_D == null) {
               TranslucentSpriteLayer.field_i = je.createFullscreenCanvas(640, 480, ArchiveRequest.field_u, 0, 0, -62);
             } else {
-              TranslucentSpriteLayer.field_i = AccountRegistrationPanel.field_D.b((byte) -73);
+              TranslucentSpriteLayer.field_i = AccountRegistrationPanel.field_D.enterFullscreen((byte) -73);
               NameSuggestionsPanel.b(2, -111);
             }
             if (TranslucentSpriteLayer.field_i != null) {
@@ -133,7 +133,7 @@ public final class Torquing extends NetworkGameClient {
           RasterBuffer.a((byte) 84);
           vf.a(param0 ^ 41);
           FullscreenFocusCanvas.resetStaticState(4);
-          m.clearStaticReferences(8192);
+          ViewportSizingController.clearStaticReferences(8192);
           AudioOutput.clearStaticReferences();
           wl.clearStaticReferences();
           SoundCache.clearStaticReferences(108);
@@ -829,7 +829,7 @@ public final class Torquing extends NetworkGameClient {
             dd.field_i = ProgressMessageDialog.a(rp.field_d, "basic", "orbcoin", 124);
             this.loadInterfaceFonts(8);
             if (0 >= wp.field_w) {
-              m.a(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
+              ViewportSizingController.a(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
               var33 = new Sprite(640, 480);
               rj.a(-65, cp.field_i, var33);
               MouseWheelInput.a(ProgressMessageDialog.a(rg.field_v, "", "mb_logo", 96), false);

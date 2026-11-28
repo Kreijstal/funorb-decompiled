@@ -29,7 +29,7 @@ final class wi {
           if (NameSuggestionsPanel.field_B == null) {
             return false;
           }
-          if (NameSuggestionsPanel.field_B.c(0)) {
+          if (NameSuggestionsPanel.field_B.canUseAdaptiveSize(0)) {
             return true;
           }
           return false;
@@ -37,7 +37,7 @@ final class wi {
         if (NameSuggestionsPanel.field_B == null) {
           return false;
         }
-        if (NameSuggestionsPanel.field_B.c(0)) {
+        if (NameSuggestionsPanel.field_B.canUseAdaptiveSize(0)) {
           return true;
         }
         return false;

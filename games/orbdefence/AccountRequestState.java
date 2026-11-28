@@ -316,750 +316,750 @@ final class AccountRequestState {
         var3 = OrbDefence.field_D ? 1 : 0;
         try {
           ProxySocketConnector.field_d = param0;
-          var2 = jk.a(1, "orbisdeaded");
+          var2 = ViewportSizingController.a(1, "orbisdeaded");
           if (null != var2) {
             fd.field_d = ProxyAuthenticationRequiredException.a(var2, -12465);
           }
-          var2Lifetime1 = jk.a(1, "toocostly");
+          var2Lifetime1 = ViewportSizingController.a(1, "toocostly");
           if (var2Lifetime1 != null) {
             ih.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime1, -12465);
           }
-          var2Lifetime2 = jk.a(1, "cannotdoithere");
+          var2Lifetime2 = ViewportSizingController.a(1, "cannotdoithere");
           if (null != var2Lifetime2) {
             FrameTimer.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime2, -12465);
           }
-          var2Lifetime3 = jk.a(1, "barrierneedsedge");
+          var2Lifetime3 = ViewportSizingController.a(1, "barrierneedsedge");
           if (null != var2Lifetime3) {
             ue.field_J = ProxyAuthenticationRequiredException.a(var2Lifetime3, -12465);
           }
-          var2Lifetime4 = jk.a(1, "gamename");
+          var2Lifetime4 = ViewportSizingController.a(1, "gamename");
           if (param1 < 23) {
             AccountRequestState.a(false, -87);
           }
           if (null != var2Lifetime4) {
             ui.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime4, -12465);
           }
-          var2Lifetime5 = jk.a(1, "dosomethingtoquit");
+          var2Lifetime5 = ViewportSizingController.a(1, "dosomethingtoquit");
           if (var2Lifetime5 != null) {
             oh.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime5, -12465);
           }
-          var2Lifetime6 = jk.a(1, "wonthegame");
+          var2Lifetime6 = ViewportSizingController.a(1, "wonthegame");
           if (var2Lifetime6 != null) {
             sl.field_Z = ProxyAuthenticationRequiredException.a(var2Lifetime6, -12465);
           }
-          var2Lifetime7 = jk.a(1, "spacenextwave");
+          var2Lifetime7 = ViewportSizingController.a(1, "spacenextwave");
           if (var2Lifetime7 != null) {
             p.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime7, -12465);
           }
-          var2Lifetime8 = jk.a(1, "costtext");
+          var2Lifetime8 = ViewportSizingController.a(1, "costtext");
           if (null != var2Lifetime8) {
             rh.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime8, -12465);
           }
-          var2Lifetime9 = jk.a(1, "frztext");
+          var2Lifetime9 = ViewportSizingController.a(1, "frztext");
           if (var2Lifetime9 != null) {
             CrossfadingMidiPcmStream.field_k = ProxyAuthenticationRequiredException.a(var2Lifetime9, -12465);
           }
-          var2Lifetime10 = jk.a(1, "aoetext");
+          var2Lifetime10 = ViewportSizingController.a(1, "aoetext");
           if (var2Lifetime10 != null) {
             ei.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime10, -12465);
           }
-          var2Lifetime11 = jk.a(1, "damtxt");
+          var2Lifetime11 = ViewportSizingController.a(1, "damtxt");
           if (null != var2Lifetime11) {
             sd.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime11, -12465);
           }
-          var2Lifetime12 = jk.a(1, "rangetxt");
+          var2Lifetime12 = ViewportSizingController.a(1, "rangetxt");
           if (var2Lifetime12 != null) {
             TextLineMetrics.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime12, -12465);
           }
-          var2Lifetime13 = jk.a(1, "boltstxt");
+          var2Lifetime13 = ViewportSizingController.a(1, "boltstxt");
           if (var2Lifetime13 != null) {
             IntrusiveNode.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime13, -12465);
           }
-          var2Lifetime14 = jk.a(1, "barriertxt1");
+          var2Lifetime14 = ViewportSizingController.a(1, "barriertxt1");
           if (var2Lifetime14 != null) {
             EmailFormatValidator.field_n = ProxyAuthenticationRequiredException.a(var2Lifetime14, -12465);
           }
-          var2Lifetime15 = jk.a(1, "barriertxt2");
+          var2Lifetime15 = ViewportSizingController.a(1, "barriertxt2");
           if (var2Lifetime15 != null) {
             TextLineMetrics.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime15, -12465);
           }
-          var2Lifetime16 = jk.a(1, "tutorial_basic,0");
+          var2Lifetime16 = ViewportSizingController.a(1, "tutorial_basic,0");
           if (null != var2Lifetime16) {
             pa.field_a[0] = ProxyAuthenticationRequiredException.a(var2Lifetime16, -12465);
           }
-          var2Lifetime17 = jk.a(1, "tutorial_basic,1");
+          var2Lifetime17 = ViewportSizingController.a(1, "tutorial_basic,1");
           if (null != var2Lifetime17) {
             pa.field_a[1] = ProxyAuthenticationRequiredException.a(var2Lifetime17, -12465);
           }
-          var2Lifetime18 = jk.a(1, "tutorial_basic,2");
+          var2Lifetime18 = ViewportSizingController.a(1, "tutorial_basic,2");
           if (var2Lifetime18 != null) {
             pa.field_a[2] = ProxyAuthenticationRequiredException.a(var2Lifetime18, -12465);
           }
-          var2Lifetime19 = jk.a(1, "tutorial_basic,3");
+          var2Lifetime19 = ViewportSizingController.a(1, "tutorial_basic,3");
           if (null != var2Lifetime19) {
             pa.field_a[3] = ProxyAuthenticationRequiredException.a(var2Lifetime19, -12465);
           }
-          var2Lifetime20 = jk.a(1, "tutorial_basic,7");
+          var2Lifetime20 = ViewportSizingController.a(1, "tutorial_basic,7");
           if (null != var2Lifetime20) {
             pa.field_a[7] = ProxyAuthenticationRequiredException.a(var2Lifetime20, -12465);
           }
-          var2Lifetime21 = jk.a(1, "tutorial_basic,8");
+          var2Lifetime21 = ViewportSizingController.a(1, "tutorial_basic,8");
           if (var2Lifetime21 != null) {
             pa.field_a[8] = ProxyAuthenticationRequiredException.a(var2Lifetime21, -12465);
           }
-          var2Lifetime22 = jk.a(1, "tutorial_basic,9");
+          var2Lifetime22 = ViewportSizingController.a(1, "tutorial_basic,9");
           if (var2Lifetime22 != null) {
             pa.field_a[9] = ProxyAuthenticationRequiredException.a(var2Lifetime22, -12465);
           }
-          var2Lifetime23 = jk.a(1, "tutorial_basic,10");
+          var2Lifetime23 = ViewportSizingController.a(1, "tutorial_basic,10");
           if (var2Lifetime23 != null) {
             pa.field_a[10] = ProxyAuthenticationRequiredException.a(var2Lifetime23, -12465);
           }
-          var2Lifetime24 = jk.a(1, "tutorial_basic,11");
+          var2Lifetime24 = ViewportSizingController.a(1, "tutorial_basic,11");
           if (var2Lifetime24 != null) {
             pa.field_a[11] = ProxyAuthenticationRequiredException.a(var2Lifetime24, -12465);
           }
-          var2Lifetime25 = jk.a(1, "tutorial_basic,12");
+          var2Lifetime25 = ViewportSizingController.a(1, "tutorial_basic,12");
           if (null != var2Lifetime25) {
             pa.field_a[12] = ProxyAuthenticationRequiredException.a(var2Lifetime25, -12465);
           }
-          var2Lifetime26 = jk.a(1, "tutorial_basic,13");
+          var2Lifetime26 = ViewportSizingController.a(1, "tutorial_basic,13");
           if (var2Lifetime26 != null) {
             pa.field_a[13] = ProxyAuthenticationRequiredException.a(var2Lifetime26, -12465);
           }
-          var2Lifetime27 = jk.a(1, "tutorial_basic,14");
+          var2Lifetime27 = ViewportSizingController.a(1, "tutorial_basic,14");
           if (var2Lifetime27 != null) {
             pa.field_a[14] = ProxyAuthenticationRequiredException.a(var2Lifetime27, -12465);
           }
-          var2Lifetime28 = jk.a(1, "tutorial_basic,15");
+          var2Lifetime28 = ViewportSizingController.a(1, "tutorial_basic,15");
           if (null != var2Lifetime28) {
             pa.field_a[15] = ProxyAuthenticationRequiredException.a(var2Lifetime28, -12465);
           }
-          var2Lifetime29 = jk.a(1, "tutorial_basic,16");
+          var2Lifetime29 = ViewportSizingController.a(1, "tutorial_basic,16");
           if (null != var2Lifetime29) {
             pa.field_a[16] = ProxyAuthenticationRequiredException.a(var2Lifetime29, -12465);
           }
-          var2Lifetime30 = jk.a(1, "tutorial_basic,17");
+          var2Lifetime30 = ViewportSizingController.a(1, "tutorial_basic,17");
           if (var2Lifetime30 != null) {
             pa.field_a[17] = ProxyAuthenticationRequiredException.a(var2Lifetime30, -12465);
           }
-          var2Lifetime31 = jk.a(1, "tutorial_basic,18");
+          var2Lifetime31 = ViewportSizingController.a(1, "tutorial_basic,18");
           if (var2Lifetime31 != null) {
             pa.field_a[18] = ProxyAuthenticationRequiredException.a(var2Lifetime31, -12465);
           }
-          var2Lifetime32 = jk.a(1, "tutorial_advanced,0");
+          var2Lifetime32 = ViewportSizingController.a(1, "tutorial_advanced,0");
           if (var2Lifetime32 != null) {
             sa.field_d[0] = ProxyAuthenticationRequiredException.a(var2Lifetime32, -12465);
           }
-          var2Lifetime33 = jk.a(1, "tutorial_advanced,1");
+          var2Lifetime33 = ViewportSizingController.a(1, "tutorial_advanced,1");
           if (var2Lifetime33 != null) {
             sa.field_d[1] = ProxyAuthenticationRequiredException.a(var2Lifetime33, -12465);
           }
-          var2Lifetime34 = jk.a(1, "tutorial_advanced,2");
+          var2Lifetime34 = ViewportSizingController.a(1, "tutorial_advanced,2");
           if (null != var2Lifetime34) {
             sa.field_d[2] = ProxyAuthenticationRequiredException.a(var2Lifetime34, -12465);
           }
-          var2Lifetime35 = jk.a(1, "tutorial_advanced,3");
+          var2Lifetime35 = ViewportSizingController.a(1, "tutorial_advanced,3");
           if (var2Lifetime35 != null) {
             sa.field_d[3] = ProxyAuthenticationRequiredException.a(var2Lifetime35, -12465);
           }
-          var2Lifetime36 = jk.a(1, "tutorial_advanced,4");
+          var2Lifetime36 = ViewportSizingController.a(1, "tutorial_advanced,4");
           if (var2Lifetime36 != null) {
             sa.field_d[4] = ProxyAuthenticationRequiredException.a(var2Lifetime36, -12465);
           }
-          var2Lifetime37 = jk.a(1, "tutorial_advanced,5");
+          var2Lifetime37 = ViewportSizingController.a(1, "tutorial_advanced,5");
           if (var2Lifetime37 != null) {
             sa.field_d[5] = ProxyAuthenticationRequiredException.a(var2Lifetime37, -12465);
           }
-          var2Lifetime38 = jk.a(1, "tutorial_advanced,6");
+          var2Lifetime38 = ViewportSizingController.a(1, "tutorial_advanced,6");
           if (null != var2Lifetime38) {
             sa.field_d[6] = ProxyAuthenticationRequiredException.a(var2Lifetime38, -12465);
           }
-          var2Lifetime39 = jk.a(1, "tutorial_advanced,7");
+          var2Lifetime39 = ViewportSizingController.a(1, "tutorial_advanced,7");
           if (var2Lifetime39 != null) {
             sa.field_d[7] = ProxyAuthenticationRequiredException.a(var2Lifetime39, -12465);
           }
-          var2Lifetime40 = jk.a(1, "tutorial_advanced,8");
+          var2Lifetime40 = ViewportSizingController.a(1, "tutorial_advanced,8");
           if (null != var2Lifetime40) {
             sa.field_d[8] = ProxyAuthenticationRequiredException.a(var2Lifetime40, -12465);
           }
-          var2Lifetime41 = jk.a(1, "tutorial_advanced,9");
+          var2Lifetime41 = ViewportSizingController.a(1, "tutorial_advanced,9");
           if (null != var2Lifetime41) {
             sa.field_d[9] = ProxyAuthenticationRequiredException.a(var2Lifetime41, -12465);
           }
-          var2Lifetime42 = jk.a(1, "tutorial_advanced,10");
+          var2Lifetime42 = ViewportSizingController.a(1, "tutorial_advanced,10");
           if (var2Lifetime42 != null) {
             sa.field_d[10] = ProxyAuthenticationRequiredException.a(var2Lifetime42, -12465);
           }
-          var2Lifetime43 = jk.a(1, "tutorial_advanced,11");
+          var2Lifetime43 = ViewportSizingController.a(1, "tutorial_advanced,11");
           if (null != var2Lifetime43) {
             sa.field_d[11] = ProxyAuthenticationRequiredException.a(var2Lifetime43, -12465);
           }
-          var2Lifetime44 = jk.a(1, "tutorial_advanced,12");
+          var2Lifetime44 = ViewportSizingController.a(1, "tutorial_advanced,12");
           if (var2Lifetime44 != null) {
             sa.field_d[12] = ProxyAuthenticationRequiredException.a(var2Lifetime44, -12465);
           }
-          var2Lifetime45 = jk.a(1, "tutorial_advanced,13");
+          var2Lifetime45 = ViewportSizingController.a(1, "tutorial_advanced,13");
           if (var2Lifetime45 != null) {
             sa.field_d[13] = ProxyAuthenticationRequiredException.a(var2Lifetime45, -12465);
           }
-          var2Lifetime46 = jk.a(1, "tutorial_advanced,14");
+          var2Lifetime46 = ViewportSizingController.a(1, "tutorial_advanced,14");
           if (null != var2Lifetime46) {
             sa.field_d[14] = ProxyAuthenticationRequiredException.a(var2Lifetime46, -12465);
           }
-          var2Lifetime47 = jk.a(1, "tutorial_advanced,15");
+          var2Lifetime47 = ViewportSizingController.a(1, "tutorial_advanced,15");
           if (null != var2Lifetime47) {
             sa.field_d[15] = ProxyAuthenticationRequiredException.a(var2Lifetime47, -12465);
           }
-          var2Lifetime48 = jk.a(1, "tutorial_advanced,16");
+          var2Lifetime48 = ViewportSizingController.a(1, "tutorial_advanced,16");
           if (var2Lifetime48 != null) {
             sa.field_d[16] = ProxyAuthenticationRequiredException.a(var2Lifetime48, -12465);
           }
-          var2Lifetime49 = jk.a(1, "tutorial_advanced,17");
+          var2Lifetime49 = ViewportSizingController.a(1, "tutorial_advanced,17");
           if (null != var2Lifetime49) {
             sa.field_d[17] = ProxyAuthenticationRequiredException.a(var2Lifetime49, -12465);
           }
-          var2Lifetime50 = jk.a(1, "tutorial_advanced,18");
+          var2Lifetime50 = ViewportSizingController.a(1, "tutorial_advanced,18");
           if (var2Lifetime50 != null) {
             sa.field_d[18] = ProxyAuthenticationRequiredException.a(var2Lifetime50, -12465);
           }
-          var2Lifetime51 = jk.a(1, "overtenthousand");
+          var2Lifetime51 = ViewportSizingController.a(1, "overtenthousand");
           if (var2Lifetime51 != null) {
             ci.field_m = ProxyAuthenticationRequiredException.a(var2Lifetime51, -12465);
           }
-          var2Lifetime52 = jk.a(1, "thousand");
+          var2Lifetime52 = ViewportSizingController.a(1, "thousand");
           if (var2Lifetime52 != null) {
             AccountRegistrationPanel.field_H = ProxyAuthenticationRequiredException.a(var2Lifetime52, -12465);
           }
-          var2Lifetime53 = jk.a(1, "energyname");
+          var2Lifetime53 = ViewportSizingController.a(1, "energyname");
           if (null != var2Lifetime53) {
             nh.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime53, -12465);
           }
-          var2Lifetime54 = jk.a(1, "prepyourdef");
+          var2Lifetime54 = ViewportSizingController.a(1, "prepyourdef");
           if (var2Lifetime54 != null) {
             jm.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime54, -12465);
           }
-          var2Lifetime55 = jk.a(1, "nextwavein");
+          var2Lifetime55 = ViewportSizingController.a(1, "nextwavein");
           if (var2Lifetime55 != null) {
             AgeValidator.field_p = ProxyAuthenticationRequiredException.a(var2Lifetime55, -12465);
           }
-          var2Lifetime56 = jk.a(1, "wavecomp");
+          var2Lifetime56 = ViewportSizingController.a(1, "wavecomp");
           if (null != var2Lifetime56) {
             nl.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime56, -12465);
           }
-          var2Lifetime57 = jk.a(1, "norbstr");
+          var2Lifetime57 = ViewportSizingController.a(1, "norbstr");
           if (null != var2Lifetime57) {
             d.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime57, -12465);
           }
-          var2Lifetime58 = jk.a(1, "beamblastname");
+          var2Lifetime58 = ViewportSizingController.a(1, "beamblastname");
           if (null != var2Lifetime58) {
             ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime58, -12465);
           }
-          var2Lifetime59 = jk.a(1, "iceshotname");
+          var2Lifetime59 = ViewportSizingController.a(1, "iceshotname");
           if (var2Lifetime59 != null) {
             fd.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime59, -12465);
           }
-          var2Lifetime60 = jk.a(1, "bigshotname");
+          var2Lifetime60 = ViewportSizingController.a(1, "bigshotname");
           if (var2Lifetime60 != null) {
             oj.field_o = ProxyAuthenticationRequiredException.a(var2Lifetime60, -12465);
           }
-          var2Lifetime61 = jk.a(1, "chainshotname");
+          var2Lifetime61 = ViewportSizingController.a(1, "chainshotname");
           if (var2Lifetime61 != null) {
             am.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime61, -12465);
           }
-          var2Lifetime62 = jk.a(1, "fastblastname");
+          var2Lifetime62 = ViewportSizingController.a(1, "fastblastname");
           if (var2Lifetime62 != null) {
             MusicPatchPcmStream.field_l = ProxyAuthenticationRequiredException.a(var2Lifetime62, -12465);
           }
-          var2Lifetime63 = jk.a(1, "electroshockername");
+          var2Lifetime63 = ViewportSizingController.a(1, "electroshockername");
           if (var2Lifetime63 != null) {
             kg.field_l = ProxyAuthenticationRequiredException.a(var2Lifetime63, -12465);
           }
-          var2Lifetime64 = jk.a(1, "barriername");
+          var2Lifetime64 = ViewportSizingController.a(1, "barriername");
           if (null != var2Lifetime64) {
             BoundedRandomAccessFile.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime64, -12465);
           }
-          var2Lifetime65 = jk.a(1, "bonusscore");
+          var2Lifetime65 = ViewportSizingController.a(1, "bonusscore");
           if (var2Lifetime65 != null) {
             rl.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime65, -12465);
           }
-          var2Lifetime66 = jk.a(1, "scoreis");
+          var2Lifetime66 = ViewportSizingController.a(1, "scoreis");
           if (var2Lifetime66 != null) {
             ke.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime66, -12465);
           }
-          var2Lifetime67 = jk.a(1, "timenom");
+          var2Lifetime67 = ViewportSizingController.a(1, "timenom");
           if (var2Lifetime67 != null) {
             cf.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime67, -12465);
           }
-          var2Lifetime68 = jk.a(1, "wave");
+          var2Lifetime68 = ViewportSizingController.a(1, "wave");
           if (null != var2Lifetime68) {
             gb.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime68, -12465);
           }
-          var2Lifetime69 = jk.a(1, "thingboss");
+          var2Lifetime69 = ViewportSizingController.a(1, "thingboss");
           if (null != var2Lifetime69) {
             IndexedSpriteState.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime69, -12465);
           }
-          var2Lifetime70 = jk.a(1, "sneakoname");
+          var2Lifetime70 = ViewportSizingController.a(1, "sneakoname");
           if (var2Lifetime70 != null) {
             k.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime70, -12465);
           }
-          var2Lifetime71 = jk.a(1, "paniconame");
+          var2Lifetime71 = ViewportSizingController.a(1, "paniconame");
           if (var2Lifetime71 != null) {
             od.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime71, -12465);
           }
-          var2Lifetime72 = jk.a(1, "splittoname");
+          var2Lifetime72 = ViewportSizingController.a(1, "splittoname");
           if (null != var2Lifetime72) {
             bi.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime72, -12465);
           }
-          var2Lifetime73 = jk.a(1, "awesomeoname");
+          var2Lifetime73 = ViewportSizingController.a(1, "awesomeoname");
           if (null != var2Lifetime73) {
             ProxyAuthenticationRequiredException.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime73, -12465);
           }
-          var2Lifetime74 = jk.a(1, "irononame");
+          var2Lifetime74 = ViewportSizingController.a(1, "irononame");
           if (var2Lifetime74 != null) {
             uh.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime74, -12465);
           }
-          var2Lifetime75 = jk.a(1, "ghostoname");
+          var2Lifetime75 = ViewportSizingController.a(1, "ghostoname");
           if (var2Lifetime75 != null) {
             ArchiveProvider.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime75, -12465);
           }
-          var2Lifetime76 = jk.a(1, "blamboname");
+          var2Lifetime76 = ViewportSizingController.a(1, "blamboname");
           if (null != var2Lifetime76) {
             gd.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime76, -12465);
           }
-          var2Lifetime77 = jk.a(1, "bomboname");
+          var2Lifetime77 = ViewportSizingController.a(1, "bomboname");
           if (null != var2Lifetime77) {
             jd.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime77, -12465);
           }
-          var2Lifetime78 = jk.a(1, "flyboname");
+          var2Lifetime78 = ViewportSizingController.a(1, "flyboname");
           if (var2Lifetime78 != null) {
             IsaacRandom.field_g = ProxyAuthenticationRequiredException.a(var2Lifetime78, -12465);
           }
-          var2Lifetime79 = jk.a(1, "toughoname");
+          var2Lifetime79 = ViewportSizingController.a(1, "toughoname");
           if (var2Lifetime79 != null) {
             NameSuggestionsPanel.field_A = ProxyAuthenticationRequiredException.a(var2Lifetime79, -12465);
           }
-          var2Lifetime80 = jk.a(1, "speedoname");
+          var2Lifetime80 = ViewportSizingController.a(1, "speedoname");
           if (null != var2Lifetime80) {
             IsaacRandom.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime80, -12465);
           }
-          var2Lifetime81 = jk.a(1, "swarmoname");
+          var2Lifetime81 = ViewportSizingController.a(1, "swarmoname");
           if (var2Lifetime81 != null) {
             th.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime81, -12465);
           }
-          var2Lifetime82 = jk.a(1, "normoname");
+          var2Lifetime82 = ViewportSizingController.a(1, "normoname");
           if (null != var2Lifetime82) {
             AccountCreationResultPanel.field_gb = ProxyAuthenticationRequiredException.a(var2Lifetime82, -12465);
           }
-          var2Lifetime83 = jk.a(1, "awesomewin");
+          var2Lifetime83 = ViewportSizingController.a(1, "awesomewin");
           if (var2Lifetime83 != null) {
             PacketBuffer.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime83, -12465);
           }
-          var2Lifetime84 = jk.a(1, "blambolicouswin");
+          var2Lifetime84 = ViewportSizingController.a(1, "blambolicouswin");
           if (null != var2Lifetime84) {
             AgeValidator.field_o = ProxyAuthenticationRequiredException.a(var2Lifetime84, -12465);
           }
-          var2Lifetime85 = jk.a(1, "norbsomewin");
+          var2Lifetime85 = ViewportSizingController.a(1, "norbsomewin");
           if (null != var2Lifetime85) {
             TextHotspotBounds.field_r = ProxyAuthenticationRequiredException.a(var2Lifetime85, -12465);
           }
-          var2Lifetime86 = jk.a(1, "orbsomewin");
+          var2Lifetime86 = ViewportSizingController.a(1, "orbsomewin");
           if (null != var2Lifetime86) {
             oe.field_q = ProxyAuthenticationRequiredException.a(var2Lifetime86, -12465);
           }
-          var2Lifetime87 = jk.a(1, "youwon");
+          var2Lifetime87 = ViewportSizingController.a(1, "youwon");
           if (null != var2Lifetime87) {
             bi.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime87, -12465);
           }
-          var2Lifetime88 = jk.a(1, "institle");
+          var2Lifetime88 = ViewportSizingController.a(1, "institle");
           if (var2Lifetime88 != null) {
             TextFieldValidator.field_l = ProxyAuthenticationRequiredException.a(var2Lifetime88, -12465);
           }
-          var2Lifetime89 = jk.a(1, "scoretitle");
+          var2Lifetime89 = ViewportSizingController.a(1, "scoretitle");
           if (var2Lifetime89 != null) {
             NameSuggestionsPanel.field_F = ProxyAuthenticationRequiredException.a(var2Lifetime89, -12465);
           }
-          var2Lifetime90 = jk.a(1, "wavetitle");
+          var2Lifetime90 = ViewportSizingController.a(1, "wavetitle");
           if (null != var2Lifetime90) {
             nh.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime90, -12465);
           }
-          var2Lifetime91 = jk.a(1, "nametitle");
+          var2Lifetime91 = ViewportSizingController.a(1, "nametitle");
           if (null != var2Lifetime91) {
             bg.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime91, -12465);
           }
-          var2Lifetime92 = jk.a(1, "bsths");
+          var2Lifetime92 = ViewportSizingController.a(1, "bsths");
           if (null != var2Lifetime92) {
             ProxyAuthenticationRequiredException.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime92, -12465);
           }
-          var2Lifetime93 = jk.a(1, "myhs");
+          var2Lifetime93 = ViewportSizingController.a(1, "myhs");
           if (var2Lifetime93 != null) {
             hh.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime93, -12465);
           }
-          var2Lifetime94 = jk.a(1, "allhs");
+          var2Lifetime94 = ViewportSizingController.a(1, "allhs");
           if (var2Lifetime94 != null) {
             df.field_a = ProxyAuthenticationRequiredException.a(var2Lifetime94, -12465);
           }
-          var2Lifetime95 = jk.a(1, "thisishidden");
+          var2Lifetime95 = ViewportSizingController.a(1, "thisishidden");
           if (var2Lifetime95 != null) {
             od.field_h = ProxyAuthenticationRequiredException.a(var2Lifetime95, -12465);
           }
-          var2Lifetime96 = jk.a(1, "orbcoin");
+          var2Lifetime96 = ViewportSizingController.a(1, "orbcoin");
           if (var2Lifetime96 != null) {
             nf.field_n = ProxyAuthenticationRequiredException.a(var2Lifetime96, -12465);
           }
-          var2Lifetime97 = jk.a(1, "unknownstuff");
+          var2Lifetime97 = ViewportSizingController.a(1, "unknownstuff");
           if (null != var2Lifetime97) {
             OrbDefence.field_E = ProxyAuthenticationRequiredException.a(var2Lifetime97, -12465);
           }
-          var2Lifetime98 = jk.a(1, "orbpoints");
+          var2Lifetime98 = ViewportSizingController.a(1, "orbpoints");
           if (null != var2Lifetime98) {
             BufferedRandomAccessFile.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime98, -12465);
           }
-          var2Lifetime99 = jk.a(1, "achievethisgame");
+          var2Lifetime99 = ViewportSizingController.a(1, "achievethisgame");
           if (var2Lifetime99 != null) {
             ja.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime99, -12465);
           }
-          var2Lifetime100 = jk.a(1, "achieve");
+          var2Lifetime100 = ViewportSizingController.a(1, "achieve");
           if (var2Lifetime100 != null) {
             wc.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime100, -12465);
           }
-          var2Lifetime101 = jk.a(1, "thousandseperator");
+          var2Lifetime101 = ViewportSizingController.a(1, "thousandseperator");
           if (var2Lifetime101 != null) {
             ck.field_k = ProxyAuthenticationRequiredException.a(var2Lifetime101, -12465);
           }
-          var2Lifetime102 = jk.a(1, "cs5");
+          var2Lifetime102 = ViewportSizingController.a(1, "cs5");
           if (var2Lifetime102 != null) {
             kd.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime102, -12465);
           }
-          var2Lifetime103 = jk.a(1, "cs4");
+          var2Lifetime103 = ViewportSizingController.a(1, "cs4");
           if (var2Lifetime103 != null) {
             p.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime103, -12465);
           }
-          var2Lifetime104 = jk.a(1, "bs5");
+          var2Lifetime104 = ViewportSizingController.a(1, "bs5");
           if (var2Lifetime104 != null) {
             NetworkArchiveRequest.field_r = ProxyAuthenticationRequiredException.a(var2Lifetime104, -12465);
           }
-          var2Lifetime105 = jk.a(1, "bs4");
+          var2Lifetime105 = ViewportSizingController.a(1, "bs4");
           if (null != var2Lifetime105) {
             MatchingFieldValidator.field_o = ProxyAuthenticationRequiredException.a(var2Lifetime105, -12465);
           }
-          var2Lifetime106 = jk.a(1, "ic5");
+          var2Lifetime106 = ViewportSizingController.a(1, "ic5");
           if (var2Lifetime106 != null) {
             ua.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime106, -12465);
           }
-          var2Lifetime107 = jk.a(1, "ic4");
+          var2Lifetime107 = ViewportSizingController.a(1, "ic4");
           if (var2Lifetime107 != null) {
             ConfirmedEmailAvailabilityValidator.field_q = ProxyAuthenticationRequiredException.a(var2Lifetime107, -12465);
           }
-          var2Lifetime108 = jk.a(1, "bb5");
+          var2Lifetime108 = ViewportSizingController.a(1, "bb5");
           if (null != var2Lifetime108) {
             RegistrationAgreementPane.field_E = ProxyAuthenticationRequiredException.a(var2Lifetime108, -12465);
           }
-          var2Lifetime109 = jk.a(1, "bb4");
+          var2Lifetime109 = ViewportSizingController.a(1, "bb4");
           if (null != var2Lifetime109) {
             MidiPcmStream.field_B = ProxyAuthenticationRequiredException.a(var2Lifetime109, -12465);
           }
-          var2Lifetime110 = jk.a(1, "es5");
+          var2Lifetime110 = ViewportSizingController.a(1, "es5");
           if (null != var2Lifetime110) {
             ua.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime110, -12465);
           }
-          var2Lifetime111 = jk.a(1, "es4");
+          var2Lifetime111 = ViewportSizingController.a(1, "es4");
           if (var2Lifetime111 != null) {
             de.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime111, -12465);
           }
-          var2Lifetime112 = jk.a(1, "fb5");
+          var2Lifetime112 = ViewportSizingController.a(1, "fb5");
           if (null != var2Lifetime112) {
             RegistrationAgreementPane.field_L = ProxyAuthenticationRequiredException.a(var2Lifetime112, -12465);
           }
-          var2Lifetime113 = jk.a(1, "fb4");
+          var2Lifetime113 = ViewportSizingController.a(1, "fb4");
           if (null != var2Lifetime113) {
             nd.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime113, -12465);
           }
-          var2Lifetime114 = jk.a(1, "levellocked");
+          var2Lifetime114 = ViewportSizingController.a(1, "levellocked");
           if (var2Lifetime114 != null) {
             wl.field_b = ProxyAuthenticationRequiredException.a(var2Lifetime114, -12465);
           }
-          var2Lifetime115 = jk.a(1, "memberonlylevel");
+          var2Lifetime115 = ViewportSizingController.a(1, "memberonlylevel");
           if (null != var2Lifetime115) {
             of.field_I = ProxyAuthenticationRequiredException.a(var2Lifetime115, -12465);
           }
-          var2Lifetime116 = jk.a(1, "levelselect");
+          var2Lifetime116 = ViewportSizingController.a(1, "levelselect");
           if (null != var2Lifetime116) {
             lc.field_u = ProxyAuthenticationRequiredException.a(var2Lifetime116, -12465);
           }
-          var2Lifetime117 = jk.a(1, "startfreegame");
+          var2Lifetime117 = ViewportSizingController.a(1, "startfreegame");
           if (var2Lifetime117 != null) {
             wh.field_d = ProxyAuthenticationRequiredException.a(var2Lifetime117, -12465);
           }
-          var2Lifetime118 = jk.a(1, "startmembersgame");
+          var2Lifetime118 = ViewportSizingController.a(1, "startmembersgame");
           if (null != var2Lifetime118) {
             k.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime118, -12465);
           }
-          var2Lifetime119 = jk.a(1, "achievement_names,0");
+          var2Lifetime119 = ViewportSizingController.a(1, "achievement_names,0");
           if (null != var2Lifetime119) {
             gj.field_j[0] = ProxyAuthenticationRequiredException.a(var2Lifetime119, -12465);
           }
-          var2Lifetime120 = jk.a(1, "achievement_names,1");
+          var2Lifetime120 = ViewportSizingController.a(1, "achievement_names,1");
           if (var2Lifetime120 != null) {
             gj.field_j[1] = ProxyAuthenticationRequiredException.a(var2Lifetime120, -12465);
           }
-          var2Lifetime121 = jk.a(1, "achievement_names,2");
+          var2Lifetime121 = ViewportSizingController.a(1, "achievement_names,2");
           if (var2Lifetime121 != null) {
             gj.field_j[2] = ProxyAuthenticationRequiredException.a(var2Lifetime121, -12465);
           }
-          var2Lifetime122 = jk.a(1, "achievement_names,3");
+          var2Lifetime122 = ViewportSizingController.a(1, "achievement_names,3");
           if (var2Lifetime122 != null) {
             gj.field_j[3] = ProxyAuthenticationRequiredException.a(var2Lifetime122, -12465);
           }
-          var2Lifetime123 = jk.a(1, "achievement_names,4");
+          var2Lifetime123 = ViewportSizingController.a(1, "achievement_names,4");
           if (null != var2Lifetime123) {
             gj.field_j[4] = ProxyAuthenticationRequiredException.a(var2Lifetime123, -12465);
           }
-          var2Lifetime124 = jk.a(1, "achievement_names,5");
+          var2Lifetime124 = ViewportSizingController.a(1, "achievement_names,5");
           if (var2Lifetime124 != null) {
             gj.field_j[5] = ProxyAuthenticationRequiredException.a(var2Lifetime124, -12465);
           }
-          var2Lifetime125 = jk.a(1, "achievement_names,6");
+          var2Lifetime125 = ViewportSizingController.a(1, "achievement_names,6");
           if (null != var2Lifetime125) {
             gj.field_j[6] = ProxyAuthenticationRequiredException.a(var2Lifetime125, -12465);
           }
-          var2Lifetime126 = jk.a(1, "achievement_names,7");
+          var2Lifetime126 = ViewportSizingController.a(1, "achievement_names,7");
           if (var2Lifetime126 != null) {
             gj.field_j[7] = ProxyAuthenticationRequiredException.a(var2Lifetime126, -12465);
           }
-          var2Lifetime127 = jk.a(1, "achievement_names,8");
+          var2Lifetime127 = ViewportSizingController.a(1, "achievement_names,8");
           if (var2Lifetime127 != null) {
             gj.field_j[8] = ProxyAuthenticationRequiredException.a(var2Lifetime127, -12465);
           }
-          var2Lifetime128 = jk.a(1, "achievement_names,9");
+          var2Lifetime128 = ViewportSizingController.a(1, "achievement_names,9");
           if (var2Lifetime128 != null) {
             gj.field_j[9] = ProxyAuthenticationRequiredException.a(var2Lifetime128, -12465);
           }
-          var2Lifetime129 = jk.a(1, "achievement_names,10");
+          var2Lifetime129 = ViewportSizingController.a(1, "achievement_names,10");
           if (var2Lifetime129 != null) {
             gj.field_j[10] = ProxyAuthenticationRequiredException.a(var2Lifetime129, -12465);
           }
-          var2Lifetime130 = jk.a(1, "achievement_names,11");
+          var2Lifetime130 = ViewportSizingController.a(1, "achievement_names,11");
           if (var2Lifetime130 != null) {
             gj.field_j[11] = ProxyAuthenticationRequiredException.a(var2Lifetime130, -12465);
           }
-          var2Lifetime131 = jk.a(1, "achievement_names,12");
+          var2Lifetime131 = ViewportSizingController.a(1, "achievement_names,12");
           if (null != var2Lifetime131) {
             gj.field_j[12] = ProxyAuthenticationRequiredException.a(var2Lifetime131, -12465);
           }
-          var2Lifetime132 = jk.a(1, "achievement_names,13");
+          var2Lifetime132 = ViewportSizingController.a(1, "achievement_names,13");
           if (null != var2Lifetime132) {
             gj.field_j[13] = ProxyAuthenticationRequiredException.a(var2Lifetime132, -12465);
           }
-          var2Lifetime133 = jk.a(1, "achievement_names,14");
+          var2Lifetime133 = ViewportSizingController.a(1, "achievement_names,14");
           if (null != var2Lifetime133) {
             gj.field_j[14] = ProxyAuthenticationRequiredException.a(var2Lifetime133, -12465);
           }
-          var2Lifetime134 = jk.a(1, "achievement_names,15");
+          var2Lifetime134 = ViewportSizingController.a(1, "achievement_names,15");
           if (null != var2Lifetime134) {
             gj.field_j[15] = ProxyAuthenticationRequiredException.a(var2Lifetime134, -12465);
           }
-          var2Lifetime135 = jk.a(1, "achievement_names,16");
+          var2Lifetime135 = ViewportSizingController.a(1, "achievement_names,16");
           if (var2Lifetime135 != null) {
             gj.field_j[16] = ProxyAuthenticationRequiredException.a(var2Lifetime135, -12465);
           }
-          var2Lifetime136 = jk.a(1, "achievement_names,17");
+          var2Lifetime136 = ViewportSizingController.a(1, "achievement_names,17");
           if (null != var2Lifetime136) {
             gj.field_j[17] = ProxyAuthenticationRequiredException.a(var2Lifetime136, -12465);
           }
-          var2Lifetime137 = jk.a(1, "achievement_names,18");
+          var2Lifetime137 = ViewportSizingController.a(1, "achievement_names,18");
           if (var2Lifetime137 != null) {
             gj.field_j[18] = ProxyAuthenticationRequiredException.a(var2Lifetime137, -12465);
           }
-          var2Lifetime138 = jk.a(1, "achievement_names,19");
+          var2Lifetime138 = ViewportSizingController.a(1, "achievement_names,19");
           if (null != var2Lifetime138) {
             gj.field_j[19] = ProxyAuthenticationRequiredException.a(var2Lifetime138, -12465);
           }
-          var2Lifetime139 = jk.a(1, "achievement_names,20");
+          var2Lifetime139 = ViewportSizingController.a(1, "achievement_names,20");
           if (var2Lifetime139 != null) {
             gj.field_j[20] = ProxyAuthenticationRequiredException.a(var2Lifetime139, -12465);
           }
-          var2Lifetime140 = jk.a(1, "achievement_names,21");
+          var2Lifetime140 = ViewportSizingController.a(1, "achievement_names,21");
           if (var2Lifetime140 != null) {
             gj.field_j[21] = ProxyAuthenticationRequiredException.a(var2Lifetime140, -12465);
           }
-          var2Lifetime141 = jk.a(1, "achievement_names,22");
+          var2Lifetime141 = ViewportSizingController.a(1, "achievement_names,22");
           if (var2Lifetime141 != null) {
             gj.field_j[22] = ProxyAuthenticationRequiredException.a(var2Lifetime141, -12465);
           }
-          var2Lifetime142 = jk.a(1, "achievement_names,23");
+          var2Lifetime142 = ViewportSizingController.a(1, "achievement_names,23");
           if (null != var2Lifetime142) {
             gj.field_j[23] = ProxyAuthenticationRequiredException.a(var2Lifetime142, -12465);
           }
-          var2Lifetime143 = jk.a(1, "achievement_criteria,0");
+          var2Lifetime143 = ViewportSizingController.a(1, "achievement_criteria,0");
           if (var2Lifetime143 != null) {
             field_b[0] = ProxyAuthenticationRequiredException.a(var2Lifetime143, -12465);
           }
-          var2Lifetime144 = jk.a(1, "achievement_criteria,1");
+          var2Lifetime144 = ViewportSizingController.a(1, "achievement_criteria,1");
           if (var2Lifetime144 != null) {
             field_b[1] = ProxyAuthenticationRequiredException.a(var2Lifetime144, -12465);
           }
-          var2Lifetime145 = jk.a(1, "achievement_criteria,2");
+          var2Lifetime145 = ViewportSizingController.a(1, "achievement_criteria,2");
           if (var2Lifetime145 != null) {
             field_b[2] = ProxyAuthenticationRequiredException.a(var2Lifetime145, -12465);
           }
-          var2Lifetime146 = jk.a(1, "achievement_criteria,3");
+          var2Lifetime146 = ViewportSizingController.a(1, "achievement_criteria,3");
           if (null != var2Lifetime146) {
             field_b[3] = ProxyAuthenticationRequiredException.a(var2Lifetime146, -12465);
           }
-          var2Lifetime147 = jk.a(1, "achievement_criteria,4");
+          var2Lifetime147 = ViewportSizingController.a(1, "achievement_criteria,4");
           if (null != var2Lifetime147) {
             field_b[4] = ProxyAuthenticationRequiredException.a(var2Lifetime147, -12465);
           }
-          var2Lifetime148 = jk.a(1, "achievement_criteria,5");
+          var2Lifetime148 = ViewportSizingController.a(1, "achievement_criteria,5");
           if (var2Lifetime148 != null) {
             field_b[5] = ProxyAuthenticationRequiredException.a(var2Lifetime148, -12465);
           }
-          var2Lifetime149 = jk.a(1, "achievement_criteria,6");
+          var2Lifetime149 = ViewportSizingController.a(1, "achievement_criteria,6");
           if (null != var2Lifetime149) {
             field_b[6] = ProxyAuthenticationRequiredException.a(var2Lifetime149, -12465);
           }
-          var2Lifetime150 = jk.a(1, "achievement_criteria,7");
+          var2Lifetime150 = ViewportSizingController.a(1, "achievement_criteria,7");
           if (null != var2Lifetime150) {
             field_b[7] = ProxyAuthenticationRequiredException.a(var2Lifetime150, -12465);
           }
-          var2Lifetime151 = jk.a(1, "achievement_criteria,8");
+          var2Lifetime151 = ViewportSizingController.a(1, "achievement_criteria,8");
           if (var2Lifetime151 != null) {
             field_b[8] = ProxyAuthenticationRequiredException.a(var2Lifetime151, -12465);
           }
-          var2Lifetime152 = jk.a(1, "achievement_criteria,9");
+          var2Lifetime152 = ViewportSizingController.a(1, "achievement_criteria,9");
           if (var2Lifetime152 != null) {
             field_b[9] = ProxyAuthenticationRequiredException.a(var2Lifetime152, -12465);
           }
-          var2Lifetime153 = jk.a(1, "achievement_criteria,10");
+          var2Lifetime153 = ViewportSizingController.a(1, "achievement_criteria,10");
           if (var2Lifetime153 != null) {
             field_b[10] = ProxyAuthenticationRequiredException.a(var2Lifetime153, -12465);
           }
-          var2Lifetime154 = jk.a(1, "achievement_criteria,11");
+          var2Lifetime154 = ViewportSizingController.a(1, "achievement_criteria,11");
           if (var2Lifetime154 != null) {
             field_b[11] = ProxyAuthenticationRequiredException.a(var2Lifetime154, -12465);
           }
-          var2Lifetime155 = jk.a(1, "achievement_criteria,12");
+          var2Lifetime155 = ViewportSizingController.a(1, "achievement_criteria,12");
           if (null != var2Lifetime155) {
             field_b[12] = ProxyAuthenticationRequiredException.a(var2Lifetime155, -12465);
           }
-          var2Lifetime156 = jk.a(1, "achievement_criteria,13");
+          var2Lifetime156 = ViewportSizingController.a(1, "achievement_criteria,13");
           if (var2Lifetime156 != null) {
             field_b[13] = ProxyAuthenticationRequiredException.a(var2Lifetime156, -12465);
           }
-          var2Lifetime157 = jk.a(1, "achievement_criteria,14");
+          var2Lifetime157 = ViewportSizingController.a(1, "achievement_criteria,14");
           if (var2Lifetime157 != null) {
             field_b[14] = ProxyAuthenticationRequiredException.a(var2Lifetime157, -12465);
           }
-          var2Lifetime158 = jk.a(1, "achievement_criteria,15");
+          var2Lifetime158 = ViewportSizingController.a(1, "achievement_criteria,15");
           if (var2Lifetime158 != null) {
             field_b[15] = ProxyAuthenticationRequiredException.a(var2Lifetime158, -12465);
           }
-          var2Lifetime159 = jk.a(1, "achievement_criteria,16");
+          var2Lifetime159 = ViewportSizingController.a(1, "achievement_criteria,16");
           if (var2Lifetime159 != null) {
             field_b[16] = ProxyAuthenticationRequiredException.a(var2Lifetime159, -12465);
           }
-          var2Lifetime160 = jk.a(1, "achievement_criteria,17");
+          var2Lifetime160 = ViewportSizingController.a(1, "achievement_criteria,17");
           if (null != var2Lifetime160) {
             field_b[17] = ProxyAuthenticationRequiredException.a(var2Lifetime160, -12465);
           }
-          var2Lifetime161 = jk.a(1, "achievement_criteria,18");
+          var2Lifetime161 = ViewportSizingController.a(1, "achievement_criteria,18");
           if (var2Lifetime161 != null) {
             field_b[18] = ProxyAuthenticationRequiredException.a(var2Lifetime161, -12465);
           }
-          var2Lifetime162 = jk.a(1, "achievement_criteria,19");
+          var2Lifetime162 = ViewportSizingController.a(1, "achievement_criteria,19");
           if (null != var2Lifetime162) {
             field_b[19] = ProxyAuthenticationRequiredException.a(var2Lifetime162, -12465);
           }
-          var2Lifetime163 = jk.a(1, "achievement_criteria,20");
+          var2Lifetime163 = ViewportSizingController.a(1, "achievement_criteria,20");
           if (null != var2Lifetime163) {
             field_b[20] = ProxyAuthenticationRequiredException.a(var2Lifetime163, -12465);
           }
-          var2Lifetime164 = jk.a(1, "achievement_criteria,21");
+          var2Lifetime164 = ViewportSizingController.a(1, "achievement_criteria,21");
           if (var2Lifetime164 != null) {
             field_b[21] = ProxyAuthenticationRequiredException.a(var2Lifetime164, -12465);
           }
-          var2Lifetime165 = jk.a(1, "achievement_criteria,22");
+          var2Lifetime165 = ViewportSizingController.a(1, "achievement_criteria,22");
           if (null != var2Lifetime165) {
             field_b[22] = ProxyAuthenticationRequiredException.a(var2Lifetime165, -12465);
           }
-          var2Lifetime166 = jk.a(1, "achievement_criteria,23");
+          var2Lifetime166 = ViewportSizingController.a(1, "achievement_criteria,23");
           if (var2Lifetime166 != null) {
             field_b[23] = ProxyAuthenticationRequiredException.a(var2Lifetime166, -12465);
           }
-          var2Lifetime167 = jk.a(1, "score_colon_space");
+          var2Lifetime167 = ViewportSizingController.a(1, "score_colon_space");
           if (var2Lifetime167 != null) {
             ProxyAuthenticationRequiredException.a(var2Lifetime167, -12465);
           }
-          var2Lifetime168 = jk.a(1, "instructions_pages,0");
+          var2Lifetime168 = ViewportSizingController.a(1, "instructions_pages,0");
           if (null != var2Lifetime168) {
             PcmOutputWorker.field_i[0] = ProxyAuthenticationRequiredException.a(var2Lifetime168, -12465);
           }
-          var2Lifetime169 = jk.a(1, "instructions_pages,1");
+          var2Lifetime169 = ViewportSizingController.a(1, "instructions_pages,1");
           if (null != var2Lifetime169) {
             PcmOutputWorker.field_i[1] = ProxyAuthenticationRequiredException.a(var2Lifetime169, -12465);
           }
-          var2Lifetime170 = jk.a(1, "instructions_pages,2");
+          var2Lifetime170 = ViewportSizingController.a(1, "instructions_pages,2");
           if (null != var2Lifetime170) {
             PcmOutputWorker.field_i[2] = ProxyAuthenticationRequiredException.a(var2Lifetime170, -12465);
           }
-          var2Lifetime171 = jk.a(1, "instructions_pages,3");
+          var2Lifetime171 = ViewportSizingController.a(1, "instructions_pages,3");
           if (var2Lifetime171 != null) {
             PcmOutputWorker.field_i[3] = ProxyAuthenticationRequiredException.a(var2Lifetime171, -12465);
           }
-          var2Lifetime172 = jk.a(1, "instructions_pages,4");
+          var2Lifetime172 = ViewportSizingController.a(1, "instructions_pages,4");
           if (null != var2Lifetime172) {
             PcmOutputWorker.field_i[4] = ProxyAuthenticationRequiredException.a(var2Lifetime172, -12465);
           }
-          var2Lifetime173 = jk.a(1, "instructions_pages,5");
+          var2Lifetime173 = ViewportSizingController.a(1, "instructions_pages,5");
           if (null != var2Lifetime173) {
             PcmOutputWorker.field_i[5] = ProxyAuthenticationRequiredException.a(var2Lifetime173, -12465);
           }
-          var2Lifetime174 = jk.a(1, "instructions_pages,6");
+          var2Lifetime174 = ViewportSizingController.a(1, "instructions_pages,6");
           if (null != var2Lifetime174) {
             PcmOutputWorker.field_i[6] = ProxyAuthenticationRequiredException.a(var2Lifetime174, -12465);
           }
-          var2Lifetime175 = jk.a(1, "tutorialon");
+          var2Lifetime175 = ViewportSizingController.a(1, "tutorialon");
           if (var2Lifetime175 != null) {
             TextHotspotBounds.field_m = ProxyAuthenticationRequiredException.a(var2Lifetime175, -12465);
           }
-          var2Lifetime176 = jk.a(1, "tutorialoff");
+          var2Lifetime176 = ViewportSizingController.a(1, "tutorialoff");
           if (var2Lifetime176 != null) {
             db.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime176, -12465);
           }
-          var2Lifetime177 = jk.a(1, "levelnames,0");
+          var2Lifetime177 = ViewportSizingController.a(1, "levelnames,0");
           if (var2Lifetime177 != null) {
             gb.field_g[0] = ProxyAuthenticationRequiredException.a(var2Lifetime177, -12465);
           }
-          var2Lifetime178 = jk.a(1, "levelnames,1");
+          var2Lifetime178 = ViewportSizingController.a(1, "levelnames,1");
           if (null != var2Lifetime178) {
             gb.field_g[1] = ProxyAuthenticationRequiredException.a(var2Lifetime178, -12465);
           }
-          var2Lifetime179 = jk.a(1, "levelnames,2");
+          var2Lifetime179 = ViewportSizingController.a(1, "levelnames,2");
           if (var2Lifetime179 != null) {
             gb.field_g[2] = ProxyAuthenticationRequiredException.a(var2Lifetime179, -12465);
           }
-          var2Lifetime180 = jk.a(1, "levelnames,3");
+          var2Lifetime180 = ViewportSizingController.a(1, "levelnames,3");
           if (var2Lifetime180 != null) {
             gb.field_g[3] = ProxyAuthenticationRequiredException.a(var2Lifetime180, -12465);
           }
-          var2Lifetime181 = jk.a(1, "levelnames,4");
+          var2Lifetime181 = ViewportSizingController.a(1, "levelnames,4");
           if (null != var2Lifetime181) {
             gb.field_g[4] = ProxyAuthenticationRequiredException.a(var2Lifetime181, -12465);
           }
-          var2Lifetime182 = jk.a(1, "levelnames,5");
+          var2Lifetime182 = ViewportSizingController.a(1, "levelnames,5");
           if (null != var2Lifetime182) {
             gb.field_g[5] = ProxyAuthenticationRequiredException.a(var2Lifetime182, -12465);
           }
-          var2Lifetime183 = jk.a(1, "benefits,0");
+          var2Lifetime183 = ViewportSizingController.a(1, "benefits,0");
           if (null != var2Lifetime183) {
             SpriteGeometry.field_r[0] = ProxyAuthenticationRequiredException.a(var2Lifetime183, -12465);
           }
-          var2Lifetime184 = jk.a(1, "benefits,1");
+          var2Lifetime184 = ViewportSizingController.a(1, "benefits,1");
           if (var2Lifetime184 != null) {
             SpriteGeometry.field_r[1] = ProxyAuthenticationRequiredException.a(var2Lifetime184, -12465);
           }
-          var2Lifetime185 = jk.a(1, "benefits,2");
+          var2Lifetime185 = ViewportSizingController.a(1, "benefits,2");
           if (var2Lifetime185 != null) {
             SpriteGeometry.field_r[2] = ProxyAuthenticationRequiredException.a(var2Lifetime185, -12465);
           }

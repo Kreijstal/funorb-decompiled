@@ -996,6 +996,14 @@
       "renamedSymbol": "C:AlphaWidgetContainer"
     },
     {
+      "symbol": "C:jk",
+      "originalName": "jk",
+      "to": "ViewportSizingController",
+      "evidence": "Owns the requested and active viewport dimensions and applies adaptive resizing through the viewport callback.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ViewportSizingController"
+    },
+    {
       "symbol": "C:jl",
       "originalName": "jl",
       "to": "ArchiveProvider",
@@ -1378,6 +1386,14 @@
       "evidence": "Stores the per-note amplitude and release curves and their timing parameters.",
       "confidence": "reviewed",
       "renamedSymbol": "C:MusicPatchEnvelope"
+    },
+    {
+      "symbol": "C:rd",
+      "originalName": "rd",
+      "to": "ViewportResizeListener",
+      "evidence": "Receives resize requests from the viewport sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:ViewportResizeListener"
     },
     {
       "symbol": "C:re",
@@ -5593,7 +5609,55 @@
       "to": "clearStaticReferences",
       "evidence": "Complete cleanup statement proof reviewed: 4 null writes to 4 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish each target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 2f3e2f876e33112a099f53ee2575d4bf5d01b138b2a1b7805f8a38ec3b639928.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:jk.clearStaticReferences(B)V"
+      "renamedSymbol": "M:ViewportSizingController.clearStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:jk.a(III)V",
+      "originalName": "a",
+      "to": "setRequestedSize",
+      "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V"
+    },
+    {
+      "symbol": "M:jk.b(B)V",
+      "originalName": "b",
+      "to": "applyAdaptiveSize",
+      "evidence": "Source-purpose review: Applies the configured viewport bounds and aspect ratio and requests a resize when the dimensions change.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V"
+    },
+    {
+      "symbol": "M:jk.b(I)Z",
+      "originalName": "b",
+      "to": "canUseAdaptiveSize",
+      "evidence": "Source-purpose review: Checks the heap and client mode conditions for adaptive viewport sizing.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.canUseAdaptiveSize(I)Z"
+    },
+    {
+      "symbol": "M:jk.c(B)V",
+      "originalName": "c",
+      "to": "restoreWindowedSize",
+      "evidence": "Source-purpose review: Requests the viewport dimensions saved before fullscreen entry.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(B)V"
+    },
+    {
+      "symbol": "M:jk.c(I)Lea;",
+      "originalName": "c",
+      "to": "enterFullscreen",
+      "evidence": "Source-purpose review: Saves the current viewport dimensions, requests fullscreen dimensions, and restores the saved size if canvas creation fails.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.enterFullscreen(I)LFullscreenFocusCanvas;"
+    },
+    {
+      "symbol": "M:jk.d(B)V",
+      "originalName": "d",
+      "to": "updateViewport",
+      "evidence": "Source-purpose review: Updates the windowed viewport, choosing adaptive sizing or restoring the configured fixed dimensions.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.updateViewport(B)V"
     },
     {
       "symbol": "M:jl.a(I)Lhd;",
@@ -9066,6 +9130,14 @@
       "evidence": "Source-purpose review: Registers/root-retains a Win32 callback,loads the cursor,updates the retained window-procedure/visibility state under original monitors,and sends cursor-update messages for a Component. All incoming task dispatch/guard-call contexts reviewed;preserve boolean meaning,supplied SendMessage arguments,all early returns/field writes/guards/nulls/recursion and native-call/exception order.",
       "confidence": "reviewed",
       "renamedSymbol": "M:Win32CursorManager.setCursorVisible(ILjava/awt/Component;Z)V"
+    },
+    {
+      "symbol": "M:rd.a(BII)V",
+      "originalName": "a",
+      "to": "resizeViewport",
+      "evidence": "Source-purpose review: Declares the callback that receives viewport resize requests from the sizing controller.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(BII)V"
     },
     {
       "symbol": "M:re.a(B)V",
@@ -13565,9 +13637,9 @@
     },
     {
       "symbol": "C:jk",
-      "renamedSymbol": "C:jk",
+      "renamedSymbol": "C:ViewportSizingController",
       "originalName": "jk",
-      "renamedName": "jk",
+      "renamedName": "ViewportSizingController",
       "declaration": {
         "file": "jk.java",
         "start": 50,
@@ -14687,9 +14759,9 @@
     },
     {
       "symbol": "C:rd",
-      "renamedSymbol": "C:rd",
+      "renamedSymbol": "C:ViewportResizeListener",
       "originalName": "rd",
-      "renamedName": "rd",
+      "renamedName": "ViewportResizeListener",
       "declaration": {
         "file": "rd.java",
         "start": 48,
@@ -25357,7 +25429,7 @@
     },
     {
       "symbol": "F:jk.field_a:I",
-      "renamedSymbol": "F:jk.field_a:I",
+      "renamedSymbol": "F:ViewportSizingController.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -25368,7 +25440,7 @@
     },
     {
       "symbol": "F:jk.field_b:I",
-      "renamedSymbol": "F:jk.field_b:I",
+      "renamedSymbol": "F:ViewportSizingController.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -25379,7 +25451,7 @@
     },
     {
       "symbol": "F:jk.field_c:I",
-      "renamedSymbol": "F:jk.field_c:I",
+      "renamedSymbol": "F:ViewportSizingController.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -25390,7 +25462,7 @@
     },
     {
       "symbol": "F:jk.field_d:[Log;",
-      "renamedSymbol": "F:jk.field_d:[Log;",
+      "renamedSymbol": "F:ViewportSizingController.field_d:[Log;",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -25401,7 +25473,7 @@
     },
     {
       "symbol": "F:jk.field_e:I",
-      "renamedSymbol": "F:jk.field_e:I",
+      "renamedSymbol": "F:ViewportSizingController.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -25412,7 +25484,7 @@
     },
     {
       "symbol": "F:jk.field_f:I",
-      "renamedSymbol": "F:jk.field_f:I",
+      "renamedSymbol": "F:ViewportSizingController.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -25423,7 +25495,7 @@
     },
     {
       "symbol": "F:jk.field_g:I",
-      "renamedSymbol": "F:jk.field_g:I",
+      "renamedSymbol": "F:ViewportSizingController.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -25434,7 +25506,7 @@
     },
     {
       "symbol": "F:jk.field_h:I",
-      "renamedSymbol": "F:jk.field_h:I",
+      "renamedSymbol": "F:ViewportSizingController.field_h:I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -25445,7 +25517,7 @@
     },
     {
       "symbol": "F:jk.field_i:I",
-      "renamedSymbol": "F:jk.field_i:I",
+      "renamedSymbol": "F:ViewportSizingController.field_i:I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -25456,7 +25528,7 @@
     },
     {
       "symbol": "F:jk.field_j:[I",
-      "renamedSymbol": "F:jk.field_j:[I",
+      "renamedSymbol": "F:ViewportSizingController.field_j:[I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -25467,7 +25539,7 @@
     },
     {
       "symbol": "F:jk.field_k:I",
-      "renamedSymbol": "F:jk.field_k:I",
+      "renamedSymbol": "F:ViewportSizingController.field_k:I",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -25478,7 +25550,7 @@
     },
     {
       "symbol": "F:jk.field_l:Z",
-      "renamedSymbol": "F:jk.field_l:Z",
+      "renamedSymbol": "F:ViewportSizingController.field_l:Z",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -25489,7 +25561,7 @@
     },
     {
       "symbol": "F:jk.field_m:I",
-      "renamedSymbol": "F:jk.field_m:I",
+      "renamedSymbol": "F:ViewportSizingController.field_m:I",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -25500,7 +25572,7 @@
     },
     {
       "symbol": "F:jk.field_n:I",
-      "renamedSymbol": "F:jk.field_n:I",
+      "renamedSymbol": "F:ViewportSizingController.field_n:I",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -25511,7 +25583,7 @@
     },
     {
       "symbol": "F:jk.field_o:I",
-      "renamedSymbol": "F:jk.field_o:I",
+      "renamedSymbol": "F:ViewportSizingController.field_o:I",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -25522,7 +25594,7 @@
     },
     {
       "symbol": "F:jk.field_p:I",
-      "renamedSymbol": "F:jk.field_p:I",
+      "renamedSymbol": "F:ViewportSizingController.field_p:I",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -25533,7 +25605,7 @@
     },
     {
       "symbol": "F:jk.field_q:Lrd;",
-      "renamedSymbol": "F:jk.field_q:Lrd;",
+      "renamedSymbol": "F:ViewportSizingController.field_q:LViewportResizeListener;",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -25544,7 +25616,7 @@
     },
     {
       "symbol": "F:jk.field_r:[Ljava/lang/String;",
-      "renamedSymbol": "F:jk.field_r:[Ljava/lang/String;",
+      "renamedSymbol": "F:ViewportSizingController.field_r:[Ljava/lang/String;",
       "originalName": "field_r",
       "renamedName": "field_r",
       "declaration": {
@@ -25555,7 +25627,7 @@
     },
     {
       "symbol": "F:jk.field_s:F",
-      "renamedSymbol": "F:jk.field_s:F",
+      "renamedSymbol": "F:ViewportSizingController.field_s:F",
       "originalName": "field_s",
       "renamedName": "field_s",
       "declaration": {
@@ -25566,7 +25638,7 @@
     },
     {
       "symbol": "F:jk.field_t:[I",
-      "renamedSymbol": "F:jk.field_t:[I",
+      "renamedSymbol": "F:ViewportSizingController.field_t:[I",
       "originalName": "field_t",
       "renamedName": "field_t",
       "declaration": {
@@ -25577,7 +25649,7 @@
     },
     {
       "symbol": "F:jk.field_u:I",
-      "renamedSymbol": "F:jk.field_u:I",
+      "renamedSymbol": "F:ViewportSizingController.field_u:I",
       "originalName": "field_u",
       "renamedName": "field_u",
       "declaration": {
@@ -25588,7 +25660,7 @@
     },
     {
       "symbol": "F:jk.field_v:I",
-      "renamedSymbol": "F:jk.field_v:I",
+      "renamedSymbol": "F:ViewportSizingController.field_v:I",
       "originalName": "field_v",
       "renamedName": "field_v",
       "declaration": {
@@ -29977,7 +30049,7 @@
     },
     {
       "symbol": "F:ne.field_b:Ljk;",
-      "renamedSymbol": "F:ne.field_b:Ljk;",
+      "renamedSymbol": "F:ne.field_b:LViewportSizingController;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -93161,7 +93233,7 @@
     },
     {
       "symbol": "L:jk.a(I)V#0",
-      "renamedSymbol": "L:jk.a(I)V#0",
+      "renamedSymbol": "L:ViewportSizingController.a(I)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -93172,7 +93244,7 @@
     },
     {
       "symbol": "L:jk.a(I)V#1",
-      "renamedSymbol": "L:jk.a(I)V#1",
+      "renamedSymbol": "L:ViewportSizingController.a(I)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93183,7 +93255,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -93194,7 +93266,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -93205,7 +93277,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#10",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#10",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#10",
       "originalName": "stackIn_54_0",
       "renamedName": "stackIn_54_0",
       "declaration": {
@@ -93216,7 +93288,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#11",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#11",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#11",
       "originalName": "stackIn_62_0",
       "renamedName": "stackIn_62_0",
       "declaration": {
@@ -93227,7 +93299,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#12",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#12",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#12",
       "originalName": "stackIn_65_0",
       "renamedName": "stackIn_65_0",
       "declaration": {
@@ -93238,7 +93310,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#13",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#13",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#13",
       "originalName": "stackIn_68_0",
       "renamedName": "stackIn_68_0",
       "declaration": {
@@ -93249,7 +93321,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#14",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#14",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#14",
       "originalName": "stackIn_68_1",
       "renamedName": "stackIn_68_1",
       "declaration": {
@@ -93260,7 +93332,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#15",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#15",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#15",
       "originalName": "stackIn_69_2",
       "renamedName": "stackIn_69_2",
       "declaration": {
@@ -93271,7 +93343,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#16",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#16",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#16",
       "originalName": "stackIn_71_1",
       "renamedName": "stackIn_71_1",
       "declaration": {
@@ -93282,7 +93354,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#17",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#17",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#17",
       "originalName": "stackIn_72_2",
       "renamedName": "stackIn_72_2",
       "declaration": {
@@ -93293,7 +93365,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#18",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#18",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#18",
       "originalName": "stackIn_74_1",
       "renamedName": "stackIn_74_1",
       "declaration": {
@@ -93304,7 +93376,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#19",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#19",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#19",
       "originalName": "stackIn_75_2",
       "renamedName": "stackIn_75_2",
       "declaration": {
@@ -93315,7 +93387,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
       "originalName": "stackIn_20_0",
       "renamedName": "stackIn_20_0",
       "declaration": {
@@ -93326,7 +93398,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#20",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#20",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#20",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -93337,7 +93409,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#21",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#21",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#21",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -93348,7 +93420,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#22",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#22",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#22",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -93359,7 +93431,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#23",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#23",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#23",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -93370,7 +93442,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#24",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#24",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#24",
       "originalName": "var9_ref_String",
       "renamedName": "var9_ref_String",
       "declaration": {
@@ -93381,7 +93453,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#25",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#25",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#25",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -93392,7 +93464,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#26",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#26",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#26",
       "originalName": "var11_ref_String",
       "renamedName": "var11_ref_String",
       "declaration": {
@@ -93403,7 +93475,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#27",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#27",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#27",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -93414,7 +93486,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#28",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#28",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#28",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -93425,7 +93497,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#29",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#29",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#29",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -93436,7 +93508,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -93447,7 +93519,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#30",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#30",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#30",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -93458,7 +93530,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#31",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#31",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#31",
       "originalName": "var11_ref_StringLifetime1",
       "renamedName": "var11_ref_StringLifetime1",
       "declaration": {
@@ -93469,7 +93541,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#32",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#32",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#32",
       "originalName": "var11_ref_StringLifetime2",
       "renamedName": "var11_ref_StringLifetime2",
       "declaration": {
@@ -93480,7 +93552,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#33",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#33",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#33",
       "originalName": "var11_ref_StringLifetime3",
       "renamedName": "var11_ref_StringLifetime3",
       "declaration": {
@@ -93491,7 +93563,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#34",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#34",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#34",
       "originalName": "var11_ref_StringLifetime4",
       "renamedName": "var11_ref_StringLifetime4",
       "declaration": {
@@ -93502,7 +93574,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#35",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#35",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#35",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -93513,7 +93585,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#36",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#36",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#36",
       "originalName": "var9Lifetime1",
       "renamedName": "var9Lifetime1",
       "declaration": {
@@ -93524,7 +93596,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#37",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#37",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#37",
       "originalName": "var9Lifetime2",
       "renamedName": "var9Lifetime2",
       "declaration": {
@@ -93535,7 +93607,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#38",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#38",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#38",
       "originalName": "var9Lifetime3",
       "renamedName": "var9Lifetime3",
       "declaration": {
@@ -93546,7 +93618,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#39",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#39",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#39",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -93557,7 +93629,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -93568,7 +93640,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
       "originalName": "stackIn_23_0",
       "renamedName": "stackIn_23_0",
       "declaration": {
@@ -93579,7 +93651,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
       "originalName": "stackIn_23_1",
       "renamedName": "stackIn_23_1",
       "declaration": {
@@ -93590,7 +93662,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#7",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#7",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#7",
       "originalName": "stackIn_24_2",
       "renamedName": "stackIn_24_2",
       "declaration": {
@@ -93601,7 +93673,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#8",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#8",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#8",
       "originalName": "stackIn_36_0",
       "renamedName": "stackIn_36_0",
       "declaration": {
@@ -93612,7 +93684,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#9",
-      "renamedSymbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#9",
+      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#9",
       "originalName": "stackIn_44_0",
       "renamedName": "stackIn_44_0",
       "declaration": {
@@ -93623,7 +93695,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#0",
-      "renamedSymbol": "L:jk.a(ILef;Z)V#0",
+      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -93634,7 +93706,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#1",
-      "renamedSymbol": "L:jk.a(ILef;Z)V#1",
+      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -93645,7 +93717,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#2",
-      "renamedSymbol": "L:jk.a(ILef;Z)V#2",
+      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#2",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -93656,7 +93728,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#0",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#0",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93667,7 +93739,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#1",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#1",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -93678,7 +93750,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#2",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#2",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -93689,7 +93761,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#3",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#3",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -93700,7 +93772,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#4",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#4",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -93711,7 +93783,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#5",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#5",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -93722,7 +93794,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#6",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#6",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -93733,7 +93805,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#7",
-      "renamedSymbol": "L:jk.a(ILjava/lang/String;)[B#7",
+      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -93744,7 +93816,7 @@
     },
     {
       "symbol": "L:jk.b(B)V#0",
-      "renamedSymbol": "L:jk.b(B)V#0",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93755,7 +93827,7 @@
     },
     {
       "symbol": "L:jk.b(B)V#1",
-      "renamedSymbol": "L:jk.b(B)V#1",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -93766,7 +93838,7 @@
     },
     {
       "symbol": "L:jk.b(B)V#2",
-      "renamedSymbol": "L:jk.b(B)V#2",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -93777,7 +93849,7 @@
     },
     {
       "symbol": "L:jk.b(B)V#3",
-      "renamedSymbol": "L:jk.b(B)V#3",
+      "renamedSymbol": "L:ViewportSizingController.applyAdaptiveSize(B)V#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -93788,7 +93860,7 @@
     },
     {
       "symbol": "L:jk.b(I)Z#0",
-      "renamedSymbol": "L:jk.b(I)Z#0",
+      "renamedSymbol": "L:ViewportSizingController.canUseAdaptiveSize(I)Z#0",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -93799,7 +93871,7 @@
     },
     {
       "symbol": "L:jk.b(III)V#0",
-      "renamedSymbol": "L:jk.b(III)V#0",
+      "renamedSymbol": "L:ViewportSizingController.b(III)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -93810,7 +93882,7 @@
     },
     {
       "symbol": "L:jk.c(I)Lea;#0",
-      "renamedSymbol": "L:jk.c(I)LFullscreenFocusCanvas;#0",
+      "renamedSymbol": "L:ViewportSizingController.enterFullscreen(I)LFullscreenFocusCanvas;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93821,7 +93893,7 @@
     },
     {
       "symbol": "L:jk.c(I)Lea;#1",
-      "renamedSymbol": "L:jk.c(I)LFullscreenFocusCanvas;#1",
+      "renamedSymbol": "L:ViewportSizingController.enterFullscreen(I)LFullscreenFocusCanvas;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -93832,7 +93904,7 @@
     },
     {
       "symbol": "L:jk.d(B)V#0",
-      "renamedSymbol": "L:jk.d(B)V#0",
+      "renamedSymbol": "L:ViewportSizingController.updateViewport(B)V#0",
       "originalName": "fieldTemp$0",
       "renamedName": "fieldTemp$0",
       "declaration": {
@@ -93843,7 +93915,7 @@
     },
     {
       "symbol": "L:jk.d(B)V#1",
-      "renamedSymbol": "L:jk.d(B)V#1",
+      "renamedSymbol": "L:ViewportSizingController.updateViewport(B)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -179940,9 +180012,9 @@
     },
     {
       "symbol": "M:jk.<init>()V",
-      "renamedSymbol": "M:jk.<init>()V",
+      "renamedSymbol": "M:ViewportSizingController.<init>()V",
       "originalName": "jk",
-      "renamedName": "jk",
+      "renamedName": "ViewportSizingController",
       "declaration": {
         "file": "jk.java",
         "start": 15261,
@@ -179951,7 +180023,7 @@
     },
     {
       "symbol": "M:jk.a(B)V",
-      "renamedSymbol": "M:jk.clearStaticReferences(B)V",
+      "renamedSymbol": "M:ViewportSizingController.clearStaticReferences(B)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -179962,7 +180034,7 @@
     },
     {
       "symbol": "M:jk.a(I)V",
-      "renamedSymbol": "M:jk.a(I)V",
+      "renamedSymbol": "M:ViewportSizingController.a(I)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -179973,9 +180045,9 @@
     },
     {
       "symbol": "M:jk.a(III)V",
-      "renamedSymbol": "M:jk.a(III)V",
+      "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setRequestedSize",
       "declaration": {
         "file": "jk.java",
         "start": 13397,
@@ -179984,7 +180056,7 @@
     },
     {
       "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
-      "renamedSymbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+      "renamedSymbol": "M:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -179995,7 +180067,7 @@
     },
     {
       "symbol": "M:jk.a(ILef;Z)V",
-      "renamedSymbol": "M:jk.a(ILef;Z)V",
+      "renamedSymbol": "M:ViewportSizingController.a(ILef;Z)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -180006,7 +180078,7 @@
     },
     {
       "symbol": "M:jk.a(ILjava/lang/String;)[B",
-      "renamedSymbol": "M:jk.a(ILjava/lang/String;)[B",
+      "renamedSymbol": "M:ViewportSizingController.a(ILjava/lang/String;)[B",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -180017,9 +180089,9 @@
     },
     {
       "symbol": "M:jk.b(B)V",
-      "renamedSymbol": "M:jk.b(B)V",
+      "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "applyAdaptiveSize",
       "declaration": {
         "file": "jk.java",
         "start": 13860,
@@ -180028,9 +180100,9 @@
     },
     {
       "symbol": "M:jk.b(I)Z",
-      "renamedSymbol": "M:jk.b(I)Z",
+      "renamedSymbol": "M:ViewportSizingController.canUseAdaptiveSize(I)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "canUseAdaptiveSize",
       "declaration": {
         "file": "jk.java",
         "start": 13602,
@@ -180039,7 +180111,7 @@
     },
     {
       "symbol": "M:jk.b(III)V",
-      "renamedSymbol": "M:jk.b(III)V",
+      "renamedSymbol": "M:ViewportSizingController.b(III)V",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -180050,9 +180122,9 @@
     },
     {
       "symbol": "M:jk.c(B)V",
-      "renamedSymbol": "M:jk.c(B)V",
+      "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(B)V",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "restoreWindowedSize",
       "declaration": {
         "file": "jk.java",
         "start": 15092,
@@ -180061,9 +180133,9 @@
     },
     {
       "symbol": "M:jk.c(I)Lea;",
-      "renamedSymbol": "M:jk.c(I)LFullscreenFocusCanvas;",
+      "renamedSymbol": "M:ViewportSizingController.enterFullscreen(I)LFullscreenFocusCanvas;",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "enterFullscreen",
       "declaration": {
         "file": "jk.java",
         "start": 630,
@@ -180072,9 +180144,9 @@
     },
     {
       "symbol": "M:jk.d(B)V",
-      "renamedSymbol": "M:jk.d(B)V",
+      "renamedSymbol": "M:ViewportSizingController.updateViewport(B)V",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "updateViewport",
       "declaration": {
         "file": "jk.java",
         "start": 3712,
@@ -188520,9 +188592,9 @@
     },
     {
       "symbol": "M:rd.a(BII)V",
-      "renamedSymbol": "M:rd.a(BII)V",
+      "renamedSymbol": "M:ViewportResizeListener.resizeViewport(BII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resizeViewport",
       "declaration": {
         "file": "rd.java",
         "start": 78,
@@ -219375,7 +219447,7 @@
     },
     {
       "symbol": "P:jk.a(B)V#0",
-      "renamedSymbol": "P:jk.clearStaticReferences(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.clearStaticReferences(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219386,7 +219458,7 @@
     },
     {
       "symbol": "P:jk.a(I)V#0",
-      "renamedSymbol": "P:jk.a(I)V#0",
+      "renamedSymbol": "P:ViewportSizingController.a(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219397,7 +219469,7 @@
     },
     {
       "symbol": "P:jk.a(III)V#0",
-      "renamedSymbol": "P:jk.a(III)V#0",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219408,7 +219480,7 @@
     },
     {
       "symbol": "P:jk.a(III)V#1",
-      "renamedSymbol": "P:jk.a(III)V#1",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219419,7 +219491,7 @@
     },
     {
       "symbol": "P:jk.a(III)V#2",
-      "renamedSymbol": "P:jk.a(III)V#2",
+      "renamedSymbol": "P:ViewportSizingController.setRequestedSize(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219430,7 +219502,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219441,7 +219513,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219452,7 +219524,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219463,7 +219535,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -219474,7 +219546,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -219485,7 +219557,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -219496,7 +219568,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
-      "renamedSymbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
+      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -219507,7 +219579,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#0",
-      "renamedSymbol": "P:jk.a(ILef;Z)V#0",
+      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219518,7 +219590,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#1",
-      "renamedSymbol": "P:jk.a(ILef;Z)V#1",
+      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219529,7 +219601,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#2",
-      "renamedSymbol": "P:jk.a(ILef;Z)V#2",
+      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219540,7 +219612,7 @@
     },
     {
       "symbol": "P:jk.a(ILjava/lang/String;)[B#0",
-      "renamedSymbol": "P:jk.a(ILjava/lang/String;)[B#0",
+      "renamedSymbol": "P:ViewportSizingController.a(ILjava/lang/String;)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219551,7 +219623,7 @@
     },
     {
       "symbol": "P:jk.a(ILjava/lang/String;)[B#1",
-      "renamedSymbol": "P:jk.a(ILjava/lang/String;)[B#1",
+      "renamedSymbol": "P:ViewportSizingController.a(ILjava/lang/String;)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219562,7 +219634,7 @@
     },
     {
       "symbol": "P:jk.b(B)V#0",
-      "renamedSymbol": "P:jk.b(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.applyAdaptiveSize(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219573,7 +219645,7 @@
     },
     {
       "symbol": "P:jk.b(I)Z#0",
-      "renamedSymbol": "P:jk.b(I)Z#0",
+      "renamedSymbol": "P:ViewportSizingController.canUseAdaptiveSize(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219584,7 +219656,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#0",
-      "renamedSymbol": "P:jk.b(III)V#0",
+      "renamedSymbol": "P:ViewportSizingController.b(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219595,7 +219667,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#1",
-      "renamedSymbol": "P:jk.b(III)V#1",
+      "renamedSymbol": "P:ViewportSizingController.b(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219606,7 +219678,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#2",
-      "renamedSymbol": "P:jk.b(III)V#2",
+      "renamedSymbol": "P:ViewportSizingController.b(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219617,7 +219689,7 @@
     },
     {
       "symbol": "P:jk.c(B)V#0",
-      "renamedSymbol": "P:jk.c(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.restoreWindowedSize(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219628,7 +219700,7 @@
     },
     {
       "symbol": "P:jk.c(I)Lea;#0",
-      "renamedSymbol": "P:jk.c(I)LFullscreenFocusCanvas;#0",
+      "renamedSymbol": "P:ViewportSizingController.enterFullscreen(I)LFullscreenFocusCanvas;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219639,7 +219711,7 @@
     },
     {
       "symbol": "P:jk.d(B)V#0",
-      "renamedSymbol": "P:jk.d(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.updateViewport(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -238218,7 +238290,7 @@
     },
     {
       "symbol": "P:rd.a(BII)V#0",
-      "renamedSymbol": "P:rd.a(BII)V#0",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(BII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -238229,7 +238301,7 @@
     },
     {
       "symbol": "P:rd.a(BII)V#1",
-      "renamedSymbol": "P:rd.a(BII)V#1",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(BII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -238240,7 +238312,7 @@
     },
     {
       "symbol": "P:rd.a(BII)V#2",
-      "renamedSymbol": "P:rd.a(BII)V#2",
+      "renamedSymbol": "P:ViewportResizeListener.resizeViewport(BII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -253226,7 +253298,7 @@
       "original": "OrbDefence.java",
       "renamed": "OrbDefence.java",
       "inputSha256": "8f2067a013d3a2eb54cef83f70f7f94951e5c8f44037c45ddc76837d367cfb5b",
-      "outputSha256": "e1c6b3323bb5ca8cbca47cee032c1df306e365de39ee2f3682b6823175c08028",
+      "outputSha256": "aee78fcc3cad8c310022c1ef91e8a585899761c702468b412642a288f6dd30dc",
       "edits": [
         {
           "start": 76,
@@ -254172,6 +254244,13 @@
           "symbol": "M:ea.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 13408,
+          "end": 13410,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 13411,
@@ -269259,7 +269338,7 @@
       "original": "bg.java",
       "renamed": "bg.java",
       "inputSha256": "57757a4d7d46a9c07ecdb62f7e84470f720ac7af9f2f204d41b476ea583cf59b",
-      "outputSha256": "e95fdc3ba22a3e95a09af7530708a657f55daaf14092461f83e9672a3b6bf3a9",
+      "outputSha256": "a038fb5a9a8f500a56f5199b313215d4e385b8b211997408e7e744ef7ea73883",
       "edits": [
         {
           "start": 66,
@@ -269436,6 +269515,13 @@
           "symbol": "C:cc",
           "original": "cc",
           "renamed": "TextHotspotBounds"
+        },
+        {
+          "start": 8745,
+          "end": 8747,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 8882,
@@ -276104,7 +276190,7 @@
       "original": "dh.java",
       "renamed": "ProgressMessageDialog.java",
       "inputSha256": "dba61773bc5752a84dc296da13a3b6fe2bd1b6e5268a8a52c7442109a8ed5d60",
-      "outputSha256": "761c64999377767f25de549e769111c18ea29db1dce7d6a9a822e53d73a73234",
+      "outputSha256": "b44eaddb7ad26ae12fc5e807cde4c2bf45c243d91f7d21d2488b7ac3396a7f7e",
       "edits": [
         {
           "start": 65,
@@ -276294,6 +276380,13 @@
           "symbol": "C:s",
           "original": "s",
           "renamed": "InteractiveWidget"
+        },
+        {
+          "start": 2942,
+          "end": 2944,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 3013,
@@ -286463,7 +286556,7 @@
       "original": "fm.java",
       "renamed": "fm.java",
       "inputSha256": "4c546f1b55e2584d0f25e8c5aa9cae7ba3f5098739073c1c6e943c6a5203526c",
-      "outputSha256": "2a07624f9b0988b78eb70130427ae08424ff4332e558460e1dc8b4a8bad31b9f",
+      "outputSha256": "4b960df81196d0004a2de6a448ed11ad31cf366681ef4a20a388565968dec037",
       "edits": [
         {
           "start": 66,
@@ -287997,6 +288090,13 @@
           "symbol": "C:gl",
           "original": "gl",
           "renamed": "BoundedRandomAccessFile"
+        },
+        {
+          "start": 16679,
+          "end": 16681,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 16964,
@@ -289991,7 +290091,7 @@
       "original": "gg.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "6fb00fcd02c4ba70134d31e0f0e72cb630cbd6a674e1702120a89a134dd4618f",
-      "outputSha256": "e29e094b6b2402da62f809414ae20281404009bead84c04f0b65172d82a7ada1",
+      "outputSha256": "728d48f73e069cfdc9f1e9565c35dcfc4b1e1805c91dc62d123aa6e4e5c81255",
       "edits": [
         {
           "start": 50,
@@ -290041,6 +290141,13 @@
           "symbol": "C:ta",
           "original": "ta",
           "renamed": "DequeWidgetContainer"
+        },
+        {
+          "start": 1120,
+          "end": 1122,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 3098,
@@ -291981,7 +292088,7 @@
       "original": "hb.java",
       "renamed": "hb.java",
       "inputSha256": "d72fc58e3a3133967b05281f0cfbcfeb5d468db78d75f9b3fd794d033aee8f4d",
-      "outputSha256": "ef393af1da5e15d1e35d27ac45af23c2aef09a175b7cf893323d0555a7590245",
+      "outputSha256": "2cc9540f91a38dee5911e3cb863a8ea8dd8073992fff204a512f5b64144e4e8e",
       "edits": [
         {
           "start": 418,
@@ -291989,6 +292096,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 442,
+          "end": 443,
+          "symbol": "M:jk.c(I)Lea;",
+          "original": "c",
+          "renamed": "enterFullscreen"
         },
         {
           "start": 462,
@@ -297707,7 +297821,7 @@
       "original": "ia.java",
       "renamed": "IndexedSpriteState.java",
       "inputSha256": "b715396e870af7aa4c6b83e1a04e49f01b7e23265d94e5bc45dcbff4995946c3",
-      "outputSha256": "b4b3a32519a6594af81c3e7e2b9d01dde5b03431017ba1d4bb3eeb0694415e03",
+      "outputSha256": "0684e2473a4ddb960afff2ad4656a993a9ede1134de75ae98aaec0375abe5c45",
       "edits": [
         {
           "start": 53,
@@ -297829,11 +297943,53 @@
           "renamed": "BoundedRandomAccessFile"
         },
         {
+          "start": 3144,
+          "end": 3146,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 3211,
+          "end": 3213,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 3543,
           "end": 3545,
           "symbol": "C:gl",
           "original": "gl",
           "renamed": "BoundedRandomAccessFile"
+        },
+        {
+          "start": 3660,
+          "end": 3662,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 3709,
+          "end": 3711,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 4076,
+          "end": 4078,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 4107,
+          "end": 4109,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 4161,
@@ -297862,6 +298018,13 @@
           "symbol": "C:gl",
           "original": "gl",
           "renamed": "BoundedRandomAccessFile"
+        },
+        {
+          "start": 4278,
+          "end": 4280,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 4757,
@@ -299144,7 +299307,7 @@
       "original": "ik.java",
       "renamed": "MusicPatch.java",
       "inputSha256": "026457f4ae3348571587f8b083be454ad28035c178a406eebb192a395c08def6",
-      "outputSha256": "f52323ecf31c3941dd955bb83b57e0dcc1903959d9cc26b051a5676009637383",
+      "outputSha256": "ff0ebc368f9ed86fe965b105e02d941c2b2e957b72031ce3ae267c9e5d1dc990",
       "edits": [
         {
           "start": 50,
@@ -299287,6 +299450,13 @@
           "renamed": "beginForward"
         },
         {
+          "start": 3954,
+          "end": 3956,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 4017,
           "end": 4018,
           "symbol": "M:im.d(I)Lca;",
@@ -299327,6 +299497,13 @@
           "symbol": "C:ik",
           "original": "ik",
           "renamed": "MusicPatch"
+        },
+        {
+          "start": 5067,
+          "end": 5069,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 5808,
@@ -309723,10 +309900,24 @@
     },
     {
       "original": "jk.java",
-      "renamed": "jk.java",
+      "renamed": "ViewportSizingController.java",
       "inputSha256": "3bcf5d96a61a64bea021c05630cece4c12c7c470f23571b1ece449045c6dd236",
-      "outputSha256": "3bf97649bb31b471fdfb6a4fa47935832b722750d3dbe50d712808780681e179",
+      "outputSha256": "bbe640b86cdea74cc624d96f82f7c16571632b1ca04a791435c4936341a03530",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 173,
+          "end": 175,
+          "symbol": "C:rd",
+          "original": "rd",
+          "renamed": "ViewportResizeListener"
+        },
         {
           "start": 627,
           "end": 629,
@@ -309735,11 +309926,25 @@
           "renamed": "FullscreenFocusCanvas"
         },
         {
+          "start": 630,
+          "end": 631,
+          "symbol": "M:jk.c(I)Lea;",
+          "original": "c",
+          "renamed": "enterFullscreen"
+        },
+        {
           "start": 704,
           "end": 706,
           "symbol": "C:bd",
           "original": "bd",
           "renamed": "RichTextLayout"
+        },
+        {
+          "start": 737,
+          "end": 738,
+          "symbol": "M:rd.a(BII)V",
+          "original": "a",
+          "renamed": "resizeViewport"
         },
         {
           "start": 835,
@@ -309754,6 +309959,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "FullscreenFocusCanvas"
+        },
+        {
+          "start": 979,
+          "end": 980,
+          "symbol": "M:jk.c(B)V",
+          "original": "c",
+          "renamed": "restoreWindowedSize"
         },
         {
           "start": 1183,
@@ -309810,6 +310022,13 @@
           "symbol": "M:hl.m(I)V",
           "original": "m",
           "renamed": "finishResize"
+        },
+        {
+          "start": 1986,
+          "end": 1988,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 2086,
@@ -309959,6 +310178,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 3712,
+          "end": 3713,
+          "symbol": "M:jk.d(B)V",
+          "original": "d",
+          "renamed": "updateViewport"
+        },
+        {
           "start": 3749,
           "end": 3751,
           "symbol": "C:mg",
@@ -310001,11 +310227,32 @@
           "renamed": "RichTextLayout"
         },
         {
+          "start": 4235,
+          "end": 4236,
+          "symbol": "M:rd.a(BII)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
           "start": 4526,
           "end": 4528,
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 4555,
+          "end": 4556,
+          "symbol": "M:jk.b(B)V",
+          "original": "b",
+          "renamed": "applyAdaptiveSize"
+        },
+        {
+          "start": 4844,
+          "end": 4846,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 4942,
@@ -310624,6 +310871,20 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 13397,
+          "end": 13398,
+          "symbol": "M:jk.a(III)V",
+          "original": "a",
+          "renamed": "setRequestedSize"
+        },
+        {
+          "start": 13602,
+          "end": 13603,
+          "symbol": "M:jk.b(I)Z",
+          "original": "b",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
           "start": 13753,
           "end": 13755,
           "symbol": "C:mg",
@@ -310631,11 +310892,32 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 13860,
+          "end": 13861,
+          "symbol": "M:jk.b(B)V",
+          "original": "b",
+          "renamed": "applyAdaptiveSize"
+        },
+        {
+          "start": 14135,
+          "end": 14136,
+          "symbol": "M:jk.b(I)Z",
+          "original": "b",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
           "start": 14859,
           "end": 14861,
           "symbol": "C:bd",
           "original": "bd",
           "renamed": "RichTextLayout"
+        },
+        {
+          "start": 14936,
+          "end": 14937,
+          "symbol": "M:rd.a(BII)V",
+          "original": "a",
+          "renamed": "resizeViewport"
         },
         {
           "start": 15014,
@@ -310650,6 +310932,27 @@
           "symbol": "C:bd",
           "original": "bd",
           "renamed": "RichTextLayout"
+        },
+        {
+          "start": 15092,
+          "end": 15093,
+          "symbol": "M:jk.c(B)V",
+          "original": "c",
+          "renamed": "restoreWindowedSize"
+        },
+        {
+          "start": 15130,
+          "end": 15131,
+          "symbol": "M:rd.a(BII)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        },
+        {
+          "start": 15261,
+          "end": 15263,
+          "symbol": "M:jk.<init>()V",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         }
       ]
     },
@@ -311347,7 +311650,7 @@
       "original": "kb.java",
       "renamed": "kb.java",
       "inputSha256": "436d78320e7c32b5193035fa1f07c932c48abc69bbe8df5d0b06d644202dc576",
-      "outputSha256": "98c25036771c14ec91c118ac05088aac3b95d98d9cbcafcab36a7f9bfc14fb81",
+      "outputSha256": "bdcd6659327c63e82bd3d0a2380792baa9a7e079640cbeae31889f30586695bf",
       "edits": [
         {
           "start": 80,
@@ -312451,6 +312754,13 @@
           "symbol": "M:ul.g(IIII)V",
           "original": "g",
           "renamed": "drawCircleOutline"
+        },
+        {
+          "start": 49207,
+          "end": 49209,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 49305,
@@ -314412,7 +314722,7 @@
       "original": "kg.java",
       "renamed": "kg.java",
       "inputSha256": "677d1814cfcaf595ffcf5012958dbb8dd83b93bb3b57d58d94017f2f8311ac4e",
-      "outputSha256": "08394ffbacc78556f7c36e8a36027b28aae9196d396288c0118b6f8fbb0b9f2a",
+      "outputSha256": "27afa7ff4191e9c4a3cdf1e36884cf486d6028cb98ae1c131e51b8ccba724e0b",
       "edits": [
         {
           "start": 61,
@@ -314504,6 +314814,13 @@
           "symbol": "M:dd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lui;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3606,
+          "end": 3608,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 4641,
@@ -318893,7 +319210,7 @@
       "original": "lb.java",
       "renamed": "lb.java",
       "inputSha256": "c1d1705579ac02c0624de5de91bab17cdd40c6c2c7ea3abb4b3b69a3c7c5eae4",
-      "outputSha256": "477ee8840eef4891100488b9753e3f87d51bee5aa4dff783e6c02989707793a2",
+      "outputSha256": "be2be3cdda68e19923982907600dbd2655226e4a7daf12ea065b079931dbc01b",
       "edits": [
         {
           "start": 321,
@@ -318929,6 +319246,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 575,
+          "end": 576,
+          "symbol": "M:jk.c(B)V",
+          "original": "c",
+          "renamed": "restoreWindowedSize"
         },
         {
           "start": 609,
@@ -340634,8 +340958,15 @@
       "original": "ne.java",
       "renamed": "ne.java",
       "inputSha256": "47c630d993a07e834d1238b0caf67baf544abed8abf06d0b002d2b9a695c7989",
-      "outputSha256": "bf6c79b1b110caeac529837d0b955eefa250d51fff6dd112df0978a101491458",
+      "outputSha256": "d9f8254806869128cb36515d701b008ad085423e3fe7299e7c06ff670403bbce",
       "edits": [
+        {
+          "start": 94,
+          "end": 96,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
         {
           "start": 165,
           "end": 166,
@@ -341858,7 +342189,7 @@
       "original": "nk.java",
       "renamed": "nk.java",
       "inputSha256": "b18a331ccc4d7b6e47a70c77d5ec355e3187ec09ed309dae4ae45da1ea71c03b",
-      "outputSha256": "37e5db82c348bbe6fc43e7b2e3fc147e28b98218bdcb4959783e3b40c4ee375d",
+      "outputSha256": "ac969f2b95b71130dd7bd24293e8f4f5cac62663bad59a2776b5292e786bfe7d",
       "edits": [
         {
           "start": 91,
@@ -343476,6 +343807,13 @@
           "renamed": "SectorCacheStore"
         },
         {
+          "start": 21786,
+          "end": 21788,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 21839,
           "end": 21840,
           "symbol": "M:hj.c(II)V",
@@ -343560,6 +343898,13 @@
           "renamed": "setClip"
         },
         {
+          "start": 22669,
+          "end": 22671,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 22787,
           "end": 22788,
           "symbol": "M:hj.d(II)V",
@@ -343586,6 +343931,13 @@
           "symbol": "M:hj.d(II)V",
           "original": "d",
           "renamed": "drawHalfSize"
+        },
+        {
+          "start": 23878,
+          "end": 23880,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 23912,
@@ -343852,6 +344204,13 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "TextLineMetrics"
+        },
+        {
+          "start": 32170,
+          "end": 32172,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 32361,
@@ -345679,6 +346038,188 @@
           "renamed": "isEmpty"
         },
         {
+          "start": 78853,
+          "end": 78855,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 78977,
+          "end": 78979,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79097,
+          "end": 79099,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79130,
+          "end": 79132,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79409,
+          "end": 79411,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79448,
+          "end": 79450,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79701,
+          "end": 79703,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 79781,
+          "end": 79783,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80012,
+          "end": 80014,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80112,
+          "end": 80114,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80200,
+          "end": 80202,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80498,
+          "end": 80500,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80654,
+          "end": 80656,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 80703,
+          "end": 80705,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81156,
+          "end": 81158,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81255,
+          "end": 81257,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81481,
+          "end": 81483,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81664,
+          "end": 81666,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81757,
+          "end": 81759,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 81804,
+          "end": 81806,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82039,
+          "end": 82041,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82164,
+          "end": 82166,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82207,
+          "end": 82209,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82435,
+          "end": 82437,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82502,
+          "end": 82504,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 82616,
+          "end": 82618,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 82810,
           "end": 82812,
           "symbol": "C:mm",
@@ -345705,6 +346246,34 @@
           "symbol": "C:va",
           "original": "va",
           "renamed": "AccountRequestState"
+        },
+        {
+          "start": 83151,
+          "end": 83153,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 83202,
+          "end": 83204,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 83373,
+          "end": 83375,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 83389,
+          "end": 83391,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 83427,
@@ -346087,6 +346656,13 @@
           "renamed": "SectorCacheStore"
         },
         {
+          "start": 91239,
+          "end": 91241,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 91865,
           "end": 91867,
           "symbol": "C:hd",
@@ -346454,6 +347030,13 @@
           "renamed": "SectorCacheStore"
         },
         {
+          "start": 106793,
+          "end": 106795,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 107247,
           "end": 107249,
           "symbol": "C:gk",
@@ -346659,6 +347242,13 @@
           "renamed": "RegistrationAgreementPane"
         },
         {
+          "start": 113793,
+          "end": 113795,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 113853,
           "end": 113855,
           "symbol": "C:gk",
@@ -346678,6 +347268,13 @@
           "symbol": "C:ob",
           "original": "ob",
           "renamed": "RegistrationAgreementPane"
+        },
+        {
+          "start": 113969,
+          "end": 113971,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 114029,
@@ -346701,6 +347298,13 @@
           "renamed": "RegistrationAgreementPane"
         },
         {
+          "start": 114150,
+          "end": 114152,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 114205,
           "end": 114207,
           "symbol": "C:gk",
@@ -346720,6 +347324,13 @@
           "symbol": "C:ob",
           "original": "ob",
           "renamed": "RegistrationAgreementPane"
+        },
+        {
+          "start": 114351,
+          "end": 114353,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 114411,
@@ -346743,6 +347354,13 @@
           "renamed": "RegistrationAgreementPane"
         },
         {
+          "start": 114557,
+          "end": 114559,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 114617,
           "end": 114619,
           "symbol": "C:gk",
@@ -346764,6 +347382,13 @@
           "renamed": "RegistrationAgreementPane"
         },
         {
+          "start": 114764,
+          "end": 114766,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 114824,
           "end": 114826,
           "symbol": "C:gk",
@@ -346783,6 +347408,13 @@
           "symbol": "C:ob",
           "original": "ob",
           "renamed": "RegistrationAgreementPane"
+        },
+        {
+          "start": 114963,
+          "end": 114965,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 115023,
@@ -347205,6 +347837,13 @@
           "symbol": "C:mm",
           "original": "mm",
           "renamed": "DropTargetWidgetContainer"
+        },
+        {
+          "start": 122450,
+          "end": 122452,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 122507,
@@ -351349,7 +351988,7 @@
       "original": "ph.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "b397faf301285bb63c63592883e0ae419c072ef82907c03812cde3bde738183f",
-      "outputSha256": "aff360dc703a7b5318498959417c95e5b90c037fe2591915f31da973614723b9",
+      "outputSha256": "cffd042b54cd5bd2280bed897cbfe8ef2b02e41159fab13a3443870860c89e54",
       "edits": [
         {
           "start": 53,
@@ -352036,6 +352675,20 @@
           "symbol": "C:ob",
           "original": "ob",
           "renamed": "RegistrationAgreementPane"
+        },
+        {
+          "start": 15217,
+          "end": 15218,
+          "symbol": "M:jk.a(III)V",
+          "original": "a",
+          "renamed": "setRequestedSize"
+        },
+        {
+          "start": 15331,
+          "end": 15332,
+          "symbol": "M:jk.d(B)V",
+          "original": "d",
+          "renamed": "updateViewport"
         },
         {
           "start": 15384,
@@ -360281,7 +360934,7 @@
       "original": "rc.java",
       "renamed": "MusicPatchEnvelope.java",
       "inputSha256": "2f6d207052c129c14ed31f0022e633e4acb911882978138da3c88e5bf79a88b8",
-      "outputSha256": "97029cf05bda204dcd3a5973f380b079310c838bd7b2342ca2bb9029b025edd8",
+      "outputSha256": "0d0fe715940e38af13ce1b0fdd2a2fb41b745ae1d07a5febacdf58ee61ad988d",
       "edits": [
         {
           "start": 50,
@@ -360298,6 +360951,13 @@
           "renamed": "BitmapFont"
         },
         {
+          "start": 490,
+          "end": 491,
+          "symbol": "M:jk.b(I)Z",
+          "original": "b",
+          "renamed": "canUseAdaptiveSize"
+        },
+        {
           "start": 664,
           "end": 666,
           "symbol": "C:rc",
@@ -360308,10 +360968,25 @@
     },
     {
       "original": "rd.java",
-      "renamed": "rd.java",
+      "renamed": "ViewportResizeListener.java",
       "inputSha256": "2b43fe43008c32d5173db31bc822445fb151919caf01e59143daba08b6c72bfc",
-      "outputSha256": "2b43fe43008c32d5173db31bc822445fb151919caf01e59143daba08b6c72bfc",
-      "edits": []
+      "outputSha256": "932aab52ef60ad48e1449954cbe4b7be6d6134f1c2f6de3ea819a8fe89346003",
+      "edits": [
+        {
+          "start": 48,
+          "end": 50,
+          "symbol": "C:rd",
+          "original": "rd",
+          "renamed": "ViewportResizeListener"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "symbol": "M:rd.a(BII)V",
+          "original": "a",
+          "renamed": "resizeViewport"
+        }
+      ]
     },
     {
       "original": "re.java",
@@ -366322,7 +366997,7 @@
       "original": "ta.java",
       "renamed": "DequeWidgetContainer.java",
       "inputSha256": "a754c596a6ea903e2d428b7726a8c95ba4548436983fbc9012486f9a5de0f52a",
-      "outputSha256": "2e15decb14260082f6d11e58cd46112fef661bd1acd0bbbb195f9847e2ee1b0b",
+      "outputSha256": "1efd258bf6cd831c2997651af6c22d32031044f49ef24c5d9a005ac1b234d3b1",
       "edits": [
         {
           "start": 65,
@@ -366470,6 +367145,13 @@
           "symbol": "C:vi",
           "original": "vi",
           "renamed": "EditableTextField"
+        },
+        {
+          "start": 2235,
+          "end": 2237,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 2240,
@@ -375118,7 +375800,7 @@
       "original": "va.java",
       "renamed": "AccountRequestState.java",
       "inputSha256": "d03ad9b7b262316781593e05dd3af5f4fed31449c936b87a4bc079c0888c3b99",
-      "outputSha256": "dbf965e2c0e5ec4aae1ba9ed1b3a1b3b633ab622427312dc5b90c8acaa0765e9",
+      "outputSha256": "e6a36ad70b4e290e1cab5f91f527672909211652fe8debd6cbee2037731bac16",
       "edits": [
         {
           "start": 69,
@@ -375415,6 +376097,13 @@
           "renamed": "ProxySocketConnector"
         },
         {
+          "start": 10678,
+          "end": 10680,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 10757,
           "end": 10759,
           "symbol": "C:bk",
@@ -375422,11 +376111,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 10815,
+          "end": 10817,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 10901,
           "end": 10903,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 10968,
+          "end": 10970,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 11046,
@@ -375443,11 +376146,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 11126,
+          "end": 11128,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 11219,
           "end": 11221,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 11286,
+          "end": 11288,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 11348,
@@ -375464,11 +376181,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 11509,
+          "end": 11511,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 11603,
           "end": 11605,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 11670,
+          "end": 11672,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 11757,
@@ -375478,6 +376209,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 11824,
+          "end": 11826,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 11913,
           "end": 11915,
           "symbol": "C:bk",
@@ -375485,11 +376223,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 11980,
+          "end": 11982,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 12065,
           "end": 12067,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 12132,
+          "end": 12134,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 12203,
@@ -375506,6 +376258,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 12283,
+          "end": 12285,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 12368,
           "end": 12370,
           "symbol": "C:bk",
@@ -375513,11 +376272,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 12437,
+          "end": 12439,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 12521,
           "end": 12523,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 12590,
+          "end": 12592,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 12663,
@@ -375534,6 +376307,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 12745,
+          "end": 12747,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 12818,
           "end": 12820,
           "symbol": "C:ca",
@@ -375546,6 +376326,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 12900,
+          "end": 12902,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 12976,
@@ -375562,6 +376349,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 13058,
+          "end": 13060,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 13134,
           "end": 13136,
           "symbol": "C:ed",
@@ -375576,11 +376370,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 13216,
+          "end": 13218,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 13313,
           "end": 13315,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 13382,
+          "end": 13384,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 13479,
@@ -375590,11 +376398,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 13548,
+          "end": 13550,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 13645,
           "end": 13647,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 13714,
+          "end": 13716,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 13811,
@@ -375604,11 +376426,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 13880,
+          "end": 13882,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 13977,
           "end": 13979,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 14046,
+          "end": 14048,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 14143,
@@ -375618,11 +376454,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 14212,
+          "end": 14214,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 14309,
           "end": 14311,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 14378,
+          "end": 14380,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 14477,
@@ -375632,11 +376482,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 14546,
+          "end": 14548,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 14645,
           "end": 14647,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 14714,
+          "end": 14716,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 14813,
@@ -375646,11 +376510,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 14882,
+          "end": 14884,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 14981,
           "end": 14983,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 15050,
+          "end": 15052,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 15149,
@@ -375660,11 +376538,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 15218,
+          "end": 15220,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 15317,
           "end": 15319,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 15386,
+          "end": 15388,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 15485,
@@ -375674,11 +376566,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 15554,
+          "end": 15556,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 15653,
           "end": 15655,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 15722,
+          "end": 15724,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 15821,
@@ -375688,11 +376594,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 15890,
+          "end": 15892,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 15990,
           "end": 15992,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 16059,
+          "end": 16061,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 16159,
@@ -375702,11 +376622,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 16228,
+          "end": 16230,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 16328,
           "end": 16330,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 16397,
+          "end": 16399,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 16497,
@@ -375716,11 +376650,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 16566,
+          "end": 16568,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 16666,
           "end": 16668,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 16735,
+          "end": 16737,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 16835,
@@ -375730,11 +376678,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 16904,
+          "end": 16906,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 17004,
           "end": 17006,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 17073,
+          "end": 17075,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 17173,
@@ -375744,11 +376706,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 17242,
+          "end": 17244,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 17342,
           "end": 17344,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 17411,
+          "end": 17413,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 17511,
@@ -375758,11 +376734,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 17580,
+          "end": 17582,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 17682,
           "end": 17684,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 17751,
+          "end": 17753,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 17853,
@@ -375772,11 +376762,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 17922,
+          "end": 17924,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 18024,
           "end": 18026,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 18093,
+          "end": 18095,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 18195,
@@ -375786,11 +376790,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 18264,
+          "end": 18266,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 18366,
           "end": 18368,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 18435,
+          "end": 18437,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 18537,
@@ -375800,11 +376818,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 18606,
+          "end": 18608,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 18708,
           "end": 18710,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 18777,
+          "end": 18779,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 18879,
@@ -375814,6 +376846,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 18948,
+          "end": 18950,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 19050,
           "end": 19052,
           "symbol": "C:bk",
@@ -375821,11 +376860,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 19119,
+          "end": 19121,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 19212,
           "end": 19214,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 19281,
+          "end": 19283,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 19354,
@@ -375842,6 +376895,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 19436,
+          "end": 19438,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 19524,
           "end": 19526,
           "symbol": "C:bk",
@@ -375849,11 +376909,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 19593,
+          "end": 19595,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 19682,
           "end": 19684,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 19751,
+          "end": 19753,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 19826,
@@ -375870,6 +376944,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 19908,
+          "end": 19910,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 19994,
           "end": 19996,
           "symbol": "C:bk",
@@ -375877,11 +376958,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 20063,
+          "end": 20065,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 20147,
           "end": 20149,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 20216,
+          "end": 20218,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 20294,
@@ -375898,11 +376993,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 20375,
+          "end": 20377,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 20464,
           "end": 20466,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 20533,
+          "end": 20535,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 20622,
@@ -375912,11 +377021,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 20691,
+          "end": 20693,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 20782,
           "end": 20784,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 20851,
+          "end": 20853,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 20929,
@@ -375933,11 +377056,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 21011,
+          "end": 21013,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 21107,
           "end": 21109,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 21176,
+          "end": 21178,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 21252,
@@ -375954,11 +377091,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 21334,
+          "end": 21336,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 21422,
           "end": 21424,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 21491,
+          "end": 21493,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 21576,
@@ -375968,6 +377119,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 21645,
+          "end": 21647,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 21730,
           "end": 21732,
           "symbol": "C:bk",
@@ -375975,11 +377133,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 21799,
+          "end": 21801,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 21881,
           "end": 21883,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 21950,
+          "end": 21952,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 22024,
@@ -375996,11 +377168,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 22106,
+          "end": 22108,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 22193,
           "end": 22195,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 22262,
+          "end": 22264,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 22350,
@@ -376010,11 +377196,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 22419,
+          "end": 22421,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 22508,
           "end": 22510,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 22577,
+          "end": 22579,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 22654,
@@ -376031,11 +377231,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 22736,
+          "end": 22738,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 22823,
           "end": 22825,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 22892,
+          "end": 22894,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 22967,
@@ -376052,6 +377266,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 23049,
+          "end": 23051,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 23137,
           "end": 23139,
           "symbol": "C:bk",
@@ -376059,11 +377280,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 23206,
+          "end": 23208,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 23293,
           "end": 23295,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 23362,
+          "end": 23364,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 23436,
@@ -376080,6 +377315,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 23518,
+          "end": 23520,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 23593,
           "end": 23595,
           "symbol": "C:we",
@@ -376092,6 +377334,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 23675,
+          "end": 23677,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 23750,
@@ -376108,11 +377357,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 23832,
+          "end": 23834,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 23920,
           "end": 23922,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 23989,
+          "end": 23991,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 24063,
@@ -376129,6 +377392,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 24146,
+          "end": 24148,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 24221,
           "end": 24223,
           "symbol": "C:mg",
@@ -376141,6 +377411,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 24303,
+          "end": 24305,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 24383,
@@ -376157,6 +377434,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 24465,
+          "end": 24467,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 24541,
           "end": 24543,
           "symbol": "C:cc",
@@ -376171,6 +377455,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 24623,
+          "end": 24625,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 24711,
           "end": 24713,
           "symbol": "C:bk",
@@ -376178,11 +377469,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 24780,
+          "end": 24782,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 24864,
           "end": 24866,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 24933,
+          "end": 24935,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 25006,
@@ -376199,6 +377504,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 25088,
+          "end": 25090,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 25163,
           "end": 25165,
           "symbol": "C:we",
@@ -376213,6 +377525,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 25245,
+          "end": 25247,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 25332,
           "end": 25334,
           "symbol": "C:bk",
@@ -376220,11 +377539,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 25401,
+          "end": 25403,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 25488,
           "end": 25490,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 25557,
+          "end": 25559,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 25627,
@@ -376241,11 +377574,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 25709,
+          "end": 25711,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 25791,
           "end": 25793,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 25860,
+          "end": 25862,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 25943,
@@ -376255,11 +377602,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 26012,
+          "end": 26014,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 26102,
           "end": 26104,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 26171,
+          "end": 26173,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 26256,
@@ -376269,11 +377630,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 26325,
+          "end": 26327,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 26423,
           "end": 26425,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 26492,
+          "end": 26494,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 26566,
@@ -376290,11 +377665,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 26648,
+          "end": 26650,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 26741,
           "end": 26743,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 26811,
+          "end": 26813,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 26897,
@@ -376304,11 +377693,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 26968,
+          "end": 26970,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 27064,
           "end": 27066,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 27135,
+          "end": 27137,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 27217,
@@ -376318,11 +377721,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 27288,
+          "end": 27290,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 27369,
           "end": 27371,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 27440,
+          "end": 27442,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 27509,
@@ -376339,6 +377756,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 27593,
+          "end": 27595,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 27662,
           "end": 27664,
           "symbol": "C:ug",
@@ -376353,11 +377777,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 27746,
+          "end": 27748,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 27828,
           "end": 27830,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 27899,
+          "end": 27901,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 27968,
@@ -376374,6 +377812,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 28051,
+          "end": 28053,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 28120,
           "end": 28122,
           "symbol": "C:ob",
@@ -376386,6 +377831,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 28204,
+          "end": 28206,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 28273,
@@ -376402,6 +377854,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 28357,
+          "end": 28359,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 28439,
           "end": 28441,
           "symbol": "C:bk",
@@ -376409,11 +377868,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 28510,
+          "end": 28512,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 28592,
           "end": 28594,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 28663,
+          "end": 28665,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 28732,
@@ -376430,11 +377903,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 28816,
+          "end": 28818,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 28898,
           "end": 28900,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 28969,
+          "end": 28971,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 29059,
@@ -376444,11 +377931,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 29130,
+          "end": 29132,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 29224,
           "end": 29226,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 29295,
+          "end": 29297,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 29385,
@@ -376458,11 +377959,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 29456,
+          "end": 29458,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 29548,
           "end": 29550,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 29619,
+          "end": 29621,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 29713,
@@ -376472,11 +377987,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 29784,
+          "end": 29786,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 29885,
           "end": 29887,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 29956,
+          "end": 29958,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 30057,
@@ -376486,11 +378015,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 30128,
+          "end": 30130,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 30229,
           "end": 30231,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 30300,
+          "end": 30302,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 30401,
@@ -376500,11 +378043,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 30472,
+          "end": 30474,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 30573,
           "end": 30575,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 30644,
+          "end": 30646,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 30745,
@@ -376514,11 +378071,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 30816,
+          "end": 30818,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 30917,
           "end": 30919,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 30988,
+          "end": 30990,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 31089,
@@ -376528,11 +378099,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 31160,
+          "end": 31162,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 31261,
           "end": 31263,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 31332,
+          "end": 31334,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 31433,
@@ -376542,11 +378127,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 31504,
+          "end": 31506,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 31607,
           "end": 31609,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 31678,
+          "end": 31680,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 31781,
@@ -376556,11 +378155,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 31852,
+          "end": 31854,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 31955,
           "end": 31957,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 32026,
+          "end": 32028,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 32129,
@@ -376570,11 +378183,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 32200,
+          "end": 32202,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 32303,
           "end": 32305,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 32374,
+          "end": 32376,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 32477,
@@ -376584,11 +378211,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 32548,
+          "end": 32550,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 32651,
           "end": 32653,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 32722,
+          "end": 32724,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 32825,
@@ -376598,11 +378239,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 32896,
+          "end": 32898,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 32999,
           "end": 33001,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 33070,
+          "end": 33072,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 33173,
@@ -376612,11 +378267,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 33244,
+          "end": 33246,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 33347,
           "end": 33349,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 33418,
+          "end": 33420,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 33521,
@@ -376626,11 +378295,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 33592,
+          "end": 33594,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 33695,
           "end": 33697,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 33766,
+          "end": 33768,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 33869,
@@ -376640,11 +378323,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 33940,
+          "end": 33942,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 34041,
           "end": 34043,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 34112,
+          "end": 34114,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 34213,
@@ -376654,11 +378351,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 34284,
+          "end": 34286,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 34385,
           "end": 34387,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 34456,
+          "end": 34458,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 34557,
@@ -376668,11 +378379,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 34628,
+          "end": 34630,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 34729,
           "end": 34731,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 34800,
+          "end": 34802,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 34901,
@@ -376682,11 +378407,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 34972,
+          "end": 34974,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 35073,
           "end": 35075,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 35144,
+          "end": 35146,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 35245,
@@ -376696,11 +378435,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 35316,
+          "end": 35318,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 35417,
           "end": 35419,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 35488,
+          "end": 35490,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 35589,
@@ -376710,11 +378463,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 35660,
+          "end": 35662,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 35763,
           "end": 35765,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 35834,
+          "end": 35836,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 35937,
@@ -376724,11 +378491,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 36008,
+          "end": 36010,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 36111,
           "end": 36113,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 36182,
+          "end": 36184,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 36285,
@@ -376738,11 +378519,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 36356,
+          "end": 36358,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 36459,
           "end": 36461,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 36530,
+          "end": 36532,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 36633,
@@ -376752,11 +378547,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 36704,
+          "end": 36706,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 36807,
           "end": 36809,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 36878,
+          "end": 36880,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 36981,
@@ -376766,11 +378575,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 37052,
+          "end": 37054,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 37155,
           "end": 37157,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 37226,
+          "end": 37228,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 37329,
@@ -376780,11 +378603,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 37400,
+          "end": 37402,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 37503,
           "end": 37505,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 37574,
+          "end": 37576,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 37677,
@@ -376794,11 +378631,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 37748,
+          "end": 37750,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 37851,
           "end": 37853,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 37922,
+          "end": 37924,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 38025,
@@ -376808,11 +378659,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 38096,
+          "end": 38098,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 38179,
           "end": 38181,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 38250,
+          "end": 38252,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 38336,
@@ -376829,6 +378694,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 38423,
+          "end": 38425,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 38509,
           "end": 38511,
           "symbol": "C:oa",
@@ -376841,6 +378713,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 38596,
+          "end": 38598,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 38682,
@@ -376857,6 +378736,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 38769,
+          "end": 38771,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 38855,
           "end": 38857,
           "symbol": "C:oa",
@@ -376869,6 +378755,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 38942,
+          "end": 38944,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 39028,
@@ -376885,6 +378778,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 39115,
+          "end": 39117,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 39201,
           "end": 39203,
           "symbol": "C:oa",
@@ -376897,6 +378797,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 39288,
+          "end": 39290,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 39374,
@@ -376913,6 +378820,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 39461,
+          "end": 39463,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 39537,
           "end": 39539,
           "symbol": "C:cc",
@@ -376927,11 +378841,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 39621,
+          "end": 39623,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 39711,
           "end": 39713,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 39782,
+          "end": 39784,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 39876,
@@ -376941,11 +378869,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 39947,
+          "end": 39949,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 40041,
           "end": 40043,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 40112,
+          "end": 40114,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 40206,
@@ -376955,11 +378897,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 40277,
+          "end": 40279,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 40371,
           "end": 40373,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 40442,
+          "end": 40444,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 40536,
@@ -376969,11 +378925,25 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 40607,
+          "end": 40609,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 40701,
           "end": 40703,
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 40772,
+          "end": 40774,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 40848,
@@ -376990,6 +378960,13 @@
           "renamed": "ProxyAuthenticationRequiredException"
         },
         {
+          "start": 40935,
+          "end": 40937,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 41011,
           "end": 41013,
           "symbol": "C:tk",
@@ -377002,6 +378979,13 @@
           "symbol": "C:bk",
           "original": "bk",
           "renamed": "ProxyAuthenticationRequiredException"
+        },
+        {
+          "start": 41098,
+          "end": 41100,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 41174,
@@ -383420,7 +385404,7 @@
       "original": "wg.java",
       "renamed": "EmailFormatValidator.java",
       "inputSha256": "90bba291992b6560cab6563d44ef4a4ab7d708e9cf59dba2e61d5a81c8784a04",
-      "outputSha256": "12f5d88871ca63f62b479a6dc06e3fdd96dfeea40f6795f2ddb2777b0353ac63",
+      "outputSha256": "468213bb977f2df00fa34e24bcc7828c22374359cc8d84190ae2f384d87e65d8",
       "edits": [
         {
           "start": 50,
@@ -383451,11 +385435,25 @@
           "renamed": "EditableTextField"
         },
         {
+          "start": 365,
+          "end": 367,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
+        },
+        {
           "start": 408,
           "end": 410,
           "symbol": "C:cc",
           "original": "cc",
           "renamed": "TextHotspotBounds"
+        },
+        {
+          "start": 500,
+          "end": 502,
+          "symbol": "C:jk",
+          "original": "jk",
+          "renamed": "ViewportSizingController"
         },
         {
           "start": 541,
@@ -384117,10 +386115,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/orbdefence"
     },
-    "rulesSha256": "716a74d653d45aa0fc7be31e106639f2dca4e1f911d3cb195346eae81c0523a1",
+    "rulesSha256": "9f01f23f135c6ef42cc9fe8e9e4335520e30dfb64a38d97199d518ddb775295b",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "e3bfc367b5ea5a23b2e1c054741add7fe4ad7d766d2894095f8b176fff61de16",
-    "outputTreeSha256": "5d348f97a96bc7ce11ee9bc60fdb7d6a5d61692f2c4aa6a884ad61bb837819bd",
+    "outputTreeSha256": "b381c9a7a432e9112fca36e842030689a1c41f0cb2518562d6861090d7e6f855",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

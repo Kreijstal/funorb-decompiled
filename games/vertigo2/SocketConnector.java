@@ -51,7 +51,7 @@ abstract class SocketConnector {
             }
             return;
           }
-          dc.field_L = DiskCacheWorker.field_m.c((byte) 115);
+          dc.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
           ModalDialog.b(false, 2);
           if (null == dc.field_L) {
             var2 = 3;
@@ -87,7 +87,7 @@ abstract class SocketConnector {
               }
               return;
             }
-            dc.field_L = DiskCacheWorker.field_m.c((byte) 115);
+            dc.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
             ModalDialog.b(false, 2);
             if (null == dc.field_L) {
               var2 = 3;

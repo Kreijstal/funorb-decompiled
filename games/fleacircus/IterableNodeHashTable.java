@@ -56,7 +56,7 @@ final class IterableNodeHashTable implements Iterable {
           if (aa.field_r == null) {
             ResourceArchive.field_p = SecondaryNodeDeque.createFullscreenCanvas(0, 640, 0, fg.field_q, 0, 480);
           } else {
-            ResourceArchive.field_p = aa.field_r.b(param1 - 7862);
+            ResourceArchive.field_p = aa.field_r.enterFullscreen(param1 - 7862);
             UiComponent.a((byte) 116, 2);
           }
           if (ResourceArchive.field_p == null) {

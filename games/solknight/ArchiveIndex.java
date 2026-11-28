@@ -274,7 +274,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_d = gl.computeCrc32Prefix(param0.length, param0, 119);
+          this.field_d = ViewportSizingController.computeCrc32Prefix(param0.length, param0, 119);
           if (this.field_d != param1) {
             throw new RuntimeException();
           }

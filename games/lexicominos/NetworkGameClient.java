@@ -33,7 +33,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         BoundedRandomAccessFile.field_d = param0;
         ll.field_f = param1;
         ij.field_l = param3;
-        gf.field_e = param5;
+        ViewportSizingController.field_e = param5;
         this.initializePacketLengths(7);
         NodeHashTableIterator.clearStaticReferences(0);
     }
@@ -147,9 +147,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (ff.field_b == null) {
             var6 = jd.a(-88);
             var4 = var6.getSize();
-            MouseInputHandler.field_a.a(var4.height, (byte) -65, var4.width);
+            MouseInputHandler.field_a.setRequestedSize(var4.height, (byte) -65, var4.width);
           }
-          MouseInputHandler.field_a.d(-1);
+          MouseInputHandler.field_a.updateViewport(-1);
         }
         AccountCreationResultPanel.j(param1 ^ 6);
         bf.b((byte) -21);
@@ -257,7 +257,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (DebouncedFieldValidator.field_e != 0) {
             eh.field_d = oj.a(false, BitPacketBuffer.field_m);
           }
-          we.field_h = ValidatedTextField.a(true, (byte) -98, false, gf.field_e, 1);
+          we.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
           GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, ij.field_l, 1);
           ej.field_d = ValidatedTextField.a(true, (byte) -37, false, ll.field_f, 1);
           PacketBuffer.field_i = 2;

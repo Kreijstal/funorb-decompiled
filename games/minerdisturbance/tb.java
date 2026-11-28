@@ -43,10 +43,10 @@ final class tb implements uj {
         mk.field_a = var8.readUnsignedByte((byte) -54);
         il.field_v = var8.readLong(param1 + 120);
         if (pf.field_i == 2) {
-          pl.field_c = var8.readUnsignedShort(param1 ^ 32);
+          ViewportSizingController.field_c = var8.readUnsignedShort(param1 ^ 32);
           ig.field_e = var8.readUnsignedMedium(3);
         } else {
-          pl.field_c = 0;
+          ViewportSizingController.field_c = 0;
           ig.field_e = 0;
         }
         stackIn_9_0 = (var8.readUnsignedByte((byte) -54) != 1) ? 0 : 1;

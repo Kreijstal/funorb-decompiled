@@ -65,7 +65,7 @@ final class al {
         if (null == aa.field_r) {
           return false;
         }
-        if (aa.field_r.c((byte) 17)) {
+        if (aa.field_r.canUseAdaptiveSize((byte) 17)) {
           return true;
         }
         return false;

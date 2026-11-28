@@ -101,7 +101,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
             if (2 == ArchiveIndex.field_k) {
               gk.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), ek.field_p);
               var2 = new PacketBuffer(13);
-              StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, hc.field_n, (byte) 40, wi.field_c);
+              StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, hc.field_n, (byte) 40, ViewportSizingController.field_c);
               var2.writeByte(93, 15);
               var2.writeInt(-103, RegistrationAgreementPane.field_L);
               gk.field_u.queueWrite(13, false, var2.payload, 0);
@@ -570,7 +570,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                     } else {
                       if (!param1.field_rb) {
                         param1.field_rb = true;
-                        kc.a(wi.field_b, (TunnelEntity) (this), 126, param1.field_hb);
+                        kc.a(ViewportSizingController.field_b, (TunnelEntity) (this), 126, param1.field_hb);
                         if (param1.field_hb) {
                           pk.a((byte) 62, b.a(new String[]{AwtRasterBuffer.field_g}, TunnelCamera.field_K, 1177));
                           param1.field_hb = false;

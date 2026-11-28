@@ -81,7 +81,7 @@ final class re extends IntrusiveNode {
           DialogMessagePane.field_E.requestFocus();
           return;
         }
-        NameSuggestionsPanel.field_B.a(false);
+        NameSuggestionsPanel.field_B.restoreWindowedSize(false);
         DialogMessagePane.field_E.requestFocus();
     }
 

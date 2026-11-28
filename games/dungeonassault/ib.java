@@ -60,7 +60,7 @@ final class ib {
         RegistrationAgreementPane.field_R.exitFullscreen(i.field_A, 0);
         RegistrationAgreementPane.field_R = null;
         if (il.field_c != null) {
-          il.field_c.a(6733);
+          il.field_c.restoreWindowedSize(6733);
         }
         if (param0 != 930) {
           ib.a((byte) -44);

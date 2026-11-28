@@ -810,7 +810,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("startmission", (byte) -127);
                 if (var2 != null) {
-                  gn.field_l = PcmResampler.a(127, var2);
+                  ViewportSizingController.field_l = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("starthardmode", (byte) -128);
                 if (null != var2) {

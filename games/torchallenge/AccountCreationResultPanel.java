@@ -77,7 +77,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, MusicPatchNode.field_H, cd.field_a, false, false);
+        super(param0, MusicPatchNode.field_H, ViewportSizingController.field_a, false, false);
         try {
           this.field_Bb = param1;
         } catch (RuntimeException runtimeException) {

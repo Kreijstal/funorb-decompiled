@@ -619,7 +619,7 @@ final class rg extends am {
           var41 = var50;
           var8 = var41;
           var65 = new int[param2.field_C];
-          var63 = m.field_c;
+          var63 = ViewportSizingController.field_c;
           var62 = pm.field_s;
           var64 = GzipDecompressor.field_e;
           for (var13 = 0; param2.field_C > var13; var13++) {
@@ -659,19 +659,19 @@ final class rg extends am {
             var15Lifetime1 = param2.field_G[var14Lifetime1];
             var16 = param2.field_r[var14Lifetime1];
             var17 = param2.field_I[var14Lifetime1];
-            if (param2.field_O[var14Lifetime1] < m.field_c.length) {
+            if (param2.field_O[var14Lifetime1] < ViewportSizingController.field_c.length) {
               stackIn_26_0 = param2.field_O[var14Lifetime1];
             } else {
               stackIn_26_0 = -1;
             }
             var18 = stackIn_26_0;
-            if (m.field_c.length > param2.field_J[var14Lifetime1]) {
+            if (ViewportSizingController.field_c.length > param2.field_J[var14Lifetime1]) {
               stackIn_29_0 = param2.field_J[var14Lifetime1];
             } else {
               stackIn_29_0 = -1;
             }
             var19 = stackIn_29_0;
-            if (m.field_c.length <= param2.field_F[var14Lifetime1]) {
+            if (ViewportSizingController.field_c.length <= param2.field_F[var14Lifetime1]) {
               stackIn_32_0 = -1;
             } else {
               stackIn_32_0 = param2.field_F[var14Lifetime1];

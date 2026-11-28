@@ -4,7 +4,7 @@
 final class il {
     static int[] field_d;
     static String field_b;
-    static bn field_c;
+    static ViewportSizingController field_c;
     static int field_a;
     private Object field_e;
 

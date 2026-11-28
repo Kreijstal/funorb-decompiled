@@ -90,10 +90,10 @@ public final class DungeonAssault extends NetworkGameClient {
                   DropTargetWidgetContainer.i(81);
                 }
                 gm.field_d = null;
-                fm.field_a = bn.field_n;
+                fm.field_a = ViewportSizingController.field_n;
               }
             } else {
-              if (~bn.field_n != ~fm.field_a) {
+              if (~ViewportSizingController.field_n != ~fm.field_a) {
                 pk.field_t = pk.field_t - 1;
                 if (pk.field_t == 0) {
                   fm.field_a = fm.field_e;
@@ -664,7 +664,7 @@ public final class DungeonAssault extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences(-9431);
           wk.b(false);
           FullscreenFocusCanvas.clearStaticReferences((byte) -115);
-          bn.a((byte) -122);
+          ViewportSizingController.a((byte) -122);
           DungeonRaidScreen.clearRaidScreenGlobals(10);
           PlayerDungeonProfile.clearStaticReferences((byte) 119);
           hi.clearStaticReferences(-113);
@@ -1092,7 +1092,7 @@ public final class DungeonAssault extends NetworkGameClient {
             return;
           }
           li.field_k = li.field_k + 1;
-          if (~fm.field_a != ~bn.field_n) {
+          if (~fm.field_a != ~ViewportSizingController.field_n) {
             BoundedRandomAccessFile.a((byte) -24, mn.field_b, true);
             if (DiskArchiveRequest.field_G != null) {
               DiskArchiveRequest.field_G.a(true, bd.field_f);

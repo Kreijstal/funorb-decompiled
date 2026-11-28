@@ -127,9 +127,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (kf.field_d == null) {
             var6 = IntHashTable.b(24255);
             var4 = var6.getSize();
-            CachedArchiveSource.field_o.a(false, var4.height, var4.width);
+            CachedArchiveSource.field_o.setRequestedSize(false, var4.height, var4.width);
           }
-          CachedArchiveSource.field_o.c(565);
+          CachedArchiveSource.field_o.updateViewport(565);
         }
         mh.b(114);
         EmailFormatValidator.f(10525);
@@ -141,7 +141,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ki.field_n = pf.field_e.pollRotation((byte) -124);
         }
         if (MusicPatchPcmStream.b((byte) -110)) {
-          var3 = pl.getTickRate((byte) -116) * 1200;
+          var3 = ViewportSizingController.getTickRate((byte) -116) * 1200;
           if (this.field_z ||
             !(mk.b(24) <= var3) &&
             !(var3 >= u.b(-4440))) {

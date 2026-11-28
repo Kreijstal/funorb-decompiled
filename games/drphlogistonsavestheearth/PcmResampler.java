@@ -119,7 +119,7 @@ final class PcmResampler {
             stackIn_5_0 = (AccountServiceResult) null;
             return stackIn_5_0;
           }
-          if (wg.field_u == lc.field_h &&
+          if (ViewportSizingController.field_u == lc.field_h &&
             param0.equals(NetworkArchiveRequest.field_I)) {
             lc.field_h = DequeWidgetContainer.field_D;
             stackIn_9_0 = kf.field_a;

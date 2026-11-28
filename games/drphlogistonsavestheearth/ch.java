@@ -60,7 +60,7 @@ final class ch extends DefaultTextWidgetRenderer {
 
     final static void c(int param0) {
         sh.field_e = false;
-        wg.field_h = null;
+        ViewportSizingController.field_h = null;
         if (param0 != 3) {
           field_B = 33;
         }

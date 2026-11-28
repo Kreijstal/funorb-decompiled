@@ -516,7 +516,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           AwtRasterBuffer.a((byte) -33);
           sb.a((byte) 33);
           FullscreenFocusCanvas.a(25270);
-          wg.clearStaticReferences(2);
+          ViewportSizingController.clearStaticReferences(2);
           PcmResampler.clearStaticReferences(0);
           SoundCache.clearStaticReferences(-127);
           mk.clearStaticReferences(0);
@@ -1804,7 +1804,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           tb.field_d = SocketArchiveNetworkClient.field_t.e();
           tb.field_d.flipHorizontally();
           jl.field_h = eh.a("", (byte) -89, kf.field_d, "help_key_shift");
-          wg.field_c = eh.a("", (byte) -49, kf.field_d, "help_key_ctrl");
+          ViewportSizingController.field_c = eh.a("", (byte) -49, kf.field_d, "help_key_ctrl");
           AwtRasterBuffer.field_c = eh.a("", (byte) -33, kf.field_d, "help_key_space");
           ul.field_h = eh.a("", (byte) -82, kf.field_d, "help_key_z");
           AccountRequestState.field_d = eh.a("", (byte) -72, kf.field_d, "help_key_x");

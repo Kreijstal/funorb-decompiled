@@ -44,7 +44,7 @@ final class ic extends mc {
             var2Lifetime1 = 2;
           }
         } else {
-          RegistrationAgreementPane.field_R = il.field_c.d(92);
+          RegistrationAgreementPane.field_R = il.field_c.enterFullscreen(92);
           DisplayNameSelectionPanel.a(2, (byte) 4);
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;

@@ -78,7 +78,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var4 = ArchiveRequest.field_r;
               }
             } else {
-              var4 = jb.field_p;
+              var4 = ViewportSizingController.field_p;
               if (this.field_nb != null) {
                 this.field_nb.onNameSuggestionsRefreshRequested(param1 ^ 8915);
               }

@@ -60,7 +60,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (AwtRasterBuffer.field_e == AccountRequestState.field_h) {
           return PcmResampler.field_f.a(false);
         }
-        return pl.field_a;
+        return ViewportSizingController.field_a;
     }
 
     public final void onNameSuggestionsRefreshRequested(byte param0) {

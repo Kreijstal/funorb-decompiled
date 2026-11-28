@@ -4,7 +4,7 @@
 abstract class AsyncRequest extends DualLinkNode {
     boolean field_q;
     volatile boolean field_w;
-    static gf field_u;
+    static ViewportSizingController field_u;
     static ud field_t;
     static String field_s;
     boolean field_v;

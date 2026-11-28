@@ -45,9 +45,9 @@ abstract class GameShell extends GameApplet {
           if (null == dc.field_L) {
             var6 = CrossfadingMidiPcmStream.a((byte) 87);
             var4 = var6.getSize();
-            DiskCacheWorker.field_m.a(~param1, var4.height, var4.width);
+            DiskCacheWorker.field_m.setRequestedSize(~param1, var4.height, var4.width);
           }
-          DiskCacheWorker.field_m.a(16671);
+          DiskCacheWorker.field_m.updateViewport(16671);
         }
         dp.b((byte) 124);
         mr.b(false);

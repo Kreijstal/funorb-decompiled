@@ -249,7 +249,7 @@ final class pj implements uj {
           if (null == CachedArchiveSource.field_o) {
             kf.field_d = pe.a((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
-            kf.field_d = CachedArchiveSource.field_o.a((byte) -70);
+            kf.field_d = CachedArchiveSource.field_o.enterFullscreen((byte) -70);
             le.a((byte) -128, 2);
           }
           if (null != kf.field_d) {

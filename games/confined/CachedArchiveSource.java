@@ -515,7 +515,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (null == gg.field_m) {
             dn.field_d = id.a(2401, ki.field_d, 640, 0, 0, 480);
           } else {
-            dn.field_d = gg.field_m.a(20742);
+            dn.field_d = gg.field_m.enterFullscreen(20742);
             jk.a(2, false);
           }
           if (dn.field_d == null) {

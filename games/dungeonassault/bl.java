@@ -284,7 +284,7 @@ final class bl {
           hl.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_cleaver");
           ValidationStatusWidget.field_I = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_club");
           jl.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_scout");
-          bn.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_hellbeast");
+          ViewportSizingController.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_hellbeast");
           fl.field_j = oh.a(hj.field_Z, "pieces", 11091, "piece_imp");
           ub.field_j = oh.a(hj.field_Z, "pieces", 11091, "piece_merc");
           fn.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_minotaur");
@@ -396,7 +396,7 @@ final class bl {
           }
           jn.field_n.field_v.field_i = var13;
           fp.field_d = new tf(IntrusiveNode.field_c, SocketArchiveNetworkClient.field_u, RegistrationAgreementPane.field_M);
-          na.field_w = new tf(IntrusiveNode.field_c, bn.field_q, RegistrationAgreementPane.field_M);
+          na.field_w = new tf(IntrusiveNode.field_c, ViewportSizingController.field_q, RegistrationAgreementPane.field_M);
           cg.field_a = new tf(IntrusiveNode.field_c, vd.field_c, RegistrationAgreementPane.field_M);
           RaiderRecruitmentScreen.field_x = new tf(IntrusiveNode.field_c, AwtRasterBuffer.field_e.toUpperCase(), RegistrationAgreementPane.field_M);
           bf.field_m = new tf(IntrusiveNode.field_c, DisplayNameSelectionPanel.field_K, RegistrationAgreementPane.field_M);

@@ -417,9 +417,9 @@ abstract class SessionGameApplet extends GameApplet {
           if (null == ub.field_c) {
             var6 = DelegatingCanvas.b(param0 - 28270);
             var4 = var6.getSize();
-            GameMenuScreen.field_b.a(var4.height, var4.width, 123);
+            GameMenuScreen.field_b.setRequestedSize(var4.height, var4.width, 123);
           }
-          GameMenuScreen.field_b.b(0);
+          GameMenuScreen.field_b.updateViewport(0);
         }
         fd.a(true);
         IterableNodeHashTable.a((byte) 126);
@@ -560,7 +560,7 @@ abstract class SessionGameApplet extends GameApplet {
           BufferedSocket.e(0);
           AccountRegistrationPanel.clearStaticReferences(121);
           PasswordValidator.field_n = false;
-          ea.field_n = TileRack.field_a;
+          ViewportSizingController.field_n = TileRack.field_a;
           cf.a(DelayedPcmStream.field_n, wi.field_e, RasterBuffer.field_c, MidiNoteMask.field_g, (byte) 122);
           if (BoundedRandomAccessFile.field_b ||
             null != lb.field_h) {
@@ -816,7 +816,7 @@ abstract class SessionGameApplet extends GameApplet {
         int var4 = tg.field_a - 1;
         byte[] var5 = new byte[var4];
         WordLanguage.field_l.readCipheredBytes(var5, var4, 0, 18570);
-        ea.a((byte) 68, ha.b(127), var3 != 0, eg.a(106, var5));
+        ViewportSizingController.a((byte) 68, ha.b(127), var3 != 0, eg.a(106, var5));
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {

@@ -49,12 +49,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           jh.c();
           if (null == PackedBitSet.field_c) {
-            bn.field_f = new RgbSprite(378, 300);
+            ViewportSizingController.field_f = new RgbSprite(378, 300);
             PackedBitSet.field_c = new RgbSprite(410, 332);
             PackedBitSet.field_c.field_A = -16;
             PackedBitSet.field_c.field_w = -16;
           }
-          bn.field_f.bindAsRenderTarget();
+          ViewportSizingController.field_f.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           for (var1_int = 0; var1_int < 7; var1_int++) {
             var2 = 27 * (-var1_int + 6);
@@ -107,9 +107,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param0 < 35) {
             field_t = -99;
           }
-          bn.field_f.drawSilhouette(16, 16, 8454143);
+          ViewportSizingController.field_f.drawSilhouette(16, 16, 8454143);
           SoftwareRasterizer.blurRectangle(8, 8, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
-          bn.field_f.drawSilhouette(16, 16, 0);
+          ViewportSizingController.field_f.drawSilhouette(16, 16, 0);
           jh.b();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

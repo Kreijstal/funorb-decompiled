@@ -55,8 +55,8 @@ final class LevelDecoder {
           0 < oj.field_c) {
           fieldTemp$5 = oj.field_c - 1;
           oj.field_c = oj.field_c - 1;
-          var2_ref_byte__Lifetime2 = cd.field_j[fieldTemp$5];
-          cd.field_j[oj.field_c] = null;
+          var2_ref_byte__Lifetime2 = ViewportSizingController.field_j[fieldTemp$5];
+          ViewportSizingController.field_j[oj.field_c] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != cg.field_i) {

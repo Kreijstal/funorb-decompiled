@@ -7,7 +7,7 @@ final class GameMenuScreen {
     static String field_g;
     static String field_a;
     MenuSelectionInput field_j;
-    static ea field_b;
+    static ViewportSizingController field_b;
     private int field_e;
     private int field_h;
     private int field_f;

@@ -211,7 +211,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 }
               }
               if (0 < MusicPatch.field_q) {
-                va.field_m = true;
+                ViewportSizingController.field_m = true;
               }
               ud.field_b.a(ue.field_a, (byte) 12);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {

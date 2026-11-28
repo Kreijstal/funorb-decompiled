@@ -265,7 +265,7 @@ final class qh extends DefaultTextWidgetRenderer {
         dn.field_d.a(-94, ki.field_d);
         dn.field_d = null;
         if (null != gg.field_m) {
-          gg.field_m.a((byte) -127);
+          gg.field_m.restoreWindowedSize((byte) -127);
         }
         fb.field_b.requestFocus();
     }

@@ -693,8 +693,8 @@ final class vl {
             if (param1.field_nb[var9] == null) {
               th.field_i.draw(var10 + (var11 - th.field_i.field_r), -this.field_f + 370);
               var12 = (120 + (int)(Math.sin(mm.field_f) * 120.0)) * 65793;
-              if (AccountRequestState.field_f.stringWidth(pj.field_v) <= -5 + var8) {
-                AccountRequestState.field_f.drawString(pj.field_v, var11 + 5, -this.field_f + var4, var12, -1);
+              if (AccountRequestState.field_f.stringWidth(ViewportSizingController.field_v) <= -5 + var8) {
+                AccountRequestState.field_f.drawString(ViewportSizingController.field_v, var11 + 5, -this.field_f + var4, var12, -1);
               } else {
                 AccountRequestState.field_f.drawString(AccountServiceResult.field_e, 5 + var11, -this.field_f + var4, var12, -1);
               }

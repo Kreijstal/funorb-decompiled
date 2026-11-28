@@ -111,7 +111,7 @@ final class PcmOutputWorker implements Runnable {
         DiskCacheWorker.field_a.exitFullscreen((byte) -81, jk.field_a);
         DiskCacheWorker.field_a = null;
         if (null != DropTargetWidgetContainer.field_A) {
-          DropTargetWidgetContainer.field_A.a((byte) 10);
+          DropTargetWidgetContainer.field_A.restoreWindowedSize((byte) 10);
         }
         tb.field_c.requestFocus();
     }

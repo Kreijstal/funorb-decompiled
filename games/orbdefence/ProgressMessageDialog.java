@@ -86,7 +86,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_A = false;
         if (this.field_W) {
-          jk.a(121);
+          ViewportSizingController.a(121);
         } else {
           if (this.field_cb) {
             AccountRegistrationPanel.d(false);

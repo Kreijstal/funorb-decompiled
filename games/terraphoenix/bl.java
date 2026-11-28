@@ -624,7 +624,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 96, "recruit");
                 if (null != var2) {
-                  pj.field_v = ll.a(0, var2);
+                  ViewportSizingController.field_v = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 100, "shortrecruit");
                 if (var2 != null) {

@@ -53,7 +53,7 @@ final class ij extends fk {
           gi.field_d.a(ArchiveRequest.field_u, -69);
           gi.field_d = null;
           if (ArchiveIndex.field_h != null) {
-            ArchiveIndex.field_h.d(-1);
+            ArchiveIndex.field_h.restoreWindowedSize(-1);
           }
           LabeledWidgetContainer.field_P.requestFocus();
           return;
@@ -62,7 +62,7 @@ final class ij extends fk {
         gi.field_d.a(ArchiveRequest.field_u, -69);
         gi.field_d = null;
         if (ArchiveIndex.field_h != null) {
-          ArchiveIndex.field_h.d(-1);
+          ArchiveIndex.field_h.restoreWindowedSize(-1);
         }
         LabeledWidgetContainer.field_P.requestFocus();
     }

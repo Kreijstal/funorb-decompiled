@@ -218,7 +218,7 @@ final class sc implements Runnable {
         u.field_f[26] = FullscreenNoticeType.field_e;
         u.field_f[25] = em.field_b;
         u.field_f[33] = ln.field_h;
-        u.field_f[24] = gn.field_l;
+        u.field_f[24] = ViewportSizingController.field_l;
         u.field_f[10] = m.field_m[2];
         u.field_f[31] = og.field_e;
         u.field_f[21] = IntrusiveNodeHashTable.field_d;

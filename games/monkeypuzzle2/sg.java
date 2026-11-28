@@ -169,7 +169,7 @@ final class sg {
           this.field_f = 0;
         }
         if (this.field_f == 0 &&
-          (this.field_b || oe.field_d)) {
+          (this.field_b || ViewportSizingController.field_d)) {
           if (0 <= param0) {
             if (param0 != this.field_a) {
             }

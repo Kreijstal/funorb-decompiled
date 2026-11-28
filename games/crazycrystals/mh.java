@@ -181,7 +181,7 @@ final class mh extends ik {
           short[] var4 = (short[]) null;
           mh.a((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
         }
-        oa.field_b = param0;
+        ViewportSizingController.field_b = param0;
         rn.field_n = param2;
     }
 

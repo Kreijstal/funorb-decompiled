@@ -28,7 +28,7 @@ final class BuffVendorAnimation extends EventAnimation {
           if (qt.field_l == null) {
             return false;
           }
-          if (qt.field_l.b(-8455)) {
+          if (qt.field_l.canUseAdaptiveSize(-8455)) {
             return true;
           }
           return false;
@@ -36,7 +36,7 @@ final class BuffVendorAnimation extends EventAnimation {
         if (qt.field_l == null) {
           return false;
         }
-        if (qt.field_l.b(-8455)) {
+        if (qt.field_l.canUseAdaptiveSize(-8455)) {
           return true;
         }
         return false;

@@ -30,7 +30,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           return;
         }
         try {
-          pj.field_q = param1;
+          ViewportSizingController.field_q = param1;
           se.field_j = param5;
           dc.field_b = param2;
           sa.field_c = param0;

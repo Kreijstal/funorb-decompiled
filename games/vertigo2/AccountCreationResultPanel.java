@@ -107,7 +107,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
         if (this.field_I &&
           !this.field_nb) {
-          var2 = ar.pollAccountCreationResult(param0 ^ 17);
+          var2 = ViewportSizingController.pollAccountCreationResult(param0 ^ 17);
           if (var2 != null) {
             this.showAccountCreationResult(var2, false, param0 ^ -64);
           }

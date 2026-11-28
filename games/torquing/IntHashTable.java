@@ -428,13 +428,13 @@ final class IntHashTable {
               stackIn_62_1 = 50;
               if (var30 != 0) {
                 if (stackIn_62_0 > stackIn_62_1) {
-                  if (m.field_c.length <= var18) {
+                  if (ViewportSizingController.field_c.length <= var18) {
                     break scanLoop1;
                   }
                   var19 = param0.field_q[var18];
                   var20 = param0.field_P[var18];
                   var21 = param0.field_a[var18];
-                  m.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
+                  ViewportSizingController.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
                   pm.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
                   GzipDecompressor.field_e[var18] = var21 * var17 + var11 * var19 + var14 * var20 >> 16;
                   var18++;
@@ -521,13 +521,13 @@ final class IntHashTable {
               if (stackIn_62_0 <= stackIn_62_1) {
                 break;
               }
-              if (m.field_c.length <= var18) {
+              if (ViewportSizingController.field_c.length <= var18) {
                 break;
               }
               var19 = param0.field_q[var18];
               var20 = param0.field_P[var18];
               var21 = param0.field_a[var18];
-              m.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
+              ViewportSizingController.field_c[var18] = var20 * var12 + (var9 * var19 + var15 * var21) >> 16;
               pm.field_s[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
               GzipDecompressor.field_e[var18] = var21 * var17 + var11 * var19 + var14 * var20 >> 16;
               var18++;

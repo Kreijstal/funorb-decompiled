@@ -51,7 +51,7 @@ final class hf implements WidgetRenderer {
             }
           }
           if (!param5) {
-            cd.field_c = param2;
+            ViewportSizingController.field_c = param2;
             AgeValidator.field_q = param3;
             MatchingFieldValidator.field_v = param4;
           } else {
@@ -254,7 +254,7 @@ final class hf implements WidgetRenderer {
             }
           }
           if (!param5) {
-            cd.field_c = param2;
+            ViewportSizingController.field_c = param2;
             AgeValidator.field_q = param3;
             MatchingFieldValidator.field_v = param4;
           } else {

@@ -12,7 +12,7 @@ final class da {
           if (ci.field_a == null) {
             return false;
           }
-          if (ci.field_a.c(-1)) {
+          if (ci.field_a.canUseAdaptiveSize(-1)) {
             return true;
           }
           return false;
@@ -20,7 +20,7 @@ final class da {
         if (ci.field_a == null) {
           return false;
         }
-        if (ci.field_a.c(-1)) {
+        if (ci.field_a.canUseAdaptiveSize(-1)) {
           return true;
         }
         return false;

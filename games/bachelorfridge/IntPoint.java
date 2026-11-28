@@ -73,7 +73,7 @@ final class IntPoint {
               stackIn_10_0 = -1;
               return stackIn_10_0;
             }
-            if (qe.field_q[var2_int] != param1) {
+            if (ViewportSizingController.field_q[var2_int] != param1) {
               var2_int++;
               continue;
             }

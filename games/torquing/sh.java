@@ -19,7 +19,7 @@ final class sh {
           dc.field_a.processPointerInput(true, ld.field_l, bf.field_d, false);
           dc.field_a.advanceDialogs((byte) -125);
           while (NanoFrameTimer.a((byte) -13)) {
-            dc.field_a.processKeyInput(e.field_f, 24454, m.field_t);
+            dc.field_a.processKeyInput(e.field_f, 24454, ViewportSizingController.field_t);
           }
           if (param0 != ~om.field_h) {
             var1_int = om.field_h;

@@ -404,7 +404,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           var2 = (StandardContentDialog.p(3)) ? 0 : 1;
         } else {
           if (null != ie.field_c) {
-            ImageProducerRasterBuffer.field_q = ie.field_c.d(16776960);
+            ImageProducerRasterBuffer.field_q = ie.field_c.enterFullscreen(16776960);
             sd.a(2, 0);
           } else {
             ImageProducerRasterBuffer.field_q = KeyboardInput.createFullscreenCanvas(640, (byte) -114, gf.field_b, 0, 480, 0);

@@ -2735,7 +2735,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("fs_accept_countdown_pl", 57);
                 if (var2 != null) {
-                  bn.field_i = dj.a(var2, false);
+                  ViewportSizingController.field_i = dj.a(var2, false);
                 }
                 var2 = rp.a("fs_nonmember", 51);
                 if (var2 != null) {

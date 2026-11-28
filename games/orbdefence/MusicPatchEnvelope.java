@@ -21,7 +21,7 @@ final class MusicPatchEnvelope {
         if (ne.field_b == null) {
           return false;
         }
-        if (ne.field_b.b(95)) {
+        if (ne.field_b.canUseAdaptiveSize(95)) {
           return true;
         }
         return false;

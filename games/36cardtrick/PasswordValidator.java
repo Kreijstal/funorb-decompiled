@@ -84,7 +84,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(param0, 0)) {
-            stackIn_16_0 = bj.field_u;
+            stackIn_16_0 = ViewportSizingController.field_u;
             return stackIn_16_0;
           }
           if (param1) {

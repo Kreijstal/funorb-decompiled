@@ -1584,7 +1584,7 @@ public final class Chess extends NetworkGameClient {
         AwtRasterBuffer.clearStaticReferences(-97);
         rh.a(104);
         FullscreenFocusCanvas.a(-9);
-        gg.c(0);
+        ViewportSizingController.c(0);
         SoundCache.clearStaticReferences((byte) 106);
         aa.clearStaticReferences(0);
         ChessMatchSession.a((byte) 123);

@@ -76,9 +76,9 @@ abstract class GameClientBase extends GameApplet {
           if (null == gi.field_d) {
             var6 = SecondaryNodeDeque.b(4);
             var4 = var6.getSize();
-            ArchiveIndex.field_h.a(var4.width, 122, var4.height);
+            ArchiveIndex.field_h.setRequestedSize(var4.width, 122, var4.height);
           }
-          ArchiveIndex.field_h.a(2);
+          ArchiveIndex.field_h.updateViewport(2);
         }
         te.a(-11);
         cb.a(30210);
@@ -225,7 +225,7 @@ abstract class GameClientBase extends GameApplet {
             stackIn_105_2 = !(qc.field_j);
             ResizableModalDialog.showLoginDialogWithIntGuard(stackIn_102_0, stackIn_104_1, stackIn_105_2, LevelEntity.field_bb);
           }
-          if (cd.field_h) {
+          if (ViewportSizingController.field_h) {
             hf.a((byte) -116);
           }
           if (null == o.field_k) {
@@ -678,7 +678,7 @@ abstract class GameClientBase extends GameApplet {
             if (var9 != null) {
               this.field_s = Integer.parseInt(var9);
             }
-            cd.field_h = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
+            ViewportSizingController.field_h = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
             if (param1 > -87) {
               this.pollAccountUiActions(true, 43);
             }

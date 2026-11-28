@@ -39,7 +39,7 @@ final class ga {
         }
         if (0 < cl.field_d) {
           if (null != ProgressDialog.field_gb) {
-            StripedProgressWidget.field_R = ProgressDialog.field_gb.a((byte) 101);
+            StripedProgressWidget.field_R = ProgressDialog.field_gb.enterFullscreen((byte) 101);
             dn.a(2, (byte) -96);
           } else {
             StripedProgressWidget.field_R = fn.createFullscreenCanvas(0, 480, 0, 21, 640, MatchingFieldValidator.field_l);

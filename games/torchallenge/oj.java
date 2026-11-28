@@ -1321,7 +1321,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("creatingyouraccount", false);
                 if (var2 != null) {
-                  cd.field_a = re.a(18990, var2);
+                  ViewportSizingController.field_a = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("create_youmustaccept", false);
                 if (var2 != null) {
@@ -2279,7 +2279,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("achieved", false);
                 if (null != var2) {
-                  cd.field_p = re.a(18990, var2);
+                  ViewportSizingController.field_p = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("orbpoints", false);
                 if (var2 != null) {

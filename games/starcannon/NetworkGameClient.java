@@ -291,9 +291,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (null == MenuSelectionInput.field_a) {
             var6 = wi.a((byte) 120);
             var4 = var6.getSize();
-            NameSuggestionsPanel.field_B.a(118, var4.width, var4.height);
+            NameSuggestionsPanel.field_B.setRequestedSize(118, var4.width, var4.height);
           }
-          NameSuggestionsPanel.field_B.b((byte) 44);
+          NameSuggestionsPanel.field_B.updateViewport((byte) 44);
         }
         bi.a(119);
         gf.a(true);

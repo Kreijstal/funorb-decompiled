@@ -72,7 +72,7 @@ final class jj {
         if (ProgressDialog.field_gb == null) {
           return false;
         }
-        if (ProgressDialog.field_gb.b(-1)) {
+        if (ProgressDialog.field_gb.canUseAdaptiveSize(-1)) {
           return true;
         }
         return false;

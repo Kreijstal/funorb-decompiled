@@ -24,7 +24,7 @@ final class lb {
           return;
         }
         if (ne.field_b != null) {
-          ne.field_b.c((byte) -113);
+          ne.field_b.restoreWindowedSize((byte) -113);
         }
         GameAppletShell.field_f.requestFocus();
     }

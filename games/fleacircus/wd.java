@@ -76,7 +76,7 @@ final class wd {
           ud.field_b.writeInt(IsaacRandom.field_j, (byte) -125);
           ud.field_b.writeLong(-108, EditableTextField.field_P);
           var7 = 0;
-          if (va.field_m) {
+          if (ViewportSizingController.field_m) {
             var7 = var7 | 1;
           }
           if (bk.field_e) {

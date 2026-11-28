@@ -191,7 +191,7 @@ final class cg {
           if (~StripedProgressWidget.field_Q == param0) {
             Bzip2State.b((byte) -72);
           }
-          ag.a(param0 + 11831, gg.field_n, ka.field_o, NumericDateInputWidget.field_T);
+          ag.a(param0 + 11831, ViewportSizingController.field_n, ka.field_o, NumericDateInputWidget.field_T);
           MusicPatch.a(0, (byte) 98, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "cg.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

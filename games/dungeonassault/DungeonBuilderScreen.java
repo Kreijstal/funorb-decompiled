@@ -1370,7 +1370,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         bd.field_g = null;
         SecondaryNodeDequeIterator.field_m = null;
         DefaultTextWidgetRenderer.field_r = null;
-        bn.field_f = null;
+        ViewportSizingController.field_f = null;
         super.releaseScreenResources();
         System.gc();
     }

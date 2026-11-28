@@ -20,7 +20,7 @@ final class ug {
         TranslucentSpriteLayer.field_i.exitFullscreen(ArchiveRequest.field_u, 159);
         TranslucentSpriteLayer.field_i = null;
         if (AccountRegistrationPanel.field_D != null) {
-          AccountRegistrationPanel.field_D.b(false);
+          AccountRegistrationPanel.field_D.restoreWindowedSize(false);
         }
         if (param0 < -93) {
           k.field_d.requestFocus();
