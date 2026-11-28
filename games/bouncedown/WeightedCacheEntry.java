@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class eg extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     int field_m;
     static int field_o;
     static int field_n;
     static uf field_q;
     static String field_p;
 
-    abstract Object e(int param0);
+    abstract Object getValue(int param0);
 
     final static CoverageBitmapFont a(ResourceArchive param0, String param1, int param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
@@ -64,7 +64,7 @@ abstract class eg extends DualLinkNode {
         }
     }
 
-    abstract boolean c(byte param0);
+    abstract boolean requiresStrongPromotion(byte param0);
 
     public static void clearDeclaredStaticReferences(int param0) {
         field_p = null;
@@ -72,7 +72,7 @@ abstract class eg extends DualLinkNode {
         field_q = null;
     }
 
-    eg(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_m = param0;
     }
 

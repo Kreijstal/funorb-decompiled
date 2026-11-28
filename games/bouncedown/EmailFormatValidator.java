@@ -58,7 +58,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (vf) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (null != hc.a(param0, 4011)) ? 0 : 1;
+          stackIn_6_0 = (null != DualLinkNodeHashTable.a(param0, 4011)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             stackIn_10_0 = mc.field_a;
@@ -139,7 +139,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         int var7Lifetime1Lifetime1;
         var9 = Bounce.field_N;
         try {
-          ea.field_f = true;
+          IntrusiveDequeCursor.field_f = true;
           ne.field_u = param2;
           if (ne.field_u == 0) {
             var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_g, 1, ResourceArchive.field_a);
@@ -265,14 +265,14 @@ final class EmailFormatValidator extends TextFieldValidator {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            t.field_r = new String[var4];
-            ArrayBlockSupport.copyObjectRange(ClientException.field_g, 0, t.field_r, 0, var4);
+            StrongCacheEntry.field_r = new String[var4];
+            ArrayBlockSupport.copyObjectRange(ClientException.field_g, 0, StrongCacheEntry.field_r, 0, var4);
             vb.field_k = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(ClientException.field_g, var4 + 1, vb.field_k, 0, var3_int + (-var4 - 1));
-            if (RegistrationAgreementPane.field_E.length >= t.field_r.length) {
+            if (RegistrationAgreementPane.field_E.length >= StrongCacheEntry.field_r.length) {
               stackIn_57_0 = RegistrationAgreementPane.field_E.length;
             } else {
-              stackIn_57_0 = t.field_r.length;
+              stackIn_57_0 = StrongCacheEntry.field_r.length;
             }
             var5 = stackIn_57_0;
             if (vb.field_k.length > StripedProgressWidget.field_E.length) {
@@ -301,10 +301,10 @@ final class EmailFormatValidator extends TextFieldValidator {
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_67_0 = DropTargetWidgetContainer.field_E;
               stackIn_67_1 = 6 + var8Lifetime2;
-              if (-var5 + t.field_r.length + var8Lifetime2 < 0) {
+              if (-var5 + StrongCacheEntry.field_r.length + var8Lifetime2 < 0) {
                 stackIn_68_2 = "";
               } else {
-                stackIn_68_2 = t.field_r[-var5 + var8Lifetime2 + t.field_r.length];
+                stackIn_68_2 = StrongCacheEntry.field_r[-var5 + var8Lifetime2 + StrongCacheEntry.field_r.length];
               }
               stackIn_67_0[stackIn_67_1] = stackIn_68_2;
             }

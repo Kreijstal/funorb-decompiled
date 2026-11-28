@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class NetworkArchiveRequest extends ArchiveRequest {
-    static hc field_q;
+    static DualLinkNodeHashTable field_q;
     PacketBuffer field_p;
     int field_t;
     byte field_s;
@@ -224,7 +224,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           NetworkArchiveRequest.a((IntrusiveNode) null, (IntrusiveNode) null, 33);
         }
         ne.field_r.addLast(1, var2);
-        ea.a(2, param1);
+        IntrusiveDequeCursor.a(2, param1);
         return var2;
     }
 

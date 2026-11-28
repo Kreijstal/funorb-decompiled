@@ -10,7 +10,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     void updatePointer(int param0, int param1, int param2, UiWidget param3) {
         RuntimeException runtimeException = null;
-        ea var5 = null;
+        IntrusiveDequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -20,12 +20,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = Bounce.field_N;
         try {
           super.updatePointer(param0, param1, param2, param3);
-          var5 = new ea(this.field_w);
-          var6 = (UiWidget) (var5.a(22092));
+          var5 = new IntrusiveDequeCursor(this.field_w);
+          var6 = (UiWidget) (var5.beginForward(22092));
           while (var6 != null) {
             if (var6.isLinked(115)) {
               var6.updatePointer(-1, param1 + this.field_r, this.field_i + param2, param3);
-              var6 = (UiWidget) (var5.c(-91));
+              var6 = (UiWidget) (var5.nextForward(-91));
               continue;
             }
             break;
@@ -47,14 +47,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void blur(byte param0) {
         int var4 = Bounce.field_N;
-        ea var2 = new ea(this.field_w);
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
         if (param0 <= 80) {
           field_x = (int[]) null;
         }
-        UiWidget var3 = (UiWidget) (var2.a(22092));
+        UiWidget var3 = (UiWidget) (var2.beginForward(22092));
         while (var3 != null) {
           var3.blur((byte) 98);
-          var3 = (UiWidget) (var2.c(-88));
+          var3 = (UiWidget) (var2.nextForward(-88));
         }
     }
 
@@ -68,14 +68,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final String getTooltipText(int param0) {
         String var4 = null;
         int var5 = Bounce.field_N;
-        ea var2 = new ea(this.field_w);
-        UiWidget var3 = (UiWidget) (var2.a(22092));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        UiWidget var3 = (UiWidget) (var2.beginForward(22092));
         while (var3 != null) {
           var4 = var3.getTooltipText(0);
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.c(param0 ^ -100));
+          var3 = (UiWidget) (var2.nextForward(param0 ^ -100));
         }
         if (param0 == 0) {
           return null;
@@ -85,7 +85,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final boolean handleWheel(int param0, int param1, int param2, int param3, int param4, UiWidget param5, boolean param6) {
-        ea var8 = null;
+        IntrusiveDequeCursor var8 = null;
         RuntimeException var8_ref = null;
         UiWidget var9 = null;
         int var10 = 0;
@@ -95,15 +95,15 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var10 = Bounce.field_N;
         try {
-          var8 = new ea(this.field_w);
-          var9 = (UiWidget) (var8.a(22092));
+          var8 = new IntrusiveDequeCursor(this.field_w);
+          var9 = (UiWidget) (var8.beginForward(22092));
           while (var9 != null) {
             if (var9.isLinked(126)) {
               if (var9.isFocused(1) &&
                 var9.handleWheel(param0, param1, param2, param3, param4, param5, true)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.c(-117));
+              var9 = (UiWidget) (var8.nextForward(-117));
               continue;
             }
             break;
@@ -133,11 +133,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.field_j != null) {
           this.field_j.paintWidget(param1, (UiWidget) (this), (byte) -124, true, param3);
         }
-        ea var5 = new ea(this.field_w);
-        UiWidget var6 = (UiWidget) (var5.e(50));
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_w);
+        UiWidget var6 = (UiWidget) (var5.beginBackward(50));
         while (var6 != null) {
           var6.drawWidget(param0, param1 + this.field_i, 39, this.field_r + param3);
-          var6 = (UiWidget) (var5.a((byte) 33));
+          var6 = (UiWidget) (var5.nextBackward((byte) 33));
         }
         if (param2 <= 33) {
           StringBuilder var8 = (StringBuilder) null;
@@ -155,11 +155,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusNextChild(UiWidget param0, int param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        ea var5 = null;
+        IntrusiveDequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         UiWidget var8 = null;
-        ea var9 = null;
+        IntrusiveDequeCursor var9 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -169,21 +169,21 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_w.isEmpty((byte) -93)) {
             return false;
           }
-          var9 = new ea(this.field_w);
-          var4 = (UiWidget) (var9.a(param1 ^ 7015));
+          var9 = new IntrusiveDequeCursor(this.field_w);
+          var4 = (UiWidget) (var9.beginForward(param1 ^ 7015));
           while (var4 != null) {
             if (var4.isFocused(param1 ^ 19754)) {
-              var5 = new ea(this.field_w);
-              var5.b(var4, 124);
-              var6 = (UiWidget) (var5.c(param1 - 19839));
+              var5 = new IntrusiveDequeCursor(this.field_w);
+              var5.beginForward(var4, 124);
+              var6 = (UiWidget) (var5.nextForward(param1 - 19839));
               while (var6 != null) {
                 if (var6.takeFocus(param0, false)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.c(-100));
+                var6 = (UiWidget) (var5.nextForward(-100));
               }
             }
-            var4 = (UiWidget) (var9.c(-126));
+            var4 = (UiWidget) (var9.nextForward(-126));
           }
           if (param1 == 19755) {
             return false;
@@ -207,7 +207,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final void pointerReleased(int param0, int param1, UiWidget param2, int param3, int param4, int param5) {
         RuntimeException runtimeException = null;
-        ea var7 = null;
+        IntrusiveDequeCursor var7 = null;
         UiWidget var8 = null;
         int var9 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -216,15 +216,15 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var9 = Bounce.field_N;
         try {
-          var7 = new ea(this.field_w);
+          var7 = new IntrusiveDequeCursor(this.field_w);
           if (param4 != 34) {
             this.field_w = (IntrusiveDeque) null;
           }
-          var8 = (UiWidget) (var7.a(22092));
+          var8 = (UiWidget) (var7.beginForward(22092));
           while (var8 != null) {
             if (var8.isLinked(121)) {
               var8.pointerReleased(param0, param1 + this.field_r, param2, param3 + this.field_i, 34, param5);
-              var8 = (UiWidget) (var7.c(param4 ^ -121));
+              var8 = (UiWidget) (var7.nextForward(param4 ^ -121));
               continue;
             }
             break;
@@ -306,20 +306,20 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     UiWidget getFocusedChild(byte param0) {
-        ea var2;
+        IntrusiveDequeCursor var2;
         UiWidget var3;
         int var4;
         var4 = Bounce.field_N;
-        var2 = new ea(this.field_w);
+        var2 = new IntrusiveDequeCursor(this.field_w);
         if (param0 != 99) {
           return (UiWidget) null;
         }
-        var3 = (UiWidget) (var2.a(param0 ^ 22063));
+        var3 = (UiWidget) (var2.beginForward(param0 ^ 22063));
         while (var3 != null) {
           if (var3.isFocused(1)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.c(-123));
+          var3 = (UiWidget) (var2.nextForward(-123));
         }
         return null;
     }
@@ -328,7 +328,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var5 = null;
         int var6 = 0;
         int var7 = 0;
-        ea var8 = null;
+        IntrusiveDequeCursor var8 = null;
         UiWidget var9 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_20_0 = null;
@@ -337,8 +337,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var7 = Bounce.field_N;
         try {
-          var8 = new ea(this.field_w);
-          var9 = (UiWidget) (var8.a(22092));
+          var8 = new IntrusiveDequeCursor(this.field_w);
+          var9 = (UiWidget) (var8.beginForward(22092));
           if (param3 != -14565) {
             field_y = -32;
           }
@@ -348,7 +348,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 var9.handleKey(param0, param1, param2, -14565)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.c(-90));
+              var9 = (UiWidget) (var8.nextForward(-90));
               continue;
             }
             break;
@@ -380,11 +380,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     final boolean focusPreviousChild(byte param0, UiWidget param1) {
         RuntimeException var3 = null;
         UiWidget var4 = null;
-        ea var5 = null;
+        IntrusiveDequeCursor var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
         UiWidget var8 = null;
-        ea var9 = null;
+        IntrusiveDequeCursor var9 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -394,25 +394,25 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (this.field_w.isEmpty((byte) -93)) {
             return false;
           }
-          var9 = new ea(this.field_w);
+          var9 = new IntrusiveDequeCursor(this.field_w);
           if (param0 > -41) {
             var8 = (UiWidget) null;
             this.pointerReleased(-25, 115, (UiWidget) null, 37, -3, -117);
           }
-          var4 = (UiWidget) (var9.e(50));
+          var4 = (UiWidget) (var9.beginBackward(50));
           while (var4 != null) {
             if (var4.isFocused(1)) {
-              var5 = new ea(this.field_w);
-              var5.a(var4, -2);
-              var6 = (UiWidget) (var5.a((byte) 33));
+              var5 = new IntrusiveDequeCursor(this.field_w);
+              var5.beginBackward(var4, -2);
+              var6 = (UiWidget) (var5.nextBackward((byte) 33));
               while (var6 != null) {
                 if (var6.takeFocus(param1, false)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.a((byte) 33));
+                var6 = (UiWidget) (var5.nextBackward((byte) 33));
               }
             }
-            var4 = (UiWidget) (var9.a((byte) 33));
+            var4 = (UiWidget) (var9.nextBackward((byte) 33));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -445,14 +445,14 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var5 = 0;
         int var6 = Bounce.field_N;
         int var2 = param0;
-        ea var3 = new ea(this.field_w);
-        UiWidget var4 = (UiWidget) (var3.a(22092));
+        IntrusiveDequeCursor var3 = new IntrusiveDequeCursor(this.field_w);
+        UiWidget var4 = (UiWidget) (var3.beginForward(22092));
         while (var4 != null) {
           var5 = var4.getMaximumRenderLayer(0);
           if (var5 > var2) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.c(param0 ^ -91));
+          var4 = (UiWidget) (var3.nextForward(param0 ^ -91));
         }
         return var2;
     }
@@ -461,21 +461,21 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException var8 = null;
         UiWidget var9 = null;
         int var10 = 0;
-        ea var11 = null;
+        IntrusiveDequeCursor var11 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         var10 = Bounce.field_N;
         try {
-          var11 = new ea(this.field_w);
-          var9 = (UiWidget) (var11.a(22092));
+          var11 = new IntrusiveDequeCursor(this.field_w);
+          var9 = (UiWidget) (var11.beginForward(22092));
           while (var9 != null) {
             if (var9.isLinked(param4 - 28340)) {
               if (var9.pointerPressed(param0, param1, this.field_r + param2, param3, 28455, param5, param6 + this.field_i)) {
                 return true;
               }
-              var9 = (UiWidget) (var11.c(-90));
+              var9 = (UiWidget) (var11.nextForward(-90));
               continue;
             }
             break;
@@ -548,16 +548,16 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 != 63680) {
           return;
         }
-        ea var2 = new ea(this.field_w);
-        UiWidget var3 = (UiWidget) (var2.a(22092));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_w);
+        UiWidget var3 = (UiWidget) (var2.beginForward(22092));
         while (var3 != null) {
           var3.refreshLayout(11213);
-          var3 = (UiWidget) (var2.c(param0 - 63770));
+          var3 = (UiWidget) (var2.nextForward(param0 - 63770));
         }
     }
 
     final boolean takeFocus(UiWidget param0, boolean param1) {
-        ea var3 = null;
+        IntrusiveDequeCursor var3 = null;
         RuntimeException var3_ref = null;
         UiWidget var4 = null;
         int var5 = 0;
@@ -567,8 +567,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         RuntimeException decompiledCaughtException = null;
         var5 = Bounce.field_N;
         try {
-          var3 = new ea(this.field_w);
-          var4 = (UiWidget) (var3.a(22092));
+          var3 = new IntrusiveDequeCursor(this.field_w);
+          var4 = (UiWidget) (var3.beginForward(22092));
           while (true) {
             if (var4 == null) {
               if (!param1) {
@@ -578,7 +578,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               return false;
             }
             if (!var4.takeFocus(param0, false)) {
-              var4 = (UiWidget) (var3.c(-108));
+              var4 = (UiWidget) (var3.nextForward(-108));
               continue;
             }
             break;
@@ -602,7 +602,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         StringBuilder discarded$3 = null;
         int var7 = 0;
         StringBuilder discarded$4 = null;
-        ea var5 = null;
+        IntrusiveDequeCursor var5 = null;
         UiWidget var6 = null;
         int var8 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -617,15 +617,15 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param3 != 12500) {
             return;
           }
-          var5 = new ea(this.field_w);
-          var6 = (UiWidget) (var5.a(22092));
+          var5 = new IntrusiveDequeCursor(this.field_w);
+          var6 = (UiWidget) (var5.beginForward(22092));
           while (var6 != null) {
             discarded$3 = param1.append('\n');
             for (var7 = 0; var7 <= param2; var7++) {
               discarded$4 = param1.append(' ');
             }
             var6.appendDebugTree(param2 + 1, true, param0, param1);
-            var6 = (UiWidget) (var5.c(-95));
+            var6 = (UiWidget) (var5.nextForward(-95));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

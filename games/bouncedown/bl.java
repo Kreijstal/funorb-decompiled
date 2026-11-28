@@ -56,7 +56,7 @@ final class bl {
         this.field_c = ArchiveIndex.field_i;
         this.field_g = ek.field_f;
         this.field_a = ImageProducerRasterBuffer.field_n;
-        this.field_h = eg.field_o;
+        this.field_h = WeightedCacheEntry.field_o;
         if (!param0) {
           this.field_f = null;
         } else {

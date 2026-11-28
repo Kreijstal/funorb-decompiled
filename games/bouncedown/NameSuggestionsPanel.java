@@ -184,7 +184,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_z[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));
               this.field_z[var5].field_j = (WidgetRenderer) ((Object) var4);
-              this.field_z[var5].field_q = eg.field_p;
+              this.field_z[var5].field_q = WeightedCacheEntry.field_p;
               this.field_z[var5].setBounds(15, 80, 80, 0, var5 * 16 + 20);
               this.addChild(this.field_z[var5], true);
             }

@@ -27,11 +27,11 @@ final class wj {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
         if (param0 <= -53) {
-          var3[4] = hc.a(64, param1, (byte) -123);
+          var3[4] = DualLinkNodeHashTable.createFilledSquareSprite(64, param1, (byte) -123);
           return var2;
         }
         field_b = (String) null;
-        var3[4] = hc.a(64, param1, (byte) -123);
+        var3[4] = DualLinkNodeHashTable.createFilledSquareSprite(64, param1, (byte) -123);
         return var2;
     }
 

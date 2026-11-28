@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DiskCacheWorker implements Runnable {
-    private ml field_d;
+    private DualLinkNodeDeque field_d;
     static int field_c;
     static String[] field_f;
     private Thread field_e;
@@ -293,7 +293,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_d;
           synchronized (var3) {
-            this.field_d.a((byte) -78, param0);
+            this.field_d.addLast((byte) -78, param0);
             this.field_b = this.field_b + 1;
             if (param1 > -25) {
               field_c = 84;
@@ -366,7 +366,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_p = 1;
           var5 = this.field_d;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_d.d(-86));
+            var6 = (DiskArchiveRequest) (this.field_d.beginForward(-86));
             while (var6 != null) {
               if (~(long)param0 == ~var6.field_j &&
                 param1 == var6.field_r &&
@@ -376,7 +376,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_d.b(0));
+              var6 = (DiskArchiveRequest) (this.field_d.nextForward(0));
             }
           }
           var4.field_s = param1.read(106, param0);
@@ -456,7 +456,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_a) {
             var2 = this.field_d;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_d.a(-1));
+              var7 = (DiskArchiveRequest) (this.field_d.removeFirst(-1));
               if (var7 != null) {
                 this.field_b = this.field_b - 1;
                 decompiledRegionSelector0 = 1;
@@ -502,7 +502,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_d = new ml();
+        this.field_d = new DualLinkNodeDeque();
         this.field_a = false;
         this.field_b = 0;
         try {

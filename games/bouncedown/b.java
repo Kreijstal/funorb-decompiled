@@ -63,7 +63,7 @@ final class b {
               } else {
                 pe.field_d = -1;
                 wa.field_d = var6_int;
-                pj.field_a = eg.field_q;
+                pj.field_a = WeightedCacheEntry.field_q;
               }
               jc.field_g.position = 0;
             }
@@ -85,7 +85,7 @@ final class b {
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
                   pe.field_d = -1;
-                  pj.field_a = eg.field_q;
+                  pj.field_a = WeightedCacheEntry.field_q;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -172,7 +172,7 @@ final class b {
               stackIn_74_0 = wa.field_d;
               return stackIn_74_0;
             }
-            if (eg.field_q == pj.field_a &&
+            if (WeightedCacheEntry.field_q == pj.field_a &&
               va.b(1)) {
               kc.a((byte) 18);
               if (wa.field_d == 7 &&

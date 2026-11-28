@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class t extends eg {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static String[] field_r;
     private Object field_s;
     static String field_t;
 
-    final boolean c(byte param0) {
+    final boolean requiresStrongPromotion(byte param0) {
         if (param0 > -123) {
-          this.c((byte) -60);
+          this.requiresStrongPromotion((byte) -60);
           return false;
         }
         return false;
     }
 
-    t(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_s = param0;
@@ -33,7 +33,7 @@ final class t extends eg {
         field_r = null;
     }
 
-    final Object e(int param0) {
+    final Object getValue(int param0) {
         int var2 = 12 % ((-47 - param0) / 47);
         return this.field_s;
     }

@@ -80,7 +80,7 @@ class ih extends fd {
           }
           var2 = ne.field_r.beginForward((byte) -59);
           while (var2 != null) {
-            ea.a(2, param0);
+            IntrusiveDequeCursor.a(2, param0);
             var2 = ne.field_r.nextForward((byte) -24);
           }
           return;

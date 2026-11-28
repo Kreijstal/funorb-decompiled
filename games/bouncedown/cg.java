@@ -1414,7 +1414,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 87, "create_password_confirm");
                 if (null != var2) {
-                  ml.field_c = c.a(0, var2);
+                  DualLinkNodeDeque.field_c = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 101, "create_email");
                 if (null != var2) {
@@ -1462,7 +1462,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 89, "create_select_alternative");
                 if (null != var2) {
-                  eg.field_p = c.a(0, var2);
+                  WeightedCacheEntry.field_p = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 97, "create_optin_news");
                 if (null != var2) {
@@ -2048,7 +2048,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 120, "prev");
                 if (null != var2) {
-                  od.field_c = c.a(0, var2);
+                  WeightedObjectCache.field_c = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 89, "next");
                 if (null != var2) {
@@ -2855,31 +2855,31 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 97, "mustlogin2,1");
                 if (null != var2) {
-                  hc.field_e[1] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 123, "mustlogin2,2");
                 if (null != var2) {
-                  hc.field_e[2] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[2] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 122, "mustlogin2,3");
                 if (null != var2) {
-                  hc.field_e[3] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[3] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 105, "mustlogin2,4");
                 if (null != var2) {
-                  hc.field_e[4] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[4] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 117, "mustlogin2,5");
                 if (var2 != null) {
-                  hc.field_e[5] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[5] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 119, "mustlogin2,6");
                 if (var2 != null) {
-                  hc.field_e[6] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  DualLinkNodeHashTable.field_e[6] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 90, "mustlogin2,7");
                 if (var2 != null) {
-                  hc.field_e[7] = c.a(0, var2);
+                  DualLinkNodeHashTable.field_e[7] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 113, "mustlogin3,1");
                 if (null != var2) {

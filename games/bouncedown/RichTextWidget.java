@@ -94,7 +94,7 @@ class RichTextWidget extends InteractiveWidget {
 
     final static boolean d(byte param0) {
         int var1 = 53 % ((param0 - 57) / 53);
-        return ea.field_f;
+        return IntrusiveDequeCursor.field_f;
     }
 
     final static void a(int param0, bl param1) {

@@ -110,12 +110,12 @@ final class BouncedownMenu {
             stackIn_29_0 = RichTextWidget.field_B + " - " + kg.field_b.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
             return stackIn_29_0;
           }
-          if (!ea.field_e.ensureIndexLoaded(-111)) {
+          if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(-111)) {
             stackIn_34_0 = DropTargetWidgetContainer.field_F;
             return stackIn_34_0;
           }
-          if (!ea.field_e.tryLoadAllGroups((byte) -100)) {
-            stackIn_39_0 = IntHashTable.field_b + " - " + ea.field_e.getArchiveLoadPercent(100) + "%";
+          if (!IntrusiveDequeCursor.field_e.tryLoadAllGroups((byte) -100)) {
+            stackIn_39_0 = IntHashTable.field_b + " - " + IntrusiveDequeCursor.field_e.getArchiveLoadPercent(100) + "%";
             return stackIn_39_0;
           }
           stackIn_41_0 = gf.field_h;

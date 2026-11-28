@@ -114,70 +114,70 @@ abstract class ModalDialog extends DequeWidgetContainer {
           }
           return;
         }
-        if (ml.field_d == null) {
-          ml.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(ml.field_d, 1);
+        if (DualLinkNodeDeque.field_d == null) {
+          DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
+          kh.a(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
             ve.a(-121);
-            ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+            DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
           ve.a(-121);
-          ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+          DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
-        if (ml.field_d.field_s < this.field_k) {
-          ml.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(ml.field_d, 1);
+        if (DualLinkNodeDeque.field_d.field_s < this.field_k) {
+          DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
+          kh.a(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
             ve.a(-121);
-            ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+            DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
           ve.a(-121);
-          ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+          DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
-        if (ml.field_d.field_q < this.field_m) {
-          ml.field_d = new RgbSprite(this.field_k, this.field_m);
-          kh.a(ml.field_d, 1);
+        if (DualLinkNodeDeque.field_d.field_q < this.field_m) {
+          DualLinkNodeDeque.field_d = new RgbSprite(this.field_k, this.field_m);
+          kh.a(DualLinkNodeDeque.field_d, 1);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
             ve.a(-121);
-            ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+            DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
           ve.a(-121);
-          ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+          DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
-        kh.a(ml.field_d, 1);
+        kh.a(DualLinkNodeDeque.field_d, 1);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, -11, 0);
         if (param2 >= 33) {
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
           ve.a(-121);
-          ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+          DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
         this.field_D = true;
         super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
         ve.a(-121);
-        ml.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
+        DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
     }
 
     public static void a(int param0) {

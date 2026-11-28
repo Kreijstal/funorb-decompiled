@@ -251,7 +251,7 @@ abstract class GameClient extends AppletShell {
           if (cf.field_e != -1 &&
             0 != cf.field_e) {
             cf.field_e = -1;
-            ea.d(0);
+            IntrusiveDequeCursor.d(0);
           }
         }
         if (cf.field_e == 0 &&
@@ -268,7 +268,7 @@ abstract class GameClient extends AppletShell {
           }
           WhirlpoolHasher.field_i = jc.a(ne.field_n, false, 1, 0, true);
           kg.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
-          ea.field_e = jc.a(b.field_a, false, 1, 0, true);
+          IntrusiveDequeCursor.field_e = jc.a(b.field_a, false, 1, 0, true);
           j.field_j = WhirlpoolHasher.field_i;
           sa.field_k = 2;
         }
@@ -290,13 +290,13 @@ abstract class GameClient extends AppletShell {
           }
         }
         if (sa.field_k == 3 &&
-          qi.a(ea.field_e, kg.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
-          ee.a(ea.field_e, (byte) 106)) {
+          qi.a(IntrusiveDequeCursor.field_e, kg.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
+          ee.a(IntrusiveDequeCursor.field_e, (byte) 106)) {
           qe.c(443111233);
           pb.clearStaticReferences(16);
           WhirlpoolHasher.field_e = false;
-          ea.field_c = NodeHashTableIterator.field_d;
-          ArchiveProvider.a(1, ea.field_e, WhirlpoolHasher.field_i, kg.field_b, EditableTextField.field_B);
+          IntrusiveDequeCursor.field_c = NodeHashTableIterator.field_d;
+          ArchiveProvider.a(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, kg.field_b, EditableTextField.field_B);
           if (qd.field_a ||
             BouncedownMenu.field_k != null) {
             stackIn_98_0 = 4;
@@ -312,9 +312,9 @@ abstract class GameClient extends AppletShell {
             kg.field_k = DequeWidgetContainer.h(-126);
             qc.field_c = pb.c(0);
           }
-          pj.a(ea.field_e, qc.field_c, false, kg.field_k);
+          pj.a(IntrusiveDequeCursor.field_e, qc.field_c, false, kg.field_k);
           WhirlpoolHasher.field_i = null;
-          ea.field_e = null;
+          IntrusiveDequeCursor.field_e = null;
           kg.field_b = null;
           BoundedRandomAccessFile.a((java.applet.Applet) (this), -122);
           RichTextWidget.e((byte) -44);
@@ -523,7 +523,7 @@ abstract class GameClient extends AppletShell {
             if (-1 != cf.field_e &&
               cf.field_e != 0) {
               cf.field_e = -1;
-              ea.d(0);
+              IntrusiveDequeCursor.d(0);
             }
             if (param0) {
               dl.field_b = false;

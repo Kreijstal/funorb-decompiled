@@ -7,11 +7,11 @@ final class vd {
 
     final static DefaultTextWidgetRenderer a(int param0) {
         int var1 = 63 / ((-10 - param0) / 63);
-        if (ml.field_e != null) {
-          return ml.field_e;
+        if (DualLinkNodeDeque.field_e != null) {
+          return DualLinkNodeDeque.field_e;
         }
-        ml.field_e = new DefaultTextWidgetRenderer(GzipDecompressor.field_d, 20, 0, 0, 0, 11579568, -1, 0, 0, GzipDecompressor.field_d.field_s, -1, 2147483647, true);
-        return ml.field_e;
+        DualLinkNodeDeque.field_e = new DefaultTextWidgetRenderer(GzipDecompressor.field_d, 20, 0, 0, 0, 11579568, -1, 0, 0, GzipDecompressor.field_d.field_s, -1, 2147483647, true);
+        return DualLinkNodeDeque.field_e;
     }
 
     public static void clearStaticReferences(int param0) {

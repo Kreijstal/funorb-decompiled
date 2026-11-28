@@ -31,7 +31,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
         if (param1) {
           var4++;
         }
-        return hc.field_e[var4];
+        return DualLinkNodeHashTable.field_e[var4];
     }
 
     final static void handleMultiplayerLeaderboardPacket(int param0) {

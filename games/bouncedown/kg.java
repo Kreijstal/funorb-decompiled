@@ -79,18 +79,18 @@ final class kg {
         if (param3 == -2147483648) {
           var6 = new RgbSprite[9];
           var5 = var6;
-          dupTemp$0 = hc.a(param1, param2, (byte) -126);
+          dupTemp$0 = DualLinkNodeHashTable.createFilledSquareSprite(param1, param2, (byte) -126);
           var6[6] = dupTemp$0;
           var5[3] = dupTemp$0;
           var5[2] = dupTemp$0;
           var5[1] = dupTemp$0;
           var5[0] = dupTemp$0;
-          dupTemp$1 = hc.a(param1, param0, (byte) -123);
+          dupTemp$1 = DualLinkNodeHashTable.createFilledSquareSprite(param1, param0, (byte) -123);
           var6[8] = dupTemp$1;
           var5[7] = dupTemp$1;
           var5[5] = dupTemp$1;
           if (param4 != 0) {
-            var6[4] = hc.a(64, param4, (byte) -127);
+            var6[4] = DualLinkNodeHashTable.createFilledSquareSprite(64, param4, (byte) -127);
           }
           return var5;
         }

@@ -52,7 +52,7 @@ final class fl {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (fb) (ProxyAuthenticationRequiredException.field_b.a((long)var2.hashCode(), 0));
+          var3 = (fb) (ProxyAuthenticationRequiredException.field_b.get((long)var2.hashCode(), 0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
             var4 = CachedArchiveSource.a(var7, 0);
@@ -63,7 +63,7 @@ final class fl {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (fb) (ProxyAuthenticationRequiredException.field_b.b(0));
+            var3 = (fb) (ProxyAuthenticationRequiredException.field_b.getNextWithSameKey(0));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -30,18 +30,18 @@ final class uf {
         if (param0 > -107) {
           uf.a(-94);
           if (qg.field_g == RichTextWidget.field_F) {
-            return t.field_t;
+            return StrongCacheEntry.field_t;
           }
           if (!pb.field_k.a(1000)) {
-            return t.field_t;
+            return StrongCacheEntry.field_t;
           }
           return gi.field_b;
         }
         if (qg.field_g == RichTextWidget.field_F) {
-          return t.field_t;
+          return StrongCacheEntry.field_t;
         }
         if (!pb.field_k.a(1000)) {
-          return t.field_t;
+          return StrongCacheEntry.field_t;
         }
         return gi.field_b;
     }

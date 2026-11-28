@@ -150,10 +150,10 @@ final class LogoMesh {
           if (!kg.field_b.tryLoadGroupByName("commonui", false)) {
             return 60;
           }
-          if (!ea.field_e.ensureIndexLoaded(38)) {
+          if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(38)) {
             return 70;
           }
-          if (!ea.field_e.tryLoadAllGroups((byte) -40)) {
+          if (!IntrusiveDequeCursor.field_e.tryLoadAllGroups((byte) -40)) {
             return 80;
           }
         } else {
@@ -180,10 +180,10 @@ final class LogoMesh {
           if (!kg.field_b.tryLoadGroupByName("commonui", false)) {
             return 80;
           }
-          if (!ea.field_e.ensureIndexLoaded(-104)) {
+          if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(-104)) {
             return 82;
           }
-          if (!ea.field_e.tryLoadAllGroups((byte) -114)) {
+          if (!IntrusiveDequeCursor.field_e.tryLoadAllGroups((byte) -114)) {
             return 86;
           }
         }

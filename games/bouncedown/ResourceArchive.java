@@ -124,8 +124,8 @@ final class ResourceArchive {
           }
           if (decompiledFrameRemainder0) {
             if (!FullscreenStatusDialog.field_P) {
-              if (ea.field_b <= ge.field_c) {
-                stackIn_16_0 = (ge.field_c < ea.field_b + AccountCreationResultPanel.field_lb) ? 1 : 0;
+              if (IntrusiveDequeCursor.field_b <= ge.field_c) {
+                stackIn_16_0 = (ge.field_c < IntrusiveDequeCursor.field_b + AccountCreationResultPanel.field_lb) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -136,7 +136,7 @@ final class ResourceArchive {
             var2_int = stackIn_16_0;
             if (param1 != null && (FullscreenStatusDialog.field_P ||
               var2_int != 0)) {
-              ge.field_c = ea.field_b;
+              ge.field_c = IntrusiveDequeCursor.field_b;
               decompiledFrameRemainder1 = false;
             }
             else {
@@ -154,7 +154,7 @@ final class ResourceArchive {
           }
           oc.field_b = param1;
           if (!FullscreenStatusDialog.field_P &&
-            ge.field_c < ea.field_b &&
+            ge.field_c < IntrusiveDequeCursor.field_b &&
             mi.field_j) {
             ge.field_c = 0;
             ContentTransitionDialog.field_Z = DebouncedFieldValidator.field_c;

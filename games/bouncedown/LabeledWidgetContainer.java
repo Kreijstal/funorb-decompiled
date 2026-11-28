@@ -288,9 +288,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void d(byte param0) {
-        ea.field_f = false;
+        IntrusiveDequeCursor.field_f = false;
         int var1 = -60 % ((-45 - param0) / 61);
-        t.field_r = null;
+        StrongCacheEntry.field_r = null;
         RegistrationAgreementPane.field_E = null;
         vb.field_k = null;
         StripedProgressWidget.field_E = null;

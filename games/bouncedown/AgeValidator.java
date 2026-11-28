@@ -12,7 +12,7 @@ final class AgeValidator extends TextFieldValidator {
           if (param1 >= -6) {
             field_k = (MouseWheelInput) null;
           }
-          ea.field_c = param0;
+          IntrusiveDequeCursor.field_c = param0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "hg.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

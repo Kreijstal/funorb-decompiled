@@ -223,7 +223,7 @@ final class d extends InteractiveWidget {
           var2 = var1.readUnsignedByte((byte) -113);
           if (var2 == 0) {
             if (null == ProxyAuthenticationRequiredException.field_b) {
-              ProxyAuthenticationRequiredException.field_b = new hc(128);
+              ProxyAuthenticationRequiredException.field_b = new DualLinkNodeHashTable(128);
               bi.field_g = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte((byte) -128) != 1) ? 0 : 1;
@@ -241,12 +241,12 @@ final class d extends InteractiveWidget {
             if (var5 == null) {
               var5 = fl.a((byte) -128, var6);
               if (var5 != null) {
-                ProxyAuthenticationRequiredException.field_b.a((long)var7.hashCode(), var5, -121);
+                ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -121);
               }
             }
             if (null == var5) {
               var5 = new fb();
-              ProxyAuthenticationRequiredException.field_b.a((long)var7.hashCode(), var5, -24);
+              ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -24);
               fieldTemp$0 = bi.field_g;
               bi.field_g = bi.field_g + 1;
               var5.field_mb = fieldTemp$0;
@@ -284,7 +284,7 @@ final class d extends InteractiveWidget {
             return;
           }
           if (null == NetworkArchiveRequest.field_q) {
-            NetworkArchiveRequest.field_q = new hc(128);
+            NetworkArchiveRequest.field_q = new DualLinkNodeHashTable(128);
             kc.field_a = 0;
           }
           var3Lifetime1 = var1.readString(true);
@@ -297,12 +297,12 @@ final class d extends InteractiveWidget {
           if (null == var6_ref) {
             var6_ref = hf.a(var5_ref, true);
             if (var6_ref != null) {
-              NetworkArchiveRequest.field_q.a((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
+              NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
             }
           }
           if (var6_ref == null) {
             var6_ref = new fb();
-            NetworkArchiveRequest.field_q.a((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
+            NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
             fieldTemp$1 = kc.field_a;
             kc.field_a = kc.field_a + 1;
             var6_ref.field_mb = fieldTemp$1;

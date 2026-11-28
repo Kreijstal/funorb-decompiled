@@ -26,12 +26,12 @@ final class pd {
     final static void a(boolean param0, int param1) {
         qh.field_e = GrowableIntArray.field_e[param1];
         if (param0) {
-          BufferedSocket.field_p = hc.field_d[param1];
+          BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];
           CipherPacketBuffer.field_l = nl.field_b[param1];
           return;
         }
         field_a = (BufferedRandomAccessFile[]) null;
-        BufferedSocket.field_p = hc.field_d[param1];
+        BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];
         CipherPacketBuffer.field_l = nl.field_b[param1];
     }
 
@@ -51,14 +51,14 @@ final class pd {
             field_b = (String) null;
           }
           if (LeaderboardSubmission.field_p == RichTextWidget.field_F &&
-            param1.equals(t.field_t)) {
+            param1.equals(StrongCacheEntry.field_t)) {
             RichTextWidget.field_F = wj.field_a;
             stackIn_11_0 = SocketConnector.field_c;
             return stackIn_11_0;
           }
           RichTextWidget.field_F = qg.field_g;
           SocketConnector.field_c = null;
-          t.field_t = param1;
+          StrongCacheEntry.field_t = param1;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

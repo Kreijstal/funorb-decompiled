@@ -92,7 +92,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (hc.b(var5, param1 ^ -114)) {
+          if (DualLinkNodeHashTable.b(var5, param1 ^ -114)) {
             stackIn_5_0 = ve.field_b;
             return stackIn_5_0;
           }

@@ -37,10 +37,10 @@ final class vg implements WidgetRenderer {
         var3 = var8.readUnsignedByte((byte) -90);
         stackIn_5_0 = ((128 & var3) != 0);
         EditableTextField.field_I = stackIn_5_0;
-        eg.field_o = 127 & var3;
+        WeightedCacheEntry.field_o = 127 & var3;
         DirectByteStorage.field_c = var8.readUnsignedByte((byte) -65);
         ek.field_f = var8.readLong((byte) -121);
-        if (2 != eg.field_o) {
+        if (2 != WeightedCacheEntry.field_o) {
           ImageProducerRasterBuffer.field_n = 0;
           MusicPatchPcmStream.field_n = 0;
         } else {
@@ -55,11 +55,11 @@ final class vg implements WidgetRenderer {
         } else {
           ArchiveIndex.field_i = qc.field_b;
         }
-        if (eg.field_o == 1) {
+        if (WeightedCacheEntry.field_o == 1) {
           var8.readUnsignedShort(-1640531527);
           var8.readString(true);
         } else {
-          if (eg.field_o == 4) {
+          if (WeightedCacheEntry.field_o == 4) {
             var8.readUnsignedShort(-1640531527);
             var8.readString(true);
           }

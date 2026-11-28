@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hc {
+final class DualLinkNodeHashTable {
     static String[] field_e;
     private DualLinkNode field_a;
     private int field_c;
@@ -9,7 +9,7 @@ final class hc {
     static String[] field_d;
     private long field_b;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode getNextWithSameKey(int param0) {
         DualLinkNode var2;
         DualLinkNode var3;
         int var4;
@@ -54,7 +54,7 @@ final class hc {
         return var3Lifetime1;
     }
 
-    final void a(long param0, DualLinkNode param1, int param2) {
+    final void put(long param0, DualLinkNode param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (param1.field_i != null) {
@@ -72,7 +72,7 @@ final class hc {
         }
     }
 
-    final static RgbSprite a(int param0, int param1, byte param2) {
+    final static RgbSprite createFilledSquareSprite(int param0, int param1, byte param2) {
         RgbSprite var6 = null;
         RgbSprite var3 = null;
         int var4 = 0;
@@ -123,7 +123,7 @@ final class hc {
             }
             var3 = param0.substring(0, var2_int);
             if (param1 != 4011) {
-              hc.clearStaticReferences(true);
+              DualLinkNodeHashTable.clearStaticReferences(true);
             }
             var4 = param0.substring(1 + var2_int);
             var5 = qd.a(var3, param1 - 3915);
@@ -180,7 +180,7 @@ final class hc {
         }
     }
 
-    final DualLinkNode a(long param0, int param1) {
+    final DualLinkNode get(long param0, int param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -229,7 +229,7 @@ final class hc {
         String var2 = (String) null;
         MidiPcmStream.a((String) null, "", -116);
         if (param0 != 0) {
-          hc.a(97, -3, -125, -88, -110, (byte) -93, 42, -6);
+          DualLinkNodeHashTable.a(97, -3, -125, -88, -110, (byte) -93, 42, -6);
         }
     }
 
@@ -272,7 +272,7 @@ final class hc {
             }
             return !(param0 >= param2);
           }
-          hc.a(-127, true, -50, (byte) 41);
+          DualLinkNodeHashTable.a(-127, true, -50, (byte) 41);
           var5Lifetime3 = DelegatingCanvas.field_c[param2] + (FullscreenStatusDialog.field_S[param2] + ResourceArchive.field_i[param2]);
           if (var4 < var5Lifetime3) {
             return true;
@@ -305,7 +305,7 @@ final class hc {
           }
           return !(param0 >= param2);
         }
-        hc.a(-127, true, -50, (byte) 41);
+        DualLinkNodeHashTable.a(-127, true, -50, (byte) 41);
         var5Lifetime2 = DelegatingCanvas.field_c[param2] + (FullscreenStatusDialog.field_S[param2] + ResourceArchive.field_i[param2]);
         if (var4Lifetime1 < var5Lifetime2) {
           return true;
@@ -319,7 +319,7 @@ final class hc {
         return true;
     }
 
-    hc(int param0) {
+    DualLinkNodeHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

@@ -39,7 +39,7 @@ final class hf {
             stackIn_10_0 = null;
             return (fb) (stackIn_10_0);
           }
-          var3 = (fb) (NetworkArchiveRequest.field_q.a((long)var2.hashCode(), 0));
+          var3 = (fb) (NetworkArchiveRequest.field_q.get((long)var2.hashCode(), 0));
           if (!param1) {
             field_b = false;
           }
@@ -50,7 +50,7 @@ final class hf {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (fb) (NetworkArchiveRequest.field_q.b(0));
+            var3 = (fb) (NetworkArchiveRequest.field_q.getNextWithSameKey(0));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

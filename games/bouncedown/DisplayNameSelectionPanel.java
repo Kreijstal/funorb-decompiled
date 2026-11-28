@@ -329,7 +329,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               this.submitDisplayName((byte) -118);
             }
           } else {
-            hc.a(0);
+            DualLinkNodeHashTable.a(0);
           }
           if (param0 > 6) {
             return;

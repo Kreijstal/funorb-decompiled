@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kh {
-    private od field_a;
+    private WeightedObjectCache field_a;
     private ResourceArchive field_c;
     private ResourceArchive field_b;
 
     final ne a(int param0, byte param1) {
         byte[] var4 = null;
-        ne var3 = (ne) (this.field_a.a((long)param0, 1872));
+        ne var3 = (ne) (this.field_a.get((long)param0, 1872));
         if (var3 != null) {
           return var3;
         }
@@ -25,11 +25,11 @@ final class kh {
           var3.a(-124, new PacketBuffer(var4));
         }
         if (32768 > param0) {
-          this.field_a.a(var3, (long)param0, 1);
+          this.field_a.put(var3, (long)param0, 1);
           return var3;
         }
         var3.d(31680);
-        this.field_a.a(var3, (long)param0, 1);
+        this.field_a.put(var3, (long)param0, 1);
         return var3;
     }
 

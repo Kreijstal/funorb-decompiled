@@ -5,7 +5,7 @@ import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
     static boolean field_a;
-    static hc field_b;
+    static DualLinkNodeHashTable field_b;
     static int field_c;
 
     final static boolean c(int param0) {
@@ -126,7 +126,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         DisplayNameSelectionPanel.field_N = new ModalDialogHost();
         l.a(true, true, 43);
         if (param0 < 72) {
-          field_b = (hc) null;
+          field_b = (DualLinkNodeHashTable) null;
           return;
         }
     }

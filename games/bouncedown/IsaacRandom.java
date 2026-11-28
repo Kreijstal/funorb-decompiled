@@ -267,7 +267,7 @@ final class IsaacRandom {
           if (ab.a(param1, (byte) -12)) {
             return false;
           }
-          if (hc.b(param1, 0)) {
+          if (DualLinkNodeHashTable.b(param1, 0)) {
             return false;
           }
           if (param0 >= -122) {

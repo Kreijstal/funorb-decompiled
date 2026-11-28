@@ -32,12 +32,12 @@ final class Platform {
         var4 = this.field_d;
         if (var4 == 0) {
           if (this.field_b != 0) {
-            kc.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h - od.field_f.field_s * (this.field_b + 2));
+            kc.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h - WeightedObjectCache.field_f.field_s * (this.field_b + 2));
             var4 = param1 + (int)this.field_c;
-            var5_int = -(od.field_f.field_s * (2 + this.field_b)) + (16 + ((int)this.field_h + 16));
+            var5_int = -(WeightedObjectCache.field_f.field_s * (2 + this.field_b)) + (16 + ((int)this.field_h + 16));
             var5_int -= 64;
-            var6 = od.field_f.stringWidth(hf.field_c);
-            var7 = od.field_f.field_s;
+            var6 = WeightedObjectCache.field_f.stringWidth(hf.field_c);
+            var7 = WeightedObjectCache.field_f.field_s;
             CipherPacketBuffer.drawCenteredTextWithShadow(var4, hf.field_c, var5_int, 16744512, param0 + 7);
             ve.a(8 + (var7 + 16), var5_int - 27, ig.field_d, (byte) -82, 8 + (var6 + 8), -8 + var4 - var6 / 2);
           } else {
@@ -171,7 +171,7 @@ final class Platform {
         } else {
           this.field_j = this.field_h;
           if (this.field_b > 0) {
-            this.field_j = this.field_j - (double)((2 + this.field_b) * od.field_f.field_s);
+            this.field_j = this.field_j - (double)((2 + this.field_b) * WeightedObjectCache.field_f.field_s);
           }
         }
         if (param0 != -64) {

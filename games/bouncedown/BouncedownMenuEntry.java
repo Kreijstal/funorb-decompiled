@@ -21,14 +21,14 @@ final class BouncedownMenuEntry {
           if (param4 != 21641) {
             field_e = (String) null;
           }
-          od.field_f.drawCentred(param2, param3 - 2, param0, 0, 0);
-          od.field_f.drawCentred(param2, -1 + param3, param0, 0, 0);
-          od.field_f.drawCentred(param2, param3, -1 + param0, 0, 0);
-          od.field_f.drawCentred(param2, param3 - 1, param0, 0, -1);
-          od.field_f.drawCentred(param2, param3, -2 + param0, 0, 0);
-          od.field_f.drawCentred(param2, param3 + 2, param0, 0, -1);
-          od.field_f.drawCentred(param2, param3, 2 + param0, 0, -1);
-          od.field_f.drawCentred(param2, param3, param0, param1, 0);
+          WeightedObjectCache.field_f.drawCentred(param2, param3 - 2, param0, 0, 0);
+          WeightedObjectCache.field_f.drawCentred(param2, -1 + param3, param0, 0, 0);
+          WeightedObjectCache.field_f.drawCentred(param2, param3, -1 + param0, 0, 0);
+          WeightedObjectCache.field_f.drawCentred(param2, param3 - 1, param0, 0, -1);
+          WeightedObjectCache.field_f.drawCentred(param2, param3, -2 + param0, 0, 0);
+          WeightedObjectCache.field_f.drawCentred(param2, param3 + 2, param0, 0, -1);
+          WeightedObjectCache.field_f.drawCentred(param2, param3, 2 + param0, 0, -1);
+          WeightedObjectCache.field_f.drawCentred(param2, param3, param0, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "nk.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -42,16 +42,16 @@ final class BouncedownMenuEntry {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          od.field_f.drawParagraph(param4, -2 + param0, param5, param7, param2, 0, 0, param3, param6, param9);
-          od.field_f.drawParagraph(param4, param0, param5 - 2, param7, param2, 0, 0, param3, param6, param9);
-          od.field_f.drawParagraph(param4, -1 + param0, -1 + param5, param7, param2, 0, 0, param3, param6, param9);
-          od.field_f.drawParagraph(param4, param0, param5, param7, param2, 0, 0, param3, param6, param9);
-          od.field_f.drawParagraph(param4, 1 + param0, param5 - 1, param7, param2, 0, 0, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, -2 + param0, param5, param7, param2, 0, 0, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, param0, param5 - 2, param7, param2, 0, 0, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, -1 + param0, -1 + param5, param7, param2, 0, 0, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, param0, param5, param7, param2, 0, 0, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, 1 + param0, param5 - 1, param7, param2, 0, 0, param3, param6, param9);
           if (param8 != 20066) {
             this.field_f = (String) null;
           }
-          od.field_f.drawParagraph(param4, param0 - 1, param5 + 1, param7, param2, 0, 0, param3, param6, param9);
-          stackIn_3_0 = od.field_f.drawParagraph(param4, param0, param5, param7, param2, param1, -1, param3, param6, param9);
+          WeightedObjectCache.field_f.drawParagraph(param4, param0 - 1, param5 + 1, param7, param2, 0, 0, param3, param6, param9);
+          stackIn_3_0 = WeightedObjectCache.field_f.drawParagraph(param4, param0, param5, param7, param2, param1, -1, param3, param6, param9);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -655,9 +655,9 @@ final class BouncedownMenuEntry {
           }
         }
         if (this.field_i == 13) {
-          var20 = od.field_c;
+          var20 = WeightedObjectCache.field_c;
           var7_ref_String = var20;
-          var8Lifetime2 = od.field_f.stringWidth(var20);
+          var8Lifetime2 = WeightedObjectCache.field_f.stringWidth(var20);
           var9Lifetime1 = var4Lifetime1;
           if (0 == qa.field_j) {
             var7_ref_String = FrameTimer.field_b;
@@ -666,9 +666,9 @@ final class BouncedownMenuEntry {
             var9Lifetime1 -= 150;
           }
           var10Lifetime1 = var9Lifetime1 - var8Lifetime2 / 2;
-          var11 = this.field_g - od.field_f.field_s - 10;
+          var11 = this.field_g - WeightedObjectCache.field_f.field_s - 10;
           var12 = var8Lifetime2;
-          var13 = 8 + od.field_f.field_s;
+          var13 = 8 + WeightedObjectCache.field_f.field_s;
           var14 = 16697912;
           if (var10Lifetime1 <= DialogMessagePane.field_C &&
             DialogMessagePane.field_C < var10Lifetime1 + var12 &&
@@ -693,14 +693,14 @@ final class BouncedownMenuEntry {
                 var6Lifetime1 != bk.field_d) && this.field_i != 14) {
                 if (this.field_i == 11 &&
                   !jh.b(767564065)) {
-                  var7Lifetime2 = od.field_f.stringWidth(of.field_d[1]);
+                  var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(of.field_d[1]);
                   for (var8Lifetime3 = 0; var8Lifetime3 < 3; var8Lifetime3++) {
                     var4Lifetime1 = 320 + (48 + var7Lifetime2) * (var8Lifetime3 - 1);
                     var26 = of.field_d[var8Lifetime3];
                     var9Lifetime2 = var4Lifetime1 - (var7Lifetime2 / 2 + 5);
-                    var10Lifetime2 = this.field_g - (od.field_f.field_s + 10);
+                    var10Lifetime2 = this.field_g - (WeightedObjectCache.field_f.field_s + 10);
                     var11 = var7Lifetime2 + 10;
-                    var12Lifetime1 = od.field_f.field_s;
+                    var12Lifetime1 = WeightedObjectCache.field_f.field_s;
                     var13Lifetime1 = param0;
                     if (~CipherPacketBuffer.field_k == ~var8Lifetime3) {
                       var13Lifetime1 = 16729088;
@@ -752,23 +752,23 @@ final class BouncedownMenuEntry {
                         var5Lifetime1 = 7785983;
                       }
                       if (var17[0].length() <= 4) {
-                        od.field_f.drawRightAligned(var25[0], var4Lifetime1 - 136, -4 + this.field_g, 0, 0);
-                        od.field_f.drawRightAligned(var25[0], var4Lifetime1 - 135, this.field_g - 1 - 4, 0, 0);
-                        od.field_f.drawRightAligned(var25[0], -135 + var4Lifetime1, this.field_g - 4, var5Lifetime1, -1);
-                        od.field_f.drawString(var25[1], -1 + (var4Lifetime1 - 125), -4 + this.field_g, 0, 0);
-                        od.field_f.drawString(var25[1], -125 + var4Lifetime1, -4 + (-1 + this.field_g), 0, 0);
-                        od.field_f.drawString(var25[1], var4Lifetime1 - 125, this.field_g - 4, var5Lifetime1, -1);
+                        WeightedObjectCache.field_f.drawRightAligned(var25[0], var4Lifetime1 - 136, -4 + this.field_g, 0, 0);
+                        WeightedObjectCache.field_f.drawRightAligned(var25[0], var4Lifetime1 - 135, this.field_g - 1 - 4, 0, 0);
+                        WeightedObjectCache.field_f.drawRightAligned(var25[0], -135 + var4Lifetime1, this.field_g - 4, var5Lifetime1, -1);
+                        WeightedObjectCache.field_f.drawString(var25[1], -1 + (var4Lifetime1 - 125), -4 + this.field_g, 0, 0);
+                        WeightedObjectCache.field_f.drawString(var25[1], -125 + var4Lifetime1, -4 + (-1 + this.field_g), 0, 0);
+                        WeightedObjectCache.field_f.drawString(var25[1], var4Lifetime1 - 125, this.field_g - 4, var5Lifetime1, -1);
                       } else {
-                        od.field_f.drawRightAligned(var17[0], -135 + (var4Lifetime1 - 1), -4 + this.field_g, 0, 0);
-                        od.field_f.drawRightAligned(var17[0], var4Lifetime1 - 135, this.field_g - 1 - 4, 0, 0);
-                        od.field_f.drawRightAligned(var17[0], var4Lifetime1 - 135, this.field_g - 4, var5Lifetime1, -1);
-                        od.field_f.drawString(var17[1], var4Lifetime1 - 125 - 1, -4 + this.field_g, 0, 0);
-                        od.field_f.drawString(var17[1], -125 + var4Lifetime1, this.field_g - 5, 0, 0);
-                        od.field_f.drawString(var17[1], -125 + var4Lifetime1, this.field_g - 4, var5Lifetime1, -1);
+                        WeightedObjectCache.field_f.drawRightAligned(var17[0], -135 + (var4Lifetime1 - 1), -4 + this.field_g, 0, 0);
+                        WeightedObjectCache.field_f.drawRightAligned(var17[0], var4Lifetime1 - 135, this.field_g - 1 - 4, 0, 0);
+                        WeightedObjectCache.field_f.drawRightAligned(var17[0], var4Lifetime1 - 135, this.field_g - 4, var5Lifetime1, -1);
+                        WeightedObjectCache.field_f.drawString(var17[1], var4Lifetime1 - 125 - 1, -4 + this.field_g, 0, 0);
+                        WeightedObjectCache.field_f.drawString(var17[1], -125 + var4Lifetime1, this.field_g - 5, 0, 0);
+                        WeightedObjectCache.field_f.drawString(var17[1], -125 + var4Lifetime1, this.field_g - 4, var5Lifetime1, -1);
                       }
-                      od.field_f.drawString(var25[2], 75 + var4Lifetime1 - 1, -4 + this.field_g, 0, 0);
-                      od.field_f.drawString(var25[2], 75 + var4Lifetime1, -4 + (-1 + this.field_g), 0, 0);
-                      od.field_f.drawString(var25[2], var4Lifetime1 + 75, this.field_g - 4, var5Lifetime1, -1);
+                      WeightedObjectCache.field_f.drawString(var25[2], 75 + var4Lifetime1 - 1, -4 + this.field_g, 0, 0);
+                      WeightedObjectCache.field_f.drawString(var25[2], 75 + var4Lifetime1, -4 + (-1 + this.field_g), 0, 0);
+                      WeightedObjectCache.field_f.drawString(var25[2], var4Lifetime1 + 75, this.field_g - 4, var5Lifetime1, -1);
                     }
                     if ((this.field_i == -10)) {
                       SoftwareRasterizer.resetClip();
@@ -777,11 +777,11 @@ final class BouncedownMenuEntry {
                 }
                 break regionExit1;
               }
-              var7Lifetime2 = od.field_f.stringWidth(var6Lifetime1);
+              var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(var6Lifetime1);
               var8Lifetime3Lifetime1 = -(var7Lifetime2 / 2) + var4Lifetime1;
-              var9Lifetime2Lifetime1 = -od.field_f.field_s + this.field_g - 10;
+              var9Lifetime2Lifetime1 = -WeightedObjectCache.field_f.field_s + this.field_g - 10;
               var10Lifetime2Lifetime1 = var7Lifetime2;
-              var11 = 8 + od.field_f.field_s;
+              var11 = 8 + WeightedObjectCache.field_f.field_s;
               if (DialogMessagePane.field_C >= var8Lifetime3Lifetime1 &&
                 DialogMessagePane.field_C < var8Lifetime3Lifetime1 + var10Lifetime2Lifetime1 &&
                 StripedProgressWidget.field_y >= var9Lifetime2Lifetime1 &&
@@ -799,28 +799,28 @@ final class BouncedownMenuEntry {
                 param0 == var5Lifetime1) {
                 var5Lifetime1 = 8930338;
               }
-              this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, var4Lifetime1 - od.field_f.stringWidth(var6Lifetime1) / 2 - 35, 21641);
+              this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, var4Lifetime1 - WeightedObjectCache.field_f.stringWidth(var6Lifetime1) / 2 - 35, 21641);
               var23 = "----------------";
               var6Lifetime1 = var23;
-              this.drawOutlinedCenteredText(2 + this.field_g, var5Lifetime1, var6Lifetime1, -35 + (od.field_f.stringWidth(var23) / 2 + var4Lifetime1), 21641);
+              this.drawOutlinedCenteredText(2 + this.field_g, var5Lifetime1, var6Lifetime1, -35 + (WeightedObjectCache.field_f.stringWidth(var23) / 2 + var4Lifetime1), 21641);
               var24 = "l";
               var6Lifetime1 = var24;
               var7Lifetime2 = DefaultTextWidgetRenderer.field_a / 2 + var4Lifetime1;
-              this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, var7Lifetime2 + od.field_f.stringWidth(var24) / 2 - 35, param1 - 16720247);
+              this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, var7Lifetime2 + WeightedObjectCache.field_f.stringWidth(var24) / 2 - 35, param1 - 16720247);
             }
           } else {
             if (!InteractiveWidget.field_x &&
               param0 == var5Lifetime1) {
               var5Lifetime1 = 8930338;
             }
-            this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, -35 + (var4Lifetime1 - od.field_f.stringWidth(var6Lifetime1) / 2), 21641);
+            this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, -35 + (var4Lifetime1 - WeightedObjectCache.field_f.stringWidth(var6Lifetime1) / 2), 21641);
             var21 = "----------------";
             var6Lifetime1 = var21;
-            this.drawOutlinedCenteredText(this.field_g + 2, var5Lifetime1, var6Lifetime1, od.field_f.stringWidth(var21) / 2 + (var4Lifetime1 - 35), 21641);
+            this.drawOutlinedCenteredText(this.field_g + 2, var5Lifetime1, var6Lifetime1, WeightedObjectCache.field_f.stringWidth(var21) / 2 + (var4Lifetime1 - 35), 21641);
             var22 = "l";
             var6Lifetime1 = var22;
             var7Lifetime2 = DiskArchiveRequest.field_w / 2 + var4Lifetime1;
-            this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, -35 + var7Lifetime2 + od.field_f.stringWidth(var22) / 2, param1 - 16720247);
+            this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, -35 + var7Lifetime2 + WeightedObjectCache.field_f.stringWidth(var22) / 2, param1 - 16720247);
           }
         }
         if (12 == this.field_i) {
@@ -848,8 +848,8 @@ final class BouncedownMenuEntry {
             var7Lifetime3Lifetime1 -= 20;
             this.drawShadedMenuPanel(-6 + var8Lifetime4 - 4, -6 + (var7Lifetime3Lifetime1 - 4), 53, 4, 413);
           }
-          var10Lifetime3 = -od.field_f.field_s + (-228 + this.field_g);
-          this.drawShadedMenuPanel(var10Lifetime3 - 5, 75, 3 * od.field_f.field_s + 138, 4, 490);
+          var10Lifetime3 = -WeightedObjectCache.field_f.field_s + (-228 + this.field_g);
+          this.drawShadedMenuPanel(var10Lifetime3 - 5, 75, 3 * WeightedObjectCache.field_f.field_s + 138, 4, 490);
           if (kb.field_a <= 0) {
             var28 = Bounce.field_A[25];
             this.drawOutlinedCenteredText(-272 + this.field_g, 16777215, var28, 320, 21641);
@@ -898,11 +898,11 @@ final class BouncedownMenuEntry {
                   this.drawOutlinedCenteredText(-228 + this.field_g, 16741888, lj.field_b[var11], 400, 21641);
                   var10Lifetime3Lifetime1 = 0;
                   if ((1 << var11 & var9Lifetime3) != 0) {
-                    this.drawOutlinedCenteredText(od.field_f.field_s + this.field_g - 228, 16741888, oh.field_f, 400, 21641);
+                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + this.field_g - 228, 16741888, oh.field_f, 400, 21641);
                   } else {
-                    this.drawOutlinedCenteredText(od.field_f.field_s + (-228 + this.field_g), 16711680, b.field_c, 400, 21641);
+                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + (-228 + this.field_g), 16711680, b.field_c, 400, 21641);
                   }
-                  var14Lifetime1 = this.field_g + (-228 + 4 * od.field_f.field_s / 2);
+                  var14Lifetime1 = this.field_g + (-228 + 4 * WeightedObjectCache.field_f.field_s / 2);
                   if ((var9Lifetime3 & 1 << var11) == 0) {
                     cf.field_c.draw(112, -36 + (1 + var14Lifetime1));
                   } else {
@@ -923,11 +923,11 @@ final class BouncedownMenuEntry {
           }
           if (var10Lifetime3Lifetime1 != 0) {
             var11 = -228 + this.field_g;
-            var11 = var11 + od.field_f.field_s;
+            var11 = var11 + WeightedObjectCache.field_f.field_s;
             if (Slime.field_a == 0) {
               this.drawOutlinedCenteredText(var11, 16741888, pd.field_b, 320, param1 ^ 16720521);
             } else {
-              od.field_f.drawParagraph(pd.field_b, 128, var11, 384, 256, 16741888, -1, 1, 0, 20);
+              WeightedObjectCache.field_f.drawParagraph(pd.field_b, 128, var11, 384, 256, 16741888, -1, 1, 0, 20);
             }
             if (jh.b(767564065)) {
               var11 += 40;
@@ -954,7 +954,7 @@ final class BouncedownMenuEntry {
         int var7;
         int var8;
         int var9;
-        var3 = od.field_f.stringWidth(this.field_f) + 32;
+        var3 = WeightedObjectCache.field_f.stringWidth(this.field_f) + 32;
         if (this.field_i == 11) {
           var3 = 512;
         }
@@ -1000,7 +1000,7 @@ final class BouncedownMenuEntry {
           }
           if (DialogMessagePane.field_C > 320 - var3 / 2 &&
             DialogMessagePane.field_C < 320 + var3 / 2 &&
-            -od.field_f.field_s + this.field_g < StripedProgressWidget.field_y &&
+            -WeightedObjectCache.field_f.field_s + this.field_g < StripedProgressWidget.field_y &&
             this.field_g > StripedProgressWidget.field_y &&
             n.field_m == 0 &&
             this.field_k.field_o) {
@@ -1011,11 +1011,11 @@ final class BouncedownMenuEntry {
         if (12 == this.field_i ||
           this.field_i == 10 ||
           this.field_i == 13) {
-          var5 = od.field_f.stringWidth(this.field_f);
+          var5 = WeightedObjectCache.field_f.stringWidth(this.field_f);
           var6 = 320 - var5 / 2;
-          var7 = this.field_g - od.field_f.field_s;
+          var7 = this.field_g - WeightedObjectCache.field_f.field_s;
           var8 = var5;
-          var9 = od.field_f.field_s;
+          var9 = WeightedObjectCache.field_f.field_s;
           if (var6 <= DialogMessagePane.field_C &&
             DialogMessagePane.field_C < var6 + var8 &&
             StripedProgressWidget.field_y >= var7 &&

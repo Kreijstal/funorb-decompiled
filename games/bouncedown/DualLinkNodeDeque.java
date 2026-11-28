@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml {
+final class DualLinkNodeDeque {
     private DualLinkNode field_a;
     static DefaultTextWidgetRenderer field_e;
     static RgbSprite field_d;
@@ -23,7 +23,7 @@ final class ml {
         oc.field_b = null;
     }
 
-    final int a(byte param0) {
+    final int size(byte param0) {
         DualLinkNode var3 = null;
         int var4 = Bounce.field_N;
         int var2 = 0;
@@ -45,7 +45,7 @@ final class ml {
         return var2;
     }
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_a.field_l;
         if (param0 >= -74) {
           field_c = (String) null;
@@ -64,7 +64,7 @@ final class ml {
         return null;
     }
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         if (param1.field_i != null) {
           param1.unlinkSecondary(92);
         }
@@ -81,7 +81,7 @@ final class ml {
         }
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_a.field_l;
         if (param0 != -1) {
           return (DualLinkNode) null;
@@ -98,14 +98,14 @@ final class ml {
         field_c = null;
         field_d = null;
         if (param0 != -1) {
-          ml.clearStaticReferences(53);
+          DualLinkNodeDeque.clearStaticReferences(53);
           field_e = null;
           return;
         }
         field_e = null;
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = this.field_b;
         if (this.field_a == var2) {
           this.field_b = null;
@@ -115,12 +115,12 @@ final class ml {
           this.field_b = var2.field_l;
           return var2;
         }
-        this.b(96);
+        this.nextForward(96);
         this.field_b = var2.field_l;
         return var2;
     }
 
-    public ml() {
+    public DualLinkNodeDeque() {
         this.field_a = new DualLinkNode();
         this.field_a.field_i = this.field_a;
         this.field_a.field_l = this.field_a;

@@ -3,10 +3,10 @@
  */
 abstract class ArchiveNetworkClient {
     static w[] field_f;
-    ml field_i;
-    ml field_e;
-    ml field_h;
-    ml field_m;
+    DualLinkNodeDeque field_i;
+    DualLinkNodeDeque field_e;
+    DualLinkNodeDeque field_h;
+    DualLinkNodeDeque field_m;
     int field_g;
     long field_k;
     PacketBuffer field_a;
@@ -20,7 +20,7 @@ abstract class ArchiveNetworkClient {
         if (param0 != -8217) {
           this.getPrefetchRequestCount(true);
         }
-        return this.field_i.a((byte) 12) + this.field_e.a((byte) 12);
+        return this.field_i.size((byte) 12) + this.field_e.size((byte) 12);
     }
 
     abstract boolean pollNetwork(byte param0);
@@ -207,12 +207,12 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount(true) < 20)) {
             throw new RuntimeException();
           }
-          this.field_h.a((byte) -78, var8);
+          this.field_h.addLast((byte) -78, var8);
         } else {
           if (this.getPriorityRequestCount(-8217) >= 20) {
             throw new RuntimeException();
           }
-          this.field_i.a((byte) -78, var8);
+          this.field_i.addLast((byte) -78, var8);
         }
         return var8;
     }
@@ -222,7 +222,7 @@ abstract class ArchiveNetworkClient {
           CharSequence var3 = (CharSequence) null;
           ArchiveNetworkClient.encodeCp1252Subsequence((byte[]) null, (CharSequence) null, 42, 22, (byte) -44, -125);
         }
-        return this.field_h.a((byte) 12) + this.field_m.a((byte) 12);
+        return this.field_h.size((byte) 12) + this.field_m.size((byte) 12);
     }
 
     abstract void close(int param0);
@@ -230,10 +230,10 @@ abstract class ArchiveNetworkClient {
     abstract void resetAfterValidationFailure(byte param0);
 
     ArchiveNetworkClient() {
-        this.field_i = new ml();
-        this.field_e = new ml();
-        this.field_h = new ml();
-        this.field_m = new ml();
+        this.field_i = new DualLinkNodeDeque();
+        this.field_e = new DualLinkNodeDeque();
+        this.field_h = new DualLinkNodeDeque();
+        this.field_m = new DualLinkNodeDeque();
         this.field_a = new PacketBuffer(6);
         this.field_j = (byte) 0;
         this.field_l = 0;

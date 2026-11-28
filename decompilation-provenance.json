@@ -10612,17 +10612,17 @@
       "inputTreeSha256": "c6fd77ce09bb6ecadc8d53036ad88fae8b835c4f3993f27cf6ecd238fa706eff",
       "sources": {
         "files": 289,
-        "sha256": "495dff37ff4fe1dd10f68c91a0bf96301ccc51d3c873a79fc4350c8337939e28"
+        "sha256": "27b30e5929cc713837d63a6d7a886be19a4bc0a84dec8428bab98197b2c68c35"
       },
       "dictionary": {
         "path": "decompilation/bouncedown-naming.json",
-        "sha256": "0e71c09a97f7600623263dd2aa4c9f1748233676aa208d63a6c12618b3548b59"
+        "sha256": "fcaa23b0586fa0e9a01ca87181391a44ae3cbdae61920c17713946c03fa1860c"
       },
       "readingGuide": {
         "path": "games/bouncedown/README.md",
-        "sha256": "fe5869528b8ebb3b3eae45a7cd30647a1eb9cae3532498610db6cd619662858c"
+        "sha256": "902469ac50bdfea1ff597353d37a87fe81e5ab550236fc3bb852fcca9a8cb004"
       },
-      "rulesSha256": "2a44c4c500adab302fd3413e2703b0d2799c4299723bc573c183ab36962e2a4c",
+      "rulesSha256": "6d79544d1fe62f8bd1171bb4aae23279a533d6990c2eb696894404f21e6b05e9",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11793,7 +11793,7 @@
         },
         "publishedSources": {
           "files": 289,
-          "sha256": "495dff37ff4fe1dd10f68c91a0bf96301ccc51d3c873a79fc4350c8337939e28"
+          "sha256": "27b30e5929cc713837d63a6d7a886be19a4bc0a84dec8428bab98197b2c68c35"
         }
       },
       "brickabrac": {

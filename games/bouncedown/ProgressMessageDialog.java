@@ -108,7 +108,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           pd.a(11173);
         } else {
           if (this.field_P) {
-            od.a((byte) 24);
+            WeightedObjectCache.a((byte) 24);
           }
         }
         if (!param0) {

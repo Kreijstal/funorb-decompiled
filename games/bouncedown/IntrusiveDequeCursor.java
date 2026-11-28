@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class IntrusiveDequeCursor {
     private IntrusiveDeque field_d;
     static int field_b;
     static boolean field_f;
@@ -9,7 +9,7 @@ final class ea {
     static String field_c;
     static ResourceArchive field_e;
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 33) {
@@ -31,7 +31,7 @@ final class ea {
         return null;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 22092) {
@@ -53,7 +53,7 @@ final class ea {
         return var2Lifetime1;
     }
 
-    final IntrusiveNode b(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginForward(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -92,7 +92,7 @@ final class ea {
         }
     }
 
-    final IntrusiveNode e(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         if (param0 != 50) {
           return (IntrusiveNode) null;
         }
@@ -112,7 +112,7 @@ final class ea {
         var2.writeByte(param0, (byte) 71);
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_a;
         if (param0 >= -82) {
           field_c = (String) null;
@@ -131,16 +131,16 @@ final class ea {
         return var2;
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_c = null;
         if (param0 != 17695) {
           byte[] var2 = (byte[]) null;
-          ea.a((byte[]) null, (byte) -62);
+          IntrusiveDequeCursor.createBitmapFontFromDecodedGlyphs((byte[]) null, (byte) -62);
         }
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackward(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -184,7 +184,7 @@ final class ea {
         SocketArchiveNetworkClient.field_p.field_d = param0;
     }
 
-    final static BinaryBitmapFont a(byte[] param0, byte param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, byte param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -219,7 +219,7 @@ final class ea {
         }
     }
 
-    ea(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {

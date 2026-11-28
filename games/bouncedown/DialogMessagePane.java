@@ -217,9 +217,9 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           fd.field_m = nc.a("jagex_logo_grey", param0, "commonui", 0);
           ih.field_T = SectorCacheStore.a(param0, "commonui", (byte) 111, "button");
           ValidationStatusIcon.field_E = ModalDialog.a("commonui", param0, false, "validation");
-          GzipDecompressor.field_d = (BitmapFont) ((Object) eg.a(param2, "arezzo12", 127, param0, "commonui"));
-          FrameTimer.field_a = (BitmapFont) ((Object) eg.a(param2, "arezzo14", 122, param0, "commonui"));
-          ne.field_v = (BitmapFont) ((Object) eg.a(param2, "arezzo14bold", 117, param0, "commonui"));
+          GzipDecompressor.field_d = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo12", 127, param0, "commonui"));
+          FrameTimer.field_a = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14", 122, param0, "commonui"));
+          ne.field_v = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14bold", 117, param0, "commonui"));
           if (param1 <= 77) {
             field_E = (lj) null;
           }

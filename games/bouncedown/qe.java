@@ -155,7 +155,7 @@ final class qe extends ng {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var5_int = 9 / ((param0 + 58) / 59);
-          stackIn_4_0 = ea.a(param4.getFile(-122, param3, param2), (byte) 71);
+          stackIn_4_0 = IntrusiveDequeCursor.createBitmapFontFromDecodedGlyphs(param4.getFile(-122, param3, param2), (byte) 71);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -492,10 +492,10 @@ final class Slime {
             if (-(this.field_e / 2.0) + 512.0 < this.field_u) {
               this.field_u = 512.0 - this.field_e / 2.0;
             }
-            if (25.0 + ((double)eg.field_n + this.field_e) > this.field_j) {
+            if (25.0 + ((double)WeightedCacheEntry.field_n + this.field_e) > this.field_j) {
               this.field_q = 1.0;
               this.field_l = -1;
-              this.field_j = this.field_e + (double)eg.field_n + 30.0;
+              this.field_j = this.field_e + (double)WeightedCacheEntry.field_n + 30.0;
               if (this.field_i > 0) {
                 if (InteractiveWidget.field_x) {
                   param1.playSample(param3[14], 100, 96 * DiskArchiveRequest.field_w / 256);

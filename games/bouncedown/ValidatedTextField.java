@@ -191,8 +191,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             var6 = DropTargetWidgetContainer.field_E[var3];
             if (ne.field_u == 2 &&
               var2 == 1) {
-              if (t.field_r.length > RegistrationAgreementPane.field_E.length) {
-                stackIn_20_0 = t.field_r.length;
+              if (StrongCacheEntry.field_r.length > RegistrationAgreementPane.field_E.length) {
+                stackIn_20_0 = StrongCacheEntry.field_r.length;
               } else {
                 stackIn_20_0 = RegistrationAgreementPane.field_E.length;
               }

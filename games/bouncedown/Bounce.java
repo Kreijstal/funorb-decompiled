@@ -48,11 +48,11 @@ public final class Bounce extends GameClient {
         int var8_int = 0;
         RuntimeException var8 = null;
         try {
-          var8_int = od.field_f.stringWidth(param0);
+          var8_int = WeightedObjectCache.field_f.stringWidth(param0);
           param2 = param2 - var8_int / 2;
           if (param2 - 8 < DialogMessagePane.field_C &&
             param2 + 16 + var8_int >= DialogMessagePane.field_C &&
-            StripedProgressWidget.field_y > (-od.field_f.field_s + (param4 - 8)) &&
+            StripedProgressWidget.field_y > (-WeightedObjectCache.field_f.field_s + (param4 - 8)) &&
             (param4 + 16) >= StripedProgressWidget.field_y &&
             param1) {
             param6 = 16777215;
@@ -63,7 +63,7 @@ public final class Bounce extends GameClient {
           if (param5 != 93) {
             return false;
           }
-          od.field_f.drawString(param0, param2, param4, param6, -1);
+          WeightedObjectCache.field_f.drawString(param0, param2, param4, param6, -1);
           if (param6 == 16777215 &&
             this.field_K != 0 &&
             param1) {
@@ -187,7 +187,7 @@ public final class Bounce extends GameClient {
           SpriteGeometry.clearStaticReferences(65);
           IsaacRandom.a((byte) -30);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 68);
-          ml.clearStaticReferences(-1);
+          DualLinkNodeDeque.clearStaticReferences(-1);
           NetworkArchiveRequest.a(false);
           SectorCacheStore.resetStaticState(11826);
           DiskArchiveRequest.clearStaticReferences(-94);
@@ -210,7 +210,7 @@ public final class Bounce extends GameClient {
           ge.clearStaticReferences(-120);
           pe.clearStaticReferences(0);
           ih.clearDeclaredStaticReferences((byte) -58);
-          hc.clearStaticReferences(true);
+          DualLinkNodeHashTable.clearStaticReferences(true);
           DelegatingCanvas.clearStaticReferences((byte) -83);
           fi.clearStaticReferences(-14935);
           IntHashTable.clearStaticReferences(-87);
@@ -229,11 +229,11 @@ public final class Bounce extends GameClient {
           ResizableModalDialog.clearStaticReferences((byte) 38);
           ModalDialog.a(-11673);
           DequeWidgetContainer.clearStaticReferences(36368);
-          ea.b(17695);
+          IntrusiveDequeCursor.clearStaticReferences(17695);
           vk.a(3);
           re.clearStaticReferences(false);
           ne.c((byte) 100);
-          od.clearStaticReferences(0);
+          WeightedObjectCache.clearStaticReferences(0);
           vd.clearStaticReferences(1567641170);
           ae.clearStaticReferences((byte) -119);
           fl.clearStaticReferences(8192);
@@ -267,10 +267,10 @@ public final class Bounce extends GameClient {
           DraggableWidgetContainer.clearStaticReferences(-119);
           DropTargetWidgetContainer.a(true);
           eh.a((byte) 106);
-          IterableNodeHashTable.a(-1);
+          IterableNodeHashTable.clearStaticReferences(-1);
           SecondaryNodeDeque.clearStaticReferences((byte) -53);
-          eg.clearDeclaredStaticReferences(54);
-          t.clearStaticReferences(-32504);
+          WeightedCacheEntry.clearDeclaredStaticReferences(54);
+          StrongCacheEntry.clearStaticReferences(-32504);
           ProxySocketConnector.clearStaticReferences((byte) 120);
           ja.a(false);
           NodeHashTableIterator.clearStaticReferences(8832);
@@ -448,7 +448,7 @@ public final class Bounce extends GameClient {
           if (256.0 <= ff.field_C) {
             ff.field_C = ff.field_C - 256.0;
           }
-          eg.field_n = -16 + (int)(16.0 * Math.sin(ff.field_C));
+          WeightedCacheEntry.field_n = -16 + (int)(16.0 * Math.sin(ff.field_C));
           SoundCache.field_a = SoundCache.field_a + 1;
           qa.field_h = qa.field_h + 1;
           if (SoundCache.field_a >= 256) {
@@ -1014,7 +1014,7 @@ public final class Bounce extends GameClient {
           if (var2_intLifetime1 != 2) {
             return;
           }
-          vk.a(240, (RgbSprite[]) null, 320, ResourceArchive.field_e.field_s, ConfirmedEmailAvailabilityValidator.field_p[0].field_o, od.field_f.field_s, ResourceArchive.field_e.field_s, 3, 2, ResourceArchive.field_e, od.field_f, (RgbSprite[]) null, ConfirmedEmailAvailabilityValidator.field_p[0].field_t, od.field_f.field_s);
+          vk.a(240, (RgbSprite[]) null, 320, ResourceArchive.field_e.field_s, ConfirmedEmailAvailabilityValidator.field_p[0].field_o, WeightedObjectCache.field_f.field_s, ResourceArchive.field_e.field_s, 3, 2, ResourceArchive.field_e, WeightedObjectCache.field_f, (RgbSprite[]) null, ConfirmedEmailAvailabilityValidator.field_p[0].field_t, WeightedObjectCache.field_f.field_s);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1107,7 +1107,7 @@ public final class Bounce extends GameClient {
               while (var7_intLifetime1 > var8Lifetime1) {
                 var9Lifetime1 = w.field_f[var8Lifetime1];
                 var10Lifetime1 = w.field_f[1 + var8Lifetime1];
-                stackOut_15_0 = hc.a(var9Lifetime1, param6, var10Lifetime1, (byte) 97);
+                stackOut_15_0 = DualLinkNodeHashTable.a(var9Lifetime1, param6, var10Lifetime1, (byte) 97);
                 stackIn_12_0 = stackOut_15_0 ? 1 : 0;
                 stackIn_16_0 = stackOut_15_0;
                 if (var14 != 0) {
@@ -1329,7 +1329,7 @@ public final class Bounce extends GameClient {
           this.renderClientFrame(4);
           ResourceArchive.field_e = DisplayNameSelectionPanel.a(param1 ^ -3135, va.field_c, "b12", ub.field_a, "");
           jh.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", ub.field_a, "");
-          od.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", ub.field_a, "");
+          WeightedObjectCache.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", ub.field_a, "");
           l.field_e = nc.a("title", ub.field_a, "", 0);
           ej.field_a = nc.a("title_achievements", ub.field_a, "", param1 - 3134);
           AccountRequestState.field_b = nc.a("title_highscores", ub.field_a, "", 0);
@@ -1388,7 +1388,7 @@ public final class Bounce extends GameClient {
           nc.a("soundoff", ub.field_a, "", param1 ^ 3134);
           nc.a("quitgame", ub.field_a, "", 0);
           nc.a("instruct", ub.field_a, "", 0);
-          StandardContentDialog.a(ResourceArchive.field_e, 4, 16777215, 0, od.field_f, 240, (RgbSprite[]) null, 8, 320, 20, -35, 20, (RgbSprite[]) null, 320, 16741888, 14, (RgbSprite[]) null, 8, 20, 16697912, 0);
+          StandardContentDialog.a(ResourceArchive.field_e, 4, 16777215, 0, WeightedObjectCache.field_f, 240, (RgbSprite[]) null, 8, 320, 20, -35, 20, (RgbSprite[]) null, 320, 16741888, 14, (RgbSprite[]) null, 8, 20, 16697912, 0);
           ag.field_c = 16777215;
           ub.field_a = null;
           DirectByteStorage.field_f = 16697912;
@@ -1420,7 +1420,7 @@ public final class Bounce extends GameClient {
           ld.field_l.setChannelProgram((byte) 114, 128, 9);
           jl.field_d.setRootStream(ld.field_l);
           ff.field_C = 0.0;
-          eg.field_n = 0;
+          WeightedCacheEntry.field_n = 0;
           this.a(true, false, 22422, false, false);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "Bounce.EA(" + param0 + ')');
@@ -1531,10 +1531,10 @@ public final class Bounce extends GameClient {
           var3 = 64;
           RichTextLayout.field_q.drawOpaque(0, 0);
           SoftwareRasterizer.setClip(var3, 0, var3 + 512, 446);
-          PacketBuffer.field_j.draw(var3, eg.field_n);
-          PacketBuffer.field_j.draw(128 + var3, eg.field_n);
-          PacketBuffer.field_j.draw(var3 + 256, eg.field_n);
-          PacketBuffer.field_j.draw(384 + var3, eg.field_n);
+          PacketBuffer.field_j.draw(var3, WeightedCacheEntry.field_n);
+          PacketBuffer.field_j.draw(128 + var3, WeightedCacheEntry.field_n);
+          PacketBuffer.field_j.draw(var3 + 256, WeightedCacheEntry.field_n);
+          PacketBuffer.field_j.draw(384 + var3, WeightedCacheEntry.field_n);
           var4 = SoundCache.field_a / 8 % 8;
           var5_int = 0;
           do {
@@ -1792,13 +1792,13 @@ public final class Bounce extends GameClient {
               LeaderboardSubmission.field_n[0].field_n = 1;
             }
             if (PcmResampler.field_g) {
-              var5_int = od.field_f.stringWidth(TextHotspotBounds.field_j + "100000");
+              var5_int = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j + "100000");
               SoftwareRasterizer.fillRectangle(-4 - var5_int / 2 + 322, 451, 8 + (var5_int - 4), 26, 0);
               ve.a(30, 449, ig.field_d, (byte) -100, var5_int + 8, -(var5_int / 2) + 316);
-              var6_int = od.field_f.stringWidth(TextHotspotBounds.field_j + fa.field_c);
-              var7 = od.field_f.stringWidth(TextHotspotBounds.field_j);
-              od.field_f.drawString(TextHotspotBounds.field_j, 320 - var6_int / 2, 471, 16777215, -1);
-              od.field_f.drawString(Integer.toString(fa.field_c), var7 + (320 - var6_int / 2), 473, 16777215, -1);
+              var6_int = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j + fa.field_c);
+              var7 = WeightedObjectCache.field_f.stringWidth(TextHotspotBounds.field_j);
+              WeightedObjectCache.field_f.drawString(TextHotspotBounds.field_j, 320 - var6_int / 2, 471, 16777215, -1);
+              WeightedObjectCache.field_f.drawString(Integer.toString(fa.field_c), var7 + (320 - var6_int / 2), 473, 16777215, -1);
             }
           }
           var5_ref = (ab) (LoginPanel.field_F.beginForward((byte) -48));
@@ -1824,13 +1824,13 @@ public final class Bounce extends GameClient {
                 var6_intLifetime1 = 8;
               }
             }
-            SoftwareRasterizer.drawRectangleOutline(4, var6_intLifetime1 - 4, 56 + od.field_f.stringWidth(lj.field_b[var5_ref.field_h]), 40, 0);
-            SoftwareRasterizer.drawRectangleOutline(5, var6_intLifetime1 - 3, od.field_f.stringWidth(lj.field_b[var5_ref.field_h]) + 54, 38, 16741888);
-            SoftwareRasterizer.drawRectangleOutline(6, var6_intLifetime1 - 2, 52 + od.field_f.stringWidth(lj.field_b[var5_ref.field_h]), 36, 0);
+            SoftwareRasterizer.drawRectangleOutline(4, var6_intLifetime1 - 4, 56 + WeightedObjectCache.field_f.stringWidth(lj.field_b[var5_ref.field_h]), 40, 0);
+            SoftwareRasterizer.drawRectangleOutline(5, var6_intLifetime1 - 3, WeightedObjectCache.field_f.stringWidth(lj.field_b[var5_ref.field_h]) + 54, 38, 16741888);
+            SoftwareRasterizer.drawRectangleOutline(6, var6_intLifetime1 - 2, 52 + WeightedObjectCache.field_f.stringWidth(lj.field_b[var5_ref.field_h]), 36, 0);
             DualLinkNode.field_h[var5_ref.field_h].drawScaled(8, var6_intLifetime1, 32, 32);
-            od.field_f.drawString(lj.field_b[var5_ref.field_h], 47, var6_intLifetime1 + od.field_f.field_s, 0, 0);
-            od.field_f.drawString(lj.field_b[var5_ref.field_h], 48, od.field_f.field_s + (-1 + var6_intLifetime1), 0, 0);
-            od.field_f.drawString(lj.field_b[var5_ref.field_h], 48, od.field_f.field_s + var6_intLifetime1, 16746496, -1);
+            WeightedObjectCache.field_f.drawString(lj.field_b[var5_ref.field_h], 47, var6_intLifetime1 + WeightedObjectCache.field_f.field_s, 0, 0);
+            WeightedObjectCache.field_f.drawString(lj.field_b[var5_ref.field_h], 48, WeightedObjectCache.field_f.field_s + (-1 + var6_intLifetime1), 0, 0);
+            WeightedObjectCache.field_f.drawString(lj.field_b[var5_ref.field_h], 48, WeightedObjectCache.field_f.field_s + var6_intLifetime1, 16746496, -1);
           }
           boolean decompiledFrameRemainder0 = true;
           if (-1 != MusicPatch.field_j) {
