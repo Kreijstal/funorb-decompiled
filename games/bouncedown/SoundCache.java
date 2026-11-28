@@ -53,12 +53,12 @@ final class SoundCache {
         int var1 = 48 % ((param0 - 59) / 57);
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void paintLoadingScreen(java.awt.Canvas param0, int param1) {
         try {
           if (ContentTransitionDialog.field_U == 11) {
             EmailValidationError.clearStaticReferences((byte) -50);
           }
-          NodeHashTableIterator.a(ProxyAuthenticationRequiredException.field_a, IntrusiveDequeCursor.field_c, DisplayNameSelectionPanel.field_I, -608757616);
+          NodeHashTableIterator.drawLoadingDialog(ProxyAuthenticationRequiredException.field_a, IntrusiveDequeCursor.field_c, DisplayNameSelectionPanel.field_I, -608757616);
           LayeredButtonRenderer.paintRasterToCanvas(param0, 0, param1, param1 - 25971);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "i.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

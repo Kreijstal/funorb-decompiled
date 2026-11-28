@@ -77,7 +77,7 @@ abstract class LoginCredentials {
           pg.field_a = new boolean[param2 * 2];
         }
         AccountNameAvailabilityValidator.field_n = 2147483647;
-        va.field_b = 2147483647;
+        LobbyReconnectController.field_b = 2147483647;
         LeaderboardPlayerRecord.field_d = -2147483648;
         DisplayNameSelectionPanel.field_M = 0;
         DialogMessagePane.field_A = -2147483648;

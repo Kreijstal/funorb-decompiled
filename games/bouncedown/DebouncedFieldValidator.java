@@ -220,7 +220,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     final static void startLoginAfterRegistration(byte param0) {
         MarkerSliderWidget.startLoginWithCredentials(AccountServiceResponseHandler.field_b, true, RegistrationAgreementPane.field_z, 0);
-        va.field_f = true;
+        LobbyReconnectController.field_f = true;
         int var1 = -3 % ((param0 - 28) / 62);
     }
 

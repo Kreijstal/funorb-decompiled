@@ -16,8 +16,8 @@ abstract class ArchiveProvider {
           ViewportSizingController.field_k.complete(false, (byte) -48);
           DialogMessagePane.a(param2, 118, param3, param1);
           ProxyAuthenticationRequiredException.prepareAndOpenLoginDialog(param0 ^ 127);
-          RichTextWidget.field_F = wj.field_a;
-          DialWidget.field_B = wj.field_a;
+          RichTextWidget.field_F = PanelSpriteFactory.field_a;
+          DialWidget.field_B = PanelSpriteFactory.field_a;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "td.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -35,7 +35,7 @@ abstract class ArchiveProvider {
     final static void closeClientConnectionsAndInput(byte param0) {
         QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
         if (MusicPatchEnvelope.field_h != null) {
-          ContentTransitionDialog.a(MusicPatchEnvelope.field_h, (byte) 86);
+          ContentTransitionDialog.detachCanvasInputListeners(MusicPatchEnvelope.field_h, (byte) 86);
         }
         DisplayNameSelectionPanel.releaseKeyboardInput(8927);
         LoginScreenData.releaseMouseInput(-660);

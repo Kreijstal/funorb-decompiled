@@ -9,7 +9,7 @@ final class DualLinkNodeDeque {
     static int[] field_f;
     private DualLinkNode field_b;
 
-    final static void e(int param0) {
+    final static void resetTooltipState(int param0) {
         ClientTypeLists.field_c = 0;
         ContentTransitionDialog.field_Z = -1;
         FullscreenStatusDialog.field_P = false;

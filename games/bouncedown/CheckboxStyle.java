@@ -10,13 +10,13 @@ final class CheckboxStyle implements WidgetRenderer {
         try {
           WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
           StartupAndLoginResources.preloadLogoAudio(param0, -1);
-          LoginPanel.a((byte) -116, param0);
+          LoginPanel.loadStartupLogoMesh((byte) -116, param0);
           StartupLogoResources.loadLogoFinalFrame((byte) -32, param0);
           if (param2) {
             field_a = (LoginHandshakeStage) null;
           }
           MusicPatch.a(255);
-          ta.renderStartupLogoPreview(0);
+          StartupLogoRenderer.renderStartupLogoPreview(0);
           SocketConnector.field_a = -WidgetTheme.field_i + 0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "pj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -59,7 +59,7 @@ final class CheckboxStyle implements WidgetRenderer {
         try {
           var6_int = param4 + param1.field_r;
           var7 = param0 + param1.field_i;
-          NodeHashTableIterator.a(var7, 1232050056, param1.field_k, var6_int, param1.field_m);
+          NodeHashTableIterator.drawShadedPanelBorder(var7, 1232050056, param1.field_k, var6_int, param1.field_m);
           var8 = ValidationStatusIcon.field_E[1];
           if (param1 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param1)).field_z) {

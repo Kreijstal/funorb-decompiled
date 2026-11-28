@@ -126,7 +126,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              ValidatedTextField.a((Throwable) null, (byte) 100, "MGR1: " + param2);
+              ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "MGR1: " + param2);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

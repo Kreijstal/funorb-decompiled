@@ -123,7 +123,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(int param0, int param1, int param2, NineSliceSprite param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, byte param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, NineSliceSprite param19, NineSliceSprite param20) {
+    final static void configureMenuTheme(int param0, int param1, int param2, NineSliceSprite param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, byte param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, NineSliceSprite param19, NineSliceSprite param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -139,13 +139,13 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          lb.configureOverlayFonts(param7, param12, -101, param15);
+          FullscreenDisplayMode.configureOverlayFonts(param7, param12, -101, param15);
           ReflectionCheck.setSceneViewportBounds(param10, param6, param1, param13, 0);
-          l.setMenuCenter(param0, (byte) 127, param4);
+          ClientMenuSupport.setMenuCenter(param0, (byte) 127, param4);
           IntrusiveNodeHashTable.a(param3, param18, param9, param19, param17, (byte) 82);
           var21_int = 16 % ((0 - param11) / 41);
           SecondaryNodeDequeIterator.setOverlayLayoutContext(param16, 0, param14, param20);
-          ValidatedTextField.a(param2, param8, param5, (byte) 102);
+          ValidatedTextField.setMenuTextColors(param2, param8, param5, (byte) 102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -251,7 +251,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return super.advanceDialogAnimation((byte) 21);
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         if (param1 < 77) {
           return;
         }

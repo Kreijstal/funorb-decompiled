@@ -128,7 +128,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             var3_int = 37 / ((29 - param0) / 57);
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(DiskCacheWorker.b(0), "loggedout", -31185);
+              JavaScriptBridge.callWithoutArguments(DiskCacheWorker.getActiveApplet(0), "loggedout", -31185);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = decompiledCaughtException;
@@ -486,9 +486,9 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          va.field_f = param0;
+          LobbyReconnectController.field_f = param0;
           LoginCredentials.field_b = true;
-          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, QuickChatPhraseDefinition.field_v, param1, WidgetTheme.field_g, va.field_f);
+          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, QuickChatPhraseDefinition.field_v, param1, WidgetTheme.field_g, LobbyReconnectController.field_f);
           if (param2 != -1) {
             return;
           }
@@ -546,7 +546,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
               ReflectionCheckQueue.field_d = 0;
               NameSuggestionsPanel.field_E = param4;
               og.field_c = this;
-              ResourceArchive.field_j = DiskCacheWorker.b(0);
+              ResourceArchive.field_j = DiskCacheWorker.getActiveApplet(0);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param1, param2, true);
               DebouncedFieldValidator.field_e = dupTemp$0;
               ByteArrayPoolSupport.field_a = dupTemp$0;
@@ -563,7 +563,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              ValidatedTextField.a(var8_ref, (byte) 100, (String) null);
+              ValidatedTextField.reportClientError(var8_ref, (byte) 100, (String) null);
               this.showErrorPage((byte) -124, "crash");
             }
             return;
@@ -735,7 +735,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ValidatedTextField.a((Throwable) (var1), (byte) 100, (String) null);
+              ValidatedTextField.reportClientError((Throwable) (var1), (byte) 100, (String) null);
               this.showErrorPage((byte) -85, "crash");
             }
             this.shutdownApplet(true, (byte) -83);
@@ -834,8 +834,8 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         RuntimeException decompiledCaughtException = null;
         try {
           var2_long = ClientClock.correctedCurrentTimeMillis(param0 + 102);
-          var4 = l.field_d[ConfirmedEmailAvailabilityValidator.field_q];
-          l.field_d[ConfirmedEmailAvailabilityValidator.field_q] = var2_long;
+          var4 = ClientMenuSupport.field_d[ConfirmedEmailAvailabilityValidator.field_q];
+          ClientMenuSupport.field_d[ConfirmedEmailAvailabilityValidator.field_q] = var2_long;
           ConfirmedEmailAvailabilityValidator.field_q = param0 + ConfirmedEmailAvailabilityValidator.field_q & 31;
           if (var4 != 0L &&
             var2_long > var4) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class ClientMenuSupport {
     static RgbSprite field_e;
     static long field_b;
     static int field_c;
@@ -13,7 +13,7 @@ final class l {
         field_d = null;
         if (param0 != 3) {
           ChatMessage var2 = (ChatMessage) null;
-          l.appendChatMessageWithCategoryLimit(-34, (ChatMessage) null);
+          ClientMenuSupport.appendChatMessageWithCategoryLimit(-34, (ChatMessage) null);
         }
         field_e = null;
         field_f = null;
@@ -119,7 +119,7 @@ final class l {
           }
           if (param0 != 0) {
             var3 = (java.awt.Canvas) null;
-            l.attachCanvasInputListeners(-60, (java.awt.Canvas) null);
+            ClientMenuSupport.attachCanvasInputListeners(-60, (java.awt.Canvas) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

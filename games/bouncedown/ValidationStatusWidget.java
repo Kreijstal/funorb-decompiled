@@ -132,7 +132,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               jc.field_g.position = 0;
               LeaderboardQueries.field_d = param1[TextLineMetrics.field_c];
             }
-            if (!va.isPacketPayloadAvailable(1)) {
+            if (!LobbyReconnectController.isPacketPayloadAvailable(1)) {
               return false;
             }
             if (DiskCacheWorker.field_c == 0) {

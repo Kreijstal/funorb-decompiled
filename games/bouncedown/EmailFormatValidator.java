@@ -24,7 +24,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (param1 != -114) {
-            EmailFormatValidator.a(false, -29, 82);
+            EmailFormatValidator.rebuildLeaderboardMenu(false, -29, 82);
           }
           stackIn_7_0 = AsyncAssetDownload.field_g;
           return stackIn_7_0;
@@ -94,7 +94,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void rebuildLeaderboardMenu(boolean param0, int param1, int param2) {
         int stackIn_57_0 = 0;
         int stackIn_60_0 = 0;
         String[] stackIn_67_0 = null;

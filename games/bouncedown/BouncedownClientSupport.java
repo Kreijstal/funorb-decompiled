@@ -417,7 +417,7 @@ final class BouncedownClientSupport {
           ChatMessage.field_e[DisplayNameSelectionPanel.field_M] = param1;
           LeaderboardPlayerRecord.field_f[DisplayNameSelectionPanel.field_M] = DisplayNameSelectionPanel.field_M;
           DialWidgetRenderer.field_j[DisplayNameSelectionPanel.field_M] = param2;
-          if (param2 < va.field_b) {
+          if (param2 < LobbyReconnectController.field_b) {
             AccountNameAvailabilityValidator.field_n = param2;
           }
           if (LeaderboardPlayerRecord.field_d < param2) {

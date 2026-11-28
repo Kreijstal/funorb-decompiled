@@ -16,7 +16,7 @@ final class DiskCacheWorker implements Runnable {
         field_f = null;
     }
 
-    final static int c(int param0) {
+    final static int processLeaderboardMenuInput(int param0) {
         int stackIn_28_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -65,7 +65,7 @@ final class DiskCacheWorker implements Runnable {
             var5 = ClientClock.correctedCurrentTimeMillis(84) - KeyDisplayNames.field_a;
             var7 = (int)((-var5 + 10999L) / 1000L);
             if (0 >= var7) {
-              EmailFormatValidator.a(true, -25698, 5);
+              EmailFormatValidator.rebuildLeaderboardMenu(true, -25698, 5);
               var4 = 2;
             }
           }
@@ -78,7 +78,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0) {
+    final static void handleLeaderboardResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -242,7 +242,7 @@ final class DiskCacheWorker implements Runnable {
             var6.unlink(2);
             return;
           }
-          ValidatedTextField.a((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.formatPacketDiagnostics(-105));
+          ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "HS1: " + ValidationStatusIcon.formatPacketDiagnostics(-105));
           kc.closeGameConnection((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,7 +260,7 @@ final class DiskCacheWorker implements Runnable {
           }
           try {
             if (param0 != -1) {
-              DiskCacheWorker.c(-89);
+              DiskCacheWorker.processLeaderboardMenuInput(-89);
             }
             this.field_e.join();
           } catch (InterruptedException interruptedException) {
@@ -273,12 +273,12 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static java.applet.Applet b(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (MeshMaterial.field_c != null) {
           return MeshMaterial.field_c;
         }
         if (param0 != 0) {
-          DiskCacheWorker.a(-98);
+          DiskCacheWorker.handleLeaderboardResponsePacket(-98);
         }
         return (java.applet.Applet) ((Object) og.field_c);
     }
@@ -489,7 +489,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              ValidatedTextField.a((Throwable) ((Object) var2_ref), (byte) 100, (String) null);
+              ValidatedTextField.reportClientError((Throwable) ((Object) var2_ref), (byte) 100, (String) null);
               var7.field_n = false;
             }
           }

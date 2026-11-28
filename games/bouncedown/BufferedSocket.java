@@ -107,7 +107,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            ValidatedTextField.a((Throwable) ((Object) var1_ref), (byte) 100, (String) null);
+            ValidatedTextField.reportClientError((Throwable) ((Object) var1_ref), (byte) 100, (String) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -215,7 +215,7 @@ final class BufferedSocket implements Runnable {
         return this.field_m.read();
     }
 
-    final static boolean a(int param0, boolean param1, CharSequence param2, int param3) {
+    final static boolean canParseIntegerWithRadix(int param0, boolean param1, CharSequence param2, int param3) {
         int var8 = 0;
         int stackIn_42_0 = 0;
         RuntimeException stackIn_45_0 = null;
@@ -328,7 +328,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void drawAnimatedStartupLogo(int param0, byte param1, int param2) {
         int var3;
         int var4;
         int var5;

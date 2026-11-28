@@ -330,7 +330,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var2 = null;
         var3 = Bounce.field_N;
         try {
-          Bounce.sortLeaderboardIndices(va.field_b, DisplayNameSelectionPanel.field_M, 22668, 0, LeaderboardPlayerRecord.field_d, param1, true);
+          Bounce.sortLeaderboardIndices(LobbyReconnectController.field_b, DisplayNameSelectionPanel.field_M, 22668, 0, LeaderboardPlayerRecord.field_d, param1, true);
           if (param0 != -125) {
             field_E = (LoginCredentials) null;
           }

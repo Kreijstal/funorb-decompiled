@@ -82,7 +82,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          ValidatedTextField.a((Throwable) ((Object) var6), (byte) 100, "CC1");
+          ValidatedTextField.reportClientError((Throwable) ((Object) var6), (byte) 100, "CC1");
           AlphaWidgetContainer.field_D = null;
           LoginHandshakeStage.field_c = null;
           return new ChatMessage(param0);

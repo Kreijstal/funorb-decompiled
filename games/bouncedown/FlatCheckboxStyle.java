@@ -87,17 +87,17 @@ final class FlatCheckboxStyle implements WidgetRenderer {
             UiWidget.field_p = null;
             ReflectionCheck.field_p.position = 0;
             if (param1 == null) {
-              lb.field_g.position = 0;
-              lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 124);
-              lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 67);
-              stackIn_14_0 = lb.field_g;
+              FullscreenDisplayMode.field_g.position = 0;
+              FullscreenDisplayMode.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 124);
+              FullscreenDisplayMode.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 67);
+              stackIn_14_0 = FullscreenDisplayMode.field_g;
               if (!param4.shouldSendName((byte) 56)) {
                 stackIn_15_1 = "";
               } else {
                 stackIn_15_1 = var15;
               }
               ((PacketBuffer) (Object) stackIn_14_0).writePrefixedString(stackIn_15_1, (byte) -67);
-              stackIn_17_0 = lb.field_g;
+              stackIn_17_0 = FullscreenDisplayMode.field_g;
               if (!param6.shouldSendName((byte) 56)) {
                 stackIn_18_1 = "";
               } else {
@@ -107,32 +107,32 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               ReflectionCheck.field_p.writeByte(16, (byte) 94);
               ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 1;
               var9 = ReflectionCheck.field_p.position;
-              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
               ReflectionCheck.field_p.backpatchByteLength(-var9 + ReflectionCheck.field_p.position, true);
             } else {
               var9 = 0;
-              lb.field_g.position = 0;
+              FullscreenDisplayMode.field_g.position = 0;
               if (param0) {
                 var9 = var9 | 1;
               }
-              lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) -97);
-              lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) -64);
-              lb.field_g.writePrefixedString(var15, (byte) -67);
-              lb.field_g.writePrefixedString(var8, (byte) -67);
+              FullscreenDisplayMode.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) -97);
+              FullscreenDisplayMode.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) -64);
+              FullscreenDisplayMode.field_g.writePrefixedString(var15, (byte) -67);
+              FullscreenDisplayMode.field_g.writePrefixedString(var8, (byte) -67);
               var17 = (CharSequence) ((Object) param1);
-              lb.field_g.writePrefixedString(DebouncedFieldValidator.sanitizeAsciiAccountName(-109, var17), (byte) -67);
-              lb.field_g.writeShort(-750655096, param3);
-              lb.field_g.writeByte(param5, (byte) 106);
-              lb.field_g.writeByte(var9, (byte) 100);
+              FullscreenDisplayMode.field_g.writePrefixedString(DebouncedFieldValidator.sanitizeAsciiAccountName(-109, var17), (byte) -67);
+              FullscreenDisplayMode.field_g.writeShort(-750655096, param3);
+              FullscreenDisplayMode.field_g.writeByte(param5, (byte) 106);
+              FullscreenDisplayMode.field_g.writeByte(var9, (byte) 100);
               ReflectionCheck.field_p.writeByte(18, (byte) 105);
               ReflectionCheck.field_p.position = ReflectionCheck.field_p.position + 2;
               var10 = ReflectionCheck.field_p.position;
-              var11_ref_StringLifetime4 = Bzip2State.a(true, DiskCacheWorker.b(0));
+              var11_ref_StringLifetime4 = Bzip2State.a(true, DiskCacheWorker.getActiveApplet(0));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
               ReflectionCheck.field_p.writeString(-256, var11_ref_StringLifetime4);
-              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+              f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
               ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
             ByteArrayPoolSupport.flushGamePackets(-1, true);
@@ -148,7 +148,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               CheckboxStyle.field_a = kb.field_b;
             } else {
               if (var9Lifetime1 == 248) {
-                ta.setAppletStartupMarker((byte) -118, DiskCacheWorker.b(0));
+                StartupLogoRenderer.setAppletStartupMarker((byte) -118, DiskCacheWorker.getActiveApplet(0));
                 ImageProducerRasterBuffer.field_o = LoginPacketWriter.field_a;
                 kc.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;
@@ -185,13 +185,13 @@ final class FlatCheckboxStyle implements WidgetRenderer {
             }
           }
           if (id.field_i == CheckboxStyle.field_a &&
-            va.isPacketPayloadAvailable(1)) {
+            LobbyReconnectController.isPacketPayloadAvailable(1)) {
             if (255 != RasterStateStack.field_d) {
               ImageProducerRasterBuffer.field_o = jc.field_g.readString(true);
             } else {
               var10_ref_String = jc.field_g.readNullableString((byte) 57);
               if (var10_ref_String != null) {
-                DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.b(0), var10_ref_String);
+                DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.getActiveApplet(0), var10_ref_String);
               }
             }
             kc.closeGameConnection((byte) 18);

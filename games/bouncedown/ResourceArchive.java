@@ -862,7 +862,7 @@ final class ResourceArchive {
             var9 = DisplayNameSelectionFlow.extractBytes(0, false, this.field_o[param0]);
           }
           try {
-            var36 = ta.decompressArchiveContainer(21125, var9);
+            var36 = StartupLogoRenderer.decompressArchiveContainer(21125, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;

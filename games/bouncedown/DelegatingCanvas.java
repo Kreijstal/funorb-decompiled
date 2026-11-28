@@ -27,7 +27,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, RgbSprite[] param3, int param4, int param5) {
+    final static void drawTintedThreePartStrip(int param0, byte param1, int param2, RgbSprite[] param3, int param4, int param5) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

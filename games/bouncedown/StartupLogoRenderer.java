@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ta {
+final class StartupLogoRenderer {
     static double field_c;
     static String field_d;
     static volatile int field_a;
@@ -67,7 +67,7 @@ final class ta {
         LoginCredentials.field_b = false;
         if (param0 <= 86) {
           var3 = (java.applet.Applet) null;
-          ta.setAppletStartupMarker((byte) -73, (java.applet.Applet) null);
+          StartupLogoRenderer.setAppletStartupMarker((byte) -73, (java.applet.Applet) null);
         }
         if (WidgetTheme.field_g) {
           BouncedownMenuEntry.field_a.showConnectionFailure(1);

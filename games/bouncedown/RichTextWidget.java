@@ -127,7 +127,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (null != param1.field_f) {
           }
-          l.appendChatMessageWithCategoryLimit(-54, param1);
+          ClientMenuSupport.appendChatMessageWithCategoryLimit(-54, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -224,7 +224,7 @@ class RichTextWidget extends InteractiveWidget {
         }
         try {
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            l.field_d[var1_int] = 0L;
+            ClientMenuSupport.field_d[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             GzipDecompressor.field_a[var1_intLifetime1] = 0L;

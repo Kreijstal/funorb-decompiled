@@ -235,7 +235,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_D = new InteractiveWidget(MarkerSliderRenderer.field_l, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(AccountServiceResult.field_e, (WidgetEventListener) null);
         this.field_F.field_q = AccountServiceResponseHandler.field_e;
-        this.field_B.field_q = ta.field_d;
+        this.field_B.field_q = StartupLogoRenderer.field_d;
         this.field_C.field_q = BufferedSocket.field_c;
         this.field_A.field_q = AccountServiceResult.field_b;
         this.field_E.field_q = StartupAndLoginResources.field_o;
@@ -262,7 +262,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String var2 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BouncedownMenu.field_j, new String[]{this.getLinkOpenMarkup((byte) 103), this.getLinkCloseMarkup(false)}, (byte) -126);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(this.field_B, c.field_d, var3, 120, 170);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", l.field_a, 170, this.field_C, (byte) -123, 20, var3) + 5);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", ClientMenuSupport.field_a, 170, this.field_C, (byte) -123, 20, var3) + 5);
         var3 = var3 + this.addLabeledField(this.field_A, HuffmanDecoder.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(NameCheckRequest.field_d, DualLinkNodeDeque.field_c, var3, (byte) -121, this.field_E, 170) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(Platform.field_i, LeaderboardQueries.field_b, var3, (byte) -121, this.field_F, 170));

@@ -47,7 +47,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           if (!param1) {
             String var4 = (String) null;
-            ValidatedTextField.a((Throwable) null, (byte) 122, (String) null);
+            ValidatedTextField.reportClientError((Throwable) null, (byte) 122, (String) null);
           }
           this.field_N = param0;
         } catch (RuntimeException runtimeException) {
@@ -62,7 +62,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void a(Throwable param0, byte param1, String param2) {
+    final static void reportClientError(Throwable param0, byte param1, String param2) {
         try {
           PlatformTaskDispatcher stackIn_15_0;
           java.net.URL stackIn_15_1;
@@ -142,7 +142,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static void l(int param0) {
+    final static void drawLeaderboardMenu(int param0) {
         int var3 = 0;
         int stackIn_20_0 = 0;
         String stackIn_26_0 = null;
@@ -267,7 +267,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static void a(int param0, int param1, int param2, byte param3) {
+    final static void setMenuTextColors(int param0, int param1, int param2, byte param3) {
         IntrusiveDeque.field_a = param2;
         DirectByteStorage.field_f = param0;
         AppletNavigation.field_c = param1;

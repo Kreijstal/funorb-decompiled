@@ -27,12 +27,12 @@ final class BufferedRandomAccessFile {
     }
 
     final static int[] buildLogoRotationTransform(int param0, boolean param1, int param2) {
-        int var3 = AlphaWidgetContainer.a(param0, true);
+        int var3 = AlphaWidgetContainer.sineFixedPoint(param0, true);
         int var4 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, param0);
         if (param1) {
           field_g = (String) null;
         }
-        int var5 = AlphaWidgetContainer.a(param2, true);
+        int var5 = AlphaWidgetContainer.sineFixedPoint(param2, true);
         int var6 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, param2);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
@@ -511,13 +511,13 @@ final class BufferedRandomAccessFile {
         if (!param0) {
           field_g = (String) null;
         }
-        if (DialWidget.field_B == wj.field_a) {
+        if (DialWidget.field_B == PanelSpriteFactory.field_a) {
           throw new IllegalStateException();
         }
         if (DialWidget.field_B != LeaderboardSubmission.field_p) {
           return null;
         }
-        DialWidget.field_B = wj.field_a;
+        DialWidget.field_B = PanelSpriteFactory.field_a;
         return LoginPanel.field_L;
     }
 
@@ -664,7 +664,7 @@ final class BufferedRandomAccessFile {
           var5Lifetime1 = NameCheckRequest.field_g[11] >> 8;
           var6Lifetime1 = SocketConnector.field_a << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = AlphaWidgetContainer.a(var6Lifetime1, true) >> 8;
+          var8Lifetime1 = AlphaWidgetContainer.sineFixedPoint(var6Lifetime1, true) >> 8;
           var9Lifetime1 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, var6Lifetime1) >> 8;
           if (DialogMessagePane.field_C != -1 &&
             StripedProgressWidget.field_y != -1) {
@@ -696,7 +696,7 @@ final class BufferedRandomAccessFile {
             for (var18 = 0; var18 < 3; var18++) {
               il.field_e[var18] = il.field_e[var18] + IndexedSpriteState.field_e[var15][var18];
             }
-            TextHotspotBounds.a(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
+            TextHotspotBounds.projectMeshAndBucketFaces(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
             QuickChatCommandType.shadeAndRasterizeLogoMesh(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);
           }
           return;

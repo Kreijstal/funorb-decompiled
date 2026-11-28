@@ -35,7 +35,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_db.setColours(param1, (byte) 127, 8405024);
           var6 = new DialogMessagePane(this, this.field_bb, param0);
           if (5 == param2) {
-            var6.addActionButton(ta.field_e, 11, (byte) 116);
+            var6.addActionButton(StartupLogoRenderer.field_e, 11, (byte) 116);
             var6.addActionButton(SoundCache.field_g, 17, (byte) 123);
           } else {
             if (param2 == 256) {
@@ -108,7 +108,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           LoginScreenController.reopenLoginFormAfterDisconnect(11173);
         } else {
           if (this.field_P) {
-            WeightedObjectCache.a((byte) 24);
+            WeightedObjectCache.reopenLoginWithSubmittedAccount((byte) 24);
           }
         }
         if (!param0) {
@@ -127,7 +127,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_fb) {
-            qc.openAppletRelativePage(DiskCacheWorker.b(0), 24, "tochangedisplayname.ws");
+            qc.openAppletRelativePage(DiskCacheWorker.getActiveApplet(0), 24, "tochangedisplayname.ws");
           } else {
             NineSliceSprite.setPendingClientAction(-52, 3);
             this.closeDialog(true);
@@ -183,7 +183,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final void showConnectionFailure(int param0) {
         this.field_db.setColours(4210752, (byte) 127, 2121792);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_bb, NodeHashTableIterator.field_e);
-        var2.addActionButton(l.field_f, 15, (byte) 120);
+        var2.addActionButton(ClientMenuSupport.field_f, 15, (byte) 120);
         if (param0 != 1) {
           return;
         }

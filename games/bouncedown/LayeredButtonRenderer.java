@@ -340,7 +340,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             var3 = (java.awt.Canvas) null;
             LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) null, -82, -45, 126);
           }
-          stackIn_3_0 = BufferedSocket.a(8272, true, param0, 10);
+          stackIn_3_0 = BufferedSocket.canParseIntegerWithRadix(8272, true, param0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -68,14 +68,14 @@ final class LoginPacketWriter {
           TextFieldStyle.field_r[1] = ValidationStatusIcon.field_C.nextInt();
           TextFieldStyle.field_r[3] = (int)AccountNameFormatter.field_i;
           TextFieldStyle.field_r[2] = (int)(AccountNameFormatter.field_i >> 32);
-          lb.field_g.position = 0;
-          lb.field_g.writeInt(TextFieldStyle.field_r[0], (byte) 48);
-          lb.field_g.writeInt(TextFieldStyle.field_r[1], (byte) -105);
-          lb.field_g.writeInt(TextFieldStyle.field_r[2], (byte) 74);
-          lb.field_g.writeInt(TextFieldStyle.field_r[3], (byte) 87);
-          LoginCredentialType.writeClientRandomSeed(lb.field_g, (byte) 25);
-          lb.field_g.writeShort(-750655096, param0);
-          param1.writeToPacket(false, lb.field_g);
+          FullscreenDisplayMode.field_g.position = 0;
+          FullscreenDisplayMode.field_g.writeInt(TextFieldStyle.field_r[0], (byte) 48);
+          FullscreenDisplayMode.field_g.writeInt(TextFieldStyle.field_r[1], (byte) -105);
+          FullscreenDisplayMode.field_g.writeInt(TextFieldStyle.field_r[2], (byte) 74);
+          FullscreenDisplayMode.field_g.writeInt(TextFieldStyle.field_r[3], (byte) 87);
+          LoginCredentialType.writeClientRandomSeed(FullscreenDisplayMode.field_g, (byte) 25);
+          FullscreenDisplayMode.field_g.writeShort(-750655096, param0);
+          param1.writeToPacket(false, FullscreenDisplayMode.field_g);
           ReflectionCheck.field_p.position = 0;
           if (!param2) {
             ReflectionCheck.field_p.writeByte(16, (byte) 105);
@@ -103,7 +103,7 @@ final class LoginPacketWriter {
             var6 = var6 | 16;
           }
           ReflectionCheck.field_p.writeByte(var6, (byte) 104);
-          var7 = Bzip2State.a(true, DiskCacheWorker.b(0));
+          var7 = Bzip2State.a(true, DiskCacheWorker.getActiveApplet(0));
           if (var7 == null) {
             var7 = "";
           }
@@ -111,7 +111,7 @@ final class LoginPacketWriter {
           if (null != LoginScreenData.field_d) {
             ReflectionCheck.field_p.writePrefixedString(LoginScreenData.field_d, (byte) -67);
           }
-          f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
+          f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, FullscreenDisplayMode.field_g, ja.field_a);
           ReflectionCheck.field_p.backpatchShortLength(-100, -var5_int + ReflectionCheck.field_p.position);
           ByteArrayPoolSupport.flushGamePackets(-1, true);
           return;

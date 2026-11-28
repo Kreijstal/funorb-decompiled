@@ -20,7 +20,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         String var4 = null;
         try {
           if (param0 != 190) {
-            LoginPanel.k(125);
+            LoginPanel.shouldKeepAccountMenuOpen(125);
           }
           var3 = this.field_I;
           var4 = param1;
@@ -44,7 +44,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadStartupLogoMesh(byte param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
         LogoMesh var5 = null;
@@ -65,7 +65,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var10 = var8;
           var3 = var10.readUnsignedByte((byte) -124);
           var10.beginBitAccess(8);
-          PacketBuffer.field_g = lb.readMeshMaterials(98, var10);
+          PacketBuffer.field_g = FullscreenDisplayMode.readMeshMaterials(98, var10);
           IndexedSpriteState.field_e = new int[var3][];
           DisplayNameSelectionPanel.field_G = new LogoMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
@@ -84,7 +84,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var9++;
           }
           if (param0 != -116) {
-            LoginPanel.k(-56);
+            LoginPanel.shouldKeepAccountMenuOpen(-56);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -124,7 +124,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (this.field_B) {
                     NineSliceSprite.showGuestPlayConfirmation(true);
                   } else {
-                    ResizableModalDialog.h((byte) -124);
+                    ResizableModalDialog.requestPlayWithoutLogin((byte) -124);
                   }
                 }
               }
@@ -157,12 +157,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         return this.field_I.field_h;
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedLoginPanelResources(boolean param0) {
         field_L = null;
         field_F = null;
         field_G = null;
         if (param0) {
-          LoginPanel.k(29);
+          LoginPanel.shouldKeepAccountMenuOpen(29);
         }
     }
 
@@ -256,8 +256,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_E != null) {
             this.field_i = this.field_i + (5 + var7.textHeight(this.field_E, this.field_k - 40, var7.field_s));
           }
-          var8 = wj.field_b;
-          var9 = ImageProducerRasterBuffer.getSavedLoginMethod(DiskCacheWorker.b(0), (byte) -90);
+          var8 = PanelSpriteFactory.field_b;
+          var9 = ImageProducerRasterBuffer.getSavedLoginMethod(DiskCacheWorker.getActiveApplet(0), (byte) -90);
           if (EmailFormatValidator.field_k != var9) {
             if (LeaderboardPlayerRecord.field_g == var9) {
               var8 = LoginRetryState.field_a;
@@ -414,12 +414,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static boolean k(int param0) {
+    final static boolean shouldKeepAccountMenuOpen(int param0) {
         ResourceArchive var2;
         boolean stackIn_9_0 = false;
         if (param0 != -31077) {
           var2 = (ResourceArchive) null;
-          LoginPanel.a((byte) -62, (ResourceArchive) null);
+          LoginPanel.loadStartupLogoMesh((byte) -62, (ResourceArchive) null);
         }
         boolean decompiledFrameRemainder0 = true;
         if (LeaderboardQuery.field_k >= 20 &&

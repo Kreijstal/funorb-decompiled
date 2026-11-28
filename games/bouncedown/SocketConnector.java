@@ -28,12 +28,12 @@ abstract class SocketConnector {
         return new java.net.Socket(this.field_d, this.field_e);
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getAppletHostContainer(byte param0) {
         int var1 = -65 % ((69 - param0) / 53);
         if (null != SoundCache.field_h) {
           return (java.awt.Container) ((Object) SoundCache.field_h);
         }
-        return (java.awt.Container) ((Object) DiskCacheWorker.b(0));
+        return (java.awt.Container) ((Object) DiskCacheWorker.getActiveApplet(0));
     }
 
     abstract java.net.Socket openSocket(int param0) throws IOException;

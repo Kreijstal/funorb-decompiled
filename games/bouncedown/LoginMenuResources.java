@@ -30,7 +30,7 @@ final class LoginMenuResources extends IntrusiveNode {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           try {
-            JavaScriptBridge.callWithArguments(true, new Object[]{new Integer(param1)}, DiskCacheWorker.b(param0 ^ param0), "resizing");
+            JavaScriptBridge.callWithArguments(true, new Object[]{new Integer(param1)}, DiskCacheWorker.getActiveApplet(param0 ^ param0), "resizing");
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;

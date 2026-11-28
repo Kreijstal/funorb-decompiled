@@ -815,7 +815,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 <= 32) {
           return true;
         }
-        return NameSuggestionsPanel.hasStartupMarkerCookie(false, DiskCacheWorker.b(0));
+        return NameSuggestionsPanel.hasStartupMarkerCookie(false, DiskCacheWorker.getActiveApplet(0));
     }
 
     final void writePrefixedString(String param0, byte param1) {

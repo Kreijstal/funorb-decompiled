@@ -30,7 +30,7 @@ final class NodeHashTableIterator implements Iterator {
         this.lastReturned = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawShadedPanelBorder(int param0, int param1, int param2, int param3, int param4) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -115,7 +115,7 @@ final class NodeHashTableIterator implements Iterator {
         return true;
     }
 
-    final static void a(boolean param0, String param1, float param2, int param3) {
+    final static void drawLoadingDialog(boolean param0, String param1, float param2, int param3) {
         try {
           if (param3 != -608757616) {
             field_a = (BufferedSocket) null;

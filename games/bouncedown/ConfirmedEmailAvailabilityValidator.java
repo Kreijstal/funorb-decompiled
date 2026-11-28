@@ -82,9 +82,9 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             if (var3_int != 0) {
               if (ee.field_c) {
-                param0 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(ta.field_b, new String[]{param0}, (byte) -126);
+                param0 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(StartupLogoRenderer.field_b, new String[]{param0}, (byte) -126);
               }
-              if (va.field_f) {
+              if (LobbyReconnectController.field_f) {
                 param0 = ModalDialogHost.field_B;
               }
               BouncedownMenuEntry.field_a.showResult(param0, 4210752, param2);
@@ -216,7 +216,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               decompiledFrameRemainder0 = false;
             }
             else {
-              ValidatedTextField.a((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
+              ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "LR1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
               kc.closeGameConnection((byte) 18);
             }
           }

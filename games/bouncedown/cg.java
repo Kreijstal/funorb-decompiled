@@ -1046,7 +1046,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 109, "reloadgame");
                 if (null != var2) {
-                  ta.field_e = c.decodeCp1252Bytes(0, var2);
+                  StartupLogoRenderer.field_e = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 94, "toserverlist");
                 if (var2 != null) {
@@ -1122,7 +1122,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 103, "connectionlost_withreason");
                 if (var2 != null) {
-                  ta.field_b = c.decodeCp1252Bytes(param0 + 99, var2);
+                  StartupLogoRenderer.field_b = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 108, "passwordverificationrequired");
                 if (null != var2) {
@@ -1422,7 +1422,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 114, "create_email_confirm");
                 if (var2 != null) {
-                  l.field_a = c.decodeCp1252Bytes(0, var2);
+                  ClientMenuSupport.field_a = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 96, "create_age");
                 if (var2 != null) {
@@ -1478,7 +1478,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 111, "login_username_email");
                 if (null != var2) {
-                  wj.field_b = c.decodeCp1252Bytes(param0 ^ -99, var2);
+                  PanelSpriteFactory.field_b = c.decodeCp1252Bytes(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 121, "login_username");
                 if (var2 != null) {
@@ -1546,7 +1546,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 127, "create_email_tooltip");
                 if (var2 != null) {
-                  ta.field_d = c.decodeCp1252Bytes(param0 ^ -99, var2);
+                  StartupLogoRenderer.field_d = c.decodeCp1252Bytes(param0 ^ -99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 105, "create_email_confirm_tooltip");
                 if (null != var2) {
@@ -1866,7 +1866,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 112, "unpacking_music");
                 if (var2 != null) {
-                  va.field_g = c.decodeCp1252Bytes(0, var2);
+                  LobbyReconnectController.field_g = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 113, "unpacking_levels");
                 if (var2 != null) {
@@ -2072,7 +2072,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 101, "returntogame");
                 if (null != var2) {
-                  l.field_f = c.decodeCp1252Bytes(0, var2);
+                  ClientMenuSupport.field_f = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "endgameresign");
                 if (null != var2) {

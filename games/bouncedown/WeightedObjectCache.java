@@ -92,7 +92,7 @@ final class WeightedObjectCache {
         this.removeEntry(0, var5Lifetime1);
     }
 
-    final static void a(byte param0) {
+    final static void reopenLoginWithSubmittedAccount(byte param0) {
         String var2 = (String) null;
         MidiPcmStream.a((String) null, RegistrationAgreementPane.field_z, -98);
         if (param0 != 24) {

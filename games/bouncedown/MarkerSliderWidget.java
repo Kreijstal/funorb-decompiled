@@ -276,7 +276,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               BouncedownClientSupport.decodePackedClientOptions(var4, 2);
               return;
             }
-            ValidatedTextField.a((Throwable) null, (byte) 100, "F1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
+            ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "F1: " + ValidationStatusIcon.formatPacketDiagnostics(-114));
             if (param0 > -12) {
               return;
             }

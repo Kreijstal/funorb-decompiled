@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class va {
+final class LobbyReconnectController {
     static QuickChatCommandType field_e;
     static int field_b;
     static String field_g;
@@ -56,7 +56,7 @@ final class va {
         if (param0 == 2) {
           return;
         }
-        va.resetStaticState(50);
+        LobbyReconnectController.resetStaticState(50);
     }
 
     static {

@@ -198,11 +198,11 @@ final class IsaacRandom {
 
     final static void showLoginDialog(boolean param0, int param1) {
         if (param1 == -1402584374) {
-          l.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
+          ClientMenuSupport.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
           return;
         }
         field_g = (IntrusiveDeque) null;
-        l.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
+        ClientMenuSupport.openLoginDialogWithOptions(param0, false, param1 + 1402584396);
     }
 
     final static boolean pollIncomingPacketBytes(int param0, int param1) {

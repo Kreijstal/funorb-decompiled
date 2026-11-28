@@ -123,10 +123,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             SpriteArchiveLoader.field_b = param0.getY();
             ClientClock.correctedCurrentTimeMillis(-49);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              ta.field_a = 1;
+              StartupLogoRenderer.field_a = 1;
               c.field_c = 1;
             } else {
-              ta.field_a = 2;
+              StartupLogoRenderer.field_a = 2;
               c.field_c = 2;
             }
             var2_int = param0.getModifiers();

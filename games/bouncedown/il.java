@@ -16,7 +16,7 @@ final class il {
           if (DisplayNameSelectionPanel.field_A != null) {
             DisplayNameSelectionPanel.field_A.freezeNormalProgressAnimation(65536);
           }
-          DualLinkNodeDeque.e(8192);
+          DualLinkNodeDeque.resetTooltipState(8192);
           if (param0 < 4) {
             var2 = (String) null;
             il.replaceCharacterWithText((String) null, 'a', 12, (String) null);
@@ -27,7 +27,7 @@ final class il {
         if (DisplayNameSelectionPanel.field_A != null) {
           DisplayNameSelectionPanel.field_A.freezeNormalProgressAnimation(65536);
         }
-        DualLinkNodeDeque.e(8192);
+        DualLinkNodeDeque.resetTooltipState(8192);
         if (param0 >= 4) {
           return;
         }

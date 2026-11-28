@@ -225,7 +225,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (var2 != 2) {
-            ValidatedTextField.a((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-106));
+            ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-106));
             kc.closeGameConnection((byte) 18);
             return;
           }

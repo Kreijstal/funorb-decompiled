@@ -15,7 +15,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_r;
     static int field_p;
 
-    final static void a(int param0, byte param1) {
+    final static void setTargetFrameRate(int param0, byte param1) {
         try {
           int var2_int = 98 / ((51 - param1) / 61);
           LabeledWidgetContainer.field_H = 1000000000L / (long)param0;
@@ -24,7 +24,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2, int[] param3, int[] param4, boolean param5, LogoMesh param6) {
+    final static void projectMeshAndBucketFaces(int param0, boolean param1, boolean param2, int[] param3, int[] param4, boolean param5, LogoMesh param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_67_0 = null;
@@ -235,7 +235,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearSharedClientTextAndLoginWriter(boolean param0) {
         field_k = null;
         field_o = null;
         if (!param0) {

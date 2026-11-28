@@ -88,7 +88,7 @@ final class Slime {
           var9 = -50 + (int)(this.field_j - this.field_e / 2.0);
           var6.bindAsRenderTarget();
           Platform.field_a[param0].drawRotatedSprite(50, 0, -741572379, (int)this.field_o, 50);
-          wj.field_d[param0].drawRotatedSprite((int)(-(1.3 * this.field_c) + (50.0 + this.field_e / 20.0)), 0, -741572379, (int)this.field_o, (int)(50.0 + this.field_e / 4.0 - 0.5 * this.field_q));
+          PanelSpriteFactory.field_d[param0].drawRotatedSprite((int)(-(1.3 * this.field_c) + (50.0 + this.field_e / 20.0)), 0, -741572379, (int)this.field_o, (int)(50.0 + this.field_e / 4.0 - 0.5 * this.field_q));
           if (this.field_d > 0.0) {
             DropTargetWidgetContainer.field_A.drawRotatedSprite((int)(0.8 * this.field_c + 50.0), 0, -741572379, (int)this.field_o + 10, (int)(-(1.0 * this.field_e / 4.0) + 50.0 + this.field_q * 0.6));
           }
@@ -313,7 +313,7 @@ final class Slime {
                 1 >= param0[this.field_t].field_b) {
                 param0[this.field_t].field_b = 1;
                 this.field_j = this.field_j - 6.0;
-                this.field_q = -(403.20000000000005 / this.field_o) - ta.field_c;
+                this.field_q = -(403.20000000000005 / this.field_o) - StartupLogoRenderer.field_c;
                 this.field_t = -1;
                 if (InteractiveWidget.field_x &&
                   91.0 > this.field_o) {

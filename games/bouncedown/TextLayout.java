@@ -101,20 +101,20 @@ abstract class TextLayout {
         return stackIn_5_0;
     }
 
-    private final static lb[] listDisplayModes(int param0, PlatformTaskDispatcher param1) {
+    private final static FullscreenDisplayMode[] listDisplayModes(int param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        lb[] stackIn_3_0 = null;
-        lb[] stackIn_10_0 = null;
-        lb[] stackIn_13_0 = null;
-        lb[] stackIn_18_0 = null;
+        FullscreenDisplayMode[] stackIn_3_0 = null;
+        FullscreenDisplayMode[] stackIn_10_0 = null;
+        FullscreenDisplayMode[] stackIn_13_0 = null;
+        FullscreenDisplayMode[] stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        lb[] var4 = null;
-        lb var6 = null;
+        FullscreenDisplayMode[] var4 = null;
+        FullscreenDisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -122,7 +122,7 @@ abstract class TextLayout {
         var7 = Bounce.field_N;
         try {
           if (!param1.isFullscreenAvailable((byte) 53)) {
-            stackIn_3_0 = new lb[]{};
+            stackIn_3_0 = new FullscreenDisplayMode[]{};
             return stackIn_3_0;
           }
           var8 = param1.requestDisplayModes((byte) 5);
@@ -130,19 +130,19 @@ abstract class TextLayout {
             SecondaryNodeDeque.sleepMillis(10L, param0 + 19396);
           }
           if (var8.status == 2) {
-            stackIn_10_0 = new lb[]{};
+            stackIn_10_0 = new FullscreenDisplayMode[]{};
             return stackIn_10_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
           if (param0 != 10) {
-            stackIn_13_0 = (lb[]) null;
+            stackIn_13_0 = (FullscreenDisplayMode[]) null;
             return stackIn_13_0;
           }
-          var4 = new lb[var10.length >> 2];
+          var4 = new FullscreenDisplayMode[var10.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new lb();
+            var6 = new FullscreenDisplayMode();
             var4[var5] = var6;
             var6.field_d = var3[var5 << 2];
             var6.field_e = var3[1 + (var5 << 2)];
@@ -175,12 +175,12 @@ abstract class TextLayout {
         StringBuilder stackIn_44_1 = null;
         String stackIn_45_2 = null;
         RuntimeException decompiledCaughtException = null;
-        lb[] var6 = null;
+        FullscreenDisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        lb[] var10 = null;
+        FullscreenDisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = Bounce.field_N;
         try {
@@ -313,11 +313,11 @@ abstract class TextLayout {
               }
               incrementValue$1 = var6;
               var6++;
-              param1 = lb.field_c[incrementValue$1];
+              param1 = FullscreenDisplayMode.field_c[incrementValue$1];
               dupTemp$2 = param4[param1];
               dupTemp$3 = param0[dupTemp$2];
               param0[dupTemp$2] = dupTemp$3 + 1;
-              lb.field_c[dupTemp$3] = param1;
+              FullscreenDisplayMode.field_c[dupTemp$3] = param1;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

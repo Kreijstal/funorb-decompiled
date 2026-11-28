@@ -199,13 +199,13 @@ final class LoginNameValue {
           StripedProgressWidget.field_y = DisplayNameSelectionPanel.field_H;
           MenuSelectionInput.field_j = ConfirmedEmailAvailabilityValidator.field_o;
           ConfirmedEmailAvailabilityValidator.field_o = false;
-          SectorCacheStore.field_e = ta.field_a;
+          SectorCacheStore.field_e = StartupLogoRenderer.field_a;
           og.field_a = LabeledWidgetContainer.field_B;
           rk.field_a = SpriteArchiveLoader.field_b;
           if (param0 != -91) {
             LoginNameValue.restoreRasterTarget(108);
           }
-          ta.field_a = 0;
+          StartupLogoRenderer.field_a = 0;
         }
     }
 

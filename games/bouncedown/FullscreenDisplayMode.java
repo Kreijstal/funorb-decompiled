@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb {
+final class FullscreenDisplayMode {
     static int[] field_c;
     int field_e;
     static int field_b;
@@ -15,7 +15,7 @@ final class lb {
           ResourceArchive.field_a = param1;
           jc.field_h = param0;
           EditableTextField.field_E = param3;
-          l.setMenuCenter(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
+          ClientMenuSupport.setMenuCenter(SoftwareRasterizer.field_k / 2, (byte) 127, SoftwareRasterizer.field_e / 2);
           int var4_int = -4 % ((param2 + 34) / 39);
           ReflectionCheck.setSceneViewportBounds(param0.field_x + param0.field_F, param3.field_F, param0.field_F, param3.field_F + param3.field_x, 0);
         } catch (RuntimeException runtimeException) {
@@ -51,7 +51,7 @@ final class lb {
         try {
           var2_int = param1.readBits(7, 8);
           if (param0 < 42) {
-            lb.resetStaticState((byte) 78);
+            FullscreenDisplayMode.resetStaticState((byte) 78);
           }
           if (0 < var2_int) {
             return null;

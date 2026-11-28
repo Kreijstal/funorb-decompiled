@@ -26,7 +26,7 @@ final class pg {
         if (param0 == 0) {
           var2 = NameSuggestionsPanel.getMenuStackHeight(-21065);
           cf.field_g.drawNineSlice(LoginCredentialsFactory.field_a - ArchiveProvider.field_a, -AccountRegistrationPanel.field_H + AchievementDescriptions.field_b, var1 + (AccountRegistrationPanel.field_H << 1), -21907, var2 + (ArchiveProvider.field_a << 1));
-          ValidatedTextField.l(6);
+          ValidatedTextField.drawLeaderboardMenu(6);
           return;
         }
     }
@@ -45,7 +45,7 @@ final class pg {
         String stackIn_26_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (wj.field_a != DialWidget.field_B) {
+          if (PanelSpriteFactory.field_a != DialWidget.field_B) {
             return false;
           }
           var8 = new AccountCreationResultPanel(DisplayNameSelectionPanel.field_N, param1);

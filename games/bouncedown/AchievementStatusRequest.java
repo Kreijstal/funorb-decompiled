@@ -50,7 +50,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
             return;
           }
           if (var2 != 1) {
-            ValidatedTextField.a((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-119));
+            ValidatedTextField.reportClientError((Throwable) null, (byte) 100, "A1: " + ValidationStatusIcon.formatPacketDiagnostics(-119));
             kc.closeGameConnection((byte) 18);
             return;
           }

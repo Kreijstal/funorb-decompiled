@@ -39,7 +39,7 @@ abstract class ArchiveNetworkClient {
         if (!RichTextWidget.d((byte) -96)) {
           return;
         }
-        EmailFormatValidator.a(false, -25698, 4);
+        EmailFormatValidator.rebuildLeaderboardMenu(false, -25698, 4);
     }
 
     public static void clearStaticReferences(int param0) {

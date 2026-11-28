@@ -274,8 +274,8 @@ class UiWidget extends IntrusiveNode {
             SectorCacheStore.field_e != 0) {
             this.blur((byte) 114);
             if (var7 != 0) {
-              if (0 != va.field_a) {
-                this.handleWheel(param0, StripedProgressWidget.field_y, va.field_a, DialogMessagePane.field_C, param3, this, true);
+              if (0 != LobbyReconnectController.field_a) {
+                this.handleWheel(param0, StripedProgressWidget.field_y, LobbyReconnectController.field_a, DialogMessagePane.field_C, param3, this, true);
               }
               if (SectorCacheStore.field_e != 0) {
                 if (!this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
@@ -297,7 +297,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         } else {
-          if (0 != va.field_a) {
+          if (0 != LobbyReconnectController.field_a) {
             if (var5 == 0) {
               if (SectorCacheStore.field_e != 0 &&
                 this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
@@ -334,7 +334,7 @@ class UiWidget extends IntrusiveNode {
               ResourceArchive.updateTooltipState(73, this.getTooltipText(0));
               return param2;
             }
-            this.handleWheel(param0, StripedProgressWidget.field_y, va.field_a, DialogMessagePane.field_C, param3, this, true);
+            this.handleWheel(param0, StripedProgressWidget.field_y, LobbyReconnectController.field_a, DialogMessagePane.field_C, param3, this, true);
           }
           if (SectorCacheStore.field_e != 0) {
             if (this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {

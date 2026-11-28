@@ -175,7 +175,7 @@ final class BouncedownMenuEntry {
                       } else {
                         stackIn_103_0 = AchievementStatusRequest.field_l;
                         if (PcmResampler.field_g) {
-                          stackIn_104_1 = wj.field_c;
+                          stackIn_104_1 = PanelSpriteFactory.field_c;
                         } else {
                           stackIn_104_1 = AccountCreationResultPanel.field_mb;
                         }
@@ -189,7 +189,7 @@ final class BouncedownMenuEntry {
                       return;
                     }
                     if (DialWidgetRenderer.field_f != null) {
-                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 122);
+                      ContentTransitionDialog.detachCanvasInputListeners(DialWidgetRenderer.field_f, (byte) 122);
                       DialWidgetRenderer.field_f.exitFullscreen((byte) -124, DebouncedFieldValidator.field_e);
                       DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
@@ -222,12 +222,12 @@ final class BouncedownMenuEntry {
                       return;
                     }
                     if (null != DialWidgetRenderer.field_f) {
-                      ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 84);
+                      ContentTransitionDialog.detachCanvasInputListeners(DialWidgetRenderer.field_f, (byte) 84);
                       DialWidgetRenderer.field_f.exitFullscreen((byte) -127, DebouncedFieldValidator.field_e);
                       DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
-                    TextFieldStyle.openQuitPage(DiskCacheWorker.b(0), 6091);
+                    TextFieldStyle.openQuitPage(DiskCacheWorker.getActiveApplet(0), 6091);
                     break regionExit2;
                   case 11:
                   case 14:
@@ -318,16 +318,16 @@ final class BouncedownMenuEntry {
             var4 = this.field_i + 1;
             QuickChatPhraseDefinition.field_w = 0;
             this.field_k.field_b = false;
-            l.field_c = l.field_c - ClientClock.field_c;
+            ClientMenuSupport.field_c = ClientMenuSupport.field_c - ClientClock.field_c;
             HighscoresMenuState.field_c = var4;
-            ta.field_c = 1.0;
+            StartupLogoRenderer.field_c = 1.0;
             PcmResampler.field_g = true;
             LoginFormResources.field_b = 1;
             ClientClock.field_c = 0;
             if (MouseInputHandler.field_a) {
               var5 = LoginCredentialsFactory.field_d;
               synchronized (var5) {
-                AchievementStatusRequest.field_l.playTrack(wj.field_c, true, 89);
+                AchievementStatusRequest.field_l.playTrack(PanelSpriteFactory.field_c, true, 89);
                 LoginCredentialsFactory.field_d.flushAndMarkDrainCheck();
               }
             }
@@ -619,7 +619,7 @@ final class BouncedownMenuEntry {
           SoftwareRasterizer.setClip(84, var7Lifetime1 + 4, 556, -4 + (var7Lifetime1 + var8Lifetime1));
         }
         if (this.field_i == 1) {
-          stackIn_68_0 = l.field_e;
+          stackIn_68_0 = ClientMenuSupport.field_e;
           stackIn_68_1 = 20;
           if (-160 + this.field_g >= 0) {
             stackIn_69_2 = 0;

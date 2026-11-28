@@ -309,7 +309,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (!LayeredWidgetStyle.field_i) {
               return;
             }
-            EmailFormatValidator.a(param1, -25698, var2);
+            EmailFormatValidator.rebuildLeaderboardMenu(param1, -25698, var2);
             return;
           }
           var2 = 1;
@@ -323,7 +323,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null == DialWidgetRenderer.field_f) {
             var2 = 3;
           } else {
-            l.attachCanvasInputListeners(param0 - 640, DialWidgetRenderer.field_f);
+            ClientMenuSupport.attachCanvasInputListeners(param0 - 640, DialWidgetRenderer.field_f);
             var2 = 2;
           }
         }
@@ -333,7 +333,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (!LayeredWidgetStyle.field_i) {
           return;
         }
-        EmailFormatValidator.a(param1, -25698, var2);
+        EmailFormatValidator.rebuildLeaderboardMenu(param1, -25698, var2);
     }
 
     final static IndexedSprite[] loadIndexedSpriteFrames(int param0, int param1, ResourceArchive param2, byte param3) {

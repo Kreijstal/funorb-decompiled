@@ -52,7 +52,7 @@ final class LoginScreenController {
           }
           if (LeaderboardSubmission.field_p == RichTextWidget.field_F &&
             param1.equals(StrongCacheEntry.field_t)) {
-            RichTextWidget.field_F = wj.field_a;
+            RichTextWidget.field_F = PanelSpriteFactory.field_a;
             stackIn_11_0 = SocketConnector.field_c;
             return stackIn_11_0;
           }

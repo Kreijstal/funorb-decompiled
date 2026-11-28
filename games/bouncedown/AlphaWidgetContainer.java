@@ -8,7 +8,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     static BufferedRandomAccessFile field_C;
     int field_E;
 
-    final static int a(int param0, boolean param1) {
+    final static int sineFixedPoint(int param0, boolean param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -86,7 +86,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         field_D = null;
     }
 
-    final static void k(int param0) {
+    final static void clearMeshFaceBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

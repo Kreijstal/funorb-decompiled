@@ -76,7 +76,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Bounce.field_N;
         try {
-          var17 = new PacketBuffer(ta.decompressArchiveContainer(21125, param1));
+          var17 = new PacketBuffer(StartupLogoRenderer.decompressArchiveContainer(21125, param1));
           var4 = var17.readUnsignedByte((byte) -86);
           if (var4 >= 5 &&
             var4 <= 7) {

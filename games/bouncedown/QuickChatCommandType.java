@@ -123,8 +123,8 @@ final class QuickChatCommandType {
           }
           var45 = 0;
           var13Lifetime1 = var45;
-          while (lb.field_b > var45) {
-            var14Lifetime1 = lb.field_c[var45];
+          while (FullscreenDisplayMode.field_b > var45) {
+            var14Lifetime1 = FullscreenDisplayMode.field_c[var45];
             var15Lifetime1 = param0.field_O[var14Lifetime1];
             var16 = param0.field_P[var14Lifetime1];
             var17 = param0.field_l[var14Lifetime1];
@@ -233,7 +233,7 @@ final class QuickChatCommandType {
         if (DialWidgetRenderer.field_f == null) {
           return;
         }
-        ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 112);
+        ContentTransitionDialog.detachCanvasInputListeners(DialWidgetRenderer.field_f, (byte) 112);
         DialWidgetRenderer.field_f.exitFullscreen((byte) -113, DebouncedFieldValidator.field_e);
         DialWidgetRenderer.field_f = null;
         if (ViewportControllerSupport.field_b != null) {

@@ -37,12 +37,12 @@ final class AchievementSubmission extends IntrusiveNode {
           }
           if (!ProxyAuthenticationRequiredException.isStartupLogoAnimationFinished(250)) {
             SoftwareRasterizer.clearRaster();
-            BufferedSocket.a(240, (byte) -66, 320);
+            BufferedSocket.drawAnimatedStartupLogo(240, (byte) -66, 320);
             LayeredButtonRenderer.paintRasterToCanvas(param0, 0, 0, -25971);
             return;
           }
           if (ContentTransitionDialog.field_U != 0) {
-            SoundCache.a(param0, 0);
+            SoundCache.paintLoadingScreen(param0, 0);
             return;
           }
           MenuOverlay.drawMenuOverlay(false, param1, (byte) -48);

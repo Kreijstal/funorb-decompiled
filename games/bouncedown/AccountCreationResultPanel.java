@@ -18,7 +18,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException var6 = null;
         try {
           if (this.field_nb) {
-            l.openLoginDialogWithOptions(false, true, -100);
+            ClientMenuSupport.openLoginDialogWithOptions(false, true, -100);
             return;
           }
           DebouncedFieldValidator.startLoginAfterRegistration((byte) 125);
@@ -117,7 +117,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton(BufferedSocket.field_i, (WidgetEventListener) (this), -4);
             } else {
               if (param2.statusCode == 5) {
-                var5.addActionButton(ta.field_e, 11, (byte) 114);
+                var5.addActionButton(StartupLogoRenderer.field_e, 11, (byte) 114);
                 var5.addActionButton(SoundCache.field_g, 17, (byte) 85);
               } else {
                 var5.addActionButton(LeaderboardQueries.field_h, -1, (byte) 124);

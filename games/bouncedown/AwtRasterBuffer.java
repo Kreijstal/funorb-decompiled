@@ -12,7 +12,7 @@ abstract class AwtRasterBuffer {
     java.awt.Image field_e;
     int[] field_g;
 
-    final static void a(byte param0) {
+    final static void consumeQueuedFourWordResponse(byte param0) {
         AccountNameFormatter var1 = (AccountNameFormatter) (DiskArchiveRequest.field_t.beginForward((byte) -71));
         if (var1 == null) {
           kc.closeGameConnection((byte) 18);
@@ -30,7 +30,7 @@ abstract class AwtRasterBuffer {
         AwtRasterBuffer.clearStaticReferences(-125);
     }
 
-    final static LoginNameValue a(int param0) {
+    final static LoginNameValue createCurrentLoginIdentity(int param0) {
         if (param0 != 30923) {
           return (LoginNameValue) null;
         }
@@ -54,7 +54,7 @@ abstract class AwtRasterBuffer {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param2 > -42) {
           return true;
         }
