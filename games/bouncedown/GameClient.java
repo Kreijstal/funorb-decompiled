@@ -316,7 +316,7 @@ abstract class GameClient extends AppletShell {
           WhirlpoolHasher.field_i = null;
           IntrusiveDequeCursor.field_e = null;
           LayeredWidgetStyle.field_b = null;
-          BoundedRandomAccessFile.a((java.applet.Applet) (this), -122);
+          BoundedRandomAccessFile.checkAppletUsernameParameter((java.applet.Applet) (this), -122);
           RichTextWidget.e((byte) -44);
           sa.field_k = 10;
         }
@@ -512,9 +512,9 @@ abstract class GameClient extends AppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = sa.a(bb.a(-102), pj.a((byte) 48), BoundedRandomAccessFile.d(1), uf.a((byte) -128), 85, this.field_C, bl.b(-71));
+            var5_intLifetime1 = sa.a(bb.a(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, bl.b(-71));
             if (-1 != var5_intLifetime1) {
-              BufferedRandomAccessFile.a((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
+              BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
               bi.field_l = null;
               ImageProducerRasterBuffer.field_o = null;
             }

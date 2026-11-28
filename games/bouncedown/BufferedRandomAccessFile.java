@@ -26,7 +26,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static int[] a(int param0, boolean param1, int param2) {
+    final static int[] buildLogoRotationTransform(int param0, boolean param1, int param2) {
         int var3 = AlphaWidgetContainer.a(param0, true);
         int var4 = ProxyAuthenticationRequiredException.a(-822, param0);
         if (param1) {
@@ -68,15 +68,15 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearStaticText(int param0) {
         field_g = null;
         field_h = null;
         if (param0 != -18695) {
-          BufferedRandomAccessFile.b(false);
+          BufferedRandomAccessFile.getAccountFlagResponseLength(false);
         }
     }
 
-    final static int b(boolean param0) {
+    final static int getAccountFlagResponseLength(boolean param0) {
         if (param0) {
           field_g = (String) null;
           return 1;
@@ -87,12 +87,12 @@ final class BufferedRandomAccessFile {
     final long length(boolean param0) {
         if (!param0) {
           String var3 = (String) null;
-          BufferedRandomAccessFile.a((byte) 94, (String[]) null, -48, (String) null);
+          BufferedRandomAccessFile.applyAccountCreationResponse((byte) 94, (String[]) null, -48, (String) null);
         }
         return this.field_c;
     }
 
-    final static String a(String param0, String[] param1, byte param2) {
+    final static String replaceIndexedTextPlaceholders(String param0, String[] param1, byte param2) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -150,7 +150,7 @@ final class BufferedRandomAccessFile {
           }
           var6 = new StringBuilder(var4);
           if (param2 != -126) {
-            BufferedRandomAccessFile.c(94);
+            BufferedRandomAccessFile.renderClientLogo(94);
           }
           var7 = 0;
           var5Lifetime1 = 0;
@@ -291,7 +291,7 @@ final class BufferedRandomAccessFile {
             throw var5;
           }
           if (param0 != 0) {
-            BufferedRandomAccessFile.b(false);
+            BufferedRandomAccessFile.getAccountFlagResponseLength(false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -308,7 +308,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(byte param0, String[] param1, int param2, String param3) {
+    final static void applyAccountCreationResponse(byte param0, String[] param1, int param2, String param3) {
         int var5 = 0;
         int stackIn_11_0 = 0;
         boolean stackIn_12_1 = false;
@@ -322,7 +322,7 @@ final class BufferedRandomAccessFile {
         var5 = Bounce.field_N;
         try {
           if (param0 != -52) {
-            BufferedRandomAccessFile.a(30, true, 104);
+            BufferedRandomAccessFile.buildLogoRotationTransform(30, true, 104);
           }
           fh.field_B = LeaderboardSubmission.field_p;
           if (param2 == 255) {
@@ -601,7 +601,7 @@ final class BufferedRandomAccessFile {
         this.field_d.close(1337);
     }
 
-    final static void c(int param0) {
+    final static void renderClientLogo(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;

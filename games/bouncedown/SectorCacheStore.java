@@ -187,7 +187,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static int a(boolean param0, String param1, boolean param2) {
+    final static int measureMenuTextWidth(boolean param0, String param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -411,7 +411,7 @@ final class SectorCacheStore {
         field_g = null;
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, byte param2, String param3) {
+    final static RgbSprite[] loadNamedSpriteFrames(ResourceArchive param0, String param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -457,13 +457,13 @@ final class SectorCacheStore {
         }
     }
 
-    final static void a(int param0) {
+    final static void runFeatureFlagGuard(int param0) {
         if (param0 != 32459) {
-          SectorCacheStore.a(-44, (byte) -81);
+          SectorCacheStore.isFeatureEnabled(-44, (byte) -81);
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean isFeatureEnabled(int param0, byte param1) {
         if (param1 != 88) {
           field_e = 93;
         }

@@ -125,7 +125,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           while (true) {
             if (TextLineMetrics.field_c < 0) {
               jc.field_g.position = 0;
-              if (!IsaacRandom.a(1, 3)) {
+              if (!IsaacRandom.pollIncomingPacketBytes(1, 3)) {
                 return false;
               }
               TextLineMetrics.field_c = jc.field_g.readCipheredByte((byte) 43);

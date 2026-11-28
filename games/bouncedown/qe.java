@@ -42,7 +42,7 @@ final class qe extends ng {
             if (var5 < 0) {
               var4 = var4 + GuestPlayConfirmationForm.field_D;
             } else {
-              var6 = SectorCacheStore.a(true, DropTargetWidgetContainer.field_E[var3_int], true);
+              var6 = SectorCacheStore.measureMenuTextWidth(true, DropTargetWidgetContainer.field_E[var3_int], true);
               var4 = var4 + hj.field_a;
               var7 = bi.field_h - (var6 >> 1);
               if (AwtRasterBuffer.a(var4, -GameClient.field_z + var7, -78, (ConfirmedEmailAvailabilityValidator.field_m << 1) + pb.field_j, (GameClient.field_z << 1) + var6, param0, param2)) {

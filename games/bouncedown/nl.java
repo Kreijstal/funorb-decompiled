@@ -18,7 +18,7 @@ final class nl {
         if (pg.field_c) {
           int var1 = -119 / ((56 - param0) / 59);
           WhirlpoolHasher.field_e = true;
-          IsaacRandom.a(false, -1402584374);
+          IsaacRandom.showLoginDialog(false, -1402584374);
           ContentTransitionDialog.field_U = 0;
           return;
         }

@@ -17,10 +17,10 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearStaticIntArray(int param0) {
         field_c = null;
         if (param0 < 73) {
-          BoundedRandomAccessFile.d(83);
+          BoundedRandomAccessFile.getAccountAge(83);
         }
     }
 
@@ -67,14 +67,14 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static int d(int param0) {
+    final static int getAccountAge(int param0) {
         if (param0 != 1) {
           return 83;
         }
         return cg.field_a;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         CharSequence var3 = null;
@@ -165,11 +165,11 @@ final class BoundedRandomAccessFile {
         if (param0 == 18938) {
           return LogoMesh.createNineSlicePanelSprites(param1, 1, param3, -7139, param4, 1, 3, param2, 1);
         }
-        BoundedRandomAccessFile.a(false, 11);
+        BoundedRandomAccessFile.pollGameServerConnection(false, 11);
         return LogoMesh.createNineSlicePanelSprites(param1, 1, param3, -7139, param4, 1, 3, param2, 1);
     }
 
-    final static boolean a(boolean param0, int param1) {
+    final static boolean pollGameServerConnection(boolean param0, int param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;
@@ -208,12 +208,12 @@ final class BoundedRandomAccessFile {
               if (param1 > 117) {
                 return true;
               }
-              BoundedRandomAccessFile.d(70);
+              BoundedRandomAccessFile.getAccountAge(70);
               return true;
             }
             StandardContentDialog.field_P = null;
             if (param1 <= 117) {
-              BoundedRandomAccessFile.d(70);
+              BoundedRandomAccessFile.getAccountAge(70);
             }
             return true;
           }
@@ -222,7 +222,7 @@ final class BoundedRandomAccessFile {
           if (param1 > 117) {
             return true;
           }
-          BoundedRandomAccessFile.d(70);
+          BoundedRandomAccessFile.getAccountAge(70);
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

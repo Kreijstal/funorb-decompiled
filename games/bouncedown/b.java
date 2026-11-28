@@ -38,7 +38,7 @@ final class b {
           var9 = Bounce.field_N;
           try {
             if (null == NodeHashTableIterator.field_a &&
-              !BoundedRandomAccessFile.a(param5, 118)) {
+              !BoundedRandomAccessFile.pollGameServerConnection(param5, 118)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
             }
@@ -56,7 +56,7 @@ final class b {
               pj.field_a = IsaacRandom.field_h;
             }
             if (IsaacRandom.field_h == pj.field_a &&
-              IsaacRandom.a(1, 3)) {
+              IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_int = jc.field_g.readUnsignedByte((byte) -103);
               if (var6_int == 0) {
                 pj.field_a = qf.field_a;
@@ -68,7 +68,7 @@ final class b {
               jc.field_g.position = 0;
             }
             if (pj.field_a == qf.field_a &&
-              IsaacRandom.a(8, 3)) {
+              IsaacRandom.pollIncomingPacketBytes(8, 3)) {
               qa.field_i = jc.field_g.readLong((byte) -121);
               jc.field_g.position = 0;
               vf.a(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
@@ -76,7 +76,7 @@ final class b {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ae.field_g == pj.field_a &&
-              IsaacRandom.a(1, 3)) {
+              IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_intLifetime1 = jc.field_g.readUnsignedByte((byte) -75);
               mc.field_d = null;
               jc.field_g.position = 0;

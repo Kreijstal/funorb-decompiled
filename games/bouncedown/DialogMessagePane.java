@@ -212,10 +212,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          BouncedownClientSupport.field_c = SectorCacheStore.a(param0, "commonui", (byte) -38, "frame_top");
-          DirectByteStorage.field_d = SectorCacheStore.a(param0, "commonui", (byte) 114, "frame_bottom");
+          BouncedownClientSupport.field_c = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) -38, "frame_top");
+          DirectByteStorage.field_d = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) 114, "frame_bottom");
           fd.field_m = nc.a("jagex_logo_grey", param0, "commonui", 0);
-          ih.field_T = SectorCacheStore.a(param0, "commonui", (byte) 111, "button");
+          ih.field_T = SectorCacheStore.loadNamedSpriteFrames(param0, "commonui", (byte) 111, "button");
           ValidationStatusIcon.field_E = ModalDialog.a("commonui", param0, false, "validation");
           GzipDecompressor.field_d = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo12", 127, param0, "commonui"));
           FrameTimer.field_a = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14", 122, param0, "commonui"));

@@ -79,7 +79,7 @@ final class vb implements WidgetRenderer {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (NodeHashTableIterator.field_a == null &&
-            !BoundedRandomAccessFile.a(false, 122)) {
+            !BoundedRandomAccessFile.pollGameServerConnection(false, 122)) {
             stackIn_4_0 = -1;
             return stackIn_4_0;
           }
@@ -139,7 +139,7 @@ final class vb implements WidgetRenderer {
             pj.field_a = MusicPatch.field_q;
           }
           if (pj.field_a == MusicPatch.field_q &&
-            IsaacRandom.a(1, 3)) {
+            IsaacRandom.pollIncomingPacketBytes(1, 3)) {
             var9Lifetime1 = jc.field_g.readUnsignedByte((byte) -84);
             jc.field_g.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -160,7 +160,7 @@ final class vb implements WidgetRenderer {
                 pe.field_d = -1;
                 wa.field_d = var9Lifetime1;
               } else {
-                IsaacRandom.a(BufferedRandomAccessFile.b(false), 3);
+                IsaacRandom.pollIncomingPacketBytes(BufferedRandomAccessFile.getAccountFlagResponseLength(false), 3);
                 UiWidget.field_p = new Boolean(pb.a(jc.field_g, (byte) 87));
                 jc.field_g.position = 0;
               }
@@ -169,10 +169,10 @@ final class vb implements WidgetRenderer {
           var9Lifetime2 = 71 / ((param2 + 45) / 32);
           if (pj.field_a == kb.field_b) {
             var10Lifetime1 = 2;
-            if (IsaacRandom.a(var10Lifetime1, 3)) {
+            if (IsaacRandom.pollIncomingPacketBytes(var10Lifetime1, 3)) {
               var11 = jc.field_g.readUnsignedShort(-1640531527);
               jc.field_g.position = 0;
-              if (IsaacRandom.a(var11, 3)) {
+              if (IsaacRandom.pollIncomingPacketBytes(var11, 3)) {
                 var12 = bi.field_l.length;
                 for (var13 = 0; var12 > var13; var13++) {
                   bi.field_l[var13] = jc.field_g.readPrefixedString(true);

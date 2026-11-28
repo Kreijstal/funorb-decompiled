@@ -237,7 +237,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               CipherPacketBuffer.field_n[1] = 5;
             }
           } else {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.a(TextFieldValidator.field_g, new String[]{"<br><%0><br>"}, (byte) -126), 1, ResourceArchive.field_a);
+            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(TextFieldValidator.field_g, new String[]{"<br><%0><br>"}, (byte) -126), 1, ResourceArchive.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientException.field_g[var5])) {
@@ -254,7 +254,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             StripedProgressWidget.field_E = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(ClientException.field_g, var4 + 1, StripedProgressWidget.field_E, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.a(DropTargetWidgetContainer.field_B, new String[]{"<br><%0><br>"}, (byte) -126), param1 ^ -25697, ResourceArchive.field_a);
+            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DropTargetWidgetContainer.field_B, new String[]{"<br><%0><br>"}, (byte) -126), param1 ^ -25697, ResourceArchive.field_a);
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientException.field_g[var5])) {
                 continue;
@@ -331,7 +331,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < DropTargetWidgetContainer.field_E.length; var4Lifetime1++) {
             stackIn_91_0 = !(IterableNodeHashTable.field_a[var4Lifetime1] < 0);
-            var5Lifetime1 = SectorCacheStore.a(stackIn_91_0, DropTargetWidgetContainer.field_E[var4Lifetime1], true);
+            var5Lifetime1 = SectorCacheStore.measureMenuTextWidth(stackIn_91_0, DropTargetWidgetContainer.field_E[var4Lifetime1], true);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -341,7 +341,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = SectorCacheStore.a(false, var11, true);
+              var7Lifetime1 = SectorCacheStore.measureMenuTextWidth(false, var11, true);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -349,7 +349,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4_ref_String__Lifetime1 = StripedProgressWidget.field_E;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = SectorCacheStore.a(false, var12, true);
+              var7Lifetime1Lifetime1 = SectorCacheStore.measureMenuTextWidth(false, var12, true);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -374,7 +374,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           while (DropTargetWidgetContainer.field_E.length > var4Lifetime3) {
             var6Lifetime1 = IterableNodeHashTable.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = SectorCacheStore.a(true, DropTargetWidgetContainer.field_E[var4Lifetime3], true);
+              var7Lifetime2 = SectorCacheStore.measureMenuTextWidth(true, DropTargetWidgetContainer.field_E[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + hj.field_a;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + bi.field_h;
               NetworkArchiveRequest.field_r[var4Lifetime3] = new int[4];

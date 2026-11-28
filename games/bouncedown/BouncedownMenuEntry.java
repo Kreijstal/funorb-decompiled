@@ -841,7 +841,7 @@ final class BouncedownMenuEntry {
           }
           var9Lifetime3 = stackIn_180_0;
           var8Lifetime4 -= 24;
-          if (!SectorCacheStore.a(0, (byte) 88) &&
+          if (!SectorCacheStore.isFeatureEnabled(0, (byte) 88) &&
             (var9Lifetime3 & 512) <= 0) {
             this.drawShadedMenuPanel(-6 + (var8Lifetime4 - 4), -4 + var7Lifetime3Lifetime1 - 6, 53, 4, 373);
           } else {
@@ -862,7 +862,7 @@ final class BouncedownMenuEntry {
             var12Lifetime2 = 1;
             if (var11 == 9 &&
               (var9Lifetime3 & 1 << var11) == 0 &&
-              !SectorCacheStore.a(0, (byte) 88)) {
+              !SectorCacheStore.isFeatureEnabled(0, (byte) 88)) {
               var12Lifetime2 = 0;
             }
             regionExit2: {
@@ -914,8 +914,8 @@ final class BouncedownMenuEntry {
                   }
                   var14Lifetime1 = var14Lifetime1 + 20 * this.drawOutlinedHeadingParagraph(240 - var15 + 30, 8840959, 480, 1, bb.field_a[var11], var14Lifetime1, 0, -300 + (560 + var15 * 2), 20066, 20);
                   var14Lifetime1 += 10;
-                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.a(BufferedRandomAccessFile.field_g, new String[]{Integer.toString(PasswordValidator.field_j[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
-                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.a(ha.field_m, new String[]{Integer.toString(AlphaWidgetContainer.field_A[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
+                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BufferedRandomAccessFile.field_g, new String[]{Integer.toString(PasswordValidator.field_j[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
+                  var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(ha.field_m, new String[]{Integer.toString(AlphaWidgetContainer.field_A[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
                 }
                 var7Lifetime3Lifetime1 += 40;
               }

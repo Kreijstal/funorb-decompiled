@@ -131,7 +131,7 @@ public final class Bounce extends GameClient {
           MidiPcmStream.clearStaticReferences(-112);
           ArchiveNetworkClient.clearStaticReferences(-8217);
           DiskCacheWorker.clearStaticReferences((byte) 74);
-          BufferedRandomAccessFile.e(-18695);
+          BufferedRandomAccessFile.clearStaticText(-18695);
           BufferedSocket.clearStaticReferences(-14582);
           Platform.clearStaticReferences((byte) 64);
           Slime.clearStaticReferences(100);
@@ -185,14 +185,14 @@ public final class Bounce extends GameClient {
           gd.resetStaticState(255);
           ng.clearStaticReferences(2);
           SpriteGeometry.clearStaticReferences(65);
-          IsaacRandom.a((byte) -30);
+          IsaacRandom.clearStaticReferences((byte) -30);
           SocketArchiveNetworkClient.clearStaticReferences((byte) 68);
           DualLinkNodeDeque.clearStaticReferences(-1);
           NetworkArchiveRequest.a(false);
           SectorCacheStore.resetStaticState(11826);
           DiskArchiveRequest.clearStaticReferences(-94);
           CachedArchiveSource.clearStaticReferences((byte) -49);
-          BoundedRandomAccessFile.c(114);
+          BoundedRandomAccessFile.clearStaticIntArray(114);
           wb.clearStaticReferences((byte) 65);
           cf.clearStaticReferences(1);
           FullscreenStatusDialog.releaseDeclaredStaticReferences((byte) -102);
@@ -486,7 +486,7 @@ public final class Bounce extends GameClient {
                   dk.a(false, 2, 253);
                 }
                 if (5000 == fa.field_c &&
-                  SectorCacheStore.a(0, (byte) 88)) {
+                  SectorCacheStore.isFeatureEnabled(0, (byte) 88)) {
                   dk.a(false, 9, 246);
                 }
                 if (LeaderboardSubmission.field_n[0].field_o < 95.0 &&
@@ -842,7 +842,7 @@ public final class Bounce extends GameClient {
                   break scanLoop1;
                 }
                 if (stackIn_478_0 > 0) {
-                  PlayfieldPlatforms.field_c[var2_int].respawnPlatform(116, IsaacRandom.a(true), (double)(int)(Math.random() * 384.0 + 64.0));
+                  PlayfieldPlatforms.field_c[var2_int].respawnPlatform(116, IsaacRandom.chooseRandomPlatformType(true), (double)(int)(Math.random() * 384.0 + 64.0));
                   var3 = Math.random() * 32.0;
                   if (PlayfieldPlatforms.field_c[(-4 + PlayfieldPlatforms.field_b + var2_int) % (-3 + PlayfieldPlatforms.field_b)].field_h + 32.0 + var3 > PlayfieldPlatforms.field_c[var2_int].field_h) {
                     PlayfieldPlatforms.field_c[var2_int].field_h = PlayfieldPlatforms.field_c[(var2_int - (-PlayfieldPlatforms.field_b + 4)) % (-3 + PlayfieldPlatforms.field_b)].field_h + 32.0 + var3;
@@ -1191,7 +1191,7 @@ public final class Bounce extends GameClient {
         int var5 = 0;
         var5 = field_N;
         try {
-          SectorCacheStore.a(32459);
+          SectorCacheStore.runFeatureFlagGuard(32459);
           qe.a((byte) -37, va.field_a);
           if (SlimeCollisionSupport.field_e != null) {
             if (null != WhirlpoolHasher.field_c && (!WhirlpoolHasher.field_c.ensureIndexLoaded(-79) ||
@@ -1334,13 +1334,13 @@ public final class Bounce extends GameClient {
           ej.field_a = nc.a("title_achievements", ub.field_a, "", param1 - 3134);
           AccountRequestState.field_b = nc.a("title_highscores", ub.field_a, "", 0);
           mi.field_k = nc.a("title_instructions", ub.field_a, "", 0);
-          ConfirmedEmailAvailabilityValidator.field_p = SectorCacheStore.a(ub.field_a, "", (byte) -13, "frame");
-          ig.field_d = SectorCacheStore.a(ub.field_a, "", (byte) 117, "frame_50");
+          ConfirmedEmailAvailabilityValidator.field_p = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -13, "frame");
+          ig.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 117, "frame_50");
           jc.field_n = nc.a("welldone", ub.field_a, "", param1 ^ 3134);
           ph.field_b = nc.a("betterluck", ub.field_a, "", 0);
-          if (SectorCacheStore.a(0, (byte) 88)) {
+          if (SectorCacheStore.isFeatureEnabled(0, (byte) 88)) {
             RichTextLayout.field_q = nc.a("bg_halloween", ub.field_a, "", 0);
-            IntrusiveNodeHashTable.field_f = SectorCacheStore.a(ub.field_a, "", (byte) 118, "bats");
+            IntrusiveNodeHashTable.field_f = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 118, "bats");
             if (var5 != 0) {
               RichTextLayout.field_q = nc.a("background", ub.field_a, "", 0);
             }
@@ -1349,38 +1349,38 @@ public final class Bounce extends GameClient {
           }
           BufferedSocket.field_o = nc.a("wall", ub.field_a, "", param1 - 3134);
           PacketBuffer.field_j = nc.a("topspikes", ub.field_a, "", param1 ^ 3134);
-          vb.field_m = SectorCacheStore.a(ub.field_a, "", (byte) -68, "squish");
+          vb.field_m = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -68, "squish");
           DropTargetWidgetContainer.field_A = nc.a("spikes", ub.field_a, "", param1 ^ 3134);
           nc.a("scorebox", ub.field_a, "", 0);
-          hd.field_a = SectorCacheStore.a(ub.field_a, "", (byte) -115, "pupils");
-          LoginPanel.field_G = SectorCacheStore.a(ub.field_a, "", (byte) 111, "pops");
-          Platform.field_a = SectorCacheStore.a(ub.field_a, "", (byte) 119, "players");
-          va.field_d = SectorCacheStore.a(ub.field_a, "", (byte) -38, "newhighscore");
+          hd.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -115, "pupils");
+          LoginPanel.field_G = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 111, "pops");
+          Platform.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 119, "players");
+          va.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -38, "newhighscore");
           re.field_a = nc.a("plat1", ub.field_a, "", 0);
           a.field_f = nc.a("plat1b", ub.field_a, "", 0);
           DisplayNameSelectionPanel.field_F = nc.a("plat2", ub.field_a, "", 0);
           ge.field_b = nc.a("eye", ub.field_a, "", 0);
-          wj.field_d = SectorCacheStore.a(ub.field_a, "", (byte) -63, "mouths");
-          ld.field_h = SectorCacheStore.a(ub.field_a, "", (byte) -116, "fire");
-          w.field_c = SectorCacheStore.a(ub.field_a, "", (byte) -81, "burns");
+          wj.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -63, "mouths");
+          ld.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -116, "fire");
+          w.field_c = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -81, "burns");
           kc.field_c = nc.a("plat0", ub.field_a, "", 0);
-          fd.field_n = SectorCacheStore.a(ub.field_a, "", (byte) 125, "plat3");
-          BouncedownMenuEntry.field_h = SectorCacheStore.a(ub.field_a, "", (byte) 117, "plat4");
-          MatchingFieldValidator.field_j = SectorCacheStore.a(ub.field_a, "", (byte) 120, "plat4grw");
-          wb.field_e = SectorCacheStore.a(ub.field_a, "", (byte) 10, "plat4shr");
-          nl.field_d = SectorCacheStore.a(ub.field_a, "", (byte) -15, "plat4spi");
+          fd.field_n = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 125, "plat3");
+          BouncedownMenuEntry.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 117, "plat4");
+          MatchingFieldValidator.field_j = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 120, "plat4grw");
+          wb.field_e = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 10, "plat4shr");
+          nl.field_d = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -15, "plat4spi");
           nc.a("clickme", ub.field_a, "", param1 - 3134);
-          DualLinkNode.field_h = SectorCacheStore.a(ub.field_a, "", (byte) 108, "achievements");
+          DualLinkNode.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 108, "achievements");
           cf.field_c = nc.a("unachieved", j.field_j, "basic", 0);
           nc.a("orbcoin", j.field_j, "basic", 0);
-          pe.field_a = SectorCacheStore.a(ub.field_a, "", (byte) 114, "wins");
-          mc.field_b = SectorCacheStore.a(ub.field_a, "", (byte) -94, "draw");
+          pe.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "wins");
+          mc.field_b = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -94, "draw");
           nc.a("instructions", ub.field_a, "", 0);
           nc.a("highscorebutton", ub.field_a, "", 0);
           nc.a("1player", ub.field_a, "", 0);
           nc.a("2player", ub.field_a, "", param1 - 3134);
           nc.a("3player", ub.field_a, "", param1 - 3134);
-          SectorCacheStore.a(ub.field_a, "", (byte) 114, "arrows");
+          SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "arrows");
           nc.a("fullscreen", ub.field_a, "", param1 ^ 3134);
           nc.a("musicon", ub.field_a, "", 0);
           nc.a("musicoff", ub.field_a, "", 0);

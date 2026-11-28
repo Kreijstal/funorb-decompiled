@@ -41,7 +41,7 @@ final class IsaacRandom {
         return this.field_f[fieldTemp$3];
     }
 
-    final static int a(boolean param0) {
+    final static int chooseRandomPlatformType(boolean param0) {
         int var1;
         int var2;
         int var3;
@@ -196,7 +196,7 @@ final class IsaacRandom {
         return 0;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginDialog(boolean param0, int param1) {
         if (param1 == -1402584374) {
           l.a(param0, false, param1 + 1402584396);
           return;
@@ -205,7 +205,7 @@ final class IsaacRandom {
         l.a(param0, false, param1 + 1402584396);
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean pollIncomingPacketBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -252,7 +252,7 @@ final class IsaacRandom {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean passesPasswordRestrictions(int param0, String param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -271,7 +271,7 @@ final class IsaacRandom {
             return false;
           }
           if (param0 >= -122) {
-            IsaacRandom.a(-112, 114);
+            IsaacRandom.pollIncomingPacketBytes(-112, 114);
           }
           if (param2.length() == 0) {
             return true;
@@ -351,7 +351,7 @@ final class IsaacRandom {
           return;
         }
         var6 = (String) null;
-        IsaacRandom.a(-56, (String) null, (String) null);
+        IsaacRandom.passesPasswordRestrictions(-56, (String) null, (String) null);
         while (var2 < 256) {
           var3Lifetime1 = this.field_c[var2];
           if ((var2 & 2) != 0) {
@@ -379,14 +379,14 @@ final class IsaacRandom {
         return;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_h = null;
         if (param0 == -30) {
           field_g = null;
           return;
         }
         String var2 = (String) null;
-        IsaacRandom.a(-124, (String) null, (String) null);
+        IsaacRandom.passesPasswordRestrictions(-124, (String) null, (String) null);
         field_g = null;
     }
 
@@ -472,7 +472,7 @@ final class IsaacRandom {
           this.field_c[7 + var2Lifetime1] = var10;
         }
         if (param0) {
-          IsaacRandom.a(false, 81);
+          IsaacRandom.showLoginDialog(false, 81);
         }
         for (var2Lifetime2 = 0; var2Lifetime2 < 256; var2Lifetime2 += 8) {
           var7 = var7 + this.field_c[4 + var2Lifetime2];

@@ -136,7 +136,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           throw new IllegalStateException();
         }
         WhirlpoolHasher.field_e = true;
-        IsaacRandom.a(true, -1402584374);
+        IsaacRandom.showLoginDialog(true, -1402584374);
         if (param0 == -6144) {
           ContentTransitionDialog.field_U = 0;
           return;
