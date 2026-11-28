@@ -3,11 +3,11 @@
  */
 final class rk extends wi {
     static ak field_w;
-    private bi field_r;
+    private IndexedSprite field_r;
     int field_z;
     private String field_q;
     int field_y;
-    private bi field_v;
+    private IndexedSprite field_v;
     boolean field_t;
     static int field_s;
     static int[] field_u;
@@ -50,8 +50,8 @@ final class rk extends wi {
     final void b(byte param0) {
         SoftwareRasterizer.saveClip(ia.field_q);
         SoftwareRasterizer.setClip(this.field_l, this.field_a, this.field_n + this.field_l, this.field_a + this.field_d);
-        bi var2 = this.field_t ? this.field_r : this.field_v;
-        var2.a(this.field_l, this.field_a);
+        IndexedSprite var2 = this.field_t ? this.field_r : this.field_v;
+        var2.draw(this.field_l, this.field_a);
         if (param0 >= -17) {
           String var3 = (String) null;
           rk.a((String) null, -66);
@@ -99,7 +99,7 @@ final class rk extends wi {
         }
     }
 
-    rk(int param0, int param1, bi param2, bi param3, String param4, BitmapFont param5) {
+    rk(int param0, int param1, IndexedSprite param2, IndexedSprite param3, String param4, BitmapFont param5) {
         this.field_t = false;
         try {
           this.field_q = param4;

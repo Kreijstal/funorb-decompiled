@@ -1670,7 +1670,7 @@ final class ll {
                 }
                 var2 = te.a("create_account_success", -63);
                 if (var2 != null) {
-                  bh.field_h = TextLineMetrics.a(var2, (byte) -94);
+                  IndexedSpriteState.field_h = TextLineMetrics.a(var2, (byte) -94);
                 }
                 var2 = te.a("invalid_name", -51);
                 if (var2 != null) {

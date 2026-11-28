@@ -684,7 +684,7 @@ final class hj {
               }
               var4Lifetime4 = (DebouncedFieldValidator.field_f.field_d ^ DropTargetWidgetContainer.field_H + DebouncedFieldValidator.field_f.field_A) % 5;
               if (0 == var4Lifetime4) {
-                bh.field_g = bh.field_g | jc.field_e + b.field_m << 17;
+                IndexedSpriteState.field_g = IndexedSpriteState.field_g | jc.field_e + b.field_m << 17;
               } else {
                 if (var4Lifetime4 == 1) {
                   b.field_m = b.field_m + sd.field_e;
@@ -1952,7 +1952,7 @@ final class hj {
           b.field_m = 212;
           h.field_a = 9170;
           sd.field_e = 4180;
-          bh.field_g = 0;
+          IndexedSpriteState.field_g = 0;
           cl.field_d = 8768;
           jc.field_e = 9419;
           ByteArrayPoolSupport.field_b = 617;

@@ -1269,7 +1269,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("quittowebsite", 4);
                 if (null != var2) {
-                  ph.field_e = Archive.decodeCp1252(true, var2);
+                  IndexedSpriteState.field_e = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("connectionrestored", 4);
                 if (var2 != null) {

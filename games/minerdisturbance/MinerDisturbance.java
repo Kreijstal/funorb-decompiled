@@ -298,13 +298,13 @@ public final class MinerDisturbance extends NetworkGameClient {
         int stackIn_81_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
-        ln[] var2 = null;
+        IndexedSprite[] var2 = null;
         RuntimeException var2_ref = null;
         int[] var3 = null;
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
-        ln[] var2Lifetime1;
+        IndexedSprite[] var2Lifetime1;
         var5 = field_ab;
         try {
           if (null != fl.field_f &&
@@ -3672,7 +3672,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           }
           regionExit6: {
             var12Lifetime1 = stackIn_2637_0;
-            if (d.field_b && (GuestPlayConfirmationForm.field_O[hd.field_l] ||
+            if (d.field_b && (GuestPlayConfirmationForm.field_O[IndexedSpriteState.field_l] ||
               var8Lifetime4 != 0 &&
               GuestPlayConfirmationForm.field_O[97] &&
               GuestPlayConfirmationForm.field_O[98])) {
@@ -3967,12 +3967,12 @@ public final class MinerDisturbance extends NetworkGameClient {
         double var4 = 0.0;
         double var6 = 0.0;
         int var8_int = 0;
-        ln[] var8 = null;
+        IndexedSprite[] var8 = null;
         int[] var9 = null;
         int var9_int = 0;
-        ln[] var9_array = null;
+        IndexedSprite[] var9_array = null;
         int var10_int = 0;
-        ln[] var10 = null;
+        IndexedSprite[] var10 = null;
         int[] var11 = null;
         int var12 = 0;
         int var13 = 0;
@@ -3982,7 +3982,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         int stackIn_38_0 = 0;
         int stackIn_38_1 = 0;
         int stackIn_53_0 = 0;
-        ln[] stackIn_81_0 = null;
+        IndexedSprite[] stackIn_81_0 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int stackIn_21_0Lifetime1;
@@ -4157,16 +4157,16 @@ public final class MinerDisturbance extends NetworkGameClient {
                 vh.field_a[0] = jn.a("shop_background", -29553, "shop", fl.field_f);
                 vh.field_a[1] = jn.a("shop_background_ice", -29553, "shop", fl.field_f);
                 SecondaryNodeDeque.field_d = jn.a("shop_sign", -29553, "shop", fl.field_f);
-                hd.field_d = new Sprite[9];
-                hd.field_d[0] = jn.a("frame_topleft", -29553, "", fl.field_f);
-                hd.field_d[1] = jn.a("frame_top", -29553, "", fl.field_f);
-                hd.field_d[2] = jn.a("frame_topright", -29553, "", fl.field_f);
-                hd.field_d[3] = jn.a("frame_left", -29553, "", fl.field_f);
-                hd.field_d[4] = jn.a("frame_centre", -29553, "", fl.field_f);
-                hd.field_d[5] = jn.a("frame_right", -29553, "", fl.field_f);
-                hd.field_d[6] = jn.a("frame_bottomleft", -29553, "", fl.field_f);
-                hd.field_d[7] = jn.a("frame_bottom", -29553, "", fl.field_f);
-                hd.field_d[8] = jn.a("frame_bottomright", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d = new Sprite[9];
+                IndexedSpriteState.field_d[0] = jn.a("frame_topleft", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[1] = jn.a("frame_top", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[2] = jn.a("frame_topright", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[3] = jn.a("frame_left", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[4] = jn.a("frame_centre", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[5] = jn.a("frame_right", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[6] = jn.a("frame_bottomleft", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[7] = jn.a("frame_bottom", -29553, "", fl.field_f);
+                IndexedSpriteState.field_d[8] = jn.a("frame_bottomright", -29553, "", fl.field_f);
                 ak.field_a = new Sprite[9];
                 ak.field_a[0] = jn.a("bigframe_topleft", -29553, "", fl.field_f);
                 ak.field_a[1] = jn.a("bigframe_top", -29553, "", fl.field_f);
@@ -4227,7 +4227,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               ((ArgbSprite) (nb.field_a[var8_int])).adjustArgbChannelsInPlace(0, -40, -40, -40);
               var8_int++;
             } while (var13 == 0);
-            var8 = new ln[3];
+            var8 = new IndexedSprite[3];
             var9_int = 0;
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (var9_int >= var8.length))) {
@@ -4240,7 +4240,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               break;
             }
             if (decompiledNaturalLoopExit0) {
-              stackIn_81_0 = new ln[14];
+              stackIn_81_0 = new IndexedSprite[14];
             }
             var9_array = stackIn_81_0;
             var9_array[0] = pb.a("", fl.field_f, "keys_esc", (byte) -77);
@@ -4257,7 +4257,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             var9_array[11] = pb.a("", fl.field_f, "keys_c", (byte) -77);
             var9_array[12] = pb.a("", fl.field_f, "keys_s", (byte) -77);
             var9_array[13] = pb.a("", fl.field_f, "keys_alt", (byte) -77);
-            var10 = new ln[var8.length + fl.field_j.length + var9_array.length];
+            var10 = new IndexedSprite[var8.length + fl.field_j.length + var9_array.length];
             ArrayBlockSupport.copyObjectRange(fl.field_j, 0, var10, 0, fl.field_j.length);
             ArrayBlockSupport.copyObjectRange(var9_array, 0, var10, fl.field_j.length - var8.length, var9_array.length);
             ArrayBlockSupport.copyObjectRange(var8, 0, var10, -var8.length + fl.field_j.length + var9_array.length, var8.length);
@@ -4321,7 +4321,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         boolean stackIn_231_1 = false;
         boolean stackIn_247_0 = false;
         RuntimeException decompiledCaughtException = null;
-        ln[] var5 = null;
+        IndexedSprite[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
         int var7 = 0;
@@ -4793,7 +4793,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ql.clearStaticReferences(0);
           pk.clearStaticReferences(-94);
           DualLinkNode.clearDeclaredStaticReferences(-483);
-          hd.clearStaticReferences((byte) 123);
+          IndexedSpriteState.clearStaticReferences((byte) 123);
           u.clearStaticReferences(33);
           ml.clearStaticReferences((byte) 119);
           kj.b(false);
@@ -5789,9 +5789,9 @@ public final class MinerDisturbance extends NetworkGameClient {
         RuntimeException var2 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
-        ln[] var2_array = null;
+        IndexedSprite[] var2_array = null;
         int var3 = 0;
-        ln[] var2_arrayLifetime1;
+        IndexedSprite[] var2_arrayLifetime1;
         var4 = field_ab;
         try {
           if (fl.field_f != null &&
@@ -6221,7 +6221,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             ValidatedTextField.field_V = false;
                             ResourceArchive.playMusicTrack(-6358, ph.field_a);
                             StripedProgressWidget.a(mm.field_a, ce.field_d, 97, 300);
-                            ud.a(new ac(hd.field_d), 30, 30, 88);
+                            ud.a(new ac(IndexedSpriteState.field_d), 30, 30, 88);
                             ProxySocketConnector.a(113, 4473924, 15885602, 16502531);
                             GrowableIntArray.a(6, new ac(MusicPatch.field_p), -1, 6, new ac(MusicPatch.field_p), 6);
                             ResourceArchive.field_e.setAsRasterTarget((byte) -45);

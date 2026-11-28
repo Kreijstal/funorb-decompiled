@@ -12,7 +12,7 @@ final class nh {
         synchronized (var1) {
           ka.field_L = ka.field_L + 1;
           Confined.field_I = pe.field_n;
-          ld.field_l = r.field_a;
+          IndexedSpriteState.field_l = r.field_a;
           jh.field_R = rd.field_Nb;
           GameSession.field_D = th.field_cb;
           th.field_cb = param0;

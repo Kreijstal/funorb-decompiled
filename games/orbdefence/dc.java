@@ -6,7 +6,7 @@ final class dc extends IntrusiveNode {
     boolean field_g;
     int[] field_f;
     int field_i;
-    static qg[] field_h;
+    static IndexedSprite[] field_h;
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {

@@ -41,7 +41,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_D = new InteractiveWidget(SoundCache.field_g, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(ProxySocketConnector.field_h, (WidgetEventListener) null);
-        this.field_I = new InteractiveWidget(o.field_c, (WidgetEventListener) null);
+        this.field_I = new InteractiveWidget(IndexedSpriteState.field_c, (WidgetEventListener) null);
         b var1 = new b();
         this.field_D.field_u = (WidgetRenderer) ((Object) var1);
         this.field_F.field_u = (WidgetRenderer) ((Object) var1);

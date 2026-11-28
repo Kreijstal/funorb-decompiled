@@ -79,10 +79,10 @@ final class eh extends IntrusiveNode {
 
     final static boolean a(int param0) {
         if (param0 == 50) {
-          return jc.field_c > 250 ? true : false;
+          return IndexedSpriteState.field_c > 250 ? true : false;
         }
         field_o = 9;
-        return jc.field_c > 250 ? true : false;
+        return IndexedSpriteState.field_c > 250 ? true : false;
     }
 
     public static void c(byte param0) {

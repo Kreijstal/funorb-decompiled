@@ -74,10 +74,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static od[] a(int param0, Archive param1, int param2, int param3) {
+    final static IndexedSprite[] a(int param0, Archive param1, int param2, int param3) {
         RuntimeException var4 = null;
         java.applet.Applet var5 = null;
-        od[] stackIn_6_0 = null;
+        IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;

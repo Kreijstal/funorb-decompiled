@@ -458,7 +458,7 @@ final class sf {
         if (param1 != 11649) {
           sf.a(118, -101);
         }
-        pe.field_b = param0;
+        IndexedSpriteState.field_b = param0;
     }
 
     public sf() {

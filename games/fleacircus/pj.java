@@ -74,7 +74,7 @@ final class pj extends cb {
                 lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, wd.field_c, -113, SingleChildWidgetContainer.field_B);
               }
             }
-            cm.a(var5, (byte) 118);
+            IndexedSpriteState.a(var5, (byte) 118);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = DiskArchiveRequest.field_D;

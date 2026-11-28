@@ -11,13 +11,13 @@ final class mh extends aa {
     final static void a(int param0, int param1, int param2, int param3) {
         if (param1 == 1) {
           fb.field_c = param0;
-          cm.field_j = param3;
+          IndexedSpriteState.field_j = param3;
           rg.field_n = param2;
           return;
         }
         mh.resetStaticState(124);
         fb.field_c = param0;
-        cm.field_j = param3;
+        IndexedSpriteState.field_j = param3;
         rg.field_n = param2;
     }
 

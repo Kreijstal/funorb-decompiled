@@ -119,7 +119,7 @@ final class t {
                 var2 = bh.field_n;
                 var5 = var4_ref_ll.field_i[nb.field_g];
                 var18 = var4_ref_ll.field_p[nb.field_g];
-                var7 = GameAppletShell.a(var4_ref_ll, cm.field_b, 0, nb.field_g);
+                var7 = GameAppletShell.a(var4_ref_ll, IndexedSpriteState.field_b, 0, nb.field_g);
                 var8 = 115 + var3.field_H;
                 for (var9 = 0; var9 < 10; var9++) {
                   if (var5[var9] != null) {
@@ -232,13 +232,13 @@ final class t {
         AccountRegistrationPanel.field_L.a(50, 100, 0, -4575, 380);
         fb.field_a.a(50, 100, 0, -4575, 380);
         GzipDecompressor.field_b.a(50, 100, 0, -4575, 380);
-        cm.field_i.a(50, 100, 540, -4575, 380);
+        IndexedSpriteState.field_i.a(50, 100, 540, -4575, 380);
         CrossfadingMidiPcmStream.field_z.a(50, 100, 540, -4575, 380);
         mf.field_e.a(50, 100, 540, -4575, 380);
         AccountRegistrationPanel.field_L.a(1);
         fb.field_a.a(1);
         GzipDecompressor.field_b.a(1);
-        cm.field_i.a(1);
+        IndexedSpriteState.field_i.a(1);
         CrossfadingMidiPcmStream.field_z.a(1);
         mf.field_e.a(1);
         if (param0) {
@@ -288,13 +288,13 @@ final class t {
           AccountRegistrationPanel.field_L.a(50, 100, 0, param0 - 7333, 380);
           fb.field_a.a(50, 100, 0, param0 ^ -6937, 380);
           GzipDecompressor.field_b.a(50, 100, 0, -4575, 380);
-          cm.field_i.a(50, 100, 540, param0 - 7333, 380);
+          IndexedSpriteState.field_i.a(50, 100, 540, param0 - 7333, 380);
           CrossfadingMidiPcmStream.field_z.a(50, 100, 540, -4575, 380);
           mf.field_e.a(50, 100, 540, -4575, 380);
           AccountRegistrationPanel.field_L.a(1);
           fb.field_a.a(1);
           GzipDecompressor.field_b.a(1);
-          cm.field_i.a(1);
+          IndexedSpriteState.field_i.a(1);
           CrossfadingMidiPcmStream.field_z.a(1);
           mf.field_e.a(1);
         }
@@ -963,7 +963,7 @@ final class t {
                                   if (!this.field_b.isActivationRequested(111)) {
                                     break regionExit1;
                                   }
-                                  cm.field_b = null;
+                                  IndexedSpriteState.field_b = null;
                                   m.field_b = null;
                                   wi.field_p = new vj();
                                   tj.field_a = ResourceArchive.field_c.field_x;

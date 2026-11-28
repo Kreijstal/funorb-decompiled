@@ -160,7 +160,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1 ^ 0, param2, param3);
           this.field_P = null;
           if (this.field_w) {
-            var5_int = ld.field_l + (-param2 - this.field_q);
+            var5_int = IndexedSpriteState.field_l + (-param2 - this.field_q);
             var6 = -this.field_m - param3 + jh.field_R;
             this.field_P = this.findHotspotAt(5971, var6, var5_int);
           }

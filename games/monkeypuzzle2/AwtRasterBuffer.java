@@ -19,7 +19,7 @@ abstract class AwtRasterBuffer {
         Throwable decompiledCaughtException = null;
         var1 = TextFieldValidator.field_k;
         synchronized (var1) {
-          if (PcmResampler.field_b == bh.field_e) {
+          if (PcmResampler.field_b == IndexedSpriteState.field_e) {
             return false;
           }
           DropTargetWidgetContainer.field_H = GrowableIntArray.field_e[PcmResampler.field_b];

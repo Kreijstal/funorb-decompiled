@@ -6,7 +6,7 @@ abstract class ik {
     int field_b;
     static int field_e;
     int field_c;
-    static wj[] field_g;
+    static IndexedSprite[] field_g;
     int field_d;
     static String field_f;
 

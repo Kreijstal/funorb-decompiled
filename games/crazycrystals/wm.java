@@ -10,12 +10,12 @@ final class wm {
     static long field_d;
     static int field_e;
 
-    final static wj[] a(int param0) {
+    final static IndexedSprite[] a(int param0) {
         int var2 = 0;
         int var3 = CrazyCrystals.field_B;
-        wj[] var1 = new wj[mg.field_a];
+        IndexedSprite[] var1 = new IndexedSprite[mg.field_a];
         for (var2 = 0; var2 < mg.field_a; var2++) {
-          var1[var2] = new wj(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], ui.field_c[var2], gh.field_z);
+          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], ui.field_c[var2], gh.field_z);
         }
         if (param0 >= -44) {
           wm.clearStaticReferences(97);

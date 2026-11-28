@@ -8,11 +8,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_t;
     static AccountServiceResult field_q;
 
-    final static qg a(boolean param0, String param1, ResourceArchive param2, String param3) {
+    final static IndexedSprite a(boolean param0, String param1, ResourceArchive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        qg stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

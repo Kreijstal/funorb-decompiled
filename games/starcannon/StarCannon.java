@@ -28,8 +28,8 @@ public final class StarCannon extends NetworkGameClient {
     }
 
     private final void b(int param0, int param1) {
-        id dupTemp$2 = null;
-        id dupTemp$3 = null;
+        IndexedSprite dupTemp$2 = null;
+        IndexedSprite dupTemp$3 = null;
         d stackIn_3_0 = null;
         d stackIn_14_0 = null;
         Object stackIn_27_0 = null;
@@ -60,12 +60,12 @@ public final class StarCannon extends NetworkGameClient {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
-        id[] var10_ref_id__ = null;
+        IndexedSprite[] var10_ref_id__ = null;
         String var10_ref_String = null;
         int var10 = 0;
         int var11 = 0;
         int var13 = 0;
-        id[] var14 = null;
+        IndexedSprite[] var14 = null;
         bf var15 = null;
         String var16 = null;
         String var17 = null;
@@ -547,7 +547,7 @@ public final class StarCannon extends NetworkGameClient {
                             dupTemp$2 = DropTargetWidgetContainer.field_w[qb.field_e + 16];
                             dupTemp$2.field_f = dupTemp$2.field_f + var9;
                             var16 = p.field_e;
-                            var14 = new id[1];
+                            var14 = new IndexedSprite[1];
                             var10_ref_id__ = var14;
                             var14[0] = DropTargetWidgetContainer.field_w[16 + qb.field_e];
                             DropTargetWidgetContainer.field_y.setInlineSprites(var10_ref_id__, (int[]) null);
@@ -920,7 +920,7 @@ public final class StarCannon extends NetworkGameClient {
                     }
                 }
                 case 140: {
-                    var4 = a.field_b.stringWidth(ne.field_i);
+                    var4 = a.field_b.stringWidth(IndexedSpriteState.field_i);
                     var5 = -60 + (-var4 + 640) >> 1;
                     var6 = -var5 + 640;
                     var7 = var6 - var5;
@@ -944,7 +944,7 @@ public final class StarCannon extends NetworkGameClient {
                             BufferedSocket.a(true, var7, 10596798, 0, var8, 16711680, var5, var11 >> 1);
                             BufferedSocket.a(true, var7, 0, 10596798, (var11 >> 1) + var8, 16711680, var5, -(var11 >> 1) + var11);
                             SoftwareRasterizer.intersectClip(var5 + 19, var8 + 14, var7 + (var5 - 19), -14 + (var11 + var8));
-                            a.field_b.drawCentred(ne.field_i, 320, (a.field_b.field_p - a.field_b.field_q >> 1) + 240, 16777215, -1);
+                            a.field_b.drawCentred(IndexedSpriteState.field_i, 320, (a.field_b.field_p - a.field_b.field_q >> 1) + 240, 16777215, -1);
                             SoftwareRasterizer.restoreClip(var21);
                             statePc = 144;
                             continue scanLoop1;
@@ -1649,7 +1649,7 @@ public final class StarCannon extends NetworkGameClient {
         SoundCache var3_ref;
         int var4_int;
         Sprite[] var4;
-        id[] var4_array;
+        IndexedSprite[] var4_array;
         int var5_int;
         Sprite var5;
         Object var5_ref;
@@ -1682,7 +1682,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         o.a(false);
         if (param0) {
-          ne.b(lh.field_I, 150);
+          IndexedSpriteState.b(lh.field_I, 150);
         }
         if (null == gf.field_c) {
           if (lj.field_h.ensureIndexLoaded((byte) 118) &&
@@ -1937,7 +1937,7 @@ public final class StarCannon extends NetworkGameClient {
         DelayedPcmStream.a(0, 125, 123, a.field_b, 1500, -52, 9, 9, 16777215, 0, DequeWidgetContainer.a("", 60, "mbpb", ValidationStatusIcon.field_F));
         te.a(126, var20);
         ProgressDialog.field_eb = null;
-        var4_array = new id[1];
+        var4_array = new IndexedSprite[1];
         var4_array[0] = DropTargetWidgetContainer.field_w[16 + qb.field_e];
         DropTargetWidgetContainer.field_y.setInlineSprites(var4_array, (int[]) null);
         ProgressDialog.field_V = DequeWidgetContainer.a("basic", 111, "unachieved", FrameTimer.field_f);
@@ -1990,7 +1990,7 @@ public final class StarCannon extends NetworkGameClient {
         ResizableModalDialog.field_P = eg.field_f;
         ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
         ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
-        ne.a(50, 39);
+        IndexedSpriteState.a(50, 39);
         ModalDialog.a(1, 50);
         fg.field_a = new jl[8];
         pc.a(-5695);
@@ -3270,7 +3270,7 @@ public final class StarCannon extends NetworkGameClient {
         IntrusiveNodeHashTable.clearStaticReferences((byte) -125);
         jf.a(true);
         ua.clearStaticReferences(128);
-        ne.a(-109);
+        IndexedSpriteState.a(-109);
         BitPacketBuffer.clearStaticReferences(36);
         fc.resetStaticState(20811);
         u.resetStaticState(2);

@@ -18,7 +18,7 @@ final class og {
         if (param0 != -97) {
           return;
         }
-        ph.field_h = null;
+        IndexedSpriteState.field_h = null;
         uj.field_b = null;
         GuestPlayConfirmationForm.field_H = null;
         sa.field_l = null;

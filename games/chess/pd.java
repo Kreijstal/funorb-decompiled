@@ -170,7 +170,7 @@ final class pd extends ci {
         if (vg.field_a == 11 &&
           dc.field_m) {
           if (vg.field_f == 2 &&
-            !SingleChildWidgetContainer.a(hd.field_e, EmailFormatValidator.field_m, 29712)) {
+            !SingleChildWidgetContainer.a(IndexedSpriteState.field_e, EmailFormatValidator.field_m, 29712)) {
             return false;
           }
           if (vg.field_f != 2 &&
@@ -178,7 +178,7 @@ final class pd extends ci {
             return false;
           }
           if (SecondaryNodeHashTable.c(false)) {
-            IsaacCipher.a(param0 ^ -17303, vg.field_f, hd.field_e, param1, DirectByteStorage.field_i, (String) null);
+            IsaacCipher.a(param0 ^ -17303, vg.field_f, IndexedSpriteState.field_e, param1, DirectByteStorage.field_i, (String) null);
           }
           return true;
         }

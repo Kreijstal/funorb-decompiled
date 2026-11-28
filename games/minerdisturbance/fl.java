@@ -12,7 +12,7 @@ final class fl implements WidgetRenderer {
     private int field_e;
     static String[] field_b;
     static String field_h;
-    static ln[] field_j;
+    static IndexedSprite[] field_j;
     private int field_a;
     private int field_l;
 

@@ -20,15 +20,15 @@ final class cd extends pk {
         int var3;
         var3 = Chess.field_G;
         if (this.field_v == bi.field_f) {
-          this.field_r.a(this.field_i, this.field_k);
+          this.field_r.draw(this.field_i, this.field_k);
         } else {
           if (this.field_v != DropTargetWidgetContainer.field_O) {
-            this.field_q.a(this.field_i, this.field_k);
+            this.field_q.draw(this.field_i, this.field_k);
           } else {
             if (null != this.field_s) {
-              this.field_s.a(this.field_i, this.field_k);
+              this.field_s.draw(this.field_i, this.field_k);
             } else {
-              this.field_q.a(this.field_i, this.field_k);
+              this.field_q.draw(this.field_i, this.field_k);
             }
           }
         }

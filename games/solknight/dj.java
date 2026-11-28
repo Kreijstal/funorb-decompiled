@@ -19,12 +19,12 @@ final class dj extends IntrusiveNode {
         }
     }
 
-    final static od[] a(int param0, String param1, Archive param2, String param3) {
+    final static IndexedSprite[] a(int param0, String param1, Archive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        od[] stackIn_2_0 = null;
-        od[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -35,7 +35,7 @@ final class dj extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 8108) {
-            stackIn_2_0 = (od[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var4_int = param2.getGroupIdByName(120, param3);

@@ -3,7 +3,7 @@
  */
 final class pn implements uj {
     static MenuSelectionInput field_a;
-    static ln field_c;
+    static IndexedSprite field_c;
     static String field_f;
     static int field_b;
     static String field_d;
@@ -352,7 +352,7 @@ final class pn implements uj {
 
     public final void a(boolean param0) {
         if (param0) {
-          field_c = (ln) null;
+          field_c = (IndexedSprite) null;
           tb.field_a = 2;
           SecondaryNodeDequeIterator.field_a = 3;
           return;

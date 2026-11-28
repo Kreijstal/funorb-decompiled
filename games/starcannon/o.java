@@ -7,11 +7,11 @@ final class o {
     static String field_b;
     static String field_c;
 
-    final static id a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static IndexedSprite a(ResourceArchive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        id stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;

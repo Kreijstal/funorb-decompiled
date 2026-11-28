@@ -68,6 +68,6 @@ abstract class ByteStorage {
     }
 
     static {
-        ne.a(50, 89);
+        IndexedSpriteState.a(50, 89);
     }
 }

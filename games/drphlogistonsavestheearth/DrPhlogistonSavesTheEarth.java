@@ -443,7 +443,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           eb.field_e[4].bindAsRenderTarget();
           nb.field_b.drawOpaque(0, 0);
           sh.field_b.draw(-715, -185);
-          PacketBuffer.field_i[0].a(10, 5);
+          PacketBuffer.field_i[0].draw(10, 5);
           eb.field_e[5].bindAsRenderTarget();
           nb.field_b.drawOpaque(0, 0);
           be.a(sh.field_b, -715, -75);
@@ -582,7 +582,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           ha.clearStaticReferences((byte) 69);
-          pe.clearStaticReferences(0);
+          IndexedSpriteState.clearStaticReferences(0);
           be.clearStaticReferences();
           hi.resetStaticState(109);
           aa.clearStaticReferences(1);

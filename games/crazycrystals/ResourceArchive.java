@@ -11,7 +11,7 @@ final class ResourceArchive {
     static String field_f;
     private ArchiveProvider field_g;
     static RgbSprite[] field_j;
-    static wj[] field_a;
+    static IndexedSprite[] field_a;
 
     private final synchronized boolean validateGroupId(byte param0, int param1) {
         if (!this.ensureIndexLoaded((byte) 102)) {
@@ -266,7 +266,7 @@ final class ResourceArchive {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 87) {
-            field_a = (wj[]) null;
+            field_a = (IndexedSprite[]) null;
           }
           stackIn_3_0 = uh.a(param1, 192, 0, param1.length);
           return stackIn_3_0;
@@ -546,7 +546,7 @@ final class ResourceArchive {
           this.field_h[param0] = fj.storeBytes(false, true, this.field_g.takeGroupData(param0, false));
         }
         if (param1 != 24634) {
-          field_a = (wj[]) (this.field_h[2]);
+          field_a = (IndexedSprite[]) (this.field_h[2]);
         }
     }
 

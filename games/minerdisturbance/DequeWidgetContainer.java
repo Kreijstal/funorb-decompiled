@@ -6,7 +6,7 @@ import java.util.*;
 class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     static String[][] field_D;
     static int field_E;
-    static ln[] field_F;
+    static IndexedSprite[] field_F;
     static ql[][] field_H;
     IntrusiveDeque field_G;
 
@@ -65,7 +65,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
 
     final static String a(int param0) {
         if (param0 != 0) {
-          field_F = (ln[]) null;
+          field_F = (IndexedSprite[]) null;
         }
         return ProxyAuthenticationRequiredException.field_b;
     }
@@ -166,7 +166,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           var8 = new hh(this.field_G);
           if (param1 != 12) {
-            field_F = (ln[]) null;
+            field_F = (IndexedSprite[]) null;
           }
           var4 = (UiWidget) (var8.d(-19864));
           while (var4 != null) {

@@ -1588,7 +1588,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login_username_tooltip", -52);
                 if (var2 != null) {
-                  ne.field_a = DualLinkNode.a(124, var2);
+                  IndexedSpriteState.field_a = DualLinkNode.a(124, var2);
                 }
                 var2 = rd.a("login_password_tooltip", param0 ^ 3);
                 if (null != var2) {

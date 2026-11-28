@@ -535,7 +535,7 @@ final class PlayerShip extends MovingTunnelEntity {
               var5 != 0) {
               this.field_vb = false;
             }
-            if (this.field_vb && (-1 != ld.field_l ||
+            if (this.field_vb && (-1 != IndexedSpriteState.field_l ||
               b.field_f != 0)) {
               var10_doubleLifetime1 = 320.0;
               var12_double = 188.0;
@@ -558,7 +558,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 var10_doubleLifetime1 = var10_doubleLifetime1 + (this.field_L * var3[5] + (var3[4] * this.field_G + var3[3] * this.field_K)) * 1280.0;
                 var12_double = var12_double + (this.field_L * var3[8] + (this.field_G * var3[7] + var3[6] * this.field_K)) * 1280.0;
               }
-              var6 = ((double)ld.field_l - var10_doubleLifetime1) * 0.02127659574468085;
+              var6 = ((double)IndexedSpriteState.field_l - var10_doubleLifetime1) * 0.02127659574468085;
               var8 = 0.02127659574468085 * ((double)jh.field_R - var12_double);
               if (var6 < -1.0) {
                 var8 = var8 / -var6;

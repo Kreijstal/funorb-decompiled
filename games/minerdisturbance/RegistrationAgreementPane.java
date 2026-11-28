@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RegistrationAgreementPane extends DequeWidgetContainer implements TextHotspotListener, WidgetActivationListener {
-    static ln field_K;
+    static IndexedSprite field_K;
     private AccountCreationResultPanel field_J;
     static boolean field_M;
     private RichTextWidget field_L;
@@ -44,7 +44,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     private final String getAgreementLinkClosingTag(byte param0) {
         if (param0 != -65) {
-          field_K = (ln) null;
+          field_K = (IndexedSprite) null;
           return "</col></u>";
         }
         return "</col></u>";

@@ -258,7 +258,7 @@ final class nb extends TextureOperator {
           }
           if (param0.field_s != 2) {
             if (param0.field_s == 0 &&
-              fq.field_i) {
+              IndexedSpriteState.field_i) {
               var3 = "[" + SpriteState.field_A + "] ";
             }
             if (param0.field_s == 1) {

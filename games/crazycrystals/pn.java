@@ -7,13 +7,13 @@ abstract class pn extends PuzzleTile {
     boolean field_j;
     PuzzleTile field_l;
     boolean field_k;
-    static wj[] field_i;
+    static IndexedSprite[] field_i;
 
     void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_l.a(99, param1, param2, param3, param4, param5, param6, param7);
           if (param0 < 92) {
-            field_i = (wj[]) null;
+            field_i = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.HA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
@@ -31,7 +31,7 @@ abstract class pn extends PuzzleTile {
 
     void c(boolean param0, boolean param1) {
         if (!param0) {
-          field_i = (wj[]) null;
+          field_i = (IndexedSprite[]) null;
         }
     }
 
@@ -146,7 +146,7 @@ abstract class pn extends PuzzleTile {
     void a(PuzzleTile[][] param0, int param1, int param2, boolean param3) {
         try {
           if (param3) {
-            field_i = (wj[]) null;
+            field_i = (IndexedSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.UA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -206,7 +206,7 @@ abstract class pn extends PuzzleTile {
     void a(fq param0, int param1) {
         try {
           if (param1 <= 126) {
-            field_i = (wj[]) null;
+            field_i = (IndexedSprite[]) null;
           }
           this.field_l.a(param0, 127);
         } catch (RuntimeException runtimeException) {
@@ -221,7 +221,7 @@ abstract class pn extends PuzzleTile {
         }
         try {
           if (param3 > -8) {
-            field_i = (wj[]) null;
+            field_i = (IndexedSprite[]) null;
           }
           this.a(param0, param1, param2, false);
         } catch (RuntimeException runtimeException) {

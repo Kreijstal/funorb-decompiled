@@ -110,18 +110,18 @@ final class ji {
         this.field_c = this.field_c - param0;
     }
 
-    final static bi a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static IndexedSprite a(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
-        bi stackIn_2_0 = null;
+        IndexedSprite stackIn_2_0 = null;
         Object stackIn_5_0 = null;
-        bi stackIn_7_0 = null;
+        IndexedSprite stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != -21460) {
-            stackIn_2_0 = (bi) null;
+            stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
           if (ha.a(param0, param2 ^ 11872, param1, param3)) {
@@ -129,7 +129,7 @@ final class ji {
             return stackIn_7_0;
           }
           stackIn_5_0 = null;
-          return (bi) (stackIn_5_0);
+          return (IndexedSprite) (stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;

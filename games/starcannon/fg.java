@@ -6,14 +6,14 @@ final class fg {
     static jl[] field_a;
     static int[] field_b;
 
-    final static id[] a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static IndexedSprite[] a(ResourceArchive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         ResourceArchive stackIn_2_0 = null;
         String stackIn_2_1 = null;
         boolean stackIn_3_2 = false;
-        id[] stackIn_7_0 = null;
+        IndexedSprite[] stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

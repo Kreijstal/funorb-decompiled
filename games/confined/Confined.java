@@ -96,7 +96,7 @@ public final class Confined extends NetworkGameClient {
           StageDirector.clearStaticReferences(14293);
           wd.b(param0 - 17957);
           BitmapFont.clearStaticReferences();
-          ld.clearStaticReferences(0);
+          IndexedSpriteState.clearStaticReferences(0);
           nl.a(false);
           PcmOutputWorker.clearStaticReferences(param0 - 135);
           t.clearStaticReferences();

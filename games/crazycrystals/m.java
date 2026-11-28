@@ -273,7 +273,7 @@ final class m extends ue {
         var2 = gh.field_B * (580 * gh.field_B) / 400 + 30;
         stackIn_6_0 = (!this.field_q) ? 110 : 80;
         var3 = stackIn_6_0;
-        wi.a(30, PasswordValidator.field_o, var3, -var3 + 407, (byte) -71, -30 + var2);
+        IndexedSpriteState.a(30, PasswordValidator.field_o, var3, -var3 + 407, (byte) -71, -30 + var2);
         SoftwareRasterizer.fillRectangleAlpha(38, param0 + var3, var2 - 46, -var3 + 407 - 16, 0, 192);
         if (this.field_g.field_f != 0) {
           return;

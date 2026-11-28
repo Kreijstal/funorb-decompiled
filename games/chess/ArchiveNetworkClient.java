@@ -111,10 +111,10 @@ abstract class ArchiveNetworkClient {
           gf.field_a[2] = dn.field_a;
           gf.field_a[0] = pd.field_Jb;
           ArrayWidgetContainer.field_G = new ci(0L, (ci) null);
-          hd.field_c = new ci(0L, bo.field_e, ei.field_s);
+          IndexedSpriteState.field_c = new ci(0L, bo.field_e, ei.field_s);
           ChessBoardState.field_c = new ci(0L, DualLinkNode.field_j, IntrusiveDeque.field_e);
           ib.field_c = new nb(0L, new ci(0L, (ci) null), FrameTimer.field_b, Bzip2State.field_o);
-          ArrayWidgetContainer.field_G.a((byte) 123, hd.field_c);
+          ArrayWidgetContainer.field_G.a((byte) 123, IndexedSpriteState.field_c);
           if (bo.field_c) {
             ArrayWidgetContainer.field_G.a((byte) 127, ChessBoardState.field_c);
           }

@@ -2777,7 +2777,7 @@ final class wb {
                 }
                 var2 = ha.a("fs_accept_countdown_sing", (byte) 85);
                 if (null != var2) {
-                  ld.field_j = va.a(0, var2);
+                  IndexedSpriteState.field_j = va.a(0, var2);
                 }
                 var2 = ha.a("fs_accept_countdown_pl", (byte) 96);
                 if (null != var2) {

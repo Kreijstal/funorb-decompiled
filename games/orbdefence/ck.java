@@ -5,7 +5,7 @@ final class ck implements WidgetRenderer {
     private int field_a;
     private int field_i;
     static String[] field_h;
-    static qg[] field_n;
+    static IndexedSprite[] field_n;
     private int field_l;
     static BitmapFont field_g;
     static String field_k;

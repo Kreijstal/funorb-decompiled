@@ -16,7 +16,7 @@ final class ShockwaveBlast extends ka {
             return false;
           }
           if (null == mg.field_a) {
-            mg.field_a = ld.field_k.requestDirectSocket(nd.field_s, -90, af.field_ab);
+            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(nd.field_s, -90, af.field_ab);
           }
           if (mg.field_a.status == 0) {
             return false;
@@ -28,7 +28,7 @@ final class ShockwaveBlast extends ka {
             lk.field_d = NetworkGameClient.field_q;
           } else {
             try {
-              kl.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), ld.field_k);
+              kl.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), IndexedSpriteState.field_k);
               var4 = e.field_c;
               var5 = var4;
               CursorNodeHashTable.field_a.position = 0;

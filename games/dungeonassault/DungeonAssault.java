@@ -751,7 +751,7 @@ public final class DungeonAssault extends NetworkGameClient {
           fj.clearStaticReferences((byte) -75);
           IsaacRandom.clearStaticReferences(-103);
           hj.clearDeclaredStaticReferences(16744448);
-          lo.clearStaticReferences(114);
+          IndexedSpriteState.clearStaticReferences(114);
           DualLinkNode.a((byte) 92);
           SpriteGeometry.clearStaticReferences(true);
           s.clearStaticReferences(-55);

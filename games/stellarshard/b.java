@@ -10,11 +10,11 @@ final class b extends DefaultTextWidgetRenderer {
     private Sprite[] field_s;
     static ResourceArchive field_u;
 
-    final static ek[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
-        ek[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -26,7 +26,7 @@ final class b extends DefaultTextWidgetRenderer {
             return stackIn_4_0;
           }
           stackIn_2_0 = null;
-          return (ek[]) (stackIn_2_0);
+          return (IndexedSprite[]) (stackIn_2_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;

@@ -22,14 +22,14 @@ final class mk implements WidgetRenderer {
         field_b = null;
     }
 
-    final static ln a(int param0) {
-        ln var1 = null;
+    final static IndexedSprite a(int param0) {
+        IndexedSprite var1 = null;
         if (param0 > 76) {
-          var1 = new ln(pf.field_c, wd.field_a, bg.field_d[0], oc.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], af.field_p);
+          var1 = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[0], oc.field_e[0], qk.field_b[0], MusicPatchEnvelope.field_e[0], ClientException.field_b[0], af.field_p);
           ec.a((byte) 24);
           return var1;
         }
-        return (ln) null;
+        return (IndexedSprite) null;
     }
 
     public final void paintWidget(int param0, int param1, UiWidget param2, int param3, boolean param4) {

@@ -10521,17 +10521,17 @@
       "inputTreeSha256": "9b00eb3e786cad9d1609bd25c61e0bf6f08b492948e98a2e3642c56f4b17def5",
       "sources": {
         "files": 295,
-        "sha256": "da081af3251f75bae03f9c7c5d9619c7a2b73af1620af662d9037fb5f5afe5de"
+        "sha256": "4c4a64ab7988362e5c8dc3d4e0f6964a209506e9120128602770801a9a6f452e"
       },
       "dictionary": {
         "path": "decompilation/36cardtrick-naming.json",
-        "sha256": "291e0a97f0bb830b0f14a636204de35fa965e1e9b00d7f8474712c6c93c903cc"
+        "sha256": "a5d65cd596c4a0263b4e991a7efad22a80cae78226d33406f7b312eee9bcc15c"
       },
       "readingGuide": {
         "path": "games/36cardtrick/README.md",
-        "sha256": "b8dd2083c6c498a3d5c96a9ef6e82592021b40f70cc396dc35f57fd8eb2982ae"
+        "sha256": "5aa87e5ef2701ebe71725b3d18232ebe9a7ff63eff121a56d16549608b92accd"
       },
-      "rulesSha256": "a326ddb9e9f57fd051f71c254c633fdedbd4829555ca1b9a03d6676bc2e510b1",
+      "rulesSha256": "739fdc2fc302d085e5816f30bb243cb715001d56e2207fdcc8ff0aee96b95f0d",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10636,17 +10636,17 @@
       "inputTreeSha256": "5a55523b5fe369605ee71ac95590ed6ba3be73f5726fddf8dc9d044a752bb4c1",
       "sources": {
         "files": 346,
-        "sha256": "944004d9cbcec374e37dbf424e52e8c7a07c73be7f0f245d416a2c693d455285"
+        "sha256": "0f535f58ddc25d2a0483436aaa5ba15c9204c38f6faa10b78e6053b75628c925"
       },
       "dictionary": {
         "path": "decompilation/chess-naming.json",
-        "sha256": "559adbc2e14def7ded37183fad8724e13d626e7108a6dbb27c0fda1ad85578cb"
+        "sha256": "d784793acd5e5451dcc29326572f4a0d9fdfab5373299afb885f4e2042a0616b"
       },
       "readingGuide": {
         "path": "games/chess/README.md",
-        "sha256": "c0d30ca66d163447b300b97ebac258d7586d1cdda888fd68b0cd3be96f8f3329"
+        "sha256": "bbe34625abb68944521855cc1ded92f063860456ca76c996d4f5266eac88ca8e"
       },
-      "rulesSha256": "330619a3881036b12ab73a74a9cb155fc4cfcea3629d660fa23374500dedd3fc",
+      "rulesSha256": "5fc8c08ec0eb517faaca37b8093cb9768e79bbbb34f164694cbd091d351c6b3a",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10660,17 +10660,17 @@
       "inputTreeSha256": "3283895f8dc052748cf3c652a9fec0add07959ff5988d73f8f930e4917db949c",
       "sources": {
         "files": 341,
-        "sha256": "9a45ffa89bee151182439a519097d0686dd0b61e32754c01fb2313eea4719432"
+        "sha256": "b3c6395f79a7be31d9ecd8ab98e075853042ef6a8ab67bcd3c8683a68e168ae6"
       },
       "dictionary": {
         "path": "decompilation/confined-naming.json",
-        "sha256": "8605d179c2b06d53d76b1c1719d02762715fd43ed9c4cbbfae80da5e45f89bcf"
+        "sha256": "3c437a689681d0dcd5ae7a8a58f1e0d0c708377e87b10da85113535f0a787e00"
       },
       "readingGuide": {
         "path": "games/confined/README.md",
-        "sha256": "64e83e71c8b5a78f1b91fdca7d5f26b56859d6b8fb6191589964f278f5221bc2"
+        "sha256": "e6f37d39d3787d8df779349bf743fe7e0bca7d6705fcda225915667a36ba85b1"
       },
-      "rulesSha256": "2279ecf34bd690e378485a469055bcc113ed134ca215c71186173977cf692a0b",
+      "rulesSha256": "0dd26197287a235befba29399302083c9dcde9d009ea278cf924bba04d1a24a0",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10684,17 +10684,17 @@
       "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
       "sources": {
         "files": 394,
-        "sha256": "0e96348822c5c3625fda035f90128992a3e9fa68e6c78adfeeb7899216b66caf"
+        "sha256": "18bcc8dfce801e6f1becbedd4d28409e11c6c6e251bdd52d8c51971c44fb25e9"
       },
       "dictionary": {
         "path": "decompilation/crazycrystals-naming.json",
-        "sha256": "d325670b3c5b202d7471f5f297f2b6e7be68e71a93e204b15057b5149d721004"
+        "sha256": "d350053d3701237603031c077be07798c8dc1249a2f85c29cc1a96dbe11ded71"
       },
       "readingGuide": {
         "path": "games/crazycrystals/README.md",
-        "sha256": "9252689e3c0b667fd2526019b53e8d1e4e17a16a8b9ccf0923155cc1c7c76ee4"
+        "sha256": "7e34f64749385c1bc483bd5c107262ee53a169ff00e960e48bdd591da7bf33cf"
       },
-      "rulesSha256": "0512e50b3a08c848f7b91a02a8f9d7fd88cc0790da03782988443411f24a6126",
+      "rulesSha256": "fdacf375fe18d913771f5a26b5a774541af7d8d3556eb0176b5e24126a771b21",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10708,17 +10708,17 @@
       "inputTreeSha256": "589b39701d1699b248c655935c4ffefa2dfb12984c3d5e9d58b09a0213f88c4b",
       "sources": {
         "files": 306,
-        "sha256": "7e7825c824de7ecdf6897657472e2d1c961a58e6b3b3af1a804bea51e3e599f3"
+        "sha256": "2535f2a4be1c159f457d293a475443709f8986db4337765fd860c8d801631cda"
       },
       "dictionary": {
         "path": "decompilation/drphlogistonsavestheearth-naming.json",
-        "sha256": "f4166b112a2dc4c653f766f665d98b8685aa8c39fdf39faf9628d439825f1452"
+        "sha256": "930021f6372cc134f6efaf18ee19d8d8871706bce81175294cb90efb266d61ce"
       },
       "readingGuide": {
         "path": "games/drphlogistonsavestheearth/README.md",
-        "sha256": "cd1276db5af0861d2c7bb3371dcf9981a21ba9909c598a319dacf35c1bd9b591"
+        "sha256": "f62f321327ec5eaff2cc9e2cda2bbc9e901dfe371d76208387fe28db2bc6ebb0"
       },
-      "rulesSha256": "dd5cbc321b20c9c41052cc4426fbd58b34c35535ac8c3217ae8203482700edbe",
+      "rulesSha256": "5d69f7755e55eaf286f37d1df89d53a59b4605c1b616d7ea22eb526e25a28a66",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10732,17 +10732,17 @@
       "inputTreeSha256": "a6866d170544a3b4d483af393ac4c47c7809a1595df38d037ce257334e659b17",
       "sources": {
         "files": 387,
-        "sha256": "6aa80407392dd1658fd17b8d9d24ad324c531990e91e21a94513f0f7a5143bf6"
+        "sha256": "93e534cc12fcba1b11aa691c8bc830ff8573ca58a38d7869b4e321efe987eab1"
       },
       "dictionary": {
         "path": "decompilation/dungeonassault-naming.json",
-        "sha256": "c7e54fa65df589c1c7f3956bb750b70992a48090fe34b9f70fb18acd4709f405"
+        "sha256": "4f1cb1a3ab8b5d3b12f3142058c4fadd8d39b2b9cdefaadde1f8da1d349215e4"
       },
       "readingGuide": {
         "path": "games/dungeonassault/README.md",
-        "sha256": "1d5c3cbcf643f17ff47e3efca0a3e41c47386c968f1e1eb2d0719f763f207b6c"
+        "sha256": "98cd600f761a1cfa3d144568675e7cddb5c9041f475a1c3b356444f767555e26"
       },
-      "rulesSha256": "65ba905fa2ea9618d5bd3a8e1179d5afe81e51336f1e6b4b92c63c26e8180bdb",
+      "rulesSha256": "144210cb381e400e6efd7f4228774d514aa908138b1421f895fd6d50bc014613",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10756,17 +10756,17 @@
       "inputTreeSha256": "029c16636c824d03651e357ffda43e5067bb8e254335ed518d08b6ab20edaae8",
       "sources": {
         "files": 306,
-        "sha256": "eee739a81be8197fd2bbcba69e3f9f29495ca329287a272fde513a407a245df3"
+        "sha256": "7006b673463aaa66ae82c50488c78b8ad086dbae1ee2feb05ba0ad0ab5780098"
       },
       "dictionary": {
         "path": "decompilation/fleacircus-naming.json",
-        "sha256": "31c94b83b4c604ad27b1819ca456a41f945445263b4e233c355882739c50da8b"
+        "sha256": "50a1ee3c97cc780e7a4be0ad9d462303431be455c1264c0ec6c078d0e84b5e1e"
       },
       "readingGuide": {
         "path": "games/fleacircus/README.md",
-        "sha256": "fd6e6e9b0473ac4f69118b4ea917fa37e194067f55b543d9901764074a67ff38"
+        "sha256": "bef683f8302db82f7745167f61999531924f8188d438fb624e9cb892a598d2db"
       },
-      "rulesSha256": "bce778c6a3f10271dedddc8903282606dca33ec71364387542742b9b6c563e18",
+      "rulesSha256": "8e8a25f22c28d9ec758cb5ca3dd49e34758b2be3a9c44388bd3950c0ca82e59a",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10828,17 +10828,17 @@
       "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
       "sources": {
         "files": 297,
-        "sha256": "a3a39840692e3ea4e2f748ec573867fcb4dd7492b35b5ba82169c3a2b43b87c8"
+        "sha256": "6a5ba1eba97c13d6beebdfbf4595ef91af5a754c120e3e20bb5b0b4414b50019"
       },
       "dictionary": {
         "path": "decompilation/lexicominos-naming.json",
-        "sha256": "aa6a51a262aedd602ad8c2e5dc603c0a26046159f52d9fa7fdfd7fd5c512d488"
+        "sha256": "0d5e862796d14cba083121f2e5a30e8a3457606ae3f58424036d98863e727c4b"
       },
       "readingGuide": {
         "path": "games/lexicominos/README.md",
-        "sha256": "773031d8f6160edef96e5d509edf09badca8ee6c7913eed1620e39c2dde3330a"
+        "sha256": "af5917bff7c910d9003a32c8806dd8cc400a3d8380ac9dec10f107416d1562f0"
       },
-      "rulesSha256": "8accae0c81a347386f99ee735d294daee0b1e01b57962ec5369255de4ab83dde",
+      "rulesSha256": "73a96f8b3c792403d40705acc122f22c14fbd043469a0702d0202d4346dd1eee",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10852,17 +10852,17 @@
       "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
       "sources": {
         "files": 341,
-        "sha256": "a477e36da6924a2c20b6644f20cfafdd9dc9c059e1fd1d1a2ebc23548fe16e84"
+        "sha256": "372eb2fedd1e1f45e4558414c34a51e63e68b906965ca42f7c77336a5f030717"
       },
       "dictionary": {
         "path": "decompilation/minerdisturbance-naming.json",
-        "sha256": "fd51c863e8fc1fd29e551cd87b9fcc3750492b8594a5b3a6075a47dba295e01d"
+        "sha256": "f8ac72c84976fd5e5c3558664e942334b7f293b6af74dc5d60f5df357ff1d552"
       },
       "readingGuide": {
         "path": "games/minerdisturbance/README.md",
-        "sha256": "6019e283de41a3d3433ae7d8e896e95c7d61655cc54761430193fb2db74ee829"
+        "sha256": "80055c8f09aa6161aa2b2cfbe0d965f0e6fe55b45961d3cb2f505db95782af72"
       },
-      "rulesSha256": "5f20e7a7b58ec1e59e12aa2d9b9cb441226825e43c7f8ff28e6666cb259e82c1",
+      "rulesSha256": "8c6dfc9db9f89d6775b6f7ae92a6b31eac0e92b10254dce329cb1d2925d50f24",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10876,17 +10876,17 @@
       "inputTreeSha256": "93725a16c404bfa404f75b5318d7a2eb01b9193f74e7452660d253489b58f680",
       "sources": {
         "files": 303,
-        "sha256": "9e3a2787856a7f106efb2da5a764b1cdbe57a537e1a09913ffc1a3739cf1c819"
+        "sha256": "aa80f041d083b9f8d362774b0cf5cc82bf5b318cf1448060976f9825f732053b"
       },
       "dictionary": {
         "path": "decompilation/monkeypuzzle2-naming.json",
-        "sha256": "924c6366928563d9af8b8a959e48465ca2e1ec21df634ae0026b5affea1c6d9e"
+        "sha256": "6eed8a74565b0d75c5ba3799b1fceb2f24dd78b08f654ab656ed60103d622a1b"
       },
       "readingGuide": {
         "path": "games/monkeypuzzle2/README.md",
-        "sha256": "87bc42d37644e9c8adb44ae4e9b82fba461cfcd84f76809c39c9eec1a606d11b"
+        "sha256": "ac0c14457a9e80de639281029a9eabb10aacd0674ca6261273986962a3ce3229"
       },
-      "rulesSha256": "b506315e76720789216cf61b6d5a97abdfad64a87e8590ada5b54d17b0eaeb1f",
+      "rulesSha256": "8fe3a0a41a93fd4627bb88999a6ad42c6ad1ca1d91db200fc206ce62ae14c055",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10900,17 +10900,17 @@
       "inputTreeSha256": "e3bfc367b5ea5a23b2e1c054741add7fe4ad7d766d2894095f8b176fff61de16",
       "sources": {
         "files": 311,
-        "sha256": "5f082b215fa75d64e2d2dea66434fc44ac9dba56f638c6b34552b04cad125e0d"
+        "sha256": "5d348f97a96bc7ce11ee9bc60fdb7d6a5d61692f2c4aa6a884ad61bb837819bd"
       },
       "dictionary": {
         "path": "decompilation/orbdefence-naming.json",
-        "sha256": "6a1f1b3cff25594f71324ee5ec7087be0595a075f85d73bb166ee2e26a5f1a27"
+        "sha256": "98e3d124d63e3b6d255e3544a0966a1598f622d252472709bb80dee65c4e09d4"
       },
       "readingGuide": {
         "path": "games/orbdefence/README.md",
-        "sha256": "7813a63054bcbc7e54c3c4825080836f6788319e82dcc72cfd19f41785416b1a"
+        "sha256": "6e0c131d07dc8563af84868b1707e4304f32e593a4df7aefd0b16e030cdb6463"
       },
-      "rulesSha256": "4ec57061c226ae5702dac94d59b5d5615e909e9d5915a71e68d2ef4bae7f7ef9",
+      "rulesSha256": "716a74d653d45aa0fc7be31e106639f2dca4e1f911d3cb195346eae81c0523a1",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -10948,17 +10948,17 @@
       "inputTreeSha256": "62d58dee4b5bd30b4448218ec4c4d9343522e4b4bdf5dd76d9dedff97892ea7c",
       "sources": {
         "files": 287,
-        "sha256": "59c0ed0382b2c1fcc0d56453cee3e99f96bc4ad7b7867b829c64b6987b395fc1"
+        "sha256": "b37ae5ed064dc5bb235d69a9f9f71b91cbb472e6b1eb930493030506a319473c"
       },
       "dictionary": {
         "path": "decompilation/starcannon-naming.json",
-        "sha256": "89a998ec3914950877472c0bf3667ab3aab6e01319cfa86cf254f9d734252379"
+        "sha256": "7ec437d2768327a5bdc514f5203bd7c869077c8c605f395395f8df51dacac559"
       },
       "readingGuide": {
         "path": "games/starcannon/README.md",
-        "sha256": "be212e56347fa38c343399e160f3d4a19629d6ac8e277eac05a4f29149532528"
+        "sha256": "37d47851311c75b2bbe75a961548b38a995c556efbd7b4f3607c3e7bdba54b5b"
       },
-      "rulesSha256": "592ccfc9df8440ea5d0f91dc10ba4ebab76c243d81a14de487dd4377ac67e3ec",
+      "rulesSha256": "d9baae57dd91a93250ec0e0b793606f763d2dff2a3b959f3f662c0fdd65b349d",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11020,17 +11020,17 @@
       "inputTreeSha256": "ae5b664ddf5bd1b4183b790eaf00a0a79094cc42c115d74a46be3e1fd330195e",
       "sources": {
         "files": 294,
-        "sha256": "4ae69caa120dc03ee5e1ca43c2525fcc6b5f50ad0ac47671f42e300e3b4a8806"
+        "sha256": "24c8209329b60f926dfe72a696a01ac34569234711020ac31a105c3fb1c63d43"
       },
       "dictionary": {
         "path": "decompilation/solknight-naming.json",
-        "sha256": "b773acf3070afefca440afd9f2fb733e1aed3752c46ef3afc7d32c7ceb5aa635"
+        "sha256": "7597cf5fc683459394d394e103be9ebd4a04f6530d3e704b40703749eaea8c8c"
       },
       "readingGuide": {
         "path": "games/solknight/README.md",
-        "sha256": "a8a5530fd7308cd854de4c9fd817a5e77d5ca22f5049a2380462c81270d74461"
+        "sha256": "8182d411c067a5ce021df76d46f3c1fb982637cd9d78b88a239037434675baf4"
       },
-      "rulesSha256": "356474b1ac8229e63cb27b97fc402181bf733724840a867a141b375933904b17",
+      "rulesSha256": "2d38cf7dddec30913264700dd7d40b20cfd7f12320c0b6ecbdbb6d6f586f87d3",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11068,17 +11068,17 @@
       "inputTreeSha256": "9d9c98a5028d8eddcf415fce59efe128ac35f26d7fbc0a1a9625a14d0c67274a",
       "sources": {
         "files": 301,
-        "sha256": "ee48edf238f810222b26d03c52a5c7be97e2bdd7450f080f0e9ec6b5efea92c6"
+        "sha256": "77c6275208afb42edfce98faf01fd92ba1b0991eb658a0e75c35523baf895e5c"
       },
       "dictionary": {
         "path": "decompilation/stellarshard-naming.json",
-        "sha256": "37a14c2692eb3c69e01a10d22e267e0f3f347289b47aa92b9734037717c83b52"
+        "sha256": "d126a00c86053632846ea99a1d888b80462ec13b6ea58c61a01c2c712d18f28d"
       },
       "readingGuide": {
         "path": "games/stellarshard/README.md",
-        "sha256": "e118727cede3f6cb67b718a00a1ff22719c36b9eac9e81e050a8cedf1d57a1bc"
+        "sha256": "53986d6805cec49514cc393f0e87eb0f208443d48501bc0aded8373c661caceb"
       },
-      "rulesSha256": "da6e4d0311d760aeaf98e8dae6c9f720ec85840ee790c661bcbed4227686596c",
+      "rulesSha256": "bfd4fa5c715baa42971424c151c383aa2224ce077c2d9d5881ae874d7ebaf096",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11188,17 +11188,17 @@
       "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
       "sources": {
         "files": 300,
-        "sha256": "3bd56626b2390ffdae393f118fe5b2c1e579bb863a0cbf8c9e9261166708325b"
+        "sha256": "16e33bf8a3296457bc107401a09bfec0be482d143c8769f7ba3c49d5143cb938"
       },
       "dictionary": {
         "path": "decompilation/torchallenge-naming.json",
-        "sha256": "e107f6fa77b57801b366cfb8a3d42c67f275b9cb65cc7915bf96ddc2f524c67d"
+        "sha256": "a6b6ea8cbf3322c50c6df13af00d47ca35e87c53f96078c6f21e902a78382788"
       },
       "readingGuide": {
         "path": "games/torchallenge/README.md",
-        "sha256": "d578b43356fd6bcdd701b0cf71832070095cf6230824b15f11272e157ad775b8"
+        "sha256": "cc2f2a669b1beecf5a9be6098470ac36ce6dcdf7b9a5c5827a2030c53c3abf51"
       },
-      "rulesSha256": "cb30ecf5c1c6fb603929ccaeefcf410fffb33769e02f99a4d5fb4ad51a100267",
+      "rulesSha256": "15e103ca62371ff696344ceca7c56ffee0eba0b3f1e8d9e894dc7b016fb420b0",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11260,17 +11260,17 @@
       "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
       "sources": {
         "files": 437,
-        "sha256": "367c3befc442db8a897748ecd705c8958f718305218b4f511a8d3d1e6d504525"
+        "sha256": "29d1132ee2d94179851441f7fdcab63b364c64efdcecf73b5e469798224b1d1d"
       },
       "dictionary": {
         "path": "decompilation/vertigo2-naming.json",
-        "sha256": "3d69a0935f0925fcd6d205a675607b66191c1e6f912bdae0f469db40aa9e9f6c"
+        "sha256": "8a44d9d9da8795f0323eb51733aaaceb85d25570d82a021b309e96956f14d7c5"
       },
       "readingGuide": {
         "path": "games/vertigo2/README.md",
-        "sha256": "83ac7f111318a48947b528b673a33ebb9548d48b5d601ba2bebf4b7176736fbd"
+        "sha256": "62d8eac3a22199d08ba817121eb2238e295c894d722aedc8357b21ce93b19d69"
       },
-      "rulesSha256": "8092b00d7a97d1a35744198d1f30ce915e8c86ccf8040cb479cbeb8c1eb415e3",
+      "rulesSha256": "4a010a83c27569b8dcfb11e32ae4c24826a46548d9fd0d145c44ff9cc390c0c1",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11524,7 +11524,7 @@
         },
         "publishedSources": {
           "files": 295,
-          "sha256": "da081af3251f75bae03f9c7c5d9619c7a2b73af1620af662d9037fb5f5afe5de"
+          "sha256": "4c4a64ab7988362e5c8dc3d4e0f6964a209506e9120128602770801a9a6f452e"
         }
       },
       "aceofskies": {
@@ -11893,7 +11893,7 @@
         },
         "publishedSources": {
           "files": 346,
-          "sha256": "944004d9cbcec374e37dbf424e52e8c7a07c73be7f0f245d416a2c693d455285"
+          "sha256": "0f535f58ddc25d2a0483436aaa5ba15c9204c38f6faa10b78e6053b75628c925"
         }
       },
       "confined": {
@@ -11943,7 +11943,7 @@
         },
         "publishedSources": {
           "files": 341,
-          "sha256": "9a45ffa89bee151182439a519097d0686dd0b61e32754c01fb2313eea4719432"
+          "sha256": "b3c6395f79a7be31d9ecd8ab98e075853042ef6a8ab67bcd3c8683a68e168ae6"
         }
       },
       "crazycrystals": {
@@ -11993,7 +11993,7 @@
         },
         "publishedSources": {
           "files": 394,
-          "sha256": "0e96348822c5c3625fda035f90128992a3e9fa68e6c78adfeeb7899216b66caf"
+          "sha256": "18bcc8dfce801e6f1becbedd4d28409e11c6c6e251bdd52d8c51971c44fb25e9"
         },
         "sourceRepairs": {
           "classes": {
@@ -12136,7 +12136,7 @@
         },
         "publishedSources": {
           "files": 306,
-          "sha256": "7e7825c824de7ecdf6897657472e2d1c961a58e6b3b3af1a804bea51e3e599f3"
+          "sha256": "2535f2a4be1c159f457d293a475443709f8986db4337765fd860c8d801631cda"
         }
       },
       "dungeonassault": {
@@ -12186,7 +12186,7 @@
         },
         "publishedSources": {
           "files": 387,
-          "sha256": "6aa80407392dd1658fd17b8d9d24ad324c531990e91e21a94513f0f7a5143bf6"
+          "sha256": "93e534cc12fcba1b11aa691c8bc830ff8573ca58a38d7869b4e321efe987eab1"
         }
       },
       "escapevector": {
@@ -12378,7 +12378,7 @@
         },
         "publishedSources": {
           "files": 306,
-          "sha256": "eee739a81be8197fd2bbcba69e3f9f29495ca329287a272fde513a407a245df3"
+          "sha256": "7006b673463aaa66ae82c50488c78b8ad086dbae1ee2feb05ba0ad0ab5780098"
         }
       },
       "geoblox": {
@@ -12628,7 +12628,7 @@
         },
         "publishedSources": {
           "files": 297,
-          "sha256": "a3a39840692e3ea4e2f748ec573867fcb4dd7492b35b5ba82169c3a2b43b87c8"
+          "sha256": "6a5ba1eba97c13d6beebdfbf4595ef91af5a754c120e3e20bb5b0b4414b50019"
         }
       },
       "minerdisturbance": {
@@ -12678,7 +12678,7 @@
         },
         "publishedSources": {
           "files": 341,
-          "sha256": "a477e36da6924a2c20b6644f20cfafdd9dc9c059e1fd1d1a2ebc23548fe16e84"
+          "sha256": "372eb2fedd1e1f45e4558414c34a51e63e68b906965ca42f7c77336a5f030717"
         }
       },
       "monkeypuzzle2": {
@@ -12728,7 +12728,7 @@
         },
         "publishedSources": {
           "files": 303,
-          "sha256": "9e3a2787856a7f106efb2da5a764b1cdbe57a537e1a09913ffc1a3739cf1c819"
+          "sha256": "aa80f041d083b9f8d362774b0cf5cc82bf5b318cf1448060976f9825f732053b"
         }
       },
       "orbdefence": {
@@ -12778,7 +12778,7 @@
         },
         "publishedSources": {
           "files": 311,
-          "sha256": "5f082b215fa75d64e2d2dea66434fc44ac9dba56f638c6b34552b04cad125e0d"
+          "sha256": "5d348f97a96bc7ce11ee9bc60fdb7d6a5d61692f2c4aa6a884ad61bb837819bd"
         }
       },
       "pixelate": {
@@ -12978,7 +12978,7 @@
         },
         "publishedSources": {
           "files": 294,
-          "sha256": "4ae69caa120dc03ee5e1ca43c2525fcc6b5f50ad0ac47671f42e300e3b4a8806"
+          "sha256": "24c8209329b60f926dfe72a696a01ac34569234711020ac31a105c3fb1c63d43"
         }
       },
       "starcannon": {
@@ -13028,7 +13028,7 @@
         },
         "publishedSources": {
           "files": 287,
-          "sha256": "59c0ed0382b2c1fcc0d56453cee3e99f96bc4ad7b7867b829c64b6987b395fc1"
+          "sha256": "b37ae5ed064dc5bb235d69a9f9f71b91cbb472e6b1eb930493030506a319473c"
         }
       },
       "steelsentinels": {
@@ -13147,7 +13147,7 @@
         },
         "publishedSources": {
           "files": 301,
-          "sha256": "ee48edf238f810222b26d03c52a5c7be97e2bdd7450f080f0e9ec6b5efea92c6"
+          "sha256": "77c6275208afb42edfce98faf01fd92ba1b0991eb658a0e75c35523baf895e5c"
         }
       },
       "sumoblitz": {
@@ -13397,7 +13397,7 @@
         },
         "publishedSources": {
           "files": 300,
-          "sha256": "3bd56626b2390ffdae393f118fe5b2c1e579bb863a0cbf8c9e9261166708325b"
+          "sha256": "16e33bf8a3296457bc107401a09bfec0be482d143c8769f7ba3c49d5143cb938"
         }
       },
       "torquing": {
@@ -13597,7 +13597,7 @@
         },
         "publishedSources": {
           "files": 437,
-          "sha256": "367c3befc442db8a897748ecd705c8958f718305218b4f511a8d3d1e6d504525"
+          "sha256": "29d1132ee2d94179851441f7fdcab63b364c64efdcecf73b5e469798224b1d1d"
         }
       },
       "virogrid": {

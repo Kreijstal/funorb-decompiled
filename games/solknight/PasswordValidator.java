@@ -111,7 +111,7 @@ final class PasswordValidator extends TextFieldValidator {
             PasswordValidator.a((byte) -12, 94);
           }
           if (!this.containsEmailComponent((byte) 82, param0)) {
-            stackIn_13_0 = ph.field_g;
+            stackIn_13_0 = IndexedSpriteState.field_g;
             return stackIn_13_0;
           }
           stackIn_11_0 = rg.field_f;

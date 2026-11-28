@@ -59,7 +59,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             while (var6 < var5) {
               boolean decompiledFrameCompleted0 = true;
               if (param1.field_x == param3.field_t[param0][var6] &&
-                jc.a(param3.field_i[param0][var6], 26691)) {
+                IndexedSpriteState.a(param3.field_i[param0][var6], 26691)) {
                 for (var7 = 0; var7 < var4_int; var7++) {
                   if (param3.field_l[param0][var7 + var6 * var4_int] != param1.field_w[var7]) {
                     decompiledFrameCompleted0 = false;

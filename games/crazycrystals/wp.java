@@ -63,7 +63,7 @@ final class wp {
             } else {
               stackIn_12_2 = null;
               stackIn_12_3 = null;
-              stackIn_12_6 = "" + wi.field_h;
+              stackIn_12_6 = "" + IndexedSpriteState.field_h;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_11_0).requestUrlStream(stackIn_11_1, new java.net.URL(stackIn_11_4, ((StringBuilder) (Object) stackIn_11_5).append(stackIn_12_6).append("&v1=").append(PlatformTaskDispatcher.field_e).append("&v2=").append(PlatformTaskDispatcher.field_m).append("&e=").append(var10).toString()));
             while (var4.status == 0) {

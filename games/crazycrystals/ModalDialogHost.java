@@ -181,11 +181,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static wj a(int[] param0, int param1, wj param2) {
-        wj var3 = null;
+    final static IndexedSprite a(int[] param0, int param1, IndexedSprite param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        wj stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -193,7 +193,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new wj(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_f = param2.field_f;
           var3.field_d = param2.field_d;
           var3.field_e = param2.field_e;

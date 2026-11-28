@@ -130,12 +130,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2 = 0; vl.field_d.length > var2; var2++) {
               if (param0 == vl.field_d[var2] &&
-                ld.field_d[var2] > 0) {
-                dupTemp$29 = ld.field_d[var2] - 1;
+                IndexedSpriteState.field_d[var2] > 0) {
+                dupTemp$29 = IndexedSpriteState.field_d[var2] - 1;
                 arrayValue$30 = fh.field_a[var2];
-                ld.field_d[var2] = dupTemp$29;
+                IndexedSpriteState.field_d[var2] = dupTemp$29;
                 var3 = arrayValue$30[dupTemp$29];
-                fh.field_a[var2][ld.field_d[var2]] = null;
+                fh.field_a[var2][IndexedSpriteState.field_d[var2]] = null;
                 return var3;
               }
             }
@@ -162,12 +162,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2Lifetime5 = 0; vl.field_d.length > var2Lifetime5; var2Lifetime5++) {
               if (param0 == vl.field_d[var2Lifetime5] &&
-                ld.field_d[var2Lifetime5] > 0) {
-                dupTemp$26 = ld.field_d[var2Lifetime5] - 1;
+                IndexedSpriteState.field_d[var2Lifetime5] > 0) {
+                dupTemp$26 = IndexedSpriteState.field_d[var2Lifetime5] - 1;
                 arrayValue$27 = fh.field_a[var2Lifetime5];
-                ld.field_d[var2Lifetime5] = dupTemp$26;
+                IndexedSpriteState.field_d[var2Lifetime5] = dupTemp$26;
                 var3Lifetime5 = arrayValue$27[dupTemp$26];
-                fh.field_a[var2Lifetime5][ld.field_d[var2Lifetime5]] = null;
+                fh.field_a[var2Lifetime5][IndexedSpriteState.field_d[var2Lifetime5]] = null;
                 return var3Lifetime5;
               }
             }
@@ -187,12 +187,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2Lifetime6 = 0; vl.field_d.length > var2Lifetime6; var2Lifetime6++) {
             if (param0 == vl.field_d[var2Lifetime6] &&
-              ld.field_d[var2Lifetime6] > 0) {
-              dupTemp$23 = ld.field_d[var2Lifetime6] - 1;
+              IndexedSpriteState.field_d[var2Lifetime6] > 0) {
+              dupTemp$23 = IndexedSpriteState.field_d[var2Lifetime6] - 1;
               arrayValue$24 = fh.field_a[var2Lifetime6];
-              ld.field_d[var2Lifetime6] = dupTemp$23;
+              IndexedSpriteState.field_d[var2Lifetime6] = dupTemp$23;
               var3Lifetime6 = arrayValue$24[dupTemp$23];
-              fh.field_a[var2Lifetime6][ld.field_d[var2Lifetime6]] = null;
+              fh.field_a[var2Lifetime6][IndexedSpriteState.field_d[var2Lifetime6]] = null;
               return var3Lifetime6;
             }
           }
@@ -221,12 +221,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2Lifetime1 = 0; vl.field_d.length > var2Lifetime1; var2Lifetime1++) {
               if (param0 == vl.field_d[var2Lifetime1] &&
-                ld.field_d[var2Lifetime1] > 0) {
-                dupTemp$18 = ld.field_d[var2Lifetime1] - 1;
+                IndexedSpriteState.field_d[var2Lifetime1] > 0) {
+                dupTemp$18 = IndexedSpriteState.field_d[var2Lifetime1] - 1;
                 arrayValue$19 = fh.field_a[var2Lifetime1];
-                ld.field_d[var2Lifetime1] = dupTemp$18;
+                IndexedSpriteState.field_d[var2Lifetime1] = dupTemp$18;
                 var3Lifetime1 = arrayValue$19[dupTemp$18];
-                fh.field_a[var2Lifetime1][ld.field_d[var2Lifetime1]] = null;
+                fh.field_a[var2Lifetime1][IndexedSpriteState.field_d[var2Lifetime1]] = null;
                 return var3Lifetime1;
               }
             }
@@ -238,12 +238,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2Lifetime1Lifetime1 = 0; vl.field_d.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
               if (param0 == vl.field_d[var2Lifetime1Lifetime1] &&
-                ld.field_d[var2Lifetime1Lifetime1] > 0) {
-                dupTemp$12 = ld.field_d[var2Lifetime1Lifetime1] - 1;
+                IndexedSpriteState.field_d[var2Lifetime1Lifetime1] > 0) {
+                dupTemp$12 = IndexedSpriteState.field_d[var2Lifetime1Lifetime1] - 1;
                 arrayValue$13 = fh.field_a[var2Lifetime1Lifetime1];
-                ld.field_d[var2Lifetime1Lifetime1] = dupTemp$12;
+                IndexedSpriteState.field_d[var2Lifetime1Lifetime1] = dupTemp$12;
                 var3Lifetime1Lifetime1 = arrayValue$13[dupTemp$12];
-                fh.field_a[var2Lifetime1Lifetime1][ld.field_d[var2Lifetime1Lifetime1]] = null;
+                fh.field_a[var2Lifetime1Lifetime1][IndexedSpriteState.field_d[var2Lifetime1Lifetime1]] = null;
                 return var3Lifetime1Lifetime1;
               }
             }
@@ -261,12 +261,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2Lifetime1Lifetime2 = 0; vl.field_d.length > var2Lifetime1Lifetime2; var2Lifetime1Lifetime2++) {
             if (param0 == vl.field_d[var2Lifetime1Lifetime2] &&
-              ld.field_d[var2Lifetime1Lifetime2] > 0) {
-              dupTemp$14 = ld.field_d[var2Lifetime1Lifetime2] - 1;
+              IndexedSpriteState.field_d[var2Lifetime1Lifetime2] > 0) {
+              dupTemp$14 = IndexedSpriteState.field_d[var2Lifetime1Lifetime2] - 1;
               arrayValue$15 = fh.field_a[var2Lifetime1Lifetime2];
-              ld.field_d[var2Lifetime1Lifetime2] = dupTemp$14;
+              IndexedSpriteState.field_d[var2Lifetime1Lifetime2] = dupTemp$14;
               var3Lifetime1Lifetime2 = arrayValue$15[dupTemp$14];
-              fh.field_a[var2Lifetime1Lifetime2][ld.field_d[var2Lifetime1Lifetime2]] = null;
+              fh.field_a[var2Lifetime1Lifetime2][IndexedSpriteState.field_d[var2Lifetime1Lifetime2]] = null;
               return var3Lifetime1Lifetime2;
             }
           }
@@ -279,12 +279,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2Lifetime2 = 0; vl.field_d.length > var2Lifetime2; var2Lifetime2++) {
               if (param0 == vl.field_d[var2Lifetime2] &&
-                ld.field_d[var2Lifetime2] > 0) {
-                dupTemp$2 = ld.field_d[var2Lifetime2] - 1;
+                IndexedSpriteState.field_d[var2Lifetime2] > 0) {
+                dupTemp$2 = IndexedSpriteState.field_d[var2Lifetime2] - 1;
                 arrayValue$3 = fh.field_a[var2Lifetime2];
-                ld.field_d[var2Lifetime2] = dupTemp$2;
+                IndexedSpriteState.field_d[var2Lifetime2] = dupTemp$2;
                 var3Lifetime2 = arrayValue$3[dupTemp$2];
-                fh.field_a[var2Lifetime2][ld.field_d[var2Lifetime2]] = null;
+                fh.field_a[var2Lifetime2][IndexedSpriteState.field_d[var2Lifetime2]] = null;
                 return var3Lifetime2;
               }
             }
@@ -302,12 +302,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2Lifetime2Lifetime1 = 0; vl.field_d.length > var2Lifetime2Lifetime1; var2Lifetime2Lifetime1++) {
             if (param0 == vl.field_d[var2Lifetime2Lifetime1] &&
-              ld.field_d[var2Lifetime2Lifetime1] > 0) {
-              dupTemp$5 = ld.field_d[var2Lifetime2Lifetime1] - 1;
+              IndexedSpriteState.field_d[var2Lifetime2Lifetime1] > 0) {
+              dupTemp$5 = IndexedSpriteState.field_d[var2Lifetime2Lifetime1] - 1;
               arrayValue$6 = fh.field_a[var2Lifetime2Lifetime1];
-              ld.field_d[var2Lifetime2Lifetime1] = dupTemp$5;
+              IndexedSpriteState.field_d[var2Lifetime2Lifetime1] = dupTemp$5;
               var3Lifetime2Lifetime1 = arrayValue$6[dupTemp$5];
-              fh.field_a[var2Lifetime2Lifetime1][ld.field_d[var2Lifetime2Lifetime1]] = null;
+              fh.field_a[var2Lifetime2Lifetime1][IndexedSpriteState.field_d[var2Lifetime2Lifetime1]] = null;
               return var3Lifetime2Lifetime1;
             }
           }
@@ -320,12 +320,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2Lifetime3 = 0; vl.field_d.length > var2Lifetime3; var2Lifetime3++) {
             if (param0 == vl.field_d[var2Lifetime3] &&
-              ld.field_d[var2Lifetime3] > 0) {
-              dupTemp$7 = ld.field_d[var2Lifetime3] - 1;
+              IndexedSpriteState.field_d[var2Lifetime3] > 0) {
+              dupTemp$7 = IndexedSpriteState.field_d[var2Lifetime3] - 1;
               arrayValue$8 = fh.field_a[var2Lifetime3];
-              ld.field_d[var2Lifetime3] = dupTemp$7;
+              IndexedSpriteState.field_d[var2Lifetime3] = dupTemp$7;
               var3Lifetime3 = arrayValue$8[dupTemp$7];
-              fh.field_a[var2Lifetime3][ld.field_d[var2Lifetime3]] = null;
+              fh.field_a[var2Lifetime3][IndexedSpriteState.field_d[var2Lifetime3]] = null;
               return var3Lifetime3;
             }
           }
@@ -341,12 +341,12 @@ final class ByteArrayPoolSupport {
         if (null != fh.field_a) {
           for (var2Lifetime4 = 0; vl.field_d.length > var2Lifetime4; var2Lifetime4++) {
             if (param0 == vl.field_d[var2Lifetime4] &&
-              ld.field_d[var2Lifetime4] > 0) {
-              dupTemp$10 = ld.field_d[var2Lifetime4] - 1;
+              IndexedSpriteState.field_d[var2Lifetime4] > 0) {
+              dupTemp$10 = IndexedSpriteState.field_d[var2Lifetime4] - 1;
               arrayValue$11 = fh.field_a[var2Lifetime4];
-              ld.field_d[var2Lifetime4] = dupTemp$10;
+              IndexedSpriteState.field_d[var2Lifetime4] = dupTemp$10;
               var3Lifetime4 = arrayValue$11[dupTemp$10];
-              fh.field_a[var2Lifetime4][ld.field_d[var2Lifetime4]] = null;
+              fh.field_a[var2Lifetime4][IndexedSpriteState.field_d[var2Lifetime4]] = null;
               return var3Lifetime4;
             }
           }

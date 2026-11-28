@@ -78,10 +78,10 @@ final class kl extends IntrusiveNode {
                 stackIn_19_0 = RichTextLayout.field_g.length;
               }
               var7 = stackIn_19_0;
-              if (o.field_g.length <= ArchiveNetworkClient.field_e.length) {
+              if (IndexedSpriteState.field_g.length <= ArchiveNetworkClient.field_e.length) {
                 stackIn_22_0 = ArchiveNetworkClient.field_e.length;
               } else {
-                stackIn_22_0 = o.field_g.length;
+                stackIn_22_0 = IndexedSpriteState.field_g.length;
               }
               var8 = stackIn_22_0;
               if (6 <= var3 &&

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class cm {
+abstract class IndexedSpriteState {
     static int field_j;
     int field_a;
     int field_g;
@@ -21,21 +21,21 @@ abstract class cm {
           pf.a(4, 1, false);
           return;
         }
-        cm.a((byte) 87);
+        IndexedSpriteState.a((byte) 87);
         pf.a(4, 1, false);
     }
 
     public static void a(int param0) {
         field_i = null;
         if (param0 < 44) {
-          cm.b(91);
+          IndexedSpriteState.b(91);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static int b(int param0) {
         if (param0 < 34) {
@@ -70,7 +70,7 @@ abstract class cm {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
         field_b = null;

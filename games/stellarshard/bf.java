@@ -597,12 +597,12 @@ final class bf {
         field_a = null;
     }
 
-    final static ek[] a(String param0, byte param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(String param0, byte param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         ResourceArchive var6 = null;
-        ek[] stackIn_3_0 = null;
+        IndexedSprite[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

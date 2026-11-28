@@ -34,7 +34,7 @@ final class sf extends DefaultTextWidgetRenderer {
         int var4 = 0;
         int var5 = 0;
         int var2 = 0;
-        AchievementNotification var6 = (AchievementNotification) (hd.field_l.beginBackward(-18110));
+        AchievementNotification var6 = (AchievementNotification) (IndexedSpriteState.field_l.beginBackward(-18110));
         AchievementNotification var1 = var6;
         if (param0 != 16777215) {
           return;

@@ -213,7 +213,7 @@ final class PcmOutputWorker implements Runnable {
 
     final static void a(boolean param0, int param1, String param2, String param3) {
         try {
-          bh.field_b = param3;
+          IndexedSpriteState.field_b = param3;
           wk.field_d = param2;
           vi.a(k.field_k, 12345, param0);
           if (param1 > -69) {

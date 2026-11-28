@@ -449,7 +449,7 @@ public final class Chess extends NetworkGameClient {
             var3Lifetime1 = 1 << var2Lifetime1Lifetime1;
             wc.field_w = wc.field_w | var3Lifetime1;
             vk.field_b = vk.field_b | var3Lifetime1;
-            hd.field_l.addFirst((IntrusiveNode) (new AchievementNotification(var2Lifetime1Lifetime1)), (byte) -108);
+            IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(var2Lifetime1Lifetime1)), (byte) -108);
             continue;
           }
           if (wg.field_B != 57 &&
@@ -1654,7 +1654,7 @@ public final class Chess extends NetworkGameClient {
         ChessBoardRenderer.clearStaticReferences(2);
         BitPacketBuffer.clearStaticReferences(8);
         sc.a(-26862);
-        hd.clearStaticReferences((byte) -2);
+        IndexedSpriteState.clearStaticReferences((byte) -2);
         SpriteGeometry.clearStaticReferences((byte) 1);
         DualLinkNode.clearDeclaredStaticReferences((byte) -26);
         PolygonScanlineRasterizer.clearStaticReferences();

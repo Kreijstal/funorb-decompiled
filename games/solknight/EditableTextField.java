@@ -568,7 +568,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_T = 0L;
         try {
           this.field_Q = param2;
-          this.field_w = ph.field_f.field_h;
+          this.field_w = IndexedSpriteState.field_f.field_h;
           this.setText(-90, true, param0);
           this.field_S = true;
           this.field_V = je.correctedCurrentTimeMillis(1);

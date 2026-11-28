@@ -8,7 +8,7 @@ abstract class BitmapFont extends DualLinkNode {
     private int[] field_r;
     int field_E;
     int field_x;
-    private uk[] field_t;
+    private IndexedSpriteState[] field_t;
     private int[] field_o;
     private byte[] field_k;
     private int[] field_z;
@@ -338,7 +338,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        uk var11_ref_uk = null;
+        IndexedSpriteState var11_ref_uk = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;
@@ -376,9 +376,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var12 = stackIn_27_0;
                                   if (field_m != 256) {
-                                    var11_ref_uk.a(param1, param2 + this.field_E - var12, field_m);
+                                    var11_ref_uk.drawAlpha(param1, param2 + this.field_E - var12, field_m);
                                   } else {
-                                    var11_ref_uk.a(param1, param2 + this.field_E - var12);
+                                    var11_ref_uk.draw(param1, param2 + this.field_E - var12);
                                   }
                                   param1 = param1 + var11_ref_uk.field_e;
                                   var5 = 0;

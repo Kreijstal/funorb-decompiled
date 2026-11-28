@@ -946,7 +946,7 @@ final class ml {
         } else {
           var10 = var10 - 5 * var8;
         }
-        ArchiveIndex.a(90, var10 + 50, var6 - 30, 450, (byte) 53, hd.field_d);
+        ArchiveIndex.a(90, var10 + 50, var6 - 30, 450, (byte) 53, IndexedSpriteState.field_d);
         if (3 == param0) {
           var7Lifetime1 -= 32;
           var6 += 32;
@@ -2073,13 +2073,13 @@ final class ml {
         if (param1 >= -79) {
           return;
         }
-        ArchiveIndex.a(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, hd.field_d);
+        ArchiveIndex.a(var4, var6 + 30, var3 - 20, 40 + var5, (byte) 80, IndexedSpriteState.field_d);
         int var7 = ce.field_d.field_I + ce.field_d.field_E;
         var4 += 50;
         pk.field_b.drawCentred(si.field_e, 320 + param0, var4, 0, -1);
         var4 = var4 + var7;
         ce.field_d.drawParagraph(AwtRasterBuffer.field_j, var3 + 10, var4, -20 + var5, 300, 0, -1, 1, 0, 14);
-        ArchiveIndex.a(285, 90, var3 - 20, var5 + 40, (byte) 47, hd.field_d);
+        ArchiveIndex.a(285, 90, var3 - 20, var5 + 40, (byte) 47, IndexedSpriteState.field_d);
         ce.field_d.drawParagraph(bf.field_a, var3 + 10, 310, var5 - 20, 300, 0, -1, 1, 0, 14);
     }
 
@@ -2087,7 +2087,7 @@ final class ml {
         int var3 = this.field_e;
         int var4 = var3 + (-param1 + 755);
         on.field_x.draw(var3 + (-param1 + 640 + (320 - (on.field_x.field_x >> 1))), 15);
-        ArchiveIndex.a(param0, 235, var4, 410, (byte) 113, hd.field_d);
+        ArchiveIndex.a(param0, 235, var4, 410, (byte) 113, IndexedSpriteState.field_d);
         String var5 = ae.field_b;
         int var6 = 176 + pk.field_b.field_I;
         pk.field_b.drawCentred(var5, var3 + (-param1 + 640) + 320, var6, 16689702, -1);

@@ -21,7 +21,7 @@ final class BufferedSocket implements Runnable {
     static int field_m;
 
     final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
-        ek[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         Sprite var15 = null;
         Sprite var18 = null;
@@ -41,11 +41,11 @@ final class BufferedSocket implements Runnable {
         DualLinkDequeIterator.field_c = (BitmapFont) ((Object) eh.a("arezzo14bold", "commonui", param1, param2, (byte) 63));
         Sprite var17 = new Sprite(param0.getFileByName("button.gif", "", (byte) -12), (java.awt.Component) ((Object) qd.field_j));
         DiskArchiveRequest.a("dropdown", param2, (byte) -89, "commonui");
-        ek[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
-        StripedProgressWidget.field_F = new ek[4];
-        ua.field_c = new ek[4];
-        sb.field_c = new ek[4];
-        ek[][] var6 = new ek[][]{sb.field_c, ua.field_c, StripedProgressWidget.field_F};
+        IndexedSprite[] var5 = bf.a("screen_options", (byte) 37, "commonui", param2);
+        StripedProgressWidget.field_F = new IndexedSprite[4];
+        ua.field_c = new IndexedSprite[4];
+        sb.field_c = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{sb.field_c, ua.field_c, StripedProgressWidget.field_F};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;
@@ -59,7 +59,7 @@ final class BufferedSocket implements Runnable {
         var19[3][var8Lifetime1] = 4767999;
         for (var9 = 0; var9 < 3; var9++) {
           var14 = var6[var9];
-          ek[] var10 = var14;
+          IndexedSprite[] var10 = var14;
           for (var11_int = 0; var14.length > var11_int; var11_int++) {
             var14[var11_int] = gf.a((byte) 125, var5[var9], var19[var11_int]);
           }

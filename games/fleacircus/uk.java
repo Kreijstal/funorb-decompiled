@@ -169,11 +169,11 @@ final class uk {
         field_a = null;
     }
 
-    final static bi a(byte param0, int[] param1, bi param2) {
-        bi var3 = null;
+    final static IndexedSprite a(byte param0, int[] param1, IndexedSprite param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        bi stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -181,7 +181,7 @@ final class uk {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new bi(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_e = param2.field_e;
           var4 = 40 / ((param0 - 41) / 34);
           var3.field_l = param1;

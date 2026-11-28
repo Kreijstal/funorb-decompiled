@@ -106,8 +106,8 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var6 = 0;
         String var7 = null;
         try {
-          DropTargetWidgetContainer.field_F[0] = q.field_a.nextInt();
-          DropTargetWidgetContainer.field_F[1] = q.field_a.nextInt();
+          DropTargetWidgetContainer.field_F[0] = IndexedSpriteState.field_a.nextInt();
+          DropTargetWidgetContainer.field_F[1] = IndexedSpriteState.field_a.nextInt();
           DropTargetWidgetContainer.field_F[2] = (int)(LoginPanel.field_M >> 32);
           of.field_a.position = 0;
           DropTargetWidgetContainer.field_F[3] = (int)LoginPanel.field_M;

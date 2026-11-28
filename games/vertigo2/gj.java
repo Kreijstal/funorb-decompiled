@@ -263,7 +263,7 @@ final class gj extends TextureOperator {
               decompiledFrameRemainder3 = (var19 != 0);
             }
             if (decompiledFrameRemainder3) {
-              ud.field_x.field_S = fq.field_a.toUpperCase();
+              ud.field_x.field_S = IndexedSpriteState.field_a.toUpperCase();
               var9 = (2 + lb.field_c.field_Fb) / 2;
               fo.field_f.a(93, var9 - 2, 40, lb.field_c.field_db - 40, 0);
               if (gd.field_j.field_uc > gd.field_j.field_Qb) {

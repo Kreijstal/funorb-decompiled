@@ -110,9 +110,9 @@ final class tg extends InteractiveWidget {
     }
 
     private tg(String param0, WidgetEventListener param1) {
-        this(param0, ph.field_f.field_i, param1);
+        this(param0, IndexedSpriteState.field_f.field_i, param1);
         try {
-          this.field_w = ph.field_f.field_r;
+          this.field_w = IndexedSpriteState.field_f.field_r;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "tg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -121,7 +121,7 @@ final class tg extends InteractiveWidget {
     private tg(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_w = ph.field_f.field_r;
+          this.field_w = IndexedSpriteState.field_f.field_r;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "tg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

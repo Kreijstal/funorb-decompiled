@@ -8,7 +8,7 @@ final class StripedProgressWidget extends UiWidget {
     private Sprite field_I;
     int field_K;
     private int field_M;
-    static ek[] field_F;
+    static IndexedSprite[] field_F;
     private Sprite field_P;
     private int field_L;
     private int field_D;

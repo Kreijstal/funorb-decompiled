@@ -99,7 +99,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static void a(wb param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void a(IndexedSprite param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -174,8 +174,8 @@ final class TextLineMetrics {
         ti.field_e = new DisplayNameSelectionPanel();
         IntrusiveNodeHashTable.field_h.replaceContent(ti.field_e, (byte) 57);
         if (param0 != 1) {
-          wb var2 = (wb) null;
-          TextLineMetrics.a((wb) null, -23, -72, 49, -91, 49);
+          IndexedSprite var2 = (IndexedSprite) null;
+          TextLineMetrics.a((IndexedSprite) null, -23, -72, 49, -91, 49);
         }
     }
 
@@ -240,7 +240,7 @@ final class TextLineMetrics {
 
     final static boolean a(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
-        wb var3 = null;
+        IndexedSprite var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -248,8 +248,8 @@ final class TextLineMetrics {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -49) {
-            var3 = (wb) null;
-            TextLineMetrics.a((wb) null, -19, -90, -105, -40, -114);
+            var3 = (IndexedSprite) null;
+            TextLineMetrics.a((IndexedSprite) null, -19, -90, -105, -40, -114);
           }
           stackIn_5_0 = (1 == param1.readBits(1, -1));
           return stackIn_5_0;

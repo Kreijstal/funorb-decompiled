@@ -229,7 +229,7 @@ class r extends DefaultTextWidgetRenderer {
               var2_int = param0 - EmailFormatValidator.field_j.position;
             }
             cb.field_j.readFully((byte) 66, EmailFormatValidator.field_j.payload, var2_int, EmailFormatValidator.field_j.position);
-            uk.field_a = id.correctedCurrentTimeMillis(71);
+            IndexedSpriteState.field_a = id.correctedCurrentTimeMillis(71);
             EmailFormatValidator.field_j.position = EmailFormatValidator.field_j.position + var2_int;
             if (param0 > EmailFormatValidator.field_j.position) {
               return false;

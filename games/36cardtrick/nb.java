@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class nb implements WidgetRenderer {
-    static wb[] field_d;
+    static IndexedSprite[] field_d;
     private int field_c;
     private BitmapFont field_b;
     private int field_a;

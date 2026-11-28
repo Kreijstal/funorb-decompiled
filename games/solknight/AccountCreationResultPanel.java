@@ -74,7 +74,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             } else {
               if (param2.statusCode == 5) {
                 var5.addActionButton(11, AgeValidator.field_k, 1);
-                var5.addActionButton(17, ph.field_e, 1);
+                var5.addActionButton(17, IndexedSpriteState.field_e, 1);
               } else {
                 var5.addActionButton(-1, u.field_e, 1);
               }

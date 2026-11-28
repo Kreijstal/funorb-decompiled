@@ -631,7 +631,7 @@ final class pc extends ci {
               stackIn_20_1 = (param2) && (0L == BoundedRandomAccessFile.field_e);
               stackIn_19_0.field_tb = stackIn_20_1;
               var10 = 2;
-              if (null != hd.field_n) {
+              if (null != IndexedSpriteState.field_n) {
                 if (null == d.field_Jb) {
                   bi.field_d = new boolean[qa.field_e];
                   d.field_Jb = new byte[qa.field_e];
@@ -655,9 +655,9 @@ final class pc extends ci {
                     var12 = stackIn_69_0;
                     while (true) {
                       stackIn_35_0 = ~var12;
-                      stackIn_35_1 = ~hd.field_n.length;
+                      stackIn_35_1 = ~IndexedSpriteState.field_n.length;
                       if (stackIn_35_0 > stackIn_35_1) {
-                        var24 = hd.field_n[var12];
+                        var24 = IndexedSpriteState.field_n[var12];
                         var21 = var24;
                         var20 = var21;
                         var13 = var20;

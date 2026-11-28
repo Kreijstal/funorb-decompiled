@@ -10,14 +10,14 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static int field_I;
     static AccountRequestState field_E;
 
-    final static ek i(int param0) {
-        ek var1 = null;
+    final static IndexedSprite i(int param0) {
+        IndexedSprite var1 = null;
         if (param0 >= 88) {
-          var1 = new ek(StripedProgressWidget.field_G, wd.field_b, ak.field_c[0], RasterBuffer.field_c[0], vc.field_b[0], ih.field_d[0], ih.field_b[0], gj.field_w);
+          var1 = new IndexedSprite(StripedProgressWidget.field_G, wd.field_b, ak.field_c[0], RasterBuffer.field_c[0], vc.field_b[0], ih.field_d[0], ih.field_b[0], gj.field_w);
           ResizableModalDialog.f((byte) -113);
           return var1;
         }
-        return (ek) null;
+        return (IndexedSprite) null;
     }
 
     final int getProgressPercent(boolean param0) {
@@ -40,12 +40,12 @@ final class DiskArchiveRequest extends ArchiveRequest {
     DiskArchiveRequest() {
     }
 
-    final static ek a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite a(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        ek stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;

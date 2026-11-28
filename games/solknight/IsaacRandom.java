@@ -8,7 +8,7 @@ final class IsaacRandom {
     private int field_a;
     private int field_c;
     private int field_j;
-    static od[] field_i;
+    static IndexedSprite[] field_i;
     static IntrusiveDeque field_b;
     static Sprite field_d;
     static char[] field_g;

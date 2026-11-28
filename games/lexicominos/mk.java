@@ -15,7 +15,7 @@ final class mk extends IntrusiveNode {
         }
         if (param0 == 14891) {
           AccountCreationResultPanel.field_tb = true;
-          q.a((byte) -69, true);
+          IndexedSpriteState.a((byte) -69, true);
           ta.field_g = 0;
           return;
         }

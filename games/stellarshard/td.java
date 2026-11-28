@@ -47,7 +47,7 @@ final class td {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (dj.field_a != o.field_l) {
+          if (dj.field_a != IndexedSpriteState.field_l) {
             stackIn_23_0 = -1;
             return stackIn_23_0;
           }

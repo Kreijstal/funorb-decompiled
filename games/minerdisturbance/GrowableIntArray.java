@@ -53,15 +53,15 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static ln[] a(int param0) {
+    final static IndexedSprite[] a(int param0) {
         int var2 = 0;
         int var3 = MinerDisturbance.field_ab;
-        ln[] var1 = new ln[sc.field_d];
+        IndexedSprite[] var1 = new IndexedSprite[sc.field_d];
         if (param0 >= -104) {
-          return (ln[]) null;
+          return (IndexedSprite[]) null;
         }
         for (var2 = 0; var2 < sc.field_d; var2++) {
-          var1[var2] = new ln(pf.field_c, wd.field_a, bg.field_d[var2], oc.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], ClientException.field_b[var2], af.field_p);
+          var1[var2] = new IndexedSprite(pf.field_c, wd.field_a, bg.field_d[var2], oc.field_e[var2], qk.field_b[var2], MusicPatchEnvelope.field_e[var2], ClientException.field_b[var2], af.field_p);
         }
         ec.a((byte) -76);
         return var1;

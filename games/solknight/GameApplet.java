@@ -559,7 +559,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 if (var2.width < UiWidget.field_l) {
                   return;
                 }
-                if (var2.height < ph.field_c) {
+                if (var2.height < IndexedSpriteState.field_c) {
                   return;
                 }
               }
@@ -868,7 +868,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ib.field_l = this;
               ib.field_j = 0;
               cf.field_d = param5;
-              ph.field_c = param5;
+              IndexedSpriteState.field_c = param5;
               LabeledWidgetContainer.field_J = param6;
               IntrusiveDeque.field_g = 0;
               SecondaryNodeDeque.field_c = ia.g(-33);

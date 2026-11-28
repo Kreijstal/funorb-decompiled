@@ -688,7 +688,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime124 = NodeHashTableIterator.a("LEVEL_NAME_NOT_REACHED", param1 - 133);
           if (null != var2Lifetime124) {
-            pe.field_i = mj.a((byte) -121, var2Lifetime124);
+            IndexedSpriteState.field_i = mj.a((byte) -121, var2Lifetime124);
           }
           var2Lifetime125 = NodeHashTableIterator.a("LEVEL_CLICK_TO_START", 125);
           if (var2Lifetime125 != null) {

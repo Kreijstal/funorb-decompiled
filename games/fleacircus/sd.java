@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sd {
-    static bi field_e;
+    static IndexedSprite field_e;
     static PacketBuffer field_i;
     static RgbSprite field_c;
     static int field_a;

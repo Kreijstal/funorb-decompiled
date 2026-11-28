@@ -279,7 +279,7 @@ final class ui {
             } else {
               if (0 == var6) {
                 if (gd.field_j == null &&
-                  fq.field_i) {
+                  IndexedSpriteState.field_i) {
                   var4 = "[" + SpriteState.field_A + "] ";
                 }
                 if (gd.field_j != null) {

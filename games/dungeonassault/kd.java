@@ -69,7 +69,7 @@ final class kd {
           var10 = var8;
           var3 = var10.readUnsignedByte(true);
           var10.beginBitAccess(false);
-          ch.field_n = lo.a(var10, (byte) -128);
+          ch.field_n = IndexedSpriteState.a(var10, (byte) -128);
           RaiderRecruitmentScreen.field_w = new qh[var3];
           lk.field_R = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
@@ -157,22 +157,22 @@ final class kd {
 
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
-        if (var1 < lo.field_f) {
-          fb.field_c = fb.field_c + (-var1 + lo.field_f);
+        if (var1 < IndexedSpriteState.field_f) {
+          fb.field_c = fb.field_c + (-var1 + IndexedSpriteState.field_f);
           if (param0 == -2456) {
-            lo.field_f = var1;
+            IndexedSpriteState.field_f = var1;
             return fb.field_c + var1;
           }
           kd.b(-64);
-          lo.field_f = var1;
+          IndexedSpriteState.field_f = var1;
           return fb.field_c + var1;
         }
         if (param0 != -2456) {
           kd.b(-64);
-          lo.field_f = var1;
+          IndexedSpriteState.field_f = var1;
           return fb.field_c + var1;
         }
-        lo.field_f = var1;
+        IndexedSpriteState.field_f = var1;
         return fb.field_c + var1;
     }
 

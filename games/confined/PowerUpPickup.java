@@ -367,7 +367,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                       param1.field_eb = true;
                       kc.a(fa.field_T, (TunnelEntity) (this), 121, param1.field_Ob);
                       if (param1.field_Ob) {
-                        pk.a((byte) 87, b.a(new String[]{kc.field_r}, ld.field_b, 1177));
+                        pk.a((byte) 87, b.a(new String[]{kc.field_r}, IndexedSpriteState.field_b, 1177));
                         param1.field_Ob = false;
                       }
                       this.d(10797);

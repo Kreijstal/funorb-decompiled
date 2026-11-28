@@ -16,7 +16,7 @@ final class kk {
         try {
           if (param1 < 113) {
             var5 = (byte[]) null;
-            kk.a((wb[]) null, (byte[]) null, -29, 88, 105);
+            kk.a((IndexedSprite[]) null, (byte[]) null, -29, 88, 105);
           }
           var3_int = 0;
           while (param2 > 0) {
@@ -33,7 +33,7 @@ final class kk {
         }
     }
 
-    final static PalettedBitmapFont a(wb[] param0, byte[] param1, int param2, int param3, int param4) {
+    final static PalettedBitmapFont a(IndexedSprite[] param0, byte[] param1, int param2, int param3, int param4) {
         int var11_int = 0;
         byte[] array$0 = null;
         int incrementValue$3 = 0;

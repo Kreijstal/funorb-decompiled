@@ -147,7 +147,7 @@ final class MidiNoteMask extends IntrusiveNode {
               LabeledWidgetContainer.field_H.drawString(var6, var8Lifetime1, var1_int + ArchiveIndex.field_g, var5, -1);
               var1_int = var1_int + uc.field_i;
             } else {
-              kb.field_f.drawString(var6, var8Lifetime1, var1_int + ph.field_k, var5, -1);
+              kb.field_f.drawString(var6, var8Lifetime1, var1_int + IndexedSpriteState.field_k, var5, -1);
               var1_int = var1_int + (we.field_c + (EditableTextField.field_N + MusicPatchEnvelope.field_l));
             }
           }

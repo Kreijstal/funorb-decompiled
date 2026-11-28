@@ -254,7 +254,7 @@ final class NodeHashTableIterator implements Iterator {
             return true;
           }
           if (gd.field_j == null) {
-            if (!fq.field_i) {
+            if (!IndexedSpriteState.field_i) {
               if (gd.field_j == null) {
                 var33 = var7 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var33);

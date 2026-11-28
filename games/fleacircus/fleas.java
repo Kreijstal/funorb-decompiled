@@ -1036,7 +1036,7 @@ public final class fleas extends NetworkGameClient {
           ti.clearStaticReferences(-23740);
           nc.clearStaticReferences(param0 ^ -99);
           DualLinkNode.clearDeclaredStaticReferences(-6);
-          cm.a(param0 ^ -91);
+          IndexedSpriteState.a(param0 ^ -91);
           SpriteGeometry.clearStaticReferences((byte) 62);
           ea.clearStaticReferences((byte) -95);
           s.clearStaticReferences((byte) 123);
@@ -1509,7 +1509,7 @@ public final class fleas extends NetworkGameClient {
           if (ResourceArchive.field_p != null &&
             ResourceArchive.field_p.focusLost) {
             IntrusiveNode.a(false);
-            cm.a((byte) -28);
+            IndexedSpriteState.a((byte) -28);
           }
           stackIn_11_1 = (ResourceArchive.field_p != null);
           this.serviceFramework(stackIn_11_1, (byte) 63);
@@ -1930,7 +1930,7 @@ public final class fleas extends NetworkGameClient {
         ByteStorage.a(220, var2, 22050, 11, 22050, fg.field_q, (java.awt.Component) ((Object) ol.field_e), true);
         fb.field_c = 0;
         rg.field_n = 1;
-        cm.field_j = 0;
+        IndexedSpriteState.field_j = 0;
         this.configureOptionalPacketHandlers(false, true, true, true, param0 ^ 100);
         field_F = new Random();
         if (param0 != -14) {

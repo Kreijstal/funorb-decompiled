@@ -19,11 +19,11 @@ final class PcmOutputWorker implements Runnable {
         field_b = null;
         if (!param0) {
           byte[] var2 = (byte[]) null;
-          PcmOutputWorker.a(-5, (wb[]) null, (byte[]) null);
+          PcmOutputWorker.a(-5, (IndexedSprite[]) null, (byte[]) null);
         }
     }
 
-    final static BinaryBitmapFont a(int param0, wb[] param1, byte[] param2) {
+    final static BinaryBitmapFont a(int param0, IndexedSprite[] param1, byte[] param2) {
         int var9 = 0;
         BinaryBitmapFont stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;

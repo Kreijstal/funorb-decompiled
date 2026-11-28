@@ -214,7 +214,7 @@ final class ue extends IntrusiveNode {
         int var6;
         var6 = TorChallenge.field_F ? 1 : 0;
         var2 = 0;
-        var3 = jc.field_c;
+        var3 = IndexedSpriteState.field_c;
         if (var3 >= 5) {
           if (var3 >= 105) {
             if (var3 < 120) {

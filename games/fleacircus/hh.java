@@ -6,7 +6,7 @@ import java.util.*;
 final class hh {
     static Calendar field_c;
     static CrossfadingMidiPcmStream field_b;
-    static bi[] field_a;
+    static IndexedSprite[] field_a;
 
     public static void a(boolean param0) {
         if (param0) {

@@ -90,11 +90,11 @@ abstract class AwtRasterBuffer {
         field_i = null;
     }
 
-    final static ln a(ln param0, byte param1, int[] param2) {
-        ln var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, byte param1, int[] param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        ln stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -102,7 +102,7 @@ abstract class AwtRasterBuffer {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new ln(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var4 = 111 / ((param1 + 29) / 57);
           var3.field_k = param0.field_k;
           var3.field_n = param2;

@@ -10,14 +10,14 @@ final class ql extends ta {
         return 0;
     }
 
-    final static wj d(int param0) {
-        wj var1 = null;
+    final static IndexedSprite d(int param0) {
+        IndexedSprite var1 = null;
         if (param0 <= -33) {
-          var1 = new wj(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[0], MouseWheelInput.field_a[0], uo.field_l[0], je.field_c[0], ui.field_c[0], gh.field_z);
+          var1 = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[0], MouseWheelInput.field_a[0], uo.field_l[0], je.field_c[0], ui.field_c[0], gh.field_z);
           ok.a(2188450);
           return var1;
         }
-        return (wj) null;
+        return (IndexedSprite) null;
     }
 
     final ResultScenePhase b(boolean param0) {

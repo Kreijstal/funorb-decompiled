@@ -34,7 +34,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_l instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator(85);
             if (var3 != null) {
-              if (var3.getValidationStatus(-9362) == ph.field_g &&
+              if (var3.getValidationStatus(-9362) == IndexedSpriteState.field_g &&
                 !param0.equals(this.field_l.field_i)) {
                 stackIn_5_0 = IterableNodeHashTable.field_c;
                 return stackIn_5_0;
@@ -79,7 +79,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_l instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_l)).getFieldValidator(125);
             if (var3 != null &&
-              var3.getValidationStatus(-9362) != ph.field_g) {
+              var3.getValidationStatus(-9362) != IndexedSpriteState.field_g) {
               stackIn_6_0 = rg.field_f;
               return stackIn_6_0;
             }
@@ -90,7 +90,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param0.equals(this.field_l.field_i)) {
             stackIn_12_0 = rg.field_f;
           } else {
-            stackIn_12_0 = ph.field_g;
+            stackIn_12_0 = IndexedSpriteState.field_g;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

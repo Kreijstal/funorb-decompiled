@@ -16,7 +16,7 @@ final class cb {
         var1 = te.field_b;
         synchronized (var1) {
           DialogMessagePane.field_L = DialogMessagePane.field_L + 1;
-          wh.field_e = jc.field_h;
+          wh.field_e = IndexedSpriteState.field_h;
           ConfirmedEmailAvailabilityValidator.field_u = ProxyAuthenticationRequiredException.mouseX;
           ph.field_d = qb.mouseY;
           StripedProgressWidget.field_P = ua.field_c;

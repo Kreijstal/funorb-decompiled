@@ -36,7 +36,7 @@ final class md {
           }
           dupTemp$1 = id.correctedCurrentTimeMillis(94);
           ua.field_E = dupTemp$1;
-          uk.field_a = dupTemp$1;
+          IndexedSpriteState.field_a = dupTemp$1;
           if (fe.field_c.status != 1) {
             ra.field_b = ProgressDialog.field_fb;
           } else {

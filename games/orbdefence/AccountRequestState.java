@@ -597,7 +597,7 @@ final class AccountRequestState {
           }
           var2Lifetime69 = jk.a(1, "thingboss");
           if (null != var2Lifetime69) {
-            ia.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime69, -12465);
+            IndexedSpriteState.field_e = ProxyAuthenticationRequiredException.a(var2Lifetime69, -12465);
           }
           var2Lifetime70 = jk.a(1, "sneakoname");
           if (var2Lifetime70 != null) {

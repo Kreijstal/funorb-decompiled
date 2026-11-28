@@ -9,7 +9,7 @@ final class BitPacketBuffer extends PacketBuffer {
 
     final static void beginCredentialLogin(String param0, String param1, int param2) {
         try {
-          ne.a(false, param1, param0, param2 ^ 150);
+          IndexedSpriteState.a(false, param1, param0, param2 ^ 150);
           if (param2 != 0) {
             field_k = 30;
           }

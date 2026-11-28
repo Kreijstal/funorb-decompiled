@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ld {
+abstract class IndexedSpriteState {
     static int field_l;
     int field_g;
     int field_e;
@@ -20,7 +20,7 @@ abstract class ld {
         boolean stackIn_50_0 = false;
         boolean stackIn_64_0 = false;
         if (param0 != -21) {
-          ld.a((byte) -32, '\005');
+          IndexedSpriteState.a((byte) -32, '\005');
           if (48 > param1) {
             if (param1 >= 65 &&
               param1 <= 90) {
@@ -87,7 +87,7 @@ abstract class ld {
         return stackIn_50_0;
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
@@ -99,7 +99,7 @@ abstract class ld {
         field_k = null;
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
         field_b = "Hold <%0> to charge, and release to fire";

@@ -99,14 +99,14 @@ final class fk extends kl {
 
     final static void a(byte param0, wh param1) {
         if (param1 == null) {
-          lo.a(param0 ^ 13, true, (MusicTrack) null, 64, 0);
+          IndexedSpriteState.a(param0 ^ 13, true, (MusicTrack) null, 64, 0);
           return;
         }
         try {
           if (param0 != 121) {
             field_s = (String) null;
           }
-          lo.a(85, true, param1.field_b, 64, param1.field_f);
+          IndexedSpriteState.a(85, true, param1.field_b, 64, param1.field_f);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fk.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

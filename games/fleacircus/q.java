@@ -3,7 +3,7 @@
  */
 final class q {
     static int field_d;
-    static bi field_c;
+    static IndexedSprite field_c;
     static int[] field_a;
     static String[] field_b;
 
@@ -57,7 +57,7 @@ final class q {
         try {
           var10 = AccountRequestState.field_a;
           if (!param0) {
-            field_c = (bi) null;
+            field_c = (IndexedSprite) null;
           }
           var2 = var10.readUnsignedByte(false);
           if (var2 == 0) {

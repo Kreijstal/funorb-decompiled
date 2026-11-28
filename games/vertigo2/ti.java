@@ -281,7 +281,7 @@ final class ti {
                 var24 = param6.field_A[var23];
                 var25 = param6.field_z[var23];
                 var26 = param6.field_y[var23];
-                fq.field_b[var23] = var9 + (var26 * var18 + var24 * var12 + var25 * var15 >> 16);
+                IndexedSpriteState.field_b[var23] = var9 + (var26 * var18 + var24 * var12 + var25 * var15 >> 16);
                 fd.field_t[var23] = var10 + (var16 * var25 + (var24 * var13 + var19 * var26) >> 16);
                 AlphaWidgetContainer.field_G[var23] = var11 + (var26 * var20 + var25 * var17 + var24 * var14 >> 16);
                 var24 = param6.field_s[var23];

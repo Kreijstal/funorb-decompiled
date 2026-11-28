@@ -9,7 +9,7 @@ final class kd {
     static String field_e;
     private String field_h;
     private int field_s;
-    private ln[] field_l;
+    private IndexedSprite[] field_l;
     static boolean field_i;
     static AccountRequestState field_p;
     private int field_f;
@@ -113,13 +113,13 @@ final class kd {
     }
 
     private final void b(byte param0) {
-        ln var2;
+        IndexedSprite var2;
         int var3;
         int var4;
         int var5;
-        ln var6;
-        ln var7;
-        ln var2Lifetime1;
+        IndexedSprite var6;
+        IndexedSprite var7;
+        IndexedSprite var2Lifetime1;
         var5 = MinerDisturbance.field_ab;
         if (null == this.field_l) {
           if (null == ql.field_m) {
@@ -134,7 +134,7 @@ final class kd {
           field_b = (String[][]) null;
         }
         if (var2 != null) {
-          var6.a(9, 58);
+          var6.draw(9, 58);
         } else {
           if (null != ql.field_m) {
             ql.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
@@ -178,7 +178,7 @@ final class kd {
         }
     }
 
-    private final void a(boolean param0, String param1, java.applet.Applet param2, boolean param3, ln[] param4, String[] param5) {
+    private final void a(boolean param0, String param1, java.applet.Applet param2, boolean param3, IndexedSprite[] param4, String[] param5) {
         RuntimeException runtimeException = null;
         String var7 = null;
         RuntimeException stackIn_14_0 = null;
@@ -296,7 +296,7 @@ final class kd {
         }
         this.field_g.draw(376, 339);
         this.field_q.draw(9, 9);
-        RegistrationAgreementPane.field_K.a(0, 0);
+        RegistrationAgreementPane.field_K.draw(0, 0);
         if (null != ah.field_d) {
           ah.field_d.draw(9, 257);
           ah.field_d.drawHorizontalFlip(558, 257);
@@ -612,7 +612,7 @@ final class kd {
         return 3;
     }
 
-    kd(java.applet.Applet param0, String param1, ln[] param2, String[] param3) {
+    kd(java.applet.Applet param0, String param1, IndexedSprite[] param2, String[] param3) {
         this.field_f = 0;
         this.field_o = true;
         this.field_t = 0;

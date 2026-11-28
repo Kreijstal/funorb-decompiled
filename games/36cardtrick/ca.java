@@ -38,12 +38,12 @@ final class ca {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         RgbSprite var17 = null;
-        wb[] var5 = null;
-        wb[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var19 = null;
         int[][] var16 = null;
         int[][] var7 = null;
-        wb[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
         RgbSprite var18 = null;
@@ -66,10 +66,10 @@ final class ca {
           var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) tb.field_c));
           lh.a("dropdown", param1, "commonui", 105);
           var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
-          ri.field_d = new wb[4];
-          fb.field_b = new wb[4];
-          nb.field_d = new wb[4];
-          var6 = new wb[][]{nb.field_d, fb.field_b, ri.field_d};
+          ri.field_d = new IndexedSprite[4];
+          fb.field_b = new IndexedSprite[4];
+          nb.field_d = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{nb.field_d, fb.field_b, ri.field_d};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -86,7 +86,7 @@ final class ca {
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            wb[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var14.length > var11_int; var11_int++) {
               var14[var11_int] = SocketArchiveNetworkClient.a(var5[var9], var19[var11_int], -88);
             }

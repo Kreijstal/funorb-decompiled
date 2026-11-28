@@ -127,7 +127,7 @@ final class vg {
               sc.field_d.field_tb = true;
               tn.field_j.field_db = jl.field_b;
               pk.field_g = true;
-              if (hd.field_n != null) {
+              if (IndexedSpriteState.field_n != null) {
                 d.field_Gb = false;
                 pk.field_g = false;
                 if (d.field_Jb == null) {

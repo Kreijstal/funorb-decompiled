@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class IndexedSprite extends lo {
+final class IndexedSprite extends IndexedSpriteState {
     byte[] field_j;
     int[] field_i;
 
@@ -106,7 +106,7 @@ final class IndexedSprite extends lo {
         IndexedSprite.blitPaletteReverse(SoftwareRasterizer.field_b, this.field_j, this.field_i, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    final void a(int param0, int param1) {
+    final void draw(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -212,7 +212,7 @@ final class IndexedSprite extends lo {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;

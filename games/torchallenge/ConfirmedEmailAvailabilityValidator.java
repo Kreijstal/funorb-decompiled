@@ -325,71 +325,71 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime18 = MouseInputHandler.a(95, "achievement_criteria,0");
           if (var2Lifetime18 != null) {
-            jc.field_j[0] = re.a(18990, var2Lifetime18);
+            IndexedSpriteState.field_j[0] = re.a(18990, var2Lifetime18);
           }
           var2Lifetime19 = MouseInputHandler.a(95, "achievement_criteria,1");
           if (null != var2Lifetime19) {
-            jc.field_j[1] = re.a(18990, var2Lifetime19);
+            IndexedSpriteState.field_j[1] = re.a(18990, var2Lifetime19);
           }
           var2Lifetime20 = MouseInputHandler.a(95, "achievement_criteria,2");
           if (null != var2Lifetime20) {
-            jc.field_j[2] = re.a(18990, var2Lifetime20);
+            IndexedSpriteState.field_j[2] = re.a(18990, var2Lifetime20);
           }
           var2Lifetime21 = MouseInputHandler.a(95, "achievement_criteria,3");
           if (null != var2Lifetime21) {
-            jc.field_j[3] = re.a(18990, var2Lifetime21);
+            IndexedSpriteState.field_j[3] = re.a(18990, var2Lifetime21);
           }
           var2Lifetime22 = MouseInputHandler.a(95, "achievement_criteria,4");
           if (var2Lifetime22 != null) {
-            jc.field_j[4] = re.a(18990, var2Lifetime22);
+            IndexedSpriteState.field_j[4] = re.a(18990, var2Lifetime22);
           }
           var2Lifetime23 = MouseInputHandler.a(95, "achievement_criteria,5");
           if (var2Lifetime23 != null) {
-            jc.field_j[5] = re.a(TorChallenge.a(param1, 18990), var2Lifetime23);
+            IndexedSpriteState.field_j[5] = re.a(TorChallenge.a(param1, 18990), var2Lifetime23);
           }
           var2Lifetime24 = MouseInputHandler.a(95, "achievement_criteria,6");
           if (var2Lifetime24 != null) {
-            jc.field_j[6] = re.a(18990, var2Lifetime24);
+            IndexedSpriteState.field_j[6] = re.a(18990, var2Lifetime24);
           }
           var2Lifetime25 = MouseInputHandler.a(95, "achievement_criteria,7");
           if (null != var2Lifetime25) {
-            jc.field_j[7] = re.a(18990, var2Lifetime25);
+            IndexedSpriteState.field_j[7] = re.a(18990, var2Lifetime25);
           }
           var2Lifetime26 = MouseInputHandler.a(95, "achievement_criteria,8");
           if (null != var2Lifetime26) {
-            jc.field_j[8] = re.a(param1 + 18990, var2Lifetime26);
+            IndexedSpriteState.field_j[8] = re.a(param1 + 18990, var2Lifetime26);
           }
           var2Lifetime27 = MouseInputHandler.a(95, "achievement_criteria,9");
           if (null != var2Lifetime27) {
-            jc.field_j[9] = re.a(18990, var2Lifetime27);
+            IndexedSpriteState.field_j[9] = re.a(18990, var2Lifetime27);
           }
           var2Lifetime28 = MouseInputHandler.a(95, "achievement_criteria,10");
           if (null != var2Lifetime28) {
-            jc.field_j[10] = re.a(18990, var2Lifetime28);
+            IndexedSpriteState.field_j[10] = re.a(18990, var2Lifetime28);
           }
           var2Lifetime29 = MouseInputHandler.a(95, "achievement_criteria,11");
           if (var2Lifetime29 != null) {
-            jc.field_j[11] = re.a(18990, var2Lifetime29);
+            IndexedSpriteState.field_j[11] = re.a(18990, var2Lifetime29);
           }
           var2Lifetime30 = MouseInputHandler.a(95, "achievement_criteria,12");
           if (var2Lifetime30 != null) {
-            jc.field_j[12] = re.a(18990, var2Lifetime30);
+            IndexedSpriteState.field_j[12] = re.a(18990, var2Lifetime30);
           }
           var2Lifetime31 = MouseInputHandler.a(95, "achievement_criteria,13");
           if (var2Lifetime31 != null) {
-            jc.field_j[13] = re.a(18990, var2Lifetime31);
+            IndexedSpriteState.field_j[13] = re.a(18990, var2Lifetime31);
           }
           var2Lifetime32 = MouseInputHandler.a(95, "achievement_criteria,14");
           if (var2Lifetime32 != null) {
-            jc.field_j[14] = re.a(18990, var2Lifetime32);
+            IndexedSpriteState.field_j[14] = re.a(18990, var2Lifetime32);
           }
           var2Lifetime33 = MouseInputHandler.a(95, "achievement_criteria,15");
           if (null != var2Lifetime33) {
-            jc.field_j[15] = re.a(TorChallenge.a(param1, 18990), var2Lifetime33);
+            IndexedSpriteState.field_j[15] = re.a(TorChallenge.a(param1, 18990), var2Lifetime33);
           }
           var2Lifetime34 = MouseInputHandler.a(95, "achievement_criteria,16");
           if (var2Lifetime34 != null) {
-            jc.field_j[16] = re.a(18990, var2Lifetime34);
+            IndexedSpriteState.field_j[16] = re.a(18990, var2Lifetime34);
           }
           var2Lifetime35 = MouseInputHandler.a(95, "score_colon_space");
           if (var2Lifetime35 != null) {

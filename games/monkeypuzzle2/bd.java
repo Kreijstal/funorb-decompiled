@@ -27,7 +27,7 @@ final class bd {
           }
           cd.a(param1 ^ -99);
           wg.field_j.closeAllDialogs(param1 ^ 25);
-          j.field_e = new LoginPanel(bh.field_b, (String) null, fk.field_a, param0, param2);
+          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, fk.field_a, param0, param2);
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {
@@ -62,7 +62,7 @@ final class bd {
           }
           cd.a(param1 ^ -99);
           wg.field_j.closeAllDialogs(param1 ^ 25);
-          j.field_e = new LoginPanel(bh.field_b, (String) null, fk.field_a, param0, param2);
+          j.field_e = new LoginPanel(IndexedSpriteState.field_b, (String) null, fk.field_a, param0, param2);
           StripedProgressWidget.field_C = new StandardContentDialog(wg.field_j, j.field_e);
           wg.field_j.showDialog((byte) -101, StripedProgressWidget.field_C);
         } catch (RuntimeException runtimeException) {

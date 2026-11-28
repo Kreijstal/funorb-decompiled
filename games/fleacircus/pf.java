@@ -376,7 +376,7 @@ final class pf {
           for (var4Lifetime2 = 0; var4Lifetime2 < fb.field_d.length; var4Lifetime2++) {
             stackIn_115_0 = ProxyAuthenticationRequiredException.field_d;
             if (0 > m.field_c[var4Lifetime2]) {
-              stackIn_116_1 = cm.field_f;
+              stackIn_116_1 = IndexedSpriteState.field_f;
             } else {
               stackIn_116_1 = hb.field_t;
             }
@@ -399,7 +399,7 @@ final class pf {
               var5Lifetime3 = var5Lifetime3 + ((ge.field_h << 1) + (GrowableIntArray.field_c + hb.field_t));
               vh.field_j[var4Lifetime3][3] = hb.field_t + (ge.field_h << 1);
             } else {
-              var5Lifetime3 = var5Lifetime3 + cm.field_f;
+              var5Lifetime3 = var5Lifetime3 + IndexedSpriteState.field_f;
             }
             var4Lifetime3++;
           }

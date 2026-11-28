@@ -73,7 +73,7 @@ final class nk extends UiPanel {
         this.a(param2, 29138, param4);
     }
 
-    final static void a(int param0, String[][] param1, Archive param2, byte param3, int param4, byte[] param5, Sprite[][] param6, String[][] param7, String[] param8, byte[] param9, String[] param10, Sprite[][] param11, Archive param12, Archive param13, int[] param14, int param15, boolean param16, u[] param17, int[] param18) {
+    final static void a(int param0, String[][] param1, Archive param2, byte param3, int param4, byte[] param5, Sprite[][] param6, String[][] param7, String[] param8, byte[] param9, String[] param10, Sprite[][] param11, Archive param12, Archive param13, int[] param14, int param15, boolean param16, IndexedSprite[] param17, int[] param18) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -211,7 +211,7 @@ final class nk extends UiPanel {
         int var5Lifetime1;
         if (param2 != -24692) {
           int[] var6 = (int[]) null;
-          nk.a(-81, (String[][]) null, (Archive) null, (byte) -46, -84, (byte[]) null, (Sprite[][]) null, (String[][]) null, (String[]) null, (byte[]) null, (String[]) null, (Sprite[][]) null, (Archive) null, (Archive) null, (int[]) null, 45, true, (u[]) null, (int[]) null);
+          nk.a(-81, (String[][]) null, (Archive) null, (byte) -46, -84, (byte[]) null, (Sprite[][]) null, (String[][]) null, (String[]) null, (byte[]) null, (String[]) null, (Sprite[][]) null, (Archive) null, (Archive) null, (int[]) null, 45, true, (IndexedSprite[]) null, (int[]) null);
           var4 = -param1;
           if (this.field_Lb != null) {
             var4 = this.field_Lb.j(-21391);

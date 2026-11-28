@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ib implements uj {
-    static ln[] field_c;
+    static IndexedSprite[] field_c;
     static Sprite field_a;
     static int[] field_b;
 

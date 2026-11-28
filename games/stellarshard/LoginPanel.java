@@ -66,7 +66,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = o.field_c;
+              stackIn_19_3 = IndexedSpriteState.field_c;
             }
             this.field_J = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_M) {

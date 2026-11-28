@@ -1336,7 +1336,7 @@ final class GameScreen {
           var18 = -param0[1];
           var17_int = -param0[0];
           if (var19Lifetime1 < 0) {
-            param13.a(var17_int, var18);
+            param13.draw(var17_int, var18);
           }
           if (var19Lifetime1 >= 0 ||
             var26 != 0) {
@@ -1694,19 +1694,19 @@ final class GameScreen {
               if (var27 != 0) {
                 if (var21Lifetime1 >= 0) {
                   param3.a(var16_int, var17, var21Lifetime1, 1);
-                  param3.a(var16_int, var17);
+                  param3.draw(var16_int, var17);
                 } else {
-                  param3.a(var16_int, var17);
+                  param3.draw(var16_int, var17);
                 }
               }
             }} else {
             if (var21Lifetime1 >= 0) {
               param3.a(var16_int, var17, var21Lifetime1, 1);
               if (var27 != 0) {
-                param3.a(var16_int, var17);
+                param3.draw(var16_int, var17);
               }
             } else {
-              param3.a(var16_int, var17);
+              param3.draw(var16_int, var17);
             }
           }
           var17Lifetime1 = -param1[var23][1];
@@ -2001,7 +2001,7 @@ final class GameScreen {
           if (kf.field_b == 3) {
             var13 += 10;
           }
-          var25 = SecondaryNodeDequeIterator.field_e.wrapText(jc.field_j[var19], new int[]{var13}, var24);
+          var25 = SecondaryNodeDequeIterator.field_e.wrapText(IndexedSpriteState.field_j[var19], new int[]{var13}, var24);
           var15 = var22 + (var6Lifetime3 + var15);
           ArchiveIndex.field_x.drawString(BufferedSocket.field_n[var19], var15, var21, 0, -1);
           var21 = var21 + var20;
@@ -4458,7 +4458,7 @@ final class GameScreen {
           }
           var17_int = -param1[0];
           if (0 > var21Lifetime1) {
-            param4.a(var17_int, var18);
+            param4.draw(var17_int, var18);
           }
           if (0 <= var21Lifetime1 ||
             var24 != 0) {
@@ -6557,7 +6557,7 @@ final class GameScreen {
           }
           if (0 > var8) {
             if (param5 != null) {
-              param5.a(param2, param1);
+              param5.draw(param2, param1);
               if (var10 == 0) {
                 return;
               }

@@ -678,14 +678,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Insets var6 = null;
         try {
           var2_long = pf.correctedCurrentTimeMillis(0);
-          var4 = dl.field_a[bh.field_f];
-          dl.field_a[bh.field_f] = var2_long;
+          var4 = dl.field_a[IndexedSpriteState.field_f];
+          dl.field_a[IndexedSpriteState.field_f] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
             FullscreenStatusDialog.field_T = (32000 + (var6_int >> 1)) / var6_int;
           }
-          bh.field_f = bh.field_f + 1 & 31;
+          IndexedSpriteState.field_f = IndexedSpriteState.field_f + 1 & 31;
           if (param0 != 57) {
             this.run();
           }

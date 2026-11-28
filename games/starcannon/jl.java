@@ -382,7 +382,7 @@ final class jl {
             DropTargetWidgetContainer.field_y.drawString(ModalDialogHost.field_y, 320 - param1, var3, 16777215, -1);
             var3 += 30;
             var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(s.field_a, var4, var3, var5, var6, 49407, -1, 0, 0, 14) * 14);
-            DropTargetWidgetContainer.field_w[4 + pd.field_a * 8].c(var4, -6 + var3);
+            DropTargetWidgetContainer.field_w[4 + pd.field_a * 8].draw(var4, -6 + var3);
             var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(FrameTimer.field_a, var4 + 40, var3, -40 + var5, var6, 49407, -1, 0, 0, 14));
             var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(ac.field_c, var4, var3, var5, var6, 49407, -1, 0, 0, 14));
             var3 = var3 + (DropTargetWidgetContainer.field_y.drawParagraph(ModalDialog.field_y, var4, var3, var5, var6, 49407, -1, 0, 0, 14) * 14 + 14);
@@ -396,26 +396,26 @@ final class jl {
             if (var7 == 2) {
               DropTargetWidgetContainer.field_y.drawString(vc.field_k, -param1 + 320, var3, 16777215, -1);
               var3 += 30;
-              DropTargetWidgetContainer.field_w[0 + 8 * pd.field_a].c(var4, -6 + var3);
+              DropTargetWidgetContainer.field_w[0 + 8 * pd.field_a].draw(var4, -6 + var3);
               var3 = var3 + (14 * DropTargetWidgetContainer.field_y.drawParagraph(gf.field_e, var4 + 40, var3, var5 - 40, var6, 49407, -1, 0, 0, 14) + 14);
-              DropTargetWidgetContainer.field_w[1 + 8 * pd.field_a].c(var4, -6 + var3);
+              DropTargetWidgetContainer.field_w[1 + 8 * pd.field_a].draw(var4, -6 + var3);
               var3 = var3 + (14 * DropTargetWidgetContainer.field_y.drawParagraph(ByteArrayPoolSupport.field_i, var4 + 40, var3, var5 - 40, var6, 49407, -1, 0, 0, 14) + 14);
-              DropTargetWidgetContainer.field_w[2 + pd.field_a * 8].c(var4, -6 + var3);
+              DropTargetWidgetContainer.field_w[2 + pd.field_a * 8].draw(var4, -6 + var3);
               var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(ImageProducerRasterBuffer.field_k, var4 + 40, var3, var5 - 40, var6, 49407, -1, 0, 0, 14));
-              DropTargetWidgetContainer.field_w[8 * pd.field_a + 5].c(var4, -6 + var3);
+              DropTargetWidgetContainer.field_w[8 * pd.field_a + 5].draw(var4, -6 + var3);
               var3 = var3 + (14 * DropTargetWidgetContainer.field_y.drawParagraph(a.field_c, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) + 14);
               DropTargetWidgetContainer.field_y.drawParagraph(la.field_a, var4, var3, var5, var6, 16777215, -1, 0, 0, 14);
             } else {
               if (3 == var7) {
                 DropTargetWidgetContainer.field_y.drawString(AgeValidator.field_k, -param1 + 320, var3, 16777215, -1);
                 var3 += 30;
-                DropTargetWidgetContainer.field_w[pd.field_a * 8 + 4].c(var4, -6 + var3);
+                DropTargetWidgetContainer.field_w[pd.field_a * 8 + 4].draw(var4, -6 + var3);
                 var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(hb.field_g, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14));
-                DropTargetWidgetContainer.field_w[6 + 8 * pd.field_a].c(var4, var3 - 6);
+                DropTargetWidgetContainer.field_w[6 + 8 * pd.field_a].draw(var4, var3 - 6);
                 var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(CachedArchiveSource.field_x, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) * 14);
-                DropTargetWidgetContainer.field_w[pd.field_a * 8 + 7].c(var4, var3 - 6);
+                DropTargetWidgetContainer.field_w[pd.field_a * 8 + 7].draw(var4, var3 - 6);
                 var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(TextHotspotBounds.field_i, 40 + var4, var3, var5 - 40, var6, 49407, -1, 0, 0, 14) * 14);
-                DropTargetWidgetContainer.field_w[8 * pd.field_a + 3].c(var4, var3 - 6);
+                DropTargetWidgetContainer.field_w[8 * pd.field_a + 3].draw(var4, var3 - 6);
                 var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(NetworkArchiveRequest.field_y, 40 + var4, var3, var5 - 40, var6, 49407, -1, 0, 0, 14));
                 DropTargetWidgetContainer.field_y.drawParagraph(RichTextWidget.field_B, var4, var3, var5, var6, 16777215, -1, 0, 0, 14);
               }
@@ -1227,10 +1227,10 @@ final class jl {
         return 630 - bj.field_c[this.field_f] - a.field_b.stringWidth(mj.field_c[jh.field_c[this.field_f][param1]]);
     }
 
-    final static id a(int param0, ResourceArchive param1, byte param2, int param3) {
+    final static IndexedSprite a(int param0, ResourceArchive param1, byte param2, int param3) {
         RuntimeException var4 = null;
-        id stackIn_5_0 = null;
-        id stackIn_7_0 = null;
+        IndexedSprite stackIn_5_0 = null;
+        IndexedSprite stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -1243,7 +1243,7 @@ final class jl {
             stackIn_7_0 = qi.a(14609);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (id) null;
+          stackIn_5_0 = (IndexedSprite) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

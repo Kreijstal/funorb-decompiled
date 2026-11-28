@@ -418,12 +418,12 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static u[] a(byte param0, String param1, String param2, Archive param3) {
+    final static IndexedSprite[] a(byte param0, String param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         byte[] var6 = null;
-        u[] stackIn_3_0 = null;
+        IndexedSprite[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

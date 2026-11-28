@@ -247,7 +247,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return;
           }
           if (var2 != 2) {
-            kk.a("A1: " + bh.a((byte) -31), (byte) 101, (Throwable) null);
+            kk.a("A1: " + IndexedSpriteState.a((byte) -31), (byte) 101, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }

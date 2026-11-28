@@ -469,11 +469,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static wb a(wb param0, int[] param1, int param2) {
-        wb var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, int[] param1, int param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        wb stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -481,7 +481,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new wb(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_c = param0.field_c;
           var3.field_j = param1;
           var3.field_b = param0.field_b;

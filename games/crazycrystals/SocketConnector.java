@@ -1089,7 +1089,7 @@ abstract class SocketConnector {
           }
           var2Lifetime192 = LevelProgressUpdate.loadRootArchiveFile("earth_information", 1);
           if (null != var2Lifetime192) {
-            wi.field_b = fa.a((byte) -115, var2Lifetime192);
+            IndexedSpriteState.field_b = fa.a((byte) -115, var2Lifetime192);
           }
           var2Lifetime193 = LevelProgressUpdate.loadRootArchiveFile("hole_name", 1);
           if (null != var2Lifetime193) {

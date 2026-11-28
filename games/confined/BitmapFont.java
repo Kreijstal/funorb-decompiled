@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class BitmapFont extends DualLinkNode {
-    private ld[] field_t;
+    private IndexedSpriteState[] field_t;
     private int[] field_K;
     int field_C;
     private static StringBuilder field_s;
@@ -138,7 +138,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        ld var11_ref_ld = null;
+        IndexedSpriteState var11_ref_ld = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;
@@ -176,9 +176,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var12 = stackIn_27_0;
                                   if (field_F != 256) {
-                                    var11_ref_ld.a(param1, param2 + this.field_v - var12, field_F);
+                                    var11_ref_ld.drawAlpha(param1, param2 + this.field_v - var12, field_F);
                                   } else {
-                                    var11_ref_ld.a(param1, param2 + this.field_v - var12);
+                                    var11_ref_ld.draw(param1, param2 + this.field_v - var12);
                                   }
                                   param1 = param1 + var11_ref_ld.field_i;
                                   var5 = 0;

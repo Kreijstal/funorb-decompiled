@@ -9,7 +9,7 @@ final class jf {
     private String field_c;
 
     final static void a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
-        ln[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -26,11 +26,11 @@ final class jf {
         Bzip2State.field_g = (BitmapFont) ((Object) oc.a(param3, (byte) 125, "commonui", "arezzo14bold", param0));
         Sprite var17 = new Sprite(param1.getFileByName("", param2 ^ 18, "button.gif"), (java.awt.Component) ((Object) ef.field_c));
         pb.a("commonui", param0, "dropdown", (byte) -77);
-        ln[] var5 = tb.a("screen_options", "commonui", param0, 1);
-        DequeWidgetContainer.field_F = new ln[4];
-        kc.field_f = new ln[4];
-        qe.field_c = new ln[4];
-        ln[][] var6 = new ln[][]{DequeWidgetContainer.field_F, kc.field_f, qe.field_c};
+        IndexedSprite[] var5 = tb.a("screen_options", "commonui", param0, 1);
+        DequeWidgetContainer.field_F = new IndexedSprite[4];
+        kc.field_f = new IndexedSprite[4];
+        qe.field_c = new IndexedSprite[4];
+        IndexedSprite[][] var6 = new IndexedSprite[][]{DequeWidgetContainer.field_F, kc.field_f, qe.field_c};
         int[][] var19 = new int[4][];
         int[][] var16 = var19;
         int[][] var7 = var16;
@@ -44,7 +44,7 @@ final class jf {
         var19[3][var8Lifetime1] = 4767999;
         for (var9 = 0; 3 > var9; var9++) {
           var14 = var6[var9];
-          ln[] var10 = var14;
+          IndexedSprite[] var10 = var14;
           for (var11_int = 0; var14.length > var11_int; var11_int++) {
             var14[var11_int] = AwtRasterBuffer.a(var5[var9], (byte) -114, var19[var11_int]);
           }

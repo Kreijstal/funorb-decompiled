@@ -320,7 +320,7 @@ final class BufferedSocket implements Runnable {
           DirectByteStorage.field_i = param3;
           vg.field_f = param1;
           EmailFormatValidator.field_m = param4;
-          hd.field_e = param0;
+          IndexedSpriteState.field_e = param0;
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "hn.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

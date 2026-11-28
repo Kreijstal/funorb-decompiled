@@ -176,7 +176,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   rg.a(re.field_j, var5_intLifetime2, -257);
                   re.field_j = null;
                 } else {
-                  wi.field_h = go.field_h;
+                  IndexedSpriteState.field_h = go.field_h;
                   MouseInputHandler.a((byte) 63);
                   BoundedRandomAccessFile.field_c = false;
                   hp.field_s = 10;

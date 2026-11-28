@@ -220,7 +220,7 @@ final class ak {
                 pd.field_l = -1;
                 be.field_a = var9Lifetime1;
               } else {
-                ArchiveProvider.a(cm.b(param1 ^ 15059), true);
+                ArchiveProvider.a(IndexedSpriteState.b(param1 ^ 15059), true);
                 InteractiveWidget.field_A = new Boolean(sd.a(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }

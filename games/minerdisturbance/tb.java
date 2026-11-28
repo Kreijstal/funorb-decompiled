@@ -106,12 +106,12 @@ final class tb implements uj {
         return "Make Ore Gold";
     }
 
-    final static ln[] a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] a(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        ln[] stackIn_2_0 = null;
-        ln[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -123,7 +123,7 @@ final class tb implements uj {
         try {
           var4_int = param2.getGroupIdByName(125, param1);
           if (param3 != 1) {
-            stackIn_2_0 = (ln[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var5 = param2.getFileIdByName(param0, var4_int, -120);

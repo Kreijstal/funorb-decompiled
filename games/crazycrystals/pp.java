@@ -45,7 +45,7 @@ final class pp extends IntrusiveNode {
         }
     }
 
-    final static PalettedBitmapFont a(int[] param0, byte param1, int param2, byte[] param3, wj[] param4) {
+    final static PalettedBitmapFont a(int[] param0, byte param1, int param2, byte[] param3, IndexedSprite[] param4) {
         int var12_int = 0;
         byte[] array$0 = null;
         int var24_int = 0;

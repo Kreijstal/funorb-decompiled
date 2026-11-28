@@ -1009,7 +1009,7 @@ final class MidiPcmStream extends PcmStream {
             if (null == aj.field_d) {
               return;
             }
-            stackIn_12_0 = hd.field_g;
+            stackIn_12_0 = IndexedSpriteState.field_g;
             stackIn_12_1 = -83;
             stackIn_12_2 = null;
             stackIn_12_3 = null;

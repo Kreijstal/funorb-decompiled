@@ -95,12 +95,12 @@ final class fb {
         int var1 = 101 % ((param0 + 55) / 52);
     }
 
-    final static bi[] a(ResourceArchive param0, byte param1, String param2, String param3) {
+    final static IndexedSprite[] a(ResourceArchive param0, byte param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        bi[] stackIn_2_0 = null;
-        bi[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -112,7 +112,7 @@ final class fb {
         try {
           var4_int = param0.getGroupIdByName(param2, (byte) -100);
           if (param1 != 45) {
-            stackIn_2_0 = (bi[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var5 = param0.getFileIdByName(param3, (byte) -15, var4_int);

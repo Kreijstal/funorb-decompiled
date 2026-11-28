@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class wi {
+abstract class IndexedSpriteState {
     int field_d;
     static long field_h;
     int field_a;
@@ -34,7 +34,7 @@ abstract class wi {
             var4_int = 0;
             if (param0 != 48) {
               var12 = (CharSequence) null;
-              wi.a(-107, 91, (CharSequence) null, true);
+              IndexedSpriteState.a(-107, 91, (CharSequence) null, true);
             }
             var5 = 0;
             var6 = 0;
@@ -93,7 +93,7 @@ abstract class wi {
         }
     }
 
-    final static BinaryBitmapFont a(int param0, wj[] param1, byte[] param2) {
+    final static BinaryBitmapFont a(int param0, IndexedSprite[] param1, byte[] param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -170,7 +170,7 @@ abstract class wi {
         }
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     public static void clearStaticReferences(int param0) {
         field_b = null;
@@ -190,7 +190,7 @@ abstract class wi {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
         field_b = "This is earth.<br>Dig your way through it<br>to get to the crystals.";

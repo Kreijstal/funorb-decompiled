@@ -130,7 +130,7 @@ final class dc extends TextureOperator {
             pl.field_q = 2147483647;
             PlayerAvatarRenderer.field_p = 2147483647;
             hj.field_d = 2147483647;
-            fq.field_g = 2147483647;
+            IndexedSpriteState.field_g = 2147483647;
             var15 = this.field_y * DialogMessagePane.field_O[var14] + 2048;
             var16 = var15 >> 12;
             var17 = 1 + var16;
@@ -223,20 +223,20 @@ final class dc extends TextureOperator {
                 if (var11 >= pl.field_q) {
                   if (hj.field_d <= var11) {
                     if (PlayerAvatarRenderer.field_p > var11) {
-                      fq.field_g = PlayerAvatarRenderer.field_p;
+                      IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
                       PlayerAvatarRenderer.field_p = var11;
                     } else {
-                      if (var11 < fq.field_g) {
-                        fq.field_g = var11;
+                      if (var11 < IndexedSpriteState.field_g) {
+                        IndexedSpriteState.field_g = var11;
                       }
                     }
                   } else {
-                    fq.field_g = PlayerAvatarRenderer.field_p;
+                    IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
                     PlayerAvatarRenderer.field_p = hj.field_d;
                     hj.field_d = var11;
                   }
                 } else {
-                  fq.field_g = PlayerAvatarRenderer.field_p;
+                  IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
                   PlayerAvatarRenderer.field_p = hj.field_d;
                   hj.field_d = pl.field_q;
                   pl.field_q = var11;
@@ -254,7 +254,7 @@ final class dc extends TextureOperator {
                       var3[var14] = -pl.field_q + hj.field_d;
                     }
                   } else {
-                    var3[var14] = fq.field_g;
+                    var3[var14] = IndexedSpriteState.field_g;
                   }
                 } else {
                   var3[var14] = PlayerAvatarRenderer.field_p;

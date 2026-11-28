@@ -7,7 +7,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static tj field_d;
     static boolean field_b;
     static String field_h;
-    static u[] field_e;
+    static IndexedSprite[] field_e;
     static boolean field_a;
     static BufferedRandomAccessFile[] field_g;
     static int field_c;

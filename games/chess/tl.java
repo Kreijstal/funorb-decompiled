@@ -172,12 +172,12 @@ final class tl extends ci {
         if (param0 != 31553) {
           tl.a(-57, -23, 14, -33);
         }
-        if (hd.field_l.beginBackward(-18110) != null) {
+        if (IndexedSpriteState.field_l.beginBackward(-18110) != null) {
           fieldTemp$0 = InteractiveWidget.field_K + 1;
           InteractiveWidget.field_K = InteractiveWidget.field_K + 1;
           if (fieldTemp$0 == 335) {
             InteractiveWidget.field_K = 0;
-            hd.field_l.removeLast(1184188328);
+            IndexedSpriteState.field_l.removeLast(1184188328);
           }
         }
     }

@@ -104,7 +104,7 @@ final class wn {
         int var2 = -117 % ((30 - param0) / 60);
     }
 
-    final static void a(String[] args, byte[] param1, int[] param2, String[][] param3, u[] param4, Archive param5, Archive param6, byte param7, Sprite[][] param8, String[][] param9, Archive param10, int param11, byte[] param12, Sprite[][] param13, int param14, int[] param15, boolean param16) {
+    final static void a(String[] args, byte[] param1, int[] param2, String[][] param3, IndexedSprite[] param4, Archive param5, Archive param6, byte param7, Sprite[][] param8, String[][] param9, Archive param10, int param11, byte[] param12, Sprite[][] param13, int param14, int[] param15, boolean param16) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -141,7 +141,7 @@ final class wn {
           nk.a(param14, param9, param5, (byte) 58, param11, param1, param13, param3, args, param12, (String[]) null, param8, param10, param6, param2, 1, param16, param4, param15);
           if (param7 != -42) {
             var18 = (int[]) null;
-            wn.a((String[]) null, (byte[]) null, (int[]) null, (String[][]) null, (u[]) null, (Archive) null, (Archive) null, (byte) -38, (Sprite[][]) null, (String[][]) null, (Archive) null, 49, (byte[]) null, (Sprite[][]) null, 77, (int[]) null, true);
+            wn.a((String[]) null, (byte[]) null, (int[]) null, (String[][]) null, (IndexedSprite[]) null, (Archive) null, (Archive) null, (byte) -38, (Sprite[][]) null, (String[][]) null, (Archive) null, 49, (byte[]) null, (Sprite[][]) null, 77, (int[]) null, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

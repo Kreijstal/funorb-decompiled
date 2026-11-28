@@ -2,16 +2,16 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class el extends wi {
-    private bi field_z;
+    private IndexedSprite field_z;
     RgbSprite field_w;
     private boolean field_x;
     static PcmSample field_C;
     static RgbSprite[] field_s;
     private int field_q;
     private RgbSprite field_y;
-    private bi field_v;
+    private IndexedSprite field_v;
     static String field_B;
-    private bi field_u;
+    private IndexedSprite field_u;
     boolean field_r;
     int field_A;
     int field_t;
@@ -124,7 +124,7 @@ final class el extends wi {
           var3 = var3 + this.field_u.field_e;
         }
         if (this.field_v != null) {
-          this.field_v.a(var2, this.field_a);
+          this.field_v.draw(var2, this.field_a);
           var2 = var2 + this.field_v.field_c;
         }
         this.field_z.a(var2, this.field_a, -var3 + this.field_n, this.field_z.field_d);
@@ -135,7 +135,7 @@ final class el extends wi {
             this.field_t = 37;
           }
         } else {
-          this.field_u.a(var2, this.field_a);
+          this.field_u.draw(var2, this.field_a);
           var4 = (-this.field_q + this.field_A) * this.field_n / (this.field_t - this.field_q);
           if (param0 == 72) {
             if (this.field_r &&
@@ -204,7 +204,7 @@ final class el extends wi {
             }
           }
         } else {
-          this.field_z = (bi) null;
+          this.field_z = (IndexedSprite) null;
           stackIn_13_0 = var2;
           if (ag.field_f >= var3) {
             var2 = stackIn_13_0 | 1;
@@ -536,7 +536,7 @@ final class el extends wi {
         return;
     }
 
-    el(int param0, int param1, int param2, bi param3, bi param4, bi param5, RgbSprite param6, RgbSprite param7) {
+    el(int param0, int param1, int param2, IndexedSprite param3, IndexedSprite param4, IndexedSprite param5, RgbSprite param6, RgbSprite param7) {
         this.field_x = false;
         this.field_q = 0;
         this.field_r = false;

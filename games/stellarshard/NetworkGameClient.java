@@ -42,18 +42,18 @@ abstract class NetworkGameClient extends GameApplet {
         }
     }
 
-    final static ek[] g(int param0) {
+    final static IndexedSprite[] g(int param0) {
         int var2 = 0;
         int var3 = stellarshard.field_B;
-        ek[] var1 = new ek[sb.field_b];
+        IndexedSprite[] var1 = new IndexedSprite[sb.field_b];
         for (var2 = 0; sb.field_b > var2; var2++) {
-          var1[var2] = new ek(StripedProgressWidget.field_G, wd.field_b, ak.field_c[var2], RasterBuffer.field_c[var2], vc.field_b[var2], ih.field_d[var2], ih.field_b[var2], gj.field_w);
+          var1[var2] = new IndexedSprite(StripedProgressWidget.field_G, wd.field_b, ak.field_c[var2], RasterBuffer.field_c[var2], vc.field_b[var2], ih.field_d[var2], ih.field_b[var2], gj.field_w);
         }
         if (param0 == 1851) {
           ResizableModalDialog.f((byte) -118);
           return var1;
         }
-        return (ek[]) null;
+        return (IndexedSprite[]) null;
     }
 
     private final void enablePacketTwo(boolean param0) {
@@ -442,9 +442,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (bb.field_d != 0) {
             StandardContentDialog.field_db = ContentTransitionDialog.a(1, ArchiveRequest.field_A);
           }
-          TextFieldValidator.field_i = o.a(1, 2, nk.field_b, false, true);
-          ArchiveProvider.field_e = o.a(1, 2, ProgressMessageDialog.field_hb, false, true);
-          am.field_g = o.a(1, 2, vd.field_b, false, true);
+          TextFieldValidator.field_i = IndexedSpriteState.a(1, 2, nk.field_b, false, true);
+          ArchiveProvider.field_e = IndexedSpriteState.a(1, 2, ProgressMessageDialog.field_hb, false, true);
+          am.field_g = IndexedSpriteState.a(1, 2, vd.field_b, false, true);
           DiskCacheWorker.field_f = 2;
           fc.field_a = TextFieldValidator.field_i;
           SpriteState.field_u = ArchiveProvider.field_e;
@@ -537,7 +537,7 @@ abstract class NetworkGameClient extends GameApplet {
           StripedProgressWidget.a(qd.field_j, (byte) 118);
         }
         if (CachedArchiveSource.field_x[8]) {
-          o.b(-10834);
+          IndexedSpriteState.b(-10834);
         }
     }
 
@@ -594,7 +594,7 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     final static String j(int param0) {
-        if (dj.field_a == o.field_l) {
+        if (dj.field_a == IndexedSpriteState.field_l) {
           return sb.field_a;
         }
         if (param0 != 5) {

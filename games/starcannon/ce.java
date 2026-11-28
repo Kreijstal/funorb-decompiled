@@ -58,10 +58,10 @@ final class ce {
             SocketArchiveNetworkClient.a(param0, var4, 0);
             var4 = (re) (s.field_e.nextForward(-16913));
           }
-          var5 = (vc) (ne.field_c.beginForward(-3905));
+          var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
           while (var5 != null) {
             ea.a((byte) 66, var5, param0);
-            var5 = (vc) (ne.field_c.nextForward(-16913));
+            var5 = (vc) (IndexedSpriteState.field_c.nextForward(-16913));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

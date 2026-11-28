@@ -171,7 +171,7 @@ final class hc {
           int var5_int = 37 % ((param4 + 36) / 42);
           pe.b(4);
           DiskArchiveRequest.field_E = ok.field_a;
-          o.field_l = ok.field_a;
+          IndexedSpriteState.field_l = ok.field_a;
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "hc.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

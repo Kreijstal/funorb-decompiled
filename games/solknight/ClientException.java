@@ -7,11 +7,11 @@ final class ClientException extends RuntimeException {
     static int field_b;
     Throwable field_c;
 
-    final static od a(Archive param0, int param1, String param2, String param3) {
+    final static IndexedSprite a(Archive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        od stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

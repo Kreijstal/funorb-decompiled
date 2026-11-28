@@ -39,7 +39,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(UiWidget param0, int param1, int param2, int param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_bb = -this.field_q + ld.field_l - param2;
+          this.field_bb = -this.field_q + IndexedSpriteState.field_l - param2;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "wh.V(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -56,7 +56,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_C == null) {
           return null;
         }
-        fb.a(jh.field_R, -25, ld.field_l + (-this.field_bb + this.field_F));
+        fb.a(jh.field_R, -25, IndexedSpriteState.field_l + (-this.field_bb + this.field_F));
         if (param0 < -82) {
           return this.field_C;
         }

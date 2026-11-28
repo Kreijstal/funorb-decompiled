@@ -13,11 +13,11 @@ final class ei {
         }
     }
 
-    final static qg[] a(byte param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(byte param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
-        qg[] stackIn_5_0 = null;
-        qg[] stackIn_7_0 = null;
+        IndexedSprite[] stackIn_5_0 = null;
+        IndexedSprite[] stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -25,13 +25,13 @@ final class ei {
         try {
           if (!LoginPanel.a(101, param2, param3, param1)) {
             stackIn_2_0 = null;
-            return (qg[]) (stackIn_2_0);
+            return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param0 == 97) {
             stackIn_7_0 = ba.a(17867);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (qg[]) null;
+          stackIn_5_0 = (IndexedSprite[]) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -295,16 +295,16 @@ final class ro extends kl {
             this.field_s = (pp) null;
           }
           if (param4 < 16) {
-            param0.a(param3, (param4 << 2) + param1 - 64, param4 << 4);
+            param0.drawAlpha(param3, (param4 << 2) + param1 - 64, param4 << 4);
           } else {
             if (param4 >= 18) {
               if (param4 < 20) {
-                param0.a(param3, param4 + (-20 + param1));
+                param0.draw(param3, param4 + (-20 + param1));
               } else {
-                param0.a(param3, param1);
+                param0.draw(param3, param1);
               }
             } else {
-              param0.a(param3, -param4 + 16 + param1);
+              param0.draw(param3, -param4 + 16 + param1);
             }
           }
           return;

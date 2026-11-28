@@ -1281,7 +1281,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime164 = wm.a("howToFireDisruptionCannon", (byte) 48);
           if (var2Lifetime164 != null) {
-            ld.field_b = va.a(0, var2Lifetime164);
+            IndexedSpriteState.field_b = va.a(0, var2Lifetime164);
           }
           var2Lifetime165 = wm.a("youAlreadyHaveDisruptionCannon", (byte) 99);
           if (var2Lifetime165 != null) {

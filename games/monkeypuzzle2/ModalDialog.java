@@ -504,7 +504,7 @@ abstract class ModalDialog extends WidgetContainer {
               return;
             }
             if (var3 != 4) {
-              kk.a("F1: " + bh.a((byte) -109), (byte) 115, (Throwable) null);
+              kk.a("F1: " + IndexedSpriteState.a((byte) -109), (byte) 115, (Throwable) null);
               PacketBuffer.a(-1);
               return;
             }

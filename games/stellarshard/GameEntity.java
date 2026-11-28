@@ -628,7 +628,7 @@ final class GameEntity {
             }
             this.field_g = this.field_g - 1;
             if (this.field_g < -200 &&
-              o.field_j == 0) {
+              IndexedSpriteState.field_j == 0) {
               this.c(-107);
               return null;
             }
@@ -666,7 +666,7 @@ final class GameEntity {
           try {
             var3 = "";
             if (param2 != null) {
-              var3 = o.a(1, param2);
+              var3 = IndexedSpriteState.a(1, param2);
             }
             if (param1 != null) {
               if (param2 != null) {
@@ -1596,12 +1596,12 @@ final class GameEntity {
                   if (11 == this.kind &&
                     -1 == var3.kind &&
                     var3.field_g >= 0) {
-                    o.a(this, false);
+                    IndexedSpriteState.a(this, false);
                   }
                   if (-1 == this.kind &&
                     var3.kind == 11 &&
                     0 <= this.field_g) {
-                    o.a(var3, false);
+                    IndexedSpriteState.a(var3, false);
                   }
                   if (!this.a((byte) -85) &&
                     !a.entities[var2].a((byte) -105)) {

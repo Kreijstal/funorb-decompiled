@@ -49,7 +49,7 @@ final class uc {
           var15 = SoftwareRasterizer.field_k;
         }
         DualLinkNode.field_h = 256 / param4;
-        bh.field_j = param6 * 128 / param4;
+        IndexedSpriteState.field_j = param6 * 128 / param4;
         ValidationStatusIcon.field_I = (var13 - param1) * var8;
         nc.field_e = (var13 - param1) * var9;
         IntrusiveNodeHashTable.field_h = (var12 - param0) * var8;
@@ -92,10 +92,10 @@ final class uc {
                   if (param0 <= param6 - param2) {
                     stackIn_16_0 = param9;
                   } else {
-                    stackIn_16_0 = (param6 + param2 - param0) * bh.field_j >> 8;
+                    stackIn_16_0 = (param6 + param2 - param0) * IndexedSpriteState.field_j >> 8;
                   }
                 } else {
-                  stackIn_16_0 = (param0 + param2) * bh.field_j >> 8;
+                  stackIn_16_0 = (param0 + param2) * IndexedSpriteState.field_j >> 8;
                 }
                 param4 = stackIn_16_0;
                 param5 = param1 * param4 * DualLinkNode.field_h >> 8;

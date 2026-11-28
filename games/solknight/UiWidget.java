@@ -677,7 +677,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = ArchiveNetworkClient.a(true);
         if (var5 != null) {
-          ph.field_f.a(20, kd.field_c, bf.field_a, var5);
+          IndexedSpriteState.field_f.a(20, kd.field_c, bf.field_a, var5);
         }
     }
 
@@ -856,7 +856,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, ph.field_f.field_a, param1);
+        this(param0, IndexedSpriteState.field_f.field_a, param1);
     }
 
     final boolean beginDebugTreeEntry(StringBuilder param0, int param1, Hashtable param2, int param3) {

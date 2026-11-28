@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ph {
+abstract class IndexedSpriteState {
     int field_a;
     static int field_c;
     static qf field_g;
@@ -15,9 +15,9 @@ abstract class ph {
     static String field_e;
     static int field_k;
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     public static void a(int param0) {
         if (param0 == -20542) {
@@ -27,7 +27,7 @@ abstract class ph {
           field_f = null;
           return;
         }
-        ph.a(94, true);
+        IndexedSpriteState.a(94, true);
         field_e = null;
         field_g = null;
         field_h = null;

@@ -52,7 +52,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "caption3");
                 if (var2 != null) {
-                  hd.field_c = FullscreenStatusDialog.a(var2, 71);
+                  IndexedSpriteState.field_c = FullscreenStatusDialog.a(var2, 71);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "caption4");
                 if (null != var2) {
@@ -1911,7 +1911,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_up_right");
                 if (null != var2) {
-                  hd.field_l = 255 & var2[0];
+                  IndexedSpriteState.field_l = 255 & var2[0];
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_left");
                 if (null != var2) {

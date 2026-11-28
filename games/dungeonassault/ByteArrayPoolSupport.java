@@ -48,15 +48,15 @@ final class ByteArrayPoolSupport {
           UiWidget.field_l[AchievementIconEntry.field_s] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (lo.field_c != null) {
+        if (IndexedSpriteState.field_c != null) {
           for (var2 = 0; var2 < fp.field_c.length; var2++) {
             if (param0 == fp.field_c[var2] &&
               0 < vc.field_c[var2]) {
               dupTemp$6 = vc.field_c[var2] - 1;
-              arrayValue$7 = lo.field_c[var2];
+              arrayValue$7 = IndexedSpriteState.field_c[var2];
               vc.field_c[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              lo.field_c[var2][vc.field_c[var2]] = null;
+              IndexedSpriteState.field_c[var2][vc.field_c[var2]] = null;
               return var3;
             }
           }

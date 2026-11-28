@@ -95,11 +95,11 @@ final class pc {
         }
     }
 
-    final static u a(u param0, int[] param1, int param2) {
-        u var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, int[] param1, int param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        u stackIn_2_0 = null;
-        u stackIn_4_0 = null;
+        IndexedSprite stackIn_2_0 = null;
+        IndexedSprite stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -108,10 +108,10 @@ final class pc {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -8) {
-            stackIn_2_0 = (u) null;
+            stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
-          var3 = new u(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_l = param0.field_l;
           var3.field_k = param0.field_k;
           var3.field_h = param0.field_h;

@@ -77,7 +77,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ArchiveIndex.a((byte) -69, 7);
           }
           if (mk.field_b[8]) {
-            hd.a(-124);
+            IndexedSpriteState.a(-124);
           }
         }
         if (param0 > -103) {

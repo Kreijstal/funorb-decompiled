@@ -193,9 +193,9 @@ abstract class GameClientShell extends GameAppletShell {
           }
           if (ac.field_b == null) {
             ac.field_b = ai.g(-29132);
-            pe.field_j = ac.a(-1);
+            IndexedSpriteState.field_j = ac.a(-1);
           }
-          ui.a(ac.field_b, (byte) -88, pe.field_j, MusicPatch.field_t);
+          ui.a(ac.field_b, (byte) -88, IndexedSpriteState.field_j, MusicPatch.field_t);
           sb.field_i = null;
           MusicPatch.field_t = null;
           AccountCreationResultPanel.field_Jb = null;

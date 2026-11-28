@@ -260,7 +260,7 @@ final class GrowableIntArray {
             GrowableIntArray.a((ResourceArchive) null, -92, (byte) -64, 66);
           }
           if (SpriteLoader.a(160, param0, param1, param3)) {
-            stackIn_6_0 = jc.b(-125);
+            stackIn_6_0 = IndexedSpriteState.b(-125);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

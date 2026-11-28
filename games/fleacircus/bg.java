@@ -28,7 +28,7 @@ final class bg {
           while (var3_int < fb.field_d.length) {
             var5 = m.field_c[var3_int];
             if (0 > var5) {
-              var4 = var4 + cm.field_f;
+              var4 = var4 + IndexedSpriteState.field_f;
             } else {
               var6 = se.a(3, fb.field_d[var3_int], true);
               var7 = DiskCacheWorker.field_b - (var6 >> 1);

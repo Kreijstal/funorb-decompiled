@@ -2605,7 +2605,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 }
                 break;
               }
-              o.field_j = 0;
+              IndexedSpriteState.field_j = 0;
               var5 = 0;
               while (var5 < 1000) {
                 stackIn_1258_0 = null;
@@ -2614,7 +2614,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 }
                 if (stackIn_1258_0 != hf.field_e[var5]) {
                   hf.field_e[var5] = hf.field_e[var5].update(0);
-                  o.field_j = o.field_j + 1;
+                  IndexedSpriteState.field_j = IndexedSpriteState.field_j + 1;
                 }
                 var5++;
               }
@@ -2929,7 +2929,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           tf.clearStaticReferences(param0 + 22);
           l.clearStaticReferences(0);
           nk.clearStaticReferences((byte) 52);
-          o.a(1);
+          IndexedSpriteState.a(1);
           ve.clearStaticReferences(-9746);
           bi.clearStaticReferences(0);
           tk.clearStaticReferences((byte) -86);
@@ -3108,7 +3108,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
         Object var3 = null;
         Sprite[] var4 = null;
         int var4_int = 0;
-        ek[] var4_array = null;
+        IndexedSprite[] var4_array = null;
         Sprite var4_ref = null;
         SoundCache var4_ref2 = null;
         int var5 = 0;
@@ -3559,7 +3559,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
               qj.field_a = EditableTextField.a("", "b12", bh.field_a, -115, MouseHandler.field_d);
               stackIn_226_0 = 7;
             }
-            var4_array = new ek[stackIn_226_0];
+            var4_array = new IndexedSprite[stackIn_226_0];
             var5_ref_int__ = new int[7];
             var6_intLifetime1 = 0;
             while (var6_intLifetime1 < 7) {

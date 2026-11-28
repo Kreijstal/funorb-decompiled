@@ -1935,7 +1935,7 @@ public final class TorChallenge extends GameClientBase {
           hh.clearStaticReferences((byte) 126);
           pa.clearDeclaredStaticReferences(6);
           bi.clearStaticReferences(0);
-          jc.clearStaticReferences(-108);
+          IndexedSpriteState.clearStaticReferences(-108);
           SpriteState.clearStaticReferences(false);
           DualLinkNode.b((byte) 68);
           PolygonScanlineState.clearStaticReferences();

@@ -35,12 +35,12 @@ final class fc {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         Sprite var18 = null;
-        id[] var5 = null;
-        id[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var20 = null;
         int[][] var17 = null;
         int[][] var7 = null;
-        id[] var15 = null;
+        IndexedSprite[] var15 = null;
         int var11_int = 0;
         Sprite var16 = null;
         Sprite var19 = null;
@@ -63,10 +63,10 @@ final class fc {
           var18 = new Sprite(param0.getFileByName("button.gif", (byte) -95, ""), (java.awt.Component) ((Object) DialogMessagePane.field_E));
           o.a(param3, "commonui", "dropdown", false);
           var5 = fg.a(param3, "screen_options", "commonui", false);
-          il.field_e = new id[4];
-          w.field_u = new id[4];
-          rj.field_i = new id[4];
-          var6 = new id[][]{il.field_e, rj.field_i, w.field_u};
+          il.field_e = new IndexedSprite[4];
+          w.field_u = new IndexedSprite[4];
+          rj.field_i = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{il.field_e, rj.field_i, w.field_u};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -80,7 +80,7 @@ final class fc {
           var20[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var15 = var6[var9];
-            id[] var10 = var15;
+            IndexedSprite[] var10 = var15;
             for (var11_int = 0; var11_int < var15.length; var11_int++) {
               var15[var11_int] = GzipDecompressor.a((byte) -106, var5[var9], var20[var11_int]);
             }

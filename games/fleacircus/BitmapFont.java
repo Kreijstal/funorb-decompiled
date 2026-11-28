@@ -8,7 +8,7 @@ abstract class BitmapFont extends DualLinkNode {
     private int[] field_I;
     private byte[] field_t;
     int field_H;
-    private cm[] field_B;
+    private IndexedSpriteState[] field_B;
     private int[] field_v;
     private int[] field_M;
     int field_N;
@@ -58,7 +58,7 @@ abstract class BitmapFont extends DualLinkNode {
         Exception var13_ref_Exception = null;
         int var14 = 0;
         int var15 = 0;
-        cm var16_ref_cm = null;
+        IndexedSpriteState var16_ref_cm = null;
         int var16 = 0;
         int var17 = 0;
         Object var18 = null;
@@ -110,9 +110,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var17 = stackIn_33_0;
                                   if (field_s != 256) {
-                                    var16_ref_cm.a(param1 + var13, param2 + this.field_N - var17 + var14, field_s);
+                                    var16_ref_cm.drawAlpha(param1 + var13, param2 + this.field_N - var17 + var14, field_s);
                                   } else {
-                                    var16_ref_cm.a(param1 + var13, param2 + this.field_N - var17 + var14);
+                                    var16_ref_cm.draw(param1 + var13, param2 + this.field_N - var17 + var14);
                                   }
                                   param1 = param1 + var16_ref_cm.field_e;
                                   var7 = 0;
@@ -405,7 +405,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        cm var11_ref_cm = null;
+        IndexedSpriteState var11_ref_cm = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;
@@ -443,9 +443,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var12 = stackIn_27_0;
                                   if (field_s != 256) {
-                                    var11_ref_cm.a(param1, param2 + this.field_N - var12, field_s);
+                                    var11_ref_cm.drawAlpha(param1, param2 + this.field_N - var12, field_s);
                                   } else {
-                                    var11_ref_cm.a(param1, param2 + this.field_N - var12);
+                                    var11_ref_cm.draw(param1, param2 + this.field_N - var12);
                                   }
                                   param1 = param1 + var11_ref_cm.field_e;
                                   var5 = 0;

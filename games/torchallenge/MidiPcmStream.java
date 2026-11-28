@@ -145,7 +145,7 @@ final class MidiPcmStream extends PcmStream {
             field_O = (LoginPanel) null;
           }
           param1.removeFocusListener(te.field_b);
-          jc.field_h = 0;
+          IndexedSpriteState.field_h = 0;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "kb.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -22,7 +22,7 @@ final class wd {
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ok.field_a != o.field_l) {
+          if (ok.field_a != IndexedSpriteState.field_l) {
             return false;
           }
           var8 = new AccountCreationResultPanel(IsaacRandom.field_d, param6);
@@ -35,7 +35,7 @@ final class wd {
             return true;
           }
           sb.field_a = param3;
-          o.field_l = dj.field_a;
+          IndexedSpriteState.field_l = dj.field_a;
           u.field_k = param0;
           PasswordValidator.field_p = param5;
           DelegatingCanvas.field_d = null;

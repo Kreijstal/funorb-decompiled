@@ -452,7 +452,7 @@ public final class OrbDefence extends NetworkGameClient {
         VorbisFloor.clearStaticReferences();
         sd.resetStaticState((byte) -30);
         DualLinkNode.clearDeclaredStaticReferences((byte) -128);
-        ia.clearStaticReferences((byte) 125);
+        IndexedSpriteState.clearStaticReferences((byte) 125);
         fe.clearStaticReferences((byte) 126);
         f.a((byte) -69);
         km.e(125);
@@ -747,7 +747,7 @@ public final class OrbDefence extends NetworkGameClient {
         int var7_int = 0;
         int var3;
         int[] var3_ref_int__;
-        qg[] var4;
+        IndexedSprite[] var4;
         int[] var5;
         int var6;
         RgbSprite[] var6_ref_hj__;

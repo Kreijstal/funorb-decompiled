@@ -3,7 +3,7 @@
  */
 final class il {
     private int field_l;
-    static id[] field_e;
+    static IndexedSprite[] field_e;
     private boolean field_m;
     static int field_i;
     private int field_j;

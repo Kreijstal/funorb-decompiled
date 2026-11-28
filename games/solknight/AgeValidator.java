@@ -36,7 +36,7 @@ final class AgeValidator extends TextFieldValidator {
               var4 = (String) null;
               this.getValidationStatus((String) null, (byte) 83);
             }
-            stackIn_12_0 = ph.field_g;
+            stackIn_12_0 = IndexedSpriteState.field_g;
             return stackIn_12_0;
           }
           stackIn_8_0 = rg.field_f;

@@ -66,8 +66,8 @@ final class hc extends ui {
               if (param6) {
                 var9 = var9 | 1;
               }
-              of.field_a.writeInt(q.field_a.nextInt(), -32287);
-              of.field_a.writeInt(q.field_a.nextInt(), -32287);
+              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
+              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
               of.field_a.writePrefixedString((byte) -38, var14);
               of.field_a.writePrefixedString((byte) -38, var8);
               var15 = (CharSequence) ((Object) param5);
@@ -87,8 +87,8 @@ final class hc extends ui {
               SpriteGeometry.field_q.backpatchShortLength(SpriteGeometry.field_q.position - var10, (byte) 26);
             } else {
               of.field_a.position = 0;
-              of.field_a.writeInt(q.field_a.nextInt(), param3 ^ 1591);
-              of.field_a.writeInt(q.field_a.nextInt(), -32287);
+              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), param3 ^ 1591);
+              of.field_a.writeInt(IndexedSpriteState.field_a.nextInt(), -32287);
               stackIn_11_0 = of.field_a;
               stackIn_11_1 = -38;
               if (!param4.a(15738)) {

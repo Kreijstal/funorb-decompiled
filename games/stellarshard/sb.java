@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sb {
-    static ek[] field_c;
+    static IndexedSprite[] field_c;
     static PcmSample[] field_e;
     private int field_d;
     private DualLinkNode[] field_f;
@@ -20,7 +20,7 @@ final class sb {
           field_i = null;
           return;
         }
-        field_c = (ek[]) null;
+        field_c = (IndexedSprite[]) null;
         field_a = null;
         field_c = null;
         field_i = null;

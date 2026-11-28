@@ -80,7 +80,7 @@ final class ld {
           }
           var6 = (int)(2.55 * (double)var9[var3]);
           if (0 < var6) {
-            AccountRegistrationPanel.field_W[var3].a(-50 + var9[var3] / 2, var9[var3] / 2 - 50, var6);
+            AccountRegistrationPanel.field_W[var3].drawAlpha(-50 + var9[var3] / 2, var9[var3] / 2 - 50, var6);
             cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
@@ -90,8 +90,8 @@ final class ld {
         int var5_int = 0;
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          ph.field_h.a(0, param2);
-          param0.a(0, param2);
+          ph.field_h.draw(0, param2);
+          param0.draw(0, param2);
           if (param3 != -50) {
             this.d((byte) 68);
           }
@@ -101,7 +101,7 @@ final class ld {
             SoftwareRasterizer.drawVerticalLine(623 + var5_int, param2 + 116, param1, 0);
           }
           SoftwareRasterizer.setClip(0, param1 + (116 + param2), 640, 480);
-          ph.field_h.a(0, param2 + param1);
+          ph.field_h.draw(0, param2 + param1);
           SoftwareRasterizer.resetClip();
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "ld.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -143,7 +143,7 @@ final class ld {
           }
           var6 = (int)((double)var10[var3] * 2.55);
           if (var6 > 0) {
-            mk.field_g[var3].a(-50 + var10[var3] / 2, var10[var3] / 2 - 50, var6);
+            mk.field_g[var3].drawAlpha(-50 + var10[var3] / 2, var10[var3] / 2 - 50, var6);
             cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
         }
@@ -245,7 +245,7 @@ final class ld {
           if (var6 < 0) {
             var6 = 0;
           }
-          param1[0].a(var5, var6, var3_int);
+          param1[0].drawAlpha(var5, var6, var3_int);
           cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][0], 225, kj.field_f[sd.field_a.levelNumber][0], 405, 640, var3_int * 65793, -1, 0, 0, cb.field_b.field_x);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -394,10 +394,10 @@ final class ld {
           case 0:
             AccountRegistrationPanel.field_O.drawOpaque(0, 0);
             this.c(0, param0 + 8367);
-            ph.field_h.a(0, 0);
+            ph.field_h.draw(0, 0);
             uk.field_h.d(-43, 35);
             DialogMessagePane.a(NodeHashTableIterator.field_e, 311, lf.field_b, false, 155);
-            qj.field_f.a(0, 0);
+            qj.field_f.draw(0, 0);
             break;
           case 5:
           case 6:
@@ -451,7 +451,7 @@ final class ld {
           case 1:
             rh.field_b.draw(0, 0);
             var2 = 241;
-            ph.field_h.a(0, 0);
+            ph.field_h.draw(0, 0);
             if (oh.a(param0 + 8448) ||
               !(hb.field_g > 0)) {
               var2 -= 30;
@@ -882,52 +882,52 @@ final class ld {
         var4 = var2 + 125;
         var5 = 198;
         var6 = (31 + cb.field_b.field_x) / 2;
-        AwtRasterBuffer.field_c.a(50, var4);
+        AwtRasterBuffer.field_c.draw(50, var4);
         cb.field_b.drawString(StripedProgressWidget.field_O, var5, var4 + var6, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 40;
-        ul.field_h.a(50, var4);
-        AccountRequestState.field_d.a(83, var4);
-        lk.field_k.a(116, var4);
-        ArchiveRequest.field_D.a(149, var4);
+        ul.field_h.draw(50, var4);
+        AccountRequestState.field_d.draw(83, var4);
+        lk.field_k.draw(116, var4);
+        ArchiveRequest.field_D.draw(149, var4);
         cb.field_b.drawString(ch.field_w, var5, var6 + var4, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 40;
         if (param0 >= -9) {
           this.b(false);
         }
-        jl.field_h.a(50, var4);
+        jl.field_h.draw(50, var4);
         cb.field_b.drawString(mk.field_a, var5, var4 + var6, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 40;
-        wg.field_c.a(50, var4);
+        wg.field_c.draw(50, var4);
         cb.field_b.drawString(SocketConnector.field_c, var5, var4 + var6, 4210752, -1);
         SoftwareRasterizer.drawHorizontalLineAlpha(50, var4 + 33, 540, 0, 25);
         var4 += 56;
-        lc.field_s.a(50, var4);
-        ki.field_b.a(83, var4 - 16);
-        TextHotspotBounds.field_l.a(83, 17 + var4);
-        SingleChildWidgetContainer.field_D.a(116, var4);
+        lc.field_s.draw(50, var4);
+        ki.field_b.draw(83, var4 - 16);
+        TextHotspotBounds.field_l.draw(83, 17 + var4);
+        SingleChildWidgetContainer.field_D.draw(116, var4);
         cb.field_b.drawString(fm.field_c, var5, var4 + var6, 4210752, -1);
         var7 = di.field_e[0];
         var8 = 480 + (30 + var2);
         var9 = 50;
         var10 = 60 + var8;
-        MusicPatchEnvelope.field_b.a(var9, var10);
+        MusicPatchEnvelope.field_b.draw(var9, var10);
         var9 += 34;
-        of.field_x.a(var9, var10);
+        of.field_x.draw(var9, var10);
         var9 += 34;
-        NodeHashTableIterator.field_d.a(var9, var10);
+        NodeHashTableIterator.field_d.draw(var9, var10);
         var9 += 102;
-        PacketBuffer.field_k.a(var9, var10);
+        PacketBuffer.field_k.draw(var9, var10);
         var9 += 34;
-        qc.field_a.a(var9, var10);
+        qc.field_a.draw(var9, var10);
         var9 += 34;
-        p.field_e.a(var9, var10);
+        p.field_e.draw(var9, var10);
         var9 += 68;
         for (var11 = 0; var11 < 5; var11++) {
           var9 += 34;
-          c.field_a[var11].a(var9, var10);
+          c.field_a[var11].draw(var9, var10);
         }
         var11Lifetime1 = (int)((double)EmailFormatValidator.field_q.field_x * 14.5);
         EmailFormatValidator.field_q.drawParagraph(var7, 50, var8, 540, var11Lifetime1, 0, 16777215, 0, 0, EmailFormatValidator.field_q.field_x);
@@ -1001,7 +1001,7 @@ final class ld {
           }
           var6 = (int)((double)var9[var3] * 2.55);
           if (var6 > 0) {
-            pc.field_b[var3].a(-50 + var9[var3] / 2, -50 + var9[var3] / 2, var6);
+            pc.field_b[var3].drawAlpha(-50 + var9[var3] / 2, -50 + var9[var3] / 2, var6);
             cb.field_b.drawParagraph(GzipDecompressor.field_a[sd.field_a.levelNumber][var3], 225, kj.field_f[sd.field_a.levelNumber][var3], 405, 640, var6 * 65793, -1, 0, 0, cb.field_b.field_x);
           }
           var3--;
@@ -1137,8 +1137,8 @@ final class ld {
               stackIn_63_0 = SecondaryNodeDeque.field_e;
             }
             var17Lifetime2 = stackIn_63_0;
-            rk.field_a.a(var16, -1 + (var4 + var6 / 4), var14Lifetime3);
-            MouseWheelInput.field_h.a(-(MouseWheelInput.field_h.field_h / 4) + (var17Lifetime2 + var16), var6 / 4 + var4 - 1, var14Lifetime3);
+            rk.field_a.drawAlpha(var16, -1 + (var4 + var6 / 4), var14Lifetime3);
+            MouseWheelInput.field_h.drawAlpha(-(MouseWheelInput.field_h.field_h / 4) + (var17Lifetime2 + var16), var6 / 4 + var4 - 1, var14Lifetime3);
           }
         }
         if (26 <= var8 &&
@@ -1187,7 +1187,7 @@ final class ld {
                 var9Lifetime1Lifetime1 = le.field_a[var14Lifetime1];
               } else {
                 var20 = this.g(0);
-                var9Lifetime1Lifetime1 = pe.field_i;
+                var9Lifetime1Lifetime1 = IndexedSpriteState.field_i;
               }
             }
             cb.field_b.drawParagraph((String) (var9Lifetime1Lifetime1), 285, var17Lifetime1 + 122 + 94, 320, 240, var20, -1, 0, 0, cb.field_b.field_x);
@@ -1971,10 +1971,10 @@ final class ld {
               stackIn_67_0 = tl.field_P;
             }
             var17_ref_he = stackIn_67_0;
-            var17_ref_he.a(166, 163 + var4 + var25.field_E);
+            var17_ref_he.draw(166, 163 + var4 + var25.field_E);
             var16_ref = SocketArchiveNetworkClient.field_q;
           } else {
-            di.field_b[var14Lifetime1].a(166, var25.field_E + (var4 + 163));
+            di.field_b[var14Lifetime1].draw(166, var25.field_E + (var4 + 163));
             var16_ref = vc.field_d;
           }
           var25.drawString(var16_ref, 166, 150 + var4 + var25.field_E, 0, -1);

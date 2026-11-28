@@ -84,7 +84,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(ld.field_l, (byte) 125, param2, jh.field_R, param3) ? 1 : 0;
+          var5_int = this.containsPointer(IndexedSpriteState.field_l, (byte) 125, param2, jh.field_R, param3) ? 1 : 0;
           stackIn_3_0 = (var5_int != 0) ? 0 : 1;
           if (this.field_w) {
             stackIn_6_1 = 0;
@@ -567,7 +567,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (ExpandingPulseProjectile.field_cb != 0 &&
             var5 != 0) {
-            this.handleWheel(ld.field_l, param3, (byte) 36, this, param2, ExpandingPulseProjectile.field_cb, jh.field_R);
+            this.handleWheel(IndexedSpriteState.field_l, param3, (byte) 36, this, param2, ExpandingPulseProjectile.field_cb, jh.field_R);
           }
           if (ValidationStatusWidget.field_X != 0) {
             if (!this.pointerPressed(param3, wm.field_hb, (byte) 91, param2, this, SoundCache.field_a, ValidationStatusWidget.field_X)) {
@@ -583,7 +583,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (Confined.field_I == 0 &&
             NetworkGameClient.field_w != 0) {
-            this.pointerReleased(-102, param2, ld.field_l, this, jh.field_R, param3);
+            this.pointerReleased(-102, param2, IndexedSpriteState.field_l, this, jh.field_R, param3);
             var6 = IntrusiveNode.field_k;
             if (var6 != null) {
               if (var6.field_t instanceof WidgetDropListener) {

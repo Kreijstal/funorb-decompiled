@@ -724,7 +724,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             IsaacRandom.field_e = qd.a(nh.field_g, "menu_text", "benefits", (byte) 42);
             ModalDialog.field_F = qd.a(nh.field_g, "button_frame", "benefits", (byte) 59);
             MatchingFieldValidator.field_l = qd.a(nh.field_g, "arrow", "benefits", (byte) 118);
-            o.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", nh.field_g, -109, DialogMessagePane.field_E));
+            IndexedSpriteState.field_h = (BitmapFont) ((Object) EditableTextField.a("benefits", "large_font", nh.field_g, -109, DialogMessagePane.field_E));
             fj.field_f = (BitmapFont) ((Object) EditableTextField.a("benefits", "small_font", nh.field_g, -116, DialogMessagePane.field_E));
             var27 = SoftwareRasterizer.field_a;
             var2 = SoftwareRasterizer.field_i;
@@ -739,11 +739,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             var12 = new Sprite(195, 221);
             var6 = var12.field_v / 2;
             var12.bindAsRenderTarget();
-            o.field_h.drawCentred(h.a(NetworkArchiveRequest.field_E, 0, new String[]{vd.field_d}), var6, 40, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(h.a(NetworkArchiveRequest.field_E, 0, new String[]{vd.field_d}), var6, 40, 16777215, -1);
             fj.field_f.drawCentred(h.a(ch.field_c, 0, new String[]{vd.field_d}), var6, 60, 16777215, -1);
-            o.field_h.drawCentred(h.a(vd.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(h.a(vd.field_a, 0, new String[]{vg.field_r}), var6, 110, 16777215, -1);
             fj.field_f.drawCentred(h.a(NetworkGameClient.field_t, 0, new String[]{vg.field_r}), var6, 130, 16777215, -1);
-            o.field_h.drawCentred(cm.field_b, var6, 180, 16777215, -1);
+            IndexedSpriteState.field_h.drawCentred(cm.field_b, var6, 180, 16777215, -1);
             fj.field_f.drawCentred(SocketConnector.field_d, var6, 200, 16777215, -1);
             IntrusiveDeque.a(var12, 1, 0, var12.field_y, 3, 0, var12.field_v, true);
             ValidatedTextField.field_T.bindAsRenderTarget();
@@ -769,14 +769,14 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             return;
           }
           if (null != IntrusiveDequeCursor.field_f &&
-            null != o.field_h) {
+            null != IndexedSpriteState.field_h) {
             var28 = SoftwareRasterizer.field_a;
             var2Lifetime1 = SoftwareRasterizer.field_i;
             var3Lifetime1 = SoftwareRasterizer.field_b;
             SoftwareRasterizer.saveClip(pk.field_i);
             var14 = h.a(hj.field_b, 0, new String[]{IterableNodeHashTable.field_a[DebouncedFieldValidator.field_a]});
-            var5 = o.field_h.maxLineWidth(var14, ArchiveSourceManager.field_i);
-            var6Lifetime1 = o.field_h.textHeight(var14, ArchiveSourceManager.field_i, o.field_h.field_N + o.field_h.field_r);
+            var5 = IndexedSpriteState.field_h.maxLineWidth(var14, ArchiveSourceManager.field_i);
+            var6Lifetime1 = IndexedSpriteState.field_h.textHeight(var14, ArchiveSourceManager.field_i, IndexedSpriteState.field_h.field_N + IndexedSpriteState.field_h.field_r);
             var7Lifetime1 = (ArchiveSourceManager.field_i - var5) / 2 + AgeValidator.field_o;
             var8 = (ByteStorage.field_a - var6Lifetime1) / 2 + RasterBuffer.field_d;
             var7Lifetime1 -= 3;
@@ -822,7 +822,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             IntrusiveDequeCursor.field_f.normalizeCanvas();
             var9 = new Sprite(IntrusiveDequeCursor.field_f.field_w, IntrusiveDequeCursor.field_f.field_x);
             var9.bindAsRenderTarget();
-            o.field_h.drawParagraph(var14, AgeValidator.field_o, RasterBuffer.field_d, ArchiveSourceManager.field_i, ByteStorage.field_a, 16777215, -1, 1, 1, o.field_h.field_N + o.field_h.field_r);
+            IndexedSpriteState.field_h.drawParagraph(var14, AgeValidator.field_o, RasterBuffer.field_d, ArchiveSourceManager.field_i, ByteStorage.field_a, 16777215, -1, 1, 1, IndexedSpriteState.field_h.field_N + IndexedSpriteState.field_h.field_r);
             IntrusiveDeque.a(var9, 1, 0, var9.field_x, 3, 0, var9.field_w, true);
             IntrusiveDequeCursor.field_f.bindAsRenderTarget();
             var9.draw(0, 0);

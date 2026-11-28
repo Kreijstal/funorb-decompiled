@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class lo {
+abstract class IndexedSpriteState {
     static byte[][][] field_c;
     int field_a;
     int field_h;
@@ -38,7 +38,7 @@ abstract class lo {
           var4 = new sm[var3];
           if (param1 >= -109) {
             var8 = (MusicTrack) null;
-            lo.a(-66, true, (MusicTrack) null, -109, 2);
+            IndexedSpriteState.a(-66, true, (MusicTrack) null, -109, 2);
           }
           for (var5 = 0; var3 > var5; var5++) {
             if (jl.a(param0, -125)) {
@@ -72,7 +72,7 @@ abstract class lo {
         }
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
         int[] var10 = null;
@@ -98,7 +98,7 @@ abstract class lo {
                 return;
               }
               var17 = (int[]) null;
-              lo.a(-38, 98, 90, 94, -49, -128, (int[]) null, -44, -86, 68);
+              IndexedSpriteState.a(-38, 98, 90, 94, -49, -128, (int[]) null, -44, -86, 68);
               return;
             }
             var18 = param6;
@@ -160,7 +160,7 @@ abstract class lo {
             return;
           }
           var6 = (CipherPacketBuffer) null;
-          lo.a((CipherPacketBuffer) null, (byte) 71);
+          IndexedSpriteState.a((CipherPacketBuffer) null, (byte) 71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -176,7 +176,7 @@ abstract class lo {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
     }

@@ -5,13 +5,13 @@ class wh extends TextureOperator {
     private int field_E;
     static String field_B;
     static String field_A;
-    static u[] field_F;
+    static IndexedSprite[] field_F;
     static ri field_D;
     int field_C;
     int[] field_y;
     int field_z;
 
-    final static u a(Archive param0, int param1, int param2, int param3) {
+    final static IndexedSprite a(Archive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -129,7 +129,7 @@ class wh extends TextureOperator {
           }
         }
         if (param0 != -3780) {
-          field_F = (u[]) null;
+          field_F = (IndexedSprite[]) null;
         }
         return var3;
     }

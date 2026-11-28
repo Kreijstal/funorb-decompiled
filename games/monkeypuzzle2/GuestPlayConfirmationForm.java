@@ -61,7 +61,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           return pi.field_p;
         }
         if (bb.field_a.a(param0 + 56)) {
-          return bh.field_b;
+          return IndexedSpriteState.field_b;
         }
         return pi.field_p;
     }

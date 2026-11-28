@@ -372,7 +372,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var10Lifetime1 = 0.1;
           }
           tf.field_e = var8 * var10Lifetime1 - var16;
-          ld.field_f = -var12 + var4 * var10Lifetime1;
+          IndexedSpriteState.field_f = -var12 + var4 * var10Lifetime1;
           pa.field_a = var6 * var10Lifetime1 - var14;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ee.GA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -479,7 +479,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var26 = (da) null;
             this.a((da) null, true);
           }
-          var10 = ld.field_f;
+          var10 = IndexedSpriteState.field_f;
           var12 = pa.field_a;
           var14 = tf.field_e;
           var16 = Math.sqrt(var14 * var14 + (var12 * var12 + var10 * var10));
@@ -553,7 +553,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
         double var11;
         TunnelEntity var13;
         double var11Lifetime1;
-        var5 = ld.field_f;
+        var5 = IndexedSpriteState.field_f;
         var7 = pa.field_a;
         var9 = tf.field_e;
         if (param2 != 27871) {
@@ -853,7 +853,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
             var9Lifetime1 = 0.1;
           }
           pa.field_a = var9Lifetime1 * var5 - var13;
-          ld.field_f = -var11 + var9Lifetime1 * var3_double;
+          IndexedSpriteState.field_f = -var11 + var9Lifetime1 * var3_double;
           tf.field_e = var9Lifetime1 * var7 - var15;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -605,7 +605,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           kb.clearStaticReferences(-96);
           BitmapFont.clearStaticReferences();
           DualLinkNode.clearDeclaredStaticReferences(1);
-          wi.clearStaticReferences(0);
+          IndexedSpriteState.clearStaticReferences(0);
           MenuSelectionInput.clearStaticReferences(18744);
           re.d((byte) -97);
           ge.clearStaticReferences(-113);
@@ -1011,7 +1011,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               var7Lifetime1 = var5 + cb.field_w * ((var6Lifetime1 - var5) * cb.field_w) / 400;
               var8 = -20 - var4Lifetime2 / 2 + 240;
               var9 = var4Lifetime2 / 2 + 240 + 20;
-              wi.a(var5, PasswordValidator.field_o, var8, var9 - var8, (byte) -71, -var5 + var7Lifetime1);
+              IndexedSpriteState.a(var5, PasswordValidator.field_o, var8, var9 - var8, (byte) -71, -var5 + var7Lifetime1);
               SoftwareRasterizer.fillRectangleAlpha(var5 + 8, var8 + 8, -16 + (var7Lifetime1 - var5), -16 - var8 + var9, 0, 192);
               if (fj.a(136) &&
                 20 == cb.field_w) {
@@ -1106,7 +1106,7 @@ public final class CrazyCrystals extends NetworkGameClient {
         RgbSprite var3_ref = null;
         int var3_int = 0;
         RuntimeException var3_ref2 = null;
-        wj[] var4_ref_wj__ = null;
+        IndexedSprite[] var4_ref_wj__ = null;
         int var4 = 0;
         int var5 = 0;
         RgbSprite[] var6_ref_dl__ = null;
@@ -1215,7 +1215,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             var3 = CipherPacketBuffer.field_p.getFileByName(7693, "fonts_largefont", "");
             var4_ref_wj__ = ep.a(ResultScenePhase.field_d, "fonts_largefont", "", false);
             bd.a(ResultScenePhase.field_d, var3, var4_ref_wj__, 8);
-            go.field_l = wi.a(0, var4_ref_wj__, var3);
+            go.field_l = IndexedSpriteState.a(0, var4_ref_wj__, var3);
             gj.field_m = pp.a(new int[]{}, (byte) 80, 1, var3, var4_ref_wj__);
             var5 = gj.field_m.field_K[0].length;
             array$0 = new int[var5];

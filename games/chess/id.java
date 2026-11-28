@@ -43,7 +43,7 @@ final class id {
         try {
           var3 = new String[]{param0, gg.field_g, IsaacCipher.field_b};
           var4 = new ci[]{param1, hb.field_a, (ci) ((Object) fg.field_d)};
-          this.field_a = new d(0L, ao.field_a, var3, hd.field_b, var4, 0);
+          this.field_a = new d(0L, ao.field_a, var3, IndexedSpriteState.field_b, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

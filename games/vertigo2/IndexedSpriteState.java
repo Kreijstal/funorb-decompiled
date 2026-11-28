@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class fq {
+abstract class IndexedSpriteState {
     int field_h;
     int field_d;
     int field_e;
@@ -15,9 +15,9 @@ abstract class fq {
     int field_c;
     static int[] field_b;
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     public static void clearStaticReferences(int param0) {
         field_a = null;

@@ -117,7 +117,7 @@ final class RichTextLayout extends TextLayout {
         if (param0 != 0) {
           RichTextLayout.c(-117);
         }
-        uk.a("", param0 - 23804, (String) null);
+        IndexedSpriteState.a("", param0 - 23804, (String) null);
     }
 
     public static void d(int param0) {

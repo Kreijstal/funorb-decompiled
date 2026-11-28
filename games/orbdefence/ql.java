@@ -59,7 +59,7 @@ final class ql {
           var2_int = -104 / ((param1 + 19) / 32);
           var3 = (fb) (PacketBuffer.field_l.beginForward((byte) 122));
           while (var3 != null) {
-            ia.a(-86, param0, var3);
+            IndexedSpriteState.a(-86, param0, var3);
             var3 = (fb) (PacketBuffer.field_l.nextForward(853));
           }
           return;

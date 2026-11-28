@@ -6,7 +6,7 @@ final class ua {
     static String field_g;
     static boolean field_b;
     int field_h;
-    static ek[] field_c;
+    static IndexedSprite[] field_c;
     static qd field_i;
     static int field_d;
     static li field_a;

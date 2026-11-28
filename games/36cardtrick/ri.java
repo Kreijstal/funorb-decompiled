@@ -3,7 +3,7 @@
  */
 final class ri {
     static String[] field_a;
-    static wb[] field_d;
+    static IndexedSprite[] field_d;
     static String field_c;
     static String field_b;
 

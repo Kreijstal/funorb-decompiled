@@ -84,7 +84,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           LightningArc.field_qb = LightningArc.field_qb + 1;
           if (-1 == RichTextLayout.field_t &&
             -1 == AcceleratingProjectile.field_Q) {
-            RichTextLayout.field_t = ld.field_l;
+            RichTextLayout.field_t = IndexedSpriteState.field_l;
             AcceleratingProjectile.field_Q = jh.field_R;
           }
           boolean decompiledFrameRemainder0 = true;

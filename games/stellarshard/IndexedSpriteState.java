@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-abstract class o {
+abstract class IndexedSpriteState {
     static String field_c;
     int field_d;
     int field_i;
@@ -17,7 +17,7 @@ abstract class o {
     static int field_f;
     int field_b;
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     final static void b(int param0) {
         int fieldTemp$0 = 0;
@@ -57,7 +57,7 @@ abstract class o {
 
     public static void a(int param0) {
         if (param0 != 1) {
-          o.a(-28, -120, 48, false, false);
+          IndexedSpriteState.a(-28, -120, 48, false, false);
         }
         field_l = null;
         field_g = null;
@@ -176,7 +176,7 @@ abstract class o {
         }
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static void a(GameEntity param0, boolean param1) {
         int var4 = 0;

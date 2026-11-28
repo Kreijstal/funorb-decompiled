@@ -4,7 +4,7 @@
 abstract class BitmapFont extends DualLinkNode {
     private byte[] field_O;
     private int[] field_z;
-    private o[] field_s;
+    private IndexedSpriteState[] field_s;
     private int[] field_B;
     private int[] field_A;
     int field_r;
@@ -302,7 +302,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        o var11_ref_o = null;
+        IndexedSpriteState var11_ref_o = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;
@@ -340,9 +340,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var12 = stackIn_27_0;
                                   if (field_C != 256) {
-                                    var11_ref_o.a(param1, param2 + this.field_v - var12, field_C);
+                                    var11_ref_o.drawAlpha(param1, param2 + this.field_v - var12, field_C);
                                   } else {
-                                    var11_ref_o.a(param1, param2 + this.field_v - var12);
+                                    var11_ref_o.draw(param1, param2 + this.field_v - var12);
                                   }
                                   param1 = param1 + var11_ref_o.field_k;
                                   var5 = 0;
@@ -629,7 +629,7 @@ abstract class BitmapFont extends DualLinkNode {
         field_H = 0;
     }
 
-    final void setInlineSprites(o[] param0, int[] param1) {
+    final void setInlineSprites(IndexedSpriteState[] param0, int[] param1) {
         if (param1 != null &&
           param1.length != param0.length) {
           throw new IllegalArgumentException();

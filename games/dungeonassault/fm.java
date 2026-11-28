@@ -187,7 +187,7 @@ final class fm {
           var15 = 37;
           var16 = jn.field_n.field_j >> 16;
           var17 = jn.field_n.field_t >> 16;
-          jn.field_n.field_v.a(var10 + var15 - var17, var14 + var11 - var16);
+          jn.field_n.field_v.draw(var10 + var15 - var17, var14 + var11 - var16);
           var18 = var12;
           var18 = var18 + oe.field_m.field_d;
           var18 = var18 - jn.field_n.field_v.field_h;

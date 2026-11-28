@@ -307,12 +307,12 @@ final class StripedProgressWidget extends UiWidget {
 
     private final static void a(Archive param0, Archive param1, Archive param2, byte param3) {
         Sprite var17 = null;
-        u[] var5 = null;
-        u[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var19 = null;
         int[][] var16 = null;
         int[][] var7 = null;
-        u[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         Sprite var15 = null;
         Sprite var18 = null;
@@ -338,10 +338,10 @@ final class StripedProgressWidget extends UiWidget {
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           vl.a(0, "commonui", param1, "dropdown");
           var5 = WidgetWrapper.a((byte) -39, "screen_options", "commonui", param1);
-          ProxyAuthenticationRequiredException.field_e = new u[4];
-          wh.field_F = new u[4];
-          Archive.field_k = new u[4];
-          var6 = new u[][]{wh.field_F, Archive.field_k, ProxyAuthenticationRequiredException.field_e};
+          ProxyAuthenticationRequiredException.field_e = new IndexedSprite[4];
+          wh.field_F = new IndexedSprite[4];
+          Archive.field_k = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{wh.field_F, Archive.field_k, ProxyAuthenticationRequiredException.field_e};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -355,7 +355,7 @@ final class StripedProgressWidget extends UiWidget {
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            u[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
               var14[var11_int] = pc.a(var5[var9], var19[var11_int], param3 + 22);
             }

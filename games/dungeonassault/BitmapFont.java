@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class BitmapFont extends DualLinkNode {
-    private lo[] field_x;
+    private IndexedSpriteState[] field_x;
     private int[] field_z;
     private int[] field_G;
     private int[] field_M;
@@ -409,7 +409,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        lo var11_ref_lo = null;
+        IndexedSpriteState var11_ref_lo = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;
@@ -447,9 +447,9 @@ abstract class BitmapFont extends DualLinkNode {
                                   }
                                   var12 = stackIn_27_0;
                                   if (field_F != 256) {
-                                    var11_ref_lo.a(param1, param2 + this.field_R - var12, field_F);
+                                    var11_ref_lo.drawAlpha(param1, param2 + this.field_R - var12, field_F);
                                   } else {
-                                    var11_ref_lo.a(param1, param2 + this.field_R - var12);
+                                    var11_ref_lo.draw(param1, param2 + this.field_R - var12);
                                   }
                                   param1 = param1 + var11_ref_lo.field_d;
                                   var5 = 0;
@@ -872,7 +872,7 @@ abstract class BitmapFont extends DualLinkNode {
         this.drawTextRun(param0, param1 - this.stringWidth(param0), param2);
     }
 
-    final void setInlineSprites(lo[] param0, int[] param1) {
+    final void setInlineSprites(IndexedSpriteState[] param0, int[] param1) {
         if (param1 != null &&
           param1.length != param0.length) {
           throw new IllegalArgumentException();

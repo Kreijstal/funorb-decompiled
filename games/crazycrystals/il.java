@@ -207,7 +207,7 @@ final class il extends ResultScenePhase {
         if (param1) {
           var6 = DirectByteStorage.field_c;
         }
-        wi.a(param3, var6, param2, param0, (byte) -71, param4);
+        IndexedSpriteState.a(param3, var6, param2, param0, (byte) -71, param4);
     }
 
     static {

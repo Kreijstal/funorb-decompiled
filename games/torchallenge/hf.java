@@ -197,7 +197,7 @@ final class hf implements WidgetRenderer {
             var8.drawAdditiveWithIntensity(var6_int + 1 + (param0.field_p - var8.fullWidth >> 1), (-var8.fullHeight + param0.field_l >> 1) + (var7 + 1), 256);
           }
           if (param0.isFocused(param3 - 11)) {
-            jc.a((byte) -115, var6_int + 2, param0.field_l - 4, param0.field_p - 4, 2 + var7);
+            IndexedSpriteState.a((byte) -115, var6_int + 2, param0.field_l - 4, param0.field_p - 4, 2 + var7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

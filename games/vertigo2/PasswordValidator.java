@@ -723,7 +723,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("your_game", false);
                 if (null != var2) {
-                  fq.field_a = in.a(0, var2);
+                  IndexedSpriteState.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("game_full", false);
                 if (var2 != null) {
@@ -2539,7 +2539,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mp_offerrematch", false);
                 if (var2 != null) {
-                  fq.field_f = in.a(0, var2);
+                  IndexedSpriteState.field_f = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_offerrematch_unrated", false);
                 if (var2 != null) {

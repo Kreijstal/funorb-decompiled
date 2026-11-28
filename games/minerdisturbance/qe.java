@@ -5,7 +5,7 @@ final class qe {
     static String field_e;
     static String field_d;
     static boolean[] field_b;
-    static ln[] field_c;
+    static IndexedSprite[] field_c;
     static int[] field_a;
     private static String field_z;
 

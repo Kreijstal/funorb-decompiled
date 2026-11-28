@@ -111,11 +111,11 @@ final class mh {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var15 = null;
         int[] var16 = null;
-        u[] var17 = null;
+        IndexedSprite[] var17 = null;
         try {
-          var17 = (u[]) null;
+          var17 = (IndexedSprite[]) null;
           var16 = (int[]) null;
-          wn.a(param8, param13, param7, param9, (u[]) null, param5, param4, (byte) -42, param10, param12, param14, param3, param2, param1, param11, (int[]) null, param6);
+          wn.a(param8, param13, param7, param9, (IndexedSprite[]) null, param5, param4, (byte) -42, param10, param12, param14, param3, param2, param1, param11, (int[]) null, param6);
           if (!param0) {
             field_a = true;
           }

@@ -185,7 +185,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return true;
           }
           var4 = var3.getValidationStatus(-9362);
-          stackIn_9_0 = (var4 == ph.field_g);
+          stackIn_9_0 = (var4 == IndexedSpriteState.field_g);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

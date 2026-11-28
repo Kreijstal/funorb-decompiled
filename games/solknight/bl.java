@@ -20,11 +20,11 @@ final class bl extends IntrusiveNode {
         }
     }
 
-    final static od a(od param0, int[] param1, byte param2) {
-        od var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, int[] param1, byte param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int[] var4 = null;
-        od stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -34,9 +34,9 @@ final class bl extends IntrusiveNode {
         try {
           if (param2 != 100) {
             var4 = (int[]) null;
-            bl.a((od) null, (int[]) null, (byte) -77);
+            bl.a((IndexedSprite) null, (int[]) null, (byte) -77);
           }
-          var3 = new od(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_m = param1;
           var3.field_b = param0.field_b;
           var3.field_a = param0.field_a;
@@ -99,21 +99,21 @@ final class bl extends IntrusiveNode {
         return false;
     }
 
-    final static od[] b(boolean param0) {
+    final static IndexedSprite[] b(boolean param0) {
         int var2 = 0;
         int var3 = SolKnight.field_L ? 1 : 0;
-        od[] var1 = new od[nb.field_c];
+        IndexedSprite[] var1 = new IndexedSprite[nb.field_c];
         int var2Lifetime1;
         if (!param0) {
           for (var2 = 0; nb.field_c > var2; var2++) {
-            var1[var2] = new od(MouseInputHandler.field_a, we.field_e, ph.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], jc.field_c[var2], GuestPlayConfirmationForm.field_H);
+            var1[var2] = new IndexedSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], jc.field_c[var2], GuestPlayConfirmationForm.field_H);
           }
           og.a((byte) -97);
           return var1;
         }
         bl.b(false);
         for (var2Lifetime1 = 0; nb.field_c > var2Lifetime1; var2Lifetime1++) {
-          var1[var2Lifetime1] = new od(MouseInputHandler.field_a, we.field_e, ph.field_h[var2Lifetime1], qf.field_d[var2Lifetime1], sa.field_l[var2Lifetime1], uj.field_b[var2Lifetime1], jc.field_c[var2Lifetime1], GuestPlayConfirmationForm.field_H);
+          var1[var2Lifetime1] = new IndexedSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2Lifetime1], qf.field_d[var2Lifetime1], sa.field_l[var2Lifetime1], uj.field_b[var2Lifetime1], jc.field_c[var2Lifetime1], GuestPlayConfirmationForm.field_H);
         }
         og.a((byte) -97);
         return var1;

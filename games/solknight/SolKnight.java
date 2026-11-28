@@ -278,7 +278,7 @@ public final class SolKnight extends NetworkGameClient {
           id.clearStaticReferences((byte) 109);
           SpriteState.clearStaticReferences(false);
           DualLinkNode.d(-1);
-          ph.a(-20542);
+          IndexedSpriteState.a(-20542);
           ub.clearStaticReferences(37);
           lk.clearStaticReferences(true);
           ac.a(-15180);
@@ -1021,7 +1021,7 @@ public final class SolKnight extends NetworkGameClient {
             } else {
               stackIn_80_1 = wh.field_b;
             }
-            ph.a(stackIn_79_0, stackIn_80_1);
+            IndexedSpriteState.a(stackIn_79_0, stackIn_80_1);
           }
           uf.a((byte) 99, 0, 0, (java.awt.Canvas) (var2));
           return;

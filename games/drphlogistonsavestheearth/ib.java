@@ -245,15 +245,15 @@ final class ib {
               var3 = this.field_c * 10;
               SoftwareRasterizer.fillCircleAlpha((int)this.field_d + this.field_e, (int)this.field_k + this.field_i, var2, 16777215, var3);
             }
-            this.field_n.a((int)this.field_d, (int)this.field_k);
+            this.field_n.draw((int)this.field_d, (int)this.field_k);
             return;
           }
           if (this.field_s > 62) {
-            this.field_n.a((int)this.field_d, (int)this.field_k);
+            this.field_n.draw((int)this.field_d, (int)this.field_k);
             return;
           }
           var2Lifetime3 = (int)(128.0 * ji.a(65535, (double)this.field_s / 5.0) + 127.0);
-          this.field_n.a((int)this.field_d, (int)this.field_k, var2Lifetime3);
+          this.field_n.drawAlpha((int)this.field_d, (int)this.field_k, var2Lifetime3);
           return;
         }
         if (!this.field_q) {
@@ -262,15 +262,15 @@ final class ib {
             var3Lifetime1 = this.field_c * 10;
             SoftwareRasterizer.fillCircleAlpha((int)this.field_d + this.field_e, (int)this.field_k + this.field_i, var2Lifetime1, 16777215, var3Lifetime1);
           }
-          this.field_n.a((int)this.field_d, (int)this.field_k);
+          this.field_n.draw((int)this.field_d, (int)this.field_k);
           return;
         }
         if (this.field_s > 62) {
-          this.field_n.a((int)this.field_d, (int)this.field_k);
+          this.field_n.draw((int)this.field_d, (int)this.field_k);
           return;
         }
         var2Lifetime2 = (int)(128.0 * ji.a(65535, (double)this.field_s / 5.0) + 127.0);
-        this.field_n.a((int)this.field_d, (int)this.field_k, var2Lifetime2);
+        this.field_n.drawAlpha((int)this.field_d, (int)this.field_k, var2Lifetime2);
     }
 
     public static void clearStaticReferences(int param0) {

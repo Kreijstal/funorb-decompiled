@@ -355,7 +355,7 @@ abstract class GameShell extends GameApplet {
           }
           var5Lifetime3 = -70 % ((param1 + 33) / 63);
           if (var4 == 7) {
-            fq.a(LoginPanel.e((byte) -97), (byte) -16);
+            IndexedSpriteState.a(LoginPanel.e((byte) -97), (byte) -16);
           }
           if (var4 == 8) {
             lb.a(LoginPanel.e((byte) -93), (byte) 80);

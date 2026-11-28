@@ -220,7 +220,7 @@ final class NanoFrameTimer extends FrameTimer {
               uc.field_ab[1] = 5;
             }
           } else {
-            var3_int = ri.a(cf.field_cb, 58, b.a(new String[]{"<br><%0><br>"}, ld.field_j, 1177), rn.field_e, wg.field_a);
+            var3_int = ri.a(cf.field_cb, 58, b.a(new String[]{"<br><%0><br>"}, IndexedSpriteState.field_j, 1177), rn.field_e, wg.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(cf.field_cb[var5])) {
@@ -372,7 +372,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime3++;
           }
           if (2 != ea.field_a) {
-            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, ld.field_l, jh.field_R));
+            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, IndexedSpriteState.field_l, jh.field_R));
           } else {
             ij.field_q.initializeSelection(param1, 0, -1, -1);
           }

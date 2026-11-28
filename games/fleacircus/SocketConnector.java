@@ -91,12 +91,12 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(boolean param0) throws IOException;
 
-    final static bi a(String param0, ResourceArchive param1, byte param2, String param3) {
+    final static IndexedSprite a(String param0, ResourceArchive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        bi stackIn_1_0 = null;
+        IndexedSprite stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;

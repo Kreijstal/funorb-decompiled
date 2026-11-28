@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class hd {
+abstract class IndexedSpriteState {
     int field_a;
     int field_m;
     int field_k;
@@ -28,7 +28,7 @@ abstract class hd {
         field_f = null;
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static int a(int param0, byte param1, boolean param2, CharSequence param3) {
         int var8 = 0;
@@ -115,7 +115,7 @@ abstract class hd {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
         field_l = new IntrusiveDeque();

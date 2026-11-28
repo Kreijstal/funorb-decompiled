@@ -37,7 +37,7 @@ final class pk {
         RuntimeException decompiledCaughtException = null;
         var5 = stellarshard.field_B;
         try {
-          o.field_l = ta.field_m;
+          IndexedSpriteState.field_l = ta.field_m;
           var4_int = 63 / ((-39 - param3) / 62);
           if (255 == param2) {
             stackIn_5_0 = !(u.field_k >= 13);

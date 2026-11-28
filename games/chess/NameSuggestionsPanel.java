@@ -385,7 +385,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               pk.field_g = true;
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
-                hd.field_n != null && (!param1 ||
+                IndexedSpriteState.field_n != null && (!param1 ||
                 !ud.field_b)) {
                 d.field_Gb = false;
                 if (null == d.field_Jb) {

@@ -6,10 +6,10 @@ final class gf {
     static String field_b;
     static int field_c;
 
-    final static ek a(byte param0, ek param1, int[] param2) {
-        ek var3 = null;
+    final static IndexedSprite a(byte param0, IndexedSprite param1, int[] param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        ek stackIn_3_0 = null;
+        IndexedSprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -17,7 +17,7 @@ final class gf {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new ek(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_b = param1.field_b;
           var3.field_m = param1.field_m;
           var3.field_e = param1.field_e;

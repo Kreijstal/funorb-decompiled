@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi extends cm {
+final class IndexedSprite extends IndexedSpriteState {
     int[] field_l;
     byte[] field_k;
 
@@ -45,7 +45,7 @@ final class bi extends cm {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void draw(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -86,7 +86,7 @@ final class bi extends cm {
           var5 <= 0) {
           return;
         }
-        bi.blitIndexed(SoftwareRasterizer.field_a, this.field_k, this.field_l, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_a, this.field_k, this.field_l, 0, var4, var3, var6, var5, var7, var8);
     }
 
     private final static void blitIndexedAlpha(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
@@ -177,7 +177,7 @@ final class bi extends cm {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;
@@ -218,7 +218,7 @@ final class bi extends cm {
           var6 <= 0) {
           return;
         }
-        bi.blitIndexedAlpha(SoftwareRasterizer.field_a, this.field_k, this.field_l, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_a, this.field_k, this.field_l, var5, var4, var7, var6, var8, var9, param2);
     }
 
     final void a(int param0, int param1, int param2, int param3) {
@@ -275,10 +275,10 @@ final class bi extends cm {
           var7 = var7 + var11 * var15Lifetime2;
           var14 = var14 + var15Lifetime2;
         }
-        bi.blitIndexedScaled(SoftwareRasterizer.field_a, this.field_k, this.field_l, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
+        IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_a, this.field_k, this.field_l, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
-    bi(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_e = param0;
         this.field_d = param1;
         this.field_g = param2;
@@ -289,7 +289,7 @@ final class bi extends cm {
         this.field_l = param7;
     }
 
-    bi(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_c = param0;
         this.field_e = param0;
         this.field_a = param1;

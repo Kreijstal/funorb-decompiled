@@ -147,7 +147,7 @@ final class hc {
             if (null == re.field_q) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = "" + ne.field_j;
+              stackIn_15_6 = "" + IndexedSpriteState.field_j;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

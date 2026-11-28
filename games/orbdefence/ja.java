@@ -985,10 +985,10 @@ final class ja {
             (decompiledFrameRemainder15) &&
             (decompiledFrameRemainder3)) {
             if (this.field_f.isHomePressed(-121)) {
-              ia.b(0, -23235);
+              IndexedSpriteState.b(0, -23235);
             }
             if (this.field_f.isEndPressed(param1)) {
-              ia.b(256, -23235);
+              IndexedSpriteState.b(256, -23235);
             }
             if (this.field_f.isLeftPressed(100)) {
               SingleChildWidgetContainer.i(117);
@@ -1004,19 +1004,19 @@ final class ja {
             var8Lifetime1 = ua.field_a - var7Lifetime1 << 1;
             if (var8Lifetime1 > 0) {
               if (var8Lifetime1 < 256) {
-                ia.b(var8Lifetime1, -23235);
+                IndexedSpriteState.b(var8Lifetime1, -23235);
                 if (var9 != 0) {
-                  ia.b(256, -23235);
-                  ia.b(0, -23235);
+                  IndexedSpriteState.b(256, -23235);
+                  IndexedSpriteState.b(0, -23235);
                 }
               } else {
-                ia.b(256, -23235);
+                IndexedSpriteState.b(256, -23235);
                 if (var9 != 0) {
-                  ia.b(0, -23235);
+                  IndexedSpriteState.b(0, -23235);
                 }
               }
             } else {
-              ia.b(0, -23235);
+              IndexedSpriteState.b(0, -23235);
             }
             if (var9 == 0) {
               break regionExit1;

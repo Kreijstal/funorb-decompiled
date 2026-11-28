@@ -96,7 +96,7 @@ final class jf extends IntrusiveNode {
         SoundCache.field_a = false;
         rh.a(param0, (byte) -72);
         DiskArchiveRequest.field_E = ok.field_a;
-        o.field_l = ok.field_a;
+        IndexedSpriteState.field_l = ok.field_a;
     }
 
     final static String b(CharSequence param0, boolean param1) {

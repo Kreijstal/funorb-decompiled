@@ -2974,7 +2974,7 @@ class Sprite extends SpriteState {
         }
     }
 
-    final void drawMasked(ln param0, int param1, int param2) {
+    final void drawMasked(IndexedSprite param0, int param1, int param2) {
         int var11 = 0;
         int var10 = 0;
         int var10Lifetime1;

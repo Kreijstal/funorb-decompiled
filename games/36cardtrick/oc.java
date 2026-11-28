@@ -99,7 +99,7 @@ final class oc {
           if (param3 != 88) {
             oc.clearStaticReferences(101);
           }
-          uk.a(this.field_f, (byte) -104, param1.field_q, param2 + param1.field_i, param1.field_h, param1.field_o + param0);
+          IndexedSpriteState.a(this.field_f, (byte) -104, param1.field_q, param2 + param1.field_i, param1.field_h, param1.field_o + param0);
           if (null != this.field_b) {
             var6_int = this.field_d + (param0 + param1.field_o);
             var7 = this.field_c + param2 + param1.field_i;

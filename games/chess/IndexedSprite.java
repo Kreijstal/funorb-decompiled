@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class IndexedSprite extends hd {
+final class IndexedSprite extends IndexedSpriteState {
     int[] field_o;
     byte[] field_p;
 
-    final void a(int param0, int param1) {
+    final void draw(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -379,7 +379,7 @@ final class IndexedSprite extends hd {
         int var11Lifetime1;
         int var11Lifetime2;
         if (param2 == 256) {
-          this.a(param0, param1);
+          this.draw(param0, param1);
           return;
         }
         param0 = param0 + this.field_a;
@@ -528,7 +528,7 @@ final class IndexedSprite extends hd {
         this.field_o = new int[param2];
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;

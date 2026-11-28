@@ -198,8 +198,8 @@ final class bb {
           ao.field_a.field_Ab = rh.a(ao.a(param0, "tab_inactive", 2993, "lobby"), -9568);
           ao.field_a.field_Q = rh.a(ao.a(param0, "tab_mouseover", param3 ^ -3034, "lobby"), param3 - 9463);
           ao.field_a.field_ab = var14;
-          hd.field_b = new ci(0L, (ci) null);
-          hd.field_b.field_Ab = wh.a(66, 206, 3, 1856141, 1127256, -1);
+          IndexedSpriteState.field_b = new ci(0L, (ci) null);
+          IndexedSpriteState.field_b.field_Ab = wh.a(66, 206, 3, 1856141, 1127256, -1);
           DefaultTextWidgetRenderer.field_d = new ci(0L, (ci) null);
           DefaultTextWidgetRenderer.field_d.field_Ab = wh.a(105, 290, 3, 11579568, 6052956, -1);
           nj.field_x = new ci(0L, var15);
@@ -407,7 +407,7 @@ final class bb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 85) {
-            stackIn_4_0 = hd.a(param2, (byte) 127, true, param0);
+            stackIn_4_0 = IndexedSpriteState.a(param2, (byte) 127, true, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = 127;

@@ -522,7 +522,7 @@ final class tm extends IntrusiveNode {
           }
           if (stackIn_53_0 == 0 ||
             var28 != 0) {
-            ArchiveIndex.a(var4 + this.field_C, 60 + this.field_A, var3 + this.field_z, var7 + 60, (byte) 93, hd.field_d);
+            ArchiveIndex.a(var4 + this.field_C, 60 + this.field_A, var3 + this.field_z, var7 + 60, (byte) 93, IndexedSpriteState.field_d);
           }
           var9Lifetime2 = 0;
           var10Lifetime2 = 30 + this.field_z + var3;

@@ -86,7 +86,7 @@ final class ib implements ComponentLayout {
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ri.a(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, rg.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, cm.field_j);
+          ri.a(param3, param12, param14, param8, param6, true, param7, param5, param2, param0, param10, rg.field_n, fb.field_c, 0, param9, 480, (RgbSprite[]) null, param4, param11, param1, IndexedSpriteState.field_j);
           IterableNodeHashTable.a(param13, (byte) -74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

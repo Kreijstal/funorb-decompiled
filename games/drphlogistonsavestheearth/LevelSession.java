@@ -201,7 +201,7 @@ final class LevelSession {
               (decompiledFrameRemainder3)) {
               SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 7091712, 131328);
               var3 = vi.field_g.field_d;
-              vi.field_g.a((int)((double)(-var9 * (var3 - 640)) / var7), 0, 128);
+              vi.field_g.drawAlpha((int)((double)(-var9 * (var3 - 640)) / var7), 0, 128);
               var3 = MusicPatchNode.field_w.field_d * 2;
               MusicPatchNode.field_w.d((int)((double)((-640 + var3) * -var9) / var7), 0);
               MusicPatchNode.field_w.d((int)(-((double)((-640 + var3) * var9) / var7) + (double)(var3 / 2)), 0);
@@ -212,7 +212,7 @@ final class LevelSession {
             if (decompiledFrameRemainder4) {
               SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 27648, 512);
               var3 = ArchiveNetworkClient.field_e.field_d;
-              ArchiveNetworkClient.field_e.a((int)((double)(-var9 * (-640 + var3)) / var7), 0, 128);
+              ArchiveNetworkClient.field_e.drawAlpha((int)((double)(-var9 * (-640 + var3)) / var7), 0, 128);
               var3 = b.field_k.field_d * 2;
               b.field_k.d((int)((double)(-var9 * (var3 - 640)) / var7), 0);
               b.field_k.d((int)(-((double)((var3 - 640) * var9) / var7) + (double)(var3 / 2)), 0);
@@ -222,9 +222,9 @@ final class LevelSession {
             }
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 430, 27648, 512);
             var3 = ha.field_b.field_d;
-            ha.field_b.a((int)((double)((var3 - 640) * -var9) / var7), 0, 128);
+            ha.field_b.drawAlpha((int)((double)((var3 - 640) * -var9) / var7), 0, 128);
             var3 = 2 * MatchingFieldValidator.field_v.field_d;
-            MatchingFieldValidator.field_v.a((int)((double)((var3 - 640) * -var9) / var7), 0);
+            MatchingFieldValidator.field_v.draw((int)((double)((var3 - 640) * -var9) / var7), 0);
             MatchingFieldValidator.field_v.c((int)((double)(var3 / 2) - (double)((-640 + var3) * var9) / var7), 0);
             return;
           }
@@ -559,7 +559,7 @@ final class LevelSession {
           var6_int = this.l((byte) 105);
           var7 = new td(param3.field_w, param0, param1, param2);
           if (param3.h(-83)) {
-            pe.field_e = var7;
+            IndexedSpriteState.field_e = var7;
           }
           this.field_B[var6_int] = var7;
         } catch (RuntimeException runtimeException) {
@@ -786,7 +786,7 @@ final class LevelSession {
         int var7Lifetime1;
         int var16Lifetime1;
         var17 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
-        ea.field_c.a(0, 0);
+        ea.field_c.draw(0, 0);
         var2 = (double)this.field_gb / 256.0 * 3.141592653589793;
         var4 = 89;
         var5 = 464;
@@ -852,16 +852,16 @@ final class LevelSession {
         if (this.field_w >= 0) {
           DraggableWidgetContainer.field_S[this.field_w].e(383, 438);
         }
-        LabeledWidgetContainer.field_R[DisplayNameSelectionPanel.field_J].a(408, 429);
+        LabeledWidgetContainer.field_R[DisplayNameSelectionPanel.field_J].draw(408, 429);
         SoftwareRasterizer.saveClip(this.field_t);
         SoftwareRasterizer.setClip(400, 425, 515, 475);
         if (this.field_J - pa.field_c <= 10) {
-          LabeledWidgetContainer.field_R[ib.field_t].a(408, -((-pa.field_c + this.field_J) * 5) + 479);
+          LabeledWidgetContainer.field_R[ib.field_t].draw(408, -((-pa.field_c + this.field_J) * 5) + 479);
           if (var17 != 0) {
-            LabeledWidgetContainer.field_R[ib.field_t].a(408, 429);
+            LabeledWidgetContainer.field_R[ib.field_t].draw(408, 429);
           }
         } else {
-          LabeledWidgetContainer.field_R[ib.field_t].a(408, 429);
+          LabeledWidgetContainer.field_R[ib.field_t].draw(408, 429);
         }
         SoftwareRasterizer.restoreClip(this.field_t);
         var10 = "x" + this.field_A;
@@ -985,21 +985,21 @@ final class LevelSession {
             var5.c(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f, 128, this.field_r);
             this.field_y = false;
             if (var4 != 0) {
-              var5.a(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f);
+              var5.draw(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f);
               var3_ref_he__ = ii.field_b;
               var6 = var3_ref_he__[(-1 + var3_ref_he__.length) * (225 - this.field_fb) / 225];
               var2 = var6;
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 430, 16777215, this.field_fb * 255 / 225);
-              var2.a(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
+              var2.drawAlpha(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
             }
           } else {
-            var5.a(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f);
+            var5.draw(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f);
             if (var4 != 0) {
               var3_ref_he__ = ii.field_b;
               var6 = var3_ref_he__[(-1 + var3_ref_he__.length) * (225 - this.field_fb) / 225];
               var2 = var6;
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 430, 16777215, this.field_fb * 255 / 225);
-              var2.a(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
+              var2.drawAlpha(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
             }
           }
         } else {
@@ -1007,7 +1007,7 @@ final class LevelSession {
           var6 = var3_ref_he__[(-1 + var3_ref_he__.length) * (225 - this.field_fb) / 225];
           var2 = var6;
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 430, 16777215, this.field_fb * 255 / 225);
-          var2.a(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
+          var2.drawAlpha(-var6.field_a + (int)this.field_N, -var6.field_f + (int)this.field_D, (225 - this.field_fb) * 256 / 225);
         }
         if (param0 != -5651) {
           return;
@@ -1570,13 +1570,13 @@ final class LevelSession {
         var4 = -(TextHotspotBounds.field_m.field_h / 2) + 120;
         boolean decompiledSharedTail0 = !(BufferedSocket.field_a <= -25);
         if (!decompiledSharedTail0) {
-          TextHotspotBounds.field_m.a(var3, var4);
+          TextHotspotBounds.field_m.draw(var3, var4);
           decompiledSharedTail0 = (var6 != 0);
         }
         if (decompiledSharedTail0) {
           var5_int = -(BufferedSocket.field_a * 10);
           var4 = var4 - (255 - var5_int) / 2;
-          TextHotspotBounds.field_m.a(var3, var4, var5_int);
+          TextHotspotBounds.field_m.drawAlpha(var3, var4, var5_int);
         }
         SoftwareRasterizer.setClip(var3 + 94, 101 + var4, var3 + 116, var4 + 131);
         var5_int = 0;
@@ -3841,9 +3841,9 @@ final class LevelSession {
           if (var4 != 0) {
             while (true) {
               if (stackIn_37_0 != null &&
-                null != pe.field_e &&
+                null != IndexedSpriteState.field_e &&
                 ck.field_j[var2].a((byte) -125)) {
-                if (pe.field_e.field_j) {
+                if (IndexedSpriteState.field_e.field_j) {
                   ck.field_j[var2] = null;
                 }
                 ck.field_j[var2] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
@@ -3875,9 +3875,9 @@ final class LevelSession {
           }
           stackIn_15_0 = ck.field_j[var2Lifetime1];
           if (stackIn_15_0 != null &&
-            null != pe.field_e &&
+            null != IndexedSpriteState.field_e &&
             ck.field_j[var2Lifetime1].a((byte) -125)) {
-            if (pe.field_e.field_j) {
+            if (IndexedSpriteState.field_e.field_j) {
               ck.field_j[var2Lifetime1] = null;
             } else {
               ck.field_j[var2Lifetime1] = new td(hi.a(6, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), lc.field_m + hi.a(cj.field_e.field_h, 4, this.field_l), ti.field_a + hi.a(cj.field_e.field_c, ProxyAuthenticationRequiredException.bitwiseXor(param0, 4), this.field_l), -1);
@@ -4120,17 +4120,17 @@ final class LevelSession {
             (!(ValidationStatusIcon.field_J > 0)) &&
             (!(ol.field_i.length <= StandardContentDialog.field_tb))) {
             cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-            al.field_a[1].a(-al.field_a[1].field_h + var2 + 640, 430 - al.field_a[1].field_c);
+            al.field_a[1].draw(-al.field_a[1].field_h + var2 + 640, 430 - al.field_a[1].field_c);
             if ((DrPhlogistonSavesTheEarth.field_D) &&
               ((-1 + ol.field_i.length) > StandardContentDialog.field_tb)) {
               cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-              al.field_a[0].a(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
+              al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
             }
           }
         } else {
           if ((-1 + ol.field_i.length) > StandardContentDialog.field_tb) {
             cb.field_b.drawParagraph(ol.field_i[StandardContentDialog.field_tb], 0, 334, 544, 96, 16777215, 0, 2, 1, cb.field_b.field_x);
-            al.field_a[0].a(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
+            al.field_a[0].draw(var2 + 640 - al.field_a[0].field_h, -al.field_a[0].field_c + 430);
           }
         }
     }

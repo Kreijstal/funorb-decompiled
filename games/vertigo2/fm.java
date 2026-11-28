@@ -69,7 +69,7 @@ final class fm {
           gg.field_n[1] = 6356832;
           gg.field_n[3] = 16736511;
           gg.field_n[2] = 9474303;
-          fq.field_i = param7;
+          IndexedSpriteState.field_i = param7;
           gg.field_n[4] = 16711935;
           np.field_Ib = param9;
           GameKeyHandler.field_f = param5;
@@ -119,14 +119,14 @@ final class fm {
             if (var20 == 0) {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_34_0 == -1) {
-                if (!fq.field_i) {
+                if (!IndexedSpriteState.field_i) {
                   stackIn_16_0 = ua.field_f;
                 } else {
                   stackIn_16_0 = SpriteState.field_A;
                 }
                 var19 = stackIn_16_0;
               } else if (var18 != 1 ||
-                !fq.field_i) {
+                !IndexedSpriteState.field_i) {
                 decompiledFrameRemainder0 = (var18 == 2);
                 if (decompiledFrameRemainder0) {
                   var19 = TextureOperator.field_q;

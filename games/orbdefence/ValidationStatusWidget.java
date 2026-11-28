@@ -8,7 +8,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     static IntrusiveDeque field_X;
     private int field_Q;
     private RgbSprite field_W;
-    static qg[] field_P;
+    static IndexedSprite[] field_P;
     static int[] field_U;
     static char[] field_V;
     static int field_S;

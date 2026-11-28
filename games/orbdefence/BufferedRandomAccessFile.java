@@ -85,12 +85,12 @@ final class BufferedRandomAccessFile {
 
     final static void a(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var18 = null;
-        qg[] var5 = null;
-        qg[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var20 = null;
         int[][] var17 = null;
         int[][] var7 = null;
-        qg[] var15 = null;
+        IndexedSprite[] var15 = null;
         int var11_int = 0;
         RgbSprite var16 = null;
         RgbSprite var19 = null;
@@ -117,10 +117,10 @@ final class BufferedRandomAccessFile {
           var18 = new RgbSprite(param0.getFileByName("", 1, "button.gif"), (java.awt.Component) ((Object) GameAppletShell.field_f));
           DiskArchiveRequest.a(false, "commonui", param2, "dropdown");
           var5 = fl.a(-9945, param2, "commonui", "screen_options");
-          ValidationStatusWidget.field_P = new qg[4];
-          dc.field_h = new qg[4];
-          ck.field_n = new qg[4];
-          var6 = new qg[][]{dc.field_h, ValidationStatusWidget.field_P, ck.field_n};
+          ValidationStatusWidget.field_P = new IndexedSprite[4];
+          dc.field_h = new IndexedSprite[4];
+          ck.field_n = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{dc.field_h, ValidationStatusWidget.field_P, ck.field_n};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -134,7 +134,7 @@ final class BufferedRandomAccessFile {
           var20[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var15 = var6[var9];
-            qg[] var10 = var15;
+            IndexedSprite[] var10 = var15;
             for (var11_int = 0; var15.length > var11_int; var11_int++) {
               var15[var11_int] = LabeledWidgetContainer.a(var5[var9], (byte) 37, var20[var11_int]);
             }

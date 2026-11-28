@@ -291,10 +291,10 @@ final class ArchiveIndex {
           var3 = var2.readUnsignedByte(7909);
           if (var3 == 0) {
             var4 = var2.readUnsignedShort(-1174051992);
-            var5 = (vc) (ne.field_c.beginForward(-3905));
+            var5 = (vc) (IndexedSpriteState.field_c.beginForward(-3905));
             while (var5 != null) {
               if (var4 != var5.field_i) {
-                var5 = (vc) (ne.field_c.nextForward(-16913));
+                var5 = (vc) (IndexedSpriteState.field_c.nextForward(-16913));
                 continue;
               }
               break;

@@ -81,7 +81,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var10.getTextOriginX(param1, (UiComponent) (this), false);
           var8 = var10.getTextOriginY((UiComponent) (this), 3, param0);
           do {
-            jc.a((byte) -128, -2 + (var7 + var6.field_r), var6.field_m + 2, var6.field_n + 2, -2 + var6.field_o + var8);
+            IndexedSpriteState.a((byte) -128, -2 + (var7 + var6.field_r), var6.field_m + 2, var6.field_n + 2, -2 + var6.field_o + var8);
             var6 = var6.field_k;
           } while (var6 != null);
         }

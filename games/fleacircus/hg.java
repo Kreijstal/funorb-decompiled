@@ -102,7 +102,7 @@ final class hg extends IntrusiveNode {
           hg.a(127);
         }
         hb.field_t = param1;
-        cm.field_f = param3;
+        IndexedSpriteState.field_f = param3;
         SpriteGeometry.field_y = param2;
     }
 

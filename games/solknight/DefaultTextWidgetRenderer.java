@@ -107,7 +107,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var11 = this.getTextOriginY(param3, false, param1) + Math.max(0, var8.field_g);
             var12 = this.getTextOriginY(param3, false, param1) + Math.min(this.getTextAreaHeight(param2 ^ 2, param3), Math.min(var8.field_e, var14.field_c.length <= 1 + var7 ? var8.field_e : var13.field_c[var7 + 1].field_g));
             ModalDialog.a((byte) 97, param4 + param3.field_m, param3.field_j + param1, param3.field_t + param3.field_m + param4, param3.field_x + param1 + param3.field_j);
-            ph.field_f.a((byte) -67, var11, var12, var10, this.field_m, var10);
+            IndexedSpriteState.field_f.a((byte) -67, var11, var12, var10, this.field_m, var10);
             MidiPcmStream.e(param2 + 4095);
           }
         } catch (RuntimeException runtimeException) {
@@ -285,7 +285,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIn_18_0 = var18.getXForTextOffset(0, var9);
               }
               var15 = stackIn_18_0;
-              ph.field_f.a(var13.field_g + (this.field_d + param1.field_j + (param4 + param1.field_q)), this.field_e >>> 24, var15 - var14, this.field_e, 1, var13.field_e, this.getUnalignedTextOriginX(param1, param5, var14, (byte) 78));
+              IndexedSpriteState.field_f.a(var13.field_g + (this.field_d + param1.field_j + (param4 + param1.field_q)), this.field_e >>> 24, var15 - var14, this.field_e, 1, var13.field_e, this.getUnalignedTextOriginX(param1, param5, var14, (byte) 78));
             }
             MidiPcmStream.e(4096);
           }

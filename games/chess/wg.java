@@ -29,14 +29,14 @@ final class wg extends pk {
           var3 = var3 + this.field_m.field_j;
         }
         if (null != this.field_n) {
-          this.field_n.a(var2, this.field_k);
+          this.field_n.draw(var2, this.field_k);
           var2 = var2 + this.field_n.field_k;
         }
         this.field_A.c(var2, this.field_k, this.field_u - var3, this.field_A.field_i);
         int var4 = 126 % ((param0 + 4) / 63);
         var2 = var2 + (-var3 + this.field_u);
         if (this.field_m != null) {
-          this.field_m.a(var2, this.field_k);
+          this.field_m.draw(var2, this.field_k);
         }
         int var5 = (this.field_x - this.field_s) * this.field_u / (this.field_y - this.field_s);
         if (!this.field_v) {

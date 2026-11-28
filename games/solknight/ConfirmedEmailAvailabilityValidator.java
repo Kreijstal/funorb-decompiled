@@ -110,7 +110,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!this.field_l) {
             stackIn_14_0 = rg.field_f;
           } else {
-            stackIn_14_0 = ph.field_g;
+            stackIn_14_0 = IndexedSpriteState.field_g;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

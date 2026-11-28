@@ -40,7 +40,7 @@ final class sf {
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(MouseInputHandler.field_a, we.field_e, ph.field_h[param0], qf.field_d[0], sa.field_l[0], uj.field_b[0], var3);
+        Sprite var4 = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[param0], qf.field_d[0], sa.field_l[0], uj.field_b[0], var3);
         og.a((byte) -97);
         return var4;
     }

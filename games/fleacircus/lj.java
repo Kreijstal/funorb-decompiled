@@ -10,7 +10,7 @@ final class lj {
     static boolean field_e;
     static int field_h;
     static int[] field_d;
-    static bi field_f;
+    static IndexedSprite field_f;
     static int[] field_c;
 
     final synchronized static long correctedCurrentTimeMillis(byte param0) {

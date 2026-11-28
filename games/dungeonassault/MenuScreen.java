@@ -622,7 +622,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           db.field_v.drawString(var7, 239, var6 + 195, 16777215, -1);
           var8 = 210;
           if (var5 != 0) {
-            PacketBuffer.field_j[var3Lifetime1].a(89, var8);
+            PacketBuffer.field_j[var3Lifetime1].draw(89, var8);
           } else {
             f.field_a.draw(89, var8);
           }

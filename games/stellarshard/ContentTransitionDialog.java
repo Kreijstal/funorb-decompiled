@@ -63,7 +63,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final static void l(int param0) {
-        o.field_g = null;
+        IndexedSpriteState.field_g = null;
         RichTextLayout.field_g = null;
         PcmResampler.field_g = false;
         if (param0 == -12128) {

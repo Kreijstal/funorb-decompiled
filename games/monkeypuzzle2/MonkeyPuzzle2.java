@@ -155,7 +155,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           he.clearDeclaredStaticReferences(4);
           jc.clearStaticReferences(336);
           v.clearStaticReferences(false);
-          bh.clearStaticReferences(-8765);
+          IndexedSpriteState.clearStaticReferences(-8765);
           lf.clearStaticReferences(false);
           ef.resetStaticState(true);
           BoundedRandomAccessFile.b((byte) -77);

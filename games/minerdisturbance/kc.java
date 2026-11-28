@@ -7,7 +7,7 @@ final class kc {
     static String field_e;
     static String field_c;
     static java.math.BigInteger field_b;
-    static ln[] field_f;
+    static IndexedSprite[] field_f;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

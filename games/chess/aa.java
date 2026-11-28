@@ -202,7 +202,7 @@ final class aa {
         }
         if (this.field_c < dc.field_n.length &&
           dc.field_n[this.field_c] != null) {
-          dc.field_n[this.field_c].a(var2, 0);
+          dc.field_n[this.field_c].draw(var2, 0);
         }
         var8 = 0;
         var9 = ak.field_m[this.field_c];
@@ -1953,10 +1953,10 @@ final class aa {
             var14_int = stackIn_72_0;
             var15_ref = null;
             if (var14_int != 0) {
-              me.field_c[var13Lifetime1].a(var10Lifetime1, var11);
+              me.field_c[var13Lifetime1].draw(var10Lifetime1, var11);
               var15_ref_String = ca.field_d;
             } else {
-              ArchiveIndex.field_n.a(var10Lifetime1, var11);
+              ArchiveIndex.field_n.draw(var10Lifetime1, var11);
               var15_ref_String = hm.field_d;
             }
             var21.drawString(var15_ref_String, var10Lifetime1, ArchiveIndex.field_n.field_h + var11 + var21.field_q, 1, -1);

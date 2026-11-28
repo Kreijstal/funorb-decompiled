@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ia {
+abstract class IndexedSpriteState {
     int field_g;
     static ba field_a;
     int field_h;
@@ -143,9 +143,9 @@ abstract class ia {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     static {
         field_j = new int[8192];

@@ -59,7 +59,7 @@ final class jb extends IntrusiveNode {
           var33 = var27;
           var7 = 420;
           if (var27 == null) {
-            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, hd.field_d);
+            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
             return false;
           }
           var8 = 0;
@@ -84,7 +84,7 @@ final class jb extends IntrusiveNode {
           if (kb.field_c == 3) {
             var7 = 480;
           }
-          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, hd.field_d);
+          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
             !mh.a(var30, -1)) {
             pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);
@@ -346,7 +346,7 @@ final class jb extends IntrusiveNode {
           var33 = var27;
           var7 = 420;
           if (var27 == null) {
-            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, hd.field_d);
+            ArchiveIndex.a(80, 326, param3 + (640 - var7) / 2, var7, (byte) 121, IndexedSpriteState.field_d);
             return false;
           }
           var8 = 0;
@@ -371,7 +371,7 @@ final class jb extends IntrusiveNode {
           if (kb.field_c == 3) {
             var7 = 480;
           }
-          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, hd.field_d);
+          ArchiveIndex.a(80, 262 + 32 * var9Lifetime1, param3 + (640 - var7) / 2, var7, (byte) 16, IndexedSpriteState.field_d);
           if (param0 &&
             !mh.a(var30, -1)) {
             pk.field_b.drawString(Bzip2State.field_K, 110 + param3 + 60, 166, 16610816, -1);

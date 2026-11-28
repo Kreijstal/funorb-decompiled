@@ -82,7 +82,7 @@ final class wg {
           return;
         }
         this.field_m = this.field_l;
-        if (this.field_v > pe.field_g) {
+        if (this.field_v > IndexedSpriteState.field_g) {
           this.field_q = false;
         } else {
           this.a(false);
@@ -100,7 +100,7 @@ final class wg {
     final boolean a(int param0) {
         if (param0 != -30292) {
           this.field_e = -23;
-          if (pe.field_g < this.field_v) {
+          if (IndexedSpriteState.field_g < this.field_v) {
             return false;
           }
           if (hb.field_g > 0) {
@@ -108,7 +108,7 @@ final class wg {
           }
           return false;
         }
-        if (pe.field_g < this.field_v) {
+        if (IndexedSpriteState.field_g < this.field_v) {
           return false;
         }
         if (hb.field_g > 0) {

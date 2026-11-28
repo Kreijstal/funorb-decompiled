@@ -86,7 +86,7 @@ final class PcmOutputWorker implements Runnable {
           if (param1 != 32223) {
             field_d = 21;
           }
-          var2 = new BinaryBitmapFont(param0, ph.field_h, qf.field_d, sa.field_l, uj.field_b, jc.field_c);
+          var2 = new BinaryBitmapFont(param0, IndexedSpriteState.field_h, qf.field_d, sa.field_l, uj.field_b, jc.field_c);
           og.a((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;

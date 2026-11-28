@@ -4,7 +4,7 @@
 final class MusicPatchPcmStream extends PcmStream {
     IntrusiveDeque field_n;
     private MidiPcmStream field_p;
-    static bi field_m;
+    static IndexedSprite field_m;
     PcmStreamMixer field_o;
 
     final void mixInto(int[] param0, int param1, int param2) {

@@ -328,19 +328,19 @@ final class ChessMatchSession {
         stackIn_11_1 = var2;
         stackIn_11_2 = 169;
         stackIn_12_3 = (this.field_B.field_l == this.field_B.field_k) ? 0 : 3;
-        ((IndexedSprite) (Object) stackIn_11_0).a(stackIn_11_1, stackIn_11_2 + stackIn_12_3);
+        ((IndexedSprite) (Object) stackIn_11_0).draw(stackIn_11_1, stackIn_11_2 + stackIn_12_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
-        ph.field_l.a(8, 173);
+        ph.field_l.draw(8, 173);
         RichTextWidget.a(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
         stackIn_14_0 = DirectByteStorage.field_g;
         stackIn_14_1 = var2;
         stackIn_14_2 = 111;
         stackIn_15_3 = (this.field_B.field_l != this.field_B.field_k) ? 0 : 3;
-        ((IndexedSprite) (Object) stackIn_14_0).a(stackIn_14_1, stackIn_14_2 + stackIn_15_3);
+        ((IndexedSprite) (Object) stackIn_14_0).draw(stackIn_14_1, stackIn_14_2 + stackIn_15_3);
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
-        ph.field_l.a(8, 115);
+        ph.field_l.draw(8, 115);
         RichTextWidget.a(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
         var4 = 4;
         var5 = 70;
@@ -401,7 +401,7 @@ final class ChessMatchSession {
             !this.field_b)) {
             SoftwareRasterizer.fillRoundedRectangleAlpha(548, 3, 89, 117, 11, 0, 64);
             var16 = -2 + EmailFormatValidator.field_n.field_i;
-            var17 = hd.field_g.field_m.field_v + (hd.field_g.field_i + 2);
+            var17 = IndexedSpriteState.field_g.field_m.field_v + (IndexedSpriteState.field_g.field_i + 2);
             var18_int = EmailFormatValidator.field_n.field_k - 2;
             var19 = 4 + EmailFormatValidator.field_n.field_m.field_t + var18_int;
             SoftwareRasterizer.fillRoundedRectangleAlpha(var16, var18_int, var17 - var16, -var18_int + var19, 3, 2105376, 128);
@@ -417,7 +417,7 @@ final class ChessMatchSession {
             SoftwareRasterizer.fillRoundedRectangleAlpha(var20, var22, var21, var23, 3, 2105376, 128);
             SoftwareRasterizer.restoreClip(this.field_F);
             EmailFormatValidator.field_n.a(true);
-            hd.field_g.a(true);
+            IndexedSpriteState.field_g.a(true);
             rf.field_d.a(true);
             b.field_b.a(true);
           }
@@ -776,7 +776,7 @@ final class ChessMatchSession {
           if (EmailFormatValidator.field_n.field_d) {
             this.field_t.increaseCameraYaw(103);
           }
-          if (hd.field_g.field_d) {
+          if (IndexedSpriteState.field_g.field_d) {
             this.field_t.decreaseCameraYaw(-28628);
           }
           if (rf.field_d.field_d) {
@@ -987,7 +987,7 @@ final class ChessMatchSession {
         }
         vk.field_b = vk.field_b | var4;
         wc.field_w = wc.field_w | var4;
-        hd.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
+        IndexedSpriteState.field_l.addFirst((IntrusiveNode) (new AchievementNotification(param1)), (byte) 98);
         tg.field_e.addFirst((IntrusiveNode) (new ac(param1, param2, this.field_D, this.field_E, this.field_j, this.field_r)), (byte) 98);
     }
 
@@ -1050,7 +1050,7 @@ final class ChessMatchSession {
         var4 = 121 % ((28 - param0) / 33);
         if (param1) {
           EmailFormatValidator.field_n.a(125);
-          hd.field_g.a(-108);
+          IndexedSpriteState.field_g.a(-108);
           rf.field_d.a(-88);
           b.field_b.a(87);
           wc.field_s.c((byte) -95);
@@ -1197,7 +1197,7 @@ final class ChessMatchSession {
           wc.field_s = new eb(552, 10, 81, 24, vh.field_f);
           WhirlpoolHasher.a(wc.field_s, 0);
           EmailFormatValidator.field_n = new ta(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
-          hd.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
+          IndexedSpriteState.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
           rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
           b.field_b = new ta(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
           nb.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);

@@ -171,7 +171,7 @@ final class DiskCacheWorker implements Runnable {
         }
         if (param0 != 44) {
           var2 = (Archive) null;
-          DiskCacheWorker.a((u[]) null, (int[]) null, (Archive) null, (Archive) null, false);
+          DiskCacheWorker.a((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
         }
         if (ResizableModalDialog.field_V &&
           vj.field_h) {
@@ -205,7 +205,7 @@ final class DiskCacheWorker implements Runnable {
     final static void a(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 < 26) {
           Archive var6 = (Archive) null;
-          DiskCacheWorker.a((u[]) null, (int[]) null, (Archive) null, (Archive) null, false);
+          DiskCacheWorker.a((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);
         }
         hq.field_r = param2;
         jm.field_G = param3;
@@ -300,18 +300,18 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(u[] param0, int[] param1, Archive param2, Archive param3, boolean param4) {
+    final static void a(IndexedSprite[] param0, int[] param1, Archive param2, Archive param3, boolean param4) {
         Sprite[] dupTemp$0 = null;
         Sprite[] dupTemp$1 = null;
         Sprite[] dupTemp$2 = null;
         Sprite[] dupTemp$3 = null;
-        u[] var5 = null;
-        u[] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[] var6 = null;
         int[] var6_array = null;
         int var7_int = 0;
         int var18 = 0;
         int[] var19 = null;
-        u[] var20 = null;
+        IndexedSprite[] var20 = null;
         int[] var21 = null;
         int[] var22 = null;
         int[] var23 = null;
@@ -416,7 +416,7 @@ final class DiskCacheWorker implements Runnable {
           var5 = var20;
           eh.field_e = var20.length;
           if (param0 != null) {
-            var6 = new u[param0.length + eh.field_e];
+            var6 = new IndexedSprite[param0.length + eh.field_e];
             for (var7_int = 0; eh.field_e > var7_int; var7_int++) {
               var6[var7_int] = var20[var7_int];
             }

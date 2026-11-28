@@ -141,7 +141,7 @@ final class mq extends DefaultTextWidgetRenderer {
               RichTextLayout.field_q[12] = en.field_c;
             } else {
               if ((1 << ln.field_d.field_B | ln.field_d.field_h) != -1 + (1 << ln.field_d.field_D.field_z)) {
-                RichTextLayout.field_q[12] = fq.field_f;
+                RichTextLayout.field_q[12] = IndexedSpriteState.field_f;
               } else {
                 RichTextLayout.field_q[12] = ii.field_A;
               }

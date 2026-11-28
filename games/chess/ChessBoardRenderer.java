@@ -68,12 +68,12 @@ final class ChessBoardRenderer extends ChessBoardState {
         qk.field_k.field_x = SoftwareRasterizer.field_d;
         qk.field_k.field_w = SoftwareRasterizer.field_h;
         qk.field_k.field_t = SoftwareRasterizer.field_c;
-        if (hd.field_f != null) {
-          hd.field_f.bindAsRenderTarget();
+        if (IndexedSpriteState.field_f != null) {
+          IndexedSpriteState.field_f.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
         } else {
-          hd.field_f = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
-          hd.field_f.bindAsRenderTarget();
+          IndexedSpriteState.field_f = new RgbSprite(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c);
+          IndexedSpriteState.field_f.bindAsRenderTarget();
         }
         this.a(param3, param1, 64, -13147);
         if (rn.field_b != 0 &&
@@ -807,7 +807,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         qk.field_k.field_w = SoftwareRasterizer.field_h;
         qk.field_k.field_x = SoftwareRasterizer.field_d;
         qk.field_k.field_t = SoftwareRasterizer.field_c;
-        hd.field_f.bindAsRenderTarget();
+        IndexedSpriteState.field_f.bindAsRenderTarget();
         if (!param5) {
           SoftwareRasterizer.clearRaster();
         } else {
@@ -941,12 +941,12 @@ final class ChessBoardRenderer extends ChessBoardState {
         qk.field_k.bindAsRenderTarget();
         if (param5) {
           if (IntrusiveDeque.field_f == -1) {
-            hd.field_f.drawWithOpacity(0, 0, 64);
+            IndexedSpriteState.field_f.drawWithOpacity(0, 0, 64);
           } else {
-            hd.field_f.drawOpaque(0, 0);
+            IndexedSpriteState.field_f.drawOpaque(0, 0);
           }
         } else {
-          hd.field_f.drawOpaque(0, 0);
+          IndexedSpriteState.field_f.drawOpaque(0, 0);
         }
         return var10 - 315;
     }

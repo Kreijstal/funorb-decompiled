@@ -72,9 +72,9 @@ final class vf {
               var4 = (String) null;
               vf.a((String) null, (byte) -52);
             }
-            if (null != ne.field_l) {
+            if (null != IndexedSpriteState.field_l) {
               try {
-                ne.field_l.close(40);
+                IndexedSpriteState.field_l.close(40);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

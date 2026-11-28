@@ -1604,6 +1604,22 @@
       "renamedSymbol": "C:MidiPcmStream"
     },
     {
+      "symbol": "C:wi",
+      "originalName": "wi",
+      "to": "IndexedSpriteState",
+      "evidence": "Holds the indexed sprite dimensions and offsets and declares the two drawing operations.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:IndexedSpriteState"
+    },
+    {
+      "symbol": "C:wj",
+      "originalName": "wj",
+      "to": "IndexedSprite",
+      "evidence": "Stores the indexed pixels and palette and draws the image into the clipped raster.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:IndexedSprite"
+    },
+    {
       "symbol": "C:wk",
       "originalName": "wk",
       "to": "SecondaryNodeDequeIterator",
@@ -12929,7 +12945,39 @@
       "to": "clearStaticReferences",
       "evidence": "Complete cleanup statement proof reviewed: 2 null writes to 1 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 e0c01ebe3eb918c800c65643ff219eaf3e83f416ddc3048c9c2ba74027f5fcbf.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wi.clearStaticReferences(I)V"
+      "renamedSymbol": "M:IndexedSpriteState.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:wi.a(II)V",
+      "originalName": "a",
+      "to": "draw",
+      "evidence": "Source-purpose review: Declares the indexed sprite unblended draw operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSpriteState.draw(II)V"
+    },
+    {
+      "symbol": "M:wi.a(III)V",
+      "originalName": "a",
+      "to": "drawAlpha",
+      "evidence": "Source-purpose review: Declares the indexed sprite opacity-blended draw operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSpriteState.drawAlpha(III)V"
+    },
+    {
+      "symbol": "M:wj.a(II)V",
+      "originalName": "a",
+      "to": "draw",
+      "evidence": "Source-purpose review: Clips the indexed sprite at the requested position and draws it with transparent palette index zero.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSprite.draw(II)V"
+    },
+    {
+      "symbol": "M:wj.a(III)V",
+      "originalName": "a",
+      "to": "drawAlpha",
+      "evidence": "Source-purpose review: Clips the indexed sprite at the requested position and draws it using the supplied opacity.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSprite.drawAlpha(III)V"
     },
     {
       "symbol": "M:wj.a([I[B[IIIIIIII)V",
@@ -12937,7 +12985,7 @@
       "to": "blitIndexedAlpha",
       "evidence": "Source-purpose review: Blend nonzero indexed palette pixels over destination using the original supplied alpha and256-minus-alpha packed RGB expression with signed right shift;index0 leaves destination untouched. Original body SHA256 d798b9b8c1facd081112441f6fb3648865f3a3ad657dc4265b6b72e40c821e6f. Preserve full JVM integer domains,byte signedness,unsigned palette index masking,parameter slots,array aliases,partial writes and all index/null/overflow behavior. Naming only.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wj.blitIndexedAlpha([I[B[IIIIIIII)V"
+      "renamedSymbol": "M:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V"
     },
     {
       "symbol": "M:wj.b([I[B[IIIIIIII)V",
@@ -12945,7 +12993,7 @@
       "to": "blitIndexed",
       "evidence": "Source-purpose review: Copy nonzero byte indices through the palette into the destination;index0 leaves destination untouched,including when a nonzero index selects RGB0. Preserve the four-pixel unroll,tail,source/destination offsets and row skips. Original body SHA256 7cfc82afa4257c33681de2809015031780098243424c072e87501204ed53dbae. Preserve full JVM integer domains,byte signedness,unsigned palette index masking,parameter slots,array aliases,partial writes and all index/null/overflow behavior. Naming only.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:wj.blitIndexed([I[B[IIIIIIII)V"
+      "renamedSymbol": "M:IndexedSprite.blitIndexed([I[B[IIIIIIII)V"
     },
     {
       "symbol": "M:wl.b(B)I",
@@ -17553,9 +17601,9 @@
     },
     {
       "symbol": "C:wi",
-      "renamedSymbol": "C:wi",
+      "renamedSymbol": "C:IndexedSpriteState",
       "originalName": "wi",
-      "renamedName": "wi",
+      "renamedName": "IndexedSpriteState",
       "declaration": {
         "file": "wi.java",
         "start": 53,
@@ -17564,9 +17612,9 @@
     },
     {
       "symbol": "C:wj",
-      "renamedSymbol": "C:wj",
+      "renamedSymbol": "C:IndexedSprite",
       "originalName": "wj",
-      "renamedName": "wj",
+      "renamedName": "IndexedSprite",
       "declaration": {
         "file": "wj.java",
         "start": 50,
@@ -21601,7 +21649,7 @@
     },
     {
       "symbol": "F:db.field_a:[Lwj;",
-      "renamedSymbol": "F:ResourceArchive.field_a:[Lwj;",
+      "renamedSymbol": "F:ResourceArchive.field_a:[LIndexedSprite;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -28036,7 +28084,7 @@
     },
     {
       "symbol": "F:ik.field_g:[Lwj;",
-      "renamedSymbol": "F:ik.field_g:[Lwj;",
+      "renamedSymbol": "F:ik.field_g:[LIndexedSprite;",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -37573,7 +37621,7 @@
     },
     {
       "symbol": "F:pn.field_i:[Lwj;",
-      "renamedSymbol": "F:pn.field_i:[Lwj;",
+      "renamedSymbol": "F:pn.field_i:[LIndexedSprite;",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -43744,7 +43792,7 @@
     },
     {
       "symbol": "F:vc.field_C:[Lwi;",
-      "renamedSymbol": "F:BitmapFont.field_C:[Lwi;",
+      "renamedSymbol": "F:BitmapFont.field_C:[LIndexedSpriteState;",
       "originalName": "field_C",
       "renamedName": "field_C",
       "declaration": {
@@ -45757,7 +45805,7 @@
     },
     {
       "symbol": "F:wi.field_a:I",
-      "renamedSymbol": "F:wi.field_a:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -45768,7 +45816,7 @@
     },
     {
       "symbol": "F:wi.field_b:Ljava/lang/String;",
-      "renamedSymbol": "F:wi.field_b:Ljava/lang/String;",
+      "renamedSymbol": "F:IndexedSpriteState.field_b:Ljava/lang/String;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -45779,7 +45827,7 @@
     },
     {
       "symbol": "F:wi.field_c:I",
-      "renamedSymbol": "F:wi.field_c:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -45790,7 +45838,7 @@
     },
     {
       "symbol": "F:wi.field_d:I",
-      "renamedSymbol": "F:wi.field_d:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -45801,7 +45849,7 @@
     },
     {
       "symbol": "F:wi.field_e:I",
-      "renamedSymbol": "F:wi.field_e:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -45812,7 +45860,7 @@
     },
     {
       "symbol": "F:wi.field_f:I",
-      "renamedSymbol": "F:wi.field_f:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -45823,7 +45871,7 @@
     },
     {
       "symbol": "F:wi.field_g:I",
-      "renamedSymbol": "F:wi.field_g:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -45834,7 +45882,7 @@
     },
     {
       "symbol": "F:wi.field_h:J",
-      "renamedSymbol": "F:wi.field_h:J",
+      "renamedSymbol": "F:IndexedSpriteState.field_h:J",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -45845,7 +45893,7 @@
     },
     {
       "symbol": "F:wj.field_i:[I",
-      "renamedSymbol": "F:wj.field_i:[I",
+      "renamedSymbol": "F:IndexedSprite.field_i:[I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -45856,7 +45904,7 @@
     },
     {
       "symbol": "F:wj.field_j:[B",
-      "renamedSymbol": "F:wj.field_j:[B",
+      "renamedSymbol": "F:IndexedSprite.field_j:[B",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -56075,7 +56123,7 @@
     },
     {
       "symbol": "L:bd.a(Ldb;[B[Lwj;I)V#0",
-      "renamedSymbol": "L:bd.a(LResourceArchive;[B[Lwj;I)V#0",
+      "renamedSymbol": "L:bd.a(LResourceArchive;[B[LIndexedSprite;I)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -86182,7 +86230,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#0",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#0",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -86193,7 +86241,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#1",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#1",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -86204,7 +86252,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#10",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#10",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#10",
       "originalName": "stackIn_13_2",
       "renamedName": "stackIn_13_2",
       "declaration": {
@@ -86215,7 +86263,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#11",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#11",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -86226,7 +86274,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#12",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#12",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -86237,7 +86285,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#2",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#2",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -86248,7 +86296,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#3",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#3",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#3",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -86259,7 +86307,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#4",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#4",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#4",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -86270,7 +86318,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#5",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#5",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#5",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -86281,7 +86329,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#6",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#6",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#6",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -86292,7 +86340,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#7",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#7",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#7",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -86303,7 +86351,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#8",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#8",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#8",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -86314,7 +86362,7 @@
     },
     {
       "symbol": "L:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#9",
-      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#9",
+      "renamedSymbol": "L:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#9",
       "originalName": "stackIn_12_1",
       "renamedName": "stackIn_12_1",
       "declaration": {
@@ -89922,7 +89970,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#0",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#0",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#0",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -89933,7 +89981,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#1",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#1",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -89944,7 +89992,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#10",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#10",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#10",
       "originalName": "stackIn_13_2",
       "renamedName": "stackIn_13_2",
       "declaration": {
@@ -89955,7 +90003,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#11",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#11",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -89966,7 +90014,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#12",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#12",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -89977,7 +90025,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#2",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#2",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -89988,7 +90036,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#3",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#3",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#3",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -89999,7 +90047,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#4",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#4",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#4",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -90010,7 +90058,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#5",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#5",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#5",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -90021,7 +90069,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#6",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#6",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#6",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -90032,7 +90080,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#7",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#7",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#7",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -90043,7 +90091,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#8",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#8",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#8",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -90054,7 +90102,7 @@
     },
     {
       "symbol": "L:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#9",
-      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#9",
+      "renamedSymbol": "L:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#9",
       "originalName": "stackIn_12_1",
       "renamedName": "stackIn_12_1",
       "declaration": {
@@ -144361,7 +144409,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#0",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#0",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -144372,7 +144420,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#1",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#1",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#1",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -144383,7 +144431,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#10",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#10",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -144394,7 +144442,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#2",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#2",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -144405,7 +144453,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#3",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#3",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#3",
       "originalName": "stackIn_1_0",
       "renamedName": "stackIn_1_0",
       "declaration": {
@@ -144416,7 +144464,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#4",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#4",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#4",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -144427,7 +144475,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#5",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#5",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#5",
       "originalName": "stackIn_4_1",
       "renamedName": "stackIn_4_1",
       "declaration": {
@@ -144438,7 +144486,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#6",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#6",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#6",
       "originalName": "stackIn_5_2",
       "renamedName": "stackIn_5_2",
       "declaration": {
@@ -144449,7 +144497,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#7",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#7",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#7",
       "originalName": "stackIn_7_1",
       "renamedName": "stackIn_7_1",
       "declaration": {
@@ -144460,7 +144508,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#8",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#8",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#8",
       "originalName": "stackIn_8_2",
       "renamedName": "stackIn_8_2",
       "declaration": {
@@ -144471,7 +144519,7 @@
     },
     {
       "symbol": "L:ol.a([IILwj;)Lwj;#9",
-      "renamedSymbol": "L:ModalDialogHost.a([IILwj;)Lwj;#9",
+      "renamedSymbol": "L:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -153348,7 +153396,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#0",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#0",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#0",
       "originalName": "var12_int",
       "renamedName": "var12_int",
       "declaration": {
@@ -153359,7 +153407,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#1",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#1",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#1",
       "originalName": "array$0",
       "renamedName": "array$0",
       "declaration": {
@@ -153370,7 +153418,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#10",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#10",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#10",
       "originalName": "stackIn_50_1",
       "renamedName": "stackIn_50_1",
       "declaration": {
@@ -153381,7 +153429,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#11",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#11",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#11",
       "originalName": "stackIn_51_2",
       "renamedName": "stackIn_51_2",
       "declaration": {
@@ -153392,7 +153440,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#12",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#12",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -153403,7 +153451,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#13",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#13",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#13",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -153414,7 +153462,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#14",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#14",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#14",
       "originalName": "var5_ref",
       "renamedName": "var5_ref",
       "declaration": {
@@ -153425,7 +153473,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#15",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#15",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#15",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -153436,7 +153484,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#16",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#16",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#16",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -153447,7 +153495,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#17",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#17",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#17",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -153458,7 +153506,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#18",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#18",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#18",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -153469,7 +153517,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#19",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#19",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#19",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -153480,7 +153528,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#2",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#2",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#2",
       "originalName": "var24_int",
       "renamedName": "var24_int",
       "declaration": {
@@ -153491,7 +153539,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#20",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#20",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#20",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -153502,7 +153550,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#21",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#21",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#21",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -153513,7 +153561,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#22",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#22",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#22",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -153524,7 +153572,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#23",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#23",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#23",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -153535,7 +153583,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#24",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#24",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#24",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -153546,7 +153594,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#25",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#25",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#25",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -153557,7 +153605,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#26",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#26",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#26",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -153568,7 +153616,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#27",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#27",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#27",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -153579,7 +153627,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#28",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#28",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#28",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -153590,7 +153638,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#29",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#29",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#29",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -153601,7 +153649,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#3",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#3",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#3",
       "originalName": "incrementValue$2",
       "renamedName": "incrementValue$2",
       "declaration": {
@@ -153612,7 +153660,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#30",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#30",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#30",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -153623,7 +153671,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#31",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#31",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#31",
       "originalName": "var22",
       "renamedName": "var22",
       "declaration": {
@@ -153634,7 +153682,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#32",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#32",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#32",
       "originalName": "var23",
       "renamedName": "var23",
       "declaration": {
@@ -153645,7 +153693,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#33",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#33",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#33",
       "originalName": "var24",
       "renamedName": "var24",
       "declaration": {
@@ -153656,7 +153704,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#34",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#34",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#34",
       "originalName": "var25",
       "renamedName": "var25",
       "declaration": {
@@ -153667,7 +153715,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#35",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#35",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#35",
       "originalName": "var26",
       "renamedName": "var26",
       "declaration": {
@@ -153678,7 +153726,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#36",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#36",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#36",
       "originalName": "var27",
       "renamedName": "var27",
       "declaration": {
@@ -153689,7 +153737,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#37",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#37",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#37",
       "originalName": "var28",
       "renamedName": "var28",
       "declaration": {
@@ -153700,7 +153748,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#38",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#38",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#38",
       "originalName": "var29",
       "renamedName": "var29",
       "declaration": {
@@ -153711,7 +153759,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#39",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#39",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#39",
       "originalName": "var30",
       "renamedName": "var30",
       "declaration": {
@@ -153722,7 +153770,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#4",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#4",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#4",
       "originalName": "stackIn_41_0",
       "renamedName": "stackIn_41_0",
       "declaration": {
@@ -153733,7 +153781,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#40",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#40",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#40",
       "originalName": "var31",
       "renamedName": "var31",
       "declaration": {
@@ -153744,7 +153792,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#41",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#41",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#41",
       "originalName": "var32",
       "renamedName": "var32",
       "declaration": {
@@ -153755,7 +153803,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#42",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#42",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#42",
       "originalName": "var33",
       "renamedName": "var33",
       "declaration": {
@@ -153766,7 +153814,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#43",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#43",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#43",
       "originalName": "var34",
       "renamedName": "var34",
       "declaration": {
@@ -153777,7 +153825,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#44",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#44",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#44",
       "originalName": "var35",
       "renamedName": "var35",
       "declaration": {
@@ -153788,7 +153836,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#45",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#45",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#45",
       "originalName": "var36",
       "renamedName": "var36",
       "declaration": {
@@ -153799,7 +153847,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#46",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#46",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#46",
       "originalName": "var37",
       "renamedName": "var37",
       "declaration": {
@@ -153810,7 +153858,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#47",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#47",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#47",
       "originalName": "var38",
       "renamedName": "var38",
       "declaration": {
@@ -153821,7 +153869,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#48",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#48",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#48",
       "originalName": "var39",
       "renamedName": "var39",
       "declaration": {
@@ -153832,7 +153880,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#49",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#49",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#49",
       "originalName": "var40",
       "renamedName": "var40",
       "declaration": {
@@ -153843,7 +153891,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#5",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#5",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#5",
       "originalName": "stackIn_44_0",
       "renamedName": "stackIn_44_0",
       "declaration": {
@@ -153854,7 +153902,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#50",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#50",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#50",
       "originalName": "var41",
       "renamedName": "var41",
       "declaration": {
@@ -153865,7 +153913,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#51",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#51",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#51",
       "originalName": "var42",
       "renamedName": "var42",
       "declaration": {
@@ -153876,7 +153924,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#52",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#52",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#52",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -153887,7 +153935,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#53",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#53",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#53",
       "originalName": "var19Lifetime1",
       "renamedName": "var19Lifetime1",
       "declaration": {
@@ -153898,7 +153946,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#54",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#54",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#54",
       "originalName": "var20Lifetime1",
       "renamedName": "var20Lifetime1",
       "declaration": {
@@ -153909,7 +153957,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#55",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#55",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#55",
       "originalName": "var21Lifetime1",
       "renamedName": "var21Lifetime1",
       "declaration": {
@@ -153920,7 +153968,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#56",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#56",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#56",
       "originalName": "var22Lifetime1",
       "renamedName": "var22Lifetime1",
       "declaration": {
@@ -153931,7 +153979,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#57",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#57",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#57",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -153942,7 +153990,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#6",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#6",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#6",
       "originalName": "stackIn_44_1",
       "renamedName": "stackIn_44_1",
       "declaration": {
@@ -153953,7 +154001,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#7",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#7",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#7",
       "originalName": "stackIn_45_2",
       "renamedName": "stackIn_45_2",
       "declaration": {
@@ -153964,7 +154012,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#8",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#8",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#8",
       "originalName": "stackIn_47_1",
       "renamedName": "stackIn_47_1",
       "declaration": {
@@ -153975,7 +154023,7 @@
     },
     {
       "symbol": "L:pp.a([IBI[B[Lwj;)Luj;#9",
-      "renamedSymbol": "L:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#9",
+      "renamedSymbol": "L:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#9",
       "originalName": "stackIn_48_2",
       "renamedName": "stackIn_48_2",
       "declaration": {
@@ -159354,7 +159402,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#0",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#0",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -159365,7 +159413,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#1",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#1",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#1",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -159376,7 +159424,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#2",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#2",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#2",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -159387,7 +159435,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#3",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#3",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#3",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -159398,7 +159446,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#4",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#4",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#4",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -159409,7 +159457,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#5",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#5",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -159420,7 +159468,7 @@
     },
     {
       "symbol": "L:qk.a(ZILdb;I)[Lwj;#6",
-      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#6",
+      "renamedSymbol": "L:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -159431,7 +159479,7 @@
     },
     {
       "symbol": "L:ql.d(I)Lwj;#0",
-      "renamedSymbol": "L:ql.d(I)Lwj;#0",
+      "renamedSymbol": "L:ql.d(I)LIndexedSprite;#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -185050,7 +185098,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#0",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#0",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -185061,7 +185109,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#1",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#1",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -185072,7 +185120,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#2",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#2",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -185083,7 +185131,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#3",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#3",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -185094,7 +185142,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#4",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#4",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -185105,7 +185153,7 @@
     },
     {
       "symbol": "L:v.a(IIILdb;)Lwj;#5",
-      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)Lwj;#5",
+      "renamedSymbol": "L:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#5",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -197029,7 +197077,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#0",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#0",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#0",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -197040,7 +197088,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#1",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#1",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#1",
       "originalName": "stackIn_42_0",
       "renamedName": "stackIn_42_0",
       "declaration": {
@@ -197051,7 +197099,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#10",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#10",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#10",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -197062,7 +197110,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#11",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#11",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#11",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -197073,7 +197121,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#12",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#12",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#12",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -197084,7 +197132,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#13",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#13",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#13",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -197095,7 +197143,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#14",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#14",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#14",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -197106,7 +197154,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#15",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#15",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#15",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -197117,7 +197165,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#16",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#16",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#16",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -197128,7 +197176,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#2",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#2",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#2",
       "originalName": "stackIn_45_0",
       "renamedName": "stackIn_45_0",
       "declaration": {
@@ -197139,7 +197187,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#3",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#3",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#3",
       "originalName": "stackIn_45_1",
       "renamedName": "stackIn_45_1",
       "declaration": {
@@ -197150,7 +197198,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#4",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#4",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#4",
       "originalName": "stackIn_46_2",
       "renamedName": "stackIn_46_2",
       "declaration": {
@@ -197161,7 +197209,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#5",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#5",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -197172,7 +197220,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#6",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#6",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#6",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -197183,7 +197231,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#7",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#7",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#7",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -197194,7 +197242,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#8",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#8",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#8",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -197205,7 +197253,7 @@
     },
     {
       "symbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#9",
-      "renamedSymbol": "L:wi.a(IILjava/lang/CharSequence;Z)Z#9",
+      "renamedSymbol": "L:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#9",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -197216,7 +197264,7 @@
     },
     {
       "symbol": "L:wi.a(I[Ldl;IIBI)V#0",
-      "renamedSymbol": "L:wi.a(I[LRgbSprite;IIBI)V#0",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -197227,7 +197275,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#0",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#0",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#0",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -197238,7 +197286,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#1",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#1",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -197249,7 +197297,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#10",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#10",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#10",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -197260,7 +197308,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#11",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#11",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#11",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -197271,7 +197319,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#12",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#12",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#12",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -197282,7 +197330,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#13",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#13",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#13",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -197293,7 +197341,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#14",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#14",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#14",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -197304,7 +197352,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#15",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#15",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#15",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -197315,7 +197363,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#16",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#16",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#16",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -197326,7 +197374,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#17",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#17",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#17",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -197337,7 +197385,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#18",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#18",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#18",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -197348,7 +197396,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#19",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#19",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#19",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -197359,7 +197407,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#2",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#2",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#2",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -197370,7 +197418,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#20",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#20",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#20",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -197381,7 +197429,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#21",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#21",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#21",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -197392,7 +197440,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#22",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#22",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#22",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -197403,7 +197451,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#23",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#23",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#23",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -197414,7 +197462,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#24",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#24",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#24",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -197425,7 +197473,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#25",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#25",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#25",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -197436,7 +197484,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#26",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#26",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#26",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -197447,7 +197495,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#3",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#3",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#3",
       "originalName": "stackIn_11_1",
       "renamedName": "stackIn_11_1",
       "declaration": {
@@ -197458,7 +197506,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#4",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#4",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#4",
       "originalName": "stackIn_12_2",
       "renamedName": "stackIn_12_2",
       "declaration": {
@@ -197469,7 +197517,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#5",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#5",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#5",
       "originalName": "stackIn_14_1",
       "renamedName": "stackIn_14_1",
       "declaration": {
@@ -197480,7 +197528,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#6",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#6",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#6",
       "originalName": "stackIn_15_2",
       "renamedName": "stackIn_15_2",
       "declaration": {
@@ -197491,7 +197539,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#7",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#7",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -197502,7 +197550,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#8",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#8",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#8",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -197513,7 +197561,7 @@
     },
     {
       "symbol": "L:wi.a(I[Lwj;[B)Lef;#9",
-      "renamedSymbol": "L:wi.a(I[Lwj;[B)LBinaryBitmapFont;#9",
+      "renamedSymbol": "L:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#9",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -197524,7 +197572,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#0",
-      "renamedSymbol": "L:wj.a(II)V#0",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#0",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -197535,7 +197583,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#1",
-      "renamedSymbol": "L:wj.a(II)V#1",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#1",
       "originalName": "var9Lifetime1",
       "renamedName": "var9Lifetime1",
       "declaration": {
@@ -197546,7 +197594,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#2",
-      "renamedSymbol": "L:wj.a(II)V#2",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#2",
       "originalName": "var9Lifetime2",
       "renamedName": "var9Lifetime2",
       "declaration": {
@@ -197557,7 +197605,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#3",
-      "renamedSymbol": "L:wj.a(II)V#3",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -197568,7 +197616,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#4",
-      "renamedSymbol": "L:wj.a(II)V#4",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -197579,7 +197627,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#5",
-      "renamedSymbol": "L:wj.a(II)V#5",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -197590,7 +197638,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#6",
-      "renamedSymbol": "L:wj.a(II)V#6",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -197601,7 +197649,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#7",
-      "renamedSymbol": "L:wj.a(II)V#7",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -197612,7 +197660,7 @@
     },
     {
       "symbol": "L:wj.a(II)V#8",
-      "renamedSymbol": "L:wj.a(II)V#8",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#8",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -197623,7 +197671,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#0",
-      "renamedSymbol": "L:wj.a(III)V#0",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#0",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -197634,7 +197682,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#1",
-      "renamedSymbol": "L:wj.a(III)V#1",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#1",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -197645,7 +197693,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#2",
-      "renamedSymbol": "L:wj.a(III)V#2",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#2",
       "originalName": "var10Lifetime2",
       "renamedName": "var10Lifetime2",
       "declaration": {
@@ -197656,7 +197704,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#3",
-      "renamedSymbol": "L:wj.a(III)V#3",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -197667,7 +197715,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#4",
-      "renamedSymbol": "L:wj.a(III)V#4",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -197678,7 +197726,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#5",
-      "renamedSymbol": "L:wj.a(III)V#5",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#5",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -197689,7 +197737,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#6",
-      "renamedSymbol": "L:wj.a(III)V#6",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#6",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -197700,7 +197748,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#7",
-      "renamedSymbol": "L:wj.a(III)V#7",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#7",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -197711,7 +197759,7 @@
     },
     {
       "symbol": "L:wj.a(III)V#8",
-      "renamedSymbol": "L:wj.a(III)V#8",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#8",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -197722,7 +197770,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#0",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#0",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#0",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -197733,7 +197781,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#1",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#1",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#1",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -197744,7 +197792,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#2",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#2",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#2",
       "originalName": "incrementValue$12",
       "renamedName": "incrementValue$12",
       "declaration": {
@@ -197755,7 +197803,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#3",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#3",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#3",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -197766,7 +197814,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#4",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#4",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#4",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -197777,7 +197825,7 @@
     },
     {
       "symbol": "L:wj.a([I[B[IIIIIIII)V#5",
-      "renamedSymbol": "L:wj.blitIndexedAlpha([I[B[IIIIIIII)V#5",
+      "renamedSymbol": "L:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#5",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -197788,7 +197836,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#0",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#0",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#0",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -197799,7 +197847,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#1",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#1",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#1",
       "originalName": "incrementValue$3",
       "renamedName": "incrementValue$3",
       "declaration": {
@@ -197810,7 +197858,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#2",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#2",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#2",
       "originalName": "incrementValue$5",
       "renamedName": "incrementValue$5",
       "declaration": {
@@ -197821,7 +197869,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#3",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#3",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#3",
       "originalName": "incrementValue$7",
       "renamedName": "incrementValue$7",
       "declaration": {
@@ -197832,7 +197880,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#4",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#4",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#4",
       "originalName": "incrementValue$9",
       "renamedName": "incrementValue$9",
       "declaration": {
@@ -197843,7 +197891,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#5",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#5",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#5",
       "originalName": "incrementValue$1",
       "renamedName": "incrementValue$1",
       "declaration": {
@@ -197854,7 +197902,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#6",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#6",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#6",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -197865,7 +197913,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#7",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#7",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#7",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -197876,7 +197924,7 @@
     },
     {
       "symbol": "L:wj.b([I[B[IIIIIIII)V#8",
-      "renamedSymbol": "L:wj.blitIndexed([I[B[IIIIIIII)V#8",
+      "renamedSymbol": "L:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#8",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -198679,7 +198727,7 @@
     },
     {
       "symbol": "L:wm.a(I)[Lwj;#0",
-      "renamedSymbol": "L:wm.a(I)[Lwj;#0",
+      "renamedSymbol": "L:wm.a(I)[LIndexedSprite;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -198690,7 +198738,7 @@
     },
     {
       "symbol": "L:wm.a(I)[Lwj;#1",
-      "renamedSymbol": "L:wm.a(I)[Lwj;#1",
+      "renamedSymbol": "L:wm.a(I)[LIndexedSprite;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -198701,7 +198749,7 @@
     },
     {
       "symbol": "L:wm.a(I)[Lwj;#2",
-      "renamedSymbol": "L:wm.a(I)[Lwj;#2",
+      "renamedSymbol": "L:wm.a(I)[LIndexedSprite;#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -201374,7 +201422,7 @@
     },
     {
       "symbol": "M:bd.a(Ldb;[B[Lwj;I)V",
-      "renamedSymbol": "M:bd.a(LResourceArchive;[B[Lwj;I)V",
+      "renamedSymbol": "M:bd.a(LResourceArchive;[B[LIndexedSprite;I)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -206434,7 +206482,7 @@
     },
     {
       "symbol": "M:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;",
-      "renamedSymbol": "M:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;",
+      "renamedSymbol": "M:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -207215,7 +207263,7 @@
     },
     {
       "symbol": "M:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;",
-      "renamedSymbol": "M:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;",
+      "renamedSymbol": "M:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -220349,7 +220397,7 @@
     },
     {
       "symbol": "M:ol.a([IILwj;)Lwj;",
-      "renamedSymbol": "M:ModalDialogHost.a([IILwj;)Lwj;",
+      "renamedSymbol": "M:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -222615,7 +222663,7 @@
     },
     {
       "symbol": "M:pp.a([IBI[B[Lwj;)Luj;",
-      "renamedSymbol": "M:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;",
+      "renamedSymbol": "M:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -223517,7 +223565,7 @@
     },
     {
       "symbol": "M:qk.a(ZILdb;I)[Lwj;",
-      "renamedSymbol": "M:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;",
+      "renamedSymbol": "M:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -223594,7 +223642,7 @@
     },
     {
       "symbol": "M:ql.d(I)Lwj;",
-      "renamedSymbol": "M:ql.d(I)Lwj;",
+      "renamedSymbol": "M:ql.d(I)LIndexedSprite;",
       "originalName": "d",
       "renamedName": "d",
       "declaration": {
@@ -228885,7 +228933,7 @@
     },
     {
       "symbol": "M:v.a(IIILdb;)Lwj;",
-      "renamedSymbol": "M:IntHashTable.a(IIILResourceArchive;)Lwj;",
+      "renamedSymbol": "M:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -231459,7 +231507,7 @@
     },
     {
       "symbol": "M:wi.a(I)V",
-      "renamedSymbol": "M:wi.clearStaticReferences(I)V",
+      "renamedSymbol": "M:IndexedSpriteState.clearStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -231470,9 +231518,9 @@
     },
     {
       "symbol": "M:wi.a(II)V",
-      "renamedSymbol": "M:wi.a(II)V",
+      "renamedSymbol": "M:IndexedSpriteState.draw(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "draw",
       "declaration": {
         "file": "wi.java",
         "start": 5871,
@@ -231481,9 +231529,9 @@
     },
     {
       "symbol": "M:wi.a(III)V",
-      "renamedSymbol": "M:wi.a(III)V",
+      "renamedSymbol": "M:IndexedSpriteState.drawAlpha(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawAlpha",
       "declaration": {
         "file": "wi.java",
         "start": 6579,
@@ -231492,7 +231540,7 @@
     },
     {
       "symbol": "M:wi.a(IILjava/lang/CharSequence;Z)Z",
-      "renamedSymbol": "M:wi.a(IILjava/lang/CharSequence;Z)Z",
+      "renamedSymbol": "M:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -231503,7 +231551,7 @@
     },
     {
       "symbol": "M:wi.a(I[Ldl;IIBI)V",
-      "renamedSymbol": "M:wi.a(I[LRgbSprite;IIBI)V",
+      "renamedSymbol": "M:IndexedSpriteState.a(I[LRgbSprite;IIBI)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -231514,7 +231562,7 @@
     },
     {
       "symbol": "M:wi.a(I[Lwj;[B)Lef;",
-      "renamedSymbol": "M:wi.a(I[Lwj;[B)LBinaryBitmapFont;",
+      "renamedSymbol": "M:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -231525,9 +231573,9 @@
     },
     {
       "symbol": "M:wj.<init>(III)V",
-      "renamedSymbol": "M:wj.<init>(III)V",
+      "renamedSymbol": "M:IndexedSprite.<init>(III)V",
       "originalName": "wj",
-      "renamedName": "wj",
+      "renamedName": "IndexedSprite",
       "declaration": {
         "file": "wj.java",
         "start": 6456,
@@ -231536,9 +231584,9 @@
     },
     {
       "symbol": "M:wj.<init>(IIIIII[B[I)V",
-      "renamedSymbol": "M:wj.<init>(IIIIII[B[I)V",
+      "renamedSymbol": "M:IndexedSprite.<init>(IIIIII[B[I)V",
       "originalName": "wj",
-      "renamedName": "wj",
+      "renamedName": "IndexedSprite",
       "declaration": {
         "file": "wj.java",
         "start": 1553,
@@ -231547,9 +231595,9 @@
     },
     {
       "symbol": "M:wj.a(II)V",
-      "renamedSymbol": "M:wj.a(II)V",
+      "renamedSymbol": "M:IndexedSprite.draw(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "draw",
       "declaration": {
         "file": "wj.java",
         "start": 121,
@@ -231558,9 +231606,9 @@
     },
     {
       "symbol": "M:wj.a(III)V",
-      "renamedSymbol": "M:wj.a(III)V",
+      "renamedSymbol": "M:IndexedSprite.drawAlpha(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawAlpha",
       "declaration": {
         "file": "wj.java",
         "start": 4990,
@@ -231569,7 +231617,7 @@
     },
     {
       "symbol": "M:wj.a([I[B[IIIIIIII)V",
-      "renamedSymbol": "M:wj.blitIndexedAlpha([I[B[IIIIIIII)V",
+      "renamedSymbol": "M:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V",
       "originalName": "a",
       "renamedName": "blitIndexedAlpha",
       "declaration": {
@@ -231580,7 +231628,7 @@
     },
     {
       "symbol": "M:wj.b([I[B[IIIIIIII)V",
-      "renamedSymbol": "M:wj.blitIndexed([I[B[IIIIIIII)V",
+      "renamedSymbol": "M:IndexedSprite.blitIndexed([I[B[IIIIIIII)V",
       "originalName": "b",
       "renamedName": "blitIndexed",
       "declaration": {
@@ -231778,7 +231826,7 @@
     },
     {
       "symbol": "M:wm.a(I)[Lwj;",
-      "renamedSymbol": "M:wm.a(I)[Lwj;",
+      "renamedSymbol": "M:wm.a(I)[LIndexedSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -235793,7 +235841,7 @@
     },
     {
       "symbol": "P:bd.a(Ldb;[B[Lwj;I)V#0",
-      "renamedSymbol": "P:bd.a(LResourceArchive;[B[Lwj;I)V#0",
+      "renamedSymbol": "P:bd.a(LResourceArchive;[B[LIndexedSprite;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -235804,7 +235852,7 @@
     },
     {
       "symbol": "P:bd.a(Ldb;[B[Lwj;I)V#1",
-      "renamedSymbol": "P:bd.a(LResourceArchive;[B[Lwj;I)V#1",
+      "renamedSymbol": "P:bd.a(LResourceArchive;[B[LIndexedSprite;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -235815,7 +235863,7 @@
     },
     {
       "symbol": "P:bd.a(Ldb;[B[Lwj;I)V#2",
-      "renamedSymbol": "P:bd.a(LResourceArchive;[B[Lwj;I)V#2",
+      "renamedSymbol": "P:bd.a(LResourceArchive;[B[LIndexedSprite;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -235826,7 +235874,7 @@
     },
     {
       "symbol": "P:bd.a(Ldb;[B[Lwj;I)V#3",
-      "renamedSymbol": "P:bd.a(LResourceArchive;[B[Lwj;I)V#3",
+      "renamedSymbol": "P:bd.a(LResourceArchive;[B[LIndexedSprite;I)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -250709,7 +250757,7 @@
     },
     {
       "symbol": "P:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#0",
-      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#0",
+      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -250720,7 +250768,7 @@
     },
     {
       "symbol": "P:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#1",
-      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#1",
+      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -250731,7 +250779,7 @@
     },
     {
       "symbol": "P:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#2",
-      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#2",
+      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -250742,7 +250790,7 @@
     },
     {
       "symbol": "P:ee.a(Ldb;Ljava/lang/String;BLjava/lang/String;)Lwj;#3",
-      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)Lwj;#3",
+      "renamedSymbol": "P:CachedArchiveSource.a(LResourceArchive;Ljava/lang/String;BLjava/lang/String;)LIndexedSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -252953,7 +253001,7 @@
     },
     {
       "symbol": "P:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#0",
-      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#0",
+      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -252964,7 +253012,7 @@
     },
     {
       "symbol": "P:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#1",
-      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#1",
+      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -252975,7 +253023,7 @@
     },
     {
       "symbol": "P:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#2",
-      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#2",
+      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -252986,7 +253034,7 @@
     },
     {
       "symbol": "P:ep.a(Ldb;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#3",
-      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[Lwj;#3",
+      "renamedSymbol": "P:ep.a(LResourceArchive;Ljava/lang/String;Ljava/lang/String;Z)[LIndexedSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -286283,7 +286331,7 @@
     },
     {
       "symbol": "P:ol.a([IILwj;)Lwj;#0",
-      "renamedSymbol": "P:ModalDialogHost.a([IILwj;)Lwj;#0",
+      "renamedSymbol": "P:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -286294,7 +286342,7 @@
     },
     {
       "symbol": "P:ol.a([IILwj;)Lwj;#1",
-      "renamedSymbol": "P:ModalDialogHost.a([IILwj;)Lwj;#1",
+      "renamedSymbol": "P:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -286305,7 +286353,7 @@
     },
     {
       "symbol": "P:ol.a([IILwj;)Lwj;#2",
-      "renamedSymbol": "P:ModalDialogHost.a([IILwj;)Lwj;#2",
+      "renamedSymbol": "P:ModalDialogHost.a([IILIndexedSprite;)LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -292586,7 +292634,7 @@
     },
     {
       "symbol": "P:pp.a([IBI[B[Lwj;)Luj;#0",
-      "renamedSymbol": "P:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#0",
+      "renamedSymbol": "P:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -292597,7 +292645,7 @@
     },
     {
       "symbol": "P:pp.a([IBI[B[Lwj;)Luj;#1",
-      "renamedSymbol": "P:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#1",
+      "renamedSymbol": "P:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -292608,7 +292656,7 @@
     },
     {
       "symbol": "P:pp.a([IBI[B[Lwj;)Luj;#2",
-      "renamedSymbol": "P:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#2",
+      "renamedSymbol": "P:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -292619,7 +292667,7 @@
     },
     {
       "symbol": "P:pp.a([IBI[B[Lwj;)Luj;#3",
-      "renamedSymbol": "P:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#3",
+      "renamedSymbol": "P:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -292630,7 +292678,7 @@
     },
     {
       "symbol": "P:pp.a([IBI[B[Lwj;)Luj;#4",
-      "renamedSymbol": "P:pp.a([IBI[B[Lwj;)LPalettedBitmapFont;#4",
+      "renamedSymbol": "P:pp.a([IBI[B[LIndexedSprite;)LPalettedBitmapFont;#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -294896,7 +294944,7 @@
     },
     {
       "symbol": "P:qk.a(ZILdb;I)[Lwj;#0",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#0",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -294907,7 +294955,7 @@
     },
     {
       "symbol": "P:qk.a(ZILdb;I)[Lwj;#1",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#1",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -294918,7 +294966,7 @@
     },
     {
       "symbol": "P:qk.a(ZILdb;I)[Lwj;#2",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#2",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -294929,7 +294977,7 @@
     },
     {
       "symbol": "P:qk.a(ZILdb;I)[Lwj;#3",
-      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[Lwj;#3",
+      "renamedSymbol": "P:DisplayNameSelectionPanel.a(ZILResourceArchive;I)[LIndexedSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -294995,7 +295043,7 @@
     },
     {
       "symbol": "P:ql.d(I)Lwj;#0",
-      "renamedSymbol": "P:ql.d(I)Lwj;#0",
+      "renamedSymbol": "P:ql.d(I)LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -306732,7 +306780,7 @@
     },
     {
       "symbol": "P:v.a(IIILdb;)Lwj;#0",
-      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)Lwj;#0",
+      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -306743,7 +306791,7 @@
     },
     {
       "symbol": "P:v.a(IIILdb;)Lwj;#1",
-      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)Lwj;#1",
+      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -306754,7 +306802,7 @@
     },
     {
       "symbol": "P:v.a(IIILdb;)Lwj;#2",
-      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)Lwj;#2",
+      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -306765,7 +306813,7 @@
     },
     {
       "symbol": "P:v.a(IIILdb;)Lwj;#3",
-      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)Lwj;#3",
+      "renamedSymbol": "P:IntHashTable.a(IIILResourceArchive;)LIndexedSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313200,7 +313248,7 @@
     },
     {
       "symbol": "P:wi.a(I)V#0",
-      "renamedSymbol": "P:wi.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313211,7 +313259,7 @@
     },
     {
       "symbol": "P:wi.a(II)V#0",
-      "renamedSymbol": "P:wi.a(II)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.draw(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313222,7 +313270,7 @@
     },
     {
       "symbol": "P:wi.a(II)V#1",
-      "renamedSymbol": "P:wi.a(II)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.draw(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313233,7 +313281,7 @@
     },
     {
       "symbol": "P:wi.a(III)V#0",
-      "renamedSymbol": "P:wi.a(III)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313244,7 +313292,7 @@
     },
     {
       "symbol": "P:wi.a(III)V#1",
-      "renamedSymbol": "P:wi.a(III)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313255,7 +313303,7 @@
     },
     {
       "symbol": "P:wi.a(III)V#2",
-      "renamedSymbol": "P:wi.a(III)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313266,7 +313314,7 @@
     },
     {
       "symbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#0",
-      "renamedSymbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#0",
+      "renamedSymbol": "P:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313277,7 +313325,7 @@
     },
     {
       "symbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#1",
-      "renamedSymbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#1",
+      "renamedSymbol": "P:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313288,7 +313336,7 @@
     },
     {
       "symbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#2",
-      "renamedSymbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#2",
+      "renamedSymbol": "P:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313299,7 +313347,7 @@
     },
     {
       "symbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#3",
-      "renamedSymbol": "P:wi.a(IILjava/lang/CharSequence;Z)Z#3",
+      "renamedSymbol": "P:IndexedSpriteState.a(IILjava/lang/CharSequence;Z)Z#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313310,7 +313358,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#0",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313321,7 +313369,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#1",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313332,7 +313380,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#2",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313343,7 +313391,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#3",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#3",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313354,7 +313402,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#4",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#4",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313365,7 +313413,7 @@
     },
     {
       "symbol": "P:wi.a(I[Ldl;IIBI)V#5",
-      "renamedSymbol": "P:wi.a(I[LRgbSprite;IIBI)V#5",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LRgbSprite;IIBI)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -313376,7 +313424,7 @@
     },
     {
       "symbol": "P:wi.a(I[Lwj;[B)Lef;#0",
-      "renamedSymbol": "P:wi.a(I[Lwj;[B)LBinaryBitmapFont;#0",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313387,7 +313435,7 @@
     },
     {
       "symbol": "P:wi.a(I[Lwj;[B)Lef;#1",
-      "renamedSymbol": "P:wi.a(I[Lwj;[B)LBinaryBitmapFont;#1",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313398,7 +313446,7 @@
     },
     {
       "symbol": "P:wi.a(I[Lwj;[B)Lef;#2",
-      "renamedSymbol": "P:wi.a(I[Lwj;[B)LBinaryBitmapFont;#2",
+      "renamedSymbol": "P:IndexedSpriteState.a(I[LIndexedSprite;[B)LBinaryBitmapFont;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313409,7 +313457,7 @@
     },
     {
       "symbol": "P:wj.<init>(III)V#0",
-      "renamedSymbol": "P:wj.<init>(III)V#0",
+      "renamedSymbol": "P:IndexedSprite.<init>(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313420,7 +313468,7 @@
     },
     {
       "symbol": "P:wj.<init>(III)V#1",
-      "renamedSymbol": "P:wj.<init>(III)V#1",
+      "renamedSymbol": "P:IndexedSprite.<init>(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313431,7 +313479,7 @@
     },
     {
       "symbol": "P:wj.<init>(III)V#2",
-      "renamedSymbol": "P:wj.<init>(III)V#2",
+      "renamedSymbol": "P:IndexedSprite.<init>(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313442,7 +313490,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#0",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#0",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313453,7 +313501,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#1",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#1",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313464,7 +313512,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#2",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#2",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313475,7 +313523,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#3",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#3",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313486,7 +313534,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#4",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#4",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313497,7 +313545,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#5",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#5",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -313508,7 +313556,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#6",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#6",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -313519,7 +313567,7 @@
     },
     {
       "symbol": "P:wj.<init>(IIIIII[B[I)V#7",
-      "renamedSymbol": "P:wj.<init>(IIIIII[B[I)V#7",
+      "renamedSymbol": "P:IndexedSprite.<init>(IIIIII[B[I)V#7",
       "originalName": "param7",
       "renamedName": "param7",
       "declaration": {
@@ -313530,7 +313578,7 @@
     },
     {
       "symbol": "P:wj.a(II)V#0",
-      "renamedSymbol": "P:wj.a(II)V#0",
+      "renamedSymbol": "P:IndexedSprite.draw(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313541,7 +313589,7 @@
     },
     {
       "symbol": "P:wj.a(II)V#1",
-      "renamedSymbol": "P:wj.a(II)V#1",
+      "renamedSymbol": "P:IndexedSprite.draw(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313552,7 +313600,7 @@
     },
     {
       "symbol": "P:wj.a(III)V#0",
-      "renamedSymbol": "P:wj.a(III)V#0",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313563,7 +313611,7 @@
     },
     {
       "symbol": "P:wj.a(III)V#1",
-      "renamedSymbol": "P:wj.a(III)V#1",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313574,7 +313622,7 @@
     },
     {
       "symbol": "P:wj.a(III)V#2",
-      "renamedSymbol": "P:wj.a(III)V#2",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313585,7 +313633,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#0",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#0",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313596,7 +313644,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#1",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#1",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313607,7 +313655,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#2",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#2",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313618,7 +313666,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#3",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#3",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313629,7 +313677,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#4",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#4",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313640,7 +313688,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#5",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#5",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -313651,7 +313699,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#6",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#6",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -313662,7 +313710,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#7",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#7",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#7",
       "originalName": "param7",
       "renamedName": "param7",
       "declaration": {
@@ -313673,7 +313721,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#8",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#8",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#8",
       "originalName": "param8",
       "renamedName": "param8",
       "declaration": {
@@ -313684,7 +313732,7 @@
     },
     {
       "symbol": "P:wj.a([I[B[IIIIIIII)V#9",
-      "renamedSymbol": "P:wj.blitIndexedAlpha([I[B[IIIIIIII)V#9",
+      "renamedSymbol": "P:IndexedSprite.blitIndexedAlpha([I[B[IIIIIIII)V#9",
       "originalName": "param9",
       "renamedName": "param9",
       "declaration": {
@@ -313695,7 +313743,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#0",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#0",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -313706,7 +313754,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#1",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#1",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -313717,7 +313765,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#2",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#2",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -313728,7 +313776,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#3",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#3",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -313739,7 +313787,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#4",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#4",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -313750,7 +313798,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#5",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#5",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -313761,7 +313809,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#6",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#6",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -313772,7 +313820,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#7",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#7",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#7",
       "originalName": "param7",
       "renamedName": "param7",
       "declaration": {
@@ -313783,7 +313831,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#8",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#8",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#8",
       "originalName": "param8",
       "renamedName": "param8",
       "declaration": {
@@ -313794,7 +313842,7 @@
     },
     {
       "symbol": "P:wj.b([I[B[IIIIIIII)V#9",
-      "renamedSymbol": "P:wj.blitIndexed([I[B[IIIIIIII)V#9",
+      "renamedSymbol": "P:IndexedSprite.blitIndexed([I[B[IIIIIIII)V#9",
       "originalName": "param9",
       "renamedName": "param9",
       "declaration": {
@@ -314157,7 +314205,7 @@
     },
     {
       "symbol": "P:wm.a(I)[Lwj;#0",
-      "renamedSymbol": "P:wm.a(I)[Lwj;#0",
+      "renamedSymbol": "P:wm.a(I)[LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -314645,7 +314693,7 @@
       "original": "CrazyCrystals.java",
       "renamed": "CrazyCrystals.java",
       "inputSha256": "a08d8042f0911171e4fb913fce01c42b4c66ebb601c47a17fe8740dcec639b80",
-      "outputSha256": "7f79b0bdb8d517cad8779e6d27bd39f7b8fc0686d33b85b93c2cc5b848c84b7d",
+      "outputSha256": "88f6c29e409d180bf7a1363b186631d93f72bcc3a3fd4df906f51e6c15515026",
       "edits": [
         {
           "start": 79,
@@ -316295,6 +316343,13 @@
           "symbol": "M:ij.d(I)V",
           "original": "d",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 22132,
+          "end": 22134,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 22135,
@@ -318621,6 +318676,13 @@
           "renamed": "RegistrationAgreementPane"
         },
         {
+          "start": 33539,
+          "end": 33541,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 33550,
           "end": 33552,
           "symbol": "C:jn",
@@ -318836,6 +318898,13 @@
           "symbol": "C:dl",
           "original": "dl",
           "renamed": "RgbSprite"
+        },
+        {
+          "start": 37116,
+          "end": 37118,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 37195,
@@ -319305,6 +319374,13 @@
           "symbol": "C:l",
           "original": "l",
           "renamed": "ResultScenePhase"
+        },
+        {
+          "start": 42062,
+          "end": 42064,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 42314,
@@ -329545,7 +329621,7 @@
       "original": "bd.java",
       "renamed": "bd.java",
       "inputSha256": "2e707e4df86a6e0befac0cf840642bfdb2fcdbef37e3dae88251d66232ae0e95",
-      "outputSha256": "c5f13d0735cd09c8ef7d0d2235208691167ecadde9ef8f2fcc92d472e23255a7",
+      "outputSha256": "0f540d2f2dbaa6542a50781b0ebd8a8227716143319d47c24beb54d22f344abc",
       "edits": [
         {
           "start": 55,
@@ -329630,6 +329706,13 @@
           "symbol": "C:db",
           "original": "db",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 1785,
+          "end": 1787,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 1836,
@@ -333125,7 +333208,7 @@
       "original": "cd.java",
       "renamed": "cd.java",
       "inputSha256": "dfb59cf01b696cc89a2ebf524ae8a788dd8763bf19527dd4420bcc6584415581",
-      "outputSha256": "091503fed6856b2b4769db97c1ce5b9fa39d9691166a2acee4847fd340b0a0bc",
+      "outputSha256": "73a0a5c83b48a868eff1943aef587bb401dfc5321279f89d6fbe664da9e2d544",
       "edits": [
         {
           "start": 386,
@@ -333336,6 +333419,13 @@
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 20309,
+          "end": 20311,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 20794,
@@ -337564,7 +337654,7 @@
       "original": "da.java",
       "renamed": "da.java",
       "inputSha256": "ed103909f4200ed3ba52ccef5e79b5d516f10511b138d8c188ed55783bef9bc8",
-      "outputSha256": "750ae986759993871517551852d28c90b3816539af0e14f842b2c57bd891d4c9",
+      "outputSha256": "65cc82edc8ce71cd6f352510a89d569a608dd931e467fe133e409911e2235592",
       "edits": [
         {
           "start": 442,
@@ -337663,6 +337753,13 @@
           "symbol": "C:co",
           "original": "co",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 7854,
+          "end": 7856,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 7863,
@@ -338790,7 +338887,7 @@
       "original": "db.java",
       "renamed": "ResourceArchive.java",
       "inputSha256": "4b0f0741639b7e257911264f4a7140bc6f27c64f57503fcc0f80a588f1fe3231",
-      "outputSha256": "d90d0d23488623d0ac32219e254ee0113489b82b474459f546809cc63f3c1248",
+      "outputSha256": "a917593393209e2adc0711e4e76106dfe5b60f62030cc65a314c0c6107a5873e",
       "edits": [
         {
           "start": 50,
@@ -338819,6 +338916,13 @@
           "symbol": "C:dl",
           "original": "dl",
           "renamed": "RgbSprite"
+        },
+        {
+          "start": 306,
+          "end": 308,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 360,
@@ -339136,6 +339240,13 @@
           "renamed": "decodeLegacyUtf8"
         },
         {
+          "start": 9028,
+          "end": 9030,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 9596,
           "end": 9597,
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
@@ -339400,6 +339511,13 @@
           "symbol": "M:lk.a(IZ)[B",
           "original": "a",
           "renamed": "takeGroupData"
+        },
+        {
+          "start": 19814,
+          "end": 19816,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 19870,
@@ -346796,7 +346914,7 @@
       "original": "e.java",
       "renamed": "e.java",
       "inputSha256": "d94e941ccc7c71e7eef6fdce3f53de872f196ec4b5d526bafac5d2d7591d0726",
-      "outputSha256": "08165d5b73999adba2db5409f0db99fa564a33e51365dff971142c7fd60bb9f8",
+      "outputSha256": "8da4450866fd29d08166e3bd7562ac2bdf954fefd87dd267a275d641829e27a1",
       "edits": [
         {
           "start": 569,
@@ -347205,6 +347323,27 @@
           "renamed": "RgbSprite"
         },
         {
+          "start": 2347,
+          "end": 2349,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 2373,
+          "end": 2375,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 2490,
+          "end": 2492,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 2544,
           "end": 2546,
           "symbol": "C:dl",
@@ -347338,6 +347477,20 @@
           "renamed": "CachedArchiveSource"
         },
         {
+          "start": 3677,
+          "end": 3679,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 3716,
+          "end": 3718,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 3733,
           "end": 3735,
           "symbol": "C:db",
@@ -347345,11 +347498,32 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 3750,
+          "end": 3752,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 3778,
+          "end": 3780,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 3785,
           "end": 3787,
           "symbol": "C:db",
           "original": "db",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 4341,
+          "end": 4343,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 4467,
@@ -348702,7 +348876,7 @@
       "original": "eb.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "b8838ff8722b9577664381bd7da2f1776cacaea9bd6f606b98eb4be167d94ec0",
-      "outputSha256": "8cf065b52d55d251d65abd7f1280099ee9c572c9472d41f342a14fe114f1ac62",
+      "outputSha256": "4265e31da7492153f27217b4eb800e14ad8551da465eb2b79531cd45ef71a3aa",
       "edits": [
         {
           "start": 53,
@@ -348962,6 +349136,13 @@
           "symbol": "C:ei",
           "original": "ei",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 5681,
+          "end": 5683,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 5724,
@@ -350224,7 +350405,7 @@
       "original": "ee.java",
       "renamed": "CachedArchiveSource.java",
       "inputSha256": "3af033ce302631b5d6fff7674a8e0f66ad085ec03557ea6146d02f9e5bfe3bef",
-      "outputSha256": "cc30926a1872c2e37cfcb036756a29d303dd2c43fabdd482bbc8dffc7eb5374f",
+      "outputSha256": "2a5129e435d0058c8000ac41a70949e93b4251333336065a5e933a8c8c00b2a3",
       "edits": [
         {
           "start": 50,
@@ -350574,11 +350755,25 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
+          "start": 5183,
+          "end": 5185,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 5188,
           "end": 5190,
           "symbol": "C:db",
           "original": "db",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 5338,
+          "end": 5340,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 5741,
@@ -353661,7 +353856,7 @@
       "original": "ep.java",
       "renamed": "ep.java",
       "inputSha256": "28e525b73f08908fc0acace4f58cb47af93876809c08bb80a608d1045fbb20b7",
-      "outputSha256": "ce240bcc5b6c41b3151e873c9d49379daef40c4a6e138faf98d591f253a2b58f",
+      "outputSha256": "0de7389b5f86fcfa3ecf2e1f5cc10cd471574d7379cd5be2ed960189722a6fe9",
       "edits": [
         {
           "start": 80,
@@ -353706,11 +353901,25 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 1480,
+          "end": 1482,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 1487,
           "end": 1489,
           "symbol": "C:db",
           "original": "db",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 1640,
+          "end": 1642,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 2045,
@@ -368062,8 +368271,15 @@
       "original": "ik.java",
       "renamed": "ik.java",
       "inputSha256": "6a7a092dad839e3d846e47702375f266a22f9b82edc5b3953db87621fbb7c0f4",
-      "outputSha256": "4247aa7c743e9ca8ce96f3ac9048f2ae2ee224feb878f531b78b7bcf179c69ac",
+      "outputSha256": "b7bd7494b65789af583df76e0ff27a9ed5b6f415d2b2ccbbf8b35f058770302e",
       "edits": [
+        {
+          "start": 144,
+          "end": 146,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
         {
           "start": 2012,
           "end": 2013,
@@ -368112,7 +368328,7 @@
       "original": "il.java",
       "renamed": "il.java",
       "inputSha256": "a5fee387895aca5d9ad873792ed528159f987f81dbe57f1c0101fdc3b20b5a07",
-      "outputSha256": "2d50aed8ae43eb62228a4a4373eef0d393697a53debd7c45b5e2b766be21e41e",
+      "outputSha256": "2cb5c302749b9b482c976f8026d25e2c3c3e5288b482f36ebc7b9f90e995b09f",
       "edits": [
         {
           "start": 61,
@@ -368428,6 +368644,13 @@
           "symbol": "C:af",
           "original": "af",
           "renamed": "DirectByteStorage"
+        },
+        {
+          "start": 6290,
+          "end": 6292,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         }
       ]
     },
@@ -379050,7 +379273,7 @@
       "original": "kn.java",
       "renamed": "kn.java",
       "inputSha256": "3b081646a1cfa03a017ea4677b5b5d1551ab28e685c2ad7b9ff82215acc0829c",
-      "outputSha256": "3cd8a40b320d7485293dc959643c1d36a49d63e106ab5881cd80e5177af499d4",
+      "outputSha256": "49ee3d107a689fbd4d4bb90b2a1bb6fca8c9322dbac4361ecac247b81c3e65c2",
       "edits": [
         {
           "start": 147,
@@ -379086,6 +379309,13 @@
           "symbol": "C:ng",
           "original": "ng",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 1162,
+          "end": 1164,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 1658,
@@ -384802,7 +385032,7 @@
       "original": "m.java",
       "renamed": "m.java",
       "inputSha256": "b1ad71816ab407da2dd5082b7e646630c52245229cf8b9d7a91710ea124a83f9",
-      "outputSha256": "4a93ab47a498ee469ae7cab02e9b3d81a5f96db6eeed75cd83c43878e49d6a43",
+      "outputSha256": "922f71f312d0f905d5798f2d00f220caf534911eeb98e0967d4a2e381c34d2ea",
       "edits": [
         {
           "start": 629,
@@ -384964,6 +385194,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "BinaryBitmapFont"
+        },
+        {
+          "start": 8209,
+          "end": 8211,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 8218,
@@ -389799,7 +390036,7 @@
       "original": "nc.java",
       "renamed": "nc.java",
       "inputSha256": "3354aaaa26948b15cee758102eeeadb444ce436b1e59b05747392fc387b48550",
-      "outputSha256": "e5de0864134897831993ee325fd061759eb7043071ce0416c30663d8c2687bda",
+      "outputSha256": "1effa5f6d3fce7f17b8e193a6980e6bac9ec62d2576012d44d11e438e4638cc7",
       "edits": [
         {
           "start": 276,
@@ -389870,6 +390107,13 @@
           "symbol": "M:vc.a(Ljava/lang/String;)I",
           "original": "a",
           "renamed": "stringWidth"
+        },
+        {
+          "start": 2077,
+          "end": 2079,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 2088,
@@ -399339,7 +399583,7 @@
       "original": "ol.java",
       "renamed": "ModalDialogHost.java",
       "inputSha256": "746b06dce82297ac1a8695f711ecc35e6e58171c7066c29c175ba047b9607952",
-      "outputSha256": "8118211cabf4ae0f8e260e32ebad688375e35dc49d90596ae14278b1687db268",
+      "outputSha256": "3b31d0ff9b0d22005279af6bd2e278c51dc3e87ba5624c87d9f361fcaf180605",
       "edits": [
         {
           "start": 71,
@@ -399816,6 +400060,41 @@
           "symbol": "C:qm",
           "original": "qm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 5053,
+          "end": 5055,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 5084,
+          "end": 5086,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 5105,
+          "end": 5107,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 5193,
+          "end": 5195,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 5509,
+          "end": 5511,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 6636,
@@ -405293,7 +405572,7 @@
       "original": "pn.java",
       "renamed": "pn.java",
       "inputSha256": "234a91534b7fb55ff4936bef53edc47e24ce4fd1c6c0901848ee602b537c745a",
-      "outputSha256": "e0d613636008612f2f2e19f0fa4d65cd9ad535bcf7bbe74b4edc5806ddb3b414",
+      "outputSha256": "904541847d6de91a1d248974df930dfc0cbc39e77b30719ac2dfc5d10a6f6d63",
       "edits": [
         {
           "start": 83,
@@ -405310,6 +405589,13 @@
           "renamed": "PuzzleTile"
         },
         {
+          "start": 155,
+          "end": 157,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 217,
           "end": 218,
           "symbol": "C:f",
@@ -405317,11 +405603,25 @@
           "renamed": "PuzzleTile"
         },
         {
+          "start": 433,
+          "end": 435,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 530,
           "end": 531,
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 1145,
+          "end": 1147,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 1199,
@@ -405415,6 +405715,13 @@
           "renamed": "PuzzleTile"
         },
         {
+          "start": 4862,
+          "end": 4864,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 4959,
           "end": 4960,
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
@@ -405457,6 +405764,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 7391,
+          "end": 7393,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 7527,
           "end": 7528,
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
@@ -405469,6 +405783,13 @@
           "symbol": "C:f",
           "original": "f",
           "renamed": "PuzzleTile"
+        },
+        {
+          "start": 7901,
+          "end": 7903,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 8047,
@@ -406219,7 +406540,7 @@
       "original": "pp.java",
       "renamed": "pp.java",
       "inputSha256": "43ae6ddd00fc50ffab748066498ec1e5704ff868995f6b9f94b48a7cc225e990",
-      "outputSha256": "8324d1e8174e4cd90087220124671045a8ff78320130fde5faa72dbb3f08b022",
+      "outputSha256": "73eb84672acfa0120c5faca31ad1eff965022c104d02810f82f8c79b9bf9a48a",
       "edits": [
         {
           "start": 61,
@@ -406241,6 +406562,13 @@
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "PalettedBitmapFont"
+        },
+        {
+          "start": 1803,
+          "end": 1805,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 1945,
@@ -415363,7 +415691,7 @@
       "original": "qk.java",
       "renamed": "DisplayNameSelectionPanel.java",
       "inputSha256": "9e84ec33aaa040c9f8df6f56d2877a43a26d3e99a260b9c9897b9342268a9b5e",
-      "outputSha256": "73a3ddf1e525cd3fed8c695fa73f1f9067d715549d6aafc9d0405a6e347b6d3a",
+      "outputSha256": "db2e817b29209cd4e9e80c77d3d3511c36deafdca09817b0895b4e01ff128f99",
       "edits": [
         {
           "start": 69,
@@ -415961,11 +416289,25 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 7498,
+          "end": 7500,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 7533,
           "end": 7535,
           "symbol": "C:db",
           "original": "db",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 7604,
+          "end": 7606,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 8525,
@@ -416246,8 +416588,29 @@
       "original": "ql.java",
       "renamed": "ql.java",
       "inputSha256": "ef72dd88b028cd9f5717c49bc947b953336b8934bcb073ec6d15fb9055143be7",
-      "outputSha256": "a39899eea1312a7abae7f715f0214bd1a204195759bec92f11b650c62cf4bedf",
+      "outputSha256": "a5eeabd899b5a4b0107e2f2b103bf9fae35dce99ae118c543854f37f76a910b4",
       "edits": [
+        {
+          "start": 220,
+          "end": 222,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 247,
+          "end": 249,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 313,
+          "end": 315,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
         {
           "start": 316,
           "end": 318,
@@ -416261,6 +416624,13 @@
           "symbol": "C:jm",
           "original": "jm",
           "renamed": "MouseWheelInput"
+        },
+        {
+          "start": 502,
+          "end": 504,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 529,
@@ -430646,7 +431016,7 @@
       "original": "tl.java",
       "renamed": "SocketConnector.java",
       "inputSha256": "986e41eaff209da7c9baff041133827239172797a48e91dd6d2737c442775ca5",
-      "outputSha256": "be0e220dcaf88b66a4ea29af271fa0e1d959c506818b4bda6ba09cbb2ea2b820",
+      "outputSha256": "f0c7f2767fc75837f077898bdb59769aaf1dfede513c0ac528358b780b543a8b",
       "edits": [
         {
           "start": 72,
@@ -433930,6 +434300,13 @@
           "symbol": "M:we.a(Ljava/lang/String;I)[B",
           "original": "a",
           "renamed": "loadRootArchiveFile"
+        },
+        {
+          "start": 43827,
+          "end": 43829,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 43916,
@@ -440390,7 +440767,7 @@
       "original": "v.java",
       "renamed": "IntHashTable.java",
       "inputSha256": "ae4351ce016fdb0f4dd7268bb64ab5de6b51b3671a0de891665b3226d5a5721b",
-      "outputSha256": "6651a67f2a5b7827d59ad7f9f4a7b4ffcac72015e59bec3c778e10de3e85af3e",
+      "outputSha256": "781c7d27c17a682bc672add21b4799657dab6a1bb1d8a3ff29fec4f54dca318e",
       "edits": [
         {
           "start": 50,
@@ -440461,6 +440838,13 @@
           "symbol": "M:v.a(II)I",
           "original": "a",
           "renamed": "findIndex"
+        },
+        {
+          "start": 5874,
+          "end": 5876,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 5915,
@@ -440813,7 +441197,7 @@
       "original": "vc.java",
       "renamed": "BitmapFont.java",
       "inputSha256": "cfe1f03f3c807cff6842adb57efecc48a2c7e2061ee95d3fdd8855ccb512a814",
-      "outputSha256": "31492938fd7e86fde71b976fa77c46c21d6d562bd04684da2d521c7ac8956fed",
+      "outputSha256": "726cf14a63ade324747a388e5bbba8c13b94c81cde4b07fd030753e8a18715b7",
       "edits": [
         {
           "start": 53,
@@ -440828,6 +441212,13 @@
           "symbol": "C:ij",
           "original": "ij",
           "renamed": "DualLinkNode"
+        },
+        {
+          "start": 396,
+          "end": 398,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 767,
@@ -441103,11 +441494,32 @@
           "renamed": "drawTextRun"
         },
         {
+          "start": 23016,
+          "end": 23018,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 24142,
           "end": 24143,
           "symbol": "M:vc.b(Ljava/lang/String;)V",
           "original": "b",
           "renamed": "applyTag"
+        },
+        {
+          "start": 24914,
+          "end": 24915,
+          "symbol": "M:wi.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
+        },
+        {
+          "start": 25057,
+          "end": 25058,
+          "symbol": "M:wi.a(II)V",
+          "original": "a",
+          "renamed": "draw"
         },
         {
           "start": 26522,
@@ -444156,7 +444568,7 @@
       "original": "vn.java",
       "renamed": "vn.java",
       "inputSha256": "4a6e432fb900c395d76c0bddd96857c8a3a256c5340c1f1d0bb1e60f8ab1efc2",
-      "outputSha256": "c8562beeeedb4fecb45317e0f8272a0333cebb6d4b1393ecade20ddc761be40d",
+      "outputSha256": "ef95f9b7cc8534804335f6b6af9a90fb8f776d06073b432e8c66c7781e759315",
       "edits": [
         {
           "start": 789,
@@ -444206,6 +444618,13 @@
           "symbol": "C:qb",
           "original": "qb",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 1948,
+          "end": 1950,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 1957,
@@ -449502,10 +449921,24 @@
     },
     {
       "original": "wi.java",
-      "renamed": "wi.java",
+      "renamed": "IndexedSpriteState.java",
       "inputSha256": "435fbdaf8ebd0b246e38823506207453e674b187f7192825c0c10465a5aff73b",
-      "outputSha256": "8a29733fb24bf67e094e621355add96ca6b8af013ff9180addf54715d802fbfb",
+      "outputSha256": "caa22f93d52202a776a75a1bc9e61d98f94c8cf6d01a21b9aa5acc66eb9dc62d",
       "edits": [
+        {
+          "start": 53,
+          "end": 55,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 997,
+          "end": 999,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
+        },
         {
           "start": 2958,
           "end": 2959,
@@ -449519,6 +449952,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "BinaryBitmapFont"
+        },
+        {
+          "start": 3161,
+          "end": 3163,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 3221,
@@ -449542,6 +449982,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 5871,
+          "end": 5872,
+          "symbol": "M:wi.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
           "start": 5922,
           "end": 5923,
           "symbol": "M:wi.a(I)V",
@@ -449561,15 +450008,43 @@
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 6579,
+          "end": 6580,
+          "symbol": "M:wi.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
         }
       ]
     },
     {
       "original": "wj.java",
-      "renamed": "wj.java",
+      "renamed": "IndexedSprite.java",
       "inputSha256": "1144869576dc052ae1a7d0f6a6afe91ebc37b4cdf800a51f330aeabf43a6aca1",
-      "outputSha256": "58245286a563d3bdde738b5c85f8b3934b874005c1841d61200ba6264c19fd47",
+      "outputSha256": "af479ecd79906548eda3cdf6a2ab02e261ee7f70391dbb48157de25d2a920438",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 121,
+          "end": 122,
+          "symbol": "M:wj.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
         {
           "start": 342,
           "end": 344,
@@ -449662,6 +450137,13 @@
           "renamed": "SoftwareRasterizer"
         },
         {
+          "start": 1457,
+          "end": 1459,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 1460,
           "end": 1461,
           "symbol": "M:wj.b([I[B[IIIIIIII)V",
@@ -449676,6 +450158,13 @@
           "renamed": "SoftwareRasterizer"
         },
         {
+          "start": 1553,
+          "end": 1555,
+          "symbol": "M:wj.<init>(IIIIII[B[I)V",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 1944,
           "end": 1945,
           "symbol": "M:wj.b([I[B[IIIIIIII)V",
@@ -449688,6 +450177,13 @@
           "symbol": "M:wj.a([I[B[IIIIIIII)V",
           "original": "a",
           "renamed": "blitIndexedAlpha"
+        },
+        {
+          "start": 4990,
+          "end": 4991,
+          "symbol": "M:wj.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
         },
         {
           "start": 5226,
@@ -449781,6 +450277,13 @@
           "renamed": "SoftwareRasterizer"
         },
         {
+          "start": 6355,
+          "end": 6357,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
           "start": 6358,
           "end": 6359,
           "symbol": "M:wj.a([I[B[IIIIIIII)V",
@@ -449793,6 +450296,13 @@
           "symbol": "C:kh",
           "original": "kh",
           "renamed": "SoftwareRasterizer"
+        },
+        {
+          "start": 6456,
+          "end": 6458,
+          "symbol": "M:wj.<init>(III)V",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         }
       ]
     },
@@ -450465,7 +450975,7 @@
       "original": "wm.java",
       "renamed": "wm.java",
       "inputSha256": "831a07e955538148bb174c276ae8f8412132b9126e3fce0775251895e3ffe10e",
-      "outputSha256": "623e8771026c34d8a9f771391faef015086feebe227cfd734f3fe2ba5f19d60a",
+      "outputSha256": "77a57bed103583a44b14da04f38e7deb3695bc049a72cde7887ba6e210d5af57",
       "edits": [
         {
           "start": 66,
@@ -450473,6 +450983,34 @@
           "symbol": "C:ko",
           "original": "ko",
           "renamed": "PcmSample"
+        },
+        {
+          "start": 245,
+          "end": 247,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 338,
+          "end": 340,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 354,
+          "end": 356,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
+        },
+        {
+          "start": 449,
+          "end": 451,
+          "symbol": "C:wj",
+          "original": "wj",
+          "renamed": "IndexedSprite"
         },
         {
           "start": 452,
@@ -450944,7 +451482,7 @@
       "original": "wp.java",
       "renamed": "wp.java",
       "inputSha256": "72eaa8854fe5b887ddb15fab3334b33efe6f5dee4d2c5b63fe10712e8c93fd05",
-      "outputSha256": "e7595b0233b1e7b6565e3fdf940ec7ab65c10ab378122f863d448eea10aa0565",
+      "outputSha256": "da4d6a7ac96d1a4ab1142d3a5c06867df944041e402936479067a9d717041ec3",
       "edits": [
         {
           "start": 269,
@@ -450994,6 +451532,13 @@
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "SoundCache"
+        },
+        {
+          "start": 2143,
+          "end": 2145,
+          "symbol": "C:wi",
+          "original": "wi",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 2190,
@@ -451188,10 +451733,10 @@
       "commit": "67141d635b7060c02e01505325a82243446974c0",
       "subdirectory": "games/crazycrystals"
     },
-    "rulesSha256": "0512e50b3a08c848f7b91a02a8f9d7fd88cc0790da03782988443411f24a6126",
+    "rulesSha256": "fdacf375fe18d913771f5a26b5a774541af7d8d3556eb0176b5e24126a771b21",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
-    "outputTreeSha256": "0e96348822c5c3625fda035f90128992a3e9fa68e6c78adfeeb7899216b66caf",
+    "outputTreeSha256": "18bcc8dfce801e6f1becbedd4d28409e11c6c6e251bdd52d8c51971c44fb25e9",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

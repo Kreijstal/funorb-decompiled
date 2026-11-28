@@ -1008,7 +1008,7 @@ public final class Lexicominos extends NetworkGameClient {
           qg.resetStaticState((byte) 105);
           bj.clearStaticReferences(true);
           kb.a(false);
-          q.clearStaticReferences((byte) 70);
+          IndexedSpriteState.clearStaticReferences((byte) 70);
           ByteArrayPoolSupport.a(87);
           IsaacRandom.clearStaticReferences((byte) -81);
           SocketArchiveNetworkClient.e((byte) -15);

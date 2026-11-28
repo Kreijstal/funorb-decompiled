@@ -956,6 +956,14 @@
       "renamedSymbol": "C:PcmScheduledEvent"
     },
     {
+      "symbol": "C:jc",
+      "originalName": "jc",
+      "to": "IndexedSpriteState",
+      "evidence": "Holds the indexed sprite dimensions and offsets and declares the two drawing operations.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:IndexedSpriteState"
+    },
+    {
       "symbol": "C:jd",
       "originalName": "jd",
       "to": "ClientException",
@@ -4113,7 +4121,7 @@
       "to": "setInlineSprites",
       "evidence": "Source-purpose review: Stores the sprites and baseline offsets used by inline image markup.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:BitmapFont.setInlineSprites([Ljc;[I)V"
+      "renamedSymbol": "M:BitmapFont.setInlineSprites([LIndexedSpriteState;[I)V"
     },
     {
       "symbol": "M:eg.a([[B[[B[I[I[III)I",
@@ -5084,6 +5092,22 @@
       "renamedSymbol": "M:IndexedSprite.toRgbSprite()LSprite;"
     },
     {
+      "symbol": "M:ge.a(II)V",
+      "originalName": "a",
+      "to": "draw",
+      "evidence": "Source-purpose review: Clips the indexed sprite at the requested position and draws it with transparent palette index zero.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSprite.draw(II)V"
+    },
+    {
+      "symbol": "M:ge.a(III)V",
+      "originalName": "a",
+      "to": "drawAlpha",
+      "evidence": "Source-purpose review: Clips the indexed sprite at the requested position and draws it using the supplied opacity.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSprite.drawAlpha(III)V"
+    },
+    {
       "symbol": "M:ge.a([I[B[IIIIIIII)V",
       "originalName": "a",
       "to": "blitIndexedAlpha",
@@ -5841,7 +5865,23 @@
       "to": "clearStaticReferences",
       "evidence": "Complete cleanup statement proof reviewed: 3 null writes to 2 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 b5e0ee99b4b67472efb7568a59214874508ed1078f6a0f5df2d09886f9bb4459.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:jc.clearStaticReferences(I)V"
+      "renamedSymbol": "M:IndexedSpriteState.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:jc.a(II)V",
+      "originalName": "a",
+      "to": "draw",
+      "evidence": "Source-purpose review: Declares the indexed sprite unblended draw operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSpriteState.draw(II)V"
+    },
+    {
+      "symbol": "M:jc.a(III)V",
+      "originalName": "a",
+      "to": "drawAlpha",
+      "evidence": "Source-purpose review: Declares the indexed sprite opacity-blended draw operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IndexedSpriteState.drawAlpha(III)V"
     },
     {
       "symbol": "M:jd.a(I)V",
@@ -13865,9 +13905,9 @@
     },
     {
       "symbol": "C:jc",
-      "renamedSymbol": "C:jc",
+      "renamedSymbol": "C:IndexedSpriteState",
       "originalName": "jc",
-      "renamedName": "jc",
+      "renamedName": "IndexedSpriteState",
       "declaration": {
         "file": "jc.java",
         "start": 53,
@@ -23138,7 +23178,7 @@
     },
     {
       "symbol": "F:eg.field_u:[Ljc;",
-      "renamedSymbol": "F:BitmapFont.field_u:[Ljc;",
+      "renamedSymbol": "F:BitmapFont.field_u:[LIndexedSpriteState;",
       "originalName": "field_u",
       "renamedName": "field_u",
       "declaration": {
@@ -27417,7 +27457,7 @@
     },
     {
       "symbol": "F:jc.field_a:I",
-      "renamedSymbol": "F:jc.field_a:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -27428,7 +27468,7 @@
     },
     {
       "symbol": "F:jc.field_b:I",
-      "renamedSymbol": "F:jc.field_b:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -27439,7 +27479,7 @@
     },
     {
       "symbol": "F:jc.field_c:I",
-      "renamedSymbol": "F:jc.field_c:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -27450,7 +27490,7 @@
     },
     {
       "symbol": "F:jc.field_d:I",
-      "renamedSymbol": "F:jc.field_d:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -27461,7 +27501,7 @@
     },
     {
       "symbol": "F:jc.field_e:I",
-      "renamedSymbol": "F:jc.field_e:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -27472,7 +27512,7 @@
     },
     {
       "symbol": "F:jc.field_f:I",
-      "renamedSymbol": "F:jc.field_f:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -27483,7 +27523,7 @@
     },
     {
       "symbol": "F:jc.field_g:I",
-      "renamedSymbol": "F:jc.field_g:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -27494,7 +27534,7 @@
     },
     {
       "symbol": "F:jc.field_h:I",
-      "renamedSymbol": "F:jc.field_h:I",
+      "renamedSymbol": "F:IndexedSpriteState.field_h:I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -27505,7 +27545,7 @@
     },
     {
       "symbol": "F:jc.field_i:Lka;",
-      "renamedSymbol": "F:jc.field_i:LSprite;",
+      "renamedSymbol": "F:IndexedSpriteState.field_i:LSprite;",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -27516,7 +27556,7 @@
     },
     {
       "symbol": "F:jc.field_j:[Ljava/lang/String;",
-      "renamedSymbol": "F:jc.field_j:[Ljava/lang/String;",
+      "renamedSymbol": "F:IndexedSpriteState.field_j:[Ljava/lang/String;",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -86696,7 +86736,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#0",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#0",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#0",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -86707,7 +86747,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#1",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#1",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#1",
       "originalName": "var9Lifetime1",
       "renamedName": "var9Lifetime1",
       "declaration": {
@@ -86718,7 +86758,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#2",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#2",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#2",
       "originalName": "var9Lifetime2",
       "renamedName": "var9Lifetime2",
       "declaration": {
@@ -86729,7 +86769,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#3",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#3",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -86740,7 +86780,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#4",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#4",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -86751,7 +86791,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#5",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#5",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -86762,7 +86802,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#6",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#6",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -86773,7 +86813,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#7",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#7",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -86784,7 +86824,7 @@
     },
     {
       "symbol": "L:ge.a(II)V#8",
-      "renamedSymbol": "L:IndexedSprite.a(II)V#8",
+      "renamedSymbol": "L:IndexedSprite.draw(II)V#8",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -86795,7 +86835,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#0",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#0",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#0",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -86806,7 +86846,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#1",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#1",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#1",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -86817,7 +86857,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#2",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#2",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#2",
       "originalName": "var10Lifetime2",
       "renamedName": "var10Lifetime2",
       "declaration": {
@@ -86828,7 +86868,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#3",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#3",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -86839,7 +86879,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#4",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#4",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -86850,7 +86890,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#5",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#5",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#5",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -86861,7 +86901,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#6",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#6",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#6",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -86872,7 +86912,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#7",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#7",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#7",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -86883,7 +86923,7 @@
     },
     {
       "symbol": "L:ge.a(III)V#8",
-      "renamedSymbol": "L:IndexedSprite.a(III)V#8",
+      "renamedSymbol": "L:IndexedSprite.drawAlpha(III)V#8",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -99159,7 +99199,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#0",
-      "renamedSymbol": "L:jc.a(BIIII)V#0",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#0",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -99170,7 +99210,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#1",
-      "renamedSymbol": "L:jc.a(BIIII)V#1",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -99181,7 +99221,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#10",
-      "renamedSymbol": "L:jc.a(BIIII)V#10",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#10",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -99192,7 +99232,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#11",
-      "renamedSymbol": "L:jc.a(BIIII)V#11",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -99203,7 +99243,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#12",
-      "renamedSymbol": "L:jc.a(BIIII)V#12",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -99214,7 +99254,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#13",
-      "renamedSymbol": "L:jc.a(BIIII)V#13",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -99225,7 +99265,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#14",
-      "renamedSymbol": "L:jc.a(BIIII)V#14",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -99236,7 +99276,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#15",
-      "renamedSymbol": "L:jc.a(BIIII)V#15",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#15",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -99247,7 +99287,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#16",
-      "renamedSymbol": "L:jc.a(BIIII)V#16",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#16",
       "originalName": "var11Lifetime2",
       "renamedName": "var11Lifetime2",
       "declaration": {
@@ -99258,7 +99298,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#17",
-      "renamedSymbol": "L:jc.a(BIIII)V#17",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#17",
       "originalName": "var11Lifetime3",
       "renamedName": "var11Lifetime3",
       "declaration": {
@@ -99269,7 +99309,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#18",
-      "renamedSymbol": "L:jc.a(BIIII)V#18",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#18",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -99280,7 +99320,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#19",
-      "renamedSymbol": "L:jc.a(BIIII)V#19",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#19",
       "originalName": "var12Lifetime2",
       "renamedName": "var12Lifetime2",
       "declaration": {
@@ -99291,7 +99331,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#2",
-      "renamedSymbol": "L:jc.a(BIIII)V#2",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -99302,7 +99342,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#20",
-      "renamedSymbol": "L:jc.a(BIIII)V#20",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#20",
       "originalName": "var12Lifetime3",
       "renamedName": "var12Lifetime3",
       "declaration": {
@@ -99313,7 +99353,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#21",
-      "renamedSymbol": "L:jc.a(BIIII)V#21",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#21",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -99324,7 +99364,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#3",
-      "renamedSymbol": "L:jc.a(BIIII)V#3",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#3",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -99335,7 +99375,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#4",
-      "renamedSymbol": "L:jc.a(BIIII)V#4",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -99346,7 +99386,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#5",
-      "renamedSymbol": "L:jc.a(BIIII)V#5",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#5",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -99357,7 +99397,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#6",
-      "renamedSymbol": "L:jc.a(BIIII)V#6",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -99368,7 +99408,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#7",
-      "renamedSymbol": "L:jc.a(BIIII)V#7",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -99379,7 +99419,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#8",
-      "renamedSymbol": "L:jc.a(BIIII)V#8",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -99390,7 +99430,7 @@
     },
     {
       "symbol": "L:jc.a(BIIII)V#9",
-      "renamedSymbol": "L:jc.a(BIIII)V#9",
+      "renamedSymbol": "L:IndexedSpriteState.a(BIIII)V#9",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -99401,7 +99441,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#0",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#0",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -99412,7 +99452,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#1",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#1",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -99423,7 +99463,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#2",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#2",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -99434,7 +99474,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#3",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#3",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -99445,7 +99485,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#4",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#4",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -99456,7 +99496,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#5",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#5",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -99467,7 +99507,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#6",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#6",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -99478,7 +99518,7 @@
     },
     {
       "symbol": "L:jc.a(Ljava/lang/String;I)Z#7",
-      "renamedSymbol": "L:jc.a(Ljava/lang/String;I)Z#7",
+      "renamedSymbol": "L:IndexedSpriteState.a(Ljava/lang/String;I)Z#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -99489,7 +99529,7 @@
     },
     {
       "symbol": "L:jc.b(I)[Lge;#0",
-      "renamedSymbol": "L:jc.b(I)[LIndexedSprite;#0",
+      "renamedSymbol": "L:IndexedSpriteState.b(I)[LIndexedSprite;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -99500,7 +99540,7 @@
     },
     {
       "symbol": "L:jc.b(I)[Lge;#1",
-      "renamedSymbol": "L:jc.b(I)[LIndexedSprite;#1",
+      "renamedSymbol": "L:IndexedSpriteState.b(I)[LIndexedSprite;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -99511,7 +99551,7 @@
     },
     {
       "symbol": "L:jc.b(I)[Lge;#2",
-      "renamedSymbol": "L:jc.b(I)[LIndexedSprite;#2",
+      "renamedSymbol": "L:IndexedSpriteState.b(I)[LIndexedSprite;#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -99522,7 +99562,7 @@
     },
     {
       "symbol": "L:jc.b(III)V#0",
-      "renamedSymbol": "L:jc.b(III)V#0",
+      "renamedSymbol": "L:IndexedSpriteState.b(III)V#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -99533,7 +99573,7 @@
     },
     {
       "symbol": "L:jc.b(III)V#1",
-      "renamedSymbol": "L:jc.b(III)V#1",
+      "renamedSymbol": "L:IndexedSpriteState.b(III)V#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -212701,7 +212741,7 @@
     },
     {
       "symbol": "M:eg.a([Ljc;[I)V",
-      "renamedSymbol": "M:BitmapFont.setInlineSprites([Ljc;[I)V",
+      "renamedSymbol": "M:BitmapFont.setInlineSprites([LIndexedSpriteState;[I)V",
       "originalName": "a",
       "renamedName": "setInlineSprites",
       "declaration": {
@@ -214758,9 +214798,9 @@
     },
     {
       "symbol": "M:ge.a(II)V",
-      "renamedSymbol": "M:IndexedSprite.a(II)V",
+      "renamedSymbol": "M:IndexedSprite.draw(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "draw",
       "declaration": {
         "file": "ge.java",
         "start": 8265,
@@ -214769,9 +214809,9 @@
     },
     {
       "symbol": "M:ge.a(III)V",
-      "renamedSymbol": "M:IndexedSprite.a(III)V",
+      "renamedSymbol": "M:IndexedSprite.drawAlpha(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawAlpha",
       "declaration": {
         "file": "ge.java",
         "start": 2187,
@@ -217079,7 +217119,7 @@
     },
     {
       "symbol": "M:jc.a(BIIII)V",
-      "renamedSymbol": "M:jc.a(BIIII)V",
+      "renamedSymbol": "M:IndexedSpriteState.a(BIIII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -217090,7 +217130,7 @@
     },
     {
       "symbol": "M:jc.a(I)V",
-      "renamedSymbol": "M:jc.clearStaticReferences(I)V",
+      "renamedSymbol": "M:IndexedSpriteState.clearStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -217101,9 +217141,9 @@
     },
     {
       "symbol": "M:jc.a(II)V",
-      "renamedSymbol": "M:jc.a(II)V",
+      "renamedSymbol": "M:IndexedSpriteState.draw(II)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "draw",
       "declaration": {
         "file": "jc.java",
         "start": 288,
@@ -217112,9 +217152,9 @@
     },
     {
       "symbol": "M:jc.a(III)V",
-      "renamedSymbol": "M:jc.a(III)V",
+      "renamedSymbol": "M:IndexedSpriteState.drawAlpha(III)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawAlpha",
       "declaration": {
         "file": "jc.java",
         "start": 6566,
@@ -217123,7 +217163,7 @@
     },
     {
       "symbol": "M:jc.a(Ljava/lang/String;I)Z",
-      "renamedSymbol": "M:jc.a(Ljava/lang/String;I)Z",
+      "renamedSymbol": "M:IndexedSpriteState.a(Ljava/lang/String;I)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -217134,7 +217174,7 @@
     },
     {
       "symbol": "M:jc.b(I)[Lge;",
-      "renamedSymbol": "M:jc.b(I)[LIndexedSprite;",
+      "renamedSymbol": "M:IndexedSpriteState.b(I)[LIndexedSprite;",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -217145,7 +217185,7 @@
     },
     {
       "symbol": "M:jc.b(III)V",
-      "renamedSymbol": "M:jc.b(III)V",
+      "renamedSymbol": "M:IndexedSpriteState.b(III)V",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -247021,7 +247061,7 @@
     },
     {
       "symbol": "P:eg.a([Ljc;[I)V#0",
-      "renamedSymbol": "P:BitmapFont.setInlineSprites([Ljc;[I)V#0",
+      "renamedSymbol": "P:BitmapFont.setInlineSprites([LIndexedSpriteState;[I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247032,7 +247072,7 @@
     },
     {
       "symbol": "P:eg.a([Ljc;[I)V#1",
-      "renamedSymbol": "P:BitmapFont.setInlineSprites([Ljc;[I)V#1",
+      "renamedSymbol": "P:BitmapFont.setInlineSprites([LIndexedSpriteState;[I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -253225,7 +253265,7 @@
     },
     {
       "symbol": "P:ge.a(II)V#0",
-      "renamedSymbol": "P:IndexedSprite.a(II)V#0",
+      "renamedSymbol": "P:IndexedSprite.draw(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -253236,7 +253276,7 @@
     },
     {
       "symbol": "P:ge.a(II)V#1",
-      "renamedSymbol": "P:IndexedSprite.a(II)V#1",
+      "renamedSymbol": "P:IndexedSprite.draw(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -253247,7 +253287,7 @@
     },
     {
       "symbol": "P:ge.a(III)V#0",
-      "renamedSymbol": "P:IndexedSprite.a(III)V#0",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -253258,7 +253298,7 @@
     },
     {
       "symbol": "P:ge.a(III)V#1",
-      "renamedSymbol": "P:IndexedSprite.a(III)V#1",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -253269,7 +253309,7 @@
     },
     {
       "symbol": "P:ge.a(III)V#2",
-      "renamedSymbol": "P:IndexedSprite.a(III)V#2",
+      "renamedSymbol": "P:IndexedSprite.drawAlpha(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259198,7 +259238,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#0",
-      "renamedSymbol": "P:jc.a(BIIII)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259209,7 +259249,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#1",
-      "renamedSymbol": "P:jc.a(BIIII)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259220,7 +259260,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#2",
-      "renamedSymbol": "P:jc.a(BIIII)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259231,7 +259271,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#3",
-      "renamedSymbol": "P:jc.a(BIIII)V#3",
+      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -259242,7 +259282,7 @@
     },
     {
       "symbol": "P:jc.a(BIIII)V#4",
-      "renamedSymbol": "P:jc.a(BIIII)V#4",
+      "renamedSymbol": "P:IndexedSpriteState.a(BIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -259253,7 +259293,7 @@
     },
     {
       "symbol": "P:jc.a(I)V#0",
-      "renamedSymbol": "P:jc.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259264,7 +259304,7 @@
     },
     {
       "symbol": "P:jc.a(II)V#0",
-      "renamedSymbol": "P:jc.a(II)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.draw(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259275,7 +259315,7 @@
     },
     {
       "symbol": "P:jc.a(II)V#1",
-      "renamedSymbol": "P:jc.a(II)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.draw(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259286,7 +259326,7 @@
     },
     {
       "symbol": "P:jc.a(III)V#0",
-      "renamedSymbol": "P:jc.a(III)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259297,7 +259337,7 @@
     },
     {
       "symbol": "P:jc.a(III)V#1",
-      "renamedSymbol": "P:jc.a(III)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259308,7 +259348,7 @@
     },
     {
       "symbol": "P:jc.a(III)V#2",
-      "renamedSymbol": "P:jc.a(III)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.drawAlpha(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -259319,7 +259359,7 @@
     },
     {
       "symbol": "P:jc.a(Ljava/lang/String;I)Z#0",
-      "renamedSymbol": "P:jc.a(Ljava/lang/String;I)Z#0",
+      "renamedSymbol": "P:IndexedSpriteState.a(Ljava/lang/String;I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259330,7 +259370,7 @@
     },
     {
       "symbol": "P:jc.a(Ljava/lang/String;I)Z#1",
-      "renamedSymbol": "P:jc.a(Ljava/lang/String;I)Z#1",
+      "renamedSymbol": "P:IndexedSpriteState.a(Ljava/lang/String;I)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259341,7 +259381,7 @@
     },
     {
       "symbol": "P:jc.b(I)[Lge;#0",
-      "renamedSymbol": "P:jc.b(I)[LIndexedSprite;#0",
+      "renamedSymbol": "P:IndexedSpriteState.b(I)[LIndexedSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259352,7 +259392,7 @@
     },
     {
       "symbol": "P:jc.b(III)V#0",
-      "renamedSymbol": "P:jc.b(III)V#0",
+      "renamedSymbol": "P:IndexedSpriteState.b(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259363,7 +259403,7 @@
     },
     {
       "symbol": "P:jc.b(III)V#1",
-      "renamedSymbol": "P:jc.b(III)V#1",
+      "renamedSymbol": "P:IndexedSpriteState.b(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259374,7 +259414,7 @@
     },
     {
       "symbol": "P:jc.b(III)V#2",
-      "renamedSymbol": "P:jc.b(III)V#2",
+      "renamedSymbol": "P:IndexedSpriteState.b(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -301783,7 +301823,7 @@
       "original": "TorChallenge.java",
       "renamed": "TorChallenge.java",
       "inputSha256": "75ee103948c5b44b7d6c6b36d6bd8d90cc0cbf95e347b07e992ad199fc73c86c",
-      "outputSha256": "73e92019f7d64ca232954bcce4856a79f6c17ac416249a09dbb0f61105f81dd9",
+      "outputSha256": "67c37bbccf03385e35085d62b6288014de33a6b474818f3a01cded3a37938305",
       "edits": [
         {
           "start": 78,
@@ -313269,6 +313309,13 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 81411,
+          "end": 81413,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 81414,
           "end": 81415,
           "symbol": "M:jc.a(I)V",
@@ -316315,7 +316362,7 @@
       "original": "aj.java",
       "renamed": "aj.java",
       "inputSha256": "3b1290d2441a3404820e0c01f7f554517e76c30ec912591432e3d982d9cc1b95",
-      "outputSha256": "1f06a352ae31d25495c8e51224caac1f408cfa83d3a596b89e1098c93273fe9a",
+      "outputSha256": "1fcf356a69ac5c6a4b1d6bf9e9ec8cff08d3e14df10a86abbf8819d9a6157995",
       "edits": [
         {
           "start": 66,
@@ -316577,6 +316624,13 @@
           "renamed": "BufferedCacheFile"
         },
         {
+          "start": 6392,
+          "end": 6394,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 6397,
           "end": 6399,
           "symbol": "C:mf",
@@ -316617,6 +316671,13 @@
           "symbol": "C:rk",
           "original": "rk",
           "renamed": "BufferedCacheFile"
+        },
+        {
+          "start": 7192,
+          "end": 7194,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 7197,
@@ -320806,7 +320867,7 @@
       "original": "bg.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "22059f2525921301f24ba94f6406b884c9780aa9b22240b85a096597c99d02a0",
-      "outputSha256": "40a3c5cf6910245517913d5e4dac9a41e7ce7c13ad173f7772904fc5667dfec9",
+      "outputSha256": "dd06f1cff218ee714f61f30301d1cee0e62021c551c7ac0bb2c03b2dbc4c92c6",
       "edits": [
         {
           "start": 50,
@@ -320842,6 +320903,13 @@
           "symbol": "M:bg.h(I)V",
           "original": "h",
           "renamed": "releaseDeclaredStaticReferences"
+        },
+        {
+          "start": 1852,
+          "end": 1854,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 3219,
@@ -322769,7 +322837,7 @@
       "original": "cb.java",
       "renamed": "cb.java",
       "inputSha256": "173a17ade6f72d851c8b6badc33b39cfbd36c2996ea7b4c4f6541fd22d1b9394",
-      "outputSha256": "60483fab8b5486f45c1cab080f01e9e888c0a691f23246212fe4ead448905042",
+      "outputSha256": "fe1f6a1acfe777537b167c9f35aa65fbe44bad9e42b217b3cb42721ed83db7c9",
       "edits": [
         {
           "start": 232,
@@ -322791,6 +322859,13 @@
           "symbol": "C:sj",
           "original": "sj",
           "renamed": "DialogMessagePane"
+        },
+        {
+          "start": 482,
+          "end": 484,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 504,
@@ -328701,7 +328776,7 @@
       "original": "df.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "a2356345b493a788a7e484e7095d5d4b44b88c95ddfb3bcd4cd5eda56e7ff823",
-      "outputSha256": "1743ba959f64f59bde77a89dbe0aa608ec74262c460d1e06c580278e1800f696",
+      "outputSha256": "221d0fcdf2565bfc7ea0f31bf111f8a5d805136e874998de227cadfff22994b0",
       "edits": [
         {
           "start": 63,
@@ -328926,6 +329001,13 @@
           "symbol": "C:ee",
           "original": "ee",
           "renamed": "UiComponent"
+        },
+        {
+          "start": 2877,
+          "end": 2879,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 3409,
@@ -338070,7 +338152,7 @@
       "original": "ef.java",
       "renamed": "AccountServiceResult.java",
       "inputSha256": "59681c14c2b896ccff88c27d403a350f3db10997ecade2c47d02995f7fd09ea4",
-      "outputSha256": "3d5e88cbaf9b1fd87a9b70504f79a0cbecd4c15d4582d4a3ccc14d1ea6935f30",
+      "outputSha256": "a5488942dbb026c5c6030558e68b23de6eb131d13375be90aac4aa52ef76c879",
       "edits": [
         {
           "start": 50,
@@ -338311,6 +338393,13 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 8034,
+          "end": 8036,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 8224,
           "end": 8226,
           "symbol": "C:kc",
@@ -338400,7 +338489,7 @@
       "original": "eg.java",
       "renamed": "BitmapFont.java",
       "inputSha256": "bbaa202eab084e3aad196ec35b3682df49e7feb390f79329647c8842c8846130",
-      "outputSha256": "2e9a36b970a7fe77c34fe0c46163fff0bbb1655e01faf85642b8cce74e7c8c4f",
+      "outputSha256": "262ddf0c7800c55e7b37690641e48047fe26d1a508a86940eb2c97259ec73c11",
       "edits": [
         {
           "start": 53,
@@ -338415,6 +338504,13 @@
           "symbol": "C:w",
           "original": "w",
           "renamed": "DualLinkNode"
+        },
+        {
+          "start": 550,
+          "end": 552,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 775,
@@ -338520,6 +338616,13 @@
           "symbol": "M:eg.a([Ljc;[I)V",
           "original": "a",
           "renamed": "setInlineSprites"
+        },
+        {
+          "start": 3792,
+          "end": 3794,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 4045,
@@ -338774,6 +338877,13 @@
           "renamed": "drawTextRun"
         },
         {
+          "start": 21581,
+          "end": 21583,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 22707,
           "end": 22708,
           "symbol": "M:eg.b(Ljava/lang/String;)V",
@@ -338786,6 +338896,20 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "RegistrationAgreementPane"
+        },
+        {
+          "start": 23486,
+          "end": 23487,
+          "symbol": "M:jc.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
+        },
+        {
+          "start": 23629,
+          "end": 23630,
+          "symbol": "M:jc.a(II)V",
+          "original": "a",
+          "renamed": "draw"
         },
         {
           "start": 25094,
@@ -338982,7 +339106,7 @@
       "original": "eh.java",
       "renamed": "eh.java",
       "inputSha256": "a56c7fccccfa94ad8e080f84167e788bd4df82085d1d5d3584536d14433d1e4f",
-      "outputSha256": "cc36d202c873f7213d4f7de7c7f0b8d592371759571fee1a52cb12dca9f0f4d3",
+      "outputSha256": "0b5affa70171c42e2868030c3a321ed721de02b5c558c97865476a221e8f45ad",
       "edits": [
         {
           "start": 61,
@@ -339025,6 +339149,20 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 2735,
+          "end": 2737,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 2814,
+          "end": 2816,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 2957,
@@ -350687,7 +350825,7 @@
       "original": "ge.java",
       "renamed": "IndexedSprite.java",
       "inputSha256": "39176670fee6a27510ec55ed70cdec57cb33f3f980e3606e215ca4e87404407c",
-      "outputSha256": "5ba5a408a54e9ca890a53652165856a057880cdb3b80639ebbc88fc484cc58ed",
+      "outputSha256": "684ae420d8fb7af5ca0a5d3d0fda8539780a5e1b850cc285aaee9ad6d55c9c99",
       "edits": [
         {
           "start": 50,
@@ -350697,11 +350835,25 @@
           "renamed": "IndexedSprite"
         },
         {
+          "start": 61,
+          "end": 63,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 136,
           "end": 137,
           "symbol": "M:ge.b([I[B[IIIIIIII)V",
           "original": "b",
           "renamed": "blitIndexed"
+        },
+        {
+          "start": 2187,
+          "end": 2188,
+          "symbol": "M:ge.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
         },
         {
           "start": 2423,
@@ -350858,6 +351010,13 @@
           "renamed": "blitIndexedAlpha"
         },
         {
+          "start": 6160,
+          "end": 6161,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
           "start": 6324,
           "end": 6326,
           "symbol": "C:qg",
@@ -351010,6 +351169,13 @@
           "symbol": "M:ge.<init>(III)V",
           "original": "ge",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 8265,
+          "end": 8266,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
         },
         {
           "start": 8486,
@@ -353897,7 +354063,7 @@
       "original": "hc.java",
       "renamed": "hc.java",
       "inputSha256": "94b7b63238f805c143985901963159c41931746a5ed5ac0a93f844a525452e18",
-      "outputSha256": "176ac0d112605738520bcb02b6047bfdf3a4eea09e56eca3cc7b67d85d8d937b",
+      "outputSha256": "fda6357bcad63aaa885315e01698938873a156ef3feb24600355d103b89e0b3f",
       "edits": [
         {
           "start": 80,
@@ -354129,6 +354295,13 @@
           "symbol": "M:uf.i(I)I",
           "original": "i",
           "renamed": "readInt"
+        },
+        {
+          "start": 8255,
+          "end": 8257,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 8314,
@@ -355076,7 +355249,7 @@
       "original": "hf.java",
       "renamed": "hf.java",
       "inputSha256": "cf93f7ac7be4582efde312e8be51850a05de39f12944355112ac94ea5634ab55",
-      "outputSha256": "52540f388a3ec38e3bdaa4382c2beed1ad711fd97905247220d274435d298cd4",
+      "outputSha256": "b6c9d01feb86a118934e794eb68b158ef9409e9f5d88f0bccb04dfcecbdf55bb",
       "edits": [
         {
           "start": 64,
@@ -355252,6 +355425,13 @@
           "symbol": "M:ee.c(I)Z",
           "original": "c",
           "renamed": "isFocused"
+        },
+        {
+          "start": 6816,
+          "end": 6818,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 7359,
@@ -362775,16 +362955,30 @@
     },
     {
       "original": "jc.java",
-      "renamed": "jc.java",
+      "renamed": "IndexedSpriteState.java",
       "inputSha256": "ccdd55ead69a77e13d7593ca600ea984a4cf15fad9c1f46f51c8b8f6ffa4e29d",
-      "outputSha256": "9b6018755188f8e5050caceb2f4ab5300a31f33b375ea86a4d23ccf5493ee996",
+      "outputSha256": "0d1b644ccacd5baa3f50f28d2837af0cb75f8cf1193b14dda69bd4ffe062b0c3",
       "edits": [
+        {
+          "start": 53,
+          "end": 55,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
         {
           "start": 200,
           "end": 202,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 288,
+          "end": 289,
+          "symbol": "M:jc.a(II)V",
+          "original": "a",
+          "renamed": "draw"
         },
         {
           "start": 333,
@@ -363156,6 +363350,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 6566,
+          "end": 6567,
+          "symbol": "M:jc.a(III)V",
+          "original": "a",
+          "renamed": "drawAlpha"
         },
         {
           "start": 7452,
@@ -372570,7 +372771,7 @@
       "original": "kb.java",
       "renamed": "MidiPcmStream.java",
       "inputSha256": "f7b2467a4dfce8624ecfdde94cfd1cfff38218036dfe891d0257013e02ecc95a",
-      "outputSha256": "867861d036cca9c61039728b715bf6025328856c127ee26f8ca27f42f44738be",
+      "outputSha256": "a8f11d8473b63730294b22bf15021499e8d9e012d468032f705e86223f24ead9",
       "edits": [
         {
           "start": 50,
@@ -372830,6 +373031,13 @@
           "symbol": "C:fg",
           "original": "fg",
           "renamed": "LoginPanel"
+        },
+        {
+          "start": 4853,
+          "end": 4855,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 4942,
@@ -374937,7 +375145,7 @@
       "original": "kc.java",
       "renamed": "ConfirmedEmailAvailabilityValidator.java",
       "inputSha256": "dc183537b4d40f46cad140c178d80e50bc09961dca0e3654e4a8fb711a2b9ae4",
-      "outputSha256": "bbc3b3d8c1f246f67f3863d4e677609fb32887b2537f0193191e6f68e737bf97",
+      "outputSha256": "c54bb78e13e946879457309d1617b1f264626dcd7dc4b51d97e0d116a3636381",
       "edits": [
         {
           "start": 50,
@@ -375241,11 +375449,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 11420,
+          "end": 11422,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 11504,
           "end": 11506,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 11592,
+          "end": 11594,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 11676,
@@ -375255,11 +375477,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 11764,
+          "end": 11766,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 11848,
           "end": 11850,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 11936,
+          "end": 11938,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 12020,
@@ -375269,11 +375505,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 12108,
+          "end": 12110,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 12192,
           "end": 12194,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 12280,
+          "end": 12282,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 12388,
@@ -375283,11 +375533,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 12476,
+          "end": 12478,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 12560,
           "end": 12562,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 12648,
+          "end": 12650,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 12732,
@@ -375297,11 +375561,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 12820,
+          "end": 12822,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 12913,
           "end": 12915,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 13001,
+          "end": 13003,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 13085,
@@ -375311,11 +375589,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 13174,
+          "end": 13176,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 13259,
           "end": 13261,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 13348,
+          "end": 13350,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 13433,
@@ -375325,11 +375617,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 13522,
+          "end": 13524,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 13607,
           "end": 13609,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 13696,
+          "end": 13698,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 13781,
@@ -375339,6 +375645,13 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 13870,
+          "end": 13872,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 13955,
           "end": 13957,
           "symbol": "C:vf",
@@ -375346,11 +375659,25 @@
           "renamed": "MouseInputHandler"
         },
         {
+          "start": 14044,
+          "end": 14046,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 14153,
           "end": 14155,
           "symbol": "C:vf",
           "original": "vf",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 14242,
+          "end": 14244,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 14327,
@@ -385430,7 +385757,7 @@
       "original": "m.java",
       "renamed": "GrowableIntArray.java",
       "inputSha256": "59c7d6a8be865ae77cd368b5bdd4984659ac461bb70de226195a9edf87b88ceb",
-      "outputSha256": "4743667a2d1a4716a327737db40a265aaa9ae9fed85ce8a69df9917445cb33e2",
+      "outputSha256": "14bb6035848f876c4ada80a0c1c3e29e88529eb178f49f754d413529d72a0fe7",
       "edits": [
         {
           "start": 50,
@@ -385928,6 +386255,13 @@
           "symbol": "C:lk",
           "original": "lk",
           "renamed": "SpriteLoader"
+        },
+        {
+          "start": 8579,
+          "end": 8581,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 8683,
@@ -387115,7 +387449,7 @@
       "original": "me.java",
       "renamed": "me.java",
       "inputSha256": "589a6af8a96d0ca5ec21a9360ac694774aaff95ab7a73dae239f301cf6e1d5a2",
-      "outputSha256": "ce7031b0a4e1a152de96356b2a09077b12ff94dfff07c4e1867654339254736b",
+      "outputSha256": "08ee7a1f3c87cc632020c42d0181326a495ae545f5c7b11f31298667207860ff",
       "edits": [
         {
           "start": 64,
@@ -387249,6 +387583,13 @@
           "symbol": "M:eg.a(Ljava/lang/String;)I",
           "original": "a",
           "renamed": "stringWidth"
+        },
+        {
+          "start": 3676,
+          "end": 3678,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 4192,
@@ -407388,7 +407729,7 @@
       "original": "pd.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1fc4b6a63dfb1422e8f73d2aef6f3a3d86b163dd84b569f0812d5d481661368f",
-      "outputSha256": "a48f62451e8336542228f6205f8ec599c938f5fc7a637176c93e18568884bd75",
+      "outputSha256": "4f33cdf211a53127d5643676af69594c724c0662b48028d3ed5308f8bef58fc4",
       "edits": [
         {
           "start": 50,
@@ -410161,6 +410502,13 @@
           "renamed": "setClip"
         },
         {
+          "start": 48455,
+          "end": 48456,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
           "start": 48799,
           "end": 48800,
           "symbol": "M:ka.a(IIII)V",
@@ -410658,6 +411006,34 @@
           "renamed": "drawTransparentWithIntensity"
         },
         {
+          "start": 62181,
+          "end": 62182,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
+          "start": 62252,
+          "end": 62253,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
+          "start": 62484,
+          "end": 62485,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
+          "start": 62563,
+          "end": 62564,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
           "start": 63544,
           "end": 63545,
           "symbol": "M:ka.g(II)V",
@@ -411055,6 +411431,13 @@
           "symbol": "M:eg.a(Ljava/lang/String;[I[Ljava/lang/String;)I",
           "original": "a",
           "renamed": "wrapText"
+        },
+        {
+          "start": 73269,
+          "end": 73271,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 73375,
@@ -414951,6 +415334,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 185994,
+          "end": 185995,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
         },
         {
           "start": 186337,
@@ -420658,6 +421048,13 @@
           "renamed": "AccountServiceResult"
         },
         {
+          "start": 274978,
+          "end": 274979,
+          "symbol": "M:ge.a(II)V",
+          "original": "a",
+          "renamed": "draw"
+        },
+        {
           "start": 275102,
           "end": 275103,
           "symbol": "M:ka.g(II)V",
@@ -423814,7 +424211,7 @@
       "original": "qe.java",
       "renamed": "LevelEntity.java",
       "inputSha256": "93703e6086d35cd924a14524fb5b822fe6102969f6cdd5e6c63214f8b95cb2a8",
-      "outputSha256": "0da6cedcdec7974b9be3b4941927ec3b6f7ca3e9ae84bec0dc903d6cce1c679e",
+      "outputSha256": "9486a037c418796cb918618731c7f9545fd29dd14e2fd0ec51d5c5fe87d59d0c",
       "edits": [
         {
           "start": 50,
@@ -425420,6 +425817,13 @@
           "renamed": "variant"
         },
         {
+          "start": 46632,
+          "end": 46634,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 46766,
           "end": 46768,
           "symbol": "C:kl",
@@ -426459,6 +426863,13 @@
           "symbol": "F:qe.field_V:I",
           "original": "field_V",
           "renamed": "variant"
+        },
+        {
+          "start": 75645,
+          "end": 75647,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 75938,
@@ -430425,6 +430836,13 @@
           "renamed": "TextLineMetrics"
         },
         {
+          "start": 230298,
+          "end": 230300,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 230569,
           "end": 230570,
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
@@ -430936,6 +431354,13 @@
           "renamed": "drawScaled"
         },
         {
+          "start": 239241,
+          "end": 239243,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 239252,
           "end": 239253,
           "symbol": "M:ka.d()V",
@@ -431090,11 +431515,25 @@
           "renamed": "drawFlippedHorizontal"
         },
         {
+          "start": 239973,
+          "end": 239975,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 239984,
           "end": 239985,
           "symbol": "M:ka.d(II)V",
           "original": "d",
           "renamed": "drawFlippedHorizontal"
+        },
+        {
+          "start": 240068,
+          "end": 240070,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 240079,
@@ -431527,12 +431966,26 @@
           "renamed": "type"
         },
         {
+          "start": 244260,
+          "end": 244262,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 244398,
           "end": 244401,
           "symbol": "B:qe.a(IIIIII)V#0",
           "original": "L17",
           "renamed": "regionExit1",
           "kind": "label"
+        },
+        {
+          "start": 244493,
+          "end": 244495,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 244504,
@@ -431786,6 +432239,13 @@
           "symbol": "F:qe.field_F:I",
           "original": "field_F",
           "renamed": "type"
+        },
+        {
+          "start": 249205,
+          "end": 249207,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 249216,
@@ -433216,6 +433676,20 @@
           "renamed": "SoundCache"
         },
         {
+          "start": 270570,
+          "end": 270572,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 271028,
+          "end": 271030,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 271258,
           "end": 271260,
           "symbol": "C:of",
@@ -433228,6 +433702,13 @@
           "symbol": "C:wb",
           "original": "wb",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 273407,
+          "end": 273409,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 273719,
@@ -435729,6 +436210,13 @@
           "renamed": "type"
         },
         {
+          "start": 351405,
+          "end": 351407,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 351490,
           "end": 351492,
           "symbol": "C:wb",
@@ -435874,6 +436362,13 @@
           "symbol": "F:qe.field_F:I",
           "original": "field_F",
           "renamed": "type"
+        },
+        {
+          "start": 352293,
+          "end": 352295,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 352572,
@@ -453543,7 +454038,7 @@
       "original": "t.java",
       "renamed": "t.java",
       "inputSha256": "574dc3a0820563c5cfbfb02ee4cb38b0e01b51fd56429ad2617a8be2c7c679d0",
-      "outputSha256": "9779245800f99a4d3aab9ac84b3df8e1c46d922ed05927cf7d6673e84c78bda5",
+      "outputSha256": "a6d25c8b78401639a42070750757e6d9c7697dce04229000273cd574abbcd8d7",
       "edits": [
         {
           "start": 68,
@@ -453663,6 +454158,34 @@
           "symbol": "M:t.b(I)V",
           "original": "b",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 3221,
+          "end": 3223,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 3245,
+          "end": 3247,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 3355,
+          "end": 3357,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 3368,
+          "end": 3370,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         }
       ]
     },
@@ -454184,7 +454707,7 @@
       "original": "td.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "4ae388df21fcff3022319d0eee636e6cf997c6ee6c5073ba4d0ba1f2d5641ae6",
-      "outputSha256": "cb47ba5ed2389f3e44241b1718ac8effe89ac04d22089e58605adc2f9879cef4",
+      "outputSha256": "f1fdbfaa259a30ff96b3c1da5b6970020dae30ed71d87af5cb59ae50729cf64f",
       "edits": [
         {
           "start": 89,
@@ -454304,6 +454827,13 @@
           "symbol": "M:qg.b()V",
           "original": "b",
           "renamed": "clearRaster"
+        },
+        {
+          "start": 3635,
+          "end": 3637,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 3661,
@@ -457732,7 +458262,7 @@
       "original": "ue.java",
       "renamed": "ue.java",
       "inputSha256": "edf81a45feff5c4f5f3f92f22c5d85bf0abf30be05d810a106a726dc4f2dc55b",
-      "outputSha256": "016edf00400653947ef58b80baa59c03a4bec65feb0489416d08e69f35ff30e2",
+      "outputSha256": "646168e3c91d3571fd3e97bd5caa7ab8393110170168f5b859696e068d2f159b",
       "edits": [
         {
           "start": 61,
@@ -458314,6 +458844,13 @@
           "symbol": "F:qe.field_H:I",
           "original": "field_H",
           "renamed": "y"
+        },
+        {
+          "start": 7645,
+          "end": 7647,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 8943,
@@ -465279,7 +465816,7 @@
       "original": "v.java",
       "renamed": "ResizableModalDialog.java",
       "inputSha256": "e3c342e51a2343cd9447a99ca739fe83744c9f6e6c437d4db82328539cb91cfb",
-      "outputSha256": "296fc547b9def01e2304df31539514ac0548dd1b48376a2a327e8d4e6b13cb03",
+      "outputSha256": "e7e5f779783e457c10f31c79e1f30a11229d78ca251e0e44c361029235bf76ee",
       "edits": [
         {
           "start": 53,
@@ -465513,6 +466050,41 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 5611,
+          "end": 5613,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 5746,
+          "end": 5748,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 5783,
+          "end": 5785,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 5828,
+          "end": 5830,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 5867,
+          "end": 5869,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 5914,
           "end": 5916,
           "symbol": "C:ad",
@@ -465611,6 +466183,13 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 6246,
+          "end": 6248,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 6288,
           "end": 6289,
           "symbol": "M:ka.d(III)V",
@@ -465632,6 +466211,13 @@
           "renamed": "drawHalfSize"
         },
         {
+          "start": 6404,
+          "end": 6406,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 6549,
           "end": 6550,
           "symbol": "M:ka.b(III)V",
@@ -465651,6 +466237,13 @@
           "symbol": "M:ka.b(III)V",
           "original": "b",
           "renamed": "drawAdditiveWithIntensity"
+        },
+        {
+          "start": 6846,
+          "end": 6848,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 7034,
@@ -466183,6 +466776,13 @@
           "symbol": "C:v",
           "original": "v",
           "renamed": "ResizableModalDialog"
+        },
+        {
+          "start": 13749,
+          "end": 13751,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 13851,
@@ -466761,7 +467361,7 @@
       "original": "vf.java",
       "renamed": "MouseInputHandler.java",
       "inputSha256": "97f32eae51e677c66601ad60670804d325af79b6d528837f3f4062f0fb02d3c6",
-      "outputSha256": "a4759e3b823b54ee71c64188799327c8fb2b384e03ad1f3f50f5d4e3fc5624a2",
+      "outputSha256": "e625b469cc5b38bec5ad8bf509eb654078df6b20d5d1eb57e72f48a8d7315b2e",
       "edits": [
         {
           "start": 50,
@@ -466811,6 +467411,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 1317,
+          "end": 1319,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 1418,
@@ -467002,6 +467609,20 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
+          "start": 8749,
+          "end": 8751,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
+          "start": 8829,
+          "end": 8831,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
+        },
+        {
           "start": 9650,
           "end": 9651,
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
@@ -467014,6 +467635,13 @@
           "symbol": "C:sj",
           "original": "sj",
           "renamed": "DialogMessagePane"
+        },
+        {
+          "start": 10215,
+          "end": 10217,
+          "symbol": "C:jc",
+          "original": "jc",
+          "renamed": "IndexedSpriteState"
         },
         {
           "start": 11023,
@@ -473674,10 +474302,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "cb30ecf5c1c6fb603929ccaeefcf410fffb33769e02f99a4d5fb4ad51a100267",
+    "rulesSha256": "15e103ca62371ff696344ceca7c56ffee0eba0b3f1e8d9e894dc7b016fb420b0",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "3bd56626b2390ffdae393f118fe5b2c1e579bb863a0cbf8c9e9261166708325b",
+    "outputTreeSha256": "16e33bf8a3296457bc107401a09bfec0be482d143c8769f7ba3c49d5143cb938",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

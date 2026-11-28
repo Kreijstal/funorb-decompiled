@@ -9,7 +9,7 @@ final class BufferedRandomAccessFile {
     private long field_g;
     private int field_h;
     static int[] field_l;
-    static bi[] field_c;
+    static IndexedSprite[] field_c;
     private long field_n;
     private BoundedRandomAccessFile field_m;
     private byte[] field_b;

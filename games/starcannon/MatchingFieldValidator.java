@@ -600,7 +600,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime99 = BoundedRandomAccessFile.a("gameover", (byte) -124);
           if (var2Lifetime99 != null) {
-            ne.field_i = DualLinkNode.a(127, var2Lifetime99);
+            IndexedSpriteState.field_i = DualLinkNode.a(127, var2Lifetime99);
           }
           var2Lifetime100 = BoundedRandomAccessFile.a("benefits,0", (byte) -124);
           if (param1 != 30962) {

@@ -12,7 +12,7 @@ final class ff {
     static String field_d;
 
     final static void b(int param0) {
-        ph.field_f = DualLinkNode.b(false);
+        IndexedSpriteState.field_f = DualLinkNode.b(false);
         u.field_b = new ModalDialogHost();
         hl.a(true, 24574, true);
         if (param0 != -13408) {

@@ -513,7 +513,7 @@ final class an {
         ArgbSprite var13;
         var12 = Vertigo2.field_L ? 1 : 0;
         this.field_i.a((byte) 40, lc.field_g, 0.0, 0.0, 1.0);
-        this.field_b.a((byte) 40, fq.field_j, (double)param0, 1.0, 0.0);
+        this.field_b.a((byte) 40, IndexedSpriteState.field_j, (double)param0, 1.0, 0.0);
         this.field_i.a(this.field_b, 55);
         this.field_i.a(this.field_d, -9);
         if (hn.field_t) {
@@ -711,14 +711,14 @@ final class an {
         if (param0 != 8) {
           return;
         }
-        fq.field_j = fq.field_j + 0.00125;
+        IndexedSpriteState.field_j = IndexedSpriteState.field_j + 0.00125;
     }
 
-    final static u[] a(int param0, Archive param1, int param2, byte param3) {
+    final static IndexedSprite[] a(int param0, Archive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         String var5 = null;
         Object stackIn_2_0 = null;
-        u[] stackIn_6_0 = null;
+        IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -726,7 +726,7 @@ final class an {
         try {
           if (!hq.a(124, param2, param0, param1)) {
             stackIn_2_0 = null;
-            return (u[]) (stackIn_2_0);
+            return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param3 <= 72) {
             var5 = (String) null;

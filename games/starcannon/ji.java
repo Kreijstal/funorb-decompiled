@@ -117,16 +117,16 @@ final class ji {
         }
     }
 
-    final static id[] a(boolean param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite[] a(boolean param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
-        id[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_2_0 = (id[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           if (qb.a((byte) 126, param3, param2, param1)) {

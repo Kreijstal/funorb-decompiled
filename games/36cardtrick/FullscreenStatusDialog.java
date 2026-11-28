@@ -6,9 +6,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     private InteractiveWidget field_Y;
     static int field_X;
 
-    final static wb[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
-        wb[] stackIn_6_0 = null;
+        IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -132,7 +132,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 var3 = GameApplet.field_f;
               }
             } else {
-              if (uk.field_d == param1) {
+              if (IndexedSpriteState.field_d == param1) {
                 var3 = ij.field_b;
                 this.field_q = this.field_q + 30;
               }

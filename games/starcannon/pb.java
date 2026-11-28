@@ -34,7 +34,7 @@ final class pb {
         stackIn_5_0 = ((var3 & 128) != 0);
         ConfirmedEmailAvailabilityValidator.field_r = stackIn_5_0;
         lj.field_i = var8.readUnsignedByte(7909);
-        ne.field_d = var8.readLong((byte) 5);
+        IndexedSpriteState.field_d = var8.readLong((byte) 5);
         if (AccountRequestState.field_e == 2) {
           wc.field_f = var8.readUnsignedShort(-1174051992);
           AwtRasterBuffer.field_e = var8.readUnsignedMedium(127);

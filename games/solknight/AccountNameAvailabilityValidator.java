@@ -123,7 +123,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!this.nameAvailable) {
             stackIn_15_0 = rg.field_f;
           } else {
-            stackIn_15_0 = ph.field_g;
+            stackIn_15_0 = IndexedSpriteState.field_g;
           }
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

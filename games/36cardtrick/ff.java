@@ -21,7 +21,7 @@ abstract class ff {
           field_b = -43;
         }
         String var2 = (String) null;
-        uk.a(lh.field_c, -23804, (String) null);
+        IndexedSpriteState.a(lh.field_c, -23804, (String) null);
     }
 
     final static String a(byte param0, CharSequence param1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class jc {
+abstract class IndexedSpriteState {
     int field_f;
     int field_a;
     static String[] field_j;
@@ -13,7 +13,7 @@ abstract class jc {
     static int field_c;
     static volatile int field_h;
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static IndexedSprite[] b(int param0) {
         int var2 = 0;
@@ -206,7 +206,7 @@ abstract class jc {
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     static {
         field_j = new String[]{"Collect every coin on a tower, including those dropped by defeated enemies", "Kill every enemy on any tower but the first", "Collect a jade coin", "Collect all 3 jade coins with one character", "Collect all 3 jade coins with all three characters", "Get a x2 score multiplier", "Get a x4 score multiplier", "Get a x6 score multiplier", "Defeat the first master monk", "Defeat 2 master monks with one character", "Defeat all 3 master monks with one character", "Defeat all 3 master monks with all three characters", "Collect 20 seals with one character", "Collect all 30 seals with one character", "Collect all 30 seals with all three characters", "Collect a seal without taking damage since the last seal, on any tower but the first", "Defeat 150 skull heads during Hallowe'en"};

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class od extends ph {
+final class IndexedSprite extends IndexedSpriteState {
     int[] field_m;
     byte[] field_n;
 
@@ -67,7 +67,7 @@ final class od extends ph {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;
@@ -108,7 +108,7 @@ final class od extends ph {
           var6 <= 0) {
           return;
         }
-        od.blitIndexedAlpha(SoftwareRasterizer.field_f, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_f, this.field_n, this.field_m, var5, var4, var7, var6, var8, var9, param2);
     }
 
     private final static void blitIndexedAlpha(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
@@ -137,7 +137,7 @@ final class od extends ph {
         }
     }
 
-    final void a(int param0, int param1) {
+    final void draw(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -178,10 +178,10 @@ final class od extends ph {
           var5 <= 0) {
           return;
         }
-        od.blitIndexed(SoftwareRasterizer.field_f, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_f, this.field_n, this.field_m, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    od(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
         this.field_l = param0;
         this.field_b = param1;
         this.field_i = param2;
@@ -192,7 +192,7 @@ final class od extends ph {
         this.field_m = param7;
     }
 
-    od(int param0, int param1, int param2) {
+    IndexedSprite(int param0, int param1, int param2) {
         this.field_d = param0;
         this.field_l = param0;
         this.field_a = param1;

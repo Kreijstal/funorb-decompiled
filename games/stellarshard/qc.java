@@ -327,18 +327,18 @@ final class qc {
             }
             bb.field_k = new String[var4];
             ArrayBlockSupport.copyObjectRange(hc.field_m, 0, bb.field_k, 0, var4);
-            o.field_g = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(hc.field_m, 1 + var4, o.field_g, 0, -var4 + (var3_int - 1));
+            IndexedSpriteState.field_g = new String[-var4 + (var3_int - 1)];
+            ArrayBlockSupport.copyObjectRange(hc.field_m, 1 + var4, IndexedSpriteState.field_g, 0, -var4 + (var3_int - 1));
             if (RichTextLayout.field_g.length < bb.field_k.length) {
               stackIn_50_0 = bb.field_k.length;
             } else {
               stackIn_50_0 = RichTextLayout.field_g.length;
             }
             var5 = stackIn_50_0;
-            if (o.field_g.length <= ArchiveNetworkClient.field_e.length) {
+            if (IndexedSpriteState.field_g.length <= ArchiveNetworkClient.field_e.length) {
               stackIn_53_0 = ArchiveNetworkClient.field_e.length;
             } else {
-              stackIn_53_0 = o.field_g.length;
+              stackIn_53_0 = IndexedSpriteState.field_g.length;
             }
             var6 = stackIn_53_0;
             var7 = var5 + 7 + var6;
@@ -373,10 +373,10 @@ final class qc {
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_66_0 = stellarshard.field_L;
               stackIn_66_1 = var8Lifetime3 + (7 + var5);
-              if (var8Lifetime3 >= o.field_g.length) {
+              if (var8Lifetime3 >= IndexedSpriteState.field_g.length) {
                 stackIn_67_2 = "";
               } else {
-                stackIn_67_2 = o.field_g[var8Lifetime3];
+                stackIn_67_2 = IndexedSpriteState.field_g[var8Lifetime3];
               }
               stackIn_66_0[stackIn_66_1] = stackIn_67_2;
             }

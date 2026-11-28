@@ -25,20 +25,20 @@ class fg extends DefaultTextWidgetRenderer {
           IOException var2 = null;
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
-          if (null == ia.field_f) {
-            ia.field_f = ef.field_i.requestDirectSocket(eg.field_v, 0, ArchiveProvider.field_e);
+          if (null == IndexedSpriteState.field_f) {
+            IndexedSpriteState.field_f = ef.field_i.requestDirectSocket(eg.field_v, 0, ArchiveProvider.field_e);
           }
-          if (ia.field_f.status == 0) {
+          if (IndexedSpriteState.field_f.status == 0) {
             return false;
           }
           dupTemp$0 = ji.correctedCurrentTimeMillis(-85);
           p.field_a = dupTemp$0;
           of.field_L = dupTemp$0;
-          if (ia.field_f.status != 1) {
+          if (IndexedSpriteState.field_f.status != 1) {
             ProgressMessageDialog.field_bb = MatchingFieldValidator.field_p;
           } else {
             try {
-              p.field_d = new BufferedSocket((java.net.Socket) (ia.field_f.result), ef.field_i);
+              p.field_d = new BufferedSocket((java.net.Socket) (IndexedSpriteState.field_f.result), ef.field_i);
               var4 = NetworkArchiveRequest.field_t;
               var5 = var4;
               uk.field_b.position = 0;
@@ -57,14 +57,14 @@ class fg extends DefaultTextWidgetRenderer {
               if (param1 > -14) {
                 return true;
               }
-              ia.field_f = null;
+              IndexedSpriteState.field_f = null;
               return true;
             }
           }
           if (param1 > -14) {
             return true;
           }
-          ia.field_f = null;
+          IndexedSpriteState.field_f = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

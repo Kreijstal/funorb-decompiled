@@ -147,7 +147,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var13.drawAdditive(var5 - (var13.field_p >> 1), -(var13.field_t >> 1) + var6, 256);
           return;
         }
-        if (var8 == ph.field_g) {
+        if (var8 == IndexedSpriteState.field_g) {
           var12 = PacketBuffer.field_k[1];
           var12.drawAdditive(-(var12.field_p >> 1) + var5, -(var12.field_t >> 1) + var6, 256);
           return;

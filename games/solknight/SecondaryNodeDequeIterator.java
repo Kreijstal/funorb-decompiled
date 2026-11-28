@@ -9,7 +9,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     static IntrusiveDeque field_h;
     static int field_d;
     static int field_f;
-    static od[] field_g;
+    static IndexedSprite[] field_g;
     private DualLinkNode field_b;
     private DualLinkNode field_a;
     private SecondaryNodeDeque field_i;

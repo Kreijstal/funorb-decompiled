@@ -90,13 +90,13 @@ abstract class t {
     }
 
     final static void c(int param0) {
-        if (0 - vk.field_h != jc.field_c &&
-          jc.field_c == 250 - vk.field_h) {
+        if (0 - vk.field_h != IndexedSpriteState.field_c &&
+          IndexedSpriteState.field_c == 250 - vk.field_h) {
         }
         if (param0 != 3870) {
           return;
         }
-        jc.field_c = jc.field_c + 1;
+        IndexedSpriteState.field_c = IndexedSpriteState.field_c + 1;
     }
 
     static {

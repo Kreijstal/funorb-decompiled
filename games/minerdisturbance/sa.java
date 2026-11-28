@@ -5,7 +5,7 @@ final class sa extends IntrusiveNode {
     static String field_r;
     IntrusiveNode field_p;
     int field_q;
-    static ln[][] field_t;
+    static IndexedSprite[][] field_t;
     static volatile int field_o;
     RawPcmStream field_n;
     static boolean field_u;
@@ -27,7 +27,7 @@ final class sa extends IntrusiveNode {
         if (param0 < 33) {
           return;
         }
-        field_t = (ln[][]) null;
+        field_t = (IndexedSprite[][]) null;
         field_r = null;
     }
 
@@ -76,7 +76,7 @@ final class sa extends IntrusiveNode {
     static {
         field_r = "Dangerous new foe";
         field_o = -1;
-        field_t = new ln[2][10];
+        field_t = new IndexedSprite[2][10];
         field_s = 200;
     }
 }

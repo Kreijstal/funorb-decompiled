@@ -321,17 +321,17 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         String stackIn_29_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        od[] var5 = null;
-        od[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var7 = null;
         int var8 = 0;
         int var9 = 0;
-        od[] var10 = null;
+        IndexedSprite[] var10 = null;
         Sprite var11 = null;
         Sprite var12 = null;
         int var13 = 0;
         Archive var14 = null;
-        od[] var15 = null;
+        IndexedSprite[] var15 = null;
         Sprite var16 = null;
         int[][] var17 = null;
         Sprite var18 = null;
@@ -358,10 +358,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var18 = new Sprite(param2.getFileByName(4, "button.gif", ""), (java.awt.Component) ((Object) EmailFormatValidator.field_q));
           ClientException.a(param3, -97, "dropdown", "commonui");
           var5 = dj.a(8108, "screen_options", param3, "commonui");
-          DiskArchiveRequest.field_s = new od[4];
-          IsaacRandom.field_i = new od[4];
-          SecondaryNodeDequeIterator.field_g = new od[4];
-          var6 = new od[][]{DiskArchiveRequest.field_s, IsaacRandom.field_i, SecondaryNodeDequeIterator.field_g};
+          DiskArchiveRequest.field_s = new IndexedSprite[4];
+          IsaacRandom.field_i = new IndexedSprite[4];
+          SecondaryNodeDequeIterator.field_g = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{DiskArchiveRequest.field_s, IsaacRandom.field_i, SecondaryNodeDequeIterator.field_g};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -619,7 +619,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (param1 == 5) {
             var6.addActionButton(11, AgeValidator.field_k, 1);
-            var6.addActionButton(17, ph.field_e, 1);
+            var6.addActionButton(17, IndexedSpriteState.field_e, 1);
           } else {
             if (param1 == 256) {
               var6.addListenerButton(0, IntrusiveNode.field_c, (WidgetEventListener) (this));

@@ -95,10 +95,10 @@ final class BoundedRandomAccessFile {
           return bb.field_a.a(true);
         }
         if (param0 == -69) {
-          return bh.field_b;
+          return IndexedSpriteState.field_b;
         }
         field_e = (BinaryBitmapFont) null;
-        return bh.field_b;
+        return IndexedSpriteState.field_b;
     }
 
     final void close(int param0) throws IOException {

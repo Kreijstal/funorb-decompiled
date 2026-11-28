@@ -142,7 +142,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var20.drawAdditive(var9, -(var20.field_t >> 1) + var10, 256);
               return;
             }
-            if (var6 != ph.field_g) {
+            if (var6 != IndexedSpriteState.field_g) {
               return;
             }
             var19 = PacketBuffer.field_k[1];
@@ -192,7 +192,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var25.drawAdditive(var9Lifetime1, -(var25.field_t >> 1) + var10Lifetime1, 256);
               return;
             }
-            if (var6 != ph.field_g) {
+            if (var6 != IndexedSpriteState.field_g) {
               return;
             }
             var24 = PacketBuffer.field_k[1];
@@ -241,7 +241,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var30 = PacketBuffer.field_k[2];
               var30.drawAdditive(var9Lifetime2, -(var30.field_t >> 1) + var10Lifetime2, 256);
             } else {
-              if (var6Lifetime1 != ph.field_g) {
+              if (var6Lifetime1 != IndexedSpriteState.field_g) {
                 return;
               }
               var29 = PacketBuffer.field_k[1];
@@ -292,7 +292,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var35.drawAdditive(var9Lifetime3, -(var35.field_t >> 1) + var10Lifetime3, 256);
             return;
           }
-          if (var6Lifetime2 != ph.field_g) {
+          if (var6Lifetime2 != IndexedSpriteState.field_g) {
             return;
           }
           var34 = PacketBuffer.field_k[1];

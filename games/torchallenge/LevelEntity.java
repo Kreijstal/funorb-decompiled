@@ -1356,7 +1356,7 @@ final class LevelEntity {
                       decompiledFrameRemainder0 = false;
                     }
                     else {
-                      jc.b(fh.field_e, 1, 1);
+                      IndexedSpriteState.b(fh.field_e, 1, 1);
                     }
                   }
                 }
@@ -2207,7 +2207,7 @@ final class LevelEntity {
                             qa.a(this.x, BufferedSocket.field_p.y, AccountRegistrationPanel.field_T[this.type], this, this.y, param0 ^ -30, 3, BufferedSocket.field_p.x, 25, this.variant);
                           }
                         } else {
-                          jc.b(fh.field_e, 1, 0);
+                          IndexedSpriteState.b(fh.field_e, 1, 0);
                         }
                       } else {
                         wh.a(vj.field_c, 0, param0 - 82);
@@ -6428,7 +6428,7 @@ final class LevelEntity {
             var3 = pi.field_g[fh.field_e][ArchiveSourceManager.field_g] ? 1 : 0;
             if (var3 != 0 &&
               0 == (-this.field_p + AccountServiceResult.field_k) % TextLineMetrics.field_f[we.field_j][fh.field_e]) {
-              jc.b(fh.field_e, 1, 3);
+              IndexedSpriteState.b(fh.field_e, 1, 3);
             }
           }
           return;
@@ -6682,7 +6682,7 @@ final class LevelEntity {
                     mb.field_e.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     ah.field_d[AccountRegistrationPanel.field_T[this.type]][this.field_g][this.variant][this.field_P].drawScaled(0, 0, param5 - param2, var10);
-                    jc.field_i.bindAsRenderTarget();
+                    IndexedSpriteState.field_i.bindAsRenderTarget();
                     SoftwareRasterizer.clearRaster();
                     mb.field_e.drawFlippedVertical(0, var10 - this.field_w >> 1);
                     SectorCacheStore.field_f.bindAsTarget(126);
@@ -6699,10 +6699,10 @@ final class LevelEntity {
                       this.field_D != 0) {
                       mb.field_e.drawFlippedHorizontal(0, 0);
                       if (var15 != 0) {
-                        jc.field_i.drawFlippedHorizontal(0, 0);
+                        IndexedSpriteState.field_i.drawFlippedHorizontal(0, 0);
                       }
                     } else {
-                      jc.field_i.drawFlippedHorizontal(0, 0);
+                      IndexedSpriteState.field_i.drawFlippedHorizontal(0, 0);
                     }
                     SectorCacheStore.field_f.bindAsTarget(112);
                     SoftwareRasterizer.restoreClip(bf.field_l);
@@ -6775,12 +6775,12 @@ final class LevelEntity {
                             var7_intLifetime1 = param2;
                             if (4 == this.field_g &&
                               var12 == 0) {
-                              this.a(jc.field_i, var8Lifetime1, var7_intLifetime1, 102);
+                              this.a(IndexedSpriteState.field_i, var8Lifetime1, var7_intLifetime1, 102);
                               if (var15 == 0) {
                                 break regionExit1;
                               }
                             }
-                            jc.field_i.drawTransparent(var7_intLifetime1, var8Lifetime1);
+                            IndexedSpriteState.field_i.drawTransparent(var7_intLifetime1, var8Lifetime1);
                             if (var15 == 0) {
                               break regionExit1;
                             }
@@ -6878,7 +6878,7 @@ final class LevelEntity {
                           this.field_D == 0) {
                           var7_intLifetime1Lifetime1 = param2;
                           var8Lifetime1Lifetime1 = var10 - 96 + param3;
-                          jc.field_i.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
+                          IndexedSpriteState.field_i.drawBlendedTowardColor(var7_intLifetime1Lifetime1, var8Lifetime1Lifetime1, var13Lifetime1, 16711680);
                           decompiledFrameRemainder0 = (var15 != 0);
                         }
                         if (decompiledFrameRemainder0) {
@@ -7417,7 +7417,7 @@ final class LevelEntity {
           if (var5 != 0) {
             var8 = SoundCache.field_b[fh.field_e][var3_int][this.field_kb];
             if (var8 >= 0) {
-              jc.b(fh.field_e, 1, var8);
+              IndexedSpriteState.b(fh.field_e, 1, var8);
             }
           }
           if ((var5 != 0 ||
@@ -7430,7 +7430,7 @@ final class LevelEntity {
             if (decompiledSharedTail0) {
               lc.field_r = this.q(-7);
               if (lc.field_r) {
-                jc.b(fh.field_e, 1, 5);
+                IndexedSpriteState.b(fh.field_e, 1, 5);
               }
             }
           }
@@ -7496,7 +7496,7 @@ final class LevelEntity {
                 }
                 if (var5 != 0 &&
                   !lc.field_r) {
-                  jc.b(fh.field_e, 1, 2);
+                  IndexedSpriteState.b(fh.field_e, 1, 2);
                 }
                 this.field_D = 0;
                 this.field_kb = this.field_kb + 1;
@@ -9665,7 +9665,7 @@ final class LevelEntity {
               param0.type == 23) {
               if ((!(param0.field_db > 0)) &&
                 (param0.type == 28)) {
-                jc.b(fh.field_e, 1, 7);
+                IndexedSpriteState.b(fh.field_e, 1, 7);
                 if (var12 != 0) {
                   hc.a(91, BufferedSocket.field_p.y, param0.variant, 0, BufferedSocket.field_p.x, AccountRegistrationPanel.field_T[param0.type], param0.y, param0.x);
                 }
@@ -9684,7 +9684,7 @@ final class LevelEntity {
             }
             if (param0.type == 28) {
               if (param0.field_db > 0) {
-                jc.b(fh.field_e, 1, 8);
+                IndexedSpriteState.b(fh.field_e, 1, 8);
               }
               param0.field_D = 0;
               param0.field_L = 12;

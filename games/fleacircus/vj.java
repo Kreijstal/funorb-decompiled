@@ -12,8 +12,8 @@ final class vj {
         if (param0 <= ~wi.field_b) {
           return;
         }
-        if (null == cm.field_b) {
-          cm.field_b = va.a(mc.field_b, 40, pg.field_d, 65495, vh.field_o, (byte) -102, 3, new int[]{wi.field_b}, mc.field_a);
+        if (null == IndexedSpriteState.field_b) {
+          IndexedSpriteState.field_b = va.a(mc.field_b, 40, pg.field_d, 65495, vh.field_o, (byte) -102, 3, new int[]{wi.field_b}, mc.field_a);
           return;
         }
     }

@@ -104,12 +104,12 @@ final class RichTextLayout extends TextLayout {
 
     final static void a(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
         RgbSprite var17 = null;
-        bi[] var5 = null;
-        bi[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var19 = null;
         int[][] var16 = null;
         int[][] var7 = null;
-        bi[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
         RgbSprite var18 = null;
@@ -135,10 +135,10 @@ final class RichTextLayout extends TextLayout {
           var17 = new RgbSprite(param3.getFileByName(0, "", "button.gif"), (java.awt.Component) ((Object) ol.field_e));
           SocketConnector.a("dropdown", param0, (byte) -42, "commonui");
           var5 = fb.a(param0, (byte) 45, "commonui", "screen_options");
-          BufferedRandomAccessFile.field_c = new bi[4];
-          lg.field_c = new bi[4];
-          hh.field_a = new bi[4];
-          var6 = new bi[][]{lg.field_c, BufferedRandomAccessFile.field_c, hh.field_a};
+          BufferedRandomAccessFile.field_c = new IndexedSprite[4];
+          lg.field_c = new IndexedSprite[4];
+          hh.field_a = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{lg.field_c, BufferedRandomAccessFile.field_c, hh.field_a};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -152,7 +152,7 @@ final class RichTextLayout extends TextLayout {
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            bi[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
               var14[var11_int] = uk.a((byte) 84, var19[var11_int], var5[var9]);
             }

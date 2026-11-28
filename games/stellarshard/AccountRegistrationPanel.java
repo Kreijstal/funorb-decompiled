@@ -65,14 +65,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (ok.field_a == o.field_l) {
+        if (ok.field_a == IndexedSpriteState.field_l) {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
           return (AccountServiceResult) null;
         }
-        if (ta.field_m == o.field_l) {
-          o.field_l = ok.field_a;
+        if (ta.field_m == IndexedSpriteState.field_l) {
+          IndexedSpriteState.field_l = ok.field_a;
           return DelegatingCanvas.field_d;
         }
         return null;

@@ -495,7 +495,7 @@ final class nk {
           stackIn_162_1 = var8 % 11;
           if (var20 == 0) {
             if (stackIn_162_0 == stackIn_162_1) {
-              var9_ref_String = CrossfadingMidiPcmStream.a(-415993727, new String[]{var28}, ia.field_e);
+              var9_ref_String = CrossfadingMidiPcmStream.a(-415993727, new String[]{var28}, IndexedSpriteState.field_e);
             }
             TextHotspotBounds.field_t.drawCentredAlpha(Integer.toString(var8 + 1), -4 - var5 + (320 + 79 * var8), 387, 0, -1, 128);
             RegistrationAgreementPane.field_I.drawParagraph(var9_ref_String, -4 - var5 + (320 + 79 * var8) - 39 - 1, 358, 76, 33, 0, 0, 1, 1, 12);
@@ -2401,7 +2401,7 @@ final class nk {
               return;
             }
           }
-          if (!ia.a(param0 ^ 28803)) {
+          if (!IndexedSpriteState.a(param0 ^ 28803)) {
             if (this.field_s == null) {
               return;
             }

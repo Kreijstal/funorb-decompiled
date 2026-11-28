@@ -215,7 +215,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           } else {
             this.field_N = new InteractiveWidget(IntrusiveNode.field_c, (WidgetEventListener) null);
-            this.field_D = new InteractiveWidget(ph.field_e, (WidgetEventListener) null);
+            this.field_D = new InteractiveWidget(IndexedSpriteState.field_e, (WidgetEventListener) null);
             this.field_O.field_B = false;
           }
           this.field_O.field_w = (WidgetRenderer) ((Object) new uf(10000536));

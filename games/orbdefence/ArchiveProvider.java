@@ -13,7 +13,7 @@ abstract class ArchiveProvider {
         if (param0 <= 25) {
           field_e = (String) null;
         }
-        return new ba[]{MusicPatchEnvelope.field_m, fb.field_i, ia.field_a, cj.field_a, aj.field_a, tl.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, id.field_a, jd.field_d, DualLinkDequeIterator.field_f, ue.field_G, nd.field_e, RichTextLayout.field_q};
+        return new ba[]{MusicPatchEnvelope.field_m, fb.field_i, IndexedSpriteState.field_a, cj.field_a, aj.field_a, tl.field_c, ArchiveIndex.field_q, BoundedRandomAccessFile.field_j, id.field_a, jd.field_d, DualLinkDequeIterator.field_f, ue.field_G, nd.field_e, RichTextLayout.field_q};
     }
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);

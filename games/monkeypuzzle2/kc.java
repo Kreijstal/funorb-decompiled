@@ -47,7 +47,7 @@ abstract class kc {
         try {
           var1 = TextFieldValidator.field_k;
           synchronized (var1) {
-            PcmResampler.field_b = bh.field_e;
+            PcmResampler.field_b = IndexedSpriteState.field_e;
             WeightedObjectCache.field_c = WeightedObjectCache.field_c + 1;
             if (param0 < 86) {
               field_b = (Boolean) null;
@@ -71,7 +71,7 @@ abstract class kc {
                 dl.field_c[var2] = true;
               }
             }
-            bh.field_e = SingleChildWidgetContainer.field_w;
+            IndexedSpriteState.field_e = SingleChildWidgetContainer.field_w;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

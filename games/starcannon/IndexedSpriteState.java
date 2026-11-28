@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ne {
+abstract class IndexedSpriteState {
     int field_g;
     int field_f;
     static long field_d;
@@ -18,7 +18,7 @@ abstract class ne {
     final static void a(boolean param0, String param1, String param2, int param3) {
         try {
           if (param3 != 150) {
-            ne.a(-9, -29);
+            IndexedSpriteState.a(-9, -29);
           }
           StandardContentDialog.field_hb = param2;
           sd.field_b = param1;
@@ -28,7 +28,7 @@ abstract class ne {
         }
     }
 
-    abstract void c(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static void b(int param0, int param1) {
         if (param1 == 150) {
@@ -36,7 +36,7 @@ abstract class ne {
           return;
         }
         String var3 = (String) null;
-        ne.a(false, (String) null, (String) null, 49);
+        IndexedSpriteState.a(false, (String) null, (String) null, 49);
         ImageProducerRasterBuffer.a((byte) -78);
     }
 
@@ -49,7 +49,7 @@ abstract class ne {
           return;
         }
         String var2 = (String) null;
-        ne.a(false, (String) null, (String) null, -118);
+        IndexedSpriteState.a(false, (String) null, (String) null, -118);
         field_i = null;
         field_a = null;
     }
@@ -67,7 +67,7 @@ abstract class ne {
         ByteStorage.field_e = (param0 << 16) / 150;
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     final static int a(boolean param0, CharSequence param1) {
         int var4 = 0;

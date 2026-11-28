@@ -290,11 +290,11 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static wb[] a(String param0, String param1, byte param2, ResourceArchive param3) {
+    final static IndexedSprite[] a(String param0, String param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        wb[] stackIn_3_0 = null;
+        IndexedSprite[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

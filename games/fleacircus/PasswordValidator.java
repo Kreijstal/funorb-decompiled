@@ -197,7 +197,7 @@ final class PasswordValidator extends TextFieldValidator {
           for (var4 = 0; fb.field_d.length > var4; var4++) {
             var5 = m.field_c[var4];
             if (0 > var5) {
-              var6 = cm.field_j;
+              var6 = IndexedSpriteState.field_j;
             } else {
               if (var5 != bk.field_a.field_k) {
                 var6 = fb.field_c;
@@ -265,7 +265,7 @@ final class PasswordValidator extends TextFieldValidator {
               var1_int = var1_int + (ge.field_h + GrowableIntArray.field_c + hb.field_t);
             } else {
               pb.field_e.drawString(var7, var9Lifetime1, var1_int + kh.field_g, var6, -1);
-              var1_int = var1_int + cm.field_f;
+              var1_int = var1_int + IndexedSpriteState.field_f;
             }
           }
           return;

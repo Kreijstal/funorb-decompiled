@@ -51,7 +51,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             field_m = (String) null;
           }
           if (var3_int != 0) {
-            return ph.field_g;
+            return IndexedSpriteState.field_g;
           }
           stackIn_8_0 = rg.field_f;
           return stackIn_8_0;

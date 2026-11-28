@@ -21,7 +21,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, ph.field_f.field_i, param1);
+        this(param0, IndexedSpriteState.field_f.field_i, param1);
     }
 
     boolean pointerPressed(int param0, int param1, boolean param2, int param3, int param4, int param5, UiWidget param6) {
@@ -383,7 +383,7 @@ class InteractiveWidget extends UiWidget {
         this.field_B = true;
         this.field_E = false;
         this.field_C = true;
-        this.field_w = ph.field_f.field_g;
+        this.field_w = IndexedSpriteState.field_f.field_g;
     }
 
     static {

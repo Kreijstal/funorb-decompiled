@@ -176,17 +176,17 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var6Lifetime1;
         int var7Lifetime1;
         var8 = TorChallenge.field_F ? 1 : 0;
-        if (jc.field_c < 0) {
+        if (IndexedSpriteState.field_c < 0) {
           return;
         }
         var3 = param1 - 135;
         var4 = param0 - 35;
         var5 = 256;
-        if (jc.field_c < 75) {
-          var5 = (jc.field_c << 8) / 75;
+        if (IndexedSpriteState.field_c < 75) {
+          var5 = (IndexedSpriteState.field_c << 8) / 75;
         }
-        if (jc.field_c > 200) {
-          var5 = (-jc.field_c + 250 << 8) / 50;
+        if (IndexedSpriteState.field_c > 200) {
+          var5 = (-IndexedSpriteState.field_c + 250 << 8) / 50;
         }
         FullscreenFocusCanvas.a(123, NanoFrameTimer.field_t);
         oc.c();
@@ -200,12 +200,12 @@ abstract class ResizableModalDialog extends ModalDialog {
           var9 = (ResourceArchive) null;
           ResizableModalDialog.a((String) null, 32, (String) null, (ResourceArchive) null);
         }
-        if (jc.field_c >= 150) {
+        if (IndexedSpriteState.field_c >= 150) {
           hf.field_a.drawTransparentWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
           NanoFrameTimer.field_t.drawHalfSize(var3, var4);
         }
-        var6 = -125 + jc.field_c;
+        var6 = -125 + IndexedSpriteState.field_c;
         if (var6 > 0 &&
           var6 < 50) {
           if (var6 < 20) {
@@ -220,7 +220,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             }
           }
         }
-        var6Lifetime1 = -140 + jc.field_c;
+        var6Lifetime1 = -140 + IndexedSpriteState.field_c;
         if (0 < var6Lifetime1) {
           var7Lifetime1 = 256;
           if (var6Lifetime1 < 20) {
@@ -426,7 +426,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param0 != 127) {
             ResizableModalDialog.a(30, -88, 66, -60);
           }
-          jc.field_c = 0 - vk.field_h;
+          IndexedSpriteState.field_c = 0 - vk.field_h;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "v.FA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

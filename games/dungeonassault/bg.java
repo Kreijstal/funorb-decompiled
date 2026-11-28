@@ -220,7 +220,7 @@ final class bg extends DungeonAssaultScreen {
           var10 = la.field_b.stringWidth(var9);
           param1 = param1 - ((var10 >> 1) + 5);
           for (var11 = 0; var11 < var7_int; var11++) {
-            fb.field_f.a(param1, -10 + param5);
+            fb.field_f.draw(param1, -10 + param5);
             param1 += 5;
           }
           if (param2 <= 4) {
@@ -315,7 +315,7 @@ final class bg extends DungeonAssaultScreen {
           var11 = la.field_b.stringWidth(var10);
           param0 = param0 - ((var11 >> 1) + 5);
           for (var12 = 0; var12 < var8_int; var12++) {
-            fb.field_f.a(param0, -10 + param4);
+            fb.field_f.draw(param0, -10 + param4);
             param0 += 5;
           }
           param0 += 15;

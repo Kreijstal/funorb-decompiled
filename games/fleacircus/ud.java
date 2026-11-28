@@ -230,12 +230,12 @@ final class ud {
           AccountRegistrationPanel.field_L = new mf(3, 1560);
           GzipDecompressor.field_b = new mf(6, 165);
           fb.field_a = new mf(3, 4715);
-          cm.field_i = new mf(3, 1560);
+          IndexedSpriteState.field_i = new mf(3, 1560);
           mf.field_e = new mf(6, 165);
           CrossfadingMidiPcmStream.field_z = new mf(3, 4715);
           for (var3Lifetime1 = 0; AccountRegistrationPanel.field_L.field_d.length > var3Lifetime1; var3Lifetime1++) {
             AccountRegistrationPanel.field_L.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
-            cm.field_i.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
+            IndexedSpriteState.field_i.field_d[var3Lifetime1] = var3Lifetime1 * 65536;
             fb.field_a.field_d[var3Lifetime1] = 65792 * var3Lifetime1;
             CrossfadingMidiPcmStream.field_z.field_d[var3Lifetime1] = 65792 * var3Lifetime1;
           }

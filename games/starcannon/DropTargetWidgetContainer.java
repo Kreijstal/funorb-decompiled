@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
-    static id[] field_w;
+    static IndexedSprite[] field_w;
     static long field_x;
     static BinaryBitmapFont field_y;
 

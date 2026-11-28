@@ -6,7 +6,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     byte[] field_u;
     int field_w;
     static int[] field_t;
-    static od[] field_s;
+    static IndexedSprite[] field_s;
     static String field_v;
     SectorCacheStore field_x;
 

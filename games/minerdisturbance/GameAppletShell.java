@@ -76,7 +76,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !RichTextWidget.field_J) {
             IsaacRandom.field_k = sf.correctedCurrentTimeMillis((byte) 124);
             gf.sleepMillis(5000L, -10309);
-            hd.field_g = null;
+            IndexedSpriteState.field_g = null;
             this.shutdownApplet(true, false);
             return;
           }
@@ -519,7 +519,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ef.field_c.setSize(nk.field_x, ml.field_a);
             ef.field_c.setVisible(true);
             boolean decompiledSharedTail0 = (null != nd.field_f &&
-              null == hd.field_h);
+              null == IndexedSpriteState.field_h);
             if (!decompiledSharedTail0) {
               ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
               decompiledSharedTail0 = (MinerDisturbance.field_ab != 0);
@@ -628,8 +628,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ef.field_c.getParent().remove((java.awt.Component) ((Object) ef.field_c));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (hd.field_h != null) {
-            var2 = hd.field_h;
+          if (IndexedSpriteState.field_h != null) {
+            var2 = IndexedSpriteState.field_h;
             decompiledFrameRemainder0 = (var5 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -829,7 +829,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               aj.field_d = RichTextLayout.c(-108);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param4, param1, true);
               qa.field_a = dupTemp$0;
-              hd.field_g = dupTemp$0;
+              IndexedSpriteState.field_g = dupTemp$0;
               var8 = qa.field_a.requestThreadStart((Runnable) (this), (byte) 52, 1);
               while (true) {
                 if (0 == var8.status) {

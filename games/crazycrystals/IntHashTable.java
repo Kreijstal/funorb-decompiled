@@ -172,7 +172,7 @@ final class IntHashTable {
         }
     }
 
-    final static wj a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static IndexedSprite a(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

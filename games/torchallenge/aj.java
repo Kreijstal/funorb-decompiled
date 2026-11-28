@@ -180,7 +180,7 @@ final class aj {
               var19[0][var10 * 4 + 1] = BufferedCacheFile.field_p[var11];
               var19[0][var10 * 4 + 2] = ea.field_a[var11];
               var19[0][3 + var10 * 4] = cb.field_e[var11];
-              if (jc.a(LevelDecoder.field_b[var11], 26691) &&
+              if (IndexedSpriteState.a(LevelDecoder.field_b[var11], 26691) &&
                 ea.field_a[var11] + (BufferedCacheFile.field_p[var11] + cb.field_e[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -198,7 +198,7 @@ final class aj {
               var19[1][1 + 4 * var14] = BufferedCacheFile.field_p[var11Lifetime1];
               var19[1][2 + var14 * 4] = ea.field_a[var11Lifetime1];
               var19[1][3 + 4 * var14] = cb.field_e[var11Lifetime1];
-              if (jc.a(LevelDecoder.field_b[var11Lifetime1], 26691) &&
+              if (IndexedSpriteState.a(LevelDecoder.field_b[var11Lifetime1], 26691) &&
                 BufferedCacheFile.field_p[var11Lifetime1] + (ea.field_a[var11Lifetime1] + cb.field_e[var11Lifetime1]) == 0) {
                 var6[1][var14] = null;
                 var14--;

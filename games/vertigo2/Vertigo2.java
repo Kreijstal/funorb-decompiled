@@ -636,11 +636,11 @@ public final class Vertigo2 extends GameShell {
     }
 
     private final void loadFonts(byte param0) {
-        u[] var2 = null;
+        IndexedSprite[] var2 = null;
         int var3 = 0;
         int var4_int = 0;
         int var9 = 0;
-        u[] var11 = null;
+        IndexedSprite[] var11 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         Sprite[][] var4 = null;
@@ -658,7 +658,7 @@ public final class Vertigo2 extends GameShell {
         try {
           ArchiveNetworkClient.field_c = (BitmapFont) ((Object) w.a(DropTargetWidgetContainer.field_G, ml.field_y, "", "kartika13", 119));
           vj.field_b = BitPacketBuffer.a("achievementsgame", MovingLevelTile.field_u, (byte) 34, "");
-          var11 = new u[19];
+          var11 = new IndexedSprite[19];
           var2 = var11;
           var11[0] = vl.a(0, "", MovingLevelTile.field_u, "keys_esc");
           var11[1] = vl.a(0, "", MovingLevelTile.field_u, "keys_right");
@@ -914,7 +914,7 @@ public final class Vertigo2 extends GameShell {
           SynthesizerVoice.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           DualLinkNode.releaseDeclaredStaticReferences(52);
-          fq.clearStaticReferences(-126);
+          IndexedSpriteState.clearStaticReferences(-126);
           SpriteState.a((byte) 115);
           ua.clearStaticReferences((byte) 114);
           vd.clearStaticReferences(-115);

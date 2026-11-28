@@ -417,12 +417,12 @@ final class bf {
             this.a(47);
           }
           if (!this.field_A) {
-            param1.a((int)((double)(-param1.field_a) + this.field_o) + this.field_F[this.field_E].field_a, this.field_F[this.field_E].field_f + (int)((double)(-param1.field_f) + this.field_N));
+            param1.draw((int)((double)(-param1.field_a) + this.field_o) + this.field_F[this.field_E].field_a, this.field_F[this.field_E].field_f + (int)((double)(-param1.field_f) + this.field_N));
             if (this.field_y != null) {
-              this.field_y[this.field_K].a((int)this.field_o, (int)this.field_N);
+              this.field_y[this.field_K].draw((int)this.field_o, (int)this.field_N);
             }
             if (null != this.field_r) {
-              this.field_r[this.field_R].a((int)this.field_o, (int)this.field_N);
+              this.field_r[this.field_R].draw((int)this.field_o, (int)this.field_N);
               if (DrPhlogistonSavesTheEarth.field_D) {
                 param1.c((int)this.field_o, (int)this.field_N, 128, ProxyAuthenticationRequiredException.field_b[this.field_Q]);
                 if (this.field_y != null) {
@@ -1086,7 +1086,7 @@ final class bf {
               this.field_D = stackIn_52_1;
               this.field_p = -this.field_t + (int)this.field_N;
               this.field_d = 20 + ((int)this.field_o - this.field_I);
-              this.field_D.a(this.field_d, this.field_p);
+              this.field_D.draw(this.field_d, this.field_p);
             }
             this.a((byte) 58, var2);
           }
@@ -1196,7 +1196,7 @@ final class bf {
                 var10 = this.field_I + ((int)this.field_o - 5);
                 var11Lifetime2 = this.field_t + (int)this.field_N;
                 SoftwareRasterizer.addRectangleVerticalGradient(var10, var11Lifetime2, 10, -var11Lifetime2 + 430, 61568, 0);
-                var9.a(var10, var11Lifetime2 + var5Lifetime1);
+                var9.draw(var10, var11Lifetime2 + var5Lifetime1);
               }
               this.a((byte) 34, var2);
             }

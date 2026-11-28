@@ -4,7 +4,7 @@
 final class rj extends IntrusiveNode {
     int[] field_g;
     boolean field_n;
-    static id[] field_i;
+    static IndexedSprite[] field_i;
     static String field_m;
     static String[] field_l;
     static String field_f;

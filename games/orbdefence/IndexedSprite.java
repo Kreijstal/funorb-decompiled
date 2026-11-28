@@ -1,87 +1,43 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb extends uk {
-    byte[] field_i;
-    int[] field_j;
+final class IndexedSprite extends IndexedSpriteState {
+    byte[] field_l;
+    int[] field_k;
 
-    final void a(int param0, int param1) {
-        int var9 = 0;
-        int var9Lifetime1;
-        int var9Lifetime2;
-        param0 = param0 + this.field_h;
-        param1 = param1 + this.field_c;
-        int var3 = param0 + param1 * SoftwareRasterizer.field_l;
-        int var4 = 0;
-        int var5 = this.field_b;
-        int var6 = this.field_g;
-        int var7 = SoftwareRasterizer.field_l - var6;
-        int var8 = 0;
-        if (param1 < SoftwareRasterizer.field_h) {
-          var9 = SoftwareRasterizer.field_h - param1;
-          var5 = var5 - var9;
-          param1 = SoftwareRasterizer.field_h;
-          var4 = var4 + var9 * var6;
-          var3 = var3 + var9 * SoftwareRasterizer.field_l;
-        }
-        if (param1 + var5 > SoftwareRasterizer.field_b) {
-          var5 = var5 - (param1 + var5 - SoftwareRasterizer.field_b);
-        }
-        if (param0 < SoftwareRasterizer.field_f) {
-          var9Lifetime1 = SoftwareRasterizer.field_f - param0;
-          var6 = var6 - var9Lifetime1;
-          param0 = SoftwareRasterizer.field_f;
-          var4 = var4 + var9Lifetime1;
-          var3 = var3 + var9Lifetime1;
-          var8 = var8 + var9Lifetime1;
-          var7 = var7 + var9Lifetime1;
-        }
-        if (param0 + var6 > SoftwareRasterizer.field_a) {
-          var9Lifetime2 = param0 + var6 - SoftwareRasterizer.field_a;
-          var6 = var6 - var9Lifetime2;
-          var8 = var8 + var9Lifetime2;
-          var7 = var7 + var9Lifetime2;
-        }
-        if (var6 <= 0 ||
-          var5 <= 0) {
-          return;
-        }
-        wb.blitIndexed(SoftwareRasterizer.field_j, this.field_i, this.field_j, 0, var4, var3, var6, var5, var7, var8);
-    }
-
-    final void a(int param0, int param1, int param2) {
+    final void drawAlpha(int param0, int param1, int param2) {
         int var10 = 0;
         int var10Lifetime1;
         int var10Lifetime2;
-        param0 = param0 + this.field_h;
-        param1 = param1 + this.field_c;
-        int var4 = param0 + param1 * SoftwareRasterizer.field_l;
+        param0 = param0 + this.field_b;
+        param1 = param1 + this.field_d;
+        int var4 = param0 + param1 * SoftwareRasterizer.field_f;
         int var5 = 0;
-        int var6 = this.field_b;
-        int var7 = this.field_g;
-        int var8 = SoftwareRasterizer.field_l - var7;
+        int var6 = this.field_i;
+        int var7 = this.field_h;
+        int var8 = SoftwareRasterizer.field_f - var7;
         int var9 = 0;
-        if (param1 < SoftwareRasterizer.field_h) {
-          var10 = SoftwareRasterizer.field_h - param1;
+        if (param1 < SoftwareRasterizer.field_d) {
+          var10 = SoftwareRasterizer.field_d - param1;
           var6 = var6 - var10;
-          param1 = SoftwareRasterizer.field_h;
+          param1 = SoftwareRasterizer.field_d;
           var5 = var5 + var10 * var7;
-          var4 = var4 + var10 * SoftwareRasterizer.field_l;
+          var4 = var4 + var10 * SoftwareRasterizer.field_f;
         }
-        if (param1 + var6 > SoftwareRasterizer.field_b) {
-          var6 = var6 - (param1 + var6 - SoftwareRasterizer.field_b);
+        if (param1 + var6 > SoftwareRasterizer.field_a) {
+          var6 = var6 - (param1 + var6 - SoftwareRasterizer.field_a);
         }
-        if (param0 < SoftwareRasterizer.field_f) {
-          var10Lifetime1 = SoftwareRasterizer.field_f - param0;
+        if (param0 < SoftwareRasterizer.field_i) {
+          var10Lifetime1 = SoftwareRasterizer.field_i - param0;
           var7 = var7 - var10Lifetime1;
-          param0 = SoftwareRasterizer.field_f;
+          param0 = SoftwareRasterizer.field_i;
           var5 = var5 + var10Lifetime1;
           var4 = var4 + var10Lifetime1;
           var9 = var9 + var10Lifetime1;
           var8 = var8 + var10Lifetime1;
         }
-        if (param0 + var7 > SoftwareRasterizer.field_a) {
-          var10Lifetime2 = param0 + var7 - SoftwareRasterizer.field_a;
+        if (param0 + var7 > SoftwareRasterizer.field_e) {
+          var10Lifetime2 = param0 + var7 - SoftwareRasterizer.field_e;
           var7 = var7 - var10Lifetime2;
           var9 = var9 + var10Lifetime2;
           var8 = var8 + var10Lifetime2;
@@ -90,18 +46,7 @@ final class wb extends uk {
           var6 <= 0) {
           return;
         }
-        wb.blitIndexedAlpha(SoftwareRasterizer.field_j, this.field_i, this.field_j, var5, var4, var7, var6, var8, var9, param2);
-    }
-
-    wb(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
-        this.field_e = param0;
-        this.field_f = param1;
-        this.field_h = param2;
-        this.field_c = param3;
-        this.field_g = param4;
-        this.field_b = param5;
-        this.field_i = param6;
-        this.field_j = param7;
+        IndexedSprite.blitIndexedAlpha(SoftwareRasterizer.field_b, this.field_l, this.field_k, var5, var4, var7, var6, var8, var9, param2);
     }
 
     private final static void blitIndexedAlpha(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
@@ -130,15 +75,48 @@ final class wb extends uk {
         }
     }
 
-    wb(int param0, int param1, int param2) {
-        this.field_g = param0;
-        this.field_e = param0;
-        this.field_b = param1;
-        this.field_f = param1;
-        this.field_c = 0;
-        this.field_h = 0;
-        this.field_i = new byte[param0 * param1];
-        this.field_j = new int[param2];
+    final void draw(int param0, int param1) {
+        int var9 = 0;
+        int var9Lifetime1;
+        int var9Lifetime2;
+        param0 = param0 + this.field_b;
+        param1 = param1 + this.field_d;
+        int var3 = param0 + param1 * SoftwareRasterizer.field_f;
+        int var4 = 0;
+        int var5 = this.field_i;
+        int var6 = this.field_h;
+        int var7 = SoftwareRasterizer.field_f - var6;
+        int var8 = 0;
+        if (param1 < SoftwareRasterizer.field_d) {
+          var9 = SoftwareRasterizer.field_d - param1;
+          var5 = var5 - var9;
+          param1 = SoftwareRasterizer.field_d;
+          var4 = var4 + var9 * var6;
+          var3 = var3 + var9 * SoftwareRasterizer.field_f;
+        }
+        if (param1 + var5 > SoftwareRasterizer.field_a) {
+          var5 = var5 - (param1 + var5 - SoftwareRasterizer.field_a);
+        }
+        if (param0 < SoftwareRasterizer.field_i) {
+          var9Lifetime1 = SoftwareRasterizer.field_i - param0;
+          var6 = var6 - var9Lifetime1;
+          param0 = SoftwareRasterizer.field_i;
+          var4 = var4 + var9Lifetime1;
+          var3 = var3 + var9Lifetime1;
+          var8 = var8 + var9Lifetime1;
+          var7 = var7 + var9Lifetime1;
+        }
+        if (param0 + var6 > SoftwareRasterizer.field_e) {
+          var9Lifetime2 = param0 + var6 - SoftwareRasterizer.field_e;
+          var6 = var6 - var9Lifetime2;
+          var8 = var8 + var9Lifetime2;
+          var7 = var7 + var9Lifetime2;
+        }
+        if (var6 <= 0 ||
+          var5 <= 0) {
+          return;
+        }
+        IndexedSprite.blitIndexed(SoftwareRasterizer.field_b, this.field_l, this.field_k, 0, var4, var3, var6, var5, var7, var8);
     }
 
     private final static void blitIndexed(int[] param0, byte[] param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
@@ -201,5 +179,27 @@ final class wb extends uk {
           param5 = param5 + param8;
           param4 = param4 + param9;
         }
+    }
+
+    IndexedSprite(int param0, int param1, int param2, int param3, int param4, int param5, byte[] param6, int[] param7) {
+        this.field_c = param0;
+        this.field_g = param1;
+        this.field_b = param2;
+        this.field_d = param3;
+        this.field_h = param4;
+        this.field_i = param5;
+        this.field_l = param6;
+        this.field_k = param7;
+    }
+
+    IndexedSprite(int param0, int param1, int param2) {
+        this.field_h = param0;
+        this.field_c = param0;
+        this.field_i = param1;
+        this.field_g = param1;
+        this.field_d = 0;
+        this.field_b = 0;
+        this.field_l = new byte[param0 * param1];
+        this.field_k = new int[param2];
     }
 }

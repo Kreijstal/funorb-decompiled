@@ -109,11 +109,11 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         field_J = null;
     }
 
-    final static qg a(qg param0, byte param1, int[] param2) {
-        qg var3 = null;
+    final static IndexedSprite a(IndexedSprite param0, byte param1, int[] param2) {
+        IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
-        qg stackIn_2_0 = null;
-        qg stackIn_4_0 = null;
+        IndexedSprite stackIn_2_0 = null;
+        IndexedSprite stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -121,10 +121,10 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = new qg(0, 0, 0);
+          var3 = new IndexedSprite(0, 0, 0);
           var3.field_i = param0.field_i;
           if (param1 != 37) {
-            stackIn_2_0 = (qg) null;
+            stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
           var3.field_h = param0.field_h;

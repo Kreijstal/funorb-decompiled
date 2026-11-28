@@ -692,7 +692,7 @@ abstract class NetworkGameClient extends GameApplet {
                                 uc.a(62);
                                 return;
                               }
-                              kk.a("MGS1: " + bh.a((byte) -49), (byte) 120, (Throwable) null);
+                              kk.a("MGS1: " + IndexedSpriteState.a((byte) -49), (byte) 120, (Throwable) null);
                               PacketBuffer.a(-1);
                               return;
                             }
@@ -718,7 +718,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           return;
         }
-        kk.a("MGS2: " + bh.a((byte) -38), (byte) 66, (Throwable) null);
+        kk.a("MGS2: " + IndexedSpriteState.a((byte) -38), (byte) 66, (Throwable) null);
         PacketBuffer.a(param0 + 28709);
     }
 

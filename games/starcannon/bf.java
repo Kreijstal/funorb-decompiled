@@ -2282,7 +2282,7 @@ final class bf extends IntrusiveNode {
                                     SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, 14 + this.field_o, 160 * var11 | var10, 32);
                                     SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, 12 + this.field_o, var10 | var11 * 240, 32);
                                   }
-                                  DropTargetWidgetContainer.field_w[this.field_v * 8 + this.field_l].c(var4 - 16, -16 + this.field_u);
+                                  DropTargetWidgetContainer.field_w[this.field_v * 8 + this.field_l].draw(var4 - 16, -16 + this.field_u);
                                 }
                                 break regionExit1;
                               }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class Archive {
-    static u[] field_k;
+    static IndexedSprite[] field_k;
     int field_d;
     private Object[][] field_i;
     private Object[] field_e;

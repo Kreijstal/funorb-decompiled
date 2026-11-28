@@ -255,7 +255,7 @@ final class WhirlpoolHasher {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, ph.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var5);
+          var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var5);
         }
         og.a((byte) -97);
         return var1;

@@ -164,7 +164,7 @@ final class p {
             var6_ref_d.field_g = var4_long;
             var6_ref_d.unlink(-19822);
           } else {
-            kk.a("HS1: " + bh.a((byte) -105), (byte) 115, (Throwable) null);
+            kk.a("HS1: " + IndexedSpriteState.a((byte) -105), (byte) 115, (Throwable) null);
             PacketBuffer.a(-1);
           }
           if (param0 >= -62) {

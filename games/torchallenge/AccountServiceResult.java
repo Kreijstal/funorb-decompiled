@@ -229,7 +229,7 @@ final class AccountServiceResult {
             field_f = (String) null;
           }
           var5Lifetime1 = sf.field_b[11] >> 8;
-          var6Lifetime1 = jc.field_c << 4;
+          var6Lifetime1 = IndexedSpriteState.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = ai.a(true, var6Lifetime1) >> 8;
           var9Lifetime1 = lc.b(param0 ^ -73, var6Lifetime1) >> 8;

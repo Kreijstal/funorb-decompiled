@@ -391,7 +391,7 @@ final class fm {
           }
           if (param0.field_i != null) {
           }
-          ia.a(param0, false);
+          IndexedSpriteState.a(param0, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

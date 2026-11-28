@@ -229,7 +229,7 @@ final class hc extends InteractiveWidget {
                     }
                   }
                   if (var21 != null &&
-                    jc.a(var21, 26691)) {
+                    IndexedSpriteState.a(var21, 26691)) {
                     var8[1][var13] = LevelDecoder.field_a;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

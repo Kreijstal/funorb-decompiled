@@ -198,9 +198,9 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         }
         if (ImageProducerRasterBuffer.field_g < 224) {
           var1 = ImageProducerRasterBuffer.field_g % 32;
-          ia.b(32 + ImageProducerRasterBuffer.field_g - var1, -23235);
+          IndexedSpriteState.b(32 + ImageProducerRasterBuffer.field_g - var1, -23235);
         } else {
-          ia.b(256, -23235);
+          IndexedSpriteState.b(256, -23235);
         }
     }
 

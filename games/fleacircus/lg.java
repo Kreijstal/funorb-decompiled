@@ -4,7 +4,7 @@
 final class lg {
     static volatile int field_d;
     static String field_a;
-    static bi[] field_c;
+    static IndexedSprite[] field_c;
     static LoginPanel field_b;
 
     public static void clearStaticReferences(int param0) {

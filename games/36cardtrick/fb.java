@@ -6,7 +6,7 @@ final class fb {
     static int[] field_c;
     static byte[] field_e;
     static byte[] field_d;
-    static wb[] field_b;
+    static IndexedSprite[] field_b;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;

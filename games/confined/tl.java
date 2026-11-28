@@ -35,7 +35,7 @@ final class tl {
             ProxyAuthenticationRequiredException.field_b = param7;
             RichTextWidget.field_W = param8;
             d.field_d = param5;
-            ld.field_k = param6;
+            IndexedSpriteState.field_k = param6;
             InteractiveWidget.field_M = param12;
             ac.field_b = param11;
             mc.field_a = param9;
@@ -43,9 +43,9 @@ final class tl {
             af.field_ab = param1;
             nd.field_s = param10;
             qa.field_c = param3;
-            if (null != ld.field_k.field_n) {
+            if (null != IndexedSpriteState.field_k.field_n) {
               try {
-                KeyboardInput.field_b = new BufferedRandomAccessFile(ld.field_k.field_n, 64, 0);
+                KeyboardInput.field_b = new BufferedRandomAccessFile(IndexedSpriteState.field_k.field_n, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

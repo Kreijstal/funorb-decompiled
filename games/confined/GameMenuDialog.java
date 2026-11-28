@@ -27,7 +27,7 @@ final class GameMenuDialog {
         if (param1 != 26206) {
           this.updateAchievementsMenu((byte) 95);
         }
-        this.field_p.initializeSelection(param0, 0, param2, this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+        this.field_p.initializeSelection(param0, 0, param2, this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
     }
 
     final void drawHelpMenu(byte param0) {
@@ -58,7 +58,7 @@ final class GameMenuDialog {
           }
           return;
         }
-        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
         var2 = this.handleAchievementsMenuInput(param0 ^ -22, true) ? 1 : 0;
         if (param0 != 118) {
           discarded$2 = this.handleLoginRequiredDialogInput(-22, true);
@@ -108,7 +108,7 @@ final class GameMenuDialog {
         if (param0 != 68) {
           this.field_q = -126;
         }
-        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+        this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
         if (!this.handleLoginRequiredDialogInput(param0 - 150, true)) {
         }
     }
@@ -366,7 +366,7 @@ final class GameMenuDialog {
             if (param0 != -1) {
               discarded$2 = this.drawOrSelectAchievementIcons(true, (byte) -54);
             }
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
             discarded$3 = this.handleMainMenuInput(0, true);
             return;
           }
@@ -386,7 +386,7 @@ final class GameMenuDialog {
         if (param1 >= -114) {
           discarded$0 = this.drawOrSelectAchievementIcons(false, (byte) -46);
         }
-        this.field_p.resetPointerSelection(this.findOptionAt((byte) -118, ld.field_l, jh.field_R), param0, -110);
+        this.field_p.resetPointerSelection(this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R), param0, -110);
     }
 
     private final void previousHelpPage(int param0) {
@@ -409,7 +409,7 @@ final class GameMenuDialog {
         ClientException.a(this, 0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
             discarded$0 = this.handleHighscoresMenuInput(param0 - 3795, true);
             return;
           }
@@ -748,8 +748,8 @@ final class GameMenuDialog {
                     kn.field_g.drawDownscaledAreaBlended(var5 - 4, -4 + var6, 40, 40);
                   }
                 } else {
-                  if (ld.field_l >= var5 &&
-                    var5 + 32 > ld.field_l &&
+                  if (IndexedSpriteState.field_l >= var5 &&
+                    var5 + 32 > IndexedSpriteState.field_l &&
                     var6 <= jh.field_R &&
                     jh.field_R < var6 + 32) {
                     var3 = var10;
@@ -1029,7 +1029,7 @@ final class GameMenuDialog {
         ClientException.a(this, param0);
         do {
           if (!nm.e((byte) -96)) {
-            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, ld.field_l, jh.field_R));
+            this.field_p.updatePointerSelection(true, this.findOptionAt((byte) -118, wm.field_hb, SoundCache.field_a), this.findOptionAt((byte) -118, IndexedSpriteState.field_l, jh.field_R));
             discarded$1 = this.handleHelpMenuInput(true, 34);
             return;
           }
@@ -1195,7 +1195,7 @@ final class GameMenuDialog {
               var4 = var5Lifetime3;
             }
             var6 = this.field_h[this.field_p.field_i].field_j + (var4 + (5 + (this.field_h[this.field_p.field_i].field_f - 128))) / 2;
-            var7 = ld.field_l - var6;
+            var7 = IndexedSpriteState.field_l - var6;
             var8 = var7 * 128 / 128;
             if (var8 >= 0) {
               if (var8 <= 128) {
@@ -1263,7 +1263,7 @@ final class GameMenuDialog {
               var4Lifetime1 = var5Lifetime1Lifetime1;
             }
             var6Lifetime1 = this.field_h[this.field_p.field_i].field_j + (-128 + this.field_h[this.field_p.field_i].field_f + (5 + var4Lifetime1)) / 2;
-            var7Lifetime1 = -var6Lifetime1 + ld.field_l;
+            var7Lifetime1 = -var6Lifetime1 + IndexedSpriteState.field_l;
             var8Lifetime1 = var7Lifetime1 * 128 / 128;
             if (0 <= var8Lifetime1) {
               if (var8Lifetime1 > 128) {
@@ -1318,7 +1318,7 @@ final class GameMenuDialog {
               var4Lifetime2 = var5Lifetime2Lifetime1;
             }
             var6Lifetime2 = (-128 + (this.field_h[this.field_p.field_i].field_f + 5) + var4Lifetime2) / 2 + this.field_h[this.field_p.field_i].field_j;
-            var7Lifetime2 = ld.field_l - var6Lifetime2;
+            var7Lifetime2 = IndexedSpriteState.field_l - var6Lifetime2;
             var8Lifetime2 = 128 * var7Lifetime2 / 128;
             if (var8Lifetime2 < 0) {
               var8Lifetime2 = 0;

@@ -79,9 +79,9 @@ final class e {
           return;
         }
         int var4 = param2;
-        int var5 = (1 << var4 & bh.field_g) != 0 ? 1 : 0;
+        int var5 = (1 << var4 & IndexedSpriteState.field_g) != 0 ? 1 : 0;
         if (var5 == 0) {
-          bh.field_g = bh.field_g | 1 << var4;
+          IndexedSpriteState.field_g = IndexedSpriteState.field_g | 1 << var4;
           b.field_m = b.field_m - (1 << var4);
           DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
           FrameTimer.field_b = FrameTimer.field_b | var3;
@@ -90,22 +90,22 @@ final class e {
             var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
             mb.field_e.addFirst(param1 - 8252, new he(param2));
             if (var4 == 0) {
-              em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+              em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
               return;
             }
             ke.b(8192);
-            em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
             return;
           }
           field_a = (ki[]) null;
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new he(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
           return;
         }
         DebouncedFieldValidator.field_f.field_P = DebouncedFieldValidator.field_f.field_P + 1;
@@ -116,21 +116,21 @@ final class e {
           var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
           mb.field_e.addFirst(param1 - 8252, new he(param2));
           if (var4 == 0) {
-            em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+            em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
             return;
           }
           ke.b(8192);
-          em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
           return;
         }
         var4 = mb.field_e.isEmpty(11253) ? 1 : 0;
         mb.field_e.addFirst(param1 - 8252, new he(param2));
         if (var4 == 0) {
-          em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+          em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
           return;
         }
         ke.b(8192);
-        em.field_C.addFirst(-8212, new vl(param2, param0, bh.field_g, b.field_m, sd.field_e, jc.field_e));
+        em.field_C.addFirst(-8212, new vl(param2, param0, IndexedSpriteState.field_g, b.field_m, sd.field_e, jc.field_e));
     }
 
     final static void b(byte param0) {

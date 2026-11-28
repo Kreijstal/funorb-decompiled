@@ -70,10 +70,10 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         ek.field_m.a(388 + var5, param4 - 10, 253, ek.field_m.field_c);
         ek.field_m.a(0, -70 + (param1 + param4), 253 - var5, ek.field_m.field_c);
         ek.field_m.a(388 + var5, -70 + (param4 + param1), 261, ek.field_m.field_c);
-        t.field_a.a(253 - var5, -10 + param4);
-        bb.field_b.a(var5 + 388 - la.field_a.field_h, -10 + param4);
-        la.field_a.a(-var5 + 253, -51 + param4 + param1);
-        MusicPatchEnvelope.field_o.a(-MusicPatchEnvelope.field_o.field_h + var5 + 388, -51 + param4 + param1);
+        t.field_a.draw(253 - var5, -10 + param4);
+        bb.field_b.draw(var5 + 388 - la.field_a.field_h, -10 + param4);
+        la.field_a.draw(-var5 + 253, -51 + param4 + param1);
+        MusicPatchEnvelope.field_o.draw(-MusicPatchEnvelope.field_o.field_h + var5 + 388, -51 + param4 + param1);
         SocketArchiveNetworkClient.field_t.a(-var5 + 253, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
         tb.field_d.a(-la.field_a.field_h + 388 + var5, 54 + param4, SocketArchiveNetworkClient.field_t.field_h, param1 - 105);
     }

@@ -13,7 +13,7 @@ final class tc extends DefaultTextWidgetRenderer {
     static String field_q;
 
     final static String c(int param0) {
-        if (dj.field_a == o.field_l) {
+        if (dj.field_a == IndexedSpriteState.field_l) {
           return PasswordValidator.field_p;
         }
         if (dj.field_a == DiskArchiveRequest.field_E) {

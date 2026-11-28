@@ -10,7 +10,7 @@ abstract class BitmapFont extends DualLinkNode {
     int field_t;
     private int[] field_s;
     private int[] field_v;
-    private q[] field_H;
+    private IndexedSpriteState[] field_H;
     int field_C;
     private static StringBuilder field_r;
     private static int field_z;
@@ -593,7 +593,7 @@ abstract class BitmapFont extends DualLinkNode {
         int var9 = 0;
         int var10 = 0;
         Exception var10_ref_Exception = null;
-        q var11_ref_q = null;
+        IndexedSpriteState var11_ref_q = null;
         int var11 = 0;
         int var12 = 0;
         CharSequence var13 = null;

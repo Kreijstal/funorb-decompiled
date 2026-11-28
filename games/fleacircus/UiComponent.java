@@ -11,7 +11,7 @@ class UiComponent extends IntrusiveNode {
     int field_v;
     ComponentLayout field_p;
     int field_r;
-    static bi field_l;
+    static IndexedSprite field_l;
     TextLayout field_w;
     int field_n;
     static String field_o;

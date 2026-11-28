@@ -8,7 +8,7 @@ final class vg {
     private RgbSprite[] field_b;
 
     final void a(byte param0, int param1, int param2, int param3, int param4) {
-        uk.a(this.field_b, (byte) -104, param2, param1, param4, param3);
+        IndexedSpriteState.a(this.field_b, (byte) -104, param2, param1, param4, param3);
         if (param0 > -69) {
           vk var7 = (vk) null;
           vg.a((vk) null, 11);

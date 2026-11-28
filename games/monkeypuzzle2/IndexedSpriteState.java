@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bh {
+abstract class IndexedSpriteState {
     static int field_j;
     int field_a;
     static int field_e;
@@ -15,17 +15,17 @@ abstract class bh {
     int field_i;
     static String field_h;
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawAlpha(int param0, int param1, int param2);
 
     public static void clearStaticReferences(int param0) {
         field_h = null;
         field_b = null;
         if (param0 != -8765) {
-          bh.clearStaticReferences(68);
+          IndexedSpriteState.clearStaticReferences(68);
         }
     }
 
-    abstract void a(int param0, int param1);
+    abstract void draw(int param0, int param1);
 
     final static String a(byte param0) {
         String var1;

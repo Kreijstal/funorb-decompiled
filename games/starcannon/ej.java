@@ -121,7 +121,7 @@ final class ej extends mi {
         if (param0 != -80) {
           return;
         }
-        ne.a(true, lh.field_D, wj.field_c, param0 + 230);
+        IndexedSpriteState.a(true, lh.field_D, wj.field_c, param0 + 230);
         FullscreenStatusDialog.field_V = true;
     }
 

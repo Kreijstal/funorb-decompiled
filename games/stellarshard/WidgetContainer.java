@@ -1581,7 +1581,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(122, "justplay");
                 if (var2 != null) {
-                  o.field_c = GuestPlayConfirmationForm.a(0, var2);
+                  IndexedSpriteState.field_c = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(104, "justplay_excl");
                 if (null != var2) {

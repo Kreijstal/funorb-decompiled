@@ -9,12 +9,12 @@ final class fl {
         field_a = (byte[][]) null;
     }
 
-    final static qg[] a(int param0, ResourceArchive param1, String param2, String param3) {
+    final static IndexedSprite[] a(int param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
-        qg[] stackIn_2_0 = null;
-        qg[] stackIn_4_0 = null;
+        IndexedSprite[] stackIn_2_0 = null;
+        IndexedSprite[] stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -25,7 +25,7 @@ final class fl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -9945) {
-            stackIn_2_0 = (qg[]) null;
+            stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
           var4_int = param1.getGroupIdByName(param2, 0);

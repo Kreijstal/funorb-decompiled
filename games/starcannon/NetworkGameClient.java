@@ -594,7 +594,7 @@ abstract class NetworkGameClient extends GameApplet {
                   pd.a(UiWidget.field_r, var5_intLifetime2, (byte) -77);
                   UiWidget.field_r = null;
                 } else {
-                  ne.field_j = BoundedRandomAccessFile.field_a;
+                  IndexedSpriteState.field_j = BoundedRandomAccessFile.field_a;
                   w.b((byte) 14);
                   bl.field_a = 10;
                   ai.field_c = false;
@@ -714,7 +714,7 @@ abstract class NetworkGameClient extends GameApplet {
               DebouncedFieldValidator.d(1);
             } else {
               if (bl.field_a != 0) {
-                ne.b(lh.field_I, 150);
+                IndexedSpriteState.b(lh.field_I, 150);
               } else {
                 discarded$34 = this.processAccountUiActions(11, false, false);
               }

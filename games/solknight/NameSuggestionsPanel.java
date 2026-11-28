@@ -158,7 +158,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           nb.field_c = var17.readUnsignedShort(39);
           qf.field_d = new int[nb.field_c];
           rg.field_e = new boolean[nb.field_c];
-          ph.field_h = new int[nb.field_c];
+          IndexedSpriteState.field_h = new int[nb.field_c];
           uj.field_b = new int[nb.field_c];
           sa.field_l = new int[nb.field_c];
           jc.field_c = new byte[nb.field_c][];
@@ -168,7 +168,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           we.field_e = var17.readUnsignedShort(28);
           var3 = 1 + (255 & var17.readUnsignedByte(255));
           for (var4 = 0; nb.field_c > var4; var4++) {
-            ph.field_h[var4] = var16.readUnsignedShort(-116);
+            IndexedSpriteState.field_h[var4] = var16.readUnsignedShort(-116);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < nb.field_c; var4Lifetime1++) {
             qf.field_d[var4Lifetime1] = var17.readUnsignedShort(-110);
@@ -275,7 +275,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           if (!param0) {
             field_H = -117;
           }
-          var2 = new CoverageBitmapFont(param1, ph.field_h, qf.field_d, sa.field_l, uj.field_b, GuestPlayConfirmationForm.field_H, jc.field_c);
+          var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, qf.field_d, sa.field_l, uj.field_b, GuestPlayConfirmationForm.field_H, jc.field_c);
           og.a((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;

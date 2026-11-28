@@ -82,7 +82,7 @@ final class gd {
             return;
           }
           if (1 != var2) {
-            kk.a("LR1: " + bh.a((byte) -128), (byte) 118, (Throwable) null);
+            kk.a("LR1: " + IndexedSpriteState.a((byte) -128), (byte) 118, (Throwable) null);
             PacketBuffer.a(-1);
             return;
           }

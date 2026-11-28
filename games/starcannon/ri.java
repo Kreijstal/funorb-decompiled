@@ -28,12 +28,12 @@ final class ri {
           try {
             var6 = null;
             if (DirectByteStorage.field_f.field_e != null) {
-              ne.field_l = new BufferedRandomAccessFile(DirectByteStorage.field_f.field_e, 5200, 0);
+              IndexedSpriteState.field_l = new BufferedRandomAccessFile(DirectByteStorage.field_f.field_e, 5200, 0);
               DirectByteStorage.field_f.field_e = null;
-              var6 = new SectorCacheStore(255, ne.field_l, new BufferedRandomAccessFile(DirectByteStorage.field_f.field_t, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, IndexedSpriteState.field_l, new BufferedRandomAccessFile(DirectByteStorage.field_f.field_t, 12000, 0), 2097152);
             }
             var7 = null;
-            if (null != ne.field_l) {
+            if (null != IndexedSpriteState.field_l) {
               if (EditableTextField.field_J == null) {
                 EditableTextField.field_J = new BufferedRandomAccessFile[DirectByteStorage.field_f.field_q.length];
               }
@@ -41,7 +41,7 @@ final class ri {
                 EditableTextField.field_J[param3] = new BufferedRandomAccessFile(DirectByteStorage.field_f.field_q[param3], 12000, 0);
                 DirectByteStorage.field_f.field_q[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, ne.field_l, EditableTextField.field_J[param3], 2097152);
+              var7 = new SectorCacheStore(param3, IndexedSpriteState.field_l, EditableTextField.field_J[param3], 2097152);
             }
             if (!param0) {
               stackIn_11_0 = (ResourceArchive) null;

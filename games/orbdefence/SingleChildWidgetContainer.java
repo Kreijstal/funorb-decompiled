@@ -68,13 +68,13 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         int var1 = 0;
         int var1Lifetime1;
         if (ImageProducerRasterBuffer.field_g <= 32) {
-          ia.b(0, -23235);
+          IndexedSpriteState.b(0, -23235);
         } else {
           var1 = ImageProducerRasterBuffer.field_g % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          ia.b(ImageProducerRasterBuffer.field_g - var1, -23235);
+          IndexedSpriteState.b(ImageProducerRasterBuffer.field_g - var1, -23235);
         }
         var1Lifetime1 = 2 / ((param0 - 56) / 41);
     }

@@ -4,7 +4,7 @@
 final class w extends DefaultTextWidgetRenderer {
     private il[] field_s;
     static String field_q;
-    static id[] field_u;
+    static IndexedSprite[] field_u;
     static int[] field_r;
     private il field_t;
     static og field_w;
@@ -18,7 +18,7 @@ final class w extends DefaultTextWidgetRenderer {
             this.field_s[var4_int] = new il();
           }
           if (param0 != 4) {
-            field_u = (id[]) null;
+            field_u = (IndexedSprite[]) null;
           }
           this.field_s[param1].field_c = param2;
         } catch (RuntimeException runtimeException) {

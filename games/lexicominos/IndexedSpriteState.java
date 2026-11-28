@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-abstract class q {
+abstract class IndexedSpriteState {
     int field_c;
     int field_f;
     int field_e;
@@ -50,7 +50,7 @@ abstract class q {
           var9 = ad.field_b.get(13);
           return cg.field_i[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ig.field_c[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
-        q.a((byte) 75, false);
+        IndexedSpriteState.a((byte) 75, false);
         var5Lifetime1 = ad.field_b.get(2);
         var6Lifetime1 = ad.field_b.get(1);
         var7Lifetime1 = ad.field_b.get(11);

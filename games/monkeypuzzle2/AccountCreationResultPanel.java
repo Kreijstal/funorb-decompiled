@@ -32,7 +32,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_mb = true;
           if (param0.success) {
-            var4 = bh.field_h;
+            var4 = IndexedSpriteState.field_h;
           } else {
             if (null == param0.suggestions) {
               var4 = param0.message;

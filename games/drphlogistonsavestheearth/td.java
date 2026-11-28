@@ -40,7 +40,7 @@ final class td {
         }
         if (this.field_n == 11) {
           if (this.field_d.length > this.field_k / this.field_e) {
-            this.field_d[this.field_k / this.field_e].a(-this.field_c + this.field_l, this.field_a - this.field_h);
+            this.field_d[this.field_k / this.field_e].draw(-this.field_c + this.field_l, this.field_a - this.field_h);
           } else {
             this.field_i = true;
           }

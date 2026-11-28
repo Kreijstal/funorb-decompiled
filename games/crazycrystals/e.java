@@ -69,12 +69,12 @@ final class e {
 
     final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var17 = null;
-        wj[] var5 = null;
-        wj[][] var6 = null;
+        IndexedSprite[] var5 = null;
+        IndexedSprite[][] var6 = null;
         int[][] var19 = null;
         int[][] var16 = null;
         int[][] var7 = null;
-        wj[] var14 = null;
+        IndexedSprite[] var14 = null;
         int var11_int = 0;
         RgbSprite var15 = null;
         RgbSprite var18 = null;
@@ -97,10 +97,10 @@ final class e {
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.a(param2, "commonui", (byte) -92, "dropdown");
           var5 = ep.a(param2, "screen_options", "commonui", false);
-          ik.field_g = new wj[param0];
-          pn.field_i = new wj[4];
-          ResourceArchive.field_a = new wj[4];
-          var6 = new wj[][]{ResourceArchive.field_a, ik.field_g, pn.field_i};
+          ik.field_g = new IndexedSprite[param0];
+          pn.field_i = new IndexedSprite[4];
+          ResourceArchive.field_a = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ResourceArchive.field_a, ik.field_g, pn.field_i};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -114,7 +114,7 @@ final class e {
           var19[3][var8Lifetime1] = 4767999;
           for (var9 = 0; var9 < 3; var9++) {
             var14 = var6[var9];
-            wj[] var10 = var14;
+            IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
               var14[var11_int] = ModalDialogHost.a(var19[var11_int], 120, var5[var9]);
             }

@@ -110,7 +110,7 @@ final class WhirlpoolHasher {
           FullscreenFocusCanvas.a(-32, var1);
           oc.c();
           SoftwareRasterizer.clearRaster();
-          jc.field_c = 0;
+          IndexedSpriteState.field_c = 0;
           AccountServiceResult.a(3);
           var2 = var1.copy();
           for (var3 = 0; 15 > var3; var3++) {
