@@ -7,7 +7,7 @@ final class hd {
     final static int a(byte param0) {
         ih.field_Q.pollArchiveSources(-16840);
         if (!SocketArchiveNetworkClient.field_p.pollNetwork((byte) 71)) {
-          return hf.b(true);
+          return hf.pollArchiveNetworkConnection(true);
         }
         if (param0 > 34) {
           return 0;

@@ -307,7 +307,7 @@ final class vb implements WidgetRenderer {
           vb.clearStaticReferences(75);
         }
         LeaderboardSubmission.field_k = null;
-        ae.field_c = null;
+        HuffmanDecoder.field_c = null;
         NameCheckRequest.field_i = null;
     }
 

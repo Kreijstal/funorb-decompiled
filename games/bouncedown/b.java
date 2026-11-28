@@ -72,10 +72,10 @@ final class b {
               qa.field_i = jc.field_g.readLong((byte) -121);
               jc.field_g.position = 0;
               vf.a(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
-              pj.field_a = ae.field_g;
+              pj.field_a = HuffmanDecoder.field_g;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ae.field_g == pj.field_a &&
+            if (HuffmanDecoder.field_g == pj.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_intLifetime1 = jc.field_g.readUnsignedByte((byte) -75);
               mc.field_d = null;

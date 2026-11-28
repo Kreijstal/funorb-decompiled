@@ -42,7 +42,7 @@ final class lh {
             if (var7 != 0) {
               if (var7 >= 128 &&
                 160 > var7) {
-                var8 = sa.field_j[var7 - 128];
+                var8 = LeaderboardQuery.field_j[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }

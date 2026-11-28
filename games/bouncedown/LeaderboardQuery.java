@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sa extends IntrusiveNode {
+final class LeaderboardQuery extends IntrusiveNode {
     int field_g;
     int field_m;
     static int field_k;
@@ -14,7 +14,7 @@ final class sa extends IntrusiveNode {
     boolean field_i;
     String[][] field_h;
 
-    final static void a(byte param0, CipherPacketBuffer param1) {
+    final static void writeReflectionCheckResult(byte param0, CipherPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -70,7 +70,7 @@ final class sa extends IntrusiveNode {
             var19 = var14;
             if (param0 != -97) {
               var13 = (String) null;
-              sa.a((String) null, true, -1, (String) null, 30, 22, (String) null);
+              LeaderboardQuery.pollAccountCreation((String) null, true, -1, (String) null, 30, 22, (String) null);
             }
             if (var19 == null) {
               return;
@@ -226,7 +226,7 @@ final class sa extends IntrusiveNode {
         }
     }
 
-    final static int a(String param0, boolean param1, int param2, String param3, int param4, int param5, String param6) {
+    final static int pollAccountCreation(String param0, boolean param1, int param2, String param3, int param4, int param5, String param6) {
         LoginNameValue var7 = null;
         RuntimeException var7_ref = null;
         LoginNameValue var8 = null;
@@ -278,12 +278,12 @@ final class sa extends IntrusiveNode {
     public static void clearCp1252ExtensionTable(boolean param0) {
         if (!param0) {
           String var2 = (String) null;
-          sa.a((String) null, true, -118, (String) null, -72, 70, (String) null);
+          LeaderboardQuery.pollAccountCreation((String) null, true, -118, (String) null, -72, 70, (String) null);
         }
         field_j = null;
     }
 
-    sa() {
+    LeaderboardQuery() {
     }
 
     static {

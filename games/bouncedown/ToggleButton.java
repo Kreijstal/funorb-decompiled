@@ -17,9 +17,9 @@ final class ToggleButton extends InteractiveWidget {
     final static int pollAccountScreenAction(boolean param0, int param1, int param2, int param3) {
         if (param2 != 8786) {
           ToggleButton.pollAccountScreenAction(false, 44, -127, -97);
-          return hf.a(false);
+          return hf.pollAccountInterfaceAction(false);
         }
-        return hf.a(false);
+        return hf.pollAccountInterfaceAction(false);
     }
 
     final static IndexedSprite[] loadIndexedSpritesByName(String param0, ResourceArchive param1, byte param2, String param3) {

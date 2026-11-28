@@ -34,7 +34,7 @@ final class vf {
             return true;
           }
           if (0 != param1) {
-            var6 = sa.field_j;
+            var6 = LeaderboardQuery.field_j;
             var2 = var6;
             var3 = 0;
             while (var3 < var6.length) {

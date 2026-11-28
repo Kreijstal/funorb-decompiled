@@ -279,7 +279,7 @@ final class IsaacRandom {
           if (ModalDialogHost.a(128, param1, param2)) {
             return false;
           }
-          if (ee.a(-1, param2, param1)) {
+          if (ee.containsNameOrVariant(-1, param2, param1)) {
             return false;
           }
           if (!ByteStorage.a(param1, param2, (byte) 8)) {

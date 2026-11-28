@@ -263,7 +263,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var3 = 20;
         var3 = var3 + this.addLabeledField(this.field_B, c.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", l.field_a, 170, this.field_C, (byte) -123, 20, var3) + 5);
-        var3 = var3 + this.addLabeledField(this.field_A, ae.field_d, var3, 120, 170);
+        var3 = var3 + this.addLabeledField(this.field_A, HuffmanDecoder.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(NameCheckRequest.field_d, DualLinkNodeDeque.field_c, var3, (byte) -121, this.field_E, 170) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(Platform.field_i, pe.field_b, var3, (byte) -121, this.field_F, 170));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_J, var3, 170, true, MusicPatch.field_h);

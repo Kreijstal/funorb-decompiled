@@ -8,7 +8,7 @@ final class hf {
     static boolean field_b;
     static String field_c;
 
-    final static SocialListEntry a(String param0, boolean param1) {
+    final static SocialListEntry findSocialListEntry(String param0, boolean param1) {
         String var2 = null;
         SocialListEntry var3 = null;
         String var4 = null;
@@ -67,7 +67,7 @@ final class hf {
         }
     }
 
-    final static int b(boolean param0) {
+    final static int pollArchiveNetworkConnection(boolean param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_27_0 = 0;
@@ -102,7 +102,7 @@ final class hf {
               }
             }
             if (!param0) {
-              hf.a(true);
+              hf.pollAccountInterfaceAction(true);
             }
             if (ih.field_X == 2) {
               AccountRequestState.field_a = new BufferedSocket((java.net.Socket) (DiskArchiveRequest.field_q.result), RichTextWidget.field_G);
@@ -133,7 +133,7 @@ final class hf {
               stackIn_36_0 = -1;
               return stackIn_36_0;
             }
-            SocketArchiveNetworkClient.field_p.attachSocket((byte) -114, AccountRequestState.field_a, ke.field_p);
+            SocketArchiveNetworkClient.field_p.attachSocket((byte) -114, AccountRequestState.field_a, AchievementSubmission.field_p);
             ih.field_X = 0;
             DiskArchiveRequest.field_q = null;
             AccountRequestState.field_a = null;
@@ -151,7 +151,7 @@ final class hf {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int pollAccountInterfaceAction(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

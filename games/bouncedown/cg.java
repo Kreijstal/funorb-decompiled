@@ -1410,7 +1410,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "create_password");
                 if (null != var2) {
-                  ae.field_d = c.a(0, var2);
+                  HuffmanDecoder.field_d = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 87, "create_password_confirm");
                 if (null != var2) {
@@ -1638,7 +1638,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "create_alert_invalidemail");
                 if (var2 != null) {
-                  ke.field_l = c.a(0, var2);
+                  AchievementSubmission.field_l = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 112, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -1782,7 +1782,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 92, "waitingfor_music");
                 if (var2 != null) {
-                  ke.field_n = c.a(0, var2);
+                  AchievementSubmission.field_n = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 101, "waitingfor_instruments");
                 if (var2 != null) {

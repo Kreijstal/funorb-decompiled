@@ -38,14 +38,14 @@ final class dk {
           for (var9 = 0; var9 < 4; var9++) {
             var8[var9] = DualLinkNode.field_g.nextInt();
           }
-          if (ae.field_a == null ||
-            !(var7_int <= ae.field_a.payload.length)) {
-            ae.field_a = new PacketBuffer(var7_int);
+          if (HuffmanDecoder.field_a == null ||
+            !(var7_int <= HuffmanDecoder.field_a.payload.length)) {
+            HuffmanDecoder.field_a = new PacketBuffer(var7_int);
           }
-          ae.field_a.position = 0;
-          ae.field_a.writeBytes(param1, true, param0, param6);
-          ae.field_a.padZerosTo(var7_int, false);
-          ae.field_a.encryptXtea(var13, 4);
+          HuffmanDecoder.field_a.position = 0;
+          HuffmanDecoder.field_a.writeBytes(param1, true, param0, param6);
+          HuffmanDecoder.field_a.padZerosTo(var7_int, false);
+          HuffmanDecoder.field_a.encryptXtea(var13, 4);
           if (null == SocialListEntry.field_jb ||
             !(SocialListEntry.field_jb.payload.length >= 100)) {
             SocialListEntry.field_jb = new PacketBuffer(100);
@@ -61,7 +61,7 @@ final class dk {
           SocialListEntry.field_jb.writeShort(param3 ^ -750655096, param0);
           SocialListEntry.field_jb.applyRsa((byte) 50, param5, param4);
           param2.writeBytes(0, true, SocialListEntry.field_jb.position, SocialListEntry.field_jb.payload);
-          param2.writeBytes(0, true, ae.field_a.position, ae.field_a.payload);
+          param2.writeBytes(0, true, HuffmanDecoder.field_a.position, HuffmanDecoder.field_a.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -170,7 +170,7 @@ final class dk {
         LoginPanel.field_F.addLast(1, new AchievementPopup(param1));
         if (!PasswordValidator.field_k) {
           if (SpriteButtonStyle.isOfflineMode(767564065)) {
-            IterableNodeHashTable.field_c.addLast(1, new ke(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, LoginNameValue.field_a));
+            IterableNodeHashTable.field_c.addLast(1, new AchievementSubmission(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, LoginNameValue.field_a));
           } else {
             DualLinkNodeHashTable.queueAchievementSubmission(param1, MarkerSliderRenderer.field_j, param2, qf.field_c, 4, (byte) -127, LoginNameValue.field_a, nb.field_a);
           }

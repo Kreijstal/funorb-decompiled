@@ -120,7 +120,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_24_0 = StripedProgressWidget.field_J;
             return stackIn_24_0;
           }
-          if (ee.a(-1, var6, var5)) {
+          if (ee.containsNameOrVariant(-1, var6, var5)) {
             stackIn_28_0 = GameClient.field_t;
             return stackIn_28_0;
           }

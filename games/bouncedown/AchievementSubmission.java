@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     static String field_l;
     int field_j;
     static boolean field_p;
@@ -13,7 +13,7 @@ final class ke extends IntrusiveNode {
     static String field_n;
     int field_g;
 
-    final static void a(java.awt.Canvas param0, boolean param1, boolean param2) {
+    final static void renderClientFrame(java.awt.Canvas param0, boolean param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -26,10 +26,10 @@ final class ke extends IntrusiveNode {
           if (!param2) {
             return;
           }
-          if (10 > sa.field_k) {
+          if (10 > LeaderboardQuery.field_k) {
             var3_int = 0;
-            if (ae.field_b) {
-              ae.field_b = false;
+            if (HuffmanDecoder.field_b) {
+              HuffmanDecoder.field_b = false;
               var3_int = 1;
             }
             IntrusiveNode.a(var3_int != 0, IntHashTable.field_d, -24, BouncedownMenu.getClientLoadingStatusText((byte) -26), LogoMesh.getClientLoadingProgressPercent((byte) -105));
@@ -73,7 +73,7 @@ final class ke extends IntrusiveNode {
           return param0 + 1;
         }
         java.awt.Canvas var3 = (java.awt.Canvas) null;
-        ke.a((java.awt.Canvas) null, false, false);
+        AchievementSubmission.renderClientFrame((java.awt.Canvas) null, false, false);
         param0 = param0 | param0 >>> 1;
         param0 = param0 | param0 >>> 2;
         param0 = param0 | param0 >>> 4;
@@ -82,7 +82,7 @@ final class ke extends IntrusiveNode {
         return param0 + 1;
     }
 
-    public static void a(int param0) {
+    public static void clearAchievementSharedReferences(int param0) {
         if (param0 == -196) {
           field_m = null;
           field_l = null;
@@ -90,13 +90,13 @@ final class ke extends IntrusiveNode {
           return;
         }
         java.awt.Canvas var2 = (java.awt.Canvas) null;
-        ke.a((java.awt.Canvas) null, true, false);
+        AchievementSubmission.renderClientFrame((java.awt.Canvas) null, true, false);
         field_m = null;
         field_l = null;
         field_n = null;
     }
 
-    ke(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_k = param3;
         this.field_j = param4;
         this.field_g = param0;

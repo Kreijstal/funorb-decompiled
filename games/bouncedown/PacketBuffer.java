@@ -189,7 +189,7 @@ class PacketBuffer extends IntrusiveNode {
           }
           if (param1 >= -52) {
             var11 = (RgbSprite[]) null;
-            PacketBuffer.a((RgbSprite[]) null, 99, -16, (byte) -80);
+            PacketBuffer.setMenuOverlayFrame((RgbSprite[]) null, 99, -16, (byte) -80);
           }
           this.writeLong56(494545288, var3_long);
           this.writeLong56(494545288, var5);
@@ -361,7 +361,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void a(RgbSprite[] param0, int param1, int param2, byte param3) {
+    final static void setMenuOverlayFrame(RgbSprite[] param0, int param1, int param2, byte param3) {
         try {
           cf.field_g = new NineSliceSprite(param0);
           ArchiveProvider.field_a = param1;
@@ -476,7 +476,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void g(int param0) {
+    final static void initializeKeyCodeMappings(int param0) {
         RichTextLayout.field_o[61] = 27;
         RichTextLayout.field_o[59] = 57;
         RichTextLayout.field_o[91] = 42;
@@ -519,7 +519,7 @@ class PacketBuffer extends IntrusiveNode {
         return -32768 + this.readUnsignedShort(-1640531527);
     }
 
-    final static void a(BitmapFont param0, String param1, int param2, boolean param3, TextLineMetrics param4) {
+    final static void populateTextCharacterOffsets(BitmapFont param0, String param1, int param2, boolean param3, TextLineMetrics param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -540,7 +540,7 @@ class PacketBuffer extends IntrusiveNode {
           var6 = -1;
           var7 = 1;
           if (param3) {
-            PacketBuffer.e((byte) 50);
+            PacketBuffer.hasAppletStartupMarker((byte) 50);
           }
           while (param1.length() > var7) {
             var8 = param1.charAt(var7);
@@ -811,7 +811,7 @@ class PacketBuffer extends IntrusiveNode {
         this.payload[fieldTemp$1] = (byte)param1;
     }
 
-    final static boolean e(byte param0) {
+    final static boolean hasAppletStartupMarker(byte param0) {
         if (param0 <= 32) {
           return true;
         }

@@ -108,7 +108,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            sa.a((byte) -97, var1);
+            LeaderboardQuery.writeReflectionCheckResult((byte) -97, var1);
             ReflectionCheck.field_p.backpatchByteLength(-var2 + var1.position, true);
           }
           return;

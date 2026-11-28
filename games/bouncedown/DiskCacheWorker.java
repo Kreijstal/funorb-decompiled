@@ -92,7 +92,7 @@ final class DiskCacheWorker implements Runnable {
         int var2 = 0;
         int var3 = 0;
         long var4 = 0L;
-        sa var4_ref_sa = null;
+        LeaderboardQuery var4_ref_sa = null;
         int var5 = 0;
         LeaderboardSubmission var6 = null;
         int var6_int = 0;
@@ -127,10 +127,10 @@ final class DiskCacheWorker implements Runnable {
           var2 = var27.readUnsignedByte((byte) -91);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(-1640531527);
-            var4_ref_sa = (sa) (LoginCredentialsFactory.field_f.beginForward((byte) -113));
+            var4_ref_sa = (LeaderboardQuery) (LoginCredentialsFactory.field_f.beginForward((byte) -113));
             while (var4_ref_sa != null) {
               if (var3 != var4_ref_sa.field_n) {
-                var4_ref_sa = (sa) (LoginCredentialsFactory.field_f.nextForward((byte) -65));
+                var4_ref_sa = (LeaderboardQuery) (LoginCredentialsFactory.field_f.nextForward((byte) -65));
                 continue;
               }
               break;

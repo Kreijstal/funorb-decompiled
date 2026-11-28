@@ -543,7 +543,7 @@ final class BouncedownMenuEntry {
             this.field_l = this.field_l - 6;
           }
           this.field_l = this.field_l + 24;
-          var11 = ae.field_f % 24;
+          var11 = HuffmanDecoder.field_f % 24;
           if (var11 <= 12) {
             a.field_f.draw(var10, var9 + (this.field_l + re.field_a.field_q - a.field_f.field_q));
           } else {
@@ -556,7 +556,7 @@ final class BouncedownMenuEntry {
             this.field_l = this.field_l - 6;
           }
           this.field_l = this.field_l + 22;
-          DisplayNameSelectionPanel.field_F.drawWithOpacity(var10, var9 + this.field_l, (int)(128.0 + 128.0 * Math.sin((double)(ae.field_f / 4))));
+          DisplayNameSelectionPanel.field_F.drawWithOpacity(var10, var9 + this.field_l, (int)(128.0 + 128.0 * Math.sin((double)(HuffmanDecoder.field_f / 4))));
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(var4 + 60 - ResourceArchive.field_e.stringWidth(Bounce.field_A[7]) / 2, 16741888, 480, 1, Bounce.field_A[7], this.field_l, 0, var5, 20066, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, -1, 0, 12, 16777215, Bounce.field_A[8], 1, 80, this.field_l) * 12;
@@ -564,7 +564,7 @@ final class BouncedownMenuEntry {
             this.field_l = this.field_l - 6;
           }
           this.field_l = this.field_l + 22;
-          fd.field_n[ae.field_f / 8 % 6].draw(var10, var9 + this.field_l);
+          fd.field_n[HuffmanDecoder.field_f / 8 % 6].draw(var10, var9 + this.field_l);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(57 + (var4 - ResourceArchive.field_e.stringWidth(Bounce.field_A[9]) / 2), 16741888, 480, 1, Bounce.field_A[9], this.field_l, 0, var5, param1 - 16721822, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, -1, 0, 12, 16777215, Bounce.field_A[10], 1, 80, this.field_l) * 12;
@@ -572,17 +572,17 @@ final class BouncedownMenuEntry {
             this.field_l = this.field_l + 4;
           }
           this.field_l = this.field_l + 26;
-          MatchingFieldValidator.field_j[ae.field_f / 8 % 3].draw(var10, this.field_l + var9);
+          MatchingFieldValidator.field_j[HuffmanDecoder.field_f / 8 % 3].draw(var10, this.field_l + var9);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[11]) / 2) + (60 + var4), 16741888, 480, 1, Bounce.field_A[11], this.field_l, 0, var5, 20066, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, param1 - 16741889, 0, 12, 16777215, Bounce.field_A[12], 1, 80, this.field_l) * 12;
           this.field_l = this.field_l + 22;
-          wb.field_e[ae.field_f / 8 % 3].draw(var10, this.field_l + var9);
+          wb.field_e[HuffmanDecoder.field_f / 8 % 3].draw(var10, this.field_l + var9);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[13]) / 2) + 60 + var4, 16741888, 480, 1, Bounce.field_A[13], this.field_l, 0, var5, 20066, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + 12 * this.drawShadowedBodyParagraph(480, 480, param1 - 16741889, 0, 12, 16777215, Bounce.field_A[14], 1, 80, this.field_l);
           this.field_l = this.field_l + 22;
-          field_h[ae.field_f / 8 % 4].draw(var10, var9 + this.field_l);
+          field_h[HuffmanDecoder.field_f / 8 % 4].draw(var10, var9 + this.field_l);
           nl.field_d[0].draw(var10, this.field_l + var9 - nl.field_d[0].field_q);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(-(ResourceArchive.field_e.stringWidth(Bounce.field_A[15]) / 2) + (var4 + 60), 16741888, 480, 1, Bounce.field_A[15], this.field_l, 0, var5, param1 ^ 16726114, 20);
           this.field_l = this.field_l + 8;

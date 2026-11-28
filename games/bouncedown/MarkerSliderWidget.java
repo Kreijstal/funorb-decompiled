@@ -293,9 +293,9 @@ final class MarkerSliderWidget extends InteractiveWidget {
           }
           var4_ref_StringLifetime1 = var1.readString(true);
           var5_ref = var1.readString(true);
-          var6_ref = hf.a(var4_ref_StringLifetime1, true);
+          var6_ref = hf.findSocialListEntry(var4_ref_StringLifetime1, true);
           if (null == var6_ref) {
-            var6_ref = hf.a(var5_ref, true);
+            var6_ref = hf.findSocialListEntry(var5_ref, true);
             if (var6_ref != null) {
               NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
             }

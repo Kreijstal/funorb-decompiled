@@ -21,7 +21,7 @@ final class fa {
         return var1 + SocketArchiveNetworkClient.field_n;
     }
 
-    final static Boolean b(int param0) {
+    final static Boolean consumeLoginResponseFlag(int param0) {
         Boolean var1 = null;
         Boolean var1Lifetime1;
         if (param0 != 1) {
@@ -35,7 +35,7 @@ final class fa {
         return var1Lifetime1;
     }
 
-    final static ResourceArchive a(byte param0, int param1) {
+    final static ResourceArchive openStandardResourceArchive(byte param0, int param1) {
         if (param0 == -76) {
           return DelayedIncomingPacket.openCachedResourceArchive(false, (byte) -95, false, param1, true, 1);
         }

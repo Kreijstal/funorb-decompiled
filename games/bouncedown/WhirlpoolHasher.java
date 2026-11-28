@@ -14,7 +14,7 @@ final class WhirlpoolHasher {
     private long[] field_o;
     private int field_j;
     private long[] field_h;
-    static ae field_d;
+    static HuffmanDecoder field_d;
     static java.awt.Font field_a;
     private byte[] field_l;
     static String field_b;

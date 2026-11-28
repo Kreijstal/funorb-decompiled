@@ -130,7 +130,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_43_2 = this.computeJustificationStep(param1.stringWidth(var13), param0, -127, var13);
               }
-              PacketBuffer.a(stackIn_42_0, stackIn_42_1, stackIn_43_2, false, var14);
+              PacketBuffer.populateTextCharacterOffsets(stackIn_42_0, stackIn_42_1, stackIn_43_2, false, var14);
             }
             var11 = var11 + param7;
             this.field_a[var12Lifetime1] = var14;
@@ -222,7 +222,7 @@ final class RichTextLayout extends TextLayout {
           var10.field_a[0] = -param1.stringWidth(param0) + param4;
           int var7 = 117 / ((1 - param3) / 57);
           var10.field_a[param0.length()] = param4;
-          PacketBuffer.a(param1, param0, 0, false, var10);
+          PacketBuffer.populateTextCharacterOffsets(param1, param0, 0, false, var10);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "mb.R(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -257,7 +257,7 @@ final class RichTextLayout extends TextLayout {
           var7 = param2.stringWidth(param1);
           var8.field_a[0] = param3 - (var7 >> 1);
           var8.field_a[param1.length()] = param3 + (var7 >> 1);
-          PacketBuffer.a(param2, param1, 0, param4, var8);
+          PacketBuffer.populateTextCharacterOffsets(param2, param1, 0, param4, var8);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "mb.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -285,7 +285,7 @@ final class RichTextLayout extends TextLayout {
           var7 = this.initializeSingleLineMetrics(param1, (byte) 100, param0, param4);
           var7.field_a[0] = param3;
           var7.field_a[param0.length()] = param4.stringWidth(param0) + param3;
-          PacketBuffer.a(param4, param0, 0, false, var7);
+          PacketBuffer.populateTextCharacterOffsets(param4, param0, 0, false, var7);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "mb.S(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

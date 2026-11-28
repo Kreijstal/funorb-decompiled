@@ -35,7 +35,7 @@ final class ViewportControllerSupport {
         RuntimeException var3_ref = null;
         var6 = Bounce.field_N;
         try {
-          var3 = ih.a(param2, param1, false);
+          var3 = ih.validateDisplayName(param2, param1, false);
           var4 = 68 / ((-7 - param0) / 57);
           if (var3 != null) {
             stackIn_3_0 = var3;

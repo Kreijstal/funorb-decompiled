@@ -134,7 +134,7 @@ final class LogoMesh {
     }
 
     final static int getClientLoadingProgressPercent(byte param0) {
-        if (sa.field_k < 2) {
+        if (LeaderboardQuery.field_k < 2) {
           return 0;
         }
         if (0 == Slime.field_a) {

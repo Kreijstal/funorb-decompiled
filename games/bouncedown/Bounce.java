@@ -23,15 +23,15 @@ public final class Bounce extends GameClient {
             AccountCreationResultPanel.field_pb = null;
             RichTextWidget.e((byte) -44);
           }
-          WhirlpoolHasher.field_c = fa.a((byte) -76, 1);
-          IntrusiveNode.field_e = fa.a((byte) -76, 2);
+          WhirlpoolHasher.field_c = fa.openStandardResourceArchive((byte) -76, 1);
+          IntrusiveNode.field_e = fa.openStandardResourceArchive((byte) -76, 2);
           if (param0 != -16) {
             this.renderClientFrame(-122);
           }
-          MidiPcmStream.field_D = fa.a((byte) -76, 5);
-          SlimeCollisionSupport.field_e = fa.a((byte) -76, 3);
-          ub.field_a = fa.a((byte) -76, 4);
-          va.field_c = fa.a((byte) -76, 6);
+          MidiPcmStream.field_D = fa.openStandardResourceArchive((byte) -76, 5);
+          SlimeCollisionSupport.field_e = fa.openStandardResourceArchive((byte) -76, 3);
+          ub.field_a = fa.openStandardResourceArchive((byte) -76, 4);
+          va.field_c = fa.openStandardResourceArchive((byte) -76, 6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -235,7 +235,7 @@ public final class Bounce extends GameClient {
           QuickChatPhraseDefinition.clearStaticResources((byte) 100);
           WeightedObjectCache.clearStaticReferences(0);
           ViewportControllerSupport.clearStaticReferences(1567641170);
-          ae.clearStaticReferences((byte) -119);
+          HuffmanDecoder.clearStaticReferences((byte) -119);
           fl.clearStaticReferences(8192);
           ta.resetStaticState(0);
           SocketConnector.clearStaticReferences(22085);
@@ -275,7 +275,7 @@ public final class Bounce extends GameClient {
           ja.a(false);
           NodeHashTableIterator.clearStaticReferences(8832);
           SecondaryNodeDequeIterator.clearStaticReferences(true);
-          sa.clearCp1252ExtensionTable(true);
+          LeaderboardQuery.clearCp1252ExtensionTable(true);
           LeaderboardSubmission.clearStaticReferences((byte) -53);
           w.resetStaticState(62771140);
           qa.a(19108);
@@ -288,7 +288,7 @@ public final class Bounce extends GameClient {
           SocialListEntry.clearSocialListSharedReferences(4);
           qg.clearStaticReferences((byte) 57);
           ld.clearStaticReferences(false);
-          ke.a(-196);
+          AchievementSubmission.clearAchievementSharedReferences(-196);
           AccountRequestState.releaseStatics((byte) -114);
           AccountServiceResult.a((byte) -75);
           NameCheckRequest.clearStaticReferences((byte) -101);
@@ -440,9 +440,9 @@ public final class Bounce extends GameClient {
               LoginPanel.field_F.removeFirst((byte) -52);
             }
           }
-          ae.field_f = ae.field_f + 1;
-          if (ae.field_f >= 256) {
-            ae.field_f = ae.field_f - 256;
+          HuffmanDecoder.field_f = HuffmanDecoder.field_f + 1;
+          if (HuffmanDecoder.field_f >= 256) {
+            HuffmanDecoder.field_f = HuffmanDecoder.field_f - 256;
           }
           ToggleButton.field_C = ToggleButton.field_C + 0.1;
           if (256.0 <= ToggleButton.field_C) {
@@ -871,7 +871,7 @@ public final class Bounce extends GameClient {
         int stackIn_71_1 = 0;
         boolean stackIn_72_2 = false;
         RuntimeException decompiledCaughtException = null;
-        ke var2 = null;
+        AchievementSubmission var2 = null;
         int var2_int = 0;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -921,10 +921,10 @@ public final class Bounce extends GameClient {
                 MusicPatchPcmStream.field_o.field_l = true;
               }
               TextLayout.resetDialogTransitionsAndTooltips((byte) -127);
-              var2 = (ke) (IterableNodeHashTable.field_c.beginForward((byte) -104));
+              var2 = (AchievementSubmission) (IterableNodeHashTable.field_c.beginForward((byte) -104));
               while (null != var2) {
                 re.a((byte) 109, var2, 4);
-                var2 = (ke) (IterableNodeHashTable.field_c.nextForward((byte) 70));
+                var2 = (AchievementSubmission) (IterableNodeHashTable.field_c.nextForward((byte) 70));
                 if (var3 != 0) {
                   decompiledFrameCompleted0 = false;
                   break;
@@ -1009,7 +1009,7 @@ public final class Bounce extends GameClient {
           if (var2_intLifetime1 == 0 ||
             var2_intLifetime1 == 1) {
             rk.resendPendingPlayerData(3, (byte) -29);
-            ih.a(4, -1);
+            ih.resendPendingGameServiceRequests(4, -1);
           }
           if (var2_intLifetime1 != 2) {
             return;
@@ -1206,12 +1206,12 @@ public final class Bounce extends GameClient {
             }
             if (null != MidiPcmStream.field_D && (!MidiPcmStream.field_D.ensureIndexLoaded(67) ||
               !MidiPcmStream.field_D.tryLoadAllGroups((byte) -43))) {
-              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(ke.field_n, MidiPcmStream.field_D, param1 ^ 3260, vk.field_e), -120, 30.0f);
+              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(AchievementSubmission.field_n, MidiPcmStream.field_D, param1 ^ 3260, vk.field_e), -120, 30.0f);
               return;
             }
             if (SlimeCollisionSupport.field_e != null && (!SlimeCollisionSupport.field_e.ensureIndexLoaded(param1 - 3027) ||
               !SlimeCollisionSupport.field_e.tryLoadAllGroups((byte) -113))) {
-              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(ke.field_n, SlimeCollisionSupport.field_e, 130, vk.field_e), param1 - 3156, 40.0f);
+              AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(AchievementSubmission.field_n, SlimeCollisionSupport.field_e, 130, vk.field_e), param1 - 3156, 40.0f);
               return;
             }
             if (null != ub.field_a && (!ub.field_a.ensureIndexLoaded(94) ||
@@ -1514,7 +1514,7 @@ public final class Bounce extends GameClient {
             } else {
               stackIn_12_1 = ResourceArchive.field_f;
             }
-            ke.a((java.awt.Canvas) (stackIn_11_0), stackIn_12_1, true);
+            AchievementSubmission.renderClientFrame((java.awt.Canvas) (stackIn_11_0), stackIn_12_1, true);
             return;
           }
           if (!AwtRasterBuffer.field_c) {
@@ -1896,7 +1896,7 @@ public final class Bounce extends GameClient {
           if (!decompiledSharedTail0) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
             SoftwareRasterizer.fillRectangle(-7 - hj.a(24777) / 2 + 320, 240 - (NameSuggestionsPanel.getMenuStackHeight(-21065) / 2 + 8), 14 + hj.a(24777), 16 + NameSuggestionsPanel.getMenuStackHeight(-21065), 0);
-            PacketBuffer.a(ig.field_d, 12, 12, (byte) -126);
+            PacketBuffer.setMenuOverlayFrame(ig.field_d, 12, 12, (byte) -126);
             decompiledSharedTail0 = (var9 != 0);
           }
           if ((decompiledSharedTail0) &&

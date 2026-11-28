@@ -63,7 +63,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void updateDialogInput(byte param0, int param1) {
-        hf.a(false);
+        hf.pollAccountInterfaceAction(false);
         int var2 = 66 / ((13 - param0) / 36);
     }
 

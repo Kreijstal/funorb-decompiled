@@ -21,7 +21,7 @@ final class hi {
         if (10 > ContentTransitionDialog.field_U) {
           return false;
         }
-        if (sa.field_k >= 13) {
+        if (LeaderboardQuery.field_k >= 13) {
           return true;
         }
         return false;

@@ -53,7 +53,7 @@ final class pg {
           if (param0 != 2) {
             pg.a(103);
           }
-          if (PacketBuffer.e((byte) 104)) {
+          if (PacketBuffer.hasAppletStartupMarker((byte) 104)) {
             var8.showAccountCreationConnectionFailure((byte) -52);
             return true;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh implements h {
+final class rh implements DirectSoundBackend {
     private com.ms.directX.DSBufferDesc[] field_a;
     private com.ms.directX.DSCursors[] field_b;
 

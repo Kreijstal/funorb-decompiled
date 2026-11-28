@@ -62,18 +62,18 @@ class ih extends fd {
         field_db = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingGameServiceRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        ke var4 = null;
+        AchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Bounce.field_N;
         try {
-          var4 = (ke) (IntrusiveNodeHashTable.field_d.beginForward((byte) -107));
+          var4 = (AchievementSubmission) (IntrusiveNodeHashTable.field_d.beginForward((byte) -107));
           while (var4 != null) {
             NameCheckRequest.a(var4, param0, -22762);
-            var4 = (ke) (IntrusiveNodeHashTable.field_d.nextForward((byte) -127));
+            var4 = (AchievementSubmission) (IntrusiveNodeHashTable.field_d.nextForward((byte) -127));
           }
           if (param1 != -1) {
             field_X = -78;
@@ -91,7 +91,7 @@ class ih extends fd {
         }
     }
 
-    final static String a(boolean param0, CharSequence param1, boolean param2) {
+    final static String validateDisplayName(boolean param0, CharSequence param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
@@ -168,7 +168,7 @@ class ih extends fd {
         }
     }
 
-    private final void a(int param0, ih param1) {
+    private final void copySetPropertiesFrom(int param0, ih param1) {
         RuntimeException stackIn_95_0 = null;
         StringBuilder stackIn_95_1 = null;
         String stackIn_96_2 = null;
@@ -326,7 +326,7 @@ class ih extends fd {
         this.field_A = -2147483648;
         try {
           this.field_d = param0;
-          this.a(-1, param1);
+          this.copySetPropertiesFrom(-1, param1);
           if (param6 != null) {
             this.field_fb = param6;
           }

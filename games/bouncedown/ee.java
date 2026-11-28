@@ -6,7 +6,7 @@ final class ee {
     static int field_b;
     static int field_a;
 
-    final static boolean a(ResourceArchive param0, byte param1) {
+    final static boolean tryLoadAllArchiveGroups(ResourceArchive param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -32,7 +32,7 @@ final class ee {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsNameOrVariant(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

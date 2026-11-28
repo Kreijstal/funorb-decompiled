@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ae {
+final class HuffmanDecoder {
     static int[] field_c;
     static volatile boolean field_b;
     static int field_f;
@@ -26,7 +26,7 @@ final class ae {
         field_c = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Name(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -65,11 +65,11 @@ final class ae {
         }
     }
 
-    private ae() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 
-    final int a(byte[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
+    final int decodeHuffmanBytes(byte[] param0, int param1, int param2, byte[] param3, int param4, int param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -272,7 +272,7 @@ final class ae {
         }
     }
 
-    final static String a(byte param0, Throwable param1) throws IOException {
+    final static String formatCompactStackTrace(byte param0, Throwable param1) throws IOException {
         String var5 = null;
         BufferedReader var6 = null;
         String var7 = null;

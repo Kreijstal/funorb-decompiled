@@ -49,7 +49,7 @@ final class uf {
     final boolean b(int param0) {
         if (param0 > -15) {
           field_a = 89;
-          if (ae.field_g == this) {
+          if (HuffmanDecoder.field_g == this) {
             return true;
           }
           if (Platform.field_e != this) {
@@ -57,7 +57,7 @@ final class uf {
           }
           return true;
         }
-        if (ae.field_g == this) {
+        if (HuffmanDecoder.field_g == this) {
           return true;
         }
         if (Platform.field_e == this) {

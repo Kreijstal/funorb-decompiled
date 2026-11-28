@@ -6,7 +6,7 @@ final class rk {
 
     final static void resendPendingPlayerData(int param0, byte param1) {
         int var3 = 0;
-        sa var4 = null;
+        LeaderboardQuery var4 = null;
         LeaderboardSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -20,10 +20,10 @@ final class rk {
             mi.writeLeaderboardSubmissionPacket(param0, -115, var5);
             var5 = (LeaderboardSubmission) (of.field_b.nextForward((byte) -18));
           }
-          var4 = (sa) (LoginCredentialsFactory.field_f.beginForward((byte) -58));
+          var4 = (LeaderboardQuery) (LoginCredentialsFactory.field_f.beginForward((byte) -58));
           while (var4 != null) {
             AsyncAssetDownload.writeLeaderboardRequest(-17765, var4, param0);
-            var4 = (sa) (LoginCredentialsFactory.field_f.nextForward((byte) -29));
+            var4 = (LeaderboardQuery) (LoginCredentialsFactory.field_f.nextForward((byte) -29));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

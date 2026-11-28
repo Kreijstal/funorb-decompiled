@@ -269,7 +269,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild(dupTemp$0, true);
           this.field_i = this.field_i + (5 + ((UiWidget) ((Object) var12)).field_m);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_i, -20 + this.field_k, 25, this.field_z, false, 80, 3, var7, 16777215, ae.field_d);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_i, -20 + this.field_k, 25, this.field_z, false, 80, 3, var7, 16777215, HuffmanDecoder.field_d);
           var13 = dupTemp$1;
           this.addChild(dupTemp$1, true);
           this.field_D.field_n = (WidgetEventListener) (this);
@@ -422,7 +422,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           LoginPanel.a((byte) -62, (ResourceArchive) null);
         }
         boolean decompiledFrameRemainder0 = true;
-        if (sa.field_k >= 20 &&
+        if (LeaderboardQuery.field_k >= 20 &&
           hi.a((byte) -126) && (!(0 < nb.field_d) ||
           cg.a(param0 + 31078))) {
           stackIn_9_0 = false;

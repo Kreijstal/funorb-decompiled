@@ -179,7 +179,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        ke var11 = null;
+        AchievementSubmission var11 = null;
         CipherPacketBuffer var12 = null;
         ld var13 = null;
         int[] var14 = null;
@@ -216,7 +216,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (1 == var2) {
-            var11 = (ke) (IntrusiveNodeHashTable.field_d.beginForward((byte) -72));
+            var11 = (AchievementSubmission) (IntrusiveNodeHashTable.field_d.beginForward((byte) -72));
             if (var11 != null) {
               var11.unlink(2);
               return;

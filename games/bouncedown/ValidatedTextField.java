@@ -86,7 +86,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = ae.a((byte) -114, param0);
+              var3 = HuffmanDecoder.formatCompactStackTrace((byte) -114, param0);
             }
             if (param2 != null) {
               if (param0 != null) {
@@ -110,10 +110,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_15_2 = null;
             stackIn_15_3 = ResourceArchive.field_j.getCodeBase();
             stackIn_15_4 = new StringBuilder().append("clienterror.ws?c=").append(NameSuggestionsPanel.field_E).append("&u=");
-            if (ke.field_m != null) {
+            if (AchievementSubmission.field_m != null) {
               stackIn_16_1 = null;
               stackIn_16_2 = null;
-              stackIn_16_5 = ke.field_m;
+              stackIn_16_5 = AchievementSubmission.field_m;
             } else {
               stackIn_16_1 = null;
               stackIn_16_2 = null;

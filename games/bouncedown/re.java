@@ -33,7 +33,7 @@ final class re {
         }
     }
 
-    final static void a(byte param0, ke param1, int param2) {
+    final static void a(byte param0, AchievementSubmission param1, int param2) {
         try {
           if (param0 != 109) {
             field_a = (RgbSprite) null;

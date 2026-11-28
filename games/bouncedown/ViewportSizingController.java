@@ -73,7 +73,7 @@ final class ViewportSizingController {
           if (var2 != 0) {
             if (var2 >= 128 &&
               var2 < 160) {
-              var3 = sa.field_j[-128 + var2];
+              var3 = LeaderboardQuery.field_j[-128 + var2];
               if (0 == var3) {
                 var3 = 63;
               }
@@ -87,7 +87,7 @@ final class ViewportSizingController {
         if (var2Lifetime1 != 0) {
           if (var2Lifetime1 >= 128 &&
             var2Lifetime1 < 160) {
-            var3Lifetime1 = sa.field_j[-128 + var2Lifetime1];
+            var3Lifetime1 = LeaderboardQuery.field_j[-128 + var2Lifetime1];
             if (0 == var3Lifetime1) {
               var3Lifetime1 = 63;
             }

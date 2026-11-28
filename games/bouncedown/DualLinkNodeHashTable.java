@@ -88,15 +88,15 @@ final class DualLinkNodeHashTable {
         return (RgbSprite) null;
     }
 
-    final static ke queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
-        ke var8 = null;
+    final static AchievementSubmission queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
+        AchievementSubmission var8 = null;
         if (param5 <= -125) {
-          var8 = new ke(param0, param2, param3, param1, param7, param6);
+          var8 = new AchievementSubmission(param0, param2, param3, param1, param7, param6);
           IntrusiveNodeHashTable.field_d.addLast(1, var8);
           NameCheckRequest.a(var8, param4, -22762);
           return var8;
         }
-        return (ke) null;
+        return (AchievementSubmission) null;
     }
 
     final static EmailValidationError validateEmailAddress(String param0, int param1) {

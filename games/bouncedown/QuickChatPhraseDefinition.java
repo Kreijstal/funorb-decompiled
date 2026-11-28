@@ -101,7 +101,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], ae.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], var3);
+        RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], var3);
         vb.a((byte) 122);
         if (!param0) {
           QuickChatPhraseDefinition.createLoginNameInput(-101);

@@ -186,7 +186,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         try {
           if (og.field_c == this &&
             !FullscreenFocusCanvas.field_d) {
-            ae.field_b = true;
+            HuffmanDecoder.field_b = true;
             if (ReflectionCheck.field_k &&
               -jc.field_k + fa.correctedCurrentTimeMillis(125) > 1000L) {
               var2 = param0.getClipBounds();
@@ -299,7 +299,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           MusicPatchEnvelope.field_h.requestFocus();
           ResourceArchive.field_f = true;
           GuestPlayConfirmationForm.field_H = true;
-          ae.field_b = true;
+          HuffmanDecoder.field_b = true;
           AwtRasterBuffer.field_f = false;
           jc.field_k = fa.correctedCurrentTimeMillis(-73);
           return;
@@ -843,7 +843,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           fieldTemp$1 = fl.field_a;
           fl.field_a = fl.field_a + 1;
           if (fieldTemp$1 > 50) {
-            ae.field_b = true;
+            HuffmanDecoder.field_b = true;
             fl.field_a = fl.field_a - 50;
             MusicPatchEnvelope.field_h.setSize(MidiNoteMask.field_i, jc.field_i);
             MusicPatchEnvelope.field_h.setVisible(true);
@@ -875,7 +875,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         RuntimeException decompiledCaughtException = null;
         try {
           GuestPlayConfirmationForm.field_H = true;
-          ae.field_b = true;
+          HuffmanDecoder.field_b = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

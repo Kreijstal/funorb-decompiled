@@ -443,7 +443,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
           }
           ConfirmedEmailAvailabilityValidator.field_n = new int[EmailFormatValidator.field_p];
           ResourceArchive.field_g = new byte[EmailFormatValidator.field_p][];
-          ae.field_c = new int[EmailFormatValidator.field_p];
+          HuffmanDecoder.field_c = new int[EmailFormatValidator.field_p];
           ph.field_c = new byte[EmailFormatValidator.field_p][];
           NameCheckRequest.field_i = new int[EmailFormatValidator.field_p];
           ih.field_V = new int[EmailFormatValidator.field_p];
@@ -455,7 +455,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             ConfirmedEmailAvailabilityValidator.field_n[var4] = var16.readUnsignedShort(-1640531527);
           }
           for (var4Lifetime1 = 0; EmailFormatValidator.field_p > var4Lifetime1; var4Lifetime1++) {
-            ae.field_c[var4Lifetime1] = var17.readUnsignedShort(-1640531527);
+            HuffmanDecoder.field_c[var4Lifetime1] = var17.readUnsignedShort(-1640531527);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < EmailFormatValidator.field_p; var4Lifetime2++) {
             ih.field_V[var4Lifetime2] = var17.readUnsignedShort(-1640531527);

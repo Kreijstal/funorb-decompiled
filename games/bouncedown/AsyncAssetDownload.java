@@ -186,7 +186,7 @@ final class AsyncAssetDownload implements Runnable {
         return false;
     }
 
-    final static void writeLeaderboardRequest(int param0, sa param1, int param2) {
+    final static void writeLeaderboardRequest(int param0, LeaderboardQuery param1, int param2) {
         CipherPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;

@@ -39,7 +39,7 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_l.field_a.findIndex(param2 ^ -16444, ae.a(param2 - 51781023, var6));
+          var4_int = this.field_l.field_a.findIndex(param2 ^ -16444, HuffmanDecoder.hashCp1252Name(param2 - 51781023, var6));
           if (!this.validateGroupId(var4_int, false)) {
             return false;
           }
@@ -48,7 +48,7 @@ final class ResourceArchive {
             return stackIn_9_0;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_l.field_k[var4_int].findIndex(-122, ae.a(-51764539, var7));
+          var5 = this.field_l.field_k[var4_int].findIndex(-122, HuffmanDecoder.hashCp1252Name(-51764539, var7));
           stackIn_11_0 = this.tryLoadFile(var4_int, var5, (byte) -14);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -218,7 +218,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_l.field_a.findIndex(-55, ae.a(-51764539, var4));
+          var3_int = this.field_l.field_a.findIndex(-55, HuffmanDecoder.hashCp1252Name(-51764539, var4));
           if (param1) {
             field_g = (byte[][]) (this.field_o[0]);
           }
@@ -309,7 +309,7 @@ final class ResourceArchive {
             ((byte[]) (this.field_o[1]))[0] = (byte) 78;
           }
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_l.field_a.findIndex(-86, ae.a(-51764539, var4));
+          var3_int = this.field_l.field_a.findIndex(-86, HuffmanDecoder.hashCp1252Name(-51764539, var4));
           if (0 <= var3_int) {
             return true;
           }
@@ -350,7 +350,7 @@ final class ResourceArchive {
             return stackIn_5_0;
           }
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_l.field_a.findIndex(-64, ae.a(-51764539, var4));
+          var3_int = this.field_l.field_a.findIndex(-64, HuffmanDecoder.hashCp1252Name(-51764539, var4));
           stackIn_7_0 = this.getGroupLoadPercent(var3_int, 0);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -455,13 +455,13 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_l.field_a.findIndex(-73, ae.a(-51764539, var7));
+          var5 = this.field_l.field_a.findIndex(-73, HuffmanDecoder.hashCp1252Name(-51764539, var7));
           if (!this.validateGroupId(var5, false)) {
             stackIn_5_0 = null;
             return (byte[]) (stackIn_5_0);
           }
           var8 = (CharSequence) ((Object) param1);
-          var6 = this.field_l.field_k[var5].findIndex(-96, ae.a(-51764539, var8));
+          var6 = this.field_l.field_k[var5].findIndex(-96, HuffmanDecoder.hashCp1252Name(-51764539, var8));
           stackIn_7_0 = this.getFile(104, var6, var5);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -521,7 +521,7 @@ final class ResourceArchive {
           var5 = -1 / ((51 - param2) / 44);
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_l.field_k[param0].findIndex(-79, ae.a(-51764539, var6));
+          var4_int = this.field_l.field_k[param0].findIndex(-79, HuffmanDecoder.hashCp1252Name(-51764539, var6));
           if (this.validateFileId(param0, var4_int, 0)) {
             stackIn_7_0 = var4_int;
             return stackIn_7_0;
@@ -1019,7 +1019,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_l.field_a.findIndex(-107, ae.a(-51764539, var4));
+          var3_int = this.field_l.field_a.findIndex(-107, HuffmanDecoder.hashCp1252Name(-51764539, var4));
           if (this.validateGroupId(var3_int, param1)) {
             return var3_int;
           }

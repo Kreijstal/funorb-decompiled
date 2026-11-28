@@ -78,7 +78,7 @@ final class BouncedownMenu {
         String stackIn_41_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (2 > sa.field_k) {
+          if (2 > LeaderboardQuery.field_k) {
             stackIn_2_0 = NameCheckRequest.field_e;
             return stackIn_2_0;
           }
