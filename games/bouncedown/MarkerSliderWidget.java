@@ -321,7 +321,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               if (var8 != 0) {
                 break scanLoop1;
               }
-              if (ja.a(stackIn_62_0, 200, var6_ref)) {
+              if (ja.hasHigherSocialListPriority(stackIn_62_0, 200, var6_ref)) {
                 var7_ref = (SocialListEntry) (SocketConnector.field_b.nextForward((byte) -114));
                 continue;
               }

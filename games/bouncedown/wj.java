@@ -23,7 +23,7 @@ final class wj {
         field_d = null;
     }
 
-    final static RgbSprite[] a(byte param0, int param1) {
+    final static RgbSprite[] createSolidCenterPanelSprites(byte param0, int param1) {
         RgbSprite[] var3 = new RgbSprite[9];
         RgbSprite[] var2 = var3;
         if (param0 <= -53) {

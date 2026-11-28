@@ -150,7 +150,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!c.a(param1, false, param2, param3)) {
+          if (!c.loadIndexedSpriteSheet(param1, false, param2, param3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }

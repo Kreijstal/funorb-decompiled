@@ -242,9 +242,9 @@ final class WidgetTheme {
           var6.field_d = 0;
           var7 = new LayeredButtonRenderer(var4, true);
           var7.field_d = 0;
-          var7.setFrameSprites(param0 - 25, wj.a((byte) -67, 8947848));
-          var7.createStateStyle(-1, 1).setFrameSprites(wj.a((byte) -63, 11184810), param0 ^ -33).setTextColor(2236962, param0 ^ -34);
-          this.field_a = (WidgetRenderer) ((Object) new vb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          var7.setFrameSprites(param0 - 25, wj.createSolidCenterPanelSprites((byte) -67, 8947848));
+          var7.createStateStyle(-1, 1).setFrameSprites(wj.createSolidCenterPanelSprites((byte) -63, 11184810), param0 ^ -33).setTextColor(2236962, param0 ^ -34);
+          this.field_a = (WidgetRenderer) ((Object) new FlatCheckboxStyle(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new DialWidgetRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerSliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new LayeredButtonRenderer();

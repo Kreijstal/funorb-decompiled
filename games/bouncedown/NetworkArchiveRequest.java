@@ -76,7 +76,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var5.field_p = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_p, param0);
           }
           if (re.readBooleanBit(106, param0)) {
-            var5.field_v = qg.readPackedByteArray(true, var5.field_v, 16, param0);
+            var5.field_v = MultiplayerLeaderboardRequest.readPackedByteArray(true, var5.field_v, 16, param0);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_v.length; var7++) {
               if ((255 & var5.field_v[var7]) > var6) {

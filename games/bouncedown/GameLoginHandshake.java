@@ -109,13 +109,13 @@ final class GameLoginHandshake {
               var11 = jc.field_g.readNullableString((byte) -95);
               var7 = jc.field_g.readUnsignedByte((byte) -110);
               if ((1 & var7) != 0) {
-                qc.a(-17184);
+                qc.appendCachedClientSeed(-17184);
               }
               if (!param5) {
                 stackIn_43_0 = ((var7 & 8) != 0);
                 hf.field_b = stackIn_43_0;
                 stackIn_46_0 = ((4 & var7) != 0);
-                vk.field_a = stackIn_46_0;
+                LoginFormResources.field_a = stackIn_46_0;
                 if (!hf.field_b) {
                 }
               }
@@ -136,7 +136,7 @@ final class GameLoginHandshake {
               CheckboxStyle.field_a = field_b;
               if (DraggableWidgetContainer.field_E.getType((byte) -124) != BufferedRandomAccessFile.field_h) {
                 if (DraggableWidgetContainer.field_E.getType((byte) -113) == pg.field_b) {
-                  w.field_g.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
+                  LeaderboardPlayerRecord.field_g.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
                 }
               } else {
                 EmailFormatValidator.field_k.saveLoginMethodCookie(1, DiskCacheWorker.b(0));
@@ -146,7 +146,7 @@ final class GameLoginHandshake {
                 DefaultTextWidgetRenderer.persistSettingsCookie(0, DiskCacheWorker.b(0), var11);
               }
               if (0 >= TextHotspotBounds.field_m &&
-                !vk.field_a) {
+                !LoginFormResources.field_a) {
                 try {
                   JavaScriptBridge.callWithoutArguments(DiskCacheWorker.b(0), "unzap", -31185);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {

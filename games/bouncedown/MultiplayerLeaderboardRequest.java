@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg extends IntrusiveNode {
+final class MultiplayerLeaderboardRequest extends IntrusiveNode {
     int field_i;
     static AccountRequestState field_g;
     int field_h;
@@ -110,7 +110,7 @@ final class qg extends IntrusiveNode {
         }
     }
 
-    private qg() throws Throwable {
+    private MultiplayerLeaderboardRequest() throws Throwable {
         throw new Error();
     }
 

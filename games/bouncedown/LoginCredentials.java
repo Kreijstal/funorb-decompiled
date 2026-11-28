@@ -25,7 +25,7 @@ abstract class LoginCredentials {
         if (param0 > -47) {
           return (RgbSprite[]) null;
         }
-        vb.a((byte) 122);
+        FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         return var1;
     }
 
@@ -68,9 +68,9 @@ abstract class LoginCredentials {
           !(param2 <= BouncedownClientSupport.field_b.length)) {
           BouncedownClientSupport.field_b = new int[2 * param2];
         }
-        if (w.field_f == null ||
-          !(param1 + param2 <= w.field_f.length)) {
-          w.field_f = new int[2 * (param2 + param1)];
+        if (LeaderboardPlayerRecord.field_f == null ||
+          !(param1 + param2 <= LeaderboardPlayerRecord.field_f.length)) {
+          LeaderboardPlayerRecord.field_f = new int[2 * (param2 + param1)];
         }
         if (pg.field_a == null ||
           !(pg.field_a.length >= param2)) {
@@ -78,7 +78,7 @@ abstract class LoginCredentials {
         }
         AccountNameAvailabilityValidator.field_n = 2147483647;
         va.field_b = 2147483647;
-        w.field_d = -2147483648;
+        LeaderboardPlayerRecord.field_d = -2147483648;
         DisplayNameSelectionPanel.field_M = 0;
         DialogMessagePane.field_A = -2147483648;
     }

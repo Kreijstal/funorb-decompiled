@@ -60,7 +60,7 @@ final class pg {
           ProxySocketConnectorFactory.field_a = param2;
           cg.field_a = param3;
           LoginPanel.field_L = null;
-          DialWidget.field_B = qg.field_g;
+          DialWidget.field_B = MultiplayerLeaderboardRequest.field_g;
           ej.field_b = param5;
           BouncedownClientSupport.field_a = param6;
           RegistrationAgreementPane.field_z = param4;

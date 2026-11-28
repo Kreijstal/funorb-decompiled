@@ -33,8 +33,8 @@ final class DiskCacheWorker implements Runnable {
           var3 = 115 % ((param0 - 53) / 58);
           var2 = 0;
           while (DisplayNameSelectionPanel.g((byte) -15)) {
-            cf.field_f.a((byte) 110);
-            if (cf.field_f.a(-1)) {
+            cf.field_f.handleMenuSelectionKey((byte) 110);
+            if (cf.field_f.hasSelectionActivationInput(-1)) {
               var1_int = 1;
             }
             if (13 != ArchiveLoadStep.field_f) {
@@ -42,8 +42,8 @@ final class DiskCacheWorker implements Runnable {
             }
             var2 = 1;
           }
-          cf.field_f.a(EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), EmailLoginCredentials.findMenuActionAt(og.field_a, (byte) -125, rk.field_a), -798);
-          if (cf.field_f.a(-1)) {
+          cf.field_f.updatePointerSelection(EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -94, StripedProgressWidget.field_y), EmailLoginCredentials.findMenuActionAt(og.field_a, (byte) -125, rk.field_a), -798);
+          if (cf.field_f.hasSelectionActivationInput(-1)) {
             var1_int = 1;
           }
           var4 = 0;

@@ -267,16 +267,16 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             StrongCacheEntry.field_r = new String[var4];
             ArrayBlockSupport.copyObjectRange(ClientException.field_g, 0, StrongCacheEntry.field_r, 0, var4);
-            vb.field_k = new String[-1 + (var3_int - var4)];
-            ArrayBlockSupport.copyObjectRange(ClientException.field_g, var4 + 1, vb.field_k, 0, var3_int + (-var4 - 1));
+            FlatCheckboxStyle.field_k = new String[-1 + (var3_int - var4)];
+            ArrayBlockSupport.copyObjectRange(ClientException.field_g, var4 + 1, FlatCheckboxStyle.field_k, 0, var3_int + (-var4 - 1));
             if (RegistrationAgreementPane.field_E.length >= StrongCacheEntry.field_r.length) {
               stackIn_57_0 = RegistrationAgreementPane.field_E.length;
             } else {
               stackIn_57_0 = StrongCacheEntry.field_r.length;
             }
             var5 = stackIn_57_0;
-            if (vb.field_k.length > StripedProgressWidget.field_E.length) {
-              stackIn_60_0 = vb.field_k.length;
+            if (FlatCheckboxStyle.field_k.length > StripedProgressWidget.field_E.length) {
+              stackIn_60_0 = FlatCheckboxStyle.field_k.length;
             } else {
               stackIn_60_0 = StripedProgressWidget.field_E.length;
             }
@@ -314,11 +314,11 @@ final class EmailFormatValidator extends TextFieldValidator {
               stackIn_72_0 = DropTargetWidgetContainer.field_E;
               stackIn_72_1 = var8Lifetime3 + (7 + var5);
               stackIn_72_2 = var8Lifetime3;
-              stackIn_72_3 = vb.field_k.length;
+              stackIn_72_3 = FlatCheckboxStyle.field_k.length;
               if (stackIn_72_2 >= stackIn_72_3) {
                 stackIn_75_2 = "";
               } else {
-                stackIn_75_2 = vb.field_k[var8Lifetime3];
+                stackIn_75_2 = FlatCheckboxStyle.field_k[var8Lifetime3];
               }
               stackIn_72_0[stackIn_72_1] = stackIn_75_2;
             }
@@ -389,9 +389,9 @@ final class EmailFormatValidator extends TextFieldValidator {
             var4Lifetime3++;
           }
           if (QuickChatPhraseDefinition.field_u != 2) {
-            cf.field_f.a(param0, -125, EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
+            cf.field_f.resetMenuSelection(param0, -125, EmailLoginCredentials.findMenuActionAt(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
           } else {
-            cf.field_f.a(param0, 99, -1, -1);
+            cf.field_f.resetMenuSelection(param0, 99, -1, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

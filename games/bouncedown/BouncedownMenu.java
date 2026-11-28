@@ -99,7 +99,7 @@ final class BouncedownMenu {
             return stackIn_18_0;
           }
           if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
-            stackIn_23_0 = fi.field_a + " - " + WhirlpoolHasher.field_i.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
+            stackIn_23_0 = GraphicsLoadingStatus.field_a + " - " + WhirlpoolHasher.field_i.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
             return stackIn_23_0;
           }
           if (!LayeredWidgetStyle.field_b.ensureIndexLoaded(96)) {

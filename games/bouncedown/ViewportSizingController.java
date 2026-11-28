@@ -292,7 +292,7 @@ final class ViewportSizingController {
             return stackIn_2_0;
           }
           MenuOverlay.field_b.addLast(1, var9);
-          mi.writeLeaderboardSubmissionPacket(param5, -99, var9);
+          MenuSelectionInput.writeLeaderboardSubmissionPacket(param5, -99, var9);
           stackIn_4_0 = var9;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    static w[] field_f;
+    static LeaderboardPlayerRecord[] field_f;
     DualLinkNodeDeque field_i;
     DualLinkNodeDeque field_e;
     DualLinkNodeDeque field_h;
@@ -243,9 +243,9 @@ abstract class ArchiveNetworkClient {
 
     static {
         int var0 = 0;
-        field_f = new w[255];
+        field_f = new LeaderboardPlayerRecord[255];
         for (var0 = 0; var0 < field_f.length; var0++) {
-          field_f[var0] = new w();
+          field_f[var0] = new LeaderboardPlayerRecord();
         }
     }
 }

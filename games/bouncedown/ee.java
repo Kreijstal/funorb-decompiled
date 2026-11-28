@@ -43,7 +43,7 @@ final class ee {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param1 = il.a(param1, '_', param0 ^ 123, "");
+          param1 = il.replaceCharacterWithText(param1, '_', param0 ^ 123, "");
           if (param0 != -1) {
             return false;
           }

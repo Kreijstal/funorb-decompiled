@@ -10,7 +10,7 @@ final class DualLinkNodeDeque {
     private DualLinkNode field_b;
 
     final static void e(int param0) {
-        ge.field_c = 0;
+        ClientTypeLists.field_c = 0;
         ContentTransitionDialog.field_Z = -1;
         FullscreenStatusDialog.field_P = false;
         if (param0 == 8192) {

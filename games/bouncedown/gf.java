@@ -6,7 +6,7 @@ final class gf extends IntrusiveNode {
     static BufferedRandomAccessFile field_g;
     int field_i;
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

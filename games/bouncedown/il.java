@@ -8,7 +8,7 @@ final class il {
     static int[] field_e;
     static DisplayNameSelectionPanel field_b;
 
-    final static void a(int param0) {
+    final static void finishDialogTransitions(int param0) {
         String var2 = null;
         String var2Lifetime1;
         if (null != DisplayNameSelectionPanel.field_N) {
@@ -19,7 +19,7 @@ final class il {
           DualLinkNodeDeque.e(8192);
           if (param0 < 4) {
             var2 = (String) null;
-            il.a((String) null, 'a', 12, (String) null);
+            il.replaceCharacterWithText((String) null, 'a', 12, (String) null);
             return;
           }
           return;
@@ -32,10 +32,10 @@ final class il {
           return;
         }
         var2Lifetime1 = (String) null;
-        il.a((String) null, 'a', 12, (String) null);
+        il.replaceCharacterWithText((String) null, 'a', 12, (String) null);
     }
 
-    final static String a(String param0, char param1, int param2, String param3) {
+    final static String replaceCharacterWithText(String param0, char param1, int param2, String param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -60,7 +60,7 @@ final class il {
         try {
           var4_int = param0.length();
           if (param2 > -28) {
-            il.a(-112);
+            il.finishDialogTransitions(-112);
           }
           var5 = param3.length();
           var6 = var4_int;

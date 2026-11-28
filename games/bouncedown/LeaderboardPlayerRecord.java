@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class w {
+final class LeaderboardPlayerRecord {
     String field_a;
     String field_b;
     boolean field_e;
@@ -10,7 +10,7 @@ final class w {
     static int field_d;
     static int[] field_f;
 
-    final static AwtRasterBuffer a(int param0, java.awt.Component param1, int param2, byte param3) {
+    final static AwtRasterBuffer createAwtRasterBuffer(int param0, java.awt.Component param1, int param2, byte param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -62,7 +62,7 @@ final class w {
         }
     }
 
-    final static void a(int param0) {
+    final static void compactMeshFaceBuckets(int param0) {
         int var3 = 0;
         int var1_int = 0;
         int var2 = 0;

@@ -4,7 +4,7 @@
 final class hd {
     static RgbSprite[] field_a;
 
-    final static int a(byte param0) {
+    final static int pollArchiveNetworkStatus(byte param0) {
         ih.field_Q.pollArchiveSources(-16840);
         if (!SocketArchiveNetworkClient.field_p.pollNetwork((byte) 71)) {
           return hf.pollArchiveNetworkConnection(true);
@@ -16,7 +16,7 @@ final class hd {
         return 0;
     }
 
-    final static String a(int param0) {
+    final static String getPendingBrowserPage(int param0) {
         int var1 = -38 / ((-40 - param0) / 62);
         return LayeredWidgetStyle.field_j;
     }
@@ -30,7 +30,7 @@ final class hd {
         field_a = null;
     }
 
-    final static char a(int param0, char param1) {
+    final static char normalizeAccountNameCharacter(int param0, char param1) {
         int var2;
         int var3;
         var3 = Bounce.field_N;

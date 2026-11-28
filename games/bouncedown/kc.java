@@ -93,7 +93,7 @@ final class kc {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = ge.bitwiseOr(LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd((int) var21[var7], 255)], IntHashTable.bitwiseAnd(var16[var7] << 24, -16777216));
+              var6_ref_int__[var7] = ClientTypeLists.bitwiseOr(LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd((int) var21[var7], 255)], IntHashTable.bitwiseAnd(var16[var7] << 24, -16777216));
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], HuffmanDecoder.field_c[var2], ih.field_V[var2], NameCheckRequest.field_i[var2], var17));
           }
@@ -101,7 +101,7 @@ final class kc {
         if (!param0) {
           field_c = (RgbSprite) null;
         }
-        vb.a((byte) 122);
+        FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         return var1;
     }
 

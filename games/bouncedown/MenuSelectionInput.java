@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mi {
+final class MenuSelectionInput {
     private int field_a;
     int field_f;
     static LoginPacketWriter field_c;
@@ -14,7 +14,7 @@ final class mi {
     private int field_i;
     static RgbSprite field_k;
 
-    final void a(int param0, int param1, int param2) {
+    final void updatePointerSelection(int param0, int param1, int param2) {
         LeaderboardSubmission var5;
         LeaderboardSubmission var5Lifetime1;
         LeaderboardSubmission var5Lifetime2;
@@ -36,7 +36,7 @@ final class mi {
         if (this.field_i == 0) {
           if (param2 != -798) {
             var5 = (LeaderboardSubmission) null;
-            mi.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
+            MenuSelectionInput.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
             if (0 == SectorCacheStore.field_e &&
               RasterStateSnapshot.field_m == 0) {
               this.field_i = 0;
@@ -123,7 +123,7 @@ final class mi {
         if (RasterStateSnapshot.field_m == 0) {
           if (param2 != -798) {
             var5Lifetime1 = (LeaderboardSubmission) null;
-            mi.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
+            MenuSelectionInput.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
             if (0 == SectorCacheStore.field_e &&
               RasterStateSnapshot.field_m == 0) {
               this.field_i = 0;
@@ -272,7 +272,7 @@ final class mi {
           return;
         }
         var5Lifetime2 = (LeaderboardSubmission) null;
-        mi.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
+        MenuSelectionInput.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
         if (0 != SectorCacheStore.field_e) {
           if (this.field_i != 0) {
             return;
@@ -343,7 +343,7 @@ final class mi {
         return;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void resetMenuSelection(boolean param0, int param1, int param2, int param3) {
         this.field_i = 0;
         int var5 = 53 % ((param1 + 13) / 62);
         this.field_g = param0 ? true : false;
@@ -419,7 +419,7 @@ final class mi {
             var7.writeInt(param2.field_g[var5], (byte) -59);
           }
           if (param1 >= -58) {
-            mi.clearStaticReferences((byte) -128);
+            MenuSelectionInput.clearStaticReferences((byte) -128);
           }
           var8.appendCrc32(var4, -1);
           var8.backpatchByteLength(-var4 + var8.position, true);
@@ -428,7 +428,7 @@ final class mi {
         }
     }
 
-    final void a(byte param0) {
+    final void handleMenuSelectionKey(byte param0) {
         this.field_a = 0;
         this.field_h = 0;
         if (0 == this.field_i &&
@@ -457,9 +457,9 @@ final class mi {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean hasSelectionActivationInput(int param0) {
         if (param0 != -1) {
-          mi.reverseLowBits(30, (byte) -44, -106);
+          MenuSelectionInput.reverseLowBits(30, (byte) -44, -106);
           if (this.field_h != 0) {
             return true;
           }
@@ -480,7 +480,7 @@ final class mi {
         return true;
     }
 
-    mi(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_g = false;
         this.field_b = 0;
         this.field_f = param0;

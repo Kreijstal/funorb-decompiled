@@ -17,7 +17,7 @@ final class rk {
             return;
           }
           while (var5 != null) {
-            mi.writeLeaderboardSubmissionPacket(param0, -115, var5);
+            MenuSelectionInput.writeLeaderboardSubmissionPacket(param0, -115, var5);
             var5 = (LeaderboardSubmission) (MenuOverlay.field_b.nextForward((byte) -18));
           }
           var4 = (LeaderboardQuery) (LoginCredentialsFactory.field_f.beginForward((byte) -58));
@@ -35,13 +35,13 @@ final class rk {
 
     final static void openLoginDialog(int param0, String param1, boolean param2, boolean param3) {
         try {
-          ig.a(-92);
+          ig.resetLoginFlow(-92);
           DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);
           if (param0 != 4) {
             field_a = 22;
           }
-          vk.field_c = new LoginPanel(ArchiveLoadProgress.field_b, (String) null, WidgetTheme.field_g, param3, param2);
-          TextLayout.field_c = new StandardContentDialog(DisplayNameSelectionPanel.field_N, vk.field_c);
+          LoginFormResources.field_c = new LoginPanel(ArchiveLoadProgress.field_b, (String) null, WidgetTheme.field_g, param3, param2);
+          TextLayout.field_c = new StandardContentDialog(DisplayNameSelectionPanel.field_N, LoginFormResources.field_c);
           DisplayNameSelectionPanel.field_N.showDialog(TextLayout.field_c, false);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "rk.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -89,7 +89,7 @@ final class rk {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = -80 % ((51 - param2) / 48);
-          if (!c.a(param0, false, param4, param3)) {
+          if (!c.loadIndexedSpriteSheet(param0, false, param4, param3)) {
             return null;
           }
           stackIn_4_0 = ArchiveLoadProgress.createBitmapFontFromDecodedGlyphs(param1.getFile(-127, param3, param4), 41);
@@ -141,7 +141,7 @@ final class rk {
         try {
           RichTextWidget.field_G = param6;
           AccountRequestState.field_e = param0;
-          fi.field_c = param5;
+          GraphicsLoadingStatus.field_c = param5;
           LeaderboardQueries.field_c = param1;
           Bzip2State.field_s = param7;
           fk.field_d = param8;

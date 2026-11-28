@@ -239,10 +239,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_I.field_q = hf.field_a;
           if (null != this.field_H) {
-            this.field_H.field_q = ge.field_a;
+            this.field_H.field_q = ClientTypeLists.field_a;
           }
           if (this.field_J) {
-            this.field_K.field_q = mi.field_e;
+            this.field_K.field_q = MenuSelectionInput.field_e;
           } else {
             if (!this.field_B) {
               this.field_K.field_j = (WidgetRenderer) ((Object) new LinkTextStyle());
@@ -259,7 +259,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = wj.field_b;
           var9 = ImageProducerRasterBuffer.a(DiskCacheWorker.b(0), (byte) -90);
           if (EmailFormatValidator.field_k != var9) {
-            if (w.field_g == var9) {
+            if (LeaderboardPlayerRecord.field_g == var9) {
               var8 = dl.field_a;
             }
           } else {
@@ -423,7 +423,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
         boolean decompiledFrameRemainder0 = true;
         if (LeaderboardQuery.field_k >= 20 &&
-          hi.a((byte) -126) && (!(0 < nb.field_d) ||
+          hi.isAccountMenuAvailable((byte) -126) && (!(0 < nb.field_d) ||
           cg.a(param0 + 31078))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;

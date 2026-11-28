@@ -26,7 +26,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var13 = Bounce.field_N;
               var6 = this.field_H.getValidationStatus((byte) 122);
               if (TextHotspotBounds.field_o != var6 &&
-                mi.field_c != var6) {
+                MenuSelectionInput.field_c != var6) {
                 var5 = this.field_H.getValidationMessage((byte) 66);
                 if (var5 == null) {
                   var5 = this.field_I;
@@ -55,7 +55,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         var10 = var8.getTextOriginY(param1, (UiWidget) (this), (byte) 51) + (var8.getTextLayout((UiWidget) (this), 0).getLayoutHeight((byte) 14) >> 1);
         if (var6Lifetime1 != TextHotspotBounds.field_o &&
-          var6Lifetime1 != mi.field_c) {
+          var6Lifetime1 != MenuSelectionInput.field_c) {
           if (MeshMaterial.field_e == var6Lifetime1) {
             var14 = ValidationStatusIcon.field_E[2];
             var14.drawAdditive(var9, var10 - (var14.field_q >> 1), 256);

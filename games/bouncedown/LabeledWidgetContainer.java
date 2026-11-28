@@ -292,7 +292,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         int var1 = -60 % ((-45 - param0) / 61);
         StrongCacheEntry.field_r = null;
         RegistrationAgreementPane.field_E = null;
-        vb.field_k = null;
+        FlatCheckboxStyle.field_k = null;
         StripedProgressWidget.field_E = null;
     }
 

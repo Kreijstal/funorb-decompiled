@@ -31,7 +31,7 @@ final class SlimeCollisionSupport {
         try {
           var5 = new boolean[]{false, false, param0};
           var1 = var5;
-          for (var2 = 0; vk.field_b > var2; var2++) {
+          for (var2 = 0; LoginFormResources.field_b > var2; var2++) {
             if (LeaderboardSubmission.field_n[var2].field_l == -1) {
               var5[var2] = true;
             }
@@ -40,7 +40,7 @@ final class SlimeCollisionSupport {
             }
             LeaderboardSubmission.field_n[var2].field_l = 0;
           }
-          for (var2Lifetime1 = 0; var2Lifetime1 < vk.field_b; var2Lifetime1++) {
+          for (var2Lifetime1 = 0; var2Lifetime1 < LoginFormResources.field_b; var2Lifetime1++) {
             if (var5[var2Lifetime1] &&
               0 == LeaderboardSubmission.field_n[var2Lifetime1].field_i) {
               LeaderboardSubmission.field_n[var2Lifetime1].field_i = 100;
@@ -50,10 +50,10 @@ final class SlimeCollisionSupport {
               LeaderboardSubmission.field_n[var2Lifetime1].field_t = -1;
             }
           }
-          for (var2Lifetime2 = vk.field_b; var2Lifetime2 < 3; var2Lifetime2++) {
+          for (var2Lifetime2 = LoginFormResources.field_b; var2Lifetime2 < 3; var2Lifetime2++) {
             PlayfieldPlatforms.field_c[-3 + PlayfieldPlatforms.field_b + var2Lifetime2].field_h = 580.0;
           }
-          for (var2Lifetime3 = 0; var2Lifetime3 < vk.field_b; var2Lifetime3++) {
+          for (var2Lifetime3 = 0; var2Lifetime3 < LoginFormResources.field_b; var2Lifetime3++) {
             if (LeaderboardSubmission.field_n[var2Lifetime3].field_n <= 0 &&
               LeaderboardSubmission.field_n[var2Lifetime3].field_p == 0) {
               LeaderboardSubmission.field_n[var2Lifetime3].field_j = -100.0;
@@ -91,10 +91,10 @@ final class SlimeCollisionSupport {
               }
             }
           }
-          for (var2Lifetime4 = 0; var2Lifetime4 < vk.field_b; var2Lifetime4++) {
+          for (var2Lifetime4 = 0; var2Lifetime4 < LoginFormResources.field_b; var2Lifetime4++) {
             var6 = 1 + var2Lifetime4;
             var3Lifetime1 = var6;
-            while (var6 < vk.field_b) {
+            while (var6 < LoginFormResources.field_b) {
               if (LeaderboardSubmission.field_n[var2Lifetime4].field_j > LeaderboardSubmission.field_n[var6].field_j - LeaderboardSubmission.field_n[var6].field_e + 5.0 &&
                 -LeaderboardSubmission.field_n[var2Lifetime4].field_e + LeaderboardSubmission.field_n[var2Lifetime4].field_j + 5.0 < LeaderboardSubmission.field_n[var6].field_j &&
                 var2Lifetime4 != var6 &&

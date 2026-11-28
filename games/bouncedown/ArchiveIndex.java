@@ -25,7 +25,7 @@ final class ArchiveIndex {
         if (param0 != -8964) {
           field_i = (String) null;
         }
-        vb.a((byte) 122);
+        FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         return var1;
     }
 

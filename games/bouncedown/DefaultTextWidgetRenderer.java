@@ -274,7 +274,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var5 = (byte[]) null;
             DefaultTextWidgetRenderer.whirlpoolDigest((byte[]) null, 124, -76, 56);
           }
-          if (c.a(param1, false, param0, param3)) {
+          if (c.loadIndexedSpriteSheet(param1, false, param0, param3)) {
             stackIn_6_0 = ArchiveIndex.b(-8964);
             return stackIn_6_0;
           }
@@ -813,7 +813,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var4;
         QuickChatCommandType[] var5;
         var4 = Bounce.field_N;
-        var5 = ge.a(true);
+        var5 = ClientTypeLists.listQuickChatCommandTypes(true);
         var2 = var5;
         var3 = 0;
         if (param0 != 21314) {

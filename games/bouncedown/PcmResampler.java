@@ -30,7 +30,7 @@ final class PcmResampler {
     }
 
     final static void a(byte param0) {
-        kb.b(808);
+        kb.showUnreadMessagesDialog(808);
         NineSliceSprite.setPendingClientAction(param0 + 110, 4);
         if (param0 != -10) {
           field_a = (String) null;
@@ -173,7 +173,7 @@ final class PcmResampler {
           if (param0 != 0) {
             PcmResampler.a((byte) -10);
           }
-          if (c.a(param1, false, param3, param2)) {
+          if (c.loadIndexedSpriteSheet(param1, false, param3, param2)) {
             return QuickChatPhraseDefinition.createFirstDecodedSprite(true);
           }
           return null;

@@ -110,7 +110,7 @@ final class ResourceArchive {
         int var3 = 0;
         var3 = Bounce.field_N;
         try {
-          ge.field_c = ge.field_c + 1;
+          ClientTypeLists.field_c = ClientTypeLists.field_c + 1;
           if (DebouncedFieldValidator.field_c == -1 &&
             DialWidgetRenderer.field_d == -1) {
             DebouncedFieldValidator.field_c = DialogMessagePane.field_C;
@@ -124,8 +124,8 @@ final class ResourceArchive {
           }
           if (decompiledFrameRemainder0) {
             if (!FullscreenStatusDialog.field_P) {
-              if (IntrusiveDequeCursor.field_b <= ge.field_c) {
-                stackIn_16_0 = (ge.field_c < IntrusiveDequeCursor.field_b + AccountCreationResultPanel.field_lb) ? 1 : 0;
+              if (IntrusiveDequeCursor.field_b <= ClientTypeLists.field_c) {
+                stackIn_16_0 = (ClientTypeLists.field_c < IntrusiveDequeCursor.field_b + AccountCreationResultPanel.field_lb) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -136,11 +136,11 @@ final class ResourceArchive {
             var2_int = stackIn_16_0;
             if (param1 != null && (FullscreenStatusDialog.field_P ||
               var2_int != 0)) {
-              ge.field_c = IntrusiveDequeCursor.field_b;
+              ClientTypeLists.field_c = IntrusiveDequeCursor.field_b;
               decompiledFrameRemainder1 = false;
             }
             else {
-              ge.field_c = 0;
+              ClientTypeLists.field_c = 0;
             }
             ContentTransitionDialog.field_Z = DebouncedFieldValidator.field_c;
             if (param1 != null) {
@@ -154,9 +154,9 @@ final class ResourceArchive {
           }
           oc.field_b = param1;
           if (!FullscreenStatusDialog.field_P &&
-            ge.field_c < IntrusiveDequeCursor.field_b &&
-            mi.field_j) {
-            ge.field_c = 0;
+            ClientTypeLists.field_c < IntrusiveDequeCursor.field_b &&
+            MenuSelectionInput.field_j) {
+            ClientTypeLists.field_c = 0;
             ContentTransitionDialog.field_Z = DebouncedFieldValidator.field_c;
             AsyncAssetDownload.field_b = DialWidgetRenderer.field_d;
           }
@@ -165,9 +165,9 @@ final class ResourceArchive {
             ResourceArchive.clearStaticReferences(false);
           }
           if (FullscreenStatusDialog.field_P &&
-            LogoMesh.field_K == ge.field_c) {
+            LogoMesh.field_K == ClientTypeLists.field_c) {
             FullscreenStatusDialog.field_P = false;
-            ge.field_c = 0;
+            ClientTypeLists.field_c = 0;
           }
           DialWidgetRenderer.field_d = -1;
           return;

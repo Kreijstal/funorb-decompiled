@@ -75,7 +75,7 @@ final class ArchiveLoadStep {
           CharSequence[] var2 = (CharSequence[]) null;
           ArchiveLoadStep.concatenateTextRange(-62, -97, (CharSequence[]) null, 63);
         }
-        return qg.field_g == RichTextWidget.field_F ? true : false;
+        return MultiplayerLeaderboardRequest.field_g == RichTextWidget.field_F ? true : false;
     }
 
     final static String concatenateTextRange(int param0, int param1, CharSequence[] param2, int param3) {

@@ -67,7 +67,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var8 = this.field_B.getValidationStatus((byte) 125);
         if (param2 >= 33) {
           if (TextHotspotBounds.field_o != var8 &&
-            var8 != mi.field_c) {
+            var8 != MenuSelectionInput.field_c) {
             if (MeshMaterial.field_e == var8) {
               var20 = field_E[2];
               var20.drawAdditive(var5 - (var20.field_s >> 1), -(var20.field_q >> 1) + var6, 256);
@@ -124,7 +124,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           DialWidgetRenderer.field_c.drawAdditive(var5 - var15.field_t, var6 - var15.field_o, 256);
           return;
         }
-        if (var8 != mi.field_c) {
+        if (var8 != MenuSelectionInput.field_c) {
           if (MeshMaterial.field_e == var8) {
             var17 = field_E[2];
             var17.drawAdditive(var5 - (var17.field_s >> 1), -(var17.field_q >> 1) + var6, 256);
@@ -345,7 +345,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!c.a(param2, false, param1, param0)) {
+          if (!c.loadIndexedSpriteSheet(param2, false, param1, param0)) {
             return null;
           }
           var4_int = 112 % ((param3 - 31) / 34);

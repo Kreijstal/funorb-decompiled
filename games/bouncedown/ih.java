@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ih extends fd {
+class ih extends StartupAndLoginResources {
     private int field_W;
     private boolean field_x;
     private RgbSprite[] field_I;

@@ -95,9 +95,9 @@ final class Slime {
           if (2 == param0) {
             var16 = new RgbSprite(100, 100);
             var16.bindAsRenderTarget();
-            ge.field_b.b((int)(50.0 - this.field_e / 6.0 + 0.8 * this.field_c), 0, -741572379, 96, (int)(this.field_q * 0.6 + (50.0 - 1.0 * this.field_e / 4.0)));
-            ge.field_b.b((int)(50.0 + 0.8 * this.field_c), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q * 0.6));
-            ge.field_b.b((int)(this.field_c * 0.8 + (this.field_e / 5.0 + 50.0)), 0, -741572379, 85, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.b((int)(50.0 - this.field_e / 6.0 + 0.8 * this.field_c), 0, -741572379, 96, (int)(this.field_q * 0.6 + (50.0 - 1.0 * this.field_e / 4.0)));
+            ClientTypeLists.field_b.b((int)(50.0 + 0.8 * this.field_c), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.b((int)(this.field_c * 0.8 + (this.field_e / 5.0 + 50.0)), 0, -741572379, 85, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
             var6.bindAsRenderTarget();
             var16.drawWithIntensity(-1, 0, 0);
             var16.drawWithIntensity(1, 0, 0);
@@ -119,8 +119,8 @@ final class Slime {
           } else {
             var14 = new RgbSprite(100, 100);
             var14.bindAsRenderTarget();
-            ge.field_b.b((int)(-(this.field_e / 10.0) + 50.0 + this.field_c * 0.8), 0, -741572379, 128, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
-            ge.field_b.b((int)(0.8 * this.field_c + (this.field_e / 10.0 + 50.0)), 0, -741572379, 128, (int)(this.field_q * 0.6 + (50.0 - this.field_e * 1.0 / 4.0)));
+            ClientTypeLists.field_b.b((int)(-(this.field_e / 10.0) + 50.0 + this.field_c * 0.8), 0, -741572379, 128, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.b((int)(0.8 * this.field_c + (this.field_e / 10.0 + 50.0)), 0, -741572379, 128, (int)(this.field_q * 0.6 + (50.0 - this.field_e * 1.0 / 4.0)));
             var6.bindAsRenderTarget();
             var14.drawWithIntensity(-1, 0, 0);
             var14.drawWithIntensity(1, 0, 0);
@@ -161,14 +161,14 @@ final class Slime {
           if (this.field_p == 1) {
             var6_int = 8 * param0 + (-(8 * this.field_f) + 400) / 50 % 8;
             if ((param0 + 1) * 8 > var6_int) {
-              w.field_c[var6_int].b((int)((double)param2 + this.field_u), 0, -741572379, (int)this.field_o, (int)(-34.0 + (480.0 - this.field_e)));
+              LeaderboardPlayerRecord.field_c[var6_int].b((int)((double)param2 + this.field_u), 0, -741572379, (int)this.field_o, (int)(-34.0 + (480.0 - this.field_e)));
             }
             if (PcmResampler.field_g ||
               null != MusicPatchPcmStream.field_o &&
               MusicPatchPcmStream.field_o.field_d) {
               var5 += 18;
               SoftwareRasterizer.resetClip();
-              w.field_c[8 * param0 + 7].draw(var4 - 25, var5 - 75);
+              LeaderboardPlayerRecord.field_c[8 * param0 + 7].draw(var4 - 25, var5 - 75);
               SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);
             }
           }
@@ -180,14 +180,14 @@ final class Slime {
               var6_intLifetime1Lifetime1 = 3 * param0 + (100 - this.field_f) * 3 / 50;
             }
             if (var6_intLifetime1Lifetime1 < 3 * param0 + 3) {
-              vb.field_m[var6_intLifetime1Lifetime1].b((int)(this.field_u + (double)param2), 0, -741572379, (int)this.field_o, (int)(-(this.field_e / 2.0) + this.field_j));
+              FlatCheckboxStyle.field_m[var6_intLifetime1Lifetime1].b((int)(this.field_u + (double)param2), 0, -741572379, (int)this.field_o, (int)(-(this.field_e / 2.0) + this.field_j));
             }
             if (PcmResampler.field_g ||
               MusicPatchPcmStream.field_o != null &&
               MusicPatchPcmStream.field_o.field_d) {
               var5 += 18;
               SoftwareRasterizer.resetClip();
-              vb.field_m[2 + param0 * 3].b(var4, 0, -741572379, (int)this.field_o, var5);
+              FlatCheckboxStyle.field_m[2 + param0 * 3].b(var4, 0, -741572379, (int)this.field_o, var5);
               SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);
             }
           }
@@ -328,7 +328,7 @@ final class Slime {
                   this.field_o > 101.0) {
                   param1.playSample(param3[6], 100, 96 * DiskArchiveRequest.field_w / 256);
                 }
-                if (vk.field_b == 1 &&
+                if (LoginFormResources.field_b == 1 &&
                   null == MusicPatchPcmStream.field_o) {
                   if (nb.field_e < 6) {
                     nb.field_e = nb.field_e + 1;
@@ -352,7 +352,7 @@ final class Slime {
                 if (InteractiveWidget.field_x) {
                   param1.playSample(param3[0], 100, 96 * DiskArchiveRequest.field_w / 256);
                 }
-                if (vk.field_b == 1 &&
+                if (LoginFormResources.field_b == 1 &&
                   MusicPatchPcmStream.field_o == null) {
                   if (GuestPlayConfirmationForm.field_C < 6) {
                     GuestPlayConfirmationForm.field_C = GuestPlayConfirmationForm.field_C + 1;

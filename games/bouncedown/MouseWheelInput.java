@@ -24,7 +24,7 @@ abstract class MouseWheelInput {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!c.a(param2, param3, param0, param1)) {
+          if (!c.loadIndexedSpriteSheet(param2, param3, param0, param1)) {
             return null;
           }
           if (param3) {

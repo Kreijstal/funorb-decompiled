@@ -142,7 +142,7 @@ final class BufferedRandomAccessFile {
                 continue;
               }
               var5++;
-              var8 = gf.a(10, (CharSequence) ((Object) var7_ref_String));
+              var8 = gf.parseDecimalInteger(10, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param1[var8].length() + var6_int - var5);
               continue;
             }
@@ -178,7 +178,7 @@ final class BufferedRandomAccessFile {
               continue;
             }
             var5Lifetime1++;
-            var10 = gf.a(10, (CharSequence) ((Object) var9));
+            var10 = gf.parseDecimalInteger(10, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param0.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(param1[var10]);
             var7 = var5Lifetime1;

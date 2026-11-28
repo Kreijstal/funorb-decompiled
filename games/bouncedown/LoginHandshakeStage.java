@@ -24,12 +24,12 @@ final class LoginHandshakeStage {
     }
 
     final static String getLoginTextForState(byte param0) {
-        if (DialWidget.field_B == qg.field_g) {
+        if (DialWidget.field_B == MultiplayerLeaderboardRequest.field_g) {
           return ProxySocketConnectorFactory.field_a;
         }
         if (param0 > -107) {
           LoginHandshakeStage.clearChatMetadataAndChecksum(-94);
-          if (qg.field_g == RichTextWidget.field_F) {
+          if (MultiplayerLeaderboardRequest.field_g == RichTextWidget.field_F) {
             return StrongCacheEntry.field_t;
           }
           if (!ViewportSizingController.field_k.isComplete(1000)) {
@@ -37,7 +37,7 @@ final class LoginHandshakeStage {
           }
           return ArchiveLoadProgress.field_b;
         }
-        if (qg.field_g == RichTextWidget.field_F) {
+        if (MultiplayerLeaderboardRequest.field_g == RichTextWidget.field_F) {
           return StrongCacheEntry.field_t;
         }
         if (!ViewportSizingController.field_k.isComplete(1000)) {

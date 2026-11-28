@@ -4,7 +4,7 @@
 final class cf {
     static RgbSprite field_c;
     static NineSliceSprite field_g;
-    static mi field_f;
+    static MenuSelectionInput field_f;
     static SoundCache field_d;
     static int field_a;
     static IntrusiveDeque field_b;
@@ -24,7 +24,7 @@ final class cf {
 
     static {
         field_z = "cf.A(";
-        field_f = new mi(1);
+        field_f = new MenuSelectionInput(1);
         field_b = new IntrusiveDeque();
     }
 }

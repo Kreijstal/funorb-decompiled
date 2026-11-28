@@ -69,7 +69,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             stackIn_4_0 = DualLinkNode.field_k;
             return stackIn_4_0;
           }
-          var3 = ge.b(27579);
+          var3 = ClientTypeLists.listLoginMethodPreferences(27579);
           if (param1 > -41) {
             field_k = -94;
           }

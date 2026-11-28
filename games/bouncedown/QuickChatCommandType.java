@@ -80,7 +80,7 @@ final class QuickChatCommandType {
             var62 = var46.field_v;
             TextLayout.sortMeshFacesByPriority(oc.field_a, 0, -113, 0, var62);
           } else {
-            w.a(-15);
+            LeaderboardPlayerRecord.compactMeshFaceBuckets(-15);
           }
           var56 = new int[param0.field_d];
           var51 = var56;

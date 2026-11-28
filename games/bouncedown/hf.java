@@ -94,7 +94,7 @@ final class hf {
             }
             if (ih.field_X == 1) {
               if (DiskArchiveRequest.field_q.status == 2) {
-                stackIn_14_0 = qg.handleArchiveConnectionFailure(-23888, -1);
+                stackIn_14_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, -1);
                 return stackIn_14_0;
               }
               if (DiskArchiveRequest.field_q.status == 1) {
@@ -107,7 +107,7 @@ final class hf {
             if (ih.field_X == 2) {
               AccountRequestState.field_a = new BufferedSocket((java.net.Socket) (DiskArchiveRequest.field_q.result), RichTextWidget.field_G);
               var2 = new PacketBuffer(13);
-              AppletShell.a(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, fi.field_c);
+              AppletShell.a(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, GraphicsLoadingStatus.field_c);
               var2.writeByte(15, (byte) 98);
               var2.writeInt(Bzip2State.field_s, (byte) 40);
               AccountRequestState.field_a.queueWrite(13, var2.payload, 0, 0);
@@ -117,13 +117,13 @@ final class hf {
             if (ih.field_X == 3) {
               if (AccountRequestState.field_a.availableBytes(0) <= 0) {
                 if (GameClient.field_B < ClientClock.correctedCurrentTimeMillis(125)) {
-                  stackIn_31_0 = qg.handleArchiveConnectionFailure(-23888, -2);
+                  stackIn_31_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, -2);
                   return stackIn_31_0;
                 }
               } else {
                 var1_int = AccountRequestState.field_a.readSingleByte(0);
                 if (var1_int != 0) {
-                  stackIn_27_0 = qg.handleArchiveConnectionFailure(-23888, var1_int);
+                  stackIn_27_0 = MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, var1_int);
                   return stackIn_27_0;
                 }
                 ih.field_X = ih.field_X + 1;
@@ -142,7 +142,7 @@ final class hf {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return qg.handleArchiveConnectionFailure(-23888, -3);
+            return MultiplayerLeaderboardRequest.handleArchiveConnectionFailure(-23888, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -189,7 +189,7 @@ final class hf {
             stackIn_15_0 = 3;
             return stackIn_15_0;
           }
-          if (qg.field_g == RichTextWidget.field_F) {
+          if (MultiplayerLeaderboardRequest.field_g == RichTextWidget.field_F) {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
@@ -197,7 +197,7 @@ final class hf {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }
-          if (qg.field_g != DialWidget.field_B) {
+          if (MultiplayerLeaderboardRequest.field_g != DialWidget.field_B) {
             return -1;
           }
           stackIn_25_0 = 2;

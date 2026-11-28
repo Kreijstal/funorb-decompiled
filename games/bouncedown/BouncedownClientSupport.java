@@ -105,244 +105,244 @@ final class BouncedownClientSupport {
           ih.field_p = param0;
           var2 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,0");
           if (null != var2) {
-            EmailValidationError.field_b[0] = c.a(0, var2);
+            EmailValidationError.field_b[0] = c.decodeCp1252Bytes(0, var2);
           }
           var2Lifetime1 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,1");
           if (var2Lifetime1 != null) {
-            EmailValidationError.field_b[1] = c.a(0, var2Lifetime1);
+            EmailValidationError.field_b[1] = c.decodeCp1252Bytes(0, var2Lifetime1);
           }
           var2Lifetime2 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,2");
           if (var2Lifetime2 != null) {
-            EmailValidationError.field_b[2] = c.a(0, var2Lifetime2);
+            EmailValidationError.field_b[2] = c.decodeCp1252Bytes(0, var2Lifetime2);
           }
           var2Lifetime3 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,3");
           if (null != var2Lifetime3) {
-            EmailValidationError.field_b[3] = c.a(0, var2Lifetime3);
+            EmailValidationError.field_b[3] = c.decodeCp1252Bytes(0, var2Lifetime3);
           }
           var2Lifetime4 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,4");
           if (var2Lifetime4 != null) {
-            EmailValidationError.field_b[4] = c.a(0, var2Lifetime4);
+            EmailValidationError.field_b[4] = c.decodeCp1252Bytes(0, var2Lifetime4);
           }
           var2Lifetime5 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,5");
           if (null != var2Lifetime5) {
-            EmailValidationError.field_b[5] = c.a(0, var2Lifetime5);
+            EmailValidationError.field_b[5] = c.decodeCp1252Bytes(0, var2Lifetime5);
           }
           var2Lifetime6 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,6");
           if (null != var2Lifetime6) {
-            EmailValidationError.field_b[6] = c.a(0, var2Lifetime6);
+            EmailValidationError.field_b[6] = c.decodeCp1252Bytes(0, var2Lifetime6);
           }
           var2Lifetime7 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,7");
           if (null != var2Lifetime7) {
-            EmailValidationError.field_b[7] = c.a(0, var2Lifetime7);
+            EmailValidationError.field_b[7] = c.decodeCp1252Bytes(0, var2Lifetime7);
           }
           var2Lifetime8 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,8");
           if (var2Lifetime8 != null) {
-            EmailValidationError.field_b[8] = c.a(0, var2Lifetime8);
+            EmailValidationError.field_b[8] = c.decodeCp1252Bytes(0, var2Lifetime8);
           }
           var2Lifetime9 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_names,9");
           if (var2Lifetime9 != null) {
-            EmailValidationError.field_b[9] = c.a(0, var2Lifetime9);
+            EmailValidationError.field_b[9] = c.decodeCp1252Bytes(0, var2Lifetime9);
           }
           var2Lifetime10 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,0");
           if (null != var2Lifetime10) {
-            AchievementDescriptions.field_a[0] = c.a(0, var2Lifetime10);
+            AchievementDescriptions.field_a[0] = c.decodeCp1252Bytes(0, var2Lifetime10);
           }
           var2Lifetime11 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,1");
           if (var2Lifetime11 != null) {
-            AchievementDescriptions.field_a[1] = c.a(0, var2Lifetime11);
+            AchievementDescriptions.field_a[1] = c.decodeCp1252Bytes(0, var2Lifetime11);
           }
           var2Lifetime12 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,2");
           if (var2Lifetime12 != null) {
-            AchievementDescriptions.field_a[2] = c.a(0, var2Lifetime12);
+            AchievementDescriptions.field_a[2] = c.decodeCp1252Bytes(0, var2Lifetime12);
           }
           var2Lifetime13 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,3");
           if (null != var2Lifetime13) {
-            AchievementDescriptions.field_a[3] = c.a(0, var2Lifetime13);
+            AchievementDescriptions.field_a[3] = c.decodeCp1252Bytes(0, var2Lifetime13);
           }
           var2Lifetime14 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,4");
           if (var2Lifetime14 != null) {
-            AchievementDescriptions.field_a[4] = c.a(0, var2Lifetime14);
+            AchievementDescriptions.field_a[4] = c.decodeCp1252Bytes(0, var2Lifetime14);
           }
           var2Lifetime15 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,5");
           if (var2Lifetime15 != null) {
-            AchievementDescriptions.field_a[5] = c.a(0, var2Lifetime15);
+            AchievementDescriptions.field_a[5] = c.decodeCp1252Bytes(0, var2Lifetime15);
           }
           var2Lifetime16 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,6");
           if (var2Lifetime16 != null) {
-            AchievementDescriptions.field_a[6] = c.a(0, var2Lifetime16);
+            AchievementDescriptions.field_a[6] = c.decodeCp1252Bytes(0, var2Lifetime16);
           }
           var2Lifetime17 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,7");
           if (null != var2Lifetime17) {
-            AchievementDescriptions.field_a[7] = c.a(0, var2Lifetime17);
+            AchievementDescriptions.field_a[7] = c.decodeCp1252Bytes(0, var2Lifetime17);
           }
           var2Lifetime18 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,8");
           if (var2Lifetime18 != null) {
-            AchievementDescriptions.field_a[8] = c.a(0, var2Lifetime18);
+            AchievementDescriptions.field_a[8] = c.decodeCp1252Bytes(0, var2Lifetime18);
           }
           var2Lifetime19 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "achievement_criteria,9");
           if (var2Lifetime19 != null) {
-            AchievementDescriptions.field_a[9] = c.a(0, var2Lifetime19);
+            AchievementDescriptions.field_a[9] = c.decodeCp1252Bytes(0, var2Lifetime19);
           }
           var2Lifetime20 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "pressescape");
           if (null != var2Lifetime20) {
-            hf.field_c = c.a(0, var2Lifetime20);
+            hf.field_c = c.decodeCp1252Bytes(0, var2Lifetime20);
           }
           var2Lifetime21 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "scorehyphen");
           if (var2Lifetime21 != null) {
-            TextHotspotBounds.field_j = c.a(0, var2Lifetime21);
+            TextHotspotBounds.field_j = c.decodeCp1252Bytes(0, var2Lifetime21);
           }
           var2Lifetime22 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "music");
           if (var2Lifetime22 != null) {
-            ob.field_b = c.a(0, var2Lifetime22);
+            ob.field_b = c.decodeCp1252Bytes(0, var2Lifetime22);
           }
           var2Lifetime23 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "sound");
           if (null != var2Lifetime23) {
-            DiskArchiveRequest.field_u = c.a(0, var2Lifetime23);
+            DiskArchiveRequest.field_u = c.decodeCp1252Bytes(0, var2Lifetime23);
           }
           var2Lifetime24 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "threeplayer");
           if (null != var2Lifetime24) {
-            MusicPatchNode.field_m = c.a(0, var2Lifetime24);
+            MusicPatchNode.field_m = c.decodeCp1252Bytes(0, var2Lifetime24);
           }
           var2Lifetime25 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "twoplayer");
           if (var2Lifetime25 != null) {
-            KeyboardInputHandler.field_b = c.a(0, var2Lifetime25);
+            KeyboardInputHandler.field_b = c.decodeCp1252Bytes(0, var2Lifetime25);
           }
           var2Lifetime26 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "oneplayer");
           if (var2Lifetime26 != null) {
-            c.field_b = c.a(0, var2Lifetime26);
+            c.field_b = c.decodeCp1252Bytes(0, var2Lifetime26);
           }
           var2Lifetime27 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "waitforhs");
           if (null != var2Lifetime27) {
-            ImageProducerRasterBuffer.field_j = c.a(0, var2Lifetime27);
+            ImageProducerRasterBuffer.field_j = c.decodeCp1252Bytes(0, var2Lifetime27);
           }
           var2Lifetime28 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "nohs");
           if (var2Lifetime28 != null) {
-            LogoMesh.field_m = c.a(0, var2Lifetime28);
+            LogoMesh.field_m = c.decodeCp1252Bytes(0, var2Lifetime28);
           }
           var2Lifetime29 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,0");
           if (var2Lifetime29 != null) {
-            Bounce.field_A[0] = c.a(0, var2Lifetime29);
+            Bounce.field_A[0] = c.decodeCp1252Bytes(0, var2Lifetime29);
           }
           var2Lifetime30 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,1");
           if (null != var2Lifetime30) {
-            Bounce.field_A[1] = c.a(0, var2Lifetime30);
+            Bounce.field_A[1] = c.decodeCp1252Bytes(0, var2Lifetime30);
           }
           var2Lifetime31 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,2");
           if (var2Lifetime31 != null) {
-            Bounce.field_A[2] = c.a(0, var2Lifetime31);
+            Bounce.field_A[2] = c.decodeCp1252Bytes(0, var2Lifetime31);
           }
           var2Lifetime32 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,3");
           if (null != var2Lifetime32) {
-            Bounce.field_A[3] = c.a(0, var2Lifetime32);
+            Bounce.field_A[3] = c.decodeCp1252Bytes(0, var2Lifetime32);
           }
           var2Lifetime33 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,4");
           if (var2Lifetime33 != null) {
-            Bounce.field_A[4] = c.a(0, var2Lifetime33);
+            Bounce.field_A[4] = c.decodeCp1252Bytes(0, var2Lifetime33);
           }
           var2Lifetime34 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,5");
           if (var2Lifetime34 != null) {
-            Bounce.field_A[5] = c.a(0, var2Lifetime34);
+            Bounce.field_A[5] = c.decodeCp1252Bytes(0, var2Lifetime34);
           }
           var2Lifetime35 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,6");
           if (null != var2Lifetime35) {
-            Bounce.field_A[6] = c.a(0, var2Lifetime35);
+            Bounce.field_A[6] = c.decodeCp1252Bytes(0, var2Lifetime35);
           }
           var2Lifetime36 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,7");
           if (var2Lifetime36 != null) {
-            Bounce.field_A[7] = c.a(0, var2Lifetime36);
+            Bounce.field_A[7] = c.decodeCp1252Bytes(0, var2Lifetime36);
           }
           var2Lifetime37 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,8");
           if (null != var2Lifetime37) {
-            Bounce.field_A[8] = c.a(0, var2Lifetime37);
+            Bounce.field_A[8] = c.decodeCp1252Bytes(0, var2Lifetime37);
           }
           var2Lifetime38 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,9");
           if (var2Lifetime38 != null) {
-            Bounce.field_A[9] = c.a(0, var2Lifetime38);
+            Bounce.field_A[9] = c.decodeCp1252Bytes(0, var2Lifetime38);
           }
           var2Lifetime39 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,10");
           if (var2Lifetime39 != null) {
-            Bounce.field_A[10] = c.a(0, var2Lifetime39);
+            Bounce.field_A[10] = c.decodeCp1252Bytes(0, var2Lifetime39);
           }
           var2Lifetime40 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,11");
           if (var2Lifetime40 != null) {
-            Bounce.field_A[11] = c.a(0, var2Lifetime40);
+            Bounce.field_A[11] = c.decodeCp1252Bytes(0, var2Lifetime40);
           }
           var2Lifetime41 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,12");
           if (var2Lifetime41 != null) {
-            Bounce.field_A[12] = c.a(0, var2Lifetime41);
+            Bounce.field_A[12] = c.decodeCp1252Bytes(0, var2Lifetime41);
           }
           var2Lifetime42 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,13");
           if (var2Lifetime42 != null) {
-            Bounce.field_A[13] = c.a(0, var2Lifetime42);
+            Bounce.field_A[13] = c.decodeCp1252Bytes(0, var2Lifetime42);
           }
           var2Lifetime43 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,14");
           if (var2Lifetime43 != null) {
-            Bounce.field_A[14] = c.a(0, var2Lifetime43);
+            Bounce.field_A[14] = c.decodeCp1252Bytes(0, var2Lifetime43);
           }
           var2Lifetime44 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,15");
           if (null != var2Lifetime44) {
-            Bounce.field_A[15] = c.a(0, var2Lifetime44);
+            Bounce.field_A[15] = c.decodeCp1252Bytes(0, var2Lifetime44);
           }
           var2Lifetime45 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,16");
           if (var2Lifetime45 != null) {
-            Bounce.field_A[16] = c.a(0, var2Lifetime45);
+            Bounce.field_A[16] = c.decodeCp1252Bytes(0, var2Lifetime45);
           }
           var2Lifetime46 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,17");
           if (var2Lifetime46 != null) {
-            Bounce.field_A[17] = c.a(0, var2Lifetime46);
+            Bounce.field_A[17] = c.decodeCp1252Bytes(0, var2Lifetime46);
           }
           var2Lifetime47 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,18");
           if (null != var2Lifetime47) {
-            Bounce.field_A[18] = c.a(0, var2Lifetime47);
+            Bounce.field_A[18] = c.decodeCp1252Bytes(0, var2Lifetime47);
           }
           var2Lifetime48 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,19");
           if (var2Lifetime48 != null) {
-            Bounce.field_A[19] = c.a(0, var2Lifetime48);
+            Bounce.field_A[19] = c.decodeCp1252Bytes(0, var2Lifetime48);
           }
           var2Lifetime49 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,20");
           if (var2Lifetime49 != null) {
-            Bounce.field_A[20] = c.a(0, var2Lifetime49);
+            Bounce.field_A[20] = c.decodeCp1252Bytes(0, var2Lifetime49);
           }
           var2Lifetime50 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,21");
           if (var2Lifetime50 != null) {
-            Bounce.field_A[21] = c.a(0, var2Lifetime50);
+            Bounce.field_A[21] = c.decodeCp1252Bytes(0, var2Lifetime50);
           }
           var2Lifetime51 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,22");
           if (var2Lifetime51 != null) {
-            Bounce.field_A[22] = c.a(0, var2Lifetime51);
+            Bounce.field_A[22] = c.decodeCp1252Bytes(0, var2Lifetime51);
           }
           var2Lifetime52 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,23");
           if (null != var2Lifetime52) {
-            Bounce.field_A[23] = c.a(0, var2Lifetime52);
+            Bounce.field_A[23] = c.decodeCp1252Bytes(0, var2Lifetime52);
           }
           var2Lifetime53 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,24");
           if (null != var2Lifetime53) {
-            Bounce.field_A[24] = c.a(0, var2Lifetime53);
+            Bounce.field_A[24] = c.decodeCp1252Bytes(0, var2Lifetime53);
           }
           var2Lifetime54 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "ins,25");
           if (null != var2Lifetime54) {
-            Bounce.field_A[25] = c.a(0, var2Lifetime54);
+            Bounce.field_A[25] = c.decodeCp1252Bytes(0, var2Lifetime54);
           }
           var2Lifetime55 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "p1");
           if (var2Lifetime55 != null) {
-            PcmResampler.field_f = c.a(0, var2Lifetime55);
+            PcmResampler.field_f = c.decodeCp1252Bytes(0, var2Lifetime55);
           }
           var2Lifetime56 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "p2");
           if (null != var2Lifetime56) {
-            c.field_a = c.a(0, var2Lifetime56);
+            c.field_a = c.decodeCp1252Bytes(0, var2Lifetime56);
           }
           var2Lifetime57 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "p3");
           if (null != var2Lifetime57) {
-            bk.field_b = c.a(0, var2Lifetime57);
+            bk.field_b = c.decodeCp1252Bytes(0, var2Lifetime57);
           }
           var2Lifetime58 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "arr");
           var3 = 44 % ((param1 - 23) / 59);
           if (var2Lifetime58 != null) {
-            RasterStateStack.field_a = c.a(0, var2Lifetime58);
+            RasterStateStack.field_a = c.decodeCp1252Bytes(0, var2Lifetime58);
           }
           var2Lifetime59 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "keys");
           if (var2Lifetime59 != null) {
-            MusicPatchPcmStream.field_k = c.a(0, var2Lifetime59);
+            MusicPatchPcmStream.field_k = c.decodeCp1252Bytes(0, var2Lifetime59);
           }
           var2Lifetime60 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "keycode_player1left");
           if (null != var2Lifetime60) {
@@ -415,12 +415,12 @@ final class BouncedownClientSupport {
         RuntimeException var6 = null;
         try {
           ChatMessage.field_e[DisplayNameSelectionPanel.field_M] = param1;
-          w.field_f[DisplayNameSelectionPanel.field_M] = DisplayNameSelectionPanel.field_M;
+          LeaderboardPlayerRecord.field_f[DisplayNameSelectionPanel.field_M] = DisplayNameSelectionPanel.field_M;
           DialWidgetRenderer.field_j[DisplayNameSelectionPanel.field_M] = param2;
           if (param2 < va.field_b) {
             AccountNameAvailabilityValidator.field_n = param2;
           }
-          if (w.field_d < param2) {
+          if (LeaderboardPlayerRecord.field_d < param2) {
             DialogMessagePane.field_A = param2;
           }
           FullscreenStatusDialog.field_S[DisplayNameSelectionPanel.field_M] = param0;

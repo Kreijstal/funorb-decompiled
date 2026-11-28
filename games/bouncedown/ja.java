@@ -7,7 +7,7 @@ final class ja {
     static int field_d;
     static String field_b;
 
-    public static void a(boolean param0) {
+    public static void clearSharedKeyAndTableReferences(boolean param0) {
         if (!param0) {
           field_b = null;
           field_a = null;
@@ -15,13 +15,13 @@ final class ja {
           return;
         }
         SocialListEntry var2 = (SocialListEntry) null;
-        ja.a((SocialListEntry) null, 3, (SocialListEntry) null);
+        ja.hasHigherSocialListPriority((SocialListEntry) null, 3, (SocialListEntry) null);
         field_b = null;
         field_a = null;
         field_c = null;
     }
 
-    final static boolean a(SocialListEntry param0, int param1, SocialListEntry param2) {
+    final static boolean hasHigherSocialListPriority(SocialListEntry param0, int param1, SocialListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

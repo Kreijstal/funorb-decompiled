@@ -72,9 +72,9 @@ final class Platform {
               else {
                 var3Lifetime1 = this.field_b * 6 / 256;
                 if (4 == this.field_d) {
-                  fd.field_n[var3Lifetime1].draw((int)(-64.0 + (this.field_c + (double)param1)), (int)this.field_h);
+                  StartupAndLoginResources.field_n[var3Lifetime1].draw((int)(-64.0 + (this.field_c + (double)param1)), (int)this.field_h);
                 } else {
-                  fd.field_n[var3Lifetime1].drawFlippedHorizontal((int)((double)param1 + this.field_c - 64.0), (int)this.field_h);
+                  StartupAndLoginResources.field_n[var3Lifetime1].drawFlippedHorizontal((int)((double)param1 + this.field_c - 64.0), (int)this.field_h);
                 }
               }
             } else {

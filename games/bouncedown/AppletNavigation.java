@@ -13,13 +13,13 @@ final class AppletNavigation {
           }
           return null;
         }
-        if (ge.field_c < IntrusiveDequeCursor.field_b) {
+        if (ClientTypeLists.field_c < IntrusiveDequeCursor.field_b) {
           if (param0 != -1) {
             return (String) null;
           }
           return null;
         }
-        if (ge.field_c < AccountCreationResultPanel.field_lb + IntrusiveDequeCursor.field_b) {
+        if (ClientTypeLists.field_c < AccountCreationResultPanel.field_lb + IntrusiveDequeCursor.field_b) {
           return oc.field_b;
         }
         if (param0 != -1) {

@@ -16,7 +16,7 @@ final class ig {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void resetLoginFlow(int param0) {
         WidgetTheme.field_g = false;
         LoginCredentials.field_b = false;
         NineSliceSprite.setPendingClientAction(115, -1);

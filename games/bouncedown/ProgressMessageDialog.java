@@ -127,7 +127,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_fb) {
-            qc.a(DiskCacheWorker.b(0), 24, "tochangedisplayname.ws");
+            qc.openAppletRelativePage(DiskCacheWorker.b(0), 24, "tochangedisplayname.ws");
           } else {
             NineSliceSprite.setPendingClientAction(-52, 3);
             this.closeDialog(true);

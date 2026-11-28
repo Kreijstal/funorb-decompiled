@@ -16,7 +16,7 @@ final class c {
         }
     }
 
-    final static boolean a(ResourceArchive param0, boolean param1, int param2, int param3) {
+    final static boolean loadIndexedSpriteSheet(ResourceArchive param0, boolean param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -49,7 +49,7 @@ final class c {
         }
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;

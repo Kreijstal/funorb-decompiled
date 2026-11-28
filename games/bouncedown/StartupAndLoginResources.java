@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class fd extends DualLinkNode {
+class StartupAndLoginResources extends DualLinkNode {
     static RgbSprite field_m;
     static RgbSprite[] field_n;
     static String field_o;
@@ -11,7 +11,7 @@ class fd extends DualLinkNode {
         field_n = null;
         field_m = null;
         if (param0) {
-          fd.getPrefilledLoginName((byte) 32);
+          StartupAndLoginResources.getPrefilledLoginName((byte) 32);
         }
     }
 
@@ -20,7 +20,7 @@ class fd extends DualLinkNode {
         try {
           if (param1 != -1) {
             ResourceArchive var3 = (ResourceArchive) null;
-            fd.preloadLogoAudio((ResourceArchive) null, 94);
+            StartupAndLoginResources.preloadLogoAudio((ResourceArchive) null, 94);
           }
           VorbisSample.decodeSetup(param0.getFileByName("headers.packvorbis", "", param1 - 72));
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
@@ -30,14 +30,14 @@ class fd extends DualLinkNode {
         }
     }
 
-    fd() {
+    StartupAndLoginResources() {
     }
 
     final static String getPrefilledLoginName(byte param0) {
         String var1 = "";
         if (param0 == 61) {
-          if (null != vk.field_c) {
-            var1 = vk.field_c.getAccountIdentifier(0);
+          if (null != LoginFormResources.field_c) {
+            var1 = LoginFormResources.field_c.getAccountIdentifier(0);
           }
           if (var1.length() == 0) {
             var1 = DraggableWidgetContainer.j(44);
@@ -48,8 +48,8 @@ class fd extends DualLinkNode {
           return var1;
         }
         field_o = (String) null;
-        if (null != vk.field_c) {
-          var1 = vk.field_c.getAccountIdentifier(0);
+        if (null != LoginFormResources.field_c) {
+          var1 = LoginFormResources.field_c.getAccountIdentifier(0);
         }
         if (var1.length() == 0) {
           var1 = DraggableWidgetContainer.j(44);

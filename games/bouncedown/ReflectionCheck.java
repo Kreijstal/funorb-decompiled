@@ -97,7 +97,7 @@ final class ReflectionCheck extends IntrusiveNode {
             field_k = true;
           }
           var4 = (String) null;
-          stackIn_3_0 = vb.a(false, (String) null, -89, 0, param1, 0, param0);
+          stackIn_3_0 = FlatCheckboxStyle.pollAccountServiceRequest(false, (String) null, -89, 0, param1, 0, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fi {
+final class GraphicsLoadingStatus {
     static int field_c;
     static String field_a;
     static int field_b;
@@ -15,7 +15,7 @@ final class fi {
 
     final static boolean hasActiveLoadingPanel(int param0) {
         if (param0 != 21856) {
-          fi.clearStaticReferences(93);
+          GraphicsLoadingStatus.clearStaticReferences(93);
           if (null == MouseWheelInput.field_b) {
             return false;
           }

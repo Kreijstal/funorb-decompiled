@@ -9,13 +9,13 @@ final class AchievementDescriptions {
         if (param0 > -97) {
           return (String) null;
         }
-        if (qg.field_g == DialWidget.field_B) {
+        if (MultiplayerLeaderboardRequest.field_g == DialWidget.field_B) {
           return RegistrationAgreementPane.field_z;
         }
         if (!ViewportSizingController.field_k.isComplete(1000)) {
           return ViewportSizingController.field_k.getName((byte) -53);
         }
-        if (RichTextWidget.field_F == qg.field_g) {
+        if (RichTextWidget.field_F == MultiplayerLeaderboardRequest.field_g) {
           return ViewportSizingController.field_k.getName((byte) -116);
         }
         return ArchiveLoadProgress.field_b;

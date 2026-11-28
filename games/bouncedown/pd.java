@@ -14,10 +14,10 @@ final class pd {
           BouncedownMenuEntry.field_a.closeDialog(true);
         }
         if (param0 == 11173) {
-          var1 = fd.getPrefilledLoginName((byte) 61);
-          vk.field_c = new LoginPanel(var1, (String) null, true, false, false);
+          var1 = StartupAndLoginResources.getPrefilledLoginName((byte) 61);
+          LoginFormResources.field_c = new LoginPanel(var1, (String) null, true, false, false);
           DisplayNameSelectionPanel.field_N.showDialog(TextLayout.field_c, false);
-          TextLayout.field_c.replaceContent(param0 ^ 437, vk.field_c);
+          TextLayout.field_c.replaceContent(param0 ^ 437, LoginFormResources.field_c);
           TextLayout.field_c.finishResize((byte) -85);
           return;
         }
@@ -44,7 +44,7 @@ final class pd {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (RichTextWidget.field_F == qg.field_g) {
+          if (RichTextWidget.field_F == MultiplayerLeaderboardRequest.field_g) {
             return null;
           }
           if (param0 != 1059) {
@@ -56,7 +56,7 @@ final class pd {
             stackIn_11_0 = SocketConnector.field_c;
             return stackIn_11_0;
           }
-          RichTextWidget.field_F = qg.field_g;
+          RichTextWidget.field_F = MultiplayerLeaderboardRequest.field_g;
           SocketConnector.field_c = null;
           StrongCacheEntry.field_t = param1;
           stackIn_9_0 = null;

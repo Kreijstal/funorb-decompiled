@@ -645,7 +645,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (LayeredButtonRenderer.isDecimalInteger((CharSequence) ((Object) var4), 10) &&
-                        !(gf.a(10, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(gf.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) 96, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -703,7 +703,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 }
                 NineSliceSprite.detectMaxHeapMegabytes(-117);
                 this.d(12955);
-                SlimeCollisionSupport.field_d = w.a(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
+                SlimeCollisionSupport.field_d = LeaderboardPlayerRecord.createAwtRasterBuffer(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
                 this.initializeClient((byte) -6);
                 ToggleButton.field_D = ByteArrayPoolSupport.a(10000);
                 do {

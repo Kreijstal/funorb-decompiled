@@ -105,7 +105,7 @@ final class ArchiveLoadProgress {
           }
           var2_int = -90 % ((param1 + 48) / 34);
           var3 = new CoverageBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, ih.field_V, NameCheckRequest.field_i, LeaderboardSubmission.field_k, LoginMethodPreference.field_c);
-          vb.a((byte) 122);
+          FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
           stackIn_4_0 = var3;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

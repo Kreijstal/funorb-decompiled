@@ -199,7 +199,7 @@ final class IntrusiveDequeCursor {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var2 = new BinaryBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, HuffmanDecoder.field_c, ih.field_V, NameCheckRequest.field_i, LoginMethodPreference.field_c);
-          vb.a((byte) 122);
+          FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
           if (param1 < 47) {
             field_b = 93;
           }

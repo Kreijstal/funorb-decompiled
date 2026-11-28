@@ -9,7 +9,7 @@ final class CheckboxStyle implements WidgetRenderer {
     final static void initializeStartupLogo(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
         try {
           WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
-          fd.preloadLogoAudio(param0, -1);
+          StartupAndLoginResources.preloadLogoAudio(param0, -1);
           LoginPanel.a((byte) -116, param0);
           StartupLogoResources.loadLogoFinalFrame((byte) -32, param0);
           if (param2) {

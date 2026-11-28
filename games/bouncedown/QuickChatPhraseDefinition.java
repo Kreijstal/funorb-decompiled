@@ -102,7 +102,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           var3[var4_int] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var2[var4_int])];
         }
         RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], HuffmanDecoder.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], var3);
-        vb.a((byte) 122);
+        FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         if (!param0) {
           QuickChatPhraseDefinition.createLoginNameInput(-101);
         }
@@ -147,7 +147,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         int var3 = Bounce.field_N;
         if (null != this.field_s) {
           for (var2 = 0; var2 < this.field_s.length; var2++) {
-            this.field_s[var2] = ge.bitwiseOr(this.field_s[var2], 32768);
+            this.field_s[var2] = ClientTypeLists.bitwiseOr(this.field_s[var2], 32768);
           }
         }
         if (param0 != 31680) {

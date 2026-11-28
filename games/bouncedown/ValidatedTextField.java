@@ -206,10 +206,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
                 }
                 var6 = stackIn_26_0;
               }
-              if (StripedProgressWidget.field_E.length >= vb.field_k.length) {
+              if (StripedProgressWidget.field_E.length >= FlatCheckboxStyle.field_k.length) {
                 stackIn_30_0 = StripedProgressWidget.field_E.length;
               } else {
-                stackIn_30_0 = vb.field_k.length;
+                stackIn_30_0 = FlatCheckboxStyle.field_k.length;
               }
               var8 = stackIn_30_0;
               if (var3 >= 7 + var7 &&

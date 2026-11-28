@@ -53,7 +53,7 @@ final class LeaderboardQueries {
         for (var2 = param0; EmailFormatValidator.field_p > var2; var2++) {
           var1[var2] = new IndexedSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], HuffmanDecoder.field_c[var2], ih.field_V[var2], NameCheckRequest.field_i[var2], LoginMethodPreference.field_c[var2], LeaderboardSubmission.field_k);
         }
-        vb.a((byte) 122);
+        FlatCheckboxStyle.clearDecodedSpriteSheet((byte) 122);
         return var1;
     }
 

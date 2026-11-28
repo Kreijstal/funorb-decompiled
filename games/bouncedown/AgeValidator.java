@@ -38,7 +38,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = gf.a(param1 - 44, var5);
+          var3_int = gf.parseDecimalInteger(param1 - 44, var5);
           if (param1 != 54) {
             stackIn_5_0 = (LoginPacketWriter) null;
             return stackIn_5_0;

@@ -29,7 +29,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_j)) {
             var3 = f.getOrRequestNameCheck(param0, param1 - 150);
             if (!var3.isComplete(param1 ^ 990)) {
-              stackIn_7_0 = mi.field_c;
+              stackIn_7_0 = MenuSelectionInput.field_c;
               return stackIn_7_0;
             }
             this.field_j = param0;
@@ -74,7 +74,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                 param0 = LoginScreenData.field_c;
               }
               param2 = 2;
-              vk.field_c.setAccountAndClearPassword(190, ArchiveLoadProgress.field_b);
+              LoginFormResources.field_c.setAccountAndClearPassword(190, ArchiveLoadProgress.field_b);
             }
             if (param2 == 10) {
               qf.a(0);
@@ -94,7 +94,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               if (WidgetTheme.field_g) {
                 return;
               }
-              vk.field_c.clearCredentials((byte) -100);
+              LoginFormResources.field_c.clearCredentials((byte) -100);
             }
           }
         } catch (RuntimeException runtimeException) {

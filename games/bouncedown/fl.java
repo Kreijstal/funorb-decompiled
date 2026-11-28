@@ -89,7 +89,7 @@ final class fl {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 19 / ((65 - param0) / 57);
-          if (c.a(param2, false, param1, param3)) {
+          if (c.loadIndexedSpriteSheet(param2, false, param1, param3)) {
             return kc.createRgbSpritesFromDecodedSheet(true);
           }
           return null;

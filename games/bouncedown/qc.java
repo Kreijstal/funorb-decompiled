@@ -14,7 +14,7 @@ final class qc {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void openAppletRelativePage(java.applet.Applet param0, int param1, String param2) {
         try {
           java.net.URL var3 = null;
           RuntimeException var3_ref = null;
@@ -65,7 +65,7 @@ final class qc {
         }
     }
 
-    final static void a(int param0) {
+    final static void appendCachedClientSeed(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;

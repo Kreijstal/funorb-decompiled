@@ -120,8 +120,8 @@ final class MidiPcmStream extends PcmStream {
           if (param2 >= -1) {
             field_D = (ResourceArchive) null;
           }
-          vk.field_c = new LoginPanel(param1, param0, false, true, true);
-          TextLayout.field_c.replaceContent(10768, vk.field_c);
+          LoginFormResources.field_c = new LoginPanel(param1, param0, false, true, true);
+          TextLayout.field_c.replaceContent(10768, LoginFormResources.field_c);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "pk.FA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -1022,7 +1022,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (var5Lifetime4 == 64) {
           if (var6Lifetime3 >= 64) {
-            this.field_l[var4Lifetime4] = ge.bitwiseOr(this.field_l[var4Lifetime4], 1);
+            this.field_l[var4Lifetime4] = ClientTypeLists.bitwiseOr(this.field_l[var4Lifetime4], 1);
             if (var8 != 0) {
               this.field_l[var4Lifetime4] = IntHashTable.bitwiseAnd(this.field_l[var4Lifetime4], -2);
             }
@@ -1032,7 +1032,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (65 == var5Lifetime4) {
           if (var6Lifetime3 >= 64) {
-            this.field_l[var4Lifetime4] = ge.bitwiseOr(this.field_l[var4Lifetime4], 2);
+            this.field_l[var4Lifetime4] = ClientTypeLists.bitwiseOr(this.field_l[var4Lifetime4], 2);
             if (var8 != 0) {
               this.releaseUnmappedVoices(var4Lifetime4, 20974);
               this.field_l[var4Lifetime4] = IntHashTable.bitwiseAnd(this.field_l[var4Lifetime4], -3);
@@ -1083,7 +1083,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (var5Lifetime4 == 81) {
           if (var6Lifetime3 >= 64) {
-            this.field_l[var4Lifetime4] = ge.bitwiseOr(this.field_l[var4Lifetime4], 4);
+            this.field_l[var4Lifetime4] = ClientTypeLists.bitwiseOr(this.field_l[var4Lifetime4], 4);
             if (var8 != 0) {
               this.resetChannelVoicePhases(80, var4Lifetime4);
               this.field_l[var4Lifetime4] = IntHashTable.bitwiseAnd(this.field_l[var4Lifetime4], -5);

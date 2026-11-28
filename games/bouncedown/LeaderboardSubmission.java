@@ -39,7 +39,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
         RuntimeException var1 = null;
         int var2 = 0;
         Object var3 = null;
-        qg var3_ref = null;
+        MultiplayerLeaderboardRequest var3_ref = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -61,10 +61,10 @@ final class LeaderboardSubmission extends IntrusiveNode {
         try {
           var14 = jc.field_g;
           var2 = var14.readUnsignedByte((byte) -77);
-          var3_ref = (qg) (cf.field_b.beginForward((byte) -60));
+          var3_ref = (MultiplayerLeaderboardRequest) (cf.field_b.beginForward((byte) -60));
           while (var3_ref != null) {
             if (~var3_ref.field_h != ~var2) {
-              var3_ref = (qg) (cf.field_b.nextForward((byte) -22));
+              var3_ref = (MultiplayerLeaderboardRequest) (cf.field_b.nextForward((byte) -22));
               continue;
             }
             break;
@@ -99,7 +99,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = w.field_f[var9];
+              var11 = LeaderboardPlayerRecord.field_f[var9];
               var6[0][var10] = SecondaryNodeDeque.field_c[var11];
               var18[0][4 * var10] = DialWidgetRenderer.field_j[var11];
               var18[0][var10 * 4 + 1] = FullscreenStatusDialog.field_S[var11];
@@ -117,7 +117,7 @@ final class LeaderboardSubmission extends IntrusiveNode {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var8 > var9Lifetime1) {
-              var11Lifetime1 = w.field_f[var9Lifetime1 + var5];
+              var11Lifetime1 = LeaderboardPlayerRecord.field_f[var9Lifetime1 + var5];
               var6[1][var13] = SecondaryNodeDeque.field_c[var11Lifetime1];
               var18[1][4 * var13] = DialWidgetRenderer.field_j[var11Lifetime1];
               var18[1][4 * var13 + 1] = FullscreenStatusDialog.field_S[var11Lifetime1];

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb implements WidgetRenderer {
+final class FlatCheckboxStyle implements WidgetRenderer {
     private int field_c;
     static String field_o;
     private int field_l;
@@ -29,7 +29,7 @@ final class vb implements WidgetRenderer {
         field_m = null;
     }
 
-    final static int a(boolean param0, String param1, int param2, int param3, LoginNameValue param4, int param5, LoginNameValue param6) {
+    final static int pollAccountServiceRequest(boolean param0, String param1, int param2, int param3, LoginNameValue param4, int param5, LoginNameValue param6) {
         int var13 = 0;
         int stackIn_4_0 = 0;
         PacketBuffer stackIn_14_0 = null;
@@ -299,19 +299,19 @@ final class vb implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearDecodedSpriteSheet(byte param0) {
         ih.field_V = null;
         LoginMethodPreference.field_c = (byte[][]) null;
         ConfirmedEmailAvailabilityValidator.field_n = null;
         if (param0 != 122) {
-          vb.clearStaticReferences(75);
+          FlatCheckboxStyle.clearStaticReferences(75);
         }
         LeaderboardSubmission.field_k = null;
         HuffmanDecoder.field_c = null;
         NameCheckRequest.field_i = null;
     }
 
-    vb(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    FlatCheckboxStyle(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_j = 1;
         this.field_e = 1;
         try {

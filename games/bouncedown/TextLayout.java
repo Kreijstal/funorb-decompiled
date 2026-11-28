@@ -82,7 +82,7 @@ abstract class TextLayout {
     }
 
     final static void resetDialogTransitionsAndTooltips(byte param0) {
-        il.a(6);
+        il.finishDialogTransitions(6);
         if (param0 != -127) {
           field_b = -84;
         }

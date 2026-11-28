@@ -197,7 +197,7 @@ final class LoginNameValue {
           SecondaryNodeDeque.field_d = SecondaryNodeDeque.field_d + 1;
           DialogMessagePane.field_C = DelegatingCanvas.field_a;
           StripedProgressWidget.field_y = DisplayNameSelectionPanel.field_H;
-          mi.field_j = ConfirmedEmailAvailabilityValidator.field_o;
+          MenuSelectionInput.field_j = ConfirmedEmailAvailabilityValidator.field_o;
           ConfirmedEmailAvailabilityValidator.field_o = false;
           SectorCacheStore.field_e = ta.field_a;
           og.field_a = LabeledWidgetContainer.field_B;

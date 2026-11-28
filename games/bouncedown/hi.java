@@ -6,15 +6,15 @@ final class hi {
     static String field_a;
     static int field_c;
 
-    public static void a(boolean param0) {
+    public static void clearLoginMenuText(boolean param0) {
         field_b = null;
         field_a = null;
         if (param0) {
-          hi.a((byte) 43);
+          hi.isAccountMenuAvailable((byte) 43);
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountMenuAvailable(byte param0) {
         if (param0 > -99) {
           return false;
         }

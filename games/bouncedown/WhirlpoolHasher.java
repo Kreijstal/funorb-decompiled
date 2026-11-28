@@ -34,7 +34,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Bounce.field_N;
         try {
-          this.field_l[this.field_j] = (byte)ge.bitwiseOr((int) this.field_l[this.field_j], 128 >>> IntHashTable.bitwiseAnd(7, this.field_g));
+          this.field_l[this.field_j] = (byte)ClientTypeLists.bitwiseOr((int) this.field_l[this.field_j], 128 >>> IntHashTable.bitwiseAnd(7, this.field_g));
           this.field_j = this.field_j + 1;
           if (this.field_j > 32) {
             while (this.field_j < 64) {
@@ -164,7 +164,7 @@ final class WhirlpoolHasher {
         RuntimeException var1 = null;
         var2 = Bounce.field_N;
         try {
-          if (!fi.hasActiveLoadingPanel(param0 + 21921)) {
+          if (!GraphicsLoadingStatus.hasActiveLoadingPanel(param0 + 21921)) {
             if (DialWidgetRenderer.field_f != null &&
               DialWidgetRenderer.field_f.focusLost) {
               QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
@@ -282,7 +282,7 @@ final class WhirlpoolHasher {
             CheckboxStyle.field_c = param11;
             nb.field_f = param4;
             MenuOverlay.field_c = param13;
-            fi.field_b = param9;
+            GraphicsLoadingStatus.field_b = param9;
             RasterStateStack.field_b = param8;
             cf.field_a = param10;
             EditableTextField.field_B = param5;
@@ -359,7 +359,7 @@ final class WhirlpoolHasher {
             var8 = 255 & param1[var5_int] << var6 | (255 & param1[1 + var5_int]) >>> -var6 + 8;
             if (var8 >= 0 &&
               var8 < 256) {
-              this.field_l[this.field_j] = (byte)ge.bitwiseOr((int) this.field_l[this.field_j], var8 >>> var7);
+              this.field_l[this.field_j] = (byte)ClientTypeLists.bitwiseOr((int) this.field_l[this.field_j], var8 >>> var7);
               this.field_g = this.field_g + (8 - var7);
               this.field_j = this.field_j + 1;
               if (512 == this.field_g) {
@@ -379,7 +379,7 @@ final class WhirlpoolHasher {
             var8Lifetime1 = 0;
           } else {
             var8Lifetime1 = 255 & param1[var5_int] << var6;
-            this.field_l[this.field_j] = (byte)ge.bitwiseOr((int) this.field_l[this.field_j], var8Lifetime1 >>> var7);
+            this.field_l[this.field_j] = (byte)ClientTypeLists.bitwiseOr((int) this.field_l[this.field_j], var8Lifetime1 >>> var7);
           }
           if (8L > (long)var7 + param0) {
             this.field_g = (int)((long)this.field_g + param0);

@@ -100,7 +100,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     final void finishResize(byte param0) {
         int var2 = -66 / ((31 - param0) / 35);
         if (null != this.field_V) {
-          if (this.field_V != vb.field_g) {
+          if (this.field_V != FlatCheckboxStyle.field_g) {
             this.setCenteredSize(-463076575, this.field_X.field_k + 12, this.field_X.field_m + 12 + this.field_Q);
             this.installContent(this.field_X, 6);
           }
@@ -195,7 +195,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return super.advanceDialogAnimation((byte) 21);
           }
           if (StartupLogoResources.field_b != this.field_V) {
-            if (vb.field_g != this.field_V) {
+            if (FlatCheckboxStyle.field_g != this.field_V) {
               return super.advanceDialogAnimation((byte) 21);
             }
             fieldTemp$0 = this.field_T + 1;
@@ -225,7 +225,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation((byte) 21);
         }
         if (StartupLogoResources.field_b != this.field_V) {
-          if (vb.field_g != this.field_V) {
+          if (FlatCheckboxStyle.field_g != this.field_V) {
             return super.advanceDialogAnimation((byte) 21);
           }
           fieldTemp$2 = this.field_T + 1;
@@ -303,14 +303,14 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
         this.field_T = 0;
         if (param0 == -4993) {
-          this.field_V = vb.field_g;
+          this.field_V = FlatCheckboxStyle.field_g;
           this.installContent(this.field_X, param0 + 4999);
           this.field_S.field_E = 0;
           this.field_X = null;
           return;
         }
         ContentTransitionDialog.resetStaticState(-111);
-        this.field_V = vb.field_g;
+        this.field_V = FlatCheckboxStyle.field_g;
         this.installContent(this.field_X, param0 + 4999);
         this.field_S.field_E = 0;
         this.field_X = null;

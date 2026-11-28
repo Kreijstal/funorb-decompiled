@@ -127,7 +127,7 @@ abstract class GameClient extends AppletShell {
         if (param0 <= 42) {
           this.a(false);
         }
-        AccountNameAvailabilityValidator.openExternalUrl(true, DiskCacheWorker.b(0), c.a(0, var5), var3 != 0);
+        AccountNameAvailabilityValidator.openExternalUrl(true, DiskCacheWorker.b(0), c.decodeCp1252Bytes(0, var5), var3 != 0);
     }
 
     private final void enablePacketTwo(int param0) {
@@ -187,7 +187,7 @@ abstract class GameClient extends AppletShell {
           cf.field_e == 0) {
           stackIn_21_0 = (cf.field_e != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_21_0;
-          cf.field_e = hd.a((byte) 96);
+          cf.field_e = hd.pollArchiveNetworkStatus((byte) 96);
           if (var3Lifetime1 != 0 &&
             cf.field_e == 0 &&
             ContentTransitionDialog.field_U == 11 &&
@@ -266,9 +266,9 @@ abstract class GameClient extends AppletShell {
           if (Slime.field_a != 0) {
             FullscreenFocusCanvas.field_a = ClientClock.openStandardResourceArchive((byte) -76, DefaultTextWidgetRenderer.field_g);
           }
-          WhirlpoolHasher.field_i = jc.a(QuickChatPhraseDefinition.field_n, false, 1, 0, true);
-          LayeredWidgetStyle.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
-          IntrusiveDequeCursor.field_e = jc.a(GameLoginHandshake.field_a, false, 1, 0, true);
+          WhirlpoolHasher.field_i = jc.openResourceArchiveWithCacheOptions(QuickChatPhraseDefinition.field_n, false, 1, 0, true);
+          LayeredWidgetStyle.field_b = jc.openResourceArchiveWithCacheOptions(ContentTransitionDialog.field_Y, false, 1, 0, true);
+          IntrusiveDequeCursor.field_e = jc.openResourceArchiveWithCacheOptions(GameLoginHandshake.field_a, false, 1, 0, true);
           DelayedIncomingPacket.field_j = WhirlpoolHasher.field_i;
           LeaderboardQuery.field_k = 2;
         }
@@ -575,7 +575,7 @@ abstract class GameClient extends AppletShell {
             FullscreenNoticeType.a(0, DiskCacheWorker.b(0));
           }
           if (var4 == 12) {
-            qc.a(DiskCacheWorker.b(0), 24, hd.a(-124));
+            qc.openAppletRelativePage(DiskCacheWorker.b(0), 24, hd.getPendingBrowserPage(-124));
           }
           if (var4 == 13) {
             try {
@@ -726,7 +726,7 @@ abstract class GameClient extends AppletShell {
         int discarded$1 = 0;
         int discarded$2 = 0;
         int var3 = Bounce.field_N;
-        if (hi.a((byte) -113)) {
+        if (hi.isAccountMenuAvailable((byte) -113)) {
           discarded$1 = this.processAccountUiActions(false, false, DialWidgetRenderer.field_f != null ? true : false);
         } else {
           if (LeaderboardQuery.field_k < 10) {

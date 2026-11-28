@@ -322,7 +322,7 @@ final class BouncedownMenuEntry {
             bk.field_c = var4;
             ta.field_c = 1.0;
             PcmResampler.field_g = true;
-            vk.field_b = 1;
+            LoginFormResources.field_b = 1;
             ClientClock.field_c = 0;
             if (MouseInputHandler.field_a) {
               var5 = LoginCredentialsFactory.field_d;
@@ -347,7 +347,7 @@ final class BouncedownMenuEntry {
               dupTemp$3 = LeaderboardSubmission.field_n[1];
               dupTemp$3.field_u = dupTemp$3.field_u + 40.0;
             }
-            vk.field_b = var4;
+            LoginFormResources.field_b = var4;
             for (var5_int = 0; var5_int < PlayfieldPlatforms.field_b; var5_int++) {
               var6 = (int)(Math.random() * 384.0 + 64.0);
               if (0 == var5_int) {
@@ -564,7 +564,7 @@ final class BouncedownMenuEntry {
             this.field_l = this.field_l - 6;
           }
           this.field_l = this.field_l + 22;
-          fd.field_n[HuffmanDecoder.field_f / 8 % 6].draw(var10, var9 + this.field_l);
+          StartupAndLoginResources.field_n[HuffmanDecoder.field_f / 8 % 6].draw(var10, var9 + this.field_l);
           this.field_l = this.field_l + 20 * this.drawOutlinedHeadingParagraph(57 + (var4 - ResourceArchive.field_e.stringWidth(Bounce.field_A[9]) / 2), 16741888, 480, 1, Bounce.field_A[9], this.field_l, 0, var5, param1 - 16721822, 20);
           this.field_l = this.field_l + 8;
           this.field_l = this.field_l + this.drawShadowedBodyParagraph(480, 480, -1, 0, 12, 16777215, Bounce.field_A[10], 1, 80, this.field_l) * 12;
@@ -629,7 +629,7 @@ final class BouncedownMenuEntry {
           ((RgbSprite) (Object) stackIn_68_0).draw(stackIn_68_1, stackIn_69_2);
         }
         if (this.field_i == 13) {
-          mi.field_k.draw(-(mi.field_k.field_t / 2) + 320, this.field_g - 470);
+          MenuSelectionInput.field_k.draw(-(MenuSelectionInput.field_k.field_t / 2) + 320, this.field_g - 470);
         }
         if (this.field_i < 0 &&
           ProxyAuthenticationRequiredException.field_c == this.field_i) {

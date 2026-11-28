@@ -247,7 +247,7 @@ final class LeaderboardQuery extends IntrusiveNode {
           }
           var7 = new LoginNameValue(param3);
           var8 = new LoginNameValue(param0);
-          stackIn_4_0 = vb.a(param1, param6, 49, param5, var7, param2, var8);
+          stackIn_4_0 = FlatCheckboxStyle.pollAccountServiceRequest(param1, param6, 49, param5, var7, param2, var8);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
