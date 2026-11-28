@@ -265,7 +265,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == af.field_u &&
-          DefaultTextWidgetRenderer.a(pb.field_r, 4, hj.field_i, oh.field_C) &&
+          DefaultTextWidgetRenderer.areStartupUiAssetsReady(pb.field_r, 4, hj.field_i, oh.field_C) &&
           eb.a(oh.field_C, (byte) 124)) {
           FullscreenStatusDialog.h((byte) 123);
           ArchiveRequest.g(-1719110238);

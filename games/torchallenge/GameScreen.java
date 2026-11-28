@@ -181,7 +181,7 @@ final class GameScreen {
               if ((decompiledFrameRemainder0) &&
                 (var9 == 248 ||
                 var13 != 0)) {
-                cj.a((byte) 117, gi.b(12476));
+                cj.setAppletStartupMarker((byte) 117, gi.b(12476));
                 SecondaryNodeDequeIterator.field_c = ga.field_u;
                 ob.b(-103);
                 ck.field_b = false;

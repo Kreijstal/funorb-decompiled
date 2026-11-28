@@ -63,7 +63,7 @@ final class gg {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2_ref), "gg.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2_ref), "gg.C(" + param0 + ')');
         }
     }
 
@@ -72,11 +72,11 @@ final class gg {
           field_f = null;
           int var1_int = 83 % ((27 - param0) / 58);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gg.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gg.A(" + param0 + ')');
         }
     }
 
-    final static void a(byte param0, int[] param1, boolean param2, boolean param3, e param4, boolean param5, int[] param6) {
+    final static void a(byte param0, int[] param1, boolean param2, boolean param3, SoftwareMesh param4, boolean param5, int[] param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         int stackIn_71_0 = 0;
@@ -162,8 +162,8 @@ final class gg {
           var9 = var23Lifetime1 * param1[5] + param1[3] * var21Lifetime1 + param1[4] * var22Lifetime1 >> 16 - DelayedPcmStream.field_m;
           var10 = var23Lifetime1 * param1[8] + var21Lifetime1 * param1[6] + var22Lifetime1 * param1[7] >> -DelayedPcmStream.field_m + 16;
           var11 = var22Lifetime1 * param1[10] + var21Lifetime1 * param1[9] + var23Lifetime1 * param1[11] >> 16;
-          var21Lifetime2 = ka.field_f;
-          var22Lifetime2 = ka.field_g;
+          var21Lifetime2 = RasterViewport.field_f;
+          var22Lifetime2 = RasterViewport.field_g;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -188,7 +188,7 @@ final class gg {
                 if (stackIn_62_0 > stackIn_62_1) {
                   DelayedPcmStream.field_l[var23Lifetime2] = -2147483648;
                 } else {
-                  sg.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
+                  GameSessionSummary.field_a[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   d.field_a[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
@@ -229,7 +229,7 @@ final class gg {
                   var24Lifetime1Lifetime1 = param4.field_g[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param4.field_Q[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_p[var23Lifetime2];
-                  nk.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
+                  LoginCredentialType.field_e[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
                   StripedProgressWidget.field_z[var23Lifetime2] = var10 + (var26Lifetime1Lifetime1 * var19 + var16 * var25Lifetime1Lifetime1 + var13 * var24Lifetime1Lifetime1 >> 16);
                   wi.field_d[var23Lifetime2] = (var25Lifetime1Lifetime1 * var17 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param4.field_D[var23Lifetime2];
@@ -311,16 +311,16 @@ final class gg {
           } else {
             stackIn_85_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_84_1).append(stackIn_85_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_76_0), ((StringBuilder) (Object) stackIn_84_1).append(stackIn_85_2).append(')').toString());
         }
     }
 
     final static void b(int param0) {
         try {
           FullscreenFocusCanvas.b(-81);
-          ba.a(119, param0);
+          ReflectionCheckRequest.a(119, param0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gg.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gg.D(" + param0 + ')');
         }
     }
 
@@ -332,7 +332,7 @@ final class gg {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "gg.<init>()");
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "gg.<init>()");
         }
     }
 
@@ -367,7 +367,7 @@ final class gg {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(')').toString());
         }
     }
 

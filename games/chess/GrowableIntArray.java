@@ -23,7 +23,7 @@ final class GrowableIntArray {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (0L != jl.a(var3, false)) {
+            if (0L != jl.encodeBase37AccountName(var3, false)) {
               if (param1 != -43) {
                 field_h = (String) null;
               }

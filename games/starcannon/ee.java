@@ -30,7 +30,7 @@ final class ee {
               v.field_b = false;
               var3_int = 1;
             }
-            ci.a(ec.b((byte) -128), nb.field_d, j.b(-127), var3_int != 0, param0 - 28066);
+            ci.drawStartupProgressBar(ec.b((byte) -128), nb.field_d, j.b(-127), var3_int != 0, param0 - 28066);
           } else {
             if (m.a(param0 - 436)) {
               if (bl.field_a != 0) {

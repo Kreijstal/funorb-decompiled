@@ -274,7 +274,7 @@ class RichTextWidget extends InteractiveWidget {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.c(true), 15647, new Object[]{uj.a(MusicPatchPcmStream.field_s, -1)});
+                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.c(true), 15647, new Object[]{uj.decodeBase37DisplayName(MusicPatchPcmStream.field_s, -1)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

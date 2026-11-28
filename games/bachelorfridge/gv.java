@@ -4,7 +4,7 @@
 final class gv extends TileEffect {
     private int field_f;
 
-    final static void a(int param0, PlatformTaskDispatcher param1, java.awt.Frame param2) {
+    final static void exitFullscreenAndDisposeFrame(int param0, PlatformTaskDispatcher param1, java.awt.Frame param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;

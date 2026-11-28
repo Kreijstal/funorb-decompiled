@@ -55,7 +55,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_k[var3Lifetime1] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1], dl.field_n[var4][GameMenuScreen.bitwiseAnd((int)(this.field_f[GameMenuScreen.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_k[var3Lifetime1] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1], CacheEntry.field_n[var4][GameMenuScreen.bitwiseAnd((int)(this.field_f[GameMenuScreen.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -63,14 +63,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; 8 > var3Lifetime1Lifetime1; var3Lifetime1Lifetime1++) {
             this.field_f[var3Lifetime1Lifetime1] = this.field_k[var3Lifetime1Lifetime1];
           }
-          this.field_f[0] = DequeWidgetContainer.bitwiseXor(this.field_f[0], dl.field_q[var2Lifetime2]);
+          this.field_f[0] = DequeWidgetContainer.bitwiseXor(this.field_f[0], CacheEntry.field_q[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; 8 > var3Lifetime1Lifetime2; var3Lifetime1Lifetime2++) {
             this.field_k[var3Lifetime1Lifetime2] = this.field_f[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_k[var3Lifetime1Lifetime2] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1Lifetime2], dl.field_n[var7][GameMenuScreen.bitwiseAnd(255, (int)(this.field_g[GameMenuScreen.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
+              this.field_k[var3Lifetime1Lifetime2] = DequeWidgetContainer.bitwiseXor(this.field_k[var3Lifetime1Lifetime2], CacheEntry.field_n[var7][GameMenuScreen.bitwiseAnd(255, (int)(this.field_g[GameMenuScreen.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -90,8 +90,8 @@ final class WhirlpoolHasher {
           return 92;
         }
         BufferedRandomAccessFile.field_j.pollArchiveSources(false);
-        if (!oh.field_h.pollNetwork((byte) 124)) {
-          return ai.a(2);
+        if (!GameLoadRequest.field_h.pollNetwork((byte) 124)) {
+          return UpdateServerConnector.advanceUpdateServerHandshake(2);
         }
         return 0;
     }
@@ -125,7 +125,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -221,7 +221,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -286,7 +286,7 @@ final class WhirlpoolHasher {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

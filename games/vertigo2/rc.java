@@ -321,7 +321,7 @@ final class rc {
             stackIn_26_0 = stackOut_25_0;
             if (var9 == 0) {
               if (stackIn_26_0) {
-                var8 = wm.a((char) var7, (byte) 94);
+                var8 = wm.normalizeAccountNameCharacter((char) var7, (byte) 94);
                 if (var8 != 0) {
                   discarded$0 = var5.append((char) var8);
                 } else {

@@ -19,9 +19,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           if (param1 != 4) {
             java.awt.Frame var4 = (java.awt.Frame) null;
-            FullscreenFocusCanvas.a((PlatformTaskDispatcher) null, -11, (java.awt.Frame) null);
+            FullscreenFocusCanvas.exitFullscreenAndDisposeFrame((PlatformTaskDispatcher) null, -11, (java.awt.Frame) null);
           }
-          FullscreenFocusCanvas.a(param0, 103, this.field_e);
+          FullscreenFocusCanvas.exitFullscreenAndDisposeFrame(param0, 103, this.field_e);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "ck.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -50,7 +50,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static java.awt.Container b(int param0) {
         if (param0 <= 112) {
           java.awt.Frame var2 = (java.awt.Frame) null;
-          FullscreenFocusCanvas.a((PlatformTaskDispatcher) null, 73, (java.awt.Frame) null);
+          FullscreenFocusCanvas.exitFullscreenAndDisposeFrame((PlatformTaskDispatcher) null, 73, (java.awt.Frame) null);
           if (null != ContentTransitionDialog.field_W) {
             return (java.awt.Container) ((Object) ContentTransitionDialog.field_W);
           }
@@ -81,7 +81,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static void a(PlatformTaskDispatcher param0, int param1, java.awt.Frame param2) {
+    final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, int param1, java.awt.Frame param2) {
         AsyncRequest var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;

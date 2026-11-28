@@ -55,9 +55,9 @@ final class hi {
           if (param0 != -23883) {
             hi.resetStaticState(true);
           }
-          e.field_I = param1;
+          SoftwareMesh.field_I = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "hi.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "hi.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class hi {
               if (param1 < (long)param0) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + e.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + param1 * 1000L, (byte) -78) + "; Max-Age=" + param1;
+                var7Lifetime4 = var9 + "; Expires=" + SoftwareMesh.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + param1 * 1000L, (byte) -78) + "; Max-Age=" + param1;
               }
               JavaScriptBridge.evaluate(12, "document.cookie=\"" + var7Lifetime4 + "\"", param4);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -121,7 +121,7 @@ final class hi {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

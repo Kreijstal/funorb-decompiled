@@ -22,7 +22,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           field_x.a(var13, -5 + param4, 3, 10 + param1, -5 + param7, var11);
           IntrusiveNode.field_d.drawCentred(param6, (param1 >> 1) + param7, (-IntrusiveNode.field_d.field_t - IntrusiveNode.field_d.field_y + var10_int) / 2 + (IntrusiveNode.field_d.field_y + param4), 0, -1);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jk.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jk.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + param9 + ')');
         }
     }
 
@@ -60,7 +60,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -101,12 +101,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(int param0, int param1, int param2, byte param3) {
         int var5 = param0 + this.field_p;
         int var6 = this.field_n + param1;
-        vd.field_h.drawParagraph(wb.field_d, var5 + 20, 20 + var6, this.field_l - 40, -50 + this.field_h, 16777215, -1, 1, 0, vd.field_h.field_y);
+        MenuTheme.field_h.drawParagraph(SecondaryLinkHashTable.field_d, var5 + 20, 20 + var6, this.field_l - 40, -50 + this.field_h, 16777215, -1, 1, 0, MenuTheme.field_h.field_y);
         super.drawWidget(param0, param1, param2, (byte) 123);
         int var7 = -112 / ((param3 - 77) / 34);
     }
 
-    final static char a(char param0, boolean param1) {
+    final static char normalizeAccountNameCharacter(char param0, boolean param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -333,7 +333,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         return '_';
     }
 
-    final static void a(java.awt.Color param0, byte param1, int param2, String param3, boolean param4) {
+    final static void drawStartupProgressBar(java.awt.Color param0, byte param1, int param2, String param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -351,7 +351,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           if (param1 != -119) {
             var9 = (String) null;
-            GuestPlayConfirmationForm.a((java.awt.Color) null, (byte) 107, 51, (String) null, false);
+            GuestPlayConfirmationForm.drawStartupProgressBar((java.awt.Color) null, (byte) 107, 51, (String) null, false);
           }
           try {
             var10 = AchievementNotice.field_k.getGraphics();
@@ -422,7 +422,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -459,7 +459,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -478,7 +478,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static int a(byte param0) {
         if (param0 > -102) {
           String var2 = (String) null;
-          GuestPlayConfirmationForm.a((java.awt.Color) null, (byte) -6, -86, (String) null, false);
+          GuestPlayConfirmationForm.drawStartupProgressBar((java.awt.Color) null, (byte) -6, -86, (String) null, false);
           return 1;
         }
         return 1;

@@ -192,7 +192,7 @@ final class nd extends InteractiveWidget {
           GzipDecompressor.detachMouseInput((java.awt.Component) ((Object) param1), (byte) 103);
           if (param0 != -26621) {
             var3 = (CharSequence) null;
-            nd.a((CharSequence) null, (byte) -126);
+            nd.encodeBase37AccountName((CharSequence) null, (byte) -126);
           }
           if (og.field_c != null) {
             og.field_c.detach(24186, (java.awt.Component) ((Object) param1));
@@ -237,11 +237,11 @@ final class nd extends InteractiveWidget {
         super.activateFromInput(param0, param1, param2, 107);
         if (param3 < 39) {
           CharSequence var6 = (CharSequence) null;
-          nd.a((CharSequence) null, (byte) 46);
+          nd.encodeBase37AccountName((CharSequence) null, (byte) 46);
         }
     }
 
-    final static long a(CharSequence param0, byte param1) {
+    final static long encodeBase37AccountName(CharSequence param0, byte param1) {
         long var2_long = 0L;
         int var4 = 0;
         int var5 = 0;

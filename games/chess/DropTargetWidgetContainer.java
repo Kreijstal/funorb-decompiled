@@ -278,7 +278,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.i(81), true, new Object[]{tf.a(37, sj.field_i)}, "zap");
+                  JavaScriptBridge.callWithArguments(ArrayWidgetContainer.i(81), true, new Object[]{tf.decodeBase37DisplayName(37, sj.field_i)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;

@@ -78,7 +78,7 @@ final class b implements WidgetRenderer {
         }
     }
 
-    final static int a(boolean param0, int param1, byte param2, CharSequence param3) {
+    final static int parseIntInRadix(boolean param0, int param1, byte param2, CharSequence param3) {
         int var8 = 0;
         int stackIn_43_0 = 0;
         RuntimeException stackIn_46_0 = null;

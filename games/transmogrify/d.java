@@ -46,7 +46,7 @@ final class d {
               }
               var4 = var4 + param2;
             }
-            fc.a(121, var4);
+            AccountNameValidationResult.printClientError(121, var4);
             var8 = mg.a(":", false, "%3a", var4);
             var9 = mg.a("@", false, "%40", var8);
             var10 = mg.a("&", false, "%26", var9);
@@ -59,7 +59,7 @@ final class d {
             stackIn_12_2 = null;
             stackIn_12_3 = null;
             stackIn_12_4 = Bzip2State.field_i.getCodeBase();
-            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(gh.field_h).append("&u=");
+            stackIn_12_5 = new StringBuilder().append("clienterror.ws?c=").append(QueuedPayloadRequest.field_h).append("&u=");
             if (null == mh.field_c) {
               stackIn_13_2 = null;
               stackIn_13_3 = null;

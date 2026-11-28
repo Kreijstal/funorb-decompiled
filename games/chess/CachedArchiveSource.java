@@ -350,7 +350,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (var9 < 100 ||
               var9 > 105) {
               if (var9 == 248) {
-                bo.a(ArrayWidgetContainer.i(81), (byte) -12);
+                bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
                 n.field_c = rb.field_d;
                 ImageProducerRasterBuffer.d(param5 + 65350);
                 DirectByteStorage.field_f = false;

@@ -17,7 +17,7 @@ final class RenderingSupport001 extends HashNode {
     static SceneWidget sceneWidgetState0005;
     static RawSound rawSoundState0003;
 
-    final static void performAction0136(int integerArgument1, boolean booleanArgument2, int integerArgument3, String stringArgument4, java.awt.Color colorArgument5) {
+    final static void drawStartupProgressBar(int integerArgument1, boolean booleanArgument2, int integerArgument3, String stringArgument4, java.awt.Color colorArgument5) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

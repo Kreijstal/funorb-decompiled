@@ -144,7 +144,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != 30418) {
             field_j = (String) null;
           }
-          stackIn_3_0 = wi.a(-913, true, param1, 10);
+          stackIn_3_0 = wi.canParseIntInRadix(-913, true, param1, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

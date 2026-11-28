@@ -10,7 +10,7 @@ final class LetterTile extends IntrusiveNode {
     TileRack previousRack;
     int carryoverFlag;
     int y;
-    static wb field_u;
+    static SecondaryLinkHashTable field_u;
     boolean doublesWordScore;
     TileRack rack;
     int slot;
@@ -122,7 +122,7 @@ final class LetterTile extends IntrusiveNode {
           if (this.rack.tiles[this.slot] == this) {
             this.rack.tiles[this.slot] = null;
           }
-          if (od.submissionRack != this.rack) {
+          if (SoundPlaybackNode.submissionRack != this.rack) {
             this.previousRack = this.rack;
             this.previousSlot = this.slot;
           }
@@ -146,12 +146,12 @@ final class LetterTile extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
     final void recycleTile(int param0) {
-        ab.field_c.addLast((IntrusiveNode) (this), -127);
+        WidgetStateStyle.field_c.addLast((IntrusiveNode) (this), -127);
         if (param0 != 1) {
           this.field_n = (WordLanguage) null;
         }
@@ -182,7 +182,7 @@ final class LetterTile extends IntrusiveNode {
               return;
             }
             if (this.y == this.destinationY) {
-              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
               return;
             }
             return;
@@ -199,7 +199,7 @@ final class LetterTile extends IntrusiveNode {
               return;
             }
             if (this.y == this.destinationY) {
-              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
               return;
             }
             return;
@@ -210,7 +210,7 @@ final class LetterTile extends IntrusiveNode {
             return;
           }
           if (this.y == this.destinationY) {
-            ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+            ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
             return;
           }
           return;
@@ -225,7 +225,7 @@ final class LetterTile extends IntrusiveNode {
               return;
             }
             if (this.y == this.destinationY) {
-              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+              ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
               return;
             }
             return;
@@ -238,7 +238,7 @@ final class LetterTile extends IntrusiveNode {
           if (this.y != this.destinationY) {
             return;
           }
-          ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+          ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
           return;
         }
         if (this.destinationY == this.y) {
@@ -253,7 +253,7 @@ final class LetterTile extends IntrusiveNode {
             return;
           }
           if (this.y == this.destinationY) {
-            ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+            ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
             return;
           }
           return;
@@ -264,7 +264,7 @@ final class LetterTile extends IntrusiveNode {
           return;
         }
         if (this.y == this.destinationY) {
-          ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, o.field_o, false)]);
+          ByteArrayPoolSupport.a((byte) 108, FullscreenFocusCanvas.field_d[3 + AccountNameAvailabilityValidator.a(3, LeaderboardRequest.field_o, false)]);
           return;
         }
     }
@@ -290,7 +290,7 @@ final class LetterTile extends IntrusiveNode {
           var5.appendCrc32(var4, -1323322296);
           var5.backpatchByteLength((byte) -42, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "sj.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "sj.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

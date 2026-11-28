@@ -18,7 +18,7 @@ final class GzipDecompressor {
               throw new RuntimeException("");
             }
             if (param1 >= -106) {
-              GzipDecompressor.b(51);
+              GzipDecompressor.restoreWindowedDisplay(51);
             }
             if (null == this.field_b) {
               this.field_b = new java.util.zip.Inflater(true);
@@ -32,7 +32,7 @@ final class GzipDecompressor {
             }
             this.field_b.reset();
           } catch (RuntimeException runtimeException) {
-            throw ch.wrapClientException((Throwable) ((Object) runtimeException), "qd.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "qd.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -56,7 +56,7 @@ final class GzipDecompressor {
         MusicPatchPcmStream.field_l[2] = new GameMenuScreen(2);
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readLocalizedResource(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -79,7 +79,7 @@ final class GzipDecompressor {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -96,7 +96,7 @@ final class GzipDecompressor {
         field_a = null;
     }
 
-    final static void b(int param0) {
+    final static void restoreWindowedDisplay(int param0) {
         if (null == ub.field_c) {
           return;
         }
@@ -111,7 +111,7 @@ final class GzipDecompressor {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        GzipDecompressor.a((ResourceArchive) null, (byte) 107);
+        GzipDecompressor.tryLoadStartupArchiveGroups((ResourceArchive) null, (byte) 107);
         ub.field_c = null;
         if (GameMenuScreen.field_b != null) {
           GameMenuScreen.field_b.restoreWindowedSize((byte) -126);
@@ -119,7 +119,7 @@ final class GzipDecompressor {
         AchievementNotice.field_k.requestFocus();
     }
 
-    final static boolean a(ResourceArchive param0, byte param1) {
+    final static boolean tryLoadStartupArchiveGroups(ResourceArchive param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -141,7 +141,7 @@ final class GzipDecompressor {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -244,7 +244,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 == 54) {
-            stackIn_4_0 = NameSuggestionsPanel.a(true, param1, (byte) 122, param0);
+            stackIn_4_0 = NameSuggestionsPanel.parseIntInRadix(true, param1, (byte) 122, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = -11;

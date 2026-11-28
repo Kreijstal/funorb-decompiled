@@ -32,7 +32,7 @@ final class ub {
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String decodeBase37DisplayName(int param0, long param1) {
         long var7 = 0L;
         int var9 = 0;
         int var10 = 0;

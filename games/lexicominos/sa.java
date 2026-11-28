@@ -87,7 +87,7 @@ final class sa {
         field_a = null;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         pf.field_m = true;
         String var2 = "tuhstatbut";
         String var3 = "rvnadlm";
@@ -110,7 +110,7 @@ final class sa {
         try {
           if (param0 != 68) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            sa.a((byte) 6, (java.applet.Applet) null);
+            sa.setAppletStartupMarker((byte) 6, (java.applet.Applet) null);
           }
           og.field_b = param1;
         } catch (RuntimeException runtimeException) {

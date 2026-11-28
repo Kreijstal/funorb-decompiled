@@ -471,7 +471,7 @@ final class IntrusiveDeque {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = mk.a(sd.a(37, param1), 480);
+          var2 = mk.decodeBase37DisplayName(sd.encodeBase37AccountName(37, param1), 480);
           if (param0 < 78) {
             var3 = (byte[]) null;
             IntrusiveDeque.a((byte) -73, (byte[]) null);

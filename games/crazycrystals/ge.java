@@ -42,7 +42,7 @@ final class ge {
     }
 
     final static void a(byte param0) {
-        cb.a(1148, le.b((byte) -20));
+        cb.setAppletStartupMarker(1148, le.b((byte) -20));
         if (param0 > -3) {
           ge.a((byte) -27);
         }

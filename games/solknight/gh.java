@@ -128,7 +128,7 @@ final class gh extends DefaultTextWidgetRenderer {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          var2 = ub.a(-88, ti.a(param1, (byte) 44));
+          var2 = ub.decodeBase37DisplayName(-88, ti.encodeBase37AccountName(param1, (byte) 44));
           if (var2 == null) {
             var2 = "";
           }

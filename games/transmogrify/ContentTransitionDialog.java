@@ -76,7 +76,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.field_Y = param4;
           this.installContent((byte) 97, param1);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "a.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "a.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -97,7 +97,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.addChild((UiWidget) (this.field_Z), (byte) -88);
           this.field_V = null;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "a.SB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "a.SB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -172,7 +172,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -185,7 +185,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             field_S = (MenuSelectionInput) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "a.UB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "a.UB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -229,7 +229,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

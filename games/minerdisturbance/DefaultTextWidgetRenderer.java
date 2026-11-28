@@ -427,7 +427,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;

@@ -174,7 +174,7 @@ abstract class GameClientShell extends GameAppletShell {
           }
         }
         if (SocketConnector.field_f == 3 &&
-          PasswordValidator.a(MusicPatch.field_t, (byte) -91, sb.field_i, AccountCreationResultPanel.field_Jb) &&
+          PasswordValidator.areStartupUiAssetsReady(MusicPatch.field_t, (byte) -91, sb.field_i, AccountCreationResultPanel.field_Jb) &&
           pa.a((byte) 64, MusicPatch.field_t)) {
           dm.c((byte) 94);
           ue.a(false);

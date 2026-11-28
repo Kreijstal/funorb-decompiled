@@ -500,7 +500,7 @@ final class wn {
               AgeValidator.field_m = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                CrossfadingMidiPcmStream.a(LoginPanel.e((byte) -77), 11514);
+                CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.e((byte) -77), 11514);
                 nk.field_Kb = BirthDateChatEnableForm.field_K;
                 rm.b((byte) 117);
                 gn.field_d = false;

@@ -32,7 +32,7 @@ final class MenuSelectionInput {
         }
         if (this.field_e == 0) {
           if (tg.field_d == 0) {
-            if (b.field_k != 0) {
+            if (DelayedGamePacket.field_k != 0) {
               if (param0 > -105) {
                 this.isPointerHeld((byte) 29);
               }
@@ -106,7 +106,7 @@ final class MenuSelectionInput {
           this.field_d = -1;
           return;
         }
-        if (b.field_k != 0) {
+        if (DelayedGamePacket.field_k != 0) {
           if (this.field_g <= 0) {
             this.field_c = this.field_e;
             this.field_g = SpriteState.field_v;
@@ -140,7 +140,7 @@ final class MenuSelectionInput {
               this.field_d = -1;
               return;
             }
-            if (b.field_k == 0) {
+            if (DelayedGamePacket.field_k == 0) {
               this.field_e = 0;
             }
             if (param0 > -105) {
@@ -171,7 +171,7 @@ final class MenuSelectionInput {
           }
         }
         if (tg.field_d == 0 &&
-          b.field_k == 0) {
+          DelayedGamePacket.field_k == 0) {
           this.field_e = 0;
         }
         if (param0 > -105) {
@@ -285,10 +285,10 @@ final class MenuSelectionInput {
           return;
         }
         if (this.field_e == 0) {
-          this.field_b = ch.field_d;
+          this.field_b = ClientExceptionFactory.field_d;
         }
         if (this.field_e == 0 &&
-          96 == ch.field_d) {
+          96 == ClientExceptionFactory.field_d) {
           if (this.field_d <= 0) {
             this.field_d = this.field_a;
           }
@@ -298,7 +298,7 @@ final class MenuSelectionInput {
         if (this.field_e != 0) {
           return;
         }
-        if (97 != ch.field_d) {
+        if (97 != ClientExceptionFactory.field_d) {
           return;
         }
         this.field_d = this.field_d + 1;
@@ -323,9 +323,9 @@ final class MenuSelectionInput {
         this.field_c = 0;
         if (this.field_e != 0) {
           if (this.field_e == 0) {
-            this.field_b = ch.field_d;
+            this.field_b = ClientExceptionFactory.field_d;
             if (this.field_e == 0 &&
-              ch.field_d == 99) {
+              ClientExceptionFactory.field_d == 99) {
               this.field_d = this.field_d + 1;
               this.field_f = false;
               if (this.field_a <= this.field_d) {
@@ -338,7 +338,7 @@ final class MenuSelectionInput {
             return;
           }
           if (this.field_e == 0) {
-            if (ch.field_d != 99) {
+            if (ClientExceptionFactory.field_d != 99) {
               if (param0 != -6) {
                 this.field_h = 119;
               }
@@ -355,15 +355,15 @@ final class MenuSelectionInput {
             this.field_d = 0;
           }
         } else {
-          if (ch.field_d == 98) {
+          if (ClientExceptionFactory.field_d == 98) {
             if (0 < this.field_d) {
               this.field_d = this.field_d - 1;
               this.field_f = false;
               if (this.field_e == 0) {
-                this.field_b = ch.field_d;
+                this.field_b = ClientExceptionFactory.field_d;
               }
               if (this.field_e == 0 &&
-                ch.field_d == 99) {
+                ClientExceptionFactory.field_d == 99) {
                 this.field_d = this.field_d + 1;
                 this.field_f = false;
                 if (this.field_a <= this.field_d) {
@@ -380,10 +380,10 @@ final class MenuSelectionInput {
             this.field_f = false;
           }
           if (this.field_e == 0) {
-            this.field_b = ch.field_d;
+            this.field_b = ClientExceptionFactory.field_d;
           }
           if (this.field_e == 0 &&
-            ch.field_d == 99) {
+            ClientExceptionFactory.field_d == 99) {
             this.field_d = this.field_d + 1;
             this.field_f = false;
             if (this.field_a <= this.field_d) {
@@ -441,7 +441,7 @@ final class MenuSelectionInput {
           this.field_c = 0;
           this.field_h = 0;
           if (this.field_e == 0) {
-            this.field_b = ch.field_d;
+            this.field_b = ClientExceptionFactory.field_d;
           }
           return;
         }
@@ -449,7 +449,7 @@ final class MenuSelectionInput {
         this.field_c = 0;
         this.field_h = 0;
         if (this.field_e == 0) {
-          this.field_b = ch.field_d;
+          this.field_b = ClientExceptionFactory.field_d;
         }
     }
 

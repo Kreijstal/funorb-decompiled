@@ -7,7 +7,7 @@ final class t {
     static IndexedSprite field_a;
     static RgbSprite field_d;
 
-    final static void a(boolean param0, int param1, String param2, int param3, java.awt.Color param4) {
+    final static void drawStartupProgressBar(boolean param0, int param1, String param2, int param3, java.awt.Color param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;
@@ -105,7 +105,7 @@ final class t {
           return;
         }
         java.awt.Color var2 = (java.awt.Color) null;
-        t.a(true, -56, (String) null, 9, (java.awt.Color) null);
+        t.drawStartupProgressBar(true, -56, (String) null, 9, (java.awt.Color) null);
         field_d = null;
         field_c = null;
         field_a = null;

@@ -8,7 +8,7 @@ class wm extends mo {
     wm() {
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -239,7 +239,7 @@ class wm extends mo {
     public static void b(int param0) {
         field_k = null;
         if (param0 < 80) {
-          wm.a(' ', (byte) 92);
+          wm.normalizeAccountNameCharacter(' ', (byte) 92);
           field_j = null;
           return;
         }

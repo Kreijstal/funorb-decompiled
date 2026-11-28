@@ -44,7 +44,7 @@ final class vi {
             var3 = (String) null;
             vi.a((String) null, 30, false);
           }
-          stackIn_3_0 = wk.a(90, 10, param1, true);
+          stackIn_3_0 = wk.parseIntInRadix(90, 10, param1, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

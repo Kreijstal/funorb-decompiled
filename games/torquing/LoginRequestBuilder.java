@@ -82,7 +82,7 @@ final class LoginRequestBuilder {
     }
 
     final static void a(byte param0) {
-        ae.a(ip.a(9), (byte) -50);
+        ae.setAppletStartupMarker(ip.a(9), (byte) -50);
         if (param0 != 57) {
           LoginRequestBuilder.a((byte) -1);
         }

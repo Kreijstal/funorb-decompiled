@@ -73,7 +73,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         DiskCacheWorker.field_b = -1;
     }
 
-    final static long a(byte param0, CharSequence param1) {
+    final static long encodeBase37AccountName(byte param0, CharSequence param1) {
         int var5 = 0;
         long stackIn_20_0 = 0L;
         RuntimeException stackIn_23_0 = null;

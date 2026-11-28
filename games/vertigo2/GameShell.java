@@ -183,7 +183,7 @@ abstract class GameShell extends GameApplet {
           }
         }
         if (qc.field_A == 3 &&
-          ir.a(-95, la.field_e, HuffmanCodec.field_b, kb.field_b) &&
+          ir.areStartupUiAssetsReady(-95, la.field_e, HuffmanCodec.field_b, kb.field_b) &&
           lm.a(kb.field_b, (byte) 119)) {
           PlayerAvatarRenderer.releaseStartupFontAndImage(-1);
           vl.b(2147483647);

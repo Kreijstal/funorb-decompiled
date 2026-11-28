@@ -10,7 +10,7 @@ final class PasswordValidator extends TextFieldValidator {
     public static void f(int param0) {
         if (param0 > -73) {
           CharSequence var2 = (CharSequence) null;
-          PasswordValidator.a(true, 89, (CharSequence) null, 107);
+          PasswordValidator.canParseIntInRadix(true, 89, (CharSequence) null, 107);
         }
         field_o = null;
     }
@@ -266,7 +266,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2, int param3) {
+    final static boolean canParseIntInRadix(boolean param0, int param1, CharSequence param2, int param3) {
         int var8 = 0;
         int stackIn_40_0 = 0;
         RuntimeException stackIn_43_0 = null;

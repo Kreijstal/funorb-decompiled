@@ -85,10 +85,10 @@ final class dm {
     final static void a(byte param0) {
         if (param0 >= -32) {
           dm.a((byte) 65);
-          ByteStorage.a(dg.a(false), (byte) -110);
+          ByteStorage.setAppletStartupMarker(dg.a(false), (byte) -110);
           return;
         }
-        ByteStorage.a(dg.a(false), (byte) -110);
+        ByteStorage.setAppletStartupMarker(dg.a(false), (byte) -110);
     }
 
     static {

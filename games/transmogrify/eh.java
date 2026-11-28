@@ -72,7 +72,7 @@ final class eh {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ final class eh {
           }
           var2_int = param0.slot;
           if (param0.previousRack != null &&
-            param0.previousRack != od.submissionRack &&
+            param0.previousRack != SoundPlaybackNode.submissionRack &&
             null == param0.previousRack.tiles[param0.previousSlot]) {
             param0.moveToRack(param0.previousSlot, 28, param0.previousRack);
             param0 = null;
@@ -139,8 +139,8 @@ final class eh {
             }
           }
           for (var3 = 1 + var2_int; var3 < 12; var3++) {
-            if (od.submissionRack.tiles[var3] != null) {
-              od.submissionRack.tiles[var3].moveToRack(-1 + var3, 28, od.submissionRack);
+            if (SoundPlaybackNode.submissionRack.tiles[var3] != null) {
+              SoundPlaybackNode.submissionRack.tiles[var3].moveToRack(-1 + var3, 28, SoundPlaybackNode.submissionRack);
               continue;
             }
             break;
@@ -156,7 +156,7 @@ final class eh {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -164,15 +164,15 @@ final class eh {
         try {
           int var1_int = 0;
           int var3 = Transmogrify.field_A ? 1 : 0;
-          if (null != oh.field_h) {
-            oh.field_h.close(-2025316960);
+          if (null != GameLoadRequest.field_h) {
+            GameLoadRequest.field_h.close(-2025316960);
           }
           if (fd.field_d != null) {
             fd.field_d.shutdown(-20444);
           }
-          if (kk.field_b != null) {
+          if (LoginCredentials.field_b != null) {
             try {
-              kk.field_b.close((byte) -96);
+              LoginCredentials.field_b.close((byte) -96);
             } catch (IOException iOException) {
             }
           }
@@ -321,7 +321,7 @@ final class eh {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -407,7 +407,7 @@ final class eh {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param4).append(')').toString());
         }
     }
 }

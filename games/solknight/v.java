@@ -10,7 +10,7 @@ final class v {
     private int field_b;
     private IterableNodeHashTable field_f;
 
-    final static int a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static int parseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var8 = 0;
         int stackIn_3_0 = 0;
         int stackIn_43_0 = 0;

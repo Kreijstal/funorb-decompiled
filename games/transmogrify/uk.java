@@ -137,11 +137,11 @@ final class uk extends bj {
           } else {
             stackIn_74_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_73_1).append(stackIn_74_2).append(')').toString());
         }
     }
 
-    final static long b(int param0, CharSequence param1) {
+    final static long encodeBase37AccountName(int param0, CharSequence param1) {
         int var5 = 0;
         long stackIn_21_0 = 0L;
         RuntimeException stackIn_24_0 = null;
@@ -199,7 +199,7 @@ final class uk extends bj {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

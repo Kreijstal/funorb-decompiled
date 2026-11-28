@@ -211,7 +211,7 @@ abstract class GameClientBase extends GameApplet {
           }
         }
         if (NameSuggestionsPanel.field_K == 3 &&
-          pl.a(MatchingFieldValidator.field_p, FrameTimer.field_b, (byte) -100, IntrusiveDeque.field_a) &&
+          pl.areStartupUiAssetsReady(MatchingFieldValidator.field_p, FrameTimer.field_b, (byte) -100, IntrusiveDeque.field_a) &&
           de.a(30, FrameTimer.field_b)) {
           ch.a(76);
           sa.a(0);

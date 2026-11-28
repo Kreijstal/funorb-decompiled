@@ -90,7 +90,7 @@ final class ob extends DualLinkNode {
         field_v = null;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;
@@ -321,7 +321,7 @@ final class ob extends DualLinkNode {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          var2 = IntrusiveDequeCursor.a(vh.a((byte) -127, param1), (byte) 76);
+          var2 = IntrusiveDequeCursor.decodeBase37DisplayName(vh.encodeBase37AccountName((byte) -127, param1), (byte) 76);
           if (var2 == null) {
             var2 = "";
           }

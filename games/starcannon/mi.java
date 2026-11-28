@@ -10,7 +10,7 @@ abstract class mi extends DualLinkNode {
 
     abstract boolean e(int param0);
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

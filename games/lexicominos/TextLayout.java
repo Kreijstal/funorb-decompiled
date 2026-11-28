@@ -222,7 +222,7 @@ abstract class TextLayout {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "zap", new Object[]{jd.a(MusicPatchEnvelope.field_f, param1 + 62)});
+                  JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "zap", new Object[]{jd.decodeBase37DisplayName(MusicPatchEnvelope.field_f, param1 + 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

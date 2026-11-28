@@ -202,7 +202,7 @@ final class ClientException extends RuntimeException {
           ta.field_c.writeInt((byte) 63, n.field_f[1]);
           ta.field_c.writeInt((byte) 63, n.field_f[2]);
           ta.field_c.writeInt((byte) 63, n.field_f[3]);
-          mf.a(-30463, ta.field_c);
+          mf.appendCachedClientSeed(-30463, ta.field_c);
           ta.field_c.writeShort(param3, -112);
           param0.a(ta.field_c, (byte) -79);
           ac.field_B.position = 0;

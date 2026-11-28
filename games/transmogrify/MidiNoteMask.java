@@ -23,9 +23,9 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param0 != 17099) {
             field_j = -73;
           }
-          am.a(param1, 256, param2, (byte) 125);
+          PendingScoreSubmission.switchMusicTrack(param1, 256, param2, (byte) 125);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "wd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "wd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -43,7 +43,7 @@ final class MidiNoteMask extends IntrusiveNode {
         try {
           this.field_h = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "wd.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "wd.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

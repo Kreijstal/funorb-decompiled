@@ -197,7 +197,7 @@ final class PasswordValidator extends TextFieldValidator {
         field_k = null;
     }
 
-    final static int a(CharSequence param0, int param1, boolean param2, int param3) {
+    final static int parseIntInRadix(CharSequence param0, int param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_2_0 = 0;
         int stackIn_43_0 = 0;

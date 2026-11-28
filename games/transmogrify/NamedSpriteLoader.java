@@ -30,14 +30,14 @@ final class NamedSpriteLoader {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
     final static void closeGameConnection(int param0) {
-        if (null != nk.field_b) {
-          nk.field_b.close(true);
-          nk.field_b = null;
+        if (null != LoginCredentialType.field_b) {
+          LoginCredentialType.field_b.close(true);
+          LoginCredentialType.field_b = null;
         }
         if (param0 == 1) {
           return;
@@ -64,7 +64,7 @@ final class NamedSpriteLoader {
           var6 = 60 / ((-91 - param3) / 33);
           var4_int = param2.getGroupIdByName(77, param0);
           var5 = param2.getFileIdByName(-1, param1, var4_int);
-          stackIn_1_0 = ac.a(var4_int, var5, param2, false);
+          stackIn_1_0 = EmailLoginCredentials.loadSpriteFromArchive(var4_int, var5, param2, false);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -88,7 +88,7 @@ final class NamedSpriteLoader {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -103,9 +103,9 @@ final class NamedSpriteLoader {
           if (bf.field_B == PasswordValidator.field_l) {
             return false;
           }
-          ch.field_d = GrowableIntArray.field_c[PasswordValidator.field_l];
+          ClientExceptionFactory.field_d = GrowableIntArray.field_c[PasswordValidator.field_l];
           var2 = -67 % ((param0 + 82) / 39);
-          sg.field_n = DirectByteStorage.field_h[PasswordValidator.field_l];
+          GameSessionSummary.field_n = DirectByteStorage.field_h[PasswordValidator.field_l];
           PasswordValidator.field_l = 127 & 1 + PasswordValidator.field_l;
           stackIn_6_0 = true;
         }

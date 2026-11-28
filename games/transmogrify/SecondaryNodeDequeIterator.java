@@ -17,7 +17,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         int var2 = 0;
         int var3 = 0;
         he var3_ref_he = null;
-        gh var4 = null;
+        QueuedPayloadRequest var4 = null;
         int var4_int = 0;
         Object var5 = null;
         int var6 = 0;
@@ -30,10 +30,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
           if (var2 != 0) {
             if (1 == var2) {
               var3 = var8.readInt((byte) -122);
-              var4 = (gh) (mf.field_b.beginForward((byte) -95));
+              var4 = (QueuedPayloadRequest) (mf.field_b.beginForward((byte) -95));
               while (var4 != null) {
                 if (var4.field_j != var3) {
-                  var4 = (gh) (mf.field_b.nextForward(true));
+                  var4 = (QueuedPayloadRequest) (mf.field_b.nextForward(true));
                   continue;
                 }
                 break;
@@ -75,7 +75,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "wg.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "wg.B(" + param0 + ')');
         }
     }
 
@@ -115,7 +115,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           this.field_a = null;
           this.field_b = this.field_c.sentinel.field_h;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "wg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "wg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

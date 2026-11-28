@@ -433,7 +433,7 @@ final class MixedSupport014 {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           integerLocal1 = 96 % ((3 - byteArgument1) / 35);
-          stackIntegerLocal3 = SceneWidgetPart010.computeInteger1464(true, 4, 10, charSequenceArgument2);
+          stackIntegerLocal3 = SceneWidgetPart010.parseIntInRadix(true, 4, 10, charSequenceArgument2);
           return stackIntegerLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

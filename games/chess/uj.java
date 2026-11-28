@@ -20,7 +20,7 @@ final class uj extends IntrusiveNode {
         }
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -126,7 +126,7 @@ final class uj extends IntrusiveNode {
           }
           return '_';
         }
-        uj.a('w', (byte) 121);
+        uj.normalizeAccountNameCharacter('w', (byte) 121);
         var2Lifetime1 = param0;
         if (var2Lifetime1 != 32) {
           if (var2Lifetime1 == 160) {

@@ -9,9 +9,9 @@ final class il {
     final static int b(byte param0) {
         if (param0 != -20) {
           il.b((byte) 61);
-          return vd.field_a;
+          return MenuTheme.field_a;
         }
-        return vd.field_a;
+        return MenuTheme.field_a;
     }
 
     public static void clearStaticReferences(byte param0) {

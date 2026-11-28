@@ -26,7 +26,7 @@ final class l {
         int var5Lifetime4;
         var6 = Transmogrify.field_A ? 1 : 0;
         if (param1 > -72) {
-          l.a((byte) 92);
+          l.clearStaticReferences((byte) 92);
           var2 = 0;
           var3 = MusicPatch.field_l;
           regionExit1: {
@@ -322,8 +322,8 @@ final class l {
         return;
     }
 
-    final static oh a(byte param0, int param1) {
-        oh var2 = new oh();
+    final static GameLoadRequest queueGameLoadRequest(byte param0, int param1) {
+        GameLoadRequest var2 = new GameLoadRequest();
         if (param0 == 12) {
           LabeledWidgetContainer.field_G.addLast(var2, -103);
           Bzip2State.a(param0 - 10, param1);
@@ -335,7 +335,7 @@ final class l {
         return var2;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_b = null;
         field_a = null;
         field_d = null;
@@ -343,7 +343,7 @@ final class l {
           field_c = null;
           return;
         }
-        l.a((byte) -80, 25);
+        l.queueGameLoadRequest((byte) -80, 25);
         field_c = null;
     }
 

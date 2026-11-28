@@ -282,7 +282,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > 52) {
-            stackIn_4_0 = b.a(true, param0, (byte) 16, param2);
+            stackIn_4_0 = b.parseIntInRadix(true, param0, (byte) 16, param2);
             return stackIn_4_0;
           }
           stackIn_2_0 = 93;

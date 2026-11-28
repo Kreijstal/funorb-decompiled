@@ -224,7 +224,7 @@ final class MovingBlock extends IntrusiveNode {
               SoundCache.field_a = kl.field_a;
             } else {
               if (var9Lifetime1 == 248) {
-                ob.a(209, CachedArchiveSource.b((byte) 77));
+                ob.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
                 TextHotspotBounds.field_t = gh.field_c;
                 GameKeyHandler.a((byte) 125);
                 kg.field_f = false;

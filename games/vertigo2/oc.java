@@ -115,7 +115,7 @@ final class oc extends IntrusiveNode {
           if (var11.status != 2) {
             return var7;
           }
-          ValidatedTextField.a(var7, param3, 8);
+          ValidatedTextField.exitFullscreenAndDisposeFrame(var7, param3, 8);
           stackIn_35_0 = null;
           return (java.awt.Frame) (stackIn_35_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

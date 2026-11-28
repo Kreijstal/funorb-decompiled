@@ -60,7 +60,7 @@ final class cb extends pn implements Cloneable {
         return this.field_l.a(true, param1);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

@@ -147,7 +147,7 @@ final class SoundCache {
               GzipDecompressor.field_d = stellarshard.field_E;
             } else {
               if (var9Lifetime1 == 248) {
-                aa.a(hf.a((byte) -64), false);
+                aa.setAppletStartupMarker(hf.a((byte) -64), false);
                 NodeHashTableIterator.field_a = StandardContentDialog.field_eb;
                 IntrusiveDeque.c(-2290);
                 ta.field_u = false;

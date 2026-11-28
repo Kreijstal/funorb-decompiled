@@ -112,7 +112,7 @@ final class pb implements WidgetRenderer {
           if (param0 != 11675) {
             field_c = 69;
           }
-          stackIn_3_0 = v.a(param0 ^ -11747, param1, param2, true);
+          stackIn_3_0 = v.parseIntInRadix(param0 ^ -11747, param1, param2, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

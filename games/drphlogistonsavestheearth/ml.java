@@ -60,7 +60,7 @@ final class ml extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = lf.a(ub.a(122, param1), (byte) -98);
+          var2 = lf.decodeBase37DisplayName(ub.encodeBase37AccountName(122, param1), (byte) -98);
           if (var2 == null) {
             var2 = "";
           }

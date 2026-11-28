@@ -42,7 +42,7 @@ final class ub {
         CrossfadingMidiPcmStream.a(IsaacRandom.field_f, 256);
         if (param2 != 116) {
           ub.clearStaticReferences(-11);
-          ka.c();
+          RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           f.a((byte) 16);
           if (256 > var5) {
@@ -52,7 +52,7 @@ final class ub {
           if (150 > MusicPatch.field_l) {
             IsaacRandom.field_f.drawHalfSize(var3, var4);
           } else {
-            ch.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            ClientExceptionFactory.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
           }
           var6 = MusicPatch.field_l - 125;
           if (var6 > 0 &&
@@ -60,17 +60,17 @@ final class ub {
             if (20 <= var6) {
               if (var6 >= 30) {
                 var7 = 256 * (50 - var6) / 20;
-                ac.field_m.drawAdditive(var3, var4, var7);
+                EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
               } else {
-                ac.field_m.drawAdditive(var3, var4, 256);
+                EmailLoginCredentials.field_m.drawAdditive(var3, var4, 256);
               }
             } else {
               var7 = var6 * 256 / 20;
-              ac.field_m.drawAdditive(var3, var4, var7);
+              EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
             }
           }
         } else {
-          ka.c();
+          RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           f.a((byte) 16);
           if (256 > var5) {
@@ -79,7 +79,7 @@ final class ub {
             if (150 > MusicPatch.field_l) {
               IsaacRandom.field_f.drawHalfSize(var3, var4);
             } else {
-              ch.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
+              ClientExceptionFactory.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
             }
           } else {
             SingleChildWidgetContainer.c(true);
@@ -108,7 +108,7 @@ final class ub {
                 } else {
                   if (20 > var6) {
                     var7 = var6 * 256 / 20;
-                    ac.field_m.drawAdditive(var3, var4, var7);
+                    EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
                     var6 = -140 + MusicPatch.field_l;
                     if (var6 > 0) {
                       var7 = 256;
@@ -119,7 +119,7 @@ final class ub {
                     }
                   } else {
                     if (var6 < 30) {
-                      ac.field_m.drawAdditive(var3, var4, 256);
+                      EmailLoginCredentials.field_m.drawAdditive(var3, var4, 256);
                       var6 = -140 + MusicPatch.field_l;
                       if (var6 > 0) {
                         var7 = 256;
@@ -130,7 +130,7 @@ final class ub {
                       }
                     } else {
                       var7 = 256 * (50 - var6) / 20;
-                      ac.field_m.drawAdditive(var3, var4, var7);
+                      EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
                       var6 = -140 + MusicPatch.field_l;
                       if (var6 > 0) {
                         var7 = 256;
@@ -145,20 +145,20 @@ final class ub {
               }
               return;
             }
-            ch.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
+            ClientExceptionFactory.field_c.drawWithOpacity(var3 + 15, var4 + 10, var5);
           }
           var6 = MusicPatch.field_l - 125;
           if (var6 > 0 &&
             var6 < 50) {
             if (20 > var6) {
               var7 = var6 * 256 / 20;
-              ac.field_m.drawAdditive(var3, var4, var7);
+              EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
             } else {
               if (var6 < 30) {
-                ac.field_m.drawAdditive(var3, var4, 256);
+                EmailLoginCredentials.field_m.drawAdditive(var3, var4, 256);
               } else {
                 var7 = 256 * (50 - var6) / 20;
-                ac.field_m.drawAdditive(var3, var4, var7);
+                EmailLoginCredentials.field_m.drawAdditive(var3, var4, var7);
               }
             }
           }
@@ -206,7 +206,7 @@ final class ub {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

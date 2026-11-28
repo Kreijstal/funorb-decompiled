@@ -19,7 +19,7 @@ final class oh {
           if (param2 != 18097) {
             field_e = (int[][]) null;
           }
-          stackIn_3_0 = PasswordValidator.a(param1, param0, true, param2 - 18162);
+          stackIn_3_0 = PasswordValidator.parseIntInRadix(param1, param0, true, param2 - 18162);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

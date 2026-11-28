@@ -757,7 +757,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (dk.field_c == 3 &&
-          DelegatingCanvas.a(GameAppletShell.field_b, ib.field_b, (byte) 61, InstructionsScreen.field_u) &&
+          DelegatingCanvas.areStartupUiAssetsReady(GameAppletShell.field_b, ib.field_b, (byte) 61, InstructionsScreen.field_u) &&
           fl.a(-43, ib.field_b)) {
           jm.a(false);
           am.b(112);

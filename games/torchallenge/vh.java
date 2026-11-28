@@ -21,7 +21,7 @@ final class vh {
         try {
           if (param1 > -26) {
             var4 = (CharSequence) null;
-            vh.a((byte) -81, false, -106, (CharSequence) null);
+            vh.parseIntInRadix((byte) -81, false, -106, (CharSequence) null);
           }
           var5 = (o) (ve.field_c.first((byte) -72));
           while (var5 != null) {
@@ -58,7 +58,7 @@ final class vh {
         return this.field_e;
     }
 
-    final static int a(byte param0, boolean param1, int param2, CharSequence param3) {
+    final static int parseIntInRadix(byte param0, boolean param1, int param2, CharSequence param3) {
         int var9 = 0;
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -288,7 +288,7 @@ final class vh {
     final boolean b(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          vh.a((byte) 57, true, 84, (CharSequence) null);
+          vh.parseIntInRadix((byte) 57, true, 84, (CharSequence) null);
         }
         return this.field_f;
     }

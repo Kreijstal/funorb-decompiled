@@ -94,7 +94,7 @@ final class kq extends UiPanel {
         SpriteState.a(0, param1);
     }
 
-    final static long a(byte param0, CharSequence param1) {
+    final static long encodeBase37AccountName(byte param0, CharSequence param1) {
         int var5 = 0;
         long var2_long = 0L;
         int var4 = 0;
@@ -224,7 +224,7 @@ final class kq extends UiPanel {
             var6 = param3;
           } else {
             var7 = (CharSequence) ((Object) param3);
-            var4_long = kq.a((byte) 123, var7);
+            var4_long = kq.encodeBase37AccountName((byte) 123, var7);
           }
           stackIn_4_0 = dp.a(param1, (String) (var6), (byte) -7, param0, var4_long);
           return stackIn_4_0;

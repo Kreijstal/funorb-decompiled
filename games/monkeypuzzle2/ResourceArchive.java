@@ -949,7 +949,7 @@ final class ResourceArchive {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(126, "zap", ii.a(false), new Object[]{mk.a(ProxySocketConnector.field_f, 480)});
+                  JavaScriptBridge.callWithArguments(126, "zap", ii.a(false), new Object[]{mk.decodeBase37DisplayName(ProxySocketConnector.field_f, 480)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

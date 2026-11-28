@@ -174,10 +174,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private final static void i(byte param0) {
         if (param0 < 73) {
           field_lb = -14;
-          nh.a((byte) 93, ii.a(false));
+          nh.setAppletStartupMarker((byte) 93, ii.a(false));
           return;
         }
-        nh.a((byte) 93, ii.a(false));
+        nh.setAppletStartupMarker((byte) 93, ii.a(false));
     }
 
     final static int a(byte param0, int param1, Random param2) {

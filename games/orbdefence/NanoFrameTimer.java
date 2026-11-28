@@ -70,7 +70,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param1 != -119) {
             NanoFrameTimer.clearDeclaredStaticReferences((byte) 111);
           }
-          var2 = AlphaWidgetContainer.a(param1 + 14580, ProxyAuthenticationRequiredException.a(124, param0));
+          var2 = AlphaWidgetContainer.decodeBase37DisplayName(param1 + 14580, ProxyAuthenticationRequiredException.encodeBase37AccountName(124, param0));
           if (var2 == null) {
             var2 = "";
           }

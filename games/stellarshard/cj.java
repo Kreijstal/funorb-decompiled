@@ -28,7 +28,7 @@ final class cj {
         }
     }
 
-    final static String a(long param0, byte param1) {
+    final static String decodeBase37DisplayName(long param0, byte param1) {
         int var3 = 0;
         long var4 = 0L;
         StringBuilder var6 = null;

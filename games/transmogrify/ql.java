@@ -49,16 +49,16 @@ final class ql {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
-    final static od a(int param0, int param1, int param2, PcmSample param3, int param4) {
+    final static SoundPlaybackNode a(int param0, int param1, int param2, PcmSample param3, int param4) {
         PcmSampleStream var5 = null;
         RuntimeException var5_ref = null;
         DelayedPcmStream var6 = null;
-        od var7 = null;
-        od stackIn_3_0 = null;
+        SoundPlaybackNode var7 = null;
+        SoundPlaybackNode stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -66,7 +66,7 @@ final class ql {
         try {
           var5 = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param3, 100, param2, param4);
           var6 = IntrusiveNodeHashTable.a(var5, -11039, param1);
-          var7 = new od(var5, var6);
+          var7 = new SoundPlaybackNode(var5, var6);
           if (param0 <= 100) {
             field_b = (int[]) null;
           }
@@ -84,7 +84,7 @@ final class ql {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param4).append(')').toString());
         }
     }
 

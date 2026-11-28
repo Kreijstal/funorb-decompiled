@@ -30,7 +30,7 @@ final class AppletSessionCookieWriter {
             }
             ok.a(9507, param0);
           } catch (RuntimeException runtimeException) {
-            throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -76,7 +76,7 @@ final class AppletSessionCookieWriter {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class AppletSessionCookieWriter {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class AppletSessionCookieWriter {
               if (lb.field_d) {
                 param2 = ArchiveProvider.field_a;
               } else {
-                param2 = wj.field_k;
+                param2 = UsernameLoginCredentials.field_k;
               }
               ok.field_a.setAccountAndClearPassword(ValidationStatusWidget.field_F, 30);
             }
@@ -210,7 +210,7 @@ final class AppletSessionCookieWriter {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -219,7 +219,7 @@ final class AppletSessionCookieWriter {
           String var2 = (String) null;
           AppletSessionCookieWriter.showLoginFailure(92, 22, (String) null);
         }
-        ba.a(param0 ^ 60, 17);
+        ReflectionCheckRequest.a(param0 ^ 60, 17);
     }
 
     final static void appendCachedClientSeed(PacketBuffer param0, boolean param1) {
@@ -282,7 +282,7 @@ final class AppletSessionCookieWriter {
             } else {
               stackIn_22_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

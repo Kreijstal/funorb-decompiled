@@ -9,8 +9,8 @@ final class hg {
     private boolean field_c;
 
     final static void c(int param0) {
-        ta.field_f = new AccountRegistrationPanel();
-        l.field_d.replaceContent(96, ta.field_f);
+        LeaderboardPlayerEntry.field_f = new AccountRegistrationPanel();
+        l.field_d.replaceContent(96, LeaderboardPlayerEntry.field_f);
         if (param0 != 0) {
           hg.b(3);
         }
@@ -49,10 +49,10 @@ final class hg {
         RuntimeException decompiledCaughtException = null;
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
-          var3 = (LetterTile) (ch.field_e.beginForward((byte) -95));
+          var3 = (LetterTile) (ClientExceptionFactory.field_e.beginForward((byte) -95));
           while (var3 != null) {
             var3.stepTowardDestination((byte) 75);
-            var3 = (LetterTile) (ch.field_e.nextForward(true));
+            var3 = (LetterTile) (ClientExceptionFactory.field_e.nextForward(true));
           }
           if (param0 > 40) {
             return;
@@ -62,7 +62,7 @@ final class hg {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "hg.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "hg.E(" + param0 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class hg {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 

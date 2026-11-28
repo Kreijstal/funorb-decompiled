@@ -88,7 +88,7 @@ final class vj {
             var3 = (CharSequence) null;
             vj.a((CharSequence) null, (byte) -56);
           }
-          var2 = eq.a(0, kq.a((byte) 85, param0));
+          var2 = eq.decodeBase37DisplayName(0, kq.encodeBase37AccountName((byte) 85, param0));
           if (var2 == null) {
             var2 = "";
           }

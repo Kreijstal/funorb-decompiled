@@ -69,7 +69,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ final class BufferedSocket implements Runnable {
                 for (var10_int = var6; var10_int < var7; var10_int++) {
                   var8 = -var8 + (var8 << 5) + (long)(255 & var15[var10_int]);
                 }
-                var10 = ac.field_n.a(-126, var8);
+                var10 = EmailLoginCredentials.field_n.a(-126, var8);
                 scanLoop1: while (true) {
                   if (var10 != null) {
                     if (param1 != var10) {
@@ -168,14 +168,14 @@ final class BufferedSocket implements Runnable {
                         break scanLoop1;
                       }
                     }
-                    var10 = ac.field_n.b(-1);
+                    var10 = EmailLoginCredentials.field_n.b(-1);
                     continue;
                   }
                   break;
                 }
                 if (param2) {
-                  ac.field_n.a(param1, (byte) 26, var8);
-                  if (null == ac.field_n.a(-128, var8)) {
+                  EmailLoginCredentials.field_n.a(param1, (byte) 26, var8);
+                  if (null == EmailLoginCredentials.field_n.a(-128, var8)) {
                     throw new IllegalStateException();
                   }
                 }
@@ -196,7 +196,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -235,11 +235,11 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void a(byte param0, cf param1, int param2) {
+    final static void writeQueuedServiceRequest(byte param0, QueuedServiceRequest param1, int param2) {
         BitPacketBuffer var3 = LoginPanel.field_D;
         var3.writeCipheredByte(false, param2);
         var3.writeByte(param0 + 6306, param1.field_g);
@@ -249,7 +249,7 @@ final class BufferedSocket implements Runnable {
         try {
           var3.writeShort(param1.field_h, -159688920);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gj.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gj.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -278,7 +278,7 @@ final class BufferedSocket implements Runnable {
         try {
           var2_int = param1.length();
           if (var2_int == param0) {
-            stackIn_4_0 = ai.field_a;
+            stackIn_4_0 = UpdateServerConnector.field_a;
             return stackIn_4_0;
           }
           if (var2_int > 63) {
@@ -311,7 +311,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -440,7 +440,7 @@ final class BufferedSocket implements Runnable {
         return this.field_d.read();
     }
 
-    final static String a(int param0) {
+    final static String getRememberedAccountName(int param0) {
         if (param0 > -100) {
           BufferedSocket.a(false, 74);
         }
@@ -450,7 +450,7 @@ final class BufferedSocket implements Runnable {
         return NodeHashTableIterator.field_a;
     }
 
-    final static boolean a(int[] param0, byte param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, byte param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_37_0 = null;
@@ -459,9 +459,9 @@ final class BufferedSocket implements Runnable {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        b var4_ref_b = null;
+        DelayedGamePacket var4_ref_b = null;
         int var4 = 0;
-        b var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = Transmogrify.field_A ? 1 : 0;
         try {
@@ -471,7 +471,7 @@ final class BufferedSocket implements Runnable {
           var2_long = lk.correctedCurrentTimeMillis(0);
           if (aa.field_a != 0 &&
             AgeValidator.field_k < 0) {
-            var4_ref_b = (b) (RichTextWidget.field_C.beginForward((byte) -95));
+            var4_ref_b = (DelayedGamePacket) (RichTextWidget.field_C.beginForward((byte) -95));
             if (var4_ref_b != null &&
               var4_ref_b.field_g < var2_long) {
               var4_ref_b.unlink(5);
@@ -480,7 +480,7 @@ final class BufferedSocket implements Runnable {
               for (var5_int = 0; tg.field_a > var5_int; var5_int++) {
                 WordLanguage.field_l.payload[var5_int] = var4_ref_b.field_h[var5_int];
               }
-              bd.field_t = WordLanguage.field_k;
+              AlternateUsernameLoginCredentials.field_t = WordLanguage.field_k;
               WordLanguage.field_k = FullscreenFocusCanvas.field_a;
               FullscreenFocusCanvas.field_a = DebouncedFieldValidator.field_e;
               DebouncedFieldValidator.field_e = var4_ref_b.field_j;
@@ -504,7 +504,7 @@ final class BufferedSocket implements Runnable {
               return false;
             }
             if (aa.field_a == 0) {
-              bd.field_t = WordLanguage.field_k;
+              AlternateUsernameLoginCredentials.field_t = WordLanguage.field_k;
               WordLanguage.field_k = FullscreenFocusCanvas.field_a;
               FullscreenFocusCanvas.field_a = DebouncedFieldValidator.field_e;
               DebouncedFieldValidator.field_e = AgeValidator.field_k;
@@ -518,7 +518,7 @@ final class BufferedSocket implements Runnable {
                 var4 = 0;
               }
             }
-            var5 = new b((long)var4 + var2_long, AgeValidator.field_k, new byte[tg.field_a]);
+            var5 = new DelayedGamePacket((long)var4 + var2_long, AgeValidator.field_k, new byte[tg.field_a]);
             for (var6 = 0; tg.field_a > var6; var6++) {
               var5.field_h[var6] = WordLanguage.field_l.payload[var6];
             }
@@ -535,7 +535,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -565,7 +565,7 @@ final class BufferedSocket implements Runnable {
           this.field_k = this.field_m.getOutputStream();
           this.field_o = param2;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

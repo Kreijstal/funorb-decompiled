@@ -35,7 +35,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -73,7 +73,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var9 = -100 % ((param3 - 77) / 34);
         rc var8 = this.field_A.getValidationStatus(27835);
         if (var8 == ek.field_a) {
-          var16 = ai.field_b[0];
+          var16 = UpdateServerConnector.field_b[0];
           var10 = var16.field_r << 1;
           var11 = var16.field_s << 1;
           if (null == EmailFormatValidator.field_l) {
@@ -108,7 +108,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8 == SingleChildWidgetContainer.field_u) {
-          var17 = ai.field_b[0];
+          var17 = UpdateServerConnector.field_b[0];
           var10Lifetime1 = var17.field_r << 1;
           var11Lifetime1 = var17.field_s << 1;
           if (null == EmailFormatValidator.field_l) {
@@ -143,12 +143,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8 == SocketConnector.field_d) {
-          var14 = ai.field_b[2];
+          var14 = UpdateServerConnector.field_b[2];
           var14.drawAdditive(var5 - (var14.field_n >> 1), var6 - (var14.field_m >> 1), 256);
           return;
         }
         if (hi.field_b == var8) {
-          var13 = ai.field_b[1];
+          var13 = UpdateServerConnector.field_b[1];
           var13.drawAdditive(var5 - (var13.field_n >> 1), var6 - (var13.field_m >> 1), 256);
           return;
         }
@@ -188,7 +188,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -216,7 +216,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -224,7 +224,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_A = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ve.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ve.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -233,7 +233,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_C = this.field_C + 1;
           super.updatePointer(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ve.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ve.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

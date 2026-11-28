@@ -71,10 +71,10 @@ final class om extends IntrusiveNode {
     final static void b(boolean param0) {
         if (!param0) {
           field_s = (ArchiveNetworkClient) null;
-          gb.a((byte) -94, ii.b(false));
+          gb.setAppletStartupMarker((byte) -94, ii.b(false));
           return;
         }
-        gb.a((byte) -94, ii.b(false));
+        gb.setAppletStartupMarker((byte) -94, ii.b(false));
     }
 
     private om() throws Throwable {

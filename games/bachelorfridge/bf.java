@@ -11,7 +11,7 @@ abstract class bf extends IntrusiveNode {
     bf() {
     }
 
-    final static boolean a(int param0, int param1, boolean param2, CharSequence param3) {
+    final static boolean canParseIntInRadix(int param0, int param1, boolean param2, CharSequence param3) {
         int var8 = 0;
         int stackIn_43_0 = 0;
         RuntimeException stackIn_46_0 = null;
@@ -31,7 +31,7 @@ abstract class bf extends IntrusiveNode {
         try {
           if (param1 != -44) {
             var12 = (CharSequence) null;
-            bf.a(118, -16, false, (CharSequence) null);
+            bf.canParseIntInRadix(118, -16, false, (CharSequence) null);
           }
           if (param0 >= 2 &&
             36 >= param0) {

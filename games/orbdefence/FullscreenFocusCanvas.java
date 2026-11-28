@@ -23,7 +23,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             PcmSample var4 = (PcmSample) null;
             FullscreenFocusCanvas.a(7, (PcmSample) null, 115);
           }
-          GrowableIntArray.a(param0, this.field_c, -23144);
+          GrowableIntArray.exitFullscreenAndDisposeFrame(param0, this.field_c, -23144);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ea.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

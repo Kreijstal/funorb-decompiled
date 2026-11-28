@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveRequest extends DualLinkNode {
-    static am field_t;
+    static PendingScoreSubmission field_t;
     volatile boolean field_m;
     static IntrusiveDeque field_r;
     boolean field_o;
@@ -21,7 +21,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     final static tf[] d(int param0) {
         if (param0 == -26481) {
-          return new tf[]{WordLanguage.field_m, og.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, gk.field_b, StandardContentDialog.field_db, gk.field_d, gh.field_g, CrossfadingMidiPcmStream.field_m, u.field_c, kb.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
+          return new tf[]{WordLanguage.field_m, og.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, gk.field_b, StandardContentDialog.field_db, gk.field_d, QueuedPayloadRequest.field_g, CrossfadingMidiPcmStream.field_m, u.field_c, kb.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
         }
         return (tf[]) null;
     }
@@ -37,7 +37,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           field_r = null;
           return;
         }
-        field_t = (am) null;
+        field_t = (PendingScoreSubmission) null;
         field_r = null;
     }
 

@@ -26,7 +26,7 @@ final class BoundedRandomAccessFile {
           this.field_f.write(param1, param3, param2);
           this.field_g = this.field_g + (long)param2;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "di.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "di.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -47,7 +47,7 @@ final class BoundedRandomAccessFile {
           }
           return '￭';
         }
-        int var3 = af.field_a[-128 + var2];
+        int var3 = Cp1252ExtensionTable.field_a[-128 + var2];
         if (var3 == 0) {
           var3 = 63;
         }
@@ -104,7 +104,7 @@ final class BoundedRandomAccessFile {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class BoundedRandomAccessFile {
           }
           this.field_f.seek(0L);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "di.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "di.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -228,7 +228,7 @@ final class BoundedRandomAccessFile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "di.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "di.B(" + param0 + ')');
         }
     }
 

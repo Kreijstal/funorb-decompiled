@@ -71,7 +71,7 @@ final class sc extends kd {
           if (var11.status != 2) {
             return var7;
           }
-          sg.a(var7, (byte) -105, param0);
+          sg.exitFullscreenAndDisposeFrame(var7, (byte) -105, param0);
           stackIn_38_0 = null;
           return (java.awt.Frame) (stackIn_38_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

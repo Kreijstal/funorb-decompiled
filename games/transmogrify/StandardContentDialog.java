@@ -3,7 +3,7 @@
  */
 final class StandardContentDialog extends ContentTransitionDialog {
     static tf field_db;
-    static e[] field_eb;
+    static SoftwareMesh[] field_eb;
     static String[] field_cb;
 
     StandardContentDialog(ModalDialogHost param0, UiWidget param1) {
@@ -64,15 +64,15 @@ final class StandardContentDialog extends ContentTransitionDialog {
         var42 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param5 >= param8 &&
-            ka.field_a > param16) {
+            RasterViewport.field_a > param16) {
             if (param0 < 0 &&
               0 > param15 &&
               param9 < 0) {
               return;
             }
-            if (param0 >= ka.field_i &&
-              param15 >= ka.field_i &&
-              ka.field_i <= param9) {
+            if (param0 >= RasterViewport.field_i &&
+              param15 >= RasterViewport.field_i &&
+              RasterViewport.field_i <= param9) {
               return;
             }
             var34 = param5 - param16;
@@ -137,17 +137,17 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = ka.field_d[param16];
+                var36Lifetime2 = RasterViewport.field_d[param16];
                 while (param16 < param12) {
                   var37 = var17_int >> 16;
-                  if (var37 < ka.field_i) {
+                  if (var37 < RasterViewport.field_i) {
                     var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 != 0) {
                       var39 = (var22 - var21) / var38;
                       var40 = (var26 - var25) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (var37 + var38 >= ka.field_i) {
-                        var38 = -1 + ka.field_i - var37;
+                      if (var37 + var38 >= RasterViewport.field_i) {
+                        var38 = -1 + RasterViewport.field_i - var37;
                       }
                       if (var37 >= 0) {
                         NameSuggestionsPanel.a(var40, var39, param8 ^ 99, param7, var21, var36Lifetime2 + var37, var25, var41, var29, var38);
@@ -156,13 +156,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        ka.field_i > var37) {
+                        RasterViewport.field_i > var37) {
                         NameSuggestionsPanel.a(0, 0, 99, param7, var21, var36Lifetime2 + var37, var25, 0, var29, var38);
                       }
                     }
                   }
                   param16++;
-                  if (ka.field_a <= param16) {
+                  if (RasterViewport.field_a <= param16) {
                     return;
                   }
                   var21 = var21 + var23;
@@ -293,17 +293,17 @@ final class StandardContentDialog extends ContentTransitionDialog {
               var25 = var25 + param16 * var27;
               param16 = 0;
             }
-            var35Lifetime1 = ka.field_d[param16];
+            var35Lifetime1 = RasterViewport.field_d[param16];
             while (param5 > param16) {
               var36Lifetime1 = var17_int >> 16;
-              if (ka.field_i > var36Lifetime1) {
+              if (RasterViewport.field_i > var36Lifetime1) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (0 != var37Lifetime1) {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (ka.field_i <= var37Lifetime1 + var36Lifetime1) {
-                    var37Lifetime1 = ka.field_i + (-var36Lifetime1 - 1);
+                  if (RasterViewport.field_i <= var37Lifetime1 + var36Lifetime1) {
+                    var37Lifetime1 = RasterViewport.field_i + (-var36Lifetime1 - 1);
                   }
                   if (var36Lifetime1 >= 0) {
                     NameSuggestionsPanel.a(var39Lifetime1, var38Lifetime1, 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, var40Lifetime1, var29, var37Lifetime1);
@@ -312,13 +312,13 @@ final class StandardContentDialog extends ContentTransitionDialog {
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
-                    ka.field_i > var36Lifetime1) {
+                    RasterViewport.field_i > var36Lifetime1) {
                     NameSuggestionsPanel.a(0, 0, param8 ^ 99, param7, var21, var35Lifetime1 + var36Lifetime1, var25, 0, var29, var37Lifetime1);
                   }
                 }
               }
               param16++;
-              if (ka.field_a <= param16) {
+              if (RasterViewport.field_a <= param16) {
                 return;
               }
               var22 = var22 + var24;
@@ -344,7 +344,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param8).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -353,7 +353,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           super.replaceContent(-52, param1);
           int var3_int = 83 / ((34 - param0) / 54);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "rf.RB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "rf.RB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -367,7 +367,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     }
 
     final static void q(int param0) {
-        hc.field_t = param0;
+        StrongCacheEntry.field_t = param0;
     }
 
     static {

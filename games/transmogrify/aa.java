@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class aa {
-    static kh field_d;
+    static LoginMethod field_d;
     static int field_a;
     static hi field_e;
     static String field_f;
@@ -11,7 +11,7 @@ final class aa {
     static String field_h;
     static boolean field_g;
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInt(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_1_0 = 0;
@@ -21,7 +21,7 @@ final class aa {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -6 % ((-31 - param0) / 63);
-          stackIn_1_0 = PasswordValidator.a(10, true, param1, (byte) 126);
+          stackIn_1_0 = PasswordValidator.parseIntInRadix(10, true, param1, (byte) 126);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -33,11 +33,11 @@ final class aa {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 == 0) {
           field_e = null;
@@ -48,7 +48,7 @@ final class aa {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        aa.a(65, (CharSequence) null);
+        aa.parseDecimalInt(65, (CharSequence) null);
         field_e = null;
         field_d = null;
         field_f = null;
@@ -58,7 +58,7 @@ final class aa {
 
     static {
         field_a = 0;
-        field_d = new kh("email");
+        field_d = new LoginMethod("email");
         field_f = "Loading graphics";
         field_e = new hi();
         field_b = new hi();

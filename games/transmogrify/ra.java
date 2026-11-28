@@ -4,7 +4,7 @@
 final class ra {
     static int field_a;
 
-    final static void a(PlatformTaskDispatcher param0, java.awt.Frame param1, int param2) {
+    final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, java.awt.Frame param1, int param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_13_0 = null;
@@ -31,7 +31,7 @@ final class ra {
           param1.setVisible(false);
           if (param2 != 100) {
             var5 = (java.awt.Frame) null;
-            ra.a((PlatformTaskDispatcher) null, (java.awt.Frame) null, 29);
+            ra.exitFullscreenAndDisposeFrame((PlatformTaskDispatcher) null, (java.awt.Frame) null, 29);
           }
           param1.dispose();
           return;
@@ -51,11 +51,11 @@ final class ra {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static String a(byte param0) {
+    final static String getVisibleTooltipText(byte param0) {
         if (!lk.field_c &&
           ModalDialogHost.field_y >= bk.field_d &&
           ModalDialogHost.field_y < ek.field_g + bk.field_d) {
@@ -68,7 +68,7 @@ final class ra {
         return null;
     }
 
-    final static void a(int param0) {
+    final static void buildStartupLogoSprite(int param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -76,7 +76,7 @@ final class ra {
         try {
           var1 = new Sprite(540, 140);
           CrossfadingMidiPcmStream.a(var1, 256);
-          ka.c();
+          RasterViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
           MusicPatch.field_l = 0;
           f.a((byte) 16);
@@ -85,11 +85,11 @@ final class ra {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ac.field_m.bindAsRenderTarget();
+          EmailLoginCredentials.field_m.bindAsRenderTarget();
           var1.drawHalfSize(param0, 0);
           SingleChildWidgetContainer.c(true);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ra.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ra.B(" + param0 + ')');
         }
     }
 

@@ -693,7 +693,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static int a(boolean param0, CharSequence param1, boolean param2, int param3) {
+    final static int parseIntInRadix(boolean param0, CharSequence param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_37_0 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -912,7 +912,7 @@ final class MidiPcmStream extends PcmStream {
         field_y = null;
         if (param0 <= 40) {
           CharSequence var2 = (CharSequence) null;
-          MidiPcmStream.a(true, (CharSequence) null, true, -55);
+          MidiPcmStream.parseIntInRadix(true, (CharSequence) null, true, -55);
         }
         field_Q = null;
     }

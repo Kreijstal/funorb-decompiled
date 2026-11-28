@@ -78,7 +78,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_b = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInt(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -88,7 +88,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > 68) {
-            stackIn_4_0 = IntrusiveNode.a(10, true, param1, true);
+            stackIn_4_0 = IntrusiveNode.parseIntInRadix(10, true, param1, true);
             return stackIn_4_0;
           }
           stackIn_2_0 = -31;
@@ -129,7 +129,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 83 % ((param2 - 8) / 48);
-          stackIn_1_0 = IntrusiveNode.a(param0, true, param1, true);
+          stackIn_1_0 = IntrusiveNode.parseIntInRadix(param0, true, param1, true);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

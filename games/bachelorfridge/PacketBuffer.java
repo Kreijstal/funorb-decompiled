@@ -365,7 +365,7 @@ class PacketBuffer extends IntrusiveNode {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = FullHealAnimation.a(MassPoisonSpecial.a(param0, true), 120);
+          var2 = FullHealAnimation.decodeBase37DisplayName(MassPoisonSpecial.encodeBase37AccountName(param0, true), 120);
           if (var2 == null) {
             var2 = "";
           }

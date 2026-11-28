@@ -114,7 +114,7 @@ final class IntHashTable {
         try {
           if (!param1) {
             var4 = (CharSequence) null;
-            IntHashTable.a(true, (CharSequence) null, 82, -108);
+            IntHashTable.parseIntInRadix(true, (CharSequence) null, 82, -108);
           }
           var2_int = param0.readUnsignedByte((byte) 90);
           stackIn_5_0 = (var2_int != 1) ? 0 : 1;
@@ -135,7 +135,7 @@ final class IntHashTable {
         }
     }
 
-    final static int a(boolean param0, CharSequence param1, int param2, int param3) {
+    final static int parseIntInRadix(boolean param0, CharSequence param1, int param2, int param3) {
         int var9 = 0;
         int stackIn_40_0 = 0;
         RuntimeException stackIn_43_0 = null;

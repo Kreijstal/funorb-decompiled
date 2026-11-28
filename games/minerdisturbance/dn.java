@@ -81,7 +81,7 @@ final class dn extends IntrusiveNode {
           if (param1) {
             field_n = (String) null;
           }
-          var2 = oh.a(ah.a(-97, param0), 95);
+          var2 = oh.decodeBase37DisplayName(ah.encodeBase37AccountName(-97, param0), 95);
           if (var2 == null) {
             var2 = "";
           }

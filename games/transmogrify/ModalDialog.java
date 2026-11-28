@@ -90,7 +90,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           if (var3 == null) {
             return null;
           }
-          var4 = (uk) (LetterTile.field_u.a((long)var3.hashCode(), (byte) -72));
+          var4 = (uk) (LetterTile.field_u.findFirstByKey((long)var3.hashCode(), (byte) -72));
           while (var4 != null) {
             var8 = (CharSequence) ((Object) var4.field_eb);
             var5 = BitPacketBuffer.normalizePlayerName((byte) -128, var8);
@@ -98,7 +98,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               stackIn_17_0 = var4;
               return stackIn_17_0;
             }
-            var4 = (uk) (LetterTile.field_u.a(-91));
+            var4 = (uk) (LetterTile.field_u.findNextByKey(-91));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -111,7 +111,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -142,23 +142,23 @@ abstract class ModalDialog extends DequeWidgetContainer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param2).append(')').toString());
         }
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + DiskCacheWorker.field_b >> 1, wj.field_h - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + DiskCacheWorker.field_b >> 1, UsernameLoginCredentials.field_h - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_D = 0;
           this.field_A = false;
           this.field_z = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "mk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "mk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
     final void setCenteredSize(int param0, int param1, boolean param2) {
-        this.setBounds(87, -param1 + wj.field_h >> 1, DiskCacheWorker.field_b - param0 >> 1, param0, param1);
+        this.setBounds(87, -param1 + UsernameLoginCredentials.field_h >> 1, DiskCacheWorker.field_b - param0 >> 1, param0, param1);
         if (param2) {
           field_B = (Sprite[]) null;
         }

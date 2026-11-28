@@ -26,7 +26,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 71 % ((-67 - param1) / 44);
-          stackIn_1_0 = pd.a(65, param0, 10, true);
+          stackIn_1_0 = pd.canParseIntInRadix(65, param0, 10, true);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -9,7 +9,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(byte param0, long param1);
 
-    final static boolean a(boolean param0, int param1, int param2, CharSequence param3) {
+    final static boolean canParseIntInRadix(boolean param0, int param1, int param2, CharSequence param3) {
         int var9 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

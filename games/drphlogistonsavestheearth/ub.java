@@ -12,7 +12,7 @@ final class ub {
         field_a = null;
     }
 
-    final static long a(int param0, CharSequence param1) {
+    final static long encodeBase37AccountName(int param0, CharSequence param1) {
         int var5 = 0;
         long stackIn_22_0 = 0L;
         RuntimeException stackIn_25_0 = null;

@@ -41,7 +41,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -67,7 +67,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
               this.field_y[var4_int] = DebouncedFieldValidator.a((CharSequence) ((Object) param0[var4_int]), true).replace(' ', ' ');
             }
-            var4 = new ek(vd.field_h, 0, 1);
+            var4 = new ek(MenuTheme.field_h, 0, 1);
             this.field_C = new InteractiveWidget[var3_int + 1];
             if (param1 != 17036) {
               var7 = (java.net.URL) null;
@@ -98,7 +98,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -135,7 +135,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -188,7 +188,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
         }
     }
 
@@ -242,7 +242,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) (stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) (stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -251,7 +251,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           this.field_z = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "dh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "dh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -269,7 +269,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           return;
         }
         int var5 = -1 % ((77 - param3) / 34);
-        BitmapFont var6 = vd.field_h;
+        BitmapFont var6 = MenuTheme.field_h;
         if (null != this.field_y) {
           var6.drawParagraph(ae.field_d, param0 + this.field_p, this.field_n + param1, this.field_l, 20, 16777215, -1, 0, 0, var6.field_t + var6.field_y);
         }

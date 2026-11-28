@@ -167,7 +167,7 @@ final class DynamicLight extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) 53, "zap", ii.b(false), new Object[]{hd.a(DequeCursor.field_d, (byte) 62)});
+                  JavaScriptBridge.callWithArguments((byte) 53, "zap", ii.b(false), new Object[]{hd.decodeBase37DisplayName(DequeCursor.field_d, (byte) 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

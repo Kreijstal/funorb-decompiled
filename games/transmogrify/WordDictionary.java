@@ -70,7 +70,7 @@ final class WordDictionary {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -97,7 +97,7 @@ final class WordDictionary {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ final class WordDictionary {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class WordDictionary {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -249,15 +249,15 @@ final class WordDictionary {
             stackIn_7_0 = 0;
             return stackIn_7_0;
           }
-          am.field_q.payload = param3[param1];
-          am.field_q.position = 1;
+          PendingScoreSubmission.field_q.payload = param3[param1];
+          PendingScoreSubmission.field_q.position = 1;
           var5_int = 255 & param2;
           var6 = -1;
           var7 = -1;
           while (var5_int > var6) {
-            var7 = am.field_q.readVarInt(param0 ^ 17783);
+            var7 = PendingScoreSubmission.field_q.readVarInt(param0 ^ 17783);
             if (var7 == 0) {
-              var6 = var6 + (am.field_q.readVarInt(param0 ^ 17783) + 1);
+              var6 = var6 + (PendingScoreSubmission.field_q.readVarInt(param0 ^ 17783) + 1);
               continue;
             }
             var6++;
@@ -274,7 +274,7 @@ final class WordDictionary {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -339,7 +339,7 @@ final class WordDictionary {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -392,7 +392,7 @@ final class WordDictionary {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -406,10 +406,10 @@ final class WordDictionary {
             field_f = (String) null;
           }
           StartupMenuSupport.initializeLogoRasterization(true);
-          ra.a(0);
+          ra.buildStartupLogoSprite(0);
           MusicPatch.field_l = -tf.field_a + 0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ad.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ad.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

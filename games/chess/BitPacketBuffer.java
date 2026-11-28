@@ -136,7 +136,7 @@ final class BitPacketBuffer extends PacketBuffer {
           var6 = null;
           if (-1 == param2.indexOf('@')) {
             var7 = (CharSequence) ((Object) param2);
-            var4_long = jl.a(var7, false);
+            var4_long = jl.encodeBase37AccountName(var7, false);
           } else {
             var6 = param2;
           }

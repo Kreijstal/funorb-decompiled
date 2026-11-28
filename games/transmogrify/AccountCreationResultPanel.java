@@ -13,13 +13,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          wj.b(480);
+          UsernameLoginCredentials.b(480);
           this.closeDialog(77);
           if (param1 != 17) {
             this.field_lb = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "sf.MA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "sf.MA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -69,8 +69,8 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (param2.statusCode != 5) {
                 var5.addActionButton(GrowableIntArray.field_f, -1, param0 + 1);
               } else {
-                var5.addActionButton(qb.field_a, 11, 1);
-                var5.addActionButton(ta.field_b, 17, 1);
+                var5.addActionButton(AsyncUrlDownload.field_a, 11, 1);
+                var5.addActionButton(LeaderboardPlayerEntry.field_b, 17, 1);
               }
             } else {
               var5.addListenerButton((WidgetEventListener) (this), 8283, StripedProgressWidget.field_I);
@@ -95,41 +95,41 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
     final static void v(int param0) {
-        od var1 = null;
+        SoundPlaybackNode var1 = null;
         int var2 = 0;
         boolean stackIn_20_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        od var1Lifetime1;
+        SoundPlaybackNode var1Lifetime1;
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
           Bzip2State.field_h.serviceOutput();
           u.field_a.serviceOutput();
-          bd.field_q = bd.field_q - 1;
+          AlternateUsernameLoginCredentials.field_q = AlternateUsernameLoginCredentials.field_q - 1;
           if (param0 < 106) {
             field_kb = (byte[]) null;
           }
-          if (0 == bd.field_q) {
-            bd.field_q = 200;
-            var1 = (od) (lb.field_f.beginForward((byte) -95));
+          if (0 == AlternateUsernameLoginCredentials.field_q) {
+            AlternateUsernameLoginCredentials.field_q = 200;
+            var1 = (SoundPlaybackNode) (lb.field_f.beginForward((byte) -95));
             while (var1 != null) {
               if (!var1.field_i.isLinked(8)) {
                 var1.unlink(5);
               }
-              var1 = (od) (lb.field_f.nextForward(true));
+              var1 = (SoundPlaybackNode) (lb.field_f.nextForward(true));
             }
-            if (nc.field_q != null) {
-              var1Lifetime1 = (od) (nc.field_q.beginForward((byte) -95));
+            if (PasswordFieldPainter.field_q != null) {
+              var1Lifetime1 = (SoundPlaybackNode) (PasswordFieldPainter.field_q.beginForward((byte) -95));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_i.isLinked(8)) {
                   var1Lifetime1.unlink(5);
                 }
-                var1Lifetime1 = (od) (nc.field_q.nextForward(true));
+                var1Lifetime1 = (SoundPlaybackNode) (PasswordFieldPainter.field_q.nextForward(true));
               }
             }
           }
@@ -144,7 +144,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "sf.IA(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "sf.IA(" + param0 + ')');
         }
     }
 
@@ -206,7 +206,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_mb = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "sf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "sf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

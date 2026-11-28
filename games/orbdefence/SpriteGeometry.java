@@ -123,7 +123,7 @@ abstract class SpriteGeometry extends DualLinkNode {
           if (param0 != 10) {
             SpriteGeometry.clearDeclaredStaticReferences(8);
           }
-          stackIn_3_0 = NameSuggestionsPanel.a(10, 87, param1, true);
+          stackIn_3_0 = NameSuggestionsPanel.canParseIntInRadix(10, 87, param1, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

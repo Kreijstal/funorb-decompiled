@@ -16,7 +16,7 @@ final class lf {
         int var1 = 71 % ((param0 - 4) / 55);
     }
 
-    final static String a(long param0, byte param1) {
+    final static String decodeBase37DisplayName(long param0, byte param1) {
         int var4 = 0;
         long var5 = 0L;
         StringBuilder var7 = null;

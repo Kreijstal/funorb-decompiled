@@ -43,7 +43,7 @@ final class eg {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 69) {
-            stackIn_4_0 = fj.a(param0, param2, 84, true);
+            stackIn_4_0 = fj.parseIntInRadix(param0, param2, 84, true);
             return stackIn_4_0;
           }
           stackIn_2_0 = 87;

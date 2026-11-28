@@ -10,7 +10,7 @@ final class SoundCache {
     private IntrusiveNodeHashTable field_e;
     private IntrusiveNodeHashTable field_g;
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         RuntimeException runtimeException = null;
         String var2 = null;
         String var3 = null;
@@ -364,7 +364,7 @@ final class SoundCache {
         try {
           field_c = null;
           if (param0 != -25) {
-            SoundCache.a((byte) -4, (java.applet.Applet) null);
+            SoundCache.setAppletStartupMarker((byte) -4, (java.applet.Applet) null);
           }
           field_f = null;
           field_b = null;
@@ -415,7 +415,7 @@ final class SoundCache {
             return true;
           }
           if (param0 != 20021) {
-            SoundCache.a((byte) -80, (java.applet.Applet) null);
+            SoundCache.setAppletStartupMarker((byte) -80, (java.applet.Applet) null);
           }
           if (var5 < var4_int) {
             return false;

@@ -36,7 +36,7 @@ final class eh extends IntrusiveNode {
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String decodeBase37DisplayName(int param0, long param1) {
         int var3 = 0;
         long var4 = 0L;
         StringBuilder var6 = null;

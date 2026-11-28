@@ -221,7 +221,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < -60) {
-            stackIn_4_0 = vh.a((byte) -128, true, 10, param0);
+            stackIn_4_0 = vh.parseIntInRadix((byte) -128, true, 10, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = 109;

@@ -5,7 +5,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     private InteractiveWidget field_P;
     static int field_U;
     static IntrusiveDeque field_T;
-    static kk field_V;
+    static LoginCredentials field_V;
     static hi field_Q;
     static boolean field_S;
     static String field_W;
@@ -39,7 +39,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -72,12 +72,12 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (bk.field_c.isAlternateActivationRequested(31552)) {
               var1_int = 1;
             }
-            if (ch.field_d != 13) {
+            if (ClientExceptionFactory.field_d != 13) {
               continue;
             }
             var2 = 1;
           }
-          bk.field_c.updatePointerSelection(-112, tl.a(196077633, TextLineMetrics.field_b, nk.field_c), tl.a(196077633, PacketBuffer.field_j, bk.field_a));
+          bk.field_c.updatePointerSelection(-112, tl.a(196077633, TextLineMetrics.field_b, LoginCredentialType.field_c), tl.a(196077633, PacketBuffer.field_j, bk.field_a));
           if (bk.field_c.isAlternateActivationRequested(31552)) {
             var1_int = 1;
           }
@@ -113,7 +113,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "ll.AA(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "ll.AA(" + param0 + ')');
         }
     }
 
@@ -141,7 +141,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (param1 != ni.field_o) {
+          if (param1 != BorderedTextFieldPainter.field_o) {
             if (SingleChildWidgetContainer.field_w == param1) {
               this.field_h = this.field_h + 10;
               var3 = n.field_b;
@@ -183,7 +183,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 

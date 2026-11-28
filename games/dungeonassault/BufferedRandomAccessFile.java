@@ -84,7 +84,7 @@ final class BufferedRandomAccessFile {
         field_g = null;
     }
 
-    final static void a(String param0, java.awt.Color param1, boolean param2, byte param3, int param4) {
+    final static void drawStartupProgressBar(String param0, java.awt.Color param1, boolean param2, byte param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

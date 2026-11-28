@@ -28,7 +28,7 @@ final class bk {
         AccountRegistrationPanel.field_I = true;
         ResourceArchive.field_f.closeAllDialogs(param0 ^ -12743);
         if (param0 == -19317) {
-          jj.a(false, LabeledWidgetContainer.field_E, param0 + 21019);
+          jj.showAccountPrompt(false, LabeledWidgetContainer.field_E, param0 + 21019);
           return;
         }
     }
@@ -122,7 +122,7 @@ final class bk {
           param1.field_g.field_h = param1;
           param1.field_h.field_g = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "bk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "bk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -63,7 +63,7 @@ final class MusicPatchNode extends IntrusiveNode {
           param1.removeFocusListener(hi.field_e);
           MatchingFieldValidator.field_k = 0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "kc.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -110,13 +110,13 @@ abstract class TextLayout {
             throw new RuntimeException();
           }
           for (var1_int = 0; var1_int < 12; var1_int++) {
-            var6 = od.submissionRack.tiles[var1_int];
+            var6 = SoundPlaybackNode.submissionRack.tiles[var1_int];
             if (var6 != null) {
-              if (var6.rack == od.submissionRack &&
+              if (var6.rack == SoundPlaybackNode.submissionRack &&
                 var1_int == var6.slot) {
                 stackIn_13_0 = "";
               } else {
-                stackIn_13_0 = "; believes itself to be at " + ac.rackName(38, var6.rack) + "[" + var6.slot + "]";
+                stackIn_13_0 = "; believes itself to be at " + EmailLoginCredentials.rackName(38, var6.rack) + "[" + var6.slot + "]";
               }
               var7 = stackIn_13_0;
               var3_ref = var7;
@@ -131,7 +131,7 @@ abstract class TextLayout {
                 var8.slot == var1_intLifetime1) {
                 stackIn_23_0 = "";
               } else {
-                stackIn_23_0 = "; believes itself to be at " + ac.rackName(97, var8.rack) + "[" + var8.slot + "]";
+                stackIn_23_0 = "; believes itself to be at " + EmailLoginCredentials.rackName(97, var8.rack) + "[" + var8.slot + "]";
               }
               var9 = stackIn_23_0;
               var3_refLifetime1 = var9;
@@ -146,7 +146,7 @@ abstract class TextLayout {
                 var10.slot == var1_intLifetime2) {
                 stackIn_34_0 = "";
               } else {
-                stackIn_34_0 = "; believes itself to be at " + ac.rackName(49, var10.rack) + "[" + var10.slot + "]";
+                stackIn_34_0 = "; believes itself to be at " + EmailLoginCredentials.rackName(49, var10.rack) + "[" + var10.slot + "]";
               }
               var11 = stackIn_34_0;
               var3_refLifetime2 = var11;
@@ -157,11 +157,11 @@ abstract class TextLayout {
           if (param0 != 31370) {
             return;
           }
-          var1 = (LetterTile) (ch.field_e.beginForward((byte) -95));
+          var1 = (LetterTile) (ClientExceptionFactory.field_e.beginForward((byte) -95));
           while (null != var1) {
             if (var1.rack != de.field_d &&
               var1.destinationX != -2147483648) {
-              System.out.println("Floating tile " + var1.letter + " with dest " + var1.destinationX + "," + var1.destinationY + " believes itself to be at " + ac.rackName(82, var1.rack) + "[" + var1.slot + "]");
+              System.out.println("Floating tile " + var1.letter + " with dest " + var1.destinationX + "," + var1.destinationY + " believes itself to be at " + EmailLoginCredentials.rackName(82, var1.rack) + "[" + var1.slot + "]");
               var2_int = 0;
               for (var3_int = 0; 12 > var3_int; var3_int++) {
                 if (wk.carryoverRack.tiles[var3_int] != null) {
@@ -172,7 +172,7 @@ abstract class TextLayout {
                 break;
               }
               if (var2_int != 0) {
-                var1 = (LetterTile) (ch.field_e.nextForward(true));
+                var1 = (LetterTile) (ClientExceptionFactory.field_e.nextForward(true));
                 continue;
               }
               var5 = 0;
@@ -185,15 +185,15 @@ abstract class TextLayout {
                 var5++;
               }
             }
-            var1 = (LetterTile) (ch.field_e.nextForward(true));
+            var1 = (LetterTile) (ClientExceptionFactory.field_e.nextForward(true));
           }
           var1_intLifetime3 = 0;
           for (var2_intLifetime1 = 0; var2_intLifetime1 < 12; var2_intLifetime1++) {
-            var3 = od.submissionRack.tiles[var2_intLifetime1];
+            var3 = SoundPlaybackNode.submissionRack.tiles[var2_intLifetime1];
             if (null != var3) {
               incrementValue$0 = var1_intLifetime3;
               var1_intLifetime3++;
-              var3.moveToRack(incrementValue$0, 28, od.submissionRack);
+              var3.moveToRack(incrementValue$0, 28, SoundPlaybackNode.submissionRack);
             }
           }
           for (var2_intLifetime2 = 0; var2_intLifetime2 < 12; var2_intLifetime2++) {
@@ -208,17 +208,17 @@ abstract class TextLayout {
               var3Lifetime1.moveToRack(var2_intLifetime3, 28, MusicPatch.newRack);
             }
           }
-          var2 = (LetterTile) (ch.field_e.beginForward((byte) -95));
+          var2 = (LetterTile) (ClientExceptionFactory.field_e.beginForward((byte) -95));
           while (var2 != null) {
             var2.x = var2.destinationX;
             var2.y = var2.destinationY;
-            var2 = (LetterTile) (ch.field_e.nextForward(true));
+            var2 = (LetterTile) (ClientExceptionFactory.field_e.nextForward(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "ue.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "ue.E(" + param0 + ')');
         }
     }
 
@@ -230,16 +230,16 @@ abstract class TextLayout {
           if (WordLanguage.field_l.position >= param0) {
             return true;
           }
-          if (null == nk.field_b) {
+          if (null == LoginCredentialType.field_b) {
             return false;
           }
           try {
-            var2_int = nk.field_b.availableBytes((byte) -125);
+            var2_int = LoginCredentialType.field_b.availableBytes((byte) -125);
             if (var2_int > 0) {
               if (param0 - WordLanguage.field_l.position < var2_int) {
                 var2_int = -WordLanguage.field_l.position + param0;
               }
-              nk.field_b.readFully(WordLanguage.field_l.position, var2_int, WordLanguage.field_l.payload, 5768);
+              LoginCredentialType.field_b.readFully(WordLanguage.field_l.position, var2_int, WordLanguage.field_l.payload, 5768);
               wi.field_q = lk.correctedCurrentTimeMillis(param1 ^ 0);
               WordLanguage.field_l.position = WordLanguage.field_l.position + var2_int;
               if (param0 > WordLanguage.field_l.position) {
@@ -324,7 +324,7 @@ abstract class TextLayout {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

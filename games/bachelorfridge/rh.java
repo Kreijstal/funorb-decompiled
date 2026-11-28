@@ -62,7 +62,7 @@ final class rh {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (0L != MassPoisonSpecial.a(var3, true)) {
+            if (0L != MassPoisonSpecial.encodeBase37AccountName(var3, true)) {
               return;
             }
           }

@@ -781,7 +781,7 @@ final class db extends DungeonAssaultScreen {
               decompiledFrameCompleted1 = false;
               break;
             }
-            var17 = uj.a(var15Lifetime1, param0 - 197377);
+            var17 = uj.decodeBase37DisplayName(var15Lifetime1, param0 - 197377);
             MusicPatch.field_l.drawString(var17, var3 + 10, var4, 14352640, -1);
             var4 = var4 + MusicPatch.field_l.field_H;
             if (var4 > 350 &&

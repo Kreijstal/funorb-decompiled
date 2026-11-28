@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ByteArrayPoolSupport {
-    final static od a(byte param0, PcmSample param1) {
+    final static SoundPlaybackNode a(byte param0, PcmSample param1) {
         RuntimeException var2 = null;
         PcmSample var3 = null;
-        od stackIn_3_0 = null;
+        SoundPlaybackNode stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -27,7 +27,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -58,16 +58,16 @@ final class ByteArrayPoolSupport {
           th.field_a > 0) {
           fieldTemp$6 = th.field_a - 1;
           th.field_a = th.field_a - 1;
-          var3_ref_byte__ = ai.field_e[fieldTemp$6];
-          ai.field_e[th.field_a] = null;
+          var3_ref_byte__ = UpdateServerConnector.field_e[fieldTemp$6];
+          UpdateServerConnector.field_e[th.field_a] = null;
           return var3_ref_byte__;
         }
         if (param0 == 30000 &&
           0 < fd.field_f) {
           fieldTemp$7 = fd.field_f - 1;
           fd.field_f = fd.field_f - 1;
-          var3_ref_byte__Lifetime1 = dl.field_p[fieldTemp$7];
-          dl.field_p[fd.field_f] = null;
+          var3_ref_byte__Lifetime1 = CacheEntry.field_p[fieldTemp$7];
+          CacheEntry.field_p[fd.field_f] = null;
           return var3_ref_byte__Lifetime1;
         }
         if (null != lb.field_c) {

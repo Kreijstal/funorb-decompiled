@@ -47,7 +47,7 @@ final class u {
           var3 = param0.readBits(12, 1522829539);
           var4 = new oe[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (!NodeHashTableIterator.a(-1, param0)) {
+            if (!NodeHashTableIterator.readBooleanBit(-1, param0)) {
               var6 = param0.readBits(TextLineMetrics.a(-23755, var5 - 1), 1522829539);
               var4[var5] = var4[var6];
             } else {
@@ -75,7 +75,7 @@ final class u {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ final class u {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class u {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 

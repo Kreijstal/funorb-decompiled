@@ -505,7 +505,7 @@ final class cd extends ea implements Cloneable {
             var3 = (CharSequence) null;
             cd.a((CharSequence) null, (byte) 47);
           }
-          stackIn_3_0 = IndexedSpriteState.a(48, 10, param0, true);
+          stackIn_3_0 = IndexedSpriteState.canParseIntInRadix(48, 10, param0, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

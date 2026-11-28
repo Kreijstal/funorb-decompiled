@@ -57,7 +57,7 @@ final class AgeValidator extends TextFieldValidator {
           if (param0 > -85) {
             field_l = (FullscreenNoticeType) null;
           }
-          var2 = TextLineMetrics.a((byte) -87, UrlRequest.a(param1, (byte) 121));
+          var2 = TextLineMetrics.decodeBase37DisplayName((byte) -87, UrlRequest.encodeBase37AccountName(param1, (byte) 121));
           if (var2 == null) {
             var2 = "";
           }
@@ -151,7 +151,7 @@ final class AgeValidator extends TextFieldValidator {
             var6 = param0;
           } else {
             var7 = (CharSequence) ((Object) param0);
-            var4_long = UrlRequest.a(var7, (byte) 91);
+            var4_long = UrlRequest.encodeBase37AccountName(var7, (byte) 91);
           }
           stackIn_7_0 = tp.a((byte) -51, param3, param1, (String) (var6), var4_long);
           return stackIn_7_0;

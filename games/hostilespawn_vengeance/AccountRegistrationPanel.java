@@ -225,7 +225,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var7 = null;
           if (param3.indexOf('@') == -1) {
             var8 = (CharSequence) ((Object) param3);
-            var5 = l.a(var8, (byte) 123);
+            var5 = l.encodeBase37AccountName(var8, (byte) 123);
           } else {
             var7 = param3;
           }

@@ -201,7 +201,7 @@ final class wj {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(dg.a(false), "zap", new Object[]{FullscreenStatusDialog.a(SpriteState.field_y, param1 - 41780)}, 10056);
+                  JavaScriptBridge.callWithArguments(dg.a(false), "zap", new Object[]{FullscreenStatusDialog.decodeBase37DisplayName(SpriteState.field_y, param1 - 41780)}, 10056);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

@@ -38,7 +38,7 @@ final class fj extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static int parseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

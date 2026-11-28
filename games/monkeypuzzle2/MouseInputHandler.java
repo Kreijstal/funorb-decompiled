@@ -223,7 +223,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               dk.field_h = MonkeyPuzzle2.field_C;
             } else {
               if (var9Lifetime1 == 248) {
-                nh.a((byte) 99, ii.a(false));
+                nh.setAppletStartupMarker((byte) 99, ii.a(false));
                 ImageProducerRasterBuffer.field_n = RichTextLayout.field_q;
                 PacketBuffer.a(-1);
                 DequeCursor.field_e = false;

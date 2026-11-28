@@ -167,7 +167,7 @@ final class rd {
         var1.unlink(-33);
     }
 
-    final static int a(int param0, boolean param1, CharSequence param2, int param3) {
+    final static int parseIntInRadix(int param0, boolean param1, CharSequence param2, int param3) {
         int var8 = 0;
         int stackIn_40_0 = 0;
         RuntimeException stackIn_43_0 = null;

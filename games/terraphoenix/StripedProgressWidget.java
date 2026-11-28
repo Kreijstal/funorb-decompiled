@@ -219,7 +219,7 @@ final class StripedProgressWidget extends UiWidget {
           for (var7 = var2_int; var3 > var7; var7++) {
             var8 = param1.charAt(var7);
             if (ja.a((char) var8, (byte) 106)) {
-              var9 = ModalDialog.a((char) var8, (byte) -128);
+              var9 = ModalDialog.normalizeAccountNameCharacter((char) var8, (byte) -128);
               if (0 != var9) {
                 discarded$0 = var6.append((char) var9);
               }

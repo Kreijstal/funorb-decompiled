@@ -136,7 +136,7 @@ abstract class ModalDialog extends WidgetContainer {
         return false;
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -243,7 +243,7 @@ abstract class ModalDialog extends WidgetContainer {
           }
           return '_';
         }
-        ModalDialog.a('￥', (byte) -127);
+        ModalDialog.normalizeAccountNameCharacter('￥', (byte) -127);
         var2Lifetime1 = param0;
         if (var2Lifetime1 != 32 &&
           160 != var2Lifetime1) {

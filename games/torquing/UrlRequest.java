@@ -151,7 +151,7 @@ final class UrlRequest implements Runnable {
         return false;
     }
 
-    final static long a(CharSequence param0, byte param1) {
+    final static long encodeBase37AccountName(CharSequence param0, byte param1) {
         int var5 = 0;
         long stackIn_23_0 = 0L;
         RuntimeException stackIn_26_0 = null;

@@ -63,7 +63,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_e = null;
     }
 
-    final static LetterTile a(TileRack param0, int param1, WordLanguage param2, byte param3, char param4) {
+    final static LetterTile createLetterTile(TileRack param0, int param1, WordLanguage param2, byte param3, char param4) {
         LetterTile stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -78,13 +78,13 @@ final class NodeHashTableIterator implements Iterator {
         try {
           if (param3 <= 24) {
             var7 = (WordLanguage) null;
-            NodeHashTableIterator.a((TileRack) null, -111, (WordLanguage) null, (byte) -120, '￬');
+            NodeHashTableIterator.createLetterTile((TileRack) null, -111, (WordLanguage) null, (byte) -120, '￬');
           }
-          var5 = (LetterTile) (ab.field_c.removeFirst(-126));
+          var5 = (LetterTile) (WidgetStateStyle.field_c.removeFirst(-126));
           if (var5 == null) {
             var5 = new LetterTile();
           }
-          ch.field_e.addLast(var5, -112);
+          ClientExceptionFactory.field_e.addLast(var5, -112);
           var5.letter = param4;
           var5.field_n = param2;
           var5.baseValue = param2.field_p[param4 & 255];
@@ -117,7 +117,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -129,7 +129,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_e = null;
     }
 
-    final static LetterTile a(byte param0, boolean param1) {
+    final static LetterTile findRackTileByLetter(byte param0, boolean param1) {
         Object var2;
         int var3;
         int var4;
@@ -183,7 +183,7 @@ final class NodeHashTableIterator implements Iterator {
         return null;
     }
 
-    final static boolean a(int param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -206,7 +206,7 @@ final class NodeHashTableIterator implements Iterator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -223,7 +223,7 @@ final class NodeHashTableIterator implements Iterator {
           this.field_b = param0;
           this.reset((byte) -75);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "w.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "w.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -12,7 +12,7 @@ final class wb {
         throw new IllegalStateException();
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, byte param1) {
         SoundCache.field_g = true;
         String var2 = "tuhstatbut";
         String var3 = "rvnadlm";
@@ -44,7 +44,7 @@ final class wb {
         try {
           if (param0 <= 25) {
             var7 = (java.applet.Applet) null;
-            wb.a((java.applet.Applet) null, (byte) -30);
+            wb.setAppletStartupMarker((java.applet.Applet) null, (byte) -30);
           }
           var2_int = param1.length();
           var3 = new byte[var2_int];

@@ -66,7 +66,7 @@ final class l {
         }
     }
 
-    final static long a(CharSequence param0, byte param1) {
+    final static long encodeBase37AccountName(CharSequence param0, byte param1) {
         long var2_long = 0L;
         int var4 = 0;
         int var5 = 0;

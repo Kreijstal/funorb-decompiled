@@ -248,7 +248,7 @@ abstract class ByteStorage {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.e((byte) -117), new Object[]{eq.a(0, tn.field_p)});
+                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.e((byte) -117), new Object[]{eq.decodeBase37DisplayName(0, tn.field_p)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

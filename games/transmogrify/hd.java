@@ -15,7 +15,7 @@ final class hd {
           }
           fd.a(86, false, param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "hd.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "hd.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -106,17 +106,17 @@ final class hd {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
-    final static kh[] b(byte param0) {
+    final static LoginMethod[] b(byte param0) {
         if (param0 == 87) {
-          return new kh[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
+          return new LoginMethod[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
         }
         String var2 = (String) null;
         hd.a('￦', (byte) -39, (String) null, (String) null);
-        return new kh[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
+        return new LoginMethod[]{aa.field_d, of.field_f, StripedProgressWidget.field_x};
     }
 
     final static void a(byte param0) {
@@ -157,7 +157,7 @@ final class hd {
           if (param0 != 8) {
             hd.b((byte) 70);
           }
-          for (var3 = 0; qb.field_f.length > var3; var3++) {
+          for (var3 = 0; AsyncUrlDownload.field_f.length > var3; var3++) {
             var4 = GameKeyHandler.field_a[var3];
             if (var4 < 0) {
               var5 = u.field_b;
@@ -168,13 +168,13 @@ final class hd {
                 var5 = SecondaryNodeDeque.field_b;
               }
             }
-            var6 = qb.field_f[var3];
+            var6 = AsyncUrlDownload.field_f[var3];
             if (q.field_a == 2 &&
               var2 == 1) {
-              if (LoadingCanvasPresenter.field_i.length > bd.field_p.length) {
+              if (LoadingCanvasPresenter.field_i.length > AlternateUsernameLoginCredentials.field_p.length) {
                 stackIn_20_0 = LoadingCanvasPresenter.field_i.length;
               } else {
-                stackIn_20_0 = bd.field_p.length;
+                stackIn_20_0 = AlternateUsernameLoginCredentials.field_p.length;
               }
               var7 = stackIn_20_0;
               if (th.field_d.length > ne.field_a.length) {
@@ -185,8 +185,8 @@ final class hd {
               var8 = stackIn_23_0;
               if (var3 >= 6 &&
                 6 + var7 > var3) {
-                if (bd.field_p.length + (var3 - 6) - var7 >= 0) {
-                  stackIn_28_0 = bd.field_p[-var7 + (var3 - (6 - bd.field_p.length))];
+                if (AlternateUsernameLoginCredentials.field_p.length + (var3 - 6) - var7 >= 0) {
+                  stackIn_28_0 = AlternateUsernameLoginCredentials.field_p[-var7 + (var3 - (6 - AlternateUsernameLoginCredentials.field_p.length))];
                 } else {
                   stackIn_28_0 = "";
                 }
@@ -235,7 +235,7 @@ final class hd {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "hd.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "hd.C(" + param0 + ')');
         }
     }
 

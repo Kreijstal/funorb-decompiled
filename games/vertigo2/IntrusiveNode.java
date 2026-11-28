@@ -59,7 +59,7 @@ class IntrusiveNode {
         return false;
     }
 
-    final static int a(int param0, boolean param1, CharSequence param2, boolean param3) {
+    final static int parseIntInRadix(int param0, boolean param1, CharSequence param2, boolean param3) {
         int var8 = 0;
         int stackIn_42_0 = 0;
         RuntimeException stackIn_45_0 = null;

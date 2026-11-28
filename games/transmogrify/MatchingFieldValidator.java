@@ -8,14 +8,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static boolean g(int param0) {
         int var2 = 0;
-        ba var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        ba var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (ba) (SecondaryNodeDequeIterator.field_f.beginForward((byte) -95));
+          var4 = (ReflectionCheckRequest) (SecondaryNodeDequeIterator.field_f.beginForward((byte) -95));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -37,7 +37,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "cg.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "cg.E(" + param0 + ')');
         }
     }
 
@@ -46,7 +46,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           this.field_j = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "cg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "cg.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -94,16 +94,16 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
     final static ResourceArchive a(byte param0, int param1) {
         if (param0 == -82) {
-          return mh.a(-26159, false, true, false, 1, param1);
+          return mh.openCachedArchive(-26159, false, true, false, 1, param1);
         }
         field_k = 79;
-        return mh.a(-26159, false, true, false, 1, param1);
+        return mh.openCachedArchive(-26159, false, true, false, 1, param1);
     }
 
     final String getValidationMessage(int param0, String param1) {
@@ -149,7 +149,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

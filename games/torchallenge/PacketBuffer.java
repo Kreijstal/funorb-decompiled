@@ -323,7 +323,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", new Object[]{MouseInputHandler.a(-113, IsaacRandom.field_j)}, gi.b(12476), -29585);
+                  JavaScriptBridge.callWithArguments("zap", new Object[]{MouseInputHandler.decodeBase37DisplayName(-113, IsaacRandom.field_j)}, gi.b(12476), -29585);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

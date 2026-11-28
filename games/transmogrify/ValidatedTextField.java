@@ -3,7 +3,7 @@
  */
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
     private FieldValidator field_Q;
-    static nk field_G;
+    static LoginCredentialType field_G;
     static int field_O;
     private int field_P;
     static q field_N;
@@ -24,7 +24,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           int var3_int = 32 / ((-1 - param0) / 56);
           this.field_Q = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "vc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "vc.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -82,12 +82,12 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           super.updatePointer(param0, param1, param2, param3);
           this.field_P = -param3 + (PacketBuffer.field_j - this.field_p);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "vc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "vc.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
     static {
-        field_G = new nk(2);
+        field_G = new LoginCredentialType(2);
         field_N = new q();
     }
 }

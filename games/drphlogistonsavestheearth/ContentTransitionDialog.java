@@ -255,7 +255,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             var3 = (CharSequence) null;
             ContentTransitionDialog.a((CharSequence) null, 52);
           }
-          stackIn_3_0 = fc.a(true, -44, param0, 10);
+          stackIn_3_0 = fc.canParseIntInRadix(true, -44, param0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

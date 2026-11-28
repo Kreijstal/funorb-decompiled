@@ -125,7 +125,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static String a(byte param0, long param1) {
+    final static String decodeBase37DisplayName(byte param0, long param1) {
         long var7 = 0L;
         int var9 = 0;
         int var10 = 0;

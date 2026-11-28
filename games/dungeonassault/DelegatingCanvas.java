@@ -36,7 +36,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        DelegatingCanvas.a((ResourceArchive) null, (ResourceArchive) null, (byte) 30, (ResourceArchive) null);
+        DelegatingCanvas.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (byte) 30, (ResourceArchive) null);
         field_f = null;
         field_c = null;
         field_e = null;
@@ -44,7 +44,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         field_h = null;
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_17_0 = null;

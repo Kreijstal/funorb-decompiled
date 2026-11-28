@@ -27,9 +27,9 @@ final class mc {
           field_c = (IntrusiveDeque) null;
         }
         if (ArchiveRequest.field_v == of.field_d) {
-          return ta.field_h;
+          return LeaderboardPlayerEntry.field_h;
         }
-        return kk.field_c;
+        return LoginCredentials.field_c;
     }
 
     static {

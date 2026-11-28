@@ -110,7 +110,7 @@ final class GrowableIntArray {
         return ee.field_d[var4];
     }
 
-    final static void a(PlatformTaskDispatcher param0, java.awt.Frame param1, int param2) {
+    final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, java.awt.Frame param1, int param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;

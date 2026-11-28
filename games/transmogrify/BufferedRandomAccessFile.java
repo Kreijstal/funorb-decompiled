@@ -37,7 +37,7 @@ final class BufferedRandomAccessFile {
         this.field_k.close(false);
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int[] param8, byte param9, int param10) {
+    final static void blendColoredMaskIntoRaster(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int[] param8, byte param9, int param10) {
         int var13 = 0;
         int var14 = 0;
         int incrementValue$1 = 0;
@@ -59,7 +59,7 @@ final class BufferedRandomAccessFile {
         var20 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param9 != -53) {
-            BufferedRandomAccessFile.a(false, true, -95, true);
+            BufferedRandomAccessFile.getDiscardPromptSuffix(false, true, -95, true);
           }
           var11_int = 16711935 & param1;
           var12 = 65280 & param1;
@@ -99,7 +99,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param9).append(',').append(param10).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param9).append(',').append(param10).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static String a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static String getDiscardPromptSuffix(boolean param0, boolean param1, int param2, boolean param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -163,7 +163,7 @@ final class BufferedRandomAccessFile {
         return og.field_c[var4];
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] createSolidNineSliceSprites(int param0, int param1, int param2, int param3) {
         if (param1 <= 110) {
           BufferedRandomAccessFile.clearStaticReferences(49);
         }
@@ -271,7 +271,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -485,18 +485,18 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_63_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_62_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_62_0), ((StringBuilder) (Object) stackIn_62_1).append(stackIn_63_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final void readFully(byte[] param0, int param1) throws IOException {
         try {
           if (param1 != 16711708) {
-            BufferedRandomAccessFile.a(-44, -9, 23, -38);
+            BufferedRandomAccessFile.createSolidNineSliceSprites(-44, -9, 23, -38);
           }
           this.readFully(0, param0.length, param0, (byte) 0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "we.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "we.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -514,7 +514,7 @@ final class BufferedRandomAccessFile {
           this.field_f = 0L;
           this.field_e = new byte[param1];
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "we.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

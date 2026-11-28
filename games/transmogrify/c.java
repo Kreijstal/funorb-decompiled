@@ -12,7 +12,7 @@ final class c {
         if (param2 != -50) {
           return;
         }
-        og.a((byte) 89);
+        og.pushRasterState((byte) 89);
         SoftwareRasterizer.intersectClip(param1, param4, param0, param3);
     }
 

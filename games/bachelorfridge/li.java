@@ -56,7 +56,7 @@ final class li extends lw {
             var6 = param2;
           } else {
             var8 = (CharSequence) ((Object) param2);
-            var4_long = MassPoisonSpecial.a(var8, true);
+            var4_long = MassPoisonSpecial.encodeBase37AccountName(var8, true);
           }
           stackIn_6_0 = ov.a(var4_long, param1, (String) (var6), param3, (byte) 58);
           return stackIn_6_0;

@@ -30,13 +30,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
           if (ResizableModalDialog.field_L >= 10) {
-            if (!ki.b(true)) {
+            if (!StatefulWidgetStyle.isStartupLogoAnimationFinished(true)) {
               SoftwareRasterizer.clearRaster();
               ub.a(320, 240, (byte) 116);
               DelegatingCanvas.a(0, 0, (byte) 110, param2);
             } else {
               if (AlphaWidgetContainer.field_y == 0) {
-                SocketConnector.a(false, param0, -124);
+                SocketConnector.drawModalBackdrop(false, param0, -124);
                 DelegatingCanvas.a(0, 0, (byte) 104, param2);
               } else {
                 LoadingCanvasPresenter.paintLoadingScreen(false, param2);
@@ -48,7 +48,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               kb.field_l = false;
               var3_int = 1;
             }
-            GuestPlayConfirmationForm.a(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.b(71), mh.b(100), var3_int != 0);
+            GuestPlayConfirmationForm.drawStartupProgressBar(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.b(71), mh.getStartupLoadingMessage(100), var3_int != 0);
           }
           if (param1 <= 63) {
             var5 = (java.awt.Canvas) null;
@@ -65,12 +65,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
     public ModalDialogHost() {
-        super(0, 0, DiskCacheWorker.field_b, wj.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, DiskCacheWorker.field_b, UsernameLoginCredentials.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_D = new IntrusiveDeque();
     }
 
@@ -163,7 +163,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var3.field_A = true;
           var3.takeFocus((UiWidget) (this), param1 + 51);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "da.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "da.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

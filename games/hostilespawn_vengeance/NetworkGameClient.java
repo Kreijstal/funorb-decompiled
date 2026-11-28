@@ -680,7 +680,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (pb.field_Kb == 3 &&
-          ca.a(ll.field_b, RichTextLayout.field_m, im.field_c, param1 - 9768) &&
+          ca.areStartupUiAssetsReady(ll.field_b, RichTextLayout.field_m, im.field_c, param1 - 9768) &&
           FullscreenStatusDialog.a(-95, ll.field_b)) {
           GzipDecompressor.a(1);
           ni.clearDeclaredStaticReferences(-30074);

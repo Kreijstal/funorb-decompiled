@@ -153,7 +153,7 @@ final class la extends IntrusiveNode {
         la.a((java.applet.Applet) null, false);
     }
 
-    final static void a(int param0, java.awt.Color param1, int param2, boolean param3, String param4) {
+    final static void drawStartupProgressBar(int param0, java.awt.Color param1, int param2, boolean param3, String param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -193,7 +193,7 @@ final class la extends IntrusiveNode {
               var11.drawRect(1, 1, 301, 31);
               if (param2 <= 12) {
                 var9 = (String) null;
-                la.a(-68, (java.awt.Color) null, 81, true, (String) null);
+                la.drawStartupProgressBar(-68, (java.awt.Color) null, 81, true, (String) null);
               }
               var11.fillRect(2 + 3 * param0, 2, 300 - param0 * 3, 30);
               var11.setFont(ce.field_f);

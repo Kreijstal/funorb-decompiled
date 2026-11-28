@@ -621,7 +621,7 @@ final class WhirlpoolHasher {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.a(14461, p.field_c)}, uj.b((byte) -120));
+                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, p.field_c)}, uj.b((byte) -120));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

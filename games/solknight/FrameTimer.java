@@ -46,7 +46,7 @@ abstract class FrameTimer {
           }
           if (param0.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param0);
-            var4_long = ti.a(var7, (byte) 44);
+            var4_long = ti.encodeBase37AccountName(var7, (byte) 44);
           } else {
             var6 = param0;
           }

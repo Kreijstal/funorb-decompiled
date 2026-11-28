@@ -40,7 +40,7 @@ final class RichTextLayout extends TextLayout {
           var10.field_g[param3.length()] = param1;
           eh.computeJustifiedCharacterOffsetsWithIntGuard(var10, 79, param3, param0, 0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jh.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jh.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -85,7 +85,7 @@ final class RichTextLayout extends TextLayout {
           var8.field_g[param4.length()] = (var7 >> 1) + param0;
           eh.computeJustifiedCharacterOffsetsWithIntGuard(var8, 79, param4, param3, 0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jh.O(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jh.O(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -224,7 +224,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_49_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_48_1).append(stackIn_49_2).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_48_1).append(stackIn_49_2).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -252,7 +252,7 @@ final class RichTextLayout extends TextLayout {
           var7.field_g[param0.length()] = param2.stringWidth(param0) + param4;
           eh.computeJustifiedCharacterOffsetsWithIntGuard(var7, 79, param0, param2, 0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jh.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jh.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -303,15 +303,15 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
-    final static void a(sg param0, int param1) {
+    final static void a(GameSessionSummary param0, int param1) {
         int var2_int = 0;
-        sg var3 = null;
+        GameSessionSummary var3 = null;
         int var4 = 0;
-        sg var5 = null;
+        GameSessionSummary var5 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -325,7 +325,7 @@ final class RichTextLayout extends TextLayout {
           if (param0.field_l != 0 ||
             param0.field_f != 0) {
             for (var2_int = 0; q.field_b > var2_int; var2_int++) {
-              var3 = eg.field_a[var2_int];
+              var3 = GameSubmissionSupport.field_a[var2_int];
               if (2 == var3.field_i &&
                 var3.field_l == param0.field_l &&
                 param0.field_f == var3.field_f) {
@@ -334,12 +334,12 @@ final class RichTextLayout extends TextLayout {
             }
           }
           if (param1 < 11) {
-            var5 = (sg) null;
-            RichTextLayout.a((sg) null, -103);
+            var5 = (GameSessionSummary) null;
+            RichTextLayout.a((GameSessionSummary) null, -103);
           }
           if (param0.field_j == null) {
           }
-          mh.a(-27968, param0);
+          mh.addRecentGameSession(-27968, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -351,7 +351,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param1).append(')').toString());
         }
     }
 

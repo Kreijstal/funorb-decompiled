@@ -165,7 +165,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_69_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_68_1).append(stackIn_69_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -183,13 +183,13 @@ final class CrossfadingMidiPcmStream extends PcmStream {
 
     final static void a(Sprite param0, int param1) {
         try {
-          og.a((byte) 92);
+          og.pushRasterState((byte) 92);
           if (param1 != 256) {
             CrossfadingMidiPcmStream.pollAccountCreationResult((byte) 117);
           }
           SoftwareRasterizer.setRasterBuffer(param0.field_w, param0.field_r, param0.field_s);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "oj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "oj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -296,7 +296,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           } else {
             stackIn_57_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -406,7 +406,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           param2.setChannelGain(-1, param3, 0);
           param2.a(true, param0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "oj.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "oj.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

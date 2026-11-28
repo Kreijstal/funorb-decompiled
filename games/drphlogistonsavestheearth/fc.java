@@ -10,7 +10,7 @@ final class fc {
         field_b = null;
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2, int param3) {
+    final static boolean canParseIntInRadix(boolean param0, int param1, CharSequence param2, int param3) {
         int var8 = 0;
         int stackIn_43_0 = 0;
         RuntimeException stackIn_46_0 = null;

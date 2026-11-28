@@ -169,7 +169,7 @@ final class IntHashTable {
                 if (!(wp.field_w <= 0) ||
                   PacketBuffer.field_l) {
                   try {
-                    JavaScriptBridge.callWithArguments(ip.a(param2 - 18), new Object[]{TextLineMetrics.a((byte) -87, qd.field_e)}, 28989, "zap");
+                    JavaScriptBridge.callWithArguments(ip.a(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, qd.field_e)}, 28989, "zap");
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;

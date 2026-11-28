@@ -163,7 +163,7 @@ final class op {
               mf.field_c = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                np.a((byte) -126, DebouncedFieldValidator.c(true));
+                np.setAppletStartupMarker((byte) -126, DebouncedFieldValidator.c(true));
                 SocketArchiveNetworkClient.field_v = DebouncedFieldValidator.field_f;
                 tl.a(-84);
                 ResourceArchive.field_e = false;

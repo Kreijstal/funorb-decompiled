@@ -19,11 +19,11 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static kk a(String param0, long param1, boolean param2, String param3, int param4) {
+    final static LoginCredentials a(String param0, long param1, boolean param2, String param3, int param4) {
         RuntimeException var6 = null;
-        ac stackIn_5_0 = null;
-        bd stackIn_9_0 = null;
-        wj stackIn_11_0 = null;
+        EmailLoginCredentials stackIn_5_0 = null;
+        AlternateUsernameLoginCredentials stackIn_9_0 = null;
+        UsernameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -36,15 +36,15 @@ final class ArchiveSourceManager {
           }
           if (param1 == 0L &&
             param0 != null) {
-            stackIn_5_0 = new ac(param0, param3);
-            return (kk) ((Object) stackIn_5_0);
+            stackIn_5_0 = new EmailLoginCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param2) {
-            stackIn_9_0 = new bd(param1, param3);
-            return (kk) ((Object) stackIn_9_0);
+            stackIn_9_0 = new AlternateUsernameLoginCredentials(param1, param3);
+            return (LoginCredentials) ((Object) stackIn_9_0);
           }
-          stackIn_11_0 = new wj(param1, param3);
-          return (kk) ((Object) stackIn_11_0);
+          stackIn_11_0 = new UsernameLoginCredentials(param1, param3);
+          return (LoginCredentials) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
@@ -61,7 +61,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -226,7 +226,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -284,7 +284,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -298,7 +298,7 @@ final class ArchiveSourceManager {
             this.field_f = this.field_e.enqueueRequest(255, false, true, (byte) 0, 255);
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "dk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "dk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

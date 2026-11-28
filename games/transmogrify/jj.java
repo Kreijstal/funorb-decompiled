@@ -6,20 +6,20 @@ final class jj {
     static String[] field_b;
     static int[][] field_c;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 96) {
           PcmSample var2 = (PcmSample) null;
-          jj.a((byte) 74, -122, (PcmSample) null);
+          jj.playSoundEffect((byte) 74, -122, (PcmSample) null);
         }
         field_b = null;
         field_c = (int[][]) null;
         field_a = null;
     }
 
-    final static od a(byte param0, int param1, PcmSample param2) {
+    final static SoundPlaybackNode playSoundEffect(byte param0, int param1, PcmSample param2) {
         RuntimeException var3 = null;
-        od stackIn_2_0 = null;
-        od stackIn_4_0 = null;
+        SoundPlaybackNode stackIn_2_0 = null;
+        SoundPlaybackNode stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -29,7 +29,7 @@ final class jj {
             stackIn_4_0 = ic.a(PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param2, 100, 96, param1), 4);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (od) null;
+          stackIn_2_0 = (SoundPlaybackNode) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -41,11 +41,11 @@ final class jj {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void prepareLeaderboardRankingRows(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -66,11 +66,11 @@ final class jj {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "jj.B(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "jj.B(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static void a(boolean param0, String param1, int param2) {
+    final static void showAccountPrompt(boolean param0, String param1, int param2) {
         try {
           hd.field_b = param0;
           aa.field_g = true;
@@ -80,7 +80,7 @@ final class jj {
             field_c = (int[][]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jj.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

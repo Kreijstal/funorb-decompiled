@@ -53,7 +53,7 @@ final class AchievementNotice extends IntrusiveNode {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -71,7 +71,7 @@ final class AchievementNotice extends IntrusiveNode {
           if (param1) {
             var4++;
           }
-          return ba.field_l[var4];
+          return ReflectionCheckRequest.field_l[var4];
         }
         AchievementNotice.getAlternativeButtonPromptPrefixWithIntGuard(-80, false, false, false);
         var4Lifetime1 = 0;
@@ -84,7 +84,7 @@ final class AchievementNotice extends IntrusiveNode {
         if (param1) {
           var4Lifetime1++;
         }
-        return ba.field_l[var4Lifetime1];
+        return ReflectionCheckRequest.field_l[var4Lifetime1];
     }
 
     AchievementNotice(int param0, int param1, int param2, int param3, int param4, int param5) {
@@ -116,7 +116,7 @@ final class AchievementNotice extends IntrusiveNode {
           if (param1) {
             var4++;
           }
-          return ba.field_l[var4];
+          return ReflectionCheckRequest.field_l[var4];
         }
         AchievementNotice.getAlternativeButtonPromptPrefixWithIntGuard(-80, false, false, false);
         var4Lifetime1 = 0;
@@ -129,6 +129,6 @@ final class AchievementNotice extends IntrusiveNode {
         if (param1) {
           var4Lifetime1++;
         }
-        return ba.field_l[var4Lifetime1];
+        return ReflectionCheckRequest.field_l[var4Lifetime1];
     }
 }

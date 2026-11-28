@@ -9,7 +9,7 @@ final class hd {
     static int field_f;
     static String field_c;
 
-    final static String a(long param0, byte param1) {
+    final static String decodeBase37DisplayName(long param0, byte param1) {
         StringBuilder var13 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -78,7 +78,7 @@ final class hd {
         field_a = null;
         field_c = null;
         if (!param0) {
-          hd.a(10L, (byte) 3);
+          hd.decodeBase37DisplayName(10L, (byte) 3);
           field_e = null;
           return;
         }

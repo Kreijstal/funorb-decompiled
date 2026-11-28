@@ -56,7 +56,7 @@ final class qc {
     }
 
     final static void a(int param0) {
-        cj.a((byte) 118, gi.b(param0 ^ 12476));
+        cj.setAppletStartupMarker((byte) 118, gi.b(param0 ^ 12476));
         if (param0 != 0) {
           field_i = (AccountRequestState) null;
         }

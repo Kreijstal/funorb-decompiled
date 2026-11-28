@@ -223,7 +223,7 @@ class ComponentContainer extends UiComponent implements WidgetContainerMarker {
           for (integerLocal1 = integerLocal11; integerLocal13 > integerLocal1; integerLocal1++) {
             integerLocal16 = charSequenceArgument1.charAt(integerLocal1);
             if (ArrayWidgetContainer.computeBoolean1153((char) integerLocal16, byteArgument2 ^ -6239)) {
-              integerLocal17 = MixedSupport133.computeCharacter1678(228, (char) integerLocal16);
+              integerLocal17 = MixedSupport133.normalizeAccountNameCharacter(228, (char) integerLocal16);
               if (integerLocal17 != 0) {
                 discarded$0 = stringBuilderLocal15.append((char) integerLocal17);
               }

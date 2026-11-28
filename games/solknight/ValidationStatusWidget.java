@@ -12,7 +12,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private FieldValidator field_U;
 
     final static void i(int param0) {
-        wb.a(ia.g(-74), (byte) -83);
+        wb.setAppletStartupMarker(ia.g(-74), (byte) -83);
         if (param0 != 918092705) {
           ValidationStatusWidget.a(41, false, 105);
         }

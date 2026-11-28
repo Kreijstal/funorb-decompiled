@@ -54,7 +54,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -80,7 +80,7 @@ class RichTextWidget extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -188,8 +188,8 @@ class RichTextWidget extends InteractiveWidget {
         if (!param0) {
           field_A = (PalettedBitmapFont) null;
         }
-        Boolean var1 = ch.field_f;
-        ch.field_f = null;
+        Boolean var1 = ClientExceptionFactory.field_f;
+        ClientExceptionFactory.field_f = null;
         return var1;
     }
 
@@ -205,7 +205,7 @@ class RichTextWidget extends InteractiveWidget {
             this.field_B = this.findHotspotAt(var6, (byte) -5, var5_int);
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "le.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "le.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -229,11 +229,11 @@ class RichTextWidget extends InteractiveWidget {
         if (ArchiveRequest.field_v == of.field_d) {
           return DirectByteStorage.field_g;
         }
-        if (!dl.field_l.b(-26753)) {
-          return dl.field_l.a((byte) 85);
+        if (!CacheEntry.field_l.hasValidationResult(-26753)) {
+          return CacheEntry.field_l.getRequestedName((byte) 85);
         }
         if (IntHashTable.field_a == of.field_d) {
-          return dl.field_l.a((byte) -85);
+          return CacheEntry.field_l.getRequestedName((byte) -85);
         }
         int var1 = 25 % ((-59 - param0) / 35);
         return ValidationStatusWidget.field_F;
@@ -260,7 +260,7 @@ class RichTextWidget extends InteractiveWidget {
         try {
           this.field_q = param1;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "le.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "le.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

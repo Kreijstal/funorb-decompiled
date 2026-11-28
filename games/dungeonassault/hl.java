@@ -59,7 +59,7 @@ abstract class hl {
           if (param0 >= -119) {
             hl.a(true);
           }
-          stackIn_3_0 = mm.a(param1, true, param2, 3703);
+          stackIn_3_0 = mm.parseIntInRadix(param1, true, param2, 3703);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

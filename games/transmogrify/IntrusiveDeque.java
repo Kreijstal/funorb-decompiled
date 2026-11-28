@@ -64,7 +64,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -120,7 +120,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -152,7 +152,7 @@ final class IntrusiveDeque {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 36) {
-            stackIn_4_0 = SessionGameApplet.a(10, false, true, param0);
+            stackIn_4_0 = SessionGameApplet.canParseIntInRadix(10, false, true, param0);
             return stackIn_4_0;
           }
           return true;
@@ -166,7 +166,7 @@ final class IntrusiveDeque {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -234,7 +234,7 @@ final class IntrusiveDeque {
           param0.previous.next = param0;
           param0.next.previous = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "qj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "qj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -272,25 +272,25 @@ final class IntrusiveDeque {
         if (param0 > -65) {
           field_a = (String[]) null;
           if (MusicPatchNode.field_g <= 32) {
-            SocketConnector.a(0, 9956);
+            SocketConnector.setSoundEffectVolume(0, 9956);
           } else {
             var1 = MusicPatchNode.field_g % 32;
             if (var1 == 0) {
               var1 = 32;
             }
-            SocketConnector.a(-var1 + MusicPatchNode.field_g, 9956);
+            SocketConnector.setSoundEffectVolume(-var1 + MusicPatchNode.field_g, 9956);
             return;
           }
           return;
         }
         if (MusicPatchNode.field_g <= 32) {
-          SocketConnector.a(0, 9956);
+          SocketConnector.setSoundEffectVolume(0, 9956);
         } else {
           var1Lifetime1 = MusicPatchNode.field_g % 32;
           if (var1Lifetime1 == 0) {
             var1Lifetime1 = 32;
           }
-          SocketConnector.a(-var1Lifetime1 + MusicPatchNode.field_g, 9956);
+          SocketConnector.setSoundEffectVolume(-var1Lifetime1 + MusicPatchNode.field_g, 9956);
           return;
         }
     }

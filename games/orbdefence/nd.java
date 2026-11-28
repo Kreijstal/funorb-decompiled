@@ -44,7 +44,7 @@ final class nd {
               var3_int = 1;
               hh.field_c = false;
             }
-            hc.a((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.a(false), ModalDialogHost.field_H);
+            hc.drawStartupProgressBar((byte) -96, var3_int != 0, GrowableIntArray.a(-112), IntrusiveNode.a(false), ModalDialogHost.field_H);
           } else {
             if (AccountRegistrationPanel.l(-28)) {
               if (TextFieldValidator.field_k == 0) {

@@ -10,7 +10,7 @@ final class hf {
     static int field_g;
     String field_d;
 
-    final static boolean a(boolean param0, CharSequence param1, int param2, int param3) {
+    final static boolean canParseIntInRadix(boolean param0, CharSequence param1, int param2, int param3) {
         int var9 = 0;
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;

@@ -120,7 +120,7 @@ final class sa {
           var7_int = 0;
           if (param0 >= -20) {
             var12 = (java.awt.Color) null;
-            sa.a(-76, (String) null, 76, (java.awt.Color) null, true);
+            sa.drawStartupProgressBar(-76, (String) null, 76, (java.awt.Color) null, true);
           }
           param1 = param1 + param2;
           var8 = param3;
@@ -284,7 +284,7 @@ final class sa {
         throw new Error();
     }
 
-    final static void a(int param0, String param1, int param2, java.awt.Color param3, boolean param4) {
+    final static void drawStartupProgressBar(int param0, String param1, int param2, java.awt.Color param3, boolean param4) {
         Exception var5 = null;
         RuntimeException var5_ref = null;
         java.awt.Graphics var9 = null;

@@ -52,26 +52,26 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_B.position * 100 / (-this.field_z + this.field_B.payload.length);
     }
 
-    final static o a(int param0, byte param1, int param2, int param3, int param4) {
-        o var5;
+    final static LeaderboardRequest a(int param0, byte param1, int param2, int param3, int param4) {
+        LeaderboardRequest var5;
         int var6;
         int var7;
-        o var5Lifetime1;
+        LeaderboardRequest var5Lifetime1;
         var7 = Transmogrify.field_A ? 1 : 0;
-        var5 = (o) (mh.field_a.beginForward((byte) -95));
+        var5 = (LeaderboardRequest) (mh.field_a.beginForward((byte) -95));
         while (var5 != null) {
           if (~param0 == ~var5.field_j) {
             return var5;
           }
-          var5 = (o) (mh.field_a.nextForward(true));
+          var5 = (LeaderboardRequest) (mh.field_a.nextForward(true));
         }
-        var5Lifetime1 = new o();
+        var5Lifetime1 = new LeaderboardRequest();
         var6 = -119 / ((32 - param1) / 36);
         var5Lifetime1.field_n = param4;
         var5Lifetime1.field_j = param0;
         var5Lifetime1.field_h = param3;
         mh.field_a.addLast(var5Lifetime1, -84);
-        nk.a(param2, var5Lifetime1, -31995);
+        LoginCredentialType.writeLeaderboardRequest(param2, var5Lifetime1, -31995);
         return var5Lifetime1;
     }
 

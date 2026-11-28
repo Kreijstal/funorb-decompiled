@@ -11,13 +11,13 @@ final class AgeValidator extends TextFieldValidator {
     final static int g(int param0) {
         if (param0 < 11) {
           CharSequence var2 = (CharSequence) null;
-          AgeValidator.a(56, (CharSequence) null, 112, false);
+          AgeValidator.canParseIntInRadix(56, (CharSequence) null, 112, false);
           return 1;
         }
         return 1;
     }
 
-    final static boolean a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static boolean canParseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var9 = 0;
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;

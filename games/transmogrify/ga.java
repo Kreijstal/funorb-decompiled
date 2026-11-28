@@ -22,7 +22,7 @@ final class ga {
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!IndexedSpriteState.a((char) var3, -37) &&
-              !ByteStorage.a((char) var3, true)) {
+              !ByteStorage.isAsciiDigit((char) var3, true)) {
               return true;
             }
           }
@@ -37,21 +37,21 @@ final class ga {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static kh a(int param0, java.applet.Applet param1) {
+    final static LoginMethod a(int param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        kh[] var3 = null;
-        kh var5 = null;
+        LoginMethod[] var3 = null;
+        LoginMethod var5 = null;
         int var6 = 0;
-        kh stackIn_3_0 = null;
-        kh stackIn_7_0 = null;
-        kh stackIn_13_0 = null;
-        kh stackIn_16_0 = null;
+        LoginMethod stackIn_3_0 = null;
+        LoginMethod stackIn_7_0 = null;
+        LoginMethod stackIn_13_0 = null;
+        LoginMethod stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -59,7 +59,7 @@ final class ga {
         var6 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param0 <= 58) {
-            stackIn_3_0 = (kh) null;
+            stackIn_3_0 = (LoginMethod) null;
             return stackIn_3_0;
           }
           var2 = InteractiveWidget.getCookieValue(true, "jagex-last-login-method", param1);
@@ -70,7 +70,7 @@ final class ga {
           var3 = hd.b((byte) 87);
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, 0)) {
+            if (var5.matchesToken(var2, 0)) {
               stackIn_13_0 = var5;
               return stackIn_13_0;
             }
@@ -87,7 +87,7 @@ final class ga {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

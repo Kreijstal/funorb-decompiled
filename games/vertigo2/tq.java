@@ -458,7 +458,7 @@ final class tq {
         AccountServiceResult.field_e = new ModalDialogHost();
         if (param0 != 44) {
           String var2 = (String) null;
-          tq.a((java.awt.Color) null, false, (String) null, (byte) 8, 11);
+          tq.drawStartupProgressBar((java.awt.Color) null, false, (String) null, (byte) 8, 11);
         }
         ak.a(true, true, 3);
     }
@@ -472,7 +472,7 @@ final class tq {
         }
     }
 
-    final static void a(java.awt.Color param0, boolean param1, String param2, byte param3, int param4) {
+    final static void drawStartupProgressBar(java.awt.Color param0, boolean param1, String param2, byte param3, int param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -586,7 +586,7 @@ final class tq {
           }
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (kq.a((byte) 123, var3) != 0L) {
+            if (kq.encodeBase37AccountName((byte) 123, var3) != 0L) {
               return;
             }
           }

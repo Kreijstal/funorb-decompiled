@@ -96,7 +96,7 @@ final class bk {
         return ResizableModalDialog.field_R;
     }
 
-    final static boolean a(byte param0, boolean param1, int param2, CharSequence param3) {
+    final static boolean canParseIntInRadix(byte param0, boolean param1, int param2, CharSequence param3) {
         int var9 = 0;
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;

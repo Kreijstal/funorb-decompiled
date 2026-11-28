@@ -171,7 +171,7 @@ class ro extends am {
         this.field_y = -1;
     }
 
-    final static boolean a(byte param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(byte param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;

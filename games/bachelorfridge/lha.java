@@ -231,7 +231,7 @@ final class lha {
         }
     }
 
-    final static void a(String param0, java.awt.Color param1, int param2, boolean param3, int param4) {
+    final static void drawStartupProgressBar(String param0, java.awt.Color param1, int param2, boolean param3, int param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

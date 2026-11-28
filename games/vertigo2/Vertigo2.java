@@ -1973,7 +1973,7 @@ public final class Vertigo2 extends GameShell {
                 break;
               }
               var7_ref_String = param1.substring(var6_int + 2, var5);
-              if (!JaggrabClient.a((CharSequence) ((Object) var7_ref_String), -124)) {
+              if (!JaggrabClient.canParseDecimalInt((CharSequence) ((Object) var7_ref_String), -124)) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -1983,7 +1983,7 @@ public final class Vertigo2 extends GameShell {
                 continue;
               }
               var5++;
-              var8 = SecondaryNodeDequeIterator.a(109, (CharSequence) ((Object) var7_ref_String));
+              var8 = SecondaryNodeDequeIterator.parseDecimalInt(109, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (-var5 + var6_int + args[var8].length());
               continue;
             }
@@ -2007,7 +2007,7 @@ public final class Vertigo2 extends GameShell {
               break;
             }
             var10 = param1.substring(2 + var9, var5Lifetime1);
-            if (!JaggrabClient.a((CharSequence) ((Object) var10), 112)) {
+            if (!JaggrabClient.canParseDecimalInt((CharSequence) ((Object) var10), 112)) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -2017,7 +2017,7 @@ public final class Vertigo2 extends GameShell {
               continue;
             }
             var5Lifetime1++;
-            var11 = SecondaryNodeDequeIterator.a(92, (CharSequence) ((Object) var10));
+            var11 = SecondaryNodeDequeIterator.parseDecimalInt(92, (CharSequence) ((Object) var10));
             discarded$0 = var6.append(param1.substring(var7, var9));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(args[var11]);

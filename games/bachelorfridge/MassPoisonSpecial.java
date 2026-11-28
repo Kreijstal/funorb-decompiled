@@ -71,7 +71,7 @@ final class MassPoisonSpecial extends SpecialOrder {
         return param0 | param1;
     }
 
-    final static long a(CharSequence param0, boolean param1) {
+    final static long encodeBase37AccountName(CharSequence param0, boolean param1) {
         int var5 = 0;
         long stackIn_23_0 = 0L;
         long stackIn_25_0 = 0L;

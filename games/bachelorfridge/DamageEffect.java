@@ -250,7 +250,7 @@ final class DamageEffect extends EventEffect {
               WidgetContainer.field_B = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                SauceOfFlameSpecial.a(nia.d(-31768), (byte) 87);
+                SauceOfFlameSpecial.setAppletStartupMarker(nia.d(-31768), (byte) 87);
                 vt.field_m = oja.field_e;
                 vc.a((byte) -77);
                 DiskCacheRequest.field_x = false;

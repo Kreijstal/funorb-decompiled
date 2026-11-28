@@ -12,7 +12,7 @@ final class wi extends IntrusiveNode {
         throw new Error();
     }
 
-    final static boolean a(int param0, boolean param1, CharSequence param2, int param3) {
+    final static boolean canParseIntInRadix(int param0, boolean param1, CharSequence param2, int param3) {
         int var8 = 0;
         int stackIn_44_0 = 0;
         RuntimeException stackIn_47_0 = null;

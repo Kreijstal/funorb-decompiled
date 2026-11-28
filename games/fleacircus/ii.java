@@ -134,10 +134,10 @@ final class ii {
     final static void b(int param0) {
         if (param0 <= 111) {
           ii.a(11, '\002');
-          ImageProducerRasterBuffer.a(14, BoundedRandomAccessFile.getApplet((byte) -54));
+          ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
           return;
         }
-        ImageProducerRasterBuffer.a(14, BoundedRandomAccessFile.getApplet((byte) -54));
+        ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -54));
     }
 
     final static boolean a(int param0, CharSequence param1) {
@@ -151,7 +151,7 @@ final class ii {
           if (param0 != 12969) {
             ii.resetStaticState(77);
           }
-          stackIn_3_0 = ArchiveProvider.a(param1, true, 0, 10);
+          stackIn_3_0 = ArchiveProvider.canParseIntInRadix(param1, true, 0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

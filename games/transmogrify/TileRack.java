@@ -32,7 +32,7 @@ final class TileRack {
         while (var2 > 1) {
           incrementValue$1 = var2;
           var2--;
-          var3 = AccountNameAvailabilityValidator.a(incrementValue$1, o.field_o, false);
+          var3 = AccountNameAvailabilityValidator.a(incrementValue$1, LeaderboardRequest.field_o, false);
           var4 = this.tiles[var3];
           this.tiles[var3] = this.tiles[var2];
           this.tiles[var2] = var4;
@@ -83,7 +83,7 @@ final class TileRack {
         int[][] var13 = null;
         var12 = Transmogrify.field_A ? 1 : 0;
         try {
-          SoftwareRasterizer.saveClip(nc.field_p);
+          SoftwareRasterizer.saveClip(PasswordFieldPainter.field_p);
           if (param2 != 3) {
             this.clear(false);
           }
@@ -103,7 +103,7 @@ final class TileRack {
                 }
               }
             }
-            SoftwareRasterizer.restoreClip(nc.field_p);
+            SoftwareRasterizer.restoreClip(PasswordFieldPainter.field_p);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -116,7 +116,7 @@ final class TileRack {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param4).append(')').toString());
         }
     }
 

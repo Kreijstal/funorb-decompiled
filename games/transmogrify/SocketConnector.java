@@ -10,36 +10,36 @@ abstract class SocketConnector {
     static int[] field_c;
     String field_a;
 
-    final static void a(int param0, int param1) {
-        od var2 = null;
+    final static void setSoundEffectVolume(int param0, int param1) {
+        SoundPlaybackNode var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        od var2Lifetime1;
+        SoundPlaybackNode var2Lifetime1;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
           MusicPatchNode.field_g = param0;
-          var2 = (od) (lb.field_f.beginForward((byte) -95));
+          var2 = (SoundPlaybackNode) (lb.field_f.beginForward((byte) -95));
           while (var2 != null) {
             if (!var2.field_i.isLinked(param1 - 9948)) {
               var2.unlink(param1 - 9951);
             } else {
               var2.field_j.setVolume(128 + var2.field_k * MusicPatchNode.field_g >> 8);
             }
-            var2 = (od) (lb.field_f.nextForward(true));
+            var2 = (SoundPlaybackNode) (lb.field_f.nextForward(true));
           }
           if (param1 != 9956) {
-            SocketConnector.a(true, true, 47);
+            SocketConnector.drawModalBackdrop(true, true, 47);
           }
-          if (null != nc.field_q) {
-            var2Lifetime1 = (od) (nc.field_q.beginForward((byte) -95));
+          if (null != PasswordFieldPainter.field_q) {
+            var2Lifetime1 = (SoundPlaybackNode) (PasswordFieldPainter.field_q.beginForward((byte) -95));
             while (var2Lifetime1 != null) {
               if (var2Lifetime1.field_i.isLinked(8)) {
                 var2Lifetime1.field_j.setVolume(128 + var2Lifetime1.field_k * MusicPatchNode.field_g >> 8);
               } else {
                 var2Lifetime1.unlink(5);
               }
-              var2Lifetime1 = (od) (nc.field_q.nextForward(true));
+              var2Lifetime1 = (SoundPlaybackNode) (PasswordFieldPainter.field_q.nextForward(true));
             }
             return;
           }
@@ -47,7 +47,7 @@ abstract class SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2_ref), "ec.M(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2_ref), "ec.M(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -62,21 +62,21 @@ abstract class SocketConnector {
         field_b = null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void drawModalBackdrop(boolean param0, boolean param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (!param0) {
           SoftwareRasterizer.clearRaster();
-          kh.a(-75, param0);
+          LoginMethod.drawRootWidgetTree(-75, param0);
           var3 = 119 % ((-73 - param2) / 42);
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_c, SoftwareRasterizer.field_g, 0, 192);
-        kh.a(-75, param0);
+        LoginMethod.drawRootWidgetTree(-75, param0);
         var3Lifetime1 = 119 % ((-73 - param2) / 42);
     }
 
-    final static PcmSample a(int param0, int param1, int param2, PcmSample param3) {
+    final static PcmSample copyAudioSampleRange(int param0, int param1, int param2, PcmSample param3) {
         PcmSample var4 = null;
         RuntimeException var4_ref = null;
         PcmSample stackIn_1_0 = null;
@@ -99,21 +99,21 @@ abstract class SocketConnector {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static ResourceArchive a(boolean param0, byte param1, int param2, int param3, boolean param4) {
+    final static ResourceArchive openStartupArchive(boolean param0, byte param1, int param2, int param3, boolean param4) {
         if (param1 == 77) {
-          return mh.a(-26159, param4, param0, false, param2, param3);
+          return mh.openCachedArchive(-26159, param4, param0, false, param2, param3);
         }
-        SocketConnector.a(true, (byte) 79, -120, 125, true);
-        return mh.a(-26159, param4, param0, false, param2, param3);
+        SocketConnector.openStartupArchive(true, (byte) 79, -120, 125, true);
+        return mh.openCachedArchive(-26159, param4, param0, false, param2, param3);
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void openAccountLoginPanel(String param0, int param1, String param2) {
         try {
           if (null != SecondaryNodeDequeIterator.field_d) {
             SecondaryNodeDequeIterator.field_d.closeDialog(77);
@@ -122,7 +122,7 @@ abstract class SocketConnector {
           int var3_int = -114 / ((57 - param1) / 56);
           l.field_d.replaceContent(-88, ok.field_a);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ec.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ec.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

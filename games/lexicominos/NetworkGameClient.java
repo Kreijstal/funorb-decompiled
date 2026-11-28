@@ -282,7 +282,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (PacketBuffer.field_i == 3 &&
-          ValidatedTextField.a(ej.field_d, we.field_h, GzipDecompressor.field_a, (byte) 127) &&
+          ValidatedTextField.areStartupUiAssetsReady(ej.field_d, we.field_h, GzipDecompressor.field_a, (byte) 127) &&
           oh.a(ej.field_d, -109)) {
           qa.b(0);
           SingleChildWidgetContainer.e(0);

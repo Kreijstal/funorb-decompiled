@@ -19,7 +19,7 @@ final class wk {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 == -1) {
-            stackIn_4_0 = wk.a(90, param0, param1, true);
+            stackIn_4_0 = wk.parseIntInRadix(90, param0, param1, true);
             return stackIn_4_0;
           }
           stackIn_2_0 = 38;
@@ -38,7 +38,7 @@ final class wk {
         }
     }
 
-    final static int a(int param0, int param1, CharSequence param2, boolean param3) {
+    final static int parseIntInRadix(int param0, int param1, CharSequence param2, boolean param3) {
         int var8 = 0;
         int stackIn_43_0 = 0;
         RuntimeException stackIn_46_0 = null;

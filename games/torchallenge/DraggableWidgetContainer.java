@@ -97,7 +97,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         int var2;
         int var3;
         int var2Lifetime1;

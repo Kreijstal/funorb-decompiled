@@ -637,7 +637,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
             var4 = (CharSequence) null;
             DequeWidgetContainer.a((byte) 70, (CharSequence) null, 37);
           }
-          stackIn_3_0 = vh.a((byte) 86, true, param2, param1);
+          stackIn_3_0 = vh.parseIntInRadix((byte) 86, true, param2, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

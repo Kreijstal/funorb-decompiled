@@ -365,7 +365,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, int param1) {
         String var3 = null;
         long var4 = 0L;
         tb.field_b = true;

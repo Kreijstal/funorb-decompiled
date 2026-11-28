@@ -13,11 +13,11 @@ abstract class ca {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        ca.a((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 106);
+        ca.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 106);
         field_b = null;
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;

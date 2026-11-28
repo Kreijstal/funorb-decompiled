@@ -61,7 +61,7 @@ final class h {
           var7 = null;
           if (param3.indexOf('@') == -1) {
             var8 = (CharSequence) ((Object) param3);
-            var4_long = sd.a(37, var8);
+            var4_long = sd.encodeBase37AccountName(37, var8);
           } else {
             var7 = param3;
           }

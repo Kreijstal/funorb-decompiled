@@ -20,7 +20,7 @@ final class aa {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (nd.a(var4, (byte) -35) != 0L) {
+            if (nd.encodeBase37AccountName(var4, (byte) -35) != 0L) {
               return;
             }
           }
@@ -48,7 +48,7 @@ final class aa {
         field_c = null;
     }
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, boolean param1) {
         String var3 = null;
         long var4 = 0L;
         GzipDecompressor.field_c = true;

@@ -111,7 +111,7 @@ final class jf extends IntrusiveNode {
           if (!param1) {
             jf.a(-95);
           }
-          var2 = cj.a(nd.a(param0, (byte) -35), (byte) -112);
+          var2 = cj.decodeBase37DisplayName(nd.encodeBase37AccountName(param0, (byte) -35), (byte) -112);
           if (var2 == null) {
             var2 = "";
           }

@@ -4,7 +4,7 @@
 final class wc {
     private ResourceArchive field_f;
     private ResourceArchive field_e;
-    private lf field_c;
+    private WeightedLruCache field_c;
     static int[][] field_a;
     static boolean field_b;
     static int field_d;
@@ -18,9 +18,9 @@ final class wc {
         if (!(param0 >= ValidatedTextField.field_O)) {
           ValidatedTextField.field_O = 2;
         }
-        ba.field_n = 3 & param1;
-        if (ba.field_n > 2) {
-          ba.field_n = 2;
+        ReflectionCheckRequest.field_n = 3 & param1;
+        if (ReflectionCheckRequest.field_n > 2) {
+          ReflectionCheckRequest.field_n = 2;
         }
     }
 
@@ -56,7 +56,7 @@ final class wc {
           int var9Lifetime1;
           var10 = Transmogrify.field_A ? 1 : 0;
           try {
-            if (null == nk.field_b &&
+            if (null == LoginCredentialType.field_b &&
               !gk.a(param4, -23)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
@@ -64,13 +64,13 @@ final class wc {
             if (GuestPlayConfirmationForm.field_y == InteractiveWidget.field_z) {
               if (param4) {
                 var11 = (String) null;
-                FullscreenStatusDialog.field_V = ArchiveSourceManager.a((String) null, ac.field_j, false, param2, 126);
+                FullscreenStatusDialog.field_V = ArchiveSourceManager.a((String) null, EmailLoginCredentials.field_j, false, param2, 126);
               } else {
                 FullscreenStatusDialog.field_V = bf.a(param5, (byte) 41, false, param2);
               }
               LoginPanel.field_D.position = 0;
               LoginPanel.field_D.writeByte(6389, 14);
-              LoginPanel.field_D.writeByte(6389, FullscreenStatusDialog.field_V.a(-184).field_a);
+              LoginPanel.field_D.writeByte(6389, FullscreenStatusDialog.field_V.getCredentialType(-184).field_a);
               rb.a(-1, -377);
               InteractiveWidget.field_z = DropTargetWidgetContainer.field_y;
             }
@@ -99,7 +99,7 @@ final class wc {
               TextLayout.a(1, 0)) {
               var7 = WordLanguage.field_l.readUnsignedByte((byte) 110);
               DebouncedFieldValidator.field_e = var7;
-              e.field_I = null;
+              SoftwareMesh.field_I = null;
               WordLanguage.field_l.position = 0;
               if (var7 != 0 &&
                 var7 != 1) {
@@ -122,10 +122,10 @@ final class wc {
             }
             if (InteractiveWidget.field_z == NetworkArchiveRequest.field_w &&
               GameKeyHandler.a(0)) {
-              ac.field_j = WordLanguage.field_l.readLong((byte) 117);
+              EmailLoginCredentials.field_j = WordLanguage.field_l.readLong((byte) 117);
               ConfirmedEmailAvailabilityValidator.field_j = WordLanguage.field_l.readUnsignedByte((byte) 58);
               WordLanguage.field_l.readUnsignedByte((byte) 93);
-              wj.field_o = WordLanguage.field_l.readUnsignedShort((byte) -118);
+              UsernameLoginCredentials.field_o = WordLanguage.field_l.readUnsignedShort((byte) -118);
               var7_ref_String = WordLanguage.field_l.readNullableString(-1640531527);
               var8 = WordLanguage.field_l.readUnsignedByte((byte) 82);
               if ((1 & var8) != 0) {
@@ -143,9 +143,9 @@ final class wc {
                 WordLanguage.field_l.readUnsignedByte((byte) 63);
                 WordLanguage.field_l.readUnsignedByte((byte) 33);
                 WordLanguage.field_l.readInt((byte) -119);
-                ai.field_c = WordLanguage.field_l.readUnsignedShort((byte) -119);
-                FrameTimer.field_c = new byte[ai.field_c];
-                for (var9 = 0; var9 < ai.field_c; var9++) {
+                UpdateServerConnector.field_c = WordLanguage.field_l.readUnsignedShort((byte) -119);
+                FrameTimer.field_c = new byte[UpdateServerConnector.field_c];
+                for (var9 = 0; var9 < UpdateServerConnector.field_c; var9++) {
                   FrameTimer.field_c[var9] = WordLanguage.field_l.readByte(true);
                 }
               }
@@ -154,18 +154,18 @@ final class wc {
               NanoFrameTimer.field_e = BitPacketBuffer.normalizePlayerName((byte) -128, var12);
               IntHashTable.field_d = WordLanguage.field_l.readUnsignedByte((byte) 123);
               InteractiveWidget.field_z = FullscreenStatusDialog.field_Q;
-              if (FullscreenStatusDialog.field_V.a(-184) != wh.field_I) {
-                if (FullscreenStatusDialog.field_V.a(-184) == ValidatedTextField.field_G) {
-                  of.field_f.a(AppletHostLookup.getActiveApplet(101), 0);
+              if (FullscreenStatusDialog.field_V.getCredentialType(-184) != wh.field_I) {
+                if (FullscreenStatusDialog.field_V.getCredentialType(-184) == ValidatedTextField.field_G) {
+                  of.field_f.rememberLoginMethod(AppletHostLookup.getActiveApplet(101), 0);
                 }
               } else {
-                aa.field_d.a(AppletHostLookup.getActiveApplet(95), 0);
+                aa.field_d.rememberLoginMethod(AppletHostLookup.getActiveApplet(95), 0);
               }
               MusicPatchPcmStream.field_k = false;
               if (var7_ref_String != null) {
                 v.writeAppletSettingsCookie(0, var7_ref_String, AppletHostLookup.getActiveApplet(121));
               }
-              if (0 >= wj.field_o &&
+              if (0 >= UsernameLoginCredentials.field_o &&
                 !ArchiveIndex.field_g) {
                 try {
                   JavaScriptBridge.callWithoutArguments(AppletHostLookup.getActiveApplet(87), false, "unzap");
@@ -175,13 +175,13 @@ final class wc {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{tl.a(11468, ac.field_j)}, AppletHostLookup.getActiveApplet(106));
+                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{tl.decodeBase37DisplayName(11468, EmailLoginCredentials.field_j)}, AppletHostLookup.getActiveApplet(106));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (wj.field_o > 0) {
+              if (UsernameLoginCredentials.field_o > 0) {
                 MidiNoteMask.field_g = true;
               }
               LoginPanel.field_D.setCipherSeed((byte) -68, mf.field_c);
@@ -209,10 +209,10 @@ final class wc {
               stackIn_84_0 = DebouncedFieldValidator.field_e;
               return stackIn_84_0;
             }
-            if (null == nk.field_b) {
+            if (null == LoginCredentialType.field_b) {
               if (MusicPatchPcmStream.field_k) {
                 if (mc.b(true) <= 30000L) {
-                  Transmogrify.field_B = bd.field_s;
+                  Transmogrify.field_B = AlternateUsernameLoginCredentials.field_s;
                 } else {
                   Transmogrify.field_B = LoadingCanvasPresenter.field_h;
                 }
@@ -220,8 +220,8 @@ final class wc {
                 stackIn_92_0 = 3;
                 return stackIn_92_0;
               }
-              var7Lifetime1 = lf.field_c;
-              lf.field_c = NanoFrameTimer.field_p;
+              var7Lifetime1 = WeightedLruCache.field_c;
+              WeightedLruCache.field_c = NanoFrameTimer.field_p;
               NanoFrameTimer.field_p = var7Lifetime1;
               MusicPatchPcmStream.field_k = true;
             }
@@ -243,7 +243,7 @@ final class wc {
             } else {
               stackIn_101_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_97_0), ((StringBuilder) (Object) stackIn_100_1).append(stackIn_101_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -299,7 +299,7 @@ final class wc {
             } else {
               stackIn_10_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -310,7 +310,7 @@ final class wc {
 
     final rk b(int param0, int param1) {
         byte[] var4 = null;
-        rk var3 = (rk) (this.field_c.a(17699, (long)param1));
+        rk var3 = (rk) (this.field_c.get(17699, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -329,7 +329,7 @@ final class wc {
         if (param0 != 1) {
           field_d = 125;
         }
-        this.field_c.a(var3, -22137, (long)param1);
+        this.field_c.put(var3, -22137, (long)param1);
         return var3;
     }
 
@@ -393,12 +393,12 @@ final class wc {
             for (var7_intLifetime1 = 0; var7_intLifetime1 < var4; var7_intLifetime1++) {
               th.a(101, var16);
               if (0 != var7_intLifetime1) {
-                EmailFormatValidator.a(BoundedRandomAccessFile.field_e, IsaacRandom.field_b, DiskArchiveRequest.field_x, ia.field_j, var7_intLifetime1, false);
+                EmailFormatValidator.a(BoundedRandomAccessFile.field_e, IsaacRandom.field_b, DiskArchiveRequest.field_x, RasterStateSnapshot.field_j, var7_intLifetime1, false);
               } else {
-                EmailFormatValidator.a(BoundedRandomAccessFile.field_e, IsaacRandom.field_b, DiskArchiveRequest.field_x, ia.field_j, var7_intLifetime1, false);
+                EmailFormatValidator.a(BoundedRandomAccessFile.field_e, IsaacRandom.field_b, DiskArchiveRequest.field_x, RasterStateSnapshot.field_j, var7_intLifetime1, false);
               }
             }
-            jj.a((byte) -93, var6);
+            jj.prepareLeaderboardRankingRows((byte) -93, var6);
             var7 = new String[2][var6];
             var20 = new int[2][var6 * 4];
             var9 = MatchingFieldValidator.field_l;
@@ -445,7 +445,7 @@ final class wc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "wc.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "wc.C(" + param0 + ')');
         }
     }
 

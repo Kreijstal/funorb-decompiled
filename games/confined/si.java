@@ -86,7 +86,7 @@ final class si {
         field_d = null;
     }
 
-    final static void a(java.awt.Frame param0, PlatformTaskDispatcher param1, boolean param2) {
+    final static void exitFullscreenAndDisposeFrame(java.awt.Frame param0, PlatformTaskDispatcher param1, boolean param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_13_0 = null;

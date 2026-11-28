@@ -12,7 +12,7 @@ final class IterableNodeHashTable implements Iterable {
     static String field_i;
     static String field_b;
     static boolean field_h;
-    static vd field_e;
+    static MenuTheme field_e;
 
     final IntrusiveNode get(int param0, long param1) {
         IntrusiveNode var5 = null;
@@ -48,7 +48,7 @@ final class IterableNodeHashTable implements Iterable {
           param0.next.previous = param0;
           param0.key = param2;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "vi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ final class IterableNodeHashTable implements Iterable {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -115,15 +115,15 @@ final class IterableNodeHashTable implements Iterable {
         var1 = 102 / ((param0 - 31) / 59);
         var2 = hi.field_e;
         synchronized (var2) {
-          b.field_k = MatchingFieldValidator.field_k;
+          DelayedGamePacket.field_k = MatchingFieldValidator.field_k;
           BufferedSocket.field_l = BufferedSocket.field_l + 1;
-          PacketBuffer.field_j = fc.field_g;
+          PacketBuffer.field_j = AccountNameValidationResult.field_g;
           bk.field_a = AccountServiceResult.field_i;
           tl.field_a = AccountNameAvailabilityValidator.field_j;
           AccountNameAvailabilityValidator.field_j = false;
           tg.field_d = WordDictionary.field_b;
           TextLineMetrics.field_b = NameSuggestionsPanel.field_w;
-          nk.field_c = ga.field_b;
+          LoginCredentialType.field_c = ga.field_b;
           WordDictionary.field_b = 0;
         }
     }

@@ -204,7 +204,7 @@ final class IterableNodeHashTable implements Iterable {
           if (var11.status != 2) {
             return var7;
           }
-          de.a(param2, var7, (byte) 119);
+          de.exitFullscreenAndDisposeFrame(param2, var7, (byte) 119);
           stackIn_40_0 = null;
           return (java.awt.Frame) (stackIn_40_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

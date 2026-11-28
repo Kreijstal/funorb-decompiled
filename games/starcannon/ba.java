@@ -95,7 +95,7 @@ final class ba {
           if (param0 != 6) {
             field_a = (String) null;
           }
-          stackIn_3_0 = we.a((byte) -108, param1, true, 10);
+          stackIn_3_0 = we.canParseIntInRadix((byte) -108, param1, true, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

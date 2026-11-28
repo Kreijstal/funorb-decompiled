@@ -42,7 +42,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationMessage((byte) 126);
     }
 
-    final static long a(CharSequence param0, int param1) {
+    final static long encodeBase37AccountName(CharSequence param0, int param1) {
         long var2_long = 0L;
         int var4 = 0;
         int var5 = 0;
@@ -62,7 +62,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var5 = 0;
           if (param1 < 115) {
             var8 = (CharSequence) null;
-            DebouncedFieldValidator.a((CharSequence) null, 84);
+            DebouncedFieldValidator.encodeBase37AccountName((CharSequence) null, 84);
           }
           while (var5 < var4) {
             var2_long = var2_long * 37L;

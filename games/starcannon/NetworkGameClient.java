@@ -426,7 +426,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (IntrusiveDeque.field_d == 3 &&
-          kb.a(li.field_b, Bzip2State.field_k, (byte) 107, bf.field_y) &&
+          kb.areStartupUiAssetsReady(li.field_b, Bzip2State.field_k, (byte) 107, bf.field_y) &&
           ValidationStatusWidget.a(li.field_b, -206)) {
           eg.b((byte) -64);
           ValidationStatusIcon.clearStaticReferences((byte) 109);

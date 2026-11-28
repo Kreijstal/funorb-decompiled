@@ -46,7 +46,7 @@ final class tl {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -79,14 +79,14 @@ final class tl {
           var3_int = 0;
           var4 = qa.field_u;
           if (param0 != 196077633) {
-            tl.a(-62, -114L);
+            tl.decodeBase37DisplayName(-62, -114L);
           }
-          while (var3_int < qb.field_f.length) {
+          while (var3_int < AsyncUrlDownload.field_f.length) {
             var5 = GameKeyHandler.field_a[var3_int];
             if (var5 < 0) {
               var4 = var4 + SingleChildWidgetContainer.field_x;
             } else {
-              var6 = uc.a(qb.field_f[var3_int], false, true);
+              var6 = uc.a(AsyncUrlDownload.field_f[var3_int], false, true);
               var7 = -(var6 >> 1) + MidiNoteMask.field_j;
               var4 = var4 + DialogMessagePane.field_D;
               if (q.a(param2, (byte) 12, var4, (jl.field_o << 1) + hi.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
@@ -102,7 +102,7 @@ final class tl {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var3), "tl.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var3), "tl.A(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -157,11 +157,11 @@ final class tl {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String decodeBase37DisplayName(int param0, long param1) {
         StringBuilder discarded$0 = null;
         int var3;
         long var4;
@@ -225,7 +225,7 @@ final class tl {
             param0.length() != 0) {
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_8_0 = ai.field_a;
+              stackIn_8_0 = UpdateServerConnector.field_a;
               return stackIn_8_0;
             }
             var3 = param0.substring(0, var2_int);
@@ -253,22 +253,22 @@ final class tl {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static am a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
-        am var9 = null;
+    final static PendingScoreSubmission a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+        PendingScoreSubmission var9 = null;
         RuntimeException var9_ref = null;
-        am stackIn_3_0 = null;
+        PendingScoreSubmission stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new am(param7, param6, param8, param0, param4, param5, param2);
+          var9 = new PendingScoreSubmission(param7, param6, param8, param0, param4, param5, param2);
           SocketConnector.field_b.addLast(var9, -104);
-          ei.a(true, param3, var9);
+          ScoreSubmissionPacketWriter.writeScoreSubmissionPacket(true, param3, var9);
           if (param1 <= 31) {
             field_a = true;
           }
@@ -284,7 +284,7 @@ final class tl {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -318,7 +318,7 @@ final class tl {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "tl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "tl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

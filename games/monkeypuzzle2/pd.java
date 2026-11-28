@@ -47,7 +47,7 @@ final class pd {
         return true;
     }
 
-    final static boolean a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static boolean canParseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

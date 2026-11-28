@@ -8,30 +8,30 @@ final class tf {
 
     final static void a(int param0, boolean param1) {
         int var3 = 0;
-        am var4 = null;
-        o var5 = null;
+        PendingScoreSubmission var4 = null;
+        LeaderboardRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (am) (SocketConnector.field_b.beginForward((byte) -95));
+          var4 = (PendingScoreSubmission) (SocketConnector.field_b.beginForward((byte) -95));
           while (var4 != null) {
-            ei.a(true, param0, var4);
-            var4 = (am) (SocketConnector.field_b.nextForward(true));
+            ScoreSubmissionPacketWriter.writeScoreSubmissionPacket(true, param0, var4);
+            var4 = (PendingScoreSubmission) (SocketConnector.field_b.nextForward(true));
           }
           if (param1) {
             tf.a(-55, false);
           }
-          var5 = (o) (mh.field_a.beginForward((byte) -95));
+          var5 = (LeaderboardRequest) (mh.field_a.beginForward((byte) -95));
           while (var5 != null) {
-            nk.a(param0, var5, -31995);
-            var5 = (o) (mh.field_a.nextForward(true));
+            LoginCredentialType.writeLeaderboardRequest(param0, var5, -31995);
+            var5 = (LeaderboardRequest) (mh.field_a.nextForward(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "tf.B(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "tf.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -89,105 +89,105 @@ final class tf {
           MusicPatchPcmStream.field_n = true;
           q.field_a = param2;
           if (q.field_a == 0) {
-            var3_int = vd.a(nc.field_r, AchievementNotice.field_m, MouseInputHandler.field_b, GameKeyHandler.field_b, (byte) 110);
+            var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, MouseInputHandler.field_b, GameKeyHandler.field_b, (byte) 110);
             var4 = 3 + var3_int;
             GameKeyHandler.field_a = new int[var4];
-            qb.field_f = new String[var4];
+            AsyncUrlDownload.field_f = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
               GameKeyHandler.field_a[var5] = -1;
             }
             AccountServiceResult.field_d = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
-              qb.field_f[var5] = nc.field_r[var5];
+              AsyncUrlDownload.field_f[var5] = PasswordFieldPainter.field_r[var5];
             }
-            qb.field_f[-3 + var4] = "";
-            qb.field_f[var4 - 2] = GameMenuScreen.field_g;
+            AsyncUrlDownload.field_f[-3 + var4] = "";
+            AsyncUrlDownload.field_f[var4 - 2] = GameMenuScreen.field_g;
             GameKeyHandler.field_a[var4 - 2] = 0;
             AccountServiceResult.field_d[0] = 4;
-            qb.field_f[var4 - 1] = oe.field_a;
+            AsyncUrlDownload.field_f[var4 - 1] = oe.field_a;
             GameKeyHandler.field_a[-1 + var4] = 1;
             AccountServiceResult.field_d[1] = 5;
           } else if (1 == q.field_a) {
-            var3_int = vd.a(nc.field_r, AchievementNotice.field_m, MouseInputHandler.field_b, GameKeyHandler.field_b, (byte) -103);
+            var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, MouseInputHandler.field_b, GameKeyHandler.field_b, (byte) -103);
             var4 = var3_int + 2;
-            qb.field_f = new String[var4];
+            AsyncUrlDownload.field_f = new String[var4];
             GameKeyHandler.field_a = new int[var4];
             for (var5 = 0; var4 > var5; var5++) {
               GameKeyHandler.field_a[var5] = -1;
             }
             AccountServiceResult.field_d = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              qb.field_f[var5] = nc.field_r[var5];
+              AsyncUrlDownload.field_f[var5] = PasswordFieldPainter.field_r[var5];
             }
-            qb.field_f[-2 + var4] = "";
-            qb.field_f[var4 - 1] = oe.field_a;
+            AsyncUrlDownload.field_f[-2 + var4] = "";
+            AsyncUrlDownload.field_f[var4 - 1] = oe.field_a;
             GameKeyHandler.field_a[-1 + var4] = 0;
             AccountServiceResult.field_d[0] = 5;
           } else if (q.field_a != 2) {
             if (q.field_a == 3) {
               if (!lk.field_b.privilegedTasksEnabled) {
-                var3_int = vd.a(nc.field_r, AchievementNotice.field_m, MusicPatchEnvelope.field_m, GameKeyHandler.field_b, (byte) -103);
+                var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, MusicPatchEnvelope.field_m, GameKeyHandler.field_b, (byte) -103);
               } else {
-                var3_int = vd.a(nc.field_r, AchievementNotice.field_m, e.field_x, GameKeyHandler.field_b, (byte) -118);
+                var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, SoftwareMesh.field_x, GameKeyHandler.field_b, (byte) -118);
               }
               var4 = 2 + var3_int;
               GameKeyHandler.field_a = new int[var4];
-              qb.field_f = new String[var4];
+              AsyncUrlDownload.field_f = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 GameKeyHandler.field_a[var5] = -1;
               }
               AccountServiceResult.field_d = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                qb.field_f[var5] = nc.field_r[var5];
+                AsyncUrlDownload.field_f[var5] = PasswordFieldPainter.field_r[var5];
               }
-              qb.field_f[-2 + var4] = "";
-              qb.field_f[-1 + var4] = oe.field_a;
+              AsyncUrlDownload.field_f[-2 + var4] = "";
+              AsyncUrlDownload.field_f[-1 + var4] = oe.field_a;
               GameKeyHandler.field_a[-1 + var4] = 0;
               AccountServiceResult.field_d[0] = 5;
             } else if (4 == q.field_a) {
-              var3_int = vd.a(nc.field_r, AchievementNotice.field_m, n.field_b, GameKeyHandler.field_b, (byte) -111);
+              var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, n.field_b, GameKeyHandler.field_b, (byte) -111);
               var4 = 2 + var3_int;
-              qb.field_f = new String[var4];
+              AsyncUrlDownload.field_f = new String[var4];
               GameKeyHandler.field_a = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 GameKeyHandler.field_a[var5] = -1;
               }
               AccountServiceResult.field_d = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
-                qb.field_f[var5] = nc.field_r[var5];
+                AsyncUrlDownload.field_f[var5] = PasswordFieldPainter.field_r[var5];
               }
-              qb.field_f[-2 + var4] = "";
-              qb.field_f[-1 + var4] = oe.field_a;
+              AsyncUrlDownload.field_f[-2 + var4] = "";
+              AsyncUrlDownload.field_f[-1 + var4] = oe.field_a;
               GameKeyHandler.field_a[-1 + var4] = 0;
               AccountServiceResult.field_d[0] = 5;
             } else {
               if (5 != q.field_a) {
                 throw new IllegalArgumentException();
               }
-              var3_int = vd.a(nc.field_r, AchievementNotice.field_m, FullscreenFocusCanvas.field_e, GameKeyHandler.field_b, (byte) 71);
+              var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, FullscreenFocusCanvas.field_e, GameKeyHandler.field_b, (byte) 71);
               var4 = 3 + var3_int;
-              qb.field_f = new String[var4];
+              AsyncUrlDownload.field_f = new String[var4];
               GameKeyHandler.field_a = new int[var4];
               for (var5 = 0; var4 > var5; var5++) {
                 GameKeyHandler.field_a[var5] = -1;
               }
               AccountServiceResult.field_d = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                qb.field_f[var5] = nc.field_r[var5];
+                AsyncUrlDownload.field_f[var5] = PasswordFieldPainter.field_r[var5];
               }
-              qb.field_f[-3 + var4] = "";
-              qb.field_f[var4 - 2] = pe.field_a;
+              AsyncUrlDownload.field_f[-3 + var4] = "";
+              AsyncUrlDownload.field_f[var4 - 2] = pe.field_a;
               GameKeyHandler.field_a[var4 - 2] = 0;
               AccountServiceResult.field_d[0] = 3;
-              qb.field_f[-1 + var4] = oe.field_a;
+              AsyncUrlDownload.field_f[-1 + var4] = oe.field_a;
               GameKeyHandler.field_a[var4 - 1] = 1;
               AccountServiceResult.field_d[1] = 5;
             }
           } else {
-            var3_int = vd.a(nc.field_r, AchievementNotice.field_m, ij.a(PcmOutputWorker.field_c, new String[]{"<br><%0><br>"}, (byte) -53), GameKeyHandler.field_b, (byte) -80);
+            var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, ij.a(PcmOutputWorker.field_c, new String[]{"<br><%0><br>"}, (byte) -53), GameKeyHandler.field_b, (byte) -80);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
-              if (!"<%0>".equals(nc.field_r[var5])) {
+              if (!"<%0>".equals(PasswordFieldPainter.field_r[var5])) {
                 continue;
               }
               var4 = var5;
@@ -196,14 +196,14 @@ final class tf {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            bd.field_p = new String[var4];
-            ArrayBlockSupport.copyObjectRange(nc.field_r, 0, bd.field_p, 0, var4);
+            AlternateUsernameLoginCredentials.field_p = new String[var4];
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 0, AlternateUsernameLoginCredentials.field_p, 0, var4);
             ne.field_a = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(nc.field_r, 1 + var4, ne.field_a, 0, -1 + (var3_int - var4));
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 1 + var4, ne.field_a, 0, -1 + (var3_int - var4));
             var4 = -1;
-            var3_int = vd.a(nc.field_r, AchievementNotice.field_m, ij.a(ModalDialog.field_C, new String[]{"<br><%0><br>"}, (byte) -46), GameKeyHandler.field_b, (byte) 112);
+            var3_int = MenuTheme.wrapTextToWidth(PasswordFieldPainter.field_r, AchievementNotice.field_m, ij.a(ModalDialog.field_C, new String[]{"<br><%0><br>"}, (byte) -46), GameKeyHandler.field_b, (byte) 112);
             for (var5 = 0; var3_int > var5; var5++) {
-              if (!"<%0>".equals(nc.field_r[var5])) {
+              if (!"<%0>".equals(PasswordFieldPainter.field_r[var5])) {
                 continue;
               }
               var4 = var5;
@@ -213,11 +213,11 @@ final class tf {
               throw new IllegalStateException();
             }
             LoadingCanvasPresenter.field_i = new String[var4];
-            ArrayBlockSupport.copyObjectRange(nc.field_r, 0, LoadingCanvasPresenter.field_i, 0, var4);
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, 0, LoadingCanvasPresenter.field_i, 0, var4);
             th.field_d = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(nc.field_r, var4 + 1, th.field_d, 0, -1 - var4 + var3_int);
-            if (LoadingCanvasPresenter.field_i.length <= bd.field_p.length) {
-              stackIn_65_0 = bd.field_p.length;
+            ArrayBlockSupport.copyObjectRange(PasswordFieldPainter.field_r, var4 + 1, th.field_d, 0, -1 - var4 + var3_int);
+            if (LoadingCanvasPresenter.field_i.length <= AlternateUsernameLoginCredentials.field_p.length) {
+              stackIn_65_0 = AlternateUsernameLoginCredentials.field_p.length;
             } else {
               stackIn_65_0 = LoadingCanvasPresenter.field_i.length;
             }
@@ -230,23 +230,23 @@ final class tf {
             var6 = stackIn_68_0;
             var7 = var5 + 7 + var6;
             GameKeyHandler.field_a = new int[var7];
-            qb.field_f = new String[var7];
+            AsyncUrlDownload.field_f = new String[var7];
             for (var8 = 0; var7 > var8; var8++) {
               GameKeyHandler.field_a[var8] = -1;
             }
             AccountServiceResult.field_d = new int[2];
-            qb.field_f[0] = ab.field_a;
-            qb.field_f[1] = MidiNoteMask.field_i;
+            AsyncUrlDownload.field_f[0] = WidgetStateStyle.field_a;
+            AsyncUrlDownload.field_f[1] = MidiNoteMask.field_i;
             GameKeyHandler.field_a[1] = 0;
             GameKeyHandler.field_a[3] = 1;
-            qb.field_f[3] = ac.field_h;
+            AsyncUrlDownload.field_f[3] = EmailLoginCredentials.field_h;
             AccountServiceResult.field_d[0] = 5;
-            qb.field_f[5] = "";
+            AsyncUrlDownload.field_f[5] = "";
             AccountServiceResult.field_d[1] = 2;
-            qb.field_f[4] = oi.field_j;
-            qb.field_f[2] = TextHotspotBounds.field_l;
+            AsyncUrlDownload.field_f[4] = oi.field_j;
+            AsyncUrlDownload.field_f[2] = TextHotspotBounds.field_l;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              stackIn_75_0 = qb.field_f;
+              stackIn_75_0 = AsyncUrlDownload.field_f;
               stackIn_75_1 = 6 + var8Lifetime2;
               if (-var5 + LoadingCanvasPresenter.field_i.length + var8Lifetime2 >= 0) {
                 stackIn_76_2 = LoadingCanvasPresenter.field_i[-var5 + (var8Lifetime2 + LoadingCanvasPresenter.field_i.length)];
@@ -255,10 +255,10 @@ final class tf {
               }
               stackIn_75_0[stackIn_75_1] = stackIn_76_2;
             }
-            qb.field_f[6 + var5] = null;
+            AsyncUrlDownload.field_f[6 + var5] = null;
             GameKeyHandler.field_a[var5 + 6] = -2;
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
-              stackIn_80_0 = qb.field_f;
+              stackIn_80_0 = AsyncUrlDownload.field_f;
               stackIn_80_1 = 7 - (-var5 - var8Lifetime3);
               stackIn_80_2 = ~th.field_d.length;
               stackIn_80_3 = ~var8Lifetime3;
@@ -273,8 +273,8 @@ final class tf {
           }
           bk.field_c.field_a = AccountServiceResult.field_d.length;
           var3_intLifetime1 = 0;
-          for (var4Lifetime1 = 0; var4Lifetime1 < qb.field_f.length; var4Lifetime1++) {
-            stackIn_89_0 = qb.field_f[var4Lifetime1];
+          for (var4Lifetime1 = 0; var4Lifetime1 < AsyncUrlDownload.field_f.length; var4Lifetime1++) {
+            stackIn_89_0 = AsyncUrlDownload.field_f[var4Lifetime1];
             stackIn_89_1 = false;
             stackIn_90_2 = !(0 > GameKeyHandler.field_a[var4Lifetime1]);
             var5Lifetime1 = uc.a(stackIn_89_0, stackIn_89_1, stackIn_90_2);
@@ -283,7 +283,7 @@ final class tf {
             }
           }
           if (q.field_a == 2) {
-            var10 = bd.field_p;
+            var10 = AlternateUsernameLoginCredentials.field_p;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
@@ -304,7 +304,7 @@ final class tf {
           ic.field_b = MidiNoteMask.field_j - (var3_intLifetime1 >> 1);
           ProxyAuthenticationRequiredException.field_a = MidiNoteMask.field_j - (-var3_intLifetime1 + (var3_intLifetime1 >> 1));
           mf.field_d = (DialogMessagePane.field_D + jl.field_o << 1) * bk.field_c.field_a;
-          for (var4Lifetime2 = 0; var4Lifetime2 < qb.field_f.length; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < AsyncUrlDownload.field_f.length; var4Lifetime2++) {
             stackIn_113_0 = mf.field_d;
             if (GameKeyHandler.field_a[var4Lifetime2] >= 0) {
               stackIn_114_1 = hi.field_c;
@@ -317,13 +317,13 @@ final class tf {
           if (param0 <= 33) {
             return;
           }
-          jj.field_c = new int[qb.field_f.length][];
+          jj.field_c = new int[AsyncUrlDownload.field_f.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = qa.field_u;
-          while (qb.field_f.length > var4Lifetime3) {
+          while (AsyncUrlDownload.field_f.length > var4Lifetime3) {
             var6Lifetime1 = GameKeyHandler.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = uc.a(qb.field_f[var4Lifetime3], false, true);
+              var7Lifetime2 = uc.a(AsyncUrlDownload.field_f[var4Lifetime3], false, true);
               var5Lifetime3 = var5Lifetime3 + DialogMessagePane.field_D;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + MidiNoteMask.field_j;
               jj.field_c[var4Lifetime3] = new int[4];
@@ -346,7 +346,7 @@ final class tf {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var3), "tf.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var3), "tf.A(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

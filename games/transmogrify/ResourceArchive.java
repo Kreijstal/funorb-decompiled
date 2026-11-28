@@ -25,7 +25,7 @@ final class ResourceArchive {
         if (this.field_a) {
           this.field_h[param0] = this.field_c.takeGroupData(param0, 119);
         } else {
-          this.field_h[param0] = lf.storeBytes((byte) -43, false, this.field_c.takeGroupData(param0, 57));
+          this.field_h[param0] = WeightedLruCache.storeBytes((byte) -43, false, this.field_c.takeGroupData(param0, 57));
         }
         int var3 = 62 / ((-6 - param1) / 62);
     }
@@ -140,7 +140,7 @@ final class ResourceArchive {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -207,7 +207,7 @@ final class ResourceArchive {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -268,7 +268,7 @@ final class ResourceArchive {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2_ref), "ci.J(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2_ref), "ci.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -378,7 +378,7 @@ final class ResourceArchive {
             param1[1] != 0 ||
             param1[2] != 0 ||
             param1[3] != 0)) {
-            var35 = cf.extractBytes(this.field_h[param2], true, (byte) 16);
+            var35 = QueuedServiceRequest.extractBytes(this.field_h[param2], true, (byte) 16);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -386,7 +386,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = cf.extractBytes(this.field_h[param2], false, (byte) 16);
+            var9 = QueuedServiceRequest.extractBytes(this.field_h[param2], false, (byte) 16);
           }
           try {
             var36 = lk.decompressArchiveContainer(70, var9);
@@ -399,7 +399,7 @@ final class ResourceArchive {
             stackIn_35_0 = var11_ref_RuntimeException;
             stackIn_35_1 = new StringBuilder();
             stackIn_36_2 = (param1 != null);
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(v.computeCrc32Prefix(var9, var9.length, (byte) 40)).append(" ").append(v.computeCrc32Prefix(var9, var9.length - 2, (byte) 40)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_r).toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(v.computeCrc32Prefix(var9, var9.length, (byte) 40)).append(" ").append(v.computeCrc32Prefix(var9, var9.length - 2, (byte) 40)).append(" ").append(this.field_b.field_j[param2]).append(" ").append(this.field_b.field_r).toString());
           }
           if (this.field_a) {
             this.field_h[param2] = null;
@@ -498,7 +498,7 @@ final class ResourceArchive {
                 if (0 != this.field_e) {
                   var7[var18] = var40[var17];
                 } else {
-                  var7[var18] = lf.storeBytes((byte) -43, false, var40[var17]);
+                  var7[var18] = WeightedLruCache.storeBytes((byte) -43, false, var40[var17]);
                 }
               }
             }
@@ -512,7 +512,7 @@ final class ResourceArchive {
               var7[var11] = var36;
               return true;
             }
-            var7[var11] = lf.storeBytes((byte) -43, false, var43);
+            var7[var11] = WeightedLruCache.storeBytes((byte) -43, false, var43);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -525,7 +525,7 @@ final class ResourceArchive {
           } else {
             stackIn_104_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -586,7 +586,7 @@ final class ResourceArchive {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -623,7 +623,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_d[param1][param0] != null) {
-            var7 = cf.extractBytes(this.field_d[param1][param0], false, (byte) 16);
+            var7 = QueuedServiceRequest.extractBytes(this.field_d[param1][param0], false, (byte) 16);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -653,7 +653,7 @@ final class ResourceArchive {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) (stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) (stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -700,7 +700,7 @@ final class ResourceArchive {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -769,7 +769,7 @@ final class ResourceArchive {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -822,7 +822,7 @@ final class ResourceArchive {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -887,7 +887,7 @@ final class ResourceArchive {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -902,7 +902,7 @@ final class ResourceArchive {
           this.field_c = param0;
           this.field_e = param2;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ci.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ci.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

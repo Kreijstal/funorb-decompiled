@@ -461,7 +461,7 @@ abstract class GameShell extends GameApplet {
           }
         }
         if (LoginPanel.field_H == 3 &&
-          NetworkArchiveRequest.a(PasswordValidator.field_q, ch.field_g, false, bi.field_d) &&
+          NetworkArchiveRequest.areStartupUiAssetsReady(PasswordValidator.field_q, ch.field_g, false, bi.field_d) &&
           GameShell.a((byte) 103, ch.field_g)) {
           IntrusiveDeque.e(-119);
           DropTargetWidgetContainer.clearStaticReferences(-7958);

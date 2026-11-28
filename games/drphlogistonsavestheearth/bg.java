@@ -18,7 +18,7 @@ final class bg extends IntrusiveNode {
     long field_n;
 
     final static void a(boolean param0) {
-        dd.a((byte) 123, nb.a(-100));
+        dd.setAppletStartupMarker((byte) 123, nb.a(-100));
         if (param0) {
           field_t = (IndexedSprite[]) null;
         }

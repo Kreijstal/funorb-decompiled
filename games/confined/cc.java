@@ -152,7 +152,7 @@ final class cc extends IntrusiveNode {
           if (!param0) {
             field_p = (String) null;
           }
-          stackIn_3_0 = b.a(true, 10, (byte) 16, param1);
+          stackIn_3_0 = b.parseIntInRadix(true, 10, (byte) 16, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

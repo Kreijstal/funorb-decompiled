@@ -60,7 +60,7 @@ final class uf {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -75,7 +75,7 @@ final class uf {
         if (param0 != -76) {
           uf.resetStaticState(60);
         }
-        return !dl.field_l.b(-26753) ? true : false;
+        return !CacheEntry.field_l.hasValidationResult(-26753) ? true : false;
     }
 
     static {

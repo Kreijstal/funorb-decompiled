@@ -27,7 +27,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (this.getValidationStatus(95, param1) != SocketConnector.field_d) {
-            stackIn_11_0 = wj.field_i;
+            stackIn_11_0 = UsernameLoginCredentials.field_i;
             return stackIn_11_0;
           }
           stackIn_9_0 = hk.field_b;
@@ -42,7 +42,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -53,7 +53,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         try {
           this.field_k = new MatchingFieldValidator(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "va.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "va.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -89,12 +89,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param2).append(')').toString());
         }
     }
 
     final rc getValidationStatus(int param0, String param1) {
-        fc var3 = null;
+        AccountNameValidationResult var3 = null;
         RuntimeException var3_ref = null;
         rc stackIn_3_0 = null;
         rc stackIn_8_0 = null;
@@ -110,12 +110,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_l)) {
             var3 = AchievementUnlockEvent.a(17118, param1);
-            if (!var3.b(-26753)) {
+            if (!var3.hasValidationResult(-26753)) {
               stackIn_8_0 = SingleChildWidgetContainer.field_u;
               return stackIn_8_0;
             }
             this.field_l = param1;
-            this.field_m = var3.a(-1);
+            this.field_m = var3.isNameAvailable(-1);
           }
           if (!this.field_m) {
             stackIn_13_0 = SocketConnector.field_d;
@@ -133,7 +133,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

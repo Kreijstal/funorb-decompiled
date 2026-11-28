@@ -762,7 +762,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (3 == RichTextWidget.field_R &&
-          InteractiveWidget.a(DelegatingCanvas.field_c, -16925, MusicPatchPcmStream.field_o, AccountCreationResultPanel.field_ub) &&
+          InteractiveWidget.areStartupUiAssetsReady(DelegatingCanvas.field_c, -16925, MusicPatchPcmStream.field_o, AccountCreationResultPanel.field_ub) &&
           td.a(-3, AccountCreationResultPanel.field_ub)) {
           ProxyAuthenticationRequiredException.b(32);
           GzipDecompressor.a(-15617);

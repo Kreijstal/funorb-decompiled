@@ -133,7 +133,7 @@ final class ClientException extends RuntimeException {
         this.field_a = param0;
     }
 
-    final static char a(byte param0, char param1) {
+    final static char normalizeAccountNameCharacter(byte param0, char param1) {
         int var2;
         int var3;
         var3 = Torquing.field_u;
@@ -222,7 +222,7 @@ final class ClientException extends RuntimeException {
         return '_';
     }
 
-    final static int a(boolean param0, CharSequence param1, boolean param2, int param3) {
+    final static int parseIntInRadix(boolean param0, CharSequence param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_39_0 = 0;
         RuntimeException stackIn_42_0 = null;

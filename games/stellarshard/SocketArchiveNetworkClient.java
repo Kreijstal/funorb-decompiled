@@ -212,7 +212,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{cj.a(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", hf.a((byte) -62));
+                  JavaScriptBridge.callWithArguments(new Object[]{cj.decodeBase37DisplayName(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", hf.a((byte) -62));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;

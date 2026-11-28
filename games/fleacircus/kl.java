@@ -97,7 +97,7 @@ final class kl {
         }
     }
 
-    final static char a(byte param0, char param1) {
+    final static char normalizeAccountNameCharacter(byte param0, char param1) {
         int var2;
         int var3;
         var3 = fleas.field_A ? 1 : 0;

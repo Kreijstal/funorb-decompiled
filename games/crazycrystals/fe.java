@@ -105,7 +105,7 @@ final class fe extends ResultScenePhase {
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param1.charAt(var6);
             if (pf.a((byte) -96, (char) var7)) {
-              var8 = ImageProducerRasterBuffer.a(235, (char) var7);
+              var8 = ImageProducerRasterBuffer.normalizeAccountNameCharacter(235, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
               }

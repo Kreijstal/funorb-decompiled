@@ -35,7 +35,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -123,7 +123,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -156,34 +156,34 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
     final static void c(boolean param0) {
-        ia var1_ref = null;
+        RasterStateSnapshot var1_ref = null;
         Object var1 = null;
-        ia var1_refLifetime1;
+        RasterStateSnapshot var1_refLifetime1;
         if (!param0) {
           SingleChildWidgetContainer.c(false);
-          var1_ref = (ia) (AccountServiceResult.field_c.removeLast(-9424));
+          var1_ref = (RasterStateSnapshot) (AccountServiceResult.field_c.removeLast(-9424));
           if (var1_ref == null) {
             throw new IllegalStateException();
           }
           SoftwareRasterizer.setRasterBuffer(var1_ref.field_o, var1_ref.field_h, var1_ref.field_n);
           SoftwareRasterizer.setClip(var1_ref.field_k, var1_ref.field_g, var1_ref.field_p, var1_ref.field_m);
           var1_ref.field_o = null;
-          kk.field_f.addLast(var1_ref, -128);
+          LoginCredentials.field_f.addLast(var1_ref, -128);
           return;
         }
-        var1_refLifetime1 = (ia) (AccountServiceResult.field_c.removeLast(-9424));
+        var1_refLifetime1 = (RasterStateSnapshot) (AccountServiceResult.field_c.removeLast(-9424));
         if (var1_refLifetime1 == null) {
           throw new IllegalStateException();
         }
         SoftwareRasterizer.setRasterBuffer(var1_refLifetime1.field_o, var1_refLifetime1.field_h, var1_refLifetime1.field_n);
         SoftwareRasterizer.setClip(var1_refLifetime1.field_k, var1_refLifetime1.field_g, var1_refLifetime1.field_p, var1_refLifetime1.field_m);
         var1_refLifetime1.field_o = null;
-        kk.field_f.addLast(var1_refLifetime1, -128);
+        LoginCredentials.field_f.addLast(var1_refLifetime1, -128);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -250,7 +250,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -280,7 +280,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (uk) (rb.field_b.a((long)var2.hashCode(), (byte) -50));
+          var3 = (uk) (rb.field_b.findFirstByKey((long)var2.hashCode(), (byte) -50));
           while (true) {
             if (var3 == null) {
               return null;
@@ -291,7 +291,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
               var4 = var3.field_eb;
             }
             if (!var4.equals(var2)) {
-              var3 = (uk) (rb.field_b.a(93));
+              var3 = (uk) (rb.field_b.findNextByKey(93));
               continue;
             }
             break;
@@ -308,7 +308,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -347,7 +347,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -397,7 +397,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -431,13 +431,13 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
     final static boolean unlockAchievement(int param0, int param1, int param2) {
-        nc.field_t = nc.field_t + param1;
-        ud.field_b = ud.field_b + (param2 - 255);
+        PasswordFieldPainter.field_t = PasswordFieldPainter.field_t + param1;
+        StartupUiAssetGate.field_b = StartupUiAssetGate.field_b + (param2 - 255);
         if (mg.field_d) {
           return false;
         }
@@ -446,7 +446,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           return false;
         }
         ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | var3;
-        hc.field_u = hc.field_u | var3;
+        StrongCacheEntry.field_u = StrongCacheEntry.field_u | var3;
         CrossfadingMidiPcmStream.field_u.addLast(new AchievementUnlockEvent(param2), -99);
         if (IntrusiveDeque.b((byte) 78)) {
           ArchiveRequest.unlockedAchievementMask = ArchiveRequest.unlockedAchievementMask | var3;
@@ -455,10 +455,10 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           return true;
         }
         if (!IntrusiveDeque.b((byte) 74)) {
-          MusicPatchEnvelope.a(GuestPlayConfirmationForm.field_B, ud.field_b, param1, nc.field_t, param2, gh.field_l, 4, 75);
+          MusicPatchEnvelope.a(GuestPlayConfirmationForm.field_B, StartupUiAssetGate.field_b, param1, PasswordFieldPainter.field_t, param2, QueuedPayloadRequest.field_l, 4, 75);
           return true;
         }
-        mc.field_c.addLast(new AchievementNotice(param2, param1, nc.field_t, ud.field_b, GuestPlayConfirmationForm.field_B, gh.field_l), -94);
+        mc.field_c.addLast(new AchievementNotice(param2, param1, PasswordFieldPainter.field_t, StartupUiAssetGate.field_b, GuestPlayConfirmationForm.field_B, QueuedPayloadRequest.field_l), -94);
         return true;
     }
 
@@ -469,7 +469,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             this.field_v.updatePointer(this.field_n + param0, (byte) -12, param2, param3 + this.field_p);
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "fi.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "fi.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -495,7 +495,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 

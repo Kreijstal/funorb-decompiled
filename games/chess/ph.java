@@ -108,7 +108,7 @@ class ph extends dm {
               od.field_W = false;
               var3_int = 1;
             }
-            wc.a(bb.field_e, var3_int != 0, jd.b(false), AlphaWidgetContainer.i(120), false);
+            wc.drawStartupProgressBar(bb.field_e, var3_int != 0, jd.b(false), AlphaWidgetContainer.i(120), false);
             return;
           }
           if (!mk.b((byte) 109)) {

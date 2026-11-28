@@ -92,7 +92,7 @@ final class qb {
         }
     }
 
-    final static char a(char param0, int param1) {
+    final static char normalizeAccountNameCharacter(char param0, int param1) {
         int var2;
         int var3;
         Sprite[] var4;

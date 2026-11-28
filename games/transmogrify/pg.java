@@ -16,28 +16,28 @@ final class pg {
           pg.clearStaticReferences((byte) -65);
           if (null != ResourceArchive.field_f) {
             ResourceArchive.field_f.snapAndPruneDialogs(param0 + 127);
-            if (gh.field_m != null) {
-              gh.field_m.freezeNormalProgressAnimation(-96);
+            if (QueuedPayloadRequest.field_m != null) {
+              QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
             }
             FullscreenFocusCanvas.c(-1);
             return;
           }
-          if (gh.field_m != null) {
-            gh.field_m.freezeNormalProgressAnimation(-96);
+          if (QueuedPayloadRequest.field_m != null) {
+            QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
           }
           FullscreenFocusCanvas.c(-1);
           return;
         }
         if (null == ResourceArchive.field_f) {
-          if (gh.field_m != null) {
-            gh.field_m.freezeNormalProgressAnimation(-96);
+          if (QueuedPayloadRequest.field_m != null) {
+            QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
           }
           FullscreenFocusCanvas.c(-1);
           return;
         }
         ResourceArchive.field_f.snapAndPruneDialogs(param0 + 127);
-        if (gh.field_m != null) {
-          gh.field_m.freezeNormalProgressAnimation(-96);
+        if (QueuedPayloadRequest.field_m != null) {
+          QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
         }
         FullscreenFocusCanvas.c(-1);
     }
@@ -75,7 +75,7 @@ final class pg {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "pg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "pg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

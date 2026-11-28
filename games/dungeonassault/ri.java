@@ -125,7 +125,7 @@ final class ri {
             var3 = (String) null;
             ri.a((String) null, 93);
           }
-          stackIn_3_0 = mm.a(param1, true, 10, 3703);
+          stackIn_3_0 = mm.parseIntInRadix(param1, true, 10, 3703);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

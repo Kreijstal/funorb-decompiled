@@ -6,20 +6,20 @@ final class bh {
     static int[] field_a;
     static String[] field_b;
 
-    final static fc a(int param0, String param1) {
+    final static AccountNameValidationResult a(int param0, String param1) {
         RuntimeException var2 = null;
-        fc stackIn_2_0 = null;
-        fc stackIn_4_0 = null;
+        AccountNameValidationResult stackIn_2_0 = null;
+        AccountNameValidationResult stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < -64) {
-            stackIn_4_0 = new fc(param1);
+            stackIn_4_0 = new AccountNameValidationResult(param1);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (fc) null;
+          stackIn_2_0 = (AccountNameValidationResult) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -31,7 +31,7 @@ final class bh {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

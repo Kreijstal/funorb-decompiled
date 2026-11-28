@@ -208,7 +208,7 @@ final class ak {
               tc.field_e = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
-                ImageProducerRasterBuffer.a(14, BoundedRandomAccessFile.getApplet((byte) -80));
+                ImageProducerRasterBuffer.setAppletStartupMarker(14, BoundedRandomAccessFile.getApplet((byte) -80));
                 fh.field_a = ArchiveIndex.field_q;
                 BufferedRandomAccessFile.c(-28354);
                 aa.field_q = false;

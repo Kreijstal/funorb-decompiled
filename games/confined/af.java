@@ -105,7 +105,7 @@ final class af extends DampedProjectile {
           if (var11.status != 2) {
             return var7;
           }
-          si.a(var7, param4, true);
+          si.exitFullscreenAndDisposeFrame(var7, param4, true);
           stackIn_39_0 = null;
           return (java.awt.Frame) (stackIn_39_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

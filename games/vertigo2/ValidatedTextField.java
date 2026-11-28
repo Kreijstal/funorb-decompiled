@@ -13,7 +13,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static int field_T;
     static int field_U;
 
-    final static void a(java.awt.Frame param0, PlatformTaskDispatcher param1, int param2) {
+    final static void exitFullscreenAndDisposeFrame(java.awt.Frame param0, PlatformTaskDispatcher param1, int param2) {
         AsyncRequest var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -162,7 +162,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           super.updatePointer((byte) 45, param1, param2, param3);
           if (param0 < 6) {
             PlatformTaskDispatcher var6 = (PlatformTaskDispatcher) null;
-            ValidatedTextField.a((java.awt.Frame) null, (PlatformTaskDispatcher) null, -16);
+            ValidatedTextField.exitFullscreenAndDisposeFrame((java.awt.Frame) null, (PlatformTaskDispatcher) null, -16);
           }
           this.field_V = -param1 + (-this.x + PacketBuffer.field_n);
         } catch (RuntimeException runtimeException) {

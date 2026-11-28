@@ -9,7 +9,7 @@ final class sd {
     static int field_e;
     static boolean field_d;
 
-    final static long a(int param0, CharSequence param1) {
+    final static long encodeBase37AccountName(int param0, CharSequence param1) {
         int var5 = 0;
         long var2_long = 0L;
         int var4 = 0;

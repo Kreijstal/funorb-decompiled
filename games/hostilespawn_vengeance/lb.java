@@ -210,7 +210,7 @@ final class lb {
               rc.field_a = gj.field_b;
             } else {
               if (var9Lifetime1 == 248) {
-                RichTextWidget.a(BufferedRandomAccessFile.c(-1), 0);
+                RichTextWidget.setAppletStartupMarker(BufferedRandomAccessFile.c(-1), 0);
                 km.field_x = ArchiveSourceManager.field_g;
                 le.c((byte) 119);
                 AlphaWidgetContainer.field_C = false;

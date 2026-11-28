@@ -36,15 +36,15 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         var19 = Transmogrify.field_A ? 1 : 0;
         try {
           if (param7 >= 0 &&
-            param6 < ka.field_a) {
+            param6 < RasterViewport.field_a) {
             if (param4 < 0 &&
               param2 < 0 &&
               param0 < 0) {
               return;
             }
-            if (ka.field_i <= param4 &&
-              ka.field_i <= param2 &&
-              ka.field_i <= param0) {
+            if (RasterViewport.field_i <= param4 &&
+              RasterViewport.field_i <= param2 &&
+              RasterViewport.field_i <= param0) {
               return;
             }
             if (!param5) {
@@ -109,19 +109,19 @@ abstract class DebouncedFieldValidator implements FieldValidator {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = ka.field_d[param6];
+                var16Lifetime2 = RasterViewport.field_d[param6];
                 while (param1 > param6) {
                   var17 = var9_int >> 16;
-                  if (ka.field_i > var17) {
+                  if (RasterViewport.field_i > var17) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 == 0) {
                       if (var17 >= 0 &&
-                        var17 < ka.field_i) {
+                        var17 < RasterViewport.field_i) {
                         pe.a(var18, param8, var17 + var16Lifetime2, (byte) 105, param3);
                       }
                     } else {
-                      if (ka.field_i <= var17 + var18) {
-                        var18 = -1 + ka.field_i - var17;
+                      if (RasterViewport.field_i <= var17 + var18) {
+                        var18 = -1 + RasterViewport.field_i - var17;
                       }
                       if (var17 >= 0) {
                         pe.a(var18, param8, var17 + var16Lifetime2, (byte) 110, param3);
@@ -131,7 +131,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
                     }
                   }
                   param6++;
-                  if (param6 >= ka.field_a) {
+                  if (param6 >= RasterViewport.field_a) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_c;
@@ -160,19 +160,19 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               var9_int = var9_int + var11 * param6;
               param6 = 0;
             }
-            var15Lifetime1 = ka.field_d[param6];
+            var15Lifetime1 = RasterViewport.field_d[param6];
             while (param6 < param7) {
               var16Lifetime1 = var9_int >> 16;
-              if (ka.field_i > var16Lifetime1) {
+              if (RasterViewport.field_i > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < ka.field_i) {
+                    var16Lifetime1 < RasterViewport.field_i) {
                     pe.a(var17Lifetime1, param8, var16Lifetime1 + var15Lifetime1, (byte) 94, param3);
                   }
                 } else {
-                  if (ka.field_i <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = ka.field_i + (-var16Lifetime1 - 1);
+                  if (RasterViewport.field_i <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = RasterViewport.field_i + (-var16Lifetime1 - 1);
                   }
                   if (var16Lifetime1 >= 0) {
                     pe.a(var17Lifetime1, param8, var15Lifetime1 + var16Lifetime1, (byte) 113, param3);
@@ -182,7 +182,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
                 }
               }
               param6++;
-              if (param6 >= ka.field_a) {
+              if (param6 >= RasterViewport.field_a) {
                 return;
               }
               var10 = var10 + var12;
@@ -202,7 +202,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_81_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_80_1).append(stackIn_81_2).append(')').toString());
         }
     }
 
@@ -261,7 +261,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -279,7 +279,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (!param1) {
             field_f = -104;
           }
-          var2 = tl.a(11468, uk.b(119, param0));
+          var2 = tl.decodeBase37DisplayName(11468, uk.encodeBase37AccountName(119, param0));
           if (var2 == null) {
             var2 = "";
           }
@@ -295,7 +295,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 

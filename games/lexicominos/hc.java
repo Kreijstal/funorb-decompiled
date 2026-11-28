@@ -127,7 +127,7 @@ final class hc extends ui {
               AgeValidator.field_m = sg.field_l;
             } else {
               if (var9Lifetime1 == 248) {
-                sa.a((byte) 108, RichTextLayout.c(-14047));
+                sa.setAppletStartupMarker((byte) 108, RichTextLayout.c(-14047));
                 MusicPatch.field_p = IntHashTable.field_d;
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-88);
                 fb.field_p = false;

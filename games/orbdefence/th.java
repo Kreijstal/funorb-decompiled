@@ -106,7 +106,7 @@ final class th {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= 100) {
-            stackIn_4_0 = IntHashTable.a(true, param1, 80, 10);
+            stackIn_4_0 = IntHashTable.parseIntInRadix(true, param1, 80, 10);
             return stackIn_4_0;
           }
           stackIn_2_0 = 85;

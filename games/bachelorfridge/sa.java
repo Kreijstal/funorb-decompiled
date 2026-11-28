@@ -99,7 +99,7 @@ final class sa extends pu {
     }
 
     final static void c(int param0) {
-        SauceOfFlameSpecial.a(nia.d(-31768), (byte) 95);
+        SauceOfFlameSpecial.setAppletStartupMarker(nia.d(-31768), (byte) 95);
         if (param0 >= -82) {
           sa.b(116);
         }

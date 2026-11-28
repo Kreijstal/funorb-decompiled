@@ -11,7 +11,7 @@ abstract class IndexedSpriteState {
     int field_g;
     static String field_b;
 
-    final static boolean a(int param0, int param1, CharSequence param2, boolean param3) {
+    final static boolean canParseIntInRadix(int param0, int param1, CharSequence param2, boolean param3) {
         int var8 = 0;
         int stackIn_42_0 = 0;
         RuntimeException stackIn_45_0 = null;
@@ -34,7 +34,7 @@ abstract class IndexedSpriteState {
             var4_int = 0;
             if (param0 != 48) {
               var12 = (CharSequence) null;
-              IndexedSpriteState.a(-107, 91, (CharSequence) null, true);
+              IndexedSpriteState.canParseIntInRadix(-107, 91, (CharSequence) null, true);
             }
             var5 = 0;
             var6 = 0;

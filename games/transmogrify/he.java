@@ -35,10 +35,10 @@ final class he extends IntrusiveNode {
           }
           IntHashTable.field_a = AchievementNotice.field_l;
           if (255 == param3) {
-            stackIn_12_0 = !(ab.field_j >= 13);
+            stackIn_12_0 = !(WidgetStateStyle.field_j >= 13);
             de.field_a = de.createAccountSuccessResult(stackIn_12_0, (byte) -116);
             var6 = (String[]) null;
-            ByteStorage.a(false, (String[]) null);
+            ByteStorage.updateNameSuggestions(false, (String[]) null);
           } else {
             if (param3 < 100) {
               de.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
@@ -47,7 +47,7 @@ final class he extends IntrusiveNode {
                 de.field_a = ModalDialog.createAccountErrorResult(242763393, param2, param3);
               } else {
                 var4 = args;
-                ByteStorage.a(false, var4);
+                ByteStorage.updateNameSuggestions(false, var4);
                 de.field_a = ValidationStatusIcon.createAccountSuggestionsResult(args, (byte) -128);
               }
             }
@@ -69,14 +69,14 @@ final class he extends IntrusiveNode {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static void a(int param0, int param1, int param2) {
-        if (ba.field_q == null ||
-          !(ba.field_q.length >= param1)) {
-          ba.field_q = new int[2 * param1];
+        if (ReflectionCheckRequest.field_q == null ||
+          !(ReflectionCheckRequest.field_q.length >= param1)) {
+          ReflectionCheckRequest.field_q = new int[2 * param1];
         }
         if (null == ArchiveSourceManager.field_k) {
           ArchiveSourceManager.field_k = new int[param1 * 2];
@@ -464,7 +464,7 @@ final class he extends IntrusiveNode {
           }
           if (var8 > 0 &&
             var7 > 0) {
-            BufferedRandomAccessFile.a(var6, param1, var7, param0.field_w, var10, var9, var8, 0, SoftwareRasterizer.field_h, (byte) -53, var5_int);
+            BufferedRandomAccessFile.blendColoredMaskIntoRaster(var6, param1, var7, param0.field_w, var10, var9, var8, 0, SoftwareRasterizer.field_h, (byte) -53, var5_int);
             return;
           }
           return;
@@ -478,7 +478,7 @@ final class he extends IntrusiveNode {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -489,7 +489,7 @@ final class he extends IntrusiveNode {
     final static void b(byte param0) {
         aa.field_g = false;
         lb.field_d = false;
-        ba.a(121, -1);
+        ReflectionCheckRequest.a(121, -1);
         int var1 = -100 % ((44 - param0) / 47);
         ArchiveRequest.field_v = RichTextLayout.field_n;
         IntHashTable.field_a = RichTextLayout.field_n;

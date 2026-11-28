@@ -23,7 +23,7 @@ final class vk {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (ah.a(-97, var3) != 0L) {
+            if (ah.encodeBase37AccountName(-97, var3) != 0L) {
               if (!param0) {
                 field_g = (AccountServiceResult) null;
               }

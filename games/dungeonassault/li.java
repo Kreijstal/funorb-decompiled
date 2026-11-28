@@ -26,7 +26,7 @@ final class li {
         if (param0 != -8) {
           li.resetStaticState(true);
         }
-        np.a((byte) -123, DebouncedFieldValidator.c(true));
+        np.setAppletStartupMarker((byte) -123, DebouncedFieldValidator.c(true));
     }
 
     public static void resetStaticState(boolean param0) {

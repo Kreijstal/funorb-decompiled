@@ -52,7 +52,7 @@ class wc extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(java.awt.Color param0, boolean param1, String param2, int param3, boolean param4) {
+    final static void drawStartupProgressBar(java.awt.Color param0, boolean param1, String param2, int param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

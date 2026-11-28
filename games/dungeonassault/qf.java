@@ -27,7 +27,7 @@ final class qf extends en {
           var6 = null;
           if (param3.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param3);
-            var4_long = TextHotspotBounds.a(var7, 2);
+            var4_long = TextHotspotBounds.encodeBase37AccountName(var7, 2);
           } else {
             var6 = param3;
           }

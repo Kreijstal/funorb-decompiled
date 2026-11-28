@@ -167,7 +167,7 @@ final class pk {
             return null;
           }
           if (var11.status == 2) {
-            tf.a((byte) 108, param4, var7);
+            tf.exitFullscreenAndDisposeFrame((byte) 108, param4, var7);
             stackIn_34_0 = null;
             return (java.awt.Frame) (stackIn_34_0);
           }

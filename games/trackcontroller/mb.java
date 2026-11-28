@@ -43,7 +43,7 @@ final class mb {
         field_a = null;
     }
 
-    final static boolean a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static boolean canParseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var8 = 0;
         int stackIn_42_0 = 0;
         RuntimeException stackIn_45_0 = null;

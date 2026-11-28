@@ -291,7 +291,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = jd.a(PcmOutputWorker.encodeNameBase37((byte) -58, param0), 37);
+          var2 = jd.decodeBase37DisplayName(PcmOutputWorker.encodeNameBase37((byte) -58, param0), 37);
           if (var2 == null) {
             var2 = "";
           }

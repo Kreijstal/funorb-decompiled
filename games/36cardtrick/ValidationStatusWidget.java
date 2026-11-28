@@ -179,7 +179,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               ra.field_b = ContentTransitionDialog.field_eb;
             } else {
               if (var9Lifetime1 == 248) {
-                wf.a((byte) -83, PasswordValidator.g(-126));
+                wf.setAppletStartupMarker((byte) -83, PasswordValidator.g(-126));
                 e.field_a = ResourceArchive.field_i;
                 mc.a((byte) -127);
                 UiWidget.field_w = false;

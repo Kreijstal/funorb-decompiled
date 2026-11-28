@@ -108,7 +108,7 @@ final class ha {
         }
     }
 
-    final static char a(int param0, char param1) {
+    final static char normalizeAccountNameCharacter(int param0, char param1) {
         int var2;
         int var3;
         var3 = MinerDisturbance.field_ab;

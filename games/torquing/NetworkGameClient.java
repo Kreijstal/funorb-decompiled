@@ -231,7 +231,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (b.field_x == 3 &&
-          ro.a((byte) 54, lp.field_a, kb.field_a, eg.field_v) &&
+          ro.areStartupUiAssetsReady((byte) 54, lp.field_a, kb.field_a, eg.field_v) &&
           pg.a(true, kb.field_a)) {
           od.c(-8431868);
           mk.a(true);

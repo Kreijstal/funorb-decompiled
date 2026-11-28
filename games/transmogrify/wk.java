@@ -10,9 +10,9 @@ final class wk {
     final static int a(byte param0) {
         if (param0 != -124) {
           carryoverRack = (TileRack) null;
-          return ab.field_j;
+          return WidgetStateStyle.field_j;
         }
-        return ab.field_j;
+        return WidgetStateStyle.field_j;
     }
 
     public static void a(int param0) {
@@ -47,7 +47,7 @@ final class wk {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class wk {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

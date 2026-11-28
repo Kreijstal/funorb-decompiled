@@ -236,7 +236,7 @@ final class IsaacRandom {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = eh.a(0, fe.a(param0, 75));
+          var2 = eh.decodeBase37DisplayName(0, fe.encodeBase37AccountName(param0, 75));
           if (var2 == null) {
             var2 = "";
           }

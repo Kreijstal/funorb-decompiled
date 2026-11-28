@@ -32,7 +32,7 @@ final class bh extends IntrusiveNode {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (uj.a(var3, (byte) -95) != 0L) {
+            if (uj.encodeBase37AccountName(var3, (byte) -95) != 0L) {
               return;
             }
           }

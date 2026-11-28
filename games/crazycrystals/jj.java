@@ -172,7 +172,7 @@ final class jj {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(-3729, "zap", le.b((byte) -20), new Object[]{DiskCacheWorker.a(37, go.field_h)});
+                  JavaScriptBridge.callWithArguments(-3729, "zap", le.b((byte) -20), new Object[]{DiskCacheWorker.decodeBase37DisplayName(37, go.field_h)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

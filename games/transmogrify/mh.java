@@ -16,9 +16,9 @@ final class mh {
           if (param0 != 11207) {
             field_e = (IntrusiveDeque) null;
           }
-          ba.a(108, 12);
+          ReflectionCheckRequest.a(108, 12);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "mh.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "mh.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -44,7 +44,7 @@ final class mh {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_3_0 = ai.field_a;
+            stackIn_3_0 = UpdateServerConnector.field_a;
             return stackIn_3_0;
           }
           if (255 < var2_int) {
@@ -53,7 +53,7 @@ final class mh {
           }
           var3 = IterableNodeHashTable.a((char)param1, param0, 0);
           if (var3.length < 2) {
-            stackIn_10_0 = ai.field_a;
+            stackIn_10_0 = UpdateServerConnector.field_a;
             return stackIn_10_0;
           }
           var4 = var3;
@@ -83,11 +83,11 @@ final class mh {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, sg param1) {
+    final static void addRecentGameSession(int param0, GameSessionSummary param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -109,22 +109,22 @@ final class mh {
             TextLineMetrics.field_d[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; q.field_b > var2_intLifetime1; var2_intLifetime1++) {
-            if (~eg.field_a[var2_intLifetime1].field_i == ~param1.field_i) {
-              dupTemp$3 = eg.field_a[var2_intLifetime1].a(true);
+            if (~GameSubmissionSupport.field_a[var2_intLifetime1].field_i == ~param1.field_i) {
+              dupTemp$3 = GameSubmissionSupport.field_a[var2_intLifetime1].getSessionRetentionCategory(true);
               TextLineMetrics.field_d[dupTemp$3] = TextLineMetrics.field_d[dupTemp$3] + 1;
             }
           }
           if (param0 != -27968) {
             field_b = (int[]) null;
           }
-          dupTemp$0 = param1.a(true);
+          dupTemp$0 = param1.getSessionRetentionCategory(true);
           TextLineMetrics.field_d[dupTemp$0] = TextLineMetrics.field_d[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; q.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (eg.field_a[var3].field_i == param1.field_i) {
-              var4 = eg.field_a[var3].a(true);
-              if (TextLineMetrics.field_d[var4] > kh.field_d) {
+            if (GameSubmissionSupport.field_a[var3].field_i == param1.field_i) {
+              var4 = GameSubmissionSupport.field_a[var3].getSessionRetentionCategory(true);
+              if (TextLineMetrics.field_d[var4] > LoginMethod.field_d) {
                 TextLineMetrics.field_d[var4] = TextLineMetrics.field_d[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
@@ -132,13 +132,13 @@ final class mh {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              eg.field_a[incrementValue$2] = eg.field_a[var3];
+              GameSubmissionSupport.field_a[incrementValue$2] = GameSubmissionSupport.field_a[var3];
             }
           }
           q.field_b = var2_intLifetime2;
           fieldTemp$1 = q.field_b;
           q.field_b = q.field_b + 1;
-          eg.field_a[fieldTemp$1] = param1;
+          GameSubmissionSupport.field_a[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -150,11 +150,11 @@ final class mh {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
-    final static String b(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (!(ResizableModalDialog.field_L >= 2)) {
           return vj.field_a;
         }
@@ -162,7 +162,7 @@ final class mh {
           if (!hg.field_a.ensureIndexLoaded((byte) -118)) {
             return ByteStorage.field_c;
           }
-          return od.field_h;
+          return SoundPlaybackNode.field_h;
         }
         if (!RasterBuffer.field_c.ensureIndexLoaded((byte) -124)) {
           return GameMenuScreen.field_a;
@@ -188,7 +188,7 @@ final class mh {
         return field_d;
     }
 
-    final static ResourceArchive a(int param0, boolean param1, boolean param2, boolean param3, int param4, int param5) {
+    final static ResourceArchive openCachedArchive(int param0, boolean param1, boolean param2, boolean param3, int param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -201,12 +201,12 @@ final class mh {
           try {
             var6 = null;
             if (null != MouseInputHandler.field_a.field_b) {
-              kk.field_b = new BufferedRandomAccessFile(MouseInputHandler.field_a.field_b, 5200, 0);
+              LoginCredentials.field_b = new BufferedRandomAccessFile(MouseInputHandler.field_a.field_b, 5200, 0);
               MouseInputHandler.field_a.field_b = null;
-              var6 = new SectorCacheStore(255, kk.field_b, new BufferedRandomAccessFile(MouseInputHandler.field_a.field_h, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, LoginCredentials.field_b, new BufferedRandomAccessFile(MouseInputHandler.field_a.field_h, 12000, 0), 2097152);
             }
             var7 = null;
-            if (kk.field_b != null) {
+            if (LoginCredentials.field_b != null) {
               if (null == PacketBuffer.field_m) {
                 PacketBuffer.field_m = new BufferedRandomAccessFile[MouseInputHandler.field_a.field_s.length];
               }
@@ -214,7 +214,7 @@ final class mh {
                 PacketBuffer.field_m[param5] = new BufferedRandomAccessFile(MouseInputHandler.field_a.field_s[param5], 12000, 0);
                 MouseInputHandler.field_a.field_s[param5] = null;
               }
-              var7 = new SectorCacheStore(param5, kk.field_b, PacketBuffer.field_m[param5], 2097152);
+              var7 = new SectorCacheStore(param5, LoginCredentials.field_b, PacketBuffer.field_m[param5], 2097152);
             }
             var8 = BufferedRandomAccessFile.field_j.getOrCreateArchiveSource(param5, param3, 24108, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param1) {

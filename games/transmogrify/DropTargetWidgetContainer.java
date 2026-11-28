@@ -16,17 +16,17 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           super.pointerReleased(param0, param1, param2, param3 ^ 0, param4, param5);
-          var8 = b.field_i;
+          var8 = DelayedGamePacket.field_i;
           var7 = var8;
           if (var8 != null &&
             this.containsPointer(param5, param0, -1, param1, param4)) {
             if (this.field_m instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_m)).widgetDropped(this, 2089, var8);
-              b.field_i = null;
+              DelayedGamePacket.field_i = null;
             } else {
               if (var8.field_m instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.field_m)).widgetDropped(this, param3 + 2090, var8);
-                b.field_i = null;
+                DelayedGamePacket.field_i = null;
               }
             }
           }
@@ -45,7 +45,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -54,7 +54,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         try {
           this.field_v = param6;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "g.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "g.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

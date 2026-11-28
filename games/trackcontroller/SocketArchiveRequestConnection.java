@@ -200,7 +200,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(CachedArchiveSource.b((byte) 77), new Object[]{IntrusiveDequeCursor.a(ClientException.field_e, (byte) 114)}, 7648, "zap");
+                  JavaScriptBridge.callWithArguments(CachedArchiveSource.b((byte) 77), new Object[]{IntrusiveDequeCursor.decodeBase37DisplayName(ClientException.field_e, (byte) 114)}, 7648, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

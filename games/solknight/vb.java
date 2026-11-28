@@ -134,7 +134,7 @@ final class vb extends il {
               LabeledWidgetContainer.field_O = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                wb.a(ia.g(-103), (byte) -79);
+                wb.setAppletStartupMarker(ia.g(-103), (byte) -79);
                 DiskArchiveRequest.field_v = WhirlpoolHasher.field_j;
                 je.a(false);
                 je.field_c = false;

@@ -43,7 +43,7 @@ final class wf {
           var2 = (gi) (aj.field_s.beginForward((byte) 74));
           if (param1 >= -9) {
             var4 = (java.applet.Applet) null;
-            wf.a((byte) -32, (java.applet.Applet) null);
+            wf.setAppletStartupMarker((byte) -32, (java.applet.Applet) null);
           }
           while (var2 != null) {
             if (var2.field_i.isLinked(-115)) {
@@ -61,7 +61,7 @@ final class wf {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

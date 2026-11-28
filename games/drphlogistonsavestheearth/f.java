@@ -169,7 +169,7 @@ final class f extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nb.a(-128), -11455, new Object[]{lf.a(ld.field_b, (byte) 105)}, "zap");
+                  JavaScriptBridge.callWithArguments(nb.a(-128), -11455, new Object[]{lf.decodeBase37DisplayName(ld.field_b, (byte) 105)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;

@@ -4,7 +4,7 @@
 final class kb {
     static boolean field_a;
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_17_0 = null;

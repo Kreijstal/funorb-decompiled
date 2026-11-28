@@ -7,7 +7,7 @@ final class ik {
     static int field_a;
     static int field_c;
 
-    final static int a(int param0, boolean param1, int param2, CharSequence param3) {
+    final static int parseIntInRadix(int param0, boolean param1, int param2, CharSequence param3) {
         int var8 = 0;
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -29,7 +29,7 @@ final class ik {
             param0 <= 36) {
             if (param2 != -6514) {
               var12 = (CharSequence) null;
-              ik.a(-63, false, -47, (CharSequence) null);
+              ik.parseIntInRadix(-63, false, -47, (CharSequence) null);
             }
             var4_int = 0;
             var5 = 0;

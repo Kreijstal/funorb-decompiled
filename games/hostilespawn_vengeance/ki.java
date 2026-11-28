@@ -16,7 +16,7 @@ final class ki {
         }
     }
 
-    final static void a(boolean param0, int param1, String param2, java.awt.Color param3, byte param4) {
+    final static void drawStartupProgressBar(boolean param0, int param1, String param2, java.awt.Color param3, byte param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;

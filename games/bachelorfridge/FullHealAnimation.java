@@ -67,7 +67,7 @@ final class FullHealAnimation extends EventAnimation {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String decodeBase37DisplayName(long param0, int param1) {
         StringBuilder var12 = null;
         StringBuilder discarded$0 = null;
         StringBuilder var13 = null;

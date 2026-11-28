@@ -47,23 +47,23 @@ final class NanoFrameTimer extends FrameTimer {
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
           if (ae.a(-12863)) {
-            oi.field_k.processPointerInput(fc.field_f, ij.field_a, true, 4);
+            oi.field_k.processPointerInput(AccountNameValidationResult.field_f, ij.field_a, true, 4);
             oi.field_k.advanceDialogs(param0 ^ param0);
             while (NamedSpriteLoader.pollKeyEvent(param0 ^ -121)) {
-              oi.field_k.processKeyInput(-81, sg.field_n, ch.field_d);
+              oi.field_k.processKeyInput(-81, GameSessionSummary.field_n, ClientExceptionFactory.field_d);
             }
             return;
           }
           if (null != ub.field_c &&
             ub.field_c.field_c) {
-            GzipDecompressor.b(param0 + 3);
+            GzipDecompressor.restoreWindowedDisplay(param0 + 3);
             oi.field_k.showDialog((UiWidget) (new FullscreenStatusDialog(oi.field_k, SingleChildWidgetContainer.field_w)), (byte) -71);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "kf.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "kf.C(" + param0 + ')');
         }
     }
 
@@ -213,7 +213,7 @@ final class NanoFrameTimer extends FrameTimer {
           } else {
             stackIn_52_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_51_1).append(stackIn_52_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -238,7 +238,7 @@ final class NanoFrameTimer extends FrameTimer {
           }
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "kf.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "kf.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -401,7 +401,7 @@ final class NanoFrameTimer extends FrameTimer {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

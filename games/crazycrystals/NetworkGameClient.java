@@ -607,7 +607,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (eq.field_j == 3 &&
-          ro.a(rb.field_k, ok.field_c, false, FullscreenFocusCanvas.field_a) &&
+          ro.areStartupUiAssetsReady(rb.field_k, ok.field_c, false, FullscreenFocusCanvas.field_a) &&
           ModelMesh.isArchiveReady(FullscreenFocusCanvas.field_a, -38)) {
           sg.a(param1 ^ 15099);
           m.c(29537);

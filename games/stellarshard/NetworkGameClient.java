@@ -467,7 +467,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (DiskCacheWorker.field_f == 3 &&
-          ni.a(ArchiveProvider.field_e, am.field_g, TextFieldValidator.field_i, (byte) -104) &&
+          ni.areStartupUiAssetsReady(ArchiveProvider.field_e, am.field_g, TextFieldValidator.field_i, (byte) -104) &&
           dj.a(am.field_g, (byte) -126)) {
           GrowableIntArray.b(-114);
           SoundCache.a(false);

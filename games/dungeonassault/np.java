@@ -56,7 +56,7 @@ class np extends rj {
         SoftwareRasterizer.restoreClip(this.field_L);
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         long var4 = 0L;
         mm.field_k = true;
         String var2 = "tuhstatbut";
@@ -378,7 +378,7 @@ class np extends rj {
           return (rj) (this);
         }
         var7 = (java.applet.Applet) null;
-        np.a((byte) 33, (java.applet.Applet) null);
+        np.setAppletStartupMarker((byte) 33, (java.applet.Applet) null);
         if (this.field_J == null) {
           return (rj) (this);
         }

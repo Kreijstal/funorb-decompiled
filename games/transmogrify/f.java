@@ -12,7 +12,7 @@ final class f {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        e var4_ref_e = null;
+        SoftwareMesh var4_ref_e = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -26,13 +26,13 @@ final class f {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        e var17 = null;
+        SoftwareMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        e var17Lifetime1;
+        SoftwareMesh var17Lifetime1;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -52,7 +52,7 @@ final class f {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_e = StandardContentDialog.field_eb[var3];
             var17 = var4_ref_e;
-            var4_ref_e.a(22856);
+            var4_ref_e.computeVertexBounds(22856);
             l.a(var3, -87);
             var5 = var4_ref_e.field_t + var4_ref_e.field_P >> 1;
             var6 = var4_ref_e.field_O + var4_ref_e.field_u >> 1;
@@ -106,13 +106,13 @@ final class f {
               GzipDecompressor.field_a[var18] = GzipDecompressor.field_a[var18] + ae.field_a[var15][var18];
             }
             gg.a((byte) 119, rk.field_n, true, false, var17Lifetime1, false, GzipDecompressor.field_a);
-            vd.a(var12Lifetime1, var14, var7Lifetime1, var8Lifetime1, -110, var13Lifetime1, var17Lifetime1, var9Lifetime1);
+            MenuTheme.shadeMeshFacesAndRasterize(var12Lifetime1, var14, var7Lifetime1, var8Lifetime1, -110, var13Lifetime1, var17Lifetime1, var9Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "f.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "f.C(" + param0 + ')');
         }
     }
 

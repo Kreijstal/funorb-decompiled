@@ -7,7 +7,7 @@ class kb extends DualLinkNode {
     static String field_o;
     static tf field_q;
     static int[] field_m;
-    static oh field_n;
+    static GameLoadRequest field_n;
 
     final static tf a(int param0, boolean param1) {
         int var3 = 0;
@@ -51,7 +51,7 @@ class kb extends DualLinkNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

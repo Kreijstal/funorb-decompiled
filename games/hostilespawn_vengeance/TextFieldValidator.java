@@ -120,7 +120,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -110 / ((27 - param0) / 54);
-          stackIn_1_0 = ik.a(10, true, -6514, param1);
+          stackIn_1_0 = ik.parseIntInRadix(10, true, -6514, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

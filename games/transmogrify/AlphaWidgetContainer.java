@@ -21,7 +21,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_v = param0;
           this.field_A = 256;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "gl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -56,7 +56,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var9Lifetime1;
         var10 = Transmogrify.field_A ? 1 : 0;
         try {
-          var7_int = ta.a(0, param5);
+          var7_int = LeaderboardPlayerEntry.alignLengthToEightBytes(0, param5);
           if (null == i.field_a) {
             i.field_a = new java.security.SecureRandom();
           }
@@ -74,21 +74,21 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           pg.field_b.writeBytes((byte) -10, param3, param5, param6);
           pg.field_b.padZerosTo(-30190, var7_int);
           pg.field_b.encryptXtea(var13, 111);
-          if (kd.field_c == null ||
-            !(kd.field_c.payload.length >= 100)) {
-            kd.field_c = new PacketBuffer(100);
+          if (CheckboxStyle.field_c == null ||
+            !(CheckboxStyle.field_c.payload.length >= 100)) {
+            CheckboxStyle.field_c = new PacketBuffer(100);
           }
-          kd.field_c.position = 0;
-          kd.field_c.writeByte(6389, 10);
+          CheckboxStyle.field_c.position = 0;
+          CheckboxStyle.field_c.writeByte(6389, 10);
           var11 = 0;
           var9Lifetime1 = var11;
           while (4 > var11) {
-            kd.field_c.writeInt(-119, var13[var11]);
+            CheckboxStyle.field_c.writeInt(-119, var13[var11]);
             var11++;
           }
-          kd.field_c.writeShort(param5, -159688920);
-          kd.field_c.applyRsa(param2, -119, param1);
-          param4.writeBytes((byte) -29, kd.field_c.payload, kd.field_c.position, 0);
+          CheckboxStyle.field_c.writeShort(param5, -159688920);
+          CheckboxStyle.field_c.applyRsa(param2, -119, param1);
+          param4.writeBytes((byte) -29, CheckboxStyle.field_c.payload, CheckboxStyle.field_c.position, 0);
           param4.writeBytes((byte) -108, pg.field_b.payload, pg.field_b.position, 0);
           if (param0 >= -116) {
             field_B = (pg) null;
@@ -122,7 +122,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

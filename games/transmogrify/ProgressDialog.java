@@ -50,7 +50,7 @@ final class ProgressDialog extends ResizableModalDialog {
           this.field_S = false;
           this.addChild((UiWidget) (this.field_R), (byte) -120);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "sd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "sd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -105,14 +105,14 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static void a(ResourceArchive param0, boolean param1) {
         int var3 = 0;
         int var4 = 0;
-        e var5 = null;
+        SoftwareMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         ResourceArchive var8 = null;
@@ -137,7 +137,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           EditableTextField.field_L = u.a(var11, (byte) 26);
           ae.field_a = new int[var3][];
-          StandardContentDialog.field_eb = new e[var3];
+          StandardContentDialog.field_eb = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
             StandardContentDialog.field_eb[var4] = nb.a(param1, var9);
           }
@@ -146,11 +146,11 @@ final class ProgressDialog extends ResizableModalDialog {
           var4Lifetime1 = var10;
           while (var10 < var3) {
             var5 = StandardContentDialog.field_eb[var10];
-            var5.a(1, -22861, 6, 6, 6);
-            var5.a(22856);
+            var5.scaleVertices(1, -22861, 6, 6, 6);
+            var5.computeVertexBounds(22856);
             var6 = new int[]{var5.field_t + var5.field_P >> 1, var5.field_u + var5.field_O >> 1, var5.field_k + var5.field_i >> 1};
             ae.field_a[var10] = var6;
-            var5.a(-var6[2], -var6[0], -var6[1], (byte) -127);
+            var5.translateVertices(-var6[2], -var6[0], -var6[1], (byte) -127);
             var10++;
           }
           return;
@@ -164,7 +164,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 

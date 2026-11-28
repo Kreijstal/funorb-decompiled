@@ -92,7 +92,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean a(Archive param0, int param1, Archive param2, Archive param3) {
+    final static boolean areStartupUiAssetsReady(Archive param0, int param1, Archive param2, Archive param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         RuntimeException stackIn_19_0 = null;

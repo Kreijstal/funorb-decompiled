@@ -206,7 +206,7 @@ final class ha {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{eh.a(0, cd.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
+                  JavaScriptBridge.callWithArguments(new Object[]{eh.decodeBase37DisplayName(0, cd.field_a)}, "zap", (byte) 111, PasswordValidator.g(-125));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

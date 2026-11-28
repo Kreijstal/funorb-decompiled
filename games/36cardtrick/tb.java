@@ -118,7 +118,7 @@ final class tb implements WidgetRenderer {
           var6 = null;
           if (param1.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param1);
-            var4_long = fe.a(var7, 109);
+            var4_long = fe.encodeBase37AccountName(var7, 109);
           } else {
             var6 = param1;
           }

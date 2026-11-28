@@ -225,7 +225,7 @@ final class ViewportSizingController {
         if (this.field_h > qa.field_p) {
           return false;
         }
-        if (wj.field_o > 0) {
+        if (UsernameLoginCredentials.field_o > 0) {
           return true;
         }
         return false;
@@ -260,7 +260,7 @@ final class ViewportSizingController {
         if (ub.field_c != null) {
           return;
         }
-        if (param0 >= wj.field_o) {
+        if (param0 >= UsernameLoginCredentials.field_o) {
           this.field_g = false;
           if (this.field_g) {
             fieldTemp$1 = this.field_m - 1;
@@ -353,7 +353,7 @@ final class ViewportSizingController {
             } else {
               stackIn_17_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -395,7 +395,7 @@ final class ViewportSizingController {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 

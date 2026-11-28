@@ -141,7 +141,7 @@ final class uc {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (sd.a(37, var3) != 0L) {
+            if (sd.encodeBase37AccountName(37, var3) != 0L) {
               return;
             }
           }

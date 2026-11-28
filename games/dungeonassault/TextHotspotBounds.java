@@ -168,7 +168,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static long a(CharSequence param0, int param1) {
+    final static long encodeBase37AccountName(CharSequence param0, int param1) {
         long stackIn_22_0 = 0L;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;

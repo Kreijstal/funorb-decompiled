@@ -21,7 +21,7 @@ final class we extends IntrusiveNode {
         }
         if (param0 != 29084) {
           CharSequence var2 = (CharSequence) null;
-          we.a((byte) -46, (CharSequence) null, false, -37);
+          we.canParseIntInRadix((byte) -46, (CharSequence) null, false, -37);
         }
         return StandardContentDialog.field_hb;
     }
@@ -30,7 +30,7 @@ final class we extends IntrusiveNode {
         throw new Error();
     }
 
-    final static boolean a(byte param0, CharSequence param1, boolean param2, int param3) {
+    final static boolean canParseIntInRadix(byte param0, CharSequence param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

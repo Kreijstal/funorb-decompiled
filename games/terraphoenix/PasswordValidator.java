@@ -277,7 +277,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_39_0 = var7;
             return stackIn_39_0;
           }
-          FullscreenFocusCanvas.a(param0, 112, var7);
+          FullscreenFocusCanvas.exitFullscreenAndDisposeFrame(param0, 112, var7);
           stackIn_37_0 = null;
           return (java.awt.Frame) (stackIn_37_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -65,7 +65,7 @@ final class mm extends IntrusiveNode {
         throw new Error();
     }
 
-    final static int a(CharSequence param0, boolean param1, int param2, int param3) {
+    final static int parseIntInRadix(CharSequence param0, boolean param1, int param2, int param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

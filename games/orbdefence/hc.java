@@ -11,7 +11,7 @@ final class hc extends IntrusiveNode {
     static RgbSprite field_l;
     static String field_k;
 
-    final static void a(byte param0, boolean param1, String param2, int param3, java.awt.Color param4) {
+    final static void drawStartupProgressBar(byte param0, boolean param1, String param2, int param3, java.awt.Color param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -29,7 +29,7 @@ final class hc extends IntrusiveNode {
         try {
           if (param0 >= -33) {
             var9 = (java.awt.Color) null;
-            hc.a((byte) -33, true, (String) null, -40, (java.awt.Color) null);
+            hc.drawStartupProgressBar((byte) -33, true, (String) null, -40, (java.awt.Color) null);
           }
           try {
             var10 = GameAppletShell.field_f.getGraphics();
@@ -112,7 +112,7 @@ final class hc extends IntrusiveNode {
         field_i = null;
         if (param0 != 31) {
           java.awt.Color var2 = (java.awt.Color) null;
-          hc.a((byte) -112, true, (String) null, 45, (java.awt.Color) null);
+          hc.drawStartupProgressBar((byte) -112, true, (String) null, 45, (java.awt.Color) null);
         }
     }
 

@@ -20,7 +20,7 @@ final class tl implements Runnable {
     static boolean field_l;
     static boolean field_d;
 
-    final static char a(byte param0, char param1) {
+    final static char normalizeAccountNameCharacter(byte param0, char param1) {
         int var2;
         int var3;
         int var2Lifetime1;

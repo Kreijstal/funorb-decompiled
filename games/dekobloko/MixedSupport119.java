@@ -78,7 +78,7 @@ final class MixedSupport119 {
         return stackBooleanLocal1;
     }
 
-    final static boolean computeBoolean1564(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

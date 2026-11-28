@@ -6,7 +6,7 @@ final class tf {
     static int field_a;
     static Sprite[] field_c;
 
-    final static void a(byte param0, PlatformTaskDispatcher param1, java.awt.Frame param2) {
+    final static void exitFullscreenAndDisposeFrame(byte param0, PlatformTaskDispatcher param1, java.awt.Frame param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_11_0 = null;

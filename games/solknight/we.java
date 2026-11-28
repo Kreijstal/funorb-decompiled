@@ -14,7 +14,7 @@ final class we implements WidgetRenderer {
     private int field_b;
     static int field_e;
 
-    final static char a(int param0, char param1) {
+    final static char normalizeAccountNameCharacter(int param0, char param1) {
         int var2;
         int var3;
         var3 = SolKnight.field_L ? 1 : 0;
@@ -532,7 +532,7 @@ final class we implements WidgetRenderer {
           var14 = (be) (stackIn_3_0);
           SoftwareRasterizer.fillRectangle(param4.field_m + param3, param1 + param4.field_j, param4.field_t, param4.field_x, this.field_f);
           if (param0 <= 113) {
-            we.a(-104, 'P');
+            we.normalizeAccountNameCharacter(-104, 'P');
           }
           if (var14 == null) {
           }

@@ -29,16 +29,16 @@ final class dc {
         int var10Lifetime1;
         var12 = Transmogrify.field_A ? 1 : 0;
         try {
-          if (null != sg.field_d) {
-            MouseInputHandler.a((byte) 117);
+          if (null != GameSessionSummary.field_d) {
+            MouseInputHandler.dropDraggedTileOnRack((byte) 117);
           }
-          var2_int = ni.scoreSubmittedWord((byte) -113);
+          var2_int = BorderedTextFieldPainter.scoreSubmittedWord((byte) -113);
           if (var2_int == 0) {
             stackIn_8_0 = !(WordDictionary.field_e);
             WordDictionary.field_e = stackIn_8_0;
             if (WordDictionary.field_e) {
               ByteArrayPoolSupport.a((byte) 115, FullscreenFocusCanvas.field_d[7]);
-              ContentTransitionDialog.field_S.resetSelection(kk.a(param0 + 23327, PacketBuffer.field_j, bk.field_a), 1, (byte) -112, param1);
+              ContentTransitionDialog.field_S.resetSelection(LoginCredentials.a(param0 + 23327, PacketBuffer.field_j, bk.field_a), 1, (byte) -112, param1);
               return;
             }
           }
@@ -58,8 +58,8 @@ final class dc {
             var13 = var16;
             var3 = var13;
             var4 = var3[(2147483647 & bc.field_b) % var16.length];
-            nc.field_t = nc.field_t + var4 * GuestPlayConfirmationForm.field_B;
-            gh.field_l = gh.field_l + var4;
+            PasswordFieldPainter.field_t = PasswordFieldPainter.field_t + var4 * GuestPlayConfirmationForm.field_B;
+            QueuedPayloadRequest.field_l = QueuedPayloadRequest.field_l + var4;
             ByteArrayPoolSupport.a((byte) 123, FullscreenFocusCanvas.field_d[1]);
             var5 = var2_int;
             if (var2_int > 0) {
@@ -86,7 +86,7 @@ final class dc {
               n.submittedWordCount = n.submittedWordCount + 1;
               rb.field_a = rb.field_a + field_a;
               Bzip2State.field_A = 0;
-              eg.field_b = 0;
+              GameSubmissionSupport.field_b = 0;
               field_a = 0;
               var6Lifetime1 = 0;
               if (n.submittedWordCount == 10) {
@@ -126,7 +126,7 @@ final class dc {
                 }
                 var9 = 0;
                 for (var10 = 0; var10 < 12; var10++) {
-                  var11 = od.submissionRack.tiles[var10];
+                  var11 = SoundPlaybackNode.submissionRack.tiles[var10];
                   if (var11 != null) {
                     if (var11.field_l == 9 &&
                       MouseInputHandler.field_c.field_d.indexOf((int) var11.letter) == -1) {
@@ -149,12 +149,12 @@ final class dc {
                   }
                   if (800 > eh.totalScore) {
                     if (400 > eh.totalScore) {
-                      MidiNoteMask.a(17099, false, bd.field_u[9]);
+                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
                     } else {
-                      MidiNoteMask.a(17099, false, bd.field_u[8]);
+                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
                     }
                   } else {
-                    MidiNoteMask.a(17099, false, bd.field_u[7]);
+                    MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
                   }
                   if ((var6Lifetime1 == 0)) {
                     var6Lifetime1++;
@@ -167,12 +167,12 @@ final class dc {
                   }
                   if (800 > eh.totalScore) {
                     if (400 > eh.totalScore) {
-                      MidiNoteMask.a(17099, false, bd.field_u[9]);
+                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[9]);
                     } else {
-                      MidiNoteMask.a(17099, false, bd.field_u[8]);
+                      MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[8]);
                     }
                   } else {
-                    MidiNoteMask.a(17099, false, bd.field_u[7]);
+                    MidiNoteMask.a(17099, false, AlternateUsernameLoginCredentials.field_u[7]);
                   }
                   if (var6Lifetime1 == 0) {
                     var6Lifetime1++;
@@ -193,7 +193,7 @@ final class dc {
                   var8 = 2147483647;
                   var9 = 0;
                   for (var7 = 0; var7 < 12; var7++) {
-                    var14 = od.submissionRack.tiles[var7];
+                    var14 = SoundPlaybackNode.submissionRack.tiles[var7];
                     if (var14 == null) {
                       decompiledFrameCompleted0 = false;
                       break;
@@ -245,7 +245,7 @@ final class dc {
                 var8 = 2147483647;
                 var9 = 0;
                 for (var7 = 0; var7 < 12; var7++) {
-                  var15 = od.submissionRack.tiles[var7];
+                  var15 = SoundPlaybackNode.submissionRack.tiles[var7];
                   if (var15 == null) {
                     break;
                   }
@@ -301,26 +301,26 @@ final class dc {
             }
             if (var6Lifetime1 != 1) {
               if (var6Lifetime1 == 2) {
-                jj.a((byte) 105, 0, FullscreenFocusCanvas.field_d[11]);
-                jj.a((byte) 95, 256, FullscreenFocusCanvas.field_d[8]);
+                jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[11]);
+                jj.playSoundEffect((byte) 95, 256, FullscreenFocusCanvas.field_d[8]);
                 GameApplet.a(256, FullscreenFocusCanvas.field_d[11], (byte) 125, 40);
                 GameApplet.a(0, FullscreenFocusCanvas.field_d[8], (byte) 127, 40);
               } else {
                 if (3 == var6Lifetime1) {
-                  jj.a((byte) 90, 0, FullscreenFocusCanvas.field_d[9]);
+                  jj.playSoundEffect((byte) 90, 0, FullscreenFocusCanvas.field_d[9]);
                   GameApplet.a(256, FullscreenFocusCanvas.field_d[9], (byte) 125, 40);
                 } else {
                   if (var6Lifetime1 == 4) {
-                    jj.a((byte) 85, 0, FullscreenFocusCanvas.field_d[12]);
+                    jj.playSoundEffect((byte) 85, 0, FullscreenFocusCanvas.field_d[12]);
                     GameApplet.a(256, FullscreenFocusCanvas.field_d[12], (byte) 125, 40);
                   } else {
                     if (var6Lifetime1 == 5) {
-                      jj.a((byte) 105, 0, FullscreenFocusCanvas.field_d[10]);
+                      jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[10]);
                       GameApplet.a(256, FullscreenFocusCanvas.field_d[10], (byte) 127, 40);
                     } else {
                       if (var6Lifetime1 > 0) {
-                        jj.a((byte) 115, 0, FullscreenFocusCanvas.field_d[12]);
-                        jj.a((byte) 119, 256, FullscreenFocusCanvas.field_d[10]);
+                        jj.playSoundEffect((byte) 115, 0, FullscreenFocusCanvas.field_d[12]);
+                        jj.playSoundEffect((byte) 119, 256, FullscreenFocusCanvas.field_d[10]);
                         GameApplet.a(256, FullscreenFocusCanvas.field_d[12], (byte) 127, 40);
                         GameApplet.a(0, FullscreenFocusCanvas.field_d[10], (byte) 126, 40);
                       }
@@ -329,7 +329,7 @@ final class dc {
                 }
               }
             } else {
-              jj.a((byte) 78, 0, FullscreenFocusCanvas.field_d[11]);
+              jj.playSoundEffect((byte) 78, 0, FullscreenFocusCanvas.field_d[11]);
               GameApplet.a(256, FullscreenFocusCanvas.field_d[11], (byte) 127, 40);
             }
             if (n.submittedWordCount > 1 &&
@@ -357,7 +357,7 @@ final class dc {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "dc.B(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "dc.B(" + param0 + ',' + param1 + ')');
         }
     }
 

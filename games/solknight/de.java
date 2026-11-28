@@ -28,7 +28,7 @@ final class de {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (ti.a(var4, (byte) 44) != 0L) {
+            if (ti.encodeBase37AccountName(var4, (byte) 44) != 0L) {
               return;
             }
           }
@@ -47,7 +47,7 @@ final class de {
         }
     }
 
-    final static void a(PlatformTaskDispatcher param0, java.awt.Frame param1, byte param2) {
+    final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, java.awt.Frame param1, byte param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_13_0 = null;

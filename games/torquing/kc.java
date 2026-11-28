@@ -232,7 +232,7 @@ final class kc extends am {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -83 / ((param0 - 49) / 60);
-          stackIn_1_0 = ClientException.a(false, param1, true, 10);
+          stackIn_1_0 = ClientException.parseIntInRadix(false, param1, true, 10);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

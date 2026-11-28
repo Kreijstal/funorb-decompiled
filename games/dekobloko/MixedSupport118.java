@@ -353,7 +353,7 @@ final class MixedSupport118 {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", -14541, DraggableWidgetContainer.computeApplet1485(25144), new Object[]{TextLayout.computeString0234(0, GameAssets.longState0046)});
+                  JavaScriptBridge.callWithArguments("zap", -14541, DraggableWidgetContainer.computeApplet1485(25144), new Object[]{TextLayout.decodeBase37DisplayName(0, GameAssets.longState0046)});
                 } catch (java.lang.Throwable caughtParameterLocal33) {
                   caughtExceptionLocal18 = caughtParameterLocal33;
                   throwableLocal24 = caughtExceptionLocal18;

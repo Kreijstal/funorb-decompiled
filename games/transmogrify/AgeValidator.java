@@ -31,7 +31,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -58,7 +58,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_4_0;
           }
           var6 = (CharSequence) ((Object) param1);
-          var3_int = aa.a(97, var6);
+          var3_int = aa.parseDecimalInt(97, var6);
           if (var3_int > 0 &&
             var3_int <= 130) {
             return hi.field_b;
@@ -75,7 +75,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

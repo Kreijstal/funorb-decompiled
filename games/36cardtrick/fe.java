@@ -9,7 +9,7 @@ final class fe {
     static PlatformTask field_c;
     static String field_d;
 
-    final static long a(CharSequence param0, int param1) {
+    final static long encodeBase37AccountName(CharSequence param0, int param1) {
         int var5 = 0;
         long stackIn_24_0 = 0L;
         RuntimeException stackIn_27_0 = null;

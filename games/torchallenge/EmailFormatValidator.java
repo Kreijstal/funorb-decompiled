@@ -156,7 +156,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param0.charAt(var6);
             if (ie.a((byte) 82, (char) var7)) {
-              var8 = DraggableWidgetContainer.a((char) var7, (byte) -111);
+              var8 = DraggableWidgetContainer.normalizeAccountNameCharacter((char) var7, (byte) -111);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
               }

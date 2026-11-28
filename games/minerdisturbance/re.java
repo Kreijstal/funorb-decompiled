@@ -260,7 +260,7 @@ final class re implements uj {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.c(-111), 16715, new Object[]{oh.a(ne.field_Q, 95)});
+                  JavaScriptBridge.callWithArguments("zap", RichTextLayout.c(-111), 16715, new Object[]{oh.decodeBase37DisplayName(ne.field_Q, 95)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

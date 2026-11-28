@@ -260,7 +260,7 @@ final class sl extends IntrusiveNode {
           var6 = null;
           if (param1.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param1);
-            var4_long = ah.a(-97, var7);
+            var4_long = ah.encodeBase37AccountName(-97, var7);
           } else {
             var6 = param1;
           }

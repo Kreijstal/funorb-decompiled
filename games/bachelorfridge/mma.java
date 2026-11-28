@@ -159,7 +159,7 @@ final class mma {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nia.d(-31768), "zap", new Object[]{FullHealAnimation.a(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
+                  JavaScriptBridge.callWithArguments(nia.d(-31768), "zap", new Object[]{FullHealAnimation.decodeBase37DisplayName(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

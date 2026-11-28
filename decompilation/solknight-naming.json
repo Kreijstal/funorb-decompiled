@@ -3140,6 +3140,14 @@
       "renamedSymbol": "M:dd.clearStaticReferences(Z)V"
     },
     {
+      "symbol": "M:de.a(Ldl;Ljava/awt/Frame;B)V",
+      "originalName": "a",
+      "to": "exitFullscreenAndDisposeFrame",
+      "evidence": "Source-purpose review: Waits for the platform fullscreen exit request before hiding and disposing the same frame.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V"
+    },
+    {
       "symbol": "M:df.a(Ljava/lang/String;B)Lqf;",
       "originalName": "a",
       "to": "getValidationStatus",
@@ -6028,6 +6036,14 @@
       "renamedSymbol": "M:la.resetStaticState(B)V"
     },
     {
+      "symbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
+      "originalName": "a",
+      "to": "drawStartupProgressBar",
+      "evidence": "Source-purpose review: Draws the colored startup progress bar and its label to the applet canvas.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V"
+    },
+    {
       "symbol": "M:lb.a(IBI)V",
       "originalName": "a",
       "to": "drawDialogBackground",
@@ -8332,6 +8348,14 @@
       "renamedSymbol": "M:InteractiveWidget.takeFocus(ILUiWidget;)Z"
     },
     {
+      "symbol": "M:pj.a(Lda;ILda;Lda;)Z",
+      "originalName": "a",
+      "to": "areStartupUiAssetsReady",
+      "evidence": "Source-purpose review: Checks whether both common UI archive groups and the button artwork are ready before startup advances.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z"
+    },
+    {
       "symbol": "M:pj.a(ZIII)V",
       "originalName": "a",
       "to": "activateFromInput",
@@ -10180,6 +10204,14 @@
       "renamedSymbol": "M:ti.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+      "originalName": "a",
+      "to": "encodeBase37AccountName",
+      "evidence": "Source-purpose review: Encodes account-name characters as base-37 digits and removes trailing zero digits.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J"
+    },
+    {
       "symbol": "M:tj.a()V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -10298,6 +10330,14 @@
       "evidence": "Source-purpose review: Clears 1 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ub.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:ub.a(IJ)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "decodeBase37DisplayName",
+      "evidence": "Source-purpose review: Decodes a base-37 name to display text and restores word capitalization.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;"
     },
     {
       "symbol": "M:uc.a(I)V",
@@ -10546,6 +10586,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 3 null writes to 2 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish each target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 d21b6358e1447d856af4d8a4f4735d03a56786c5c682131b92076ed361431171.",
       "confidence": "reviewed",
       "renamedSymbol": "M:v.clearStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
+      "originalName": "a",
+      "to": "parseIntInRadix",
+      "evidence": "Source-purpose review: Reads a signed integer in the requested radix and throws a format error for invalid digits, missing digits or overflow.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I"
     },
     {
       "symbol": "M:va.a(B)V",
@@ -10996,6 +11044,14 @@
       "renamedSymbol": "M:wb.encodeCp1252Bytes(ILjava/lang/CharSequence;)[B"
     },
     {
+      "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
+      "originalName": "a",
+      "to": "setAppletStartupMarker",
+      "evidence": "Source-purpose review: Writes the existing launcher startup marker through the applet cookie helper.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V"
+    },
+    {
       "symbol": "M:wc.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -11042,6 +11098,14 @@
       "evidence": "Source-purpose review: Paints the supplied widget at its origin. The base widget chooses when to call the painter and supplies the render flag.",
       "confidence": "reviewed",
       "renamedSymbol": "M:we.paintWidget(BIZILUiWidget;)V"
+    },
+    {
+      "symbol": "M:we.a(IC)C",
+      "originalName": "a",
+      "to": "normalizeAccountNameCharacter",
+      "evidence": "Source-purpose review: Canonicalizes account-name separators, letter case and supported accented characters.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:we.normalizeAccountNameCharacter(IC)C"
     },
     {
       "symbol": "M:wf.a(B)V",
@@ -11098,6 +11162,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 4 null writes to 2 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish each target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 8b75ddb4d5f1cbd46fb1cfd15f05fa58d3fa77f63ab5227d7520588d2291adb7.",
       "confidence": "reviewed",
       "renamedSymbol": "M:wh.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:wi.a(IZLjava/lang/CharSequence;I)Z",
+      "originalName": "a",
+      "to": "canParseIntInRadix",
+      "evidence": "Source-purpose review: Tests whether the text is a signed integer in the requested radix and fits in an int.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z"
     },
     {
       "symbol": "M:wi.b(II)I",
@@ -57812,7 +57884,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#0",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#0",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -57823,7 +57895,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#1",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#1",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -57834,7 +57906,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#2",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#2",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#2",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -57845,7 +57917,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#3",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#3",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#3",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -57856,7 +57928,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#4",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#4",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#4",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -57867,7 +57939,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#5",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#5",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#5",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -57878,7 +57950,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#6",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#6",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#6",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -57889,7 +57961,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#7",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#7",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -57900,7 +57972,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#8",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#8",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -57911,7 +57983,7 @@
     },
     {
       "symbol": "L:de.a(Ldl;Ljava/awt/Frame;B)V#9",
-      "renamedSymbol": "L:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#9",
+      "renamedSymbol": "L:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -91340,7 +91412,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#0",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#0",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#0",
       "originalName": "stackIn_22_0",
       "renamedName": "stackIn_22_0",
       "declaration": {
@@ -91351,7 +91423,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#1",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#1",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#1",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -91362,7 +91434,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#10",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#10",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#10",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -91373,7 +91445,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#11",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#11",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#11",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -91384,7 +91456,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#12",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#12",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#12",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -91395,7 +91467,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#13",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#13",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#13",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -91406,7 +91478,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#14",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#14",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#14",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -91417,7 +91489,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#15",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#15",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#15",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -91428,7 +91500,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#16",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#16",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#16",
       "originalName": "decompiledCaughtParameter2",
       "renamedName": "decompiledCaughtParameter2",
       "declaration": {
@@ -91439,7 +91511,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#2",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#2",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#2",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -91450,7 +91522,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#3",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#3",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#3",
       "originalName": "stackIn_25_1",
       "renamedName": "stackIn_25_1",
       "declaration": {
@@ -91461,7 +91533,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#4",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#4",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#4",
       "originalName": "stackIn_26_2",
       "renamedName": "stackIn_26_2",
       "declaration": {
@@ -91472,7 +91544,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#5",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#5",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -91483,7 +91555,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#6",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#6",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#6",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -91494,7 +91566,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#7",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#7",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#7",
       "originalName": "var5_ref",
       "renamedName": "var5_ref",
       "declaration": {
@@ -91505,7 +91577,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#8",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#8",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#8",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -91516,7 +91588,7 @@
     },
     {
       "symbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#9",
-      "renamedSymbol": "L:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#9",
+      "renamedSymbol": "L:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#9",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -117905,7 +117977,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#0",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#0",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -117916,7 +117988,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#1",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#1",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -117927,7 +117999,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#10",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#10",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -117938,7 +118010,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#2",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#2",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#2",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -117949,7 +118021,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#3",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#3",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#3",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -117960,7 +118032,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#4",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#4",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#4",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -117971,7 +118043,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#5",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#5",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#5",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -117982,7 +118054,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#6",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#6",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#6",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -117993,7 +118065,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#7",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#7",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#7",
       "originalName": "stackIn_25_1",
       "renamedName": "stackIn_25_1",
       "declaration": {
@@ -118004,7 +118076,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#8",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#8",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#8",
       "originalName": "stackIn_26_2",
       "renamedName": "stackIn_26_2",
       "declaration": {
@@ -118015,7 +118087,7 @@
     },
     {
       "symbol": "L:pj.a(Lda;ILda;Lda;)Z#9",
-      "renamedSymbol": "L:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#9",
+      "renamedSymbol": "L:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -138090,7 +138162,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#0",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#0",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -138101,7 +138173,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#1",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#1",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#1",
       "originalName": "stackIn_22_0",
       "renamedName": "stackIn_22_0",
       "declaration": {
@@ -138112,7 +138184,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#10",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#10",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#10",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -138123,7 +138195,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#11",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#11",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -138134,7 +138206,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#2",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#2",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#2",
       "originalName": "stackIn_25_0",
       "renamedName": "stackIn_25_0",
       "declaration": {
@@ -138145,7 +138217,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#3",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#3",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#3",
       "originalName": "stackIn_25_1",
       "renamedName": "stackIn_25_1",
       "declaration": {
@@ -138156,7 +138228,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#4",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#4",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#4",
       "originalName": "stackIn_26_2",
       "renamedName": "stackIn_26_2",
       "declaration": {
@@ -138167,7 +138239,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#5",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#5",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -138178,7 +138250,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#6",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#6",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#6",
       "originalName": "var2_long",
       "renamedName": "var2_long",
       "declaration": {
@@ -138189,7 +138261,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#7",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#7",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#7",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -138200,7 +138272,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#8",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#8",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#8",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -138211,7 +138283,7 @@
     },
     {
       "symbol": "L:ti.a(Ljava/lang/CharSequence;B)J#9",
-      "renamedSymbol": "L:ti.a(Ljava/lang/CharSequence;B)J#9",
+      "renamedSymbol": "L:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#9",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -139773,7 +139845,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#0",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#0",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#0",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -139784,7 +139856,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#1",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#1",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#1",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -139795,7 +139867,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#2",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#2",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#2",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -139806,7 +139878,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#3",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#3",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#3",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -139817,7 +139889,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#4",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#4",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#4",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -139828,7 +139900,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#5",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#5",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#5",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -139839,7 +139911,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#6",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#6",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#6",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -139850,7 +139922,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#7",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#7",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#7",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -139861,7 +139933,7 @@
     },
     {
       "symbol": "L:ub.a(IJ)Ljava/lang/String;#8",
-      "renamedSymbol": "L:ub.a(IJ)Ljava/lang/String;#8",
+      "renamedSymbol": "L:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#8",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -147121,7 +147193,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#0",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#0",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#0",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -147132,7 +147204,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#1",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#1",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#1",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -147143,7 +147215,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#10",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#10",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#10",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -147154,7 +147226,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#11",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#11",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#11",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -147165,7 +147237,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#12",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#12",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#12",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -147176,7 +147248,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#13",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#13",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#13",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -147187,7 +147259,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#14",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#14",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#14",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -147198,7 +147270,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#15",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#15",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#15",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -147209,7 +147281,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#16",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#16",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#16",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -147220,7 +147292,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#2",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#2",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#2",
       "originalName": "stackIn_43_0",
       "renamedName": "stackIn_43_0",
       "declaration": {
@@ -147231,7 +147303,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#3",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#3",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#3",
       "originalName": "stackIn_46_0",
       "renamedName": "stackIn_46_0",
       "declaration": {
@@ -147242,7 +147314,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#4",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#4",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#4",
       "originalName": "stackIn_46_1",
       "renamedName": "stackIn_46_1",
       "declaration": {
@@ -147253,7 +147325,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#5",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#5",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#5",
       "originalName": "stackIn_47_2",
       "renamedName": "stackIn_47_2",
       "declaration": {
@@ -147264,7 +147336,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#6",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#6",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -147275,7 +147347,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#7",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#7",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#7",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -147286,7 +147358,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#8",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#8",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#8",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -147297,7 +147369,7 @@
     },
     {
       "symbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#9",
-      "renamedSymbol": "L:v.a(ILjava/lang/CharSequence;IZ)I#9",
+      "renamedSymbol": "L:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#9",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -151180,7 +151252,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "L:wb.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "L:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -151191,7 +151263,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "L:wb.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "L:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -151202,7 +151274,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;B)V#2",
-      "renamedSymbol": "L:wb.a(Ljava/applet/Applet;B)V#2",
+      "renamedSymbol": "L:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -151213,7 +151285,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;B)V#3",
-      "renamedSymbol": "L:wb.a(Ljava/applet/Applet;B)V#3",
+      "renamedSymbol": "L:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#3",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -151983,7 +152055,7 @@
     },
     {
       "symbol": "L:we.a(IC)C#0",
-      "renamedSymbol": "L:we.a(IC)C#0",
+      "renamedSymbol": "L:we.normalizeAccountNameCharacter(IC)C#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -151994,7 +152066,7 @@
     },
     {
       "symbol": "L:we.a(IC)C#1",
-      "renamedSymbol": "L:we.a(IC)C#1",
+      "renamedSymbol": "L:we.normalizeAccountNameCharacter(IC)C#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -153127,7 +153199,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#0",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#0",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#0",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -153138,7 +153210,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#1",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#1",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#1",
       "originalName": "stackIn_44_0",
       "renamedName": "stackIn_44_0",
       "declaration": {
@@ -153149,7 +153221,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#10",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#10",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#10",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -153160,7 +153232,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#11",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#11",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#11",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -153171,7 +153243,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#12",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#12",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#12",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -153182,7 +153254,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#13",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#13",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#13",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -153193,7 +153265,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#14",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#14",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#14",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -153204,7 +153276,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#15",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#15",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -153215,7 +153287,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#2",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#2",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#2",
       "originalName": "stackIn_47_0",
       "renamedName": "stackIn_47_0",
       "declaration": {
@@ -153226,7 +153298,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#3",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#3",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#3",
       "originalName": "stackIn_47_1",
       "renamedName": "stackIn_47_1",
       "declaration": {
@@ -153237,7 +153309,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#4",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#4",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#4",
       "originalName": "stackIn_48_2",
       "renamedName": "stackIn_48_2",
       "declaration": {
@@ -153248,7 +153320,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#5",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#5",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -153259,7 +153331,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#6",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#6",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#6",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -153270,7 +153342,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#7",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#7",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#7",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -153281,7 +153353,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#8",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#8",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#8",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -153292,7 +153364,7 @@
     },
     {
       "symbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#9",
-      "renamedSymbol": "L:wi.a(IZLjava/lang/CharSequence;I)Z#9",
+      "renamedSymbol": "L:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#9",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -157274,9 +157346,9 @@
     },
     {
       "symbol": "M:de.a(Ldl;Ljava/awt/Frame;B)V",
-      "renamedSymbol": "M:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V",
+      "renamedSymbol": "M:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "exitFullscreenAndDisposeFrame",
       "declaration": {
         "file": "de.java",
         "start": 1673,
@@ -164688,9 +164760,9 @@
     },
     {
       "symbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
-      "renamedSymbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
+      "renamedSymbol": "M:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawStartupProgressBar",
       "declaration": {
         "file": "la.java",
         "start": 5961,
@@ -169484,9 +169556,9 @@
     },
     {
       "symbol": "M:pj.a(Lda;ILda;Lda;)Z",
-      "renamedSymbol": "M:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z",
+      "renamedSymbol": "M:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "areStartupUiAssetsReady",
       "declaration": {
         "file": "pj.java",
         "start": 3389,
@@ -173928,9 +174000,9 @@
     },
     {
       "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
-      "renamedSymbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+      "renamedSymbol": "M:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "encodeBase37AccountName",
       "declaration": {
         "file": "ti.java",
         "start": 3066,
@@ -174280,9 +174352,9 @@
     },
     {
       "symbol": "M:ub.a(IJ)Ljava/lang/String;",
-      "renamedSymbol": "M:ub.a(IJ)Ljava/lang/String;",
+      "renamedSymbol": "M:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "decodeBase37DisplayName",
       "declaration": {
         "file": "ub.java",
         "start": 1238,
@@ -175061,9 +175133,9 @@
     },
     {
       "symbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
-      "renamedSymbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
+      "renamedSymbol": "M:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "parseIntInRadix",
       "declaration": {
         "file": "v.java",
         "start": 248,
@@ -176040,9 +176112,9 @@
     },
     {
       "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
-      "renamedSymbol": "M:wb.a(Ljava/applet/Applet;B)V",
+      "renamedSymbol": "M:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setAppletStartupMarker",
       "declaration": {
         "file": "wb.java",
         "start": 281,
@@ -176194,9 +176266,9 @@
     },
     {
       "symbol": "M:we.a(IC)C",
-      "renamedSymbol": "M:we.a(IC)C",
+      "renamedSymbol": "M:we.normalizeAccountNameCharacter(IC)C",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "normalizeAccountNameCharacter",
       "declaration": {
         "file": "we.java",
         "start": 362,
@@ -176436,9 +176508,9 @@
     },
     {
       "symbol": "M:wi.a(IZLjava/lang/CharSequence;I)Z",
-      "renamedSymbol": "M:wi.a(IZLjava/lang/CharSequence;I)Z",
+      "renamedSymbol": "M:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "canParseIntInRadix",
       "declaration": {
         "file": "wi.java",
         "start": 287,
@@ -185423,7 +185495,7 @@
     },
     {
       "symbol": "P:de.a(Ldl;Ljava/awt/Frame;B)V#0",
-      "renamedSymbol": "P:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#0",
+      "renamedSymbol": "P:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -185434,7 +185506,7 @@
     },
     {
       "symbol": "P:de.a(Ldl;Ljava/awt/Frame;B)V#1",
-      "renamedSymbol": "P:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#1",
+      "renamedSymbol": "P:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -185445,7 +185517,7 @@
     },
     {
       "symbol": "P:de.a(Ldl;Ljava/awt/Frame;B)V#2",
-      "renamedSymbol": "P:de.a(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#2",
+      "renamedSymbol": "P:de.exitFullscreenAndDisposeFrame(LPlatformTaskDispatcher;Ljava/awt/Frame;B)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -200493,7 +200565,7 @@
     },
     {
       "symbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#0",
-      "renamedSymbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#0",
+      "renamedSymbol": "P:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -200504,7 +200576,7 @@
     },
     {
       "symbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#1",
-      "renamedSymbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#1",
+      "renamedSymbol": "P:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -200515,7 +200587,7 @@
     },
     {
       "symbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#2",
-      "renamedSymbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#2",
+      "renamedSymbol": "P:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -200526,7 +200598,7 @@
     },
     {
       "symbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#3",
-      "renamedSymbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#3",
+      "renamedSymbol": "P:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -200537,7 +200609,7 @@
     },
     {
       "symbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#4",
-      "renamedSymbol": "P:la.a(ILjava/awt/Color;IZLjava/lang/String;)V#4",
+      "renamedSymbol": "P:la.drawStartupProgressBar(ILjava/awt/Color;IZLjava/lang/String;)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -213715,7 +213787,7 @@
     },
     {
       "symbol": "P:pj.a(Lda;ILda;Lda;)Z#0",
-      "renamedSymbol": "P:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#0",
+      "renamedSymbol": "P:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -213726,7 +213798,7 @@
     },
     {
       "symbol": "P:pj.a(Lda;ILda;Lda;)Z#1",
-      "renamedSymbol": "P:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#1",
+      "renamedSymbol": "P:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -213737,7 +213809,7 @@
     },
     {
       "symbol": "P:pj.a(Lda;ILda;Lda;)Z#2",
-      "renamedSymbol": "P:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#2",
+      "renamedSymbol": "P:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -213748,7 +213820,7 @@
     },
     {
       "symbol": "P:pj.a(Lda;ILda;Lda;)Z#3",
-      "renamedSymbol": "P:InteractiveWidget.a(LArchive;ILArchive;LArchive;)Z#3",
+      "renamedSymbol": "P:InteractiveWidget.areStartupUiAssetsReady(LArchive;ILArchive;LArchive;)Z#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -225474,7 +225546,7 @@
     },
     {
       "symbol": "P:ti.a(Ljava/lang/CharSequence;B)J#0",
-      "renamedSymbol": "P:ti.a(Ljava/lang/CharSequence;B)J#0",
+      "renamedSymbol": "P:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -225485,7 +225557,7 @@
     },
     {
       "symbol": "P:ti.a(Ljava/lang/CharSequence;B)J#1",
-      "renamedSymbol": "P:ti.a(Ljava/lang/CharSequence;B)J#1",
+      "renamedSymbol": "P:ti.encodeBase37AccountName(Ljava/lang/CharSequence;B)J#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -226211,7 +226283,7 @@
     },
     {
       "symbol": "P:ub.a(IJ)Ljava/lang/String;#0",
-      "renamedSymbol": "P:ub.a(IJ)Ljava/lang/String;#0",
+      "renamedSymbol": "P:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -226222,7 +226294,7 @@
     },
     {
       "symbol": "P:ub.a(IJ)Ljava/lang/String;#1",
-      "renamedSymbol": "P:ub.a(IJ)Ljava/lang/String;#1",
+      "renamedSymbol": "P:ub.decodeBase37DisplayName(IJ)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -228994,7 +229066,7 @@
     },
     {
       "symbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#0",
-      "renamedSymbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#0",
+      "renamedSymbol": "P:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -229005,7 +229077,7 @@
     },
     {
       "symbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#1",
-      "renamedSymbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#1",
+      "renamedSymbol": "P:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -229016,7 +229088,7 @@
     },
     {
       "symbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#2",
-      "renamedSymbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#2",
+      "renamedSymbol": "P:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -229027,7 +229099,7 @@
     },
     {
       "symbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#3",
-      "renamedSymbol": "P:v.a(ILjava/lang/CharSequence;IZ)I#3",
+      "renamedSymbol": "P:v.parseIntInRadix(ILjava/lang/CharSequence;IZ)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -231227,7 +231299,7 @@
     },
     {
       "symbol": "P:wb.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "P:wb.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "P:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -231238,7 +231310,7 @@
     },
     {
       "symbol": "P:wb.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "P:wb.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "P:wb.setAppletStartupMarker(Ljava/applet/Applet;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -231590,7 +231662,7 @@
     },
     {
       "symbol": "P:we.a(IC)C#0",
-      "renamedSymbol": "P:we.a(IC)C#0",
+      "renamedSymbol": "P:we.normalizeAccountNameCharacter(IC)C#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -231601,7 +231673,7 @@
     },
     {
       "symbol": "P:we.a(IC)C#1",
-      "renamedSymbol": "P:we.a(IC)C#1",
+      "renamedSymbol": "P:we.normalizeAccountNameCharacter(IC)C#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -231942,7 +232014,7 @@
     },
     {
       "symbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#0",
-      "renamedSymbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#0",
+      "renamedSymbol": "P:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -231953,7 +232025,7 @@
     },
     {
       "symbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#1",
-      "renamedSymbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#1",
+      "renamedSymbol": "P:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -231964,7 +232036,7 @@
     },
     {
       "symbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#2",
-      "renamedSymbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#2",
+      "renamedSymbol": "P:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -231975,7 +232047,7 @@
     },
     {
       "symbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#3",
-      "renamedSymbol": "P:wi.a(IZLjava/lang/CharSequence;I)Z#3",
+      "renamedSymbol": "P:wi.canParseIntInRadix(IZLjava/lang/CharSequence;I)Z#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -239465,7 +239537,7 @@
       "original": "ab.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "6ab4bb6f94db54d68bac6d9765f0c8142e09d7a7419a4d0fb1f34099d1cc9421",
-      "outputSha256": "992b5515c45fd248cfdce4c68c82552635d29e3ac528b29ff05bbe4caa800c97",
+      "outputSha256": "06c900933af02eafec01a4efdeaa27c71c0b4f5354d94aba093bf588e5e0aaca",
       "edits": [
         {
           "start": 72,
@@ -241151,6 +241223,13 @@
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "InteractiveWidget"
+        },
+        {
+          "start": 24510,
+          "end": 24511,
+          "symbol": "M:pj.a(Lda;ILda;Lda;)Z",
+          "original": "a",
+          "renamed": "areStartupUiAssetsReady"
         },
         {
           "start": 24512,
@@ -257054,7 +257133,7 @@
       "original": "de.java",
       "renamed": "de.java",
       "inputSha256": "7c760b796968d9507431228c6d0f76eedb222cfe6e4a4a5cc14556aba18b2dd1",
-      "outputSha256": "2f15f01fda97e08434ddb0d833252d6cb465d7f5281a1a226016eaece5423986",
+      "outputSha256": "76a08287a1d166e01ac857edd25710bcef05e24054e424aee56af0663f209764",
       "edits": [
         {
           "start": 132,
@@ -257078,6 +257157,13 @@
           "renamed": "Archive"
         },
         {
+          "start": 957,
+          "end": 958,
+          "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+          "original": "a",
+          "renamed": "encodeBase37AccountName"
+        },
+        {
           "start": 1482,
           "end": 1484,
           "symbol": "C:fc",
@@ -257090,6 +257176,13 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 1673,
+          "end": 1674,
+          "symbol": "M:de.a(Ldl;Ljava/awt/Frame;B)V",
+          "original": "a",
+          "renamed": "exitFullscreenAndDisposeFrame"
         },
         {
           "start": 1675,
@@ -262562,7 +262655,7 @@
       "original": "ec.java",
       "renamed": "DualLinkNode.java",
       "inputSha256": "b77d95d66dc9e215e3b7b3c7035314fdc9a4089b2e9d1a7cd2a79474b08f16a6",
-      "outputSha256": "f21ef75219fe57633fb3c46be8aae6f1676e6abc9217373d3e27045c7a4af8b0",
+      "outputSha256": "38b6fce8a65b7d79d0ca668e118790672a5dcebfb4ccca8b2533a677422e7fe3",
       "edits": [
         {
           "start": 44,
@@ -262822,6 +262915,13 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4273,
+          "end": 4274,
+          "symbol": "M:wi.a(IZLjava/lang/CharSequence;I)Z",
+          "original": "a",
+          "renamed": "canParseIntInRadix"
         },
         {
           "start": 4781,
@@ -264541,7 +264641,7 @@
       "original": "fc.java",
       "renamed": "MusicPatch.java",
       "inputSha256": "2b90c80230c0414dd2da4298b587fdf01f1e785e6a737c77d14940642416e65a",
-      "outputSha256": "60454af7553bbf3bafe34a8590c9081c404f651266f1c20e97f64d5390a3b6b4",
+      "outputSha256": "e50569d4f7963c80db92b66db1ec46003d685e3eda3ce9670d7d8f6262b34f8a",
       "edits": [
         {
           "start": 50,
@@ -265263,6 +265363,13 @@
           "symbol": "M:fd.a(ILjava/applet/Applet;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/Object;",
           "original": "a",
           "renamed": "callWithArguments"
+        },
+        {
+          "start": 6081,
+          "end": 6082,
+          "symbol": "M:ub.a(IJ)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "decodeBase37DisplayName"
         },
         {
           "start": 6088,
@@ -273546,7 +273653,7 @@
       "original": "gh.java",
       "renamed": "gh.java",
       "inputSha256": "6aeebdc0ac24e7696c6eaf66e804b91fc0f4aa5be26f6a73c2e7d09b4235a765",
-      "outputSha256": "0186864b342ccb63b35d48e1465e566a587ceb3dc0ac7bbfd2d713a62a904257",
+      "outputSha256": "b51bea0b220035be079f90184567fc3bf439aa85e48635d050107ffe55ba241c",
       "edits": [
         {
           "start": 61,
@@ -273659,6 +273766,20 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4465,
+          "end": 4466,
+          "symbol": "M:ub.a(IJ)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "decodeBase37DisplayName"
+        },
+        {
+          "start": 4475,
+          "end": 4476,
+          "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+          "original": "a",
+          "renamed": "encodeBase37AccountName"
         },
         {
           "start": 5086,
@@ -285273,7 +285394,7 @@
       "original": "ii.java",
       "renamed": "IterableNodeHashTable.java",
       "inputSha256": "601593c968c4417fadd37af4b3756c9cbd3019ce3d3aa8a7a050b258be17681d",
-      "outputSha256": "c56ddc1af3c65f9ccfaf2131dcdf78baaf84ad9c8bd466bb4febafec8c28aa20",
+      "outputSha256": "db0a29f3834b3f36d8a7f3b7d7ef6ac41ea2aa3ec3584974df60ade71e4d7f67",
       "edits": [
         {
           "start": 71,
@@ -285918,6 +286039,13 @@
           "symbol": "F:nj.field_c:I",
           "original": "field_c",
           "renamed": "status"
+        },
+        {
+          "start": 6763,
+          "end": 6764,
+          "symbol": "M:de.a(Ldl;Ljava/awt/Frame;B)V",
+          "original": "a",
+          "renamed": "exitFullscreenAndDisposeFrame"
         },
         {
           "start": 7362,
@@ -286711,7 +286839,7 @@
       "original": "il.java",
       "renamed": "il.java",
       "inputSha256": "c7c2ece865dfa4b799c6033673a81a522340e1e59af65d0f6adf5d80e841dfbe",
-      "outputSha256": "e5368b7e14f6fff47de36e39357d0b4caeeaf1a1324666e4cf5d9a4b939f10ff",
+      "outputSha256": "4297ca7aba9b7d3f90fe7363e4ac5dc2ab3f94dce414cbeed5af7d350a1451fe",
       "edits": [
         {
           "start": 97,
@@ -286726,6 +286854,13 @@
           "symbol": "M:il.c(I)V",
           "original": "c",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 603,
+          "end": 604,
+          "symbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
+          "original": "a",
+          "renamed": "parseIntInRadix"
         },
         {
           "start": 1092,
@@ -288282,7 +288417,7 @@
       "original": "jg.java",
       "renamed": "FullscreenFocusCanvas.java",
       "inputSha256": "052dae4ac437f7c6d266e8045be961ca6ae9b39b2b2d9c1248b0f9ffbc261f04",
-      "outputSha256": "4888f10417e8669a2fb34c517325b21c5c57d47cf599aa09d45f8add64f65a86",
+      "outputSha256": "3d5c6bc0bf0156c97574dd757f13b447d0842db55b68237f24e6311d8086d4e0",
       "edits": [
         {
           "start": 50,
@@ -288390,6 +288525,13 @@
           "renamed": "PlatformTaskDispatcher"
         },
         {
+          "start": 1777,
+          "end": 1778,
+          "symbol": "M:de.a(Ldl;Ljava/awt/Frame;B)V",
+          "original": "a",
+          "renamed": "exitFullscreenAndDisposeFrame"
+        },
+        {
           "start": 1884,
           "end": 1886,
           "symbol": "C:fc",
@@ -288430,6 +288572,13 @@
           "symbol": "C:c",
           "original": "c",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 4004,
+          "end": 4005,
+          "symbol": "M:we.a(IC)C",
+          "original": "a",
+          "renamed": "normalizeAccountNameCharacter"
         },
         {
           "start": 4686,
@@ -295022,7 +295171,7 @@
       "original": "la.java",
       "renamed": "la.java",
       "inputSha256": "8c670fdf2a16e8de2f320637e9b237c2bc2bbb7fcac35522ad67eb2f65722560",
-      "outputSha256": "0c3d86513d1847a1361f32464e202519565555b534f425daab053ba57146e181",
+      "outputSha256": "d0367c016eb539025f46764d80a2740bbe10864825ee74ae6fcbb110d3b3dcd1",
       "edits": [
         {
           "start": 61,
@@ -295179,6 +295328,13 @@
           "renamed": "MidiNoteMask"
         },
         {
+          "start": 5961,
+          "end": 5962,
+          "symbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "drawStartupProgressBar"
+        },
+        {
           "start": 6605,
           "end": 6607,
           "symbol": "C:dc",
@@ -295219,6 +295375,13 @@
           "symbol": "C:rc",
           "original": "rc",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 7512,
+          "end": 7513,
+          "symbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "drawStartupProgressBar"
         },
         {
           "start": 7855,
@@ -317726,7 +317889,7 @@
       "original": "nc.java",
       "renamed": "IntrusiveDeque.java",
       "inputSha256": "97f7aeb64279b9d40fea2cba11a494523d3d2d659b20b5f7f2eb0e9f0c858852",
-      "outputSha256": "e911199dbcc3fa4389016e617b4f36191a1da6e30730317714e4e82b7aeeda64",
+      "outputSha256": "0587947eb120097f368f0c5a675f2a56dce3f18a3ff239e41522c39b85bad4b6",
       "edits": [
         {
           "start": 50,
@@ -318680,6 +318843,13 @@
           "symbol": "C:kj",
           "original": "kj",
           "renamed": "RichTextWidget"
+        },
+        {
+          "start": 8660,
+          "end": 8661,
+          "symbol": "M:la.a(ILjava/awt/Color;IZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "drawStartupProgressBar"
         },
         {
           "start": 8674,
@@ -324745,7 +324915,7 @@
       "original": "pb.java",
       "renamed": "pb.java",
       "inputSha256": "b81998abd540e5abd4d52f7d0ed3e10d54254a8ed06a0c77d6e49d920303a858",
-      "outputSha256": "3a328eddbd3e5341fc66d5b483800de13a1904d725d4fcdfb343564353260da1",
+      "outputSha256": "1855229c28db69f81db9665c1fabdd6fc94ee13634fdeec435e119494043da5c",
       "edits": [
         {
           "start": 64,
@@ -324935,6 +325105,13 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 4354,
+          "end": 4355,
+          "symbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
+          "original": "a",
+          "renamed": "parseIntInRadix"
         },
         {
           "start": 4876,
@@ -326083,7 +326260,7 @@
       "original": "pj.java",
       "renamed": "InteractiveWidget.java",
       "inputSha256": "a5ce8d6257f25e1b9b27923911847cc49743c6609236a789fbfb9ec249daafac",
-      "outputSha256": "c097912bf0a6dd84306a92c6d2a13ff8fa7d1451f2d406d6da8fca816c48d491",
+      "outputSha256": "55bd304c3c1da382d80fd23bfc53573d6e76fd87ae130bf93805c39822f24c24",
       "edits": [
         {
           "start": 65,
@@ -326266,6 +326443,13 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 3389,
+          "end": 3390,
+          "symbol": "M:pj.a(Lda;ILda;Lda;)Z",
+          "original": "a",
+          "renamed": "areStartupUiAssetsReady"
         },
         {
           "start": 3391,
@@ -326931,7 +327115,7 @@
       "original": "pk.java",
       "renamed": "ValidationStatusWidget.java",
       "inputSha256": "a26d53454b822ba7556574684282507cd657831d865a2c3f7e44b1253859953f",
-      "outputSha256": "7bf40e8ad02b619f775319bb8dc74e96496f5653ec241315cc53066882c2645e",
+      "outputSha256": "18712e20865e8df46a6f08ebc0525efac4a35722dcf8639cb4e9e3fdf5e52993",
       "edits": [
         {
           "start": 50,
@@ -326967,6 +327151,13 @@
           "symbol": "C:oe",
           "original": "oe",
           "renamed": "FieldValidator"
+        },
+        {
+          "start": 317,
+          "end": 318,
+          "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "setAppletStartupMarker"
         },
         {
           "start": 388,
@@ -340662,7 +340853,7 @@
       "original": "rj.java",
       "renamed": "FrameTimer.java",
       "inputSha256": "6ec49e9f13792428261106edee04bf9acd4e83aa76b77f3f73fd6382cef4343b",
-      "outputSha256": "78fea94322000ac540b3865048c461a082f215400b8469fbb46a7a685d495cb2",
+      "outputSha256": "1537d65e3f119f5a64fd40f6b4c5010c97c898c9f7e02e52723ca1dc0b9c81b0",
       "edits": [
         {
           "start": 53,
@@ -340754,6 +340945,13 @@
           "symbol": "M:rj.b(I)V",
           "original": "b",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 1330,
+          "end": 1331,
+          "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+          "original": "a",
+          "renamed": "encodeBase37AccountName"
         },
         {
           "start": 2199,
@@ -347778,7 +347976,7 @@
       "original": "ti.java",
       "renamed": "ti.java",
       "inputSha256": "5c1f59183bfa61f648d04a6a5a4904565aed10d193e9a193103bca290c592fae",
-      "outputSha256": "bb8421dde5b72f85ff993ea8b8bc98082545746ff0d39ce00a7ddf2da946c7f2",
+      "outputSha256": "7b475e64ec0ccf6335ba3d193789176e0d33c1953c9fb2925dbda82db579c59f",
       "edits": [
         {
           "start": 117,
@@ -347821,6 +348019,13 @@
           "symbol": "M:ti.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 3066,
+          "end": 3067,
+          "symbol": "M:ti.a(Ljava/lang/CharSequence;B)J",
+          "original": "a",
+          "renamed": "encodeBase37AccountName"
         },
         {
           "start": 5026,
@@ -348882,7 +349087,7 @@
       "original": "ub.java",
       "renamed": "ub.java",
       "inputSha256": "90d9ed2a4cdc807ff505509745e2e122627aa886bb3c3731891eff9a19cbb379",
-      "outputSha256": "23a59fe53040795565fa9b13e643dc336287749e5434c60c8e552b20811b9ff4",
+      "outputSha256": "016b4ba1c5323ece490c1e616567f955b4c26d2daff2f36fbb4563b3dd05d913",
       "edits": [
         {
           "start": 106,
@@ -349030,6 +349235,13 @@
           "symbol": "M:fc.a(Ljava/lang/Throwable;Ljava/lang/String;)Lve;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 1238,
+          "end": 1239,
+          "symbol": "M:ub.a(IJ)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "decodeBase37DisplayName"
         },
         {
           "start": 1928,
@@ -355003,7 +355215,7 @@
       "original": "v.java",
       "renamed": "v.java",
       "inputSha256": "da44a80cef0a93ac006fce9c69dcb56c540951a68ae58201662e49ae93a47cc7",
-      "outputSha256": "a315349867e564692ba3c783f4084159e1e7ee38f3e0ec5a256b9ee3938603e6",
+      "outputSha256": "bc34cb6bdc3ae9f9e7fc7d33c5b23a35fa4ab064368b60d89ab096c493250bc9",
       "edits": [
         {
           "start": 141,
@@ -355018,6 +355230,13 @@
           "symbol": "C:ii",
           "original": "ii",
           "renamed": "IterableNodeHashTable"
+        },
+        {
+          "start": 248,
+          "end": 249,
+          "symbol": "M:v.a(ILjava/lang/CharSequence;IZ)I",
+          "original": "a",
+          "renamed": "parseIntInRadix"
         },
         {
           "start": 3045,
@@ -355600,7 +355819,7 @@
       "original": "vb.java",
       "renamed": "vb.java",
       "inputSha256": "e5ce814ff278fbfd77fcb4a92f98617cd24c7364dccd4c679554d6c23c34489e",
-      "outputSha256": "599e8a3e64337866e3f12ccb7cbfe849c94b2d0dabd010d94f08cc9f324a661f",
+      "outputSha256": "47c49c52e8a4b413db302af5c4c136d9d5b08f7a45284c45b65758ed4b837741",
       "edits": [
         {
           "start": 77,
@@ -356070,6 +356289,13 @@
           "symbol": "C:ke",
           "original": "ke",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 4941,
+          "end": 4942,
+          "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "setAppletStartupMarker"
         },
         {
           "start": 4984,
@@ -359546,8 +359772,15 @@
       "original": "wb.java",
       "renamed": "wb.java",
       "inputSha256": "4b654d0fdfeca8b641fc6828aeb078086644b8c8423d302c73c722232d0e13e7",
-      "outputSha256": "55415bf6a2b8d3d4c2fb48daac3e409e5f9c15dc797cf3f829f7e605428d1caa",
+      "outputSha256": "03e73169aa0284e4f1fba76ce5f3c3ee612e35fc056a1593d6df7f888cb6b4c8",
       "edits": [
+        {
+          "start": 281,
+          "end": 282,
+          "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "setAppletStartupMarker"
+        },
         {
           "start": 333,
           "end": 335,
@@ -359589,6 +359822,13 @@
           "symbol": "M:wb.a(ILjava/lang/CharSequence;)[B",
           "original": "a",
           "renamed": "encodeCp1252Bytes"
+        },
+        {
+          "start": 1392,
+          "end": 1393,
+          "symbol": "M:wb.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "setAppletStartupMarker"
         },
         {
           "start": 5223,
@@ -359885,7 +360125,7 @@
       "original": "we.java",
       "renamed": "we.java",
       "inputSha256": "be7b67355e5c97c2f8ee560c01b592b1748dd774d4544a3c72f8f83728d7c5a0",
-      "outputSha256": "8d4077c73de8bd3a54e2bbf386f2e69d7069d70f0fd5e963f0ebdd74b5cd9ff5",
+      "outputSha256": "05ec77bdf1d8489618a7d301f563512a2b745ac120b865e1c782cb56e4e87e6d",
       "edits": [
         {
           "start": 64,
@@ -359900,6 +360140,13 @@
           "symbol": "C:mg",
           "original": "mg",
           "renamed": "BitmapFont"
+        },
+        {
+          "start": 362,
+          "end": 363,
+          "symbol": "M:we.a(IC)C",
+          "original": "a",
+          "renamed": "normalizeAccountNameCharacter"
         },
         {
           "start": 5701,
@@ -362233,6 +362480,13 @@
           "renamed": "fillRectangle"
         },
         {
+          "start": 21692,
+          "end": 21693,
+          "symbol": "M:we.a(IC)C",
+          "original": "a",
+          "renamed": "normalizeAccountNameCharacter"
+        },
+        {
           "start": 21887,
           "end": 21889,
           "symbol": "C:mi",
@@ -362745,7 +362999,7 @@
       "original": "wi.java",
       "renamed": "wi.java",
       "inputSha256": "07778eef647b4ee9b1b41a7d31c6b6ba8c4848e5738234278a1f31e6ff0c4ab3",
-      "outputSha256": "99b8901922f02b7f812fdf0c8a7fc8ff513b8d6b65c0484d77aa483435a0600e",
+      "outputSha256": "c4177a9f1fe27fb26187e4291505b383d6f3ca1a355412aa468c6f0e79fc0a74",
       "edits": [
         {
           "start": 61,
@@ -362760,6 +363014,13 @@
           "symbol": "C:o",
           "original": "o",
           "renamed": "Sprite"
+        },
+        {
+          "start": 287,
+          "end": 288,
+          "symbol": "M:wi.a(IZLjava/lang/CharSequence;I)Z",
+          "original": "a",
+          "renamed": "canParseIntInRadix"
         },
         {
           "start": 2975,
@@ -363047,10 +363308,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/solknight"
     },
-    "rulesSha256": "3e7b1886a3d01ae758ba90e7c3f02a13e396a9e23df9bb79de42ecf72d6804e2",
+    "rulesSha256": "c330400b76add242cc2dd7fba159e2451e824e6a00e2c345aed997cbe365bbce",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ae5b664ddf5bd1b4183b790eaf00a0a79094cc42c115d74a46be3e1fd330195e",
-    "outputTreeSha256": "4602fe2c9ffb0c692f2c8c6084baaef70a26f0d8cfb17f45e397be3411a83805",
+    "outputTreeSha256": "e7305de1b69f2258b488b506c502a00fb1b1b8e1b43d0c5cb80d591fdc053f35",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

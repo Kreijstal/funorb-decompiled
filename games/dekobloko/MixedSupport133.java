@@ -42,7 +42,7 @@ final class MixedSupport133 {
         }
     }
 
-    final static char computeCharacter1678(int integerArgument1, char characterArgument2) {
+    final static char normalizeAccountNameCharacter(int integerArgument1, char characterArgument2) {
         int integerLocal1;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;

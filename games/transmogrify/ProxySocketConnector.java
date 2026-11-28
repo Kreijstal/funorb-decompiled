@@ -9,7 +9,7 @@ final class ProxySocketConnector extends SocketConnector {
     static String field_g;
     static boolean field_h;
 
-    final static int a(int param0, String param1, String param2, int param3, int param4, boolean param5, String param6) {
+    final static int advanceAccountLogin(int param0, String param1, String param2, int param3, int param4, boolean param5, String param6) {
         hg var7 = null;
         RuntimeException var7_ref = null;
         hg var8 = null;
@@ -52,7 +52,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -60,7 +60,7 @@ final class ProxySocketConnector extends SocketConnector {
         try {
           this.field_f = java.net.ProxySelector.getDefault();
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "nl.<init>()");
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "nl.<init>()");
         }
     }
 
@@ -145,7 +145,7 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -241,11 +241,11 @@ final class ProxySocketConnector extends SocketConnector {
           } else {
             stackIn_48_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static void a(byte param0) {
+    final static void handleContactUpdatePacket(byte param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_15_0 = 0;
@@ -271,12 +271,12 @@ final class ProxySocketConnector extends SocketConnector {
           var1 = WordLanguage.field_l;
           var2 = var1.readUnsignedByte((byte) 29);
           if (param0 != -7) {
-            ProxySocketConnector.d(-7);
+            ProxySocketConnector.clearProxyConnectorStaticState(-7);
           }
           if (var2 == 0) {
             if (rb.field_b == null) {
-              rb.field_b = new wb(128);
-              fc.field_d = 0;
+              rb.field_b = new SecondaryLinkHashTable(128);
+              AccountNameValidationResult.field_d = 0;
             }
             stackIn_15_0 = (1 != var1.readUnsignedByte((byte) 113)) ? 0 : 1;
             var3_int = stackIn_15_0;
@@ -293,14 +293,14 @@ final class ProxySocketConnector extends SocketConnector {
             if (null == var5_ref) {
               var5_ref = SingleChildWidgetContainer.b(var6_ref, (byte) 51);
               if (null != var5_ref) {
-                rb.field_b.a(19200, (long)var7_ref.hashCode(), var5_ref);
+                rb.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
               }
             }
             if (var5_ref == null) {
               var5_ref = new uk();
-              rb.field_b.a(19200, (long)var7_ref.hashCode(), var5_ref);
-              fieldTemp$1 = fc.field_d;
-              fc.field_d = fc.field_d + 1;
+              rb.field_b.put(19200, (long)var7_ref.hashCode(), var5_ref);
+              fieldTemp$1 = AccountNameValidationResult.field_d;
+              AccountNameValidationResult.field_d = AccountNameValidationResult.field_d + 1;
               var5_ref.field_hb = fieldTemp$1;
               Bzip2State.field_C.addLast(var5_ref, param0 - 84);
             }
@@ -327,13 +327,13 @@ final class ProxySocketConnector extends SocketConnector {
             }
             ContextualRuntimeException.field_c = 1;
             var3 = var1.readString(12248);
-            bd.field_v = ((String) (var3)).intern();
+            AlternateUsernameLoginCredentials.field_v = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte((byte) 37);
             wc.a(param0 + 9, var4);
             return;
           }
           if (LetterTile.field_u == null) {
-            LetterTile.field_u = new wb(128);
+            LetterTile.field_u = new SecondaryLinkHashTable(128);
             DraggableWidgetContainer.field_A = 0;
           }
           var3Lifetime1 = var1.readString(12248);
@@ -346,12 +346,12 @@ final class ProxySocketConnector extends SocketConnector {
           if (var6 == null) {
             var6 = ModalDialog.a(param0 ^ -111, var5);
             if (null != var6) {
-              LetterTile.field_u.a(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
+              LetterTile.field_u.put(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
             }
           }
           if (null == var6) {
             var6 = new uk();
-            LetterTile.field_u.a(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
+            LetterTile.field_u.put(19200, (long)BitPacketBuffer.normalizePlayerName((byte) -128, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), var6);
             fieldTemp$0 = DraggableWidgetContainer.field_A;
             DraggableWidgetContainer.field_A = DraggableWidgetContainer.field_A + 1;
             var6.field_hb = fieldTemp$0;
@@ -365,7 +365,7 @@ final class ProxySocketConnector extends SocketConnector {
           var6.unlink(param0 + 12);
           var7 = (uk) (PacketBuffer.field_k.beginForward((byte) -95));
           while (var7 != null) {
-            if (fc.a((byte) 118, var7, var6)) {
+            if (AccountNameValidationResult.compareContactOrder((byte) 118, var7, var6)) {
               var7 = (uk) (PacketBuffer.field_k.nextForward(true));
               if (var8 == 0) {
                 continue;
@@ -384,7 +384,7 @@ final class ProxySocketConnector extends SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "nl.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "nl.C(" + param0 + ')');
         }
     }
 
@@ -520,11 +520,11 @@ final class ProxySocketConnector extends SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
           decompiledCaughtException = decompiledCaughtParameter3;
           var2 = (RuntimeException) (Object) decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "nl.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "nl.D(" + param0 + ')');
         }
     }
 
-    public static void d(int param0) {
+    public static void clearProxyConnectorStaticState(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -536,7 +536,7 @@ final class ProxySocketConnector extends SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "nl.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "nl.E(" + param0 + ')');
         }
     }
 

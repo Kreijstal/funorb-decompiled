@@ -93,7 +93,7 @@ final class Bzip2State {
           if (param0 != -117) {
             Bzip2State.clearStaticReferences(68);
           }
-          stackIn_3_0 = AgeValidator.a(10, param1, -18, true);
+          stackIn_3_0 = AgeValidator.canParseIntInRadix(10, param1, -18, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

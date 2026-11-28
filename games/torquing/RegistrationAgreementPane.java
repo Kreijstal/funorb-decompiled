@@ -49,7 +49,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         }
     }
 
-    final static void a(int param0, java.awt.Color param1, boolean param2, byte param3, String param4) {
+    final static void drawStartupProgressBar(int param0, java.awt.Color param1, boolean param2, byte param3, String param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;

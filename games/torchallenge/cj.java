@@ -15,7 +15,7 @@ final class cj {
     static PcmSample[] field_h;
     static boolean field_e;
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

@@ -8,7 +8,7 @@ final class tb {
     static int[] field_d;
     static Sprite[] field_b;
 
-    final static void a(kk param0, int param1, boolean param2, boolean param3, int param4) {
+    final static void a(LoginCredentials param0, int param1, boolean param2, boolean param3, int param4) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -17,7 +17,7 @@ final class tb {
         RuntimeException var5 = null;
         int var6 = 0;
         String var7 = null;
-        kk var8 = null;
+        LoginCredentials var8 = null;
         try {
           mf.field_c[0] = d.field_c.nextInt();
           mf.field_c[1] = d.field_c.nextInt();
@@ -30,7 +30,7 @@ final class tb {
           d.field_d.writeInt(-103, mf.field_c[3]);
           AppletSessionCookieWriter.appendCachedClientSeed(d.field_d, true);
           d.field_d.writeShort(param1, -159688920);
-          param0.a((byte) -115, d.field_d);
+          param0.writeCredentials((byte) -115, d.field_d);
           LoginPanel.field_D.position = 0;
           if (param3) {
             LoginPanel.field_D.writeByte(6389, 18);
@@ -40,7 +40,7 @@ final class tb {
           LoginPanel.field_D.position = LoginPanel.field_D.position + 2;
           var5_int = LoginPanel.field_D.position;
           LoginPanel.field_D.writeInt(-102, DiskArchiveRequest.field_w);
-          LoginPanel.field_D.writeLong(1908720528, qb.field_k);
+          LoginPanel.field_D.writeLong(1908720528, AsyncUrlDownload.field_k);
           var6 = 0;
           if (MidiNoteMask.field_g) {
             var6 = var6 | 1;
@@ -51,12 +51,12 @@ final class tb {
           if (param2) {
             var6 = var6 | 8;
           }
-          if (null != e.field_I) {
+          if (null != SoftwareMesh.field_I) {
             var6 = var6 | 16;
           }
           if (param4 < 25) {
-            var8 = (kk) null;
-            tb.a((kk) null, -124, true, true, 31);
+            var8 = (LoginCredentials) null;
+            tb.a((LoginCredentials) null, -124, true, true, 31);
           }
           LoginPanel.field_D.writeByte(6389, var6);
           var7 = wk.readSavedAppletSettings(AppletHostLookup.getActiveApplet(99), (byte) -45);
@@ -64,8 +64,8 @@ final class tb {
             var7 = "";
           }
           LoginPanel.field_D.writeString(-116, var7);
-          if (e.field_I != null) {
-            LoginPanel.field_D.writePrefixedString(e.field_I, 127);
+          if (SoftwareMesh.field_I != null) {
+            LoginPanel.field_D.writePrefixedString(SoftwareMesh.field_I, 127);
           }
           bj.a(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -116, d.field_d);
           LoginPanel.field_D.backpatchShortLength(-120, LoginPanel.field_D.position - var5_int);
@@ -81,7 +81,7 @@ final class tb {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class tb {
         field_b = null;
     }
 
-    final static void a(java.applet.Applet param0, boolean param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, boolean param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;
@@ -106,7 +106,7 @@ final class tb {
           var4 = -1L;
           hi.a(0, var4, var2, var3, param0);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "tb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "tb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

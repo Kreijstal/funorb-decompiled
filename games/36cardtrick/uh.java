@@ -87,7 +87,7 @@ final class uh extends IntrusiveNode {
         }
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;

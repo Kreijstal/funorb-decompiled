@@ -82,7 +82,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             field_a = -111;
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "jd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "jd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ')');
         }
     }
 
@@ -148,13 +148,13 @@ final class ProxyAuthenticationRequiredException extends IOException {
             stackIn_3_0 = -40;
             return stackIn_3_0;
           }
-          if (null == nk.field_b &&
+          if (null == LoginCredentialType.field_b &&
             !gk.a(false, 127)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
           if (InteractiveWidget.field_z == GuestPlayConfirmationForm.field_y) {
-            ch.field_f = null;
+            ClientExceptionFactory.field_f = null;
             LoginPanel.field_D.position = 0;
             if (param3 != null) {
               var9 = 0;
@@ -167,7 +167,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               d.field_d.writePrefixedString(var14, 123);
               d.field_d.writePrefixedString(var8, 125);
               var15 = (CharSequence) ((Object) param3);
-              d.field_d.writePrefixedString(ValidationStatusWidget.a((byte) 107, var15), param2 ^ -120);
+              d.field_d.writePrefixedString(ValidationStatusWidget.sanitizeAsciiAccountName((byte) 107, var15), param2 ^ -120);
               d.field_d.writeShort(param4, -159688920);
               d.field_d.writeByte(6389, param0);
               d.field_d.writeByte(6389, var9);
@@ -218,7 +218,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               wh.field_F = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                tb.a(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
+                tb.setAppletStartupMarker(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
                 Transmogrify.field_B = TextHotspotBounds.field_j;
                 NamedSpriteLoader.closeGameConnection(1);
                 MusicPatchPcmStream.field_k = false;
@@ -231,7 +231,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 DebouncedFieldValidator.field_e = var9Lifetime1;
               } else {
                 TextLayout.a(GuestPlayConfirmationForm.a((byte) -114), 0);
-                ch.field_f = new Boolean(oh.a((byte) -87, WordLanguage.field_l));
+                ClientExceptionFactory.field_f = new Boolean(GameLoadRequest.readBooleanResponse((byte) -87, WordLanguage.field_l));
                 WordLanguage.field_l.position = 0;
               }
             }
@@ -268,10 +268,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
             stackIn_55_0 = DebouncedFieldValidator.field_e;
             return stackIn_55_0;
           }
-          if (null == nk.field_b) {
+          if (null == LoginCredentialType.field_b) {
             if (MusicPatchPcmStream.field_k) {
               if (mc.b(true) <= 30000L) {
-                Transmogrify.field_B = bd.field_s;
+                Transmogrify.field_B = AlternateUsernameLoginCredentials.field_s;
               } else {
                 Transmogrify.field_B = LoadingCanvasPresenter.field_h;
               }
@@ -279,8 +279,8 @@ final class ProxyAuthenticationRequiredException extends IOException {
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
-            var9Lifetime3 = lf.field_c;
-            lf.field_c = NanoFrameTimer.field_p;
+            var9Lifetime3 = WeightedLruCache.field_c;
+            WeightedLruCache.field_c = NanoFrameTimer.field_p;
             NanoFrameTimer.field_p = var9Lifetime3;
             MusicPatchPcmStream.field_k = true;
           }
@@ -308,7 +308,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
         }
     }
 

@@ -129,7 +129,7 @@ final class se {
         }
     }
 
-    final static void a(int param0, java.awt.Color param1, String param2, boolean param3, byte param4) {
+    final static void drawStartupProgressBar(int param0, java.awt.Color param1, String param2, boolean param3, byte param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;

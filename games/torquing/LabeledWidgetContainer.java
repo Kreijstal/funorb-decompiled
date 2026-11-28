@@ -193,7 +193,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               ef.field_a = pl.field_s;
             } else {
               if (248 == var9Lifetime1) {
-                ae.a(ip.a(9), (byte) 25);
+                ae.setAppletStartupMarker(ip.a(9), (byte) 25);
                 pl.field_u = od.field_u;
                 ih.b(true);
                 lh.field_J = false;

@@ -53,7 +53,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         try {
-          de.a(param1, this.field_c, (byte) 126);
+          de.exitFullscreenAndDisposeFrame(param1, this.field_c, (byte) 126);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "jg.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -120,7 +120,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param0.charAt(var6);
             if (StripedProgressWidget.a(param1 + 2, (char) var7)) {
-              var8 = we.a(2, (char) var7);
+              var8 = we.normalizeAccountNameCharacter(2, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);
               }

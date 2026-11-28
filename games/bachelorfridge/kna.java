@@ -9,13 +9,13 @@ final class kna extends IntrusiveNode {
     public static void a(int param0) {
         if (param0 <= 33) {
           CharSequence var2 = (CharSequence) null;
-          kna.a(-6, (CharSequence) null, true, 97);
+          kna.parseIntInRadix(-6, (CharSequence) null, true, 97);
         }
         field_h = null;
         field_g = null;
     }
 
-    final static int a(int param0, CharSequence param1, boolean param2, int param3) {
+    final static int parseIntInRadix(int param0, CharSequence param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -38,7 +38,7 @@ final class kna extends IntrusiveNode {
             var4_int = 0;
             if (param3 != 24808) {
               var12 = (CharSequence) null;
-              kna.a(91, (CharSequence) null, false, -125);
+              kna.parseIntInRadix(91, (CharSequence) null, false, -125);
             }
             var5 = 0;
             var6 = 0;

@@ -14,7 +14,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         super(param0, param1, param2);
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, byte param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         RuntimeException stackIn_19_0 = null;
@@ -28,7 +28,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           if (param3 < 117) {
             var5 = (ResourceArchive) null;
-            ValidatedTextField.a((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, (byte) -3);
+            ValidatedTextField.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, (byte) -3);
           }
           if (param1.ensureIndexLoaded(89) &&
             param1.tryLoadGroupByName("commonui", 10762)) {

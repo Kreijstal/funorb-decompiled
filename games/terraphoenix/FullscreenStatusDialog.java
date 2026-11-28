@@ -16,7 +16,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_J = false;
     }
 
-    final static String a(long param0, int param1) {
+    final static String decodeBase37DisplayName(long param0, int param1) {
         StringBuilder discarded$0 = null;
         int var3;
         long var4;
@@ -177,7 +177,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     public static void l(int param0) {
         field_Z = null;
         if (param0 != 0) {
-          FullscreenStatusDialog.a(-21L, -41);
+          FullscreenStatusDialog.decodeBase37DisplayName(-21L, -41);
           field_Y = null;
           field_W = null;
           return;

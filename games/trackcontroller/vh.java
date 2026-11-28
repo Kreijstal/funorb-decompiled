@@ -27,7 +27,7 @@ abstract class vh extends DualLinkNode {
         field_p = (String) null;
     }
 
-    final static long a(byte param0, CharSequence param1) {
+    final static long encodeBase37AccountName(byte param0, CharSequence param1) {
         int var5 = 0;
         long stackIn_23_0 = 0L;
         RuntimeException stackIn_26_0 = null;
@@ -89,7 +89,7 @@ abstract class vh extends DualLinkNode {
         }
     }
 
-    final static char a(boolean param0, char param1) {
+    final static char normalizeAccountNameCharacter(boolean param0, char param1) {
         int var2;
         int var3;
         int var2Lifetime1;

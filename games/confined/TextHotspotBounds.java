@@ -38,7 +38,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_v = null;
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         RuntimeException stackIn_19_0 = null;
@@ -58,7 +58,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           if (param3 <= 21) {
             var5 = (ResourceArchive) null;
-            TextHotspotBounds.a((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, -51);
+            TextHotspotBounds.areStartupUiAssetsReady((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, -51);
           }
           if (param2.ensureIndexLoaded(0) &&
             param2.tryLoadGroupByName("commonui", 0)) {

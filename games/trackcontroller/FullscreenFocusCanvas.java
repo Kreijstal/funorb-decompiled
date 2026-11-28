@@ -10,7 +10,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final void a(PlatformTaskDispatcher param0, int param1) {
         try {
-          sg.a(this.field_a, (byte) -105, param0);
+          sg.exitFullscreenAndDisposeFrame(this.field_a, (byte) -105, param0);
           if (param1 != 5474) {
             PlatformTaskDispatcher var4 = (PlatformTaskDispatcher) null;
             this.a((PlatformTaskDispatcher) null, -112);

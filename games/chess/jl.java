@@ -26,7 +26,7 @@ final class jl {
         return tk.a(-121, StandardContentDialog.field_sb);
     }
 
-    final static long a(CharSequence param0, boolean param1) {
+    final static long encodeBase37AccountName(CharSequence param0, boolean param1) {
         int var5 = 0;
         long stackIn_22_0 = 0L;
         RuntimeException stackIn_25_0 = null;
@@ -44,7 +44,7 @@ final class jl {
           var2_long = 0L;
           if (param1) {
             var8 = (CharSequence) null;
-            jl.a((CharSequence) null, false);
+            jl.encodeBase37AccountName((CharSequence) null, false);
           }
           var4 = param0.length();
           for (var5 = 0; var5 < var4; var5++) {

@@ -16,7 +16,7 @@ final class JaggrabClient implements Runnable {
     private AsyncRequest field_a;
     static Model[] field_f;
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean canParseDecimalInt(CharSequence param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -26,7 +26,7 @@ final class JaggrabClient implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -68 % ((param1 - 30) / 50);
-          stackIn_1_0 = tn.a(10, true, param0, -128);
+          stackIn_1_0 = tn.canParseIntInRadix(10, true, param0, -128);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -45,7 +45,7 @@ final class JaggrabClient implements Runnable {
     final static int a(int param0, int param1, boolean param2, int param3) {
         if (param3 != 10000) {
           CharSequence var5 = (CharSequence) null;
-          JaggrabClient.a((CharSequence) null, -15);
+          JaggrabClient.canParseDecimalInt((CharSequence) null, -15);
           return TextHotspotBounds.a(1);
         }
         return TextHotspotBounds.a(1);

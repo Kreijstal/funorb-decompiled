@@ -68,7 +68,7 @@ final class TextLineMetrics {
         return DelayedPacket.a(param0, 1, param1, param3, 119);
     }
 
-    final static String a(long param0, byte param1) {
+    final static String decodeBase37DisplayName(long param0, byte param1) {
         long var8 = 0L;
         int var10 = 0;
         int var11 = 0;

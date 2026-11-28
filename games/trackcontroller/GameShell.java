@@ -689,7 +689,7 @@ abstract class GameShell extends GameApplet {
           }
         }
         if (AlphaWidgetContainer.field_I == 3 &&
-          EmailFormatValidator.a(ei.field_i, ha.field_x, (byte) -112, SingleChildWidgetContainer.field_G) &&
+          EmailFormatValidator.areStartupUiAssetsReady(ei.field_i, ha.field_x, (byte) -112, SingleChildWidgetContainer.field_G) &&
           RasterBuffer.a(-25, SingleChildWidgetContainer.field_G)) {
           AccountServiceResult.b((byte) -98);
           LevelGrid.b((byte) -51);

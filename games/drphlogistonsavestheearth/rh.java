@@ -181,7 +181,7 @@ final class rh {
           for (var7 = var2_int; var7 < var3; var7++) {
             var8 = param1.charAt(var7);
             if (ue.a((char) var8, (byte) 78)) {
-              var9 = lc.a(249, (char) var8);
+              var9 = lc.normalizeAccountNameCharacter(249, (char) var8);
               if (var9 != 0) {
                 discarded$0 = var6.append((char) var9);
               }

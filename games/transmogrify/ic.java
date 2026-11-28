@@ -7,11 +7,11 @@ final class ic {
     static int field_a;
     static int field_b;
 
-    final static od a(PcmSampleStream param0, int param1) {
-        od var2 = null;
+    final static SoundPlaybackNode a(PcmSampleStream param0, int param1) {
+        SoundPlaybackNode var2 = null;
         RuntimeException var2_ref = null;
         PcmSampleStream var3 = null;
-        od stackIn_3_0 = null;
+        SoundPlaybackNode stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -21,7 +21,7 @@ final class ic {
             var3 = (PcmSampleStream) null;
             ic.a((PcmSampleStream) null, -1);
           }
-          var2 = new od(param0, param0);
+          var2 = new SoundPlaybackNode(param0, param0);
           lb.field_f.addLast(var2, param1 ^ -112);
           of.field_a.addChildStream(param0);
           stackIn_3_0 = var2;
@@ -36,7 +36,7 @@ final class ic {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

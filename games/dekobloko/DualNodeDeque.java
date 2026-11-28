@@ -99,7 +99,7 @@ final class DualNodeDeque {
         return dualNodeLocal1;
     }
 
-    final static long computeLong0030(int integerArgument1, CharSequence charSequenceArgument2) {
+    final static long encodeBase37AccountName(int integerArgument1, CharSequence charSequenceArgument2) {
         int integerLocal1 = 0;
         long stackLongLocal2 = 0L;
         RuntimeException stackRuntimeExceptionLocal3 = null;

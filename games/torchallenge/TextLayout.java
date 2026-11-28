@@ -9,7 +9,7 @@ abstract class TextLayout {
     static int field_c;
     static String field_b;
 
-    final static void a(PlatformTaskDispatcher param0, byte param1, java.awt.Frame param2) {
+    final static void exitFullscreenAndDisposeFrame(PlatformTaskDispatcher param0, byte param1, java.awt.Frame param2) {
         PlatformTask var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -35,7 +35,7 @@ abstract class TextLayout {
           }
           if (param1 <= 48) {
             var5 = (CharSequence) null;
-            TextLayout.a((CharSequence) null, -113);
+            TextLayout.encodeBase37AccountName((CharSequence) null, -113);
           }
           param2.setVisible(false);
           param2.dispose();
@@ -153,7 +153,7 @@ abstract class TextLayout {
         return stackIn_7_0;
     }
 
-    final static long a(CharSequence param0, int param1) {
+    final static long encodeBase37AccountName(CharSequence param0, int param1) {
         int var5 = 0;
         long var2_long = 0L;
         int var4 = 0;

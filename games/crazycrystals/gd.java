@@ -65,7 +65,7 @@ final class gd extends qc {
             var3 = (CharSequence) null;
             gd.a((byte) 51, (CharSequence) null);
           }
-          var2 = DiskCacheWorker.a(37, StandardContentDialog.a((byte) 95, param1));
+          var2 = DiskCacheWorker.decodeBase37DisplayName(37, StandardContentDialog.encodeBase37AccountName((byte) 95, param1));
           if (var2 == null) {
             var2 = "";
           }

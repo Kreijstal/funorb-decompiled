@@ -182,7 +182,7 @@ class IntrusiveNode {
           } else {
             stackIn_68_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -205,11 +205,11 @@ class IntrusiveNode {
           }
           ResourceArchive.field_f.advanceDialogs(0);
           while (NamedSpriteLoader.pollKeyEvent(param0 ^ -97)) {
-            ResourceArchive.field_f.processKeyInput(param0 - 80, sg.field_n, ch.field_d);
+            ResourceArchive.field_f.processKeyInput(param0 - 80, GameSessionSummary.field_n, ClientExceptionFactory.field_d);
           }
-          if (sg.field_e != -1) {
-            var1_int = sg.field_e;
-            ba.a(124, -1);
+          if (GameSessionSummary.field_e != -1) {
+            var1_int = GameSessionSummary.field_e;
+            ReflectionCheckRequest.a(124, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }
@@ -221,7 +221,7 @@ class IntrusiveNode {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
-          if (!dl.field_l.b(-26753)) {
+          if (!CacheEntry.field_l.hasValidationResult(-26753)) {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }
@@ -234,7 +234,7 @@ class IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "wf.VB(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "wf.VB(" + param0 + ')');
         }
     }
 

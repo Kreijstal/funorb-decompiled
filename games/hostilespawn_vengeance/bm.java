@@ -41,7 +41,7 @@ final class bm {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (l.a(var4, (byte) 93) != 0L) {
+            if (l.encodeBase37AccountName(var4, (byte) 93) != 0L) {
               var3 = 82 / ((-27 - param0) / 48);
               return;
             }

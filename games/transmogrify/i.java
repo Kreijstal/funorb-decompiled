@@ -67,13 +67,13 @@ final class i {
         MusicPatchPcmStream.field_n = param0 ? true : false;
         ne.field_a = null;
         th.field_d = null;
-        bd.field_p = null;
+        AlternateUsernameLoginCredentials.field_p = null;
     }
 
     final static boolean b(boolean param0) {
         if (!param0) {
           field_c = (String) null;
-          if (null == nk.field_b) {
+          if (null == LoginCredentialType.field_b) {
             return false;
           }
           if (InteractiveWidget.field_z == FullscreenStatusDialog.field_Q) {
@@ -81,7 +81,7 @@ final class i {
           }
           return false;
         }
-        if (null == nk.field_b) {
+        if (null == LoginCredentialType.field_b) {
           return false;
         }
         if (InteractiveWidget.field_z == FullscreenStatusDialog.field_Q) {

@@ -93,7 +93,7 @@ final class SauceOfFlameSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, byte param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

@@ -80,7 +80,7 @@ final class wi {
           var6 = null;
           if (param0.indexOf('@') == -1) {
             var7 = (CharSequence) ((Object) param0);
-            var4_long = ub.a(109, var7);
+            var4_long = ub.encodeBase37AccountName(109, var7);
           } else {
             var6 = param0;
           }

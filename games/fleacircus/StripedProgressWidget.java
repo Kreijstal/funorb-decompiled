@@ -123,7 +123,7 @@ final class StripedProgressWidget extends UiComponent {
             var6 = param3;
           } else {
             var8 = (CharSequence) ((Object) param3);
-            var4_long = uj.a(var8, (byte) -126);
+            var4_long = uj.encodeBase37AccountName(var8, (byte) -126);
           }
           stackIn_6_0 = TextFieldValidator.a(param1, var4_long, (byte) 84, (String) (var6), param0);
           return stackIn_6_0;

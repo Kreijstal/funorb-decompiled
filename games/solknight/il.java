@@ -19,7 +19,7 @@ class il extends aa {
           if (param1 != 6054) {
             il.clearStaticReferences(10);
           }
-          stackIn_3_0 = v.a(param1 - 6138, param0, 10, true);
+          stackIn_3_0 = v.parseIntInRadix(param1 - 6138, param0, 10, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

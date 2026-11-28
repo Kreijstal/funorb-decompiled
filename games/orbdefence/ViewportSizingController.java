@@ -289,7 +289,7 @@ final class ViewportSizingController {
               ProgressMessageDialog.field_bb = fd.field_h;
             } else {
               if (var9Lifetime1 == 248) {
-                wl.a(uj.b((byte) -120), (byte) 54);
+                wl.setAppletStartupMarker(uj.b((byte) -120), (byte) 54);
                 ValidationStatusWidget.field_Y = RegistrationAgreementPane.field_C;
                 th.a(param6 + 23856);
                 FullscreenFocusCanvas.field_a = false;

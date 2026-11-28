@@ -31,10 +31,10 @@ final class LoadingCanvasPresenter extends IntrusiveNode {
           if (param0) {
             LoadingCanvasPresenter.clearStaticReferences((byte) 43);
           }
-          ch.a(58, ViewportSizingController.field_n, DropTargetWidgetContainer.field_A, DelegatingCanvas.field_a);
+          ClientExceptionFactory.drawLoadingDialog(58, ViewportSizingController.field_n, DropTargetWidgetContainer.field_A, DelegatingCanvas.field_a);
           DelegatingCanvas.a(0, 0, (byte) 90, param1);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ng.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ng.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

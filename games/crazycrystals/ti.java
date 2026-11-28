@@ -22,7 +22,7 @@ final class ti extends rd {
             var3 = (CharSequence) null;
             ti.a(92, (CharSequence) null);
           }
-          stackIn_3_0 = ContentTransitionDialog.a(param1, 10, (byte) -76, true);
+          stackIn_3_0 = ContentTransitionDialog.parseIntInRadix(param1, 10, (byte) -76, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

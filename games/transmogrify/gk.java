@@ -21,7 +21,7 @@ final class gk {
           int stackIn_10_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == fk.field_F) {
-            fk.field_F = l.field_b.requestDirectSocket(52, ai.field_d, lf.field_c);
+            fk.field_F = l.field_b.requestDirectSocket(52, UpdateServerConnector.field_d, WeightedLruCache.field_c);
           }
           if (fk.field_F.status == 0) {
             return false;
@@ -33,16 +33,16 @@ final class gk {
             InteractiveWidget.field_z = LoadingCanvasPresenter.field_j;
           } else {
             try {
-              nk.field_b = new BufferedSocket((java.net.Socket) (fk.field_F.result), l.field_b);
+              LoginCredentialType.field_b = new BufferedSocket((java.net.Socket) (fk.field_F.result), l.field_b);
               LoginPanel.field_D.position = 0;
               var2_ref_hj = WordLanguage.field_l;
               var2_ref_hj.position = 0;
               stackIn_10_0 = (param0) ? -2 : -1;
-              bd.field_t = stackIn_10_0;
+              AlternateUsernameLoginCredentials.field_t = stackIn_10_0;
               WordLanguage.field_k = stackIn_10_0;
               FullscreenFocusCanvas.field_a = stackIn_10_0;
               InteractiveWidget.field_z = GuestPlayConfirmationForm.field_y;
-              qb.a(124, AchievementUnlockEvent.field_h, LoginPanel.field_D, NameSuggestionsPanel.field_x, ua.field_c);
+              AsyncUrlDownload.writeUpdateHandshakeHeader(124, AchievementUnlockEvent.field_h, LoginPanel.field_D, NameSuggestionsPanel.field_x, ua.field_c);
               rb.a(-1, -377);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -119,7 +119,7 @@ final class gk {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

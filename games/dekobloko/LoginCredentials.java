@@ -26,7 +26,7 @@ final class LoginCredentials {
         stringState0282 = null;
     }
 
-    final static void performAction0790(java.applet.Applet appletArgument1, int integerArgument2) {
+    final static void setAppletStartupMarker(java.applet.Applet appletArgument1, int integerArgument2) {
         String stringLocal1 = null;
         String stringLocal2 = null;
         long longLocal3 = 0L;

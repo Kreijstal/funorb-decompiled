@@ -501,7 +501,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             stackIn_37_0 = var8;
             return stackIn_37_0;
           }
-          TextLayout.a(param4, (byte) 103, var8);
+          TextLayout.exitFullscreenAndDisposeFrame(param4, (byte) 103, var8);
           stackIn_35_0 = null;
           return (java.awt.Frame) (stackIn_35_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

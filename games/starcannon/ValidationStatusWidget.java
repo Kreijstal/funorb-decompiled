@@ -72,7 +72,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static char a(char param0, int param1) {
+    final static char normalizeAccountNameCharacter(char param0, int param1) {
         int var2;
         if (param1 > -76) {
           return '\001';

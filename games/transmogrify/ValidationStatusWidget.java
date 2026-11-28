@@ -16,7 +16,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_K = this.field_K + 1;
           super.updatePointer(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ob.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ob.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -76,14 +76,14 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (ek.field_a != var6Lifetime1 &&
           SingleChildWidgetContainer.field_u != var6Lifetime1) {
           if (SocketConnector.field_d == var6Lifetime1) {
-            var16 = ai.field_b[2];
+            var16 = UpdateServerConnector.field_b[2];
             var16.drawAdditive(var10, var11 - (var16.field_m >> 1), 256);
           } else if (hi.field_b == var6Lifetime1) {
-            var17 = ai.field_b[1];
+            var17 = UpdateServerConnector.field_b[1];
             var17.drawAdditive(var10, -(var17.field_m >> 1) + var11, 256);
           }
         } else {
-          var15 = ai.field_b[0];
+          var15 = UpdateServerConnector.field_b[0];
           var12 = var15.field_r << 1;
           var13 = var15.field_s << 1;
           if (null != this.field_H &&
@@ -108,11 +108,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_L = param0;
           this.setBounds(62, param3, param2, param4, param5);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ob.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ob.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
-    final static void a(int param0, int param1, LetterTile param2, int param3) {
+    final static void captureIndexedTileSprite(int param0, int param1, LetterTile param2, int param3) {
         int var6 = 0;
         int var9 = 0;
         int incrementValue$0 = 0;
@@ -173,7 +173,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -199,7 +199,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -210,7 +210,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         field_I = null;
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String sanitizeAsciiAccountName(byte param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -261,11 +261,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
-    final static void l(int param0) {
+    final static void resetReflectionCheckQueue(int param0) {
         int var1 = -55 / ((16 - param0) / 35);
         SecondaryNodeDequeIterator.field_f = new IntrusiveDeque();
     }

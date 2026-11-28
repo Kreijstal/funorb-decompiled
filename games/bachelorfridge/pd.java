@@ -26,7 +26,7 @@ final class pd {
             var3 = (CharSequence) null;
             pd.a((byte) 78, (CharSequence) null);
           }
-          stackIn_3_0 = kna.a(10, param1, true, 24808);
+          stackIn_3_0 = kna.parseIntInRadix(10, param1, true, 24808);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -147,7 +147,7 @@ abstract class ArchiveProvider {
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2, int param3) {
+    final static boolean canParseIntInRadix(CharSequence param0, boolean param1, int param2, int param3) {
         int var8 = 0;
         int stackIn_39_0 = 0;
         RuntimeException stackIn_42_0 = null;

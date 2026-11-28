@@ -21,7 +21,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static char a(int param0, char param1) {
+    final static char normalizeAccountNameCharacter(int param0, char param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -131,7 +131,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           }
           return '_';
         }
-        ImageProducerRasterBuffer.a(-103, '\023');
+        ImageProducerRasterBuffer.normalizeAccountNameCharacter(-103, '\023');
         var2Lifetime1 = param1;
         if (var2Lifetime1 != 32) {
           if (160 == var2Lifetime1) {

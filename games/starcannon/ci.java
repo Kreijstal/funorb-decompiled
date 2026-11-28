@@ -75,7 +75,7 @@ final class ci implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, java.awt.Color param1, String param2, boolean param3, int param4) {
+    final static void drawStartupProgressBar(int param0, java.awt.Color param1, String param2, boolean param3, int param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -98,7 +98,7 @@ final class ci implements WidgetRenderer {
             }
             if (param4 != -27746) {
               var9 = (String) null;
-              ci.a(9, (java.awt.Color) null, (String) null, true, -93);
+              ci.drawStartupProgressBar(9, (java.awt.Color) null, (String) null, true, -93);
             }
             if (param3) {
               var10.setColor(java.awt.Color.black);

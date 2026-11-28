@@ -20,7 +20,7 @@ final class SceneWidgetPart010 extends SceneWidget {
         this.performAction1461(integerArgument5, integerArgument8, integerArgument6, 16);
     }
 
-    final static int computeInteger1464(boolean booleanArgument1, int integerArgument2, int integerArgument3, CharSequence charSequenceArgument4) {
+    final static int parseIntInRadix(boolean booleanArgument1, int integerArgument2, int integerArgument3, CharSequence charSequenceArgument4) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -230,7 +230,7 @@ final class SceneWidgetPart010 extends SceneWidget {
           NodeHashTable.nodeDequeState0031 = new NodeDeque();
           if (!booleanArgument1) {
             CharSequence charSequenceLocal9 = (CharSequence) null;
-            SceneWidgetPart010.computeInteger1464(true, -23, -56, (CharSequence) null);
+            SceneWidgetPart010.parseIntInRadix(true, -23, -56, (CharSequence) null);
           }
           PlayerNameAvailabilityValidator.nodeDequeState0011 = new NodeDeque();
           integerArrayLocal1 = MixedSupport088.integerArrayState0172;

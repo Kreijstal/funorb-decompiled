@@ -29,16 +29,16 @@ final class TextLineMetrics {
             ua.field_c = param8;
             MusicPatchNode.field_D = param10;
             DiskArchiveRequest.field_w = param5;
-            ai.field_d = param9;
+            UpdateServerConnector.field_d = param9;
             if (param11 != 64) {
               return;
             }
             MidiNoteMask.field_g = param7;
             AchievementUnlockEvent.field_h = param2;
-            lf.field_c = param13;
+            WeightedLruCache.field_c = param13;
             l.field_b = param4;
             NanoFrameTimer.field_p = param0;
-            qb.field_k = param3;
+            AsyncUrlDownload.field_k = param3;
             if (null == l.field_b.field_v) {
               return;
             }
@@ -66,7 +66,7 @@ final class TextLineMetrics {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -148,7 +148,7 @@ final class TextLineMetrics {
             } else {
               stackIn_11_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

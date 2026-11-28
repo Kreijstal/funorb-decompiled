@@ -56,7 +56,7 @@ final class ua {
           for (var7 = var2_int; var3 > var7; var7++) {
             var8 = param1.charAt(var7);
             if (tc.a((byte) -20, (char) var8)) {
-              var9 = p.a((char) var8, 33);
+              var9 = p.normalizeAccountNameCharacter((char) var8, 33);
               if (0 != var9) {
                 discarded$0 = var6.append((char) var9);
               }

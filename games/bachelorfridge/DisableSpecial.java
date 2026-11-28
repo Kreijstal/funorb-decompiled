@@ -74,7 +74,7 @@ final class DisableSpecial extends SpecialOrder {
           if (param4 != var11.status) {
             return var7;
           }
-          gv.a(-111, param1, var7);
+          gv.exitFullscreenAndDisposeFrame(-111, param1, var7);
           stackIn_37_0 = null;
           return (java.awt.Frame) (stackIn_37_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

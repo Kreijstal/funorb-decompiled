@@ -34,12 +34,12 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!JaggrabClient.a(var4, -51)) {
+          if (!JaggrabClient.canParseDecimalInt(var4, -51)) {
             stackIn_3_0 = ir.field_a;
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = SecondaryNodeDequeIterator.a(107, var5);
+          var3_int = SecondaryNodeDequeIterator.parseDecimalInt(107, var5);
           if (~var3_int < param0 &&
             var3_int <= 130) {
             return GuestPlayConfirmationForm.field_G;

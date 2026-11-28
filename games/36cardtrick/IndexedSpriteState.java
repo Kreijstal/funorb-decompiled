@@ -206,7 +206,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(int param0, boolean param1, byte param2, java.awt.Color param3, String param4) {
+    final static void drawStartupProgressBar(int param0, boolean param1, byte param2, java.awt.Color param3, String param4) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;

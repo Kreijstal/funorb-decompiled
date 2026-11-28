@@ -298,7 +298,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == SuperSpeedAllEvent.field_r &&
-          us.a(fi.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
+          us.areStartupUiAssetsReady(fi.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
           WidgetContainer.a((byte) 89, FullscreenStatusDialog.field_T)) {
           sr.a(48);
           ut.d(-124);

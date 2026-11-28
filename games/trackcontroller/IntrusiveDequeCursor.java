@@ -353,7 +353,7 @@ final class IntrusiveDequeCursor {
         ClientException.a(e.a(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
     }
 
-    final static String a(long param0, byte param1) {
+    final static String decodeBase37DisplayName(long param0, byte param1) {
         StringBuilder discarded$0 = null;
         int var3;
         long var4;
@@ -437,7 +437,7 @@ final class IntrusiveDequeCursor {
           ab.field_b = param0;
           ProxySocketConnector.b(12, (byte) -42);
           if (param1) {
-            IntrusiveDequeCursor.a(-17L, (byte) 10);
+            IntrusiveDequeCursor.decodeBase37DisplayName(-17L, (byte) 10);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ue.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

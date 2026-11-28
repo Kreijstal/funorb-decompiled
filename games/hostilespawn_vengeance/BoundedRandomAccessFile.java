@@ -264,7 +264,7 @@ final class BoundedRandomAccessFile {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.c(-1), new Object[]{TextLineMetrics.a(ib.field_d, (byte) 100)}, "zap", -13730);
+                  JavaScriptBridge.callWithArguments(BufferedRandomAccessFile.c(-1), new Object[]{TextLineMetrics.decodeBase37DisplayName(ib.field_d, (byte) 100)}, "zap", -13730);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

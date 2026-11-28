@@ -452,7 +452,7 @@ final class hm extends am {
             stackIn_2_0 = -116;
             return stackIn_2_0;
           }
-          stackIn_7_0 = ClientException.a(!param0, param1, true, param2);
+          stackIn_7_0 = ClientException.parseIntInRadix(!param0, param1, true, param2);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

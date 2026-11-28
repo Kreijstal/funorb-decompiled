@@ -257,7 +257,7 @@ final class MixedSupport108 {
           stringLocal1 = appletArgument1.getParameter("username");
           if (stringLocal1 != null) {
             charSequenceLocal3 = (CharSequence) ((Object) stringLocal1);
-            if (DualNodeDeque.computeLong0030(120, charSequenceLocal3) != 0L) {
+            if (DualNodeDeque.encodeBase37AccountName(120, charSequenceLocal3) != 0L) {
               return;
             }
           }

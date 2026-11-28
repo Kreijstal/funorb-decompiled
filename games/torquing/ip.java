@@ -20,7 +20,7 @@ final class ip {
             var3 = (PcmSampleStream) null;
             ip.a(false, (PcmSampleStream) null);
           }
-          stackIn_3_0 = PasswordValidator.a(true, 10, param1, -98);
+          stackIn_3_0 = PasswordValidator.canParseIntInRadix(true, 10, param1, -98);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

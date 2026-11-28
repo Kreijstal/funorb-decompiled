@@ -3556,7 +3556,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (DequeWidgetContainer.field_A == 3 &&
-            uh.a(jk.field_c, sg.field_a, aa.field_db, 2) &&
+            uh.areStartupUiAssetsReady(jk.field_c, sg.field_a, aa.field_db, 2) &&
             sk.a((byte) 33, sg.field_a)) {
             sg.a((byte) -12);
             ad.a(51);

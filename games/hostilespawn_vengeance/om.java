@@ -9,7 +9,7 @@ final class om {
     static RgbSprite field_d;
     static RgbSprite field_e;
 
-    final static char a(byte param0, char param1) {
+    final static char normalizeAccountNameCharacter(byte param0, char param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -120,7 +120,7 @@ final class om {
           }
           return '_';
         }
-        om.a((byte) -103, 'ﾻ');
+        om.normalizeAccountNameCharacter((byte) -103, 'ﾻ');
         var2Lifetime1 = param1;
         if (32 != var2Lifetime1) {
           if (var2Lifetime1 == 160) {

@@ -585,7 +585,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (vh.field_n == 3 &&
-          dk.a(1, og.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
+          dk.areStartupUiAssetsReady(1, og.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
           SpriteGeometry.a(DebouncedFieldValidator.field_b, 26810)) {
           CachedArchiveSource.b(22176);
           IterableNodeHashTable.a(-96);

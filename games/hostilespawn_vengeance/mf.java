@@ -293,7 +293,7 @@ final class mf {
               stackIn_34_0 = stackOut_33_0;
               if (var9 == 0) {
                 if (stackIn_34_0) {
-                  var8 = om.a((byte) -115, (char) var7);
+                  var8 = om.normalizeAccountNameCharacter((byte) -115, (char) var7);
                   if (var8 != 0) {
                     discarded$0 = var5.append((char) var8);
                   }

@@ -72,7 +72,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
           if (param0 < 106) {
             ValidatedTextField.k(-80);
           }
-          stackIn_3_0 = bf.a(10, -44, true, param1);
+          stackIn_3_0 = bf.canParseIntInRadix(10, -44, true, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

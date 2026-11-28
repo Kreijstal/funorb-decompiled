@@ -56,7 +56,7 @@ final class uk {
           for (var7 = var3; var4 > var7; var7++) {
             var8 = param1.charAt(var7);
             if (sg.a((char) var8, (byte) -95)) {
-              var9 = kl.a((byte) -78, (char) var8);
+              var9 = kl.normalizeAccountNameCharacter((byte) -78, (char) var8);
               if (0 != var9) {
                 discarded$0 = var6.append((char) var9);
               }

@@ -213,7 +213,7 @@ final class jm {
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
             if (il.a(true, (char) var7)) {
-              var8 = tl.a((byte) -69, (char) var7);
+              var8 = tl.normalizeAccountNameCharacter((byte) -69, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
               }

@@ -35,7 +35,7 @@ final class uj {
           }
           if (param0) {
             var7 = (CharSequence) null;
-            uj.a((CharSequence) null, (byte) -55);
+            uj.encodeBase37AccountName((CharSequence) null, (byte) -55);
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;
@@ -129,7 +129,7 @@ final class uj {
         }
     }
 
-    final static long a(CharSequence param0, byte param1) {
+    final static long encodeBase37AccountName(CharSequence param0, byte param1) {
         int var5 = 0;
         long var2_long = 0L;
         int var4 = 0;
@@ -146,7 +146,7 @@ final class uj {
         try {
           if (param1 >= -94) {
             var8 = (CharSequence) null;
-            uj.a((CharSequence) null, (byte) -74);
+            uj.encodeBase37AccountName((CharSequence) null, (byte) -74);
           }
           var2_long = 0L;
           var4 = param0.length();

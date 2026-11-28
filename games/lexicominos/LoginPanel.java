@@ -20,7 +20,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         CharSequence var3;
         if (param0 != 0) {
           var3 = (CharSequence) null;
-          LoginPanel.a(-118, (CharSequence) null, -52, true);
+          LoginPanel.parseIntInRadix(-118, (CharSequence) null, -52, true);
         }
         if (sg.a(false) ||
           !(0 >= this.field_G.field_u.length()) &&
@@ -108,7 +108,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static int a(int param0, CharSequence param1, int param2, boolean param3) {
+    final static int parseIntInRadix(int param0, CharSequence param1, int param2, boolean param3) {
         int var9 = 0;
         int stackIn_39_0 = 0;
         RuntimeException stackIn_42_0 = null;
@@ -427,7 +427,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         this.field_B.clearText(0);
         if (param0 > -59) {
           CharSequence var3 = (CharSequence) null;
-          LoginPanel.a(-96, (CharSequence) null, 81, true);
+          LoginPanel.parseIntInRadix(-96, (CharSequence) null, 81, true);
         }
     }
 

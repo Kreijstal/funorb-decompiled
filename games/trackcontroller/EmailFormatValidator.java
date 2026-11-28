@@ -108,7 +108,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(Archive param0, Archive param1, byte param2, Archive param3) {
+    final static boolean areStartupUiAssetsReady(Archive param0, Archive param1, byte param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;

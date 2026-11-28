@@ -70,7 +70,7 @@ final class ah {
         return;
     }
 
-    final static boolean a(CharSequence param0, int param1, boolean param2, byte param3) {
+    final static boolean canParseIntInRadix(CharSequence param0, int param1, boolean param2, byte param3) {
         int var8 = 0;
         int stackIn_45_0 = 0;
         RuntimeException stackIn_48_0 = null;

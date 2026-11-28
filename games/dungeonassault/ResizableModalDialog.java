@@ -258,7 +258,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param1 != 10) {
             field_W = (String) null;
           }
-          stackIn_3_0 = ah.a(param0, 10, true, (byte) -42);
+          stackIn_3_0 = ah.canParseIntInRadix(param0, 10, true, (byte) -42);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -200,7 +200,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         this.handleKey('\034', (byte) 54, 78, (UiWidget) null);
     }
 
-    final static int a(boolean param0, CharSequence param1, byte param2, int param3) {
+    final static int parseIntInRadix(boolean param0, CharSequence param1, byte param2, int param3) {
         int var8 = 0;
         int stackIn_42_0 = 0;
         RuntimeException stackIn_45_0 = null;

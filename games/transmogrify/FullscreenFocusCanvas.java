@@ -13,7 +13,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         try {
           this.field_c = true;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "dg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "dg.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -44,22 +44,22 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final static void b(int param0) {
         ResourceArchive.field_f.closeAllDialogs(31410);
-        if (null == gh.field_m) {
-          gh.field_m = new ProgressDialog(ResourceArchive.field_f, tg.field_c);
+        if (null == QueuedPayloadRequest.field_m) {
+          QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, tg.field_c);
           if (param0 >= -9) {
             FullscreenFocusCanvas.a(54);
-            ResourceArchive.field_f.showDialog((UiWidget) (gh.field_m), (byte) -71);
+            ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
             return;
           }
-          ResourceArchive.field_f.showDialog((UiWidget) (gh.field_m), (byte) -71);
+          ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
           return;
         }
         if (param0 < -9) {
-          ResourceArchive.field_f.showDialog((UiWidget) (gh.field_m), (byte) -71);
+          ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
           return;
         }
         FullscreenFocusCanvas.a(54);
-        ResourceArchive.field_f.showDialog((UiWidget) (gh.field_m), (byte) -71);
+        ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
     }
 
     public final void paint(java.awt.Graphics param0) {
@@ -70,9 +70,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         try {
-          ra.a(param1, this.field_f, 100);
+          ra.exitFullscreenAndDisposeFrame(param1, this.field_f, 100);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "dg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

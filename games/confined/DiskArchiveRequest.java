@@ -86,7 +86,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         return this.field_C;
     }
 
-    final static boolean a(CharSequence param0, boolean param1, int param2, boolean param3) {
+    final static boolean canParseIntInRadix(CharSequence param0, boolean param1, int param2, boolean param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;

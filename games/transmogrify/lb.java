@@ -82,7 +82,7 @@ final class lb {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class lb {
           var1 = ok.field_a.getAccountIdentifier((byte) 28);
         }
         if (var1.length() == 0) {
-          var1 = BufferedSocket.a(-113);
+          var1 = BufferedSocket.getRememberedAccountName(-113);
         }
         if (!param0) {
           field_g = (int[][]) null;
@@ -128,7 +128,7 @@ final class lb {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = ai.field_a;
+            stackIn_4_0 = UpdateServerConnector.field_a;
             return stackIn_4_0;
           }
           if (param1 != 5507) {
@@ -195,7 +195,7 @@ final class lb {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(')').toString());
         }
     }
 

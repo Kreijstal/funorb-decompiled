@@ -27,7 +27,7 @@ abstract class MouseWheelInput {
         var8 = Transmogrify.field_A ? 1 : 0;
         try {
           if (!param0.ensureIndexLoaded((byte) -123)) {
-            stackIn_3_0 = bd.field_r;
+            stackIn_3_0 = AlternateUsernameLoginCredentials.field_r;
             return stackIn_3_0;
           }
           var9 = param0.getGroupIds(false);
@@ -57,7 +57,7 @@ abstract class MouseWheelInput {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 

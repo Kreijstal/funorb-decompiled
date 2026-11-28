@@ -431,7 +431,7 @@ final class o extends IntrusiveNode {
         return false;
     }
 
-    final static void a(int param0, int param1, boolean param2, java.awt.Color param3, String param4) {
+    final static void drawStartupProgressBar(int param0, int param1, boolean param2, java.awt.Color param3, String param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;

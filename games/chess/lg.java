@@ -35,7 +35,7 @@ final class lg {
           if (param0 < 68) {
             lg.a((byte) -92);
           }
-          stackIn_3_0 = hf.a(true, param1, -17, 10);
+          stackIn_3_0 = hf.canParseIntInRadix(true, param1, -17, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

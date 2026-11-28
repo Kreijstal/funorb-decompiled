@@ -154,7 +154,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static boolean a(int param0, int param1, CharSequence param2, boolean param3) {
+    final static boolean canParseIntInRadix(int param0, int param1, CharSequence param2, boolean param3) {
         int var8 = 0;
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -174,7 +174,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           if (param1 != 87) {
             var12 = (CharSequence) null;
-            NameSuggestionsPanel.a(24, 92, (CharSequence) null, true);
+            NameSuggestionsPanel.canParseIntInRadix(24, 92, (CharSequence) null, true);
           }
           if (2 <= param0 &&
             param0 <= 36) {

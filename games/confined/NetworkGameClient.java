@@ -267,7 +267,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (ArchiveIndex.field_c == 3 &&
-          TextHotspotBounds.a(wc.field_Wb, tf.field_k, field_r, param0 ^ 117) &&
+          TextHotspotBounds.areStartupUiAssetsReady(wc.field_Wb, tf.field_k, field_r, param0 ^ 117) &&
           HighscoresRequest.tryLoadAllArchiveGroups(tf.field_k, -1)) {
           GameMenuOption.releaseLoadingBarResources(param0 ^ -4585);
           lb.clearStaticReferences(param0 - 228);
@@ -541,7 +541,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         field_u = null;
         field_q = null;
         if (param0 <= 24) {
-          NetworkGameClient.a('￁', (byte) 35);
+          NetworkGameClient.normalizeAccountNameCharacter('￁', (byte) 35);
         }
         field_r = null;
     }
@@ -585,7 +585,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         FullscreenNoticeType.writeAppletSessionCookie(ii.b(false), var2, -77);
     }
 
-    final static char a(char param0, byte param1) {
+    final static char normalizeAccountNameCharacter(char param0, byte param1) {
         int var2;
         int var3;
         var3 = Confined.field_J ? 1 : 0;
@@ -802,7 +802,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (param2 >= -76) {
-            NetworkGameClient.a('ﾵ', (byte) -116);
+            NetworkGameClient.normalizeAccountNameCharacter('ﾵ', (byte) -116);
           }
           if (var4 == 5) {
             DialogMessagePane.a(false, ii.b(false));

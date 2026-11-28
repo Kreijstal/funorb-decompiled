@@ -5,7 +5,7 @@ final class fb {
     static int field_a;
     static Archive field_b;
 
-    final static void a(boolean param0, int param1, java.awt.Color param2, String param3, byte param4) {
+    final static void drawStartupProgressBar(boolean param0, int param1, java.awt.Color param2, String param3, byte param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;

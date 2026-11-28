@@ -113,7 +113,7 @@ abstract class MouseWheelInput {
             objectLocal3 = stringArgument3;
           } else {
             charSequenceLocal4 = (CharSequence) ((Object) stringArgument3);
-            longLocal1 = DualNodeDeque.computeLong0030(121, charSequenceLocal4);
+            longLocal1 = DualNodeDeque.encodeBase37AccountName(121, charSequenceLocal4);
           }
           stackMixedSupport043Local5 = MixedSupport113.computeMixedSupport0431472(longLocal1, stringArgument2, booleanArgument1, (String) (objectLocal3), 0);
           return stackMixedSupport043Local5;

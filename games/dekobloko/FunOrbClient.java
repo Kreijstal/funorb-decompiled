@@ -414,7 +414,7 @@ abstract class FunOrbClient extends GameApplet {
             }
           }
           if (3 == ContentTransitionDialog.integerState0091 &&
-            MixedSupport119.computeBoolean1564(MenuSelectionInput.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
+            MixedSupport119.areStartupUiAssetsReady(MenuSelectionInput.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
             DebouncedFieldValidator.computeBoolean0087(StandardContentDialog.resourceArchiveState0016, -2147483648)) {
             MixedSupport027.performAction0389(-8621);
             SceneWidgetPart008.performAction1132((byte) 112);

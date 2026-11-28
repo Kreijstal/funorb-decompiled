@@ -150,7 +150,7 @@ class ai extends em {
               TextLayout.field_g = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
-                gb.a((byte) -94, ii.b(false));
+                gb.setAppletStartupMarker((byte) -94, ii.b(false));
                 PasswordValidator.field_k = oj.field_y;
                 dc.d(115);
                 sg.field_y = false;

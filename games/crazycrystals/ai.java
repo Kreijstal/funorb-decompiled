@@ -338,7 +338,7 @@ final class ai implements Runnable {
               gj.field_o = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                cb.a(1148, le.b((byte) -20));
+                cb.setAppletStartupMarker(1148, le.b((byte) -20));
                 re.field_j = bo.field_m;
                 jj.a(4);
                 ec.field_g = false;

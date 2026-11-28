@@ -30,7 +30,7 @@ abstract class IndexedSpriteState {
 
     abstract void draw(int param0, int param1);
 
-    final static int a(int param0, byte param1, boolean param2, CharSequence param3) {
+    final static int parseIntInRadix(int param0, byte param1, boolean param2, CharSequence param3) {
         int var8 = 0;
         int stackIn_7_0 = 0;
         int stackIn_41_0 = 0;

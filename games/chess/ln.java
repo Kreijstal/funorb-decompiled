@@ -186,10 +186,10 @@ final class ln extends ci {
     final static void f(byte param0) {
         if (param0 != -74) {
           ln.clearDeclaredStaticReferences(-24);
-          bo.a(ArrayWidgetContainer.i(81), (byte) -12);
+          bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
           return;
         }
-        bo.a(ArrayWidgetContainer.i(81), (byte) -12);
+        bo.setAppletStartupMarker(ArrayWidgetContainer.i(81), (byte) -12);
     }
 
     final boolean m(int param0) {

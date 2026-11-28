@@ -35,7 +35,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(String param0, int param1, java.awt.Color param2, int param3, boolean param4) {
+    final static void drawStartupProgressBar(String param0, int param1, java.awt.Color param2, int param3, boolean param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;

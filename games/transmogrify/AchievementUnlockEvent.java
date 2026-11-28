@@ -8,9 +8,9 @@ final class AchievementUnlockEvent extends IntrusiveNode {
     static int field_h;
     int field_i;
 
-    final static fc a(int param0, String param1) {
+    final static AccountNameValidationResult a(int param0, String param1) {
         RuntimeException var2 = null;
-        fc stackIn_7_0 = null;
+        AccountNameValidationResult stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -19,11 +19,11 @@ final class AchievementUnlockEvent extends IntrusiveNode {
           if (param0 != 17118) {
             AchievementUnlockEvent.resetStaticState((byte) 93);
           }
-          if (dl.field_l.b(-26753) &&
-            !param1.equals(dl.field_l.a((byte) -41))) {
-            dl.field_l = bh.a(param0 ^ -17080, param1);
+          if (CacheEntry.field_l.hasValidationResult(-26753) &&
+            !param1.equals(CacheEntry.field_l.getRequestedName((byte) -41))) {
+            CacheEntry.field_l = bh.a(param0 ^ -17080, param1);
           }
-          stackIn_7_0 = dl.field_l;
+          stackIn_7_0 = CacheEntry.field_l;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -35,7 +35,7 @@ final class AchievementUnlockEvent extends IntrusiveNode {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -76,7 +76,7 @@ final class AchievementUnlockEvent extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

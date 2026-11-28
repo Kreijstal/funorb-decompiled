@@ -22,7 +22,7 @@ final class StartupMenuSupport {
           if (!param0) {
             StartupMenuSupport.initializeLogoRasterization(true);
           }
-          ka.c();
+          RasterViewport.syncViewportToRasterClip();
           IsaacRandom.field_c = new int[260];
           DelayedPcmStream.field_m = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
@@ -39,16 +39,16 @@ final class StartupMenuSupport {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "rd.A(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "rd.A(" + param0 + ')');
         }
     }
 
     final static void startLoginWithSelectedName(String param0, boolean param1) {
         try {
           hi.a(-23883, param0);
-          jj.a(param1, AppletSessionCookieWriter.field_c, 1702);
+          jj.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -227,7 +227,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = SecondaryNodeDequeIterator.a(127, var13);
+                                  var10 = SecondaryNodeDequeIterator.parseDecimalInt(127, var13);
                                   var11_ref_fq = this.field_O[var10];
                                   if (this.field_w == null) {
                                     stackIn_27_0 = var11_ref_fq.field_h;
@@ -549,7 +549,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = SecondaryNodeDequeIterator.a(99, var18);
+                                    var16_int = SecondaryNodeDequeIterator.parseDecimalInt(99, var18);
                                     var4 = var4 + this.field_O[var16_int].field_d;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -754,7 +754,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = SecondaryNodeDequeIterator.a(78, var10);
+                                  var9_int = SecondaryNodeDequeIterator.parseDecimalInt(78, var10);
                                   var4 = var4 + this.field_O[var9_int].field_d;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -866,7 +866,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_P = SecondaryNodeDequeIterator.a(69, var4);
+                field_P = SecondaryNodeDequeIterator.parseDecimalInt(69, var4);
               }
             } else {
               field_N = field_u;

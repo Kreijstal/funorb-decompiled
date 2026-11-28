@@ -11,7 +11,7 @@ final class StripedProgressWidget extends UiWidget {
     private int field_G;
     boolean field_w;
     int field_J;
-    static kh field_x;
+    static LoginMethod field_x;
     private int field_u;
     private Sprite field_K;
     private int field_M;
@@ -132,7 +132,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -200,7 +200,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -249,7 +249,7 @@ final class StripedProgressWidget extends UiWidget {
     static {
         field_H = "Passwords can only contain letters and numbers";
         field_I = "Continue";
-        field_x = new kh("");
+        field_x = new LoginMethod("");
         field_v = "Instructions";
         field_E = new String[]{"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
         field_z = new int[8192];

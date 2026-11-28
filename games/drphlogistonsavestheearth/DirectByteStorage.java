@@ -52,7 +52,7 @@ final class DirectByteStorage extends ByteStorage {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (ub.a(50, var4) != 0L) {
+            if (ub.encodeBase37AccountName(50, var4) != 0L) {
               var3 = 28 / ((-30 - param0) / 57);
               return;
             }

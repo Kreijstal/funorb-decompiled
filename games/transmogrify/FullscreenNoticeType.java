@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FullscreenNoticeType {
-    static o field_c;
+    static LeaderboardRequest field_c;
     static String field_a;
     static int field_b;
 

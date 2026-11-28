@@ -373,7 +373,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               tl.field_O = kc.field_n;
             } else {
               if (248 == var9Lifetime1) {
-                dd.a((byte) 64, nb.a(param4 - 77));
+                dd.setAppletStartupMarker((byte) 64, nb.a(param4 - 77));
                 MusicPatchNode.field_p = dd.field_n;
                 eg.a((byte) 126);
                 dk.field_b = false;

@@ -44,7 +44,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               je.field_f = false;
               var3_int = 1;
             }
-            o.a(ra.a(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
+            o.drawStartupProgressBar(ra.a(param1 ^ 24), param1 + 278, var3_int != 0, MusicPatchNode.field_l, sa.a(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

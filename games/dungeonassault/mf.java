@@ -9,7 +9,7 @@ final class mf {
     static int[] field_d;
     static String field_a;
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void appendCachedClientSeed(int param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -210,7 +210,7 @@ final class mf {
               im.field_d = false;
               var3_int = 1;
             }
-            BufferedRandomAccessFile.a(tl.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
+            BufferedRandomAccessFile.drawStartupProgressBar(tl.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

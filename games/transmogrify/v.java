@@ -42,7 +42,7 @@ final class v {
                 v.a(28);
               }
               if (param1.length() != 0) {
-                var5Lifetime6 = var7 + "; Expires=" + e.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + 94608000000L, (byte) -122) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + SoftwareMesh.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + 94608000000L, (byte) -122) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -69,7 +69,7 @@ final class v {
             } else {
               stackIn_17_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -89,7 +89,7 @@ final class v {
           if (param2 != 40) {
             field_a = (Calendar) null;
           }
-          stackIn_3_0 = sg.computeCrc32(0, (byte) 93, param1, param0);
+          stackIn_3_0 = GameSessionSummary.computeCrc32(0, (byte) 93, param1, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class v {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -113,20 +113,20 @@ final class v {
           var2 = new Sprite(param1.getFileByName("", (byte) 91, "final_frame.jpg"), (java.awt.Component) ((Object) AchievementNotice.field_k));
           var3 = var2.field_n;
           var4 = var2.field_m;
-          og.a((byte) 45);
-          ch.field_c = new Sprite(var3, var4 * 3 / 4);
-          ch.field_c.bindAsRenderTarget();
+          og.pushRasterState((byte) 45);
+          ClientExceptionFactory.field_c = new Sprite(var3, var4 * 3 / 4);
+          ClientExceptionFactory.field_c.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
           if (param0 < 86) {
             field_a = (Calendar) null;
           }
-          tb.field_e = new Sprite(var3, -ch.field_c.field_m + var4);
+          tb.field_e = new Sprite(var3, -ClientExceptionFactory.field_c.field_m + var4);
           tb.field_e.bindAsRenderTarget();
-          var2.drawOpaque(0, -ch.field_c.field_m);
-          tb.field_e.field_l = ch.field_c.field_m;
+          var2.drawOpaque(0, -ClientExceptionFactory.field_c.field_m);
+          tb.field_e.field_l = ClientExceptionFactory.field_c.field_m;
           SingleChildWidgetContainer.c(true);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "v.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "v.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -173,7 +173,7 @@ final class v {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

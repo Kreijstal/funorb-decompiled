@@ -5,7 +5,7 @@ import java.io.*;
 
 final class rb {
     static int field_a;
-    static wb field_b;
+    static SecondaryLinkHashTable field_b;
 
     final static void a(byte param0) {
         try {
@@ -36,7 +36,7 @@ final class rb {
         try {
           var4 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.beginForward((byte) -95));
           while (var4 != null) {
-            th.a(65536, param0, var4);
+            th.writeLeaderboardQuery(65536, param0, var4);
             var4 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.nextForward(true));
           }
           if (param1 >= -77) {
@@ -46,7 +46,7 @@ final class rb {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "rb.E(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "rb.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -186,7 +186,7 @@ final class rb {
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -195,7 +195,7 @@ final class rb {
           Throwable decompiledCaughtException = null;
           IOException var2 = null;
           boolean decompiledFrameRemainder0 = true;
-          if (nk.field_b != null) {
+          if (LoginCredentialType.field_b != null) {
             if (param0 >= 0) {
               decompiledFrameRemainder0 = (FullscreenStatusDialog.field_Q == InteractiveWidget.field_z);
               if ((decompiledFrameRemainder0) && (LoginPanel.field_D.position == 0 &&
@@ -214,7 +214,7 @@ final class rb {
               }
               if (LoginPanel.field_D.position > 0) {
                 try {
-                  nk.field_b.enqueueWrite((byte) 9, LoginPanel.field_D.payload, LoginPanel.field_D.position, 0);
+                  LoginCredentialType.field_b.enqueueWrite((byte) 9, LoginPanel.field_D.payload, LoginPanel.field_D.position, 0);
                   FrameTimer.field_b = lk.correctedCurrentTimeMillis(0);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
@@ -286,10 +286,10 @@ final class rb {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_35_0 = kd.field_d;
+                stackIn_35_0 = CheckboxStyle.field_d;
                 return stackIn_35_0;
               }
-              stackIn_20_0 = kd.field_d;
+              stackIn_20_0 = CheckboxStyle.field_d;
               return stackIn_20_0;
             }
             stackIn_15_0 = SpriteState.field_o;
@@ -307,13 +307,13 @@ final class rb {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
         }
     }
 
     public static void clearStaticReferences(int param0) {
         if (param0 > -23) {
-          field_b = (wb) null;
+          field_b = (SecondaryLinkHashTable) null;
         }
         field_b = null;
     }

@@ -23,7 +23,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             var3 = (CharSequence) null;
             AccountCreationResultPanel.a((CharSequence) null, 66);
           }
-          var2 = FullscreenStatusDialog.a(MusicPatch.a(-113, param0), -12382);
+          var2 = FullscreenStatusDialog.decodeBase37DisplayName(MusicPatch.encodeBase37AccountName(-113, param0), -12382);
           if (var2 == null) {
             var2 = "";
           }

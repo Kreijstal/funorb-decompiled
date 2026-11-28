@@ -32,7 +32,7 @@ final class hh {
           if (param0 != 10) {
             field_c = (IndexedSprite[]) null;
           }
-          stackIn_3_0 = fj.a(10, param1, 124, true);
+          stackIn_3_0 = fj.parseIntInRadix(10, param1, 124, true);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

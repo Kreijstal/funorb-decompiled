@@ -77,7 +77,7 @@ final class fn {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 0) {
-            stackIn_4_0 = IndexedSpriteState.a(10, (byte) 127, true, param0);
+            stackIn_4_0 = IndexedSpriteState.parseIntInRadix(10, (byte) 127, true, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = -92;

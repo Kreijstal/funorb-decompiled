@@ -11,7 +11,7 @@ final class PasswordValidator extends TextFieldValidator {
     static IndexedSprite[] field_v;
     static IndexedSprite[] field_s;
 
-    final static boolean a(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(ResourceArchive param0, byte param1, ResourceArchive param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -226,7 +226,7 @@ final class PasswordValidator extends TextFieldValidator {
         try {
           if (param0 != 8192) {
             var5 = (ResourceArchive) null;
-            PasswordValidator.a((ResourceArchive) null, (byte) -70, (ResourceArchive) null, (ResourceArchive) null);
+            PasswordValidator.areStartupUiAssetsReady((ResourceArchive) null, (byte) -70, (ResourceArchive) null, (ResourceArchive) null);
           }
           var3 = this.field_u.field_p.toLowerCase();
           var4 = param1.toLowerCase();

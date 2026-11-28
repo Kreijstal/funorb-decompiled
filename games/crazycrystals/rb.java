@@ -39,7 +39,7 @@ final class rb extends ue {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (StandardContentDialog.a((byte) -29, var3) != 0L) {
+            if (StandardContentDialog.encodeBase37AccountName((byte) -29, var3) != 0L) {
               return;
             }
           }

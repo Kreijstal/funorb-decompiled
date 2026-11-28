@@ -114,7 +114,7 @@ abstract class RasterBuffer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            stackIn_4_0 = bk.a((byte) 120, true, 10, param0);
+            stackIn_4_0 = bk.canParseIntInRadix((byte) 120, true, 10, param0);
             return stackIn_4_0;
           }
           return true;

@@ -53,7 +53,7 @@ final class uj {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String decodeBase37DisplayName(long param0, int param1) {
         StringBuilder var13 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -132,7 +132,7 @@ final class uj {
           field_b = null;
           return;
         }
-        uj.a(103L, 16);
+        uj.decodeBase37DisplayName(103L, 16);
         field_a = null;
         field_e = null;
         field_b = null;

@@ -281,7 +281,7 @@ final class dk {
         }
     }
 
-    final static boolean a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static boolean areStartupUiAssetsReady(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;

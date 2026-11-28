@@ -27,14 +27,14 @@ final class fd {
 
     final static void a(int param0, boolean param1, String param2, String param3) {
         try {
-          kk.field_c = param2;
+          LoginCredentials.field_c = param2;
           ValidationStatusWidget.field_F = param3;
-          jj.a(param1, AppletSessionCookieWriter.field_c, 1702);
+          jj.showAccountPrompt(param1, AppletSessionCookieWriter.field_c, 1702);
           if (param0 < 58) {
             fd.clearStaticReferences(-9);
           }
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "fd.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "fd.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -52,7 +52,7 @@ final class fd {
               field_f = 1;
             }
             PasswordValidator.field_l = bf.field_B;
-            vd.field_a = vd.field_a + 1;
+            MenuTheme.field_a = MenuTheme.field_a + 1;
             if (0 > TileRack.field_b) {
               for (var2 = 0; 112 > var2; var2++) {
                 ValidationStatusIcon.field_B[var2] = false;
@@ -75,7 +75,7 @@ final class fd {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1_ref), "fd.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1_ref), "fd.D(" + param0 + ')');
         }
     }
 
@@ -210,7 +210,7 @@ final class fd {
             } else {
               stackIn_56_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_49_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

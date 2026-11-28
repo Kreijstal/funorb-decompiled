@@ -36,7 +36,7 @@ final class ej implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = mb.a(55, param1, 10, true);
+            stackIn_4_0 = mb.canParseIntInRadix(55, param1, 10, true);
             return stackIn_4_0;
           }
           return false;
@@ -254,7 +254,7 @@ final class ej implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = -55 % ((-73 - param1) / 38);
-          stackIn_1_0 = rd.a(8058, true, param2, param0);
+          stackIn_1_0 = rd.parseIntInRadix(8058, true, param2, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

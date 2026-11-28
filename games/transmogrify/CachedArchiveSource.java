@@ -22,7 +22,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private boolean field_u;
     private boolean field_j;
     private long field_l;
-    static nk field_w;
+    static LoginCredentialType field_w;
     static ResourceArchive field_n;
     static int field_x;
 
@@ -113,9 +113,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var18.length > 2) {
-              hc.field_v.reset();
-              hc.field_v.update(var5, 0, var18.length - 2);
-              var6_int = (int)hc.field_v.getValue();
+              StrongCacheEntry.field_v.reset();
+              StrongCacheEntry.field_v.update(var5, 0, var18.length - 2);
+              var6_int = (int)StrongCacheEntry.field_v.getValue();
               if (var6_int != this.field_v.field_j[param0]) {
                 throw new RuntimeException();
               }
@@ -166,9 +166,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            hc.field_v.reset();
-            hc.field_v.update(var5, 0, var18.length - 2);
-            var6_int = (int)hc.field_v.getValue();
+            StrongCacheEntry.field_v.reset();
+            StrongCacheEntry.field_v.update(var5, 0, var18.length - 2);
+            var6_int = (int)StrongCacheEntry.field_v.getValue();
             if (var6_int != this.field_v.field_j[param0]) {
               throw new RuntimeException();
             }
@@ -428,7 +428,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param2.length() == param1) {
             return true;
           }
-          if (fc.a((byte) 19, param0, param2)) {
+          if (AccountNameValidationResult.excludesTextAndItsReverse((byte) 19, param0, param2)) {
             return false;
           }
           if (fk.a(param2, (byte) 34, param0)) {
@@ -454,7 +454,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -613,7 +613,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         if (param0 < 5) {
           return (hg) null;
         }
-        return new hg(DiskCacheWorker.b(-127), cf.d(4819119));
+        return new hg(DiskCacheWorker.b(-127), QueuedServiceRequest.d(4819119));
     }
 
     final int getGroupRequestProgressPercent(int param0, int param1) {
@@ -702,11 +702,11 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
     static {
-        field_w = new nk(0);
+        field_w = new LoginCredentialType(0);
     }
 }

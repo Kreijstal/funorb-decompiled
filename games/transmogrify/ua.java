@@ -21,13 +21,13 @@ final class ua {
         boolean stackIn_6_0 = false;
         if (param0 <= 29) {
           var2 = (String) null;
-          ua.a((ResourceArchive) null, (String) null, -14, (ResourceArchive) null, (String) null);
+          ua.loadBitmapFontByName((ResourceArchive) null, (String) null, -14, (ResourceArchive) null, (String) null);
         }
-        stackIn_6_0 = (null != nk.field_b) && (InteractiveWidget.field_z.a(-65));
+        stackIn_6_0 = (null != LoginCredentialType.field_b) && (InteractiveWidget.field_z.a(-65));
         return stackIn_6_0;
     }
 
-    final static void b(byte param0) {
+    final static void updateDraggedTileLayout(byte param0) {
         int stackIn_12_0 = 0;
         LetterTile stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -60,17 +60,17 @@ final class ua {
             AccountRegistrationPanel.field_K.field_m + 114 > bk.field_a) {
             var1_int = (-34 + PacketBuffer.field_j) / AccountRegistrationPanel.field_K.field_n;
           }
-          if (od.submissionRack.tiles[11] != null) {
+          if (SoundPlaybackNode.submissionRack.tiles[11] != null) {
             var1_int = 12;
           }
-          if (od.submissionRack == sg.field_d.rack) {
-            stackIn_12_0 = sg.field_d.slot;
+          if (SoundPlaybackNode.submissionRack == GameSessionSummary.field_d.rack) {
+            stackIn_12_0 = GameSessionSummary.field_d.slot;
           } else {
             stackIn_12_0 = 12;
           }
           var2 = stackIn_12_0;
           for (var3 = 0; var3 < 12; var3++) {
-            var4 = od.submissionRack.tiles[var3];
+            var4 = SoundPlaybackNode.submissionRack.tiles[var3];
             if (var4 != null) {
               stackIn_17_0 = var4;
               if (var1_int > var3) {
@@ -91,13 +91,13 @@ final class ua {
             break;
           }
           if (param0 <= 57) {
-            ua.a(51, 18);
+            ua.resendPendingGameRequests(51, 18);
           }
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted0 = true;
           if (var2 > var1_int) {
             for (var3Lifetime1 = 0; var3Lifetime1 < 12; var3Lifetime1++) {
-              var4Lifetime1 = od.submissionRack.tiles[var3Lifetime1];
+              var4Lifetime1 = SoundPlaybackNode.submissionRack.tiles[var3Lifetime1];
               if (var4Lifetime1 == null) {
                 decompiledFrameCompleted0 = false;
                 break;
@@ -116,7 +116,7 @@ final class ua {
           if ((decompiledFrameRemainder0) &&
             (decompiledFrameCompleted0)) {
             for (var3Lifetime1Lifetime1 = 0; 12 > var3Lifetime1Lifetime1; var3Lifetime1Lifetime1++) {
-              var4Lifetime1Lifetime1 = od.submissionRack.tiles[var3Lifetime1Lifetime1];
+              var4Lifetime1Lifetime1 = SoundPlaybackNode.submissionRack.tiles[var3Lifetime1Lifetime1];
               if (var4Lifetime1Lifetime1 == null) {
                 break;
               }
@@ -132,53 +132,53 @@ final class ua {
               stackIn_31_0.destinationX = stackIn_31_1 + (stackIn_31_2 + stackIn_33_3);
             }
           }
-          if (sg.field_d != null) {
-            sg.field_d.x = PacketBuffer.field_j + rk.field_p;
-            sg.field_d.y = bk.field_a + ek.field_e;
-            if (sg.field_d.x != sg.field_d.destinationX ||
-              sg.field_d.y != sg.field_d.destinationY) {
-              nc.field_s = null;
+          if (GameSessionSummary.field_d != null) {
+            GameSessionSummary.field_d.x = PacketBuffer.field_j + rk.field_p;
+            GameSessionSummary.field_d.y = bk.field_a + ek.field_e;
+            if (GameSessionSummary.field_d.x != GameSessionSummary.field_d.destinationX ||
+              GameSessionSummary.field_d.y != GameSessionSummary.field_d.destinationY) {
+              PasswordFieldPainter.field_s = null;
             }
-            sg.field_d.destinationY = sg.field_d.y;
-            sg.field_d.destinationX = sg.field_d.x;
+            GameSessionSummary.field_d.destinationY = GameSessionSummary.field_d.y;
+            GameSessionSummary.field_d.destinationX = GameSessionSummary.field_d.x;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "ua.B(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "ua.B(" + param0 + ')');
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingGameRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
-        gh var5 = null;
+        QueuedPayloadRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
-          var5 = (gh) (mf.field_b.beginForward((byte) -95));
+          var5 = (QueuedPayloadRequest) (mf.field_b.beginForward((byte) -95));
           var3 = -73 / ((param0 - 80) / 36);
           while (var5 != null) {
             nb.a(param1, var5, 0);
-            var5 = (gh) (mf.field_b.nextForward(true));
+            var5 = (QueuedPayloadRequest) (mf.field_b.nextForward(true));
           }
           var2 = NetworkArchiveRequest.field_A.beginForward((byte) -95);
           while (var2 != null) {
-            ki.a(false, param1);
+            StatefulWidgetStyle.writeEmptyGameServiceRequest(false, param1);
             var2 = NetworkArchiveRequest.field_A.nextForward(true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2_ref), "ua.E(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2_ref), "ua.E(" + param0 + ',' + param1 + ')');
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, int param2, ResourceArchive param3, String param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(ResourceArchive param0, String param1, int param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -229,11 +229,11 @@ final class ua {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, PlatformTaskDispatcher param1, int param2, PacketBuffer param3) {
+    final static void queueReflectionCheckPacket(int param0, PlatformTaskDispatcher param1, int param2, PacketBuffer param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -261,7 +261,7 @@ final class ua {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          ba var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -272,7 +272,7 @@ final class ua {
             if (param2 != -22635) {
               ua.clearStaticReferences(-89);
             }
-            var18 = new ba();
+            var18 = new ReflectionCheckRequest();
             var18.field_p = param3.readUnsignedByte((byte) 101);
             var18.field_i = param3.readInt((byte) -127);
             var18.field_o = new PlatformTask[var18.field_p];
@@ -369,7 +369,7 @@ final class ua {
             } else {
               stackIn_43_2 = "{...}";
             }
-            throw ch.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
+            throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

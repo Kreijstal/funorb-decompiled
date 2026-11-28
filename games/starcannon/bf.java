@@ -1487,7 +1487,7 @@ final class bf extends IntrusiveNode {
               ProgressMessageDialog.field_nb = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                mi.a(param3 ^ 1048582, ll.b(param3 ^ 109));
+                mi.setAppletStartupMarker(param3 ^ 1048582, ll.b(param3 ^ 109));
                 UiWidget.field_r = DequeWidgetContainer.field_x;
                 ec.a((byte) 27);
                 eb.field_f = false;

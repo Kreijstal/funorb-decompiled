@@ -21,7 +21,7 @@ final class ir {
         field_c = null;
     }
 
-    final static boolean a(int param0, Archive param1, Archive param2, Archive param3) {
+    final static boolean areStartupUiAssetsReady(int param0, Archive param1, Archive param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;
@@ -94,7 +94,7 @@ final class ir {
             return;
           }
           var3 = (Archive) null;
-          ir.a(50, (Archive) null, (Archive) null, (Archive) null);
+          ir.areStartupUiAssetsReady(50, (Archive) null, (Archive) null, (Archive) null);
           if (mf.field_b > 2) {
             mf.field_b = 2;
             return;
@@ -103,7 +103,7 @@ final class ir {
         }
         if (param1 != -65) {
           var3Lifetime1 = (Archive) null;
-          ir.a(50, (Archive) null, (Archive) null, (Archive) null);
+          ir.areStartupUiAssetsReady(50, (Archive) null, (Archive) null, (Archive) null);
           if (mf.field_b <= 2) {
             return;
           }

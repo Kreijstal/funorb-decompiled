@@ -6,20 +6,20 @@ final class wh extends InteractiveWidget {
     int field_H;
     int field_A;
     int field_G;
-    static nk field_I;
+    static LoginCredentialType field_I;
     int field_C;
     static String[] field_F;
     int field_D;
 
-    final static vd a(byte param0) {
+    final static MenuTheme a(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (null != GameApplet.field_i) {
           var1 = 40 / ((param0 - 72) / 54);
           return GameApplet.field_i;
         }
-        GameApplet.field_i = new vd();
-        GameApplet.field_i.a(-71, vd.field_h);
+        GameApplet.field_i = new MenuTheme();
+        GameApplet.field_i.initializeMenuTheme(-71, MenuTheme.field_h);
         GameApplet.field_i.field_n = 2763306;
         GameApplet.field_i.field_c = 6;
         GameApplet.field_i.field_e = 4;
@@ -89,7 +89,7 @@ final class wh extends InteractiveWidget {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -122,7 +122,7 @@ final class wh extends InteractiveWidget {
             wh.clearStaticReferences(86);
           }
           for (var2 = 11; var2 >= 0; var2--) {
-            dupTemp$1 = od.submissionRack.tiles[var2];
+            dupTemp$1 = SoundPlaybackNode.submissionRack.tiles[var2];
             var1 = dupTemp$1;
             if (dupTemp$1 == null) {
               continue;
@@ -134,7 +134,7 @@ final class wh extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) (var1), "wh.C(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) (var1), "wh.C(" + param0 + ')');
         }
     }
 
@@ -143,6 +143,6 @@ final class wh extends InteractiveWidget {
     }
 
     static {
-        field_I = new nk(3);
+        field_I = new LoginCredentialType(3);
     }
 }

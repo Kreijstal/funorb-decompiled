@@ -497,7 +497,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (mc.field_a == 3 &&
-          di.a(fj.field_B, DebouncedFieldValidator.field_a, ii.field_m, (byte) 104) &&
+          di.areStartupUiAssetsReady(fj.field_B, DebouncedFieldValidator.field_a, ii.field_m, (byte) 104) &&
           SocketConnector.a(ii.field_m, (byte) 39)) {
           pb.a(false);
           dj.b(param0 ^ -25469);

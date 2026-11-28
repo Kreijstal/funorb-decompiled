@@ -32,7 +32,7 @@ public final class MinerDisturbance extends NetworkGameClient {
     private boolean field_V;
     public static int field_ab;
 
-    final static void a(java.awt.Color param0, byte param1, String param2, boolean param3, int param4) {
+    final static void drawStartupProgressBar(java.awt.Color param0, byte param1, String param2, boolean param3, int param4) {
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;

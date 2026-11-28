@@ -23,7 +23,7 @@ final class qa extends DefaultTextWidgetRenderer {
     }
 
     final static void b(int param0) {
-        ba.a(114, param0);
+        ReflectionCheckRequest.a(114, param0);
     }
 
     final static void c(int param0) {
@@ -48,7 +48,7 @@ final class qa extends DefaultTextWidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var1), "qa.D(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var1), "qa.D(" + param0 + ')');
         }
     }
 
@@ -113,7 +113,7 @@ final class qa extends DefaultTextWidgetRenderer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

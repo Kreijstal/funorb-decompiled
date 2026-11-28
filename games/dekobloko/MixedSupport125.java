@@ -20,7 +20,7 @@ final class MixedSupport125 extends MixedSupport140 {
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         try {
-          stringLocal1 = TextLayout.computeString0234(0, DualNodeDeque.computeLong0030(117, charSequenceArgument1));
+          stringLocal1 = TextLayout.decodeBase37DisplayName(0, DualNodeDeque.encodeBase37AccountName(117, charSequenceArgument1));
           if (!booleanArgument2) {
             stackStringLocal3 = (String) null;
             return stackStringLocal3;

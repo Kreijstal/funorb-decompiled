@@ -96,7 +96,7 @@ final class tn {
         return 2;
     }
 
-    final static boolean a(int param0, boolean param1, CharSequence param2, int param3) {
+    final static boolean canParseIntInRadix(int param0, boolean param1, CharSequence param2, int param3) {
         int stackIn_41_0 = 0;
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;

@@ -60,7 +60,7 @@ final class ij implements WidgetRenderer {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -99,7 +99,7 @@ final class ij implements WidgetRenderer {
             var6_int = param0.indexOf("<%", var5);
             if (0 <= var6_int) {
               for (var5 = 2 + var6_int; var3_int > var5; var5++) {
-                if (ByteStorage.a(param0.charAt(var5), true)) {
+                if (ByteStorage.isAsciiDigit(param0.charAt(var5), true)) {
                   continue;
                 }
                 break;
@@ -115,7 +115,7 @@ final class ij implements WidgetRenderer {
                 continue;
               }
               var5++;
-              var8 = aa.a(55, (CharSequence) ((Object) var7_ref_String));
+              var8 = aa.parseDecimalInt(55, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (-var5 + var6_int + param1[var8].length());
               continue;
             }
@@ -136,7 +136,7 @@ final class ij implements WidgetRenderer {
               return stackIn_30_0;
             }
             for (var5Lifetime1 = 2 + var8Lifetime1; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (ByteStorage.a(param0.charAt(var5Lifetime1), true)) {
+              if (ByteStorage.isAsciiDigit(param0.charAt(var5Lifetime1), true)) {
                 continue;
               }
               break;
@@ -152,7 +152,7 @@ final class ij implements WidgetRenderer {
               continue;
             }
             var5Lifetime1++;
-            var10 = aa.a(66, (CharSequence) ((Object) var9));
+            var10 = aa.parseDecimalInt(66, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param0.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(param1[var10]);
             var7 = var5Lifetime1;
@@ -173,7 +173,7 @@ final class ij implements WidgetRenderer {
           } else {
             stackIn_37_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -187,7 +187,7 @@ final class ij implements WidgetRenderer {
           this.field_g = param1;
           this.field_j = param3;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 

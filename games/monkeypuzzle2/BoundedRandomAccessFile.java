@@ -236,7 +236,7 @@ final class BoundedRandomAccessFile {
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
             if (ImageProducerRasterBuffer.a(0, (char) var7)) {
-              var8 = qb.a((char) var7, -201);
+              var8 = qb.normalizeAccountNameCharacter((char) var7, -201);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);
               }

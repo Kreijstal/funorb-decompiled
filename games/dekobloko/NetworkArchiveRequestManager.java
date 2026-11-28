@@ -281,7 +281,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               StandardContentDialog.stringArrayState0030 = new String[-100 + integerLocal39];
             } else {
               if (integerLocal39 == 248) {
-                LoginCredentials.performAction0790(DraggableWidgetContainer.computeApplet1485(25144), 0);
+                LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
                 EditableTextField.stringState0483 = SceneWidgetPart012.stringState0533;
                 NodeHashTable.performAction1498(89);
                 SceneWidgetPart006.booleanState0083 = false;

@@ -8,7 +8,7 @@ class RichTextWidget extends InteractiveWidget {
     private TextHotspotBounds field_J;
     static int field_I;
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void setAppletStartupMarker(java.applet.Applet param0, int param1) {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;

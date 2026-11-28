@@ -80,7 +80,7 @@ final class WordLanguage {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -103,7 +103,7 @@ final class WordLanguage {
             this.dictionary = (WordDictionary) null;
           }
           scanLoop1: while (true) {
-            this.dictionary.generateAllowedLetterSequence(param1, o.field_o, false, 3670);
+            this.dictionary.generateAllowedLetterSequence(param1, LeaderboardRequest.field_o, false, 3670);
             var3_int = 0;
             for (var4 = 0; 256 > var4; var4++) {
               ic.field_c[var4] = 0;
@@ -136,7 +136,7 @@ final class WordLanguage {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class WordLanguage {
               var16 = 0;
               try {
                 var27 = (CharSequence) ((Object) var13.substring(3));
-                var15 = aa.a(-104, var27);
+                var15 = aa.parseDecimalInt(-104, var27);
                 if (var15 > 0) {
                   var24 = var14.toCharArray();
                   for (var18 = 0; var24.length > var18; var18++) {
@@ -282,16 +282,16 @@ final class WordLanguage {
           this.field_h = (String) (var11);
           this.field_j = (String) (var5);
           var28 = (CharSequence) ((Object) ("flag_" + (String) (var5)));
-          this.field_a = NamedSpriteLoader.loadSpriteByName("", ByteStorage.a(var28, (byte) -123), param0, -124);
+          this.field_a = NamedSpriteLoader.loadSpriteByName("", ByteStorage.normalizeResourceName(var28, (byte) -123), param0, -124);
           if (var6 != null) {
-            stackIn_54_1 = am.a(ByteStorage.a((CharSequence) (var6), (byte) -121), param0, (byte) 72, param1, "");
+            stackIn_54_1 = PendingScoreSubmission.loadSpriteFontByName(ByteStorage.normalizeResourceName((CharSequence) (var6), (byte) -121), param0, (byte) 72, param1, "");
           } else {
             stackIn_54_1 = IntrusiveNode.field_d;
           }
           this.field_c = stackIn_54_1;
           if (var7 != null) {
             try {
-              aa.a(89, (CharSequence) (var7));
+              aa.parseDecimalInt(89, (CharSequence) (var7));
               decompiledRegionSelector0 = 0;
             } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -325,7 +325,7 @@ final class WordLanguage {
           } else {
             stackIn_68_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_61_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_61_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(')').toString());
         }
     }
 

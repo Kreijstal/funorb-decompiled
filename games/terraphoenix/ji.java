@@ -208,7 +208,7 @@ final class ji extends IntrusiveNode {
           var6 = null;
           if (param0 == param1.indexOf('@')) {
             var7 = (CharSequence) ((Object) param1);
-            var4_long = MusicPatch.a(-81, var7);
+            var4_long = MusicPatch.encodeBase37AccountName(-81, var7);
           } else {
             var6 = param1;
           }

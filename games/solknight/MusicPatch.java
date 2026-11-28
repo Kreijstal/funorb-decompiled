@@ -165,7 +165,7 @@ final class MusicPatch extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(param5 - 4476, ia.g(-63), "zap", new Object[]{ub.a(-62, ValidationStatusIcon.field_P)});
+                  JavaScriptBridge.callWithArguments(param5 - 4476, ia.g(-63), "zap", new Object[]{ub.decodeBase37DisplayName(-62, ValidationStatusIcon.field_P)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

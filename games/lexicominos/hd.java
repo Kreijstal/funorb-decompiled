@@ -7,7 +7,7 @@ final class hd {
     public static void a(int param0) {
         if (param0 > -100) {
           java.awt.Color var2 = (java.awt.Color) null;
-          hd.a(-104, (byte) 63, (String) null, true, (java.awt.Color) null);
+          hd.drawStartupProgressBar(-104, (byte) 63, (String) null, true, (java.awt.Color) null);
         }
         field_a = null;
     }
@@ -53,7 +53,7 @@ final class hd {
         }
     }
 
-    final static void a(int param0, byte param1, String param2, boolean param3, java.awt.Color param4) {
+    final static void drawStartupProgressBar(int param0, byte param1, String param2, boolean param3, java.awt.Color param4) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;

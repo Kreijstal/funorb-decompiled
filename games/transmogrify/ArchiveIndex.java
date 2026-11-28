@@ -236,7 +236,7 @@ final class ArchiveIndex {
           } else {
             stackIn_104_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_103_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -259,7 +259,7 @@ final class ArchiveIndex {
             return true;
           }
           if (param1 != 0) {
-            var6 = af.field_a;
+            var6 = Cp1252ExtensionTable.field_a;
             var2 = var6;
             for (var3 = 0; var6.length > var3; var3++) {
               var4 = var6[var3];
@@ -275,7 +275,7 @@ final class ArchiveIndex {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2_ref), "el.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2_ref), "el.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -286,7 +286,7 @@ final class ArchiveIndex {
         try {
           th.field_c.resetTiming(0);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            kd.field_b[var1_int] = 0L;
+            CheckboxStyle.field_b[var1_int] = 0L;
           }
           if (param0 != -6491) {
             ArchiveIndex.isRegistrationEmailOptInEnabled(5);
@@ -296,7 +296,7 @@ final class ArchiveIndex {
           }
           DebouncedFieldValidator.field_b = 0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "el.E(" + param0 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "el.E(" + param0 + ')');
         }
     }
 
@@ -324,7 +324,7 @@ final class ArchiveIndex {
             }
             q.field_h = ModalDialog.createAccountErrorResult(242763393, param2, param0);
           } else {
-            stackIn_7_0 = !(ab.field_j >= 13);
+            stackIn_7_0 = !(WidgetStateStyle.field_j >= 13);
             q.field_h = de.createAccountSuccessResult(stackIn_7_0, (byte) -116);
           }
           return;
@@ -344,7 +344,7 @@ final class ArchiveIndex {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -384,7 +384,7 @@ final class ArchiveIndex {
           }
           this.decode(param0, (byte) -114);
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

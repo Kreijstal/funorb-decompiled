@@ -151,7 +151,7 @@ class HashNode {
           if (booleanArgument2) {
             stringState0050 = (String) null;
           }
-          stackIntegerLocal2 = SceneWidgetPart010.computeInteger1464(true, 4, integerArgument1, charSequenceArgument3);
+          stackIntegerLocal2 = SceneWidgetPart010.parseIntInRadix(true, 4, integerArgument1, charSequenceArgument3);
           return stackIntegerLocal2;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

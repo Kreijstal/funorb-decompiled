@@ -66,7 +66,7 @@ final class SoundCache {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ final class SoundCache {
         if (param0 != 858) {
           return;
         }
-        SocketConnector.a("", param0 ^ 815, (String) null);
+        SocketConnector.openAccountLoginPanel("", param0 ^ 815, (String) null);
     }
 
     final PcmSample loadMusicSampleById(int param0, int param1, int[] param2) {
@@ -110,7 +110,7 @@ final class SoundCache {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -147,21 +147,21 @@ final class SoundCache {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
     final static void a(boolean param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        cf var4 = null;
+        QueuedServiceRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (cf) (mh.field_e.beginForward((byte) -95));
+          var4 = (QueuedServiceRequest) (mh.field_e.beginForward((byte) -95));
           while (var4 != null) {
-            BufferedSocket.a((byte) 83, var4, param1);
-            var4 = (cf) (mh.field_e.nextForward(true));
+            BufferedSocket.writeQueuedServiceRequest((byte) 83, var4, param1);
+            var4 = (QueuedServiceRequest) (mh.field_e.nextForward(true));
           }
           if (!param0) {
             return;
@@ -171,7 +171,7 @@ final class SoundCache {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var2), "bl.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var2), "bl.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -236,7 +236,7 @@ final class SoundCache {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -247,7 +247,7 @@ final class SoundCache {
           this.field_f = param1;
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw ch.wrapClientException((Throwable) ((Object) runtimeException), "bl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "bl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

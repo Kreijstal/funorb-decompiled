@@ -79,7 +79,7 @@ class RichTextWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 19) {
-            stackIn_4_0 = th.a(-123, true, 10, param1);
+            stackIn_4_0 = th.canParseIntInRadix(-123, true, 10, param1);
             return stackIn_4_0;
           }
           return true;

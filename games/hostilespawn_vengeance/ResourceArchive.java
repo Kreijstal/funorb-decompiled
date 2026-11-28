@@ -312,7 +312,7 @@ final class ResourceArchive {
               var3_int = 1;
               pc.field_a = false;
             }
-            ki.a(var3_int != 0, GuestPlayConfirmationForm.j(96), cc.a(74), re.field_A, (byte) 44);
+            ki.drawStartupProgressBar(var3_int != 0, GuestPlayConfirmationForm.j(96), cc.a(74), re.field_A, (byte) 44);
           } else {
             if (ArchiveProvider.a(27301)) {
               if (fa.field_c == 0) {

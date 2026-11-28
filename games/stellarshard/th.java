@@ -22,7 +22,7 @@ final class th {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2, CharSequence param3) {
+    final static boolean canParseIntInRadix(int param0, boolean param1, int param2, CharSequence param3) {
         int var8 = 0;
         int stackIn_44_0 = 0;
         RuntimeException stackIn_47_0 = null;
@@ -111,7 +111,7 @@ final class th {
           AccountRegistrationPanel.field_E = param0;
           if (param3 >= -99) {
             CharSequence var5 = (CharSequence) null;
-            th.a(-70, false, 43, (CharSequence) null);
+            th.canParseIntInRadix(-70, false, 43, (CharSequence) null);
           }
           IntrusiveNode.field_d = param2;
           ArchiveRequest.a(SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_b / 2, -116);

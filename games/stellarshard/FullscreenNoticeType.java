@@ -15,10 +15,10 @@ final class FullscreenNoticeType {
     final static void a(int param0) {
         if (param0 != 1) {
           field_b = 82;
-          aa.a(hf.a((byte) -9), false);
+          aa.setAppletStartupMarker(hf.a((byte) -9), false);
           return;
         }
-        aa.a(hf.a((byte) -9), false);
+        aa.setAppletStartupMarker(hf.a((byte) -9), false);
     }
 
     public final String toString() {

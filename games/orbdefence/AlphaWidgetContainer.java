@@ -5,7 +5,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_A;
     static String field_B;
 
-    final static String a(int param0, long param1) {
+    final static String decodeBase37DisplayName(int param0, long param1) {
         StringBuilder var14 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

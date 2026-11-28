@@ -407,7 +407,7 @@ final class bb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= 85) {
-            stackIn_4_0 = IndexedSpriteState.a(param2, (byte) 127, true, param0);
+            stackIn_4_0 = IndexedSpriteState.parseIntInRadix(param2, (byte) 127, true, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = 127;

@@ -151,7 +151,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        ContentTransitionDialog.a((CharSequence) null, -109, (byte) -70, false);
+        ContentTransitionDialog.parseIntInRadix((CharSequence) null, -109, (byte) -70, false);
         field_bb = null;
         field_S = null;
     }
@@ -205,7 +205,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(String param0, int param1, int param2, java.awt.Color param3, boolean param4) {
+    final static void drawStartupProgressBar(String param0, int param1, int param2, java.awt.Color param3, boolean param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;
@@ -295,7 +295,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static int a(CharSequence param0, int param1, byte param2, boolean param3) {
+    final static int parseIntInRadix(CharSequence param0, int param1, byte param2, boolean param3) {
         int var9 = 0;
         int stackIn_40_0 = 0;
         RuntimeException stackIn_43_0 = null;

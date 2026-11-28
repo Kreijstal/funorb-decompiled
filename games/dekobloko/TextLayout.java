@@ -13,7 +13,7 @@ abstract class TextLayout {
     static boolean booleanState0019;
     static String stringState0085;
 
-    final static String computeString0234(int integerArgument1, long longArgument2) {
+    final static String decodeBase37DisplayName(int integerArgument1, long longArgument2) {
         long longLocal1 = 0L;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -81,7 +81,7 @@ abstract class TextLayout {
             return stackByteArrayLocal6;
           }
           if (integerArgument2 <= 18) {
-            TextLayout.computeString0234(52, 9L);
+            TextLayout.decodeBase37DisplayName(52, 9L);
           }
           throw new IllegalArgumentException();
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
@@ -211,7 +211,7 @@ abstract class TextLayout {
         int integerLocal3 = 0;
         int integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument3 != -31917) {
-          TextLayout.computeString0234(-31, -100L);
+          TextLayout.decodeBase37DisplayName(-31, -100L);
         }
         if (null == this.lines ||
           this.lines.length == 0 ||

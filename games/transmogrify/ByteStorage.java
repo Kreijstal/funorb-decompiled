@@ -17,7 +17,7 @@ abstract class ByteStorage {
         field_b = null;
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String normalizeResourceName(CharSequence param0, byte param1) {
         int var5 = 0;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
@@ -81,15 +81,15 @@ abstract class ByteStorage {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void configureClientDisplay(boolean param0, boolean param1) {
         int var2;
         int var3;
         var3 = Transmogrify.field_A ? 1 : 0;
-        if (wj.field_o <= 0) {
+        if (UsernameLoginCredentials.field_o <= 0) {
           if (!IntrusiveDeque.b((byte) 73)) {
             var2 = 1;
           } else {
@@ -125,7 +125,7 @@ abstract class ByteStorage {
         ByteStorage.b(1);
     }
 
-    final static byte[] a(int param0, BitPacketBuffer param1, byte[] param2, int param3) {
+    final static byte[] readDeltaEncodedByteArray(int param0, BitPacketBuffer param1, byte[] param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -185,11 +185,11 @@ abstract class ByteStorage {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param3).append(')').toString());
         }
     }
 
-    final static boolean a(char param0, boolean param1) {
+    final static boolean isAsciiDigit(char param0, boolean param1) {
         if (!param1) {
           return false;
         }
@@ -226,11 +226,11 @@ abstract class ByteStorage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw ch.wrapClientException((Throwable) ((Object) var3), "dj.G(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) var3), "dj.G(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void a(boolean param0, String[] param1) {
+    final static void updateNameSuggestions(boolean param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -240,8 +240,8 @@ abstract class ByteStorage {
           if (param0) {
             field_a = (String) null;
           }
-          if (ta.field_f != null) {
-            ta.field_f.field_D.setNameSuggestions(param1, 17036);
+          if (LeaderboardPlayerEntry.field_f != null) {
+            LeaderboardPlayerEntry.field_f.field_D.setNameSuggestions(param1, 17036);
           }
           if (null == DebouncedFieldValidator.field_g) {
             return;
@@ -258,7 +258,7 @@ abstract class ByteStorage {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw ch.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
