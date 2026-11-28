@@ -195,7 +195,7 @@ final class BouncedownMenuEntry {
                       MusicPatchEnvelope.field_h.requestFocus();
                       break regionExit2;
                     }
-                    AccountNameAvailabilityValidator.d(30432);
+                    AccountNameAvailabilityValidator.requestFullscreen(30432);
                     if (param2) {
                       break regionExit2;
                     }
@@ -310,7 +310,7 @@ final class BouncedownMenuEntry {
               PasswordValidator.field_k = false;
               EmailLoginCredentials.field_f = 0;
               qf.field_c = 0;
-              ve.field_a = 0;
+              LoginNameValue.field_a = 0;
             }
             if (param0 != 0) {
               return;
@@ -380,7 +380,7 @@ final class BouncedownMenuEntry {
     }
 
     private final void drawShadedMenuPanel(int param0, int param1, int param2, int param3, int param4) {
-        ve.a(param2, param0, ig.field_d, (byte) -87, param4, param1);
+        LoginNameValue.drawNineSlice(param2, param0, ig.field_d, (byte) -87, param4, param1);
         SoftwareRasterizer.fillRectangleAlpha(4 + param1, param0 + param3, -8 + param4, param2 - 8, 0, 192);
     }
 
@@ -858,7 +858,7 @@ final class BouncedownMenuEntry {
             this.drawOutlinedCenteredText(-44 + this.field_g - 228, 16777215, var27, 320, 21641);
           }
           var10Lifetime3Lifetime1 = 1;
-          for (var11 = 0; lj.field_b.length > var11; var11++) {
+          for (var11 = 0; EmailValidationError.field_b.length > var11; var11++) {
             var12Lifetime2 = 1;
             if (var11 == 9 &&
               (var9Lifetime3 & 1 << var11) == 0 &&
@@ -895,7 +895,7 @@ final class BouncedownMenuEntry {
                   !(var8Lifetime4 > StripedProgressWidget.field_y) &&
                   !(StripedProgressWidget.field_y > var8Lifetime4 + 32) &&
                   -1 == PlayfieldPlatforms.field_a) {
-                  this.drawOutlinedCenteredText(-228 + this.field_g, 16741888, lj.field_b[var11], 400, 21641);
+                  this.drawOutlinedCenteredText(-228 + this.field_g, 16741888, EmailValidationError.field_b[var11], 400, 21641);
                   var10Lifetime3Lifetime1 = 0;
                   if ((1 << var11 & var9Lifetime3) != 0) {
                     this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + this.field_g - 228, 16741888, NineSliceSprite.field_f, 400, 21641);

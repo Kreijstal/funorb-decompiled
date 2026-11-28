@@ -92,11 +92,11 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (DualLinkNodeHashTable.b(var5, param1 ^ -114)) {
-            stackIn_5_0 = ve.field_b;
+          if (DualLinkNodeHashTable.hasInvalidPasswordLength(var5, param1 ^ -114)) {
+            stackIn_5_0 = LoginNameValue.field_b;
             return stackIn_5_0;
           }
-          if (NameSuggestionsPanel.a(var5, param1 + 183)) {
+          if (NameSuggestionsPanel.containsNonAlphanumeric(var5, param1 + 183)) {
             stackIn_8_0 = AwtRasterBuffer.field_d;
             return stackIn_8_0;
           }
@@ -125,7 +125,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_28_0;
           }
           if (!ByteStorage.a(var5, var6, (byte) 8)) {
-            stackIn_33_0 = ve.field_b;
+            stackIn_33_0 = LoginNameValue.field_b;
             return stackIn_33_0;
           }
           stackIn_31_0 = StripedProgressWidget.field_J;

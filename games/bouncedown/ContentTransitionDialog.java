@@ -4,7 +4,7 @@
 abstract class ContentTransitionDialog extends ResizableModalDialog {
     private qc field_V;
     static int field_U;
-    static lj field_R;
+    static EmailValidationError field_R;
     private UiWidget field_X;
     private int field_Q;
     private int field_T;
@@ -319,6 +319,6 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static {
         field_W = "Retry";
         field_Z = -1;
-        field_R = new lj();
+        field_R = new EmailValidationError();
     }
 }

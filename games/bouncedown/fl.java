@@ -48,14 +48,14 @@ final class fl {
             field_b = (int[]) null;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = CachedArchiveSource.a(var6, 0);
+          var2 = CachedArchiveSource.normalizeDisplayName(var6, 0);
           if (var2 == null) {
             var2 = param1;
           }
           var3 = (fb) (ProxyAuthenticationRequiredException.field_b.get((long)var2.hashCode(), 0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = CachedArchiveSource.a(var7, 0);
+            var4 = CachedArchiveSource.normalizeDisplayName(var7, 0);
             if (var4 == null) {
               var4 = var3.field_ob;
             }

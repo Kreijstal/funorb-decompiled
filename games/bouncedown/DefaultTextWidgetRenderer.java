@@ -170,7 +170,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             IntrusiveNode.a(param4 + param0.field_r + param0.field_k, param0.field_m + param0.field_i + param3, param3 + param0.field_i, param0.field_r + param4, -19852);
             SpriteGeometry.field_m.drawLine(var10, var11, this.field_j, false, var10, var12);
-            ve.a(-124);
+            LoginNameValue.restoreRasterTarget(-124);
           }
           if (param2 != 65) {
             var13 = (String) null;
@@ -347,7 +347,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             this.field_b.drawParagraph(this.resolveDisplayText(true, param3), this.getUnalignedTextOriginX(param2 ^ 41, param4, param7, param3), this.getUnalignedTextOriginY((byte) 127, param3, param6, param0), var9_int, var10, param1, param5, this.field_d, this.field_p, this.field_f);
           }
-          ve.a(-127);
+          LoginNameValue.restoreRasterTarget(-127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -557,7 +557,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var15 = stackIn_21_0;
               SpriteGeometry.field_m.fillRectangleAlpha(-1, var13.field_b, this.field_i, this.field_i >>> 24, -var14 + var15, this.getUnalignedTextOriginX(0, param0, var14, param1), var13.field_f + (param1.field_o + param2) + (param1.field_i + this.field_o));
             }
-            ve.a(-120);
+            LoginNameValue.restoreRasterTarget(-120);
             return;
           }
           return;

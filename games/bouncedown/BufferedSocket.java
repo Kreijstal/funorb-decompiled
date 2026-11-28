@@ -357,7 +357,7 @@ final class BufferedSocket implements Runnable {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_k, 0, 256 - var5);
         }
-        ve.a(-121);
+        LoginNameValue.restoreRasterTarget(-121);
         if (SocketConnector.field_a < 150) {
           bi.field_j.drawHalfSize(var3, var4);
         } else {

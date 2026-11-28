@@ -348,7 +348,7 @@ final class LayeredWidgetStyle {
         String var7 = null;
         int var8 = 0;
         try {
-          ve.a(param2.field_m, param2.field_i + param0, this.field_n, (byte) -128, param2.field_k, param3 + param2.field_r);
+          LoginNameValue.drawNineSlice(param2.field_m, param2.field_i + param0, this.field_n, (byte) -128, param2.field_k, param3 + param2.field_r);
           var6_int = -105 / ((74 - param4) / 44);
           if (this.field_o != null) {
             var7_int = this.field_a + param2.field_r + param3;

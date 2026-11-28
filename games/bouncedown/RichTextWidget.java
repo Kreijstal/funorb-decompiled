@@ -160,7 +160,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var10.getTextOriginX(param3, -116, (UiWidget) (this));
           var8 = var10.getTextOriginY(param1, (UiWidget) (this), (byte) 51);
           do {
-            DebouncedFieldValidator.a(-2 + var6.field_h + var7, 2 + var6.field_r, var6.field_i + 2, var8 + var6.field_l - 2, 14677);
+            DebouncedFieldValidator.drawDottedWhiteRectangle(-2 + var6.field_h + var7, 2 + var6.field_r, var6.field_i + 2, var8 + var6.field_l - 2, 14677);
             var6 = var6.field_n;
           } while (var6 != null);
         }

@@ -175,7 +175,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           var3_int = param0.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = CachedArchiveSource.a(param0, param2 ^ -33);
+            var4 = CachedArchiveSource.normalizeDisplayName(param0, param2 ^ -33);
             if (var4 != null &&
               var4.length() >= 1) {
               if (param2 != -33) {
@@ -220,11 +220,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static ve createLoginNameInput(int param0) {
+    final static LoginNameValue createLoginNameInput(int param0) {
         if (param0 != 32768) {
           field_r = (IntrusiveDeque) null;
         }
-        return new ve(bb.a(param0 - 32880), DebouncedFieldValidator.g((byte) 112));
+        return new LoginNameValue(bb.a(param0 - 32880), DebouncedFieldValidator.shouldSendCurrentLoginName((byte) 112));
     }
 
     public static void clearStaticResources(byte param0) {

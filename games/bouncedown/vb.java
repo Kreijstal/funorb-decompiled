@@ -29,7 +29,7 @@ final class vb implements WidgetRenderer {
         field_m = null;
     }
 
-    final static int a(boolean param0, String param1, int param2, int param3, ve param4, int param5, ve param6) {
+    final static int a(boolean param0, String param1, int param2, int param3, LoginNameValue param4, int param5, LoginNameValue param6) {
         int var13 = 0;
         int stackIn_4_0 = 0;
         PacketBuffer stackIn_14_0 = null;
@@ -72,10 +72,10 @@ final class vb implements WidgetRenderer {
         var16 = null;
         var14 = Bounce.field_N;
         try {
-          var15 = param4.c((byte) -56);
+          var15 = param4.getName((byte) -56);
           var11_ref_String = var15;
           var11_ref_StringLifetime1 = var15;
-          var8 = param6.c((byte) -106);
+          var8 = param6.getName((byte) -106);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (NodeHashTableIterator.field_a == null &&
@@ -91,14 +91,14 @@ final class vb implements WidgetRenderer {
               lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 124);
               lb.field_g.writeInt(ValidationStatusIcon.field_C.nextInt(), (byte) 67);
               stackIn_14_0 = lb.field_g;
-              if (!param4.a((byte) 56)) {
+              if (!param4.shouldSendName((byte) 56)) {
                 stackIn_15_1 = "";
               } else {
                 stackIn_15_1 = var15;
               }
               ((PacketBuffer) (Object) stackIn_14_0).writePrefixedString(stackIn_15_1, (byte) -67);
               stackIn_17_0 = lb.field_g;
-              if (!param6.a((byte) 56)) {
+              if (!param6.shouldSendName((byte) 56)) {
                 stackIn_18_1 = "";
               } else {
                 stackIn_18_1 = var8;
@@ -120,7 +120,7 @@ final class vb implements WidgetRenderer {
               lb.field_g.writePrefixedString(var15, (byte) -67);
               lb.field_g.writePrefixedString(var8, (byte) -67);
               var17 = (CharSequence) ((Object) param1);
-              lb.field_g.writePrefixedString(DebouncedFieldValidator.a(-109, var17), (byte) -67);
+              lb.field_g.writePrefixedString(DebouncedFieldValidator.sanitizeAsciiAccountName(-109, var17), (byte) -67);
               lb.field_g.writeShort(-750655096, param3);
               lb.field_g.writeByte(param5, (byte) 106);
               lb.field_g.writeByte(var9, (byte) 100);

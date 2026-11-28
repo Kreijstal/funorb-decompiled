@@ -6,7 +6,7 @@ final class AgeValidator extends TextFieldValidator {
     static MouseWheelInput field_k;
     static QuickChatCommandType field_j;
 
-    final static void a(String param0, int param1, float param2) {
+    final static void setLoadingProgress(String param0, int param1, float param2) {
         try {
           DisplayNameSelectionPanel.field_I = param2;
           if (param1 >= -6) {
@@ -64,14 +64,14 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void h(byte param0) {
+    final static void readLocalPlayerDisplayName(byte param0) {
         ja.field_b = jc.field_g.readString(true);
         int var1 = 89 % ((-14 - param0) / 56);
         CharSequence var2 = (CharSequence) ((Object) ja.field_b);
-        EmailLoginCredentials.field_e = CachedArchiveSource.a(var2, 0);
+        EmailLoginCredentials.field_e = CachedArchiveSource.normalizeDisplayName(var2, 0);
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] loadClientTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_2_0 = null;
         byte[] stackIn_4_0 = null;
@@ -100,14 +100,14 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == -1) {
           field_j = null;
           field_k = null;
           return;
         }
         String var2 = (String) null;
-        AgeValidator.a((String) null, -125, 0.2765498757362366f);
+        AgeValidator.setLoadingProgress((String) null, -125, 0.2765498757362366f);
         field_j = null;
         field_k = null;
     }
@@ -145,7 +145,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static String formatArchiveLoadingMessage(String param0, ResourceArchive param1, int param2, String param3) {
         RuntimeException var4 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;

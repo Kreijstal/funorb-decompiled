@@ -39,7 +39,7 @@ final class Platform {
             var6 = WeightedObjectCache.field_f.stringWidth(hf.field_c);
             var7 = WeightedObjectCache.field_f.field_s;
             CipherPacketBuffer.drawCenteredTextWithShadow(var4, hf.field_c, var5_int, 16744512, param0 + 7);
-            ve.a(8 + (var7 + 16), var5_int - 27, ig.field_d, (byte) -82, 8 + (var6 + 8), -8 + var4 - var6 / 2);
+            LoginNameValue.drawNineSlice(8 + (var7 + 16), var5_int - 27, ig.field_d, (byte) -82, 8 + (var6 + 8), -8 + var4 - var6 / 2);
           } else {
             kc.field_c.draw((int)((double)param1 + this.field_c - 64.0), (int)this.field_h);
           }

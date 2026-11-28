@@ -3,12 +3,12 @@
  */
 import java.util.*;
 
-final class lj {
+final class EmailValidationError {
     static Calendar field_c;
     static String[] field_b;
     static int field_a;
 
-    final static void a(java.applet.Applet param0, String param1, String param2, byte param3, long param4) {
+    final static void writeBrowserCookie(java.applet.Applet param0, String param1, String param2, byte param3, long param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;

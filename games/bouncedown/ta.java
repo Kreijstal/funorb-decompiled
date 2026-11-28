@@ -27,7 +27,7 @@ final class ta {
           }
           Bounce.field_G.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          ve.a(-122);
+          LoginNameValue.restoreRasterTarget(-122);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ta.B(" + param0 + ')');
         }
@@ -43,7 +43,7 @@ final class ta {
         }
         try {
           var4 = -1L;
-          lj.a(param1, var2, var3, (byte) -74, var4);
+          EmailValidationError.writeBrowserCookie(param1, var2, var3, (byte) -74, var4);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ta.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -114,8 +114,8 @@ final class ta {
           }
           var3 = var9.readUnsignedByte((byte) -66);
           var4 = var9.readInt(-3);
-          if (var4 >= 0 && (lj.field_a == 0 ||
-            !(var4 > lj.field_a))) {
+          if (var4 >= 0 && (EmailValidationError.field_a == 0 ||
+            !(var4 > EmailValidationError.field_a))) {
             if (var3 == 0) {
               var12 = new byte[var4];
               var10 = var12;
@@ -125,8 +125,8 @@ final class ta {
               return stackIn_10_0;
             }
             var5 = var9.readInt(param0 ^ -21128);
-            if (var5 >= 0 && (lj.field_a == 0 ||
-              !(lj.field_a < var5))) {
+            if (var5 >= 0 && (EmailValidationError.field_a == 0 ||
+              !(EmailValidationError.field_a < var5))) {
               var13 = new byte[var5];
               var11 = var13;
               var6 = var11;

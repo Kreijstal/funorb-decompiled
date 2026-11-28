@@ -323,7 +323,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return (ArchiveRequest) (var4);
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeDisplayName(CharSequence param0, int param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;

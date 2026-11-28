@@ -121,13 +121,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-            ve.a(-121);
+            LoginNameValue.restoreRasterTarget(-121);
             DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
@@ -138,13 +138,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-            ve.a(-121);
+            LoginNameValue.restoreRasterTarget(-121);
             DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
@@ -155,13 +155,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.drawDialogBackground(0, -11, 0);
           if (param2 >= 33) {
             super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-            ve.a(-121);
+            LoginNameValue.restoreRasterTarget(-121);
             DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
             return;
           }
           this.field_D = true;
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
@@ -170,13 +170,13 @@ abstract class ModalDialog extends DequeWidgetContainer {
         this.drawDialogBackground(0, -11, 0);
         if (param2 >= 33) {
           super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
           return;
         }
         this.field_D = true;
         super.drawWidget(param0, -param1 - this.field_i, 34, -param3 - this.field_r);
-        ve.a(-121);
+        LoginNameValue.restoreRasterTarget(-121);
         DualLinkNodeDeque.field_d.drawWithOpacity(param3 + this.field_r, this.field_i + param1, this.field_A);
     }
 

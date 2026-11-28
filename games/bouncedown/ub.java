@@ -43,7 +43,7 @@ final class ub {
           PasswordValidator.field_o.bindAsRenderTarget();
           var2.drawOpaque(0, -LoginCredentialsFactory.field_c.field_q);
           PasswordValidator.field_o.field_p = LoginCredentialsFactory.field_c.field_q;
-          ve.a(param0 ^ 100);
+          LoginNameValue.restoreRasterTarget(param0 ^ 100);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "ub.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

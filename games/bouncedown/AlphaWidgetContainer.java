@@ -66,7 +66,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var6 = new RgbSprite(this.field_x.field_k, this.field_x.field_m);
           QuickChatPhraseCache.setSpriteRasterTarget(var6, 1);
           this.field_x.drawWidget(param0, 0, 59, 0);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           var6.drawWithOpacity(this.field_r + param3, param1 + this.field_i, this.field_E);
           return;
         }

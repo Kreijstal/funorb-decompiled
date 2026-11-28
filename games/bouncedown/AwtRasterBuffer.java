@@ -30,19 +30,19 @@ abstract class AwtRasterBuffer {
         AwtRasterBuffer.clearStaticReferences(-125);
     }
 
-    final static ve a(int param0) {
+    final static LoginNameValue a(int param0) {
         if (param0 != 30923) {
-          return (ve) null;
+          return (LoginNameValue) null;
         }
         String var1 = uf.a((byte) -115);
         if (var1 == null) {
-          return new ve(uf.a((byte) -115), lh.a(255));
+          return new LoginNameValue(uf.a((byte) -115), lh.a(255));
         }
         if (var1.indexOf('@') >= 0) {
           var1 = "";
-          return new ve(uf.a((byte) -115), lh.a(255));
+          return new LoginNameValue(uf.a((byte) -115), lh.a(255));
         }
-        return new ve(uf.a((byte) -115), lh.a(255));
+        return new LoginNameValue(uf.a((byte) -115), lh.a(255));
     }
 
     abstract void drawImage(int param0, int param1, java.awt.Graphics param2, int param3);

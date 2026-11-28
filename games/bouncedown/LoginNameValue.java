@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class LoginNameValue {
     static String field_b;
     static int field_a;
     static String field_c;
     private boolean field_e;
     private String field_d;
 
-    final static void a(int param0, int param1, RgbSprite[] param2, byte param3, int param4, int param5) {
+    final static void drawNineSlice(int param0, int param1, RgbSprite[] param2, byte param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -173,7 +173,7 @@ final class ve {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean shouldSendName(byte param0) {
         if (param0 != 56) {
           field_b = (String) null;
         }
@@ -188,7 +188,7 @@ final class ve {
         field_c = null;
     }
 
-    final static void b(byte param0) {
+    final static void captureMouseInput(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = EmailFormatValidator.field_o;
@@ -203,19 +203,19 @@ final class ve {
           og.field_a = LabeledWidgetContainer.field_B;
           rk.field_a = nc.field_b;
           if (param0 != -91) {
-            ve.a(108);
+            LoginNameValue.restoreRasterTarget(108);
           }
           ta.field_a = 0;
         }
     }
 
-    final static void a(int param0) {
+    final static void restoreRasterTarget(int param0) {
         n var1 = (n) (IsaacRandom.field_g.removeLast((byte) 60));
         if (var1 != null) {
           SoftwareRasterizer.setRasterBuffer(var1.field_g, var1.field_k, var1.field_h);
           SoftwareRasterizer.setClip(var1.field_l, var1.field_j, var1.field_i, var1.field_n);
           if (param0 > -118) {
-            ve.b((byte) -90);
+            LoginNameValue.captureMouseInput((byte) -90);
           }
           var1.field_g = null;
           GuestPlayConfirmationForm.field_B.addLast(1, var1);
@@ -224,18 +224,18 @@ final class ve {
         throw new IllegalStateException();
     }
 
-    final String c(byte param0) {
+    final String getName(byte param0) {
         if (param0 >= -49) {
           return (String) null;
         }
         return this.field_d;
     }
 
-    ve(String param0) {
+    LoginNameValue(String param0) {
         this(param0, false);
     }
 
-    ve(String param0, boolean param1) {
+    LoginNameValue(String param0, boolean param1) {
         RuntimeException runtimeException = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

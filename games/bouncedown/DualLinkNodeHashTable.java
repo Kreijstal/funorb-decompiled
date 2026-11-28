@@ -88,7 +88,7 @@ final class DualLinkNodeHashTable {
         return (RgbSprite) null;
     }
 
-    final static ke a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
+    final static ke queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int param7) {
         ke var8 = null;
         if (param5 <= -125) {
           var8 = new ke(param0, param2, param3, param1, param7, param6);
@@ -99,16 +99,16 @@ final class DualLinkNodeHashTable {
         return (ke) null;
     }
 
-    final static lj a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        lj var5 = null;
-        lj stackIn_4_0 = null;
-        lj stackIn_8_0 = null;
-        lj stackIn_13_0 = null;
-        lj stackIn_15_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -150,7 +150,7 @@ final class DualLinkNodeHashTable {
         }
     }
 
-    final static boolean b(String param0, int param1) {
+    final static boolean hasInvalidPasswordLength(String param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -225,11 +225,11 @@ final class DualLinkNodeHashTable {
         return var5Lifetime1;
     }
 
-    final static void a(int param0) {
+    final static void showBlankLoginPanel(int param0) {
         String var2 = (String) null;
         MidiPcmStream.a((String) null, "", -116);
         if (param0 != 0) {
-          DualLinkNodeHashTable.a(97, -3, -125, -88, -110, (byte) -93, 42, -6);
+          DualLinkNodeHashTable.queueAchievementSubmission(97, -3, -125, -88, -110, (byte) -93, 42, -6);
         }
     }
 
@@ -241,7 +241,7 @@ final class DualLinkNodeHashTable {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2, byte param3) {
+    final static boolean precedesPlayerResult(int param0, boolean param1, int param2, byte param3) {
         int var4;
         int var5;
         int var4Lifetime1;
@@ -272,7 +272,7 @@ final class DualLinkNodeHashTable {
             }
             return !(param0 >= param2);
           }
-          DualLinkNodeHashTable.a(-127, true, -50, (byte) 41);
+          DualLinkNodeHashTable.precedesPlayerResult(-127, true, -50, (byte) 41);
           var5Lifetime3 = DelegatingCanvas.field_c[param2] + (FullscreenStatusDialog.field_S[param2] + ResourceArchive.field_i[param2]);
           if (var4 < var5Lifetime3) {
             return true;
@@ -305,7 +305,7 @@ final class DualLinkNodeHashTable {
           }
           return !(param0 >= param2);
         }
-        DualLinkNodeHashTable.a(-127, true, -50, (byte) 41);
+        DualLinkNodeHashTable.precedesPlayerResult(-127, true, -50, (byte) 41);
         var5Lifetime2 = DelegatingCanvas.field_c[param2] + (FullscreenStatusDialog.field_S[param2] + ResourceArchive.field_i[param2]);
         if (var4Lifetime1 < var5Lifetime2) {
           return true;

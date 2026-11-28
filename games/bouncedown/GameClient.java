@@ -53,7 +53,7 @@ abstract class GameClient extends AppletShell {
                       if (var2 != 7) {
                         if (var2 != 8) {
                           if (var2 == 16) {
-                            AgeValidator.h((byte) -93);
+                            AgeValidator.readLocalPlayerDisplayName((byte) -93);
                           } else {
                             if (var2 != 11 &&
                               var2 != 12) {
@@ -127,7 +127,7 @@ abstract class GameClient extends AppletShell {
         if (param0 <= 42) {
           this.a(false);
         }
-        AccountNameAvailabilityValidator.a(true, DiskCacheWorker.b(0), c.a(0, var5), var3 != 0);
+        AccountNameAvailabilityValidator.openExternalUrl(true, DiskCacheWorker.b(0), c.a(0, var5), var3 != 0);
     }
 
     private final void enablePacketTwo(int param0) {
@@ -161,7 +161,7 @@ abstract class GameClient extends AppletShell {
           ViewportControllerSupport.field_b.updateViewport((byte) -84);
         }
         ProxySocketConnector.c(28282);
-        ve.b((byte) -91);
+        LoginNameValue.captureMouseInput((byte) -91);
         if (!LoginPanel.k(-31077) &&
           ContentTransitionDialog.field_U != 11) {
           WhirlpoolHasher.a((byte) -65);
@@ -170,7 +170,7 @@ abstract class GameClient extends AppletShell {
           va.field_a = AgeValidator.field_k.pollRotation(-83);
         }
         if (ej.b(-4)) {
-          var3 = 1200 * AccountNameAvailabilityValidator.f(-118);
+          var3 = 1200 * AccountNameAvailabilityValidator.getTickRate(-118);
           if (this.field_o ||
             !(var3 >= FullscreenFocusCanvas.getKeyboardIdleTicks(31083)) &&
             !(var3 >= IterableNodeHashTable.a((byte) 77))) {
@@ -330,7 +330,7 @@ abstract class GameClient extends AppletShell {
         if (sa.field_k == 11) {
           if (null != AccountCreationResultPanel.field_pb && (!AccountCreationResultPanel.field_pb.ensureIndexLoaded(-121) ||
             !AccountCreationResultPanel.field_pb.tryLoadAllGroups((byte) -62))) {
-            AgeValidator.a(AgeValidator.a(BufferedSocket.field_p, AccountCreationResultPanel.field_pb, 130, CipherPacketBuffer.field_l), -66, 0.0f);
+            AgeValidator.setLoadingProgress(AgeValidator.formatArchiveLoadingMessage(BufferedSocket.field_p, AccountCreationResultPanel.field_pb, 130, CipherPacketBuffer.field_l), -66, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -347,7 +347,7 @@ abstract class GameClient extends AppletShell {
           if (null != fb.field_lb) {
             stackIn_132_0 = (!fb.field_lb.a(0)) ? 0 : 1;
             var3Lifetime2 = stackIn_132_0;
-            AgeValidator.a(fb.field_lb.field_d, -94, fb.field_lb.field_g);
+            AgeValidator.setLoadingProgress(fb.field_lb.field_d, -94, fb.field_lb.field_g);
           }
           if (var3Lifetime2 != 0) {
             sa.field_k = 20;
@@ -560,7 +560,7 @@ abstract class GameClient extends AppletShell {
             ContentTransitionDialog.field_U = 10;
           }
           if (7 == var4) {
-            NameSuggestionsPanel.a(DiskCacheWorker.b(0), 8192);
+            NameSuggestionsPanel.openServerList(DiskCacheWorker.b(0), 8192);
           }
           if (8 == var4) {
             fl.a(8192, DiskCacheWorker.b(0));

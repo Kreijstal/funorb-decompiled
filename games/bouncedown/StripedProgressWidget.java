@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_F < 65536) {
           IntrusiveNode.a(this.field_k + var5, this.field_m + var6, var6, (this.field_k * this.field_F >> 16) + var5, -19852);
           this.drawStripeTexture(this.field_z[1], var5, (byte) -108, var6);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
         }
     }
 
@@ -83,7 +83,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_K + var7, var6, this.field_K, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_K, var6, this.field_K, var12Lifetime1);
         }
-        ve.a(-124);
+        LoginNameValue.restoreRasterTarget(-124);
         return var14;
     }
 
@@ -182,13 +182,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = param1 - this.field_w; var6 < var5_int; var6 = var6 + param0.field_s) {
             param0.draw(var6, param3);
           }
-          ve.a(-125);
+          LoginNameValue.restoreRasterTarget(-125);
           if (SoftwareRasterizer.field_g <= param1 + this.field_M.field_s) {
             QuickChatPhraseCache.setSpriteRasterTarget(this.field_B, 1);
             param0.draw(-this.field_w, 0);
             param0.draw(-this.field_w + 2 * this.field_K, 0);
             this.field_I.drawMultiply(0, 0);
-            ve.a(-119);
+            LoginNameValue.restoreRasterTarget(-119);
             this.field_B.draw(param1, param3);
           }
           if (SoftwareRasterizer.field_b >= var5_int - this.field_M.field_s) {
@@ -198,7 +198,7 @@ final class StripedProgressWidget extends UiWidget {
             param0.draw(-var7, 0);
             param0.draw(2 * this.field_K - var7, 0);
             this.field_M.drawMultiply(0, 0);
-            ve.a(-120);
+            LoginNameValue.restoreRasterTarget(-120);
             this.field_B.draw(var5_int - this.field_M.field_s, param3);
           }
           var7Lifetime1 = 18 % ((-66 - param2) / 41);
@@ -265,7 +265,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 != -21) {
           this.field_H = 121;
         }
-        ve.a(param0 ^ 107);
+        LoginNameValue.restoreRasterTarget(param0 ^ 107);
         return var3;
     }
 

@@ -45,7 +45,7 @@ final class ph {
 
     final void a(int param0, java.applet.Applet param1) {
         try {
-          lj.a(param1, "jagex-last-login-method", this.field_d, (byte) 126, 31536000L);
+          EmailValidationError.writeBrowserCookie(param1, "jagex-last-login-method", this.field_d, (byte) 126, 31536000L);
           if (param0 != 1) {
             field_c = (byte[][]) null;
           }

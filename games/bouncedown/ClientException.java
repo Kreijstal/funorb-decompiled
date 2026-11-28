@@ -6,7 +6,7 @@ final class ClientException extends RuntimeException {
     String field_a;
     static uf field_c;
     static IndexedSprite[] field_d;
-    static lj field_f;
+    static EmailValidationError field_f;
     static String[] field_g;
     static String field_b;
 
@@ -29,7 +29,7 @@ final class ClientException extends RuntimeException {
     static {
         field_c = new uf();
         field_g = new String[16];
-        field_f = new lj();
+        field_f = new EmailValidationError();
         field_b = "OK";
     }
 }

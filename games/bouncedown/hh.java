@@ -82,7 +82,7 @@ final class hh extends IntrusiveNode {
         }
     }
 
-    final static int a(ve param0, ve param1, byte param2) {
+    final static int a(LoginNameValue param0, LoginNameValue param1, byte param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

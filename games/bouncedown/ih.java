@@ -118,7 +118,7 @@ class ih extends fd {
           var3_int = param1.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = CachedArchiveSource.a(param1, 0);
+            var4 = CachedArchiveSource.normalizeDisplayName(param1, 0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!f.a(var4.charAt(0), param2) &&

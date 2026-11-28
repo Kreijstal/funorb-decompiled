@@ -10,7 +10,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     static int[] field_D;
     private String field_z;
     static int field_A;
-    static lj field_E;
+    static EmailValidationError field_E;
     static int field_C;
 
     DialogMessagePane(ProgressMessageDialog param0, BitmapFont param1, String param2) {
@@ -221,7 +221,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           FrameTimer.field_a = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14", 122, param0, "commonui"));
           QuickChatPhraseDefinition.field_v = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14bold", 117, param0, "commonui"));
           if (param1 <= 77) {
-            field_E = (lj) null;
+            field_E = (EmailValidationError) null;
           }
           var17 = new RgbSprite(param3.getFileByName("button.gif", "", 124), (java.awt.Component) ((Object) MusicPatchEnvelope.field_h));
           ValidationStatusWidget.a(param0, "dropdown", 28576, "commonui");
@@ -262,7 +262,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var12 = new RgbSprite(var17.field_s - 2 * var9Lifetime1, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          ve.a(-125);
+          LoginNameValue.restoreRasterTarget(-125);
           ih.field_T = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "uc.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -271,7 +271,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
 
     static {
         field_D = new int[8192];
-        field_E = new lj();
+        field_E = new EmailValidationError();
         field_C = 0;
     }
 }

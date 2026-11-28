@@ -8,7 +8,7 @@ class UiWidget extends IntrusiveNode {
     TextLayout field_l;
     int field_i;
     int field_u;
-    static lj field_t;
+    static EmailValidationError field_t;
     WidgetRenderer field_j;
     int field_v;
     int field_m;
@@ -711,7 +711,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     static {
-        field_t = new lj();
+        field_t = new EmailValidationError();
         field_s = "Password is valid";
     }
 }

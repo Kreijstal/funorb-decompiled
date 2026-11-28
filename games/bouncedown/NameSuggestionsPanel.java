@@ -45,7 +45,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsNonAlphanumeric(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -68,7 +68,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             return false;
           }
           var5 = (java.applet.Applet) null;
-          NameSuggestionsPanel.a(true, (java.applet.Applet) null);
+          NameSuggestionsPanel.hasStartupMarkerCookie(true, (java.applet.Applet) null);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -93,7 +93,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openServerList(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;
@@ -134,7 +134,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static int a(int param0) {
+    final static int getMenuStackHeight(int param0) {
         if (param0 != -21065) {
           field_A = (DraggableWidgetContainer) null;
         }
@@ -210,7 +210,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static boolean a(boolean param0, java.applet.Applet param1) {
+    final static boolean hasStartupMarkerCookie(boolean param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -248,7 +248,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             }
             if (param0) {
               var8 = (java.applet.Applet) null;
-              NameSuggestionsPanel.a(true, (java.applet.Applet) null);
+              NameSuggestionsPanel.hasStartupMarkerCookie(true, (java.applet.Applet) null);
             }
             stackIn_19_0 = (null != param1.getParameter("tuhstatbut"));
             return stackIn_19_0;
@@ -271,13 +271,13 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_A = null;
         field_G = null;
         field_F = null;
         if (!param0) {
           String var2 = (String) null;
-          NameSuggestionsPanel.a((String) null, 51);
+          NameSuggestionsPanel.containsNonAlphanumeric((String) null, 51);
         }
     }
 

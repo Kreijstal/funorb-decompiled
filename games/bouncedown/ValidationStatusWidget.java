@@ -77,7 +77,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             QuickChatPhraseCache.setSpriteRasterTarget(this.field_K, 1);
           }
           var16.drawRotatedAboutBilinear(112, 144, var16.field_t << 4, var16.field_o << 4, -this.field_L << 10, 4096);
-          ve.a(-125);
+          LoginNameValue.restoreRasterTarget(-125);
           this.field_K.drawAdditive(var9 - (var16.field_t >> 1), -var16.field_o + var10, 256);
         }
     }
@@ -288,7 +288,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           var2_int = 13 % ((param1 - 68) / 58);
           var3 = (CharSequence) ((Object) param0);
-          stackIn_1_0 = EmailLoginCredentials.field_e.equals(CachedArchiveSource.a(var3, 0));
+          stackIn_1_0 = EmailLoginCredentials.field_e.equals(CachedArchiveSource.normalizeDisplayName(var3, 0));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

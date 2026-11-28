@@ -65,23 +65,23 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         int var7Lifetime1;
         int var8Lifetime1;
         int var9Lifetime1;
-        lj.field_c.setTime(new Date(param1));
-        int var3 = lj.field_c.get(7);
-        int var4 = lj.field_c.get(5);
+        EmailValidationError.field_c.setTime(new Date(param1));
+        int var3 = EmailValidationError.field_c.get(7);
+        int var4 = EmailValidationError.field_c.get(5);
         if (param0 <= -79) {
-          var5 = lj.field_c.get(2);
-          var6 = lj.field_c.get(1);
-          var7 = lj.field_c.get(11);
-          var8 = lj.field_c.get(12);
-          var9 = lj.field_c.get(13);
+          var5 = EmailValidationError.field_c.get(2);
+          var6 = EmailValidationError.field_c.get(1);
+          var7 = EmailValidationError.field_c.get(11);
+          var8 = EmailValidationError.field_c.get(12);
+          var9 = EmailValidationError.field_c.get(13);
           return StripedProgressWidget.field_A[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + vk.field_d[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
         }
         field_F = (String) null;
-        var5Lifetime1 = lj.field_c.get(2);
-        var6Lifetime1 = lj.field_c.get(1);
-        var7Lifetime1 = lj.field_c.get(11);
-        var8Lifetime1 = lj.field_c.get(12);
-        var9Lifetime1 = lj.field_c.get(13);
+        var5Lifetime1 = EmailValidationError.field_c.get(2);
+        var6Lifetime1 = EmailValidationError.field_c.get(1);
+        var7Lifetime1 = EmailValidationError.field_c.get(11);
+        var8Lifetime1 = EmailValidationError.field_c.get(12);
+        var9Lifetime1 = EmailValidationError.field_c.get(13);
         return StripedProgressWidget.field_A[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + vk.field_d[var5Lifetime1] + "-" + var6Lifetime1 + " " + var7Lifetime1 / 10 + var7Lifetime1 % 10 + ":" + var8Lifetime1 / 10 + var8Lifetime1 % 10 + ":" + var9Lifetime1 / 10 + var9Lifetime1 % 10 + " GMT";
     }
 

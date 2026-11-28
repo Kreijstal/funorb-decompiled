@@ -59,7 +59,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             return;
           }
           if (this.field_A == param4) {
-            DualLinkNodeHashTable.a(0);
+            DualLinkNodeHashTable.showBlankLoginPanel(0);
             return;
           }
           if (this.field_z == param4) {

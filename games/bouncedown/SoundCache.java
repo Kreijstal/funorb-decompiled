@@ -56,7 +56,7 @@ final class SoundCache {
     final static void a(java.awt.Canvas param0, int param1) {
         try {
           if (ContentTransitionDialog.field_U == 11) {
-            lj.clearStaticReferences((byte) -50);
+            EmailValidationError.clearStaticReferences((byte) -50);
           }
           NodeHashTableIterator.a(ProxyAuthenticationRequiredException.field_a, IntrusiveDequeCursor.field_c, DisplayNameSelectionPanel.field_I, -608757616);
           LayeredButtonRenderer.paintRasterToCanvas(param0, 0, param1, param1 - 25971);

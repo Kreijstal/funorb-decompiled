@@ -101,7 +101,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var22.drawRotatedAboutBilinear(112, 144, var22.field_t << 4, var22.field_o << 4, -this.field_F << 10, 4096);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DialWidgetRenderer.field_c.drawAdditive(var5 - var22.field_t, var6 - var22.field_o, 256);
           return;
         }
@@ -120,7 +120,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
           }
           var15.drawRotatedAboutBilinear(112, 144, var15.field_t << 4, var15.field_o << 4, -this.field_F << 10, 4096);
-          ve.a(-121);
+          LoginNameValue.restoreRasterTarget(-121);
           DialWidgetRenderer.field_c.drawAdditive(var5 - var15.field_t, var6 - var15.field_o, 256);
           return;
         }
@@ -151,7 +151,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           QuickChatPhraseCache.setSpriteRasterTarget(DialWidgetRenderer.field_c, 1);
         }
         var16.drawRotatedAboutBilinear(112, 144, var16.field_t << 4, var16.field_o << 4, -this.field_F << 10, 4096);
-        ve.a(-121);
+        LoginNameValue.restoreRasterTarget(-121);
         DialWidgetRenderer.field_c.drawAdditive(var5 - var16.field_t, var6 - var16.field_o, 256);
     }
 

@@ -8,7 +8,7 @@ final class pj implements WidgetRenderer {
 
     final static void a(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
         try {
-          WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.f(66) / 1000;
+          WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.getTickRate(66) / 1000;
           fd.a(param0, -1);
           LoginPanel.a((byte) -116, param0);
           ub.a((byte) -32, param0);
@@ -66,7 +66,7 @@ final class pj implements WidgetRenderer {
             var8.drawAdditive((-var8.field_t + param1.field_k >> 1) + (1 + var6_int), var7 + 1 + (param1.field_m - var8.field_o >> 1), 256);
           }
           if (param1.isFocused(1)) {
-            DebouncedFieldValidator.a(2 + var6_int, param1.field_m - 4, -4 + param1.field_k, 2 + var7, 14677);
+            DebouncedFieldValidator.drawDottedWhiteRectangle(2 + var6_int, param1.field_m - 4, -4 + param1.field_k, 2 + var7, 14677);
           }
           var9 = 51 % ((param2 + 60) / 56);
           return;

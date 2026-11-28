@@ -158,7 +158,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_t.paint(param0, this, param1, param4, -103);
-          ve.a(-128);
+          LoginNameValue.restoreRasterTarget(-128);
           var8 = 80 % ((param2 + 60) / 56);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

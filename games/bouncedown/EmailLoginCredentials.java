@@ -79,20 +79,20 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static lj validateEmailDomain(int param0, String param1) {
+    final static EmailValidationError validateEmailDomain(int param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        lj var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        lj stackIn_3_0 = null;
-        lj stackIn_6_0 = null;
-        lj stackIn_9_0 = null;
-        lj stackIn_15_0 = null;
-        lj stackIn_18_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_15_0 = null;
+        EmailValidationError stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;

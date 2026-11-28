@@ -227,9 +227,9 @@ final class sa extends IntrusiveNode {
     }
 
     final static int a(String param0, boolean param1, int param2, String param3, int param4, int param5, String param6) {
-        ve var7 = null;
+        LoginNameValue var7 = null;
         RuntimeException var7_ref = null;
-        ve var8 = null;
+        LoginNameValue var8 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -245,8 +245,8 @@ final class sa extends IntrusiveNode {
             stackIn_2_0 = -104;
             return stackIn_2_0;
           }
-          var7 = new ve(param3);
-          var8 = new ve(param0);
+          var7 = new LoginNameValue(param3);
+          var8 = new LoginNameValue(param0);
           stackIn_4_0 = vb.a(param1, param6, 49, param5, var7, param2, var8);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

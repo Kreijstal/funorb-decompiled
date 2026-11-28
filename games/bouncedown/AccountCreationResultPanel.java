@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             l.a(false, true, -100);
             return;
           }
-          DebouncedFieldValidator.e((byte) 125);
+          DebouncedFieldValidator.startLoginAfterRegistration((byte) 125);
           if (param0 < 6) {
             var7 = (AccountServiceResult) null;
             this.showAccountCreationResult(-84, true, (AccountServiceResult) null);

@@ -234,7 +234,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
             }
             var5 = fl.a((byte) -128, var4_ref_String);
             var6 = var1.readString(true);
-            var7 = CachedArchiveSource.a((CharSequence) ((Object) var4_ref_String), 0);
+            var7 = CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_String), 0);
             if (null == var7) {
               var7 = var4_ref_String;
             }
@@ -297,12 +297,12 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (null == var6_ref) {
             var6_ref = hf.a(var5_ref, true);
             if (var6_ref != null) {
-              NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
+              NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -127);
             }
           }
           if (var6_ref == null) {
             var6_ref = new fb();
-            NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.a((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
+            NetworkArchiveRequest.field_q.put((long)CachedArchiveSource.normalizeDisplayName((CharSequence) ((Object) var4_ref_StringLifetime1), 0).hashCode(), var6_ref, -121);
             fieldTemp$1 = kc.field_a;
             kc.field_a = kc.field_a + 1;
             var6_ref.field_mb = fieldTemp$1;

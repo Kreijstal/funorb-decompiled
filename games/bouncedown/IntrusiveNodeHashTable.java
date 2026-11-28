@@ -105,7 +105,7 @@ final class IntrusiveNodeHashTable {
         return this.next(-1);
     }
 
-    final static lj a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -113,7 +113,7 @@ final class IntrusiveNodeHashTable {
         int var5 = 0;
         NineSliceSprite var6 = null;
         Object stackIn_9_0 = null;
-        lj stackIn_14_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -142,7 +142,7 @@ final class IntrusiveNodeHashTable {
             break;
           }
           stackIn_9_0 = null;
-          return (lj) (stackIn_9_0);
+          return (EmailValidationError) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

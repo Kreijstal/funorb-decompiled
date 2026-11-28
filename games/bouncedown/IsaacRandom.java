@@ -261,13 +261,13 @@ final class IsaacRandom {
         String stackIn_36_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (NameSuggestionsPanel.a(param1, 60)) {
+          if (NameSuggestionsPanel.containsNonAlphanumeric(param1, 60)) {
             return false;
           }
           if (ab.a(param1, (byte) -12)) {
             return false;
           }
-          if (DualLinkNodeHashTable.b(param1, 0)) {
+          if (DualLinkNodeHashTable.hasInvalidPasswordLength(param1, 0)) {
             return false;
           }
           if (param0 >= -122) {

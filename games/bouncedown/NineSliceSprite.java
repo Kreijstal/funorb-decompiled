@@ -22,7 +22,7 @@ final class NineSliceSprite {
     }
 
     final void drawNineSlice(int param0, int param1, int param2, int param3, int param4) {
-        ve.a(param4, param0, this.field_b, (byte) -96, param2, param1);
+        LoginNameValue.drawNineSlice(param4, param0, this.field_b, (byte) -96, param2, param1);
         if (param3 != -21907) {
           field_e = true;
         }

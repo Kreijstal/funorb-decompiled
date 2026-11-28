@@ -24,7 +24,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_H != param4) {
             return;
           }
-          DebouncedFieldValidator.e((byte) 127);
+          DebouncedFieldValidator.startLoginAfterRegistration((byte) 127);
           this.field_A.closeDialog(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

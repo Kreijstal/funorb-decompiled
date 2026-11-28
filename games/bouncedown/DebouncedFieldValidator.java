@@ -35,11 +35,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationStatus(-1);
     }
 
-    public static void f(byte param0) {
+    public static void clearValidatorSharedReferences(byte param0) {
         field_e = null;
         field_f = null;
         if (param0 != -126) {
-          DebouncedFieldValidator.e((byte) -40);
+          DebouncedFieldValidator.startLoginAfterRegistration((byte) -40);
         }
     }
 
@@ -54,7 +54,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_d = fa.correctedCurrentTimeMillis(-85);
     }
 
-    final static LoginCredentials a(String param0, String param1, long param2, int param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(String param0, String param1, long param2, int param3, boolean param4) {
         RuntimeException var6 = null;
         EmailLoginCredentials stackIn_5_0 = null;
         AlternateUsernameLoginCredentials stackIn_8_0 = null;
@@ -100,7 +100,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawDottedWhiteRectangle(int param0, int param1, int param2, int param3, int param4) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -213,18 +213,18 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static boolean g(byte param0) {
+    final static boolean shouldSendCurrentLoginName(byte param0) {
         int var1 = -62 / ((49 - param0) / 62);
         return !ViewportSizingController.field_k.isComplete(1000) ? true : false;
     }
 
-    final static void e(byte param0) {
+    final static void startLoginAfterRegistration(byte param0) {
         MarkerSliderWidget.startLoginWithCredentials(ej.field_b, true, RegistrationAgreementPane.field_z, 0);
         va.field_f = true;
         int var1 = -3 % ((param0 - 28) / 62);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String sanitizeAsciiAccountName(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -248,7 +248,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           var7 = var8;
           var3 = var7;
           if (param0 > -57) {
-            DebouncedFieldValidator.a(18, -113, 56, 101, 46);
+            DebouncedFieldValidator.drawDottedWhiteRectangle(18, -113, 56, 101, 46);
           }
           for (var4 = 0; var4 < var2_int; var4++) {
             var5 = param1.charAt(var4);

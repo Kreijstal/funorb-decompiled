@@ -45,7 +45,7 @@ final class b {
             if (ClientException.field_c == pj.field_a) {
               if (param5) {
                 var10 = (String) null;
-                DraggableWidgetContainer.field_E = DebouncedFieldValidator.a(param3, (String) null, l.field_b, 107, false);
+                DraggableWidgetContainer.field_E = DebouncedFieldValidator.createLoginCredentials(param3, (String) null, l.field_b, 107, false);
               } else {
                 DraggableWidgetContainer.field_E = LoginCredentialsFactory.createCredentials(param3, false, param0 + 7154, param2);
               }
@@ -131,7 +131,7 @@ final class b {
               }
               ja.field_b = jc.field_g.readString(true);
               var12 = (CharSequence) ((Object) ja.field_b);
-              EmailLoginCredentials.field_e = CachedArchiveSource.a(var12, 0);
+              EmailLoginCredentials.field_e = CachedArchiveSource.normalizeDisplayName(var12, 0);
               nb.field_d = jc.field_g.readUnsignedByte((byte) -94);
               pj.field_a = field_b;
               if (DraggableWidgetContainer.field_E.getType((byte) -124) != BufferedRandomAccessFile.field_h) {

@@ -58,7 +58,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (vf) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (null != DualLinkNodeHashTable.a(param0, 4011)) ? 0 : 1;
+          stackIn_6_0 = (null != DualLinkNodeHashTable.validateEmailAddress(param0, 4011)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             stackIn_10_0 = mc.field_a;

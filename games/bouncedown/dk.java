@@ -102,15 +102,15 @@ final class dk {
         field_b = null;
     }
 
-    final static lj a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        lj stackIn_4_0 = null;
-        lj stackIn_7_0 = null;
-        lj stackIn_17_0 = null;
-        lj stackIn_21_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -170,9 +170,9 @@ final class dk {
         LoginPanel.field_F.addLast(1, new ab(param1));
         if (!PasswordValidator.field_k) {
           if (jh.b(767564065)) {
-            IterableNodeHashTable.field_c.addLast(1, new ke(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, ve.field_a));
+            IterableNodeHashTable.field_c.addLast(1, new ke(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, LoginNameValue.field_a));
           } else {
-            DualLinkNodeHashTable.a(param1, MarkerSliderRenderer.field_j, param2, qf.field_c, 4, (byte) -127, ve.field_a, nb.field_a);
+            DualLinkNodeHashTable.queueAchievementSubmission(param1, MarkerSliderRenderer.field_j, param2, qf.field_c, 4, (byte) -127, LoginNameValue.field_a, nb.field_a);
           }
         }
     }

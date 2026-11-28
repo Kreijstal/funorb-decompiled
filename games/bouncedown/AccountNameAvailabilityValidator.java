@@ -9,7 +9,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_k;
     static int field_n;
 
-    final static int f(int param0) {
+    final static int getTickRate(int param0) {
         int var1 = 18 % ((3 - param0) / 57);
         return (int)(1000000000L / LabeledWidgetContainer.field_H);
     }
@@ -65,7 +65,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void h(byte param0) {
+    final static void clearFacePriorityOffsets(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -78,7 +78,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var5 = oc.field_a;
           var1 = var5;
           if (param0 != -121) {
-            AccountNameAvailabilityValidator.h((byte) -95);
+            AccountNameAvailabilityValidator.clearFacePriorityOffsets((byte) -95);
           }
           var2 = 0;
           var3 = var5.length;
@@ -100,7 +100,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0, java.applet.Applet param1, String param2, boolean param3) {
+    final static void openExternalUrl(boolean param0, java.applet.Applet param1, String param2, boolean param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -114,7 +114,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           try {
             if (!param0) {
               var5 = (String) null;
-              AccountNameAvailabilityValidator.a((byte) 33, (String) null);
+              AccountNameAvailabilityValidator.loadGameTextBytes((byte) 33, (String) null);
             }
             if (PlatformTaskDispatcher.field_a.startsWith("win") &&
               DequeWidgetContainer.a(-29935, param2)) {
@@ -189,7 +189,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (param1 != -114) {
-            AccountNameAvailabilityValidator.d(36);
+            AccountNameAvailabilityValidator.requestFullscreen(36);
           }
           stackIn_17_0 = QuickChatPhraseDefinition.field_q;
           return stackIn_17_0;
@@ -216,7 +216,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] loadGameTextBytes(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -243,10 +243,10 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void d(int param0) {
+    final static void requestFullscreen(int param0) {
         ValidationStatusIcon.attemptFullscreen(640, true);
         if (param0 != 30432) {
-          AccountNameAvailabilityValidator.h((byte) -25);
+          AccountNameAvailabilityValidator.clearFacePriorityOffsets((byte) -25);
         }
     }
 

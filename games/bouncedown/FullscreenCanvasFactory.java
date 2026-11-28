@@ -46,14 +46,14 @@ final class FullscreenCanvasFactory {
         }
     }
 
-    final static lj validateEmailLocalPart(String param0, int param1) {
-        lj stackIn_4_0 = null;
-        lj stackIn_8_0 = null;
-        lj stackIn_13_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, int param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        lj stackIn_26_0 = null;
-        lj stackIn_40_0 = null;
-        lj stackIn_45_0 = null;
+        EmailValidationError stackIn_26_0 = null;
+        EmailValidationError stackIn_40_0 = null;
+        EmailValidationError stackIn_45_0 = null;
         RuntimeException stackIn_51_0 = null;
         StringBuilder stackIn_51_1 = null;
         String stackIn_52_2 = null;
@@ -119,7 +119,7 @@ final class FullscreenCanvasFactory {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (ve.field_c.indexOf(var6) == -1) {
+              if (LoginNameValue.field_c.indexOf(var6) == -1) {
                 stackIn_45_0 = ContentTransitionDialog.field_R;
                 return stackIn_45_0;
               }
