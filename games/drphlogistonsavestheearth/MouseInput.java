@@ -85,7 +85,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSettingsCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -111,7 +111,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             if (param2.length() == 0) {
               var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
             } else {
-              var5Lifetime6 = var7 + "; Expires=" + bf.a(la.correctedCurrentTimeMillis(false) + 94608000000L, (byte) -29) + "; Max-Age=" + 94608000L;
+              var5Lifetime6 = var7 + "; Expires=" + bf.formatCookieExpiryDate(la.correctedCurrentTimeMillis(false) + 94608000000L, (byte) -29) + "; Max-Age=" + 94608000L;
             }
             JavaScriptBridge.evaluate(true, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             if (param1 <= 6) {

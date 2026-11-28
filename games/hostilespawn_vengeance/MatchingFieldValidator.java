@@ -14,7 +14,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static boolean[] field_r;
     static int field_q;
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         int var2 = -40 % ((param1 - 55) / 37);
         ch.field_a = 1000000000L / (long)param0;
     }

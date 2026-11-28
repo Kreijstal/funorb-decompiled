@@ -129,7 +129,7 @@ class ai extends em {
               CursorNodeHashTable.field_a.writeByte(101, 18);
               CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
               var10 = CursorNodeHashTable.field_a.position;
-              var11_ref_StringLifetime4 = pa.a(ii.b(false), 59);
+              var11_ref_StringLifetime4 = pa.readSavedAppletSettings(ii.b(false), 59);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -190,7 +190,7 @@ class ai extends em {
             if (Confined.field_F == 255) {
               var9_ref_String = e.field_c.readNullableString((byte) 102);
               if (var9_ref_String != null) {
-                ConfirmedEmailAvailabilityValidator.a(var9_ref_String, ii.b(false), -1);
+                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var9_ref_String, ii.b(false), -1);
               }
             } else {
               PasswordValidator.field_k = e.field_c.readString(true);

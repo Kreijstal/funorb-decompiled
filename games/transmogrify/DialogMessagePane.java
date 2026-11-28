@@ -116,7 +116,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static String a(String param0, byte param1, String param2, ResourceArchive param3, String param4) {
+    final static String formatArchiveLoadingStatus(String param0, byte param1, String param2, ResourceArchive param3, String param4) {
         RuntimeException var5 = null;
         String var6 = null;
         String stackIn_5_0 = null;
@@ -134,7 +134,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         try {
           if (param1 < 69) {
             var6 = (String) null;
-            DialogMessagePane.a((String) null, (byte) 66, (String) null, (ResourceArchive) null, (String) null);
+            DialogMessagePane.formatArchiveLoadingStatus((String) null, (byte) 66, (String) null, (ResourceArchive) null, (String) null);
           }
           if (!param3.ensureIndexLoaded((byte) -115)) {
             stackIn_5_0 = (String) (param0);

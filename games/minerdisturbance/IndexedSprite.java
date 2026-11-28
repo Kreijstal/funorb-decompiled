@@ -270,7 +270,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void a() {
+    final void encodeTransparentRuns() {
         int var2 = 0;
         int var4 = 0;
         int var1;

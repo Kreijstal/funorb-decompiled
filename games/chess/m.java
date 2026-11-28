@@ -13,13 +13,13 @@ final class m {
         boolean stackIn_6_0 = false;
         if (param0 > -40) {
           var2 = (java.applet.Applet) null;
-          m.a((java.applet.Applet) null, (byte) 61);
+          m.readSavedAppletSettings((java.applet.Applet) null, (byte) 61);
         }
         stackIn_6_0 = (null != ArchiveIndex.field_a) && (tb.field_f.a((byte) -121));
         return stackIn_6_0;
     }
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           int var6 = 0;
           String var3 = null;

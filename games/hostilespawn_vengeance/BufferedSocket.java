@@ -152,7 +152,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openSupportPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_7_0 = null;

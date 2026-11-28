@@ -262,7 +262,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         var7 = MinerDisturbance.field_ab;
         try {
-          var2 = DequeWidgetContainer.a("jagex-last-login-method", (byte) 114, param1);
+          var2 = DequeWidgetContainer.getCookieValue("jagex-last-login-method", (byte) 114, param1);
           if (var2 == null) {
             stackIn_4_0 = li.field_d;
             return stackIn_4_0;

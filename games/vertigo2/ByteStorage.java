@@ -236,7 +236,7 @@ abstract class ByteStorage {
               }
               gn.field_d = false;
               if (var6 != null) {
-                be.a(var6, -1, LoginPanel.e((byte) -67));
+                be.writeAppletSettingsCookie(var6, -1, LoginPanel.e((byte) -67));
               }
               if (q.field_y <= 0 &&
                 !BirthDateValidator.field_m) {

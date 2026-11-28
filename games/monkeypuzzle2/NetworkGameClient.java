@@ -245,7 +245,7 @@ abstract class NetworkGameClient extends GameApplet {
     private final void readSessionCookieUpdate(byte param0) {
         int var3 = 83 / ((param0 - 76) / 33);
         String var2 = lh.a((byte) -110);
-        mk.a(var2, (byte) -5, ii.a(false));
+        mk.writeAppletSessionCookie(var2, (byte) -5, ii.a(false));
     }
 
     final void updateLoginFlow(int param0) {
@@ -860,13 +860,13 @@ abstract class NetworkGameClient extends GameApplet {
             ResourceArchive.clearSessionAndReloadPage(ii.a(false), true);
           }
           if (var4 == 9) {
-            m.a((byte) -79, ii.a(false));
+            m.openSupportPage((byte) -79, ii.a(false));
           }
           if (var4 == 10) {
             SectorCacheStore.field_c.b(true, 17);
           }
           if (var4 == 11) {
-            Bzip2State.a(ii.a(false), -120);
+            Bzip2State.reloadAppletPage(ii.a(false), -120);
           }
           if (12 == var4) {
             k.a(ii.a(false), (byte) 91, IntrusiveDeque.b(true));

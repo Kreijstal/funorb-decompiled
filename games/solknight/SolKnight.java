@@ -621,7 +621,7 @@ public final class SolKnight extends NetworkGameClient {
               vd.screens[var3_intLifetime1] = new MenuScreen(var3_intLifetime1);
             }
             kd.currentScreenIndex = 0;
-            vh.a(24, 50);
+            vh.setTargetFrameRate(24, 50);
             bj.a(50, -127);
             FullscreenStatusDialog.field_W = new int[500];
             for (var3_intLifetime1Lifetime1 = 0; FullscreenStatusDialog.field_W.length > var3_intLifetime1Lifetime1; var3_intLifetime1Lifetime1 += 2) {

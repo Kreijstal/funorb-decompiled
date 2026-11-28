@@ -174,7 +174,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               LoginPanel.field_D.writeByte(6389, 18);
               LoginPanel.field_D.position = LoginPanel.field_D.position + 2;
               var10 = LoginPanel.field_D.position;
-              var11_ref_String = wk.a(ha.b(116), (byte) -45);
+              var11_ref_String = wk.readSavedAppletSettings(AppletHostLookup.getActiveApplet(116), (byte) -45);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -206,9 +206,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
               LoginPanel.field_D.backpatchByteLength((byte) -42, -var9 + LoginPanel.field_D.position);
             }
             rb.a(-1, -377);
-            InteractiveWidget.field_z = vf.field_b;
+            InteractiveWidget.field_z = LoadingProgressState.field_b;
           }
-          if (vf.field_b == InteractiveWidget.field_z &&
+          if (LoadingProgressState.field_b == InteractiveWidget.field_z &&
             TextLayout.a(1, 0)) {
             var9Lifetime1 = WordLanguage.field_l.readUnsignedByte((byte) 97);
             WordLanguage.field_l.position = 0;
@@ -218,9 +218,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
               wh.field_F = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                tb.a(ha.b(param2 ^ -66), true);
+                tb.a(AppletHostLookup.getActiveApplet(param2 ^ -66), true);
                 Transmogrify.field_B = TextHotspotBounds.field_j;
-                pc.a(1);
+                NamedSpriteLoader.closeGameConnection(1);
                 MusicPatchPcmStream.field_k = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
@@ -246,7 +246,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 for (var12 = 0; var11 > var12; var12++) {
                   wh.field_F[var12] = WordLanguage.field_l.readPrefixedString(26);
                 }
-                pc.a(1);
+                NamedSpriteLoader.closeGameConnection(1);
                 MusicPatchPcmStream.field_k = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -258,12 +258,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
             if (DebouncedFieldValidator.field_e == 255) {
               var9_ref_String = WordLanguage.field_l.readNullableString(-1640531527);
               if (var9_ref_String != null) {
-                v.a(0, var9_ref_String, ha.b(114));
+                v.writeAppletSettingsCookie(0, var9_ref_String, AppletHostLookup.getActiveApplet(114));
               }
             } else {
               Transmogrify.field_B = WordLanguage.field_l.readString(param2 + 12257);
             }
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
             MusicPatchPcmStream.field_k = false;
             stackIn_55_0 = DebouncedFieldValidator.field_e;
             return stackIn_55_0;
@@ -273,7 +273,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               if (mc.b(true) <= 30000L) {
                 Transmogrify.field_B = bd.field_s;
               } else {
-                Transmogrify.field_B = ng.field_h;
+                Transmogrify.field_B = LoadingCanvasPresenter.field_h;
               }
               MusicPatchPcmStream.field_k = false;
               stackIn_63_0 = 249;

@@ -14,7 +14,7 @@ class DualLinkNode extends IntrusiveNode {
     long field_h;
     DualLinkNode field_j;
 
-    final static String a(byte param0, long param1) {
+    final static String formatCookieExpiryDate(byte param0, long param1) {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;

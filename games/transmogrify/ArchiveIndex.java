@@ -132,7 +132,7 @@ final class ArchiveIndex {
               this.field_h = new IntHashTable(this.field_k);
             }
             if (param1 > -111) {
-              ArchiveIndex.a(-92);
+              ArchiveIndex.isRegistrationEmailOptInEnabled(-92);
             }
             for (var10Lifetime2 = 0; this.field_u > var10Lifetime2; var10Lifetime2++) {
               this.field_j[this.field_c[var10Lifetime2]] = var17.readInt((byte) -127);
@@ -279,7 +279,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetFrameTimingAndInputHistory(int param0) {
         int var1_int = 0;
         int var2 = Transmogrify.field_A ? 1 : 0;
         int var1_intLifetime1;
@@ -289,7 +289,7 @@ final class ArchiveIndex {
             kd.field_b[var1_int] = 0L;
           }
           if (param0 != -6491) {
-            ArchiveIndex.a(5);
+            ArchiveIndex.isRegistrationEmailOptInEnabled(5);
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             ProgressMessageDialog.field_ib[var1_intLifetime1] = 0L;
@@ -300,7 +300,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(int param0, byte param1, String param2, String[] param3) {
+    final static void handleAccountServiceResponse(int param0, byte param1, String param2, String[] param3) {
         int var5 = 0;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_16_0 = null;
@@ -348,7 +348,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isRegistrationEmailOptInEnabled(int param0) {
         if (param0 <= 116) {
           return true;
         }

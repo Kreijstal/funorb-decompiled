@@ -166,7 +166,7 @@ final class nb extends am {
         ih.b(true);
     }
 
-    final static String a(String param0, java.applet.Applet param1, byte param2) {
+    final static String getCookieValue(String param0, java.applet.Applet param1, byte param2) {
         try {
           int var6 = 0;
           String var3 = null;

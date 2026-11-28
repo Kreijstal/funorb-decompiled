@@ -997,7 +997,7 @@ public final class TrackController extends GameShell {
                 ib.field_a = 1;
                 sc.field_g = 1;
               }
-              ti.a(-123, 50);
+              ti.setTargetFrameRate(-123, 50);
               fe.a(true, Model.field_P[0], 256);
               ProgressDialog.r(13);
             }

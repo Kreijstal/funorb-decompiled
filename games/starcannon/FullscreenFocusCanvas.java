@@ -260,7 +260,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               }
               eb.field_f = false;
               if (var6 != null) {
-                lj.a(var6, 118, ll.b(param4 + 81));
+                lj.writeAppletSettingsCookie(var6, 118, ll.b(param4 + 81));
               }
               if (u.field_d <= 0 &&
                 !jh.field_d) {

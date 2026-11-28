@@ -234,7 +234,7 @@ final class ClientException extends RuntimeException {
             var6 = var6 | 16;
           }
           ac.field_B.writeByte(6, var6);
-          var7 = oj.a(DebouncedFieldValidator.c(true), (byte) 98);
+          var7 = oj.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) 98);
           if (null == var7) {
             var7 = "";
           }

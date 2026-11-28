@@ -33,7 +33,7 @@ final class tc {
           var2 = var7;
           if (param0 != -20) {
             var6 = (java.applet.Applet) null;
-            tc.a((byte) -96, (java.applet.Applet) null);
+            tc.readSavedAppletSettings((byte) -96, (java.applet.Applet) null);
           }
           for (var3 = 0; var3 < var9.length; var3++) {
             var4 = var9[var3];
@@ -60,7 +60,7 @@ final class tc {
         field_a = null;
         if (!param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          tc.a((byte) -85, (java.applet.Applet) null);
+          tc.readSavedAppletSettings((byte) -85, (java.applet.Applet) null);
         }
     }
 
@@ -81,7 +81,7 @@ final class tc {
         }
     }
 
-    final static String a(byte param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(byte param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

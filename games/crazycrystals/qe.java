@@ -14,7 +14,7 @@ final class qe extends ScoreModifier {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        qe.a(-128, (java.applet.Applet) null);
+        qe.reloadAppletPage(-128, (java.applet.Applet) null);
         field_h = null;
         field_g = null;
     }
@@ -108,7 +108,7 @@ final class qe extends ScoreModifier {
         return 0;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

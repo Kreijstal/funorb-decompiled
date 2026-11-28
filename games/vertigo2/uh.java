@@ -48,7 +48,7 @@ final class uh extends UiPanel {
     static volatile boolean field_sc;
     int field_xc;
 
-    final static String a(byte param0, long param1) {
+    final static String formatCookieExpiryDate(byte param0, long param1) {
         AlphaWidgetContainer.field_K.setTime(new Date(param1));
         int var3 = AlphaWidgetContainer.field_K.get(7);
         if (param0 != -66) {
@@ -114,7 +114,7 @@ final class uh extends UiPanel {
             var6 = var6 + (-param1.field_y + var2_int);
           }
           if (param0) {
-            uh.a((byte) 113, 97L);
+            uh.formatCookieExpiryDate((byte) 113, 97L);
           }
           param1.field_z = param1.field_z & -4;
           param1.field_t = var3;

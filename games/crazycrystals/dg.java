@@ -4,7 +4,7 @@
 final class dg {
     static String field_a;
 
-    final static void a(boolean param0, int param1) {
+    final static void setTargetFrameRate(boolean param0, int param1) {
         NanoFrameTimer.field_k = 1000000000L / (long)param1;
         if (param0) {
           field_a = (String) null;

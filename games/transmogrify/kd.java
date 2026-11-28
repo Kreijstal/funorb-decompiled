@@ -150,7 +150,7 @@ final class kd implements WidgetRenderer {
             }
           } else {
             if (StripedProgressWidget.field_F != null) {
-              var16 = StripedProgressWidget.field_F[rd.field_c[gk.field_e]];
+              var16 = StripedProgressWidget.field_F[StartupMenuSupport.field_c[gk.field_e]];
               var4 = var16;
               if (jl.field_j == 3) {
                 var5 = o.field_i + 413;
@@ -229,17 +229,17 @@ final class kd implements WidgetRenderer {
                 var8 = lb.field_g;
               }
             }
-            od.submissionRack.a(false, dc.field_a, 3, (int[][]) (var8), param1);
-            wk.carryoverRack.a(false, dc.field_a, 3, (int[][]) (var8), param1);
-            MusicPatch.newRack.a(false, dc.field_a, 3, (int[][]) (var8), param1);
-            od.submissionRack.a(true, dc.field_a, 3, (int[][]) (var8), param1);
-            wk.carryoverRack.a(true, dc.field_a, 3, (int[][]) (var8), param1);
-            MusicPatch.newRack.a(true, dc.field_a, 3, (int[][]) (var8), param1);
+            od.submissionRack.drawTilesInClipRegions(false, dc.field_a, 3, (int[][]) (var8), param1);
+            wk.carryoverRack.drawTilesInClipRegions(false, dc.field_a, 3, (int[][]) (var8), param1);
+            MusicPatch.newRack.drawTilesInClipRegions(false, dc.field_a, 3, (int[][]) (var8), param1);
+            od.submissionRack.drawTilesInClipRegions(true, dc.field_a, 3, (int[][]) (var8), param1);
+            wk.carryoverRack.drawTilesInClipRegions(true, dc.field_a, 3, (int[][]) (var8), param1);
+            MusicPatch.newRack.drawTilesInClipRegions(true, dc.field_a, 3, (int[][]) (var8), param1);
           } else {
-            od.submissionRack.a(false, dc.field_a, 3, il.field_c, param1);
-            MusicPatch.newRack.a(false, dc.field_a, 3, wc.field_a, param1);
-            od.submissionRack.a(true, dc.field_a, 3, il.field_c, param1);
-            MusicPatch.newRack.a(true, dc.field_a, 3, wc.field_a, param1);
+            od.submissionRack.drawTilesInClipRegions(false, dc.field_a, 3, il.field_c, param1);
+            MusicPatch.newRack.drawTilesInClipRegions(false, dc.field_a, 3, wc.field_a, param1);
+            od.submissionRack.drawTilesInClipRegions(true, dc.field_a, 3, il.field_c, param1);
+            MusicPatch.newRack.drawTilesInClipRegions(true, dc.field_a, 3, wc.field_a, param1);
           }
           if (0 == n.submittedWordCount) {
             var8Lifetime1 = null;

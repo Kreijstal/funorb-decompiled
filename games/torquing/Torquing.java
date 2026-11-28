@@ -1623,7 +1623,7 @@ public final class Torquing extends NetworkGameClient {
         RuntimeException var2 = null;
         var4 = field_u;
         try {
-          oe.a(50, (byte) 44);
+          oe.setTargetFrameRate(50, (byte) 44);
           oi.a(50, (byte) 80);
           TextHotspotBounds.a(50, -128);
           BufferedSocket.c(-101);

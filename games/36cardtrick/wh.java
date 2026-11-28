@@ -132,7 +132,7 @@ final class wh {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           int var3 = 0;
@@ -218,7 +218,7 @@ final class wh {
         try {
           if (param4 <= 1) {
             var8 = (java.applet.Applet) null;
-            wh.a((java.applet.Applet) null, -28);
+            wh.reloadAppletPage((java.applet.Applet) null, -28);
           }
           var5_int = 0;
           while (true) {

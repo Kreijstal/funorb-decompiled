@@ -21,7 +21,7 @@ final class MixedSupport089 {
         GrowableIntArray.integerArrayState0152 = null;
     }
 
-    final static void performAction1139(java.applet.Applet appletArgument1, int integerArgument2, String stringArgument3) {
+    final static void writeAppletSessionCookie(java.applet.Applet appletArgument1, int integerArgument2, String stringArgument3) {
         try {
           String stringLocal1 = null;
           String stringLocal2 = null;

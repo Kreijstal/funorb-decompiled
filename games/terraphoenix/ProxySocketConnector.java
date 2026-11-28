@@ -12,7 +12,7 @@ final class ProxySocketConnector extends SocketConnector {
     static int field_g;
     static String field_h;
 
-    final static boolean a(java.applet.Applet param0, int param1) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
         try {
           int var5 = 0;
           String var2 = null;

@@ -46,7 +46,7 @@ final class pa {
         if (param0 != 91) {
           return true;
         }
-        return AccountNameAvailabilityValidator.a(9819, CachedArchiveSource.b((byte) 77));
+        return AccountNameAvailabilityValidator.isAppletStartupMarkerSet(9819, CachedArchiveSource.b((byte) 77));
     }
 
     static {

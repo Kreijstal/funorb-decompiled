@@ -76,7 +76,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void a(boolean param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(boolean param0, String param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -117,7 +117,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", (byte) -46, param2);
               if (!param0) {
                 var6 = (java.applet.Applet) null;
-                AccountCreationResultPanel.a(true, (String) null, (java.applet.Applet) null);
+                AccountCreationResultPanel.writeAppletSettingsCookie(true, (String) null, (java.applet.Applet) null);
               }
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -258,7 +258,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        AccountCreationResultPanel.a(true, (String) null, (java.applet.Applet) null);
+        AccountCreationResultPanel.writeAppletSettingsCookie(true, (String) null, (java.applet.Applet) null);
         if (null != MusicPatchPcmStream.field_r) {
           MusicPatchPcmStream.field_r.freezeNormalProgressAnimation((byte) -115);
         }

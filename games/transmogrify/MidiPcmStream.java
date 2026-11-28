@@ -458,7 +458,7 @@ final class MidiPcmStream extends PcmStream {
             }
             var14 = (oh) (LabeledWidgetContainer.field_G.beginForward((byte) -95));
             if (var14 == null) {
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               return;
             }
             var14.field_i = true;
@@ -470,7 +470,7 @@ final class MidiPcmStream extends PcmStream {
           if (var2 == 1) {
             var11 = (AchievementNotice) (ArchiveRequest.field_r.beginForward((byte) -95));
             if (var11 == null) {
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               return;
             }
             var11.unlink(5);
@@ -478,7 +478,7 @@ final class MidiPcmStream extends PcmStream {
             if (var2 == 2) {
               var15 = (oh) (LabeledWidgetContainer.field_G.beginForward((byte) -95));
               if (var15 == null) {
-                pc.a(1);
+                NamedSpriteLoader.closeGameConnection(1);
                 return;
               }
               var15.field_g = StandardContentDialog.c(false);
@@ -487,7 +487,7 @@ final class MidiPcmStream extends PcmStream {
               var15.unlink(5);
             } else {
               d.a((Throwable) null, 63, "A1: " + ProgressMessageDialog.q(48));
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
             }
           }
           return;

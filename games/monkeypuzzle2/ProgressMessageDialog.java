@@ -86,7 +86,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         return ValidationStatusIcon.field_H[(int)((double)(32768.0f * param1) / 3.141592653589793) & 65535];
     }
 
-    final static String a(byte param0, long param1) {
+    final static String formatCookieExpiryDate(byte param0, long param1) {
         ec.field_b.setTime(new Date(param1));
         int var3 = ec.field_b.get(7);
         int var4 = ec.field_b.get(5);

@@ -29,7 +29,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = fb.c(-128);
-        lh.a(uj.b((byte) -120), var2, false);
+        lh.writeAppletSessionCookie(uj.b((byte) -120), var2, false);
         int var3 = -120 / ((54 - param0) / 43);
     }
 
@@ -172,13 +172,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             ad.a(~param1, uj.b((byte) -120));
           }
           if (var4 == 9) {
-            ka.a(uj.b((byte) -120), 1);
+            ka.openSupportPage(uj.b((byte) -120), 1);
           }
           if (var4 == 10) {
             uk.field_b.writeCipheredByte(17, 89);
           }
           if (var4 == 11) {
-            bm.a(param1 + 12980, uj.b((byte) -120));
+            bm.reloadAppletPage(param1 + 12980, uj.b((byte) -120));
           }
           if (var4 == 12) {
             AlphaWidgetContainer.a(Bzip2State.a(-103), (byte) 53, uj.b((byte) -120));

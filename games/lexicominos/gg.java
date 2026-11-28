@@ -22,7 +22,7 @@ final class gg {
         field_a = null;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1, String param2) {
+    final static void writeAppletSessionCookie(boolean param0, java.applet.Applet param1, String param2) {
         try {
           Throwable throwable = null;
           String var3 = null;

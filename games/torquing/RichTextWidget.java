@@ -55,7 +55,7 @@ class RichTextWidget extends InteractiveWidget {
         this.setBounds((byte) 124, param1, param3, ((TextWidgetRenderer) ((Object) this.renderer)).getPreferredHeight((UiWidget) (this), 2), param2);
     }
 
-    final static String a(int param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(int param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

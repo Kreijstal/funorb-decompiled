@@ -74,10 +74,10 @@ abstract class ModalDialog extends DequeWidgetContainer {
         ProxyAuthenticationRequiredException.field_c.drawWithOpacity(param1 + this.field_s, param3 + this.field_j, this.field_A);
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         fd.field_c = 1000000000L / (long)param1;
         if (param0 != 1) {
-          ModalDialog.a(-81, -48);
+          ModalDialog.setTargetFrameRate(-81, -48);
         }
     }
 

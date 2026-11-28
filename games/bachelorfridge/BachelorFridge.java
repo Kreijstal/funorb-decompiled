@@ -1555,7 +1555,7 @@ public final class BachelorFridge extends NetworkGameClient {
               if (var2_int >= 16) {
                 OhNoEvent.field_s = 0;
                 kaa.field_m = 0;
-                jca.a(50, -14350);
+                jca.setTargetFrameRate(50, -14350);
                 ala.a(26219, HazmatSpecial.field_p);
                 mia.b(32);
                 waa.a(0, 34);

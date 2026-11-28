@@ -10,7 +10,7 @@ final class qa {
     static ResourceArchive field_c;
     static id field_f;
 
-    final static void a(byte param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSessionCookie(byte param0, String param1, java.applet.Applet param2) {
         try {
           String var3 = null;
           String var4 = null;

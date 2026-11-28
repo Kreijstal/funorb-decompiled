@@ -113,7 +113,7 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_b.field_h.findIndex(gb.a(-14741, var6), false);
+          var4_int = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var6), false);
           if (!this.validateGroupId(14555, var4_int)) {
             return null;
           }
@@ -121,7 +121,7 @@ final class ResourceArchive {
             field_f = (ModalDialogHost) (this.field_h[3]);
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_b.field_t[var4_int].findIndex(gb.a(-14741, var7), false);
+          var5 = this.field_b.field_t[var4_int].findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var7), false);
           stackIn_9_0 = this.getFile((byte) -93, var5, var4_int);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -187,7 +187,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_b.field_t[param2].findIndex(gb.a(-14741, var5), false);
+          var4_int = this.field_b.field_t[param2].findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var5), false);
           if (param0 != -1) {
             stackIn_5_0 = -93;
             return stackIn_5_0;
@@ -573,7 +573,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4 = this.field_b.field_h.findIndex(gb.a(-14741, var5), false);
+          var4 = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var5), false);
           stackIn_5_0 = this.tryLoadGroup((byte) 107, var4);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -684,7 +684,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_h.findIndex(gb.a(-14741, var4), false);
+          var3_int = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var4), false);
           if (param0 != 0) {
             this.getFileIdByName(((int[]) (this.field_h[1]))[1], (String) (this.field_h[4]), -26);
           }
@@ -754,7 +754,7 @@ final class ResourceArchive {
             return stackIn_5_0;
           }
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_h.findIndex(gb.a(-14741, var4), false);
+          var3_int = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var4), false);
           if (var3_int >= 0) {
             return true;
           }
@@ -798,12 +798,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_b.field_h.findIndex(gb.a(-14741, var6), false);
+          var4_int = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var6), false);
           if (!this.validateGroupId(14555, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_b.field_t[var4_int].findIndex(gb.a(-14741, var7), false);
+          var5 = this.field_b.field_t[var4_int].findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var7), false);
           stackIn_11_0 = this.tryLoadFile(var5, 0, var4_int);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -866,7 +866,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_b.field_h.findIndex(gb.a(-14741, var4), false);
+          var3_int = this.field_b.field_h.findIndex(AppletSessionCookieWriter.hashCp1252Text(-14741, var4), false);
           if (!this.validateGroupId(14555, var3_int)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;

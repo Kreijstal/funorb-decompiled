@@ -311,7 +311,7 @@ class PacketBuffer extends IntrusiveNode {
               }
               ck.field_b = false;
               if (var11 != null) {
-                hl.a(110, gi.b(12476), var11);
+                hl.writeAppletSettingsCookie(110, gi.b(12476), var11);
               }
               if (0 >= UiComponent.field_o &&
                 !me.field_b) {

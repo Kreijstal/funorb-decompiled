@@ -53,7 +53,7 @@ final class vk {
         RuntimeException decompiledCaughtException = null;
         var6 = Terraphoenix.field_V;
         try {
-          var2 = CachedArchiveSource.a(-119, "jagex-last-login-method", param1);
+          var2 = CachedArchiveSource.getCookieValue(-119, "jagex-last-login-method", param1);
           if (var2 == null) {
             stackIn_4_0 = MusicPatchEnvelope.field_j;
             return stackIn_4_0;

@@ -133,8 +133,8 @@ final class ad {
           return;
         }
         try {
-          lh.a(param1, "", false);
-          bm.a(12979, param1);
+          lh.writeAppletSessionCookie(param1, "", false);
+          bm.reloadAppletPage(12979, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ad.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

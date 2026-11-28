@@ -201,7 +201,7 @@ final class vd {
               var39 = (16711897 & var30 * var36) >>> 8 | (-16711842 & var30 * var35) >>> 8;
               var37 = var37 + 65793 * var31;
               var39 = var39 + var33 * 65793;
-              ContextualRuntimeException.a(var38 >> 16, var23, (var39 & 65521) >> 8, var27, var24, var25, var39 & 255, var37 >> 16, (65468 & var37) >> 8, (byte) 44, var26, var38 & 255, 255 & var38 >> 8, var22, var39 >> 16, 255 & var37);
+              ContextualRuntimeException.drawShadedTriangle(var38 >> 16, var23, (var39 & 65521) >> 8, var27, var24, var25, var39 & 255, var37 >> 16, (65468 & var37) >> 8, (byte) 44, var26, var38 & 255, 255 & var38 >> 8, var22, var39 >> 16, 255 & var37);
             }
           }
           return;
@@ -369,7 +369,7 @@ final class vd {
               break;
             }
             if (var4 == null) {
-              pc.a(param0 ^ 17);
+              NamedSpriteLoader.closeGameConnection(param0 ^ 17);
               return;
             }
             var5 = var28.readUnsignedByte((byte) 53);
@@ -466,14 +466,14 @@ final class vd {
               break;
             }
             if (var6_ref_am == null) {
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               return;
             }
             var6_ref_am.field_o = var4_long;
             var6_ref_am.unlink(param0 - 11);
           } else {
             d.a((Throwable) null, 94, "HS1: " + ProgressMessageDialog.q(48));
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
           }
           if (param0 != 16) {
             var27 = (BitmapFont) null;

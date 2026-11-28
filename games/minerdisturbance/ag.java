@@ -59,7 +59,7 @@ final class ag {
         field_d = null;
         if (param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ag.a((java.applet.Applet) null, false);
+          ag.readSavedAppletSettings((java.applet.Applet) null, false);
         }
     }
 
@@ -70,7 +70,7 @@ final class ag {
           var6 = sn.field_c;
           if (param2 >= -107) {
             java.applet.Applet var5 = (java.applet.Applet) null;
-            ag.a((java.applet.Applet) null, false);
+            ag.readSavedAppletSettings((java.applet.Applet) null, false);
           }
           var6.writeCipheredByte((byte) -46, param1);
           var6.position = var6.position + 1;
@@ -95,7 +95,7 @@ final class ag {
         throw new IllegalStateException();
     }
 
-    final static String a(java.applet.Applet param0, boolean param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, boolean param1) {
         try {
           int var6 = 0;
           String var3 = null;

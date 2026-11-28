@@ -57,7 +57,7 @@ final class pa extends PacketBuffer {
         }
     }
 
-    final static void a(String param0, int param1, java.applet.Applet param2) {
+    final static void writeAppletSessionCookie(String param0, int param1, java.applet.Applet param2) {
         try {
           String var7 = null;
           String var4 = null;

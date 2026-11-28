@@ -87,7 +87,7 @@ final class wg extends pk {
           var4 = var4 + this.field_m.field_j;
         }
         if (null != this.field_n) {
-          var2 = var2 != 0 | this.field_n.b(var3, this.field_k, BufferedSocket.field_k, rf.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_n.containsOpaquePixel(var3, this.field_k, BufferedSocket.field_k, rf.field_b) ? 1 : 0;
           var3 = var3 + this.field_n.field_k;
         }
         stackIn_16_0 = var2;
@@ -117,7 +117,7 @@ final class wg extends pk {
         }
         var3 = var3 + (this.field_u - var4);
         if (this.field_m != null) {
-          var2Lifetime1 = var2Lifetime1 != 0 | this.field_m.b(var3, this.field_k, BufferedSocket.field_k, rf.field_b) ? 1 : 0;
+          var2Lifetime1 = var2Lifetime1 != 0 | this.field_m.containsOpaquePixel(var3, this.field_k, BufferedSocket.field_k, rf.field_b) ? 1 : 0;
         }
         if (param0 != -9) {
           return true;

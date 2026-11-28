@@ -23,7 +23,7 @@ final class ei {
         var7 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           var3 = 13 / ((param1 - 49) / 51);
-          var2 = dl.a(param0, 14278, "jagex-last-login-method");
+          var2 = dl.getCookieValue(param0, 14278, "jagex-last-login-method");
           if (var2 == null) {
             stackIn_4_0 = jf.field_k;
             return stackIn_4_0;

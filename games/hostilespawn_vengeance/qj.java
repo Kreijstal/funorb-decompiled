@@ -10,7 +10,7 @@ final class qj extends IntrusiveNode {
     static String field_n;
     static RgbSprite field_l;
 
-    final static void a(String param0, java.applet.Applet param1, byte param2) {
+    final static void writeAppletSessionCookie(String param0, java.applet.Applet param1, byte param2) {
         try {
           String var3 = null;
           String var4 = null;
@@ -91,7 +91,7 @@ final class qj extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var2 = ArchiveRequest.a(param0, "jagex-last-login-method", 0);
+          var2 = ArchiveRequest.getCookieValue(param0, "jagex-last-login-method", 0);
           if (var2 == null) {
             stackIn_3_0 = MidiPcmStream.field_S;
             return stackIn_3_0;

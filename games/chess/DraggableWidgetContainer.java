@@ -266,7 +266,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static String a(int param0, java.applet.Applet param1, String param2) {
+    final static String getCookieValue(int param0, java.applet.Applet param1, String param2) {
         try {
           int var5 = 0;
           String var3 = null;

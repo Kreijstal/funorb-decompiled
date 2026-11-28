@@ -577,13 +577,13 @@ abstract class GameClientBase extends GameApplet {
             pl.a((byte) 126, gi.b(12476));
           }
           if (var4 == 9) {
-            SocketConnector.a(gi.b(12476), 17);
+            SocketConnector.openSupportPage(gi.b(12476), 17);
           }
           if (var4 == 10) {
             dk.field_s.d(25, 17);
           }
           if (11 == var4) {
-            StripedProgressWidget.a((byte) 56, gi.b(12476));
+            StripedProgressWidget.reloadAppletPage((byte) 56, gi.b(12476));
           }
           if (var4 == 12) {
             ob.a(t.d(84), gi.b(12476), (byte) 43);
@@ -748,7 +748,7 @@ abstract class GameClientBase extends GameApplet {
           return;
         }
         String var2 = PcmOutputWorker.readStringFromPacketBuffer(6);
-        pa.a(var2, 8, gi.b(param0 ^ 12461));
+        pa.writeAppletSessionCookie(var2, 8, gi.b(param0 ^ 12461));
     }
 
     private final void enablePacketTwo(int param0) {

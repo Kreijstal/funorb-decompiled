@@ -950,7 +950,7 @@ public final class OrbDefence extends NetworkGameClient {
               nc.field_cb[var3Lifetime1] = new ja(var3Lifetime1);
             }
             kf.field_c = 0;
-            TextHotspotBounds.a(false, 50);
+            TextHotspotBounds.setTargetFrameRate(false, 50);
             km.a((byte) -62, 50);
             TextFieldValidator.a(ee.field_b[12], param1 ^ 99, false, 1, true, 2);
             bl.field_p = 0;

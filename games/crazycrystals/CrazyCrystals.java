@@ -1778,7 +1778,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                   if (FullscreenStatusDialog.d(false)) {
                     if (cb.field_w <= 0) {
                       if (ti.field_o) {
-                        dg.a(false, 50);
+                        dg.setTargetFrameRate(false, 50);
                         ti.field_o = false;
                       }
                       if (LevelLostScene.field_m &&
@@ -1809,7 +1809,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                   }
                   if (decompiledFrameRemainder1) {
                     if (!ti.field_o) {
-                      dg.a(false, 60);
+                      dg.setTargetFrameRate(false, 60);
                       ti.field_o = true;
                     }
                     if (cb.field_w > 0) {
@@ -1949,7 +1949,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             }
           }
           if (ti.field_o) {
-            dg.a(false, 50);
+            dg.setTargetFrameRate(false, 50);
             ti.field_o = false;
           }
           this.updateLoginFlow(6579);

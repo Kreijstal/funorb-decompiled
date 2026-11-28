@@ -13,7 +13,7 @@ final class ArchiveSourceManager {
     static int field_d;
     private PacketBuffer field_e;
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           int var6 = 0;
           String var3 = null;

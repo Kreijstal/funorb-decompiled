@@ -22,7 +22,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(int param0);
 
-    final static String a(java.applet.Applet param0, String param1, int param2) {
+    final static String getCookieValue(java.applet.Applet param0, String param1, int param2) {
         try {
           int var5 = 0;
           String var3 = null;

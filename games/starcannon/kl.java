@@ -43,7 +43,7 @@ final class kl {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = fh.a("jagex-last-login-method", param0, (byte) 120);
+          var2 = fh.getCookieValue("jagex-last-login-method", param0, (byte) 120);
           if (var2 == null) {
             stackIn_2_0 = IntrusiveNodeHashTable.field_c;
             return stackIn_2_0;

@@ -356,7 +356,7 @@ final class ia extends IntrusiveNode {
                 return;
               }
               var4Lifetime3 = 0;
-              while (pc.b(-128)) {
+              while (NamedSpriteLoader.pollKeyEvent(-128)) {
                 if (ch.field_d == 13 ||
                   84 == ch.field_d) {
                   var4Lifetime3 = 1;
@@ -478,7 +478,7 @@ final class ia extends IntrusiveNode {
                     MusicPatch.newRack.tiles[var5Lifetime2].y = 247 - AccountRegistrationPanel.field_K.field_m;
                   }
                 } else {
-                  MouseInputHandler.field_c.a((byte) 92, var31);
+                  MouseInputHandler.field_c.generatePlayableLetters((byte) 92, var31);
                   var5Lifetime2 = AccountNameAvailabilityValidator.a(8, o.field_o, false);
                   for (var6Lifetime4 = 0; var31.length > var6Lifetime4; var6Lifetime4++) {
                     MusicPatch.newRack.tiles[var6Lifetime4] = NodeHashTableIterator.a(MusicPatch.newRack, var6Lifetime4, MouseInputHandler.field_c, (byte) 30, var31[var6Lifetime4]);
@@ -512,7 +512,7 @@ final class ia extends IntrusiveNode {
             SessionGameApplet.field_l = 0;
           }
           scanLoop5: while (true) {
-            if (!pc.b(-122)) {
+            if (!NamedSpriteLoader.pollKeyEvent(-122)) {
               if (WordDictionary.field_e) {
                 ContentTransitionDialog.field_S.updatePointerSelection(-127, kk.a(336, TextLineMetrics.field_b, nk.field_c), kk.a(336, PacketBuffer.field_j, bk.field_a));
                 if (ContentTransitionDialog.field_S.isActivationRequested(-9112)) {

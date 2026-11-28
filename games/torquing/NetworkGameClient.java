@@ -328,7 +328,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void readSessionCookieUpdate(byte param0) {
         String var2 = ol.a(124);
-        ol.a(var2, true, ip.a(param0 - 81));
+        ol.writeAppletSessionCookie(var2, true, ip.a(param0 - 81));
         if (param0 != 90) {
           this.k(30);
         }
@@ -751,7 +751,7 @@ abstract class NetworkGameClient extends GameApplet {
             wa.field_d.f(120, 17);
           }
           if (var4 == 11) {
-            gq.a(25530, ip.a(9));
+            gq.reloadAppletPage(25530, ip.a(9));
           }
           if (12 == var4) {
             MouseInputHandler.a(0, ah.c(2048), ip.a(9));

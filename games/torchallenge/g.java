@@ -12,7 +12,7 @@ final class g implements WidgetRenderer {
     static Sprite[][][] field_i;
     private int field_c;
 
-    final static String a(String param0, byte param1, java.applet.Applet param2) {
+    final static String getCookieValue(String param0, byte param1, java.applet.Applet param2) {
         try {
           int var6 = 0;
           int var3_int = 0;

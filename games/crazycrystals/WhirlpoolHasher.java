@@ -345,7 +345,7 @@ final class WhirlpoolHasher {
         field_f = null;
     }
 
-    final static String a(boolean param0, java.applet.Applet param1, String param2) {
+    final static String getCookieValue(boolean param0, java.applet.Applet param1, String param2) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -369,7 +369,7 @@ final class WhirlpoolHasher {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", -92));
               if (!param0) {
                 var8 = (java.applet.Applet) null;
-                WhirlpoolHasher.a(33, (String) null, (java.applet.Applet) null);
+                WhirlpoolHasher.writeAppletSettingsCookie(33, (String) null, (java.applet.Applet) null);
               }
               var4 = ik.a(var3, (byte) -76, ';');
               for (var5 = 0; var5 < var4.length; var5++) {
@@ -503,7 +503,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(int param0, String param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -541,7 +541,7 @@ final class WhirlpoolHasher {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (0 != param1.length()) {
-                var5Lifetime6 = var8 + "; Expires=" + sm.a(lo.correctedCurrentTimeMillis((byte) -101) + 94608000000L, (byte) 126) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + sm.formatCookieExpiryDate(lo.correctedCurrentTimeMillis((byte) -101) + 94608000000L, (byte) 126) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }

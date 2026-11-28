@@ -96,7 +96,7 @@ abstract class ByteStorage {
         RuntimeException decompiledCaughtException = null;
         var6 = fleas.field_A ? 1 : 0;
         try {
-          var2 = ConfirmedEmailAvailabilityValidator.a(-5174, "jagex-last-login-method", param1);
+          var2 = ConfirmedEmailAvailabilityValidator.getCookieValue(-5174, "jagex-last-login-method", param1);
           if (!param0) {
             var7 = (java.awt.Component) null;
             ByteStorage.a(98, (MidiPcmStream) null, -46, 17, -94, (PlatformTaskDispatcher) null, (java.awt.Component) null, true);

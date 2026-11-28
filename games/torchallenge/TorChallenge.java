@@ -193,7 +193,7 @@ public final class TorChallenge extends GameClientBase {
             Bzip2State.field_w[3] = qk.a("", "game_over_scene_damen", SingleChildWidgetContainer.field_C, 0);
             pf.field_a = new Sprite[5];
             pf.field_a[0] = null;
-            mb.field_b = qc.field_c.b();
+            mb.field_b = qc.field_c.copy();
             hl.a(qc.field_c, false, 15245826);
             hl.a(mb.field_b, false, 6831816);
             pf.field_a[1] = qk.a("", "game_win_1_henhui", SingleChildWidgetContainer.field_C, 0);
@@ -1487,7 +1487,7 @@ public final class TorChallenge extends GameClientBase {
                 PcmOutputWorker.activeScreenId = 12;
                 DefaultTextWidgetRenderer.field_o = 12;
                 GameApplet.screens[12].a(3, true);
-                DiskArchiveRequest.b(50, true);
+                DiskArchiveRequest.setTargetFrameRate(50, true);
                 SoundCache.a((byte) 102, 50);
                 o.a(-126, 50);
               }

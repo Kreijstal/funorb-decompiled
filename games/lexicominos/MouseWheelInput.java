@@ -76,7 +76,7 @@ abstract class MouseWheelInput {
         }
     }
 
-    final static void a(String param0, int param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(String param0, int param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -116,7 +116,7 @@ abstract class MouseWheelInput {
               if (param0.length() == 0) {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var8 + "; Expires=" + IndexedSpriteState.a(rf.correctedCurrentTimeMillis(0) + 94608000000L, (byte) 28) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + IndexedSpriteState.formatCookieExpiryDate(rf.correctedCurrentTimeMillis(0) + 94608000000L, (byte) 28) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", param2, param1 ^ 23345);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -244,7 +244,7 @@ abstract class MouseWheelInput {
           }
           if (param0 < 123) {
             var5 = (java.applet.Applet) null;
-            MouseWheelInput.a((String) null, 36, (java.applet.Applet) null);
+            MouseWheelInput.writeAppletSettingsCookie((String) null, 36, (java.applet.Applet) null);
           }
           stackIn_7_0 = param2 + " - " + param3.getArchiveLoadPercent(false) + "%";
           return stackIn_7_0;

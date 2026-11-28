@@ -100,7 +100,7 @@ class InteractiveWidget extends UiWidget {
 
     final static void d(byte param0) {
         int var1 = -62 / ((37 - param0) / 44);
-        tb.a(ha.b(119), true);
+        tb.a(AppletHostLookup.getActiveApplet(119), true);
     }
 
     InteractiveWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
@@ -304,7 +304,7 @@ class InteractiveWidget extends UiWidget {
         this.field_y = true;
     }
 
-    final static String a(boolean param0, String param1, java.applet.Applet param2) {
+    final static String getCookieValue(boolean param0, String param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;

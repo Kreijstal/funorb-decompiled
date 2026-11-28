@@ -57,7 +57,7 @@ final class oe {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setTargetFrameRate(int param0, byte param1) {
         eg.field_u = 1000000000L / (long)param0;
         if (param1 != 44) {
           field_a = -12;

@@ -47,7 +47,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static String a(int param0, String param1, java.applet.Applet param2) {
+    final static String getCookieValue(int param0, String param1, java.applet.Applet param2) {
         try {
           int var6 = 0;
           String var3 = null;
@@ -200,7 +200,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               TextFieldValidator.field_l.writeByte(18, param5 ^ 21);
               TextFieldValidator.field_l.position = TextFieldValidator.field_l.position + 2;
               var10 = TextFieldValidator.field_l.position;
-              var11_ref_String = kf.a(param5 ^ -120, dg.a(false));
+              var11_ref_String = kf.readSavedAppletSettings(param5 ^ -120, dg.a(false));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -263,7 +263,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
               if (var9_ref_String != null) {
-                hk.a(var9_ref_String, (byte) 3, dg.a(false));
+                hk.writeAppletSettingsCookie(var9_ref_String, (byte) 3, dg.a(false));
               }
             }
             WidgetContainer.g(param5 ^ -17496);
@@ -754,7 +754,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
         if (param0 != -21) {
           var5 = (java.applet.Applet) null;
-          CachedArchiveSource.a(-41, (String) null, (java.applet.Applet) null);
+          CachedArchiveSource.getCookieValue(-41, (String) null, (java.applet.Applet) null);
         }
         var2 = this.field_v.beginBackward(9272);
         while (var2 != null) {

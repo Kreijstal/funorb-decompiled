@@ -32,12 +32,12 @@ final class MapTile {
     int field_e;
     int field_n;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openSupportPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           if (param0 != 23943) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            MapTile.a((java.applet.Applet) null, -65);
+            MapTile.reloadAppletPage((java.applet.Applet) null, -65);
           }
           try {
             var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
@@ -356,7 +356,7 @@ final class MapTile {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           String var4 = null;
@@ -413,7 +413,7 @@ final class MapTile {
     public static void b(int param0) {
         if (param0 != -32) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          MapTile.a((java.applet.Applet) null, -53);
+          MapTile.reloadAppletPage((java.applet.Applet) null, -53);
         }
         field_o = null;
         field_y = null;

@@ -112,7 +112,7 @@ final class oj {
         }
     }
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           int var7 = 0;
           String var3 = null;

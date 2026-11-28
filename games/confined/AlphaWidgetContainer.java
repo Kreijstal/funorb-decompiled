@@ -5,7 +5,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_K;
     static double[] field_J;
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(byte param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

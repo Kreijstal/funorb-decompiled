@@ -48,7 +48,7 @@ final class mh {
             return stackIn_3_0;
           }
           if (255 < var2_int) {
-            stackIn_7_0 = rd.field_d;
+            stackIn_7_0 = StartupMenuSupport.field_d;
             return stackIn_7_0;
           }
           var3 = IterableNodeHashTable.a((char)param1, param0, 0);

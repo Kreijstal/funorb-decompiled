@@ -83,7 +83,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static void a(java.applet.Applet param0, String param1, int param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, String param1, int param2) {
         try {
           String var6 = null;
           String var4 = null;

@@ -41,7 +41,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         field_x = null;
     }
 
-    final static void b(int param0, boolean param1) {
+    final static void setTargetFrameRate(int param0, boolean param1) {
         cj.field_i = 1000000000L / (long)param0;
         if (!param1) {
           field_x = (MusicTrack[]) null;

@@ -1729,7 +1729,7 @@ public final class Terraphoenix extends GameShell {
               if (var3_int >= 64) {
                 k.field_f.setAsRasterTarget(param1 ^ -107);
                 ja.field_i = 8;
-                fh.a(62, 50);
+                fh.setTargetFrameRate(62, 50);
                 DraggableWidgetContainer.a(false, 7);
                 break;
               }

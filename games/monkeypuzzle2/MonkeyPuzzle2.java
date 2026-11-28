@@ -790,7 +790,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
             ProxyAuthenticationRequiredException.field_d[var3_int] = new kk(var3_int);
           }
           MouseInputHandler.field_b = 0;
-          KeyboardInputHandler.a(50, true);
+          KeyboardInputHandler.setTargetFrameRate(50, true);
           RichTextWidget.c((byte) 60);
           wg.a(-106);
           gj.a((byte) -31);

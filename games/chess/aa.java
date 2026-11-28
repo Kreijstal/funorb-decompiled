@@ -403,7 +403,7 @@ final class aa {
         return param0 * ak.field_y[this.field_c] + ak.field_m[this.field_c];
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSettingsCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           Throwable throwable = null;
           RuntimeException runtimeException = null;
@@ -439,10 +439,10 @@ final class aa {
               if (param1 == ~param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
                 if (Chess.field_G != 0) {
-                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.a(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                  var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
                 }
               } else {
-                var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.a(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var5Lifetime6 + "; Expires=" + sk.formatCookieExpiryDate(5, 94608000000L + ud.correctedCurrentTimeMillis(2)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate((byte) -81, "document.cookie=\"" + var5Lifetime6 + "\"", param0);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -2443,7 +2443,7 @@ final class aa {
         }
         if (param0 != 17922) {
           var16 = (String) null;
-          aa.a((java.applet.Applet) null, -125, (String) null);
+          aa.writeAppletSettingsCookie((java.applet.Applet) null, -125, (String) null);
         }
         nb.b(0, 25);
         IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);

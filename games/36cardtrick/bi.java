@@ -7,7 +7,7 @@ final class bi {
     static int field_a;
     static int field_d;
 
-    final static String a(byte param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(byte param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

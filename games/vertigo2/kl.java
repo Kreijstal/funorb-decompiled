@@ -30,7 +30,7 @@ final class kl extends UiPanel {
         }
         if (param0 != -12320) {
           var8 = (java.applet.Applet) null;
-          kl.a((byte) -49, (String) null, (java.applet.Applet) null);
+          kl.getCookieValue((byte) -49, (String) null, (java.applet.Applet) null);
         }
         this.field_Hb.a(param0 ^ -12414, this.field_Fb, this.field_db - param1, param1, 0);
         var9 = 0;
@@ -45,7 +45,7 @@ final class kl extends UiPanel {
         }
     }
 
-    final static String a(byte param0, String param1, java.applet.Applet param2) {
+    final static String getCookieValue(byte param0, String param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -67,7 +67,7 @@ final class kl extends UiPanel {
           try {
             if (param0 != 70) {
               var8 = (java.applet.Applet) null;
-              kl.a((byte) 75, (String) null, (java.applet.Applet) null);
+              kl.getCookieValue((byte) 75, (String) null, (java.applet.Applet) null);
             }
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param2, false, "getcookies"));

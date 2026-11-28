@@ -191,7 +191,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void setTargetFrameRate(int param0, boolean param1) {
         if (!param1) {
           field_a = (String) null;
           ed.field_d = 1000000000L / (long)param0;

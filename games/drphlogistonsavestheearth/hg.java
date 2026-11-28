@@ -104,7 +104,7 @@ final class hg extends hc {
         return param0 & param1;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           String var3 = null;
           String var4 = null;

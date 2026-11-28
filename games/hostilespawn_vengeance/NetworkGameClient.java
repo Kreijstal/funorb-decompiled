@@ -101,7 +101,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -1431) {
           field_y = 69L;
         }
-        qj.a(var2, BufferedRandomAccessFile.c(-1), (byte) 85);
+        qj.writeAppletSessionCookie(var2, BufferedRandomAccessFile.c(-1), (byte) 85);
     }
 
     final int attemptReconnect(byte param0) {
@@ -351,13 +351,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             aa.a(BufferedRandomAccessFile.c(-1), 2429);
           }
           if (9 == var4) {
-            BufferedSocket.a(BufferedRandomAccessFile.c(-1), 200);
+            BufferedSocket.openSupportPage(BufferedRandomAccessFile.c(-1), 200);
           }
           if (var4 == 10) {
             s.field_b.writeCipheredByte(19319, 17);
           }
           if (var4 == 11) {
-            o.a((byte) -98, BufferedRandomAccessFile.c(-1));
+            o.reloadAppletPage((byte) -98, BufferedRandomAccessFile.c(-1));
           }
           if (var4 == 12) {
             StandardContentDialog.a(-320, hj.d(param1 + 71), BufferedRandomAccessFile.c(-1));

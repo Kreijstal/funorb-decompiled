@@ -20,7 +20,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 > -107) {
           field_P = (int[]) null;
         }
-        return om.a(DebouncedFieldValidator.c(true), 2);
+        return om.isAppletStartupMarkerSet(DebouncedFieldValidator.c(true), 2);
     }
 
     private final String getLinkCloseMarkup(byte param0) {

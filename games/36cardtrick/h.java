@@ -12,7 +12,7 @@ final class h extends InteractiveWidget {
     static int field_F;
     static boolean[] field_E;
 
-    final static void a(java.applet.Applet param0, byte param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, byte param1, String param2) {
         try {
           String var3 = null;
           String var5 = null;
@@ -25,7 +25,7 @@ final class h extends InteractiveWidget {
             ImageProducerRasterBuffer.field_l = param2;
             try {
               if (param1 <= 34) {
-                h.a(81, 58);
+                h.setTargetFrameRate(81, 58);
               }
               var3 = param0.getParameter("cookieprefix");
               var5 = var3;
@@ -51,7 +51,7 @@ final class h extends InteractiveWidget {
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String formatCookieExpiryDate(int param0, long param1) {
         sj.field_b.setTime(new Date(param1));
         int var3 = sj.field_b.get(7);
         int var4 = sj.field_b.get(5);
@@ -210,15 +210,15 @@ final class h extends InteractiveWidget {
 
     final int f(byte param0) {
         if (param0 >= -31) {
-          h.a(53, -35);
+          h.setTargetFrameRate(53, -35);
         }
         return this.field_G;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         IntrusiveNode.field_f = 1000000000L / (long)param1;
         if (param0 != -17685) {
-          h.a(-3, 103);
+          h.setTargetFrameRate(-3, 103);
         }
     }
 

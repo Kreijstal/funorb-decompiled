@@ -18,7 +18,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     static int[] field_j;
     static String field_i;
 
-    final static void a(boolean param0, int param1) {
+    final static void setTargetFrameRate(boolean param0, int param1) {
         WhirlpoolHasher.field_j = 1000000000L / (long)param1;
         if (param0) {
           field_j = (int[]) null;

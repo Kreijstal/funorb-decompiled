@@ -107,7 +107,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException decompiledCaughtException = null;
         var6 = Confined.field_J ? 1 : 0;
         try {
-          var2 = ml.a("jagex-last-login-method", (byte) 79, param0);
+          var2 = ml.getCookieValue("jagex-last-login-method", (byte) 79, param0);
           if (var2 == null) {
             stackIn_3_0 = ArchiveProvider.field_f;
             return stackIn_3_0;

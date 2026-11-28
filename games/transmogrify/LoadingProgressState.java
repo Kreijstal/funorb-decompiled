@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vf {
+final class LoadingProgressState {
     static Sprite field_a;
     static hi field_b;
 
-    final static void a(byte param0, float param1, String param2) {
+    final static void setLoadingProgress(byte param0, float param1, String param2) {
         try {
           ViewportSizingController.field_n = param2;
           int var3_int = -91 / ((param0 + 66) / 55);
@@ -15,11 +15,11 @@ final class vf {
         }
     }
 
-    final static void a(pg param0, int param1, int param2, int param3) {
+    final static void setProgressDialogBorder(pg param0, int param1, int param2, int param3) {
         try {
           FullscreenFocusCanvas.field_b = param2;
           if (param3 <= 96) {
-            vf.a(false);
+            LoadingProgressState.clearLoadingProgressResources(false);
           }
           SocketArchiveNetworkClient.field_y = param1;
           NanoFrameTimer.field_i = param0;
@@ -28,9 +28,9 @@ final class vf {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearLoadingProgressResources(boolean param0) {
         if (!param0) {
-          vf.b(false);
+          LoadingProgressState.clearRasterFaceBucketCounts(false);
           field_b = null;
           field_a = null;
           return;
@@ -39,7 +39,7 @@ final class vf {
         field_a = null;
     }
 
-    final static void b(boolean param0) {
+    final static void clearRasterFaceBucketCounts(boolean param0) {
         int[] var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;

@@ -479,7 +479,7 @@ final class wn {
               uh.field_Wb.writeByte(18, -93);
               uh.field_Wb.position = uh.field_Wb.position + 2;
               var10 = uh.field_Wb.position;
-              var11_ref_String = Bzip2State.a(LoginPanel.e((byte) 74), (byte) 114);
+              var11_ref_String = Bzip2State.readSavedAppletSettings(LoginPanel.e((byte) 74), (byte) 114);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -542,7 +542,7 @@ final class wn {
             } else {
               var9_ref_String = SoundCache.field_f.readNullableString(-116);
               if (var9_ref_String != null) {
-                be.a(var9_ref_String, -1, LoginPanel.e((byte) 106));
+                be.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.e((byte) 106));
               }
             }
             rm.b((byte) 95);

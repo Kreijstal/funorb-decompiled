@@ -156,7 +156,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_14_0;
           }
           if (this.containsEmailComponent(param1, param0 ^ 8632)) {
-            stackIn_18_0 = gb.field_d;
+            stackIn_18_0 = AppletSessionCookieWriter.field_d;
             return stackIn_18_0;
           }
           if (~var6.length() >= param0) {

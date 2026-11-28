@@ -105,7 +105,7 @@ final class na implements Runnable {
         field_j = null;
         if (param0 != -13357) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          na.a((String) null, (java.applet.Applet) null, -92);
+          na.getCookieValue((String) null, (java.applet.Applet) null, -92);
         }
     }
 
@@ -138,7 +138,7 @@ final class na implements Runnable {
         this.field_f = null;
     }
 
-    final static String a(String param0, java.applet.Applet param1, int param2) {
+    final static String getCookieValue(String param0, java.applet.Applet param1, int param2) {
         try {
           int var5 = 0;
           String var3 = null;

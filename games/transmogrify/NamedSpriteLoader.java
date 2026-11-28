@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pc {
+final class NamedSpriteLoader {
     static ResourceArchive field_a;
     static int field_b;
 
-    final static int a(boolean param0, SessionGameApplet param1, byte param2) {
+    final static int pollAccountMenuActions(boolean param0, SessionGameApplet param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -34,7 +34,7 @@ final class pc {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeGameConnection(int param0) {
         if (null != nk.field_b) {
           nk.field_b.close(true);
           nk.field_b = null;
@@ -43,10 +43,10 @@ final class pc {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        pc.a((String) null, (String) null, (ResourceArchive) null, -89);
+        NamedSpriteLoader.loadSpriteByName((String) null, (String) null, (ResourceArchive) null, -89);
     }
 
-    final static Sprite a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static Sprite loadSpriteByName(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -92,7 +92,7 @@ final class pc {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean pollKeyEvent(int param0) {
         Object var1 = null;
         int var2 = 0;
         Throwable var3 = null;

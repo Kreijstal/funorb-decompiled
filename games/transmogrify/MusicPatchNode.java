@@ -41,7 +41,7 @@ final class MusicPatchNode extends IntrusiveNode {
             if (param0 != -14226) {
               return;
             }
-            JavaScriptBridge.callWithArguments(param0 + 36328, "resizing", new Object[]{new Integer(param1)}, ha.b(param0 + 14293));
+            JavaScriptBridge.callWithArguments(param0 + 36328, "resizing", new Object[]{new Integer(param1)}, AppletHostLookup.getActiveApplet(param0 + 14293));
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;

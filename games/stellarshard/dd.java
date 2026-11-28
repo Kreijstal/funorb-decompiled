@@ -12,7 +12,7 @@ final class dd {
     static String field_i;
     static String field_f;
 
-    final static String a(int param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(int param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;
@@ -150,7 +150,7 @@ final class dd {
         }
         if (param0 != -31548) {
           var10 = (java.applet.Applet) null;
-          dd.a(-27, (java.applet.Applet) null);
+          dd.readSavedAppletSettings(-27, (java.applet.Applet) null);
         }
     }
 

@@ -32,9 +32,9 @@ final class va {
     final static boolean b(int param0) {
         if (param0 != 41108) {
           field_g = (String) null;
-          return ProxySocketConnector.a(dg.a(false), -15);
+          return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);
         }
-        return ProxySocketConnector.a(dg.a(false), -15);
+        return ProxySocketConnector.isAppletStartupMarkerSet(dg.a(false), -15);
     }
 
     final static Archive a(int param0, int param1) {

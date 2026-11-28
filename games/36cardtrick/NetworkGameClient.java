@@ -3829,7 +3829,7 @@ abstract class NetworkGameClient extends GameApplet {
             this.field_l = -59;
           }
           var2 = sb.a(-3871);
-          h.a(PasswordValidator.g(-121), (byte) 68, var2);
+          h.writeAppletSessionCookie(PasswordValidator.g(-121), (byte) 68, var2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -4001,13 +4001,13 @@ abstract class NetworkGameClient extends GameApplet {
               PacketBuffer.a(PasswordValidator.g(-125), (byte) 76);
             }
             if (9 == var4_int) {
-              ProgressDialog.a(PasswordValidator.g(-127), (byte) -85);
+              ProgressDialog.openSupportPage(PasswordValidator.g(-127), (byte) -85);
             }
             if (param2 == var4_int) {
               NetworkArchiveRequest.field_r.writeCipheredByte(17, 0);
             }
             if (var4_int == 11) {
-              wh.a(PasswordValidator.g(-125), 63);
+              wh.reloadAppletPage(PasswordValidator.g(-125), 63);
             }
             if (12 == var4_int) {
               ValidationStatusWidget.a(PasswordValidator.g(param2 - 130), wd.b(-108), -31);

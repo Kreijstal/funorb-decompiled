@@ -35,7 +35,7 @@ final class PcmOutputWorker implements Runnable {
         RuntimeException decompiledCaughtException = null;
         var6 = OrbDefence.field_D ? 1 : 0;
         try {
-          var2 = li.a(param1, "jagex-last-login-method", param0);
+          var2 = li.getCookieValue(param1, "jagex-last-login-method", param0);
           if (var2 == null) {
             stackIn_3_0 = DefaultTextWidgetRenderer.field_a;
             return stackIn_3_0;

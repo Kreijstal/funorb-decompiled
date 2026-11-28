@@ -51,7 +51,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var4 = MidiNoteMask.field_l;
               }
             } else {
-              var4 = gb.field_e;
+              var4 = AppletSessionCookieWriter.field_e;
               if (this.field_mb != null) {
                 this.field_mb.onNameSuggestionsRefreshRequested((byte) -69);
               }

@@ -297,7 +297,7 @@ final class fk extends kl {
         return -1;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           int var3 = 0;

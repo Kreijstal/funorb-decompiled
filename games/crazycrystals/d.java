@@ -6,7 +6,7 @@ final class d {
     static int[] field_a;
     static RgbSprite[] field_c;
 
-    final static void a(java.applet.Applet param0, byte param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, byte param1, String param2) {
         try {
           String var3 = null;
           String var5 = null;
@@ -56,7 +56,7 @@ final class d {
         field_a = null;
         if (param0 != -8130) {
           String var2 = (String) null;
-          d.a((java.applet.Applet) null, (byte) -76, (String) null);
+          d.writeAppletSessionCookie((java.applet.Applet) null, (byte) -76, (String) null);
         }
     }
 

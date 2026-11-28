@@ -117,7 +117,7 @@ final class op {
               ac.field_B.writeByte(6, 18);
               ac.field_B.position = ac.field_B.position + 2;
               var10 = ac.field_B.position;
-              var11_ref_StringLifetime4 = oj.a(DebouncedFieldValidator.c(true), (byte) -21);
+              var11_ref_StringLifetime4 = oj.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) -21);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -205,7 +205,7 @@ final class op {
             } else {
               var9_ref_String = IntHashTable.field_c.readNullableString(true);
               if (var9_ref_String != null) {
-                AccountCreationResultPanel.a(true, var9_ref_String, DebouncedFieldValidator.c(true));
+                AccountCreationResultPanel.writeAppletSettingsCookie(true, var9_ref_String, DebouncedFieldValidator.c(true));
               }
             }
             tl.a(-59);

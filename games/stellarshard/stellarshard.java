@@ -3273,7 +3273,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             }
             DialogMessagePane.field_L = MouseWheelInput.field_c;
             lg.field_b = 5883647;
-            aj.a(50, 11236);
+            aj.setTargetFrameRate(50, 11236);
             ConfirmedEmailAvailabilityValidator.a(50, (byte) 63);
             MouseWheelInput.field_c = new d(oe.field_a);
             if (DialogMessagePane.field_L != null) {

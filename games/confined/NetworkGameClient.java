@@ -582,7 +582,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         String var2 = mh.a(true);
-        FullscreenNoticeType.a(ii.b(false), var2, -77);
+        FullscreenNoticeType.writeAppletSessionCookie(ii.b(false), var2, -77);
     }
 
     final static char a(char param0, byte param1) {
@@ -818,13 +818,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             pe.a(ii.b(false), (byte) 11);
           }
           if (9 == var4) {
-            pe.a(-59, ii.b(false));
+            pe.openSupportPage(-59, ii.b(false));
           }
           if (var4 == 10) {
             CursorNodeHashTable.field_a.writeCipheredByte(true, 17);
           }
           if (var4 == 11) {
-            AlphaWidgetContainer.a((byte) 102, ii.b(false));
+            AlphaWidgetContainer.reloadAppletPage((byte) 102, ii.b(false));
           }
           if (var4 == 12) {
             li.a(ii.b(false), 104, FullscreenNoticeType.a((byte) -102));

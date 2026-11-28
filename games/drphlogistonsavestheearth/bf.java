@@ -1245,7 +1245,7 @@ final class bf {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           int var3 = 0;
@@ -1971,7 +1971,7 @@ final class bf {
         }
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -1991,7 +1991,7 @@ final class bf {
           var7 = FullscreenStatusDialog.field_ib.get(11);
           var8 = FullscreenStatusDialog.field_ib.get(12);
           if (param1 != -29) {
-            bf.a(29, (java.applet.Applet) null);
+            bf.reloadAppletPage(29, (java.applet.Applet) null);
           }
           var9 = FullscreenStatusDialog.field_ib.get(13);
           stackIn_4_0 = MatchingFieldValidator.field_q[var3_int - 1] + ", " + var4 / 10 + var4 % 10 + "-" + ProxySocketConnector.field_j[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";

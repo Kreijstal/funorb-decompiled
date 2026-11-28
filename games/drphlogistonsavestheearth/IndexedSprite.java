@@ -326,7 +326,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void h() {
+    final void encodeTransparentRuns() {
         int var2 = 0;
         int var4 = 0;
         int var1;
@@ -403,7 +403,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final IndexedSprite a() {
+    final IndexedSprite copyFlippedHorizontal() {
         int var4 = 0;
         int var3 = 0;
         IndexedSprite var1 = new IndexedSprite(this.field_d, this.field_k, this.field_l.length);
@@ -424,7 +424,7 @@ final class IndexedSprite extends IndexedSpriteState {
         return var1;
     }
 
-    final void d() {
+    final void rotateCounterclockwise() {
         int var4 = 0;
         int incrementValue$0 = 0;
         int var3 = 0;
@@ -452,7 +452,7 @@ final class IndexedSprite extends IndexedSpriteState {
         this.field_h = var3Lifetime3;
     }
 
-    final IndexedSprite e() {
+    final IndexedSprite copy() {
         int var3 = 0;
         IndexedSprite var1 = new IndexedSprite(this.field_d, this.field_k, this.field_l.length);
         int var3Lifetime1;
@@ -520,7 +520,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final boolean b(int param0, int param1, int param2, int param3) {
+    final boolean isOpaqueAt(int param0, int param1, int param2, int param3) {
         boolean stackIn_11_0 = false;
         param2 = param2 - (param0 + this.field_a);
         if (param2 < 0) {
@@ -538,7 +538,7 @@ final class IndexedSprite extends IndexedSpriteState {
         return false;
     }
 
-    final void i() {
+    final void rotateClockwise() {
         int var4 = 0;
         int incrementValue$0 = 0;
         int var3 = 0;

@@ -22,7 +22,7 @@ final class o extends ql {
         int var1 = -82 / ((-63 - param0) / 43);
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(byte param0, java.applet.Applet param1) {
         try {
           int var2_int = 0;
           String var3 = null;

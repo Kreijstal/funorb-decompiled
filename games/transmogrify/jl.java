@@ -76,7 +76,7 @@ final class jl extends IntrusiveNode {
           if (var2 == 0) {
             var4_ref_oi = (oi) (GzipDecompressor.field_d.beginForward((byte) -95));
             if (var4_ref_oi == null) {
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               return;
             }
             var5_int = -var9.position + tg.field_a;
@@ -103,7 +103,7 @@ final class jl extends IntrusiveNode {
                 break;
               }
               if (var5 == null) {
-                pc.a(1);
+                NamedSpriteLoader.closeGameConnection(1);
                 return;
               }
               var5.unlink(5);
@@ -111,7 +111,7 @@ final class jl extends IntrusiveNode {
             }
             else {
               d.a((Throwable) null, 46, "LR1: " + ProgressMessageDialog.q(48));
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
             }
           }
           if (param0 != 1) {

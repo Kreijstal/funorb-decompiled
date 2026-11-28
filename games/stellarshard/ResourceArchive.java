@@ -969,8 +969,8 @@ final class ResourceArchive {
             CharSequence var3 = (CharSequence) null;
             ResourceArchive.parseDecimalInt((CharSequence) null, (byte) 96);
           }
-          MouseHandler.a(param0, "", (byte) 110);
-          ArchiveProvider.a(63, param0);
+          MouseHandler.writeAppletSessionCookie(param0, "", (byte) 110);
+          ArchiveProvider.reloadAppletPage(63, param0);
         } catch (RuntimeException runtimeException) {
           throw ma.a((Throwable) ((Object) runtimeException), "pf.R(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

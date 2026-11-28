@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rd {
+final class StartupMenuSupport {
     static q field_d;
     static int field_a;
     static int field_f;
@@ -9,7 +9,7 @@ final class rd {
     static String field_b;
     static int[] field_e;
 
-    final static void a(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;
@@ -20,7 +20,7 @@ final class rd {
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
           if (!param0) {
-            rd.a(true);
+            StartupMenuSupport.initializeLogoRasterization(true);
           }
           ka.c();
           IsaacRandom.field_c = new int[260];
@@ -43,16 +43,16 @@ final class rd {
         }
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void startLoginWithSelectedName(String param0, boolean param1) {
         try {
           hi.a(-23883, param0);
-          jj.a(param1, gb.field_c, 1702);
+          jj.a(param1, AppletSessionCookieWriter.field_c, 1702);
         } catch (RuntimeException runtimeException) {
           throw ch.wrapClientException((Throwable) ((Object) runtimeException), "rd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean shouldKeepAccountMenuOpen(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 <= 46) {
           return false;

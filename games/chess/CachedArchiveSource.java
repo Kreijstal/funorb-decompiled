@@ -305,7 +305,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               EditableTextField.field_U.writeByte(18, (byte) 96);
               EditableTextField.field_U.position = EditableTextField.field_U.position + 2;
               var10 = EditableTextField.field_U.position;
-              var11_ref_String = m.a(ArrayWidgetContainer.i(81), (byte) 87);
+              var11_ref_String = m.readSavedAppletSettings(ArrayWidgetContainer.i(81), (byte) 87);
               if (null == var11_ref_String) {
                 var11_ref_String = "";
               }
@@ -414,7 +414,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (decompiledSharedTail0) {
               var9_ref_String = tk.field_h.readNullableString(true);
               if (null != var9_ref_String) {
-                aa.a(ArrayWidgetContainer.i(81), -1, var9_ref_String);
+                aa.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var9_ref_String);
               }
             }
             ImageProducerRasterBuffer.d(65280);

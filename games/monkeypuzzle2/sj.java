@@ -120,11 +120,11 @@ final class sj {
           fi.field_a = GuestPlayConfirmationForm.a(false, "", param3, "river_background");
           var13 = DiskCacheWorker.a("", "jungle_background", param3, false);
           m.field_k = var13[0];
-          m.field_k.b();
+          m.field_k.encodeTransparentRuns();
           ib.field_b = var13[1].toRgbSprite();
           ne.field_a = DiskCacheWorker.a("", "waterfall_background", param3, false);
           for (var6_int = 0; var6_int < ne.field_a.length; var6_int++) {
-            ne.field_a[var6_int].b();
+            ne.field_a[var6_int].encodeTransparentRuns();
           }
           tj.field_a = ma.a(param3, "aztec_background", param4 + 16711680, "");
           eg.field_d = new IndexedSprite[4];
@@ -133,7 +133,7 @@ final class sj {
           eg.field_d[2] = PasswordValidator.a("", param3, (byte) 118, "waterfall_borders");
           eg.field_d[3] = PasswordValidator.a("", param3, (byte) 118, "aztec_borders");
           for (var6_intLifetime1 = 0; var6_intLifetime1 < eg.field_d.length; var6_intLifetime1++) {
-            eg.field_d[var6_intLifetime1].b();
+            eg.field_d[var6_intLifetime1].encodeTransparentRuns();
           }
           ByteStorage.field_b = ma.a(param1, "unachieved", 16711680, "basic");
           aj.field_e = ma.a(param1, "orbcoin", 16711680, "basic");
@@ -242,7 +242,7 @@ final class sj {
           SpriteState.field_o = GuestPlayConfirmationForm.a(false, "", param3, "fs_frame");
           DelegatingCanvas.field_b = GuestPlayConfirmationForm.a(false, "", param3, "fs_frame_inv");
           for (var8_intLifetime2 = 0; SecondaryNodeDeque.field_c.length > var8_intLifetime2; var8_intLifetime2++) {
-            SecondaryNodeDeque.field_c[var8_intLifetime2].b();
+            SecondaryNodeDeque.field_c[var8_intLifetime2].encodeTransparentRuns();
           }
           ValidatedTextField.field_L = GuestPlayConfirmationForm.a(false, "", param3, "map_explorer");
           var8 = GuestPlayConfirmationForm.a(false, "", param3, "spider");

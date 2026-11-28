@@ -97,7 +97,7 @@ final class IntHashTable {
         if (param0 != 0) {
           return true;
         }
-        return DisplayNameSelectionPanel.a(88, gi.b(param0 ^ 12476));
+        return DisplayNameSelectionPanel.isAppletStartupMarkerSet(88, gi.b(param0 ^ 12476));
     }
 
     IntHashTable(int[] param0) {

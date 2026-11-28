@@ -10,7 +10,7 @@ final class MixedSupport109 {
     static boolean booleanState0162;
     static MenuSelectionInput mixedSupport116State0003;
 
-    final static boolean computeBoolean1436(java.applet.Applet appletArgument1, byte byteArgument2) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet appletArgument1, byte byteArgument2) {
         try {
           int integerLocal1 = 0;
           String stringLocal2 = null;

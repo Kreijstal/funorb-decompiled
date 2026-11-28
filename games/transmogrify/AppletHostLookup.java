@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class AppletHostLookup {
     static String field_b;
     static java.awt.Font field_a;
 
-    final static java.applet.Applet b(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (null != i.field_f) {
           return i.field_f;
         }

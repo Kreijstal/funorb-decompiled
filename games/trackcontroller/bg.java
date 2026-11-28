@@ -41,7 +41,7 @@ final class bg {
         }
     }
 
-    final static String a(java.applet.Applet param0, int param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, int param1) {
         try {
           int var6 = 0;
           String var3 = null;

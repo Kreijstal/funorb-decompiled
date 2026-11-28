@@ -164,7 +164,7 @@ final class lb {
               s.field_b.writeByte(94, 18);
               s.field_b.field_i = s.field_b.field_i + 2;
               var10 = s.field_b.field_i;
-              var11_ref_StringLifetime3 = de.a(-120, BufferedRandomAccessFile.c(-1));
+              var11_ref_StringLifetime3 = de.readSavedAppletSettings(-120, BufferedRandomAccessFile.c(-1));
               if (var11_ref_StringLifetime3 == null) {
                 var11_ref_StringLifetime3 = "";
               }

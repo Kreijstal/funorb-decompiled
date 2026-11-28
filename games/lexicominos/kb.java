@@ -3091,7 +3091,7 @@ abstract class kb {
         boolean stackOut_6_0;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
-          var2 = nj.a((byte) 117, "jagex-last-login-method", param1);
+          var2 = nj.getCookieValue((byte) 117, "jagex-last-login-method", param1);
           if (null == var2) {
             stackIn_3_0 = IntHashTable.field_b;
             return stackIn_3_0;

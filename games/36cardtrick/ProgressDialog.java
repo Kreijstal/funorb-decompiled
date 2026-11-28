@@ -13,7 +13,7 @@ final class ProgressDialog extends ResizableModalDialog {
     static cc field_eb;
     static String field_ab;
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void openSupportPage(java.applet.Applet param0, byte param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -28,7 +28,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
               if (param1 > -81) {
                 var3 = (java.applet.Applet) null;
-                ProgressDialog.a((java.applet.Applet) null, (byte) 125);
+                ProgressDialog.openSupportPage((java.applet.Applet) null, (byte) 125);
               }
               param0.getAppletContext().showDocument(DisplayNameSelectionPanel.a(param0, var2, -1), "_top");
               return;

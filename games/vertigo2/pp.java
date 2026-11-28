@@ -122,7 +122,7 @@ final class pp extends IntrusiveNode {
     final static UiPanel a(int param0) {
         if (param0 != 12) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          pp.a((java.applet.Applet) null, 100);
+          pp.isAppletStartupMarkerSet((java.applet.Applet) null, 100);
           return BlastDebrisModel.getIgnoreListContent(117);
         }
         return BlastDebrisModel.getIgnoreListContent(117);
@@ -141,7 +141,7 @@ final class pp extends IntrusiveNode {
         var8.drawAdditive(param4, param2, param5);
     }
 
-    final static boolean a(java.applet.Applet param0, int param1) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
         try {
           int var5 = 0;
           String var2 = null;

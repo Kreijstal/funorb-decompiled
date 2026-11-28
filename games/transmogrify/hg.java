@@ -31,7 +31,7 @@ final class hg {
         if (param0 != 0) {
           return 124;
         }
-        return pc.field_b;
+        return NamedSpriteLoader.field_b;
     }
 
     final String a(boolean param0) {

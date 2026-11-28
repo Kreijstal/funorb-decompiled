@@ -103,7 +103,7 @@ final class TextLineMetrics {
         field_e = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;
@@ -130,7 +130,7 @@ final class TextLineMetrics {
                 return;
               }
               var6 = (java.applet.Applet) null;
-              TextLineMetrics.a((java.applet.Applet) null, 39);
+              TextLineMetrics.reloadAppletPage((java.applet.Applet) null, 39);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

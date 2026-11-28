@@ -109,7 +109,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String formatCookieExpiryDate(long param0, int param1) {
         int var9 = 0;
         fg.field_h.setTime(new Date(param0));
         int var3 = fg.field_h.get(7);

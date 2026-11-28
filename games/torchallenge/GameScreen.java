@@ -117,7 +117,7 @@ final class GameScreen {
               dk.field_s.writeByte(18, (byte) 122);
               dk.field_s.position = dk.field_s.position + 2;
               var10 = dk.field_s.position;
-              var11_ref_String = GameKeyHandler.a(gi.b(12476), 104);
+              var11_ref_String = GameKeyHandler.readSavedAppletSettings(gi.b(12476), 104);
               if (null == var11_ref_String) {
                 var11_ref_String = "";
               }
@@ -222,7 +222,7 @@ final class GameScreen {
             if (decompiledSharedTail0) {
               var9_ref_String = id.field_b.readOptionalString(-29648475);
               if (var9_ref_String != null) {
-                hl.a(param5 ^ -116, gi.b(12476), var9_ref_String);
+                hl.writeAppletSettingsCookie(param5 ^ -116, gi.b(12476), var9_ref_String);
               }
             }
             ob.b(-86);

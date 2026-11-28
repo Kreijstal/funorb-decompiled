@@ -3,14 +3,14 @@
  */
 import java.io.*;
 
-final class gb {
+final class AppletSessionCookieWriter {
     static String field_e;
     static String field_b;
     static IndexedSprite[] field_a;
     static String field_c;
     static String field_d;
 
-    final static void a(java.applet.Applet param0, byte param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, byte param1, String param2) {
         try {
           String var3 = null;
           String var4 = null;
@@ -39,7 +39,7 @@ final class gb {
         }
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -58,7 +58,7 @@ final class gb {
           var4 = 0;
           if (param0 != -14741) {
             var6 = (String) null;
-            gb.a(-113, 32, (String) null);
+            AppletSessionCookieWriter.showLoginFailure(-113, 32, (String) null);
           }
           while (var2_int > var4) {
             var3 = de.encodeCp1252Character(33, param1.charAt(var4)) + (-var3 + (var3 << 5));
@@ -80,7 +80,7 @@ final class gb {
         }
     }
 
-    final static nb[] a(PlatformTaskDispatcher param0, byte param1) {
+    final static nb[] listFullscreenDisplayModes(PlatformTaskDispatcher param0, byte param1) {
         int var5 = 0;
         nb[] stackIn_3_0 = null;
         nb[] stackIn_10_0 = null;
@@ -126,7 +126,7 @@ final class gb {
           }
           if (param1 > -30) {
             var8 = (String) null;
-            gb.a(-23, -90, (String) null);
+            AppletSessionCookieWriter.showLoginFailure(-23, -90, (String) null);
           }
           stackIn_17_0 = var4;
           return stackIn_17_0;
@@ -155,7 +155,7 @@ final class gb {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void showLoginFailure(int param0, int param1, String param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -214,15 +214,15 @@ final class gb {
         }
     }
 
-    final static void a(byte param0) {
+    final static void queueBrowserPacketAction(byte param0) {
         if (param0 != 81) {
           String var2 = (String) null;
-          gb.a(92, 22, (String) null);
+          AppletSessionCookieWriter.showLoginFailure(92, 22, (String) null);
         }
         ba.a(param0 ^ 60, 17);
     }
 
-    final static void a(PacketBuffer param0, boolean param1) {
+    final static void appendCachedClientSeed(PacketBuffer param0, boolean param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;

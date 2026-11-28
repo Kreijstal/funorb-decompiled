@@ -27,7 +27,7 @@ final class od extends DualLinkNode {
         }
     }
 
-    final static String a(int param0, long param1) {
+    final static String formatCookieExpiryDate(int param0, long param1) {
         fj.field_k.setTime(new Date(param1));
         int var3 = fj.field_k.get(7);
         int var4 = fj.field_k.get(5);

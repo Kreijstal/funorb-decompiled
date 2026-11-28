@@ -70,14 +70,14 @@ abstract class ArchiveProvider {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        ArchiveProvider.a(-88, (java.applet.Applet) null);
+        ArchiveProvider.reloadAppletPage(-88, (java.applet.Applet) null);
         field_e = null;
         field_a = null;
         field_d = null;
         field_c = null;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

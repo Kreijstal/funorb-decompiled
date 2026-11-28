@@ -26,7 +26,7 @@ final class bm {
         field_c = null;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

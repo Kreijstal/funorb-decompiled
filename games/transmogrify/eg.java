@@ -17,7 +17,7 @@ final class eg {
         try {
           var4 = (jl) (FullscreenStatusDialog.field_T.beginForward((byte) -95));
           while (var4 != null) {
-            LetterTile.a(-7812, param1, var4);
+            LetterTile.writeAchievementSubmission(-7812, param1, var4);
             var4 = (jl) (FullscreenStatusDialog.field_T.nextForward(true));
           }
           var5 = (oi) (GzipDecompressor.field_d.beginForward((byte) -95));
@@ -69,10 +69,10 @@ final class eg {
         int var3 = 0;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          if (rd.field_f == -1 &&
+          if (StartupMenuSupport.field_f == -1 &&
             ArchiveIndex.field_d == -1) {
             ArchiveIndex.field_d = bk.field_a;
-            rd.field_f = PacketBuffer.field_j;
+            StartupMenuSupport.field_f = PacketBuffer.field_j;
           }
           boolean decompiledFrameRemainder0 = true;
           ModalDialogHost.field_y = ModalDialogHost.field_y + 1;
@@ -112,7 +112,7 @@ final class eg {
                 lk.field_c = true;
               }
             }
-            MouseInputHandler.field_d = rd.field_f;
+            MouseInputHandler.field_d = StartupMenuSupport.field_f;
             og.field_e = ArchiveIndex.field_d;
           }
           SocketArchiveNetworkClient.field_v = param0;
@@ -123,10 +123,10 @@ final class eg {
             ModalDialogHost.field_y < bk.field_d &&
             tl.field_a) {
             og.field_e = ArchiveIndex.field_d;
-            MouseInputHandler.field_d = rd.field_f;
+            MouseInputHandler.field_d = StartupMenuSupport.field_f;
             ModalDialogHost.field_y = 0;
           }
-          rd.field_f = -1;
+          StartupMenuSupport.field_f = -1;
           if (lk.field_c &&
             AchievementUnlockEvent.field_j == ModalDialogHost.field_y) {
             ModalDialogHost.field_y = 0;

@@ -278,7 +278,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         LoginPanel.performAction0630(booleanArgument3, booleanArgument2, integerArgument1);
     }
 
-    final static void performAction0016(String stringArgument1, boolean booleanArgument2, java.applet.Applet appletArgument3) {
+    final static void writeAppletSettingsCookie(String stringArgument1, boolean booleanArgument2, java.applet.Applet appletArgument3) {
         try {
           String stringLocal1 = null;
           String stringLocal2 = null;
@@ -681,7 +681,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static String computeString0015(java.applet.Applet appletArgument1, byte byteArgument2) {
+    final static String readSavedAppletSettings(java.applet.Applet appletArgument1, byte byteArgument2) {
         try {
           int integerLocal1 = 0;
           String stringLocal2 = null;
@@ -705,7 +705,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             try {
               if (byteArgument2 <= 110) {
                 appletLocal7 = (java.applet.Applet) null;
-                DefaultTextWidgetRenderer.performAction0016((String) null, false, (java.applet.Applet) null);
+                DefaultTextWidgetRenderer.writeAppletSettingsCookie((String) null, false, (java.applet.Applet) null);
               }
               stringLocal8 = appletArgument1.getParameter("cookieprefix");
               stringLocal2 = stringLocal8 + "settings";

@@ -87,7 +87,7 @@ final class GzipInflater {
             var6 = var6 | 16;
           }
           EditableTextField.field_U.writeByte(var6, (byte) 52);
-          var7 = m.a(ArrayWidgetContainer.i(81), (byte) 87);
+          var7 = m.readSavedAppletSettings(ArrayWidgetContainer.i(81), (byte) 87);
           if (var7 == null) {
             var7 = "";
           }

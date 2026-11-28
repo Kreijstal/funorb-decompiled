@@ -282,7 +282,7 @@ final class BufferedSocket implements Runnable {
             return stackIn_4_0;
           }
           if (var2_int > 63) {
-            stackIn_7_0 = rd.field_d;
+            stackIn_7_0 = StartupMenuSupport.field_d;
             return stackIn_7_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {
@@ -320,7 +320,7 @@ final class BufferedSocket implements Runnable {
           String var2 = (String) null;
           BufferedSocket.a((byte) -24, (String) null, true);
         }
-        ha.field_a = null;
+        AppletHostLookup.field_a = null;
         hk.field_c = null;
     }
 

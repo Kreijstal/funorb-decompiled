@@ -10,7 +10,7 @@ final class dk {
     static Random field_a;
     static int field_e;
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void openSupportPage(java.applet.Applet param0, byte param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

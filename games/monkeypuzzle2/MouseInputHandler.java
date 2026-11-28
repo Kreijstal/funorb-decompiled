@@ -202,7 +202,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               SectorCacheStore.field_c.writeByte(18, param2 - 49151);
               SectorCacheStore.field_c.position = SectorCacheStore.field_c.position + 2;
               var10 = SectorCacheStore.field_c.position;
-              var11_ref_StringLifetime4 = lc.a(ii.a(false), (byte) -89);
+              var11_ref_StringLifetime4 = lc.readSavedAppletSettings(ii.a(false), (byte) -89);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -265,7 +265,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             } else {
               var9_ref_String = MonkeyPuzzle2.field_D.readNullableString(-1185292952);
               if (var9_ref_String != null) {
-                pe.a(var9_ref_String, (byte) -108, ii.a(false));
+                pe.writeAppletSettingsCookie(var9_ref_String, (byte) -108, ii.a(false));
               }
             }
             PacketBuffer.a(param2 ^ 0);

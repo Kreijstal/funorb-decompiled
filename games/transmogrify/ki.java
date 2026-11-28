@@ -281,12 +281,12 @@ final class ki extends DefaultTextWidgetRenderer {
     }
 
     final static void a(byte param0, java.applet.Applet param1) {
-        gb.a(param1, (byte) 83, "");
+        AppletSessionCookieWriter.writeAppletSessionCookie(param1, (byte) 83, "");
         if (param0 != 3) {
           return;
         }
         try {
-          TextLineMetrics.a(param1, 30194);
+          TextLineMetrics.reloadAppletPage(param1, 30194);
         } catch (RuntimeException runtimeException) {
           throw ch.wrapClientException((Throwable) ((Object) runtimeException), "ki.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

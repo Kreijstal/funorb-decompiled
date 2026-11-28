@@ -122,7 +122,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var7 = var7 | 16;
           }
           StandardContentDialog.field_fb.writeByte(false, var7);
-          var8 = dd.a(0, hf.a((byte) -103));
+          var8 = dd.readSavedAppletSettings(0, hf.a((byte) -103));
           if (var8 == null) {
             var8 = "";
           }

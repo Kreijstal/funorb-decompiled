@@ -8,7 +8,7 @@ final class pi extends TileEffect {
     private IntrusiveDeque field_g;
     static String field_h;
 
-    final static String a(int param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(int param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

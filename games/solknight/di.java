@@ -20,7 +20,7 @@ final class di extends IntrusiveNode {
         var2.field_f = param1 ? true : false;
         if (param0) {
           java.applet.Applet var3 = (java.applet.Applet) null;
-          di.a((java.applet.Applet) null, 18);
+          di.reloadAppletPage((java.applet.Applet) null, 18);
         }
         return var2;
     }
@@ -35,7 +35,7 @@ final class di extends IntrusiveNode {
         field_j = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           int var3 = 0;

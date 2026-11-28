@@ -131,7 +131,7 @@ final class hh extends InteractiveWidget {
         return this.field_M.size(110);
     }
 
-    final static String a(boolean param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(boolean param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

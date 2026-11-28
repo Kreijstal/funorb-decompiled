@@ -14,8 +14,8 @@ final class rk {
           return;
         }
         try {
-          lb.a("", param0, -1);
-          MapTile.a(param0, -6242);
+          lb.writeAppletSessionCookie("", param0, -1);
+          MapTile.reloadAppletPage(param0, -6242);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "rk.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

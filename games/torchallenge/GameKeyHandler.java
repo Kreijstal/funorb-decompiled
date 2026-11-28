@@ -33,7 +33,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static String a(java.applet.Applet param0, int param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, int param1) {
         try {
           int var6 = 0;
           String var3 = null;

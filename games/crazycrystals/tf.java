@@ -90,7 +90,7 @@ final class tf {
             var6 = var6 | 16;
           }
           tp.field_f.writeByte(true, var6);
-          var7 = DiskArchiveRequest.a(le.b((byte) -20), -28697);
+          var7 = DiskArchiveRequest.readSavedAppletSettings(le.b((byte) -20), -28697);
           if (param1 != 75) {
             field_a = (String) null;
           }

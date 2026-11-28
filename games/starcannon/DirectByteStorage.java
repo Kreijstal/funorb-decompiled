@@ -84,11 +84,11 @@ final class DirectByteStorage extends ByteStorage {
 
     final static void a(int param0, java.applet.Applet param1) {
         try {
-          DelegatingCanvas.a(0, "", param1);
+          DelegatingCanvas.writeAppletSessionCookie(0, "", param1);
           if (param0 != 18065) {
             field_f = (PlatformTaskDispatcher) null;
           }
-          wj.a(param1, 0);
+          wj.reloadAppletPage(param1, 0);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ij.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

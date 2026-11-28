@@ -364,7 +364,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         cf.field_e.setTime(new Date(param0));
         int var3 = cf.field_e.get(7);
         int var4 = cf.field_e.get(5);

@@ -1849,7 +1849,7 @@ public final class HostileSpawn extends NetworkGameClient {
               this.loadVengeanceCampaignLevels(28974);
               return false;
             }
-            MatchingFieldValidator.a(50, param0 ^ 3);
+            MatchingFieldValidator.setTargetFrameRate(50, param0 ^ 3);
             DisplayNameSelectionPanel.a((byte) -17, vg.field_h);
             IntrusiveNode.field_d = this;
             this.configureInterfaceThemeAndCursor(300);

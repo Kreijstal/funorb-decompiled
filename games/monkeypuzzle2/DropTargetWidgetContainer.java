@@ -34,7 +34,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static boolean a(byte param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(byte param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var3 = null;

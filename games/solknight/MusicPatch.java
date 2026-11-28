@@ -153,7 +153,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               je.field_c = false;
               if (var12 != null) {
-                MouseInputHandler.a(ia.g(90), var12, 13536);
+                MouseInputHandler.writeAppletSettingsCookie(ia.g(90), var12, 13536);
               }
               if (ob.field_l <= 0 &&
                 !lc.field_u) {

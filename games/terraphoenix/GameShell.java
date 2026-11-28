@@ -255,13 +255,13 @@ abstract class GameShell extends GameApplet {
             rk.a(dg.a(false), true);
           }
           if (var4 == 9) {
-            MapTile.a(23943, dg.a(false));
+            MapTile.openSupportPage(23943, dg.a(false));
           }
           if (var4 == 10) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 17);
           }
           if (var4 == 11) {
-            MapTile.a(dg.a(false), -6242);
+            MapTile.reloadAppletPage(dg.a(false), -6242);
           }
           if (var4 == 12) {
             nl.a((byte) 122, EditableTextField.f((byte) -30), dg.a(false));
@@ -772,7 +772,7 @@ abstract class GameShell extends GameApplet {
           return;
         }
         String var2 = ab.c(param0 ^ 14599);
-        lb.a(var2, dg.a(false), param0 ^ 108);
+        lb.writeAppletSessionCookie(var2, dg.a(false), param0 ^ 108);
     }
 
     final void updateLoginFlow(int param0) {

@@ -167,7 +167,7 @@ final class BufferedRandomAccessFile {
         if (param1 <= 110) {
           BufferedRandomAccessFile.clearStaticReferences(49);
         }
-        return WordDictionary.a(param0, param3, param2, 127, 1);
+        return WordDictionary.createSolidPanelSprites(param0, param3, param2, 127, 1);
     }
 
     final void write(byte[] param0, int param1, byte param2, int param3) throws IOException {

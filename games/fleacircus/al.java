@@ -9,7 +9,7 @@ final class al {
     static int[] field_b;
     static String field_a;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openSupportPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;

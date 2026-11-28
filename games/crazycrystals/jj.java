@@ -160,7 +160,7 @@ final class jj {
               }
               ec.field_g = false;
               if (var6 != null) {
-                WhirlpoolHasher.a(-77, var6, le.b((byte) -20));
+                WhirlpoolHasher.writeAppletSettingsCookie(-77, var6, le.b((byte) -20));
               }
               if (mo.field_l <= 0 &&
                 !BufferedRandomAccessFile.field_j) {

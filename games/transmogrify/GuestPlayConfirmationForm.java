@@ -355,8 +355,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
           try {
             var10 = AchievementNotice.field_k.getGraphics();
-            if (ha.field_a == null) {
-              ha.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (AppletHostLookup.field_a == null) {
+              AppletHostLookup.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param4) {
               var10.setColor(java.awt.Color.black);
@@ -376,7 +376,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var11.setColor(java.awt.Color.black);
               var11.drawRect(1, 1, 301, 31);
               var11.fillRect(2 + 3 * param2, 2, 300 - 3 * param2, 30);
-              var11.setFont(ha.field_a);
+              var11.setFont(AppletHostLookup.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param3, (-(6 * param3.length()) + 304) / 2, 22);
               var10.drawImage(hk.field_c, -152 + fk.field_E / 2, ModalDialog.field_x / 2 - 18, (java.awt.image.ImageObserver) null);
@@ -391,12 +391,12 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1 + var7, var8 + 1, 301, 31);
               var10.fillRect(2 + (var7 + 3 * param2), 2 + var8, -(param2 * 3) + 300, 30);
-              var10.setFont(ha.field_a);
+              var10.setFont(AppletHostLookup.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param3, var7 + (304 - 6 * param3.length()) / 2, 22 + var8);
             }
             if (LetterTile.field_r != null) {
-              var10.setFont(ha.field_a);
+              var10.setFont(AppletHostLookup.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(LetterTile.field_r, fk.field_E / 2 - LetterTile.field_r.length() * 6 / 2, ModalDialog.field_x / 2 - 26);
             }

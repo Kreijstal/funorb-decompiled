@@ -218,7 +218,7 @@ abstract class GameShell extends GameApplet {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = aj.a((byte) 107);
-        kc.a(CachedArchiveSource.b((byte) 77), 1263, var2);
+        kc.writeAppletSessionCookie(CachedArchiveSource.b((byte) 77), 1263, var2);
         if (param0 != 3) {
           this.initializeFramework(false, -56, 125, -69, 16, (byte) -87, 69, 98);
         }
@@ -428,13 +428,13 @@ abstract class GameShell extends GameApplet {
             we.a(0, CachedArchiveSource.b((byte) 77));
           }
           if (var4 == 9) {
-            ma.a(-9969, CachedArchiveSource.b((byte) 77));
+            ma.openSupportPage(-9969, CachedArchiveSource.b((byte) 77));
           }
           if (var4 == 10) {
             LevelView.field_C.writeCipheredByte(17, 7);
           }
           if (var4 == 11) {
-            q.a(CachedArchiveSource.b((byte) 77), -1);
+            q.reloadAppletPage(CachedArchiveSource.b((byte) 77), -1);
           }
           if (var4 == 12) {
             gk.a(GameStringTable.b(true), CachedArchiveSource.b((byte) 77), -104);

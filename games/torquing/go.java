@@ -184,7 +184,7 @@ final class go extends am {
         RuntimeException decompiledCaughtException = null;
         var6 = Torquing.field_u;
         try {
-          var2 = nb.a("jagex-last-login-method", param1, (byte) -118);
+          var2 = nb.getCookieValue("jagex-last-login-method", param1, (byte) -118);
           if (var2 == null) {
             stackIn_4_0 = jf.field_c;
             return stackIn_4_0;

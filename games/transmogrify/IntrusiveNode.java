@@ -204,7 +204,7 @@ class IntrusiveNode {
             field_d = (BinaryBitmapFont) null;
           }
           ResourceArchive.field_f.advanceDialogs(0);
-          while (pc.b(param0 ^ -97)) {
+          while (NamedSpriteLoader.pollKeyEvent(param0 ^ -97)) {
             ResourceArchive.field_f.processKeyInput(param0 - 80, sg.field_n, ch.field_d);
           }
           if (sg.field_e != -1) {

@@ -564,7 +564,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             field_sb = 30;
           }
           id.field_c.writeByte(-110, var6);
-          var7 = hh.a(false, ia.g(param0 ^ 25799));
+          var7 = hh.readSavedAppletSettings(false, ia.g(param0 ^ 25799));
           if (var7 == null) {
             var7 = "";
           }

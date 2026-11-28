@@ -55,7 +55,7 @@ final class om {
         return this.field_d[var3.field_k];
     }
 
-    final static void a(byte param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(byte param0, String param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -90,7 +90,7 @@ final class om {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (0 != param1.length()) {
-                var5Lifetime6 = var8 + "; Expires=" + ka.a(94608000000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + ka.formatCookieExpiryDate(94608000000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -144,7 +144,7 @@ final class om {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         if (param3 != 0) {
           java.applet.Applet var6 = (java.applet.Applet) null;
-          om.a((byte) 127, (String) null, (java.applet.Applet) null);
+          om.writeAppletSettingsCookie((byte) 127, (String) null, (java.applet.Applet) null);
         }
         qg.field_z = param2;
         Bzip2State.field_q = param0;

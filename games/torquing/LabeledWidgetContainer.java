@@ -145,7 +145,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               wa.field_d.writeByte(90, 18);
               wa.field_d.position = wa.field_d.position + 2;
               var10 = wa.field_d.position;
-              var11_ref_String = RichTextWidget.a(-108, ip.a(9));
+              var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, ip.a(9));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -235,7 +235,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             } else {
               var9_ref_String = kj.field_d.readNullableString(19);
               if (var9_ref_String != null) {
-                om.a((byte) 73, var9_ref_String, ip.a(9));
+                om.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.a(9));
               }
             }
             ih.b(true);

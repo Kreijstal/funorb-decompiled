@@ -84,7 +84,7 @@ final class WordLanguage {
         }
     }
 
-    final void a(byte param0, char[] param1) {
+    final void generatePlayableLetters(byte param0, char[] param1) {
         int dupTemp$0 = 0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -103,7 +103,7 @@ final class WordLanguage {
             this.dictionary = (WordDictionary) null;
           }
           scanLoop1: while (true) {
-            this.dictionary.a(param1, o.field_o, false, 3670);
+            this.dictionary.generateAllowedLetterSequence(param1, o.field_o, false, 3670);
             var3_int = 0;
             for (var4 = 0; 256 > var4; var4++) {
               ic.field_c[var4] = 0;
@@ -282,7 +282,7 @@ final class WordLanguage {
           this.field_h = (String) (var11);
           this.field_j = (String) (var5);
           var28 = (CharSequence) ((Object) ("flag_" + (String) (var5)));
-          this.field_a = pc.a("", ByteStorage.a(var28, (byte) -123), param0, -124);
+          this.field_a = NamedSpriteLoader.loadSpriteByName("", ByteStorage.a(var28, (byte) -123), param0, -124);
           if (var6 != null) {
             stackIn_54_1 = am.a(ByteStorage.a((CharSequence) (var6), (byte) -121), param0, (byte) 72, param1, "");
           } else {

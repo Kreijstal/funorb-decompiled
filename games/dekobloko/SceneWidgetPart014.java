@@ -34,7 +34,7 @@ final class SceneWidgetPart014 extends SceneWidget {
         }
     }
 
-    final static void performAction1782(java.applet.Applet appletArgument1, int integerArgument2) {
+    final static void reloadAppletPage(java.applet.Applet appletArgument1, int integerArgument2) {
         try {
           String stringLocal1 = null;
           Exception exceptionLocal2 = null;

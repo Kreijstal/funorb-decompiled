@@ -206,13 +206,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             ProgressDialog.a((byte) -1, le.b((byte) -20));
           }
           if (var4 == 9) {
-            vn.a(le.b((byte) -20), (byte) 87);
+            vn.openSupportPage(le.b((byte) -20), (byte) 87);
           }
           if (10 == var4) {
             tp.field_f.writeCipheredByte(param1 + 102, 17);
           }
           if (var4 == 11) {
-            qe.a(param1 ^ -94, le.b((byte) -20));
+            qe.reloadAppletPage(param1 ^ -94, le.b((byte) -20));
           }
           if (12 == var4) {
             vo.a(31251, Bzip2State.a((byte) -114), le.b((byte) -20));
@@ -749,7 +749,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -8) {
           field_m = (String) null;
         }
-        d.a(le.b((byte) -20), (byte) 125, var2);
+        d.writeAppletSessionCookie(le.b((byte) -20), (byte) 125, var2);
     }
 
     final int pollAccountUiActions(int param0, boolean param1) {

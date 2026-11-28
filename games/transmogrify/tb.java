@@ -28,7 +28,7 @@ final class tb {
           d.field_d.writeInt(-124, mf.field_c[1]);
           d.field_d.writeInt(-105, mf.field_c[2]);
           d.field_d.writeInt(-103, mf.field_c[3]);
-          gb.a(d.field_d, true);
+          AppletSessionCookieWriter.appendCachedClientSeed(d.field_d, true);
           d.field_d.writeShort(param1, -159688920);
           param0.a((byte) -115, d.field_d);
           LoginPanel.field_D.position = 0;
@@ -59,7 +59,7 @@ final class tb {
             tb.a((kk) null, -124, true, true, 31);
           }
           LoginPanel.field_D.writeByte(6389, var6);
-          var7 = wk.a(ha.b(99), (byte) -45);
+          var7 = wk.readSavedAppletSettings(AppletHostLookup.getActiveApplet(99), (byte) -45);
           if (var7 == null) {
             var7 = "";
           }

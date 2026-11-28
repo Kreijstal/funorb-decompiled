@@ -1900,7 +1900,7 @@ public final class Chess extends NetworkGameClient {
             }
             qk.field_h = 0;
             IntrusiveDeque.field_f = 0;
-            DateInputWidget.a(true, 50);
+            DateInputWidget.setTargetFrameRate(true, 50);
             if (PcmOutputWorker.a(-3)) {
               return true;
             }

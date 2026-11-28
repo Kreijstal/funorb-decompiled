@@ -1510,7 +1510,7 @@ public final class Vertigo2 extends GameShell {
             }
             lc.field_b = 0;
             ByteArrayPoolSupport.a(0);
-            DefaultTextWidgetRenderer.a(50, (byte) 119);
+            DefaultTextWidgetRenderer.setTargetFrameRate(50, (byte) 119);
             ProxyAuthenticationRequiredException.field_a = true;
             this.o((byte) 117);
             this.p(50);

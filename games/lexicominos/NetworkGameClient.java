@@ -43,7 +43,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != 16) {
           this.field_w = true;
         }
-        gg.a(true, RichTextLayout.c(-14047), var2);
+        gg.writeAppletSessionCookie(true, RichTextLayout.c(-14047), var2);
     }
 
     private final void j(int param0) {
@@ -608,13 +608,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             lj.a(RichTextLayout.c(-14047), (byte) 123);
           }
           if (var4 == 9) {
-            la.a(RichTextLayout.c(-14047), true);
+            la.openSupportPage(RichTextLayout.c(-14047), true);
           }
           if (var4 == 10) {
             SpriteGeometry.field_q.writeCipheredByte(17, 0);
           }
           if (var4 == 11) {
-            rf.a(20104, RichTextLayout.c(-14047));
+            rf.reloadAppletPage(20104, RichTextLayout.c(-14047));
           }
           if (12 == var4) {
             pd.a(cf.c(32), -120, RichTextLayout.c(param1 - 14047));

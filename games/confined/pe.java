@@ -74,7 +74,7 @@ final class pe extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openSupportPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;
@@ -126,8 +126,8 @@ final class pe extends IntrusiveNode {
 
     final static void a(java.applet.Applet param0, byte param1) {
         try {
-          FullscreenNoticeType.a(param0, "", -81);
-          AlphaWidgetContainer.a((byte) 74, param0);
+          FullscreenNoticeType.writeAppletSessionCookie(param0, "", -81);
+          AlphaWidgetContainer.reloadAppletPage((byte) 74, param0);
           if (param1 != 11) {
             field_o = (PcmSample) null;
           }

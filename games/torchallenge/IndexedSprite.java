@@ -285,7 +285,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitIndexed(SoftwareRasterizer.pixels, this.field_k, this.field_l, 0, var4, var3, var6, var5, var7, var8);
     }
 
-    final IndexedSprite b() {
+    final IndexedSprite copy() {
         int var3 = 0;
         IndexedSprite var1 = new IndexedSprite(this.field_b, this.field_a, this.field_l.length);
         int var3Lifetime1;

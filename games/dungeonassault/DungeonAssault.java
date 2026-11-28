@@ -1014,7 +1014,7 @@ public final class DungeonAssault extends NetworkGameClient {
           if (ed.c(true)) {
             gm.field_d = null;
           }
-          ag.a(50, 55);
+          ag.setTargetFrameRate(50, 55);
           nf.d(param0 + 0);
           i.field_A.requestCursorVisibility((java.awt.Component) ((Object) AwtRasterBuffer.field_h), (byte) 25, false);
           NameSuggestionsPanel.field_R = AwtRasterBuffer.field_h;

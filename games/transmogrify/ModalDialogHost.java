@@ -39,7 +39,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
                 SocketConnector.a(false, param0, -124);
                 DelegatingCanvas.a(0, 0, (byte) 104, param2);
               } else {
-                ng.a(false, param2);
+                LoadingCanvasPresenter.paintLoadingScreen(false, param2);
               }
             }
           } else {

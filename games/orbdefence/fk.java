@@ -30,9 +30,9 @@ final class fk {
     final static boolean a(int param0) {
         if (param0 != 1113) {
           field_a = (String) null;
-          return tl.a(uj.b((byte) -120), 61);
+          return tl.isAppletStartupMarkerSet(uj.b((byte) -120), 61);
         }
-        return tl.a(uj.b((byte) -120), 61);
+        return tl.isAppletStartupMarkerSet(uj.b((byte) -120), 61);
     }
 
     final static RgbSprite a(ResourceArchive param0, String param1, int param2, String param3) {

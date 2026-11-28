@@ -77,14 +77,14 @@ final class be extends IntrusiveNode {
         field_s = null;
         if (param0 != -1) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          be.a((String) null, 38, (java.applet.Applet) null);
+          be.writeAppletSettingsCookie((String) null, 38, (java.applet.Applet) null);
         }
     }
 
     be() {
     }
 
-    final static void a(String param0, int param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(String param0, int param1, java.applet.Applet param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -111,7 +111,7 @@ final class be extends IntrusiveNode {
               if (param1 == ~param0.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + uh.a((byte) -66, 94608000000L + gk.correctedCurrentTimeMillis(53)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + uh.formatCookieExpiryDate((byte) -66, 94608000000L + gk.correctedCurrentTimeMillis(53)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate(param2, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) 124);
             } catch (Throwable throwable) {

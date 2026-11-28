@@ -307,7 +307,7 @@ class UiWidget extends IntrusiveNode {
           var4_int = param3.getGroupIdByName(18659, param1);
           var5 = param3.getFileIdByName(var4_int, param0, (byte) 7);
           if (param2 <= 4) {
-            UiWidget.a((java.applet.Applet) null, 118, (String) null);
+            UiWidget.writeAppletSettingsCookie((java.applet.Applet) null, 118, (String) null);
           }
           stackIn_3_0 = FullscreenStatusDialog.a(var5, param3, var4_int, 505437496);
           return stackIn_3_0;
@@ -360,7 +360,7 @@ class UiWidget extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSettingsCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -385,7 +385,7 @@ class UiWidget extends IntrusiveNode {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (param2.length() != param1) {
-                var5Lifetime6 = var7 + "; Expires=" + h.a(-117, 94608000000L + id.correctedCurrentTimeMillis(105)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + h.formatCookieExpiryDate(-117, 94608000000L + id.correctedCurrentTimeMillis(105)) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }

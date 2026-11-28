@@ -194,7 +194,7 @@ final class ha {
               }
               UiWidget.field_w = false;
               if (var11 != null) {
-                UiWidget.a(PasswordValidator.g(-128), 0, var11);
+                UiWidget.writeAppletSettingsCookie(PasswordValidator.g(-128), 0, var11);
               }
               if (ArchiveIndex.field_c <= 0 &&
                 !bi.field_c) {

@@ -10,7 +10,7 @@ final class le {
     static String field_d;
     static int field_f;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openSupportPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_10_0 = null;

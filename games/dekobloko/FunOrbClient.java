@@ -127,13 +127,13 @@ abstract class FunOrbClient extends GameApplet {
               DualNode.performAction0131(DraggableWidgetContainer.computeApplet1485(25144), (byte) -57);
             }
             if (9 == integerLocal7) {
-              HashNode.performAction0146(-114, DraggableWidgetContainer.computeApplet1485(25144));
+              HashNode.openSupportPage(-114, DraggableWidgetContainer.computeApplet1485(25144));
             }
             if (10 == integerLocal7) {
               SocketFactory.cipherPacketBufferState0002.writeCipheredByte(17, -4);
             }
             if (integerLocal7 == 11) {
-              SceneWidgetPart014.performAction1782(DraggableWidgetContainer.computeApplet1485(25144), 30307);
+              SceneWidgetPart014.reloadAppletPage(DraggableWidgetContainer.computeApplet1485(25144), 30307);
             }
             if (integerLocal7 == 12) {
               NetworkSupport001.performAction0062(ReturnedShapeUpdate.computeString1760(-30185), -88, DraggableWidgetContainer.computeApplet1485(25144));
@@ -194,7 +194,7 @@ abstract class FunOrbClient extends GameApplet {
         RuntimeException runtimeExceptionLocal3 = null;
         try {
           stringLocal1 = MusicTrack.computeString1662(integerArgument1 ^ -12040);
-          MixedSupport089.performAction1139(DraggableWidgetContainer.computeApplet1485(25144), -1, stringLocal1);
+          MixedSupport089.writeAppletSessionCookie(DraggableWidgetContainer.computeApplet1485(25144), -1, stringLocal1);
           if (integerArgument1 != 0) {
             this.dispatchCommonPacket((byte) 100);
           }
@@ -714,7 +714,7 @@ abstract class FunOrbClient extends GameApplet {
         }
     }
 
-    final static void performAction0104(int integerArgument1, int integerArgument2) {
+    final static void setTargetFrameRate(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != -27096) {
           return;
         }

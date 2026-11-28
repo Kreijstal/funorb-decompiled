@@ -92,7 +92,7 @@ final class SleepAnimation extends EventAnimation {
         RuntimeException decompiledCaughtException = null;
         var6 = BachelorFridge.field_y;
         try {
-          var2 = fi.a("jagex-last-login-method", 61, param1);
+          var2 = fi.getCookieValue("jagex-last-login-method", 61, param1);
           if (param0 < 121) {
             SleepAnimation.releaseStatics(78);
           }

@@ -360,7 +360,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               sa.field_t[1][9] = pb.a("supervolcano", fl.field_f, "rankings5", (byte) -77);
               var3_int = 0;
               while (var3_int < sa.field_t[1].length) {
-                sa.field_t[1][var3_int].a();
+                sa.field_t[1][var3_int].encodeTransparentRuns();
                 var3_int++;
                 if (var5 == 0) {
                   continue;
@@ -5819,7 +5819,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               sa.field_t[0][9] = pb.a("volcano", fl.field_f, "rankings5", (byte) -77);
               var3 = 0;
               while (var3 < sa.field_t[0].length) {
-                sa.field_t[0][var3].a();
+                sa.field_t[0][var3].encodeTransparentRuns();
                 var3++;
                 if (var4 == 0) {
                   continue;

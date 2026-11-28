@@ -1461,7 +1461,7 @@ public final class Main extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          h.a(param0 ^ -17429, 50);
+          h.setTargetFrameRate(param0 ^ -17429, 50);
           if (param0 != 256) {
             this.field_Z = (String) null;
           }

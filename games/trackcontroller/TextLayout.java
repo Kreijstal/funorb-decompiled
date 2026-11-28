@@ -97,7 +97,7 @@ abstract class TextLayout {
         }
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         ki.field_e.setTime(new Date(param0));
         int var3 = ki.field_e.get(7);
         if (param1 > -95) {

@@ -200,7 +200,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
               ta.field_u = false;
               if (var7_ref_String != null) {
-                dj.a(false, hf.a((byte) -112), var7_ref_String);
+                dj.writeAppletSettingsCookie(false, hf.a((byte) -112), var7_ref_String);
               }
               if (0 >= mk.field_k &&
                 !ta.field_n) {

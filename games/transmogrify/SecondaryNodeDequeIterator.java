@@ -39,18 +39,18 @@ final class SecondaryNodeDequeIterator implements Iterator {
                 break;
               }
               if (var4 == null) {
-                pc.a(param0 - 3);
+                NamedSpriteLoader.closeGameConnection(param0 - 3);
                 return;
               }
               var4.unlink(5);
             } else {
               d.a((Throwable) null, 13, "A1: " + ProgressMessageDialog.q(48));
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
             }
           } else {
             var3_ref_he = (he) (NetworkArchiveRequest.field_A.beginForward((byte) -95));
             if (var3_ref_he == null) {
-              pc.a(param0 ^ 5);
+              NamedSpriteLoader.closeGameConnection(param0 ^ 5);
               return;
             }
             var4_int = var8.readUnsignedByte((byte) 85);
@@ -62,7 +62,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             }
             var8.position = var8.position + 4;
             if (!var8.verifyCrc32(5432)) {
-              pc.a(param0 - 3);
+              NamedSpriteLoader.closeGameConnection(param0 - 3);
               return;
             }
             var3_ref_he.unlink(param0 ^ 1);

@@ -600,7 +600,7 @@ final class ResourceArchive {
         if (param0) {
           field_g = (int[]) null;
         }
-        return DropTargetWidgetContainer.a((byte) -127, ii.a(false));
+        return DropTargetWidgetContainer.isAppletStartupMarkerSet((byte) -127, ii.a(false));
     }
 
     final byte[] getFile(int param0, int param1, int param2) {
@@ -689,8 +689,8 @@ final class ResourceArchive {
           return;
         }
         try {
-          mk.a("", (byte) -5, param0);
-          Bzip2State.a(param0, -106);
+          mk.writeAppletSessionCookie("", (byte) -5, param0);
+          Bzip2State.reloadAppletPage(param0, -106);
         } catch (RuntimeException runtimeException) {
           throw la.a((Throwable) ((Object) runtimeException), "ad.T(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -937,7 +937,7 @@ final class ResourceArchive {
               }
               DequeCursor.field_e = false;
               if (var6 != null) {
-                pe.a(var6, (byte) -108, ii.a(false));
+                pe.writeAppletSettingsCookie(var6, (byte) -108, ii.a(false));
               }
               if (af.field_c <= 0 &&
                 !fj.field_J) {

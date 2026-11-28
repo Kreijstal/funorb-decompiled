@@ -29,7 +29,7 @@ final class lc implements WidgetRenderer {
         try {
           if (param4 < 19) {
             var12 = (java.applet.Applet) null;
-            lc.a((java.applet.Applet) null, (byte) 96);
+            lc.readSavedAppletSettings((java.applet.Applet) null, (byte) 96);
           }
           if (!param1.field_g &&
             !param1.isFocused((byte) 127)) {
@@ -75,7 +75,7 @@ final class lc implements WidgetRenderer {
         }
     }
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           int var6 = 0;
           String var3 = null;

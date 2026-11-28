@@ -58,14 +58,14 @@ final class TileRack {
         }
         while (this.tiles.length > var2) {
           if (this.tiles[var2] != null) {
-            this.tiles[var2].d(1);
+            this.tiles[var2].recycleTile(1);
             this.tiles[var2] = null;
           }
           var2++;
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int[][] param3, int param4) {
+    final void drawTilesInClipRegions(boolean param0, int param1, int param2, int[][] param3, int param4) {
         int var7 = 0;
         int var10 = 0;
         boolean stackIn_13_0 = false;

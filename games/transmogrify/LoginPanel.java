@@ -38,7 +38,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                     qa.b(param1 - 13);
                   }
                 } else {
-                  gb.a((byte) 81);
+                  AppletSessionCookieWriter.queueBrowserPacketAction((byte) 81);
                 }
               }
             }
@@ -207,7 +207,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_n = this.field_n + (var7.textHeight(this.field_B, this.field_l - 40, var7.field_y) + 5);
           }
           var8 = e.field_q;
-          var9 = ga.a(125, ha.b(81));
+          var9 = ga.a(125, AppletHostLookup.getActiveApplet(81));
           if (aa.field_d == var9) {
             var8 = SecondaryNodeDeque.field_c;
           } else {

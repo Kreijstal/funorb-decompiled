@@ -17,7 +17,7 @@ final class lh {
         field_a = null;
     }
 
-    final static void a(java.applet.Applet param0, String param1, boolean param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, String param1, boolean param2) {
         try {
           String var3 = null;
           String var4 = null;

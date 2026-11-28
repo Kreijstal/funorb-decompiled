@@ -155,7 +155,7 @@ final class DynamicLight extends IntrusiveNode {
               }
               sg.field_y = false;
               if (var6 != null) {
-                ConfirmedEmailAvailabilityValidator.a(var6, ii.b(false), -1);
+                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var6, ii.b(false), -1);
               }
               if (sg.field_x <= 0 &&
                 !EditableTextField.field_W) {

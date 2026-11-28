@@ -493,7 +493,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         return;
     }
 
-    final static void b(java.applet.Applet param0, int param1) {
+    final static void openSupportPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

@@ -299,7 +299,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var10 = new hh(this.field_G);
           if (param0 != -84) {
             var9 = (java.applet.Applet) null;
-            DequeWidgetContainer.a((String) null, (byte) -102, (java.applet.Applet) null);
+            DequeWidgetContainer.getCookieValue((String) null, (byte) -102, (java.applet.Applet) null);
           }
           var6 = (UiWidget) (var10.d(-19864));
           while (var6 != null) {
@@ -462,8 +462,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         try {
-          tk.a("", param1, (byte) -3);
-          ne.a(param1, 30433);
+          tk.writeAppletSessionCookie("", param1, (byte) -3);
+          ne.reloadAppletPage(param1, 30433);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "kn.SB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -511,7 +511,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static String a(String param0, byte param1, java.applet.Applet param2) {
+    final static String getCookieValue(String param0, byte param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;

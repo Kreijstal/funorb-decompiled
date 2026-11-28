@@ -395,7 +395,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static String a(java.applet.Applet param0, int param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, int param1) {
         try {
           int var6 = 0;
           String var3 = null;
@@ -415,7 +415,7 @@ class UiWidget extends IntrusiveNode {
             try {
               var8 = param0.getParameter("cookieprefix");
               if (param1 != 61) {
-                UiWidget.a((java.applet.Applet) null, -85);
+                UiWidget.readSavedAppletSettings((java.applet.Applet) null, -85);
               }
               var3 = var8 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", true));

@@ -51,7 +51,7 @@ final class wk {
         }
     }
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           String var3 = null;
           String var4 = null;

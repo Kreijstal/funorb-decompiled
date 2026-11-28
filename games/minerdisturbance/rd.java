@@ -9,7 +9,7 @@ final class rd {
     static String field_d;
     static int field_a;
 
-    final static boolean a(byte param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(byte param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -29,7 +29,7 @@ final class rd {
           try {
             if (param0 != 27) {
               var8 = (java.applet.Applet) null;
-              rd.a((byte) -104, (java.applet.Applet) null);
+              rd.isAppletStartupMarkerSet((byte) -104, (java.applet.Applet) null);
             }
             if (MenuSelectionInput.field_q) {
               return true;

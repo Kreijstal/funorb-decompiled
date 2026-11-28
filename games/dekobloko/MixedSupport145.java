@@ -22,7 +22,7 @@ final class MixedSupport145 {
         stringState0609 = null;
     }
 
-    final static String computeString1791(java.applet.Applet appletArgument1, byte byteArgument2, String stringArgument3) {
+    final static String getCookieValue(java.applet.Applet appletArgument1, byte byteArgument2, String stringArgument3) {
         try {
           int integerLocal1 = 0;
           String stringLocal2 = null;

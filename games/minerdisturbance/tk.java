@@ -26,7 +26,7 @@ final class tk implements uj {
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, byte param2) {
+    final static void writeAppletSessionCookie(String param0, java.applet.Applet param1, byte param2) {
         try {
           String var3 = null;
           String var6 = null;

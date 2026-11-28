@@ -53,7 +53,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         field_X = null;
     }
 
-    final static String a(int param0, long param1) {
+    final static String formatCookieExpiryDate(int param0, long param1) {
         qc.field_c.setTime(new Date(param1));
         int var3 = qc.field_c.get(7);
         int var4 = qc.field_c.get(5);

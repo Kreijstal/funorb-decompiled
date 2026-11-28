@@ -25,8 +25,8 @@ final class hi extends IntrusiveNode {
           if (param0 != -38) {
             hi.clearStaticReferences((byte) -59);
           }
-          cb.a(-105, "", param1);
-          df.a(param1, 10245);
+          cb.writeAppletSessionCookie(-105, "", param1);
+          df.reloadAppletPage(param1, 10245);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "hi.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

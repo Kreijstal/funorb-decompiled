@@ -56,7 +56,7 @@ final class la extends ca {
         }
     }
 
-    final static boolean a(java.applet.Applet param0, int param1) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -153,7 +153,7 @@ final class la extends ca {
           return;
         }
         java.applet.Applet var3 = (java.applet.Applet) null;
-        la.a((java.applet.Applet) null, 68);
+        la.isAppletStartupMarkerSet((java.applet.Applet) null, 68);
         ad.field_b = gm.field_k[param1];
     }
 

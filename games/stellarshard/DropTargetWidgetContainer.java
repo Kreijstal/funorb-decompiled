@@ -7,7 +7,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static volatile boolean field_F;
     static String field_D;
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openSupportPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_8_0 = null;

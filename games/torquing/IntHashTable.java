@@ -163,7 +163,7 @@ final class IntHashTable {
               }
               lh.field_J = false;
               if (null != var6) {
-                om.a((byte) -75, var6, ip.a(9));
+                om.writeAppletSettingsCookie((byte) -75, var6, ip.a(9));
               }
               regionExit1: {
                 if (!(wp.field_w <= 0) ||

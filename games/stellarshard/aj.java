@@ -14,7 +14,7 @@ final class aj {
         field_c = (MeshData[]) null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         NetworkArchiveRequest.field_B = 1000000000L / (long)param0;
         if (param1 == 11236) {
           return;

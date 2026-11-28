@@ -187,7 +187,7 @@ final class ak {
               ud.field_b.writeByte(-11, 18);
               ud.field_b.position = ud.field_b.position + 2;
               var10 = ud.field_b.position;
-              var11_ref_StringLifetime4 = ArchiveNetworkClient.a(0, BoundedRandomAccessFile.getApplet((byte) -62));
+              var11_ref_StringLifetime4 = ArchiveNetworkClient.readSavedAppletSettings(0, BoundedRandomAccessFile.getApplet((byte) -62));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -250,7 +250,7 @@ final class ak {
             } else {
               var9_ref_String = AccountRequestState.field_a.readNullableString((byte) -115);
               if (var9_ref_String != null) {
-                ea.a(376, BoundedRandomAccessFile.getApplet((byte) -93), var9_ref_String);
+                ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -93), var9_ref_String);
               }
             }
             BufferedRandomAccessFile.c(param1 ^ -21613);

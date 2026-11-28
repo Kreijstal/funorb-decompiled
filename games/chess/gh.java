@@ -22,8 +22,8 @@ final class gh {
 
     final static void a(java.applet.Applet param0, int param1) {
         try {
-          qa.a((byte) 122, "", param0);
-          jd.a((byte) -117, param0);
+          qa.writeAppletSessionCookie((byte) 122, "", param0);
+          jd.reloadAppletPage((byte) -117, param0);
           if (param1 != -161) {
             field_a = (int[]) null;
           }

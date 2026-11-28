@@ -599,7 +599,7 @@ final class WhirlpoolHasher {
               }
               FullscreenFocusCanvas.field_a = false;
               if (null != var6) {
-                kb.a(uj.b((byte) -120), false, var6);
+                kb.writeAppletSettingsCookie(uj.b((byte) -120), false, var6);
               }
               regionExit1: {
                 if (0 >= tc.field_b &&

@@ -426,7 +426,7 @@ abstract class NetworkGameClient extends GameApplet {
             gd.a(-1, ia.g(-48));
           }
           if (var4 == 9) {
-            WidgetContainer.a(ia.g(-92), -1);
+            WidgetContainer.openSupportPage(ia.g(-92), -1);
           }
           if (var4 == 10) {
             id.field_c.writeCipheredByte(17, -2147483648);
@@ -435,7 +435,7 @@ abstract class NetworkGameClient extends GameApplet {
             return 57;
           }
           if (11 == var4) {
-            di.a(ia.g(-84), 63);
+            di.reloadAppletPage(ia.g(-84), 63);
           }
           if (var4 == 12) {
             RichTextWidget.a(ia.g(-20), 117, AlphaWidgetContainer.d((byte) 18));
@@ -593,7 +593,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.enablePacketOne(80);
         }
         String var2 = bk.a(0);
-        MusicPatchEnvelope.a(ia.g(-22), var2, -3603);
+        MusicPatchEnvelope.writeAppletSessionCookie(ia.g(-22), var2, -3603);
     }
 
     final int pollAccountUiActions(boolean param0, boolean param1) {

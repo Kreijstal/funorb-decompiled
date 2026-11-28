@@ -327,7 +327,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               WhirlpoolHasher.field_p.writeByte(18, (byte) -101);
               WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 2;
               var10 = WhirlpoolHasher.field_p.position;
-              var11_ref_StringLifetime1 = ob.a((byte) 97, nb.a(param4 + 67));
+              var11_ref_StringLifetime1 = ob.readSavedAppletSettings((byte) 97, nb.a(param4 + 67));
               if (var11_ref_StringLifetime1 == null) {
                 var11_ref_StringLifetime1 = "";
               }
@@ -415,7 +415,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             } else {
               var9_ref_String = LabeledWidgetContainer.field_N.readNullableString(715718304);
               if (var9_ref_String != null) {
-                MouseInput.a(nb.a(-113), param4 + 77, var9_ref_String);
+                MouseInput.writeAppletSettingsCookie(nb.a(-113), param4 + 77, var9_ref_String);
               }
             }
             eg.a((byte) 126);

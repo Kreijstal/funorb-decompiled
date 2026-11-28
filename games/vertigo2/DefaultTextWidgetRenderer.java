@@ -155,7 +155,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void setTargetFrameRate(int param0, byte param1) {
         if (param1 < 118) {
           DefaultTextWidgetRenderer.clearStaticReferences(0);
           RichTextLayout.field_w = 1000000000L / (long)param0;

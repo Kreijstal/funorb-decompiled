@@ -105,7 +105,7 @@ final class gm {
         return new ej[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void openSupportPage(java.applet.Applet param0, byte param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException var2_ref = null;
@@ -128,7 +128,7 @@ final class gm {
               return;
             }
             var3 = (java.applet.Applet) null;
-            gm.a((java.applet.Applet) null, (byte) 34);
+            gm.openSupportPage((java.applet.Applet) null, (byte) 34);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

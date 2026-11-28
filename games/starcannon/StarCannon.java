@@ -1991,7 +1991,7 @@ public final class StarCannon extends NetworkGameClient {
         ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
         ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
         IndexedSpriteState.a(50, 39);
-        ModalDialog.a(1, 50);
+        ModalDialog.setTargetFrameRate(1, 50);
         fg.field_a = new jl[8];
         pc.a(-5695);
         for (var7 = 0; var7 < 8; var7++) {

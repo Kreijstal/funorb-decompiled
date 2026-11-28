@@ -55,7 +55,7 @@ final class lb {
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, int param2) {
+    final static void writeAppletSessionCookie(String param0, java.applet.Applet param1, int param2) {
         try {
           String var3 = null;
           String var4 = null;

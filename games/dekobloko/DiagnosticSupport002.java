@@ -113,7 +113,7 @@ final class DiagnosticSupport002 extends RuntimeException {
         RuntimeException caughtExceptionLocal13 = null;
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          stringLocal2 = MixedSupport145.computeString1791(appletArgument1, (byte) -1, "jagex-last-login-method");
+          stringLocal2 = MixedSupport145.getCookieValue(appletArgument1, (byte) -1, "jagex-last-login-method");
           if (stringLocal2 == null) {
             stackMixedSupport061Local7 = GameApplet.mixedSupport061State0003;
             return stackMixedSupport061Local7;

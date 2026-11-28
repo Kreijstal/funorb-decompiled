@@ -327,8 +327,8 @@ final class bl {
           AccountNameAvailabilityValidator.field_r = oh.a(hj.field_Z, "", 11091, "revive_icon");
           hj.field_T = oh.a(hj.field_Z, "", 11091, "menu_locked");
           n.field_e = pa.a((byte) -103, hj.field_Z, "", "ingot");
-          tb.field_a = n.field_e.d();
-          fb.field_f = n.field_e.c();
+          tb.field_a = n.field_e.copyFlippedHorizontal();
+          fb.field_f = n.field_e.copy();
           for (var13_intLifetime3 = 0; var13_intLifetime3 < 2; var13_intLifetime3++) {
             if ((1 & fb.field_f.field_g) != 0) {
               fb.field_f.field_g = fb.field_f.field_g + 1;

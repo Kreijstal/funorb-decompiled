@@ -13,7 +13,7 @@ final class ti extends IntrusiveNode {
     int field_k;
     static int[] field_j;
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         ba.field_f = 1000000000L / (long)param1;
         if (param0 > -103) {
           cf var3 = (cf) null;
@@ -31,7 +31,7 @@ final class ti extends IntrusiveNode {
     final static void a(int param0, byte param1, cf param2) {
         try {
           if (param1 < 17) {
-            ti.a(-51, -77);
+            ti.setTargetFrameRate(-51, -77);
           }
           kd.field_b.addLast((byte) -120, param2);
           md.a(param0, param2, 118);

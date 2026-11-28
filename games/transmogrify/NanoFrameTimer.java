@@ -49,7 +49,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (ae.a(-12863)) {
             oi.field_k.processPointerInput(fc.field_f, ij.field_a, true, 4);
             oi.field_k.advanceDialogs(param0 ^ param0);
-            while (pc.b(param0 ^ -121)) {
+            while (NamedSpriteLoader.pollKeyEvent(param0 ^ -121)) {
               oi.field_k.processKeyInput(-81, sg.field_n, ch.field_d);
             }
             return;

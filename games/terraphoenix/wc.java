@@ -366,7 +366,7 @@ abstract class wc extends DualLinkNode {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String formatCookieExpiryDate(long param0, int param1) {
         ab.field_l.setTime(new Date(param0));
         int var3 = ab.field_l.get(7);
         int var4 = ab.field_l.get(5);

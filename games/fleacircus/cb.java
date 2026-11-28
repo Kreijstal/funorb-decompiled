@@ -33,7 +33,7 @@ abstract class cb extends DualLinkNode {
         return var5;
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSessionCookie(int param0, String param1, java.applet.Applet param2) {
         try {
           String var3 = null;
           String var5 = null;

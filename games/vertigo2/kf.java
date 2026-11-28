@@ -204,7 +204,7 @@ final class kf {
         RuntimeException decompiledCaughtException = null;
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
-          var2 = kl.a((byte) 70, "jagex-last-login-method", param1);
+          var2 = kl.getCookieValue((byte) 70, "jagex-last-login-method", param1);
           if (var2 == null) {
             stackIn_4_0 = DisplayNameSelectionPanel.field_N;
             return stackIn_4_0;

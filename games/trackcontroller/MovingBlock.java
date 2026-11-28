@@ -203,7 +203,7 @@ final class MovingBlock extends IntrusiveNode {
               LevelView.field_C.writeByte(18, (byte) -92);
               LevelView.field_C.position = LevelView.field_C.position + 2;
               var10 = LevelView.field_C.position;
-              var11_ref_StringLifetime4 = bg.a(CachedArchiveSource.b((byte) 77), -22004);
+              var11_ref_StringLifetime4 = bg.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -265,7 +265,7 @@ final class MovingBlock extends IntrusiveNode {
             if (255 == uk.field_c) {
               var10_ref_String = ne.field_a.readOptionalString(19016);
               if (var10_ref_String != null) {
-                dh.a(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
+                dh.writeAppletSettingsCookie(-19136, var10_ref_String, CachedArchiveSource.b((byte) 77));
               }
             } else {
               TextHotspotBounds.field_t = ne.field_a.readString(0);

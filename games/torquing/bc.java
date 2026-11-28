@@ -19,8 +19,8 @@ abstract class bc {
           if (param1 != 108) {
             field_a = (ed) null;
           }
-          ol.a("", true, param0);
-          gq.a(25530, param0);
+          ol.writeAppletSessionCookie("", true, param0);
+          gq.reloadAppletPage(25530, param0);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "bc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -1441,7 +1441,7 @@ final class bf extends IntrusiveNode {
               d.field_b.writeByte(18, -116);
               d.field_b.position = d.field_b.position + 2;
               var10 = d.field_b.position;
-              var11_ref_String = UiWidget.a(ll.b(112), 61);
+              var11_ref_String = UiWidget.readSavedAppletSettings(ll.b(112), 61);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -1530,7 +1530,7 @@ final class bf extends IntrusiveNode {
             if (255 == SocketArchiveNetworkClient.field_t) {
               var9_ref_String = RichTextLayout.field_p.readNullableString((byte) -86);
               if (var9_ref_String != null) {
-                lj.a(var9_ref_String, param3 ^ 121, ll.b(111));
+                lj.writeAppletSettingsCookie(var9_ref_String, param3 ^ 121, ll.b(111));
               }
             } else {
               UiWidget.field_r = RichTextLayout.field_p.readString(-125);

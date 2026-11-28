@@ -159,7 +159,7 @@ final class mk extends IntrusiveNode {
         return var12.toString();
     }
 
-    final static void a(String param0, byte param1, java.applet.Applet param2) {
+    final static void writeAppletSessionCookie(String param0, byte param1, java.applet.Applet param2) {
         try {
           String var3 = null;
           String var5 = null;

@@ -202,7 +202,7 @@ final class ma implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void openSupportPage(int param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException stackIn_7_0 = null;

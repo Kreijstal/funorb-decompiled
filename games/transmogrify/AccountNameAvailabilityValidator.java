@@ -63,7 +63,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             stackIn_16_0 = lf.field_e;
             return stackIn_16_0;
           }
-          stackIn_14_0 = gb.field_e;
+          stackIn_14_0 = AppletSessionCookieWriter.field_e;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -505,7 +505,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           var5_int = UiWidget.bitLength((byte) 108, (param0 - param4) * 3);
           var6 = param4 * 3;
-          vf.b(true);
+          LoadingProgressState.clearRasterFaceBucketCounts(true);
           var7 = -10 + var5_int;
           if (param2.field_w > 0 &&
             null != param2.field_y) {
@@ -752,7 +752,7 @@ final class MusicPatchPcmStream extends PcmStream {
         try {
           var5_int = UiWidget.bitLength((byte) 108, (param0 - param4) * 3);
           var6 = param4 * 3;
-          vf.b(true);
+          LoadingProgressState.clearRasterFaceBucketCounts(true);
           var7 = -10 + var5_int;
           if (param2.field_w > 0 &&
             null != param2.field_y) {

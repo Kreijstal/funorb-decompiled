@@ -7,8 +7,8 @@ final class gd {
 
     final static void a(int param0, java.applet.Applet param1) {
         try {
-          MusicPatchEnvelope.a(param1, "", -3603);
-          di.a(param1, 63);
+          MusicPatchEnvelope.writeAppletSessionCookie(param1, "", -3603);
+          di.reloadAppletPage(param1, 63);
           if (param0 != -1) {
             field_b = (String) null;
           }

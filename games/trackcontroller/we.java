@@ -8,11 +8,11 @@ abstract class we {
 
     final static void a(int param0, java.applet.Applet param1) {
         try {
-          kc.a(param1, param0 ^ 1263, "");
+          kc.writeAppletSessionCookie(param1, param0 ^ 1263, "");
           if (param0 != 0) {
             we.clearStaticReferences((byte) 108);
           }
-          q.a(param1, param0 - 1);
+          q.reloadAppletPage(param1, param0 - 1);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "we.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

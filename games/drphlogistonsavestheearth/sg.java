@@ -14,8 +14,8 @@ final class sg {
           if (param0 != -6988) {
             sg.clearStaticReferences((byte) -81);
           }
-          hg.a(param1, -1, "");
-          bf.a(63, param1);
+          hg.writeAppletSessionCookie(param1, -1, "");
+          bf.reloadAppletPage(63, param1);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "sg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -135,7 +135,7 @@ final class lb {
             field_a = -60;
           }
           if (var2_int > 64) {
-            stackIn_10_0 = rd.field_d;
+            stackIn_10_0 = StartupMenuSupport.field_d;
             return stackIn_10_0;
           }
           if (param0.charAt(0) == 34) {

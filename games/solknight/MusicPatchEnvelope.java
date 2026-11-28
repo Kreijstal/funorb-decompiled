@@ -50,7 +50,7 @@ final class MusicPatchEnvelope {
           var7.setBounds(0, 0, param3, param0);
           if (param4 != -81) {
             var8 = (String) null;
-            MusicPatchEnvelope.a((java.applet.Applet) null, (String) null, -30);
+            MusicPatchEnvelope.writeAppletSessionCookie((java.applet.Applet) null, (String) null, -30);
           }
           var7.addFocusListener(var7);
           var7.requestFocus();
@@ -70,7 +70,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(java.applet.Applet param0, String param1, int param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, String param1, int param2) {
         try {
           String var3 = null;
           String var4 = null;

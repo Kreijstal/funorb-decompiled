@@ -14,7 +14,7 @@ final class rp implements TextureProvider {
     public final boolean isTextureSize64(int param0, int param1) {
         if (param0 != 1) {
           String var4 = (String) null;
-          rp.a((java.applet.Applet) null, -50, (String) null);
+          rp.writeAppletSessionCookie((java.applet.Applet) null, -50, (String) null);
           return false;
         }
         return false;
@@ -27,7 +27,7 @@ final class rp implements TextureProvider {
         return 16711680;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           String var3 = null;
           String var4 = null;
@@ -179,7 +179,7 @@ final class rp implements TextureProvider {
           return;
         }
         String var2 = (String) null;
-        rp.a((java.applet.Applet) null, -108, (String) null);
+        rp.writeAppletSessionCookie((java.applet.Applet) null, -108, (String) null);
         field_c = null;
         field_d = null;
         field_f = null;

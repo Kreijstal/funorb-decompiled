@@ -8,7 +8,7 @@ final class th {
     static String[] field_d;
     static FrameTimer field_c;
 
-    final static void a(int param0, int param1, ng param2) {
+    final static void a(int param0, int param1, LoadingCanvasPresenter param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LoginPanel.field_D;
@@ -55,8 +55,8 @@ final class th {
         field_c = null;
         field_d = null;
         if (param0 != -42) {
-          ng var2 = (ng) null;
-          th.a(-43, 125, (ng) null);
+          LoadingCanvasPresenter var2 = (LoadingCanvasPresenter) null;
+          th.a(-43, 125, (LoadingCanvasPresenter) null);
         }
     }
 

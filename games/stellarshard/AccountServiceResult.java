@@ -27,7 +27,7 @@ final class AccountServiceResult {
         RuntimeException decompiledCaughtException = null;
         var6 = stellarshard.field_B;
         try {
-          var2 = bi.a(param0, "jagex-last-login-method", 61);
+          var2 = bi.getCookieValue(param0, "jagex-last-login-method", 61);
           if (var2 == null) {
             stackIn_4_0 = ma.field_m;
             return stackIn_4_0;

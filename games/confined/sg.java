@@ -96,7 +96,7 @@ final class sg extends DualLinkNode {
         return true;
     }
 
-    final static boolean a(byte param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(byte param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var2 = null;

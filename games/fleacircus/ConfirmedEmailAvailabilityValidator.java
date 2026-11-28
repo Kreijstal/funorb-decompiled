@@ -108,7 +108,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static String a(int param0, String param1, java.applet.Applet param2) {
+    final static String getCookieValue(int param0, String param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;

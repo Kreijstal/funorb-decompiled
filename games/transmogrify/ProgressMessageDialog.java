@@ -252,7 +252,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_jb = false;
           }
           if (!this.field_gb) {
-            ia.a(ha.b(105), 6, "tochangedisplayname.ws");
+            ia.a(AppletHostLookup.getActiveApplet(105), 6, "tochangedisplayname.ws");
           } else {
             ba.a(123, 3);
             this.closeDialog(77);

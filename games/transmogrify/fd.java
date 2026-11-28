@@ -29,7 +29,7 @@ final class fd {
         try {
           kk.field_c = param2;
           ValidationStatusWidget.field_F = param3;
-          jj.a(param1, gb.field_c, 1702);
+          jj.a(param1, AppletSessionCookieWriter.field_c, 1702);
           if (param0 < 58) {
             fd.clearStaticReferences(-9);
           }

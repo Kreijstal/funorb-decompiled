@@ -112,7 +112,7 @@ final class q {
         this.field_n = li.field_l;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

@@ -231,7 +231,7 @@ final class StripedProgressWidget extends UiComponent {
         fk.a(true, 4);
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(byte param0, java.applet.Applet param1) {
         try {
           int var2_int = 0;
           String var3 = null;

@@ -116,11 +116,11 @@ final class aa {
 
     final static void a(java.applet.Applet param0, int param1) {
         try {
-          qj.a("", param0, (byte) 51);
+          qj.writeAppletSessionCookie("", param0, (byte) 51);
           if (param1 != 2429) {
             field_e = (java.lang.reflect.Method) null;
           }
-          o.a((byte) -61, param0);
+          o.reloadAppletPage((byte) -61, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "aa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

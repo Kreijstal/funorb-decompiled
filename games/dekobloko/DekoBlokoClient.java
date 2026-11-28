@@ -2708,7 +2708,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             MixedSupport011.performAction0155(320, MixedSupport094.rgbSpriteArrayState0020, Framebuffer.renderingSupport010State0001, true, SceneWidgetNode.renderingSupport010State0002, 20, integerArgument1, 4, 1, 20, 20, 20, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 14, 480, 240, CacheWorkQueue.rgbSpriteArrayState0016, 32, 16, 0, 5);
             FrameTimer.performAction0709(MixedSupport094.rgbSpriteArrayState0020, SceneWidgetNode.renderingSupport010State0002, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, 320, 20, 0, 32, 20, 240, 4, 5, 20, Framebuffer.renderingSupport010State0001, CacheWorkQueue.rgbSpriteArrayState0016, 1, 14, 10406, 0, 16, 20);
             ComponentContainer.renderingSupport007State0006 = MixedSupport033.computeRenderingSupport0070497(false, false, 0, false, false, 32357, false, false);
-            FunOrbClient.performAction0104(50, -27096);
+            FunOrbClient.setTargetFrameRate(50, -27096);
             CachedArchiveSource.performAction0945((byte) 86, 50);
             MixedSupport004.performAction0051(integerArgument1 + 4, 50);
             MixedSupport087.performAction1134(256, LoginCredentials.musicTrackState0004, true);

@@ -563,7 +563,7 @@ final class GameMenuScreen {
                   if (var9 == 11) {
                     if (!(!this.field_j.isActivationRequested(-9112))) {
                       ByteArrayPoolSupport.a((byte) 106, FullscreenFocusCanvas.field_d[0]);
-                      DraggableWidgetContainer.a((byte) 93, ha.b(125));
+                      DraggableWidgetContainer.a((byte) 93, AppletHostLookup.getActiveApplet(125));
                     }
                     break regionExit1;
                   }
@@ -654,7 +654,7 @@ final class GameMenuScreen {
         int var3;
         var3 = Transmogrify.field_A ? 1 : 0;
         this.field_f = this.field_f + 1;
-        while (pc.b(-128)) {
+        while (NamedSpriteLoader.pollKeyEvent(-128)) {
           if (13 != ch.field_d) {
             this.moveKeyboardSelection((byte) -120);
             if (this.field_j.field_d == -1) {

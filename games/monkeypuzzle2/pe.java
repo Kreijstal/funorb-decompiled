@@ -15,7 +15,7 @@ final class pe {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        pe.a((String) null, (byte) -124, (java.applet.Applet) null);
+        pe.writeAppletSettingsCookie((String) null, (byte) -124, (java.applet.Applet) null);
         field_a = null;
         field_c = null;
         field_d = null;
@@ -25,7 +25,7 @@ final class pe {
         throw new Error();
     }
 
-    final static void a(String param0, byte param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(String param0, byte param1, java.applet.Applet param2) {
         try {
           String var4 = null;
           String var5 = null;
@@ -61,7 +61,7 @@ final class pe {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (0 != param0.length()) {
-                var5Lifetime6 = var7 + "; Expires=" + ProgressMessageDialog.a((byte) -127, pf.correctedCurrentTimeMillis(0) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + ProgressMessageDialog.formatCookieExpiryDate((byte) -127, pf.correctedCurrentTimeMillis(0) + 94608000000L) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }

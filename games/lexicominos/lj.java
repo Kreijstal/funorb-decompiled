@@ -7,8 +7,8 @@ final class lj {
 
     final static void a(java.applet.Applet param0, byte param1) {
         try {
-          gg.a(true, param0, "");
-          rf.a(20104, param0);
+          gg.writeAppletSessionCookie(true, param0, "");
+          rf.reloadAppletPage(20104, param0);
           if (param1 < 120) {
             field_b = (PlatformTask) null;
           }

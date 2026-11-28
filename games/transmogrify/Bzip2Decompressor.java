@@ -113,8 +113,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_f = 1;
-        if (rd.field_e == null) {
-          rd.field_e = new int[param0.field_f * 100000];
+        if (StartupMenuSupport.field_e == null) {
+          StartupMenuSupport.field_e = new int[param0.field_f * 100000];
         }
         var26 = 1;
         while (true) {
@@ -285,14 +285,14 @@ final class Bzip2Decompressor {
                 param0.field_n[var4] = param0.field_n[var4] + param0.field_n[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(rd.field_e[var4] & 255);
+                var1 = (byte)(StartupMenuSupport.field_e[var4] & 255);
                 dupTemp$1 = param0.field_n[var1 & 255];
-                rd.field_e[dupTemp$1] = rd.field_e[dupTemp$1] | var4 << 8;
+                StartupMenuSupport.field_e[dupTemp$1] = StartupMenuSupport.field_e[dupTemp$1] | var4 << 8;
                 param0.field_n[var1 & 255] = param0.field_n[var1 & 255] + 1;
               }
-              param0.field_p = rd.field_e[param0.field_I] >> 8;
+              param0.field_p = StartupMenuSupport.field_e[param0.field_I] >> 8;
               param0.field_E = 0;
-              param0.field_p = rd.field_e[param0.field_p];
+              param0.field_p = StartupMenuSupport.field_e[param0.field_p];
               param0.field_k = (byte)(param0.field_p & 255);
               param0.field_p = param0.field_p >> 8;
               param0.field_E = param0.field_E + 1;
@@ -356,7 +356,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_d[var1 & 255] & 255;
               param0.field_B[dupTemp$0] = param0.field_B[dupTemp$0] + 1;
-              rd.field_e[var14] = param0.field_d[var1 & 255] & 255;
+              StartupMenuSupport.field_e[var14] = param0.field_d[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -413,7 +413,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_d[param0.field_M[param0.field_O[0]] & 255];
             param0.field_B[var1 & 255] = param0.field_B[var1 & 255] + var15;
             while (var15 > 0) {
-              rd.field_e[var14] = var1 & 255;
+              StartupMenuSupport.field_e[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -474,7 +474,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_s;
         var4 = param0.field_E;
         var5 = param0.field_k;
-        var15 = rd.field_e;
+        var15 = StartupMenuSupport.field_e;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_p;
@@ -576,7 +576,7 @@ final class Bzip2Decompressor {
         param0.field_s = var3;
         param0.field_E = var4;
         param0.field_k = var5;
-        rd.field_e = var6;
+        StartupMenuSupport.field_e = var6;
         param0.field_p = var7;
         param0.field_j = var8;
         param0.field_F = var9;

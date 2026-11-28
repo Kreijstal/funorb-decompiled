@@ -53,7 +53,7 @@ final class ha {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String formatCookieExpiryDate(long param0, int param1) {
         FrameTimer.field_c.setTime(new Date(param0));
         int var3 = FrameTimer.field_c.get(7);
         int var4 = FrameTimer.field_c.get(5);

@@ -63,7 +63,7 @@ final class i {
     }
 
     final static void a(boolean param0) {
-        ng.field_i = null;
+        LoadingCanvasPresenter.field_i = null;
         MusicPatchPcmStream.field_n = param0 ? true : false;
         ne.field_a = null;
         th.field_d = null;

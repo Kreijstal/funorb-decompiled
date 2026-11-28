@@ -526,13 +526,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             pd.a(stackIn_47_0, DebouncedFieldValidator.c(stackIn_48_1));
           }
           if (9 == var4) {
-            jl.a(DebouncedFieldValidator.c(true), false);
+            jl.openSupportPage(DebouncedFieldValidator.c(true), false);
           }
           if (10 == var4) {
             ac.field_B.writeCipheredByte((byte) -90, 17);
           }
           if (var4 == 11) {
-            fk.a(84, DebouncedFieldValidator.c(true));
+            fk.reloadAppletPage(84, DebouncedFieldValidator.c(true));
           }
           if (var4 == 12) {
             oe.a(ao.a(-21), DebouncedFieldValidator.c(true), (byte) 94);
@@ -584,7 +584,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         String var2 = eg.a(-96);
-        sm.a(DebouncedFieldValidator.c(true), 31500, var2);
+        sm.writeAppletSessionCookie(DebouncedFieldValidator.c(true), 31500, var2);
     }
 
     final void startWithDefaultSize(int param0, String param1, int param2) {

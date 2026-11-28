@@ -78,7 +78,7 @@ final class hc extends ui {
               SpriteGeometry.field_q.writeByte(18, -1);
               SpriteGeometry.field_q.position = SpriteGeometry.field_q.position + 2;
               var10 = SpriteGeometry.field_q.position;
-              var11_ref_String = ArchiveSourceManager.a(RichTextLayout.c(param3 + 16715), (byte) -28);
+              var11_ref_String = ArchiveSourceManager.readSavedAppletSettings(RichTextLayout.c(param3 + 16715), (byte) -28);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -167,7 +167,7 @@ final class hc extends ui {
             if (ArchiveSourceManager.field_d == 255) {
               var9_ref_String = ig.field_a.readNullableString((byte) -49);
               if (var9_ref_String != null) {
-                MouseWheelInput.a(var9_ref_String, -11971, RichTextLayout.c(-14047));
+                MouseWheelInput.writeAppletSettingsCookie(var9_ref_String, -11971, RichTextLayout.c(-14047));
               }
             } else {
               MusicPatch.field_p = ig.field_a.readString(false);

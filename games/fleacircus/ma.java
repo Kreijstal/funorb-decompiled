@@ -11,7 +11,7 @@ final class ma {
         field_a = null;
     }
 
-    final static boolean a(int param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           RuntimeException var2_ref = null;

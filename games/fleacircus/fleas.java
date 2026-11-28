@@ -1407,7 +1407,7 @@ public final class fleas extends NetworkGameClient {
             DualLinkNode.a(false, ResizableModalDialog.field_P);
             el.a((java.applet.Applet) (this), 150, (byte) 44, 15488514, jd.field_g, 1052688);
             we.a(50, 106);
-            qb.a(50, 114);
+            qb.setTargetFrameRate(50, 114);
             fleas.h((byte) -71);
             return true;
           }

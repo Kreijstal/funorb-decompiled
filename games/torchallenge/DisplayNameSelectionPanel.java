@@ -76,7 +76,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           if (param3 > -89) {
             var8 = (java.applet.Applet) null;
-            DisplayNameSelectionPanel.a(-106, (java.applet.Applet) null);
+            DisplayNameSelectionPanel.isAppletStartupMarkerSet(-106, (java.applet.Applet) null);
           }
           stackIn_3_0 = this.addLabeledFieldWithValidationMessage(param1, param4, param5, param2, param0, 83, 35);
           return stackIn_3_0;
@@ -241,7 +241,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static boolean a(int param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -543,7 +543,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             var6 = var6 | 16;
           }
           dk.field_s.writeByte(var6, (byte) 122);
-          var7 = GameKeyHandler.a(gi.b(12476), 121);
+          var7 = GameKeyHandler.readSavedAppletSettings(gi.b(12476), 121);
           if (var7 == null) {
             var7 = "";
           }

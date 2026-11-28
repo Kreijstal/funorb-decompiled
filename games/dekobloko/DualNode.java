@@ -67,8 +67,8 @@ class DualNode extends HashNode {
           return;
         }
         try {
-          MixedSupport089.performAction1139(appletArgument1, -1, "");
-          SceneWidgetPart014.performAction1782(appletArgument1, 30307);
+          MixedSupport089.writeAppletSessionCookie(appletArgument1, -1, "");
+          SceneWidgetPart014.reloadAppletPage(appletArgument1, 30307);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "be.V(" + (appletArgument1 != null ? "{...}" : "null") + ',' + byteArgument2 + ')');
         }

@@ -28,7 +28,7 @@ abstract class IndexedSpriteState {
         field_a = null;
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;

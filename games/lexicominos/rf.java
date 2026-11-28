@@ -6,7 +6,7 @@ final class rf {
     static String field_b;
     static long field_a;
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           int var3 = 0;

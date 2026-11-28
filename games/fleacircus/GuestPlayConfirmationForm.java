@@ -192,7 +192,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               }
               aa.field_q = false;
               if (var11 != null) {
-                ea.a(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
+                ea.writeAppletSettingsCookie(376, BoundedRandomAccessFile.getApplet((byte) -120), var11);
               }
               if (0 >= MusicPatch.field_q &&
                 !ed.field_a) {

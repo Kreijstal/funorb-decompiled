@@ -12,9 +12,9 @@ final class md {
     final static boolean a(byte param0) {
         if (param0 > -6) {
           md.a(122, false);
-          return RegistrationAgreementPane.a(PasswordValidator.g(-122), (byte) -98);
+          return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.g(-122), (byte) -98);
         }
-        return RegistrationAgreementPane.a(PasswordValidator.g(-122), (byte) -98);
+        return RegistrationAgreementPane.isAppletStartupMarkerSet(PasswordValidator.g(-122), (byte) -98);
     }
 
     final static boolean a(int param0, boolean param1) {

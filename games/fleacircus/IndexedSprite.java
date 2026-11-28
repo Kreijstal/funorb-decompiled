@@ -5,7 +5,7 @@ final class IndexedSprite extends IndexedSpriteState {
     int[] field_l;
     byte[] field_k;
 
-    final boolean b(int param0, int param1, int param2, int param3) {
+    final boolean containsOpaquePixel(int param0, int param1, int param2, int param3) {
         param2 = param2 - (param0 + this.field_g);
         if (param2 < 0 ||
           param2 >= this.field_c) {

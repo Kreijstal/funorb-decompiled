@@ -42,7 +42,7 @@ final class dj {
         field_c = null;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1, String param2) {
+    final static void writeAppletSettingsCookie(boolean param0, java.applet.Applet param1, String param2) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -74,13 +74,13 @@ final class dj {
               var5Lifetime3 = var4;
               if (param0) {
                 var6 = (String) null;
-                dj.a(true, (java.applet.Applet) null, (String) null);
+                dj.writeAppletSettingsCookie(true, (java.applet.Applet) null, (String) null);
               }
               var8 = var7 + "settings=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (param2.length() != 0) {
-                var5Lifetime6 = var8 + "; Expires=" + od.a(10, 94608000000L + ih.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + od.formatCookieExpiryDate(10, 94608000000L + ih.correctedCurrentTimeMillis((byte) -98)) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }

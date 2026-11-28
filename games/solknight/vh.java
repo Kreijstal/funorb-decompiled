@@ -7,7 +7,7 @@ final class vh {
     static String field_b;
     static String field_a;
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         if (param0 != 24) {
           field_a = (String) null;
         }
@@ -54,7 +54,7 @@ final class vh {
             }
             param0.writeBytes(8, 24, var2, 0);
             if (param1 < 54) {
-              vh.a(120, 92);
+              vh.setTargetFrameRate(120, 92);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

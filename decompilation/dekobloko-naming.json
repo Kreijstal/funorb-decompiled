@@ -29673,7 +29673,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#0"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#1",
@@ -29681,7 +29681,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#1"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#10",
@@ -29689,7 +29689,7 @@
       "to": "stackStringLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#10"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#10"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#11",
@@ -29697,7 +29697,7 @@
       "to": "stackRuntimeExceptionLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#11"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#11"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#12",
@@ -29705,7 +29705,7 @@
       "to": "stackStringBuilderLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#12"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#12"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#13",
@@ -29713,7 +29713,7 @@
       "to": "stackStringLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#13"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#13"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#14",
@@ -29721,7 +29721,7 @@
       "to": "caughtExceptionLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#14"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#14"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#15",
@@ -29729,7 +29729,7 @@
       "to": "throwableLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#15"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#15"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#16",
@@ -29737,7 +29737,7 @@
       "to": "runtimeExceptionLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#16"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#16"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#17",
@@ -29745,7 +29745,7 @@
       "to": "caughtParameterLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#17"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#17"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#18",
@@ -29753,7 +29753,7 @@
       "to": "caughtParameterLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#18"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#18"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#19",
@@ -29761,7 +29761,7 @@
       "to": "uncheckedExceptionLocal20",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#19"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#19"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#2",
@@ -29769,7 +29769,7 @@
       "to": "stringLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#2"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#20",
@@ -29777,7 +29777,7 @@
       "to": "checkedExceptionLocal21",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#20"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#20"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#3",
@@ -29785,7 +29785,7 @@
       "to": "stringArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#3"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#4",
@@ -29793,7 +29793,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#4"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#4"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#5",
@@ -29801,7 +29801,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#5"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#5"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#6",
@@ -29809,7 +29809,7 @@
       "to": "appletLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#6"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#6"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#7",
@@ -29817,7 +29817,7 @@
       "to": "stringLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#7"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#7"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#8",
@@ -29825,7 +29825,7 @@
       "to": "stackStringLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#8"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#8"
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#9",
@@ -29833,7 +29833,7 @@
       "to": "stackStringLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#9"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#9"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
@@ -29841,7 +29841,7 @@
       "to": "stringLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#0"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
@@ -29849,7 +29849,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#1"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#10",
@@ -29857,7 +29857,7 @@
       "to": "throwableLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#10"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#10"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#11",
@@ -29865,7 +29865,7 @@
       "to": "runtimeExceptionLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#11"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#11"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#12",
@@ -29873,7 +29873,7 @@
       "to": "stringLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#12"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#12"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#13",
@@ -29881,7 +29881,7 @@
       "to": "stringLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#13"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#13"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#14",
@@ -29889,7 +29889,7 @@
       "to": "stringLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#14"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#14"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#15",
@@ -29897,7 +29897,7 @@
       "to": "stringLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#15"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#15"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#16",
@@ -29905,7 +29905,7 @@
       "to": "stringLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#16"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#16"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#17",
@@ -29913,7 +29913,7 @@
       "to": "stringLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#17"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#17"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#18",
@@ -29921,7 +29921,7 @@
       "to": "caughtParameterLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#18"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#18"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#19",
@@ -29929,7 +29929,7 @@
       "to": "caughtParameterLocal20",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#19"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#19"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
@@ -29937,7 +29937,7 @@
       "to": "stringLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#2"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#2"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#20",
@@ -29945,7 +29945,7 @@
       "to": "uncheckedExceptionLocal21",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#20"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#20"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#21",
@@ -29953,7 +29953,7 @@
       "to": "checkedExceptionLocal22",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#21"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#21"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#3",
@@ -29961,7 +29961,7 @@
       "to": "stringLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#3"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#3"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#4",
@@ -29969,7 +29969,7 @@
       "to": "stackRuntimeExceptionLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#4"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#4"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#5",
@@ -29977,7 +29977,7 @@
       "to": "stackStringBuilderLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#5"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#5"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#6",
@@ -29985,7 +29985,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#6"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#6"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#7",
@@ -29993,7 +29993,7 @@
       "to": "stackStringBuilderLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#7"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#7"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#8",
@@ -30001,7 +30001,7 @@
       "to": "stackStringLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#8"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#8"
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#9",
@@ -30009,7 +30009,7 @@
       "to": "caughtExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#9"
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#9"
     },
     {
       "symbol": "L:a.a(ZIIBLce;)V#1",
@@ -36065,7 +36065,7 @@
       "to": "uRLLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#0"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#0"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#1",
@@ -36073,7 +36073,7 @@
       "to": "exceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#1"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#1"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#10",
@@ -36081,7 +36081,7 @@
       "to": "uncheckedExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#10"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#10"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#11",
@@ -36089,7 +36089,7 @@
       "to": "checkedExceptionLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#11"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#11"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#2",
@@ -36097,7 +36097,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#2"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#2"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#3",
@@ -36105,7 +36105,7 @@
       "to": "appletLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#3"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#3"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#4",
@@ -36113,7 +36113,7 @@
       "to": "stackRuntimeExceptionLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#4"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#4"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#5",
@@ -36121,7 +36121,7 @@
       "to": "stackStringBuilderLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#5"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#5"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#6",
@@ -36129,7 +36129,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#6"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#6"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#7",
@@ -36137,7 +36137,7 @@
       "to": "caughtExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#7"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#7"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#8",
@@ -36145,7 +36145,7 @@
       "to": "caughtParameterLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#8"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#8"
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#9",
@@ -36153,7 +36153,7 @@
       "to": "caughtParameterLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#9"
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#9"
     },
     {
       "symbol": "L:bh.a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;#0",
@@ -100305,7 +100305,7 @@
       "to": "stringLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#0"
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#0"
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#1",
@@ -100313,7 +100313,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#1"
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#1"
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#2",
@@ -100321,7 +100321,7 @@
       "to": "stringLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#2"
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#2"
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#5",
@@ -100329,7 +100329,7 @@
       "to": "uncheckedExceptionLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#5"
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#5"
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#6",
@@ -100337,7 +100337,7 @@
       "to": "checkedExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#6"
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#6"
     },
     {
       "symbol": "L:oa.a(Ljava/lang/String;I)Ljava/lang/String;#0",
@@ -123505,7 +123505,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#0"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#0"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#1",
@@ -123513,7 +123513,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#1"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#1"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#10",
@@ -123521,7 +123521,7 @@
       "to": "caughtExceptionLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#10"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#10"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#11",
@@ -123529,7 +123529,7 @@
       "to": "throwableLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#11"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#11"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#12",
@@ -123537,7 +123537,7 @@
       "to": "runtimeExceptionLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#12"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#12"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#13",
@@ -123545,7 +123545,7 @@
       "to": "caughtParameterLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#13"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#13"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#14",
@@ -123553,7 +123553,7 @@
       "to": "caughtParameterLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#14"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#14"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#15",
@@ -123561,7 +123561,7 @@
       "to": "uncheckedExceptionLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#15"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#15"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#16",
@@ -123569,7 +123569,7 @@
       "to": "checkedExceptionLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#16"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#16"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#2",
@@ -123577,7 +123577,7 @@
       "to": "stringLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#2"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#2"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#3",
@@ -123585,7 +123585,7 @@
       "to": "stringArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#3"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#3"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#4",
@@ -123593,7 +123593,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#4"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#4"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#5",
@@ -123601,7 +123601,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#5"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#5"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#6",
@@ -123609,7 +123609,7 @@
       "to": "stackBooleanLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#6"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#6"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#7",
@@ -123617,7 +123617,7 @@
       "to": "stackRuntimeExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#7"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#7"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#8",
@@ -123625,7 +123625,7 @@
       "to": "stackStringBuilderLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#8"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#8"
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#9",
@@ -123633,7 +123633,7 @@
       "to": "stackStringLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#9"
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#9"
     },
     {
       "symbol": "L:ri.a(B)V#0",
@@ -143905,7 +143905,7 @@
       "to": "stringLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#0"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#0"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#1",
@@ -143913,7 +143913,7 @@
       "to": "exceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#1"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#1"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#10",
@@ -143921,7 +143921,7 @@
       "to": "stringLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#10"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#10"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#11",
@@ -143929,7 +143929,7 @@
       "to": "stringLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#11"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#11"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#12",
@@ -143937,7 +143937,7 @@
       "to": "caughtParameterLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#12"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#12"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#13",
@@ -143945,7 +143945,7 @@
       "to": "caughtParameterLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#13"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#13"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#14",
@@ -143953,7 +143953,7 @@
       "to": "uncheckedExceptionLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#14"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#14"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#15",
@@ -143961,7 +143961,7 @@
       "to": "checkedExceptionLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#15"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#15"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#2",
@@ -143969,7 +143969,7 @@
       "to": "runtimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#2"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#2"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#3",
@@ -143977,7 +143977,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#3"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#3"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#4",
@@ -143985,7 +143985,7 @@
       "to": "stringLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#4"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#4"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#5",
@@ -143993,7 +143993,7 @@
       "to": "uRLLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#5"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#5"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#6",
@@ -144001,7 +144001,7 @@
       "to": "stackRuntimeExceptionLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#6"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#6"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#7",
@@ -144009,7 +144009,7 @@
       "to": "stackStringBuilderLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#7"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#7"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#8",
@@ -144017,7 +144017,7 @@
       "to": "stackStringLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#8"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#8"
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#9",
@@ -144025,7 +144025,7 @@
       "to": "caughtExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#9"
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#9"
     },
     {
       "symbol": "L:wb.a(Lkc;II)V#0",
@@ -144329,7 +144329,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
@@ -144337,7 +144337,7 @@
       "to": "stringLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10",
@@ -144345,7 +144345,7 @@
       "to": "stackStringBuilderLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11",
@@ -144353,7 +144353,7 @@
       "to": "stackStringLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12",
@@ -144361,7 +144361,7 @@
       "to": "caughtExceptionLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13",
@@ -144369,7 +144369,7 @@
       "to": "throwableLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14",
@@ -144377,7 +144377,7 @@
       "to": "runtimeExceptionLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15",
@@ -144385,7 +144385,7 @@
       "to": "caughtParameterLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16",
@@ -144393,7 +144393,7 @@
       "to": "caughtParameterLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17",
@@ -144401,7 +144401,7 @@
       "to": "uncheckedExceptionLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18",
@@ -144409,7 +144409,7 @@
       "to": "checkedExceptionLocal19",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
@@ -144417,7 +144417,7 @@
       "to": "stringArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3",
@@ -144425,7 +144425,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4",
@@ -144433,7 +144433,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5",
@@ -144441,7 +144441,7 @@
       "to": "stackStringLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6",
@@ -144449,7 +144449,7 @@
       "to": "stackObjectLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7",
@@ -144457,7 +144457,7 @@
       "to": "stackRuntimeExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8",
@@ -144465,7 +144465,7 @@
       "to": "stackStringBuilderLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8"
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9",
@@ -144473,7 +144473,7 @@
       "to": "stackStringLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9"
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9"
     },
     {
       "symbol": "L:we.a(Lji;III)[Lck;#0",
@@ -147382,18 +147382,18 @@
     {
       "symbol": "M:a.a(Ljava/applet/Applet;B)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString0015",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;"
+      "to": "readSavedAppletSettings",
+      "evidence": "Source-purpose review: Reads the prefixed settings cookie or falls back to the applet’s settings parameter.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;"
     },
     {
       "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
       "originalName": "a",
-      "to": "performAction0016",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V"
+      "to": "writeAppletSettingsCookie",
+      "evidence": "Source-purpose review: Writes the launcher settings cookie with the applet’s cookie prefix, host and expiry.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V"
     },
     {
       "symbol": "M:a.a(ZIIBLce;)V",
@@ -148198,10 +148198,10 @@
     {
       "symbol": "M:bd.a(II)V",
       "originalName": "a",
-      "to": "performAction0104",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:FunOrbClient.performAction0104(II)V"
+      "to": "setTargetFrameRate",
+      "evidence": "Source-purpose review: Sets the frame interval in nanoseconds from the requested frames per second.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:FunOrbClient.setTargetFrameRate(II)V"
     },
     {
       "symbol": "M:bd.a(IIIIIIIZ)V",
@@ -148542,10 +148542,10 @@
     {
       "symbol": "M:bh.a(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "to": "performAction0146",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:HashNode.performAction0146(ILjava/applet/Applet;)V"
+      "to": "openSupportPage",
+      "evidence": "Source-purpose review: Opens the relative support page in the browser’s top-level frame.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:HashNode.openSupportPage(ILjava/applet/Applet;)V"
     },
     {
       "symbol": "M:bh.a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
@@ -158990,10 +158990,10 @@
     {
       "symbol": "M:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V",
       "originalName": "a",
-      "to": "performAction1139",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V"
+      "to": "writeAppletSessionCookie",
+      "evidence": "Source-purpose review: Writes or expires the launcher’s session cookie using the applet’s cookie prefix and host.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V"
     },
     {
       "symbol": "M:oa.a(Ljava/lang/String;I)Ljava/lang/String;",
@@ -162102,10 +162102,10 @@
     {
       "symbol": "M:rg.a(Ljava/applet/Applet;B)Z",
       "originalName": "a",
-      "to": "computeBoolean1436",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z"
+      "to": "isAppletStartupMarkerSet",
+      "evidence": "Source-purpose review: Checks the browser cookie and applet parameter for the existing startup marker.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z"
     },
     {
       "symbol": "M:rh.a()V",
@@ -165510,10 +165510,10 @@
     {
       "symbol": "M:wb.a(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "to": "performAction1782",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V"
+      "to": "reloadAppletPage",
+      "evidence": "Source-purpose review: Opens the reload page in the current browser frame and preserves the applet query string.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V"
     },
     {
       "symbol": "M:wb.a(Lkc;II)V",
@@ -165590,10 +165590,10 @@
     {
       "symbol": "M:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString1791",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;"
+      "to": "getCookieValue",
+      "evidence": "Source-purpose review: Returns the value of the cookie whose name matches the requested key.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;"
     },
     {
       "symbol": "M:we.a(B)V",
@@ -166937,7 +166937,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#0"
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#1",
@@ -166945,7 +166945,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#1"
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
@@ -166953,7 +166953,7 @@
       "to": "stringArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#0"
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#0"
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
@@ -166961,7 +166961,7 @@
       "to": "booleanArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#1"
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#1"
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
@@ -166969,7 +166969,7 @@
       "to": "appletArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#2"
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#2"
     },
     {
       "symbol": "P:a.a(ZIIBLce;)V#0",
@@ -168961,7 +168961,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:FunOrbClient.performAction0104(II)V#0"
+      "renamedSymbol": "P:FunOrbClient.setTargetFrameRate(II)V#0"
     },
     {
       "symbol": "P:bd.a(II)V#1",
@@ -168969,7 +168969,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:FunOrbClient.performAction0104(II)V#1"
+      "renamedSymbol": "P:FunOrbClient.setTargetFrameRate(II)V#1"
     },
     {
       "symbol": "P:bd.a(IIIIIIIZ)V#0",
@@ -169745,7 +169745,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:HashNode.performAction0146(ILjava/applet/Applet;)V#0"
+      "renamedSymbol": "P:HashNode.openSupportPage(ILjava/applet/Applet;)V#0"
     },
     {
       "symbol": "P:bh.a(ILjava/applet/Applet;)V#1",
@@ -169753,7 +169753,7 @@
       "to": "appletArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:HashNode.performAction0146(ILjava/applet/Applet;)V#1"
+      "renamedSymbol": "P:HashNode.openSupportPage(ILjava/applet/Applet;)V#1"
     },
     {
       "symbol": "P:bh.a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;#0",
@@ -202537,7 +202537,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#0"
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#0"
     },
     {
       "symbol": "P:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#1",
@@ -202545,7 +202545,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#1"
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#1"
     },
     {
       "symbol": "P:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#2",
@@ -202553,7 +202553,7 @@
       "to": "stringArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#2"
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#2"
     },
     {
       "symbol": "P:oa.a(Ljava/lang/String;I)Ljava/lang/String;#0",
@@ -211633,7 +211633,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#0"
+      "renamedSymbol": "P:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#0"
     },
     {
       "symbol": "P:rg.a(Ljava/applet/Applet;B)Z#1",
@@ -211641,7 +211641,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#1"
+      "renamedSymbol": "P:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#1"
     },
     {
       "symbol": "P:rh.a(Lmi;)I#0",
@@ -220665,7 +220665,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#0"
+      "renamedSymbol": "P:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#0"
     },
     {
       "symbol": "P:wb.a(Ljava/applet/Applet;I)V#1",
@@ -220673,7 +220673,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#1"
+      "renamedSymbol": "P:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#1"
     },
     {
       "symbol": "P:wb.a(Lkc;II)V#0",
@@ -220881,7 +220881,7 @@
       "to": "appletArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0"
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
@@ -220889,7 +220889,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1"
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
@@ -220897,7 +220897,7 @@
       "to": "stringArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2"
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2"
     },
     {
       "symbol": "P:we.a(B)V#0",
@@ -263445,7 +263445,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#0",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#0",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#0",
       "originalName": "var6",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -263456,7 +263456,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#1",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#1",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -263467,7 +263467,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#10",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#10",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#10",
       "originalName": "stackIn_16_0",
       "renamedName": "stackStringLocal11",
       "declaration": {
@@ -263478,7 +263478,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#11",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#11",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#11",
       "originalName": "stackIn_19_0",
       "renamedName": "stackRuntimeExceptionLocal12",
       "declaration": {
@@ -263489,7 +263489,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#12",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#12",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#12",
       "originalName": "stackIn_19_1",
       "renamedName": "stackStringBuilderLocal13",
       "declaration": {
@@ -263500,7 +263500,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#13",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#13",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#13",
       "originalName": "stackIn_20_2",
       "renamedName": "stackStringLocal14",
       "declaration": {
@@ -263511,7 +263511,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#14",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#14",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#14",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal15",
       "declaration": {
@@ -263522,7 +263522,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#15",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#15",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#15",
       "originalName": "var2",
       "renamedName": "throwableLocal16",
       "declaration": {
@@ -263533,7 +263533,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#16",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#16",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#16",
       "originalName": "var2_ref",
       "renamedName": "runtimeExceptionLocal17",
       "declaration": {
@@ -263544,7 +263544,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#17",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#17",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#17",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal18",
       "declaration": {
@@ -263555,7 +263555,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#18",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#18",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#18",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal19",
       "declaration": {
@@ -263566,7 +263566,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#19",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#19",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#19",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal20",
       "declaration": {
@@ -263577,7 +263577,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#2",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#2",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#2",
       "originalName": "var4",
       "renamedName": "stringLocal3",
       "declaration": {
@@ -263588,7 +263588,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#20",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#20",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#20",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal21",
       "declaration": {
@@ -263599,7 +263599,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#3",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#3",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#3",
       "originalName": "var5",
       "renamedName": "stringArrayLocal4",
       "declaration": {
@@ -263610,7 +263610,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#4",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#4",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#4",
       "originalName": "var7",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -263621,7 +263621,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#5",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#5",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#5",
       "originalName": "var8",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -263632,7 +263632,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#6",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#6",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#6",
       "originalName": "var9",
       "renamedName": "appletLocal7",
       "declaration": {
@@ -263643,7 +263643,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#7",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#7",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#7",
       "originalName": "var10",
       "renamedName": "stringLocal8",
       "declaration": {
@@ -263654,7 +263654,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#8",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#8",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#8",
       "originalName": "stackIn_8_0",
       "renamedName": "stackStringLocal9",
       "declaration": {
@@ -263665,7 +263665,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#9",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#9",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#9",
       "originalName": "stackIn_14_0",
       "renamedName": "stackStringLocal10",
       "declaration": {
@@ -263676,7 +263676,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
       "originalName": "var4",
       "renamedName": "stringLocal1",
       "declaration": {
@@ -263687,7 +263687,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
       "originalName": "var5",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -263698,7 +263698,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#10",
       "originalName": "var3",
       "renamedName": "throwableLocal11",
       "declaration": {
@@ -263709,7 +263709,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#11",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#11",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#11",
       "originalName": "var3_ref",
       "renamedName": "runtimeExceptionLocal12",
       "declaration": {
@@ -263720,7 +263720,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#12",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#12",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#12",
       "originalName": "var5Lifetime1",
       "renamedName": "stringLocal13",
       "declaration": {
@@ -263731,7 +263731,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#13",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#13",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#13",
       "originalName": "var5Lifetime2",
       "renamedName": "stringLocal14",
       "declaration": {
@@ -263742,7 +263742,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#14",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#14",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#14",
       "originalName": "var5Lifetime3",
       "renamedName": "stringLocal15",
       "declaration": {
@@ -263753,7 +263753,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#15",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#15",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#15",
       "originalName": "var5Lifetime4",
       "renamedName": "stringLocal16",
       "declaration": {
@@ -263764,7 +263764,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#16",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#16",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#16",
       "originalName": "var5Lifetime5",
       "renamedName": "stringLocal17",
       "declaration": {
@@ -263775,7 +263775,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#17",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#17",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#17",
       "originalName": "var5Lifetime6",
       "renamedName": "stringLocal18",
       "declaration": {
@@ -263786,7 +263786,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#18",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#18",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#18",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal19",
       "declaration": {
@@ -263797,7 +263797,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#19",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#19",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#19",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal20",
       "declaration": {
@@ -263808,7 +263808,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
       "originalName": "var6",
       "renamedName": "stringLocal3",
       "declaration": {
@@ -263819,7 +263819,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#20",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#20",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#20",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal21",
       "declaration": {
@@ -263830,7 +263830,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#21",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#21",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#21",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal22",
       "declaration": {
@@ -263841,7 +263841,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#3",
       "originalName": "var7",
       "renamedName": "stringLocal4",
       "declaration": {
@@ -263852,7 +263852,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#4",
       "originalName": "stackIn_13_0",
       "renamedName": "stackRuntimeExceptionLocal5",
       "declaration": {
@@ -263863,7 +263863,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#5",
       "originalName": "stackIn_13_1",
       "renamedName": "stackStringBuilderLocal6",
       "declaration": {
@@ -263874,7 +263874,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#6",
       "originalName": "stackIn_14_2",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -263885,7 +263885,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#7",
       "originalName": "stackIn_16_1",
       "renamedName": "stackStringBuilderLocal8",
       "declaration": {
@@ -263896,7 +263896,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#8",
       "originalName": "stackIn_17_2",
       "renamedName": "stackStringLocal9",
       "declaration": {
@@ -263907,7 +263907,7 @@
     },
     {
       "symbol": "L:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal10",
       "declaration": {
@@ -270144,7 +270144,7 @@
     },
     {
       "symbol": "L:bd.a(II)V#0",
-      "renamedSymbol": "L:FunOrbClient.performAction0104(II)V#0",
+      "renamedSymbol": "L:FunOrbClient.setTargetFrameRate(II)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -272542,7 +272542,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "uRLLocal1",
       "declaration": {
@@ -272553,7 +272553,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "exceptionLocal2",
       "declaration": {
@@ -272564,7 +272564,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal11",
       "declaration": {
@@ -272575,7 +272575,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#11",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#11",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal12",
       "declaration": {
@@ -272586,7 +272586,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -272597,7 +272597,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#3",
       "originalName": "var3",
       "renamedName": "appletLocal4",
       "declaration": {
@@ -272608,7 +272608,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#4",
       "originalName": "stackIn_8_0",
       "renamedName": "stackRuntimeExceptionLocal5",
       "declaration": {
@@ -272619,7 +272619,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#5",
       "originalName": "stackIn_8_1",
       "renamedName": "stackStringBuilderLocal6",
       "declaration": {
@@ -272630,7 +272630,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#6",
       "originalName": "stackIn_9_2",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -272641,7 +272641,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal8",
       "declaration": {
@@ -272652,7 +272652,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal9",
       "declaration": {
@@ -272663,7 +272663,7 @@
     },
     {
       "symbol": "L:bh.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:HashNode.performAction0146(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:HashNode.openSupportPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal10",
       "declaration": {
@@ -363589,7 +363589,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#0",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#0",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#0",
       "originalName": "var3",
       "renamedName": "stringLocal1",
       "declaration": {
@@ -363600,7 +363600,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#1",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#1",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#1",
       "originalName": "var4",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -363611,7 +363611,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#2",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#2",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#2",
       "originalName": "var5",
       "renamedName": "stringLocal3",
       "declaration": {
@@ -363622,7 +363622,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#3",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#3",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#3",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -363633,7 +363633,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#4",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#4",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#4",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -363644,7 +363644,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#5",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#5",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#5",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal6",
       "declaration": {
@@ -363655,7 +363655,7 @@
     },
     {
       "symbol": "L:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#6",
-      "renamedSymbol": "L:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#6",
+      "renamedSymbol": "L:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#6",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal7",
       "declaration": {
@@ -396446,7 +396446,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#0",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#0",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#0",
       "originalName": "var5",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -396457,7 +396457,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#1",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#1",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#1",
       "originalName": "var2",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -396468,7 +396468,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#10",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#10",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#10",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal11",
       "declaration": {
@@ -396479,7 +396479,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#11",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#11",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#11",
       "originalName": "var2_ref",
       "renamedName": "throwableLocal12",
       "declaration": {
@@ -396490,7 +396490,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#12",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#12",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#12",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal13",
       "declaration": {
@@ -396501,7 +396501,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#13",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#13",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal14",
       "declaration": {
@@ -396512,7 +396512,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#14",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#14",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#14",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal15",
       "declaration": {
@@ -396523,7 +396523,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#15",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#15",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#15",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal16",
       "declaration": {
@@ -396534,7 +396534,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#16",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#16",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#16",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal17",
       "declaration": {
@@ -396545,7 +396545,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#2",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#2",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#2",
       "originalName": "var3",
       "renamedName": "stringLocal3",
       "declaration": {
@@ -396556,7 +396556,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#3",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#3",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#3",
       "originalName": "var4",
       "renamedName": "stringArrayLocal4",
       "declaration": {
@@ -396567,7 +396567,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#4",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#4",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#4",
       "originalName": "var6",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -396578,7 +396578,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#5",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#5",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#5",
       "originalName": "var7",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -396589,7 +396589,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#6",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#6",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#6",
       "originalName": "stackIn_19_0",
       "renamedName": "stackBooleanLocal7",
       "declaration": {
@@ -396600,7 +396600,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#7",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#7",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#7",
       "originalName": "stackIn_22_0",
       "renamedName": "stackRuntimeExceptionLocal8",
       "declaration": {
@@ -396611,7 +396611,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#8",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#8",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#8",
       "originalName": "stackIn_22_1",
       "renamedName": "stackStringBuilderLocal9",
       "declaration": {
@@ -396622,7 +396622,7 @@
     },
     {
       "symbol": "L:rg.a(Ljava/applet/Applet;B)Z#9",
-      "renamedSymbol": "L:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#9",
+      "renamedSymbol": "L:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#9",
       "originalName": "stackIn_23_2",
       "renamedName": "stackStringLocal10",
       "declaration": {
@@ -425035,7 +425035,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#0",
       "originalName": "var2",
       "renamedName": "stringLocal1",
       "declaration": {
@@ -425046,7 +425046,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#1",
       "originalName": "var2_ref",
       "renamedName": "exceptionLocal2",
       "declaration": {
@@ -425057,7 +425057,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#10",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#10",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#10",
       "originalName": "var4Lifetime1",
       "renamedName": "stringLocal11",
       "declaration": {
@@ -425068,7 +425068,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#11",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#11",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#11",
       "originalName": "var4Lifetime2",
       "renamedName": "stringLocal12",
       "declaration": {
@@ -425079,7 +425079,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#12",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#12",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal13",
       "declaration": {
@@ -425090,7 +425090,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#13",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#13",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#13",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal14",
       "declaration": {
@@ -425101,7 +425101,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#14",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#14",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#14",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal15",
       "declaration": {
@@ -425112,7 +425112,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#15",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#15",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#15",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal16",
       "declaration": {
@@ -425123,7 +425123,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#2",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#2",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#2",
       "originalName": "var2_ref2",
       "renamedName": "runtimeExceptionLocal3",
       "declaration": {
@@ -425134,7 +425134,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#3",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#3",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#3",
       "originalName": "var3",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -425145,7 +425145,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#4",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#4",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#4",
       "originalName": "var4",
       "renamedName": "stringLocal5",
       "declaration": {
@@ -425156,7 +425156,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#5",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#5",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#5",
       "originalName": "var5",
       "renamedName": "uRLLocal6",
       "declaration": {
@@ -425167,7 +425167,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#6",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#6",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#6",
       "originalName": "stackIn_10_0",
       "renamedName": "stackRuntimeExceptionLocal7",
       "declaration": {
@@ -425178,7 +425178,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#7",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#7",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#7",
       "originalName": "stackIn_10_1",
       "renamedName": "stackStringBuilderLocal8",
       "declaration": {
@@ -425189,7 +425189,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#8",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#8",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#8",
       "originalName": "stackIn_11_2",
       "renamedName": "stackStringLocal9",
       "declaration": {
@@ -425200,7 +425200,7 @@
     },
     {
       "symbol": "L:wb.a(Ljava/applet/Applet;I)V#9",
-      "renamedSymbol": "L:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#9",
+      "renamedSymbol": "L:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal10",
       "declaration": {
@@ -425640,7 +425640,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "var5",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -425651,7 +425651,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "stringLocal2",
       "declaration": {
@@ -425662,7 +425662,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#10",
       "originalName": "stackIn_20_1",
       "renamedName": "stackStringBuilderLocal11",
       "declaration": {
@@ -425673,7 +425673,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#11",
       "originalName": "stackIn_21_2",
       "renamedName": "stackStringLocal12",
       "declaration": {
@@ -425684,7 +425684,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal13",
       "declaration": {
@@ -425695,7 +425695,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#13",
       "originalName": "var3_ref",
       "renamedName": "throwableLocal14",
       "declaration": {
@@ -425706,7 +425706,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#14",
       "originalName": "var3_ref2",
       "renamedName": "runtimeExceptionLocal15",
       "declaration": {
@@ -425717,7 +425717,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal16",
       "declaration": {
@@ -425728,7 +425728,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#16",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "caughtParameterLocal17",
       "declaration": {
@@ -425739,7 +425739,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#17",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal18",
       "declaration": {
@@ -425750,7 +425750,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#18",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal19",
       "declaration": {
@@ -425761,7 +425761,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "var4",
       "renamedName": "stringArrayLocal3",
       "declaration": {
@@ -425772,7 +425772,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#3",
       "originalName": "var6",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -425783,7 +425783,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#4",
       "originalName": "var7",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -425794,7 +425794,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#5",
       "originalName": "stackIn_9_0",
       "renamedName": "stackStringLocal6",
       "declaration": {
@@ -425805,7 +425805,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_14_0",
       "renamedName": "stackObjectLocal7",
       "declaration": {
@@ -425816,7 +425816,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_17_0",
       "renamedName": "stackRuntimeExceptionLocal8",
       "declaration": {
@@ -425827,7 +425827,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_17_1",
       "renamedName": "stackStringBuilderLocal9",
       "declaration": {
@@ -425838,7 +425838,7 @@
     },
     {
       "symbol": "L:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#9",
       "originalName": "stackIn_18_2",
       "renamedName": "stackStringLocal10",
       "declaration": {
@@ -430106,9 +430106,9 @@
     },
     {
       "symbol": "M:a.a(Ljava/applet/Applet;B)Ljava/lang/String;",
-      "renamedSymbol": "M:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;",
+      "renamedSymbol": "M:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString0015",
+      "renamedName": "readSavedAppletSettings",
       "declaration": {
         "file": "a.java",
         "start": 27486,
@@ -430117,9 +430117,9 @@
     },
     {
       "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
-      "renamedSymbol": "M:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V",
+      "renamedSymbol": "M:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "performAction0016",
+      "renamedName": "writeAppletSettingsCookie",
       "declaration": {
         "file": "a.java",
         "start": 10822,
@@ -431393,9 +431393,9 @@
     },
     {
       "symbol": "M:bd.a(II)V",
-      "renamedSymbol": "M:FunOrbClient.performAction0104(II)V",
+      "renamedSymbol": "M:FunOrbClient.setTargetFrameRate(II)V",
       "originalName": "a",
-      "renamedName": "performAction0104",
+      "renamedName": "setTargetFrameRate",
       "declaration": {
         "file": "bd.java",
         "start": 24528,
@@ -431888,9 +431888,9 @@
     },
     {
       "symbol": "M:bh.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:HashNode.performAction0146(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:HashNode.openSupportPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "performAction0146",
+      "renamedName": "openSupportPage",
       "declaration": {
         "file": "bh.java",
         "start": 2122,
@@ -448311,9 +448311,9 @@
     },
     {
       "symbol": "M:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V",
-      "renamedSymbol": "M:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V",
+      "renamedSymbol": "M:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V",
       "originalName": "a",
-      "renamedName": "performAction1139",
+      "renamedName": "writeAppletSessionCookie",
       "declaration": {
         "file": "oa.java",
         "start": 510,
@@ -453140,9 +453140,9 @@
     },
     {
       "symbol": "M:rg.a(Ljava/applet/Applet;B)Z",
-      "renamedSymbol": "M:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z",
+      "renamedSymbol": "M:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean1436",
+      "renamedName": "isAppletStartupMarkerSet",
       "declaration": {
         "file": "rg.java",
         "start": 263,
@@ -458442,9 +458442,9 @@
     },
     {
       "symbol": "M:wb.a(Ljava/applet/Applet;I)V",
-      "renamedSymbol": "M:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V",
+      "renamedSymbol": "M:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V",
       "originalName": "a",
-      "renamedName": "performAction1782",
+      "renamedName": "reloadAppletPage",
       "declaration": {
         "file": "wb.java",
         "start": 1015,
@@ -458563,9 +458563,9 @@
     },
     {
       "symbol": "M:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString1791",
+      "renamedName": "getCookieValue",
       "declaration": {
         "file": "wd.java",
         "start": 520,
@@ -460642,7 +460642,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#0",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#0",
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -460653,7 +460653,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/applet/Applet;B)Ljava/lang/String;#1",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.computeString0015(Ljava/applet/Applet;B)Ljava/lang/String;#1",
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.readSavedAppletSettings(Ljava/applet/Applet;B)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -460664,7 +460664,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "stringArgument1",
       "declaration": {
@@ -460675,7 +460675,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "booleanArgument2",
       "declaration": {
@@ -460686,7 +460686,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
-      "renamedSymbol": "P:DefaultTextWidgetRenderer.performAction0016(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
+      "renamedSymbol": "P:DefaultTextWidgetRenderer.writeAppletSettingsCookie(Ljava/lang/String;ZLjava/applet/Applet;)V#2",
       "originalName": "param2",
       "renamedName": "appletArgument3",
       "declaration": {
@@ -463425,7 +463425,7 @@
     },
     {
       "symbol": "P:bd.a(II)V#0",
-      "renamedSymbol": "P:FunOrbClient.performAction0104(II)V#0",
+      "renamedSymbol": "P:FunOrbClient.setTargetFrameRate(II)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -463436,7 +463436,7 @@
     },
     {
       "symbol": "P:bd.a(II)V#1",
-      "renamedSymbol": "P:FunOrbClient.performAction0104(II)V#1",
+      "renamedSymbol": "P:FunOrbClient.setTargetFrameRate(II)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -464503,7 +464503,7 @@
     },
     {
       "symbol": "P:bh.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:HashNode.performAction0146(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:HashNode.openSupportPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -464514,7 +464514,7 @@
     },
     {
       "symbol": "P:bh.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:HashNode.performAction0146(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:HashNode.openSupportPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "appletArgument2",
       "declaration": {
@@ -509669,7 +509669,7 @@
     },
     {
       "symbol": "P:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#0",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#0",
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -509680,7 +509680,7 @@
     },
     {
       "symbol": "P:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#1",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#1",
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -509691,7 +509691,7 @@
     },
     {
       "symbol": "P:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V#2",
-      "renamedSymbol": "P:MixedSupport089.performAction1139(Ljava/applet/Applet;ILjava/lang/String;)V#2",
+      "renamedSymbol": "P:MixedSupport089.writeAppletSessionCookie(Ljava/applet/Applet;ILjava/lang/String;)V#2",
       "originalName": "param2",
       "renamedName": "stringArgument3",
       "declaration": {
@@ -522198,7 +522198,7 @@
     },
     {
       "symbol": "P:rg.a(Ljava/applet/Applet;B)Z#0",
-      "renamedSymbol": "P:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#0",
+      "renamedSymbol": "P:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -522209,7 +522209,7 @@
     },
     {
       "symbol": "P:rg.a(Ljava/applet/Applet;B)Z#1",
-      "renamedSymbol": "P:MixedSupport109.computeBoolean1436(Ljava/applet/Applet;B)Z#1",
+      "renamedSymbol": "P:MixedSupport109.isAppletStartupMarkerSet(Ljava/applet/Applet;B)Z#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -534639,7 +534639,7 @@
     },
     {
       "symbol": "P:wb.a(Ljava/applet/Applet;I)V#0",
-      "renamedSymbol": "P:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#0",
+      "renamedSymbol": "P:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -534650,7 +534650,7 @@
     },
     {
       "symbol": "P:wb.a(Ljava/applet/Applet;I)V#1",
-      "renamedSymbol": "P:SceneWidgetPart014.performAction1782(Ljava/applet/Applet;I)V#1",
+      "renamedSymbol": "P:SceneWidgetPart014.reloadAppletPage(Ljava/applet/Applet;I)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -534936,7 +534936,7 @@
     },
     {
       "symbol": "P:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "appletArgument1",
       "declaration": {
@@ -534947,7 +534947,7 @@
     },
     {
       "symbol": "P:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -534958,7 +534958,7 @@
     },
     {
       "symbol": "P:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:MixedSupport145.computeString1791(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:MixedSupport145.getCookieValue(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "stringArgument3",
       "declaration": {
@@ -537305,7 +537305,7 @@
       "original": "a.java",
       "renamed": "DefaultTextWidgetRenderer.java",
       "inputSha256": "8a2878feda6b80acacf6a2ef30d74f85ab85e52af30e16498630be694d5e9c83",
-      "outputSha256": "fa4ea7bd4bef8acf5f2065498f7cc67febd66b239124481ab8f1c627245449fd",
+      "outputSha256": "00465754e09b35f17685dcf6528da6a11822eb4604a46fdac1e2d47d5a47c90d",
       "edits": [
         {
           "start": 44,
@@ -540721,7 +540721,7 @@
           "end": 10823,
           "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0016"
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 10831,
@@ -545558,7 +545558,7 @@
           "end": 27487,
           "symbol": "M:a.a(Ljava/applet/Applet;B)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0015"
+          "renamed": "readSavedAppletSettings"
         },
         {
           "start": 27507,
@@ -545740,7 +545740,7 @@
           "end": 28335,
           "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0016"
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 28416,
@@ -592274,7 +592274,7 @@
       "original": "bd.java",
       "renamed": "FunOrbClient.java",
       "inputSha256": "358bafbd0819303ebe572e323a1f53f866e3668a85faa63c2e4a806f5f391336",
-      "outputSha256": "377bf837584147fbb3348849d96d179e65fcbae2639cecd6673f71cc50548cee",
+      "outputSha256": "9e965e6cbdc652793f3f9d25026687191087e0dfa1e2865b5f9e985dd0f047cd",
       "edits": [
         {
           "start": 53,
@@ -593639,7 +593639,7 @@
           "end": 4132,
           "symbol": "M:bh.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0146"
+          "renamed": "openSupportPage"
         },
         {
           "start": 4139,
@@ -593702,7 +593702,7 @@
           "end": 4295,
           "symbol": "M:wb.a(Ljava/applet/Applet;I)V",
           "original": "a",
-          "renamed": "performAction1782"
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 4296,
@@ -594332,7 +594332,7 @@
           "end": 6717,
           "symbol": "M:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V",
           "original": "a",
-          "renamed": "performAction1139"
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 6718,
@@ -599834,7 +599834,7 @@
           "end": 24529,
           "symbol": "M:bd.a(II)V",
           "original": "a",
-          "renamed": "performAction0104"
+          "renamed": "setTargetFrameRate"
         },
         {
           "start": 24534,
@@ -602733,7 +602733,7 @@
       "original": "be.java",
       "renamed": "DualNode.java",
       "inputSha256": "d4eec4ca23e32754ebc2f6ddcb2ea414c20b4be325b583044b1611a99772efaf",
-      "outputSha256": "9959b1cf7409dc3fefb3294c0ce01bc86527cb0782f469e72684b4d89dba3741",
+      "outputSha256": "aa70e8875f56b3b56b0cfb662aded8317999a55c6c330d62ae4395a82ba5cfed",
       "edits": [
         {
           "start": 44,
@@ -603251,7 +603251,7 @@
           "end": 2042,
           "symbol": "M:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V",
           "original": "a",
-          "renamed": "performAction1139"
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 2043,
@@ -603272,7 +603272,7 @@
           "end": 2074,
           "symbol": "M:wb.a(Ljava/applet/Applet;I)V",
           "original": "a",
-          "renamed": "performAction1782"
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 2075,
@@ -608238,7 +608238,7 @@
       "original": "bh.java",
       "renamed": "HashNode.java",
       "inputSha256": "3378fc233d6eda1d889b68420d9a76fd037e4023607885680320326b354b80f4",
-      "outputSha256": "86ff8f739af44077659a54a85c6178748519c7fcb8642da64ea02b7c1fadca52",
+      "outputSha256": "656a3e656ac470adf0700ec01f4fc86f7fc025796dc2cc348d15fe6e37915a27",
       "edits": [
         {
           "start": 44,
@@ -608875,7 +608875,7 @@
           "end": 2123,
           "symbol": "M:bh.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0146"
+          "renamed": "openSupportPage"
         },
         {
           "start": 2128,
@@ -608973,7 +608973,7 @@
           "end": 2659,
           "symbol": "M:bh.a(ILjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0146"
+          "renamed": "openSupportPage"
         },
         {
           "start": 2723,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "d6aad529641d78447a0d675c814182cae018208bfa3d30b5b39775a938f814fb",
+      "outputSha256": "f259fd48739f254571ed9f63e4cbdcf9f52ef90ac041805475626b3608bf3faa",
       "edits": [
         {
           "start": 57,
@@ -749378,7 +749378,7 @@
           "end": 104938,
           "symbol": "M:bd.a(II)V",
           "original": "a",
-          "renamed": "performAction0104"
+          "renamed": "setTargetFrameRate"
         },
         {
           "start": 104964,
@@ -786197,7 +786197,7 @@
       "original": "dg.java",
       "renamed": "SecondaryNodeDequeIterator.java",
       "inputSha256": "f8e977aeffadafdf23eae108401d59c6c9f7368004bb7091b908c82be4dfb58c",
-      "outputSha256": "84f98859829b3d826d442557f00287c6ef3159d7331f5faf404865992101ee1b",
+      "outputSha256": "935bdc0c8269d5d3b58d8bc3a1e62edca3d32d350340984f9231c57b2afa303c",
       "edits": [
         {
           "start": 71,
@@ -787233,7 +787233,7 @@
           "end": 3083,
           "symbol": "M:rg.a(Ljava/applet/Applet;B)Z",
           "original": "a",
-          "renamed": "computeBoolean1436"
+          "renamed": "isAppletStartupMarkerSet"
         },
         {
           "start": 3084,
@@ -1008952,7 +1008952,7 @@
       "original": "jb.java",
       "renamed": "DiagnosticSupport002.java",
       "inputSha256": "52f1f5bf62082f4faf491d5eb85715ab8a2de6f0da95b615eb9e91f130a29ba6",
-      "outputSha256": "b4c09161e052589e92313c91eedaf28645af2d3a013a63ca2820d7287def59ca",
+      "outputSha256": "c415d43b969fa3f8fe08ddd16f1e0f14bc470ed6f546d1b8a608b2f48e9628e1",
       "edits": [
         {
           "start": 50,
@@ -1010835,7 +1010835,7 @@
           "end": 4451,
           "symbol": "M:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1791"
+          "renamed": "getCookieValue"
         },
         {
           "start": 4452,
@@ -1040100,7 +1040100,7 @@
       "original": "jm.java",
       "renamed": "PlayerNameAvailabilityValidator.java",
       "inputSha256": "ce5735cb902723b846a95e82a0219972d9d3e9f8a5c1423e2141ba08b8afa3db",
-      "outputSha256": "174539b2a633c78aedf2274bcd8ed46e5dcfb79324985f54ab3da63d56c1c066",
+      "outputSha256": "7b397545bec9e5c33056eaef6c8e3d823209f0da75ad33c0ba46ee94cff8a81b",
       "edits": [
         {
           "start": 50,
@@ -1043117,7 +1043117,7 @@
           "end": 9483,
           "symbol": "M:a.a(Ljava/applet/Applet;B)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0015"
+          "renamed": "readSavedAppletSettings"
         },
         {
           "start": 9484,
@@ -1318879,7 +1318879,7 @@
       "original": "oa.java",
       "renamed": "MixedSupport089.java",
       "inputSha256": "0c74a9de42bb377b3ea677cf6977fb4398303fa0069aee975d37e354ba8044d2",
-      "outputSha256": "ae71152abb55818f7aed3d0cb5c35ba8242be9ae3ff685545cfae8a16ce1079e",
+      "outputSha256": "ccc243b026604f8709adffa66fdcb1a2d32635c6fb18c52b24b33452cca0f496",
       "edits": [
         {
           "start": 50,
@@ -1319047,7 +1319047,7 @@
           "end": 511,
           "symbol": "M:oa.a(Ljava/applet/Applet;ILjava/lang/String;)V",
           "original": "a",
-          "renamed": "performAction1139"
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 531,
@@ -1406954,7 +1406954,7 @@
       "original": "qb.java",
       "renamed": "NetworkArchiveRequestManager.java",
       "inputSha256": "2a7148dc94cae553926ec7bd23dedf9e80d6ce827f3e32e22a327e8b3b58bc89",
-      "outputSha256": "9819491b4079b29ab9aca5474b158ce167ab24ebecd796fadebf4fb13b524682",
+      "outputSha256": "ad92a26c67df8ae8a1af19c5e09c81945008a9fb67a4ecd872fc34a325aa1407",
       "edits": [
         {
           "start": 69,
@@ -1409810,7 +1409810,7 @@
           "end": 9825,
           "symbol": "M:a.a(Ljava/applet/Applet;B)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString0015"
+          "renamed": "readSavedAppletSettings"
         },
         {
           "start": 9826,
@@ -1410825,7 +1410825,7 @@
           "end": 12132,
           "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0016"
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 12133,
@@ -1542178,7 +1542178,7 @@
       "original": "rg.java",
       "renamed": "MixedSupport109.java",
       "inputSha256": "d633e48b35f2495291f83087632bb185339991e093f9590303d4ca1edfd41fcd",
-      "outputSha256": "c0af387fcaa9c9fa3abd11cefa9edba2b032cff585bd4ef4798d50e6e9469f1c",
+      "outputSha256": "19c7b0bff389d9bc58f32e6e5c2db6a095aabbf129e5091570cef48c414d7e35",
       "edits": [
         {
           "start": 50,
@@ -1542255,7 +1542255,7 @@
           "end": 264,
           "symbol": "M:rg.a(Ljava/applet/Applet;B)Z",
           "original": "a",
-          "renamed": "computeBoolean1436"
+          "renamed": "isAppletStartupMarkerSet"
         },
         {
           "start": 284,
@@ -1604104,7 +1604104,7 @@
       "original": "sn.java",
       "renamed": "MixedSupport118.java",
       "inputSha256": "de9ac9d18fbdd704abe38e8b137526f9a57b48177f9c9f5927788ce085f9e3d7",
-      "outputSha256": "ae0a2604bbec6279ce2f372f9d122d87d4c24a373dc16abb1434f4996aba1f18",
+      "outputSha256": "04d2589a216330b719df88ba79a9d13d6a2f1f694486a524e8dc3a51d356744c",
       "edits": [
         {
           "start": 50,
@@ -1608878,7 +1608878,7 @@
           "end": 12584,
           "symbol": "M:a.a(Ljava/lang/String;ZLjava/applet/Applet;)V",
           "original": "a",
-          "renamed": "performAction0016"
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 12585,
@@ -1733996,7 +1733996,7 @@
       "original": "wb.java",
       "renamed": "SceneWidgetPart014.java",
       "inputSha256": "df52379039d12bc0b4e353f2202edf97e48a00d84e087bbab5654b64917eb7b5",
-      "outputSha256": "9493f680b4c055ec7d7b63c7f033683c2b8adb6a596e0d1b74650157b0521722",
+      "outputSha256": "7f476167e6dafff77d67c3e5003d815c2466b2a326dc078c19d0220ac616d7e8",
       "edits": [
         {
           "start": 50,
@@ -1734409,7 +1734409,7 @@
           "end": 1016,
           "symbol": "M:wb.a(Ljava/applet/Applet;I)V",
           "original": "a",
-          "renamed": "performAction1782"
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 1036,
@@ -1738058,7 +1738058,7 @@
       "original": "wd.java",
       "renamed": "MixedSupport145.java",
       "inputSha256": "5fff480ecc1c77f7fc9413c2b11ce1543bae2ee8c84871920504f8d5b747de3d",
-      "outputSha256": "74955f4d801a73d6f4178fbd030cd40d636a22568f6228e862a8464f87eda0cd",
+      "outputSha256": "c63edc699d6a2449c7941fca588f3d5f60f31d3fb5f169e5b1bd44160fda23eb",
       "edits": [
         {
           "start": 50,
@@ -1738198,7 +1738198,7 @@
           "end": 521,
           "symbol": "M:wd.a(Ljava/applet/Applet;BLjava/lang/String;)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1791"
+          "renamed": "getCookieValue"
         },
         {
           "start": 541,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "f0e07cdbf3012c36208b148fd467b86cb71bbff1997179e449237bba6d67fdd4",
+    "rulesSha256": "f842902258ff933bdf2196c573f012542f9d32276a60c4df5b05439bc49db584",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "b417d1e855f2eaca15f4ca562617e9ea3ccd79c426228ac0489d928a4116a9b9",
+    "outputTreeSha256": "6c9b9037794ea9fd0a10eb9163f73f19e619b381c1168185e0ff2aeeb95eba33",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

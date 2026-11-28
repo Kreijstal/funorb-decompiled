@@ -322,7 +322,7 @@ final class ProxySocketConnector extends SocketConnector {
             }
             if (4 != var2) {
               d.a((Throwable) null, param0 - 117, "F1: " + ProgressMessageDialog.q(48));
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               return;
             }
             ContextualRuntimeException.field_c = 1;

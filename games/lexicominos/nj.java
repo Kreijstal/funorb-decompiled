@@ -6,7 +6,7 @@ final class nj {
     static String[] field_b;
     int field_c;
 
-    final static String a(byte param0, String param1, java.applet.Applet param2) {
+    final static String getCookieValue(byte param0, String param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;

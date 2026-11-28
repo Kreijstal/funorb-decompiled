@@ -25,7 +25,7 @@ final class ql {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = ContextualRuntimeException.a(param5, -3, param2, param4, param0, param1);
+          var8 = ContextualRuntimeException.enterFullscreenDisplayMode(param5, -3, param2, param4, param0, param1);
           var6 = var8;
           if (var8 == null) {
             stackIn_2_0 = null;

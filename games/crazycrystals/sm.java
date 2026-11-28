@@ -18,7 +18,7 @@ final class sm extends ResultScenePhase {
         field_h = null;
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         an.field_t.setTime(new Date(param0));
         int var3 = an.field_t.get(7);
         if (param1 <= 120) {

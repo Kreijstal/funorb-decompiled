@@ -195,7 +195,7 @@ final class MouseHandler implements java.awt.event.MouseListener, java.awt.event
         }
     }
 
-    final static void a(java.applet.Applet param0, String param1, byte param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, String param1, byte param2) {
         try {
           String var3 = null;
           String var5 = null;

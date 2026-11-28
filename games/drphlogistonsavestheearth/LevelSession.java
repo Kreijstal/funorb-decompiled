@@ -1777,28 +1777,28 @@ final class LevelSession {
           if (decompiledFrameRemainder1) {
             if (ck.field_f[11]) {
               if (ck.field_f[25]) {
-                ModalDialogHost.a(0, 1);
+                ModalDialogHost.setTargetFrameRate(0, 1);
               }
               if (ck.field_f[16]) {
-                ModalDialogHost.a(0, 2);
+                ModalDialogHost.setTargetFrameRate(0, 2);
               }
               if (ck.field_f[17]) {
-                ModalDialogHost.a(param0 ^ 215, 4);
+                ModalDialogHost.setTargetFrameRate(param0 ^ 215, 4);
               }
               if (ck.field_f[18]) {
-                ModalDialogHost.a(0, 8);
+                ModalDialogHost.setTargetFrameRate(0, 8);
               }
               if (ck.field_f[19]) {
-                ModalDialogHost.a(0, 16);
+                ModalDialogHost.setTargetFrameRate(0, 16);
               }
               if (ck.field_f[20]) {
-                ModalDialogHost.a(param0 - 215, 32);
+                ModalDialogHost.setTargetFrameRate(param0 - 215, 32);
               }
               if (ck.field_f[21]) {
-                ModalDialogHost.a(param0 - 215, 50);
+                ModalDialogHost.setTargetFrameRate(param0 - 215, 50);
               }
               if (ck.field_f[22]) {
-                ModalDialogHost.a(0, 100);
+                ModalDialogHost.setTargetFrameRate(0, 100);
               }
             }
             if (ck.field_f[10]) {
@@ -2454,7 +2454,7 @@ final class LevelSession {
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (var3 >= 20))) {
           al.field_g[var3] = hi.a(640, 4, this.field_l);
-          stackOut_14_0 = ((IndexedSprite) (var2)).b(0, 0, al.field_g[var3], 305);
+          stackOut_14_0 = ((IndexedSprite) (var2)).isOpaqueAt(0, 0, al.field_g[var3], 305);
           stackIn_20_0 = stackOut_14_0 ? 1 : 0;
           stackIn_15_0 = stackOut_14_0;
           if (var4 == 0) {
@@ -2774,7 +2774,7 @@ final class LevelSession {
                   }
                   if (var4 > var3 &&
                     var6.field_N + (double)var6.field_O > (double)(430 - this.field_G.field_h[var3]) ||
-                    var6.b((byte) 55).b((int)var6.field_o, (int)var6.field_N, var8, var2)) {
+                    var6.b((byte) 55).isOpaqueAt((int)var6.field_o, (int)var6.field_N, var8, var2)) {
                     var6.field_j = -2.0;
                     var6.field_N = var6.field_N - 5.0;
                     var6.c(5);

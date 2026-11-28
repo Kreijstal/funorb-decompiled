@@ -105,7 +105,7 @@ final class SecondaryNodeDeque implements Iterable {
         RuntimeException decompiledCaughtException = null;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var2 = le.a(param0, "jagex-last-login-method", 43);
+          var2 = le.getCookieValue(param0, "jagex-last-login-method", 43);
           if (param1 >= -25) {
             SecondaryNodeDeque.a(-9, -29);
           }

@@ -13,7 +13,7 @@ final class WordDictionary {
     static String field_f;
     static volatile int field_b;
 
-    private final boolean b(byte param0, char[] param1) {
+    private final boolean containsNoRestrictedWords(byte param0, char[] param1) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -31,9 +31,9 @@ final class WordDictionary {
           for (var3_int = 0; var3_int < param1.length - 2; var3_int++) {
             var4 = 1;
             for (var5 = var3_int; param1.length > var5; var5++) {
-              var4 = this.a(0, var4, de.encodeCp1252Character(33, param1[var5]), this.field_g);
+              var4 = this.findTrieChild(0, var4, de.encodeCp1252Character(33, param1[var5]), this.field_g);
               if (var4 != 0) {
-                if (!this.a(var4, this.field_g, true)) {
+                if (!this.isTerminalWordNode(var4, this.field_g, true)) {
                   continue;
                 }
                 return false;
@@ -48,9 +48,9 @@ final class WordDictionary {
           while (var3_intLifetime1 >= 2) {
             var4Lifetime1 = 1;
             for (var5Lifetime1 = var3_intLifetime1; var5Lifetime1 >= 0; var5Lifetime1--) {
-              var4Lifetime1 = this.a(0, var4Lifetime1, de.encodeCp1252Character(106, param1[var5Lifetime1]), this.field_g);
+              var4Lifetime1 = this.findTrieChild(0, var4Lifetime1, de.encodeCp1252Character(106, param1[var5Lifetime1]), this.field_g);
               if (var4Lifetime1 != 0) {
-                if (!this.a(var4Lifetime1, this.field_g, true)) {
+                if (!this.isTerminalWordNode(var4Lifetime1, this.field_g, true)) {
                   continue;
                 }
                 return false;
@@ -85,7 +85,7 @@ final class WordDictionary {
           if (param0 <= 34) {
             field_f = (String) null;
           }
-          stackIn_5_0 = (this.a(0, param1, (byte) -118) == param1.length);
+          stackIn_5_0 = (this.longestDictionaryWordLength(0, param1, (byte) -118) == param1.length);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class WordDictionary {
         }
     }
 
-    private final boolean a(int param0, byte[][] param1, boolean param2) {
+    private final boolean isTerminalWordNode(int param0, byte[][] param1, boolean param2) {
         int discarded$1 = 0;
         RuntimeException var4 = null;
         boolean stackIn_5_0 = false;
@@ -111,7 +111,7 @@ final class WordDictionary {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param2) {
-            discarded$1 = this.a(-77, 118, (byte) -37, (byte[][]) null);
+            discarded$1 = this.findTrieChild(-77, 118, (byte) -37, (byte[][]) null);
           }
           stackIn_5_0 = (param1[param0][0] == -1);
           return stackIn_5_0;
@@ -129,7 +129,7 @@ final class WordDictionary {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createSolidPanelSprites(int param0, int param1, int param2, int param3, int param4) {
         int var5 = -101 / ((param3 - 78) / 48);
         Sprite[] var6 = new Sprite[9];
         Sprite dupTemp$0 = DiskCacheWorker.a(param1, param4, (byte) -20);
@@ -148,7 +148,7 @@ final class WordDictionary {
         return var6;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void readPackedDictionary(PacketBuffer param0, int param1) {
         byte[] array$2 = null;
         byte[] array$1 = null;
         byte[] array$0 = null;
@@ -227,7 +227,7 @@ final class WordDictionary {
         field_f = null;
     }
 
-    private final int a(int param0, int param1, byte param2, byte[][] param3) {
+    private final int findTrieChild(int param0, int param1, byte param2, byte[][] param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -278,7 +278,7 @@ final class WordDictionary {
         }
     }
 
-    final void a(char[] param0, Random param1, boolean param2, int param3) {
+    final void generateAllowedLetterSequence(char[] param0, Random param1, boolean param2, int param3) {
         int var6 = 0;
         boolean discarded$0 = false;
         int var8 = 0;
@@ -313,14 +313,14 @@ final class WordDictionary {
               var5_int = var7[AccountNameAvailabilityValidator.a(var7.length, param1, false)] & 255;
               param0[var6] = BoundedRandomAccessFile.decodeCp1252Byte(68, (byte)var5_int);
             }
-            if (!this.b((byte) -119, param0)) {
+            if (!this.containsNoRestrictedWords((byte) -119, param0)) {
               stackIn_5_0 = 256;
               continue;
             }
             break;
           }
           if (param3 != 3670) {
-            discarded$0 = this.a(-50, (byte[][]) null, true);
+            discarded$0 = this.isTerminalWordNode(-50, (byte[][]) null, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -343,7 +343,7 @@ final class WordDictionary {
         }
     }
 
-    private final int a(int param0, char[] param1, byte param2) {
+    private final int longestDictionaryWordLength(int param0, char[] param1, byte param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -370,9 +370,9 @@ final class WordDictionary {
             if (param1[var6] != 0) {
               var7 = de.encodeCp1252Character(11, param1[var6]);
             }
-            var5 = this.a(0, var5, (byte) var7, this.field_h);
+            var5 = this.findTrieChild(0, var5, (byte) var7, this.field_h);
             if (var5 != 0) {
-              if (this.a(var5, this.field_h, true)) {
+              if (this.isTerminalWordNode(var5, this.field_h, true)) {
                 var4_int = var6 - param0 + 1;
               }
               var6++;
@@ -396,7 +396,7 @@ final class WordDictionary {
         }
     }
 
-    final static void a(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
+    final static void initializeStartupLogo(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
         try {
           tf.field_a = wi.b(-125) * param1 / 1000;
           NanoFrameTimer.a(param3, (byte) -80);
@@ -405,7 +405,7 @@ final class WordDictionary {
           if (param2 != 22313) {
             field_f = (String) null;
           }
-          rd.a(true);
+          StartupMenuSupport.initializeLogoRasterization(true);
           ra.a(0);
           MusicPatch.field_l = -tf.field_a + 0;
         } catch (RuntimeException runtimeException) {

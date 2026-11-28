@@ -65,7 +65,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         if (param0 != -18253) {
           return (java.awt.Container) null;
         }
-        return (java.awt.Container) ((Object) ha.b(109));
+        return (java.awt.Container) ((Object) AppletHostLookup.getActiveApplet(109));
     }
 
     DelegatingCanvas(java.awt.Component param0) {

@@ -422,7 +422,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitPaletteTinted(SoftwareRasterizer.field_d, this.field_p, this.field_o, 0, var6, var5, var8, var7, var9, var10, param2, param3);
     }
 
-    final boolean b(int param0, int param1, int param2, int param3) {
+    final boolean containsOpaquePixel(int param0, int param1, int param2, int param3) {
         param2 = param2 - (param0 + this.field_a);
         if (param2 < 0 ||
           param2 >= this.field_k) {

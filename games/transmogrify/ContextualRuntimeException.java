@@ -8,7 +8,7 @@ final class ContextualRuntimeException extends RuntimeException {
     Throwable field_b;
     static String field_d;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawShadedTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, byte param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var16 = null;
         int var17 = 0;
@@ -85,7 +85,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 AchievementUnlockEvent.field_g = param1;
                 var2 = kb.a("loginm3", (byte) 119);
                 if (var2 != null) {
-                  ng.field_h = eg.a(125, var2);
+                  LoadingCanvasPresenter.field_h = eg.a(125, var2);
                 }
                 var2 = kb.a("loginm2", (byte) 123);
                 if (null != var2) {
@@ -1135,7 +1135,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("logging_in", (byte) 125);
                 if (var2 != null) {
-                  gb.field_c = eg.a(89, var2);
+                  AppletSessionCookieWriter.field_c = eg.a(89, var2);
                 }
                 var2 = kb.a("reconnect", (byte) 127);
                 if (null != var2) {
@@ -1334,7 +1334,7 @@ final class ContextualRuntimeException extends RuntimeException {
                   ModalDialog.field_E = eg.a(89, var2);
                 }
                 if (param0 != 7) {
-                  ContextualRuntimeException.a(-73, -128, 4, -48, -51, 80, -121, -83, -75, (byte) 70, 69, 52, 57, -118, -119, -35);
+                  ContextualRuntimeException.drawShadedTriangle(-73, -128, 4, -48, -51, 80, -121, -83, -75, (byte) 70, 69, 52, 57, -118, -119, -35);
                 }
                 var2 = kb.a("create", (byte) 112);
                 if (var2 != null) {
@@ -1570,7 +1570,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("create_displayname_hint", (byte) 115);
                 if (null != var2) {
-                  rd.field_b = eg.a(93, var2);
+                  StartupMenuSupport.field_b = eg.a(93, var2);
                 }
                 var2 = kb.a("create_password_tooltip", (byte) 116);
                 if (null != var2) {
@@ -1582,7 +1582,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("create_password_confirm_tooltip", (byte) 127);
                 if (null != var2) {
-                  gb.field_b = eg.a(param0 ^ 123, var2);
+                  AppletSessionCookieWriter.field_b = eg.a(param0 ^ 123, var2);
                 }
                 var2 = kb.a("create_email_tooltip", (byte) 117);
                 if (null != var2) {
@@ -1626,7 +1626,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("create_username_unavailable", (byte) 125);
                 if (var2 != null) {
-                  gb.field_e = eg.a(113, var2);
+                  AppletSessionCookieWriter.field_e = eg.a(113, var2);
                 }
                 var2 = kb.a("create_username_available", (byte) 122);
                 if (null != var2) {
@@ -1646,7 +1646,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("create_alert_doublespace", (byte) 111);
                 if (null != var2) {
-                  ng.field_g = eg.a(83, var2);
+                  LoadingCanvasPresenter.field_g = eg.a(83, var2);
                 }
                 var2 = kb.a("create_alert_passchars", (byte) 118);
                 if (var2 != null) {
@@ -1666,7 +1666,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("create_alert_passcontainsemail", (byte) 113);
                 if (var2 != null) {
-                  gb.field_d = eg.a(121, var2);
+                  AppletSessionCookieWriter.field_d = eg.a(121, var2);
                 }
                 var2 = kb.a("create_alert_passcontainsname_partial", (byte) 110);
                 if (null != var2) {
@@ -1894,7 +1894,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("unpacking_graphics", (byte) 105);
                 if (var2 != null) {
-                  ha.field_b = eg.a(119, var2);
+                  AppletHostLookup.field_b = eg.a(119, var2);
                 }
                 var2 = kb.a("unpacking_models", (byte) 109);
                 if (var2 != null) {
@@ -2608,15 +2608,15 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("members_expansion_benefits,0", (byte) 118);
                 if (var2 != null) {
-                  ng.field_l[0] = eg.a(SectorCacheStore.bitwiseXor(param0, 122), var2);
+                  LoadingCanvasPresenter.field_l[0] = eg.a(SectorCacheStore.bitwiseXor(param0, 122), var2);
                 }
                 var2 = kb.a("members_expansion_benefits,1", (byte) 118);
                 if (var2 != null) {
-                  ng.field_l[1] = eg.a(89, var2);
+                  LoadingCanvasPresenter.field_l[1] = eg.a(89, var2);
                 }
                 var2 = kb.a("members_expansion_benefits,2", (byte) 110);
                 if (var2 != null) {
-                  ng.field_l[2] = eg.a(param0 + 111, var2);
+                  LoadingCanvasPresenter.field_l[2] = eg.a(param0 + 111, var2);
                 }
                 var2 = kb.a("members_expansion_price_top", (byte) 122);
                 if (null != var2) {
@@ -3103,15 +3103,15 @@ final class ContextualRuntimeException extends RuntimeException {
         decompiledBody.run();
     }
 
-    public static void a(int param0) {
+    public static void clearSharedClientReferences(int param0) {
         field_e = null;
         if (param0 != 6) {
-          ContextualRuntimeException.a((ResourceArchive) null, (byte) -102, (String) null, (String) null);
+          ContextualRuntimeException.loadSpriteFramesByName((ResourceArchive) null, (byte) -102, (String) null, (String) null);
         }
         field_d = null;
     }
 
-    final static java.awt.Frame a(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenDisplayMode(int param0, int param1, PlatformTaskDispatcher param2, int param3, int param4, int param5) {
         Object stackIn_3_0 = null;
         Object stackIn_7_0 = null;
         int stackIn_32_0 = 0;
@@ -3137,7 +3137,7 @@ final class ContextualRuntimeException extends RuntimeException {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (0 == param4) {
-            var6 = gb.a(param2, (byte) -122);
+            var6 = AppletSessionCookieWriter.listFullscreenDisplayModes(param2, (byte) -122);
             if (null == var6) {
               stackIn_7_0 = null;
               return (java.awt.Frame) (stackIn_7_0);
@@ -3213,7 +3213,7 @@ final class ContextualRuntimeException extends RuntimeException {
         this.field_b = param0;
     }
 
-    final static Sprite[] a(ResourceArchive param0, byte param1, String param2, String param3) {
+    final static Sprite[] loadSpriteFramesByName(ResourceArchive param0, byte param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -3260,7 +3260,7 @@ final class ContextualRuntimeException extends RuntimeException {
         }
     }
 
-    final static WordDictionary[] b(int param0, ResourceArchive param1) {
+    final static WordDictionary[] loadWordDictionaries(int param0, ResourceArchive param1) {
         int stackIn_13_0 = 0;
         WordDictionary[] stackIn_14_0 = null;
         RuntimeException stackIn_18_0 = null;
@@ -3298,7 +3298,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 var7.field_c[var8][1] = var3.readString(12248);
                 var8++;
               }
-              var7.a(new PacketBuffer(param1.getFile((byte) -93, var6, var5)), 1);
+              var7.readPackedDictionary(new PacketBuffer(param1.getFile((byte) -93, var6, var5)), 1);
               continue scanLoop1;
             }
             stackIn_13_0 = 102 / ((param0 - 30) / 63);

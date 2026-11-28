@@ -88,7 +88,7 @@ final class vb extends il {
               id.field_c.writeByte(-112, 18);
               id.field_c.position = id.field_c.position + 2;
               var10 = id.field_c.position;
-              var11_ref_StringLifetime2 = hh.a(false, ia.g(-79));
+              var11_ref_StringLifetime2 = hh.readSavedAppletSettings(false, ia.g(-79));
               if (var11_ref_StringLifetime2 == null) {
                 var11_ref_StringLifetime2 = "";
               }
@@ -176,7 +176,7 @@ final class vb extends il {
             } else {
               var9_ref_String = AlphaWidgetContainer.field_N.readNullableString(86);
               if (var9_ref_String != null) {
-                MouseInputHandler.a(ia.g(param6 + 21721), var9_ref_String, 13536);
+                MouseInputHandler.writeAppletSettingsCookie(ia.g(param6 + 21721), var9_ref_String, 13536);
               }
             }
             je.a(false);

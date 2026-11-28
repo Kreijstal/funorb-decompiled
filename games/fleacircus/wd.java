@@ -89,7 +89,7 @@ final class wd {
             var7 = var7 | 16;
           }
           ud.field_b.writeByte(-11, var7);
-          var8 = ArchiveNetworkClient.a(0, BoundedRandomAccessFile.getApplet((byte) -75));
+          var8 = ArchiveNetworkClient.readSavedAppletSettings(0, BoundedRandomAccessFile.getApplet((byte) -75));
           if (var8 == null) {
             var8 = "";
           }
@@ -117,7 +117,7 @@ final class wd {
 
     public static void a(boolean param0) {
         if (param0) {
-          wd.a((byte) -2, -36L);
+          wd.formatCookieExpiryDate((byte) -2, -36L);
           field_a = null;
           field_b = null;
           return;
@@ -126,7 +126,7 @@ final class wd {
         field_b = null;
     }
 
-    final static String a(byte param0, long param1) {
+    final static String formatCookieExpiryDate(byte param0, long param1) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;

@@ -717,7 +717,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               field_i = (vd) null;
             }
             try {
-              JavaScriptBridge.callWithoutArguments(ha.b(74), false, "loggedout");
+              JavaScriptBridge.callWithoutArguments(AppletHostLookup.getActiveApplet(74), false, "loggedout");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -842,7 +842,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               fk.field_E = param6;
               ch.field_b = param6;
               gh.field_h = param3;
-              Bzip2State.field_i = ha.b(108);
+              Bzip2State.field_i = AppletHostLookup.getActiveApplet(108);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param2, param4, true);
               lk.field_b = dupTemp$0;
               f.field_b = dupTemp$0;

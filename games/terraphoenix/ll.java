@@ -86,7 +86,7 @@ final class ll {
               var8Lifetime2 = var10;
               var8Lifetime3 = var10;
               if (param1 >= 0L) {
-                var8Lifetime4 = var10 + "; Expires=" + wc.a(1000L * param1 + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
+                var8Lifetime4 = var10 + "; Expires=" + wc.formatCookieExpiryDate(1000L * param1 + ll.correctedCurrentTimeMillis(1000), -1) + "; Max-Age=" + param1;
               } else {
                 var8Lifetime4 = var10 + "; Discard;";
               }

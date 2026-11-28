@@ -26,7 +26,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return uc.field_b[param1 & 2047];
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         if (param0 != 0) {
           return;
         }

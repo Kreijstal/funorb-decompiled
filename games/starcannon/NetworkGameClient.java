@@ -183,7 +183,7 @@ abstract class NetworkGameClient extends GameApplet {
     private final void readSessionCookieUpdate(byte param0) {
         int var2 = 24 / ((param0 - 58) / 42);
         String var3 = IntrusiveNode.c(1);
-        DelegatingCanvas.a(0, var3, ll.b(110));
+        DelegatingCanvas.writeAppletSessionCookie(0, var3, ll.b(110));
     }
 
     private final static boolean h(int param0) {
@@ -624,13 +624,13 @@ abstract class NetworkGameClient extends GameApplet {
             DirectByteStorage.a(18065, ll.b(104));
           }
           if (9 == var4) {
-            ValidationStatusWidget.b(ll.b(99), param0 ^ -31162);
+            ValidationStatusWidget.openSupportPage(ll.b(99), param0 ^ -31162);
           }
           if (var4 == 10) {
             d.field_b.writeCipheredByte((byte) 73, 17);
           }
           if (param0 == var4) {
-            wj.a(ll.b(86), 0);
+            wj.reloadAppletPage(ll.b(86), 0);
           }
           if (12 == var4) {
             DiskCacheWorker.a(DebouncedFieldValidator.c((byte) 114), ll.b(115), param0 + 91);

@@ -171,8 +171,8 @@ final class hd {
             var6 = qb.field_f[var3];
             if (q.field_a == 2 &&
               var2 == 1) {
-              if (ng.field_i.length > bd.field_p.length) {
-                stackIn_20_0 = ng.field_i.length;
+              if (LoadingCanvasPresenter.field_i.length > bd.field_p.length) {
+                stackIn_20_0 = LoadingCanvasPresenter.field_i.length;
               } else {
                 stackIn_20_0 = bd.field_p.length;
               }

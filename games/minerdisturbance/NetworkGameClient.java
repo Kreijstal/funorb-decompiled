@@ -529,7 +529,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = NanoFrameTimer.b((byte) -124);
-        tk.a(var2, RichTextLayout.c(-116), (byte) -15);
+        tk.writeAppletSessionCookie(var2, RichTextLayout.c(-116), (byte) -15);
         if (param0 != -18) {
           this.reconnectAndResendRequests((byte) 99);
         }
@@ -646,13 +646,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             DequeWidgetContainer.a(13569, RichTextLayout.c(-112));
           }
           if (var4 == 9) {
-            dk.a(RichTextLayout.c(-77), (byte) -27);
+            dk.openSupportPage(RichTextLayout.c(-77), (byte) -27);
           }
           if (var4 == 10) {
             sn.field_c.writeCipheredByte((byte) -51, 17);
           }
           if (var4 == 11) {
-            ne.a(RichTextLayout.c(-108), 30433);
+            ne.reloadAppletPage(RichTextLayout.c(-108), 30433);
           }
           if (!param0) {
             return 19;

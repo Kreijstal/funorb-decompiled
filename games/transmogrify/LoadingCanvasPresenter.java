@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ng extends IntrusiveNode {
+final class LoadingCanvasPresenter extends IntrusiveNode {
     static String field_g;
     int field_k;
     int field_m;
@@ -19,17 +19,17 @@ final class ng extends IntrusiveNode {
         int var1 = 36 / ((param0 - 32) / 49);
     }
 
-    private ng() throws Throwable {
+    private LoadingCanvasPresenter() throws Throwable {
         throw new Error();
     }
 
-    final static void a(boolean param0, java.awt.Canvas param1) {
+    final static void paintLoadingScreen(boolean param0, java.awt.Canvas param1) {
         try {
           if (AlphaWidgetContainer.field_y == 11) {
             ProgressDialog.releaseDeclaredStaticReferences(274);
           }
           if (param0) {
-            ng.clearStaticReferences((byte) 43);
+            LoadingCanvasPresenter.clearStaticReferences((byte) 43);
           }
           ch.a(58, ViewportSizingController.field_n, DropTargetWidgetContainer.field_A, DelegatingCanvas.field_a);
           DelegatingCanvas.a(0, 0, (byte) 90, param1);

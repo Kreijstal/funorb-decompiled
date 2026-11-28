@@ -92,9 +92,9 @@ final class NumericDateInputWidget extends DateInputWidget {
     final static boolean e(byte param0) {
         if (param0 > -88) {
           field_M = (HuffmanCodec) null;
-          return pp.a(LoginPanel.e((byte) -124), 0);
+          return pp.isAppletStartupMarkerSet(LoginPanel.e((byte) -124), 0);
         }
-        return pp.a(LoginPanel.e((byte) -124), 0);
+        return pp.isAppletStartupMarkerSet(LoginPanel.e((byte) -124), 0);
     }
 
     final static boolean b(byte param0, int param1) {

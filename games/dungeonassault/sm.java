@@ -135,7 +135,7 @@ final class sm {
         field_f = null;
     }
 
-    final static void a(java.applet.Applet param0, int param1, String param2) {
+    final static void writeAppletSessionCookie(java.applet.Applet param0, int param1, String param2) {
         try {
           String var7 = null;
           String var5 = null;

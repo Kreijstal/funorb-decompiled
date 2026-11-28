@@ -187,12 +187,12 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void a(java.applet.Applet param0, byte param1) {
-        h.a(param0, (byte) 52, "");
+        h.writeAppletSessionCookie(param0, (byte) 52, "");
         if (param1 < 4) {
           return;
         }
         try {
-          wh.a(param0, 63);
+          wh.reloadAppletPage(param0, 63);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "pb.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

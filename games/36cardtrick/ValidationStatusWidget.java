@@ -133,7 +133,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               NetworkArchiveRequest.field_r.writeByte(-9469, 18);
               NetworkArchiveRequest.field_r.position = NetworkArchiveRequest.field_r.position + 2;
               var10 = NetworkArchiveRequest.field_r.position;
-              var11_ref_String = bi.a((byte) -27, PasswordValidator.g(-119));
+              var11_ref_String = bi.readSavedAppletSettings((byte) -27, PasswordValidator.g(-119));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -221,7 +221,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             } else {
               var9_ref_String = EmailFormatValidator.field_j.readNullableString((byte) 29);
               if (var9_ref_String != null) {
-                UiWidget.a(PasswordValidator.g(param5 - 146), 0, var9_ref_String);
+                UiWidget.writeAppletSettingsCookie(PasswordValidator.g(param5 - 146), 0, var9_ref_String);
               }
             }
             mc.a((byte) -128);

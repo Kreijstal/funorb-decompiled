@@ -278,7 +278,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           Bzip2State.field_h = AudioOutput.createOutput(param6, param0, 0, param1);
           u.field_a = AudioOutput.createOutput(param6, param0, 1, param7);
           of.field_a = new PcmStreamMixer();
-          pc.field_b = param7 * 1000 / param5;
+          NamedSpriteLoader.field_b = param7 * 1000 / param5;
           u.field_a.setRootStream(of.field_a);
           GuestPlayConfirmationForm.field_D = param3;
           GuestPlayConfirmationForm.field_D.setMasterVolume((byte) 107, lb.field_a);
@@ -340,10 +340,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          ua.field_f = ContextualRuntimeException.a(param2, (byte) 127, "commonui", "frame_top");
-          ArchiveRequest.field_l = ContextualRuntimeException.a(param2, (byte) 125, "commonui", "frame_bottom");
-          vf.field_a = pc.a("commonui", "jagex_logo_grey", param2, 113);
-          mc.field_b = ContextualRuntimeException.a(param2, (byte) 125, "commonui", "button");
+          ua.field_f = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 127, "commonui", "frame_top");
+          ArchiveRequest.field_l = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 125, "commonui", "frame_bottom");
+          LoadingProgressState.field_a = NamedSpriteLoader.loadSpriteByName("commonui", "jagex_logo_grey", param2, 113);
+          mc.field_b = ContextualRuntimeException.loadSpriteFramesByName(param2, (byte) 125, "commonui", "button");
           ai.field_b = ProgressMessageDialog.a("commonui", param2, (byte) -46, "validation");
           MenuSelectionInput.field_i = (BitmapFont) ((Object) ua.a(param2, "commonui", 32, param1, "arezzo12"));
           vd.field_h = (BitmapFont) ((Object) ua.a(param2, "commonui", 32, param1, "arezzo14"));

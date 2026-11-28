@@ -16,7 +16,7 @@ final class gq {
         jk.a(MenuLayer.field_a, (byte) -79, false);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           int var3 = 0;

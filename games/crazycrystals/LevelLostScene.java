@@ -100,7 +100,7 @@ final class LevelLostScene extends AnimatedResultScene {
         String[] var3 = null;
         String[] var4 = null;
         String[] var5 = null;
-        dg.a(false, 60);
+        dg.setTargetFrameRate(false, 60);
         TextLayout.field_d.playSampleWithPan(hb.field_k, 100, 128 * qd.field_r, 8192);
         if (ul.field_g == 1) {
           var3 = new String[]{"     @   @@@ @ @ @@@ @       ", "     @   @   @ @ @   @       ", "     @   @   @ @ @   @       ", "     @   @@  @ @ @@  @       ", "     @   @    @  @   @       ", "     @   @    @  @   @       ", "     @@@ @@@  @  @@@ @@@     ", "                             ", "@ @ @@ @@@ @  @@@ @@@ @@ @  @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @@ @@  @  @ @ @@  @@ @ @@", " @  @  @ @ @  @ @ @ @ @  @ @@", " @  @  @ @ @  @ @ @ @ @  @  @", " @  @@ @ @ @@ @@@ @ @ @@ @  @"};

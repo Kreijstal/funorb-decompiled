@@ -268,7 +268,7 @@ final class ViewportSizingController {
               uk.field_b.writeByte(18, -126);
               uk.field_b.position = uk.field_b.position + 2;
               var10 = uk.field_b.position;
-              var11_ref_StringLifetime4 = tc.a((byte) -41, uj.b((byte) -120));
+              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, uj.b((byte) -120));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -329,7 +329,7 @@ final class ViewportSizingController {
             if (ab.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
-                kb.a(uj.b((byte) -120), false, var9_ref_String);
+                kb.writeAppletSettingsCookie(uj.b((byte) -120), false, var9_ref_String);
               }
             } else {
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);

@@ -339,12 +339,12 @@ final class hc {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String formatCookieExpiryDate(long param0, int param1) {
         RasterBuffer.field_f.setTime(new Date(param0));
         int var3 = RasterBuffer.field_f.get(7);
         int var4 = RasterBuffer.field_f.get(5);
         if (param1 != -31289) {
-          hc.a(85L, -27);
+          hc.formatCookieExpiryDate(85L, -27);
         }
         int var5 = RasterBuffer.field_f.get(2);
         int var6 = RasterBuffer.field_f.get(1);

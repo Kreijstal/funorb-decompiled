@@ -48,7 +48,7 @@ final class ne {
             var1Lifetime1Lifetime3 = 60 % ((-44 - param0) / 35);
             return;
           }
-          if (rd.field_c.length == hi.field_a) {
+          if (StartupMenuSupport.field_c.length == hi.field_a) {
             hi.field_a = 30;
             var1Lifetime1Lifetime4 = 60 % ((-44 - param0) / 35);
             return;

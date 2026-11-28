@@ -173,13 +173,13 @@ abstract class NetworkGameClient extends GameApplet {
             ResourceArchive.clearSessionAndReloadPage(hf.a((byte) -85), (byte) 123);
           }
           if (var4 == 9) {
-            DropTargetWidgetContainer.a((byte) 99, hf.a((byte) -101));
+            DropTargetWidgetContainer.openSupportPage((byte) 99, hf.a((byte) -101));
           }
           if (var4 == 10) {
             StandardContentDialog.field_fb.f(17, 950);
           }
           if (11 == var4) {
-            ArchiveProvider.a(63, hf.a((byte) -7));
+            ArchiveProvider.reloadAppletPage(63, hf.a((byte) -7));
           }
           if (var4 == 12) {
             gf.a(hf.a((byte) -125), kf.b(-940626896), 16729);
@@ -587,7 +587,7 @@ abstract class NetworkGameClient extends GameApplet {
     private final void readSessionCookieUpdate(boolean param0) {
         int discarded$0 = 0;
         String var2 = wa.a(-1);
-        MouseHandler.a(hf.a((byte) -70), var2, (byte) 116);
+        MouseHandler.writeAppletSessionCookie(hf.a((byte) -70), var2, (byte) 116);
         if (param0) {
           discarded$0 = this.processAccountUiActions(false, false, true);
         }

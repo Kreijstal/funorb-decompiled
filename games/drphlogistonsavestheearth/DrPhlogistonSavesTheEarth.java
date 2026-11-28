@@ -822,10 +822,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var4 >= var3.length))) {
-            var3[var4] = param0[var4].e();
+            var3[var4] = param0[var4].copy();
             stackIn_11_0 = var3;
             if (var5 == 0) {
-              ((IndexedSprite) (Object) stackIn_11_0[var4]).d();
+              ((IndexedSprite) (Object) stackIn_11_0[var4]).rotateCounterclockwise();
               var4++;
               continue;
             }
@@ -1653,12 +1653,12 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NetworkArchiveRequest.field_R[5] = ProxyAuthenticationRequiredException.a("", kf.field_d, "mb_screenshot_6", true);
           NetworkArchiveRequest.field_R[6] = ProxyAuthenticationRequiredException.a("", kf.field_d, "mb_screenshot_7", true);
           NetworkArchiveRequest.field_R[7] = ProxyAuthenticationRequiredException.a("", kf.field_d, "mb_screenshot_8", true);
-          sg.field_e.h();
-          uk.field_h.h();
-          MouseWheelInput.field_f.h();
-          WhirlpoolHasher.field_o.h();
-          MusicPatchNode.field_w.h();
-          b.field_k.h();
+          sg.field_e.encodeTransparentRuns();
+          uk.field_h.encodeTransparentRuns();
+          MouseWheelInput.field_f.encodeTransparentRuns();
+          WhirlpoolHasher.field_o.encodeTransparentRuns();
+          MusicPatchNode.field_w.encodeTransparentRuns();
+          b.field_k.encodeTransparentRuns();
           ArchiveRequest.field_C.setAsRasterTarget(107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1735,7 +1735,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           while (!(decompiledNaturalLoopExit0 = (var4 >= param1.length))) {
             stackIn_11_0 = var3;
             if (var5 == 0) {
-              stackIn_11_0[var4] = param1[var4].a();
+              stackIn_11_0[var4] = param1[var4].copyFlippedHorizontal();
               var4++;
               continue;
             }
@@ -1793,15 +1793,15 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           oj.field_d = eh.a("", (byte) -54, kf.field_d, "title_text_log_in");
           DraggableWidgetContainer.field_S = ij.a("numbers", (byte) 111, kf.field_d, "");
           t.field_a = eh.a("", (byte) -65, kf.field_d, "claw");
-          bb.field_b = t.field_a.e();
+          bb.field_b = t.field_a.copy();
           bb.field_b.flipHorizontally();
-          la.field_a = t.field_a.e();
+          la.field_a = t.field_a.copy();
           la.field_a.flipVertically();
-          MusicPatchEnvelope.field_o = bb.field_b.e();
+          MusicPatchEnvelope.field_o = bb.field_b.copy();
           MusicPatchEnvelope.field_o.flipVertically();
           ek.field_m = eh.a("", (byte) -115, kf.field_d, "claw_h_bar");
           SocketArchiveNetworkClient.field_t = eh.a("", (byte) -57, kf.field_d, "claw_v_bar");
-          tb.field_d = SocketArchiveNetworkClient.field_t.e();
+          tb.field_d = SocketArchiveNetworkClient.field_t.copy();
           tb.field_d.flipHorizontally();
           jl.field_h = eh.a("", (byte) -89, kf.field_d, "help_key_shift");
           ViewportSizingController.field_c = eh.a("", (byte) -49, kf.field_d, "help_key_ctrl");
@@ -1811,12 +1811,12 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           lk.field_k = eh.a("", (byte) -98, kf.field_d, "help_key_c");
           ArchiveRequest.field_D = eh.a("", (byte) -69, kf.field_d, "help_key_v");
           ki.field_b = eh.a("", (byte) -40, kf.field_d, "help_key_up");
-          SingleChildWidgetContainer.field_D = ki.field_b.e();
-          SingleChildWidgetContainer.field_D.i();
-          TextHotspotBounds.field_l = SingleChildWidgetContainer.field_D.e();
-          TextHotspotBounds.field_l.i();
-          lc.field_s = TextHotspotBounds.field_l.e();
-          lc.field_s.i();
+          SingleChildWidgetContainer.field_D = ki.field_b.copy();
+          SingleChildWidgetContainer.field_D.rotateClockwise();
+          TextHotspotBounds.field_l = SingleChildWidgetContainer.field_D.copy();
+          TextHotspotBounds.field_l.rotateClockwise();
+          lc.field_s = TextHotspotBounds.field_l.copy();
+          lc.field_s.rotateClockwise();
           LabeledWidgetContainer.field_R[0] = eh.a("", (byte) -66, kf.field_d, "game_interface_weapon_gatling_gun");
           LabeledWidgetContainer.field_R[1] = eh.a("", (byte) -33, kf.field_d, "game_interface_weapon_bomb");
           LabeledWidgetContainer.field_R[param0] = eh.a("", (byte) -45, kf.field_d, "game_interface_weapon_sonic");
@@ -1872,7 +1872,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               break;
             }
             ph.field_a[var2_int].normalizeCanvas();
-            af.field_e[var2_int] = ph.field_a[var2_int].a();
+            af.field_e[var2_int] = ph.field_a[var2_int].copyFlippedHorizontal();
             var2_int++;
           } while (var3 == 0);
           var2_int = 0;
@@ -1885,9 +1885,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
             ImageProducerRasterBuffer.field_k[var2_int].normalizeCanvas();
             ub.field_a[var2_int].normalizeCanvas();
-            ib.field_j[var2_int] = ImageProducerRasterBuffer.field_k[var2_int].e();
+            ib.field_j[var2_int] = ImageProducerRasterBuffer.field_k[var2_int].copy();
             ib.field_j[var2_int].c(128);
-            rh.field_l[var2_int] = ub.field_a[var2_int].e();
+            rh.field_l[var2_int] = ub.field_a[var2_int].copy();
             rh.field_l[var2_int].c(128);
             var2_int++;
           } while (var3 == 0);
@@ -1970,7 +1970,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           sf.field_m[0].normalizeCanvas();
           lc.field_i = be.b(eh.a("", (byte) -26, kf.field_d, "scenery_tile_mothership_gun_turret"), 32);
           ByteStorage.field_b = new IndexedSprite[1];
-          ByteStorage.field_b[0] = sf.field_m[0].e();
+          ByteStorage.field_b[0] = sf.field_m[0].copy();
           ByteStorage.field_b[0].flipVertically();
           ByteStorage.field_b[0].normalizeCanvas();
           sj.field_f = sf.field_m;
@@ -1978,7 +1978,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           IntHashTable.field_g = this.a(-1745, 4, eh.a("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
           ValidatedTextField.field_W = ij.a("scenery_tile_mothership_gun_turret_broken", (byte) 114, kf.field_d, "");
           tl.field_I = new IndexedSprite[1];
-          tl.field_I[0] = ValidatedTextField.field_W[0].e();
+          tl.field_I[0] = ValidatedTextField.field_W[0].copy();
           tl.field_I[0].flipVertically();
           eg.field_f = ValidatedTextField.field_W;
           le.field_b = ij.a("scenery_tile_smokestack", (byte) 114, kf.field_d, "");
@@ -1987,8 +1987,8 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ck.field_k[0].normalizeCanvas();
           PasswordValidator.field_v = new IndexedSprite[1];
           ByteStorage.field_e = new IndexedSprite[1];
-          PasswordValidator.field_v[0] = le.field_b[0].a();
-          ByteStorage.field_e[0] = ck.field_k[0].a();
+          PasswordValidator.field_v[0] = le.field_b[0].copyFlippedHorizontal();
+          ByteStorage.field_e[0] = ck.field_k[0].copyFlippedHorizontal();
           this.a(124, DequeWidgetContainer.field_B[0]);
           this.a(97, DequeWidgetContainer.field_B[1]);
           this.a(97, DequeWidgetContainer.field_B[2]);
@@ -2191,7 +2191,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           DraggableWidgetContainer.a(eb.field_g, 21914);
           wb.a((java.applet.Applet) (this), 2, 1052688, 150, ej.field_e, 15488514);
           DisplayNameSelectionPanel.a((byte) 109, 50);
-          ModalDialogHost.a(0, 50);
+          ModalDialogHost.setTargetFrameRate(0, 50);
           if (!oh.a(0)) {
             MusicPatchEnvelope.field_f = BufferedRandomAccessFile.a(4, (byte) -79);
             vi.field_c = ck.a(0, 5, 1, true);
@@ -2319,7 +2319,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MatchingFieldValidator.field_s = ij.a("scenery_tile_earth_11", (byte) 99, kf.field_d, "");
           MatchingFieldValidator.field_s[0].normalizeCanvas();
           pc.field_c = new IndexedSprite[1];
-          pc.field_c[0] = MatchingFieldValidator.field_s[0].e();
+          pc.field_c[0] = MatchingFieldValidator.field_s[0].copy();
           pc.field_c[0].flipHorizontally();
           rh.field_f = this.a(eh.a("", (byte) -109, kf.field_d, "scenery_tile_earth_1_rubble"), (byte) -34);
           sd.field_d = this.a(eh.a("", (byte) -112, kf.field_d, "scenery_tile_earth_2_rubble"), (byte) 110);
@@ -2334,7 +2334,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NodeHashTableIterator.field_i = ij.a("scenery_tile_earth_11_rubble", (byte) 84, kf.field_d, "");
           NodeHashTableIterator.field_i[0].normalizeCanvas();
           NodeHashTableIterator.field_h = new IndexedSprite[1];
-          NodeHashTableIterator.field_h[0] = NodeHashTableIterator.field_i[0].e();
+          NodeHashTableIterator.field_h[0] = NodeHashTableIterator.field_i[0].copy();
           NodeHashTableIterator.field_h[0].flipHorizontally();
           dm.field_y = this.a(eh.a("", (byte) -69, kf.field_d, "scenery_tile_earth_1_fire_mask"), (byte) 105);
           wh.field_u = this.a(eh.a("", (byte) -31, kf.field_d, "scenery_tile_earth_2_fire_mask"), (byte) -120);
@@ -2349,7 +2349,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NanoFrameTimer.field_j = ij.a("scenery_tile_earth_11_fire_mask", (byte) 73, kf.field_d, "");
           NanoFrameTimer.field_j[0].normalizeCanvas();
           SectorCacheStore.field_f = new IndexedSprite[1];
-          SectorCacheStore.field_f[0] = NanoFrameTimer.field_j[0].e();
+          SectorCacheStore.field_f[0] = NanoFrameTimer.field_j[0].copy();
           SectorCacheStore.field_f[0].flipHorizontally();
           ImageProducerRasterBuffer.field_m = this.a(eh.a("", (byte) -30, kf.field_d, "scenery_tile_earth_bath_01"), (byte) -35);
           we.field_c = this.a(eh.a("", (byte) -107, kf.field_d, "scenery_tile_earth_bath_02"), (byte) -7);
@@ -2365,7 +2365,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           hh.field_c = ij.a("scenery_tile_earth_bath_11", (byte) 71, kf.field_d, "");
           hh.field_c[0].normalizeCanvas();
           lk.field_m = new IndexedSprite[1];
-          lk.field_m[0] = hh.field_c[0].e();
+          lk.field_m[0] = hh.field_c[0].copy();
           lk.field_m[0].flipHorizontally();
           IntrusiveNode.field_d = ij.a("scenery_tile_earth_bath_01_broken", (byte) 108, kf.field_d, "");
           IntrusiveNode.field_d[0].normalizeCanvas();
@@ -2386,7 +2386,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           RichTextWidget.field_S = ij.a("scenery_tile_earth_bath_11_broken", (byte) 61, kf.field_d, "");
           RichTextWidget.field_S[0].normalizeCanvas();
           MatchingFieldValidator.field_p = new IndexedSprite[1];
-          MatchingFieldValidator.field_p[0] = hh.field_c[0].e();
+          MatchingFieldValidator.field_p[0] = hh.field_c[0].copy();
           MatchingFieldValidator.field_p[0].flipHorizontally();
           eb.field_a = ij.a("scenery_tile_earth_bath_01_fire_mask", (byte) 121, kf.field_d, "");
           eb.field_a[0].normalizeCanvas();
@@ -2411,7 +2411,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           TextFieldValidator.field_k = ij.a("scenery_tile_earth_bath_11_fire_mask", (byte) 125, kf.field_d, "");
           TextFieldValidator.field_k[0].normalizeCanvas();
           ij.field_e = new IndexedSprite[1];
-          ij.field_e[0] = TextFieldValidator.field_k[0].e();
+          ij.field_e[0] = TextFieldValidator.field_k[0].copy();
           ij.field_e[0].flipHorizontally();
           vc.field_b = ij.a("scenery_tile_alien_1", (byte) 107, kf.field_d, "");
           ij.field_d = ij.a("scenery_tile_alien_2", (byte) 103, kf.field_d, "");

@@ -206,7 +206,7 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(18, 0);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_String = pi.a(11713, nia.d(-31768));
+              var11_ref_String = pi.readSavedAppletSettings(11713, nia.d(-31768));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -292,7 +292,7 @@ final class DamageEffect extends EventEffect {
             } else {
               var9_ref_String = ig.field_m.readNullableString((byte) 56);
               if (var9_ref_String != null) {
-                hp.a(nia.d(param0 - 31753), var9_ref_String, 3);
+                hp.writeAppletSettingsCookie(nia.d(param0 - 31753), var9_ref_String, 3);
               }
             }
             vc.a((byte) -121);

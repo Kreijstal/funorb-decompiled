@@ -2156,6 +2156,22 @@
       "renamedSymbol": "M:WhirlpoolHasher.processBlock(I)V"
     },
     {
+      "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "writeAppletSettingsCookie",
+      "evidence": "Source-purpose review: Writes the launcher settings cookie with the applet’s cookie prefix, host and expiry.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V"
+    },
+    {
+      "symbol": "M:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "getCookieValue",
+      "evidence": "Source-purpose review: Returns the value of the cookie whose name matches the requested key.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:ah.a([BZI)V",
       "originalName": "a",
       "to": "finishDigest",
@@ -3060,6 +3076,14 @@
       "renamedSymbol": "M:WidgetFocusListener.onWidgetFocusChanged(ZBLUiWidget;)V"
     },
     {
+      "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+      "originalName": "a",
+      "to": "writeAppletSessionCookie",
+      "evidence": "Source-purpose review: Writes or expires the launcher’s session cookie using the applet’s cookie prefix and host.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V"
+    },
+    {
       "symbol": "M:da.a(ZZ)I",
       "originalName": "a",
       "to": "updateMembershipSlides",
@@ -3458,6 +3482,14 @@
       "evidence": "Source-purpose review: Encodes a UTF-16 code unit as a signed CP1252 byte for text hashes and byte-indexed glyph lookup. Crazy Crystals reads the game flag and branches on int 17176. The alternate branch clears field_a before any mapping. Retain all duplicated decisions and local lifetimes.",
       "confidence": "reviewed",
       "renamedSymbol": "M:dg.encodeCp1252Character(CI)B"
+    },
+    {
+      "symbol": "M:dg.a(ZI)V",
+      "originalName": "a",
+      "to": "setTargetFrameRate",
+      "evidence": "Source-purpose review: Sets the frame interval in nanoseconds from the requested frames per second.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:dg.setTargetFrameRate(ZI)V"
     },
     {
       "symbol": "M:dg.b(B)V",
@@ -8212,6 +8244,14 @@
       "renamedSymbol": "M:me.createAccountErrorResult(Ljava/lang/String;II)LAccountServiceResult;"
     },
     {
+      "symbol": "M:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "readSavedAppletSettings",
+      "evidence": "Source-purpose review: Reads the prefixed settings cookie or falls back to the applet’s settings parameter.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;"
+    },
+    {
       "symbol": "M:mf.b(B)I",
       "originalName": "b",
       "to": "getProgressPercent",
@@ -10324,6 +10364,14 @@
       "renamedSymbol": "M:qe.countPlayerApplications(IB)I"
     },
     {
+      "symbol": "M:qe.a(ILjava/applet/Applet;)V",
+      "originalName": "a",
+      "to": "reloadAppletPage",
+      "evidence": "Source-purpose review: Opens the reload page in the current browser frame and preserves the applet query string.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:qe.reloadAppletPage(ILjava/applet/Applet;)V"
+    },
+    {
       "symbol": "M:qf.e(B)V",
       "originalName": "e",
       "to": "clearDeclaredStaticReferences",
@@ -11218,6 +11266,14 @@
       "evidence": "Complete same-length allocation/copy wrapper and underlying byte-copy implementation reviewed. Wrapper false boolean guard returns null before checking input. Extraction wrong guard clears String before null/type checks. Clone arithmetic precedes length/allocation. Preserve original allocation/guard/exception ordering and byte identity.",
       "confidence": "reviewed",
       "renamedSymbol": "M:sm.copyBytes(I[B)[B"
+    },
+    {
+      "symbol": "M:sm.a(JB)Ljava/lang/String;",
+      "originalName": "a",
+      "to": "formatCookieExpiryDate",
+      "evidence": "Source-purpose review: Formats the timestamp in GMT for a browser cookie expiry.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:sm.formatCookieExpiryDate(JB)Ljava/lang/String;"
     },
     {
       "symbol": "M:sm.b(B)Ll;",
@@ -12482,6 +12538,14 @@
       "evidence": "Source-purpose review: Measures the supplied text in one of two bitmap fonts selected by the boolean argument.",
       "confidence": "reviewed",
       "renamedSymbol": "M:vm.measureSelectedFontTextWidth(BZLjava/lang/String;)I"
+    },
+    {
+      "symbol": "M:vn.a(Ljava/applet/Applet;B)V",
+      "originalName": "a",
+      "to": "openSupportPage",
+      "evidence": "Source-purpose review: Opens the relative support page in the browser’s top-level frame.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:vn.openSupportPage(Ljava/applet/Applet;B)V"
     },
     {
       "symbol": "M:vn.c(I)V",
@@ -50333,7 +50397,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#0",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#0",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#0",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -50344,7 +50408,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#1",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#1",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#1",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -50355,7 +50419,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#10",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#10",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#10",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -50366,7 +50430,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#11",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#11",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#11",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -50377,7 +50441,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#12",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#12",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#12",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -50388,7 +50452,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#13",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#13",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#13",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -50399,7 +50463,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#14",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#14",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#14",
       "originalName": "var5Lifetime2",
       "renamedName": "var5Lifetime2",
       "declaration": {
@@ -50410,7 +50474,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#15",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#15",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#15",
       "originalName": "var5Lifetime3",
       "renamedName": "var5Lifetime3",
       "declaration": {
@@ -50421,7 +50485,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#16",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#16",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#16",
       "originalName": "var5Lifetime4",
       "renamedName": "var5Lifetime4",
       "declaration": {
@@ -50432,7 +50496,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#17",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#17",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#17",
       "originalName": "var5Lifetime5",
       "renamedName": "var5Lifetime5",
       "declaration": {
@@ -50443,7 +50507,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#18",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#18",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#18",
       "originalName": "var5Lifetime6",
       "renamedName": "var5Lifetime6",
       "declaration": {
@@ -50454,7 +50518,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#19",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#19",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#19",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -50465,7 +50529,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#2",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#2",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#2",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -50476,7 +50540,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#20",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#20",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#20",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -50487,7 +50551,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#21",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#21",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#21",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -50498,7 +50562,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#22",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#22",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#22",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -50509,7 +50573,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#3",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#3",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#3",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -50520,7 +50584,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#4",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#4",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#4",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -50531,7 +50595,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#5",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#5",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -50542,7 +50606,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#6",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#6",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#6",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -50553,7 +50617,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#7",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#7",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#7",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -50564,7 +50628,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#8",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#8",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#8",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -50575,7 +50639,7 @@
     },
     {
       "symbol": "L:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#9",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#9",
+      "renamedSymbol": "L:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#9",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -51158,7 +51222,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -51169,7 +51233,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -51180,7 +51244,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#10",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#10",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#10",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -51191,7 +51255,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#11",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#11",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#11",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -51202,7 +51266,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#12",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#12",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#12",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -51213,7 +51277,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#13",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#13",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#13",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -51224,7 +51288,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#14",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#14",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#14",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -51235,7 +51299,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#15",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#15",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#15",
       "originalName": "var3_ref2",
       "renamedName": "var3_ref2",
       "declaration": {
@@ -51246,7 +51310,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#16",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#16",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#16",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -51257,7 +51321,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#17",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#17",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#17",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -51268,7 +51332,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#18",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#18",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#18",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -51279,7 +51343,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#19",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#19",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#19",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -51290,7 +51354,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -51301,7 +51365,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#3",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#3",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#3",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -51312,7 +51376,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#4",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#4",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#4",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -51323,7 +51387,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#5",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#5",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#5",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -51334,7 +51398,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#6",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#6",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#6",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -51345,7 +51409,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#7",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#7",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#7",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIn_14_0",
       "declaration": {
@@ -51356,7 +51420,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#8",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#8",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#8",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -51367,7 +51431,7 @@
     },
     {
       "symbol": "L:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#9",
-      "renamedSymbol": "L:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#9",
+      "renamedSymbol": "L:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#9",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -68549,7 +68613,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#0",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#0",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -68560,7 +68624,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#1",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#1",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -68571,7 +68635,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#10",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#10",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#10",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -68582,7 +68646,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#2",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#2",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -68593,7 +68657,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#3",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#3",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#3",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -68604,7 +68668,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#4",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#4",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#4",
       "originalName": "var5Lifetime2",
       "renamedName": "var5Lifetime2",
       "declaration": {
@@ -68615,7 +68679,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#5",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#5",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#5",
       "originalName": "var5Lifetime3",
       "renamedName": "var5Lifetime3",
       "declaration": {
@@ -68626,7 +68690,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#6",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#6",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#6",
       "originalName": "var5Lifetime4",
       "renamedName": "var5Lifetime4",
       "declaration": {
@@ -68637,7 +68701,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#7",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#7",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#7",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -68648,7 +68712,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#8",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#8",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#8",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -68659,7 +68723,7 @@
     },
     {
       "symbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#9",
-      "renamedSymbol": "L:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#9",
+      "renamedSymbol": "L:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#9",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -130919,7 +130983,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#0",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#0",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -130930,7 +130994,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#1",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#1",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -130941,7 +131005,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#10",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#10",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#10",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -130952,7 +131016,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#11",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#11",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#11",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -130963,7 +131027,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#12",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#12",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -130974,7 +131038,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#13",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#13",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#13",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -130985,7 +131049,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#14",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#14",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#14",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -130996,7 +131060,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#15",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#15",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -131007,7 +131071,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#16",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#16",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#16",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -131018,7 +131082,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#17",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#17",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#17",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -131029,7 +131093,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#18",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#18",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#18",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -131040,7 +131104,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#2",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#2",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -131051,7 +131115,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#3",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#3",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -131062,7 +131126,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#4",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#4",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#4",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -131073,7 +131137,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#5",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#5",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#5",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -131084,7 +131148,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#6",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#6",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#6",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -131095,7 +131159,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#7",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#7",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#7",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -131106,7 +131170,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#8",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#8",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#8",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -131117,7 +131181,7 @@
     },
     {
       "symbol": "L:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#9",
-      "renamedSymbol": "L:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#9",
+      "renamedSymbol": "L:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#9",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -156406,7 +156470,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -156417,7 +156481,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -156428,7 +156492,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#10",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#10",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#10",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -156439,7 +156503,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#11",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#11",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#11",
       "originalName": "var4Lifetime2",
       "renamedName": "var4Lifetime2",
       "declaration": {
@@ -156450,7 +156514,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#12",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#12",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -156461,7 +156525,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#13",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#13",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#13",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -156472,7 +156536,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#14",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#14",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#14",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -156483,7 +156547,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#15",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#15",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#15",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -156494,7 +156558,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#2",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#2",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#2",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -156505,7 +156569,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#3",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#3",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -156516,7 +156580,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#4",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#4",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -156527,7 +156591,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#5",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#5",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -156538,7 +156602,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#6",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#6",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#6",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -156549,7 +156613,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#7",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#7",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#7",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -156560,7 +156624,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#8",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#8",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#8",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -156571,7 +156635,7 @@
     },
     {
       "symbol": "L:qe.a(ILjava/applet/Applet;)V#9",
-      "renamedSymbol": "L:qe.a(ILjava/applet/Applet;)V#9",
+      "renamedSymbol": "L:qe.reloadAppletPage(ILjava/applet/Applet;)V#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -172279,7 +172343,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#0",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#0",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -172290,7 +172354,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#1",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#1",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#1",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -172301,7 +172365,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#2",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#2",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -172312,7 +172376,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#3",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#3",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -172323,7 +172387,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#4",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#4",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -172334,7 +172398,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#5",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#5",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -172345,7 +172409,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#6",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#6",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#6",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -172356,7 +172420,7 @@
     },
     {
       "symbol": "L:sm.a(JB)Ljava/lang/String;#7",
-      "renamedSymbol": "L:sm.a(JB)Ljava/lang/String;#7",
+      "renamedSymbol": "L:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#7",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -191012,7 +191076,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -191023,7 +191087,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -191034,7 +191098,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#10",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#10",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -191045,7 +191109,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#11",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#11",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -191056,7 +191120,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#2",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#2",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#2",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -191067,7 +191131,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#3",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#3",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#3",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -191078,7 +191142,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#4",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#4",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#4",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -191089,7 +191153,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#5",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#5",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -191100,7 +191164,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#6",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#6",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#6",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -191111,7 +191175,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#7",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#7",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#7",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -191122,7 +191186,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#8",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#8",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -191133,7 +191197,7 @@
     },
     {
       "symbol": "L:vn.a(Ljava/applet/Applet;B)V#9",
-      "renamedSymbol": "L:vn.a(Ljava/applet/Applet;B)V#9",
+      "renamedSymbol": "L:vn.openSupportPage(Ljava/applet/Applet;B)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -200516,9 +200580,9 @@
     },
     {
       "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
-      "renamedSymbol": "M:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+      "renamedSymbol": "M:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "writeAppletSettingsCookie",
       "declaration": {
         "file": "ah.java",
         "start": 20928,
@@ -200560,9 +200624,9 @@
     },
     {
       "symbol": "M:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
-      "renamedSymbol": "M:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
+      "renamedSymbol": "M:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "getCookieValue",
       "declaration": {
         "file": "ah.java",
         "start": 14448,
@@ -203750,9 +203814,9 @@
     },
     {
       "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
-      "renamedSymbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+      "renamedSymbol": "M:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "writeAppletSessionCookie",
       "declaration": {
         "file": "d.java",
         "start": 153,
@@ -204795,9 +204859,9 @@
     },
     {
       "symbol": "M:dg.a(ZI)V",
-      "renamedSymbol": "M:dg.a(ZI)V",
+      "renamedSymbol": "M:dg.setTargetFrameRate(ZI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setTargetFrameRate",
       "declaration": {
         "file": "dg.java",
         "start": 105,
@@ -217313,9 +217377,9 @@
     },
     {
       "symbol": "M:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;",
-      "renamedSymbol": "M:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;",
+      "renamedSymbol": "M:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "readSavedAppletSettings",
       "declaration": {
         "file": "mf.java",
         "start": 391,
@@ -223253,9 +223317,9 @@
     },
     {
       "symbol": "M:qe.a(ILjava/applet/Applet;)V",
-      "renamedSymbol": "M:qe.a(ILjava/applet/Applet;)V",
+      "renamedSymbol": "M:qe.reloadAppletPage(ILjava/applet/Applet;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "reloadAppletPage",
       "declaration": {
         "file": "qe.java",
         "start": 3505,
@@ -226520,9 +226584,9 @@
     },
     {
       "symbol": "M:sm.a(JB)Ljava/lang/String;",
-      "renamedSymbol": "M:sm.a(JB)Ljava/lang/String;",
+      "renamedSymbol": "M:sm.formatCookieExpiryDate(JB)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "formatCookieExpiryDate",
       "declaration": {
         "file": "sm.java",
         "start": 392,
@@ -230205,9 +230269,9 @@
     },
     {
       "symbol": "M:vn.a(Ljava/applet/Applet;B)V",
-      "renamedSymbol": "M:vn.a(Ljava/applet/Applet;B)V",
+      "renamedSymbol": "M:vn.openSupportPage(Ljava/applet/Applet;B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openSupportPage",
       "declaration": {
         "file": "vn.java",
         "start": 16826,
@@ -233582,7 +233646,7 @@
     },
     {
       "symbol": "P:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#0",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#0",
+      "renamedSymbol": "P:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -233593,7 +233657,7 @@
     },
     {
       "symbol": "P:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#1",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#1",
+      "renamedSymbol": "P:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -233604,7 +233668,7 @@
     },
     {
       "symbol": "P:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V#2",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ILjava/lang/String;Ljava/applet/Applet;)V#2",
+      "renamedSymbol": "P:WhirlpoolHasher.writeAppletSettingsCookie(ILjava/lang/String;Ljava/applet/Applet;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -233736,7 +233800,7 @@
     },
     {
       "symbol": "P:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
+      "renamedSymbol": "P:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -233747,7 +233811,7 @@
     },
     {
       "symbol": "P:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
+      "renamedSymbol": "P:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -233758,7 +233822,7 @@
     },
     {
       "symbol": "P:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
-      "renamedSymbol": "P:WhirlpoolHasher.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
+      "renamedSymbol": "P:WhirlpoolHasher.getCookieValue(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -241348,7 +241412,7 @@
     },
     {
       "symbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#0",
-      "renamedSymbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#0",
+      "renamedSymbol": "P:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -241359,7 +241423,7 @@
     },
     {
       "symbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#1",
-      "renamedSymbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#1",
+      "renamedSymbol": "P:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -241370,7 +241434,7 @@
     },
     {
       "symbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#2",
-      "renamedSymbol": "P:d.a(Ljava/applet/Applet;BLjava/lang/String;)V#2",
+      "renamedSymbol": "P:d.writeAppletSessionCookie(Ljava/applet/Applet;BLjava/lang/String;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -243801,7 +243865,7 @@
     },
     {
       "symbol": "P:dg.a(ZI)V#0",
-      "renamedSymbol": "P:dg.a(ZI)V#0",
+      "renamedSymbol": "P:dg.setTargetFrameRate(ZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -243812,7 +243876,7 @@
     },
     {
       "symbol": "P:dg.a(ZI)V#1",
-      "renamedSymbol": "P:dg.a(ZI)V#1",
+      "renamedSymbol": "P:dg.setTargetFrameRate(ZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -279309,7 +279373,7 @@
     },
     {
       "symbol": "P:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#0",
-      "renamedSymbol": "P:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#0",
+      "renamedSymbol": "P:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -279320,7 +279384,7 @@
     },
     {
       "symbol": "P:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;#1",
-      "renamedSymbol": "P:DiskArchiveRequest.a(Ljava/applet/Applet;I)Ljava/lang/String;#1",
+      "renamedSymbol": "P:DiskArchiveRequest.readSavedAppletSettings(Ljava/applet/Applet;I)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -293708,7 +293772,7 @@
     },
     {
       "symbol": "P:qe.a(ILjava/applet/Applet;)V#0",
-      "renamedSymbol": "P:qe.a(ILjava/applet/Applet;)V#0",
+      "renamedSymbol": "P:qe.reloadAppletPage(ILjava/applet/Applet;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -293719,7 +293783,7 @@
     },
     {
       "symbol": "P:qe.a(ILjava/applet/Applet;)V#1",
-      "renamedSymbol": "P:qe.a(ILjava/applet/Applet;)V#1",
+      "renamedSymbol": "P:qe.reloadAppletPage(ILjava/applet/Applet;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -301463,7 +301527,7 @@
     },
     {
       "symbol": "P:sm.a(JB)Ljava/lang/String;#0",
-      "renamedSymbol": "P:sm.a(JB)Ljava/lang/String;#0",
+      "renamedSymbol": "P:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301474,7 +301538,7 @@
     },
     {
       "symbol": "P:sm.a(JB)Ljava/lang/String;#1",
-      "renamedSymbol": "P:sm.a(JB)Ljava/lang/String;#1",
+      "renamedSymbol": "P:sm.formatCookieExpiryDate(JB)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -310791,7 +310855,7 @@
     },
     {
       "symbol": "P:vn.a(Ljava/applet/Applet;B)V#0",
-      "renamedSymbol": "P:vn.a(Ljava/applet/Applet;B)V#0",
+      "renamedSymbol": "P:vn.openSupportPage(Ljava/applet/Applet;B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -310802,7 +310866,7 @@
     },
     {
       "symbol": "P:vn.a(Ljava/applet/Applet;B)V#1",
-      "renamedSymbol": "P:vn.a(Ljava/applet/Applet;B)V#1",
+      "renamedSymbol": "P:vn.openSupportPage(Ljava/applet/Applet;B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -314821,7 +314885,7 @@
       "original": "CrazyCrystals.java",
       "renamed": "CrazyCrystals.java",
       "inputSha256": "a08d8042f0911171e4fb913fce01c42b4c66ebb601c47a17fe8740dcec639b80",
-      "outputSha256": "4802eaaae2c887ed7e490d0718404877c628af8afe8045c353bc02d6dd9367ca",
+      "outputSha256": "29ecc76a760d5e096ad28a8e2aaa94bedeabda73ad9a3bb226dd4279cc99e290",
       "edits": [
         {
           "start": 79,
@@ -322285,6 +322349,13 @@
           "renamed": "FullscreenStatusDialog"
         },
         {
+          "start": 64302,
+          "end": 64303,
+          "symbol": "M:dg.a(ZI)V",
+          "original": "a",
+          "renamed": "setTargetFrameRate"
+        },
+        {
           "start": 64410,
           "end": 64411,
           "symbol": "C:r",
@@ -322339,6 +322410,13 @@
           "symbol": "C:eb",
           "original": "eb",
           "renamed": "NetworkGameClient"
+        },
+        {
+          "start": 65590,
+          "end": 65591,
+          "symbol": "M:dg.a(ZI)V",
+          "original": "a",
+          "renamed": "setTargetFrameRate"
         },
         {
           "start": 65806,
@@ -322542,6 +322620,13 @@
           "symbol": "M:ja.a(Lvc;IIIII)V",
           "original": "a",
           "renamed": "requestReconnect"
+        },
+        {
+          "start": 70583,
+          "end": 70584,
+          "symbol": "M:dg.a(ZI)V",
+          "original": "a",
+          "renamed": "setTargetFrameRate"
         },
         {
           "start": 70656,
@@ -323489,7 +323574,7 @@
       "original": "ab.java",
       "renamed": "ModalDialog.java",
       "inputSha256": "48f341653ecdeedd4f963dd3ad3543f92c0f0cd1152667fede7e68afce972f21",
-      "outputSha256": "7a71036552af2f5b494167277b0ffa9c9f36bc163e3ab1885f0bee6a73e8a93f",
+      "outputSha256": "42504978563dcaec478a21a6045d62a04751651c732ec5ab2971af4e5ed7b25b",
       "edits": [
         {
           "start": 53,
@@ -323567,6 +323652,13 @@
           "symbol": "C:qm",
           "original": "qm",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 1693,
+          "end": 1694,
+          "symbol": "M:sm.a(JB)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatCookieExpiryDate"
         },
         {
           "start": 1698,
@@ -324804,7 +324896,7 @@
       "original": "ah.java",
       "renamed": "WhirlpoolHasher.java",
       "inputSha256": "27fefae26790033ffe301d68c54412febfdd5ac735ba362a4d930e1baea22895",
-      "outputSha256": "882ec26ac7c25ae93a180b5dd43d47546fbf4c10224e7df3c90b91f4ed8af0ae",
+      "outputSha256": "9a91afbb5e86093423008c91703e37ac250bff322b5b252f853f2760f5d2b0de",
       "edits": [
         {
           "start": 50,
@@ -325360,6 +325452,13 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 14448,
+          "end": 14449,
+          "symbol": "M:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "getCookieValue"
+        },
+        {
           "start": 15230,
           "end": 15232,
           "symbol": "C:hi",
@@ -325379,6 +325478,13 @@
           "symbol": "C:ah",
           "original": "ah",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 15362,
+          "end": 15363,
+          "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 16879,
@@ -325479,11 +325585,25 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 20928,
+          "end": 20929,
+          "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "writeAppletSettingsCookie"
+        },
+        {
           "start": 21842,
           "end": 21844,
           "symbol": "C:ah",
           "original": "ah",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 22394,
+          "end": 22395,
+          "symbol": "M:sm.a(JB)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatCookieExpiryDate"
         },
         {
           "start": 22399,
@@ -325540,7 +325660,7 @@
       "original": "ai.java",
       "renamed": "ai.java",
       "inputSha256": "0d1a4338d4c08bde48ff11be44ed37c9ab2f0989150e322bb8af0391dea832c0",
-      "outputSha256": "488248cef3babee25841b7360b4903cd4bf6f23bc6dbf320a61fd4c2c2d8b2cb",
+      "outputSha256": "627394a446abcd94043b952e74d8cfecec5d262b24dfdea39bba5a712fa3eb4f",
       "edits": [
         {
           "start": 106,
@@ -326054,6 +326174,13 @@
           "renamed": "DiskArchiveRequest"
         },
         {
+          "start": 10069,
+          "end": 10070,
+          "symbol": "M:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "readSavedAppletSettings"
+        },
+        {
           "start": 10224,
           "end": 10225,
           "symbol": "M:ng.b(Ljava/lang/String;B)V",
@@ -326423,6 +326550,13 @@
           "symbol": "C:ah",
           "original": "ah",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 13422,
+          "end": 13423,
+          "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 13575,
@@ -337816,7 +337950,7 @@
       "original": "d.java",
       "renamed": "d.java",
       "inputSha256": "b8fa97161dec7a3cd6524a98b05a6fa58cfe991acaf3eaa14e641d1713e9111f",
-      "outputSha256": "db10dba26297eb60bf07d54ce199fda8a582ad94b356b54a4ba23f723d05be26",
+      "outputSha256": "01a1953e5bdb5cbf9b1ec677205d397dc14620766f4ccbba155f7ca8320d3fa2",
       "edits": [
         {
           "start": 65,
@@ -337831,6 +337965,13 @@
           "symbol": "C:dl",
           "original": "dl",
           "renamed": "RgbSprite"
+        },
+        {
+          "start": 153,
+          "end": 154,
+          "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 990,
@@ -337859,6 +338000,13 @@
           "symbol": "M:qm.a(BII)V",
           "original": "a",
           "renamed": "drawAllLayers"
+        },
+        {
+          "start": 2067,
+          "end": 2068,
+          "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 2176,
@@ -342282,8 +342430,15 @@
       "original": "dg.java",
       "renamed": "dg.java",
       "inputSha256": "e87d3c3b7fb907edc8cf91d3725e0feec8205e7c165f5177e123a1b3913690ab",
-      "outputSha256": "d40f81af5ab820180c5e7f8816e9248ddde907ca3d74e6a90a834235a529e5d8",
+      "outputSha256": "725336dec25a980ec5edee8202215dab2330798fa94de2703e1583519bbe21b9",
       "edits": [
+        {
+          "start": 105,
+          "end": 106,
+          "symbol": "M:dg.a(ZI)V",
+          "original": "a",
+          "renamed": "setTargetFrameRate"
+        },
         {
           "start": 145,
           "end": 146,
@@ -349095,7 +349250,7 @@
       "original": "eb.java",
       "renamed": "NetworkGameClient.java",
       "inputSha256": "b8838ff8722b9577664381bd7da2f1776cacaea9bd6f606b98eb4be167d94ec0",
-      "outputSha256": "5d2cf1504b5ed0f9f34e3ce360ba209b3a561e22aa68143d25b0f75ecea120ee",
+      "outputSha256": "92cb61840f2f7ca8968d4c632df672e67b428e1f5ff186c128636427e5724e54",
       "edits": [
         {
           "start": 53,
@@ -349406,11 +349561,25 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 6470,
+          "end": 6471,
+          "symbol": "M:vn.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openSupportPage"
+        },
+        {
           "start": 6565,
           "end": 6566,
           "symbol": "M:md.d(II)V",
           "original": "d",
           "renamed": "writeCipheredByte"
+        },
+        {
+          "start": 6641,
+          "end": 6642,
+          "symbol": "M:qe.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 6740,
@@ -350321,6 +350490,13 @@
           "symbol": "C:hn",
           "original": "hn",
           "renamed": "EmailFormatValidator"
+        },
+        {
+          "start": 23961,
+          "end": 23962,
+          "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "writeAppletSessionCookie"
         },
         {
           "start": 24021,
@@ -373105,7 +373281,7 @@
       "original": "jj.java",
       "renamed": "jj.java",
       "inputSha256": "957c424c6e5d36f8a9bebcfe7f310b5b33b860604a3e46f3c09e10ba1c1b0378",
-      "outputSha256": "2813f15f0f8d12c33039b43cdf13d09713803791e25a0d68d264d8c39614c1ea",
+      "outputSha256": "7df027c6b1d59c948f5311685103dbece7d6d72c5527c573b1bd306dfb63a48a",
       "edits": [
         {
           "start": 113,
@@ -373554,6 +373730,13 @@
           "symbol": "C:ah",
           "original": "ah",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 5757,
+          "end": 5758,
+          "symbol": "M:ah.a(ILjava/lang/String;Ljava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "writeAppletSettingsCookie"
         },
         {
           "start": 5859,
@@ -379141,7 +379324,7 @@
       "original": "kl.java",
       "renamed": "ProgressDialog.java",
       "inputSha256": "169b15c41be349f9c08c144dc8219941a2032ad1f769e2ce0e51d518d64a94cf",
-      "outputSha256": "35504fa9cca27c7626468b60621731fc4b75f7e0a512c628feaf2d3375735f57",
+      "outputSha256": "daaf8c69180568848d1f3c873fa06caaca2a8f9910dce14a6b9c54a327759fee",
       "edits": [
         {
           "start": 50,
@@ -379221,6 +379404,13 @@
           "renamed": "resetStaticState"
         },
         {
+          "start": 1297,
+          "end": 1298,
+          "symbol": "M:d.a(Ljava/applet/Applet;BLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "writeAppletSessionCookie"
+        },
+        {
           "start": 1366,
           "end": 1368,
           "symbol": "C:kl",
@@ -379233,6 +379423,13 @@
           "symbol": "M:kl.h(B)V",
           "original": "h",
           "renamed": "resetStaticState"
+        },
+        {
+          "start": 1410,
+          "end": 1411,
+          "symbol": "M:qe.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 1497,
@@ -387345,7 +387542,7 @@
       "original": "mf.java",
       "renamed": "DiskArchiveRequest.java",
       "inputSha256": "8a0a2b687cf9b63080c69d9708250252f934f265e897647bb80d86a9ed33bfd0",
-      "outputSha256": "18b0769b903737f6226b43bf9e23999fd39afdb293989297c9a598fd63b5bb22",
+      "outputSha256": "0ff9083a189e6409290c8b940d2a6dadc03b1b89c70a68bf5b9f840d3163c3ae",
       "edits": [
         {
           "start": 50,
@@ -387374,6 +387571,13 @@
           "symbol": "M:mf.e(I)[B",
           "original": "e",
           "renamed": "getData"
+        },
+        {
+          "start": 391,
+          "end": 392,
+          "symbol": "M:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "readSavedAppletSettings"
         },
         {
           "start": 1182,
@@ -415158,7 +415362,7 @@
       "original": "qe.java",
       "renamed": "qe.java",
       "inputSha256": "fafc9d5f93a01dd1c474ab9b25f802f078b2268672e38d9930e20e876d7b4ba7",
-      "outputSha256": "fcd1842434e5a9a9e5afbb4c37535849ec0c672d0eef699d0b2843e24317342e",
+      "outputSha256": "6d6bbf27a4790089dfed89681f9bfcf0d2f254d626f1a911cffc5bd96d9b2254",
       "edits": [
         {
           "start": 80,
@@ -415175,6 +415379,13 @@
           "renamed": "ModalDialogHost"
         },
         {
+          "start": 358,
+          "end": 359,
+          "symbol": "M:qe.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "reloadAppletPage"
+        },
+        {
           "start": 3087,
           "end": 3088,
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
@@ -415187,6 +415398,13 @@
           "symbol": "M:qe.a(IB)I",
           "original": "a",
           "renamed": "countPlayerApplications"
+        },
+        {
+          "start": 3505,
+          "end": 3506,
+          "symbol": "M:qe.a(ILjava/applet/Applet;)V",
+          "original": "a",
+          "renamed": "reloadAppletPage"
         },
         {
           "start": 5366,
@@ -418588,7 +418806,7 @@
       "original": "r.java",
       "renamed": "LevelLostScene.java",
       "inputSha256": "20efd6fa181e71eb872c3de2f5eb8f7e8cab718a1ef109fc99473ed6310e4c9d",
-      "outputSha256": "8e54dd0fdb374950f15b52459db14ce231c6bd97f3452a1ae8706388606395a6",
+      "outputSha256": "80740d88de237d780bee22e5a2134e92c9ef8691f2afd5664b3d45bc7fe46700",
       "edits": [
         {
           "start": 50,
@@ -418708,6 +418926,13 @@
           "symbol": "M:r.<init>()V",
           "original": "r",
           "renamed": "LevelLostScene"
+        },
+        {
+          "start": 3121,
+          "end": 3122,
+          "symbol": "M:dg.a(ZI)V",
+          "original": "a",
+          "renamed": "setTargetFrameRate"
         },
         {
           "start": 3143,
@@ -427145,7 +427370,7 @@
       "original": "sm.java",
       "renamed": "sm.java",
       "inputSha256": "167c125c7416e57d46d79d8c293e2e4888b11740e306b96db59461ee3c5b25cc",
-      "outputSha256": "bc18fb9edbc89385c43e98e7aeb4852a3aa4d89f53b6fe68bc43d5e34502482c",
+      "outputSha256": "3f4e8073f075e1c488b16a4438babb85b8f578639b99dcb47920557fee9ab056",
       "edits": [
         {
           "start": 82,
@@ -427160,6 +427385,13 @@
           "symbol": "M:sm.b(I)V",
           "original": "b",
           "renamed": "resetStaticState"
+        },
+        {
+          "start": 392,
+          "end": 393,
+          "symbol": "M:sm.a(JB)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "formatCookieExpiryDate"
         },
         {
           "start": 588,
@@ -429923,7 +430155,7 @@
       "original": "tf.java",
       "renamed": "tf.java",
       "inputSha256": "3f23fa76a442146d514d84c7dd8a5b6a34eb82e51d67628b4cf0e34f8251988c",
-      "outputSha256": "8b2a1df0653aa304204d8bb82672c810cc97e8fe5cbe46f08c465142cb91701b",
+      "outputSha256": "260cbbcd8737de04bf7500607925e6f163e6159727035acdcfe79b9003e520e4",
       "edits": [
         {
           "start": 741,
@@ -430204,6 +430436,13 @@
           "symbol": "C:mf",
           "original": "mf",
           "renamed": "DiskArchiveRequest"
+        },
+        {
+          "start": 3377,
+          "end": 3378,
+          "symbol": "M:mf.a(Ljava/applet/Applet;I)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "readSavedAppletSettings"
         },
         {
           "start": 3571,
@@ -437432,7 +437671,7 @@
       "original": "ua.java",
       "renamed": "ua.java",
       "inputSha256": "29449dbbd70b252be03302af8408009a0fe4e5f65aef69806bf94064bb958362",
-      "outputSha256": "1a689f7de94072eb40db31bae21343832134c5c8760ae4d7bce502b655c78b36",
+      "outputSha256": "90ee4ccaecc04c2e58eb3b826b7f91eadcb9c954bee4f2968a5ece1289ecee84",
       "edits": [
         {
           "start": 685,
@@ -437440,6 +437679,13 @@
           "symbol": "C:ah",
           "original": "ah",
           "renamed": "WhirlpoolHasher"
+        },
+        {
+          "start": 688,
+          "end": 689,
+          "symbol": "M:ah.a(ZLjava/applet/Applet;Ljava/lang/String;)Ljava/lang/String;",
+          "original": "a",
+          "renamed": "getCookieValue"
         },
         {
           "start": 1853,
@@ -445269,7 +445515,7 @@
       "original": "vn.java",
       "renamed": "vn.java",
       "inputSha256": "4a6e432fb900c395d76c0bddd96857c8a3a256c5340c1f1d0bb1e60f8ab1efc2",
-      "outputSha256": "ef95f9b7cc8534804335f6b6af9a90fb8f776d06073b432e8c66c7781e759315",
+      "outputSha256": "303f545efd69bf4b40743f06fc9c900220ace5b645c4e8b4bc812a6de5c4ac27",
       "edits": [
         {
           "start": 789,
@@ -445860,6 +446106,13 @@
           "symbol": "M:dn.a(Ljava/lang/Throwable;Ljava/lang/String;)Lub;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 16826,
+          "end": 16827,
+          "symbol": "M:vn.a(Ljava/applet/Applet;B)V",
+          "original": "a",
+          "renamed": "openSupportPage"
         },
         {
           "start": 18238,
@@ -452441,10 +452694,10 @@
       "commit": "67141d635b7060c02e01505325a82243446974c0",
       "subdirectory": "games/crazycrystals"
     },
-    "rulesSha256": "8df01df949fd3d90c2820acaeef01c0276541f450ce285365fb3643a89c7d951",
+    "rulesSha256": "f6964053386bb14e73cb0c13171d3a5252a0d222980653c9ee69d44a82286fd1",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
-    "outputTreeSha256": "d94fe56007b6b086fa5f3f98170c158382d3c15c5cd039d6e004254581e267a5",
+    "outputTreeSha256": "dc3371dbb0fba7955739451d7c32518288390a462e79640be01e0d36cfacf72d",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

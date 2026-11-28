@@ -32,7 +32,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_y.field_j = aa.field_c;
         this.field_E.field_j = ProgressDialog.field_V;
         this.field_F.field_j = GameApplet.field_g;
-        this.field_x.field_j = gb.field_b;
+        this.field_x.field_j = AppletSessionCookieWriter.field_b;
         this.field_C.field_j = wj.field_l;
         this.field_w.field_j = ia.field_l;
         this.field_J.setFieldValidator(-86, new AccountNameAvailabilityValidator(this.field_J));
@@ -59,7 +59,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(66, this.field_E, 20, "", 170, SecondaryNodeDeque.field_i, var3) + 5);
         var3 = var3 + this.addLabeledField(170, 101, DialogMessagePane.field_y, this.field_F, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_x, 170, 35, ContextualRuntimeException.field_d, var3, BoundedRandomAccessFile.field_a));
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_J, 170, 35, ResizableModalDialog.field_O, var3, rd.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_J, 170, 35, ResizableModalDialog.field_O, var3, StartupMenuSupport.field_b));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, 818340513, StripedProgressWidget.field_A, var3, this.field_C);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_l, 25, this.field_w, true, -120 + this.field_l, 5, MenuSelectionInput.field_i, 11579568, ArchiveNetworkClient.field_o);
         this.addChild((UiWidget) (var4), (byte) -105);

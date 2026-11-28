@@ -210,7 +210,7 @@ abstract class TextLayout {
               }
               fb.field_p = false;
               if (var6 != null) {
-                MouseWheelInput.a(var6, -11971, RichTextLayout.c(-14047));
+                MouseWheelInput.writeAppletSettingsCookie(var6, -11971, RichTextLayout.c(-14047));
               }
               if (0 >= jd.field_c &&
                 !jl.field_c) {

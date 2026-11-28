@@ -9,7 +9,7 @@ class fh extends DefaultTextWidgetRenderer {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_p, -1, 2147483647, false);
     }
 
-    final static String a(String param0, java.applet.Applet param1, byte param2) {
+    final static String getCookieValue(String param0, java.applet.Applet param1, byte param2) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -84,7 +84,7 @@ class fh extends DefaultTextWidgetRenderer {
           var6 = (dg) (MatchingFieldValidator.field_k.beginForward(-3905));
           if (param1 != 8100) {
             var4 = (java.applet.Applet) null;
-            fh.a((String) null, (java.applet.Applet) null, (byte) -52);
+            fh.getCookieValue((String) null, (java.applet.Applet) null, (byte) -52);
           }
           while (var6 != null) {
             DraggableWidgetContainer.a((byte) 69, var6, param0);

@@ -241,7 +241,7 @@ final class ki extends DualLinkNode {
             var6 = var6 | 16;
           }
           SectorCacheStore.field_c.writeByte(var6, -49152);
-          var7 = lc.a(ii.a(false), (byte) -89);
+          var7 = lc.readSavedAppletSettings(ii.a(false), (byte) -89);
           if (var7 == null) {
             var7 = "";
           }

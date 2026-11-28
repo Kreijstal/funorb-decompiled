@@ -12,7 +12,7 @@ final class lj {
     static String field_d;
     static String field_f;
 
-    final static void a(String param0, int param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(String param0, int param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -49,7 +49,7 @@ final class lj {
               if (0 == param0.length()) {
                 var6Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var6Lifetime6 = var8 + "; Expires=" + ge.a((byte) -36, dd.correctedCurrentTimeMillis(88) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var6Lifetime6 = var8 + "; Expires=" + ge.formatCookieExpiryDate((byte) -36, dd.correctedCurrentTimeMillis(88) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var6Lifetime6 + "\"", param2, 790);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -87,7 +87,7 @@ final class lj {
         jh.field_b.field_p = 0;
         if (param0 != -30294) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          lj.a((String) null, -127, (java.applet.Applet) null);
+          lj.writeAppletSettingsCookie((String) null, -127, (java.applet.Applet) null);
         }
         jh.field_b.field_d = 0;
     }

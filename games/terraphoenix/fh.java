@@ -283,7 +283,7 @@ final class fh {
         SoftwareRasterizer.fillRectangleAlpha(param1, param2, param6, param5, param0, param3);
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         dm.field_f = 1000000000L / (long)param1;
         if (param0 <= 58) {
           fh.resetStaticState((byte) 46);

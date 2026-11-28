@@ -13,7 +13,7 @@ final class gh extends IntrusiveNode {
     final static void d(int param0) {
         cf var1 = (cf) (mh.field_e.beginForward((byte) -95));
         if (var1 == null) {
-          pc.a(1);
+          NamedSpriteLoader.closeGameConnection(1);
           return;
         }
         BitPacketBuffer var2 = WordLanguage.field_l;

@@ -125,7 +125,7 @@ abstract class ArchiveNetworkClient {
         return this.getPrefetchRequestCount(-88) >= 20 ? true : false;
     }
 
-    final static String a(int param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(int param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;

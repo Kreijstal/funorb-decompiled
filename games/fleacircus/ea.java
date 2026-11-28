@@ -6,7 +6,7 @@ final class ea {
     static int field_a;
     static wd field_b;
 
-    final static void a(int param0, java.applet.Applet param1, String param2) {
+    final static void writeAppletSettingsCookie(int param0, java.applet.Applet param1, String param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -36,7 +36,7 @@ final class ea {
               if (0 == param2.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + wd.a((byte) -116, lj.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + wd.formatCookieExpiryDate((byte) -116, lj.correctedCurrentTimeMillis((byte) -75) + 94608000000L) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", -28924, param1);
             } catch (Throwable throwable) {
@@ -93,7 +93,7 @@ final class ea {
           Object[] var5 = null;
           if (param0 != 8216) {
             var4 = (String) null;
-            ea.a(50, (java.applet.Applet) null, (String) null);
+            ea.writeAppletSettingsCookie(50, (java.applet.Applet) null, (String) null);
           }
           try {
             var1 = Runtime.class.getMethod("maxMemory", new Class[]{});

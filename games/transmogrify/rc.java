@@ -92,7 +92,7 @@ final class rc {
           if (mg.field_d &&
             null != MouseInputHandler.field_c.field_n) {
             if (sg.field_p != null) {
-              sg.field_p.d(1);
+              sg.field_p.recycleTile(1);
             }
             sg.field_p = NodeHashTableIterator.a(de.field_d, 1, MouseInputHandler.field_c, (byte) 36, MouseInputHandler.field_c.field_n.charAt(1));
             var2 = sg.field_p;

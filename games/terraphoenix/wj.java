@@ -189,7 +189,7 @@ final class wj {
               }
               RichTextWidget.field_Q = false;
               if (var6 != null) {
-                hk.a(var6, (byte) 3, dg.a(false));
+                hk.writeAppletSettingsCookie(var6, (byte) 3, dg.a(false));
               }
               if (0 >= me.field_o &&
                 !ProgressMessageDialog.field_gb) {

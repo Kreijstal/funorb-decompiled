@@ -64,12 +64,12 @@ final class mc extends IntrusiveNode {
     final static boolean b(int param0) {
         if (param0 <= 115) {
           field_k = (k) null;
-          return mc.a(2126, ip.a(9));
+          return mc.isAppletStartupMarkerSet(2126, ip.a(9));
         }
-        return mc.a(2126, ip.a(9));
+        return mc.isAppletStartupMarkerSet(2126, ip.a(9));
     }
 
-    private final static boolean a(int param0, java.applet.Applet param1) {
+    private final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;

@@ -76,7 +76,7 @@ final class TileEffectAnimation extends AnimationNode {
             var6 = var6 | 16;
           }
           StandardContentDialog.field_fb.writeByte(var6, 0);
-          var7 = pi.a(11713, nia.d(param1 - 31768));
+          var7 = pi.readSavedAppletSettings(11713, nia.d(param1 - 31768));
           if (var7 == null) {
             var7 = "";
           }

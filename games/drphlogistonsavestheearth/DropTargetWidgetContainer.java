@@ -463,7 +463,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param2 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + bf.a(param2 * 1000L + la.correctedCurrentTimeMillis(false), (byte) -29) + "; Max-Age=" + param2;
+                var7Lifetime4 = var9 + "; Expires=" + bf.formatCookieExpiryDate(param2 * 1000L + la.correctedCurrentTimeMillis(false), (byte) -29) + "; Max-Age=" + param2;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }

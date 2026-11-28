@@ -188,7 +188,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               }
               kg.field_f = false;
               if (var6 != null) {
-                dh.a(-19136, var6, CachedArchiveSource.b((byte) 77));
+                dh.writeAppletSettingsCookie(-19136, var6, CachedArchiveSource.b((byte) 77));
               }
               if (SocketConnector.field_d <= 0 &&
                 !IndexedSpriteState.field_i) {

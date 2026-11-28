@@ -58,7 +58,7 @@ final class ka {
         return -1;
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openSupportPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException var2_ref = null;

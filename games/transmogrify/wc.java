@@ -109,7 +109,7 @@ final class wc {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  pc.a(1);
+                  NamedSpriteLoader.closeGameConnection(1);
                   MusicPatchPcmStream.field_k = false;
                   stackIn_31_0 = var7;
                   return stackIn_31_0;
@@ -156,26 +156,26 @@ final class wc {
               InteractiveWidget.field_z = FullscreenStatusDialog.field_Q;
               if (FullscreenStatusDialog.field_V.a(-184) != wh.field_I) {
                 if (FullscreenStatusDialog.field_V.a(-184) == ValidatedTextField.field_G) {
-                  of.field_f.a(ha.b(101), 0);
+                  of.field_f.a(AppletHostLookup.getActiveApplet(101), 0);
                 }
               } else {
-                aa.field_d.a(ha.b(95), 0);
+                aa.field_d.a(AppletHostLookup.getActiveApplet(95), 0);
               }
               MusicPatchPcmStream.field_k = false;
               if (var7_ref_String != null) {
-                v.a(0, var7_ref_String, ha.b(121));
+                v.writeAppletSettingsCookie(0, var7_ref_String, AppletHostLookup.getActiveApplet(121));
               }
               if (0 >= wj.field_o &&
                 !ArchiveIndex.field_g) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(ha.b(87), false, "unzap");
+                  JavaScriptBridge.callWithoutArguments(AppletHostLookup.getActiveApplet(87), false, "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var9_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{tl.a(11468, ac.field_j)}, ha.b(106));
+                  JavaScriptBridge.callWithArguments(22102, "zap", new Object[]{tl.a(11468, ac.field_j)}, AppletHostLookup.getActiveApplet(106));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -194,7 +194,7 @@ final class wc {
             }
             if (aa.field_e == InteractiveWidget.field_z &&
               GameKeyHandler.a(0)) {
-              pc.a(1);
+              NamedSpriteLoader.closeGameConnection(1);
               if (DebouncedFieldValidator.field_e == 7 &&
                 !MusicPatchPcmStream.field_k) {
                 MusicPatchPcmStream.field_k = true;
@@ -214,7 +214,7 @@ final class wc {
                 if (mc.b(true) <= 30000L) {
                   Transmogrify.field_B = bd.field_s;
                 } else {
-                  Transmogrify.field_B = ng.field_h;
+                  Transmogrify.field_B = LoadingCanvasPresenter.field_h;
                 }
                 MusicPatchPcmStream.field_k = false;
                 stackIn_92_0 = 3;
@@ -345,7 +345,7 @@ final class wc {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ng var3 = null;
+        LoadingCanvasPresenter var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -369,16 +369,16 @@ final class wc {
           var14 = WordLanguage.field_l;
           var16 = var14;
           var2 = var16.readUnsignedByte((byte) 108);
-          var3 = (ng) (NanoFrameTimer.field_o.beginForward((byte) -95));
+          var3 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.beginForward((byte) -95));
           while (var3 != null) {
             if (var2 != var3.field_m) {
-              var3 = (ng) (NanoFrameTimer.field_o.nextForward(true));
+              var3 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.nextForward(true));
               continue;
             }
             break;
           }
           if (var3 == null) {
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
             return;
           }
           var5 = -102 % ((77 - param0) / 39);

@@ -84,7 +84,7 @@ final class wb {
             var6 = var6 | 16;
           }
           CursorNodeHashTable.field_a.writeByte(124, var6);
-          var7 = pa.a(ii.b(false), 59);
+          var7 = pa.readSavedAppletSettings(ii.b(false), 59);
           if (null == var7) {
             var7 = "";
           }

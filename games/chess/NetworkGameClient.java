@@ -622,7 +622,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -109) {
           this.field_n = true;
         }
-        qa.a((byte) 26, var2, ArrayWidgetContainer.i(param0 ^ -62));
+        qa.writeAppletSessionCookie((byte) 26, var2, ArrayWidgetContainer.i(param0 ^ -62));
     }
 
     final void initializeFramework(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7) {
@@ -743,13 +743,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             gh.a(ArrayWidgetContainer.i(81), -161);
           }
           if (var4 == 9) {
-            le.a(126, ArrayWidgetContainer.i(81));
+            le.openSupportPage(126, ArrayWidgetContainer.i(81));
           }
           if (var4 == 10) {
             EditableTextField.field_U.writeCipheredByte(17, -93);
           }
           if (var4 == 11) {
-            jd.a((byte) -117, ArrayWidgetContainer.i(81));
+            jd.reloadAppletPage((byte) -117, ArrayWidgetContainer.i(81));
           }
           if (12 == var4) {
             sg.a(ArrayWidgetContainer.i(81), (byte) 125, ChessMatchSession.g(115));

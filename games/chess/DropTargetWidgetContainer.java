@@ -266,7 +266,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
               DirectByteStorage.field_f = false;
               if (var7_ref_String != null) {
-                aa.a(ArrayWidgetContainer.i(81), -1, var7_ref_String);
+                aa.writeAppletSettingsCookie(ArrayWidgetContainer.i(81), -1, var7_ref_String);
               }
               if (cl.field_d <= 0 &&
                 !j.field_u) {

@@ -541,7 +541,7 @@ final class ka extends IntrusiveNode {
         od.b(128, 4);
     }
 
-    final static String a(long param0, int param1) {
+    final static String formatCookieExpiryDate(long param0, int param1) {
         ne.field_b.setTime(new Date(param0));
         int var3 = ne.field_b.get(7);
         int var4 = ne.field_b.get(5);

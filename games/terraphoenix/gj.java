@@ -86,7 +86,7 @@ final class gj {
             var6 = var6 | 16;
           }
           TextFieldValidator.field_l.writeByte(var6, -112);
-          var7 = kf.a(-95, dg.a(false));
+          var7 = kf.readSavedAppletSettings(-95, dg.a(false));
           if (var7 == null) {
             var7 = "";
           }

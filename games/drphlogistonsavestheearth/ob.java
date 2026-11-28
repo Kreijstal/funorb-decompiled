@@ -52,7 +52,7 @@ final class ob {
         }
     }
 
-    final static String a(byte param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(byte param0, java.applet.Applet param1) {
         try {
           int var6 = 0;
           String var3 = null;
@@ -76,7 +76,7 @@ final class ob {
             try {
               if (param0 <= 73) {
                 var9 = (java.applet.Applet) null;
-                ob.a((byte) -24, (java.applet.Applet) null);
+                ob.readSavedAppletSettings((byte) -24, (java.applet.Applet) null);
               }
               var10 = param1.getParameter("cookieprefix");
               var3 = var10 + "settings";

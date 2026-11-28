@@ -64,7 +64,7 @@ abstract class SessionGameApplet extends GameApplet {
                                 return;
                               }
                               d.a((Throwable) null, -110, "MGS1: " + ProgressMessageDialog.q(48));
-                              pc.a(1);
+                              NamedSpriteLoader.closeGameConnection(1);
                               return;
                             }
                             stackIn_28_0 = (var2 == 12);
@@ -92,7 +92,7 @@ abstract class SessionGameApplet extends GameApplet {
           return;
         }
         d.a((Throwable) null, 73, "MGS2: " + ProgressMessageDialog.q(48));
-        pc.a(1);
+        NamedSpriteLoader.closeGameConnection(1);
         return;
     }
 
@@ -117,7 +117,7 @@ abstract class SessionGameApplet extends GameApplet {
             this.showErrorPage((byte) -95, "reconnect");
           }
           je.a(-11);
-          gb.a(var2, -89, Transmogrify.field_B);
+          AppletSessionCookieWriter.showLoginFailure(var2, -89, Transmogrify.field_B);
           wi.field_p = true;
           qf.field_b = lk.correctedCurrentTimeMillis(0) + 15000L;
           if (param0 == 54) {
@@ -173,7 +173,7 @@ abstract class SessionGameApplet extends GameApplet {
         wh.e((byte) -42);
         ga.field_a = MusicPatchEnvelope.createMouseWheelInput(1);
         RasterBuffer.a(AchievementNotice.field_k, 13861);
-        rd.field_a = param4;
+        StartupMenuSupport.field_a = param4;
         ic.field_a = param5;
         ArchiveNetworkClient.field_q = param3;
         q.field_d = param0;
@@ -426,7 +426,7 @@ abstract class SessionGameApplet extends GameApplet {
         if (param0 != 10017) {
           this.field_p = -31;
         }
-        if (!rd.b(70) &&
+        if (!StartupMenuSupport.shouldKeepAccountMenuOpen(70) &&
           11 != AlphaWidgetContainer.field_y) {
           NanoFrameTimer.d(param0 ^ 10019);
         }
@@ -439,9 +439,9 @@ abstract class SessionGameApplet extends GameApplet {
             !(il.b((byte) -20) <= var3) &&
             !(var3 >= UiWidget.d(param0 ^ -30510))) {
             this.field_t = false;
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
             je.a(-11);
-            gb.a(2, 88, IndexedSpriteState.field_a);
+            AppletSessionCookieWriter.showLoginFailure(2, 88, IndexedSpriteState.field_a);
             IndexedSpriteState.clearDeclaredStaticReferences(true);
             wi.field_p = true;
             qf.field_b = 15000L + lk.correctedCurrentTimeMillis(param0 - 10017);
@@ -469,19 +469,19 @@ abstract class SessionGameApplet extends GameApplet {
             if (10 <= AlphaWidgetContainer.field_y) {
               je.a(-11);
               if (3 == tb.field_a) {
-                gb.a(256, -102, uc.field_e);
+                AppletSessionCookieWriter.showLoginFailure(256, -102, uc.field_e);
               } else {
                 if (tb.field_a == 4) {
-                  gb.a(256, 39, il.field_b);
+                  AppletSessionCookieWriter.showLoginFailure(256, 39, il.field_b);
                 } else {
                   if (2 != tb.field_a) {
                     if (5 != tb.field_a) {
-                      gb.a(256, -89, BitPacketBuffer.field_o);
+                      AppletSessionCookieWriter.showLoginFailure(256, -89, BitPacketBuffer.field_o);
                     } else {
-                      gb.a(5, -115, ta.field_g);
+                      AppletSessionCookieWriter.showLoginFailure(5, -115, ta.field_g);
                     }
                   } else {
-                    gb.a(256, param0 - 10103, ub.field_b);
+                    AppletSessionCookieWriter.showLoginFailure(256, param0 - 10103, ub.field_b);
                   }
                 }
               }
@@ -523,7 +523,7 @@ abstract class SessionGameApplet extends GameApplet {
           DropTargetWidgetContainer.field_A = false;
         }
         if (0 == ResizableModalDialog.field_L &&
-          LetterTile.e(31)) {
+          LetterTile.isMasterIndexReady(31)) {
           ResizableModalDialog.field_L = 1;
         }
         if (ResizableModalDialog.field_L == 1) {
@@ -532,7 +532,7 @@ abstract class SessionGameApplet extends GameApplet {
           }
           RasterBuffer.field_c = SocketConnector.a(true, (byte) 77, 1, ic.field_a, false);
           wi.field_e = SocketConnector.a(true, (byte) 77, 1, q.field_d, false);
-          DelayedPcmStream.field_n = SocketConnector.a(true, (byte) 77, 1, rd.field_a, false);
+          DelayedPcmStream.field_n = SocketConnector.a(true, (byte) 77, 1, StartupMenuSupport.field_a, false);
           AccountNameAvailabilityValidator.field_k = RasterBuffer.field_c;
           ResizableModalDialog.field_L = 2;
           field_y = wi.field_e;
@@ -544,7 +544,7 @@ abstract class SessionGameApplet extends GameApplet {
               if (hg.field_a.tryLoadGroupByName((byte) 117, "")) {
                 ContextualRuntimeException.loadSharedInterfaceText(7, hg.field_a);
                 hg.field_a = null;
-                ArchiveIndex.b(-6491);
+                ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
               }
             } else {
               hg.field_a = null;
@@ -577,12 +577,12 @@ abstract class SessionGameApplet extends GameApplet {
             lf.field_d = kh.a((byte) 91);
             SocketArchiveNetworkClient.field_u = hg.b(param0 ^ 10017);
           }
-          WordDictionary.a(lf.field_d, SocketArchiveNetworkClient.field_u, 22313, DelayedPcmStream.field_n);
+          WordDictionary.initializeStartupLogo(lf.field_d, SocketArchiveNetworkClient.field_u, 22313, DelayedPcmStream.field_n);
           wi.field_e = null;
           RasterBuffer.field_c = null;
           DelayedPcmStream.field_n = null;
           gh.a((java.applet.Applet) (this), (byte) -112);
-          ArchiveIndex.b(-6491);
+          ArchiveIndex.resetFrameTimingAndInputHistory(-6491);
           ResizableModalDialog.field_L = 10;
         }
         if (10 == ResizableModalDialog.field_L) {
@@ -595,7 +595,7 @@ abstract class SessionGameApplet extends GameApplet {
         if (ResizableModalDialog.field_L == 11) {
           if (null != nk.field_d && (!nk.field_d.ensureIndexLoaded((byte) -122) ||
             !nk.field_d.tryLoadAllGroups(32031))) {
-            vf.a((byte) -122, 0.0f, u.a(ByteStorage.field_c, od.field_h, nk.field_d, true));
+            LoadingProgressState.setLoadingProgress((byte) -122, 0.0f, u.a(ByteStorage.field_c, od.field_h, nk.field_d, true));
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -612,7 +612,7 @@ abstract class SessionGameApplet extends GameApplet {
           if (null != kh.field_c) {
             stackIn_138_0 = (!kh.field_c.a(param0 ^ 10020)) ? 0 : 1;
             var3Lifetime2 = stackIn_138_0;
-            vf.a((byte) -125, kh.field_c.field_c, kh.field_c.field_a);
+            LoadingProgressState.setLoadingProgress((byte) -125, kh.field_c.field_c, kh.field_c.field_a);
           }
           if (var3Lifetime2 != 0) {
             ResizableModalDialog.field_L = 20;
@@ -681,9 +681,9 @@ abstract class SessionGameApplet extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = ProxySocketConnector.a(this.field_n, RichTextWidget.h(44), mc.a((byte) 102), 2, wk.a((byte) -124), ArchiveIndex.a(param0 ^ 2616), DiskCacheWorker.b(76));
+            var5_intLifetime1 = ProxySocketConnector.a(this.field_n, RichTextWidget.h(44), mc.a((byte) 102), 2, wk.a((byte) -124), ArchiveIndex.isRegistrationEmailOptInEnabled(param0 ^ 2616), DiskCacheWorker.b(76));
             if (var5_intLifetime1 != -1) {
-              ArchiveIndex.a(var5_intLifetime1, (byte) 33, Transmogrify.field_B, wh.field_F);
+              ArchiveIndex.handleAccountServiceResponse(var5_intLifetime1, (byte) 33, Transmogrify.field_B, wh.field_F);
               Transmogrify.field_B = null;
               wh.field_F = null;
             }
@@ -700,7 +700,7 @@ abstract class SessionGameApplet extends GameApplet {
               var5_intLifetime2 = wc.a(this.field_n, -122, mc.a((byte) 102), this.field_x, false, DiskCacheWorker.b(param0 ^ -2582));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
-                  gb.a(var5_intLifetime2, param0 ^ -2617, Transmogrify.field_B);
+                  AppletSessionCookieWriter.showLoginFailure(var5_intLifetime2, param0 ^ -2617, Transmogrify.field_B);
                   Transmogrify.field_B = null;
                 } else {
                   oi.field_i = ac.field_j;
@@ -716,36 +716,36 @@ abstract class SessionGameApplet extends GameApplet {
               RegistrationAgreementPane.field_x = true;
               AlphaWidgetContainer.field_y = 10;
             } else {
-              ki.a((byte) 3, ha.b(75));
+              ki.a((byte) 3, AppletHostLookup.getActiveApplet(75));
             }
           }
           if (param0 != 2625) {
             this.enableDefaultPacketHandlers(-119, false);
           }
           if (var4 == 5) {
-            DraggableWidgetContainer.a((byte) -98, ha.b(74));
+            DraggableWidgetContainer.a((byte) -98, AppletHostLookup.getActiveApplet(74));
           }
           if (var4 == 6 &&
             PasswordValidator.field_n) {
             AlphaWidgetContainer.field_y = 10;
           }
           if (7 == var4) {
-            uc.a(0, ha.b(param0 - 2534));
+            uc.a(0, AppletHostLookup.getActiveApplet(param0 - 2534));
           }
           if (8 == var4) {
-            ki.a((byte) 3, ha.b(111));
+            ki.a((byte) 3, AppletHostLookup.getActiveApplet(111));
           }
           if (var4 == 9) {
-            v.a((byte) -67, ha.b(87));
+            v.openSupportPage((byte) -67, AppletHostLookup.getActiveApplet(87));
           }
           if (var4 == 10) {
             LoginPanel.field_D.writeCipheredByte(false, 17);
           }
           if (var4 == 11) {
-            TextLineMetrics.a(ha.b(param0 ^ 2581), param0 + 27569);
+            TextLineMetrics.reloadAppletPage(AppletHostLookup.getActiveApplet(param0 ^ 2581), param0 + 27569);
           }
           if (12 == var4) {
-            ia.a(ha.b(109), 6, hd.a(param0 ^ 2625));
+            ia.a(AppletHostLookup.getActiveApplet(109), 6, hd.a(param0 ^ 2625));
           }
           if (var4 == 13) {
             try {
@@ -798,7 +798,7 @@ abstract class SessionGameApplet extends GameApplet {
 
     private final void readSessionCookieUpdate(byte param0) {
         String var2 = Transmogrify.readIncomingString(72);
-        gb.a(ha.b(109), (byte) -119, var2);
+        AppletSessionCookieWriter.writeAppletSessionCookie(AppletHostLookup.getActiveApplet(109), (byte) -119, var2);
         if (param0 > -105) {
           this.enablePacketTwo((byte) -48);
         }
@@ -816,7 +816,7 @@ abstract class SessionGameApplet extends GameApplet {
         int var4 = tg.field_a - 1;
         byte[] var5 = new byte[var4];
         WordLanguage.field_l.readCipheredBytes(var5, var4, 0, 18570);
-        ViewportSizingController.openExternalUrl((byte) 68, ha.b(127), var3 != 0, eg.a(106, var5));
+        ViewportSizingController.openExternalUrl((byte) 68, AppletHostLookup.getActiveApplet(127), var3 != 0, eg.a(106, var5));
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {

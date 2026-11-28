@@ -276,7 +276,7 @@ abstract class GameClientShell extends GameAppletShell {
           field_o = (BitmapFont) null;
         }
         String var2 = ResizableModalDialog.b(false);
-        hg.a(nb.a(-102), -1, var2);
+        hg.writeAppletSessionCookie(nb.a(-102), -1, var2);
     }
 
     private final void enablePacketFour(int param0) {
@@ -722,13 +722,13 @@ abstract class GameClientShell extends GameAppletShell {
             sg.a(-6988, nb.a(param2 ^ 99));
           }
           if (var4 == 9) {
-            al.a(nb.a(param2 + 107), 75);
+            al.openSupportPage(nb.a(param2 + 107), 75);
           }
           if (var4 == 10) {
             WhirlpoolHasher.field_p.writeCipheredByte(17, -18392);
           }
           if (var4 == 11) {
-            bf.a(63, nb.a(param2 - 75));
+            bf.reloadAppletPage(63, nb.a(param2 - 75));
           }
           if (var4 == 12) {
             GuestPlayConfirmationForm.a(-76, hm.a(22812), nb.a(param2 ^ 110));

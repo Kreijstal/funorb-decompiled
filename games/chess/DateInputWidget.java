@@ -48,7 +48,7 @@ abstract class DateInputWidget extends DequeWidgetContainer implements FieldVali
         super(param0, param1, param2, param3, param4);
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setTargetFrameRate(boolean param0, int param1) {
         DropTargetWidgetContainer.field_U = 1000000000L / (long)param1;
         if (!param0) {
           DateInputWidget.clearStaticReferences(true);

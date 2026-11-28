@@ -1599,12 +1599,12 @@ final class GameplayScreen {
                   return;
                 }
               }
-              DefaultTextWidgetRenderer.a(20, (byte) 125);
+              DefaultTextWidgetRenderer.setTargetFrameRate(20, (byte) 125);
               if (var8 == 0) {
                 return;
               }
             }
-            DefaultTextWidgetRenderer.a(50, (byte) 124);
+            DefaultTextWidgetRenderer.setTargetFrameRate(50, (byte) 124);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

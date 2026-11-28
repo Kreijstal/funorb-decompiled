@@ -53,7 +53,7 @@ final class Bzip2State {
         try {
           if (param0 != 256) {
             var5 = (java.applet.Applet) null;
-            Bzip2State.a((java.applet.Applet) null, (byte) 54);
+            Bzip2State.readSavedAppletSettings((java.applet.Applet) null, (byte) 54);
           }
           var6 = eb.field_g;
           var1 = var6;
@@ -77,7 +77,7 @@ final class Bzip2State {
         }
     }
 
-    final static String a(java.applet.Applet param0, byte param1) {
+    final static String readSavedAppletSettings(java.applet.Applet param0, byte param1) {
         try {
           int var6 = 0;
           String var3 = null;

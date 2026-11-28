@@ -294,7 +294,7 @@ final class ai implements Runnable {
               tp.field_f.writeByte(true, 18);
               tp.field_f.position = tp.field_f.position + 2;
               var10 = tp.field_f.position;
-              var11_ref_String = DiskArchiveRequest.a(le.b((byte) -20), -28697);
+              var11_ref_String = DiskArchiveRequest.readSavedAppletSettings(le.b((byte) -20), -28697);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -380,7 +380,7 @@ final class ai implements Runnable {
             } else {
               var9_ref_String = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               if (var9_ref_String != null) {
-                WhirlpoolHasher.a(-72, var9_ref_String, le.b((byte) -20));
+                WhirlpoolHasher.writeAppletSettingsCookie(-72, var9_ref_String, le.b((byte) -20));
               }
             }
             jj.a(4);

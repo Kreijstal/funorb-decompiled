@@ -461,7 +461,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           field_w = (String) null;
         }
         String var2 = SpriteGeometry.f(-15040);
-        cb.a(50, var2, BoundedRandomAccessFile.getApplet((byte) -99));
+        cb.writeAppletSessionCookie(50, var2, BoundedRandomAccessFile.getApplet((byte) -99));
     }
 
     private final void e(byte param0) {
@@ -740,13 +740,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             hi.a((byte) -38, BoundedRandomAccessFile.getApplet((byte) -94));
           }
           if (var4 == 9) {
-            al.a(-75, BoundedRandomAccessFile.getApplet((byte) -106));
+            al.openSupportPage(-75, BoundedRandomAccessFile.getApplet((byte) -106));
           }
           if (var4 == 10) {
             ud.field_b.e(8, 17);
           }
           if (11 == var4) {
-            df.a(BoundedRandomAccessFile.getApplet((byte) -88), 10245);
+            df.reloadAppletPage(BoundedRandomAccessFile.getApplet((byte) -88), 10245);
           }
           if (12 == var4) {
             qg.a(DiskArchiveRequest.i(-114), BoundedRandomAccessFile.getApplet((byte) -56), 0);

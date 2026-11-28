@@ -179,7 +179,7 @@ final class el extends wi {
           var4 = var4 + this.field_u.field_e;
         }
         if (null != this.field_v) {
-          var2 = var2 != 0 | this.field_v.b(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_v.containsOpaquePixel(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
           var3 = var3 + this.field_v.field_c;
         }
         if (param0 > 67) {
@@ -228,7 +228,7 @@ final class el extends wi {
         }
         var3 = var3 + (this.field_n - var4);
         if (null != this.field_u) {
-          var2 = var2 != 0 | this.field_u.b(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
+          var2 = var2 != 0 | this.field_u.containsOpaquePixel(var3, this.field_a, ag.field_f, kc.field_b) ? 1 : 0;
         }
         return var2 != 0;
     }

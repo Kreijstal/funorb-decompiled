@@ -40,11 +40,11 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final static void a(byte param0, java.applet.Applet param1) {
         try {
-          d.a(param1, (byte) 125, "");
+          d.writeAppletSessionCookie(param1, (byte) 125, "");
           if (param0 != -1) {
             ProgressDialog.resetStaticState((byte) -111);
           }
-          qe.a(0, param1);
+          qe.reloadAppletPage(0, param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "kl.T(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

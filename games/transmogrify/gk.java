@@ -30,7 +30,7 @@ final class gk {
           FrameTimer.field_b = dupTemp$1;
           wi.field_q = dupTemp$1;
           if (fk.field_F.status != 1) {
-            InteractiveWidget.field_z = ng.field_j;
+            InteractiveWidget.field_z = LoadingCanvasPresenter.field_j;
           } else {
             try {
               nk.field_b = new BufferedSocket((java.net.Socket) (fk.field_F.result), l.field_b);
@@ -47,7 +47,7 @@ final class gk {
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref_IOException = (IOException) (Object) decompiledCaughtException;
-              InteractiveWidget.field_z = ng.field_j;
+              InteractiveWidget.field_z = LoadingCanvasPresenter.field_j;
               fk.field_F = null;
               var2 = 100 / ((param1 - 71) / 43);
               return true;

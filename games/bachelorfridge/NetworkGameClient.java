@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -1) {
           return;
         }
-        jia.a(var2, param0 - 103, nia.d(param0 - 31767));
+        jia.writeAppletSessionCookie(var2, param0 - 103, nia.d(param0 - 31767));
     }
 
     final static UiComponent getLobbyGameListContent(int param0) {
@@ -589,13 +589,13 @@ abstract class NetworkGameClient extends GameAppletShell {
             dp.a(nia.d(-31768), -80);
           }
           if (var4 == 9) {
-            lha.a(nia.d(-31768), -17672);
+            lha.openSupportPage(nia.d(-31768), -17672);
           }
           if (var4 == 10) {
             StandardContentDialog.field_fb.writeCipheredByte(17, (byte) 127);
           }
           if (var4 == 11) {
-            NetworkArchiveRequest.a(nia.d(-31768), -61);
+            NetworkArchiveRequest.reloadAppletPage(nia.d(-31768), -61);
           }
           if (var4 == 12) {
             eea.a((byte) 127, mg.d(320), nia.d(-31768));

@@ -148,7 +148,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_l = null;
     }
 
-    final static void a(String param0, java.applet.Applet param1, int param2) {
+    final static void writeAppletSettingsCookie(String param0, java.applet.Applet param1, int param2) {
         try {
           String var6 = null;
           String var5 = null;
@@ -173,7 +173,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (~param0.length() != param2) {
-                var5Lifetime6 = var7 + "; Expires=" + ha.a(ri.correctedCurrentTimeMillis(-3) + 94608000000L, 13) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + ha.formatCookieExpiryDate(ri.correctedCurrentTimeMillis(-3) + 94608000000L, 13) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }

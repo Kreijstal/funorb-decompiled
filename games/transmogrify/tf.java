@@ -212,14 +212,14 @@ final class tf {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            ng.field_i = new String[var4];
-            ArrayBlockSupport.copyObjectRange(nc.field_r, 0, ng.field_i, 0, var4);
+            LoadingCanvasPresenter.field_i = new String[var4];
+            ArrayBlockSupport.copyObjectRange(nc.field_r, 0, LoadingCanvasPresenter.field_i, 0, var4);
             th.field_d = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(nc.field_r, var4 + 1, th.field_d, 0, -1 - var4 + var3_int);
-            if (ng.field_i.length <= bd.field_p.length) {
+            if (LoadingCanvasPresenter.field_i.length <= bd.field_p.length) {
               stackIn_65_0 = bd.field_p.length;
             } else {
-              stackIn_65_0 = ng.field_i.length;
+              stackIn_65_0 = LoadingCanvasPresenter.field_i.length;
             }
             var5 = stackIn_65_0;
             if (ne.field_a.length >= th.field_d.length) {
@@ -248,8 +248,8 @@ final class tf {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_75_0 = qb.field_f;
               stackIn_75_1 = 6 + var8Lifetime2;
-              if (-var5 + ng.field_i.length + var8Lifetime2 >= 0) {
-                stackIn_76_2 = ng.field_i[-var5 + (var8Lifetime2 + ng.field_i.length)];
+              if (-var5 + LoadingCanvasPresenter.field_i.length + var8Lifetime2 >= 0) {
+                stackIn_76_2 = LoadingCanvasPresenter.field_i[-var5 + (var8Lifetime2 + LoadingCanvasPresenter.field_i.length)];
               } else {
                 stackIn_76_2 = "";
               }

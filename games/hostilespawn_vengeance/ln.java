@@ -73,7 +73,7 @@ final class ln {
             var6 = var6 | 16;
           }
           s.field_b.writeByte(param1 + 185, var6);
-          var7 = de.a(-110, BufferedRandomAccessFile.c(-1));
+          var7 = de.readSavedAppletSettings(-110, BufferedRandomAccessFile.c(-1));
           if (var7 == null) {
             var7 = "";
           }

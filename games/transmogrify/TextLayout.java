@@ -255,11 +255,11 @@ abstract class TextLayout {
               mc.b(true) <= 30000L) {
               return false;
             }
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            pc.a(1);
+            NamedSpriteLoader.closeGameConnection(1);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

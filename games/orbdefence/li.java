@@ -10,14 +10,14 @@ final class li {
         try {
           if (param0 != -1) {
             String var3 = (String) null;
-            li.a((java.applet.Applet) null, (String) null, false);
+            li.getCookieValue((java.applet.Applet) null, (String) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "li.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static String a(java.applet.Applet param0, String param1, boolean param2) {
+    final static String getCookieValue(java.applet.Applet param0, String param1, boolean param2) {
         try {
           int var5 = 0;
           String var3 = null;

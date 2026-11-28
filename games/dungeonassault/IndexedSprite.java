@@ -266,7 +266,7 @@ final class IndexedSprite extends IndexedSpriteState {
         return new RgbSprite(this.field_d, this.field_g, this.field_b, this.field_a, this.field_h, this.field_e, var2);
     }
 
-    final IndexedSprite c() {
+    final IndexedSprite copy() {
         int var3 = 0;
         IndexedSprite var1 = new IndexedSprite(this.field_h, this.field_e, this.field_i.length);
         int var3Lifetime1;
@@ -314,7 +314,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final IndexedSprite d() {
+    final IndexedSprite copyFlippedHorizontal() {
         int var4 = 0;
         int var3 = 0;
         IndexedSprite var1 = new IndexedSprite(this.field_h, this.field_e, this.field_i.length);

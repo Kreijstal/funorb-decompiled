@@ -80,8 +80,8 @@ final class lb {
           return;
         }
         try {
-          rp.a(param0, param1 ^ -2160, "");
-          pd.a(param0, param1 + 999920);
+          rp.writeAppletSessionCookie(param0, param1 ^ -2160, "");
+          pd.reloadAppletPage(param0, param1 + 999920);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

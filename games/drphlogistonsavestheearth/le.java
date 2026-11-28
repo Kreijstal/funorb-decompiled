@@ -85,7 +85,7 @@ final class le {
             var6 = var6 | 16;
           }
           WhirlpoolHasher.field_p.writeByte(var6, (byte) -107);
-          var7 = ob.a((byte) 117, nb.a(-109));
+          var7 = ob.readSavedAppletSettings((byte) 117, nb.a(-109));
           if (var7 == null) {
             var7 = "";
           }
@@ -114,7 +114,7 @@ final class le {
         }
     }
 
-    final static String a(java.applet.Applet param0, String param1, int param2) {
+    final static String getCookieValue(java.applet.Applet param0, String param1, int param2) {
         try {
           int var6 = 0;
           int var3_int = 0;

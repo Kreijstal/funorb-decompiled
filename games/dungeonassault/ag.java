@@ -6,7 +6,7 @@ final class ag {
     static String field_b;
     static int[] field_c;
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         int var2 = -12 % ((param1 + 24) / 61);
         hk.field_e = 1000000000L / (long)param0;
     }

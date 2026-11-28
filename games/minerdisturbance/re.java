@@ -248,7 +248,7 @@ final class re implements uj {
               }
               FrameTimer.field_c = false;
               if (var11 != null) {
-                nc.a(RichTextLayout.c(-93), var11, (byte) 78);
+                nc.writeAppletSettingsCookie(RichTextLayout.c(-93), var11, (byte) 78);
               }
               if (0 >= pj.field_a &&
                 !fa.field_b) {

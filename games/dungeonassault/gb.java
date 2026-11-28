@@ -50,7 +50,7 @@ final class gb {
         RuntimeException decompiledCaughtException = null;
         var6 = DungeonAssault.field_K;
         try {
-          var2 = en.a("jagex-last-login-method", (byte) 121, param0);
+          var2 = en.getCookieValue("jagex-last-login-method", (byte) 121, param0);
           if (var2 == null) {
             stackIn_3_0 = rl.field_j;
             return stackIn_3_0;

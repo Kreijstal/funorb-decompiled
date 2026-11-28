@@ -69,9 +69,9 @@ final class dd {
     final static boolean a(byte param0) {
         if (param0 <= 25) {
           dd.a((byte) 121);
-          return sc.a(ll.b(116), true);
+          return sc.isAppletStartupMarkerSet(ll.b(116), true);
         }
-        return sc.a(ll.b(116), true);
+        return sc.isAppletStartupMarkerSet(ll.b(116), true);
     }
 
     static {

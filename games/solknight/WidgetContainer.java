@@ -55,7 +55,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openSupportPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           if (param1 != -1) {
@@ -88,7 +88,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           if (param0 != 10) {
             var5 = (java.applet.Applet) null;
-            WidgetContainer.a((java.applet.Applet) null, 57);
+            WidgetContainer.openSupportPage((java.applet.Applet) null, 57);
           }
           stackIn_6_0 = bl.b(false);
           return stackIn_6_0;

@@ -38,7 +38,7 @@ final class dl {
           return;
         }
         var4 = (String) null;
-        dl.a((java.applet.Applet) null, 95, (String) null);
+        dl.getCookieValue((java.applet.Applet) null, 95, (String) null);
         return;
     }
 
@@ -106,7 +106,7 @@ final class dl {
           return var2;
         }
         String var5 = (String) null;
-        dl.a((java.applet.Applet) null, -12, (String) null);
+        dl.getCookieValue((java.applet.Applet) null, -12, (String) null);
         var3Lifetime1 = this.field_d.field_g;
         while (var3Lifetime1 != this.field_d) {
           var3Lifetime1 = var3Lifetime1.field_g;
@@ -115,7 +115,7 @@ final class dl {
         return var2;
     }
 
-    final static String a(java.applet.Applet param0, int param1, String param2) {
+    final static String getCookieValue(java.applet.Applet param0, int param1, String param2) {
         try {
           String var3 = null;
           String[] var4 = null;

@@ -56,7 +56,7 @@ final class wj {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void reloadAppletPage(java.applet.Applet param0, int param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;
@@ -121,7 +121,7 @@ final class wj {
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
-        wj.a((java.applet.Applet) null, -56);
+        wj.reloadAppletPage((java.applet.Applet) null, -56);
         field_d = null;
         field_f = null;
         field_c = null;

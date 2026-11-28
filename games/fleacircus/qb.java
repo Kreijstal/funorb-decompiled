@@ -85,7 +85,7 @@ final class qb {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setTargetFrameRate(int param0, int param1) {
         if (param1 < 90) {
           return;
         }

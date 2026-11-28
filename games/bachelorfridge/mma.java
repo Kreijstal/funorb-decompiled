@@ -147,7 +147,7 @@ final class mma {
               }
               DiskCacheRequest.field_x = false;
               if (var11 != null) {
-                hp.a(nia.d(-31768), var11, 3);
+                hp.writeAppletSettingsCookie(nia.d(-31768), var11, 3);
               }
               if (ProxySocketConnector.field_f <= 0 &&
                 !FlirtAnimation.field_y) {

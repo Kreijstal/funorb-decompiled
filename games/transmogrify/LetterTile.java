@@ -23,10 +23,10 @@ final class LetterTile extends IntrusiveNode {
     static long field_m;
     char letter;
 
-    public static void b(byte param0) {
+    public static void clearSharedTileResources(byte param0) {
         field_r = null;
         if (param0 != -15) {
-          LetterTile.e(91);
+          LetterTile.isMasterIndexReady(91);
           field_w = null;
           field_u = null;
           return;
@@ -150,7 +150,7 @@ final class LetterTile extends IntrusiveNode {
         }
     }
 
-    final void d(int param0) {
+    final void recycleTile(int param0) {
         ab.field_c.addLast((IntrusiveNode) (this), -127);
         if (param0 != 1) {
           this.field_n = (WordLanguage) null;
@@ -269,7 +269,7 @@ final class LetterTile extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, jl param2) {
+    final static void writeAchievementSubmission(int param0, int param1, jl param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         if (param0 != -7812) {
@@ -294,7 +294,7 @@ final class LetterTile extends IntrusiveNode {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean isMasterIndexReady(int param0) {
         if (param0 != 31) {
           return true;
         }

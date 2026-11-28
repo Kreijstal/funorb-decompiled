@@ -15,7 +15,7 @@ final class ml {
         }
     }
 
-    final static String a(String param0, byte param1, java.applet.Applet param2) {
+    final static String getCookieValue(String param0, byte param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;

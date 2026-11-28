@@ -29,7 +29,7 @@ final class de extends IntrusiveNode {
         field_m = null;
     }
 
-    final static String a(int param0, java.applet.Applet param1) {
+    final static String readSavedAppletSettings(int param0, java.applet.Applet param1) {
         try {
           RuntimeException var2 = null;
           String var3 = null;
@@ -96,7 +96,7 @@ final class de extends IntrusiveNode {
     final static int a(int param0, int param1, int param2) {
         if (param0 != 19926) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          de.a(-87, (java.applet.Applet) null);
+          de.readSavedAppletSettings(-87, (java.applet.Applet) null);
         }
         int var3 = param1 - 1 & param2 >> 31;
         return var3 + (param2 + (param2 >>> 31)) % param1;

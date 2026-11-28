@@ -6,7 +6,7 @@ import java.util.*;
 final class v {
     static Calendar field_a;
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void writeAppletSettingsCookie(int param0, String param1, java.applet.Applet param2) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -42,7 +42,7 @@ final class v {
                 v.a(28);
               }
               if (param1.length() != 0) {
-                var5Lifetime6 = var7 + "; Expires=" + e.a(lk.correctedCurrentTimeMillis(0) + 94608000000L, (byte) -122) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + e.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + 94608000000L, (byte) -122) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -134,11 +134,11 @@ final class v {
         field_a = null;
         if (param0 != 17320) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          v.a(-107, (String) null, (java.applet.Applet) null);
+          v.writeAppletSettingsCookie(-107, (String) null, (java.applet.Applet) null);
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openSupportPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -153,7 +153,7 @@ final class v {
               var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
               if (param0 != -67) {
                 var3 = (java.applet.Applet) null;
-                v.a((byte) -68, (java.applet.Applet) null);
+                v.openSupportPage((byte) -68, (java.applet.Applet) null);
               }
               param1.getAppletContext().showDocument(NameSuggestionsPanel.a(param1, (byte) -95, var2), "_top");
               return;

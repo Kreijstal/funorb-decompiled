@@ -262,7 +262,7 @@ class RichTextWidget extends InteractiveWidget {
               }
               ResourceArchive.field_e = false;
               if (var6 != null) {
-                AccountCreationResultPanel.a(true, var6, DebouncedFieldValidator.c(true));
+                AccountCreationResultPanel.writeAppletSettingsCookie(true, var6, DebouncedFieldValidator.c(true));
               }
               if (pb.field_G <= 0 &&
                 !e.field_l) {

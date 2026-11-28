@@ -55,7 +55,7 @@ final class LoginRequestBuilder {
             var6 = var6 | 16;
           }
           wa.field_d.writeByte(90, var6);
-          var7 = RichTextWidget.a(-124, ip.a(9));
+          var7 = RichTextWidget.readSavedAppletSettings(-124, ip.a(9));
           if (var7 == null) {
             var7 = "";
           }

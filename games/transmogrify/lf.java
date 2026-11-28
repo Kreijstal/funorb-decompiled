@@ -76,7 +76,7 @@ final class lf {
             LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
             rb.a(0, -377);
           }
-          pc.a(1);
+          NamedSpriteLoader.closeGameConnection(1);
           if (param0) {
             return;
           }
@@ -90,7 +90,7 @@ final class lf {
           LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
           rb.a(0, -377);
         }
-        pc.a(1);
+        NamedSpriteLoader.closeGameConnection(1);
         if (param0) {
           return;
         }

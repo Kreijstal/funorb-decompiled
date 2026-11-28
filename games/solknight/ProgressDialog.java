@@ -54,7 +54,7 @@ final class ProgressDialog extends ResizableModalDialog {
         field_V = null;
     }
 
-    final static boolean b(java.applet.Applet param0, int param1) {
+    final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
         try {
           int var5 = 0;
           String var2 = null;

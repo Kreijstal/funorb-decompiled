@@ -29,15 +29,15 @@ final class rb {
 
     final static void a(int param0, byte param1) {
         int var3 = 0;
-        ng var4 = null;
+        LoadingCanvasPresenter var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
-          var4 = (ng) (NanoFrameTimer.field_o.beginForward((byte) -95));
+          var4 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.beginForward((byte) -95));
           while (var4 != null) {
             th.a(65536, param0, var4);
-            var4 = (ng) (NanoFrameTimer.field_o.nextForward(true));
+            var4 = (LoadingCanvasPresenter) (NanoFrameTimer.field_o.nextForward(true));
           }
           if (param1 >= -77) {
             rb.a(-91, -27);
@@ -219,7 +219,7 @@ final class rb {
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
-                  pc.a(1);
+                  NamedSpriteLoader.closeGameConnection(1);
                 }
                 LoginPanel.field_D.position = 0;
               }
@@ -279,7 +279,7 @@ final class rb {
                   }
                   if (var5 >= 2 &&
                     !param2) {
-                    stackIn_30_0 = ng.field_g;
+                    stackIn_30_0 = LoadingCanvasPresenter.field_g;
                     return stackIn_30_0;
                   }
                 }

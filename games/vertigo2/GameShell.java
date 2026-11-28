@@ -361,13 +361,13 @@ abstract class GameShell extends GameApplet {
             lb.a(LoginPanel.e((byte) -93), (byte) 80);
           }
           if (var4 == 9) {
-            gm.a(LoginPanel.e((byte) -103), (byte) -126);
+            gm.openSupportPage(LoginPanel.e((byte) -103), (byte) -126);
           }
           if (var4 == 10) {
             uh.field_Wb.writeCipheredByte(17, 127);
           }
           if (var4 == 11) {
-            pd.a(LoginPanel.e((byte) -95), 1000000);
+            pd.reloadAppletPage(LoginPanel.e((byte) -95), 1000000);
           }
           if (var4 == 12) {
             gg.a(SectorCacheStore.d(0), true, LoginPanel.e((byte) 68));
@@ -703,7 +703,7 @@ abstract class GameShell extends GameApplet {
 
     private final void readSessionCookieUpdate(byte param0) {
         String var2 = tc.a(127);
-        rp.a(LoginPanel.e((byte) 77), -2112, var2);
+        rp.writeAppletSessionCookie(LoginPanel.e((byte) 77), -2112, var2);
         if (param0 >= -104) {
           this.reconnectAndResendRequests((byte) 8);
         }

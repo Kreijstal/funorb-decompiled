@@ -110,11 +110,11 @@ final class pd extends rj {
 
     final static void a(int param0, java.applet.Applet param1) {
         try {
-          sm.a(param1, 31500, "");
+          sm.writeAppletSessionCookie(param1, 31500, "");
           if (param0 != 5189) {
             pd.c(66, -39, (byte) -110);
           }
-          fk.a(param0 ^ 5137, param1);
+          fk.reloadAppletPage(param0 ^ 5137, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pd.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

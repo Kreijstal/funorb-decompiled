@@ -41,7 +41,7 @@ final class ArchiveSourceManager {
         return;
     }
 
-    final static boolean a(boolean param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(boolean param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           RuntimeException var2 = null;

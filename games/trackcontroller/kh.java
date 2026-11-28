@@ -20,7 +20,7 @@ final class kh {
         try {
           if (param0) {
             var5 = (java.applet.Applet) null;
-            kh.a((String) null, 123, (java.applet.Applet) null);
+            kh.getCookieValue((String) null, 123, (java.applet.Applet) null);
           }
           if (sk.a(param2, param3, 1, param1)) {
             stackIn_6_0 = ec.a(0);
@@ -42,7 +42,7 @@ final class kh {
         }
     }
 
-    final static String a(String param0, int param1, java.applet.Applet param2) {
+    final static String getCookieValue(String param0, int param1, java.applet.Applet param2) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -184,7 +184,7 @@ final class kh {
     final boolean a(int param0) {
         if (param0 > -35) {
           java.applet.Applet var3 = (java.applet.Applet) null;
-          kh.a((String) null, 73, (java.applet.Applet) null);
+          kh.getCookieValue((String) null, 73, (java.applet.Applet) null);
           return this.field_c;
         }
         return this.field_c;

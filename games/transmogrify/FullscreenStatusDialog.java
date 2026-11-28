@@ -67,7 +67,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var1_int = 0;
           var2 = 0;
-          while (pc.b(-10)) {
+          while (NamedSpriteLoader.pollKeyEvent(-10)) {
             bk.field_c.handleVerticalNavigation((byte) -6);
             if (bk.field_c.isAlternateActivationRequested(31552)) {
               var1_int = 1;

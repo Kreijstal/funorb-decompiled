@@ -2897,7 +2897,7 @@ final class pc {
               }
               if (param3 >= 0L ||
                 HostileSpawn.field_I) {
-                var7 = var7 + "; Expires=" + DualLinkNode.a((byte) -41, 1000L * param3 + hn.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + param3;
+                var7 = var7 + "; Expires=" + DualLinkNode.formatCookieExpiryDate((byte) -41, 1000L * param3 + hn.correctedCurrentTimeMillis((byte) 80)) + "; Max-Age=" + param3;
               }
               JavaScriptBridge.evaluate(param4, 17467, "document.cookie=\"" + var7 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {

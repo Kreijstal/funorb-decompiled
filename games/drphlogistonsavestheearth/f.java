@@ -157,7 +157,7 @@ final class f extends IntrusiveNode {
               }
               dk.field_b = false;
               if (var7_ref_String != null) {
-                MouseInput.a(nb.a(113), 110, var7_ref_String);
+                MouseInput.writeAppletSettingsCookie(nb.a(113), 110, var7_ref_String);
               }
               if (hb.field_g <= 0 &&
                 !ProxySocketConnector.field_r) {

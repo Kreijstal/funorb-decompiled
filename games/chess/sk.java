@@ -41,7 +41,7 @@ final class sk extends ph {
         return ei.field_t;
     }
 
-    final static String a(int param0, long param1) {
+    final static String formatCookieExpiryDate(int param0, long param1) {
         MusicPatchPcmStream.field_u.setTime(new Date(param1));
         int var3 = MusicPatchPcmStream.field_u.get(7);
         int var4 = MusicPatchPcmStream.field_u.get(param0);

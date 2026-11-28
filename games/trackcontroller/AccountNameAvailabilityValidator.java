@@ -224,7 +224,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(int param0, java.applet.Applet param1) {
+    final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;

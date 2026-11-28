@@ -82,7 +82,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(java.applet.Applet param0, String param1, int param2) {
+    final static void writeAppletSettingsCookie(java.applet.Applet param0, String param1, int param2) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -111,7 +111,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               var5Lifetime1 = var7;
               if (param2 != 13536) {
                 var6 = (String) null;
-                MouseInputHandler.a((java.applet.Applet) null, (String) null, -70);
+                MouseInputHandler.writeAppletSettingsCookie((java.applet.Applet) null, (String) null, -70);
               }
               var4 = param0.getParameter("cookiehost");
               var5Lifetime2 = var4;
@@ -122,7 +122,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (0 == param1.length()) {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var8 + "; Expires=" + hc.a(je.correctedCurrentTimeMillis(1) + 94608000000L, param2 - 44825) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + hc.formatCookieExpiryDate(je.correctedCurrentTimeMillis(1) + 94608000000L, param2 - 44825) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate(32, param0, "document.cookie=\"" + var5Lifetime6 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {

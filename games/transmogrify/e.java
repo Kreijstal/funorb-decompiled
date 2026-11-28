@@ -119,7 +119,7 @@ final class e {
         this.c(10);
     }
 
-    final static String a(long param0, byte param1) {
+    final static String formatCookieExpiryDate(long param0, byte param1) {
         v.field_a.setTime(new Date(param0));
         int var3 = v.field_a.get(7);
         int var4 = v.field_a.get(5);
@@ -127,7 +127,7 @@ final class e {
         int var6 = v.field_a.get(1);
         int var7 = v.field_a.get(11);
         if (param1 >= -76) {
-          e.a(-53L, (byte) 59);
+          e.formatCookieExpiryDate(-53L, (byte) 59);
         }
         int var8 = v.field_a.get(12);
         int var9 = v.field_a.get(13);

@@ -78,7 +78,7 @@ class HashNode {
         this.previous = null;
     }
 
-    final static void performAction0146(int integerArgument1, java.applet.Applet appletArgument2) {
+    final static void openSupportPage(int integerArgument1, java.applet.Applet appletArgument2) {
         try {
           java.net.URL uRLLocal1 = null;
           Exception exceptionLocal2 = null;
@@ -92,7 +92,7 @@ class HashNode {
             try {
               if (integerArgument1 > -98) {
                 appletLocal4 = (java.applet.Applet) null;
-                HashNode.performAction0146(-55, (java.applet.Applet) null);
+                HashNode.openSupportPage(-55, (java.applet.Applet) null);
               }
               uRLLocal1 = new java.net.URL(appletArgument2.getCodeBase(), "tosupport.ws");
               appletArgument2.getAppletContext().showDocument(NetworkSupport004.computeURL0599(uRLLocal1, -1, appletArgument2), "_top");
