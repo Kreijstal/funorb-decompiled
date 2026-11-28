@@ -412,7 +412,7 @@ public final class Confined extends NetworkGameClient {
                 break;
               }
               id.c(-1, 3);
-              ViewportSizingController.a(4, -127);
+              ViewportSizingController.resendPendingServiceRequests(4, -127);
               ud.a(5, 118);
               break;
             }

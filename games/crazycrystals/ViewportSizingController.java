@@ -224,7 +224,7 @@ final class ViewportSizingController {
         this.field_q.resizeViewport(126, this.field_g, this.field_r);
     }
 
-    final void a(byte param0) {
+    final void restoreWindowedSize(byte param0) {
         if (param0 == 96) {
           this.field_q.resizeViewport(117, this.field_m, this.field_a);
           return;

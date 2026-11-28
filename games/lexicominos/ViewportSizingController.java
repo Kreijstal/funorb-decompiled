@@ -66,7 +66,7 @@ final class ViewportSizingController {
         field_q = null;
     }
 
-    final static boolean a(int param0, java.applet.Applet param1) {
+    final static boolean hasStartupMarkerCookie(int param0, java.applet.Applet param1) {
         try {
           int var5 = 0;
           String var2 = null;
@@ -201,7 +201,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, int param3, int param4, byte param5) {
+    final static void drawNineSlice(int param0, int param1, RgbSprite[] param2, int param3, int param4, byte param5) {
         int var21 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -366,7 +366,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(byte param0, byte[] param1) {
+    final static void decodeSpriteSheet(byte param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_32_0 = 0;
@@ -515,12 +515,12 @@ final class ViewportSizingController {
         }
     }
 
-    final static RgbSprite a(byte param0, int param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(byte param0, int param1, int param2) {
         int var4 = 0;
         int var5 = Lexicominos.field_L ? 1 : 0;
         if (param0 != -76) {
           java.applet.Applet var6 = (java.applet.Applet) null;
-          ViewportSizingController.a(107, (java.net.URL) null, (java.applet.Applet) null);
+          ViewportSizingController.rewriteAppletNavigationUrl(107, (java.net.URL) null, (java.applet.Applet) null);
         }
         RgbSprite var7 = new RgbSprite(param1, param1);
         RgbSprite var3 = var7;
@@ -542,7 +542,7 @@ final class ViewportSizingController {
         throw new Error();
     }
 
-    final static java.net.URL a(int param0, java.net.URL param1, java.applet.Applet param2) {
+    final static java.net.URL rewriteAppletNavigationUrl(int param0, java.net.URL param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;

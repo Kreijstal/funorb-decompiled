@@ -30,7 +30,7 @@ final class ViewportSizingController {
     static byte[][] field_j;
     static boolean field_o;
 
-    final static String a(int param0, CharSequence param1) {
+    final static String sanitizeAsciiAccountName(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -54,7 +54,7 @@ final class ViewportSizingController {
           var7 = var8;
           var3 = var7;
           if (param0 != -98) {
-            ViewportSizingController.a(-79, 125, true, -81, false);
+            ViewportSizingController.refreshMenuDialogs(-79, 125, true, -81, false);
           }
           for (var4 = 0; var2_int > var4; var4++) {
             var5 = param1.charAt(var4);
@@ -86,7 +86,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, boolean param4) {
+    final static void refreshMenuDialogs(int param0, int param1, boolean param2, int param3, boolean param4) {
         int stackIn_9_0 = 0;
         int var5;
         int var6;

@@ -468,6 +468,14 @@
       "renamedSymbol": "C:WidgetContainerMarker"
     },
     {
+      "symbol": "C:dk",
+      "originalName": "dk",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
+    },
+    {
       "symbol": "C:dl",
       "originalName": "dl",
       "to": "SectorCacheStore",
@@ -1394,6 +1402,14 @@
       "evidence": "Checks whether the attached text field is empty and delegates status and feedback to the concrete text rules.",
       "confidence": "reviewed",
       "renamedSymbol": "C:TextFieldValidator"
+    },
+    {
+      "symbol": "C:tk",
+      "originalName": "tk",
+      "to": "AwtFullscreenDisplay",
+      "evidence": "Selects an AWT graphics device, lists its modes and saves and restores the original mode around exclusive fullscreen.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtFullscreenDisplay"
     },
     {
       "symbol": "C:u",
@@ -4460,6 +4476,22 @@
       "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(B)V"
     },
     {
+      "symbol": "M:gf.a(BII)Ldb;",
+      "originalName": "a",
+      "to": "createSolidSquareSprite",
+      "evidence": "Source-purpose review: Creates a square sprite and fills its pixel buffer with the supplied color.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;"
+    },
+    {
+      "symbol": "M:gf.a(B[B)V",
+      "originalName": "a",
+      "to": "decodeSpriteSheet",
+      "evidence": "Source-purpose review: Reads sprite counts, offsets, sizes, palette and pixel data from the packed sprite bytes into the shared decode buffers.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.decodeSpriteSheet(B[B)V"
+    },
+    {
       "symbol": "M:gf.a(I)Z",
       "originalName": "a",
       "to": "canUseAdaptiveSize",
@@ -4474,6 +4506,30 @@
       "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.setRequestedSize(IBI)V"
+    },
+    {
+      "symbol": "M:gf.a(II[Ldb;IIB)V",
+      "originalName": "a",
+      "to": "drawNineSlice",
+      "evidence": "Source-purpose review: Draws the separate corner, side and center sprites within a rectangular region, restoring the raster clip between sections.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V"
+    },
+    {
+      "symbol": "M:gf.a(ILjava/applet/Applet;)Z",
+      "originalName": "a",
+      "to": "hasStartupMarkerCookie",
+      "evidence": "Source-purpose review: Checks for the tuhstatbut marker through the browser cookie bridge and falls back to the applet parameter.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z"
+    },
+    {
+      "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+      "originalName": "a",
+      "to": "rewriteAppletNavigationUrl",
+      "evidence": "Source-purpose review: Propagates changed settings and session parameters to URLs passed to the applet navigation bridge.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;"
     },
     {
       "symbol": "M:gf.b(B)Lra;",
@@ -9865,7 +9921,15 @@
       "to": "throwUnchecked",
       "evidence": "Complete declaration/body verified against exact source-reviewed private static<T extends Throwable> RuntimeException helper with throws T and body throw(T)throwable. Preserve generic exception signature, original Throwable identity, null behavior, annotation and every explicit type argument/call site; do not wrap or convert checked exceptions.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:tk.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+    },
+    {
+      "symbol": "M:tk.a(ILjava/awt/Frame;)V",
+      "originalName": "a",
+      "to": "setFullscreenWindow",
+      "evidence": "Source-purpose review: Assigns the native AWT fullscreen window and clears it on fullscreen exit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(ILjava/awt/Frame;)V"
     },
     {
       "symbol": "M:u.a(IIIILkf;)V",
@@ -12045,9 +12109,9 @@
     },
     {
       "symbol": "C:dk",
-      "renamedSymbol": "C:dk",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "dk",
-      "renamedName": "dk",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "dk.java",
         "start": 50,
@@ -14311,9 +14375,9 @@
     },
     {
       "symbol": "C:tk",
-      "renamedSymbol": "C:tk",
+      "renamedSymbol": "C:AwtFullscreenDisplay",
       "originalName": "tk",
-      "renamedName": "tk",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "tk.java",
         "start": 50,
@@ -18183,7 +18247,7 @@
     },
     {
       "symbol": "F:dk.field_a:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:dk.field_a:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -18194,7 +18258,7 @@
     },
     {
       "symbol": "F:dk.field_b:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:dk.field_b:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -33264,7 +33328,7 @@
     },
     {
       "symbol": "F:tk.field_a:Ljava/awt/DisplayMode;",
-      "renamedSymbol": "F:tk.field_a:Ljava/awt/DisplayMode;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_a:Ljava/awt/DisplayMode;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -33275,7 +33339,7 @@
     },
     {
       "symbol": "F:tk.field_b:Ljava/awt/GraphicsDevice;",
-      "renamedSymbol": "F:tk.field_b:Ljava/awt/GraphicsDevice;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_b:Ljava/awt/GraphicsDevice;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -60192,7 +60256,7 @@
     },
     {
       "symbol": "L:dk.<init>()V#0",
-      "renamedSymbol": "L:dk.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -60203,7 +60267,7 @@
     },
     {
       "symbol": "L:dk.<init>()V#1",
-      "renamedSymbol": "L:dk.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -60214,7 +60278,7 @@
     },
     {
       "symbol": "L:dk.<init>()V#2",
-      "renamedSymbol": "L:dk.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -60225,7 +60289,7 @@
     },
     {
       "symbol": "L:dk.<init>()V#3",
-      "renamedSymbol": "L:dk.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -75515,7 +75579,7 @@
     },
     {
       "symbol": "L:gf.a(BII)Ldb;#0",
-      "renamedSymbol": "L:ViewportSizingController.a(BII)LRgbSprite;#0",
+      "renamedSymbol": "L:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -75526,7 +75590,7 @@
     },
     {
       "symbol": "L:gf.a(BII)Ldb;#1",
-      "renamedSymbol": "L:ViewportSizingController.a(BII)LRgbSprite;#1",
+      "renamedSymbol": "L:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#1",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -75537,7 +75601,7 @@
     },
     {
       "symbol": "L:gf.a(BII)Ldb;#2",
-      "renamedSymbol": "L:ViewportSizingController.a(BII)LRgbSprite;#2",
+      "renamedSymbol": "L:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#2",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -75548,7 +75612,7 @@
     },
     {
       "symbol": "L:gf.a(BII)Ldb;#3",
-      "renamedSymbol": "L:ViewportSizingController.a(BII)LRgbSprite;#3",
+      "renamedSymbol": "L:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#3",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -75559,7 +75623,7 @@
     },
     {
       "symbol": "L:gf.a(BII)Ldb;#4",
-      "renamedSymbol": "L:ViewportSizingController.a(BII)LRgbSprite;#4",
+      "renamedSymbol": "L:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#4",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -75570,7 +75634,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#0",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#0",
       "originalName": "dupTemp$1",
       "renamedName": "dupTemp$1",
       "declaration": {
@@ -75581,7 +75645,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#1",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#1",
       "originalName": "dupTemp$0",
       "renamedName": "dupTemp$0",
       "declaration": {
@@ -75592,7 +75656,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#10",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#10",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#10",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -75603,7 +75667,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#11",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#11",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#11",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -75614,7 +75678,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#12",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#12",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#12",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -75625,7 +75689,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#13",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#13",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#13",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -75636,7 +75700,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#14",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#14",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#14",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -75647,7 +75711,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#15",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#15",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#15",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -75658,7 +75722,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#16",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#16",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#16",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -75669,7 +75733,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#17",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#17",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#17",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -75680,7 +75744,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#18",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#18",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#18",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -75691,7 +75755,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#19",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#19",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#19",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -75702,7 +75766,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#2",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#2",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#2",
       "originalName": "stackIn_32_0",
       "renamedName": "stackIn_32_0",
       "declaration": {
@@ -75713,7 +75777,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#20",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#20",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#20",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -75724,7 +75788,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#21",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#21",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#21",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -75735,7 +75799,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#22",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#22",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#22",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -75746,7 +75810,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#23",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#23",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#23",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -75757,7 +75821,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#24",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#24",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#24",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -75768,7 +75832,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#25",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#25",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#25",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -75779,7 +75843,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#26",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#26",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#26",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -75790,7 +75854,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#27",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#27",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#27",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -75801,7 +75865,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#28",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#28",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#28",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -75812,7 +75876,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#29",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#29",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#29",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -75823,7 +75887,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#3",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#3",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#3",
       "originalName": "stackIn_33_1",
       "renamedName": "stackIn_33_1",
       "declaration": {
@@ -75834,7 +75898,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#30",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#30",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#30",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -75845,7 +75909,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#31",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#31",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#31",
       "originalName": "var4Lifetime2",
       "renamedName": "var4Lifetime2",
       "declaration": {
@@ -75856,7 +75920,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#32",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#32",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#32",
       "originalName": "var4Lifetime3",
       "renamedName": "var4Lifetime3",
       "declaration": {
@@ -75867,7 +75931,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#33",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#33",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#33",
       "originalName": "var4Lifetime4",
       "renamedName": "var4Lifetime4",
       "declaration": {
@@ -75878,7 +75942,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#34",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#34",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#34",
       "originalName": "var4Lifetime5",
       "renamedName": "var4Lifetime5",
       "declaration": {
@@ -75889,7 +75953,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#35",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#35",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#35",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -75900,7 +75964,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#4",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#4",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#4",
       "originalName": "stackIn_47_0",
       "renamedName": "stackIn_47_0",
       "declaration": {
@@ -75911,7 +75975,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#5",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#5",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#5",
       "originalName": "stackIn_48_1",
       "renamedName": "stackIn_48_1",
       "declaration": {
@@ -75922,7 +75986,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#6",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#6",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#6",
       "originalName": "stackIn_54_0",
       "renamedName": "stackIn_54_0",
       "declaration": {
@@ -75933,7 +75997,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#7",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#7",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#7",
       "originalName": "stackIn_54_1",
       "renamedName": "stackIn_54_1",
       "declaration": {
@@ -75944,7 +76008,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#8",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#8",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#8",
       "originalName": "stackIn_55_2",
       "renamedName": "stackIn_55_2",
       "declaration": {
@@ -75955,7 +76019,7 @@
     },
     {
       "symbol": "L:gf.a(B[B)V#9",
-      "renamedSymbol": "L:ViewportSizingController.a(B[B)V#9",
+      "renamedSymbol": "L:ViewportSizingController.decodeSpriteSheet(B[B)V#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -75977,7 +76041,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#0",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#0",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -75988,7 +76052,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#1",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#1",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -75999,7 +76063,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#10",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#10",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#10",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -76010,7 +76074,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#11",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#11",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#11",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -76021,7 +76085,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#12",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#12",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#12",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -76032,7 +76096,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#13",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#13",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#13",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -76043,7 +76107,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#14",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#14",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#14",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -76054,7 +76118,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#15",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#15",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#15",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -76065,7 +76129,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#16",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#16",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#16",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -76076,7 +76140,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#17",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#17",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#17",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -76087,7 +76151,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#18",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#18",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#18",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -76098,7 +76162,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#19",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#19",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#19",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -76109,7 +76173,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#2",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#2",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#2",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -76120,7 +76184,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#20",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#20",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#20",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -76131,7 +76195,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#21",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#21",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#21",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -76142,7 +76206,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#22",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#22",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#22",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -76153,7 +76217,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#23",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#23",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#23",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -76164,7 +76228,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#24",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#24",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#24",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -76175,7 +76239,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#25",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#25",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#25",
       "originalName": "var22",
       "renamedName": "var22",
       "declaration": {
@@ -76186,7 +76250,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#26",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#26",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#26",
       "originalName": "var20Lifetime1",
       "renamedName": "var20Lifetime1",
       "declaration": {
@@ -76197,7 +76261,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#27",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#27",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#27",
       "originalName": "var20Lifetime2",
       "renamedName": "var20Lifetime2",
       "declaration": {
@@ -76208,7 +76272,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#28",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#28",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#28",
       "originalName": "var20Lifetime3",
       "renamedName": "var20Lifetime3",
       "declaration": {
@@ -76219,7 +76283,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#29",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#29",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#29",
       "originalName": "var20Lifetime4",
       "renamedName": "var20Lifetime4",
       "declaration": {
@@ -76230,7 +76294,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#3",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#3",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#3",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -76241,7 +76305,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#30",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#30",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#30",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -76252,7 +76316,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#4",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#4",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#4",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -76263,7 +76327,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#5",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#5",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#5",
       "originalName": "stackIn_73_0",
       "renamedName": "stackIn_73_0",
       "declaration": {
@@ -76274,7 +76338,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#6",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#6",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#6",
       "originalName": "stackIn_73_1",
       "renamedName": "stackIn_73_1",
       "declaration": {
@@ -76285,7 +76349,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#7",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#7",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#7",
       "originalName": "stackIn_74_2",
       "renamedName": "stackIn_74_2",
       "declaration": {
@@ -76296,7 +76360,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#8",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#8",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -76307,7 +76371,7 @@
     },
     {
       "symbol": "L:gf.a(II[Ldb;IIB)V#9",
-      "renamedSymbol": "L:ViewportSizingController.a(II[LRgbSprite;IIB)V#9",
+      "renamedSymbol": "L:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#9",
       "originalName": "var6_int",
       "renamedName": "var6_int",
       "declaration": {
@@ -76318,7 +76382,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#0",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -76329,7 +76393,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#1",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#1",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -76340,7 +76404,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#10",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#10",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#10",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -76351,7 +76415,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#11",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#11",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#11",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -76362,7 +76426,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#12",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#12",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#12",
       "originalName": "var2_ref2",
       "renamedName": "var2_ref2",
       "declaration": {
@@ -76373,7 +76437,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#13",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#13",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -76384,7 +76448,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#14",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#14",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#14",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -76395,7 +76459,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#15",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#15",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#15",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -76406,7 +76470,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#16",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#16",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#16",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -76417,7 +76481,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#2",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#2",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -76428,7 +76492,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#3",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#3",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -76439,7 +76503,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#4",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#4",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#4",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -76450,7 +76514,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#5",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#5",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#5",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -76461,7 +76525,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#6",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#6",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#6",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -76472,7 +76536,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#7",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#7",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#7",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIn_19_0",
       "declaration": {
@@ -76483,7 +76547,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#8",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#8",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#8",
       "originalName": "stackIn_19_1",
       "renamedName": "stackIn_19_1",
       "declaration": {
@@ -76494,7 +76558,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/applet/Applet;)Z#9",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/applet/Applet;)Z#9",
+      "renamedSymbol": "L:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#9",
       "originalName": "stackIn_20_2",
       "renamedName": "stackIn_20_2",
       "declaration": {
@@ -76505,7 +76569,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -76516,7 +76580,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -76527,7 +76591,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#10",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#10",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#10",
       "originalName": "var4Lifetime2",
       "renamedName": "var4Lifetime2",
       "declaration": {
@@ -76538,7 +76602,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#11",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#11",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -76549,7 +76613,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -76560,7 +76624,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#3",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#3",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#3",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -76571,7 +76635,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#4",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#4",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#4",
       "originalName": "stackIn_12_1",
       "renamedName": "stackIn_12_1",
       "declaration": {
@@ -76582,7 +76646,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#5",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#5",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#5",
       "originalName": "stackIn_13_2",
       "renamedName": "stackIn_13_2",
       "declaration": {
@@ -76593,7 +76657,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#6",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#6",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#6",
       "originalName": "stackIn_15_1",
       "renamedName": "stackIn_15_1",
       "declaration": {
@@ -76604,7 +76668,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#7",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#7",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#7",
       "originalName": "stackIn_16_2",
       "renamedName": "stackIn_16_2",
       "declaration": {
@@ -76615,7 +76679,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#8",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#8",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -76626,7 +76690,7 @@
     },
     {
       "symbol": "L:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#9",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#9",
+      "renamedSymbol": "L:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#9",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -143737,7 +143801,7 @@
     },
     {
       "symbol": "L:tk.<init>()V#0",
-      "renamedSymbol": "L:tk.<init>()V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -143748,7 +143812,7 @@
     },
     {
       "symbol": "L:tk.<init>()V#1",
-      "renamedSymbol": "L:tk.<init>()V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -143759,7 +143823,7 @@
     },
     {
       "symbol": "L:tk.<init>()V#2",
-      "renamedSymbol": "L:tk.<init>()V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -143770,7 +143834,7 @@
     },
     {
       "symbol": "L:tk.<init>()V#3",
-      "renamedSymbol": "L:tk.<init>()V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -143781,7 +143845,7 @@
     },
     {
       "symbol": "L:tk.<init>()V#4",
-      "renamedSymbol": "L:tk.<init>()V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -143792,7 +143856,7 @@
     },
     {
       "symbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -143803,7 +143867,7 @@
     },
     {
       "symbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -143814,7 +143878,7 @@
     },
     {
       "symbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -143825,7 +143889,7 @@
     },
     {
       "symbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -143836,7 +143900,7 @@
     },
     {
       "symbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "L:tk.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -143847,7 +143911,7 @@
     },
     {
       "symbol": "L:tk.listmodes()[I#0",
-      "renamedSymbol": "L:tk.listmodes()[I#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -143858,7 +143922,7 @@
     },
     {
       "symbol": "L:tk.listmodes()[I#1",
-      "renamedSymbol": "L:tk.listmodes()[I#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -143869,7 +143933,7 @@
     },
     {
       "symbol": "L:tk.listmodes()[I#2",
-      "renamedSymbol": "L:tk.listmodes()[I#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -143880,7 +143944,7 @@
     },
     {
       "symbol": "L:tk.listmodes()[I#3",
-      "renamedSymbol": "L:tk.listmodes()[I#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#3",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -163097,9 +163161,9 @@
     },
     {
       "symbol": "M:dk.<init>()V",
-      "renamedSymbol": "M:dk.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "dk",
-      "renamedName": "dk",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "dk.java",
         "start": 180,
@@ -165550,9 +165614,9 @@
     },
     {
       "symbol": "M:gf.a(BII)Ldb;",
-      "renamedSymbol": "M:ViewportSizingController.a(BII)LRgbSprite;",
+      "renamedSymbol": "M:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "createSolidSquareSprite",
       "declaration": {
         "file": "gf.java",
         "start": 17739,
@@ -165561,9 +165625,9 @@
     },
     {
       "symbol": "M:gf.a(B[B)V",
-      "renamedSymbol": "M:ViewportSizingController.a(B[B)V",
+      "renamedSymbol": "M:ViewportSizingController.decodeSpriteSheet(B[B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "decodeSpriteSheet",
       "declaration": {
         "file": "gf.java",
         "start": 12143,
@@ -165594,9 +165658,9 @@
     },
     {
       "symbol": "M:gf.a(II[Ldb;IIB)V",
-      "renamedSymbol": "M:ViewportSizingController.a(II[LRgbSprite;IIB)V",
+      "renamedSymbol": "M:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawNineSlice",
       "declaration": {
         "file": "gf.java",
         "start": 6108,
@@ -165605,9 +165669,9 @@
     },
     {
       "symbol": "M:gf.a(ILjava/applet/Applet;)Z",
-      "renamedSymbol": "M:ViewportSizingController.a(ILjava/applet/Applet;)Z",
+      "renamedSymbol": "M:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "hasStartupMarkerCookie",
       "declaration": {
         "file": "gf.java",
         "start": 1686,
@@ -165616,9 +165680,9 @@
     },
     {
       "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
-      "renamedSymbol": "M:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+      "renamedSymbol": "M:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "rewriteAppletNavigationUrl",
       "declaration": {
         "file": "gf.java",
         "start": 18507,
@@ -178717,7 +178781,7 @@
     },
     {
       "symbol": "M:tk.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
-      "renamedSymbol": "M:tk.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
       "originalName": "$cfr$sneakyThrow",
       "renamedName": "throwUnchecked",
       "declaration": {
@@ -178728,9 +178792,9 @@
     },
     {
       "symbol": "M:tk.<init>()V",
-      "renamedSymbol": "M:tk.<init>()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.<init>()V",
       "originalName": "tk",
-      "renamedName": "tk",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "tk.java",
         "start": 2529,
@@ -178739,9 +178803,9 @@
     },
     {
       "symbol": "M:tk.a(ILjava/awt/Frame;)V",
-      "renamedSymbol": "M:tk.a(ILjava/awt/Frame;)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(ILjava/awt/Frame;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setFullscreenWindow",
       "declaration": {
         "file": "tk.java",
         "start": 1962,
@@ -178750,7 +178814,7 @@
     },
     {
       "symbol": "M:tk.enter(Ljava/awt/Frame;IIII)V",
-      "renamedSymbol": "M:tk.enter(Ljava/awt/Frame;IIII)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V",
       "originalName": "enter",
       "renamedName": "enter",
       "declaration": {
@@ -178761,7 +178825,7 @@
     },
     {
       "symbol": "M:tk.exit()V",
-      "renamedSymbol": "M:tk.exit()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.exit()V",
       "originalName": "exit",
       "renamedName": "exit",
       "declaration": {
@@ -178772,7 +178836,7 @@
     },
     {
       "symbol": "M:tk.listmodes()[I",
-      "renamedSymbol": "M:tk.listmodes()[I",
+      "renamedSymbol": "M:AwtFullscreenDisplay.listmodes()[I",
       "originalName": "listmodes",
       "renamedName": "listmodes",
       "declaration": {
@@ -198638,7 +198702,7 @@
     },
     {
       "symbol": "P:gf.a(BII)Ldb;#0",
-      "renamedSymbol": "P:ViewportSizingController.a(BII)LRgbSprite;#0",
+      "renamedSymbol": "P:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198649,7 +198713,7 @@
     },
     {
       "symbol": "P:gf.a(BII)Ldb;#1",
-      "renamedSymbol": "P:ViewportSizingController.a(BII)LRgbSprite;#1",
+      "renamedSymbol": "P:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -198660,7 +198724,7 @@
     },
     {
       "symbol": "P:gf.a(BII)Ldb;#2",
-      "renamedSymbol": "P:ViewportSizingController.a(BII)LRgbSprite;#2",
+      "renamedSymbol": "P:ViewportSizingController.createSolidSquareSprite(BII)LRgbSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -198671,7 +198735,7 @@
     },
     {
       "symbol": "P:gf.a(B[B)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(B[B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.decodeSpriteSheet(B[B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198682,7 +198746,7 @@
     },
     {
       "symbol": "P:gf.a(B[B)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(B[B)V#1",
+      "renamedSymbol": "P:ViewportSizingController.decodeSpriteSheet(B[B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -198737,7 +198801,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#0",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198748,7 +198812,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#1",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -198759,7 +198823,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#2",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#2",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -198770,7 +198834,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#3",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#3",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -198781,7 +198845,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#4",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#4",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -198792,7 +198856,7 @@
     },
     {
       "symbol": "P:gf.a(II[Ldb;IIB)V#5",
-      "renamedSymbol": "P:ViewportSizingController.a(II[LRgbSprite;IIB)V#5",
+      "renamedSymbol": "P:ViewportSizingController.drawNineSlice(II[LRgbSprite;IIB)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -198803,7 +198867,7 @@
     },
     {
       "symbol": "P:gf.a(ILjava/applet/Applet;)Z#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/applet/Applet;)Z#0",
+      "renamedSymbol": "P:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198814,7 +198878,7 @@
     },
     {
       "symbol": "P:gf.a(ILjava/applet/Applet;)Z#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/applet/Applet;)Z#1",
+      "renamedSymbol": "P:ViewportSizingController.hasStartupMarkerCookie(ILjava/applet/Applet;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -198825,7 +198889,7 @@
     },
     {
       "symbol": "P:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
+      "renamedSymbol": "P:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -198836,7 +198900,7 @@
     },
     {
       "symbol": "P:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
+      "renamedSymbol": "P:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -198847,7 +198911,7 @@
     },
     {
       "symbol": "P:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
+      "renamedSymbol": "P:ViewportSizingController.rewriteAppletNavigationUrl(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -229757,7 +229821,7 @@
     },
     {
       "symbol": "P:tk.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
-      "renamedSymbol": "P:tk.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -229768,7 +229832,7 @@
     },
     {
       "symbol": "P:tk.a(ILjava/awt/Frame;)V#0",
-      "renamedSymbol": "P:tk.a(ILjava/awt/Frame;)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(ILjava/awt/Frame;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -229779,7 +229843,7 @@
     },
     {
       "symbol": "P:tk.a(ILjava/awt/Frame;)V#1",
-      "renamedSymbol": "P:tk.a(ILjava/awt/Frame;)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(ILjava/awt/Frame;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -229790,7 +229854,7 @@
     },
     {
       "symbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -229801,7 +229865,7 @@
     },
     {
       "symbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -229812,7 +229876,7 @@
     },
     {
       "symbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -229823,7 +229887,7 @@
     },
     {
       "symbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -229834,7 +229898,7 @@
     },
     {
       "symbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "P:tk.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -246377,7 +246441,7 @@
       "original": "ab.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "363728119b5727798d2a31483b8652fe2f22846652ef42882e9e4e9f8592812e",
-      "outputSha256": "b6b8352ebf53b0450afa4599d32349352a823ae74d7dc57c2ac1773653d1c559",
+      "outputSha256": "29a204826b76a4a5ec5c867553580ef2a1fb48c7abb91a612e2976788361c859",
       "edits": [
         {
           "start": 69,
@@ -246793,6 +246857,14 @@
           "renamed": "result"
         },
         {
+          "start": 7566,
+          "end": 7568,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 7711,
           "end": 7718,
           "symbol": "F:ei.field_g:Ljava/lang/Object;",
@@ -246856,6 +246928,14 @@
           "renamed": "secondaryIntArgument"
         },
         {
+          "start": 8256,
+          "end": 8258,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 8429,
           "end": 8436,
           "symbol": "F:ei.field_d:I",
@@ -246903,6 +246983,14 @@
           "symbol": "F:ei.field_c:Ljava/lang/Object;",
           "original": "field_c",
           "renamed": "objectArgument"
+        },
+        {
+          "start": 8836,
+          "end": 8838,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 9035,
@@ -247832,11 +247920,27 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 25119,
+          "end": 25121,
+          "symbol": "C:dk",
+          "original": "dk",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 25397,
           "end": 25404,
           "symbol": "F:ab.field_g:Z",
           "original": "field_g",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 25452,
+          "end": 25454,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 25518,
@@ -262685,10 +262789,25 @@
     },
     {
       "original": "dk.java",
-      "renamed": "dk.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "9958aec37d84f8683d4acc7a4507b9b0355bf4ad85dcce74cbb9687281100967",
-      "outputSha256": "9958aec37d84f8683d4acc7a4507b9b0355bf4ad85dcce74cbb9687281100967",
-      "edits": []
+      "outputSha256": "87698368840da363eecb37e9d120dc55408ae683dd2f5e6469aa8ca2f838ebec",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:dk",
+          "original": "dk",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "symbol": "M:dk.<init>()V",
+          "original": "dk",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "dl.java",
@@ -271366,7 +271485,7 @@
       "original": "g.java",
       "renamed": "MatchingFieldValidator.java",
       "inputSha256": "a8298a64e8a2d028dab45371fbe69407213027a21ec32dc556a9fdd71e42986b",
-      "outputSha256": "8f77cdea839071f8b8fa2d8c91d4e1a2533035d69736619366b1d9c963b4d205",
+      "outputSha256": "7cd3a9c1ea00b60b9b47053f6a605de56773b6488a2a1932c0d77ba750509ca4",
       "edits": [
         {
           "start": 50,
@@ -271458,6 +271577,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2025,
+          "end": 2026,
+          "symbol": "M:gf.a(ILjava/applet/Applet;)Z",
+          "original": "a",
+          "renamed": "hasStartupMarkerCookie"
         },
         {
           "start": 2030,
@@ -272322,7 +272448,7 @@
       "original": "ge.java",
       "renamed": "BufferedSocket.java",
       "inputSha256": "7b11a14ce316edf79c0c7e13f15ac84de7cfa7b837063bb788e70ceb0bb68ba7",
-      "outputSha256": "509bb25e55ae2994074e1559ac358ed98178080f3be8b470966520aba5064280",
+      "outputSha256": "65b6cd6fb69a34e1113d049d9efff72e1229b46c438af7b9bece4925407a5459",
       "edits": [
         {
           "start": 69,
@@ -272899,6 +273025,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 13584,
+          "end": 13585,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
+        },
+        {
           "start": 14413,
           "end": 14415,
           "symbol": "C:ld",
@@ -273072,7 +273205,7 @@
       "original": "gf.java",
       "renamed": "ViewportSizingController.java",
       "inputSha256": "313682780a7b99ceaac51cf698c7a6db4edd072c61366af62d4f96ea7aba0c84",
-      "outputSha256": "dcf368f6054572082c194a10552c133fa3a127988251eb69afff4e707c9fbee9",
+      "outputSha256": "b759909a4dbedde34f93d13abc20da4a18df784fb21909af49e8aa219e2376b0",
       "edits": [
         {
           "start": 50,
@@ -273143,6 +273276,13 @@
           "symbol": "M:gf.b(I)V",
           "original": "b",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 1686,
+          "end": 1687,
+          "symbol": "M:gf.a(ILjava/applet/Applet;)Z",
+          "original": "a",
+          "renamed": "hasStartupMarkerCookie"
         },
         {
           "start": 2431,
@@ -273311,6 +273451,13 @@
           "symbol": "M:gf.a(I)Z",
           "original": "a",
           "renamed": "canUseAdaptiveSize"
+        },
+        {
+          "start": 6108,
+          "end": 6109,
+          "symbol": "M:gf.a(II[Ldb;IIB)V",
+          "original": "a",
+          "renamed": "drawNineSlice"
         },
         {
           "start": 6134,
@@ -273733,6 +273880,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 12143,
+          "end": 12144,
+          "symbol": "M:gf.a(B[B)V",
+          "original": "a",
+          "renamed": "decodeSpriteSheet"
+        },
+        {
           "start": 12885,
           "end": 12887,
           "symbol": "C:wf",
@@ -274055,11 +274209,25 @@
           "renamed": "RgbSprite"
         },
         {
+          "start": 17739,
+          "end": 17740,
+          "symbol": "M:gf.a(BII)Ldb;",
+          "original": "a",
+          "renamed": "createSolidSquareSprite"
+        },
+        {
           "start": 17952,
           "end": 17954,
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 17955,
+          "end": 17956,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 18029,
@@ -274095,6 +274263,13 @@
           "symbol": "M:gf.<init>()V",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 18507,
+          "end": 18508,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 19099,
@@ -289091,7 +289266,7 @@
       "original": "jg.java",
       "renamed": "ConfirmedEmailAvailabilityValidator.java",
       "inputSha256": "8b23b036402e425f1b1ea749b534d5c91d4aa7b34b3d1851dcd045d59b1c238f",
-      "outputSha256": "f97283a209fffd853c1350d8efa8a9c4d342ad2a4c59ee5602c2eed83634f590",
+      "outputSha256": "088807df782ba0a502e2044bee959f5244f257efac01d3a74ebca10aa4085f4c",
       "edits": [
         {
           "start": 50,
@@ -289274,6 +289449,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2497,
+          "end": 2498,
+          "symbol": "M:gf.a(BII)Ldb;",
+          "original": "a",
+          "renamed": "createSolidSquareSprite"
         },
         {
           "start": 2575,
@@ -300325,7 +300507,7 @@
       "original": "la.java",
       "renamed": "la.java",
       "inputSha256": "e6af0ff0c353e501edf0175653f2f44e4929a4c8eddb4bbdba11ed72ac904840",
-      "outputSha256": "23e820818d7cbade01b9d597866fdd6d91a0dfde15a80692e5a9c9816d488030",
+      "outputSha256": "5e97948210057b9dad6a75718292ec6415d4886254c696538a809e71afd7943c",
       "edits": [
         {
           "start": 218,
@@ -300396,6 +300578,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2272,
+          "end": 2273,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 3098,
@@ -307209,7 +307398,7 @@
       "original": "n.java",
       "renamed": "n.java",
       "inputSha256": "569aedc55fecec19a64aea71d11aef3257faa0f86e7d42ecd29e0732db601567",
-      "outputSha256": "f18258719803220b036454fa0fbd981e2ab596e7ced6e1779c81d3326101e9d8",
+      "outputSha256": "261f0c757c8c9c8ad831d6bb37adba10f9aa6fd55b347fbf63b14f83c96196ff",
       "edits": [
         {
           "start": 58,
@@ -307280,6 +307469,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 3097,
+          "end": 3098,
+          "symbol": "M:gf.a(II[Ldb;IIB)V",
+          "original": "a",
+          "renamed": "drawNineSlice"
         },
         {
           "start": 3909,
@@ -308177,7 +308373,7 @@
       "original": "nb.java",
       "renamed": "DequeWidgetContainer.java",
       "inputSha256": "d5c60740aabb133b67de7ed8fd0da0d439ae95b1f7776925f0d80527092b6fce",
-      "outputSha256": "0b88648d66a13556cc434c3fce689d7f4eda39b3c079056b690f3a4a69d30442",
+      "outputSha256": "b0a1e8b88a99ee54f86ff4a2a88313768c3ed45a8ee09c32002123e7d5a4e2fa",
       "edits": [
         {
           "start": 65,
@@ -309095,6 +309291,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 17804,
+          "end": 17805,
+          "symbol": "M:gf.a(B[B)V",
+          "original": "a",
+          "renamed": "decodeSpriteSheet"
         },
         {
           "start": 18406,
@@ -315282,7 +315485,7 @@
       "original": "pd.java",
       "renamed": "pd.java",
       "inputSha256": "f3d7727bdd8d8a11b5df860ca7f15e80a3406d8545db48e4368ed86d5e1a7f07",
-      "outputSha256": "b79b2ed5b4ae0513118a90ce6fce1ba11395b9c1217d9e4c4563e38fb6364080",
+      "outputSha256": "ead1fccc3c06a343d30264e5039369e7a39542c989c5785d26f75180587d38df",
       "edits": [
         {
           "start": 61,
@@ -315311,6 +315514,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 890,
+          "end": 891,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 2189,
@@ -326032,7 +326242,7 @@
       "original": "rf.java",
       "renamed": "rf.java",
       "inputSha256": "dfd871d210f9c0c9724e5cce25be90b8168656882444bf2f9d82134a956ff322",
-      "outputSha256": "d1b24f79995550d4aa5fa6491be1b5230367391458e1c74459517f9446a6b1c6",
+      "outputSha256": "f2931548000a5e802c2ae2281f78195e3d52c68b1f7dc5c412bf8e27f17b9419",
       "edits": [
         {
           "start": 1059,
@@ -326040,6 +326250,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 1062,
+          "end": 1063,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 1896,
@@ -334231,7 +334448,7 @@
       "original": "sk.java",
       "renamed": "sk.java",
       "inputSha256": "05e41a0ff5355e3fa92638d29a6b9681b4927941fd439fadc50ab4cec3f99fad",
-      "outputSha256": "a6166d9962e2c2ea7861577f684126fde75712bc38ff535c806e803cfdb03cd5",
+      "outputSha256": "77e817f7051d638b6ec04be7aafa3b16da02e1134892c13cd4d9157ec08b2477",
       "edits": [
         {
           "start": 636,
@@ -334239,6 +334456,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 639,
+          "end": 640,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 1585,
@@ -337692,10 +337916,52 @@
     },
     {
       "original": "tk.java",
-      "renamed": "tk.java",
+      "renamed": "AwtFullscreenDisplay.java",
       "inputSha256": "f270c90fac7f74a3796ebcfcf9e2efb79b2ea427f7c3c0130d8882480c490847",
-      "outputSha256": "246bf962346f209d1c60a92ddecdac063fc3875761e5be9b9e1cf277a0ab6ec5",
+      "outputSha256": "5d95229f5a8bbef4aa7a393fa93d88dfd67d18d59cbb1912cba8fe72ac831669",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 594,
+          "end": 595,
+          "symbol": "M:tk.a(ILjava/awt/Frame;)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 1962,
+          "end": 1963,
+          "symbol": "M:tk.a(ILjava/awt/Frame;)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 2479,
+          "end": 2480,
+          "symbol": "M:tk.a(ILjava/awt/Frame;)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 2529,
+          "end": 2531,
+          "symbol": "M:tk.<init>()V",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 3251,
+          "end": 3253,
+          "symbol": "C:tk",
+          "original": "tk",
+          "renamed": "AwtFullscreenDisplay"
+        },
         {
           "start": 3272,
           "end": 3288,
@@ -345661,7 +345927,7 @@
       "original": "vg.java",
       "renamed": "vg.java",
       "inputSha256": "13789321d24c852f1015f318d91821065e3f5848ac4a9c322f2948bb7444ad2d",
-      "outputSha256": "58f0d4e69de65a248f8ca21a81bf5dec373c3ba8beefc5994f80a83f3545525b",
+      "outputSha256": "2ca2af7fa7a30df8aff4907e35083fd596489523d899e20db83273a85b49ef7c",
       "edits": [
         {
           "start": 736,
@@ -345669,6 +345935,13 @@
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 739,
+          "end": 740,
+          "symbol": "M:gf.a(ILjava/net/URL;Ljava/applet/Applet;)Ljava/net/URL;",
+          "original": "a",
+          "renamed": "rewriteAppletNavigationUrl"
         },
         {
           "start": 783,
@@ -349022,7 +349295,7 @@
       "original": "wb.java",
       "renamed": "ArchiveNetworkClient.java",
       "inputSha256": "229a09045955520534bdc4fcb9e23fc87f8e219c102024b0115c671637b21b6b",
-      "outputSha256": "8a9e28cf48b65ab630806faece0a6415de2e677dd7fabe945c50e87648a36045",
+      "outputSha256": "1b7e491511bcd0737ea478209fb7465babc1953add090e6262154edd3a8281d2",
       "edits": [
         {
           "start": 53,
@@ -349165,6 +349438,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 2037,
+          "end": 2038,
+          "symbol": "M:gf.a(BII)Ldb;",
+          "original": "a",
+          "renamed": "createSolidSquareSprite"
+        },
+        {
           "start": 2226,
           "end": 2228,
           "symbol": "C:db",
@@ -349179,11 +349459,25 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 2244,
+          "end": 2245,
+          "symbol": "M:gf.a(BII)Ldb;",
+          "original": "a",
+          "renamed": "createSolidSquareSprite"
+        },
+        {
           "start": 2409,
           "end": 2411,
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2412,
+          "end": 2413,
+          "symbol": "M:gf.a(BII)Ldb;",
+          "original": "a",
+          "renamed": "createSolidSquareSprite"
         },
         {
           "start": 2491,
@@ -352563,7 +352857,7 @@
       "original": "wh.java",
       "renamed": "wh.java",
       "inputSha256": "8782b1acb2c02d70d70d9203727ab6372d8546c85e4cc5f63e35b37257d9256a",
-      "outputSha256": "881df28b4744d204b8bf8c3fc8d812c60fc29d62dcba25244cb4254db428af03",
+      "outputSha256": "d7f67cb48e1b6f7c31c2696d26b554190e7a0d06cf1b58cd2df9e6015042252f",
       "edits": [
         {
           "start": 91,
@@ -352713,11 +353007,25 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 1471,
+          "end": 1472,
+          "symbol": "M:gf.a(II[Ldb;IIB)V",
+          "original": "a",
+          "renamed": "drawNineSlice"
+        },
+        {
           "start": 1602,
           "end": 1604,
           "symbol": "C:gf",
           "original": "gf",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 1605,
+          "end": 1606,
+          "symbol": "M:gf.a(II[Ldb;IIB)V",
+          "original": "a",
+          "renamed": "drawNineSlice"
         },
         {
           "start": 1680,
@@ -353742,10 +354050,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/lexicominos"
     },
-    "rulesSha256": "70ac6b3c0629c1a5db6e9b6682b67ce39cb705b0e170d0a7d6e8611fb6fa1f4c",
+    "rulesSha256": "3651153a08b6ebc1541081b6c84276dde6756ae2fbf6636f058a814873f46c91",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
-    "outputTreeSha256": "b56462222c1b3c4f0b392d12b74b5c131872a7df4baa8489bfebb888721f5919",
+    "outputTreeSha256": "8e5fe832f3fd4a3752b6983c0ba9518d53061bf77421adaf01f74a9233f8ab17",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -353760,7 +354068,7 @@
       "overrideFamiliesChecked": 376,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
-      "classNameLiteralEdits": 6,
+      "classNameLiteralEdits": 11,
       "labelBindingsCompared": 119,
       "labelEdits": 119,
       "runtimeEquivalenceVerified": false,

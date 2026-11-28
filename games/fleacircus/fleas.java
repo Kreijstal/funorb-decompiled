@@ -984,7 +984,7 @@ public final class fleas extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences((byte) -118);
           of.clearStaticReferences(71);
           FullscreenFocusCanvas.a(-29039);
-          ViewportSizingController.b((byte) 126);
+          ViewportSizingController.clearViewportStaticReferences((byte) 126);
           SoundCache.clearStaticReferences(0);
           ArchiveNetworkClient.clearStaticReferences(5);
           DiskCacheWorker.a(105);

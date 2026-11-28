@@ -61,7 +61,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = la.field_m;
             return stackIn_23_0;
           }
-          if (ViewportSizingController.a(var5, 124, var7)) {
+          if (ViewportSizingController.containsNameOrVariant(var5, 124, var7)) {
             stackIn_27_0 = DebouncedFieldValidator.field_a;
             return stackIn_27_0;
           }

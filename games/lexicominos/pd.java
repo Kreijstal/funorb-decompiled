@@ -27,7 +27,7 @@ final class pd extends IntrusiveNode {
           try {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param0);
-              var3 = ViewportSizingController.a(3, var3, param2);
+              var3 = ViewportSizingController.rewriteAppletNavigationUrl(3, var3, param2);
               m.a(true, true, var3.toString(), param2);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

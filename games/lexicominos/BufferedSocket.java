@@ -353,7 +353,7 @@ final class BufferedSocket implements Runnable {
                 return;
               }
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(ViewportSizingController.a(3, var2, param1), "_top");
+              param1.getAppletContext().showDocument(ViewportSizingController.rewriteAppletNavigationUrl(3, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

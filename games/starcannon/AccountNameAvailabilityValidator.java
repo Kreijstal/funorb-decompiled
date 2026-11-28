@@ -217,7 +217,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           }
           var4 = (of) (FrameTimer.field_c.beginForward(param1 - 3839));
           while (var4 != null) {
-            ViewportSizingController.a(param1 + 68, param0, var4);
+            ViewportSizingController.writeServiceRequestPacket(param1 + 68, param0, var4);
             var4 = (of) (FrameTimer.field_c.nextForward(param1 ^ 16977));
           }
           var2 = RichTextWidget.field_H.beginForward(param1 - 3839);

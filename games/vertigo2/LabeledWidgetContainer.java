@@ -669,7 +669,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           }
           if (var5 != 0 &&
             !param2) {
-            ViewportSizingController.a(953354214, param1);
+            ViewportSizingController.writeLobbySettingsUpdate(953354214, param1);
             return;
           }
           return;

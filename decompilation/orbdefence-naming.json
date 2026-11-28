@@ -972,6 +972,14 @@
       "renamedSymbol": "C:DefaultTextWidgetRenderer"
     },
     {
+      "symbol": "C:je",
+      "originalName": "je",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
+    },
+    {
       "symbol": "C:jf",
       "originalName": "jf",
       "to": "ValidationStatusIcon",
@@ -986,6 +994,14 @@
       "evidence": "PCM mixer for the parent MIDI synthesizer musical patch voices,with intrusive voice deque and auxiliary stream mixer for fading/retriggered streams. Constructor allocates deque then mixer and retains the parent with original exception wrapping;mix/skip preserve per-voice countdown,envelope update and retrigger crossfades. Reviewed constructor SHA256s a9263ceeb4ca8c323a8f695a82ac890ac075d1492bd8e39e73cfc631f40ff523. Naming only. Complete owning PCM API and directly supporting bodies,all91 candidate constructor bodies and independent selected native/class-name-literal scans reviewed. Preserve original fields and default/declaration state,constructor chaining,all JVM widths/domains,guards,literals,overflow,FP/casts,aliases,partial writes,allocation/call/exception ordering,visibility/modifiers and native/override binding identities. No intentional literal/native edits or whole-game runtime equivalence claim.",
       "confidence": "reviewed",
       "renamedSymbol": "C:MusicPatchPcmStream"
+    },
+    {
+      "symbol": "C:jh",
+      "originalName": "jh",
+      "to": "AwtCursorController",
+      "evidence": "Uses AWT Robot to move the pointer and manages the component’s visible, hidden and custom cursors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtCursorController"
     },
     {
       "symbol": "C:jj",
@@ -1234,6 +1250,14 @@
       "evidence": "Extends the editable field with an attached validator and forwards text changes to the validator.",
       "confidence": "reviewed",
       "renamedSymbol": "C:ValidatedTextField"
+    },
+    {
+      "symbol": "C:oi",
+      "originalName": "oi",
+      "to": "AwtFullscreenDisplay",
+      "evidence": "Selects an AWT graphics device, lists its modes and saves and restores the original mode around exclusive fullscreen.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtFullscreenDisplay"
     },
     {
       "symbol": "C:ol",
@@ -5612,12 +5636,44 @@
       "renamedSymbol": "M:ViewportSizingController.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:jk.a(I)V",
+      "originalName": "a",
+      "to": "showLoginPanel",
+      "evidence": "Source-purpose review: Closes the current overlay and installs a new login panel with the current login name.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.showLoginPanel(I)V"
+    },
+    {
       "symbol": "M:jk.a(III)V",
       "originalName": "a",
       "to": "setRequestedSize",
       "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V"
+    },
+    {
+      "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+      "originalName": "a",
+      "to": "pollLoginOrRegistration",
+      "evidence": "Source-purpose review: Advances the shared account state machine. It chooses the login packet or registration packet based on email presence and interprets the reply code and name suggestions.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I"
+    },
+    {
+      "symbol": "M:jk.a(ILef;Z)V",
+      "originalName": "a",
+      "to": "writeServiceRequestPacket",
+      "evidence": "Source-purpose review: Writes the service packet subtype and payload, calculates the CRC and backpatches the packet length.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V"
+    },
+    {
+      "symbol": "M:jk.a(ILjava/lang/String;)[B",
+      "originalName": "a",
+      "to": "loadGameTextBytes",
+      "evidence": "Source-purpose review: Loads a named text file from the Orb Defence resource archive for tutorial, level, and achievement text.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B"
     },
     {
       "symbol": "M:jk.b(B)V",
@@ -5634,6 +5690,14 @@
       "evidence": "Source-purpose review: Checks the heap and client mode conditions for adaptive viewport sizing.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.canUseAdaptiveSize(I)Z"
+    },
+    {
+      "symbol": "M:jk.b(III)V",
+      "originalName": "b",
+      "to": "setDrawingCenter",
+      "evidence": "Source-purpose review: Stores a pair of center coordinates, normally obtained by halving the raster dimensions.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.setDrawingCenter(III)V"
     },
     {
       "symbol": "M:jk.c(B)V",
@@ -8097,7 +8161,15 @@
       "to": "throwUnchecked",
       "evidence": "Complete declaration/body verified against exact source-reviewed private static<T extends Throwable> RuntimeException helper with throws T and body throw(T)throwable. Preserve generic exception signature, original Throwable identity, null behavior, annotation and every explicit type argument/call site; do not wrap or convert checked exceptions.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:oi.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+    },
+    {
+      "symbol": "M:oi.a(Ljava/awt/Frame;I)V",
+      "originalName": "a",
+      "to": "setFullscreenWindow",
+      "evidence": "Source-purpose review: Assigns the native AWT fullscreen window and clears it on fullscreen exit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V"
     },
     {
       "symbol": "M:oj.c(I)V",
@@ -13571,9 +13643,9 @@
     },
     {
       "symbol": "C:je",
-      "renamedSymbol": "C:je",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "je",
-      "renamedName": "je",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "je.java",
         "start": 50,
@@ -13604,9 +13676,9 @@
     },
     {
       "symbol": "C:jh",
-      "renamedSymbol": "C:jh",
+      "renamedSymbol": "C:AwtCursorController",
       "originalName": "jh",
-      "renamedName": "jh",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "jh.java",
         "start": 50,
@@ -14385,9 +14457,9 @@
     },
     {
       "symbol": "C:oi",
-      "renamedSymbol": "C:oi",
+      "renamedSymbol": "C:AwtFullscreenDisplay",
       "originalName": "oi",
-      "renamedName": "oi",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "oi.java",
         "start": 50,
@@ -25231,7 +25303,7 @@
     },
     {
       "symbol": "F:je.field_a:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:je.field_a:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -25242,7 +25314,7 @@
     },
     {
       "symbol": "F:je.field_b:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:je.field_b:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -25341,7 +25413,7 @@
     },
     {
       "symbol": "F:jh.field_a:Ljava/awt/Component;",
-      "renamedSymbol": "F:jh.field_a:Ljava/awt/Component;",
+      "renamedSymbol": "F:AwtCursorController.field_a:Ljava/awt/Component;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -25352,7 +25424,7 @@
     },
     {
       "symbol": "F:jh.field_b:Ljava/awt/Robot;",
-      "renamedSymbol": "F:jh.field_b:Ljava/awt/Robot;",
+      "renamedSymbol": "F:AwtCursorController.field_b:Ljava/awt/Robot;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -31820,7 +31892,7 @@
     },
     {
       "symbol": "F:oi.field_a:Ljava/awt/DisplayMode;",
-      "renamedSymbol": "F:oi.field_a:Ljava/awt/DisplayMode;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_a:Ljava/awt/DisplayMode;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -31831,7 +31903,7 @@
     },
     {
       "symbol": "F:oi.field_b:Ljava/awt/GraphicsDevice;",
-      "renamedSymbol": "F:oi.field_b:Ljava/awt/GraphicsDevice;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_b:Ljava/awt/GraphicsDevice;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -91792,7 +91864,7 @@
     },
     {
       "symbol": "L:je.<init>()V#0",
-      "renamedSymbol": "L:je.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -91803,7 +91875,7 @@
     },
     {
       "symbol": "L:je.<init>()V#1",
-      "renamedSymbol": "L:je.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -91814,7 +91886,7 @@
     },
     {
       "symbol": "L:je.<init>()V#2",
-      "renamedSymbol": "L:je.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -91825,7 +91897,7 @@
     },
     {
       "symbol": "L:je.<init>()V#3",
-      "renamedSymbol": "L:je.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -92815,7 +92887,7 @@
     },
     {
       "symbol": "L:jh.<init>()V#0",
-      "renamedSymbol": "L:jh.<init>()V#0",
+      "renamedSymbol": "L:AwtCursorController.<init>()V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -92826,7 +92898,7 @@
     },
     {
       "symbol": "L:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "L:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "L:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -92837,7 +92909,7 @@
     },
     {
       "symbol": "L:jh.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "L:jh.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -92848,7 +92920,7 @@
     },
     {
       "symbol": "L:jh.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "L:jh.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -93233,7 +93305,7 @@
     },
     {
       "symbol": "L:jk.a(I)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(I)V#0",
+      "renamedSymbol": "L:ViewportSizingController.showLoginPanel(I)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -93244,7 +93316,7 @@
     },
     {
       "symbol": "L:jk.a(I)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(I)V#1",
+      "renamedSymbol": "L:ViewportSizingController.showLoginPanel(I)V#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93255,7 +93327,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#0",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -93266,7 +93338,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -93277,7 +93349,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#10",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#10",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#10",
       "originalName": "stackIn_54_0",
       "renamedName": "stackIn_54_0",
       "declaration": {
@@ -93288,7 +93360,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#11",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#11",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#11",
       "originalName": "stackIn_62_0",
       "renamedName": "stackIn_62_0",
       "declaration": {
@@ -93299,7 +93371,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#12",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#12",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#12",
       "originalName": "stackIn_65_0",
       "renamedName": "stackIn_65_0",
       "declaration": {
@@ -93310,7 +93382,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#13",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#13",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#13",
       "originalName": "stackIn_68_0",
       "renamedName": "stackIn_68_0",
       "declaration": {
@@ -93321,7 +93393,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#14",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#14",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#14",
       "originalName": "stackIn_68_1",
       "renamedName": "stackIn_68_1",
       "declaration": {
@@ -93332,7 +93404,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#15",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#15",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#15",
       "originalName": "stackIn_69_2",
       "renamedName": "stackIn_69_2",
       "declaration": {
@@ -93343,7 +93415,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#16",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#16",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#16",
       "originalName": "stackIn_71_1",
       "renamedName": "stackIn_71_1",
       "declaration": {
@@ -93354,7 +93426,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#17",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#17",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#17",
       "originalName": "stackIn_72_2",
       "renamedName": "stackIn_72_2",
       "declaration": {
@@ -93365,7 +93437,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#18",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#18",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#18",
       "originalName": "stackIn_74_1",
       "renamedName": "stackIn_74_1",
       "declaration": {
@@ -93376,7 +93448,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#19",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#19",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#19",
       "originalName": "stackIn_75_2",
       "renamedName": "stackIn_75_2",
       "declaration": {
@@ -93387,7 +93459,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#2",
       "originalName": "stackIn_20_0",
       "renamedName": "stackIn_20_0",
       "declaration": {
@@ -93398,7 +93470,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#20",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#20",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#20",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -93409,7 +93481,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#21",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#21",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#21",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -93420,7 +93492,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#22",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#22",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#22",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -93431,7 +93503,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#23",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#23",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#23",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -93442,7 +93514,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#24",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#24",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#24",
       "originalName": "var9_ref_String",
       "renamedName": "var9_ref_String",
       "declaration": {
@@ -93453,7 +93525,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#25",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#25",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#25",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -93464,7 +93536,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#26",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#26",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#26",
       "originalName": "var11_ref_String",
       "renamedName": "var11_ref_String",
       "declaration": {
@@ -93475,7 +93547,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#27",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#27",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#27",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -93486,7 +93558,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#28",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#28",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#28",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -93497,7 +93569,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#29",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#29",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#29",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -93508,7 +93580,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#3",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -93519,7 +93591,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#30",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#30",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#30",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -93530,7 +93602,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#31",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#31",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#31",
       "originalName": "var11_ref_StringLifetime1",
       "renamedName": "var11_ref_StringLifetime1",
       "declaration": {
@@ -93541,7 +93613,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#32",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#32",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#32",
       "originalName": "var11_ref_StringLifetime2",
       "renamedName": "var11_ref_StringLifetime2",
       "declaration": {
@@ -93552,7 +93624,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#33",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#33",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#33",
       "originalName": "var11_ref_StringLifetime3",
       "renamedName": "var11_ref_StringLifetime3",
       "declaration": {
@@ -93563,7 +93635,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#34",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#34",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#34",
       "originalName": "var11_ref_StringLifetime4",
       "renamedName": "var11_ref_StringLifetime4",
       "declaration": {
@@ -93574,7 +93646,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#35",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#35",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#35",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -93585,7 +93657,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#36",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#36",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#36",
       "originalName": "var9Lifetime1",
       "renamedName": "var9Lifetime1",
       "declaration": {
@@ -93596,7 +93668,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#37",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#37",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#37",
       "originalName": "var9Lifetime2",
       "renamedName": "var9Lifetime2",
       "declaration": {
@@ -93607,7 +93679,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#38",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#38",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#38",
       "originalName": "var9Lifetime3",
       "renamedName": "var9Lifetime3",
       "declaration": {
@@ -93618,7 +93690,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#39",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#39",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#39",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -93629,7 +93701,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#4",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -93640,7 +93712,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#5",
       "originalName": "stackIn_23_0",
       "renamedName": "stackIn_23_0",
       "declaration": {
@@ -93651,7 +93723,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#6",
       "originalName": "stackIn_23_1",
       "renamedName": "stackIn_23_1",
       "declaration": {
@@ -93662,7 +93734,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#7",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#7",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#7",
       "originalName": "stackIn_24_2",
       "renamedName": "stackIn_24_2",
       "declaration": {
@@ -93673,7 +93745,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#8",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#8",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#8",
       "originalName": "stackIn_36_0",
       "renamedName": "stackIn_36_0",
       "declaration": {
@@ -93684,7 +93756,7 @@
     },
     {
       "symbol": "L:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#9",
-      "renamedSymbol": "L:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#9",
+      "renamedSymbol": "L:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#9",
       "originalName": "stackIn_44_0",
       "renamedName": "stackIn_44_0",
       "declaration": {
@@ -93695,7 +93767,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#0",
+      "renamedSymbol": "L:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -93706,7 +93778,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#1",
+      "renamedSymbol": "L:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -93717,7 +93789,7 @@
     },
     {
       "symbol": "L:jk.a(ILef;Z)V#2",
-      "renamedSymbol": "L:ViewportSizingController.a(ILef;Z)V#2",
+      "renamedSymbol": "L:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#2",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -93728,7 +93800,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#0",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -93739,7 +93811,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#1",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#1",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -93750,7 +93822,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#2",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#2",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -93761,7 +93833,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#3",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#3",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -93772,7 +93844,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#4",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#4",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -93783,7 +93855,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#5",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#5",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -93794,7 +93866,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#6",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#6",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -93805,7 +93877,7 @@
     },
     {
       "symbol": "L:jk.a(ILjava/lang/String;)[B#7",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/lang/String;)[B#7",
+      "renamedSymbol": "L:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -93871,7 +93943,7 @@
     },
     {
       "symbol": "L:jk.b(III)V#0",
-      "renamedSymbol": "L:ViewportSizingController.b(III)V#0",
+      "renamedSymbol": "L:ViewportSizingController.setDrawingCenter(III)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -124077,7 +124149,7 @@
     },
     {
       "symbol": "L:oi.<init>()V#0",
-      "renamedSymbol": "L:oi.<init>()V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -124088,7 +124160,7 @@
     },
     {
       "symbol": "L:oi.<init>()V#1",
-      "renamedSymbol": "L:oi.<init>()V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -124099,7 +124171,7 @@
     },
     {
       "symbol": "L:oi.<init>()V#2",
-      "renamedSymbol": "L:oi.<init>()V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -124110,7 +124182,7 @@
     },
     {
       "symbol": "L:oi.<init>()V#3",
-      "renamedSymbol": "L:oi.<init>()V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -124121,7 +124193,7 @@
     },
     {
       "symbol": "L:oi.<init>()V#4",
-      "renamedSymbol": "L:oi.<init>()V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -124132,7 +124204,7 @@
     },
     {
       "symbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -124143,7 +124215,7 @@
     },
     {
       "symbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -124154,7 +124226,7 @@
     },
     {
       "symbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -124165,7 +124237,7 @@
     },
     {
       "symbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -124176,7 +124248,7 @@
     },
     {
       "symbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "L:oi.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -124187,7 +124259,7 @@
     },
     {
       "symbol": "L:oi.listmodes()[I#0",
-      "renamedSymbol": "L:oi.listmodes()[I#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -124198,7 +124270,7 @@
     },
     {
       "symbol": "L:oi.listmodes()[I#1",
-      "renamedSymbol": "L:oi.listmodes()[I#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -124209,7 +124281,7 @@
     },
     {
       "symbol": "L:oi.listmodes()[I#2",
-      "renamedSymbol": "L:oi.listmodes()[I#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -124220,7 +124292,7 @@
     },
     {
       "symbol": "L:oi.listmodes()[I#3",
-      "renamedSymbol": "L:oi.listmodes()[I#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#3",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -179671,9 +179743,9 @@
     },
     {
       "symbol": "M:je.<init>()V",
-      "renamedSymbol": "M:je.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "je",
-      "renamedName": "je",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "je.java",
         "start": 180,
@@ -179858,9 +179930,9 @@
     },
     {
       "symbol": "M:jh.<init>()V",
-      "renamedSymbol": "M:jh.<init>()V",
+      "renamedSymbol": "M:AwtCursorController.<init>()V",
       "originalName": "jh",
-      "renamedName": "jh",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "jh.java",
         "start": 1831,
@@ -179869,7 +179941,7 @@
     },
     {
       "symbol": "M:jh.movemouse(II)V",
-      "renamedSymbol": "M:jh.movemouse(II)V",
+      "renamedSymbol": "M:AwtCursorController.movemouse(II)V",
       "originalName": "movemouse",
       "renamedName": "movemouse",
       "declaration": {
@@ -179880,7 +179952,7 @@
     },
     {
       "symbol": "M:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
-      "renamedSymbol": "M:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
+      "renamedSymbol": "M:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
       "originalName": "setcustomcursor",
       "renamedName": "setcustomcursor",
       "declaration": {
@@ -179891,7 +179963,7 @@
     },
     {
       "symbol": "M:jh.showcursor(Ljava/awt/Component;Z)V",
-      "renamedSymbol": "M:jh.showcursor(Ljava/awt/Component;Z)V",
+      "renamedSymbol": "M:AwtCursorController.showcursor(Ljava/awt/Component;Z)V",
       "originalName": "showcursor",
       "renamedName": "showcursor",
       "declaration": {
@@ -180034,9 +180106,9 @@
     },
     {
       "symbol": "M:jk.a(I)V",
-      "renamedSymbol": "M:ViewportSizingController.a(I)V",
+      "renamedSymbol": "M:ViewportSizingController.showLoginPanel(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "showLoginPanel",
       "declaration": {
         "file": "jk.java",
         "start": 1054,
@@ -180056,9 +180128,9 @@
     },
     {
       "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
-      "renamedSymbol": "M:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I",
+      "renamedSymbol": "M:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pollLoginOrRegistration",
       "declaration": {
         "file": "jk.java",
         "start": 5139,
@@ -180067,9 +180139,9 @@
     },
     {
       "symbol": "M:jk.a(ILef;Z)V",
-      "renamedSymbol": "M:ViewportSizingController.a(ILef;Z)V",
+      "renamedSymbol": "M:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "writeServiceRequestPacket",
       "declaration": {
         "file": "jk.java",
         "start": 2759,
@@ -180078,9 +180150,9 @@
     },
     {
       "symbol": "M:jk.a(ILjava/lang/String;)[B",
-      "renamedSymbol": "M:ViewportSizingController.a(ILjava/lang/String;)[B",
+      "renamedSymbol": "M:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadGameTextBytes",
       "declaration": {
         "file": "jk.java",
         "start": 1592,
@@ -180111,9 +180183,9 @@
     },
     {
       "symbol": "M:jk.b(III)V",
-      "renamedSymbol": "M:ViewportSizingController.b(III)V",
+      "renamedSymbol": "M:ViewportSizingController.setDrawingCenter(III)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "setDrawingCenter",
       "declaration": {
         "file": "jk.java",
         "start": 4705,
@@ -185963,7 +186035,7 @@
     },
     {
       "symbol": "M:oi.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
-      "renamedSymbol": "M:oi.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
       "originalName": "$cfr$sneakyThrow",
       "renamedName": "throwUnchecked",
       "declaration": {
@@ -185974,9 +186046,9 @@
     },
     {
       "symbol": "M:oi.<init>()V",
-      "renamedSymbol": "M:oi.<init>()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.<init>()V",
       "originalName": "oi",
-      "renamedName": "oi",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "oi.java",
         "start": 2163,
@@ -185985,9 +186057,9 @@
     },
     {
       "symbol": "M:oi.a(Ljava/awt/Frame;I)V",
-      "renamedSymbol": "M:oi.a(Ljava/awt/Frame;I)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setFullscreenWindow",
       "declaration": {
         "file": "oi.java",
         "start": 1417,
@@ -185996,7 +186068,7 @@
     },
     {
       "symbol": "M:oi.enter(Ljava/awt/Frame;IIII)V",
-      "renamedSymbol": "M:oi.enter(Ljava/awt/Frame;IIII)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V",
       "originalName": "enter",
       "renamedName": "enter",
       "declaration": {
@@ -186007,7 +186079,7 @@
     },
     {
       "symbol": "M:oi.exit()V",
-      "renamedSymbol": "M:oi.exit()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.exit()V",
       "originalName": "exit",
       "renamedName": "exit",
       "declaration": {
@@ -186018,7 +186090,7 @@
     },
     {
       "symbol": "M:oi.listmodes()[I",
-      "renamedSymbol": "M:oi.listmodes()[I",
+      "renamedSymbol": "M:AwtFullscreenDisplay.listmodes()[I",
       "originalName": "listmodes",
       "renamedName": "listmodes",
       "declaration": {
@@ -219183,7 +219255,7 @@
     },
     {
       "symbol": "P:jh.movemouse(II)V#0",
-      "renamedSymbol": "P:jh.movemouse(II)V#0",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219194,7 +219266,7 @@
     },
     {
       "symbol": "P:jh.movemouse(II)V#1",
-      "renamedSymbol": "P:jh.movemouse(II)V#1",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219205,7 +219277,7 @@
     },
     {
       "symbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219216,7 +219288,7 @@
     },
     {
       "symbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
-      "renamedSymbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219227,7 +219299,7 @@
     },
     {
       "symbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
-      "renamedSymbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219238,7 +219310,7 @@
     },
     {
       "symbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
-      "renamedSymbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -219249,7 +219321,7 @@
     },
     {
       "symbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
-      "renamedSymbol": "P:jh.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -219260,7 +219332,7 @@
     },
     {
       "symbol": "P:jh.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "P:jh.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219271,7 +219343,7 @@
     },
     {
       "symbol": "P:jh.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "P:jh.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219458,7 +219530,7 @@
     },
     {
       "symbol": "P:jk.a(I)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(I)V#0",
+      "renamedSymbol": "P:ViewportSizingController.showLoginPanel(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219502,7 +219574,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#0",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219513,7 +219585,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#1",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219524,7 +219596,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#2",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219535,7 +219607,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#3",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -219546,7 +219618,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#4",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -219557,7 +219629,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#5",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -219568,7 +219640,7 @@
     },
     {
       "symbol": "P:jk.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
-      "renamedSymbol": "P:ViewportSizingController.a(IILee;Ljava/lang/String;Lee;ZI)I#6",
+      "renamedSymbol": "P:ViewportSizingController.pollLoginOrRegistration(IILee;Ljava/lang/String;Lee;ZI)I#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -219579,7 +219651,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#0",
+      "renamedSymbol": "P:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219590,7 +219662,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#1",
+      "renamedSymbol": "P:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219601,7 +219673,7 @@
     },
     {
       "symbol": "P:jk.a(ILef;Z)V#2",
-      "renamedSymbol": "P:ViewportSizingController.a(ILef;Z)V#2",
+      "renamedSymbol": "P:ViewportSizingController.writeServiceRequestPacket(ILef;Z)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -219612,7 +219684,7 @@
     },
     {
       "symbol": "P:jk.a(ILjava/lang/String;)[B#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/lang/String;)[B#0",
+      "renamedSymbol": "P:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219623,7 +219695,7 @@
     },
     {
       "symbol": "P:jk.a(ILjava/lang/String;)[B#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/lang/String;)[B#1",
+      "renamedSymbol": "P:ViewportSizingController.loadGameTextBytes(ILjava/lang/String;)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219656,7 +219728,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#0",
-      "renamedSymbol": "P:ViewportSizingController.b(III)V#0",
+      "renamedSymbol": "P:ViewportSizingController.setDrawingCenter(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -219667,7 +219739,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#1",
-      "renamedSymbol": "P:ViewportSizingController.b(III)V#1",
+      "renamedSymbol": "P:ViewportSizingController.setDrawingCenter(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -219678,7 +219750,7 @@
     },
     {
       "symbol": "P:jk.b(III)V#2",
-      "renamedSymbol": "P:ViewportSizingController.b(III)V#2",
+      "renamedSymbol": "P:ViewportSizingController.setDrawingCenter(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -231756,7 +231828,7 @@
     },
     {
       "symbol": "P:oi.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
-      "renamedSymbol": "P:oi.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -231767,7 +231839,7 @@
     },
     {
       "symbol": "P:oi.a(Ljava/awt/Frame;I)V#0",
-      "renamedSymbol": "P:oi.a(Ljava/awt/Frame;I)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -231778,7 +231850,7 @@
     },
     {
       "symbol": "P:oi.a(Ljava/awt/Frame;I)V#1",
-      "renamedSymbol": "P:oi.a(Ljava/awt/Frame;I)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -231789,7 +231861,7 @@
     },
     {
       "symbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -231800,7 +231872,7 @@
     },
     {
       "symbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -231811,7 +231883,7 @@
     },
     {
       "symbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -231822,7 +231894,7 @@
     },
     {
       "symbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -231833,7 +231905,7 @@
     },
     {
       "symbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "P:oi.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -267803,7 +267875,7 @@
       "original": "be.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "c3d76075c97620d55aad29d7e328040132fc3e44c303e7c0d8339d8745607c09",
-      "outputSha256": "0cdbe9515e702f050f287adc416a0b15b897f8987ff16654d81179196c6e5681",
+      "outputSha256": "1e6c2e61a2c3369cd98f2aed8bec3d40fd77d24ef84f642141d9c6de2b5b0272",
       "edits": [
         {
           "start": 69,
@@ -268674,6 +268746,14 @@
           "renamed": "intArgument"
         },
         {
+          "start": 12626,
+          "end": 12628,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 12799,
           "end": 12806,
           "symbol": "F:eb.field_b:I",
@@ -268730,6 +268810,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 13320,
+          "end": 13322,
+          "symbol": "C:jh",
+          "original": "jh",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 13555,
           "end": 13556,
           "symbol": "M:rb.a(III)V",
@@ -268772,6 +268860,14 @@
           "renamed": "setCursorVisible"
         },
         {
+          "start": 14148,
+          "end": 14150,
+          "symbol": "C:jh",
+          "original": "jh",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 14430,
           "end": 14437,
           "symbol": "F:be.field_m:Z",
@@ -268784,6 +268880,14 @@
           "symbol": "F:eb.field_e:Ljava/lang/Object;",
           "original": "field_e",
           "renamed": "objectArgument"
+        },
+        {
+          "start": 14587,
+          "end": 14589,
+          "symbol": "C:jh",
+          "original": "jh",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 14802,
@@ -268968,6 +269072,14 @@
           "renamed": "objectArgument"
         },
         {
+          "start": 17277,
+          "end": 17279,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 17474,
           "end": 17481,
           "symbol": "F:be.field_m:Z",
@@ -268980,6 +269092,14 @@
           "symbol": "F:eb.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "result"
+        },
+        {
+          "start": 17541,
+          "end": 17543,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 17686,
@@ -269234,6 +269354,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 24719,
+          "end": 24721,
+          "symbol": "C:je",
+          "original": "je",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 24996,
           "end": 25003,
           "symbol": "F:be.field_m:Z",
@@ -269248,11 +269376,27 @@
           "renamed": "DirectDrawFullscreenManager"
         },
         {
+          "start": 25138,
+          "end": 25140,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 25410,
           "end": 25417,
           "symbol": "F:be.field_m:Z",
           "original": "field_m",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 25465,
+          "end": 25467,
+          "symbol": "C:jh",
+          "original": "jh",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 25539,
@@ -276190,7 +276334,7 @@
       "original": "dh.java",
       "renamed": "ProgressMessageDialog.java",
       "inputSha256": "dba61773bc5752a84dc296da13a3b6fe2bd1b6e5268a8a52c7442109a8ed5d60",
-      "outputSha256": "b44eaddb7ad26ae12fc5e807cde4c2bf45c243d91f7d21d2488b7ac3396a7f7e",
+      "outputSha256": "b1c1dfc71560e7d43148ef66728c8f684063ad75782e5fa21e5f12f481094c3a",
       "edits": [
         {
           "start": 65,
@@ -276387,6 +276531,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2945,
+          "end": 2946,
+          "symbol": "M:jk.a(I)V",
+          "original": "a",
+          "renamed": "showLoginPanel"
         },
         {
           "start": 3013,
@@ -290091,7 +290242,7 @@
       "original": "gg.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "6fb00fcd02c4ba70134d31e0f0e72cb630cbd6a674e1702120a89a134dd4618f",
-      "outputSha256": "728d48f73e069cfdc9f1e9565c35dcfc4b1e1805c91dc62d123aa6e4e5c81255",
+      "outputSha256": "fd8afaeb78e3591ec867527626de57a5eb37c493183b322fb8016ceb67a05804",
       "edits": [
         {
           "start": 50,
@@ -290148,6 +290299,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 1123,
+          "end": 1124,
+          "symbol": "M:jk.b(III)V",
+          "original": "b",
+          "renamed": "setDrawingCenter"
         },
         {
           "start": 3098,
@@ -299307,7 +299465,7 @@
       "original": "ik.java",
       "renamed": "MusicPatch.java",
       "inputSha256": "026457f4ae3348571587f8b083be454ad28035c178a406eebb192a395c08def6",
-      "outputSha256": "ff0ebc368f9ed86fe965b105e02d941c2b2e957b72031ce3ae267c9e5d1dc990",
+      "outputSha256": "4c8be74b58816fd500f957cec27b052de3f8626ff912fa0e209b6f6db2879537",
       "edits": [
         {
           "start": 50,
@@ -299457,6 +299615,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 3957,
+          "end": 3958,
+          "symbol": "M:jk.a(ILef;Z)V",
+          "original": "a",
+          "renamed": "writeServiceRequestPacket"
+        },
+        {
           "start": 4017,
           "end": 4018,
           "symbol": "M:im.d(I)Lca;",
@@ -299504,6 +299669,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 5070,
+          "end": 5071,
+          "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+          "original": "a",
+          "renamed": "pollLoginOrRegistration"
         },
         {
           "start": 5808,
@@ -308419,10 +308591,25 @@
     },
     {
       "original": "je.java",
-      "renamed": "je.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "67fda5e15f3318f47e975bb03fc0fb710cd78964876446a824f90df4fbf0ad9d",
-      "outputSha256": "67fda5e15f3318f47e975bb03fc0fb710cd78964876446a824f90df4fbf0ad9d",
-      "edits": []
+      "outputSha256": "6477772cf526aece84299a976b586824d4d91ea628f7e323b4775f201c46b074",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:je",
+          "original": "je",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "symbol": "M:je.<init>()V",
+          "original": "je",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "jf.java",
@@ -309660,10 +309847,25 @@
     },
     {
       "original": "jh.java",
-      "renamed": "jh.java",
+      "renamed": "AwtCursorController.java",
       "inputSha256": "7ffb9b70cb352af4552b9cce92e838418d9bd99173f031cabb0031587ee58bc9",
-      "outputSha256": "7ffb9b70cb352af4552b9cce92e838418d9bd99173f031cabb0031587ee58bc9",
-      "edits": []
+      "outputSha256": "53f84c6866441012236e19447e7bdca2550f343eb9b380cd2d9684073581cbe0",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:jh",
+          "original": "jh",
+          "renamed": "AwtCursorController"
+        },
+        {
+          "start": 1831,
+          "end": 1833,
+          "symbol": "M:jh.<init>()V",
+          "original": "jh",
+          "renamed": "AwtCursorController"
+        }
+      ]
     },
     {
       "original": "ji.java",
@@ -309902,7 +310104,7 @@
       "original": "jk.java",
       "renamed": "ViewportSizingController.java",
       "inputSha256": "3bcf5d96a61a64bea021c05630cece4c12c7c470f23571b1ece449045c6dd236",
-      "outputSha256": "bbe640b86cdea74cc624d96f82f7c16571632b1ca04a791435c4936341a03530",
+      "outputSha256": "0ca7e0957f8d9cc3acb7d54b9610dcc30a99c950000fb2828eed7d85d510cf4f",
       "edits": [
         {
           "start": 50,
@@ -309968,6 +310170,13 @@
           "renamed": "restoreWindowedSize"
         },
         {
+          "start": 1054,
+          "end": 1055,
+          "symbol": "M:jk.a(I)V",
+          "original": "a",
+          "renamed": "showLoginPanel"
+        },
+        {
           "start": 1183,
           "end": 1184,
           "symbol": "M:dh.q(I)V",
@@ -310024,11 +310233,25 @@
           "renamed": "finishResize"
         },
         {
+          "start": 1592,
+          "end": 1593,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 1986,
           "end": 1988,
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 1989,
+          "end": 1990,
+          "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+          "original": "a",
+          "renamed": "pollLoginOrRegistration"
         },
         {
           "start": 2086,
@@ -310057,6 +310280,13 @@
           "symbol": "M:dd.a(Ljava/lang/Throwable;Ljava/lang/String;)Lui;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2759,
+          "end": 2760,
+          "symbol": "M:jk.a(ILef;Z)V",
+          "original": "a",
+          "renamed": "writeServiceRequestPacket"
         },
         {
           "start": 2810,
@@ -310248,6 +310478,13 @@
           "renamed": "applyAdaptiveSize"
         },
         {
+          "start": 4705,
+          "end": 4706,
+          "symbol": "M:jk.b(III)V",
+          "original": "b",
+          "renamed": "setDrawingCenter"
+        },
+        {
           "start": 4844,
           "end": 4846,
           "symbol": "C:jk",
@@ -310255,11 +310492,25 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 4847,
+          "end": 4848,
+          "symbol": "M:jk.a(ILef;Z)V",
+          "original": "a",
+          "renamed": "writeServiceRequestPacket"
+        },
+        {
           "start": 4942,
           "end": 4943,
           "symbol": "M:jk.a(B)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 5139,
+          "end": 5140,
+          "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+          "original": "a",
+          "renamed": "pollLoginOrRegistration"
         },
         {
           "start": 5292,
@@ -314722,7 +314973,7 @@
       "original": "kg.java",
       "renamed": "kg.java",
       "inputSha256": "677d1814cfcaf595ffcf5012958dbb8dd83b93bb3b57d58d94017f2f8311ac4e",
-      "outputSha256": "27afa7ff4191e9c4a3cdf1e36884cf486d6028cb98ae1c131e51b8ccba724e0b",
+      "outputSha256": "52393fc1936c1f4837c2051514fc5e4154897003d22879b1c4b73a05970dfd56",
       "edits": [
         {
           "start": 61,
@@ -314821,6 +315072,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 3609,
+          "end": 3610,
+          "symbol": "M:jk.a(IILee;Ljava/lang/String;Lee;ZI)I",
+          "original": "a",
+          "renamed": "pollLoginOrRegistration"
         },
         {
           "start": 4641,
@@ -350050,16 +350308,58 @@
     },
     {
       "original": "oi.java",
-      "renamed": "oi.java",
+      "renamed": "AwtFullscreenDisplay.java",
       "inputSha256": "014e33687234c0247062baba33ed5d8255efee35126d18be9f9c6fd237b0481d",
-      "outputSha256": "64e82472e19d72d02df85efe821a9db6629a8c249cbc2684444e3637651f8cc1",
+      "outputSha256": "dfa5331902a144db147234063c46fb1c6aad5657e7d800e8066492cc2f597412",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 594,
+          "end": 595,
+          "symbol": "M:oi.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 1417,
+          "end": 1418,
+          "symbol": "M:oi.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 2163,
+          "end": 2165,
+          "symbol": "M:oi.<init>()V",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 2885,
+          "end": 2887,
+          "symbol": "C:oi",
+          "original": "oi",
+          "renamed": "AwtFullscreenDisplay"
+        },
         {
           "start": 2906,
           "end": 2922,
           "symbol": "M:oi.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
           "original": "$cfr$sneakyThrow",
           "renamed": "throwUnchecked"
+        },
+        {
+          "start": 3247,
+          "end": 3248,
+          "symbol": "M:oi.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
         },
         {
           "start": 3377,
@@ -366997,7 +367297,7 @@
       "original": "ta.java",
       "renamed": "DequeWidgetContainer.java",
       "inputSha256": "a754c596a6ea903e2d428b7726a8c95ba4548436983fbc9012486f9a5de0f52a",
-      "outputSha256": "1efd258bf6cd831c2997651af6c22d32031044f49ef24c5d9a005ac1b234d3b1",
+      "outputSha256": "8eb4b323b376fc03b374162eb676842940424e7297c0a80c7edf7ba45156d85b",
       "edits": [
         {
           "start": 65,
@@ -367152,6 +367452,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 2238,
+          "end": 2239,
+          "symbol": "M:jk.b(III)V",
+          "original": "b",
+          "renamed": "setDrawingCenter"
         },
         {
           "start": 2240,
@@ -375800,7 +376107,7 @@
       "original": "va.java",
       "renamed": "AccountRequestState.java",
       "inputSha256": "d03ad9b7b262316781593e05dd3af5f4fed31449c936b87a4bc079c0888c3b99",
-      "outputSha256": "e6a36ad70b4e290e1cab5f91f527672909211652fe8debd6cbee2037731bac16",
+      "outputSha256": "3b4b8cbcb9991b0a589ea0bc8ac7d87ad4530fccad1ac7756db1f69fe53aaafa",
       "edits": [
         {
           "start": 69,
@@ -376104,6 +376411,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 10681,
+          "end": 10682,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 10757,
           "end": 10759,
           "symbol": "C:bk",
@@ -376118,6 +376432,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 10818,
+          "end": 10819,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 10901,
           "end": 10903,
           "symbol": "C:bk",
@@ -376130,6 +376451,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 10971,
+          "end": 10972,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 11046,
@@ -376153,6 +376481,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 11129,
+          "end": 11130,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 11219,
           "end": 11221,
           "symbol": "C:bk",
@@ -376165,6 +376500,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 11289,
+          "end": 11290,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 11348,
@@ -376188,6 +376530,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 11512,
+          "end": 11513,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 11603,
           "end": 11605,
           "symbol": "C:bk",
@@ -376200,6 +376549,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 11673,
+          "end": 11674,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 11757,
@@ -376216,6 +376572,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 11827,
+          "end": 11828,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 11913,
           "end": 11915,
           "symbol": "C:bk",
@@ -376230,6 +376593,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 11983,
+          "end": 11984,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 12065,
           "end": 12067,
           "symbol": "C:bk",
@@ -376242,6 +376612,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 12135,
+          "end": 12136,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 12203,
@@ -376265,6 +376642,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 12286,
+          "end": 12287,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 12368,
           "end": 12370,
           "symbol": "C:bk",
@@ -376279,6 +376663,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 12440,
+          "end": 12441,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 12521,
           "end": 12523,
           "symbol": "C:bk",
@@ -376291,6 +376682,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 12593,
+          "end": 12594,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 12663,
@@ -376314,6 +376712,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 12748,
+          "end": 12749,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 12818,
           "end": 12820,
           "symbol": "C:ca",
@@ -376333,6 +376738,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 12903,
+          "end": 12904,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 12976,
@@ -376356,6 +376768,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 13061,
+          "end": 13062,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 13134,
           "end": 13136,
           "symbol": "C:ed",
@@ -376377,6 +376796,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 13219,
+          "end": 13220,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 13313,
           "end": 13315,
           "symbol": "C:bk",
@@ -376389,6 +376815,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 13385,
+          "end": 13386,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 13479,
@@ -376405,6 +376838,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 13551,
+          "end": 13552,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 13645,
           "end": 13647,
           "symbol": "C:bk",
@@ -376417,6 +376857,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 13717,
+          "end": 13718,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 13811,
@@ -376433,6 +376880,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 13883,
+          "end": 13884,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 13977,
           "end": 13979,
           "symbol": "C:bk",
@@ -376445,6 +376899,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 14049,
+          "end": 14050,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 14143,
@@ -376461,6 +376922,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 14215,
+          "end": 14216,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 14309,
           "end": 14311,
           "symbol": "C:bk",
@@ -376473,6 +376941,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 14381,
+          "end": 14382,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 14477,
@@ -376489,6 +376964,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 14549,
+          "end": 14550,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 14645,
           "end": 14647,
           "symbol": "C:bk",
@@ -376501,6 +376983,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 14717,
+          "end": 14718,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 14813,
@@ -376517,6 +377006,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 14885,
+          "end": 14886,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 14981,
           "end": 14983,
           "symbol": "C:bk",
@@ -376529,6 +377025,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 15053,
+          "end": 15054,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 15149,
@@ -376545,6 +377048,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 15221,
+          "end": 15222,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 15317,
           "end": 15319,
           "symbol": "C:bk",
@@ -376557,6 +377067,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 15389,
+          "end": 15390,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 15485,
@@ -376573,6 +377090,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 15557,
+          "end": 15558,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 15653,
           "end": 15655,
           "symbol": "C:bk",
@@ -376585,6 +377109,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 15725,
+          "end": 15726,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 15821,
@@ -376601,6 +377132,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 15893,
+          "end": 15894,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 15990,
           "end": 15992,
           "symbol": "C:bk",
@@ -376613,6 +377151,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 16062,
+          "end": 16063,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 16159,
@@ -376629,6 +377174,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 16231,
+          "end": 16232,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 16328,
           "end": 16330,
           "symbol": "C:bk",
@@ -376641,6 +377193,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 16400,
+          "end": 16401,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 16497,
@@ -376657,6 +377216,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 16569,
+          "end": 16570,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 16666,
           "end": 16668,
           "symbol": "C:bk",
@@ -376669,6 +377235,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 16738,
+          "end": 16739,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 16835,
@@ -376685,6 +377258,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 16907,
+          "end": 16908,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 17004,
           "end": 17006,
           "symbol": "C:bk",
@@ -376697,6 +377277,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 17076,
+          "end": 17077,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 17173,
@@ -376713,6 +377300,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 17245,
+          "end": 17246,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 17342,
           "end": 17344,
           "symbol": "C:bk",
@@ -376725,6 +377319,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 17414,
+          "end": 17415,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 17511,
@@ -376741,6 +377342,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 17583,
+          "end": 17584,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 17682,
           "end": 17684,
           "symbol": "C:bk",
@@ -376753,6 +377361,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 17754,
+          "end": 17755,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 17853,
@@ -376769,6 +377384,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 17925,
+          "end": 17926,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 18024,
           "end": 18026,
           "symbol": "C:bk",
@@ -376781,6 +377403,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 18096,
+          "end": 18097,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 18195,
@@ -376797,6 +377426,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 18267,
+          "end": 18268,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 18366,
           "end": 18368,
           "symbol": "C:bk",
@@ -376809,6 +377445,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 18438,
+          "end": 18439,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 18537,
@@ -376825,6 +377468,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 18609,
+          "end": 18610,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 18708,
           "end": 18710,
           "symbol": "C:bk",
@@ -376837,6 +377487,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 18780,
+          "end": 18781,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 18879,
@@ -376853,6 +377510,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 18951,
+          "end": 18952,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 19050,
           "end": 19052,
           "symbol": "C:bk",
@@ -376867,6 +377531,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 19122,
+          "end": 19123,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 19212,
           "end": 19214,
           "symbol": "C:bk",
@@ -376879,6 +377550,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 19284,
+          "end": 19285,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 19354,
@@ -376902,6 +377580,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 19439,
+          "end": 19440,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 19524,
           "end": 19526,
           "symbol": "C:bk",
@@ -376916,6 +377601,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 19596,
+          "end": 19597,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 19682,
           "end": 19684,
           "symbol": "C:bk",
@@ -376928,6 +377620,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 19754,
+          "end": 19755,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 19826,
@@ -376951,6 +377650,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 19911,
+          "end": 19912,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 19994,
           "end": 19996,
           "symbol": "C:bk",
@@ -376965,6 +377671,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 20066,
+          "end": 20067,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 20147,
           "end": 20149,
           "symbol": "C:bk",
@@ -376977,6 +377690,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 20219,
+          "end": 20220,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 20294,
@@ -377000,6 +377720,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 20378,
+          "end": 20379,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 20464,
           "end": 20466,
           "symbol": "C:bk",
@@ -377012,6 +377739,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 20536,
+          "end": 20537,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 20622,
@@ -377028,6 +377762,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 20694,
+          "end": 20695,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 20782,
           "end": 20784,
           "symbol": "C:bk",
@@ -377040,6 +377781,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 20854,
+          "end": 20855,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 20929,
@@ -377063,6 +377811,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 21014,
+          "end": 21015,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 21107,
           "end": 21109,
           "symbol": "C:bk",
@@ -377075,6 +377830,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 21179,
+          "end": 21180,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 21252,
@@ -377098,6 +377860,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 21337,
+          "end": 21338,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 21422,
           "end": 21424,
           "symbol": "C:bk",
@@ -377110,6 +377879,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 21494,
+          "end": 21495,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 21576,
@@ -377126,6 +377902,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 21648,
+          "end": 21649,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 21730,
           "end": 21732,
           "symbol": "C:bk",
@@ -377140,6 +377923,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 21802,
+          "end": 21803,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 21881,
           "end": 21883,
           "symbol": "C:bk",
@@ -377152,6 +377942,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 21953,
+          "end": 21954,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 22024,
@@ -377175,6 +377972,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 22109,
+          "end": 22110,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 22193,
           "end": 22195,
           "symbol": "C:bk",
@@ -377187,6 +377991,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 22265,
+          "end": 22266,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 22350,
@@ -377203,6 +378014,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 22422,
+          "end": 22423,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 22508,
           "end": 22510,
           "symbol": "C:bk",
@@ -377215,6 +378033,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 22580,
+          "end": 22581,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 22654,
@@ -377238,6 +378063,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 22739,
+          "end": 22740,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 22823,
           "end": 22825,
           "symbol": "C:bk",
@@ -377250,6 +378082,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 22895,
+          "end": 22896,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 22967,
@@ -377273,6 +378112,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 23052,
+          "end": 23053,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 23137,
           "end": 23139,
           "symbol": "C:bk",
@@ -377287,6 +378133,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 23209,
+          "end": 23210,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 23293,
           "end": 23295,
           "symbol": "C:bk",
@@ -377299,6 +378152,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 23365,
+          "end": 23366,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 23436,
@@ -377322,6 +378182,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 23521,
+          "end": 23522,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 23593,
           "end": 23595,
           "symbol": "C:we",
@@ -377341,6 +378208,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 23678,
+          "end": 23679,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 23750,
@@ -377364,6 +378238,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 23835,
+          "end": 23836,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 23920,
           "end": 23922,
           "symbol": "C:bk",
@@ -377376,6 +378257,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 23992,
+          "end": 23993,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 24063,
@@ -377399,6 +378287,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 24149,
+          "end": 24150,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 24221,
           "end": 24223,
           "symbol": "C:mg",
@@ -377418,6 +378313,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 24306,
+          "end": 24307,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 24383,
@@ -377441,6 +378343,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 24468,
+          "end": 24469,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 24541,
           "end": 24543,
           "symbol": "C:cc",
@@ -377462,6 +378371,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 24626,
+          "end": 24627,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 24711,
           "end": 24713,
           "symbol": "C:bk",
@@ -377476,6 +378392,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 24783,
+          "end": 24784,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 24864,
           "end": 24866,
           "symbol": "C:bk",
@@ -377488,6 +378411,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 24936,
+          "end": 24937,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 25006,
@@ -377511,6 +378441,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 25091,
+          "end": 25092,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 25163,
           "end": 25165,
           "symbol": "C:we",
@@ -377532,6 +378469,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 25248,
+          "end": 25249,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 25332,
           "end": 25334,
           "symbol": "C:bk",
@@ -377546,6 +378490,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 25404,
+          "end": 25405,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 25488,
           "end": 25490,
           "symbol": "C:bk",
@@ -377558,6 +378509,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 25560,
+          "end": 25561,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 25627,
@@ -377581,6 +378539,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 25712,
+          "end": 25713,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 25791,
           "end": 25793,
           "symbol": "C:bk",
@@ -377593,6 +378558,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 25863,
+          "end": 25864,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 25943,
@@ -377609,6 +378581,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 26015,
+          "end": 26016,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 26102,
           "end": 26104,
           "symbol": "C:bk",
@@ -377621,6 +378600,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 26174,
+          "end": 26175,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 26256,
@@ -377637,6 +378623,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 26328,
+          "end": 26329,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 26423,
           "end": 26425,
           "symbol": "C:bk",
@@ -377649,6 +378642,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 26495,
+          "end": 26496,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 26566,
@@ -377672,6 +378672,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 26651,
+          "end": 26652,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 26741,
           "end": 26743,
           "symbol": "C:bk",
@@ -377684,6 +378691,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 26814,
+          "end": 26815,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 26897,
@@ -377700,6 +378714,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 26971,
+          "end": 26972,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 27064,
           "end": 27066,
           "symbol": "C:bk",
@@ -377712,6 +378733,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 27138,
+          "end": 27139,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 27217,
@@ -377728,6 +378756,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 27291,
+          "end": 27292,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 27369,
           "end": 27371,
           "symbol": "C:bk",
@@ -377740,6 +378775,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 27443,
+          "end": 27444,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 27509,
@@ -377763,6 +378805,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 27596,
+          "end": 27597,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 27662,
           "end": 27664,
           "symbol": "C:ug",
@@ -377784,6 +378833,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 27749,
+          "end": 27750,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 27828,
           "end": 27830,
           "symbol": "C:bk",
@@ -377796,6 +378852,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 27902,
+          "end": 27903,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 27968,
@@ -377819,6 +378882,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 28054,
+          "end": 28055,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 28120,
           "end": 28122,
           "symbol": "C:ob",
@@ -377838,6 +378908,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 28207,
+          "end": 28208,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 28273,
@@ -377861,6 +378938,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 28360,
+          "end": 28361,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 28439,
           "end": 28441,
           "symbol": "C:bk",
@@ -377875,6 +378959,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 28513,
+          "end": 28514,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 28592,
           "end": 28594,
           "symbol": "C:bk",
@@ -377887,6 +378978,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 28666,
+          "end": 28667,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 28732,
@@ -377910,6 +379008,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 28819,
+          "end": 28820,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 28898,
           "end": 28900,
           "symbol": "C:bk",
@@ -377922,6 +379027,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 28972,
+          "end": 28973,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 29059,
@@ -377938,6 +379050,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 29133,
+          "end": 29134,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 29224,
           "end": 29226,
           "symbol": "C:bk",
@@ -377950,6 +379069,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 29298,
+          "end": 29299,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 29385,
@@ -377966,6 +379092,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 29459,
+          "end": 29460,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 29548,
           "end": 29550,
           "symbol": "C:bk",
@@ -377978,6 +379111,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 29622,
+          "end": 29623,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 29713,
@@ -377994,6 +379134,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 29787,
+          "end": 29788,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 29885,
           "end": 29887,
           "symbol": "C:bk",
@@ -378006,6 +379153,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 29959,
+          "end": 29960,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 30057,
@@ -378022,6 +379176,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 30131,
+          "end": 30132,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 30229,
           "end": 30231,
           "symbol": "C:bk",
@@ -378034,6 +379195,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 30303,
+          "end": 30304,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 30401,
@@ -378050,6 +379218,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 30475,
+          "end": 30476,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 30573,
           "end": 30575,
           "symbol": "C:bk",
@@ -378062,6 +379237,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 30647,
+          "end": 30648,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 30745,
@@ -378078,6 +379260,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 30819,
+          "end": 30820,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 30917,
           "end": 30919,
           "symbol": "C:bk",
@@ -378090,6 +379279,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 30991,
+          "end": 30992,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 31089,
@@ -378106,6 +379302,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 31163,
+          "end": 31164,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 31261,
           "end": 31263,
           "symbol": "C:bk",
@@ -378118,6 +379321,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 31335,
+          "end": 31336,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 31433,
@@ -378134,6 +379344,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 31507,
+          "end": 31508,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 31607,
           "end": 31609,
           "symbol": "C:bk",
@@ -378146,6 +379363,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 31681,
+          "end": 31682,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 31781,
@@ -378162,6 +379386,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 31855,
+          "end": 31856,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 31955,
           "end": 31957,
           "symbol": "C:bk",
@@ -378174,6 +379405,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 32029,
+          "end": 32030,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 32129,
@@ -378190,6 +379428,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 32203,
+          "end": 32204,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 32303,
           "end": 32305,
           "symbol": "C:bk",
@@ -378202,6 +379447,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 32377,
+          "end": 32378,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 32477,
@@ -378218,6 +379470,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 32551,
+          "end": 32552,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 32651,
           "end": 32653,
           "symbol": "C:bk",
@@ -378230,6 +379489,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 32725,
+          "end": 32726,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 32825,
@@ -378246,6 +379512,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 32899,
+          "end": 32900,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 32999,
           "end": 33001,
           "symbol": "C:bk",
@@ -378258,6 +379531,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 33073,
+          "end": 33074,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 33173,
@@ -378274,6 +379554,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 33247,
+          "end": 33248,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 33347,
           "end": 33349,
           "symbol": "C:bk",
@@ -378286,6 +379573,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 33421,
+          "end": 33422,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 33521,
@@ -378302,6 +379596,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 33595,
+          "end": 33596,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 33695,
           "end": 33697,
           "symbol": "C:bk",
@@ -378314,6 +379615,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 33769,
+          "end": 33770,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 33869,
@@ -378330,6 +379638,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 33943,
+          "end": 33944,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 34041,
           "end": 34043,
           "symbol": "C:bk",
@@ -378342,6 +379657,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 34115,
+          "end": 34116,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 34213,
@@ -378358,6 +379680,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 34287,
+          "end": 34288,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 34385,
           "end": 34387,
           "symbol": "C:bk",
@@ -378370,6 +379699,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 34459,
+          "end": 34460,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 34557,
@@ -378386,6 +379722,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 34631,
+          "end": 34632,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 34729,
           "end": 34731,
           "symbol": "C:bk",
@@ -378398,6 +379741,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 34803,
+          "end": 34804,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 34901,
@@ -378414,6 +379764,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 34975,
+          "end": 34976,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 35073,
           "end": 35075,
           "symbol": "C:bk",
@@ -378426,6 +379783,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 35147,
+          "end": 35148,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 35245,
@@ -378442,6 +379806,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 35319,
+          "end": 35320,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 35417,
           "end": 35419,
           "symbol": "C:bk",
@@ -378454,6 +379825,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 35491,
+          "end": 35492,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 35589,
@@ -378470,6 +379848,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 35663,
+          "end": 35664,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 35763,
           "end": 35765,
           "symbol": "C:bk",
@@ -378482,6 +379867,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 35837,
+          "end": 35838,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 35937,
@@ -378498,6 +379890,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 36011,
+          "end": 36012,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 36111,
           "end": 36113,
           "symbol": "C:bk",
@@ -378510,6 +379909,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 36185,
+          "end": 36186,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 36285,
@@ -378526,6 +379932,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 36359,
+          "end": 36360,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 36459,
           "end": 36461,
           "symbol": "C:bk",
@@ -378538,6 +379951,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 36533,
+          "end": 36534,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 36633,
@@ -378554,6 +379974,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 36707,
+          "end": 36708,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 36807,
           "end": 36809,
           "symbol": "C:bk",
@@ -378566,6 +379993,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 36881,
+          "end": 36882,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 36981,
@@ -378582,6 +380016,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 37055,
+          "end": 37056,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 37155,
           "end": 37157,
           "symbol": "C:bk",
@@ -378594,6 +380035,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 37229,
+          "end": 37230,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 37329,
@@ -378610,6 +380058,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 37403,
+          "end": 37404,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 37503,
           "end": 37505,
           "symbol": "C:bk",
@@ -378622,6 +380077,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 37577,
+          "end": 37578,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 37677,
@@ -378638,6 +380100,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 37751,
+          "end": 37752,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 37851,
           "end": 37853,
           "symbol": "C:bk",
@@ -378650,6 +380119,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 37925,
+          "end": 37926,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 38025,
@@ -378666,6 +380142,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 38099,
+          "end": 38100,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 38179,
           "end": 38181,
           "symbol": "C:bk",
@@ -378678,6 +380161,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 38253,
+          "end": 38254,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 38336,
@@ -378701,6 +380191,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 38426,
+          "end": 38427,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 38509,
           "end": 38511,
           "symbol": "C:oa",
@@ -378720,6 +380217,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 38599,
+          "end": 38600,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 38682,
@@ -378743,6 +380247,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 38772,
+          "end": 38773,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 38855,
           "end": 38857,
           "symbol": "C:oa",
@@ -378762,6 +380273,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 38945,
+          "end": 38946,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 39028,
@@ -378785,6 +380303,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 39118,
+          "end": 39119,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 39201,
           "end": 39203,
           "symbol": "C:oa",
@@ -378804,6 +380329,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 39291,
+          "end": 39292,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 39374,
@@ -378827,6 +380359,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 39464,
+          "end": 39465,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 39537,
           "end": 39539,
           "symbol": "C:cc",
@@ -378848,6 +380387,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 39624,
+          "end": 39625,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 39711,
           "end": 39713,
           "symbol": "C:bk",
@@ -378860,6 +380406,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 39785,
+          "end": 39786,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 39876,
@@ -378876,6 +380429,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 39950,
+          "end": 39951,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 40041,
           "end": 40043,
           "symbol": "C:bk",
@@ -378888,6 +380448,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 40115,
+          "end": 40116,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 40206,
@@ -378904,6 +380471,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 40280,
+          "end": 40281,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 40371,
           "end": 40373,
           "symbol": "C:bk",
@@ -378916,6 +380490,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 40445,
+          "end": 40446,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 40536,
@@ -378932,6 +380513,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 40610,
+          "end": 40611,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 40701,
           "end": 40703,
           "symbol": "C:bk",
@@ -378944,6 +380532,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 40775,
+          "end": 40776,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 40848,
@@ -378967,6 +380562,13 @@
           "renamed": "ViewportSizingController"
         },
         {
+          "start": 40938,
+          "end": 40939,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
+        },
+        {
           "start": 41011,
           "end": 41013,
           "symbol": "C:tk",
@@ -378986,6 +380588,13 @@
           "symbol": "C:jk",
           "original": "jk",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 41101,
+          "end": 41102,
+          "symbol": "M:jk.a(ILjava/lang/String;)[B",
+          "original": "a",
+          "renamed": "loadGameTextBytes"
         },
         {
           "start": 41174,
@@ -386115,10 +387724,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/orbdefence"
     },
-    "rulesSha256": "9f01f23f135c6ef42cc9fe8e9e4335520e30dfb64a38d97199d518ddb775295b",
+    "rulesSha256": "a6d589676e151b53a45e98fb9044e479d0ae936cbe3f52a20488f038a9632674",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "e3bfc367b5ea5a23b2e1c054741add7fe4ad7d766d2894095f8b176fff61de16",
-    "outputTreeSha256": "b381c9a7a432e9112fca36e842030689a1c41f0cb2518562d6861090d7e6f855",
+    "outputTreeSha256": "ac033065e16883a0b304ff3cc169a36d2703d6ddf70dcecb554608c6b0d0a8ab",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -386133,7 +387742,7 @@
       "overrideFamiliesChecked": 381,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
-      "classNameLiteralEdits": 2,
+      "classNameLiteralEdits": 11,
       "labelBindingsCompared": 199,
       "labelEdits": 199,
       "runtimeEquivalenceVerified": false,

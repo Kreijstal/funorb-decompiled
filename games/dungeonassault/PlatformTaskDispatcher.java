@@ -219,14 +219,14 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (this.microsoftJvm) {
                           var8.result = this.field_m.listDisplayModes(10127);
                         } else {
-                          var8.result = Class.forName("eo").getMethod("listmodes", new Class[]{}).invoke(this.field_b, new Object[]{});
+                          var8.result = Class.forName("AwtFullscreenDisplay").getMethod("listmodes", new Class[]{}).invoke(this.field_b, new Object[]{});
                         }
                         break;
                       case 7:
                         if (this.microsoftJvm) {
                           this.field_m.restoreDisplayMode(42, (java.awt.Frame) (var8.objectArgument));
                         } else {
-                          Class.forName("eo").getMethod("exit", new Class[]{}).invoke(this.field_b, new Object[]{});
+                          Class.forName("AwtFullscreenDisplay").getMethod("exit", new Class[]{}).invoke(this.field_b, new Object[]{});
                         }
                         break;
                       case 13:
@@ -240,7 +240,7 @@ final class PlatformTaskDispatcher implements Runnable {
                           var3_int = var8.intArgument;
                           var4 = var8.secondaryIntArgument;
                           if (!this.microsoftJvm) {
-                            Class.forName("w").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.field_s, new Object[]{new Integer(var3_int), new Integer(var4)});
+                            Class.forName("AwtCursorController").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.field_s, new Object[]{new Integer(var3_int), new Integer(var4)});
                           } else {
                             this.field_l.setCursorPosition(var3_int, true, var4);
                           }
@@ -254,14 +254,14 @@ final class PlatformTaskDispatcher implements Runnable {
                           if (this.microsoftJvm) {
                             this.field_l.setCursorVisible(-14677, var11, var3_int != 0);
                           } else {
-                            Class.forName("w").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.field_s, new Object[]{var11, new Boolean(var3_int != 0)});
+                            Class.forName("AwtCursorController").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.field_s, new Object[]{var11, new Boolean(var3_int != 0)});
                           }
                           break;
                         }
                         if (!this.microsoftJvm &&
                           var2_int == 17) {
                           var12 = (Object[]) (var8.objectArgument);
-                          Class.forName("w").getDeclaredMethod("setcustomcursor", new Class[]{java.awt.Component.class, int[].class, Integer.TYPE, Integer.TYPE, java.awt.Point.class}).invoke(this.field_s, new Object[]{var12[0], var12[1], new Integer(var8.intArgument), new Integer(var8.secondaryIntArgument), var12[2]});
+                          Class.forName("AwtCursorController").getDeclaredMethod("setcustomcursor", new Class[]{java.awt.Component.class, int[].class, Integer.TYPE, Integer.TYPE, java.awt.Point.class}).invoke(this.field_s, new Object[]{var12[0], var12[1], new Integer(var8.intArgument), new Integer(var8.secondaryIntArgument), var12[2]});
                         } else {
                           if (16 != var2_int) {
                             throw PlatformTaskDispatcher.<RuntimeException>throwUnchecked(new Exception(""));
@@ -302,7 +302,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (this.microsoftJvm) {
                           this.field_m.enterFullscreen((byte) 6, var10, var8.intArgument >>> 16, var8.intArgument & 65535, var8.secondaryIntArgument >> 16, 65535 & var8.secondaryIntArgument);
                         } else {
-                          Class.forName("eo").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_b, new Object[]{var10, new Integer(var8.intArgument >>> 16), new Integer(65535 & var8.intArgument), new Integer(var8.secondaryIntArgument >> 16), new Integer(var8.secondaryIntArgument & 65535)});
+                          Class.forName("AwtFullscreenDisplay").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_b, new Object[]{var10, new Integer(var8.intArgument >>> 16), new Integer(65535 & var8.intArgument), new Integer(var8.secondaryIntArgument >> 16), new Integer(var8.secondaryIntArgument & 65535)});
                         }
                         break;
                       case 21:
@@ -624,7 +624,7 @@ final class PlatformTaskDispatcher implements Runnable {
           }
           if (this.microsoftJvm) {
             try {
-              Class.forName("pl").newInstance();
+              Class.forName("MicrosoftDirectSoundBackend").newInstance();
             } catch (java.lang.Throwable decompiledCaughtParameter8) {
               decompiledCaughtException = decompiledCaughtParameter8;
               throwable = decompiledCaughtException;
@@ -632,7 +632,7 @@ final class PlatformTaskDispatcher implements Runnable {
           }
           try {
             if (!this.microsoftJvm) {
-              this.field_b = Class.forName("eo").newInstance();
+              this.field_b = Class.forName("AwtFullscreenDisplay").newInstance();
             } else {
               var7 = new DirectDrawFullscreenManager();
               this.field_m = var7;
@@ -643,7 +643,7 @@ final class PlatformTaskDispatcher implements Runnable {
           }
           try {
             if (!this.microsoftJvm) {
-              this.field_s = Class.forName("w").newInstance();
+              this.field_s = Class.forName("AwtCursorController").newInstance();
             } else {
               this.field_l = new Win32CursorManager();
             }

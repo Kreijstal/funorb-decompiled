@@ -38,7 +38,7 @@ final class ViewportSizingController {
         return var3;
     }
 
-    final static void a(int param0) {
+    final static void showLoginPanel(int param0) {
         String var1 = null;
         if (vh.field_j) {
           if (oj.field_q != null) {
@@ -55,7 +55,7 @@ final class ViewportSizingController {
         throw new IllegalStateException();
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] loadGameTextBytes(int param0, String param1) {
         RuntimeException var2 = null;
         ee var3 = null;
         byte[] stackIn_3_0 = null;
@@ -66,7 +66,7 @@ final class ViewportSizingController {
         try {
           if (param0 != 1) {
             var3 = (ee) null;
-            ViewportSizingController.a(91, -71, (ee) null, (String) null, (ee) null, true, -102);
+            ViewportSizingController.pollLoginOrRegistration(91, -71, (ee) null, (String) null, (ee) null, true, -102);
           }
           stackIn_3_0 = ProxySocketConnector.field_d.getFileByName(param1, 1, "");
           return stackIn_3_0;
@@ -84,7 +84,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(int param0, ef param1, boolean param2) {
+    final static void writeServiceRequestPacket(int param0, ef param1, boolean param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -147,11 +147,11 @@ final class ViewportSizingController {
         this.field_l = false;
     }
 
-    final static void b(int param0, int param1, int param2) {
+    final static void setDrawingCenter(int param0, int param1, int param2) {
         fd.field_c = param1;
         if (param2 != 249) {
           ef var4 = (ef) null;
-          ViewportSizingController.a(-96, (ef) null, false);
+          ViewportSizingController.writeServiceRequestPacket(-96, (ef) null, false);
         }
         sf.field_T = param0;
     }
@@ -166,7 +166,7 @@ final class ViewportSizingController {
         field_j = null;
     }
 
-    final static int a(int param0, int param1, ee param2, String param3, ee param4, boolean param5, int param6) {
+    final static int pollLoginOrRegistration(int param0, int param1, ee param2, String param3, ee param4, boolean param5, int param6) {
         int var12 = 0;
         int stackIn_8_0 = 0;
         PacketBuffer stackIn_20_0 = null;

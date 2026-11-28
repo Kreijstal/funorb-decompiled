@@ -1358,10 +1358,10 @@
     {
       "symbol": "C:hi",
       "originalName": "hi",
-      "to": "MixedSupport055",
-      "evidence": "Structural category: Utility or mixed responsibility (low); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:MixedSupport055"
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
     },
     {
       "symbol": "C:hj",
@@ -1494,10 +1494,10 @@
     {
       "symbol": "C:il",
       "originalName": "il",
-      "to": "RenderingSupport005",
-      "evidence": "Structural category: Software rendering, sprites, and fonts (high); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:RenderingSupport005"
+      "to": "AwtCursorController",
+      "evidence": "Uses AWT Robot to move the pointer and manages the component’s visible, hidden and custom cursors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtCursorController"
     },
     {
       "symbol": "C:im",
@@ -2990,10 +2990,10 @@
     {
       "symbol": "C:vc",
       "originalName": "vc",
-      "to": "MixedSupport135",
-      "evidence": "Structural category: Utility or mixed responsibility (low); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:MixedSupport135"
+      "to": "AwtFullscreenDisplay",
+      "evidence": "Selects an AWT graphics device, lists its modes and saves and restores the original mode around exclusive fullscreen.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtFullscreenDisplay"
     },
     {
       "symbol": "C:vd",
@@ -11161,7 +11161,7 @@
       "to": "dSBufferDescArrayState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport055.dSBufferDescArrayState0001:[Lcom/ms/directX/DSBufferDesc;"
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.dSBufferDescArrayState0001:[Lcom/ms/directX/DSBufferDesc;"
     },
     {
       "symbol": "F:hi.field_b:[Lcom/ms/directX/DSCursors;",
@@ -11169,7 +11169,7 @@
       "to": "dSCursorsArrayState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport055.dSCursorsArrayState0001:[Lcom/ms/directX/DSCursors;"
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.dSCursorsArrayState0001:[Lcom/ms/directX/DSCursors;"
     },
     {
       "symbol": "F:hj.field_a:[[I",
@@ -12689,7 +12689,7 @@
       "to": "robotState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:RenderingSupport005.robotState0001:Ljava/awt/Robot;"
+      "renamedSymbol": "F:AwtCursorController.robotState0001:Ljava/awt/Robot;"
     },
     {
       "symbol": "F:il.field_b:Ljava/awt/Component;",
@@ -12697,7 +12697,7 @@
       "to": "componentState0002",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:RenderingSupport005.componentState0002:Ljava/awt/Component;"
+      "renamedSymbol": "F:AwtCursorController.componentState0002:Ljava/awt/Component;"
     },
     {
       "symbol": "F:im.field_a:Z",
@@ -26049,7 +26049,7 @@
       "to": "graphicsDeviceState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport135.graphicsDeviceState0001:Ljava/awt/GraphicsDevice;"
+      "renamedSymbol": "F:AwtFullscreenDisplay.graphicsDeviceState0001:Ljava/awt/GraphicsDevice;"
     },
     {
       "symbol": "F:vc.field_b:Ljava/awt/DisplayMode;",
@@ -26057,7 +26057,7 @@
       "to": "displayModeState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport135.displayModeState0001:Ljava/awt/DisplayMode;"
+      "renamedSymbol": "F:AwtFullscreenDisplay.displayModeState0001:Ljava/awt/DisplayMode;"
     },
     {
       "symbol": "F:vd.field_n:I",
@@ -63369,7 +63369,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#0"
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0"
     },
     {
       "symbol": "L:hi.<init>()V#1",
@@ -63377,7 +63377,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#1"
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1"
     },
     {
       "symbol": "L:hj.a(F)F#0",
@@ -70385,7 +70385,7 @@
       "to": "robotLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport005.<init>()V#0"
+      "renamedSymbol": "L:AwtCursorController.<init>()V#0"
     },
     {
       "symbol": "L:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
@@ -70393,7 +70393,7 @@
       "to": "bufferedImageLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0"
+      "renamedSymbol": "L:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0"
     },
     {
       "symbol": "L:il.showcursor(Ljava/awt/Component;Z)V#0",
@@ -70401,7 +70401,7 @@
       "to": "uncheckedExceptionLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#0"
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0"
     },
     {
       "symbol": "L:il.showcursor(Ljava/awt/Component;Z)V#1",
@@ -70409,7 +70409,7 @@
       "to": "checkedExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#1"
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1"
     },
     {
       "symbol": "L:im.<init>(Lfd;)V#0",
@@ -123649,7 +123649,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.computeBoolean1437(I)Z#0"
+      "renamedSymbol": "L:DisplayModeController.isEmptyLoginAllowed(I)Z#0"
     },
     {
       "symbol": "L:ri.a(IBILjava/math/BigInteger;Ljava/math/BigInteger;Lwl;[B)V#0",
@@ -123817,7 +123817,7 @@
       "to": "stackIntegerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#0"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#0"
     },
     {
       "symbol": "L:ri.a(IIIIII)V#1",
@@ -123825,7 +123825,7 @@
       "to": "stackIntegerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#1"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#1"
     },
     {
       "symbol": "L:ri.a(IIIIII)V#2",
@@ -123833,7 +123833,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#2"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#2"
     },
     {
       "symbol": "L:ri.a(IIIIII)V#3",
@@ -123841,7 +123841,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#3"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#3"
     },
     {
       "symbol": "L:ri.a(IIIIII)V#4",
@@ -123849,7 +123849,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#4"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#4"
     },
     {
       "symbol": "L:ri.a(IIIIII)V#5",
@@ -123857,7 +123857,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#5"
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#5"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#0",
@@ -123865,7 +123865,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#0"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#0"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#1",
@@ -123873,7 +123873,7 @@
       "to": "stackIntegerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#1"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#1"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#2",
@@ -123881,7 +123881,7 @@
       "to": "caughtExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#2"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#2"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#3",
@@ -123889,7 +123889,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#3"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#3"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#4",
@@ -123897,7 +123897,7 @@
       "to": "runtimeExceptionLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#4"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#4"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#5",
@@ -123905,7 +123905,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#5"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#5"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#6",
@@ -123913,7 +123913,7 @@
       "to": "integerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#6"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#6"
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#7",
@@ -123921,7 +123921,7 @@
       "to": "caughtParameterLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#7"
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#7"
     },
     {
       "symbol": "L:ri.a(IZZZ)Ljava/lang/String;#0",
@@ -123929,7 +123929,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#0"
+      "renamedSymbol": "L:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#0"
     },
     {
       "symbol": "L:ri.a(Z)V#0",
@@ -140217,7 +140217,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#0"
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#0"
     },
     {
       "symbol": "L:vc.<init>()V#1",
@@ -140225,7 +140225,7 @@
       "to": "graphicsEnvironmentLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#1"
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#1"
     },
     {
       "symbol": "L:vc.<init>()V#2",
@@ -140233,7 +140233,7 @@
       "to": "graphicsDeviceArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#2"
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#2"
     },
     {
       "symbol": "L:vc.<init>()V#3",
@@ -140241,7 +140241,7 @@
       "to": "graphicsDeviceArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#3"
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#3"
     },
     {
       "symbol": "L:vc.<init>()V#4",
@@ -140249,7 +140249,7 @@
       "to": "graphicsDeviceLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#4"
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#4"
     },
     {
       "symbol": "L:vc.a(Ljava/awt/Frame;I)V#0",
@@ -140257,7 +140257,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#0"
+      "renamedSymbol": "L:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0"
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#0",
@@ -140265,7 +140265,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#0"
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0"
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#1",
@@ -140273,7 +140273,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#1"
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1"
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#2",
@@ -140281,7 +140281,7 @@
       "to": "displayModeArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#2"
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2"
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#3",
@@ -140289,7 +140289,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#3"
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3"
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#4",
@@ -140297,7 +140297,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#4"
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4"
     },
     {
       "symbol": "L:vc.listmodes()[I#0",
@@ -140305,7 +140305,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#0"
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#0"
     },
     {
       "symbol": "L:vc.listmodes()[I#1",
@@ -140313,7 +140313,7 @@
       "to": "displayModeArrayLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#1"
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#1"
     },
     {
       "symbol": "L:vc.listmodes()[I#2",
@@ -140321,7 +140321,7 @@
       "to": "displayModeArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#2"
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#2"
     },
     {
       "symbol": "L:vc.listmodes()[I#3",
@@ -140329,7 +140329,7 @@
       "to": "integerArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#3"
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#3"
     },
     {
       "symbol": "L:vd.c(B)V#0",
@@ -162142,10 +162142,10 @@
     {
       "symbol": "M:ri.a(I)Z",
       "originalName": "a",
-      "to": "computeBoolean1437",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DisplayModeController.computeBoolean1437(I)Z"
+      "to": "isEmptyLoginAllowed",
+      "evidence": "Source-purpose review: Returns the flag that allows the login form to submit when its name or password field is blank.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeController.isEmptyLoginAllowed(I)Z"
     },
     {
       "symbol": "M:ri.a(IBILjava/math/BigInteger;Ljava/math/BigInteger;Lwl;[B)V",
@@ -162158,18 +162158,18 @@
     {
       "symbol": "M:ri.a(IIIIII)V",
       "originalName": "a",
-      "to": "performAction1438",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DisplayModeController.performAction1438(IIIIII)V"
+      "to": "appendPlayerResult",
+      "evidence": "Source-purpose review: Appends one player's result to the parallel results arrays and updates the bounds for the per-mille score ratio.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeController.appendPlayerResult(IIIIII)V"
     },
     {
       "symbol": "M:ri.a(IIIIIII)V",
       "originalName": "a",
-      "to": "performAction1439",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DisplayModeController.performAction1439(IIIIIII)V"
+      "to": "drawStackedTilePreview",
+      "evidence": "Source-purpose review: Draws three tile sprites and positions a fourth above them using the current fall progress, in the tutorial and game board previews.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeController.drawStackedTilePreview(IIIIIII)V"
     },
     {
       "symbol": "M:ri.a(IZI)V",
@@ -162182,10 +162182,10 @@
     {
       "symbol": "M:ri.a(IZZZ)Ljava/lang/String;",
       "originalName": "a",
-      "to": "computeString1440",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;"
+      "to": "getAlternateClickPrompt",
+      "evidence": "Source-purpose review: Uses three condition flags to select the alternate click instruction, whose array contains the text Or click.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;"
     },
     {
       "symbol": "M:ri.a(Z)V",
@@ -164833,15 +164833,15 @@
       "to": "throwUnchecked",
       "evidence": "Complete private static<T extends Throwable> RuntimeException helper declaration/body and generic throw consumers reviewed: throws original(T)Throwable with throws T and SuppressWarnings unchecked. Preserve original throwable identity, null behavior, explicit type arguments and exception paths; no wrapping/conversion.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:MixedSupport135.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
     },
     {
       "symbol": "M:vc.a(Ljava/awt/Frame;I)V",
       "originalName": "a",
-      "to": "performAction1704",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V"
+      "to": "setFullscreenWindow",
+      "evidence": "Source-purpose review: Assigns the native AWT fullscreen window and clears it on fullscreen exit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V"
     },
     {
       "symbol": "M:vd.a(I)I",
@@ -188361,7 +188361,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.movemouse(II)V#0"
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#0"
     },
     {
       "symbol": "P:il.movemouse(II)V#1",
@@ -188369,7 +188369,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.movemouse(II)V#1"
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#1"
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
@@ -188377,7 +188377,7 @@
       "to": "componentArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0"
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0"
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
@@ -188385,7 +188385,7 @@
       "to": "integerArrayArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1"
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1"
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
@@ -188393,7 +188393,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2"
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2"
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
@@ -188401,7 +188401,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3"
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3"
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
@@ -188409,7 +188409,7 @@
       "to": "pointArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4"
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4"
     },
     {
       "symbol": "P:il.showcursor(Ljava/awt/Component;Z)V#0",
@@ -188417,7 +188417,7 @@
       "to": "componentArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#0"
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0"
     },
     {
       "symbol": "P:il.showcursor(Ljava/awt/Component;Z)V#1",
@@ -188425,7 +188425,7 @@
       "to": "booleanArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#1"
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1"
     },
     {
       "symbol": "P:im.<init>(Lfd;)V#0",
@@ -211665,7 +211665,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.computeBoolean1437(I)Z#0"
+      "renamedSymbol": "P:DisplayModeController.isEmptyLoginAllowed(I)Z#0"
     },
     {
       "symbol": "P:ri.a(IBILjava/math/BigInteger;Ljava/math/BigInteger;Lwl;[B)V#0",
@@ -211729,7 +211729,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#0"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#0"
     },
     {
       "symbol": "P:ri.a(IIIIII)V#1",
@@ -211737,7 +211737,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#1"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#1"
     },
     {
       "symbol": "P:ri.a(IIIIII)V#2",
@@ -211745,7 +211745,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#2"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#2"
     },
     {
       "symbol": "P:ri.a(IIIIII)V#3",
@@ -211753,7 +211753,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#3"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#3"
     },
     {
       "symbol": "P:ri.a(IIIIII)V#4",
@@ -211761,7 +211761,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#4"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#4"
     },
     {
       "symbol": "P:ri.a(IIIIII)V#5",
@@ -211769,7 +211769,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#5"
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#5"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#0",
@@ -211777,7 +211777,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#0"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#0"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#1",
@@ -211785,7 +211785,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#1"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#1"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#2",
@@ -211793,7 +211793,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#2"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#2"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#3",
@@ -211801,7 +211801,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#3"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#3"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#4",
@@ -211809,7 +211809,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#4"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#4"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#5",
@@ -211817,7 +211817,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#5"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#5"
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#6",
@@ -211825,7 +211825,7 @@
       "to": "integerArgument7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#6"
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#6"
     },
     {
       "symbol": "P:ri.a(IZI)V#0",
@@ -211857,7 +211857,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#0"
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#0"
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#1",
@@ -211865,7 +211865,7 @@
       "to": "booleanArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#1"
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#1"
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#2",
@@ -211873,7 +211873,7 @@
       "to": "booleanArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#2"
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#2"
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#3",
@@ -211881,7 +211881,7 @@
       "to": "booleanArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#3"
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#3"
     },
     {
       "symbol": "P:ri.a(Z)V#0",
@@ -218753,7 +218753,7 @@
       "to": "frameArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#0"
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0"
     },
     {
       "symbol": "P:vc.a(Ljava/awt/Frame;I)V#1",
@@ -218761,7 +218761,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#1"
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#1"
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#0",
@@ -218769,7 +218769,7 @@
       "to": "frameArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#0"
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0"
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#1",
@@ -218777,7 +218777,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#1"
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1"
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#2",
@@ -218785,7 +218785,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#2"
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2"
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#3",
@@ -218793,7 +218793,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#3"
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3"
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#4",
@@ -218801,7 +218801,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#4"
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4"
     },
     {
       "symbol": "P:vd.<init>(I)V#0",
@@ -224450,9 +224450,9 @@
     },
     {
       "symbol": "C:hi",
-      "renamedSymbol": "C:MixedSupport055",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "hi",
-      "renamedName": "MixedSupport055",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "hi.java",
         "start": 50,
@@ -224637,9 +224637,9 @@
     },
     {
       "symbol": "C:il",
-      "renamedSymbol": "C:RenderingSupport005",
+      "renamedSymbol": "C:AwtCursorController",
       "originalName": "il",
-      "renamedName": "RenderingSupport005",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "il.java",
         "start": 50,
@@ -226694,9 +226694,9 @@
     },
     {
       "symbol": "C:vc",
-      "renamedSymbol": "C:MixedSupport135",
+      "renamedSymbol": "C:AwtFullscreenDisplay",
       "originalName": "vc",
-      "renamedName": "MixedSupport135",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "vc.java",
         "start": 50,
@@ -237925,7 +237925,7 @@
     },
     {
       "symbol": "F:hi.field_a:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:MixedSupport055.dSBufferDescArrayState0001:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.dSBufferDescArrayState0001:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_a",
       "renamedName": "dSBufferDescArrayState0001",
       "declaration": {
@@ -237936,7 +237936,7 @@
     },
     {
       "symbol": "F:hi.field_b:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:MixedSupport055.dSCursorsArrayState0001:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.dSCursorsArrayState0001:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_b",
       "renamedName": "dSCursorsArrayState0001",
       "declaration": {
@@ -240026,7 +240026,7 @@
     },
     {
       "symbol": "F:il.field_a:Ljava/awt/Robot;",
-      "renamedSymbol": "F:RenderingSupport005.robotState0001:Ljava/awt/Robot;",
+      "renamedSymbol": "F:AwtCursorController.robotState0001:Ljava/awt/Robot;",
       "originalName": "field_a",
       "renamedName": "robotState0001",
       "declaration": {
@@ -240037,7 +240037,7 @@
     },
     {
       "symbol": "F:il.field_b:Ljava/awt/Component;",
-      "renamedSymbol": "F:RenderingSupport005.componentState0002:Ljava/awt/Component;",
+      "renamedSymbol": "F:AwtCursorController.componentState0002:Ljava/awt/Component;",
       "originalName": "field_b",
       "renamedName": "componentState0002",
       "declaration": {
@@ -258396,7 +258396,7 @@
     },
     {
       "symbol": "F:vc.field_a:Ljava/awt/GraphicsDevice;",
-      "renamedSymbol": "F:MixedSupport135.graphicsDeviceState0001:Ljava/awt/GraphicsDevice;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.graphicsDeviceState0001:Ljava/awt/GraphicsDevice;",
       "originalName": "field_a",
       "renamedName": "graphicsDeviceState0001",
       "declaration": {
@@ -258407,7 +258407,7 @@
     },
     {
       "symbol": "F:vc.field_b:Ljava/awt/DisplayMode;",
-      "renamedSymbol": "F:MixedSupport135.displayModeState0001:Ljava/awt/DisplayMode;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.displayModeState0001:Ljava/awt/DisplayMode;",
       "originalName": "field_b",
       "renamedName": "displayModeState0001",
       "declaration": {
@@ -311460,7 +311460,7 @@
     },
     {
       "symbol": "L:hi.<init>()V#0",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -311471,7 +311471,7 @@
     },
     {
       "symbol": "L:hi.<init>()V#1",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -311482,7 +311482,7 @@
     },
     {
       "symbol": "L:hi.<init>()V#2",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -311493,7 +311493,7 @@
     },
     {
       "symbol": "L:hi.<init>()V#3",
-      "renamedSymbol": "L:MixedSupport055.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -321360,7 +321360,7 @@
     },
     {
       "symbol": "L:il.<init>()V#0",
-      "renamedSymbol": "L:RenderingSupport005.<init>()V#0",
+      "renamedSymbol": "L:AwtCursorController.<init>()V#0",
       "originalName": "var2",
       "renamedName": "robotLocal1",
       "declaration": {
@@ -321371,7 +321371,7 @@
     },
     {
       "symbol": "L:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "L:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "L:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "var6",
       "renamedName": "bufferedImageLocal1",
       "declaration": {
@@ -321382,7 +321382,7 @@
     },
     {
       "symbol": "L:il.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "L:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "decompiledUncheckedException",
       "renamedName": "uncheckedExceptionLocal1",
       "declaration": {
@@ -321393,7 +321393,7 @@
     },
     {
       "symbol": "L:il.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "L:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "decompiledCheckedException",
       "renamedName": "checkedExceptionLocal2",
       "declaration": {
@@ -396644,7 +396644,7 @@
     },
     {
       "symbol": "L:ri.a(I)Z#0",
-      "renamedSymbol": "L:DisplayModeController.computeBoolean1437(I)Z#0",
+      "renamedSymbol": "L:DisplayModeController.isEmptyLoginAllowed(I)Z#0",
       "originalName": "var1",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -396875,7 +396875,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#0",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#0",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#0",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIntegerLocal1",
       "declaration": {
@@ -396886,7 +396886,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#1",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#1",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#1",
       "originalName": "stackIn_19_0",
       "renamedName": "stackIntegerLocal2",
       "declaration": {
@@ -396897,7 +396897,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#2",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#2",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#2",
       "originalName": "var6",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -396908,7 +396908,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#3",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#3",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#3",
       "originalName": "var7",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -396919,7 +396919,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#4",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#4",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#4",
       "originalName": "var6Lifetime1",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -396930,7 +396930,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIII)V#5",
-      "renamedSymbol": "L:DisplayModeController.performAction1438(IIIIII)V#5",
+      "renamedSymbol": "L:DisplayModeController.appendPlayerResult(IIIIII)V#5",
       "originalName": "var7Lifetime1",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -396941,7 +396941,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#0",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#0",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#0",
       "originalName": "var9",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -396952,7 +396952,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#1",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#1",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#1",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIntegerLocal2",
       "declaration": {
@@ -396963,7 +396963,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#2",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#2",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#2",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal3",
       "declaration": {
@@ -396974,7 +396974,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#3",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#3",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#3",
       "originalName": "var7_int",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -396985,7 +396985,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#4",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#4",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#4",
       "originalName": "var7",
       "renamedName": "runtimeExceptionLocal5",
       "declaration": {
@@ -396996,7 +396996,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#5",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#5",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#5",
       "originalName": "var8",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -397007,7 +397007,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#6",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#6",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#6",
       "originalName": "var10",
       "renamedName": "integerLocal7",
       "declaration": {
@@ -397018,7 +397018,7 @@
     },
     {
       "symbol": "L:ri.a(IIIIIII)V#7",
-      "renamedSymbol": "L:DisplayModeController.performAction1439(IIIIIII)V#7",
+      "renamedSymbol": "L:DisplayModeController.drawStackedTilePreview(IIIIIII)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal8",
       "declaration": {
@@ -397029,7 +397029,7 @@
     },
     {
       "symbol": "L:ri.a(IZZZ)Ljava/lang/String;#0",
-      "renamedSymbol": "L:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#0",
+      "renamedSymbol": "L:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -419898,7 +419898,7 @@
     },
     {
       "symbol": "L:vc.<init>()V#0",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -419909,7 +419909,7 @@
     },
     {
       "symbol": "L:vc.<init>()V#1",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#1",
       "originalName": "var1",
       "renamedName": "graphicsEnvironmentLocal2",
       "declaration": {
@@ -419920,7 +419920,7 @@
     },
     {
       "symbol": "L:vc.<init>()V#2",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#2",
       "originalName": "var2",
       "renamedName": "graphicsDeviceArrayLocal3",
       "declaration": {
@@ -419931,7 +419931,7 @@
     },
     {
       "symbol": "L:vc.<init>()V#3",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#3",
       "originalName": "var3",
       "renamedName": "graphicsDeviceArrayLocal4",
       "declaration": {
@@ -419942,7 +419942,7 @@
     },
     {
       "symbol": "L:vc.<init>()V#4",
-      "renamedSymbol": "L:MixedSupport135.<init>()V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#4",
       "originalName": "var5",
       "renamedName": "graphicsDeviceLocal5",
       "declaration": {
@@ -419953,7 +419953,7 @@
     },
     {
       "symbol": "L:vc.a(Ljava/awt/Frame;I)V#0",
-      "renamedSymbol": "L:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0",
       "originalName": "var3",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -419964,7 +419964,7 @@
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "var9",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -419975,7 +419975,7 @@
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "var6",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -419986,7 +419986,7 @@
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "var7",
       "renamedName": "displayModeArrayLocal3",
       "declaration": {
@@ -419997,7 +419997,7 @@
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "var8",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -420008,7 +420008,7 @@
     },
     {
       "symbol": "L:vc.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "L:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "var10",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -420019,7 +420019,7 @@
     },
     {
       "symbol": "L:vc.listmodes()[I#0",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#0",
       "originalName": "var3",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -420030,7 +420030,7 @@
     },
     {
       "symbol": "L:vc.listmodes()[I#1",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#1",
       "originalName": "var4",
       "renamedName": "displayModeArrayLocal2",
       "declaration": {
@@ -420041,7 +420041,7 @@
     },
     {
       "symbol": "L:vc.listmodes()[I#2",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#2",
       "originalName": "var1",
       "renamedName": "displayModeArrayLocal3",
       "declaration": {
@@ -420052,7 +420052,7 @@
     },
     {
       "symbol": "L:vc.listmodes()[I#3",
-      "renamedSymbol": "L:MixedSupport135.listmodes()[I#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#3",
       "originalName": "var2",
       "renamedName": "integerArrayLocal4",
       "declaration": {
@@ -439313,9 +439313,9 @@
     },
     {
       "symbol": "M:hi.<init>()V",
-      "renamedSymbol": "M:MixedSupport055.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "hi",
-      "renamedName": "MixedSupport055",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "hi.java",
         "start": 180,
@@ -441194,9 +441194,9 @@
     },
     {
       "symbol": "M:il.<init>()V",
-      "renamedSymbol": "M:RenderingSupport005.<init>()V",
+      "renamedSymbol": "M:AwtCursorController.<init>()V",
       "originalName": "il",
-      "renamedName": "RenderingSupport005",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "il.java",
         "start": 2415,
@@ -441205,7 +441205,7 @@
     },
     {
       "symbol": "M:il.movemouse(II)V",
-      "renamedSymbol": "M:RenderingSupport005.movemouse(II)V",
+      "renamedSymbol": "M:AwtCursorController.movemouse(II)V",
       "originalName": "movemouse",
       "renamedName": "movemouse",
       "declaration": {
@@ -441216,7 +441216,7 @@
     },
     {
       "symbol": "M:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
-      "renamedSymbol": "M:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
+      "renamedSymbol": "M:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
       "originalName": "setcustomcursor",
       "renamedName": "setcustomcursor",
       "declaration": {
@@ -441227,7 +441227,7 @@
     },
     {
       "symbol": "M:il.showcursor(Ljava/awt/Component;Z)V",
-      "renamedSymbol": "M:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V",
+      "renamedSymbol": "M:AwtCursorController.showcursor(Ljava/awt/Component;Z)V",
       "originalName": "showcursor",
       "renamedName": "showcursor",
       "declaration": {
@@ -453217,9 +453217,9 @@
     },
     {
       "symbol": "M:ri.a(I)Z",
-      "renamedSymbol": "M:DisplayModeController.computeBoolean1437(I)Z",
+      "renamedSymbol": "M:DisplayModeController.isEmptyLoginAllowed(I)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean1437",
+      "renamedName": "isEmptyLoginAllowed",
       "declaration": {
         "file": "ri.java",
         "start": 616,
@@ -453239,9 +453239,9 @@
     },
     {
       "symbol": "M:ri.a(IIIIII)V",
-      "renamedSymbol": "M:DisplayModeController.performAction1438(IIIIII)V",
+      "renamedSymbol": "M:DisplayModeController.appendPlayerResult(IIIIII)V",
       "originalName": "a",
-      "renamedName": "performAction1438",
+      "renamedName": "appendPlayerResult",
       "declaration": {
         "file": "ri.java",
         "start": 11561,
@@ -453250,9 +453250,9 @@
     },
     {
       "symbol": "M:ri.a(IIIIIII)V",
-      "renamedSymbol": "M:DisplayModeController.performAction1439(IIIIIII)V",
+      "renamedSymbol": "M:DisplayModeController.drawStackedTilePreview(IIIIIII)V",
       "originalName": "a",
-      "renamedName": "performAction1439",
+      "renamedName": "drawStackedTilePreview",
       "declaration": {
         "file": "ri.java",
         "start": 9804,
@@ -453272,9 +453272,9 @@
     },
     {
       "symbol": "M:ri.a(IZZZ)Ljava/lang/String;",
-      "renamedSymbol": "M:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;",
+      "renamedSymbol": "M:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;",
       "originalName": "a",
-      "renamedName": "computeString1440",
+      "renamedName": "getAlternateClickPrompt",
       "declaration": {
         "file": "ri.java",
         "start": 738,
@@ -457331,7 +457331,7 @@
     },
     {
       "symbol": "M:vc.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
-      "renamedSymbol": "M:MixedSupport135.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
       "originalName": "$cfr$sneakyThrow",
       "renamedName": "throwUnchecked",
       "declaration": {
@@ -457342,9 +457342,9 @@
     },
     {
       "symbol": "M:vc.<init>()V",
-      "renamedSymbol": "M:MixedSupport135.<init>()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.<init>()V",
       "originalName": "vc",
-      "renamedName": "MixedSupport135",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "vc.java",
         "start": 2495,
@@ -457353,9 +457353,9 @@
     },
     {
       "symbol": "M:vc.a(Ljava/awt/Frame;I)V",
-      "renamedSymbol": "M:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V",
       "originalName": "a",
-      "renamedName": "performAction1704",
+      "renamedName": "setFullscreenWindow",
       "declaration": {
         "file": "vc.java",
         "start": 166,
@@ -457364,7 +457364,7 @@
     },
     {
       "symbol": "M:vc.enter(Ljava/awt/Frame;IIII)V",
-      "renamedSymbol": "M:MixedSupport135.enter(Ljava/awt/Frame;IIII)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V",
       "originalName": "enter",
       "renamedName": "enter",
       "declaration": {
@@ -457375,7 +457375,7 @@
     },
     {
       "symbol": "M:vc.exit()V",
-      "renamedSymbol": "M:MixedSupport135.exit()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.exit()V",
       "originalName": "exit",
       "renamedName": "exit",
       "declaration": {
@@ -457386,7 +457386,7 @@
     },
     {
       "symbol": "M:vc.listmodes()[I",
-      "renamedSymbol": "M:MixedSupport135.listmodes()[I",
+      "renamedSymbol": "M:AwtFullscreenDisplay.listmodes()[I",
       "originalName": "listmodes",
       "renamedName": "listmodes",
       "declaration": {
@@ -490144,7 +490144,7 @@
     },
     {
       "symbol": "P:il.movemouse(II)V#0",
-      "renamedSymbol": "P:RenderingSupport005.movemouse(II)V#0",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -490155,7 +490155,7 @@
     },
     {
       "symbol": "P:il.movemouse(II)V#1",
-      "renamedSymbol": "P:RenderingSupport005.movemouse(II)V#1",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -490166,7 +490166,7 @@
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "param0",
       "renamedName": "componentArgument1",
       "declaration": {
@@ -490177,7 +490177,7 @@
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
       "originalName": "param1",
       "renamedName": "integerArrayArgument2",
       "declaration": {
@@ -490188,7 +490188,7 @@
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -490199,7 +490199,7 @@
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -490210,7 +490210,7 @@
     },
     {
       "symbol": "P:il.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
-      "renamedSymbol": "P:RenderingSupport005.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
       "originalName": "param4",
       "renamedName": "pointArgument5",
       "declaration": {
@@ -490221,7 +490221,7 @@
     },
     {
       "symbol": "P:il.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "P:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "param0",
       "renamedName": "componentArgument1",
       "declaration": {
@@ -490232,7 +490232,7 @@
     },
     {
       "symbol": "P:il.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "P:RenderingSupport005.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "param1",
       "renamedName": "booleanArgument2",
       "declaration": {
@@ -522242,7 +522242,7 @@
     },
     {
       "symbol": "P:ri.a(I)Z#0",
-      "renamedSymbol": "P:DisplayModeController.computeBoolean1437(I)Z#0",
+      "renamedSymbol": "P:DisplayModeController.isEmptyLoginAllowed(I)Z#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -522330,7 +522330,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#0",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#0",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -522341,7 +522341,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#1",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#1",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -522352,7 +522352,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#2",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#2",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -522363,7 +522363,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#3",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#3",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -522374,7 +522374,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#4",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#4",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -522385,7 +522385,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIII)V#5",
-      "renamedSymbol": "P:DisplayModeController.performAction1438(IIIIII)V#5",
+      "renamedSymbol": "P:DisplayModeController.appendPlayerResult(IIIIII)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -522396,7 +522396,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#0",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#0",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -522407,7 +522407,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#1",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#1",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -522418,7 +522418,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#2",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#2",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -522429,7 +522429,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#3",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#3",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -522440,7 +522440,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#4",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#4",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -522451,7 +522451,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#5",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#5",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -522462,7 +522462,7 @@
     },
     {
       "symbol": "P:ri.a(IIIIIII)V#6",
-      "renamedSymbol": "P:DisplayModeController.performAction1439(IIIIIII)V#6",
+      "renamedSymbol": "P:DisplayModeController.drawStackedTilePreview(IIIIIII)V#6",
       "originalName": "param6",
       "renamedName": "integerArgument7",
       "declaration": {
@@ -522506,7 +522506,7 @@
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#0",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#0",
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -522517,7 +522517,7 @@
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#1",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#1",
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "booleanArgument2",
       "declaration": {
@@ -522528,7 +522528,7 @@
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#2",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#2",
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "booleanArgument3",
       "declaration": {
@@ -522539,7 +522539,7 @@
     },
     {
       "symbol": "P:ri.a(IZZZ)Ljava/lang/String;#3",
-      "renamedSymbol": "P:DisplayModeController.computeString1440(IZZZ)Ljava/lang/String;#3",
+      "renamedSymbol": "P:DisplayModeController.getAlternateClickPrompt(IZZZ)Ljava/lang/String;#3",
       "originalName": "param3",
       "renamedName": "booleanArgument4",
       "declaration": {
@@ -531999,7 +531999,7 @@
     },
     {
       "symbol": "P:vc.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
-      "renamedSymbol": "P:MixedSupport135.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -532010,7 +532010,7 @@
     },
     {
       "symbol": "P:vc.a(Ljava/awt/Frame;I)V#0",
-      "renamedSymbol": "P:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0",
       "originalName": "param0",
       "renamedName": "frameArgument1",
       "declaration": {
@@ -532021,7 +532021,7 @@
     },
     {
       "symbol": "P:vc.a(Ljava/awt/Frame;I)V#1",
-      "renamedSymbol": "P:MixedSupport135.performAction1704(Ljava/awt/Frame;I)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -532032,7 +532032,7 @@
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "param0",
       "renamedName": "frameArgument1",
       "declaration": {
@@ -532043,7 +532043,7 @@
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -532054,7 +532054,7 @@
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -532065,7 +532065,7 @@
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -532076,7 +532076,7 @@
     },
     {
       "symbol": "P:vc.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "P:MixedSupport135.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -769986,7 +769986,7 @@
       "original": "da.java",
       "renamed": "MixedSupport022.java",
       "inputSha256": "ac25e9e6d3c3e861cd056a348527863fb4097a9337a0320095e287b3df7046be",
-      "outputSha256": "fd6be88e031f3846077c4e38a49e9458313d88b9f68a3b768213a8cc978f8b4e",
+      "outputSha256": "7bbb3e80ce7393dc867a6b502f0f332d5e2769f2661db3f5bfd2c6eaf5eb835d",
       "edits": [
         {
           "start": 50,
@@ -771085,7 +771085,7 @@
           "end": 3123,
           "symbol": "M:ri.a(IIIIIII)V",
           "original": "a",
-          "renamed": "performAction1439"
+          "renamed": "drawStackedTilePreview"
         },
         {
           "start": 3124,
@@ -860693,7 +860693,7 @@
       "original": "fd.java",
       "renamed": "PlatformService.java",
       "inputSha256": "d2c6cb7a094ab8958c1175566a61a75b2f12976ddc39cee426326a51eac7d8c5",
-      "outputSha256": "0cda2b9bb68d1f5340c8580f7b44ae695f510fae61478611ffe19861d5c8a947",
+      "outputSha256": "42a409f64d211d529bc21de754701e490d8e83b52325246d861a59197ed81cc6",
       "edits": [
         {
           "start": 69,
@@ -863136,7 +863136,7 @@
           "end": 11053,
           "symbol": "C:il",
           "original": "il",
-          "renamed": "RenderingSupport005",
+          "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
@@ -863270,7 +863270,7 @@
           "end": 11785,
           "symbol": "C:il",
           "original": "il",
-          "renamed": "RenderingSupport005",
+          "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
@@ -863334,7 +863334,7 @@
           "end": 12228,
           "symbol": "C:il",
           "original": "il",
-          "renamed": "RenderingSupport005",
+          "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
@@ -863755,7 +863755,7 @@
           "end": 14754,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135",
+          "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
@@ -863812,7 +863812,7 @@
           "end": 15173,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135",
+          "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
@@ -863988,7 +863988,7 @@
           "end": 15830,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135",
+          "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
@@ -865879,7 +865879,7 @@
           "end": 24838,
           "symbol": "C:hi",
           "original": "hi",
-          "renamed": "MixedSupport055",
+          "renamed": "MicrosoftDirectSoundBackend",
           "kind": "class-name-literal"
         },
         {
@@ -865929,7 +865929,7 @@
           "end": 25171,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135",
+          "renamed": "AwtFullscreenDisplay",
           "kind": "class-name-literal"
         },
         {
@@ -866007,7 +866007,7 @@
           "end": 25585,
           "symbol": "C:il",
           "original": "il",
-          "renamed": "RenderingSupport005",
+          "renamed": "AwtCursorController",
           "kind": "class-name-literal"
         },
         {
@@ -909865,7 +909865,7 @@
       "original": "he.java",
       "renamed": "LoginPanel.java",
       "inputSha256": "d4db721f895f25cc495b6d47532f2e75ba32e13a8ce3783d7965b9c2f83770cc",
-      "outputSha256": "5c8a17c5ef24a465b8d3d3a8bb3bfb448a6e4074f264e598af69e90197690760",
+      "outputSha256": "d75fea2cb1348f1a2e1b268bbdad8d35416c0c93ccfe5913d73aaf8b045c3642",
       "edits": [
         {
           "start": 50,
@@ -913092,7 +913092,7 @@
           "end": 10664,
           "symbol": "M:ri.a(I)Z",
           "original": "a",
-          "renamed": "computeBoolean1437"
+          "renamed": "isEmptyLoginAllowed"
         },
         {
           "start": 10689,
@@ -921627,16 +921627,16 @@
     },
     {
       "original": "hi.java",
-      "renamed": "MixedSupport055.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "6c029210bab7ffefef7a10b04fbfa7a50c5279af0af2caa4fd89e9d48317a6fd",
-      "outputSha256": "86e06bbb707404b5588a2ceb61ab7ebc151882038e4de09e24127ff3868143b6",
+      "outputSha256": "5de7c7b74d499a21192654c28dc4b771f41212eeb5a8ec06c186689fb11dae6a",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:hi",
           "original": "hi",
-          "renamed": "MixedSupport055"
+          "renamed": "MicrosoftDirectSoundBackend"
         },
         {
           "start": 64,
@@ -921664,7 +921664,7 @@
           "end": 182,
           "symbol": "M:hi.<init>()V",
           "original": "hi",
-          "renamed": "MixedSupport055"
+          "renamed": "MicrosoftDirectSoundBackend"
         },
         {
           "start": 216,
@@ -988358,16 +988358,16 @@
     },
     {
       "original": "il.java",
-      "renamed": "RenderingSupport005.java",
+      "renamed": "AwtCursorController.java",
       "inputSha256": "6706a982e1c25c5e9d9881ebf1c168e0288453d6c2f1fe892a22a73b623bf77d",
-      "outputSha256": "a0d94304318eeb4845791c45bb7ef921e9070fd4aecde5a36ebddd31eb8ab3c2",
+      "outputSha256": "92286a3dd4dec7250658888ea72fd88861d25acf6d07d935a1d9f708ff18ced4",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:il",
           "original": "il",
-          "renamed": "RenderingSupport005"
+          "renamed": "AwtCursorController"
         },
         {
           "start": 82,
@@ -988696,7 +988696,7 @@
           "end": 2417,
           "symbol": "M:il.<init>()V",
           "original": "il",
-          "renamed": "RenderingSupport005"
+          "renamed": "AwtCursorController"
         },
         {
           "start": 2462,
@@ -1052560,7 +1052560,7 @@
       "original": "ke.java",
       "renamed": "RenderingSupport007.java",
       "inputSha256": "dde8853d6c4caa6caff6315ff0096737e2873d4912ff8b5ec37c4b2f16944397",
-      "outputSha256": "75a2e8e0686b34dfb05691a177501f033ee6c3428693f70b006e02171b91164e",
+      "outputSha256": "019fdec7c160a64da42a9455d32eaf81dab5392213eb9afde0401e3d0c14af28",
       "edits": [
         {
           "start": 50,
@@ -1073385,7 +1073385,7 @@
           "end": 53153,
           "symbol": "M:ri.a(IZZZ)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1440"
+          "renamed": "getAlternateClickPrompt"
         },
         {
           "start": 53154,
@@ -1415712,7 +1415712,7 @@
       "original": "qc.java",
       "renamed": "GameSession.java",
       "inputSha256": "7a5446e9a9f769263f0e6ae2c0a4efa579defbcdd10bccd04e1a0259a23203ab",
-      "outputSha256": "c3d7ca02797330b045144b07689bfdd481a29cedfd49eb79dc8b1cb9b14db4fe",
+      "outputSha256": "8f0c0a7a57d3ab652f46aff4b2881318e6a797701314761ddd6a0d761f5419ef",
       "edits": [
         {
           "start": 71,
@@ -1466135,7 +1466135,7 @@
           "end": 152930,
           "symbol": "M:ri.a(IIIIIII)V",
           "original": "a",
-          "renamed": "performAction1439"
+          "renamed": "drawStackedTilePreview"
         },
         {
           "start": 152931,
@@ -1527887,7 +1527887,7 @@
       "original": "rc.java",
       "renamed": "PcmPlayerService.java",
       "inputSha256": "552827f938125064fa1845c44a39333704a01d3de521a20830284309a41967bc",
-      "outputSha256": "e70fcc694c3dae91d39e7bfdc315c0e6bc41d8914d9c4ae38b9dcc2827431f3e",
+      "outputSha256": "a5d76c6d93406b4bb806ac2b6a9c51300405d1fd9901c9ec29a3b6c271266c9c",
       "edits": [
         {
           "start": 50,
@@ -1529679,7 +1529679,7 @@
           "end": 5082,
           "symbol": "M:ri.a(IZZZ)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1440"
+          "renamed": "getAlternateClickPrompt"
         },
         {
           "start": 5086,
@@ -1542978,7 +1542978,7 @@
       "original": "ri.java",
       "renamed": "DisplayModeController.java",
       "inputSha256": "f45193cb9c46933ca1f1a43d5916c38f30b82e2713dbcfd8ceafc8951b3dbaa3",
-      "outputSha256": "d3625c40ead8cc37cc7f837c97b134eb36107daf6ff5bd9005e67b2868a1d4d5",
+      "outputSha256": "40464e07b9ca166d358db0eeb1f38bb32d5264a031b65ec1100336959c82ae93",
       "edits": [
         {
           "start": 50,
@@ -1543146,7 +1543146,7 @@
           "end": 617,
           "symbol": "M:ri.a(I)Z",
           "original": "a",
-          "renamed": "computeBoolean1437"
+          "renamed": "isEmptyLoginAllowed"
         },
         {
           "start": 622,
@@ -1543188,7 +1543188,7 @@
           "end": 739,
           "symbol": "M:ri.a(IZZZ)Ljava/lang/String;",
           "original": "a",
-          "renamed": "computeString1440"
+          "renamed": "getAlternateClickPrompt"
         },
         {
           "start": 744,
@@ -1544700,7 +1544700,7 @@
           "end": 5084,
           "symbol": "M:ri.a(I)Z",
           "original": "a",
-          "renamed": "computeBoolean1437"
+          "renamed": "isEmptyLoginAllowed"
         },
         {
           "start": 5104,
@@ -1545022,7 +1545022,7 @@
           "end": 6022,
           "symbol": "M:ri.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction1438"
+          "renamed": "appendPlayerResult"
         },
         {
           "start": 6120,
@@ -1546317,7 +1546317,7 @@
           "end": 9805,
           "symbol": "M:ri.a(IIIIIII)V",
           "original": "a",
-          "renamed": "performAction1439"
+          "renamed": "drawStackedTilePreview"
         },
         {
           "start": 9810,
@@ -1546905,7 +1546905,7 @@
           "end": 11562,
           "symbol": "M:ri.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction1438"
+          "renamed": "appendPlayerResult"
         },
         {
           "start": 11567,
@@ -1675505,7 +1675505,7 @@
       "original": "ul.java",
       "renamed": "MixedSupport131.java",
       "inputSha256": "1798cfc0b793834f65890a20932215eed0a294c317a649c62a06473392135c4e",
-      "outputSha256": "59413d83f615baba8bcd81d28e5b8ee1c86eb015a6e78cbe6ac034603432b06a",
+      "outputSha256": "f18c3872b55e7bd4f970732c2ef3b28d408f8c87724535becbe9b806a2cbfa77",
       "edits": [
         {
           "start": 50,
@@ -1676303,7 +1676303,7 @@
           "end": 2061,
           "symbol": "M:ri.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction1438"
+          "renamed": "appendPlayerResult"
         },
         {
           "start": 2062,
@@ -1676380,7 +1676380,7 @@
           "end": 2178,
           "symbol": "M:ri.a(IIIIII)V",
           "original": "a",
-          "renamed": "performAction1438"
+          "renamed": "appendPlayerResult"
         },
         {
           "start": 2179,
@@ -1696782,16 +1696782,16 @@
     },
     {
       "original": "vc.java",
-      "renamed": "MixedSupport135.java",
+      "renamed": "AwtFullscreenDisplay.java",
       "inputSha256": "d92f493c222cf6116ed52eda592ebac8833cf45e900c66176399f8ee194db4b2",
-      "outputSha256": "212c3ce0b1f840ea9d8fb1651113460ff5edd44c03cad3ffe960e645fe4bd42c",
+      "outputSha256": "d0f66a01b48e3f539fd3a986c24e23f9a2fa6969610ea8e1cb618d2dd3a8e310",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135"
+          "renamed": "AwtFullscreenDisplay"
         },
         {
           "start": 91,
@@ -1696812,7 +1696812,7 @@
           "end": 167,
           "symbol": "M:vc.a(Ljava/awt/Frame;I)V",
           "original": "a",
-          "renamed": "performAction1704"
+          "renamed": "setFullscreenWindow"
         },
         {
           "start": 183,
@@ -1697169,7 +1697169,7 @@
           "end": 1347,
           "symbol": "M:vc.a(Ljava/awt/Frame;I)V",
           "original": "a",
-          "renamed": "performAction1704"
+          "renamed": "setFullscreenWindow"
         },
         {
           "start": 1348,
@@ -1697491,14 +1697491,14 @@
           "end": 2447,
           "symbol": "M:vc.a(Ljava/awt/Frame;I)V",
           "original": "a",
-          "renamed": "performAction1704"
+          "renamed": "setFullscreenWindow"
         },
         {
           "start": 2495,
           "end": 2497,
           "symbol": "M:vc.<init>()V",
           "original": "vc",
-          "renamed": "MixedSupport135"
+          "renamed": "AwtFullscreenDisplay"
         },
         {
           "start": 2531,
@@ -1697673,7 +1697673,7 @@
           "end": 3219,
           "symbol": "C:vc",
           "original": "vc",
-          "renamed": "MixedSupport135"
+          "renamed": "AwtFullscreenDisplay"
         },
         {
           "start": 3238,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "90795de4841e20e026aa8781a015413ca1ef1e38790596663c941f5fd5eb4137",
+    "rulesSha256": "e11339ba71e47b7b88996bc6b874e95feedd3a22be7a8484af699af1c573a3f9",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "b5f507af90a1d656af9569923511bfe4658e28dd631719bd75f31a11b376c4b4",
+    "outputTreeSha256": "ae5bac99b682e3e40170e58d51e6df38436fcbfb1f40e6daa0a48af956dcb738",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

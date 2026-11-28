@@ -66,9 +66,9 @@ final class MixedSupport131 {
                 mixedSupport020Local6.integerState0120 = DialogMessagePane.integerState0144;
                 mixedSupport020Local6.integerState0118 = SceneWidgetPart012.integerState0783;
                 mixedSupport020Local6.integerState0117 = ReturnedShapeUpdate.integerState0877;
-                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
+                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
               } else {
-                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
+                DisplayModeController.appendPlayerResult(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
               }
             }
             MixedSupport097.performAction1215(integerLocal8, (byte) 6);

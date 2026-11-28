@@ -374,7 +374,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = ViewportSizingController.a(WhirlpoolHasher.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
+            var5_intLifetime1 = ViewportSizingController.pollAccountCreation(WhirlpoolHasher.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
             if (-1 != var5_intLifetime1) {
               ff.a(var5_intLifetime1, -114, LabeledWidgetContainer.field_O, DiskArchiveRequest.field_v);
               LabeledWidgetContainer.field_O = null;

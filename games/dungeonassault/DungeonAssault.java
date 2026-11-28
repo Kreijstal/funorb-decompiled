@@ -664,7 +664,7 @@ public final class DungeonAssault extends NetworkGameClient {
           AwtRasterBuffer.clearStaticReferences(-9431);
           wk.b(false);
           FullscreenFocusCanvas.clearStaticReferences((byte) -115);
-          ViewportSizingController.a((byte) -122);
+          ViewportSizingController.clearViewportStaticReferences((byte) -122);
           DungeonRaidScreen.clearRaidScreenGlobals(10);
           PlayerDungeonProfile.clearStaticReferences((byte) 119);
           hi.clearStaticReferences(-113);

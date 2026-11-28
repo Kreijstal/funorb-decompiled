@@ -2643,7 +2643,7 @@ final class re {
           this.field_d == 17) {
           var6 = 256;
         }
-        ViewportSizingController.a(param1, param4, param2, var6, param0, (byte) 74);
+        ViewportSizingController.drawTranslucentCornerBrackets(param1, param4, param2, var6, param0, (byte) 74);
     }
 
     private final void a(int param0, byte param1) {

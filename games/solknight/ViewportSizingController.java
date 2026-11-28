@@ -112,7 +112,7 @@ final class ViewportSizingController {
         this.field_i.resizeViewport(false, this.field_c, this.field_k);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsNameOrVariant(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -150,7 +150,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static int a(String param0, int param1, String param2, int param3, int param4, String param5, boolean param6) {
+    final static int pollAccountCreation(String param0, int param1, String param2, int param3, int param4, String param5, boolean param6) {
         mb var7 = null;
         RuntimeException var7_ref = null;
         mb var8 = null;
@@ -215,7 +215,7 @@ final class ViewportSizingController {
         return var2;
     }
 
-    final static void a(byte param0) {
+    final static void renderClientLogo(byte param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
@@ -231,7 +231,7 @@ final class ViewportSizingController {
           var3 = 0;
           if (param0 != 28) {
             String var5 = (String) null;
-            ViewportSizingController.a((String) null, -104, (String) null);
+            ViewportSizingController.containsNameOrVariant((String) null, -104, (String) null);
           }
           while (var3 < 15) {
             var2.drawSilhouette(-2, -2, 16777215);

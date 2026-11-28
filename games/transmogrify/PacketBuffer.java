@@ -156,7 +156,7 @@ class PacketBuffer extends IntrusiveNode {
           if (!WhirlpoolHasher.a(param4, 0, param3, param2)) {
             return null;
           }
-          stackIn_7_0 = ViewportSizingController.a(param1.getFile((byte) -93, param4, param3), 0);
+          stackIn_7_0 = ViewportSizingController.createBitmapFontFromDecodedGlyphs(param1.getFile((byte) -93, param4, param3), 0);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -110,7 +110,7 @@ final class GameScreen {
               DelegatingCanvas.field_e.writeInt(id.field_a.nextInt(), false);
               DelegatingCanvas.field_e.writePrefixedString((byte) 15, var7);
               DelegatingCanvas.field_e.writePrefixedString((byte) 70, var8);
-              DelegatingCanvas.field_e.writePrefixedString((byte) 73, ViewportSizingController.a(-98, (CharSequence) ((Object) param2)));
+              DelegatingCanvas.field_e.writePrefixedString((byte) 73, ViewportSizingController.sanitizeAsciiAccountName(-98, (CharSequence) ((Object) param2)));
               DelegatingCanvas.field_e.writeShort(param4, (byte) 106);
               DelegatingCanvas.field_e.writeByte(param1, (byte) 122);
               DelegatingCanvas.field_e.writeByte(var9, (byte) 122);
@@ -5376,10 +5376,10 @@ final class GameScreen {
               this.b((byte) 46);
               SoftwareRasterizer.softenRaster();
               if (TorChallenge.field_F) {
-                ViewportSizingController.a(-1, -1, true, 119, false);
+                ViewportSizingController.refreshMenuDialogs(-1, -1, true, 119, false);
               }
             } else {
-              ViewportSizingController.a(-1, -1, true, 119, false);
+              ViewportSizingController.refreshMenuDialogs(-1, -1, true, 119, false);
             }
           }
           if (param0) {
@@ -6378,7 +6378,7 @@ final class GameScreen {
           if (ea.field_e - 6 >= 0) {
             var11 = 1;
           }
-          ViewportSizingController.a(var10, var11, param6, 126, param5);
+          ViewportSizingController.refreshMenuDialogs(var10, var11, param6, 126, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

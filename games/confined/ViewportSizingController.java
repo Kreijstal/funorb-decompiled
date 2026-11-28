@@ -32,7 +32,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static String c(int param0) {
+    final static String getActiveLoginName(int param0) {
         int var1 = -102 % ((-82 - param0) / 41);
         if (ModalDialog.field_Q == ValidatedTextField.field_fb) {
           return kc.field_n;
@@ -40,7 +40,7 @@ final class ViewportSizingController {
         return LightningArc.field_gb;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingServiceRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         sf var4 = null;
@@ -49,7 +49,7 @@ final class ViewportSizingController {
         var3 = Confined.field_J ? 1 : 0;
         try {
           if (param1 >= -39) {
-            ViewportSizingController.a(41, 111);
+            ViewportSizingController.resendPendingServiceRequests(41, 111);
           }
           var4 = (sf) (DiskArchiveRequest.field_y.beginForward(-128));
           while (var4 != null) {
@@ -125,7 +125,7 @@ final class ViewportSizingController {
         return stackIn_6_0;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasReadyReflectionCheck(boolean param0) {
         int var2 = 0;
         dg var1 = null;
         RuntimeException var1_ref = null;
@@ -191,7 +191,7 @@ final class ViewportSizingController {
         var2 = this.field_h;
         var3 = this.field_u;
         if (param0 > -115) {
-          ViewportSizingController.a(true);
+          ViewportSizingController.hasReadyReflectionCheck(true);
         }
         if (!this.canUseAdaptiveSize(-116)) {
           this.field_n = false;

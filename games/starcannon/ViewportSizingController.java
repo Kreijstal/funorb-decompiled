@@ -179,7 +179,7 @@ final class ViewportSizingController {
         field_j = null;
     }
 
-    final static void a(int param0, int param1, of param2) {
+    final static void writeServiceRequestPacket(int param0, int param1, of param2) {
         int var4 = 0;
         BitPacketBuffer var5 = d.field_b;
         var5.writeCipheredByte((byte) 67, param1);
@@ -209,7 +209,7 @@ final class ViewportSizingController {
         this.field_s.resizeViewport((byte) 61, this.field_n, this.field_o);
         if (param0) {
           of var3 = (of) null;
-          ViewportSizingController.a(-125, 125, (of) null);
+          ViewportSizingController.writeServiceRequestPacket(-125, 125, (of) null);
         }
     }
 

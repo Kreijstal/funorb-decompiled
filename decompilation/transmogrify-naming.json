@@ -1052,6 +1052,14 @@
       "renamedSymbol": "C:VorbisSample"
     },
     {
+      "symbol": "C:na",
+      "originalName": "na",
+      "to": "AwtCursorController",
+      "evidence": "Uses AWT Robot to move the pointer and manages the component’s visible, hidden and custom cursors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtCursorController"
+    },
+    {
       "symbol": "C:nd",
       "originalName": "nd",
       "to": "DelayedPcmStream",
@@ -1186,6 +1194,14 @@
       "evidence": "Source-purpose review: Network archive-request subtype owns signed-byte padding,int transfer counter and packet-buffer reference;construction sites populate composite archive/group key,padding and flags. Payload getter returns original buffer array when complete;progress uses original int arithmetic over buffer position and length minus signed padding. Preserve aliases,int overflow/division,all guards/sentinels,constructor visibility and full override-family bindings.",
       "confidence": "reviewed",
       "renamedSymbol": "C:NetworkArchiveRequest"
+    },
+    {
+      "symbol": "C:pk",
+      "originalName": "pk",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
     },
     {
       "symbol": "C:pl",
@@ -4204,6 +4220,14 @@
       "renamedSymbol": "M:ViewportSizingController.applyAdaptiveSize(B)V"
     },
     {
+      "symbol": "M:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
+      "originalName": "a",
+      "to": "openExternalUrl",
+      "evidence": "Source-purpose review: Uses the external browser path or applet context to open the requested URL.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V"
+    },
+    {
       "symbol": "M:ea.a(I)Z",
       "originalName": "a",
       "to": "canUseAdaptiveSize",
@@ -4218,6 +4242,14 @@
       "evidence": "Source-purpose review: Stores the requested viewport width and height for the next resize.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.setRequestedSize(III)V"
+    },
+    {
+      "symbol": "M:ea.a([BI)Lmi;",
+      "originalName": "a",
+      "to": "createBitmapFontFromDecodedGlyphs",
+      "evidence": "Source-purpose review: Constructs the bitmap font from its metrics bytes and decoded glyph data, then clears the shared decode buffers.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;"
     },
     {
       "symbol": "M:ea.b(B)V",
@@ -14133,9 +14165,9 @@
     },
     {
       "symbol": "C:na",
-      "renamedSymbol": "C:na",
+      "renamedSymbol": "C:AwtCursorController",
       "originalName": "na",
-      "renamedName": "na",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "na.java",
         "start": 50,
@@ -14529,9 +14561,9 @@
     },
     {
       "symbol": "C:pk",
-      "renamedSymbol": "C:pk",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "pk",
-      "renamedName": "pk",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "pk.java",
         "start": 50,
@@ -28488,7 +28520,7 @@
     },
     {
       "symbol": "F:na.field_a:Ljava/awt/Component;",
-      "renamedSymbol": "F:na.field_a:Ljava/awt/Component;",
+      "renamedSymbol": "F:AwtCursorController.field_a:Ljava/awt/Component;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -28499,7 +28531,7 @@
     },
     {
       "symbol": "F:na.field_b:Ljava/awt/Robot;",
-      "renamedSymbol": "F:na.field_b:Ljava/awt/Robot;",
+      "renamedSymbol": "F:AwtCursorController.field_b:Ljava/awt/Robot;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -30963,7 +30995,7 @@
     },
     {
       "symbol": "F:pk.field_a:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:pk.field_a:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -30974,7 +31006,7 @@
     },
     {
       "symbol": "F:pk.field_b:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:pk.field_b:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -59860,7 +59892,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -59871,7 +59903,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -59882,7 +59914,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#10",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#10",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#10",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -59893,7 +59925,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#11",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#11",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#11",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -59904,7 +59936,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -59915,7 +59947,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -59926,7 +59958,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#4",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#4",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#4",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -59937,7 +59969,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#5",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#5",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -59948,7 +59980,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#6",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#6",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#6",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -59959,7 +59991,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#7",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#7",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#7",
       "originalName": "var4_ref",
       "renamedName": "var4_ref",
       "declaration": {
@@ -59970,7 +60002,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#8",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#8",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -59981,7 +60013,7 @@
     },
     {
       "symbol": "L:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#9",
-      "renamedSymbol": "L:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#9",
+      "renamedSymbol": "L:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -59992,7 +60024,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#0",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#0",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -60003,7 +60035,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#1",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#1",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -60014,7 +60046,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#2",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#2",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#2",
       "originalName": "stackIn_2_0",
       "renamedName": "stackIn_2_0",
       "declaration": {
@@ -60025,7 +60057,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#3",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#3",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#3",
       "originalName": "stackIn_5_0",
       "renamedName": "stackIn_5_0",
       "declaration": {
@@ -60036,7 +60068,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#4",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#4",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#4",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -60047,7 +60079,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#5",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#5",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#5",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -60058,7 +60090,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#6",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#6",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#6",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -60069,7 +60101,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#7",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#7",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#7",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -60080,7 +60112,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#8",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#8",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -60091,7 +60123,7 @@
     },
     {
       "symbol": "L:ea.a([BI)Lmi;#9",
-      "renamedSymbol": "L:ViewportSizingController.a([BI)LBinaryBitmapFont;#9",
+      "renamedSymbol": "L:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -108524,7 +108556,7 @@
     },
     {
       "symbol": "L:na.<init>()V#0",
-      "renamedSymbol": "L:na.<init>()V#0",
+      "renamedSymbol": "L:AwtCursorController.<init>()V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -108535,7 +108567,7 @@
     },
     {
       "symbol": "L:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "L:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "L:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -108546,7 +108578,7 @@
     },
     {
       "symbol": "L:na.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "L:na.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -108557,7 +108589,7 @@
     },
     {
       "symbol": "L:na.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "L:na.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -117764,7 +117796,7 @@
     },
     {
       "symbol": "L:pk.<init>()V#0",
-      "renamedSymbol": "L:pk.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -117775,7 +117807,7 @@
     },
     {
       "symbol": "L:pk.<init>()V#1",
-      "renamedSymbol": "L:pk.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -117786,7 +117818,7 @@
     },
     {
       "symbol": "L:pk.<init>()V#2",
-      "renamedSymbol": "L:pk.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -117797,7 +117829,7 @@
     },
     {
       "symbol": "L:pk.<init>()V#3",
-      "renamedSymbol": "L:pk.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -160532,9 +160564,9 @@
     },
     {
       "symbol": "M:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
-      "renamedSymbol": "M:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
+      "renamedSymbol": "M:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "openExternalUrl",
       "declaration": {
         "file": "ea.java",
         "start": 9492,
@@ -160565,9 +160597,9 @@
     },
     {
       "symbol": "M:ea.a([BI)Lmi;",
-      "renamedSymbol": "M:ViewportSizingController.a([BI)LBinaryBitmapFont;",
+      "renamedSymbol": "M:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "createBitmapFontFromDecodedGlyphs",
       "declaration": {
         "file": "ea.java",
         "start": 11847,
@@ -169706,9 +169738,9 @@
     },
     {
       "symbol": "M:na.<init>()V",
-      "renamedSymbol": "M:na.<init>()V",
+      "renamedSymbol": "M:AwtCursorController.<init>()V",
       "originalName": "na",
-      "renamedName": "na",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "na.java",
         "start": 809,
@@ -169717,7 +169749,7 @@
     },
     {
       "symbol": "M:na.movemouse(II)V",
-      "renamedSymbol": "M:na.movemouse(II)V",
+      "renamedSymbol": "M:AwtCursorController.movemouse(II)V",
       "originalName": "movemouse",
       "renamedName": "movemouse",
       "declaration": {
@@ -169728,7 +169760,7 @@
     },
     {
       "symbol": "M:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
-      "renamedSymbol": "M:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
+      "renamedSymbol": "M:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
       "originalName": "setcustomcursor",
       "renamedName": "setcustomcursor",
       "declaration": {
@@ -169739,7 +169771,7 @@
     },
     {
       "symbol": "M:na.showcursor(Ljava/awt/Component;Z)V",
-      "renamedSymbol": "M:na.showcursor(Ljava/awt/Component;Z)V",
+      "renamedSymbol": "M:AwtCursorController.showcursor(Ljava/awt/Component;Z)V",
       "originalName": "showcursor",
       "renamedName": "showcursor",
       "declaration": {
@@ -171851,9 +171883,9 @@
     },
     {
       "symbol": "M:pk.<init>()V",
-      "renamedSymbol": "M:pk.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "pk",
-      "renamedName": "pk",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "pk.java",
         "start": 180,
@@ -190694,7 +190726,7 @@
     },
     {
       "symbol": "P:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
+      "renamedSymbol": "P:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -190705,7 +190737,7 @@
     },
     {
       "symbol": "P:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
-      "renamedSymbol": "P:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
+      "renamedSymbol": "P:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -190716,7 +190748,7 @@
     },
     {
       "symbol": "P:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
-      "renamedSymbol": "P:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
+      "renamedSymbol": "P:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -190727,7 +190759,7 @@
     },
     {
       "symbol": "P:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
-      "renamedSymbol": "P:ViewportSizingController.a(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
+      "renamedSymbol": "P:ViewportSizingController.openExternalUrl(BLjava/applet/Applet;ZLjava/lang/String;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -190782,7 +190814,7 @@
     },
     {
       "symbol": "P:ea.a([BI)Lmi;#0",
-      "renamedSymbol": "P:ViewportSizingController.a([BI)LBinaryBitmapFont;#0",
+      "renamedSymbol": "P:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -190793,7 +190825,7 @@
     },
     {
       "symbol": "P:ea.a([BI)Lmi;#1",
-      "renamedSymbol": "P:ViewportSizingController.a([BI)LBinaryBitmapFont;#1",
+      "renamedSymbol": "P:ViewportSizingController.createBitmapFontFromDecodedGlyphs([BI)LBinaryBitmapFont;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -213167,7 +213199,7 @@
     },
     {
       "symbol": "P:na.movemouse(II)V#0",
-      "renamedSymbol": "P:na.movemouse(II)V#0",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -213178,7 +213210,7 @@
     },
     {
       "symbol": "P:na.movemouse(II)V#1",
-      "renamedSymbol": "P:na.movemouse(II)V#1",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -213189,7 +213221,7 @@
     },
     {
       "symbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -213200,7 +213232,7 @@
     },
     {
       "symbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
-      "renamedSymbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -213211,7 +213243,7 @@
     },
     {
       "symbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
-      "renamedSymbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -213222,7 +213254,7 @@
     },
     {
       "symbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
-      "renamedSymbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -213233,7 +213265,7 @@
     },
     {
       "symbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
-      "renamedSymbol": "P:na.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -213244,7 +213276,7 @@
     },
     {
       "symbol": "P:na.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "P:na.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -213255,7 +213287,7 @@
     },
     {
       "symbol": "P:na.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "P:na.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259018,7 +259050,7 @@
       "original": "ea.java",
       "renamed": "ViewportSizingController.java",
       "inputSha256": "482ac71fefef45c75aea367cacc2afddf74adfc245df9b5ed823f7beaa5c4880",
-      "outputSha256": "21f07d7ae4a8d7f115848bb2ef04755a853ae5eda0a8cd06d0ccea67d1939a71",
+      "outputSha256": "615ef01b9a2579ab2f7f79a15ddc8b00b08608880fce599a0c50ce64858035e0",
       "edits": [
         {
           "start": 50,
@@ -259399,6 +259431,13 @@
           "renamed": "resizeViewport"
         },
         {
+          "start": 9492,
+          "end": 9493,
+          "symbol": "M:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "openExternalUrl"
+        },
+        {
           "start": 9979,
           "end": 9981,
           "symbol": "C:fe",
@@ -259425,6 +259464,13 @@
           "symbol": "C:mi",
           "original": "mi",
           "renamed": "BinaryBitmapFont"
+        },
+        {
+          "start": 11847,
+          "end": 11848,
+          "symbol": "M:ea.a([BI)Lmi;",
+          "original": "a",
+          "renamed": "createBitmapFontFromDecodedGlyphs"
         },
         {
           "start": 11886,
@@ -264770,7 +264816,7 @@
       "original": "fe.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "bd375cdb275353f63de6cb9342dd4f3c1803d6f5811525cd6aaf0a3f2aa9311e",
-      "outputSha256": "ef505365f11ab170588a898951127a16e786c760f4bee30fd747ff1aae3faf9c",
+      "outputSha256": "b2fc3be7d3b2e7c941609cb3b0a9bd42dafb5885bbea5841fd6fd155f34e30f3",
       "edits": [
         {
           "start": 69,
@@ -265348,6 +265394,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 9221,
+          "end": 9223,
+          "symbol": "C:na",
+          "original": "na",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 9452,
           "end": 9453,
           "symbol": "M:t.a(III)V",
@@ -265383,6 +265437,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 9936,
+          "end": 9938,
+          "symbol": "C:na",
+          "original": "na",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 10173,
           "end": 10174,
           "symbol": "M:t.a(ZILjava/awt/Component;)V",
@@ -265402,6 +265464,14 @@
           "symbol": "F:ib.field_f:Ljava/lang/Object;",
           "original": "field_f",
           "renamed": "objectArgument"
+        },
+        {
+          "start": 10479,
+          "end": 10481,
+          "symbol": "C:na",
+          "original": "na",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 10694,
@@ -266253,6 +266323,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 24908,
+          "end": 24910,
+          "symbol": "C:pk",
+          "original": "pk",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 25185,
           "end": 25192,
           "symbol": "F:fe.field_i:Z",
@@ -266287,6 +266365,14 @@
           "symbol": "C:t",
           "original": "t",
           "renamed": "Win32CursorManager"
+        },
+        {
+          "start": 25712,
+          "end": 25714,
+          "symbol": "C:na",
+          "original": "na",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 25971,
@@ -276506,7 +276592,7 @@
       "original": "ia.java",
       "renamed": "ia.java",
       "inputSha256": "02cd1ac506f64e93cce8f268b15b48137867e295ad4263287f47da563c999650",
-      "outputSha256": "a71b89f84d11d0e09fe7725e4c099cdd861d12f9e4165863d5d2b6175b6baa15",
+      "outputSha256": "fc39a8212b4f6f1dc90a183818cdf57efdaccfac02816d8047aa53d590f4e2d4",
       "edits": [
         {
           "start": 82,
@@ -276528,6 +276614,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 1123,
+          "end": 1124,
+          "symbol": "M:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "openExternalUrl"
         },
         {
           "start": 2214,
@@ -279773,7 +279866,7 @@
       "original": "ig.java",
       "renamed": "SessionGameApplet.java",
       "inputSha256": "1c97cbde97035d4b44fffd9a732324c11d70aa8bc641f6a64f6ad52b6a49d7fa",
-      "outputSha256": "4413817f9a39826ffa6649269872773d63f86ccc66e971e674e033e675d0a26a",
+      "outputSha256": "aef94b1df468002e0593ce26ff7b6d2ac1811e4b4017fc7fc6e706d8613a92b4",
       "edits": [
         {
           "start": 53,
@@ -281307,6 +281400,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 26259,
+          "end": 26260,
+          "symbol": "M:ea.a(BLjava/applet/Applet;ZLjava/lang/String;)V",
+          "original": "a",
+          "renamed": "openExternalUrl"
         },
         {
           "start": 26334,
@@ -302151,10 +302251,25 @@
     },
     {
       "original": "na.java",
-      "renamed": "na.java",
+      "renamed": "AwtCursorController.java",
       "inputSha256": "2b70d884b86d05167fd3695117ba02f46a82b37c8a9945f7fdc75543c0aad958",
-      "outputSha256": "2b70d884b86d05167fd3695117ba02f46a82b37c8a9945f7fdc75543c0aad958",
-      "edits": []
+      "outputSha256": "cbc72cd5fe1afad75f56e79ab9f0e2e63642a8c8d4389ab7d79354dac933bdd4",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:na",
+          "original": "na",
+          "renamed": "AwtCursorController"
+        },
+        {
+          "start": 809,
+          "end": 811,
+          "symbol": "M:na.<init>()V",
+          "original": "na",
+          "renamed": "AwtCursorController"
+        }
+      ]
     },
     {
       "original": "nb.java",
@@ -304564,7 +304679,7 @@
       "original": "oa.java",
       "renamed": "PacketBuffer.java",
       "inputSha256": "a6fc638d4b8645da832625bcef0742c84a0904d13f8c89dfaa6fae463315618d",
-      "outputSha256": "1f494a18fbd5bc7505cbc1d7e1dd2f69d4da7cf8a07733eb1b6e2a8474dc2087",
+      "outputSha256": "3c94e5c0ab63ae8980e7278acef4687c2103f18dbd543ebda1ef2319d5ea5be5",
       "edits": [
         {
           "start": 44,
@@ -305062,6 +305177,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 5125,
+          "end": 5126,
+          "symbol": "M:ea.a([BI)Lmi;",
+          "original": "a",
+          "renamed": "createBitmapFontFromDecodedGlyphs"
         },
         {
           "start": 5134,
@@ -311327,10 +311449,25 @@
     },
     {
       "original": "pk.java",
-      "renamed": "pk.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "005a16891881155c30c47e166c5a6bb62d307e841cf6f1ec5ceecdcc87d7c125",
-      "outputSha256": "005a16891881155c30c47e166c5a6bb62d307e841cf6f1ec5ceecdcc87d7c125",
-      "edits": []
+      "outputSha256": "23ebc200861794734bd5102ef94c79ab1e8a8a338347e8eb93731c9ed91df009",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:pk",
+          "original": "pk",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "symbol": "M:pk.<init>()V",
+          "original": "pk",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "pl.java",
@@ -348368,10 +348505,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/transmogrify"
     },
-    "rulesSha256": "a966ee199288d9f0c68efd308b5cc504f536d372fbcba18e61342b8abaa02851",
+    "rulesSha256": "8c99a606d33e9568dd9857035383ccf640d470768381bd5f355ce8a28863cb77",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "faa6d117084c568bd9d39988182d22f1769d14a933f457095f67da827eb4807d",
-    "outputTreeSha256": "640ffce4acbe9aae1f5dc1e1bdf8ca5414044d7a3926b83788140f572724a344",
+    "outputTreeSha256": "16dd923a1112f9d495bfe8b3c80b70c4687ec4df35aea6c98225ec90bd423835",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -348386,7 +348523,7 @@
       "overrideFamiliesChecked": 383,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
-      "classNameLiteralEdits": 6,
+      "classNameLiteralEdits": 11,
       "labelBindingsCompared": 111,
       "labelEdits": 111,
       "runtimeEquivalenceVerified": false,

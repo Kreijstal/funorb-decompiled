@@ -51,7 +51,7 @@ final class ViewportSizingController {
         if (this.field_i) {
           if (param0 > -2) {
             var3 = (String[]) null;
-            ViewportSizingController.a(112, (java.applet.Applet) null, -10, (String[]) null, -70, 40);
+            ViewportSizingController.initializeMembershipOffer(112, (java.applet.Applet) null, -10, (String[]) null, -70, 40);
           }
           fieldTemp$1 = this.field_o - 1;
           this.field_o = this.field_o - 1;
@@ -82,7 +82,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -19) {
-          ViewportSizingController.c(120);
+          ViewportSizingController.showAccountRetryMessage(120);
         }
         stackIn_6_0 = (IsaacPacketBuffer.field_u >= this.field_d) && (wp.field_w > 0);
         return stackIn_6_0;
@@ -103,7 +103,7 @@ final class ViewportSizingController {
         this.field_x = param0;
     }
 
-    final static void c(int param0) {
+    final static void showAccountRetryMessage(int param0) {
         GuestPlayConfirmationForm.a(true, -78, on.field_d, ol.field_a);
         if (param0 >= -51) {
           return;
@@ -126,7 +126,7 @@ final class ViewportSizingController {
         return var2;
     }
 
-    final static void a(int param0, java.applet.Applet param1, int param2, String[] param3, int param4, int param5) {
+    final static void initializeMembershipOffer(int param0, java.applet.Applet param1, int param2, String[] param3, int param4, int param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;
@@ -186,7 +186,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(int param0) {
+    final static void openRegistrationPanel(int param0) {
         ib.field_b = new AccountRegistrationPanel();
         if (param0 != 11) {
           return;

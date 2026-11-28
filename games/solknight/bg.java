@@ -75,7 +75,7 @@ final class bg extends uf {
           if (ArchiveSourceManager.a(param2, false, param0)) {
             return false;
           }
-          if (ViewportSizingController.a(param2, 80, param0)) {
+          if (ViewportSizingController.containsNameOrVariant(param2, 80, param0)) {
             return false;
           }
           if (l.a(param0, param2, 0)) {

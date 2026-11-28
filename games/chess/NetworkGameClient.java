@@ -82,7 +82,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               } else {
                 if (var2 != 4) {
                   if (var2 == 5) {
-                    ViewportSizingController.b((byte) 84);
+                    ViewportSizingController.readServiceResponse((byte) 84);
                   } else {
                     if (var2 != 6) {
                       if (var2 == 7) {

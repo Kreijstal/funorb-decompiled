@@ -92,7 +92,7 @@ final class op {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = ViewportSizingController.a(param1, var4, param0 ^ param0).getFile();
+              var3 = ViewportSizingController.rewriteAppletNavigationUrl(param1, var4, param0 ^ param0).getFile();
               JavaScriptBridge.callWithArguments((byte) 83, "updatelinks", param1, new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments((byte) 55, "updatelinks", param1, new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments((byte) 120, "updatelinks", param1, new Object[]{"serverlist", var3 + "toserverlist.ws"});

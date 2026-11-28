@@ -32,7 +32,7 @@ final class ViewportSizingController {
         this.field_g.resizeViewport(this.field_e, this.field_t, (byte) -107);
         if (param0 != 6733) {
           java.awt.Component var3 = (java.awt.Component) null;
-          ViewportSizingController.a(-69, (java.awt.Component) null, -15, 123);
+          ViewportSizingController.createAwtRasterBuffer(-69, (java.awt.Component) null, -15, 123);
         }
     }
 
@@ -131,7 +131,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static AwtRasterBuffer a(int param0, java.awt.Component param1, int param2, int param3) {
+    final static AwtRasterBuffer createAwtRasterBuffer(int param0, java.awt.Component param1, int param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -152,7 +152,7 @@ final class ViewportSizingController {
               var5.initialize((byte) -48, param1, param3, param2);
               if (param0 != -1) {
                 var6 = (java.awt.Component) null;
-                ViewportSizingController.a(92, (java.awt.Component) null, 26, -40);
+                ViewportSizingController.createAwtRasterBuffer(92, (java.awt.Component) null, 26, -40);
               }
               stackIn_3_0 = var5;
               return stackIn_3_0;
@@ -314,7 +314,7 @@ final class ViewportSizingController {
         aj.field_Gb = (-up.field_d + this.field_x) / 2;
     }
 
-    public static void a(byte param0) {
+    public static void clearViewportStaticReferences(byte param0) {
         field_i = null;
         field_f = null;
         field_m = null;
@@ -325,7 +325,7 @@ final class ViewportSizingController {
           return;
         }
         java.awt.Component var2 = (java.awt.Component) null;
-        ViewportSizingController.a(41, (java.awt.Component) null, 93, -122);
+        ViewportSizingController.createAwtRasterBuffer(41, (java.awt.Component) null, 93, -122);
         field_q = null;
         field_j = null;
     }

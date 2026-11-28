@@ -301,7 +301,7 @@ final class PlatformService implements Runnable {
                           if (this.booleanState0044) {
                             this.platformSupport001State0001.setCursorPosition(integerLocal10, integerLocal13, (byte) -98);
                           } else {
-                            Class.forName("RenderingSupport005").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.objectState0002, new Object[]{new Integer(integerLocal10), new Integer(integerLocal13)});
+                            Class.forName("AwtCursorController").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.objectState0002, new Object[]{new Integer(integerLocal10), new Integer(integerLocal13)});
                           }
                           break;
                         }
@@ -313,14 +313,14 @@ final class PlatformService implements Runnable {
                           if (this.booleanState0044) {
                             this.platformSupport001State0001.setCursorVisible(integerLocal10 != 0, componentLocal27, (byte) 111);
                           } else {
-                            Class.forName("RenderingSupport005").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.objectState0002, new Object[]{componentLocal27, new Boolean(integerLocal10 != 0)});
+                            Class.forName("AwtCursorController").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.objectState0002, new Object[]{componentLocal27, new Boolean(integerLocal10 != 0)});
                           }
                           break;
                         }
                         if (!this.booleanState0044 &&
                           integerLocal5 == 17) {
                           objectArrayLocal23 = (Object[]) (asyncTaskLocal16.objectState0003);
-                          Class.forName("RenderingSupport005").getDeclaredMethod("setcustomcursor", new Class[]{java.awt.Component.class, int[].class, Integer.TYPE, Integer.TYPE, java.awt.Point.class}).invoke(this.objectState0002, new Object[]{objectArrayLocal23[0], objectArrayLocal23[1], new Integer(asyncTaskLocal16.integerState0509), new Integer(asyncTaskLocal16.integerState0508), objectArrayLocal23[2]});
+                          Class.forName("AwtCursorController").getDeclaredMethod("setcustomcursor", new Class[]{java.awt.Component.class, int[].class, Integer.TYPE, Integer.TYPE, java.awt.Point.class}).invoke(this.objectState0002, new Object[]{objectArrayLocal23[0], objectArrayLocal23[1], new Integer(asyncTaskLocal16.integerState0509), new Integer(asyncTaskLocal16.integerState0508), objectArrayLocal23[2]});
                         } else {
                           if (16 != integerLocal5) {
                             throw PlatformService.<RuntimeException>throwUnchecked(new Exception(""));
@@ -358,7 +358,7 @@ final class PlatformService implements Runnable {
                         if (this.booleanState0044) {
                           this.platformSupport003State0001.restoreDisplayMode((java.awt.Frame) (asyncTaskLocal16.objectState0003), (byte) 122);
                         } else {
-                          Class.forName("MixedSupport135").getMethod("exit", new Class[]{}).invoke(this.objectState0001, new Object[]{});
+                          Class.forName("AwtFullscreenDisplay").getMethod("exit", new Class[]{}).invoke(this.objectState0001, new Object[]{});
                         }
                         break;
                       case 6:
@@ -366,14 +366,14 @@ final class PlatformService implements Runnable {
                         asyncTaskLocal16.objectState0004 = frameLocal22;
                         frameLocal22.setResizable(false);
                         if (!this.booleanState0044) {
-                          Class.forName("MixedSupport135").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.objectState0001, new Object[]{frameLocal22, new Integer(asyncTaskLocal16.integerState0509 >>> 16), new Integer(asyncTaskLocal16.integerState0509 & 65535), new Integer(asyncTaskLocal16.integerState0508 >> 16), new Integer(asyncTaskLocal16.integerState0508 & 65535)});
+                          Class.forName("AwtFullscreenDisplay").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.objectState0001, new Object[]{frameLocal22, new Integer(asyncTaskLocal16.integerState0509 >>> 16), new Integer(asyncTaskLocal16.integerState0509 & 65535), new Integer(asyncTaskLocal16.integerState0508 >> 16), new Integer(asyncTaskLocal16.integerState0508 & 65535)});
                         } else {
                           this.platformSupport003State0001.enterFullscreen(asyncTaskLocal16.integerState0508 >> 16, false, asyncTaskLocal16.integerState0509 >>> 16, asyncTaskLocal16.integerState0509 & 65535, asyncTaskLocal16.integerState0508 & 65535, frameLocal22);
                         }
                         break;
                       case 5:
                         if (!this.booleanState0044) {
-                          asyncTaskLocal16.objectState0004 = Class.forName("MixedSupport135").getMethod("listmodes", new Class[]{}).invoke(this.objectState0001, new Object[]{});
+                          asyncTaskLocal16.objectState0004 = Class.forName("AwtFullscreenDisplay").getMethod("listmodes", new Class[]{}).invoke(this.objectState0001, new Object[]{});
                         } else {
                           asyncTaskLocal16.objectState0004 = this.platformSupport003State0001.listDisplayModes(0);
                         }
@@ -587,7 +587,7 @@ final class PlatformService implements Runnable {
           }
           if (this.booleanState0044) {
             try {
-              Class.forName("MixedSupport055").newInstance();
+              Class.forName("MicrosoftDirectSoundBackend").newInstance();
             } catch (java.lang.Throwable caughtParameterLocal15) {
               caughtExceptionLocal5 = caughtParameterLocal15;
               throwable = caughtExceptionLocal5;
@@ -595,7 +595,7 @@ final class PlatformService implements Runnable {
           }
           try {
             if (!this.booleanState0044) {
-              this.objectState0001 = Class.forName("MixedSupport135").newInstance();
+              this.objectState0001 = Class.forName("AwtFullscreenDisplay").newInstance();
             } else {
               platformSupport003Local6 = new DirectDrawFullscreenManager();
               this.platformSupport003State0001 = platformSupport003Local6;
@@ -606,7 +606,7 @@ final class PlatformService implements Runnable {
           }
           try {
             if (!this.booleanState0044) {
-              this.objectState0002 = Class.forName("RenderingSupport005").newInstance();
+              this.objectState0002 = Class.forName("AwtCursorController").newInstance();
             } else {
               this.platformSupport001State0001 = new Win32CursorManager();
             }

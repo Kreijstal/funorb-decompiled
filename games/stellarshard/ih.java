@@ -48,7 +48,7 @@ final class ih {
         RichTextLayout.field_f.exitFullscreen(DebouncedFieldValidator.field_d, -79);
         RichTextLayout.field_f = null;
         if (TextHotspotBounds.field_m != null) {
-          TextHotspotBounds.field_m.c(-1);
+          TextHotspotBounds.field_m.restoreWindowedSize(-1);
         }
         qd.field_j.requestFocus();
     }

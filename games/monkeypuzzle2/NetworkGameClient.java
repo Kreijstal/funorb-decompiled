@@ -488,7 +488,7 @@ abstract class NetworkGameClient extends GameApplet {
               if (ec.field_a.tryLoadGroupByName(0, "")) {
                 ll.loadSharedInterfaceText(2, ec.field_a);
                 ec.field_a = null;
-                ViewportSizingController.a((byte) 119);
+                ViewportSizingController.resetFrameTiming((byte) 119);
               }
             }
           }
@@ -523,7 +523,7 @@ abstract class NetworkGameClient extends GameApplet {
           fj.field_B = null;
           DebouncedFieldValidator.field_a = null;
           uc.a((java.applet.Applet) (this), 0);
-          ViewportSizingController.a((byte) 112);
+          ViewportSizingController.resetFrameTiming((byte) 112);
           mc.field_a = 10;
         }
         if (mc.field_a == 10) {

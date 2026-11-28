@@ -30,7 +30,7 @@ final class ViewportSizingController {
     private int field_b;
     private int field_m;
 
-    public static void c(int param0) {
+    public static void clearViewportStaticReferences(int param0) {
         field_e = null;
         if (param0 == 0) {
           field_q = null;
@@ -42,7 +42,7 @@ final class ViewportSizingController {
           field_y = (byte[][]) null;
           return;
         }
-        ViewportSizingController.b((byte) 88);
+        ViewportSizingController.readServiceResponse((byte) 88);
         field_q = null;
         field_z = null;
         field_a = null;
@@ -314,7 +314,7 @@ final class ViewportSizingController {
         return (FullscreenFocusCanvas) null;
     }
 
-    final static void b(byte param0) {
+    final static void readServiceResponse(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -330,7 +330,7 @@ final class ViewportSizingController {
         try {
           var9 = tk.field_h;
           if (param0 != 84) {
-            ViewportSizingController.b((byte) -2);
+            ViewportSizingController.readServiceResponse((byte) -2);
           }
           var2 = var9.readUnsignedByte(param0 ^ -46);
           if (var2 == 0) {

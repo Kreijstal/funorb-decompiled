@@ -24,7 +24,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           DequeWidgetContainer.a(0, param8, param7, param13);
           nc.a(-101, param3, param10, param9, param1);
-          ViewportSizingController.b(param11, param18, 249);
+          ViewportSizingController.setDrawingCenter(param11, param18, 249);
           if (param16 >= -78) {
             return;
           }

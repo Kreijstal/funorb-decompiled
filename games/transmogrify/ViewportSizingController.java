@@ -311,7 +311,7 @@ final class ViewportSizingController {
         this.field_r.resizeViewport(this.field_p, this.field_e, -23222);
     }
 
-    final static void a(byte param0, java.applet.Applet param1, boolean param2, String param3) {
+    final static void openExternalUrl(byte param0, java.applet.Applet param1, boolean param2, String param3) {
         try {
           RuntimeException stackIn_13_0 = null;
           StringBuilder stackIn_13_1 = null;
@@ -362,7 +362,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont createBitmapFontFromDecodedGlyphs(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;

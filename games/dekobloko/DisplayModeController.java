@@ -24,12 +24,12 @@ final class DisplayModeController {
     private int integerState0713;
     private int integerState0714;
 
-    final static boolean computeBoolean1437(int integerArgument1) {
+    final static boolean isEmptyLoginAllowed(int integerArgument1) {
         int integerLocal1 = -44 / ((-56 - integerArgument1) / 32);
         return BirthDateInput.booleanState0198;
     }
 
-    final static String computeString1440(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
+    final static String getAlternateClickPrompt(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
         int integerLocal1;
         integerLocal1 = integerArgument1;
         if (booleanArgument4) {
@@ -151,7 +151,7 @@ final class DisplayModeController {
           }
           return fullscreenCanvasLocal1;
         }
-        DisplayModeController.computeBoolean1437(-14);
+        DisplayModeController.isEmptyLoginAllowed(-14);
         this.integerState0701 = MixedSupport090.integerState0548;
         this.integerState0702 = LabeledWidgetContainer.integerState0133;
         this.callbackContract017State0001.resizeViewport(-4328, this.integerState0709, this.integerState0699);
@@ -183,7 +183,7 @@ final class DisplayModeController {
           } else {
             this.applyRequestedSize(60);
             if (booleanArgument1) {
-              DisplayModeController.performAction1438(-99, -30, 116, 96, -46, -122);
+              DisplayModeController.appendPlayerResult(-99, -30, 116, 96, -46, -122);
             }
           }
           return;
@@ -314,7 +314,7 @@ final class DisplayModeController {
         IconLabelWidget.integerState0648 = (this.integerState0704 - LabeledWidgetContainer.integerState0133) / 2;
     }
 
-    final static void performAction1439(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void drawStackedTilePreview(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         RuntimeException caughtExceptionLocal3 = null;
@@ -359,7 +359,7 @@ final class DisplayModeController {
         }
     }
 
-    final static void performAction1438(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static void appendPlayerResult(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int integerLocal3;

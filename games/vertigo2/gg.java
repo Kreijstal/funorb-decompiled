@@ -23,7 +23,7 @@ final class gg extends IntrusiveNode {
           try {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param0);
-              var3 = ViewportSizingController.a(param2, var3, 0);
+              var3 = ViewportSizingController.rewriteAppletNavigationUrl(param2, var3, 0);
               hc.a(var3.toString(), 16011, param1, param2);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

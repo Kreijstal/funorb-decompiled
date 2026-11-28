@@ -20,7 +20,7 @@ final class nb extends TextureOperator {
             field_A = (String) null;
           }
           tn.a(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
-          ViewportSizingController.a(param1.field_M + param1.field_t, (byte) 92, param2.field_M + param2.field_t, param1.field_t, param2.field_t);
+          ViewportSizingController.setSceneViewportBounds(param1.field_M + param1.field_t, (byte) 92, param2.field_M + param2.field_t, param1.field_t, param2.field_t);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

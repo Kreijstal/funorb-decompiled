@@ -53,7 +53,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -215) {
           this.attemptReconnect(63);
         }
-        var2 = DynamicLight.a(true, this.field_v, ViewportSizingController.c(38), this.field_t, mc.a(param0 ^ -199), (byte) -91);
+        var2 = DynamicLight.a(true, this.field_v, ViewportSizingController.getActiveLoginName(38), this.field_t, mc.a(param0 ^ -199), (byte) -91);
         if (var2 == -1) {
           return -1;
         }
@@ -763,7 +763,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), va.b(8), ViewportSizingController.c(22), hk.a(-1));
+            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), va.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
               ud.a(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -777,7 +777,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               a.a((byte) -26);
             }
             if (!param0) {
-              var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.c(-123), this.field_t, mc.a(16), (byte) -89);
+              var5_intLifetime2 = DynamicLight.a(false, this.field_v, ViewportSizingController.getActiveLoginName(-123), this.field_t, mc.a(16), (byte) -89);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
                   fh.a(var5_intLifetime2, (byte) -1, PasswordValidator.field_k);

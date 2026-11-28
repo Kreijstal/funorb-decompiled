@@ -900,6 +900,14 @@
       "renamedSymbol": "C:PlaceCreatureEffect"
     },
     {
+      "symbol": "C:cna",
+      "originalName": "cna",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
+    },
+    {
       "symbol": "C:cr",
       "originalName": "cr",
       "to": "IntHashTable",
@@ -27199,9 +27207,9 @@
     },
     {
       "symbol": "C:cna",
-      "renamedSymbol": "C:cna",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "cna",
-      "renamedName": "cna",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "cna.java",
         "start": 50,
@@ -41686,7 +41694,7 @@
     },
     {
       "symbol": "F:cna.field_a:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:cna.field_a:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -41697,7 +41705,7 @@
     },
     {
       "symbol": "F:cna.field_b:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:cna.field_b:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -119368,7 +119376,7 @@
     },
     {
       "symbol": "L:cna.<init>()V#0",
-      "renamedSymbol": "L:cna.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -119379,7 +119387,7 @@
     },
     {
       "symbol": "L:cna.<init>()V#1",
-      "renamedSymbol": "L:cna.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -119390,7 +119398,7 @@
     },
     {
       "symbol": "L:cna.<init>()V#2",
-      "renamedSymbol": "L:cna.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -119401,7 +119409,7 @@
     },
     {
       "symbol": "L:cna.<init>()V#3",
-      "renamedSymbol": "L:cna.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -391200,9 +391208,9 @@
     },
     {
       "symbol": "M:cna.<init>()V",
-      "renamedSymbol": "M:cna.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "cna",
-      "renamedName": "cna",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "cna.java",
         "start": 181,
@@ -636263,10 +636271,25 @@
     },
     {
       "original": "cna.java",
-      "renamed": "cna.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "d4efd8dc009d1137e73ecbe75984e701fd73fd1ffdb76ba2e1796812d9b31a5d",
-      "outputSha256": "d4efd8dc009d1137e73ecbe75984e701fd73fd1ffdb76ba2e1796812d9b31a5d",
-      "edits": []
+      "outputSha256": "08f74bc795535e52d168213a230c77de0a524a6ca6455027c76394d2bde8cdfc",
+      "edits": [
+        {
+          "start": 50,
+          "end": 53,
+          "symbol": "C:cna",
+          "original": "cna",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 181,
+          "end": 184,
+          "symbol": "M:cna.<init>()V",
+          "original": "cna",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "co.java",
@@ -699132,7 +699155,7 @@
       "original": "ht.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "1e58a20ec015e968e418cd4c4a6e905344fefccbf6904ddf0556166328f80836",
-      "outputSha256": "f26ec64baafd4b6e22234f3a66ebe66e717cb0b0b177d355684e620123ba14ea",
+      "outputSha256": "b24120177adac19619f9f0a0e19b59051a9830d43afa2f3262b74958327ad7b2",
       "edits": [
         {
           "start": 69,
@@ -700588,6 +700611,14 @@
           "symbol": "F:ht.field_j:Z",
           "original": "field_j",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 24746,
+          "end": 24749,
+          "symbol": "C:cna",
+          "original": "cna",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
         },
         {
           "start": 25024,
@@ -912184,10 +912215,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/bachelorfridge"
     },
-    "rulesSha256": "a65b225bb42f08f19638c4c175e89599d60e02b4a7421125790bfc6a3dcea5fb",
+    "rulesSha256": "e32e295360c7a1eb303ceb87e08d32c78f980731486fe740ed013967c3a06ef8",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "586536b61048e998648f845ea39178275d77af8a6d8e1437c000bdea32f7f42d",
-    "outputTreeSha256": "bacae859d40027fa6b9739e6225fb56a8b82fe734350c180753b3a66bf310948",
+    "outputTreeSha256": "6daccded32f42b0c507a78b5c08da04454177d529e8e60b6f0843c2762a5d738",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -912202,7 +912233,7 @@
       "overrideFamiliesChecked": 1185,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
-      "classNameLiteralEdits": 10,
+      "classNameLiteralEdits": 11,
       "labelBindingsCompared": 319,
       "labelEdits": 319,
       "runtimeEquivalenceVerified": false,

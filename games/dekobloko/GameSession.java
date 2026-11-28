@@ -3757,7 +3757,7 @@ final class GameSession {
                         }
                       }
                     } else {
-                      DisplayModeController.performAction1439(integerLocal176, this.integerState0628, this.integerState0632, -115, 320, this.integerState0636, 0);
+                      DisplayModeController.drawStackedTilePreview(integerLocal176, this.integerState0628, this.integerState0632, -115, 320, this.integerState0636, 0);
                     }
                   }
                   integerLocal176 = integerLocal176 + (integerLocal125 + 8);

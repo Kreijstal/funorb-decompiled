@@ -79,7 +79,7 @@ final class la {
                 return;
               }
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(ViewportSizingController.a(3, var2, param0), "_top");
+              param0.getAppletContext().showDocument(ViewportSizingController.rewriteAppletNavigationUrl(3, var2, param0), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

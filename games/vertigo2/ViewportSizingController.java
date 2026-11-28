@@ -63,7 +63,7 @@ final class ViewportSizingController {
         this.field_s.resizeViewport(param0 - 14471, this.field_j, this.field_u);
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeLobbySettingsUpdate(int param0, int param1) {
         int var4 = 0;
         BitPacketBuffer var2 = uh.field_Wb;
         int var4Lifetime1;
@@ -79,7 +79,7 @@ final class ViewportSizingController {
           var2.patchByteLength((byte) 6, -var3 + var2.position);
           return;
         }
-        ViewportSizingController.a(-18, (byte) -22, -75, 35, 98);
+        ViewportSizingController.setSceneViewportBounds(-18, (byte) -22, -75, 35, 98);
         var2.writeByte(gd.field_j.field_uc, -116);
         var4Lifetime1 = (gd.field_j.field_xc << 6) + gd.field_j.field_Ub;
         var2.writeByte(var4Lifetime1, -109);
@@ -87,7 +87,7 @@ final class ViewportSizingController {
         var2.patchByteLength((byte) 6, -var3 + var2.position);
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, int param2) {
+    final static java.net.URL rewriteAppletNavigationUrl(java.applet.Applet param0, java.net.URL param1, int param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_2_0 = null;
@@ -148,7 +148,7 @@ final class ViewportSizingController {
     final void restoreWindowedSize(byte param0) {
         this.field_s.resizeViewport(2200, this.field_h, this.field_i);
         if (param0 != 118) {
-          ViewportSizingController.a(-117, (byte) 38, 100, 115, 15);
+          ViewportSizingController.setSceneViewportBounds(-117, (byte) 38, 100, 115, 15);
         }
     }
 
@@ -278,7 +278,7 @@ final class ViewportSizingController {
         bk.field_f = (-op.field_c + this.field_r) / 2;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4) {
+    final static void setSceneViewportBounds(int param0, byte param1, int param2, int param3, int param4) {
         int var5 = -101 % ((-38 - param1) / 53);
         GameShell.field_z = param0;
         GrowableIntArray.field_g = param3;
@@ -315,7 +315,7 @@ final class ViewportSizingController {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
-          ViewportSizingController.a(117, (byte) 91, 7, 99, -65);
+          ViewportSizingController.setSceneViewportBounds(117, (byte) 91, 7, 99, -65);
           if (un.field_Hb == AccountCreationResultPanel.field_qb) {
             un.field_Hb = l.field_a;
             return mp.field_f;

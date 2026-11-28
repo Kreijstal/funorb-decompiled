@@ -201,7 +201,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         break;
                       case 5:
                         if (!this.microsoftJvm) {
-                          var8.result = Class.forName("tk").getMethod("listmodes", new Class[]{}).invoke(this.field_f, new Object[]{});
+                          var8.result = Class.forName("AwtFullscreenDisplay").getMethod("listmodes", new Class[]{}).invoke(this.field_f, new Object[]{});
                         } else {
                           var8.result = this.field_r.listDisplayModes(0);
                         }
@@ -213,14 +213,14 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (this.microsoftJvm) {
                           this.field_r.enterFullscreen(var16, var8.secondaryIntArgument >> 16, 13486, var8.intArgument >>> 16, 65535 & var8.intArgument, var8.secondaryIntArgument & 65535);
                         } else {
-                          Class.forName("tk").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_f, new Object[]{var16, new Integer(var8.intArgument >>> 16), new Integer(var8.intArgument & 65535), new Integer(var8.secondaryIntArgument >> 16), new Integer(65535 & var8.secondaryIntArgument)});
+                          Class.forName("AwtFullscreenDisplay").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_f, new Object[]{var16, new Integer(var8.intArgument >>> 16), new Integer(var8.intArgument & 65535), new Integer(var8.secondaryIntArgument >> 16), new Integer(65535 & var8.secondaryIntArgument)});
                         }
                         break;
                       case 7:
                         if (this.microsoftJvm) {
                           this.field_r.restoreDisplayMode((java.awt.Frame) (var8.objectArgument), -20);
                         } else {
-                          Class.forName("tk").getMethod("exit", new Class[]{}).invoke(this.field_f, new Object[]{});
+                          Class.forName("AwtFullscreenDisplay").getMethod("exit", new Class[]{}).invoke(this.field_f, new Object[]{});
                         }
                         break;
                       case 12:
@@ -592,7 +592,7 @@ final class PlatformTaskDispatcher implements Runnable {
           }
           if (this.microsoftJvm) {
             try {
-              Class.forName("dk").newInstance();
+              Class.forName("MicrosoftDirectSoundBackend").newInstance();
             } catch (java.lang.Throwable decompiledCaughtParameter8) {
               decompiledCaughtException = decompiledCaughtParameter8;
               throwable = decompiledCaughtException;
@@ -600,7 +600,7 @@ final class PlatformTaskDispatcher implements Runnable {
           }
           try {
             if (!this.microsoftJvm) {
-              this.field_f = Class.forName("tk").newInstance();
+              this.field_f = Class.forName("AwtFullscreenDisplay").newInstance();
             } else {
               var7 = new DirectDrawFullscreenManager();
               this.field_r = var7;

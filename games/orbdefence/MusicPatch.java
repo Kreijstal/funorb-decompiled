@@ -103,7 +103,7 @@ final class MusicPatch extends IntrusiveNode {
           var2_int = 56 % ((15 - param0) / 44);
           var3 = (ef) (sd.field_a.beginForward((byte) -13));
           while (var3 != null) {
-            ViewportSizingController.a(param1, var3, false);
+            ViewportSizingController.writeServiceRequestPacket(param1, var3, false);
             var3 = (ef) (sd.field_a.nextForward(853));
           }
           var2 = e.field_b.beginForward((byte) -101);
@@ -134,7 +134,7 @@ final class MusicPatch extends IntrusiveNode {
             MusicPatch.a((byte) -2, 76);
           }
           var4 = (String) null;
-          stackIn_3_0 = ViewportSizingController.a(0, 0, param0, (String) null, param1, false, -23739);
+          stackIn_3_0 = ViewportSizingController.pollLoginOrRegistration(0, 0, param0, (String) null, param1, false, -23739);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

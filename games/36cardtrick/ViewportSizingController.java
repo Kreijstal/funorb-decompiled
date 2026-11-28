@@ -159,7 +159,7 @@ final class ViewportSizingController {
         throw new Error();
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void writeClientRandomSeed(PacketBuffer param0, int param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;

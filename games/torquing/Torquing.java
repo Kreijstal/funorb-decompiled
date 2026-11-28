@@ -829,7 +829,7 @@ public final class Torquing extends NetworkGameClient {
             dd.field_i = ProgressMessageDialog.a(rp.field_d, "basic", "orbcoin", 124);
             this.loadInterfaceFonts(8);
             if (0 >= wp.field_w) {
-              ViewportSizingController.a(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
+              ViewportSizingController.initializeMembershipOffer(16750848, (java.applet.Applet) (this), 0, NodeHashTableIterator.field_a, 0, 16777215);
               var33 = new Sprite(640, 480);
               rj.a(-65, cp.field_i, var33);
               MouseWheelInput.a(ProgressMessageDialog.a(rg.field_v, "", "mb_logo", 96), false);

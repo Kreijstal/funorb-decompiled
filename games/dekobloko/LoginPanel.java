@@ -279,7 +279,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
     }
 
     private final void performAction0632(byte byteArgument1) {
-        if (DisplayModeController.computeBoolean1437(71) ||
+        if (DisplayModeController.isEmptyLoginAllowed(71) ||
           !(this.uiComponentPart028State0001.stringState0078.length() <= 0) &&
           !(this.uiComponentPart028State0002.stringState0078.length() <= 0)) {
           MixedSupport022.performAction0326((byte) -109, this.uiComponentPart028State0001.stringState0078, this.uiComponentPart028State0002.stringState0078);

@@ -24,7 +24,7 @@ final class ViewportSizingController {
     private int field_u;
     private float field_m;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    final static void drawTranslucentCornerBrackets(int param0, int param1, int param2, int param3, int param4, byte param5) {
         int var6_int = 0;
         int var7 = 0;
         PacketBuffer var8 = null;
@@ -44,7 +44,7 @@ final class ViewportSizingController {
           }
           if (param5 <= 69) {
             var8 = (PacketBuffer) null;
-            ViewportSizingController.a(10, (PacketBuffer) null);
+            ViewportSizingController.readAccountResponseFlag(10, (PacketBuffer) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -98,7 +98,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static boolean a(int param0, PacketBuffer param1) {
+    final static boolean readAccountResponseFlag(int param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -146,7 +146,7 @@ final class ViewportSizingController {
         return var2;
     }
 
-    final static ll a(String param0, boolean param1) {
+    final static ll validateTopLevelDomain(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -201,7 +201,7 @@ final class ViewportSizingController {
         return stackIn_6_0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean[] param5, boolean[] param6) {
+    final static void drawHighlightedMapMarkers(int param0, int param1, int param2, int param3, int param4, boolean[] param5, boolean[] param6) {
         int var9 = 0;
         RuntimeException stackIn_61_0 = null;
         StringBuilder stackIn_61_1 = null;

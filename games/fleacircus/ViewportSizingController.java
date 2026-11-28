@@ -201,7 +201,7 @@ final class ViewportSizingController {
         this.field_p.resizeViewport(this.field_i, -1062, this.field_x);
     }
 
-    final static bh a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
+    final static bh queueLeaderboardSubmission(int param0, int param1, int param2, int param3, int param4, byte param5, int param6, int[] param7, int param8) {
         bh var9 = null;
         RuntimeException var9_ref = null;
         int var10 = 0;
@@ -252,14 +252,14 @@ final class ViewportSizingController {
         return false;
     }
 
-    public static void b(byte param0) {
+    public static void clearViewportStaticReferences(byte param0) {
         field_t = null;
         field_k = null;
         field_g = null;
         field_s = null;
         if (param0 != 126) {
           int[] var2 = (int[]) null;
-          ViewportSizingController.a(-115, -85, -112, -17, 89, (byte) -77, -98, (int[]) null, 75);
+          ViewportSizingController.queueLeaderboardSubmission(-115, -85, -112, -17, 89, (byte) -77, -98, (int[]) null, 75);
         }
     }
 

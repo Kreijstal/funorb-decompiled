@@ -22,7 +22,7 @@ final class ViewportSizingController {
     private int field_l;
     private boolean field_f;
 
-    final static void a(int param0, int param1, qc param2, int param3) {
+    final static void configurePanelFrame(int param0, int param1, qc param2, int param3) {
         try {
           int var4_int = -23 % ((param3 + 27) / 50);
           DirectByteStorage.field_h = param1;
@@ -33,7 +33,7 @@ final class ViewportSizingController {
         }
     }
 
-    final void c(int param0) {
+    final void restoreWindowedSize(int param0) {
         if (param0 != -1) {
           return;
         }

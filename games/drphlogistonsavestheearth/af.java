@@ -52,7 +52,7 @@ final class af {
           ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
           ArchiveSourceManager.field_l = null;
           if (null != DraggableWidgetContainer.field_V) {
-            DraggableWidgetContainer.field_V.b((byte) -7);
+            DraggableWidgetContainer.field_V.restoreWindowedSize((byte) -7);
           }
           DiskCacheWorker.field_g.requestFocus();
           return;
@@ -64,7 +64,7 @@ final class af {
         ArchiveSourceManager.field_l.exitFullscreen(sb.field_d, true);
         ArchiveSourceManager.field_l = null;
         if (null != DraggableWidgetContainer.field_V) {
-          DraggableWidgetContainer.field_V.b((byte) -7);
+          DraggableWidgetContainer.field_V.restoreWindowedSize((byte) -7);
         }
         DiskCacheWorker.field_g.requestFocus();
     }

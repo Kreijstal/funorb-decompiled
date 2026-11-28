@@ -88,7 +88,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static oa a(int param0, String param1) {
+    final static oa validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -205,7 +205,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void a(byte param0, boolean param1, int param2, int param3, int param4) {
+    final static void blendRasterPixel(byte param0, boolean param1, int param2, int param3, int param4) {
         if (param0 < 36) {
           ViewportSizingController.clearStaticReferences(-99);
         }

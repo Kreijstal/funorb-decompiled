@@ -90,7 +90,7 @@ final class ViewportSizingController {
         return;
     }
 
-    final void b(byte param0) {
+    final void restoreWindowedSize(byte param0) {
         if (param0 != -7) {
           return;
         }
@@ -117,7 +117,7 @@ final class ViewportSizingController {
         return false;
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] loadClientTextBytes(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

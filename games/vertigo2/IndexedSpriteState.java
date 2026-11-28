@@ -43,7 +43,7 @@ abstract class IndexedSpriteState {
               if (param1 != -16) {
                 return;
               }
-              param0.getAppletContext().showDocument(ViewportSizingController.a(param0, var2, 0), "_top");
+              param0.getAppletContext().showDocument(ViewportSizingController.rewriteAppletNavigationUrl(param0, var2, 0), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

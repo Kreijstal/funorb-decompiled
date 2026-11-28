@@ -641,7 +641,7 @@ final class ProxySocketConnector extends SocketConnector {
             return;
           }
           var1 = CursorNodeHashTable.field_a;
-          while (ViewportSizingController.a(param0)) {
+          while (ViewportSizingController.hasReadyReflectionCheck(param0)) {
             var1.writeCipheredByte(true, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;

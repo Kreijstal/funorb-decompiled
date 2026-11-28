@@ -153,7 +153,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RegistrationAgreementPane.field_E.exitFullscreen(ResultScene.field_a, (byte) -92);
         RegistrationAgreementPane.field_E = null;
         if (ne.field_f != null) {
-          ne.field_f.a((byte) 96);
+          ne.field_f.restoreWindowedSize((byte) 96);
           if (param0 != -23) {
             field_i = (String) null;
             DialogMessagePane.field_D.requestFocus();

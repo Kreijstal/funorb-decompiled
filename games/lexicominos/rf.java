@@ -30,7 +30,7 @@ final class rf {
                 return;
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(ViewportSizingController.a(3, var5, param1), "_self");
+              param1.getAppletContext().showDocument(ViewportSizingController.rewriteAppletNavigationUrl(3, var5, param1), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

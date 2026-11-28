@@ -66,7 +66,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           gh.field_h.writeInt(-246, kb.field_e[1]);
           gh.field_h.writeInt(-246, kb.field_e[2]);
           gh.field_h.writeInt(-246, kb.field_e[3]);
-          ViewportSizingController.a(gh.field_h, -25);
+          ViewportSizingController.writeClientRandomSeed(gh.field_h, -25);
           gh.field_h.writeShort(param0, 26040);
           param3.a(-1, gh.field_h);
           NetworkArchiveRequest.field_r.position = 0;

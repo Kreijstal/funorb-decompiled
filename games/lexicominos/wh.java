@@ -60,11 +60,11 @@ final class wh {
 
     final void a(int param0, int param1, int param2, int param3, int param4) {
         if (param4 == -1160208572) {
-          ViewportSizingController.a(param3, param1, this.field_b, param2, param0, (byte) 107);
+          ViewportSizingController.drawNineSlice(param3, param1, this.field_b, param2, param0, (byte) 107);
           return;
         }
         field_d = (Boolean) null;
-        ViewportSizingController.a(param3, param1, this.field_b, param2, param0, (byte) 107);
+        ViewportSizingController.drawNineSlice(param3, param1, this.field_b, param2, param0, (byte) 107);
     }
 
     wh(RgbSprite[] param0) {

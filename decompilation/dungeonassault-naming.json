@@ -644,6 +644,14 @@
       "renamedSymbol": "C:NetworkArchiveRequest"
     },
     {
+      "symbol": "C:eo",
+      "originalName": "eo",
+      "to": "AwtFullscreenDisplay",
+      "evidence": "Selects an AWT graphics device, lists its modes and saves and restores the original mode around exclusive fullscreen.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtFullscreenDisplay"
+    },
+    {
       "symbol": "C:ep",
       "originalName": "ep",
       "to": "DirectByteStorage",
@@ -1284,6 +1292,14 @@
       "renamedSymbol": "C:CombatState"
     },
     {
+      "symbol": "C:pl",
+      "originalName": "pl",
+      "to": "MicrosoftDirectSoundBackend",
+      "evidence": "Constructs Microsoft DirectSound channel buffer and cursor descriptors through the legacy platform API.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend"
+    },
+    {
       "symbol": "C:pn",
       "originalName": "pn",
       "to": "PlatformTask",
@@ -1690,6 +1706,14 @@
       "evidence": "Checks the proposed account password and supplies feedback about invalid or unsuitable input.",
       "confidence": "reviewed",
       "renamedSymbol": "C:PasswordValidator"
+    },
+    {
+      "symbol": "C:w",
+      "originalName": "w",
+      "to": "AwtCursorController",
+      "evidence": "Uses AWT Robot to move the pointer and manages the component’s visible, hidden and custom cursors.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AwtCursorController"
     },
     {
       "symbol": "C:wa",
@@ -2804,12 +2828,28 @@
       "renamedSymbol": "M:ViewportResizeListener.resizeViewport(IIB)V"
     },
     {
+      "symbol": "M:bn.a(B)V",
+      "originalName": "a",
+      "to": "clearViewportStaticReferences",
+      "evidence": "Source-purpose review: Invoked from game teardown to release the viewport owner's shared references.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.clearViewportStaticReferences(B)V"
+    },
+    {
       "symbol": "M:bn.a(I)V",
       "originalName": "a",
       "to": "restoreWindowedSize",
       "evidence": "Source-purpose review: Requests the viewport dimensions saved before fullscreen entry.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ViewportSizingController.restoreWindowedSize(I)V"
+    },
+    {
+      "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+      "originalName": "a",
+      "to": "createAwtRasterBuffer",
+      "evidence": "Source-purpose review: Creates and initializes the AWT raster implementation, with a fallback class if reflective construction fails.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;"
     },
     {
       "symbol": "M:bn.a(IZI)V",
@@ -4841,7 +4881,15 @@
       "to": "throwUnchecked",
       "evidence": "Complete declaration/body verified against exact source-reviewed private static<T extends Throwable> RuntimeException helper with throws T and body throw(T)throwable. Preserve generic exception signature, original Throwable identity, null behavior, annotation and every explicit type argument/call site; do not wrap or convert checked exceptions.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:eo.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+    },
+    {
+      "symbol": "M:eo.a(Ljava/awt/Frame;I)V",
+      "originalName": "a",
+      "to": "setFullscreenWindow",
+      "evidence": "Source-purpose review: Assigns the native AWT fullscreen window and clears it on fullscreen exit.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V"
     },
     {
       "symbol": "M:ep.a(I)V",
@@ -15313,9 +15361,9 @@
     },
     {
       "symbol": "C:eo",
-      "renamedSymbol": "C:eo",
+      "renamedSymbol": "C:AwtFullscreenDisplay",
       "originalName": "eo",
-      "renamedName": "eo",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "eo.java",
         "start": 50,
@@ -17326,9 +17374,9 @@
     },
     {
       "symbol": "C:pl",
-      "renamedSymbol": "C:pl",
+      "renamedSymbol": "C:MicrosoftDirectSoundBackend",
       "originalName": "pl",
-      "renamedName": "pl",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "pl.java",
         "start": 50,
@@ -18492,9 +18540,9 @@
     },
     {
       "symbol": "C:w",
-      "renamedSymbol": "C:w",
+      "renamedSymbol": "C:AwtCursorController",
       "originalName": "w",
-      "renamedName": "w",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "w.java",
         "start": 50,
@@ -25708,7 +25756,7 @@
     },
     {
       "symbol": "F:eo.field_a:Ljava/awt/GraphicsDevice;",
-      "renamedSymbol": "F:eo.field_a:Ljava/awt/GraphicsDevice;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_a:Ljava/awt/GraphicsDevice;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -25719,7 +25767,7 @@
     },
     {
       "symbol": "F:eo.field_b:Ljava/awt/DisplayMode;",
-      "renamedSymbol": "F:eo.field_b:Ljava/awt/DisplayMode;",
+      "renamedSymbol": "F:AwtFullscreenDisplay.field_b:Ljava/awt/DisplayMode;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -45321,7 +45369,7 @@
     },
     {
       "symbol": "F:pl.field_a:[Lcom/ms/directX/DSCursors;",
-      "renamedSymbol": "F:pl.field_a:[Lcom/ms/directX/DSCursors;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_a:[Lcom/ms/directX/DSCursors;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -45332,7 +45380,7 @@
     },
     {
       "symbol": "F:pl.field_b:[Lcom/ms/directX/DSBufferDesc;",
-      "renamedSymbol": "F:pl.field_b:[Lcom/ms/directX/DSBufferDesc;",
+      "renamedSymbol": "F:MicrosoftDirectSoundBackend.field_b:[Lcom/ms/directX/DSBufferDesc;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -55133,7 +55181,7 @@
     },
     {
       "symbol": "F:w.field_a:Ljava/awt/Robot;",
-      "renamedSymbol": "F:w.field_a:Ljava/awt/Robot;",
+      "renamedSymbol": "F:AwtCursorController.field_a:Ljava/awt/Robot;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -55144,7 +55192,7 @@
     },
     {
       "symbol": "F:w.field_b:Ljava/awt/Component;",
-      "renamedSymbol": "F:w.field_b:Ljava/awt/Component;",
+      "renamedSymbol": "F:AwtCursorController.field_b:Ljava/awt/Component;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -68487,7 +68535,7 @@
     },
     {
       "symbol": "L:bn.a(B)V#0",
-      "renamedSymbol": "L:ViewportSizingController.a(B)V#0",
+      "renamedSymbol": "L:ViewportSizingController.clearViewportStaticReferences(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -68509,7 +68557,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#0",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#0",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -68520,7 +68568,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#1",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#1",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#1",
       "originalName": "var4_ref",
       "renamedName": "var4_ref",
       "declaration": {
@@ -68531,7 +68579,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#10",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#10",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#10",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -68542,7 +68590,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#11",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#11",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#11",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -68553,7 +68601,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#12",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#12",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#12",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -68564,7 +68612,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#13",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#13",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#13",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -68575,7 +68623,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#14",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#14",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#14",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -68586,7 +68634,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#15",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#15",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#15",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -68597,7 +68645,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#2",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#2",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#2",
       "originalName": "var4_ref2",
       "renamedName": "var4_ref2",
       "declaration": {
@@ -68608,7 +68656,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#3",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#3",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -68619,7 +68667,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#4",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#4",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#4",
       "originalName": "var5_ref",
       "renamedName": "var5_ref",
       "declaration": {
@@ -68630,7 +68678,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#5",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#5",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#5",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -68641,7 +68689,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#6",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#6",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#6",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -68652,7 +68700,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#7",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#7",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#7",
       "originalName": "stackIn_5_0",
       "renamedName": "stackIn_5_0",
       "declaration": {
@@ -68663,7 +68711,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#8",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#8",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#8",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -68674,7 +68722,7 @@
     },
     {
       "symbol": "L:bn.a(ILjava/awt/Component;II)Lc;#9",
-      "renamedSymbol": "L:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#9",
+      "renamedSymbol": "L:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#9",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -98110,7 +98158,7 @@
     },
     {
       "symbol": "L:eo.<init>()V#0",
-      "renamedSymbol": "L:eo.<init>()V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -98121,7 +98169,7 @@
     },
     {
       "symbol": "L:eo.<init>()V#1",
-      "renamedSymbol": "L:eo.<init>()V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -98132,7 +98180,7 @@
     },
     {
       "symbol": "L:eo.<init>()V#2",
-      "renamedSymbol": "L:eo.<init>()V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -98143,7 +98191,7 @@
     },
     {
       "symbol": "L:eo.<init>()V#3",
-      "renamedSymbol": "L:eo.<init>()V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -98154,7 +98202,7 @@
     },
     {
       "symbol": "L:eo.<init>()V#4",
-      "renamedSymbol": "L:eo.<init>()V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.<init>()V#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -98165,7 +98213,7 @@
     },
     {
       "symbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -98176,7 +98224,7 @@
     },
     {
       "symbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -98187,7 +98235,7 @@
     },
     {
       "symbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -98198,7 +98246,7 @@
     },
     {
       "symbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -98209,7 +98257,7 @@
     },
     {
       "symbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "L:eo.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "L:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -98220,7 +98268,7 @@
     },
     {
       "symbol": "L:eo.listmodes()[I#0",
-      "renamedSymbol": "L:eo.listmodes()[I#0",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -98231,7 +98279,7 @@
     },
     {
       "symbol": "L:eo.listmodes()[I#1",
-      "renamedSymbol": "L:eo.listmodes()[I#1",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -98242,7 +98290,7 @@
     },
     {
       "symbol": "L:eo.listmodes()[I#2",
-      "renamedSymbol": "L:eo.listmodes()[I#2",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#2",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -98253,7 +98301,7 @@
     },
     {
       "symbol": "L:eo.listmodes()[I#3",
-      "renamedSymbol": "L:eo.listmodes()[I#3",
+      "renamedSymbol": "L:AwtFullscreenDisplay.listmodes()[I#3",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -192336,7 +192384,7 @@
     },
     {
       "symbol": "L:pl.<init>()V#0",
-      "renamedSymbol": "L:pl.<init>()V#0",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -192347,7 +192395,7 @@
     },
     {
       "symbol": "L:pl.<init>()V#1",
-      "renamedSymbol": "L:pl.<init>()V#1",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#1",
       "originalName": "var1Lifetime1",
       "renamedName": "var1Lifetime1",
       "declaration": {
@@ -192358,7 +192406,7 @@
     },
     {
       "symbol": "L:pl.<init>()V#2",
-      "renamedSymbol": "L:pl.<init>()V#2",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#2",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -192369,7 +192417,7 @@
     },
     {
       "symbol": "L:pl.<init>()V#3",
-      "renamedSymbol": "L:pl.<init>()V#3",
+      "renamedSymbol": "L:MicrosoftDirectSoundBackend.<init>()V#3",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -233630,7 +233678,7 @@
     },
     {
       "symbol": "L:w.<init>()V#0",
-      "renamedSymbol": "L:w.<init>()V#0",
+      "renamedSymbol": "L:AwtCursorController.<init>()V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -233641,7 +233689,7 @@
     },
     {
       "symbol": "L:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "L:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "L:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -233652,7 +233700,7 @@
     },
     {
       "symbol": "L:w.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "L:w.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -233663,7 +233711,7 @@
     },
     {
       "symbol": "L:w.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "L:w.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "L:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -238756,9 +238804,9 @@
     },
     {
       "symbol": "M:bn.a(B)V",
-      "renamedSymbol": "M:ViewportSizingController.a(B)V",
+      "renamedSymbol": "M:ViewportSizingController.clearViewportStaticReferences(B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "clearViewportStaticReferences",
       "declaration": {
         "file": "bn.java",
         "start": 10224,
@@ -238778,9 +238826,9 @@
     },
     {
       "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
-      "renamedSymbol": "M:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;",
+      "renamedSymbol": "M:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "createAwtRasterBuffer",
       "declaration": {
         "file": "bn.java",
         "start": 3626,
@@ -243970,7 +244018,7 @@
     },
     {
       "symbol": "M:eo.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
-      "renamedSymbol": "M:eo.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
+      "renamedSymbol": "M:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
       "originalName": "$cfr$sneakyThrow",
       "renamedName": "throwUnchecked",
       "declaration": {
@@ -243981,9 +244029,9 @@
     },
     {
       "symbol": "M:eo.<init>()V",
-      "renamedSymbol": "M:eo.<init>()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.<init>()V",
       "originalName": "eo",
-      "renamedName": "eo",
+      "renamedName": "AwtFullscreenDisplay",
       "declaration": {
         "file": "eo.java",
         "start": 2495,
@@ -243992,9 +244040,9 @@
     },
     {
       "symbol": "M:eo.a(Ljava/awt/Frame;I)V",
-      "renamedSymbol": "M:eo.a(Ljava/awt/Frame;I)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "setFullscreenWindow",
       "declaration": {
         "file": "eo.java",
         "start": 166,
@@ -244003,7 +244051,7 @@
     },
     {
       "symbol": "M:eo.enter(Ljava/awt/Frame;IIII)V",
-      "renamedSymbol": "M:eo.enter(Ljava/awt/Frame;IIII)V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V",
       "originalName": "enter",
       "renamedName": "enter",
       "declaration": {
@@ -244014,7 +244062,7 @@
     },
     {
       "symbol": "M:eo.exit()V",
-      "renamedSymbol": "M:eo.exit()V",
+      "renamedSymbol": "M:AwtFullscreenDisplay.exit()V",
       "originalName": "exit",
       "renamedName": "exit",
       "declaration": {
@@ -244025,7 +244073,7 @@
     },
     {
       "symbol": "M:eo.listmodes()[I",
-      "renamedSymbol": "M:eo.listmodes()[I",
+      "renamedSymbol": "M:AwtFullscreenDisplay.listmodes()[I",
       "originalName": "listmodes",
       "renamedName": "listmodes",
       "declaration": {
@@ -260514,9 +260562,9 @@
     },
     {
       "symbol": "M:pl.<init>()V",
-      "renamedSymbol": "M:pl.<init>()V",
+      "renamedSymbol": "M:MicrosoftDirectSoundBackend.<init>()V",
       "originalName": "pl",
-      "renamedName": "pl",
+      "renamedName": "MicrosoftDirectSoundBackend",
       "declaration": {
         "file": "pl.java",
         "start": 180,
@@ -269413,9 +269461,9 @@
     },
     {
       "symbol": "M:w.<init>()V",
-      "renamedSymbol": "M:w.<init>()V",
+      "renamedSymbol": "M:AwtCursorController.<init>()V",
       "originalName": "w",
-      "renamedName": "w",
+      "renamedName": "AwtCursorController",
       "declaration": {
         "file": "w.java",
         "start": 1830,
@@ -269424,7 +269472,7 @@
     },
     {
       "symbol": "M:w.movemouse(II)V",
-      "renamedSymbol": "M:w.movemouse(II)V",
+      "renamedSymbol": "M:AwtCursorController.movemouse(II)V",
       "originalName": "movemouse",
       "renamedName": "movemouse",
       "declaration": {
@@ -269435,7 +269483,7 @@
     },
     {
       "symbol": "M:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
-      "renamedSymbol": "M:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
+      "renamedSymbol": "M:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V",
       "originalName": "setcustomcursor",
       "renamedName": "setcustomcursor",
       "declaration": {
@@ -269446,7 +269494,7 @@
     },
     {
       "symbol": "M:w.showcursor(Ljava/awt/Component;Z)V",
-      "renamedSymbol": "M:w.showcursor(Ljava/awt/Component;Z)V",
+      "renamedSymbol": "M:AwtCursorController.showcursor(Ljava/awt/Component;Z)V",
       "originalName": "showcursor",
       "renamedName": "showcursor",
       "declaration": {
@@ -275375,7 +275423,7 @@
     },
     {
       "symbol": "P:bn.a(B)V#0",
-      "renamedSymbol": "P:ViewportSizingController.a(B)V#0",
+      "renamedSymbol": "P:ViewportSizingController.clearViewportStaticReferences(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -275397,7 +275445,7 @@
     },
     {
       "symbol": "P:bn.a(ILjava/awt/Component;II)Lc;#0",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#0",
+      "renamedSymbol": "P:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -275408,7 +275456,7 @@
     },
     {
       "symbol": "P:bn.a(ILjava/awt/Component;II)Lc;#1",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#1",
+      "renamedSymbol": "P:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -275419,7 +275467,7 @@
     },
     {
       "symbol": "P:bn.a(ILjava/awt/Component;II)Lc;#2",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#2",
+      "renamedSymbol": "P:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -275430,7 +275478,7 @@
     },
     {
       "symbol": "P:bn.a(ILjava/awt/Component;II)Lc;#3",
-      "renamedSymbol": "P:ViewportSizingController.a(ILjava/awt/Component;II)LAwtRasterBuffer;#3",
+      "renamedSymbol": "P:ViewportSizingController.createAwtRasterBuffer(ILjava/awt/Component;II)LAwtRasterBuffer;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -289147,7 +289195,7 @@
     },
     {
       "symbol": "P:eo.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
-      "renamedSymbol": "P:eo.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -289158,7 +289206,7 @@
     },
     {
       "symbol": "P:eo.a(Ljava/awt/Frame;I)V#0",
-      "renamedSymbol": "P:eo.a(Ljava/awt/Frame;I)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -289169,7 +289217,7 @@
     },
     {
       "symbol": "P:eo.a(Ljava/awt/Frame;I)V#1",
-      "renamedSymbol": "P:eo.a(Ljava/awt/Frame;I)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.setFullscreenWindow(Ljava/awt/Frame;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -289180,7 +289228,7 @@
     },
     {
       "symbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#0",
-      "renamedSymbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#0",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -289191,7 +289239,7 @@
     },
     {
       "symbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#1",
-      "renamedSymbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#1",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -289202,7 +289250,7 @@
     },
     {
       "symbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#2",
-      "renamedSymbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#2",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -289213,7 +289261,7 @@
     },
     {
       "symbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#3",
-      "renamedSymbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#3",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -289224,7 +289272,7 @@
     },
     {
       "symbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#4",
-      "renamedSymbol": "P:eo.enter(Ljava/awt/Frame;IIII)V#4",
+      "renamedSymbol": "P:AwtFullscreenDisplay.enter(Ljava/awt/Frame;IIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -350219,7 +350267,7 @@
     },
     {
       "symbol": "P:w.movemouse(II)V#0",
-      "renamedSymbol": "P:w.movemouse(II)V#0",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -350230,7 +350278,7 @@
     },
     {
       "symbol": "P:w.movemouse(II)V#1",
-      "renamedSymbol": "P:w.movemouse(II)V#1",
+      "renamedSymbol": "P:AwtCursorController.movemouse(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -350241,7 +350289,7 @@
     },
     {
       "symbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
-      "renamedSymbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -350252,7 +350300,7 @@
     },
     {
       "symbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
-      "renamedSymbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -350263,7 +350311,7 @@
     },
     {
       "symbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
-      "renamedSymbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -350274,7 +350322,7 @@
     },
     {
       "symbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
-      "renamedSymbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -350285,7 +350333,7 @@
     },
     {
       "symbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
-      "renamedSymbol": "P:w.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
+      "renamedSymbol": "P:AwtCursorController.setcustomcursor(Ljava/awt/Component;[IIILjava/awt/Point;)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -350296,7 +350344,7 @@
     },
     {
       "symbol": "P:w.showcursor(Ljava/awt/Component;Z)V#0",
-      "renamedSymbol": "P:w.showcursor(Ljava/awt/Component;Z)V#0",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -350307,7 +350355,7 @@
     },
     {
       "symbol": "P:w.showcursor(Ljava/awt/Component;Z)V#1",
-      "renamedSymbol": "P:w.showcursor(Ljava/awt/Component;Z)V#1",
+      "renamedSymbol": "P:AwtCursorController.showcursor(Ljava/awt/Component;Z)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -352038,7 +352086,7 @@
       "original": "DungeonAssault.java",
       "renamed": "DungeonAssault.java",
       "inputSha256": "b5464cbb2115c14735feab48fc15b139ffc8cb70c93977ed2f68b3e29596a14a",
-      "outputSha256": "b41ee97c7c8f9c910f3ec98165bff5c94f1c025267cc127bc403e91c7a890184",
+      "outputSha256": "c2129910a238391499bc478eb97680d23bb4324ee666f71e45e35997bd762e4a",
       "edits": [
         {
           "start": 101,
@@ -353899,6 +353947,13 @@
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 23043,
+          "end": 23044,
+          "symbol": "M:bn.a(B)V",
+          "original": "a",
+          "renamed": "clearViewportStaticReferences"
         },
         {
           "start": 23069,
@@ -367832,7 +367887,7 @@
       "original": "bn.java",
       "renamed": "ViewportSizingController.java",
       "inputSha256": "3140e0530925f3c97ea0254ca7d5b40c1cca1165315671ad0c04fd6be34cf49a",
-      "outputSha256": "1e172c67c084a8c8de036cadbe7e30977e8472ce9828946b1407dd878bbd4d91",
+      "outputSha256": "e4043e4ebaffafc18bc0dda8fe6c4b56618d93a9c83917b5e9ba8310103d1322",
       "edits": [
         {
           "start": 50,
@@ -367889,6 +367944,13 @@
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 889,
+          "end": 890,
+          "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+          "original": "a",
+          "renamed": "createAwtRasterBuffer"
         },
         {
           "start": 966,
@@ -368003,6 +368065,13 @@
           "renamed": "AwtRasterBuffer"
         },
         {
+          "start": 3626,
+          "end": 3627,
+          "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+          "original": "a",
+          "renamed": "createAwtRasterBuffer"
+        },
+        {
           "start": 3828,
           "end": 3829,
           "symbol": "C:c",
@@ -368058,6 +368127,13 @@
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 4446,
+          "end": 4447,
+          "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+          "original": "a",
+          "renamed": "createAwtRasterBuffer"
         },
         {
           "start": 4795,
@@ -368165,11 +368241,25 @@
           "renamed": "resizeViewport"
         },
         {
+          "start": 10224,
+          "end": 10225,
+          "symbol": "M:bn.a(B)V",
+          "original": "a",
+          "renamed": "clearViewportStaticReferences"
+        },
+        {
           "start": 10516,
           "end": 10518,
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 10519,
+          "end": 10520,
+          "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+          "original": "a",
+          "renamed": "createAwtRasterBuffer"
         },
         {
           "start": 10630,
@@ -394461,10 +394551,52 @@
     },
     {
       "original": "eo.java",
-      "renamed": "eo.java",
+      "renamed": "AwtFullscreenDisplay.java",
       "inputSha256": "4dbad56a93a97125febb0e05325c7239dd51ff45aadf4e48cec1649ee13637d1",
-      "outputSha256": "e5365f1c6d5401b2eb5d1ee3be0c9b2ebf7dfef1ebd43657db9a3478b9dbcd17",
+      "outputSha256": "f3fee73fca8b3ceca51f12e3cf085a53cb998a0bdb5d40f40cbc15a6c6b3d9bc",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 166,
+          "end": 167,
+          "symbol": "M:eo.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 807,
+          "end": 808,
+          "symbol": "M:eo.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 2448,
+          "end": 2449,
+          "symbol": "M:eo.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "setFullscreenWindow"
+        },
+        {
+          "start": 2495,
+          "end": 2497,
+          "symbol": "M:eo.<init>()V",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay"
+        },
+        {
+          "start": 3217,
+          "end": 3219,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay"
+        },
         {
           "start": 3238,
           "end": 3254,
@@ -435151,7 +435283,7 @@
       "original": "kg.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "749770de94579461ee21625fe7d850f5d94ed39222d926990f65f52641318f5f",
-      "outputSha256": "569de3a064d25c2be721170101a1c4a60859383b45c99941c2fd9865d10a33c0",
+      "outputSha256": "c53f1e4db58c557502c8d43c167351a72511fb78ae7987f6e6e1af1bfbe9af4b",
       "edits": [
         {
           "start": 60,
@@ -435404,6 +435536,13 @@
           "symbol": "C:bn",
           "original": "bn",
           "renamed": "ViewportSizingController"
+        },
+        {
+          "start": 8937,
+          "end": 8938,
+          "symbol": "M:bn.a(ILjava/awt/Component;II)Lc;",
+          "original": "a",
+          "renamed": "createAwtRasterBuffer"
         },
         {
           "start": 8974,
@@ -476470,10 +476609,25 @@
     },
     {
       "original": "pl.java",
-      "renamed": "pl.java",
+      "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "c477ed4a5399bdbfe2b2b9a2e49b03dd5a6f7be2522188a94ec0203b482c50fb",
-      "outputSha256": "c477ed4a5399bdbfe2b2b9a2e49b03dd5a6f7be2522188a94ec0203b482c50fb",
-      "edits": []
+      "outputSha256": "131f731fa1e426becb96fc7afbe1e953d4f10e6ed6e9a500248929335a65ef15",
+      "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:pl",
+          "original": "pl",
+          "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "symbol": "M:pl.<init>()V",
+          "original": "pl",
+          "renamed": "MicrosoftDirectSoundBackend"
+        }
+      ]
     },
     {
       "original": "pm.java",
@@ -481678,7 +481832,7 @@
       "original": "qg.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "9b29c3f3577f8c97fd43cf99c84503c877cc26397ab2bae8c69df1476e064998",
-      "outputSha256": "cc5474eb31de74b8ea09fd7f9c9f8c91d4a1549a4b9dfc84ba2f666cb50fdc9c",
+      "outputSha256": "41f77bceb0c4834f74630f7e96a3795ac25370360783ea0fbf2713b932864bdd",
       "edits": [
         {
           "start": 69,
@@ -482143,6 +482297,14 @@
           "renamed": "result"
         },
         {
+          "start": 8474,
+          "end": 8476,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 8675,
           "end": 8682,
           "symbol": "F:qg.field_d:Z",
@@ -482162,6 +482324,14 @@
           "symbol": "F:pn.field_d:Ljava/lang/Object;",
           "original": "field_d",
           "renamed": "objectArgument"
+        },
+        {
+          "start": 8839,
+          "end": 8841,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 9039,
@@ -482220,6 +482390,14 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 9507,
+          "end": 9508,
+          "symbol": "C:w",
+          "original": "w",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 9737,
           "end": 9738,
           "symbol": "M:on.a(IZI)V",
@@ -482262,6 +482440,14 @@
           "renamed": "setCursorVisible"
         },
         {
+          "start": 10327,
+          "end": 10328,
+          "symbol": "C:w",
+          "original": "w",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 10608,
           "end": 10615,
           "symbol": "F:qg.field_d:Z",
@@ -482274,6 +482460,14 @@
           "symbol": "F:pn.field_d:Ljava/lang/Object;",
           "original": "field_d",
           "renamed": "objectArgument"
+        },
+        {
+          "start": 10765,
+          "end": 10766,
+          "symbol": "C:w",
+          "original": "w",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 10979,
@@ -482456,6 +482650,14 @@
           "symbol": "F:pn.field_b:I",
           "original": "field_b",
           "renamed": "secondaryIntArgument"
+        },
+        {
+          "start": 13493,
+          "end": 13495,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 13666,
@@ -483158,11 +483360,27 @@
           "renamed": "microsoftJvm"
         },
         {
+          "start": 25901,
+          "end": 25903,
+          "symbol": "C:pl",
+          "original": "pl",
+          "renamed": "MicrosoftDirectSoundBackend",
+          "kind": "class-name-literal"
+        },
+        {
           "start": 26179,
           "end": 26186,
           "symbol": "F:qg.field_d:Z",
           "original": "field_d",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 26234,
+          "end": 26236,
+          "symbol": "C:eo",
+          "original": "eo",
+          "renamed": "AwtFullscreenDisplay",
+          "kind": "class-name-literal"
         },
         {
           "start": 26300,
@@ -483177,6 +483395,14 @@
           "symbol": "F:qg.field_d:Z",
           "original": "field_d",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 26648,
+          "end": 26649,
+          "symbol": "C:w",
+          "original": "w",
+          "renamed": "AwtCursorController",
+          "kind": "class-name-literal"
         },
         {
           "start": 26721,
@@ -514347,10 +514573,25 @@
     },
     {
       "original": "w.java",
-      "renamed": "w.java",
+      "renamed": "AwtCursorController.java",
       "inputSha256": "1060924a7f88f29793b6d6b662acb2f5bb608492e62fe7d65afa122ca623f0d4",
-      "outputSha256": "1060924a7f88f29793b6d6b662acb2f5bb608492e62fe7d65afa122ca623f0d4",
-      "edits": []
+      "outputSha256": "48a0e1ff3785af7775ca2db6c52a23d4c99781b7b2e0394f72cd85d1b9bd4f3f",
+      "edits": [
+        {
+          "start": 50,
+          "end": 51,
+          "symbol": "C:w",
+          "original": "w",
+          "renamed": "AwtCursorController"
+        },
+        {
+          "start": 1830,
+          "end": 1831,
+          "symbol": "M:w.<init>()V",
+          "original": "w",
+          "renamed": "AwtCursorController"
+        }
+      ]
     },
     {
       "original": "wa.java",
@@ -517987,10 +518228,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/dungeonassault"
     },
-    "rulesSha256": "2aecb55aaca5e17c9f53ed3cf30dbca299552d11c4e0de8856b44b21d884442a",
+    "rulesSha256": "6fc92b9cb279105fcebb221dbe22d6ac2dab24ba7ca016c5aae8611622fda9de",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "a6866d170544a3b4d483af393ac4c47c7809a1595df38d037ce257334e659b17",
-    "outputTreeSha256": "b9094f418e9f5801c88f0e39c0422d9a15ab71ed9bac7d8320822b0a7057b209",
+    "outputTreeSha256": "d0ecf405add39fef7b17cce4c92ebb7ce6d3f46c5c420a45fc77464b7e28e306",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
@@ -518005,7 +518246,7 @@
       "overrideFamiliesChecked": 521,
       "overrideRelationshipsPreserved": true,
       "classNameLiteralBindingsCompared": 11,
-      "classNameLiteralEdits": 2,
+      "classNameLiteralEdits": 11,
       "labelBindingsCompared": 152,
       "labelEdits": 152,
       "runtimeEquivalenceVerified": false,

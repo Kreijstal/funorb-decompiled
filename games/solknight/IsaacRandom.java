@@ -248,7 +248,7 @@ final class IsaacRandom {
           pb.a(param0, param2 ^ -89);
           InteractiveWidget.a(param2 + 2, param0);
           ProxySocketConnector.e(param2 ^ param2);
-          ViewportSizingController.a((byte) 28);
+          ViewportSizingController.renderClientLogo((byte) 28);
           BufferedSocket.field_h = 0 - TextFieldValidator.field_i;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "r.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

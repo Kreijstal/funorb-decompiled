@@ -22,14 +22,14 @@ final class ViewportSizingController {
     static boolean field_d;
     private int field_i;
 
-    final void e(int param0) {
+    final void restoreWindowedSize(int param0) {
         this.field_r.resizeViewport(this.field_i, this.field_b, param0 ^ -122);
         if (param0 != 0) {
           this.setRequestedSize(89, -36, 56);
         }
     }
 
-    final static void a(m param0, int param1, byte param2) {
+    final static void writePlayerStatsRequest(m param0, int param1, byte param2) {
         hb var3 = null;
         if (param2 > -90) {
           return;
@@ -103,7 +103,7 @@ final class ViewportSizingController {
         return stackIn_6_0;
     }
 
-    final static void a(byte param0) {
+    final static void resetFrameTiming(byte param0) {
         int var1_int = 0;
         int var2 = MonkeyPuzzle2.field_F ? 1 : 0;
         int var1_intLifetime1;

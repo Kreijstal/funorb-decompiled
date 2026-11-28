@@ -160,7 +160,7 @@ abstract class ArchiveNetworkClient {
         AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
         AwtRasterBuffer.field_f = null;
         if (ci.field_a != null) {
-          ci.field_a.e(0);
+          ci.field_a.restoreWindowedSize(0);
         }
         if (param0 > 98) {
           IntHashTable.field_e.requestFocus();

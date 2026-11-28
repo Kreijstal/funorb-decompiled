@@ -1520,7 +1520,7 @@ final class RenderingSupport007 {
         int integerLocal1 = 640 + (-(this.integerState0363 * this.integerState0363 * 640 / 400) - (this.integerState0369 >> 2));
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, NodeHashTable.stringState0509, 120, (byte) 75, SceneWidget.renderingSupport009State0007);
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, MixedSupport047.computeString0577(-125, this.booleanState0096, this.booleanState0092, this.booleanState0095), 140, (byte) 75, SceneWidget.renderingSupport009State0007);
-        MixedSupport029.performAction0407(16777215, 320 + integerLocal1, DisplayModeController.computeString1440(byteArgument1 ^ -75, this.booleanState0096, this.booleanState0092, this.booleanState0095), 240, (byte) 75, SceneWidget.renderingSupport009State0007);
+        MixedSupport029.performAction0407(16777215, 320 + integerLocal1, DisplayModeController.getAlternateClickPrompt(byteArgument1 ^ -75, this.booleanState0096, this.booleanState0092, this.booleanState0095), 240, (byte) 75, SceneWidget.renderingSupport009State0007);
         MixedSupport029.performAction0407(16777215, integerLocal1 + 320, MixedSupport070.computeString0913(this.booleanState0092, this.booleanState0096, this.booleanState0095, true), 300, (byte) 75, SceneWidget.renderingSupport009State0007);
     }
 

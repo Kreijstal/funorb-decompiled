@@ -816,7 +816,7 @@ abstract class SessionGameApplet extends GameApplet {
         int var4 = tg.field_a - 1;
         byte[] var5 = new byte[var4];
         WordLanguage.field_l.readCipheredBytes(var5, var4, 0, 18570);
-        ViewportSizingController.a((byte) 68, ha.b(127), var3 != 0, eg.a(106, var5));
+        ViewportSizingController.openExternalUrl((byte) 68, ha.b(127), var3 != 0, eg.a(106, var5));
     }
 
     final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, byte param4) {

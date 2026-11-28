@@ -13,7 +13,7 @@ final class vj {
           return;
         }
         if (null == IndexedSpriteState.field_b) {
-          IndexedSpriteState.field_b = ViewportSizingController.a(mc.field_b, 40, pg.field_d, 65495, vh.field_o, (byte) -102, 3, new int[]{wi.field_b}, mc.field_a);
+          IndexedSpriteState.field_b = ViewportSizingController.queueLeaderboardSubmission(mc.field_b, 40, pg.field_d, 65495, vh.field_o, (byte) -102, 3, new int[]{wi.field_b}, mc.field_a);
           return;
         }
     }
