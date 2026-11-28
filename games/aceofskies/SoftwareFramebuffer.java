@@ -11,8 +11,8 @@ final class SoftwareFramebuffer implements Framebuffer {
     static String[] field_a;
 
     final static int pollJs5Connection(int param0) {
-        om.field_c.a((byte) 95);
-        if (ul.field_r.f(param0 + param0)) {
+        om.field_c.pollArchiveSources((byte) 95);
+        if (ul.field_r.pollNetwork(param0 + param0)) {
           return 0;
         }
         return OpenGlRenderer.t(19078);

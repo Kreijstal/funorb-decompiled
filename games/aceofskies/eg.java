@@ -7,7 +7,7 @@ final class eg {
           if (!param0) {
             this.a(true);
           }
-          boolean stackIn_13_0 = (this == CacheReference.field_o) || (this == ScorchMark.field_a) || (wq.field_e == this);
+          boolean stackIn_13_0 = (this == CacheReference.field_o) || (this == ScorchMark.field_a) || (ArchiveSourceManager.field_e == this);
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

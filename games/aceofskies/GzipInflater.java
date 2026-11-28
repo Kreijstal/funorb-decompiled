@@ -30,7 +30,7 @@ final class GzipInflater {
         }
     }
 
-    final static void a(int param0, java.awt.Component param1) {
+    final static void attachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
           if (param0 < 95) {
             GzipInflater.clearStaticReferences(true);

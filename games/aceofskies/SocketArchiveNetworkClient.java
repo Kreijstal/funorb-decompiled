@@ -7,7 +7,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     private BufferedSocket field_s;
     static int field_r;
 
-    private final void a(boolean param0, boolean param1) {
+    private final void sendConnectionState(boolean param0, boolean param1) {
         try {
           int stackIn_5_2 = 0;
           if (this.field_s == null) {
@@ -20,12 +20,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             stackIn_5_2 = (param0) ? (2) : (3);
             ((PacketBuffer) (Object) stackIn_4_0).writeByte(stackIn_4_1, stackIn_5_2);
             this.field_l.writeLong40((byte) -64, 0L);
-            this.field_s.a(this.field_l.payload.length, 0, -104, this.field_l.payload);
+            this.field_s.enqueueWrite(this.field_l.payload.length, 0, -104, this.field_l.payload);
           } catch (java.io.IOException decompiledCaughtParameter0) {
             Throwable decompiledCaughtException = decompiledCaughtParameter0;
             IOException iOException = (IOException) (Object) decompiledCaughtException;
             try {
-              this.field_s.a(1);
+              this.field_s.close(1);
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               Exception var4 = (Exception) (Object) decompiledCaughtException;
@@ -45,7 +45,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final void a(int param0, boolean param1, Object param2) {
+    final void attachSocket(int param0, boolean param1, Object param2) {
         try {
           String stackIn_28_2 = null;
           Throwable decompiledCaughtException = null;
@@ -53,7 +53,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           try {
             if (null != this.field_s) {
               try {
-                this.field_s.a(1);
+                this.field_s.close(1);
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 Exception var4 = (Exception) (Object) decompiledCaughtException;
@@ -61,11 +61,11 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               this.field_s = null;
             }
             this.field_s = (BufferedSocket) (param2);
-            this.d((byte) -116);
+            this.sendProtocolSetup((byte) -116);
             if (param0 != 3006) {
-              this.d((byte) 116);
+              this.sendProtocolSetup((byte) 116);
             }
-            this.a(param1, true);
+            this.sendConnectionState(param1, true);
             this.field_a = null;
             this.field_h.position = 0;
             while (true) {
@@ -90,12 +90,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_l.writeByte(-1336879960, 4);
                 this.field_l.writeByte(param0 - 1336882966, (int) this.field_k);
                 this.field_l.writeInt((byte) 87, 0);
-                this.field_s.a(this.field_l.payload.length, 0, 35, this.field_l.payload);
+                this.field_s.enqueueWrite(this.field_l.payload.length, 0, 35, this.field_l.payload);
               } catch (java.io.IOException decompiledCaughtParameter1) {
                 decompiledCaughtException = decompiledCaughtParameter1;
                 IOException var4_ref2 = (IOException) (Object) decompiledCaughtException;
                 try {
-                  this.field_s.a(1);
+                  this.field_s.close(1);
                 } catch (java.lang.Exception decompiledCaughtParameter2) {
                   decompiledCaughtException = decompiledCaughtParameter2;
                   Exception var5 = (Exception) (Object) decompiledCaughtException;
@@ -170,9 +170,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final void c(byte param0) {
+    final void resetAfterValidationFailure(byte param0) {
         try {
-          this.field_s.a(1);
+          this.field_s.close(1);
         } catch (Exception exception) {
         }
         this.field_e = -1;
@@ -185,7 +185,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final boolean f(int param0) {
+    final boolean pollNetwork(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           int var4 = 0;
@@ -204,7 +204,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_p = this.field_p + var4;
             if (30000 < this.field_p) {
               try {
-                this.field_s.a(1);
+                this.field_s.close(1);
               } catch (java.lang.Exception decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 Exception var5_ref_Exception = (Exception) (Object) decompiledCaughtException;
@@ -213,20 +213,20 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
           }
           if (this.field_s == null) {
-            if (0 == this.b(param0 - 1048142560) &&
-              this.c(-77) == 0) {
+            if (0 == this.getPriorityRequestCount(param0 - 1048142560) &&
+              this.getPrefetchRequestCount(-77) == 0) {
               return true;
             }
             return false;
           }
           try {
-            this.field_s.b((byte) 107);
+            this.field_s.checkWriteError((byte) 107);
             NetworkArchiveRequest var2 = (NetworkArchiveRequest) (this.field_b.beginForward((byte) 123));
             while (var2 != null) {
               this.field_l.position = 0;
               this.field_l.writeByte(-1336879960, 1);
               this.field_l.writeLong40((byte) -106, var2.secondaryKey);
-              this.field_s.a(this.field_l.payload.length, 0, -103, this.field_l.payload);
+              this.field_s.enqueueWrite(this.field_l.payload.length, 0, -103, this.field_l.payload);
               this.field_g.addLast(param0 + 2, var2);
               var2 = (NetworkArchiveRequest) (this.field_b.nextForward(31542));
             }
@@ -235,12 +235,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               this.field_l.position = 0;
               this.field_l.writeByte(-1336879960, 0);
               this.field_l.writeLong40((byte) -59, var2Lifetime1.secondaryKey);
-              this.field_s.a(this.field_l.payload.length, 0, 52, this.field_l.payload);
+              this.field_s.enqueueWrite(this.field_l.payload.length, 0, 52, this.field_l.payload);
               this.field_n.addLast(param0 + 2, var2Lifetime1);
               var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.nextForward(31542));
             }
             for (int var2_int = param0; var2_int < 100; var2_int++) {
-              int var3_int = this.field_s.b(-125);
+              int var3_int = this.field_s.availableBytes(-125);
               if (0 > var3_int) {
                 throw new IOException();
               }
@@ -257,7 +257,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   if (var3_int < var5) {
                     var5 = var3_int;
                   }
-                  this.field_s.a(this.field_h.position, var5, this.field_h.payload, true);
+                  this.field_s.readFully(this.field_h.position, var5, this.field_h.payload, true);
                   if (0 != this.field_k) {
                     for (var6 = 0; var6 < var5; var6++) {
                       this.field_h.payload[var6 + this.field_h.position] = (byte)id.bitwiseXor((int) this.field_h.payload[var6 + this.field_h.position], (int) this.field_k);
@@ -331,7 +331,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   if (var6 > var3_int) {
                     var6 = var3_int;
                   }
-                  this.field_s.a(this.field_a.field_u.position, var6, this.field_a.field_u.payload, true);
+                  this.field_s.readFully(this.field_a.field_u.position, var6, this.field_a.field_u.payload, true);
                   if (this.field_k != 0) {
                     for (var7 = 0; var7 < var6; var7++) {
                       this.field_a.field_u.payload[var7 + this.field_a.field_u.position] = (byte)id.bitwiseXor((int) this.field_a.field_u.payload[var7 + this.field_a.field_u.position], (int) this.field_k);
@@ -356,7 +356,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             decompiledCaughtException = decompiledCaughtParameter1;
             IOException var2_ref = (IOException) (Object) decompiledCaughtException;
             try {
-              this.field_s.a(param0 + 1);
+              this.field_s.close(param0 + 1);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               Exception var3 = (Exception) (Object) decompiledCaughtException;
@@ -364,8 +364,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_e = -2;
             this.field_s = null;
             this.field_j = this.field_j + 1;
-            if (this.b(-1048142560) == 0 &&
-              this.c(-113) == 0) {
+            if (this.getPriorityRequestCount(-1048142560) == 0 &&
+              this.getPrefetchRequestCount(-113) == 0) {
               return true;
             }
             return false;
@@ -377,7 +377,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    private final void d(byte param0) {
+    private final void sendProtocolSetup(byte param0) {
         try {
           if (this.field_s == null) {
             return;
@@ -390,12 +390,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_l.writeByte(-1336879960, 6);
             this.field_l.writeMedium(0, 3);
             this.field_l.writeShort(0, 23385);
-            this.field_s.a(this.field_l.payload.length, 0, 60, this.field_l.payload);
+            this.field_s.enqueueWrite(this.field_l.payload.length, 0, 60, this.field_l.payload);
           } catch (java.io.IOException decompiledCaughtParameter0) {
             Throwable decompiledCaughtException = decompiledCaughtParameter0;
             IOException iOException = (IOException) (Object) decompiledCaughtException;
             try {
-              this.field_s.a(1);
+              this.field_s.close(1);
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               Exception var3 = (Exception) (Object) decompiledCaughtException;
@@ -411,9 +411,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final void b(byte param0) {
+    final void close(byte param0) {
         if (null != this.field_s) {
-          this.field_s.a(1);
+          this.field_s.close(1);
         }
         if (param0 > -101) {
           this.field_s = (BufferedSocket) null;

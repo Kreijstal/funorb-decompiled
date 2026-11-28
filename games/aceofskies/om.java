@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class om extends bn implements fq {
-    static wq field_c;
+    static ArchiveSourceManager field_c;
 
     public final int a(int param0) {
         if (param0 != 6530) {
@@ -15,7 +15,7 @@ final class om extends bn implements fq {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != -21649) {
-          field_c = (wq) null;
+          field_c = (ArchiveSourceManager) null;
         }
     }
 

@@ -59,7 +59,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         String stackIn_29_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var2_int = param0.b((byte) 81, 8);
+          int var2_int = param0.readBits((byte) 81, 8);
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
@@ -70,16 +70,16 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           boolean var3 = (GuestPlayConfirmationForm.a(83, param0));
           boolean var4 = (GuestPlayConfirmationForm.a(-64, param0));
           wu var5 = new wu();
-          var5.field_r = (short)param0.b((byte) 87, 16);
+          var5.field_r = (short)param0.readBits((byte) 87, 16);
           var5.field_z = OpenGlBuffer.a(param0, var5.field_z, 0, 16);
           var5.field_P = OpenGlBuffer.a(param0, var5.field_P, param1 + 14, 16);
           var5.field_F = OpenGlBuffer.a(param0, var5.field_F, 0, 16);
-          var5.field_K = (short)param0.b((byte) 119, 16);
+          var5.field_K = (short)param0.readBits((byte) 119, 16);
           var5.field_I = OpenGlBuffer.a(param0, var5.field_I, param1 + 14, 16);
           var5.field_t = OpenGlBuffer.a(param0, var5.field_t, 0, 16);
           var5.field_m = OpenGlBuffer.a(param0, var5.field_m, 0, 16);
           if (var3) {
-            var5.field_q = (short)param0.b((byte) 83, 16);
+            var5.field_q = (short)param0.readBits((byte) 83, 16);
             var5.field_H = OpenGlBuffer.a(param0, var5.field_H, 0, 16);
             var5.field_L = OpenGlBuffer.a(param0, var5.field_L, 0, 16);
             var5.field_n = OpenGlBuffer.a(param0, var5.field_n, param1 ^ -14, 16);
@@ -88,7 +88,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var5.field_D = OpenGlBuffer.a(param0, var5.field_D, 0, 16);
           }
           if (var4) {
-            param0.b((byte) 84, 16);
+            param0.readBits((byte) 84, 16);
             var5.field_G = OpenGlBuffer.a(param0, var5.field_G, param1 ^ -14, 16);
             var5.field_d = OpenGlBuffer.a(param0, var5.field_d, 0, 16);
             var5.field_y = OpenGlBuffer.a(param0, var5.field_y, 0, 16);

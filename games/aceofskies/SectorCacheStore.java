@@ -33,7 +33,7 @@ final class SectorCacheStore {
               field_g = (String) null;
             }
             if (null != ul.field_r) {
-              ul.field_r.b((byte) -108);
+              ul.field_r.close((byte) -108);
             }
             if (ConfirmedEmailAvailabilityValidator.field_m != null) {
               ConfirmedEmailAvailabilityValidator.field_m.a((byte) -85);

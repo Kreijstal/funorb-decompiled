@@ -207,7 +207,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               CharSequence var12 = (CharSequence) ((Object) fj.playerDisplayName);
               cf.normalizedPlayerName = vu.normalizePlayerName(param2 ^ 127, var12);
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
-              ca.field_f = wq.field_e;
+              ca.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.a(-78) == SteeringMode.field_a) {
                 ef.field_k.a(EditableTextField.m(param2 + 113), (byte) 125);
               } else if (AccountRequestState.field_a.a(-87) == ds.field_e) {

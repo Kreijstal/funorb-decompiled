@@ -80,7 +80,7 @@ final class InstrumentPatch extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, IntrusiveNode param1, IntrusiveNode param2) {
+    final static void insertAdjacentNode(byte param0, IntrusiveNode param1, IntrusiveNode param2) {
         try {
           if (param2.previous != null) {
             param2.unlink(-126);
@@ -529,7 +529,7 @@ final class InstrumentPatch extends IntrusiveNode {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void $cfr$intArgs$a$9910ad98b3f5(int param0, IntrusiveNode param1, IntrusiveNode param2) {
+    final static void insertAdjacentNodeWithIntGuard(int param0, IntrusiveNode param1, IntrusiveNode param2) {
         try {
           if (param2.previous != null) {
             param2.unlink(-126);

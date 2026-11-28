@@ -9,25 +9,25 @@ final class st {
         String stackIn_18_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var2_int = param1.b((byte) -96, 8);
+          int var2_int = param1.readBits((byte) -96, 8);
           if (var2_int > 0) {
             return null;
           }
-          int var3 = param1.b((byte) -77, 12);
+          int var3 = param1.readBits((byte) -77, 12);
           me[] var4 = new me[var3];
           for (int var5 = 0; var3 > var5; var5++) {
             if (!GuestPlayConfirmationForm.a(101, param1)) {
-              int var6 = param1.b((byte) 83, eo.a(112, var5 - 1));
+              int var6 = param1.readBits((byte) 83, eo.a(112, var5 - 1));
               var4[var5] = var4[var6];
             } else {
               me var6_ref_me = new me();
-              param1.b((byte) 110, 24);
-              param1.b((byte) 80, 24);
-              var6_ref_me.field_c = param1.b((byte) 114, 24);
-              param1.b((byte) -76, 9);
-              param1.b((byte) -56, 12);
-              param1.b((byte) -49, 12);
-              param1.b((byte) 103, 12);
+              param1.readBits((byte) 110, 24);
+              param1.readBits((byte) 80, 24);
+              var6_ref_me.field_c = param1.readBits((byte) 114, 24);
+              param1.readBits((byte) -76, 9);
+              param1.readBits((byte) -56, 12);
+              param1.readBits((byte) -49, 12);
+              param1.readBits((byte) 103, 12);
               var4[var5] = var6_ref_me;
             }
           }

@@ -109,7 +109,7 @@ final class SystemTaskService implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = dd.a((String) (var8.objectArgument), var8.intArgument, -105).a((byte) 97);
+                      var8.result = dd.a((String) (var8.objectArgument), var8.intArgument, -105).openSocket((byte) 97);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;
                       ProxyAuthenticationRequiredException var3_ref = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;
@@ -168,11 +168,11 @@ final class SystemTaskService implements Runnable {
                         }
                         break;
                       case 12:
-                        var3_ref2 = SystemTaskService.a((String) (var8.objectArgument), field_v, (byte) -97, field_t);
+                        var3_ref2 = SystemTaskService.openPreferencesFile((String) (var8.objectArgument), field_v, (byte) -97, field_t);
                         var8.result = var3_ref2;
                         break;
                       case 13:
-                        var3_ref2 = SystemTaskService.a((String) (var8.objectArgument), field_v, (byte) -97, "");
+                        var3_ref2 = SystemTaskService.openPreferencesFile((String) (var8.objectArgument), field_v, (byte) -97, "");
                         var8.result = var3_ref2;
                         break;
                       case 16:
@@ -380,7 +380,7 @@ final class SystemTaskService implements Runnable {
         return this.enqueueTask((Object) null, 0, 0, 5, (byte) 56);
     }
 
-    private final static BoundedRandomAccessFile a(String param0, int param1, byte param2, String param3) {
+    private final static BoundedRandomAccessFile openPreferencesFile(String param0, int param1, byte param2, String param3) {
         try {
           String var4 = null;
           if (param2 != -97) {

@@ -44,9 +44,9 @@ abstract class ArchiveNetworkClient {
         return param0 ^ param1;
     }
 
-    abstract boolean f(int param0);
+    abstract boolean pollNetwork(int param0);
 
-    final int b(int param0) {
+    final int getPriorityRequestCount(int param0) {
         if (param0 == -1048142560) {
           return this.field_b.countWithOffset(0) + this.field_g.countWithOffset(0);
         }
@@ -54,7 +54,7 @@ abstract class ArchiveNetworkClient {
         return this.field_b.countWithOffset(0) + this.field_g.countWithOffset(0);
     }
 
-    final NetworkArchiveRequest a(int param0, int param1, int param2, boolean param3, byte param4) {
+    final NetworkArchiveRequest enqueueRequest(int param0, int param1, int param2, boolean param3, byte param4) {
         long var6 = (long)param1 + ((long)param0 << 32);
         NetworkArchiveRequest var8 = new NetworkArchiveRequest();
         NetworkArchiveRequest stackIn_2_0 = var8;
@@ -66,28 +66,28 @@ abstract class ArchiveNetworkClient {
           this.field_d = (SecondaryNodeDeque) null;
         }
         if (!param3) {
-          if (20 <= this.c(-116)) {
+          if (20 <= this.getPrefetchRequestCount(-116)) {
             throw new RuntimeException();
           }
           this.field_d.addLast(2, var8);
           return var8;
         }
-        if (this.b(-1048142560) >= 20) {
+        if (this.getPriorityRequestCount(-1048142560) >= 20) {
           throw new RuntimeException();
         }
         this.field_b.addLast(2, var8);
         return var8;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isPriorityQueueFull(boolean param0) {
         if (!param0) {
-          return this.b(-1048142560) >= 20 ? true : false;
+          return this.getPriorityRequestCount(-1048142560) >= 20 ? true : false;
         }
-        this.c(53);
-        return this.b(-1048142560) >= 20 ? true : false;
+        this.getPrefetchRequestCount(53);
+        return this.getPriorityRequestCount(-1048142560) >= 20 ? true : false;
     }
 
-    abstract void c(byte param0);
+    abstract void resetAfterValidationFailure(byte param0);
 
     final static void a(int param0) {
         if (!nf.field_a) {
@@ -125,16 +125,16 @@ abstract class ArchiveNetworkClient {
         ClientException.field_d.finishResize((byte) 85);
     }
 
-    abstract void b(byte param0);
+    abstract void close(byte param0);
 
-    final boolean a(byte param0) {
+    final boolean isPrefetchQueueFull(byte param0) {
         int var2 = -97 % ((param0 + 51) / 52);
-        return this.c(-95) >= 20 ? true : false;
+        return this.getPrefetchRequestCount(-95) >= 20 ? true : false;
     }
 
-    abstract void a(int param0, boolean param1, Object param2);
+    abstract void attachSocket(int param0, boolean param1, Object param2);
 
-    final int c(int param0) {
+    final int getPrefetchRequestCount(int param0) {
         if (param0 <= -69) {
           return this.field_d.countWithOffset(0) + this.field_n.countWithOffset(0);
         }

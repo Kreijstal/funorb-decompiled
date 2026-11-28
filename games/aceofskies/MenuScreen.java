@@ -897,7 +897,7 @@ final class MenuScreen {
             boolean stackIn_30_6 = (r.field_n != 0);
             int stackIn_32_7 = 121;
             boolean stackIn_33_8 = (or.score != 0);
-            ((RendererBitmapFont) (Object) stackIn_29_0).drawCenteredText(stackIn_29_1, stackIn_29_2, stackIn_29_3, stackIn_29_4, stackIn_29_5, ci.$cfr$intArgs$a$feb7e63b59d8(stackIn_30_6, stackIn_32_7, stackIn_33_8, false));
+            ((RendererBitmapFont) (Object) stackIn_29_0).drawCenteredText(stackIn_29_1, stackIn_29_2, stackIn_29_3, stackIn_29_4, stackIn_29_5, ci.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_30_6, stackIn_32_7, stackIn_33_8, false));
             RendererBitmapFont stackIn_35_0 = PacketBuffer.gameFont;
             int stackIn_35_1 = 119;
             int stackIn_35_2 = 16777215 | var8 << 24;
@@ -907,7 +907,7 @@ final class MenuScreen {
             int stackIn_35_6 = -93;
             boolean stackIn_36_7 = (r.field_n != 0);
             boolean stackIn_39_8 = (or.score != 0);
-            ((RendererBitmapFont) (Object) stackIn_35_0).drawCenteredText(stackIn_35_1, stackIn_35_2, stackIn_35_3, stackIn_35_4, stackIn_35_5, av.$cfr$intArgs$a$c7de0d339b2a(stackIn_35_6, stackIn_36_7, stackIn_39_8, false));
+            ((RendererBitmapFont) (Object) stackIn_35_0).drawCenteredText(stackIn_35_1, stackIn_35_2, stackIn_35_3, stackIn_35_4, stackIn_35_5, av.getDiscardResultsPromptSuffixWithIntGuard(stackIn_35_6, stackIn_36_7, stackIn_39_8, false));
           }
           if (!var6 ||
             !lp.heldKeys[70] &&

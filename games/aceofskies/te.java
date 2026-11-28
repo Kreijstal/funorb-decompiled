@@ -89,7 +89,7 @@ final class te extends IntrusiveNode {
         if (!param0) {
           field_i = -60L;
           if (null != MidiNote.field_l) {
-            MidiNote.field_l.a(1);
+            MidiNote.field_l.close(1);
             MidiNote.field_l = null;
             return;
           }
@@ -98,7 +98,7 @@ final class te extends IntrusiveNode {
         if (null == MidiNote.field_l) {
           return;
         }
-        MidiNote.field_l.a(1);
+        MidiNote.field_l.close(1);
         MidiNote.field_l = null;
     }
 

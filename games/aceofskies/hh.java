@@ -95,7 +95,7 @@ abstract class hh {
           ah.field_s = param0;
           ul.field_r = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ConfirmedEmailAvailabilityValidator.field_m = new DiskCacheWorker(param5);
-          om.field_c = new wq(ul.field_r, ConfirmedEmailAvailabilityValidator.field_m);
+          om.field_c = new ArchiveSourceManager(ul.field_r, ConfirmedEmailAvailabilityValidator.field_m);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hh.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

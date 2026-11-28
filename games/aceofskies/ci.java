@@ -108,7 +108,7 @@ final class ci extends hh {
         }
     }
 
-    final static String a(boolean param0, byte param1, boolean param2, boolean param3) {
+    final static String getAlternativeButtonPromptPrefix(boolean param0, byte param1, boolean param2, boolean param3) {
         if (param1 < 118) {
           return (String) null;
         }
@@ -213,7 +213,7 @@ final class ci extends hh {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static String $cfr$intArgs$a$feb7e63b59d8(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getAlternativeButtonPromptPrefixWithIntGuard(boolean param0, int param1, boolean param2, boolean param3) {
         if (param1 < 118) {
           return (String) null;
         }

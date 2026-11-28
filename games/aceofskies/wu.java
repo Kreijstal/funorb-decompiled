@@ -300,7 +300,7 @@ final class wu {
           }
           byte[] var2Lifetime21 = im.a(83, "arcadescores");
           if (null != var2Lifetime21) {
-            wq.field_i = UiWidget.a(0, var2Lifetime21);
+            ArchiveSourceManager.field_i = UiWidget.a(0, var2Lifetime21);
           }
           byte[] var2Lifetime22 = im.a(94, "regularscores");
           if (var2Lifetime22 != null) {

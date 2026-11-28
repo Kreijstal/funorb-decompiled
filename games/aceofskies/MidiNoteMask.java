@@ -40,8 +40,8 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
-        class $CfrPartitionedBody {
+    final static void loadSharedInterfaceText(byte param0, ResourceArchive param1) {
+        class ClientTextLoader {
             RuntimeException stackIn_2597_0;
             StringBuilder stackIn_2597_1;
             String stackIn_2598_2;
@@ -53,7 +53,7 @@ final class MidiNoteMask extends IntrusiveNode {
             byte param0;
             ResourceArchive param1;
             boolean finished;
-            $CfrPartitionedBody(byte initialParam0, ResourceArchive initialParam1) {
+            ClientTextLoader(byte initialParam0, ResourceArchive initialParam1) {
                 this.param0 = initialParam0;
                 this.param1 = initialParam1;
                 this.stackIn_2597_0 = null;
@@ -65,7 +65,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 this.var3 = 0;
                 this.var4 = 0;
             }
-            void runChunk0() throws java.lang.RuntimeException {
+            void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 te.field_f = param1;
                 var2 = lr.a(4688, "loginm3");
                 if (null != var2) {
@@ -1144,7 +1144,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "connectionlost_withreason");
             }
-            void runChunk1() throws java.lang.RuntimeException {
+            void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 if (null != var2) {
                   LabeledWidgetContainer.field_v = UiWidget.a(0, var2);
                 }
@@ -2189,7 +2189,7 @@ final class MidiNoteMask extends IntrusiveNode {
                   UiWidget.a(0, var2);
                 }
             }
-            void runChunk2() throws java.lang.RuntimeException {
+            void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 var2 = lr.a(4688, "currentobjective");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
@@ -3055,11 +3055,11 @@ final class MidiNoteMask extends IntrusiveNode {
             void run() {
                 var3 = AceOfSkies.obfuscationControl ? 1 : 0;
                 try {
-                  runChunk0();
+                  loadLoginLobbyAndChatText();
                   if (finished) return;
-                  runChunk1();
+                  loadAccountFormsAndLoadingText();
                   if (finished) return;
-                  runChunk2();
+                  loadMatchDisplayAndMembershipText();
                   if (finished) return;
                 } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
@@ -3080,7 +3080,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
             }
         }
-        $CfrPartitionedBody decompiledBody = new $CfrPartitionedBody(param0, param1);
+        ClientTextLoader decompiledBody = new ClientTextLoader(param0, param1);
         decompiledBody.run();
     }
 

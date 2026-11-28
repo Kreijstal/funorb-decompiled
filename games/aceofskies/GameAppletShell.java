@@ -392,7 +392,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final void a(int param0, String param1) {
+    final void showErrorPage(int param0, String param1) {
         try {
           String stackIn_17_2 = null;
           Throwable decompiledCaughtException = null;
@@ -521,7 +521,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var2.equals("1.5") ||
                     var2.startsWith("1.5.") ||
                     var2.equals("1.6.0")) {
-                    this.a(-119, "wrongjava");
+                    this.showErrorPage(-119, "wrongjava");
                     decompiledFrameRemainder3 = ((var5));
                   }
                   if (decompiledFrameRemainder3 &&
@@ -543,7 +543,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                       String var4 = var2.substring(6, var3);
                       if (vl.a(10, (CharSequence) ((Object) var4)) &&
                         !(td.a((CharSequence) ((Object) var4), (byte) 38) >= 10)) {
-                        this.a(-111, "wrongjava");
+                        this.showErrorPage(-111, "wrongjava");
                         decompiledFrameRemainder3 = ((var5));
                       }
                     }
@@ -633,7 +633,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
               v.a((String) null, (byte) -52, (Throwable) (var1));
-              this.a(-107, "crash");
+              this.showErrorPage(-107, "crash");
             }
             this.shutdownApplet(true, (byte) 82);
             return;
@@ -694,11 +694,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void updateClient(int obfuscationGuard);
 
-    final boolean b(boolean param0) {
+    final boolean allowAppletStartup(boolean param0) {
         return true;
     }
 
-    final void a(int param0, int param1, int param2, String param3, int param4, int param5, int param6) {
+    final void startApplet(int param0, int param1, int param2, String param3, int param4, int param5, int param6) {
         try {
           String stackIn_24_2 = null;
           Throwable decompiledCaughtException = null;
@@ -708,7 +708,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (null != BufferedRandomAccessFile.field_f) {
                 cd.field_b = cd.field_b + 1;
                 if (cd.field_b >= 3) {
-                  this.a(-110, "alreadyloaded");
+                  this.showErrorPage(-110, "alreadyloaded");
                   return;
                 }
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
@@ -740,7 +740,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               decompiledCaughtException = decompiledCaughtParameter0;
               Throwable var8_ref = decompiledCaughtException;
               v.a((String) null, (byte) -52, var8_ref);
-              this.a(param1 ^ -119, "crash");
+              this.showErrorPage(param1 ^ -119, "crash");
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

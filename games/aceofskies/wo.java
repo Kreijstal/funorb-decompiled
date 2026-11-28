@@ -28,12 +28,12 @@ final class wo extends IntrusiveNode {
           if (!param1) {
             field_l = (char[]) null;
           }
-          int var2_int = MidiNote.field_l.b(-118);
+          int var2_int = MidiNote.field_l.availableBytes(-118);
           if (var2_int > 0) {
             if (!(var2_int <= param0 - IntKeyLookup.incomingPacket.position)) {
               var2_int = param0 - IntKeyLookup.incomingPacket.position;
             }
-            MidiNote.field_l.a(IntKeyLookup.incomingPacket.position, var2_int, IntKeyLookup.incomingPacket.payload, true);
+            MidiNote.field_l.readFully(IntKeyLookup.incomingPacket.position, var2_int, IntKeyLookup.incomingPacket.payload, true);
             ff.field_b = kh.correctedCurrentTimeMillis(-127);
             IntKeyLookup.incomingPacket.position = IntKeyLookup.incomingPacket.position + var2_int;
             if (!(IntKeyLookup.incomingPacket.position >= param0)) {

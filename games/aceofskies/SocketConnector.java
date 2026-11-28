@@ -24,7 +24,7 @@ abstract class SocketConnector {
         field_c = null;
     }
 
-    abstract java.net.Socket a(byte param0) throws IOException;
+    abstract java.net.Socket openSocket(byte param0) throws IOException;
 
     final java.net.Socket connectDirect(byte obfuscationGuard) throws IOException {
         int var2 = -124 / ((obfuscationGuard + 69) / 34);

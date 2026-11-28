@@ -73,7 +73,7 @@ final class se {
               return;
             }
             if (var2 != 4) {
-              v.a("F1: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+              v.a("F1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
               te.b(true);
               return;
             }
@@ -138,7 +138,7 @@ final class se {
             stackIn_67_0 = -20;
             break;
           }
-          InstrumentPatch.$cfr$intArgs$a$9910ad98b3f5(stackIn_67_0, var7_ref, var6_ref);
+          InstrumentPatch.insertAdjacentNodeWithIntGuard(stackIn_67_0, var7_ref, var6_ref);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

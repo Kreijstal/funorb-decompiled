@@ -178,7 +178,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
               }
             }
           }
-          this.field_h = wq.a(param0, var6Lifetime1, var6Lifetime1, false, 6406, 6406, 9980, var30);
+          this.field_h = ArchiveSourceManager.a(param0, var6Lifetime1, var6Lifetime1, false, 6406, 6406, 9980, var30);
           this.field_e = true;
         }
         this.field_h.a(false, -128);

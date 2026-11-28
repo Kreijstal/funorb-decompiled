@@ -169,7 +169,7 @@ final class g extends hh {
         }
     }
 
-    final static void a(java.awt.Component param0, int param1) {
+    final static void detachMouseListeners(java.awt.Component param0, int param1) {
         try {
           param0.removeMouseListener(ho.field_b);
           param0.removeMouseMotionListener(ho.field_b);

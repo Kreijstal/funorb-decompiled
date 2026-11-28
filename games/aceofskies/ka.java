@@ -43,7 +43,7 @@ abstract class ka {
         RuntimeException var2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (ca.field_f != wq.field_e) {
+          if (ca.field_f != ArchiveSourceManager.field_e) {
             return false;
           }
           if (param0 <= 75) {
@@ -88,7 +88,7 @@ abstract class ka {
               if (!wo.a(1, true)) {
                 return false;
               }
-              ec.field_g = IntKeyLookup.incomingPacket.j((byte) -53);
+              ec.field_g = IntKeyLookup.incomingPacket.readCipheredOpcode((byte) -53);
               IntKeyLookup.incomingPacket.position = 0;
               ArchiveRequest.field_s = param1[ec.field_g];
             }

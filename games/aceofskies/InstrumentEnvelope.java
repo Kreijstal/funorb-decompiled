@@ -73,7 +73,7 @@ final class InstrumentEnvelope {
             var14.field_e = var14.field_f[0];
             var14.unlink(-125);
           } else {
-            v.a("A1: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+            v.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
             te.b(true);
           }
           return;

@@ -43,7 +43,7 @@ final class de implements WidgetRenderer {
         }
     }
 
-    final static void a(java.awt.Component param0, boolean param1) {
+    final static void attachMouseListeners(java.awt.Component param0, boolean param1) {
         String stackIn_5_2 = null;
         try {
           param0.addMouseListener(ho.field_b);

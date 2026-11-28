@@ -12,14 +12,14 @@ final class hn {
           CipherPacketBuffer var8 = new CipherPacketBuffer(param0.getFileByName("logo.fo3d", (byte) -71, ""));
           CipherPacketBuffer var10 = var8;
           int var3 = var10.readUnsignedByte(-63);
-          var10.j(91);
+          var10.beginBitAccess(91);
           GameCanvas.field_a = st.a(param1, var10);
           ia.field_a = new int[var3][];
           NetworkArchiveRequest.field_y = new wu[var3];
           for (int var4 = 0; var3 > var4; var4++) {
             NetworkArchiveRequest.field_y[var4] = DropTargetWidgetContainer.a(var8, (byte) -14);
           }
-          var10.m((byte) 112);
+          var10.endBitAccess((byte) 112);
           int var9 = 0;
           int var4Lifetime1 = var9;
           while (var3 > var9) {

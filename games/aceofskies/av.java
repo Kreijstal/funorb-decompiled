@@ -32,7 +32,7 @@ final class av {
         return true;
     }
 
-    final static String a(byte param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPromptSuffix(byte param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;
@@ -94,7 +94,7 @@ final class av {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static String $cfr$intArgs$a$c7de0d339b2a(int param0, boolean param1, boolean param2, boolean param3) {
+    final static String getDiscardResultsPromptSuffixWithIntGuard(int param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;

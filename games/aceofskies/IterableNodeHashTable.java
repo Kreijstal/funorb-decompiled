@@ -140,7 +140,7 @@ final class IterableNodeHashTable implements Iterable {
               }
               var7 = new SectorCacheStore(param5, eq.field_e, WhirlpoolHasher.field_i[param5], 2097152);
             }
-            CachedArchiveProvider var8 = om.field_c.a((byte) -122, (SectorCacheStore) (var6), (SectorCacheStore) (var7), param2, param5);
+            CachedArchiveProvider var8 = om.field_c.getOrCreateArchiveSource((byte) -122, (SectorCacheStore) (var6), (SectorCacheStore) (var7), param2, param5);
             if (param1) {
               var8.c(param3 + 63);
             }

@@ -12,8 +12,8 @@ final class cd {
     final static void a(java.awt.Canvas param0, int param1) {
         String stackIn_9_2 = null;
         try {
-          GzipInflater.a(107, (java.awt.Component) ((Object) param0));
-          de.a((java.awt.Component) ((Object) param0), false);
+          GzipInflater.attachKeyboardListeners(107, (java.awt.Component) ((Object) param0));
+          de.attachMouseListeners((java.awt.Component) ((Object) param0), false);
           if (param1 < 22) {
             field_c = (String) null;
           }

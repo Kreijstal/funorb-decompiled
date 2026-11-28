@@ -229,7 +229,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               scanLoop1: while (true) {
                 if (this.field_d < this.field_m.field_k.length) {
                   if (0 != this.field_m.field_k[this.field_d]) {
-                    if (this.field_g.a((byte) -106)) {
+                    if (this.field_g.isPrefetchQueueFull((byte) -106)) {
                       var2_intLifetime1 = false;
                       break scanLoop1;
                     }
@@ -323,10 +323,10 @@ final class CachedArchiveProvider extends ArchiveProvider {
           return this.field_m;
         }
         if (null == this.field_y) {
-          if (this.field_g.a(false)) {
+          if (this.field_g.isPriorityQueueFull(false)) {
             return null;
           }
-          this.field_y = (ArchiveRequest) ((Object) this.field_g.a(255, this.field_p, -21, true, (byte) 0));
+          this.field_y = (ArchiveRequest) ((Object) this.field_g.enqueueRequest(255, this.field_p, -21, true, (byte) 0));
         }
         if (this.field_y.field_p) {
           return null;
@@ -348,10 +348,10 @@ final class CachedArchiveProvider extends ArchiveProvider {
             decompiledCaughtException = decompiledCaughtParameter0;
             var3 = decompiledCaughtException;
             this.field_m = null;
-            if (this.field_g.a(false)) {
+            if (this.field_g.isPriorityQueueFull(false)) {
               this.field_y = null;
             } else {
-              this.field_y = (ArchiveRequest) ((Object) this.field_g.a(255, this.field_p, -21, true, (byte) 0));
+              this.field_y = (ArchiveRequest) ((Object) this.field_g.enqueueRequest(255, this.field_p, -21, true, (byte) 0));
             }
             return null;
           }
@@ -364,12 +364,12 @@ final class CachedArchiveProvider extends ArchiveProvider {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var3 = decompiledCaughtException;
-            this.field_g.c((byte) -126);
+            this.field_g.resetAfterValidationFailure((byte) -126);
             this.field_m = null;
             ArchiveNetworkClient stackIn_16_0 = this.field_g;
             boolean stackIn_17_1 = !(param0);
-            if (!((ArchiveNetworkClient) (Object) stackIn_16_0).a(stackIn_17_1)) {
-              this.field_y = (ArchiveRequest) ((Object) this.field_g.a(255, this.field_p, -21, true, (byte) 0));
+            if (!((ArchiveNetworkClient) (Object) stackIn_16_0).isPriorityQueueFull(stackIn_17_1)) {
+              this.field_y = (ArchiveRequest) ((Object) this.field_g.enqueueRequest(255, this.field_p, -21, true, (byte) 0));
             } else {
               this.field_y = null;
             }
@@ -428,19 +428,19 @@ final class CachedArchiveProvider extends ArchiveProvider {
               if (-1 != this.field_h[param2]) {
                 throw new RuntimeException();
               }
-              if (this.field_g.a((byte) -114)) {
+              if (this.field_g.isPrefetchQueueFull((byte) -114)) {
                 return null;
               }
-              var4 = this.field_g.a(this.field_p, param2, -21, false, (byte) 2);
+              var4 = this.field_g.enqueueRequest(this.field_p, param2, -21, false, (byte) 2);
             }
           } else if (this.field_l != null &&
             -1 != this.field_h[param2]) {
             var4 = this.field_z.a(this.field_l, (byte) 96, param2);
           } else {
-            if (this.field_g.a(false)) {
+            if (this.field_g.isPriorityQueueFull(false)) {
               return null;
             }
-            var4 = this.field_g.a(this.field_p, param2, param0 + 16, true, (byte) 2);
+            var4 = this.field_g.enqueueRequest(this.field_p, param2, param0 + 16, true, (byte) 2);
           }
           this.field_v.put(-41, (long)param2, (IntrusiveNode) (var4));
         }
@@ -498,8 +498,8 @@ final class CachedArchiveProvider extends ArchiveProvider {
             this.field_h[param2] = (byte)-1;
             ((ArchiveRequest) (var4)).unlink(-125);
             if (((ArchiveRequest) (var4)).field_q &&
-              !this.field_g.a(false)) {
-              var4 = this.field_g.a(this.field_p, param2, -21, true, (byte) 2);
+              !this.field_g.isPriorityQueueFull(false)) {
+              var4 = this.field_g.enqueueRequest(this.field_p, param2, -21, true, (byte) 2);
               this.field_v.put(-87, (long)param2, (IntrusiveNode) (var4));
             }
             return null;
@@ -532,11 +532,11 @@ final class CachedArchiveProvider extends ArchiveProvider {
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
           RuntimeException var6_ref = (RuntimeException) (Object) decompiledCaughtException;
-          this.field_g.c((byte) -46);
+          this.field_g.resetAfterValidationFailure((byte) -46);
           ((ArchiveRequest) (var4)).unlink(param0 - 90);
           if (((ArchiveRequest) (var4)).field_q &&
-            !this.field_g.a(false)) {
-            var4 = this.field_g.a(this.field_p, param2, -21, true, (byte) 2);
+            !this.field_g.isPriorityQueueFull(false)) {
+            var4 = this.field_g.enqueueRequest(this.field_p, param2, -21, true, (byte) 2);
             this.field_v.put(-114, (long)param2, (IntrusiveNode) (var4));
           }
           return null;

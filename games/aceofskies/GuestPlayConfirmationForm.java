@@ -18,7 +18,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         String stackIn_7_2 = null;
         try {
           int var2_int = 110 / ((param0 - 9) / 54);
-          boolean stackIn_3_0 = (param1.b((byte) 88, 1) == 1);
+          boolean stackIn_3_0 = (param1.readBits((byte) 88, 1) == 1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

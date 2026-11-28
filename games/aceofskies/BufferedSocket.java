@@ -18,7 +18,7 @@ final class BufferedSocket implements Runnable {
     private java.net.Socket field_d;
 
     protected final void finalize() {
-        this.a(1);
+        this.close(1);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -29,7 +29,7 @@ final class BufferedSocket implements Runnable {
         field_l = (String[]) null;
     }
 
-    final void a(int param0, int param1, int param2, byte[] param3) throws IOException {
+    final void enqueueWrite(int param0, int param1, int param2, byte[] param3) throws IOException {
         String stackIn_26_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -199,7 +199,7 @@ final class BufferedSocket implements Runnable {
         return (String) null;
     }
 
-    final int a(byte param0) throws IOException {
+    final int readByteOrEof(byte param0) throws IOException {
         if (this.field_k) {
           return 0;
         }
@@ -207,7 +207,7 @@ final class BufferedSocket implements Runnable {
         return this.field_g.read();
     }
 
-    final int b(int param0) throws IOException {
+    final int availableBytes(int param0) throws IOException {
         if (this.field_k) {
           return 0;
         }
@@ -218,7 +218,7 @@ final class BufferedSocket implements Runnable {
         return this.field_g.available();
     }
 
-    final void b(byte param0) throws IOException {
+    final void checkWriteError(byte param0) throws IOException {
         if (this.field_k) {
           return;
         }
@@ -236,7 +236,7 @@ final class BufferedSocket implements Runnable {
         this(param0, param1, 5000);
     }
 
-    final void a(int param0) {
+    final void close(int param0) {
         try {
           int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
           if (this.field_k) {
@@ -279,7 +279,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final void a(int param0, int param1, byte[] param2, boolean param3) throws IOException {
+    final void readFully(int param0, int param1, byte[] param2, boolean param3) throws IOException {
         String stackIn_14_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

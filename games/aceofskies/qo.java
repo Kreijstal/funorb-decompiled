@@ -113,7 +113,7 @@ final class qo {
             te.b(true);
             return;
           }
-          v.a("LR1: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+          v.a("LR1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
           te.b(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

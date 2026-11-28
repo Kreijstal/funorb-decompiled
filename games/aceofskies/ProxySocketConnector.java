@@ -7,7 +7,7 @@ import java.util.*;
 final class ProxySocketConnector extends SocketConnector {
     private java.net.ProxySelector proxySelector;
 
-    private final java.net.Socket a(int param0, java.net.Proxy param1) throws IOException {
+    private final java.net.Socket openSocketThroughProxy(int param0, java.net.Proxy param1) throws IOException {
         String stackIn_26_2 = null;
         Throwable decompiledCaughtException = null;
         Object var6 = null;
@@ -56,7 +56,7 @@ final class ProxySocketConnector extends SocketConnector {
             decompiledCaughtException = decompiledCaughtParameter0;
             Exception var7_ref = (Exception) (Object) decompiledCaughtException;
           }
-          java.net.Socket stackIn_17_0 = this.a((byte) 127, (String) (var6), var5.getPort(), var5.getHostName());
+          java.net.Socket stackIn_17_0 = this.openHttpProxyTunnel((byte) 127, (String) (var6), var5.getPort(), var5.getHostName());
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
@@ -84,7 +84,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final java.net.Socket a(byte param0) throws IOException {
+    final java.net.Socket openSocket(byte param0) throws IOException {
         String stackIn_9_4 = null;
         String stackIn_12_4;
         Throwable decompiledCaughtException = null;
@@ -136,7 +136,7 @@ final class ProxySocketConnector extends SocketConnector {
           java.net.Proxy var12 = (java.net.Proxy) (var11);
           try {
             if (false) throw (ProxyAuthenticationRequiredException) null;
-            java.net.Socket var13 = this.a(-109, var12);
+            java.net.Socket var13 = this.openSocketThroughProxy(-109, var12);
             if (var13 != null) {
               java.net.Socket stackIn_22_0 = var13;
               return stackIn_22_0;
@@ -156,7 +156,7 @@ final class ProxySocketConnector extends SocketConnector {
         return this.connectDirect((byte) 98);
     }
 
-    private final java.net.Socket a(byte param0, String param1, int param2, String param3) throws IOException {
+    private final java.net.Socket openHttpProxyTunnel(byte param0, String param1, int param2, String param3) throws IOException {
         String stackIn_29_2 = null;
         String stackIn_32_2 = null;
         int var12 = AceOfSkies.obfuscationControl ? 1 : 0;

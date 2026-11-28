@@ -21,7 +21,7 @@ abstract class ao {
         String stackIn_26_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var4_int = param0.b((byte) -53, param3);
+          int var4_int = param0.readBits((byte) -53, param3);
           if (var4_int == 0) {
             Object stackIn_3_0 = null;
             return (byte[]) (stackIn_3_0);
@@ -30,19 +30,19 @@ abstract class ao {
             var4_int != param1.length) {
             param1 = new byte[var4_int];
           }
-          int var5 = param0.b((byte) 93, 3);
+          int var5 = param0.readBits((byte) 93, 3);
           if (!param2) {
             byte[] stackIn_10_0 = (byte[]) null;
             return stackIn_10_0;
           }
-          int var6 = (byte)param0.b((byte) -85, 8);
+          int var6 = (byte)param0.readBits((byte) -85, 8);
           if (var5 <= 0) {
             for (var7 = 0; var7 < var4_int; var7++) {
               param1[var7] = (byte)var6;
             }
           } else {
             for (var7 = 0; var7 < var4_int; var7++) {
-              param1[var7] = (byte)(param0.b((byte) -111, var5) + var6);
+              param1[var7] = (byte)(param0.readBits((byte) -111, var5) + var6);
             }
           }
           byte[] stackIn_19_0 = (byte[]) (param1);

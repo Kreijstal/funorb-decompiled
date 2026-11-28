@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wq {
+final class ArchiveSourceManager {
     private PacketBuffer field_b;
     private NetworkArchiveRequest field_h;
     static eg field_e;
@@ -58,7 +58,7 @@ final class wq {
         }
     }
 
-    final void a(byte param0) {
+    final void pollArchiveSources(byte param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (null == this.field_g) {
           return;
@@ -78,11 +78,11 @@ final class wq {
         }
     }
 
-    wq(ArchiveNetworkClient param0, DiskCacheWorker param1) {
+    ArchiveSourceManager(ArchiveNetworkClient param0, DiskCacheWorker param1) {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final CachedArchiveProvider a(byte param0, SectorCacheStore param1, SectorCacheStore param2, boolean param3, int param4) {
+    final CachedArchiveProvider getOrCreateArchiveSource(byte param0, SectorCacheStore param1, SectorCacheStore param2, boolean param3, int param4) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         try {
@@ -127,17 +127,17 @@ final class wq {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean loadMasterIndex(int param0) {
         byte[] var5;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (null != this.field_b) {
           return true;
         }
         if (this.field_h == null) {
-          if (this.field_a.a(false)) {
+          if (this.field_a.isPriorityQueueFull(false)) {
             return false;
           }
-          this.field_h = this.field_a.a(255, 255, -21, true, (byte) 0);
+          this.field_h = this.field_a.enqueueRequest(255, 255, -21, true, (byte) 0);
         }
         if (this.field_h.field_p) {
           return false;
@@ -145,7 +145,7 @@ final class wq {
         PacketBuffer var10 = new PacketBuffer(this.field_h.a(true));
         var10.position = 5;
         if (param0 <= 2) {
-          this.a(115);
+          this.loadMasterIndex(115);
         }
         int var3 = var10.readUnsignedByte(-52);
         var10.position = var10.position + 72 * var3;
@@ -175,14 +175,14 @@ final class wq {
         return true;
     }
 
-    private wq(ArchiveNetworkClient param0, DiskCacheWorker param1, java.math.BigInteger param2, java.math.BigInteger param3) {
+    private ArchiveSourceManager(ArchiveNetworkClient param0, DiskCacheWorker param1, java.math.BigInteger param2, java.math.BigInteger param3) {
         try {
           this.field_d = param1;
           this.field_a = param0;
           this.field_f = param2;
           this.field_c = param3;
-          if (!this.field_a.a(false)) {
-            this.field_h = this.field_a.a(255, 255, -21, true, (byte) 0);
+          if (!this.field_a.isPriorityQueueFull(false)) {
+            this.field_h = this.field_a.enqueueRequest(255, 255, -21, true, (byte) 0);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

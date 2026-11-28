@@ -21,7 +21,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     private boolean field_A;
     static int field_B;
 
-    private final int a(int param0, boolean param1, boolean param2) {
+    private final int processAccountUiActions(int param0, boolean param1, boolean param2) {
         try {
           int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
           int var4 = b.a(nh.field_e, (byte) 72, param1, fb.field_e);
@@ -146,9 +146,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    final void a(byte param0, String param1, int param2) {
+    final void startWithDefaultSize(byte param0, String param1, int param2) {
         try {
-          this.a(640, true, param1, param2, 480);
+          this.readAppletParameters(640, true, param1, param2, 480);
           if (param0 != -60) {
             this.field_z = -63L;
           }
@@ -157,13 +157,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    private final void e(byte param0) {
+    private final void readSessionCookieUpdate(byte param0) {
         String var2 = pl.b(111);
         rr.a(var2, (byte) -108, EditableTextField.m(108));
         int var3 = 64 % ((56 - param0) / 61);
     }
 
-    final void i(int param0) {
+    final void updateLoginFlow(int param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 != 4) {
           return;
@@ -171,24 +171,24 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (jr.a((byte) 32)) {
           int stackIn_4_1 = 8;
           boolean stackIn_5_2 = (null != jf.field_a);
-          int discarded$1 = this.a(stackIn_4_1, stackIn_5_2, false);
+          int discarded$1 = this.processAccountUiActions(stackIn_4_1, stackIn_5_2, false);
         } else if (SectorCacheStore.field_c >= 10) {
           if (!uk.a((byte) -5)) {
             HardwareRenderSprite.b(param0 - 3);
           } else if (SoundCache.field_d == 0) {
-            int discarded$0 = this.a(8, false, false);
+            int discarded$0 = this.processAccountUiActions(8, false, false);
           } else {
             ic.a(nh.field_e, false);
           }
         }
     }
 
-    private final void a(int param0, boolean param1, String param2, int param3, int param4) {
+    private final void readAppletParameters(int param0, boolean param1, String param2, int param3, int param4) {
         String stackIn_24_2 = null;
         Throwable decompiledCaughtException = null;
         try {
           try {
-            if (!this.b(param1)) {
+            if (!this.allowAppletStartup(param1)) {
               return;
             }
             this.field_w = this.getCodeBase().getHost();
@@ -216,13 +216,13 @@ abstract class NetworkGameClient extends GameAppletShell {
               this.field_E = Integer.parseInt(var9);
             }
             qr.field_b = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
-            this.a(param0, 0, param3, param2, this.field_u, param4, 32);
+            this.startApplet(param0, 0, param3, param2, this.field_u, param4, 32);
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             Exception var6_ref = (Exception) (Object) decompiledCaughtException;
             String var10 = (String) null;
             v.a((String) null, (byte) -52, (Throwable) ((Object) var6_ref));
-            this.a(-107, "crash");
+            this.showErrorPage(-107, "crash");
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -239,7 +239,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    private final void n(int param0) {
+    private final void initializePacketLengths(int param0) {
         ho.field_d[12] = -1;
         ho.field_d[13] = -1;
         ho.field_d[5] = -1;
@@ -258,15 +258,15 @@ abstract class NetworkGameClient extends GameAppletShell {
         ho.field_d[9] = param0;
     }
 
-    final int a(boolean param0, int param1) {
+    final int pollAccountUiActions(boolean param0, int param1) {
         if (param1 > -21) {
-          this.a(20, true);
+          this.enableDefaultPacketHandlers(20, true);
         }
-        return this.a(8, param0, true);
+        return this.processAccountUiActions(8, param0, true);
     }
 
-    final int p(int param0) {
-        int var2 = this.j(-76);
+    final int reconnectAndResendRequests(int param0) {
+        int var2 = this.attemptReconnect(-76);
         if (param0 != 16637) {
           return -117;
         }
@@ -297,12 +297,12 @@ abstract class NetworkGameClient extends GameAppletShell {
         return var2;
     }
 
-    private final void m(int param0) {
+    private final void enablePacketOne(int param0) {
         int var2 = 98 % ((-68 - param0) / 54);
         PasswordValidator.field_e[1] = true;
     }
 
-    private final void g(int param0) {
+    private final void enablePacketFour(int param0) {
         int var2 = 39 % ((-37 - param0) / 63);
         PasswordValidator.field_e[4] = true;
     }
@@ -310,18 +310,18 @@ abstract class NetworkGameClient extends GameAppletShell {
     private final void k(int param0) {
         int var2 = IntKeyLookup.incomingPacket.readUnsignedByte(-53);
         if (param0 > -75) {
-          this.m(-11);
+          this.enablePacketOne(-11);
         }
         boolean var3 = ((var2 & 1) != 0);
         int var4 = -1 + ArchiveRequest.field_s;
         byte[] var5 = new byte[var4];
-        IntKeyLookup.incomingPacket.a(var5, var4, 0, false);
+        IntKeyLookup.incomingPacket.readCipheredBytes(var5, var4, 0, false);
         wc.a(UiWidget.a(0, var5), EditableTextField.m(125), 14301, (var3));
     }
 
-    private final int j(int param0) {
+    private final int attemptReconnect(int param0) {
         if (param0 >= -35) {
-          this.e((byte) 71);
+          this.readSessionCookieUpdate((byte) 71);
         }
         if (this.field_e) {
           return -1;
@@ -339,7 +339,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (var2 != 0 &&
           var2 != 1) {
           if (!v.field_a) {
-            this.a(-103, "reconnect");
+            this.showErrorPage(-103, "reconnect");
           }
           rc.c((byte) 124);
           DebouncedFieldValidator.a(-2, var2, HardwareRenderSprite.field_m);
@@ -354,7 +354,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         return var2;
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void enableDefaultPacketHandlers(int param0, boolean param1) {
         PasswordValidator.field_e[8] = param1;
         PasswordValidator.field_e[17] = true;
         PasswordValidator.field_e[0] = true;
@@ -367,13 +367,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final void initializeFramework(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         java.awt.Frame var10 = new java.awt.Frame("Jagex");
         var10.pack();
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         if (param6 != 12) {
-          this.a(false, -10);
+          this.pollAccountUiActions(false, -10);
         }
         fb.field_e = this.field_D;
         DefaultTextWidgetRenderer.a(fb.field_e, (byte) -44);
@@ -387,7 +387,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ju.field_m = param5;
         SoftCacheReference.field_q = param3;
         uk.field_e = param4;
-        this.n(-1);
+        this.initializePacketLengths(-1);
         StrongCacheReference.h(34);
     }
 
@@ -400,7 +400,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         return var1;
     }
 
-    final void b(boolean param0, byte param1) {
+    final void serviceFramework(boolean param0, byte param1) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (aj.field_s != null) {
           if (jf.field_a == null) {
@@ -468,15 +468,15 @@ abstract class NetworkGameClient extends GameAppletShell {
               BitmapFontMetrics.field_f = true;
             }
           } else if (RenderEffect.field_a == 3) {
-            this.a(-116, "js5crc");
+            this.showErrorPage(-116, "js5crc");
           } else if (RenderEffect.field_a == 4) {
-            this.a(-109, "js5io");
+            this.showErrorPage(-109, "js5io");
           } else if (RenderEffect.field_a == 2) {
-            this.a(-109, "js5connect_full");
+            this.showErrorPage(-109, "js5connect_full");
           } else if (RenderEffect.field_a != 5) {
-            this.a(-109, "js5connect");
+            this.showErrorPage(-109, "js5connect");
           } else {
-            this.a(-109, "outofdate");
+            this.showErrorPage(-109, "outofdate");
           }
         }
         if ((RenderEffect.field_a != -1 &&
@@ -518,7 +518,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (!ij.field_h.hasGroupName("", 116)) {
               ij.field_h = null;
             } else if (ij.field_h.tryLoadGroupByName("", -14012)) {
-              MidiNoteMask.a((byte) -125, ij.field_h);
+              MidiNoteMask.loadSharedInterfaceText((byte) -125, ij.field_h);
               ij.field_h = null;
               te.resetFrameTiming(62);
             }
@@ -601,9 +601,9 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        this.a(param4, false, param2, param3, param6, param5, param0 + 25, param1);
+        this.initializeFramework(param4, false, param2, param3, param6, param5, param0 + 25, param1);
         if (param0 != -13) {
-          this.e((byte) -88);
+          this.readSessionCookieUpdate((byte) -88);
         }
     }
 
@@ -611,33 +611,33 @@ abstract class NetworkGameClient extends GameAppletShell {
         return param0 & param1;
     }
 
-    private final void d(byte param0) {
+    private final void enablePacketTwo(byte param0) {
         if (param0 != 56) {
           this.field_D = -65;
         }
         PasswordValidator.field_e[2] = true;
     }
 
-    final void a(byte param0, boolean param1, boolean param2, boolean param3, boolean param4) {
-        this.a(param0 - 16404, false);
+    final void configureOptionalPacketHandlers(byte param0, boolean param1, boolean param2, boolean param3, boolean param4) {
+        this.enableDefaultPacketHandlers(param0 - 16404, false);
         if (param3) {
-          this.m(param0 - 41);
+          this.enablePacketOne(param0 - 41);
         }
         if (param2) {
-          this.d((byte) 56);
+          this.enablePacketTwo((byte) 56);
         }
         if (param4) {
-          this.g(67);
+          this.enablePacketFour(67);
         }
         if (param1) {
-          this.l(-11);
+          this.enablePacketFive(-11);
         }
         if (param0 != 62) {
           this.field_z = -91L;
         }
     }
 
-    final void f(byte param0) {
+    final void dispatchCommonPacket(byte param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var2 = qs.field_b;
         int var3 = -90 / ((param0 + 27) / 61);
@@ -659,7 +659,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else if (var2 == 6) {
             gu.a(4);
           } else if (7 == var2) {
-            this.e((byte) -94);
+            this.readSessionCookieUpdate((byte) -94);
           } else if (var2 == 8) {
             ae.a(ArchiveRequest.field_s, IntKeyLookup.incomingPacket, false, pt.field_b);
           } else if (var2 == 16) {
@@ -679,7 +679,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 SingleChildWidgetContainer.g(0);
                 return;
               }
-              v.a("MGS1: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+              v.a("MGS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
               te.b(true);
               return;
             }
@@ -689,7 +689,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        v.a("MGS2: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+        v.a("MGS2: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
         te.b(true);
     }
 
@@ -703,9 +703,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         field_t = null;
     }
 
-    private final void l(int param0) {
+    private final void enablePacketFive(int param0) {
         if (param0 != -11) {
-          int discarded$0 = this.j(-15);
+          int discarded$0 = this.attemptReconnect(-15);
         }
         PasswordValidator.field_e[5] = true;
     }

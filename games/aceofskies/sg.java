@@ -23,9 +23,9 @@ final class sg {
     final static boolean a(int param0) {
         if (param0 <= 107) {
           sg.clearStaticReferences((byte) 52);
-          return om.field_c.a(117);
+          return om.field_c.loadMasterIndex(117);
         }
-        return om.field_c.a(117);
+        return om.field_c.loadMasterIndex(117);
     }
 
     public static void clearStaticReferences(byte param0) {

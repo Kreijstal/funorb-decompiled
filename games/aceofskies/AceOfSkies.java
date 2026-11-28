@@ -9,7 +9,7 @@ public final class AceOfSkies extends NetworkGameClient {
 
     public final void init() {
         try {
-          this.a((byte) -60, "aceofskies", 13);
+          this.startWithDefaultSize((byte) -60, "aceofskies", 13);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "AceOfSkies.init()");
         }
@@ -388,7 +388,7 @@ public final class AceOfSkies extends NetworkGameClient {
           so.field_b = 16777215;
           hn.field_a = 15632639;
           SpriteState.field_t = 16777215;
-          this.a((byte) 62, false, true, true, false);
+          this.configureOptionalPacketHandlers((byte) 62, false, true, true, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -446,7 +446,7 @@ public final class AceOfSkies extends NetworkGameClient {
           IntrusiveNode.clearDeclaredStaticReferences(-45);
           ArchiveNetworkClient.d(6);
           DiskCacheWorker.a(obfuscationGuard - 19473);
-          wq.clearStaticReferences(obfuscationGuard - 34460);
+          ArchiveSourceManager.clearStaticReferences(obfuscationGuard - 34460);
           BufferedRandomAccessFile.clearStaticReferences(0);
           BufferedSocket.clearStaticReferences((byte) -128);
           RendererBitmapFont.clearStaticReferences(5);
@@ -1015,13 +1015,13 @@ public final class AceOfSkies extends NetworkGameClient {
             AlphaWidgetContainer.j(8585);
           }
           boolean stackIn_15_1 = (jf.field_a != null);
-          this.b(stackIn_15_1, (byte) 95);
+          this.serviceFramework(stackIn_15_1, (byte) 95);
           if (DialogMessagePane.field_t) {
             this.initializeGameResources((byte) 124);
             DialogMessagePane.field_t = false;
           }
           if (im.a(true)) {
-            this.i(4);
+            this.updateLoginFlow(4);
             if (im.a(true)) {
               if (jr.a((byte) 32)) {
                 boolean discarded$0 = this.advanceResourceLoading((byte) 59, false);
@@ -1075,7 +1075,7 @@ public final class AceOfSkies extends NetworkGameClient {
                 }
                 if (decompiledFrameRemainder0) {
                   boolean stackIn_78_1 = (null != jf.field_a);
-                  var2_int = this.a(stackIn_78_1, obfuscationGuard - 5990);
+                  var2_int = this.pollAccountUiActions(stackIn_78_1, obfuscationGuard - 5990);
                   if (var2_int == 1 ||
                     2 == var2_int) {
                     if (jf.field_a != null) {
@@ -1121,10 +1121,10 @@ public final class AceOfSkies extends NetworkGameClient {
               AccountServiceResult.a(-100, 0);
               break;
             }
-            this.f((byte) -106);
+            this.dispatchCommonPacket((byte) -106);
           } while (!var3);
           if (ContentTransitionDialog.j(obfuscationGuard ^ 31428)) {
-            var2_int = this.p(16637);
+            var2_int = this.reconnectAndResendRequests(16637);
             if (var2_int == 2) {
               rc.c((byte) 127);
             }

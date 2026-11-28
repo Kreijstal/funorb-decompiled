@@ -94,7 +94,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         String stackIn_23_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var4_int = param0.b((byte) 103, param3);
+          int var4_int = param0.readBits((byte) 103, param3);
           if (var4_int == 0) {
             Object stackIn_3_0 = null;
             return (short[]) (stackIn_3_0);
@@ -103,11 +103,11 @@ abstract class OpenGlBuffer implements HardwareBuffer {
             param1.length != var4_int) {
             param1 = new short[var4_int];
           }
-          int var5 = param0.b((byte) -95, 4);
-          int var6 = (short)param0.b((byte) 89, 16);
+          int var5 = param0.readBits((byte) -95, 4);
+          int var6 = (short)param0.readBits((byte) 89, 16);
           if (param2 < var5) {
             for (var7 = 0; var7 < var4_int; var7++) {
-              param1[var7] = (short)(param0.b((byte) 96, var5) + var6);
+              param1[var7] = (short)(param0.readBits((byte) 96, var5) + var6);
             }
           } else {
             for (var7 = 0; var4_int > var7; var7++) {

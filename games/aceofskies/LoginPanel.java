@@ -223,7 +223,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             submission.unlink(-127);
             return;
           }
-          v.a("HS1: " + CipherPacketBuffer.k((byte) 65), (byte) -52, (Throwable) null);
+          v.a("HS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
           te.b(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

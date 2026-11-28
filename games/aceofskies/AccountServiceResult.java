@@ -57,7 +57,7 @@ final class AccountServiceResult {
     final static void a(int param0, int param1) {
         try {
           if (null != MidiNote.field_l && (param1 < 0 ||
-            ca.field_f == wq.field_e)) {
+            ca.field_f == ArchiveSourceManager.field_e)) {
             if (param0 >= -12) {
               AccountServiceResult.a(36, 96);
             }
@@ -67,7 +67,7 @@ final class AccountServiceResult {
             }
             if (0 < q.outgoingPacket.position) {
               try {
-                MidiNote.field_l.a(q.outgoingPacket.position, 0, 76, q.outgoingPacket.payload);
+                MidiNote.field_l.enqueueWrite(q.outgoingPacket.position, 0, 76, q.outgoingPacket.payload);
                 TextLineMetrics.field_e = kh.correctedCurrentTimeMillis(-84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 Throwable decompiledCaughtException = decompiledCaughtParameter0;

@@ -1804,13 +1804,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
               tr.a(var2, uk.field_g, SoundCache.field_e, IntKeyLookup.field_b, 0);
               var2.writeByte(-1336879960, 15);
               var2.writeInt((byte) 20, si.field_c);
-              du.field_m.a(13, 0, 41, var2.payload);
+              du.field_m.enqueueWrite(13, 0, 41, var2.payload);
               EditableTextField.field_z = EditableTextField.field_z + 1;
               AircraftDefinition.field_j = 30000L + kh.correctedCurrentTimeMillis(-70);
             }
             if (EditableTextField.field_z == 3) {
-              if (!(du.field_m.b(-120) <= 0)) {
-                int var1_int = du.field_m.a((byte) -116);
+              if (!(du.field_m.availableBytes(-120) <= 0)) {
+                int var1_int = du.field_m.readByteOrEof((byte) -116);
                 if (var1_int != 0) {
                   int stackIn_29_0 = tj.a(92, var1_int);
                   return stackIn_29_0;
@@ -1825,7 +1825,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
               int stackIn_39_0 = -1;
               return stackIn_39_0;
             }
-            ul.field_r.a(param0 ^ 16696, RegistrationAgreementPane.field_C, du.field_m);
+            ul.field_r.attachSocket(param0 ^ 16696, RegistrationAgreementPane.field_C, du.field_m);
             wu.field_l = null;
             EditableTextField.field_z = 0;
             du.field_m = null;
@@ -1887,11 +1887,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_Gb.addLast(93, var4);
     }
 
-    final static void a(java.awt.Component param0, byte param1) {
+    final static void detachKeyboardListeners(java.awt.Component param0, byte param1) {
         try {
           if (param1 != -3) {
             java.awt.Component var3 = (java.awt.Component) null;
-            OpenGlRenderer.a((java.awt.Component) null, (byte) -81);
+            OpenGlRenderer.detachKeyboardListeners((java.awt.Component) null, (byte) -81);
           }
           param0.removeKeyListener(OpenGlBuffer.field_d);
           param0.removeFocusListener(OpenGlBuffer.field_d);

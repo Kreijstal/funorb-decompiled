@@ -27,7 +27,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void a(byte[] param0, int param1, int param2, boolean param3) {
+    final void readCipheredBytes(byte[] param0, int param1, int param2, boolean param3) {
         String stackIn_10_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -54,12 +54,12 @@ final class CipherPacketBuffer extends PacketBuffer {
         }
     }
 
-    final void j(int param0) {
+    final void beginBitAccess(int param0) {
         this.field_q = 8 * this.position;
         int var2 = -79 / ((-15 - param0) / 44);
     }
 
-    final void m(byte param0) {
+    final void endBitAccess(byte param0) {
         this.position = (this.field_q + 7) / 8;
         if (param0 <= 33) {
           brassSliderSprites = (RenderSprite[]) null;
@@ -70,7 +70,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         super(param0);
     }
 
-    final static String k(byte param0) {
+    final static String describeIncomingPacket(byte param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         String var6 = "(" + ScoreSubmission.field_l + " " + kg.field_b + " " + AlphaWidgetContainer.field_w + ") " + qs.field_b;
         String var1 = var6;
@@ -78,7 +78,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           if (param0 == 65) {
             return var1;
           }
-          CipherPacketBuffer.k((byte) -78);
+          CipherPacketBuffer.describeIncomingPacket((byte) -78);
           return var1;
         }
         String var1Lifetime1 = var6 + ":";
@@ -104,7 +104,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (param0 == 65) {
           return var1Lifetime1;
         }
-        CipherPacketBuffer.k((byte) -78);
+        CipherPacketBuffer.describeIncomingPacket((byte) -78);
         return var1Lifetime1;
     }
 
@@ -124,7 +124,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         super(param0);
     }
 
-    final int j(byte param0) {
+    final int readCipheredOpcode(byte param0) {
         if (param0 <= -1) {
           int fieldTemp$0 = this.position;
           this.position = this.position + 1;
@@ -136,7 +136,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         return 255 & this.payload[fieldTemp$1] - this.field_l.nextInt(256);
     }
 
-    final int b(byte param0, int param1) {
+    final int readBits(byte param0, int param1) {
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var3 = this.field_q >> 3;
         int var4 = 8 - (this.field_q & 7);
