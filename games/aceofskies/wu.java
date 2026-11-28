@@ -288,7 +288,7 @@ final class wu {
           }
           byte[] var2Lifetime18 = im.a(38, "classicmodeonly");
           if (null != var2Lifetime18) {
-            ef.field_g = UiWidget.a(0, var2Lifetime18);
+            ViewportSizingController.field_g = UiWidget.a(0, var2Lifetime18);
           }
           byte[] var2Lifetime19 = im.a(104, "startgame");
           if (var2Lifetime19 != null) {

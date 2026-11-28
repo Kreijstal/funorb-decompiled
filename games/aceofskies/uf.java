@@ -15,7 +15,7 @@ final class uf {
         if (aj.field_s == null) {
           return false;
         }
-        if (!aj.field_s.a(false)) {
+        if (!aj.field_s.canUseAdaptiveSize(false)) {
           return false;
         }
         return true;

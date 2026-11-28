@@ -49,7 +49,7 @@ final class ci extends hh {
 
     final static gu[] d(byte param0) {
         int var1 = -108 / ((param0 + 76) / 50);
-        return new gu[]{ef.field_k, lp.field_f, NetworkGameClient.field_t};
+        return new gu[]{ViewportSizingController.field_k, lp.field_f, NetworkGameClient.field_t};
     }
 
     final void b(byte param0) {

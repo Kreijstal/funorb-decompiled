@@ -438,7 +438,7 @@ public final class AceOfSkies extends NetworkGameClient {
           at.clearStaticReferences(-7978);
           RasterBuffer.clearStaticReferences((byte) 48);
           ca.clearStaticReferences(0);
-          ef.a(0);
+          ViewportSizingController.a(0);
           SoundCache.resetStaticState(false);
           MenuScreen.clearStaticReferences((byte) 85);
           FlightSession.releaseStaticReferences(32458);

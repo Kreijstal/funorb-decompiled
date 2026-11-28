@@ -209,7 +209,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
               ca.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.a(-78) == SteeringMode.field_a) {
-                ef.field_k.a(EditableTextField.m(param2 + 113), (byte) 125);
+                ViewportSizingController.field_k.a(EditableTextField.m(param2 + 113), (byte) 125);
               } else if (AccountRequestState.field_a.a(-87) == ds.field_e) {
                 lp.field_f.a(EditableTextField.m(111), (byte) 8);
               }

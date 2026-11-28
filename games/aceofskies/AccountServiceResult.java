@@ -49,7 +49,7 @@ final class AccountServiceResult {
           us.a(param1 + 2069944240);
         }
         if (param2) {
-          ef.field_m = ef.field_m + 1;
+          ViewportSizingController.field_m = ViewportSizingController.field_m + 1;
           SecondaryNodeDeque.a((byte) -128);
         }
     }

@@ -406,9 +406,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (jf.field_a == null) {
             java.awt.Container var6 = MenuScreen.b((byte) 127);
             java.awt.Dimension var4 = var6.getSize();
-            aj.field_s.a(0, var4.width, var4.height);
+            aj.field_s.setRequestedSize(0, var4.width, var4.height);
           }
-          aj.field_s.b(59);
+          aj.field_s.updateViewport(59);
         }
         Vector2.a(0);
         fb.a(92);

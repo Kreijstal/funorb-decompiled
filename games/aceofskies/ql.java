@@ -167,7 +167,7 @@ final class ql extends ud {
           var2 = (!cn.b(true)) ? 1 : 0;
         } else {
           if (aj.field_s != null) {
-            jf.field_a = aj.field_s.b((byte) -111);
+            jf.field_a = aj.field_s.enterFullscreen((byte) -111);
             te.a(2, 64);
           } else {
             jf.field_a = uj.a(pt.field_b, 0, 640, 0, 0, 480);

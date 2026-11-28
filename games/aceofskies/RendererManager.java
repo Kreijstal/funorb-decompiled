@@ -361,7 +361,7 @@ final class RendererManager {
           oi.field_d = param0;
           this.field_b = param2;
           iq.field_h = param1;
-          ef.a((byte) 100, param3, param0);
+          ViewportSizingController.a((byte) 100, param3, param0);
           this.a((byte) 116, param4);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "l.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');

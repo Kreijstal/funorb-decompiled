@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef {
+final class ViewportSizingController {
     private int field_d;
     private int field_n;
     private int field_f;
     private boolean field_b;
     static gu field_k;
     private int field_v;
-    private dj field_l;
+    private ViewportResizeListener field_l;
     private int field_a;
     private int field_c;
     private int field_p;
@@ -32,7 +32,7 @@ final class ef {
           field_i = null;
           return;
         }
-        ef.a(-0.783437192440033f, -0.508948802947998f, 119, 0.7036879658699036f, 56);
+        ViewportSizingController.a(-0.783437192440033f, -0.508948802947998f, 119, 0.7036879658699036f, 56);
         field_k = null;
         field_g = null;
         field_i = null;
@@ -98,7 +98,7 @@ final class ef {
         }
     }
 
-    private final void a(byte param0) {
+    private final void applyAdaptiveSize(byte param0) {
         int var4;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 > -115) {
@@ -106,7 +106,7 @@ final class ef {
         }
         int var2 = this.field_e;
         int var3 = this.field_p;
-        if (!this.a(false)) {
+        if (!this.canUseAdaptiveSize(false)) {
           this.field_b = false;
           return;
         }
@@ -124,14 +124,14 @@ final class ef {
             } else if (var4 < var2) {
               var2 = var4;
               if (td.field_b != var2) {
-                this.field_l.a(var3, false, var2);
+                this.field_l.resizeViewport(var3, false, var2);
                 if (this.field_e > 0) {
                   ci.field_g = (-td.field_b + this.field_e) / 2;
                 }
                 return;
               }
               if (var3 != ArchiveIndex.field_h) {
-                this.field_l.a(var3, false, var2);
+                this.field_l.resizeViewport(var3, false, var2);
               }
               if (this.field_e <= 0) {
                 return;
@@ -151,9 +151,9 @@ final class ef {
               }
             }
             if (td.field_b != var2) {
-              this.field_l.a(var3, false, var2);
+              this.field_l.resizeViewport(var3, false, var2);
             } else if (var3 != ArchiveIndex.field_h) {
-              this.field_l.a(var3, false, var2);
+              this.field_l.resizeViewport(var3, false, var2);
             }
             if (this.field_e > 0) {
               ci.field_g = (-td.field_b + this.field_e) / 2;
@@ -171,9 +171,9 @@ final class ef {
           }
         }
         if (td.field_b != var2) {
-          this.field_l.a(var3, false, var2);
+          this.field_l.resizeViewport(var3, false, var2);
         } else if (var3 != ArchiveIndex.field_h) {
-          this.field_l.a(var3, false, var2);
+          this.field_l.resizeViewport(var3, false, var2);
         }
         if (this.field_e <= 0) {
           return;
@@ -182,15 +182,15 @@ final class ef {
         return;
     }
 
-    final FullscreenFocusCanvas b(byte param0) {
+    final FullscreenFocusCanvas enterFullscreen(byte param0) {
         this.field_n = ArchiveIndex.field_h;
         this.field_r = td.field_b;
-        this.field_l.a(this.field_u, false, this.field_c);
+        this.field_l.resizeViewport(this.field_u, false, this.field_c);
         if (param0 == -111) {
           or.field_c = false;
           FullscreenFocusCanvas var2 = uj.a(pt.field_b, 0, this.field_c, 0, 0, this.field_u);
           if (var2 == null) {
-            this.c(1);
+            this.restoreWindowedSize(1);
           }
           return var2;
         }
@@ -198,7 +198,7 @@ final class ef {
         or.field_c = false;
         FullscreenFocusCanvas var2Lifetime1 = uj.a(pt.field_b, 0, this.field_c, 0, 0, this.field_u);
         if (var2Lifetime1 == null) {
-          this.c(1);
+          this.restoreWindowedSize(1);
         }
         return var2Lifetime1;
     }
@@ -215,20 +215,20 @@ final class ef {
         return var6Lifetime1[1] * param3 + var6Lifetime1[0] * param0 + var6Lifetime1[2] * param1;
     }
 
-    final void c(int param0) {
+    final void restoreWindowedSize(int param0) {
         if (param0 == 1) {
-          this.field_l.a(this.field_n, false, this.field_r);
+          this.field_l.resizeViewport(this.field_n, false, this.field_r);
           return;
         }
-        this.a((byte) -112);
-        this.field_l.a(this.field_n, false, this.field_r);
+        this.applyAdaptiveSize((byte) -112);
+        this.field_l.resizeViewport(this.field_n, false, this.field_r);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setRequestedSize(int param0, int param1, int param2) {
         this.field_p = param2;
         this.field_e = param1;
         if (param0 != 0) {
-          this.a(-48, -58, -98);
+          this.setRequestedSize(-48, -58, -98);
         }
     }
 
@@ -247,7 +247,7 @@ final class ef {
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean canUseAdaptiveSize(boolean param0) {
         if (param0) {
           this.field_u = -43;
           if (this.field_s > ki.field_g) {
@@ -267,12 +267,12 @@ final class ef {
         return false;
     }
 
-    final void b(int param0) {
+    final void updateViewport(int param0) {
         if (jf.field_a != null) {
           return;
         }
         if (!(param0 >= 38)) {
-          ef.a(0.5743587017059326f, 1.6069247722625732f, 74, -0.5514667630195618f, -105);
+          ViewportSizingController.a(0.5743587017059326f, 1.6069247722625732f, 74, -0.5514667630195618f, -105);
           if (qr.field_a > 0) {
             if (this.field_b) {
               int fieldTemp$0 = this.field_j - 1;
@@ -284,7 +284,7 @@ final class ef {
               if (ki.field_g < this.field_s) {
                 this.field_b = false;
               } else {
-                this.a((byte) -122);
+                this.applyAdaptiveSize((byte) -122);
               }
               return;
             }
@@ -297,7 +297,7 @@ final class ef {
               this.field_h == ArchiveIndex.field_h) {
               return;
             }
-            this.field_l.a(this.field_h, false, this.field_t);
+            this.field_l.resizeViewport(this.field_h, false, this.field_t);
             return;
           }
           this.field_b = false;
@@ -311,7 +311,7 @@ final class ef {
             if (ki.field_g < this.field_s) {
               this.field_b = false;
             } else {
-              this.a((byte) -122);
+              this.applyAdaptiveSize((byte) -122);
             }
             return;
           }
@@ -332,7 +332,7 @@ final class ef {
             if (ki.field_g < this.field_s) {
               this.field_b = false;
             } else {
-              this.a((byte) -122);
+              this.applyAdaptiveSize((byte) -122);
             }
             return;
           }
@@ -352,7 +352,7 @@ final class ef {
             if (ki.field_g < this.field_s) {
               this.field_b = false;
             } else {
-              this.a((byte) -122);
+              this.applyAdaptiveSize((byte) -122);
             }
             return;
           }
@@ -364,20 +364,20 @@ final class ef {
                 this.field_h == ArchiveIndex.field_h) {
                 return;
               }
-              this.field_l.a(this.field_h, false, this.field_t);
+              this.field_l.resizeViewport(this.field_h, false, this.field_t);
               return;
             }
             ci.field_g = 0;
           }
         }
         if (this.field_t != td.field_b) {
-          this.field_l.a(this.field_h, false, this.field_t);
+          this.field_l.resizeViewport(this.field_h, false, this.field_t);
         } else if (this.field_h != ArchiveIndex.field_h) {
-          this.field_l.a(this.field_h, false, this.field_t);
+          this.field_l.resizeViewport(this.field_h, false, this.field_t);
         }
     }
 
-    private ef() throws Throwable {
+    private ViewportSizingController() throws Throwable {
         throw new Error();
     }
 

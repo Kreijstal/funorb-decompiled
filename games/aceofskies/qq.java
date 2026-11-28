@@ -41,8 +41,8 @@ final class qq {
         du.menuActionLabels[16] = q.field_l;
         du.menuActionLabels[1] = s.field_h;
         du.menuActionLabels[12] = ByteStorage.field_a;
-        du.menuActionLabels[6] = ef.field_i;
-        du.menuActionLabels[5] = ef.field_i;
+        du.menuActionLabels[6] = ViewportSizingController.field_i;
+        du.menuActionLabels[5] = ViewportSizingController.field_i;
         du.menuActionLabels[14] = so.field_a;
         du.menuActionLabels[15] = iu.field_e;
         du.menuActionLabels[7] = ic.field_a;

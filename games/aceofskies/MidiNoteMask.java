@@ -1998,7 +1998,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = lr.a(4688, "menu");
                 if (var2 != null) {
-                  ef.field_i = UiWidget.a(0, var2);
+                  ViewportSizingController.field_i = UiWidget.a(0, var2);
                 }
                 var2 = lr.a(4688, "selectlevel");
                 if (null != var2) {

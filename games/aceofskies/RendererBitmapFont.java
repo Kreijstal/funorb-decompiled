@@ -135,8 +135,8 @@ abstract class RendererBitmapFont {
           field_b = (int[]) null;
         }
         if (param1) {
-          ef.field_m = ef.field_m - 1;
-          if (ef.field_m == 0) {
+          ViewportSizingController.field_m = ViewportSizingController.field_m - 1;
+          if (ViewportSizingController.field_m == 0) {
             ScorchMark.field_f = null;
           }
         }

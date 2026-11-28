@@ -1039,7 +1039,7 @@ final class MenuScreen {
         if (-1 == var17) {
           int var18Lifetime1 = verticalOffset + 264;
           PacketBuffer.gameFont.drawCenteredText(96, var5, -1, var18Lifetime1, 320, sl.field_q);
-          PacketBuffer.gameFont.drawCenteredText(126, var5, -1, var18Lifetime1 + (kn.bigFontMetrics.maxAscent * 3 >> 1), 320, ef.field_g);
+          PacketBuffer.gameFont.drawCenteredText(126, var5, -1, var18Lifetime1 + (kn.bigFontMetrics.maxAscent * 3 >> 1), 320, ViewportSizingController.field_g);
           if (cn.b(true)) {
             PacketBuffer.gameFont.drawCenteredText(112, var5, -1, var18Lifetime1 + 6 * kn.bigFontMetrics.maxAscent, 320, bt.field_c);
           }
@@ -1102,7 +1102,7 @@ final class MenuScreen {
             alternateView) {
             var22 -= 20;
           }
-          PacketBuffer.gameFont.drawCenteredText(123, var5, -1, var22 + (kn.bigFontMetrics.maxAscent * 3 >> 1), 320, ef.field_g);
+          PacketBuffer.gameFont.drawCenteredText(123, var5, -1, var22 + (kn.bigFontMetrics.maxAscent * 3 >> 1), 320, ViewportSizingController.field_g);
         }
     }
 

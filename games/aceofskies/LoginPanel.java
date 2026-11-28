@@ -394,7 +394,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           String var8 = ValidatedTextField.field_J;
           gu var9 = IterableNodeHashTable.a(17123, EditableTextField.m(125));
-          if (ef.field_k == var9) {
+          if (ViewportSizingController.field_k == var9) {
             var8 = hu.field_b;
           } else if (lp.field_f == var9) {
             var8 = OpenGlShaderProgram.field_e;

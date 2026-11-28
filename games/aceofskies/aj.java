@@ -4,7 +4,7 @@
 final class aj extends qd {
     static eg field_u;
     private byte[] field_q;
-    static ef field_s;
+    static ViewportSizingController field_s;
     static hd field_r;
     static qo field_v;
     static long[] field_w;

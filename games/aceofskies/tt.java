@@ -48,7 +48,7 @@ final class tt {
         jf.field_a.a((byte) 87, pt.field_b);
         jf.field_a = null;
         if (null != aj.field_s) {
-          aj.field_s.c(1);
+          aj.field_s.restoreWindowedSize(1);
           if (param0 != -32546) {
             powerBulbSpriteData = (SpriteData[]) null;
             ci.field_f.requestFocus();
