@@ -142,7 +142,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           IntrusiveDequeCursor.field_f = true;
           QuickChatPhraseDefinition.field_u = param2;
           if (QuickChatPhraseDefinition.field_u == 0) {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
+            var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
             var4 = 3 + var3_int;
             DropTargetWidgetContainer.field_E = new String[var4];
             IterableNodeHashTable.field_a = new int[var4];
@@ -161,7 +161,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             IterableNodeHashTable.field_a[var4 - 1] = 1;
             CipherPacketBuffer.field_n[1] = 5;
           } else if (1 == QuickChatPhraseDefinition.field_u) {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
+            var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_g, 1, ResourceArchive.field_a);
             var4 = var3_int + 2;
             DropTargetWidgetContainer.field_E = new String[var4];
             IterableNodeHashTable.field_a = new int[var4];
@@ -179,9 +179,9 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else if (2 != QuickChatPhraseDefinition.field_u) {
             if (QuickChatPhraseDefinition.field_u == 3) {
               if (DebouncedFieldValidator.field_e.privilegedTasksEnabled) {
-                var3_int = r.a(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_f, param1 + 25699, ResourceArchive.field_a);
+                var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, MarkerSliderRenderer.field_f, param1 + 25699, ResourceArchive.field_a);
               } else {
-                var3_int = r.a(EditableTextField.field_E, ClientException.field_g, ProxySocketConnector.field_f, param1 + 25699, ResourceArchive.field_a);
+                var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, ProxySocketConnector.field_f, param1 + 25699, ResourceArchive.field_a);
               }
               var4 = 2 + var3_int;
               DropTargetWidgetContainer.field_E = new String[var4];
@@ -198,7 +198,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               IterableNodeHashTable.field_a[var4 - 1] = 0;
               CipherPacketBuffer.field_n[0] = 5;
             } else if (QuickChatPhraseDefinition.field_u == 4) {
-              var3_int = r.a(EditableTextField.field_E, ClientException.field_g, of.field_a, 1, ResourceArchive.field_a);
+              var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, MenuOverlay.field_a, 1, ResourceArchive.field_a);
               var4 = var3_int + 2;
               IterableNodeHashTable.field_a = new int[var4];
               DropTargetWidgetContainer.field_E = new String[var4];
@@ -217,7 +217,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               if (5 != QuickChatPhraseDefinition.field_u) {
                 throw new IllegalArgumentException();
               }
-              var3_int = r.a(EditableTextField.field_E, ClientException.field_g, pe.field_g, param1 + 25699, ResourceArchive.field_a);
+              var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, LeaderboardQueries.field_g, param1 + 25699, ResourceArchive.field_a);
               var4 = 3 + var3_int;
               DropTargetWidgetContainer.field_E = new String[var4];
               IterableNodeHashTable.field_a = new int[var4];
@@ -237,7 +237,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               CipherPacketBuffer.field_n[1] = 5;
             }
           } else {
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(TextFieldValidator.field_g, new String[]{"<br><%0><br>"}, (byte) -126), 1, ResourceArchive.field_a);
+            var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(TextFieldValidator.field_g, new String[]{"<br><%0><br>"}, (byte) -126), 1, ResourceArchive.field_a);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientException.field_g[var5])) {
@@ -254,7 +254,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             StripedProgressWidget.field_E = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(ClientException.field_g, var4 + 1, StripedProgressWidget.field_E, 0, -var4 + (var3_int - 1));
             var4 = -1;
-            var3_int = r.a(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DropTargetWidgetContainer.field_B, new String[]{"<br><%0><br>"}, (byte) -126), param1 ^ -25697, ResourceArchive.field_a);
+            var3_int = LinkTextStyle.wrapTextByWidth(EditableTextField.field_E, ClientException.field_g, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DropTargetWidgetContainer.field_B, new String[]{"<br><%0><br>"}, (byte) -126), param1 ^ -25697, ResourceArchive.field_a);
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ClientException.field_g[var5])) {
                 continue;
@@ -357,7 +357,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           AwtRasterBuffer.field_a = (hj.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * cf.field_f.field_f;
           TextHotspotBounds.field_p = var3_intLifetime1 + bi.field_h - (var3_intLifetime1 >> 1);
-          bb.field_b = bi.field_h - (var3_intLifetime1 >> 1);
+          AchievementDescriptions.field_b = bi.field_h - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < DropTargetWidgetContainer.field_E.length; var4Lifetime2++) {
             stackIn_115_0 = AwtRasterBuffer.field_a;
             if (IterableNodeHashTable.field_a[var4Lifetime2] >= 0) {

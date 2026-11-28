@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class MenuOverlay {
     static String field_a;
     static String[] field_d;
     static IntrusiveDeque field_b;
     static int field_c;
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void drawMenuOverlay(boolean param0, boolean param1, byte param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (!param0) {

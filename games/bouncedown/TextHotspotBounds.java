@@ -102,8 +102,8 @@ final class TextHotspotBounds extends IntrusiveNode {
           var9 = var23Lifetime1 * param3[5] + (var22Lifetime1 * param3[4] + var21Lifetime1 * param3[3]) >> 16 - GameClient.field_s;
           var11 = param3[11] * var23Lifetime1 + var22Lifetime1 * param3[10] + param3[9] * var21Lifetime1 >> 16;
           var10 = var21Lifetime1 * param3[6] + var22Lifetime1 * param3[7] + param3[8] * var23Lifetime1 >> 16 - GameClient.field_s;
-          var21Lifetime2 = qk.field_f;
-          var22Lifetime2 = qk.field_e;
+          var21Lifetime2 = SoftwareRasterViewport.field_f;
+          var22Lifetime2 = SoftwareRasterViewport.field_e;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             if (var23Lifetime2 < param6.field_k) {
@@ -119,7 +119,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                 if (stackIn_62_0 >= stackIn_62_1) {
                   SlimeCollisionSupport.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   LayeredWidgetStyle.field_g[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
-                  r.field_c[var23Lifetime2] = var29Lifetime1;
+                  LinkTextStyle.field_c[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
                   }
@@ -127,7 +127,7 @@ final class TextHotspotBounds extends IntrusiveNode {
                     var8 = var29Lifetime1;
                   }
                 } else {
-                  r.field_c[var23Lifetime2] = -2147483648;
+                  LinkTextStyle.field_c[var23Lifetime2] = -2147483648;
                 }
                 if (param2) {
                   ld.field_j[var23Lifetime2] = var27Lifetime1 >> GameClient.field_s;

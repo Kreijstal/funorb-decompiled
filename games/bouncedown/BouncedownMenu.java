@@ -413,19 +413,19 @@ final class BouncedownMenu {
             decompiledFrameRemainder0 = (var13 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (null == pe.field_f) {
+            if (null == LeaderboardQueries.field_f) {
               ProxyAuthenticationRequiredException.field_c = 0;
-              pe.field_f = pe.a(3, 10, 1, -16947, 13);
+              LeaderboardQueries.field_f = LeaderboardQueries.getOrQueueLeaderboardQuery(3, 10, 1, -16947, 13);
             }
-            if (!pe.field_f.field_i) {
+            if (!LeaderboardQueries.field_f.field_i) {
               this.field_c[6].field_f = ImageProducerRasterBuffer.field_j;
               decompiledFrameRemainder0 = (var13 != 0);
             }
             if (decompiledFrameRemainder0) {
-              if (pe.field_f.field_h != null) {
-                var2 = pe.field_f.field_h[CipherPacketBuffer.field_k];
-                var3 = pe.field_f.field_l[CipherPacketBuffer.field_k];
-                var4 = pe.field_f.field_o[CipherPacketBuffer.field_k];
+              if (LeaderboardQueries.field_f.field_h != null) {
+                var2 = LeaderboardQueries.field_f.field_h[CipherPacketBuffer.field_k];
+                var3 = LeaderboardQueries.field_f.field_l[CipherPacketBuffer.field_k];
+                var4 = LeaderboardQueries.field_f.field_o[CipherPacketBuffer.field_k];
                 var5 = 0;
                 var6 = qc.field_a;
                 var7 = 0;

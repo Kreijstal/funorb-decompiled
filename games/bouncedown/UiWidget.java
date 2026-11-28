@@ -283,7 +283,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 param2 = false;
               }
-              if (0 == n.field_m &&
+              if (0 == RasterStateSnapshot.field_m &&
                 0 != MarkerSliderWidget.field_B) {
                 this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
                 var8 = NameSuggestionsPanel.field_A;
@@ -303,8 +303,8 @@ class UiWidget extends IntrusiveNode {
                 this.pointerPressed(SectorCacheStore.field_e, this, param0, og.field_a, 28455, rk.field_a, param3)) {
                 param2 = false;
               }
-              if (0 != n.field_m) {
-                MarkerSliderWidget.field_B = n.field_m;
+              if (0 != RasterStateSnapshot.field_m) {
+                MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
                 if (!param1) {
                   return false;
                 }
@@ -312,7 +312,7 @@ class UiWidget extends IntrusiveNode {
                 return param2;
               }
               if (0 == MarkerSliderWidget.field_B) {
-                MarkerSliderWidget.field_B = n.field_m;
+                MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
                 if (!param1) {
                   return false;
                 }
@@ -327,7 +327,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 NameSuggestionsPanel.field_A = null;
               }
-              MarkerSliderWidget.field_B = n.field_m;
+              MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
               if (!param1) {
                 return false;
               }
@@ -344,7 +344,7 @@ class UiWidget extends IntrusiveNode {
                 this.blur((byte) 114);
                 if (var7 != 0) {
                   param2 = false;
-                  if (0 == n.field_m &&
+                  if (0 == RasterStateSnapshot.field_m &&
                     0 != MarkerSliderWidget.field_B) {
                     this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
                     var10 = NameSuggestionsPanel.field_A;
@@ -354,14 +354,14 @@ class UiWidget extends IntrusiveNode {
                       }
                       NameSuggestionsPanel.field_A = null;
                     }
-                    MarkerSliderWidget.field_B = n.field_m;
+                    MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
                     if (!param1) {
                       return false;
                     }
                     ResourceArchive.updateTooltipState(73, this.getTooltipText(0));
                     return param2;
                   }
-                  MarkerSliderWidget.field_B = n.field_m;
+                  MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
                   if (!param1) {
                     return false;
                   }
@@ -371,7 +371,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
           }
-          if (0 == n.field_m &&
+          if (0 == RasterStateSnapshot.field_m &&
             0 != MarkerSliderWidget.field_B) {
             this.pointerReleased(StripedProgressWidget.field_y, param0, this, param3, 34, DialogMessagePane.field_C);
             var11 = NameSuggestionsPanel.field_A;
@@ -381,7 +381,7 @@ class UiWidget extends IntrusiveNode {
               }
               NameSuggestionsPanel.field_A = null;
             }
-            MarkerSliderWidget.field_B = n.field_m;
+            MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
             if (!param1) {
               return false;
             }
@@ -389,7 +389,7 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
         }
-        MarkerSliderWidget.field_B = n.field_m;
+        MarkerSliderWidget.field_B = RasterStateSnapshot.field_m;
         if (!param1) {
           return false;
         }

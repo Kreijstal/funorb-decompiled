@@ -291,7 +291,7 @@ final class ViewportSizingController {
             stackIn_2_0 = (LeaderboardSubmission) null;
             return stackIn_2_0;
           }
-          of.field_b.addLast(1, var9);
+          MenuOverlay.field_b.addLast(1, var9);
           mi.writeLeaderboardSubmissionPacket(param5, -99, var9);
           stackIn_4_0 = var9;
           return stackIn_4_0;

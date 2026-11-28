@@ -157,7 +157,7 @@ final class vb implements WidgetRenderer {
               }
               if (var9Lifetime1 != 99) {
                 pj.field_a = id.field_i;
-                pe.field_d = -1;
+                LeaderboardQueries.field_d = -1;
                 wa.field_d = var9Lifetime1;
               } else {
                 IsaacRandom.pollIncomingPacketBytes(BufferedRandomAccessFile.getAccountFlagResponseLength(false), 3);

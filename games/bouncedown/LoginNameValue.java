@@ -193,7 +193,7 @@ final class LoginNameValue {
         Object var1 = null;
         var1 = EmailFormatValidator.field_o;
         synchronized (var1) {
-          n.field_m = c.field_c;
+          RasterStateSnapshot.field_m = c.field_c;
           SecondaryNodeDeque.field_d = SecondaryNodeDeque.field_d + 1;
           DialogMessagePane.field_C = DelegatingCanvas.field_a;
           StripedProgressWidget.field_y = DisplayNameSelectionPanel.field_H;
@@ -210,7 +210,7 @@ final class LoginNameValue {
     }
 
     final static void restoreRasterTarget(int param0) {
-        n var1 = (n) (IsaacRandom.field_g.removeLast((byte) 60));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (IsaacRandom.field_g.removeLast((byte) 60));
         if (var1 != null) {
           SoftwareRasterizer.setRasterBuffer(var1.field_g, var1.field_k, var1.field_h);
           SoftwareRasterizer.setClip(var1.field_l, var1.field_j, var1.field_i, var1.field_n);

@@ -107,7 +107,7 @@ final class hf {
             if (ih.field_X == 2) {
               AccountRequestState.field_a = new BufferedSocket((java.net.Socket) (DiskArchiveRequest.field_q.result), RichTextWidget.field_G);
               var2 = new PacketBuffer(13);
-              AppletShell.a(pe.field_c, 6, AccountRequestState.field_e, var2, fi.field_c);
+              AppletShell.a(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, fi.field_c);
               var2.writeByte(15, (byte) 98);
               var2.writeInt(Bzip2State.field_s, (byte) 40);
               AccountRequestState.field_a.queueWrite(13, var2.payload, 0, 0);

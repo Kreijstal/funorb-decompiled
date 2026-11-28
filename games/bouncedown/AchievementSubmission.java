@@ -45,7 +45,7 @@ final class AchievementSubmission extends IntrusiveNode {
             SoundCache.a(param0, 0);
             return;
           }
-          of.a(false, param1, (byte) -48);
+          MenuOverlay.drawMenuOverlay(false, param1, (byte) -48);
           LayeredButtonRenderer.paintRasterToCanvas(param0, 0, 0, -25971);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -12,13 +12,13 @@ final class rk {
         RuntimeException var2 = null;
         var3 = Bounce.field_N;
         try {
-          var5 = (LeaderboardSubmission) (of.field_b.beginForward((byte) -105));
+          var5 = (LeaderboardSubmission) (MenuOverlay.field_b.beginForward((byte) -105));
           if (param1 != -29) {
             return;
           }
           while (var5 != null) {
             mi.writeLeaderboardSubmissionPacket(param0, -115, var5);
-            var5 = (LeaderboardSubmission) (of.field_b.nextForward((byte) -18));
+            var5 = (LeaderboardSubmission) (MenuOverlay.field_b.nextForward((byte) -18));
           }
           var4 = (LeaderboardQuery) (LoginCredentialsFactory.field_f.beginForward((byte) -58));
           while (var4 != null) {
@@ -142,7 +142,7 @@ final class rk {
           RichTextWidget.field_G = param6;
           AccountRequestState.field_e = param0;
           fi.field_c = param5;
-          pe.field_c = param1;
+          LeaderboardQueries.field_c = param1;
           Bzip2State.field_s = param7;
           fk.field_d = param8;
           SocketArchiveNetworkClient.field_p = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

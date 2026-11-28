@@ -328,7 +328,7 @@ final class BufferedRandomAccessFile {
           if (param2 == 255) {
             stackIn_11_0 = 5579;
             stackIn_12_1 = !(13 <= cg.field_a);
-            LoginPanel.field_L = r.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
+            LoginPanel.field_L = LinkTextStyle.createAccountSuccessResult(stackIn_11_0, stackIn_12_1);
           } else {
             if (param2 >= 100 &&
               param2 <= 105) {

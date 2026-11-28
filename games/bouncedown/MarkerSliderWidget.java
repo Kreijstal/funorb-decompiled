@@ -250,7 +250,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
               fieldTemp$0 = bi.field_g;
               bi.field_g = bi.field_g + 1;
               var5.field_mb = fieldTemp$0;
-              wg.field_v.addLast(1, var5);
+              PasswordFieldStyle.field_v.addLast(1, var5);
             }
             var5.field_ob = var4_ref_String;
             return;

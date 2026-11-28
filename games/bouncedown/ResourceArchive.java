@@ -195,7 +195,7 @@ final class ResourceArchive {
         if (0 > param0 ||
           this.field_l.field_c.length <= param0 ||
           0 == this.field_l.field_c[param0]) {
-          if (pe.field_e) {
+          if (LeaderboardQueries.field_e) {
             throw new IllegalArgumentException(Integer.toString(param0));
           }
           return false;
@@ -272,7 +272,7 @@ final class ResourceArchive {
           0 > param1 ||
           this.field_l.field_c.length <= param0 ||
           param1 >= this.field_l.field_c[param0]) {
-          if (pe.field_e) {
+          if (LeaderboardQueries.field_e) {
             throw new IllegalArgumentException(param0 + " " + param1);
           }
           return false;

@@ -61,7 +61,7 @@ final class b {
               if (var6_int == 0) {
                 pj.field_a = qf.field_a;
               } else {
-                pe.field_d = -1;
+                LeaderboardQueries.field_d = -1;
                 wa.field_d = var6_int;
                 pj.field_a = WeightedCacheEntry.field_q;
               }
@@ -84,7 +84,7 @@ final class b {
               if (var6_intLifetime1 != 0 &&
                 1 != var6_intLifetime1) {
                 if (var6_intLifetime1 != 8) {
-                  pe.field_d = -1;
+                  LeaderboardQueries.field_d = -1;
                   pj.field_a = WeightedCacheEntry.field_q;
                   decompiledFrameRemainder0 = false;
                 }
@@ -97,7 +97,7 @@ final class b {
               }
               if (decompiledFrameRemainder0) {
                 pj.field_a = Platform.field_e;
-                pe.field_d = -1;
+                LeaderboardQueries.field_d = -1;
               }
             }
             if (Platform.field_e == pj.field_a &&
@@ -119,7 +119,7 @@ final class b {
                 if (!hf.field_b) {
                 }
               }
-              if (tc.field_t) {
+              if (TextFieldStyle.field_t) {
                 jc.field_g.readUnsignedByte((byte) -122);
                 jc.field_g.readUnsignedByte((byte) -108);
                 jc.field_g.readInt(-3);
@@ -164,11 +164,11 @@ final class b {
               if (TextHotspotBounds.field_m > 0) {
                 EditableTextField.field_B = true;
               }
-              ReflectionCheck.field_p.setCipherSeed(tc.field_r, 126);
+              ReflectionCheck.field_p.setCipherSeed(TextFieldStyle.field_r, 126);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                tc.field_r[var8Lifetime1] = tc.field_r[var8Lifetime1] + 50;
+                TextFieldStyle.field_r[var8Lifetime1] = TextFieldStyle.field_r[var8Lifetime1] + 50;
               }
-              jc.field_g.setCipherSeed(tc.field_r, 98);
+              jc.field_g.setCipherSeed(TextFieldStyle.field_r, 98);
               stackIn_74_0 = wa.field_d;
               return stackIn_74_0;
             }

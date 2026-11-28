@@ -44,7 +44,7 @@ final class ej {
           }
           stackIn_8_0 = 5579;
           stackIn_9_1 = !(13 <= cg.field_a);
-          SocketConnector.field_c = r.createAccountSuccessResult(stackIn_8_0, stackIn_9_1);
+          SocketConnector.field_c = LinkTextStyle.createAccountSuccessResult(stackIn_8_0, stackIn_9_1);
           var6 = (String[]) null;
           NineSliceSprite.updateNameSuggestions((byte) -29, (String[]) null);
           return;

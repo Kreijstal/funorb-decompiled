@@ -189,15 +189,15 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_E.setFieldValidator(new AccountNameAvailabilityValidator(this.field_E), true);
         this.field_z.field_y = false;
         this.field_z.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
-        this.field_D.field_j = (WidgetRenderer) ((Object) new r());
-        this.field_E.field_j = (WidgetRenderer) ((Object) new tc(10000536));
+        this.field_D.field_j = (WidgetRenderer) ((Object) new LinkTextStyle());
+        this.field_E.field_j = (WidgetRenderer) ((Object) new TextFieldStyle(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
         var2.setBounds(50, 80, 270, 20, var3);
         var3 += 50;
         this.addChild(var2, true);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(74, Platform.field_i, 170, pe.field_b, var3, this.field_E));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(74, Platform.field_i, 170, LeaderboardQueries.field_b, var3, this.field_E));
         this.field_z.setBounds(40, 80, var5, 496 - var5 >> 1, var3);
         this.field_D.setBounds(40, 80, 60, 3 + var4, 15 + var3);
         this.field_D.field_n = (WidgetEventListener) (this);

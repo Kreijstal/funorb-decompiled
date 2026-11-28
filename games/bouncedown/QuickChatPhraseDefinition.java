@@ -224,7 +224,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         if (param0 != 32768) {
           field_r = (IntrusiveDeque) null;
         }
-        return new LoginNameValue(bb.a(param0 - 32880), DebouncedFieldValidator.shouldSendCurrentLoginName((byte) 112));
+        return new LoginNameValue(AchievementDescriptions.getLoginNameForAccountFlow(param0 - 32880), DebouncedFieldValidator.shouldSendCurrentLoginName((byte) 112));
     }
 
     public static void clearStaticResources(byte param0) {

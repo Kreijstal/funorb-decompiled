@@ -175,11 +175,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var7 = "(" + SingleChildWidgetContainer.field_z + " " + SoundCache.field_f + " " + DebouncedFieldValidator.field_b + ") " + wa.field_d;
         var1 = var7;
         if (param0 <= -104) {
-          if (pe.field_d <= 0) {
+          if (LeaderboardQueries.field_d <= 0) {
             return var1;
           }
           var1 = var7 + ":";
-          for (var2 = 0; pe.field_d > var2; var2++) {
+          for (var2 = 0; LeaderboardQueries.field_d > var2; var2++) {
             var18 = var1 + ' ';
             var3 = jc.field_g.payload[var2] & 255;
             var4 = var3 >> 4;
@@ -201,11 +201,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         var6 = (ResourceArchive) null;
         ValidationStatusIcon.loadIndexedSpriteFrames(-118, -34, (ResourceArchive) null, (byte) -39);
-        if (pe.field_d <= 0) {
+        if (LeaderboardQueries.field_d <= 0) {
           return var1;
         }
         var1Lifetime1 = var7 + ":";
-        for (var2Lifetime1 = 0; pe.field_d > var2Lifetime1; var2Lifetime1++) {
+        for (var2Lifetime1 = 0; LeaderboardQueries.field_d > var2Lifetime1; var2Lifetime1++) {
           var16 = var1Lifetime1 + ' ';
           var3Lifetime1 = jc.field_g.payload[var2Lifetime1] & 255;
           var4Lifetime1 = var3Lifetime1 >> 4;
@@ -349,7 +349,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return null;
           }
           var4_int = 112 % ((param3 - 31) / 34);
-          stackIn_4_0 = pe.b(0);
+          stackIn_4_0 = LeaderboardQueries.createIndexedSpritesFromDecodedSheet(0);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class tc extends DefaultTextWidgetRenderer {
+class TextFieldStyle extends DefaultTextWidgetRenderer {
     static IndexedSprite[] field_s;
     static boolean field_t;
     static String field_q;
     static int[] field_r;
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void openQuitPage(java.applet.Applet param0, int param1) {
         try {
           java.net.URL var2 = null;
           RuntimeException var2_ref = null;
@@ -28,7 +28,7 @@ class tc extends DefaultTextWidgetRenderer {
             if (param1 == 6091) {
               return;
             }
-            tc.clearStaticReferences(true);
+            TextFieldStyle.clearStaticReferences(true);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -49,7 +49,7 @@ class tc extends DefaultTextWidgetRenderer {
         }
     }
 
-    tc(int param0) {
+    TextFieldStyle(int param0) {
         this(FrameTimer.field_a, param0);
     }
 
@@ -64,7 +64,7 @@ class tc extends DefaultTextWidgetRenderer {
         field_r = null;
     }
 
-    tc(BitmapFont param0, int param1) {
+    TextFieldStyle(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_s, -1, 2147483647, false);
     }
 

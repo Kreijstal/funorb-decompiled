@@ -228,8 +228,8 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           var5 = ToggleButton.loadIndexedSpritesByName("screen_options", param0, (byte) 124, "commonui");
           FullscreenStatusDialog.field_R = new IndexedSprite[4];
           ClientException.field_d = new IndexedSprite[4];
-          tc.field_s = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ClientException.field_d, tc.field_s, FullscreenStatusDialog.field_R};
+          TextFieldStyle.field_s = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ClientException.field_d, TextFieldStyle.field_s, FullscreenStatusDialog.field_R};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

@@ -14,9 +14,9 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_u != 0 &&
-            this.field_u != n.field_m) {
+            this.field_u != RasterStateSnapshot.field_m) {
             if (this.containsPointer(DialogMessagePane.field_C, 0, param2, param1, StripedProgressWidget.field_y) &&
-              n.field_m == 0) {
+              RasterStateSnapshot.field_m == 0) {
               this.activateFromInput(StripedProgressWidget.field_y - param2, DialogMessagePane.field_C - param1, (byte) -127, this.field_u);
             }
             this.pointerReleased(StripedProgressWidget.field_y, param1, param3, param2, 34, DialogMessagePane.field_C);

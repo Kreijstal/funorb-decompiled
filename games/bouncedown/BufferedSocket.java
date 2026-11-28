@@ -351,7 +351,7 @@ final class BufferedSocket implements Runnable {
           var5 = (-SocketConnector.field_a + 250 << 8) / 50;
         }
         QuickChatPhraseCache.setSpriteRasterTarget(bi.field_j, 1);
-        qk.c();
+        SoftwareRasterViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         BufferedRandomAccessFile.renderClientLogo(0);
         if (var5 < 256) {

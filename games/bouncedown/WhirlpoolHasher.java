@@ -276,12 +276,12 @@ final class WhirlpoolHasher {
             }
             jc.field_g = new CipherPacketBuffer(param7);
             ReflectionCheck.field_p = new CipherPacketBuffer(param12);
-            tc.field_t = param2;
+            TextFieldStyle.field_t = param2;
             ArchiveProvider.field_b = param1;
             RichTextLayout.field_s = param3;
             pj.field_c = param11;
             nb.field_f = param4;
-            of.field_c = param13;
+            MenuOverlay.field_c = param13;
             fi.field_b = param9;
             wa.field_b = param8;
             cf.field_a = param10;

@@ -111,7 +111,7 @@ public final class Bounce extends GameClient {
           ResourceArchive.clearStaticReferences(false);
           ob.clearStaticReferences(640);
           PacketBuffer.clearStaticReferences((byte) -127);
-          of.clearStaticReferences(true);
+          MenuOverlay.clearStaticReferences(true);
           dk.clearStaticReferences(true);
           je.a(-23556);
           mc.clearStaticReferences((byte) 47);
@@ -121,7 +121,7 @@ public final class Bounce extends GameClient {
           ChatMessage.clearStaticReferences(37);
           va.resetStaticState(2);
           ej.clearStaticReferences(-64);
-          bb.clearStaticReferences((byte) 25);
+          AchievementDescriptions.clearStaticReferences((byte) 25);
           pg.clearStaticReferences(false);
           FrameTimer.clearStaticReferences((byte) -112);
           AwtRasterBuffer.clearStaticReferences(-10);
@@ -197,7 +197,7 @@ public final class Bounce extends GameClient {
           cf.clearStaticReferences(1);
           FullscreenStatusDialog.releaseDeclaredStaticReferences((byte) -102);
           il.clearStaticReferences((byte) 126);
-          qk.clearStaticReferences();
+          SoftwareRasterViewport.clearStaticReferences();
           ig.clearStaticReferences(1);
           a.clearStaticReferences(249);
           LogoMesh.clearStaticReferences(-19800);
@@ -208,7 +208,7 @@ public final class Bounce extends GameClient {
           BouncedownClientSupport.clearStaticReferences(true);
           SlimeCollisionSupport.clearStaticReferences((byte) -86);
           ge.clearStaticReferences(-120);
-          pe.clearStaticReferences(0);
+          LeaderboardQueries.clearStaticReferences(0);
           ih.clearDeclaredStaticReferences((byte) -58);
           DualLinkNodeHashTable.clearStaticReferences(true);
           DelegatingCanvas.clearStaticReferences((byte) -83);
@@ -280,9 +280,9 @@ public final class Bounce extends GameClient {
           w.resetStaticState(62771140);
           qa.a(19108);
           SpriteButtonStyle.clearStaticReferences(-1);
-          r.clearStaticReferences((byte) 51);
-          tc.clearStaticReferences(false);
-          wg.clearStaticReferences(13922);
+          LinkTextStyle.clearStaticReferences((byte) 51);
+          TextFieldStyle.clearStaticReferences(false);
+          PasswordFieldStyle.clearStaticReferences(13922);
           pj.clearStaticReferences(-4);
           AlphaWidgetContainer.clearStaticReferences(-32572);
           SocialListEntry.clearSocialListSharedReferences(4);
@@ -614,7 +614,7 @@ public final class Bounce extends GameClient {
             }
             if (MusicPatchPcmStream.field_o != null &&
               MusicPatch.field_j == -1) {
-              if (n.field_m == 0) {
+              if (RasterStateSnapshot.field_m == 0) {
                 if (lh.field_f == 98) {
                   MusicPatchPcmStream.field_o.moveKeyboardSelection(-1, 12011);
                 }
@@ -970,7 +970,7 @@ public final class Bounce extends GameClient {
                       DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
-                    tc.a(DiskCacheWorker.b(param0 ^ 37), 6091);
+                    TextFieldStyle.openQuitPage(DiskCacheWorker.b(param0 ^ 37), 6091);
                     if ((var3 != 0) &&
                       (null != DialWidgetRenderer.field_f)) {
                       ContentTransitionDialog.a(DialWidgetRenderer.field_f, (byte) 121);
@@ -1373,7 +1373,7 @@ public final class Bounce extends GameClient {
           DualLinkNode.field_h = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 108, "achievements");
           cf.field_c = nc.a("unachieved", DelayedIncomingPacket.field_j, "basic", 0);
           nc.a("orbcoin", DelayedIncomingPacket.field_j, "basic", 0);
-          pe.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "wins");
+          LeaderboardQueries.field_a = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) 114, "wins");
           mc.field_b = SectorCacheStore.loadNamedSpriteFrames(ub.field_a, "", (byte) -94, "draw");
           nc.a("instructions", ub.field_a, "", 0);
           nc.a("highscorebutton", ub.field_a, "", 0);
@@ -1438,7 +1438,7 @@ public final class Bounce extends GameClient {
             !SpriteButtonStyle.isOfflineMode(767564065)) {
             ValidatedTextField.field_O = param1;
             qc.field_a = ViewportSizingController.queueLeaderboardSubmission(new int[]{param1}, l.field_c, DefaultTextWidgetRenderer.field_e, ViewportControllerSupport.field_a, StandardContentDialog.field_cb, 3, 13, 65522, (byte) 98);
-            pe.field_f = pe.a(3, 10, 1, -16947, 13);
+            LeaderboardQueries.field_f = LeaderboardQueries.getOrQueueLeaderboardQuery(3, 10, 1, -16947, 13);
           }
           if (SpriteButtonStyle.isOfflineMode(767564065)) {
             qf.field_b = 0;
@@ -1748,7 +1748,7 @@ public final class Bounce extends GameClient {
               LogoMesh.field_q == 1 ||
               LogoMesh.field_q == 2) {
               var5_int = wj.field_e / 5 % 5 + LogoMesh.field_q * 6;
-              pe.field_a[var5_int].b(320, 0, -741572379, 128, 240);
+              LeaderboardQueries.field_a[var5_int].b(320, 0, -741572379, 128, 240);
             }
             if (LogoMesh.field_q == 3) {
               var5_int = wj.field_e / 20 % 8;
@@ -1861,7 +1861,7 @@ public final class Bounce extends GameClient {
               var8 = var6.field_F + var6.field_x + 4;
               SoftwareRasterizer.fillRectangle(112, 190, 416, 64 + 5 * var8 + 20, 0);
               LoginNameValue.drawNineSlice(84 + (5 * var8 + 6), 187, ig.field_d, (byte) -94, 422, 109);
-              var6.drawCentred(tc.field_q, 320, var7Lifetime2, 16777088, -1);
+              var6.drawCentred(TextFieldStyle.field_q, 320, var7Lifetime2, 16777088, -1);
               stackIn_320_0 = var6;
               stackIn_320_1 = param0 ^ 0;
               stackIn_320_2 = false;

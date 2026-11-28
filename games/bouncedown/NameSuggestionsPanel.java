@@ -164,7 +164,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        r var4 = null;
+        LinkTextStyle var4 = null;
         int var6 = 0;
         var6 = Bounce.field_N;
         try {
@@ -179,7 +179,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_D[var4_int] = qa.a((CharSequence) ((Object) param1[var4_int]), true).replace(' ', ' ');
             }
-            var4 = new r(FrameTimer.field_a, 0, 1);
+            var4 = new LinkTextStyle(FrameTimer.field_a, 0, 1);
             this.field_z = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_z[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));

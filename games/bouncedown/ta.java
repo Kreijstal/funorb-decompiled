@@ -16,7 +16,7 @@ final class ta {
         try {
           var1 = new RgbSprite(540, 140);
           QuickChatPhraseCache.setSpriteRasterTarget(var1, param0 + 1);
-          qk.c();
+          SoftwareRasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           SocketConnector.field_a = 0;
           BufferedRandomAccessFile.renderClientLogo(param0);
@@ -131,9 +131,9 @@ final class ta {
               var11 = var13;
               var6 = var11;
               if (var3 != 1) {
-                var7 = wg.field_u;
+                var7 = PasswordFieldStyle.field_u;
                 synchronized (var7) {
-                  wg.field_u.decompress(var9, var13, (byte) 115);
+                  PasswordFieldStyle.field_u.decompress(var9, var13, (byte) 115);
                 }
               } else {
                 Bzip2Decompressor.decompress(var13, var5, param1, var4, 9);

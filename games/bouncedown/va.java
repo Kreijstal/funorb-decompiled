@@ -24,22 +24,22 @@ final class va {
     }
 
     final static boolean b(int param0) {
-        if (pe.field_d == -1) {
+        if (LeaderboardQueries.field_d == -1) {
           if (!IsaacRandom.pollIncomingPacketBytes(1, 3)) {
             return false;
           }
-          pe.field_d = jc.field_g.readUnsignedByte((byte) -106);
+          LeaderboardQueries.field_d = jc.field_g.readUnsignedByte((byte) -106);
           jc.field_g.position = 0;
         }
-        if (param0 == ~pe.field_d) {
+        if (param0 == ~LeaderboardQueries.field_d) {
           if (IsaacRandom.pollIncomingPacketBytes(2, param0 ^ 2)) {
-            pe.field_d = jc.field_g.readUnsignedShort(-1640531527);
+            LeaderboardQueries.field_d = jc.field_g.readUnsignedShort(-1640531527);
             jc.field_g.position = 0;
-            return IsaacRandom.pollIncomingPacketBytes(pe.field_d, 3);
+            return IsaacRandom.pollIncomingPacketBytes(LeaderboardQueries.field_d, 3);
           }
           return false;
         }
-        return IsaacRandom.pollIncomingPacketBytes(pe.field_d, 3);
+        return IsaacRandom.pollIncomingPacketBytes(LeaderboardQueries.field_d, 3);
     }
 
     final static void a(int param0) {

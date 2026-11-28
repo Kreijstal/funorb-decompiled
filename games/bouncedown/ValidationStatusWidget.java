@@ -107,9 +107,9 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var4_ref_j != null &&
               var4_ref_j.field_h < var2_long) {
               var4_ref_j.unlink(2);
-              pe.field_d = var4_ref_j.field_i.length;
+              LeaderboardQueries.field_d = var4_ref_j.field_i.length;
               jc.field_g.position = 0;
-              for (var5_int = 0; pe.field_d > var5_int; var5_int++) {
+              for (var5_int = 0; LeaderboardQueries.field_d > var5_int; var5_int++) {
                 jc.field_g.payload[var5_int] = var4_ref_j.field_i[var5_int];
               }
               SingleChildWidgetContainer.field_z = SoundCache.field_f;
@@ -130,7 +130,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
               TextLineMetrics.field_c = jc.field_g.readCipheredByte((byte) 43);
               jc.field_g.position = 0;
-              pe.field_d = param1[TextLineMetrics.field_c];
+              LeaderboardQueries.field_d = param1[TextLineMetrics.field_c];
             }
             if (!va.b(1)) {
               return false;
@@ -150,8 +150,8 @@ final class ValidationStatusWidget extends RichTextWidget {
                 var4 = 0;
               }
             }
-            var5 = new DelayedIncomingPacket((long)var4 + var2_long, TextLineMetrics.field_c, new byte[pe.field_d]);
-            for (var6 = 0; var6 < pe.field_d; var6++) {
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, TextLineMetrics.field_c, new byte[LeaderboardQueries.field_d]);
+            for (var6 = 0; var6 < LeaderboardQueries.field_d; var6++) {
               var5.field_i[var6] = jc.field_g.payload[var6];
             }
             ih.field_w.addLast(1, var5);

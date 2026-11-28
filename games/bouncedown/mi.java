@@ -38,7 +38,7 @@ final class mi {
             var5 = (LeaderboardSubmission) null;
             mi.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
             if (0 == SectorCacheStore.field_e &&
-              n.field_m == 0) {
+              RasterStateSnapshot.field_m == 0) {
               this.field_i = 0;
             }
             if (this.field_i != 0) {
@@ -64,7 +64,7 @@ final class mi {
             return;
           }
           if (0 == SectorCacheStore.field_e &&
-            n.field_m == 0) {
+            RasterStateSnapshot.field_m == 0) {
             this.field_i = 0;
             if (this.field_i != 0) {
               return;
@@ -120,12 +120,12 @@ final class mi {
           }
           return;
         }
-        if (n.field_m == 0) {
+        if (RasterStateSnapshot.field_m == 0) {
           if (param2 != -798) {
             var5Lifetime1 = (LeaderboardSubmission) null;
             mi.writeLeaderboardSubmissionPacket(-29, -13, (LeaderboardSubmission) null);
             if (0 == SectorCacheStore.field_e &&
-              n.field_m == 0) {
+              RasterStateSnapshot.field_m == 0) {
               this.field_i = 0;
             }
             if (this.field_i != 0) {
@@ -151,7 +151,7 @@ final class mi {
             return;
           }
           if (0 == SectorCacheStore.field_e &&
-            n.field_m == 0) {
+            RasterStateSnapshot.field_m == 0) {
             this.field_i = 0;
             if (this.field_i != 0) {
               return;
@@ -213,7 +213,7 @@ final class mi {
         this.field_d = this.field_d - 1;
         if (param2 == -798) {
           if (0 == SectorCacheStore.field_e &&
-            n.field_m == 0) {
+            RasterStateSnapshot.field_m == 0) {
             this.field_i = 0;
             if (this.field_i != 0) {
               return;
@@ -296,7 +296,7 @@ final class mi {
           }
           return;
         }
-        if (n.field_m != 0) {
+        if (RasterStateSnapshot.field_m != 0) {
           if (this.field_i != 0) {
             return;
           }

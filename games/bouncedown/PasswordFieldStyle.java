@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wg extends tc {
+final class PasswordFieldStyle extends TextFieldStyle {
     static GzipDecompressor field_u;
     static IntrusiveDeque field_v;
 
-    wg(int param0) {
+    PasswordFieldStyle(int param0) {
         this(FrameTimer.field_a, param0);
     }
 
@@ -36,9 +36,9 @@ final class wg extends tc {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean hasActiveGameConnection(boolean param0) {
         if (!param0) {
-          wg.b(false);
+          PasswordFieldStyle.hasActiveGameConnection(false);
           if (NodeHashTableIterator.field_a == null) {
             return false;
           }
@@ -64,7 +64,7 @@ final class wg extends tc {
         }
     }
 
-    private wg(BitmapFont param0, int param1) {
+    private PasswordFieldStyle(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

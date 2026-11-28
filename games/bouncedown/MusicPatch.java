@@ -25,7 +25,7 @@ final class MusicPatch extends IntrusiveNode {
         int var1_intLifetime1;
         var4 = Bounce.field_N;
         try {
-          qk.c();
+          SoftwareRasterViewport.syncRasterClip();
           GameClient.field_s = 11;
           if (param0 != 255) {
             field_g = 35;

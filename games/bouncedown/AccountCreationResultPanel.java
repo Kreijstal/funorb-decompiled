@@ -120,7 +120,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(ta.field_e, 11, (byte) 114);
                 var5.addActionButton(SoundCache.field_g, 17, (byte) 85);
               } else {
-                var5.addActionButton(pe.field_h, -1, (byte) 124);
+                var5.addActionButton(LeaderboardQueries.field_h, -1, (byte) 124);
               }
             }
             if (param2.statusCode == 3) {

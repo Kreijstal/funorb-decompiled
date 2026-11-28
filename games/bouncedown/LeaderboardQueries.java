@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe {
+final class LeaderboardQueries {
     static int field_c;
     static RgbSprite[] field_a;
     static boolean field_e;
@@ -11,7 +11,7 @@ final class pe {
     static String field_b;
     static String field_g;
 
-    final static LeaderboardQuery a(int param0, int param1, int param2, int param3, int param4) {
+    final static LeaderboardQuery getOrQueueLeaderboardQuery(int param0, int param1, int param2, int param3, int param4) {
         int var6 = Bounce.field_N;
         LeaderboardQuery var5 = (LeaderboardQuery) (LoginCredentialsFactory.field_f.beginForward((byte) -50));
         while (var5 != null) {
@@ -41,12 +41,12 @@ final class pe {
           field_a = null;
           return;
         }
-        pe.clearStaticReferences(49);
+        LeaderboardQueries.clearStaticReferences(49);
         field_g = null;
         field_a = null;
     }
 
-    final static IndexedSprite[] b(int param0) {
+    final static IndexedSprite[] createIndexedSpritesFromDecodedSheet(int param0) {
         int var2 = 0;
         int var3 = Bounce.field_N;
         IndexedSprite[] var1 = new IndexedSprite[EmailFormatValidator.field_p];

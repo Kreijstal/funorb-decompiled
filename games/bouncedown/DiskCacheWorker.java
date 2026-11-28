@@ -226,10 +226,10 @@ final class DiskCacheWorker implements Runnable {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort(-1640531527);
             var4 = var27.readLong((byte) -121);
-            var6 = (LeaderboardSubmission) (of.field_b.beginForward((byte) -92));
+            var6 = (LeaderboardSubmission) (MenuOverlay.field_b.beginForward((byte) -92));
             while (var6 != null) {
               if (var6.field_j != var3Lifetime1) {
-                var6 = (LeaderboardSubmission) (of.field_b.nextForward((byte) -42));
+                var6 = (LeaderboardSubmission) (MenuOverlay.field_b.nextForward((byte) -42));
                 continue;
               }
               break;

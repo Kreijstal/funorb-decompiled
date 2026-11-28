@@ -198,7 +198,7 @@ final class BoundedRandomAccessFile {
               DebouncedFieldValidator.field_b = stackIn_13_0;
               pj.field_a = ClientException.field_c;
               var5.position = 0;
-              AppletShell.a(fi.field_b, 6, cf.field_a, ReflectionCheck.field_p, of.field_c);
+              AppletShell.a(fi.field_b, 6, cf.field_a, ReflectionCheck.field_p, MenuOverlay.field_c);
               ByteArrayPoolSupport.a(-1, true);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

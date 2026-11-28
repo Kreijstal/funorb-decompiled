@@ -64,15 +64,15 @@ final class vf {
         int var6 = 0;
         String var7 = null;
         try {
-          tc.field_r[0] = ValidationStatusIcon.field_C.nextInt();
-          tc.field_r[1] = ValidationStatusIcon.field_C.nextInt();
-          tc.field_r[3] = (int)qa.field_i;
-          tc.field_r[2] = (int)(qa.field_i >> 32);
+          TextFieldStyle.field_r[0] = ValidationStatusIcon.field_C.nextInt();
+          TextFieldStyle.field_r[1] = ValidationStatusIcon.field_C.nextInt();
+          TextFieldStyle.field_r[3] = (int)qa.field_i;
+          TextFieldStyle.field_r[2] = (int)(qa.field_i >> 32);
           lb.field_g.position = 0;
-          lb.field_g.writeInt(tc.field_r[0], (byte) 48);
-          lb.field_g.writeInt(tc.field_r[1], (byte) -105);
-          lb.field_g.writeInt(tc.field_r[2], (byte) 74);
-          lb.field_g.writeInt(tc.field_r[3], (byte) 87);
+          lb.field_g.writeInt(TextFieldStyle.field_r[0], (byte) 48);
+          lb.field_g.writeInt(TextFieldStyle.field_r[1], (byte) -105);
+          lb.field_g.writeInt(TextFieldStyle.field_r[2], (byte) 74);
+          lb.field_g.writeInt(TextFieldStyle.field_r[3], (byte) 87);
           LoginCredentialType.writeClientRandomSeed(lb.field_g, (byte) 25);
           lb.field_g.writeShort(-750655096, param0);
           param1.writeToPacket(false, lb.field_g);
@@ -93,7 +93,7 @@ final class vf {
           if (EditableTextField.field_B) {
             var6 = var6 | 1;
           }
-          if (tc.field_t) {
+          if (TextFieldStyle.field_t) {
             var6 = var6 | 4;
           }
           if (param3) {

@@ -40,7 +40,7 @@ abstract class ArchiveProvider {
         DisplayNameSelectionPanel.l(8927);
         mc.a(-660);
         ReflectionCheck.closeClientCacheResources((byte) 48);
-        if (!wg.b(true)) {
+        if (!PasswordFieldStyle.hasActiveGameConnection(true)) {
           kc.a(param0);
           return;
         }

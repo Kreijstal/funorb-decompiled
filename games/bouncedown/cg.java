@@ -1138,7 +1138,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 123, "back");
                 if (null != var2) {
-                  pe.field_h = c.a(0, var2);
+                  LeaderboardQueries.field_h = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 103, "exitfullscreenmode");
                 if (null != var2) {
@@ -1390,7 +1390,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 102, "create_welcome");
                 if (var2 != null) {
-                  r.field_d = c.a(0, var2);
+                  LinkTextStyle.field_d = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 126, "create_u13_welcome");
                 if (null != var2) {
@@ -1406,7 +1406,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "create_displayname");
                 if (var2 != null) {
-                  pe.field_b = c.a(0, var2);
+                  LeaderboardQueries.field_b = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "create_password");
                 if (null != var2) {
@@ -2700,7 +2700,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "fs_focus");
                 if (var2 != null) {
-                  of.field_a = c.a(0, var2);
+                  MenuOverlay.field_a = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 102, "fs_focus_or_resolution");
                 if (null != var2) {
@@ -2708,7 +2708,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 103, "fs_timeout");
                 if (var2 != null) {
-                  pe.field_g = c.a(0, var2);
+                  LeaderboardQueries.field_g = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "fs_button_tryagain");
                 if (var2 != null) {
@@ -2764,15 +2764,15 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 104, "hs_mode_name,0");
                 if (null != var2) {
-                  of.field_d[0] = c.a(0, var2);
+                  MenuOverlay.field_d[0] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 93, "hs_mode_name,1");
                 if (var2 != null) {
-                  of.field_d[1] = c.a(0, var2);
+                  MenuOverlay.field_d[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "hs_mode_name,2");
                 if (null != var2) {
-                  of.field_d[2] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  MenuOverlay.field_d[2] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 110, "rating_mode_name,0");
                 if (null != var2) {
@@ -2851,7 +2851,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 100, "mustlogin1");
                 if (var2 != null) {
-                  tc.field_q = c.a(0, var2);
+                  TextFieldStyle.field_q = c.a(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "mustlogin2,1");
                 if (null != var2) {

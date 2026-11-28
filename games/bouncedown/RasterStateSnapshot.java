@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     int field_k;
     static int field_m;
     int field_h;
@@ -11,11 +11,11 @@ final class n extends IntrusiveNode {
     int[] field_g;
     int field_i;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
+    final void captureRasterState(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7) {
         try {
           if (param1 >= -65) {
             int[] var10 = (int[]) null;
-            this.a(-37, 3, 13, 1, -81, 124, 72, (int[]) null);
+            this.captureRasterState(-37, 3, 13, 1, -81, 124, 72, (int[]) null);
           }
           this.field_i = param0;
           this.field_l = param4;
@@ -29,7 +29,7 @@ final class n extends IntrusiveNode {
         }
     }
 
-    n() {
+    RasterStateSnapshot() {
     }
 
     static {

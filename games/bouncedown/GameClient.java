@@ -78,7 +78,7 @@ abstract class GameClient extends AppletShell {
                             RichTextWidget.a(param0 ^ 1, var3);
                           }
                         } else {
-                          DraggableWidgetContainer.a(jc.field_g, (byte) -125, pe.field_d, DebouncedFieldValidator.field_e);
+                          DraggableWidgetContainer.a(jc.field_g, (byte) -125, LeaderboardQueries.field_d, DebouncedFieldValidator.field_e);
                         }
                       } else {
                         this.readSessionCookieUpdate((byte) 101);
@@ -121,7 +121,7 @@ abstract class GameClient extends AppletShell {
     private final void i(byte param0) {
         int var2 = jc.field_g.readUnsignedByte((byte) -81);
         int var3 = (var2 & 1) != 0 ? 1 : 0;
-        int var4 = pe.field_d - 1;
+        int var4 = LeaderboardQueries.field_d - 1;
         byte[] var5 = new byte[var4];
         jc.field_g.readCipheredBytes(var4, 8, 0, var5);
         if (param0 <= 42) {
@@ -512,7 +512,7 @@ abstract class GameClient extends AppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = LeaderboardQuery.pollAccountCreation(bb.a(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
+            var5_intLifetime1 = LeaderboardQuery.pollAccountCreation(AchievementDescriptions.getLoginNameForAccountFlow(-102), pj.a((byte) 48), BoundedRandomAccessFile.getAccountAge(1), uf.a((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
             if (-1 != var5_intLifetime1) {
               BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
               bi.field_l = null;
@@ -553,7 +553,7 @@ abstract class GameClient extends AppletShell {
             }
           }
           if (var4 == 5) {
-            tc.a(DiskCacheWorker.b(0), 6091);
+            TextFieldStyle.openQuitPage(DiskCacheWorker.b(0), 6091);
           }
           if (var4 == 6 &&
             WhirlpoolHasher.field_e) {

@@ -55,15 +55,15 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         var42 = Bounce.field_N;
         try {
           if (param12 >= 0 &&
-            param13 < qk.field_g) {
+            param13 < SoftwareRasterViewport.field_g) {
             if (param11 < 0 &&
               param10 < 0 &&
               param3 < 0) {
               return;
             }
-            if (param11 >= qk.field_a &&
-              qk.field_a <= param10 &&
-              qk.field_a <= param3) {
+            if (param11 >= SoftwareRasterViewport.field_a &&
+              SoftwareRasterViewport.field_a <= param10 &&
+              SoftwareRasterViewport.field_a <= param3) {
               return;
             }
             var34 = -param13 + param12;
@@ -131,22 +131,22 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = qk.field_b[param13];
+                var36Lifetime2 = SoftwareRasterViewport.field_b[param13];
                 while (param7 > param13) {
                   var37 = var17_int >> 16;
-                  if (qk.field_a > var37) {
+                  if (SoftwareRasterViewport.field_a > var37) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (var38 == 0) {
                       if (var37 >= 0 &&
-                        qk.field_a > var37) {
+                        SoftwareRasterViewport.field_a > var37) {
                         ProxyAuthenticationRequiredException.a(var38, var36Lifetime2 + var37, var21, (byte) -72, 0, param1, 0, var29, var25, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
                       var40 = (var26 - var25) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (var37 + var38 >= qk.field_a) {
-                        var38 = -var37 + (qk.field_a - 1);
+                      if (var37 + var38 >= SoftwareRasterViewport.field_a) {
+                        var38 = -var37 + (SoftwareRasterViewport.field_a - 1);
                       }
                       if (var37 < 0) {
                         ProxyAuthenticationRequiredException.a(var38 + var37, var36Lifetime2, -(var37 * var39) + var21, (byte) -72, var39, param1, var41, -(var41 * var37) + var29, var25 - var37 * var40, var40);
@@ -156,7 +156,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                     }
                   }
                   param13++;
-                  if (param13 >= qk.field_g) {
+                  if (param13 >= SoftwareRasterViewport.field_g) {
                     return;
                   }
                   var17_int = var17_int + var19;
@@ -287,22 +287,22 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
               var30 = var30 + param13 * var32;
               param13 = 0;
             }
-            var35Lifetime1 = qk.field_b[param13];
+            var35Lifetime1 = SoftwareRasterViewport.field_b[param13];
             while (param13 < param12) {
               var36Lifetime1 = var17_int >> 16;
-              if (var36Lifetime1 < qk.field_a) {
+              if (var36Lifetime1 < SoftwareRasterViewport.field_a) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < qk.field_a) {
+                    var36Lifetime1 < SoftwareRasterViewport.field_a) {
                     ProxyAuthenticationRequiredException.a(var37Lifetime1, var36Lifetime1 + var35Lifetime1, var21, (byte) -72, 0, param1, 0, var29, var25, 0);
                   }
                 } else {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   var39Lifetime1 = (var26 - var25) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (qk.field_a <= var37Lifetime1 + var36Lifetime1) {
-                    var37Lifetime1 = -var36Lifetime1 + qk.field_a - 1;
+                  if (SoftwareRasterViewport.field_a <= var37Lifetime1 + var36Lifetime1) {
+                    var37Lifetime1 = -var36Lifetime1 + SoftwareRasterViewport.field_a - 1;
                   }
                   if (var36Lifetime1 < 0) {
                     ProxyAuthenticationRequiredException.a(var37Lifetime1 + var36Lifetime1, var35Lifetime1, -(var36Lifetime1 * var38Lifetime1) + var21, (byte) -72, var38Lifetime1, param1, var40Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var39Lifetime1);
@@ -312,7 +312,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
                 }
               }
               param13++;
-              if (qk.field_g <= param13) {
+              if (SoftwareRasterViewport.field_g <= param13) {
                 return;
               }
               var30 = var30 + var32;

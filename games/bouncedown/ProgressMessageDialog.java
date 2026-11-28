@@ -45,7 +45,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_eb) {
                 stackIn_11_1 = ContentTransitionDialog.field_W;
               } else {
-                stackIn_11_1 = pe.field_h;
+                stackIn_11_1 = LeaderboardQueries.field_h;
               }
               ((DialogMessagePane) (Object) stackIn_10_0).addActionButton(stackIn_11_1, -1, (byte) 93);
             }

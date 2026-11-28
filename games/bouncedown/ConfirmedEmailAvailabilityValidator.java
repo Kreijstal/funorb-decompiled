@@ -185,7 +185,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               kc.a((byte) 18);
               return;
             }
-            var5 = -var9.position + pe.field_d;
+            var5 = -var9.position + LeaderboardQueries.field_d;
             var11 = var4.field_h;
             var10 = var11;
             var6 = var10;

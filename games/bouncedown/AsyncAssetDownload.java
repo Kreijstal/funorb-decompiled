@@ -20,7 +20,7 @@ final class AsyncAssetDownload implements Runnable {
     static String field_m;
 
     final static void drawMenuOverlay(int param0, boolean param1) {
-        of.a(true, param1, (byte) 95);
+        MenuOverlay.drawMenuOverlay(true, param1, (byte) 95);
         int var2 = -40 / ((param0 - 64) / 51);
     }
 

@@ -21,13 +21,13 @@ final class wa {
     }
 
     final static void a(boolean param0) {
-        n var1 = null;
+        RasterStateSnapshot var1 = null;
         if (param0) {
-          var1 = (n) (GuestPlayConfirmationForm.field_B.removeLast((byte) 123));
+          var1 = (RasterStateSnapshot) (GuestPlayConfirmationForm.field_B.removeLast((byte) 123));
           if (var1 == null) {
-            var1 = new n();
+            var1 = new RasterStateSnapshot();
           }
-          var1.a(SoftwareRasterizer.field_b, -94, SoftwareRasterizer.field_k, SoftwareRasterizer.field_f, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d);
+          var1.captureRasterState(SoftwareRasterizer.field_b, -94, SoftwareRasterizer.field_k, SoftwareRasterizer.field_f, SoftwareRasterizer.field_g, SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d);
           IsaacRandom.field_g.addLast(1, var1);
           return;
         }

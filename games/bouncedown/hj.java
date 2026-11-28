@@ -76,11 +76,11 @@ final class hj {
               }
               if (!stackIn_14_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {
-                var12Lifetime1 = r.field_c[var9];
+                var12Lifetime1 = LinkTextStyle.field_c[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = r.field_c[var10];
+                  var13Lifetime1 = LinkTextStyle.field_c[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = r.field_c[var11];
+                    var14 = LinkTextStyle.field_c[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
                       stackIn_33_0 = ja.field_c.length;
@@ -166,7 +166,7 @@ final class hj {
           if (param0 != 24777) {
             hj.bucketVisibleFacesByDepthWithIntGuard(false, -24, (LogoMesh) null, 13, 72);
           }
-          stackIn_4_0 = -bb.field_b + TextHotspotBounds.field_p;
+          stackIn_4_0 = -AchievementDescriptions.field_b + TextHotspotBounds.field_p;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -251,11 +251,11 @@ final class hj {
               }
               if (!stackIn_14_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {
-                var12Lifetime1 = r.field_c[var9];
+                var12Lifetime1 = LinkTextStyle.field_c[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = r.field_c[var10];
+                  var13Lifetime1 = LinkTextStyle.field_c[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = r.field_c[var11];
+                    var14 = LinkTextStyle.field_c[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
                       stackIn_33_0 = ja.field_c.length;

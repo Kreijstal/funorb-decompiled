@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class AchievementDescriptions {
     static int field_b;
     static String[] field_a;
 
-    final static String a(int param0) {
+    final static String getLoginNameForAccountFlow(int param0) {
         if (param0 > -97) {
           return (String) null;
         }

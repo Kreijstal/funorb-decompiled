@@ -216,7 +216,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_B) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = pe.field_h;
+              stackIn_18_3 = LeaderboardQueries.field_h;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
@@ -227,8 +227,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_H = new InteractiveWidget(ResourceArchive.field_m, (WidgetEventListener) (this));
             }
           }
-          this.field_I.field_j = (WidgetRenderer) ((Object) new tc(10000536));
-          this.field_z.field_j = (WidgetRenderer) ((Object) new wg(10000536));
+          this.field_I.field_j = (WidgetRenderer) ((Object) new TextFieldStyle(10000536));
+          this.field_z.field_j = (WidgetRenderer) ((Object) new PasswordFieldStyle(10000536));
           var6 = new SpriteButtonStyle();
           this.field_D.field_j = (WidgetRenderer) ((Object) var6);
           if (null != this.field_K) {
@@ -245,10 +245,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_K.field_q = mi.field_e;
           } else {
             if (!this.field_B) {
-              this.field_K.field_j = (WidgetRenderer) ((Object) new r());
+              this.field_K.field_j = (WidgetRenderer) ((Object) new LinkTextStyle());
             } else {
               this.field_K.field_q = KeyboardInputHandler.field_a;
-              this.field_K.field_j = (WidgetRenderer) ((Object) new r());
+              this.field_K.field_j = (WidgetRenderer) ((Object) new LinkTextStyle());
             }
           }
           this.field_i = 15;

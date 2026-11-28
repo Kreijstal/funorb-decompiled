@@ -24,11 +24,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (nb.field_c != param1) {
             if (param1 != FullscreenFocusCanvas.field_c) {
               if (param1 == LogoMesh.field_a) {
-                var3 = pe.field_g;
+                var3 = LeaderboardQueries.field_g;
                 this.field_m = this.field_m + 30;
               }
             } else {
-              var3 = of.field_a;
+              var3 = MenuOverlay.field_a;
               this.field_m = this.field_m + 10;
               if (LoginCredentials.shouldShowFullscreenFocusAdvice(113)) {
                 var3 = GuestPlayConfirmationForm.field_E;

@@ -124,15 +124,15 @@ final class LayeredWidgetStyle {
         var19 = Bounce.field_N;
         try {
           if (param3 >= 0 &&
-            param2 < qk.field_g) {
+            param2 < SoftwareRasterViewport.field_g) {
             if (param8 < 0 &&
               0 > param0 &&
               param4 < 0) {
               return;
             }
-            if (param8 >= qk.field_a &&
-              param0 >= qk.field_a &&
-              param4 >= qk.field_a) {
+            if (param8 >= SoftwareRasterViewport.field_a &&
+              param0 >= SoftwareRasterViewport.field_a &&
+              param4 >= SoftwareRasterViewport.field_a) {
               return;
             }
             var14 = param3 - param2;
@@ -194,14 +194,14 @@ final class LayeredWidgetStyle {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = qk.field_b[param2];
+                var16Lifetime2 = SoftwareRasterViewport.field_b[param2];
                 while (param1 > param2) {
                   var17 = var9_int >> 16;
-                  if (qk.field_a > var17) {
+                  if (SoftwareRasterViewport.field_a > var17) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 != 0) {
-                      if (qk.field_a <= var17 + var18) {
-                        var18 = -1 + (qk.field_a - var17);
+                      if (SoftwareRasterViewport.field_a <= var17 + var18) {
+                        var18 = -1 + (SoftwareRasterViewport.field_a - var17);
                       }
                       if (var17 >= 0) {
                         ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var18, var17 + var16Lifetime2, param5);
@@ -210,13 +210,13 @@ final class LayeredWidgetStyle {
                       }
                     } else {
                       if (var17 >= 0 &&
-                        qk.field_a > var17) {
+                        SoftwareRasterViewport.field_a > var17) {
                         ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var18, var16Lifetime2 + var17, param5);
                       }
                     }
                   }
                   param2++;
-                  if (param2 >= qk.field_g) {
+                  if (param2 >= SoftwareRasterViewport.field_g) {
                     return;
                   }
                   var10 = var10 + var12;
@@ -249,19 +249,19 @@ final class LayeredWidgetStyle {
               var9_int = var9_int + var11 * param2;
               param2 = 0;
             }
-            var15Lifetime1 = qk.field_b[param2];
+            var15Lifetime1 = SoftwareRasterViewport.field_b[param2];
             while (param3 > param2) {
               var16Lifetime1 = var9_int >> 16;
-              if (qk.field_a > var16Lifetime1) {
+              if (SoftwareRasterViewport.field_a > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    qk.field_a > var16Lifetime1) {
+                    SoftwareRasterViewport.field_a > var16Lifetime1) {
                     ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param5);
                   }
                 } else {
-                  if (qk.field_a <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = -1 + qk.field_a - var16Lifetime1;
+                  if (SoftwareRasterViewport.field_a <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = -1 + SoftwareRasterViewport.field_a - var16Lifetime1;
                   }
                   if (var16Lifetime1 < 0) {
                     ValidationStatusIcon.blendHalfOpacitySpan(param6, 2, var17Lifetime1 + var16Lifetime1, var15Lifetime1, param5);
@@ -271,7 +271,7 @@ final class LayeredWidgetStyle {
                 }
               }
               param2++;
-              if (param2 >= qk.field_g) {
+              if (param2 >= SoftwareRasterViewport.field_g) {
                 return;
               }
               var9_int = var9_int + var11;

@@ -4,29 +4,29 @@
 import java.io.*;
 import java.util.*;
 
-public class kd {
+public class CacheFileLocator {
     private static String field_e;
     private static Hashtable field_c;
     private static boolean field_b;
     private static String field_d;
     private static int field_a;
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         if (param1 != 7900) {
           return (File) null;
         }
-        return kd.a(field_d, param0, false, field_a);
+        return CacheFileLocator.resolveCacheFile(field_d, param0, false, field_a);
     }
 
-    public static File a(String param0, String param1, boolean param2, int param3) {
+    public static File resolveCacheFile(String param0, String param1, boolean param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param0, param1);
     }
 
-    private kd() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static void a(int param0, int param1, String param2) {
+    public static void initializeCachePath(int param0, int param1, String param2) {
         Throwable decompiledCaughtException = null;
         Exception var3 = null;
         String var4 = null;
@@ -43,7 +43,7 @@ public class kd {
               return;
             }
             var4 = (String) null;
-            kd.a((String) null, (String) null, true, -114);
+            CacheFileLocator.resolveCacheFile((String) null, (String) null, true, -114);
             if (null == field_e) {
               field_e = "~/";
             }
@@ -61,7 +61,7 @@ public class kd {
             return;
           }
           var4 = (String) null;
-          kd.a((String) null, (String) null, true, -114);
+          CacheFileLocator.resolveCacheFile((String) null, (String) null, true, -114);
           if (null == field_e) {
             field_e = "~/";
           }
@@ -70,7 +70,7 @@ public class kd {
         field_b = true;
         if (param0 > -28) {
           var4 = (String) null;
-          kd.a((String) null, (String) null, true, -114);
+          CacheFileLocator.resolveCacheFile((String) null, (String) null, true, -114);
         }
         if (null == field_e) {
           field_e = "~/";

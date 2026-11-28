@@ -249,14 +249,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_J.setFieldValidator(new AgeValidator(this.field_J), true);
         this.field_D.field_y = false;
         this.field_D.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
-        this.field_K.field_j = (WidgetRenderer) ((Object) new r());
-        this.field_F.field_j = (WidgetRenderer) ((Object) new tc(10000536));
-        tc dupTemp$0 = new tc(10000536);
+        this.field_K.field_j = (WidgetRenderer) ((Object) new LinkTextStyle());
+        this.field_F.field_j = (WidgetRenderer) ((Object) new TextFieldStyle(10000536));
+        TextFieldStyle dupTemp$0 = new TextFieldStyle(10000536);
         this.field_C.field_j = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_B.field_j = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_J.field_j = (WidgetRenderer) ((Object) new tc(10000536));
+        this.field_J.field_j = (WidgetRenderer) ((Object) new TextFieldStyle(10000536));
         this.field_G.field_j = (WidgetRenderer) ((Object) new pj());
-        wg dupTemp$1 = new wg(10000536);
+        PasswordFieldStyle dupTemp$1 = new PasswordFieldStyle(10000536);
         this.field_E.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_A.field_j = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BouncedownMenu.field_j, new String[]{this.getLinkOpenMarkup((byte) 103), this.getLinkCloseMarkup(false)}, (byte) -126);
@@ -265,7 +265,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", l.field_a, 170, this.field_C, (byte) -123, 20, var3) + 5);
         var3 = var3 + this.addLabeledField(this.field_A, HuffmanDecoder.field_d, var3, 120, 170);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(NameCheckRequest.field_d, DualLinkNodeDeque.field_c, var3, (byte) -121, this.field_E, 170) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(Platform.field_i, pe.field_b, var3, (byte) -121, this.field_F, 170));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(Platform.field_i, LeaderboardQueries.field_b, var3, (byte) -121, this.field_F, 170));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_J, var3, 170, true, MusicPatch.field_h);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_k, 25, this.field_G, true, -120 + this.field_k, 5, GzipDecompressor.field_d, 11579568, StripedProgressWidget.field_D);
         this.addChild(var4, true);

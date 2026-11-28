@@ -136,7 +136,7 @@ final class BouncedownMenuEntry {
                     if (SpriteButtonStyle.isOfflineMode(767564065)) {
                       break regionExit2;
                     }
-                    pe.field_f = pe.a(3, 10, 1, -16947, 13);
+                    LeaderboardQueries.field_f = LeaderboardQueries.getOrQueueLeaderboardQuery(3, 10, 1, -16947, 13);
                     break regionExit2;
                   case 5:
                     if (param0 == 0) {
@@ -227,7 +227,7 @@ final class BouncedownMenuEntry {
                       DialWidgetRenderer.field_f = null;
                       MusicPatchEnvelope.field_h.requestFocus();
                     }
-                    tc.a(DiskCacheWorker.b(0), 6091);
+                    TextFieldStyle.openQuitPage(DiskCacheWorker.b(0), 6091);
                     break regionExit2;
                   case 11:
                   case 14:
@@ -301,7 +301,7 @@ final class BouncedownMenuEntry {
               }
               nb.field_a = 0;
               kb.field_a = 0;
-              pe.field_f = null;
+              LeaderboardQueries.field_f = null;
               AgeValidator.field_l = 0;
               nb.field_e = 0;
               LayeredWidgetStyle.field_f = 0;
@@ -676,7 +676,7 @@ final class BouncedownMenuEntry {
             var13 + var11 > StripedProgressWidget.field_y &&
             this.field_k.field_o &&
             var3 != 0) {
-            if (n.field_m != 0) {
+            if (RasterStateSnapshot.field_m != 0) {
               qa.field_j = -qa.field_j + 235;
             }
             var14 = 16777215;
@@ -693,10 +693,10 @@ final class BouncedownMenuEntry {
                 var6Lifetime1 != bk.field_d) && this.field_i != 14) {
                 if (this.field_i == 11 &&
                   !SpriteButtonStyle.isOfflineMode(767564065)) {
-                  var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(of.field_d[1]);
+                  var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(MenuOverlay.field_d[1]);
                   for (var8Lifetime3 = 0; var8Lifetime3 < 3; var8Lifetime3++) {
                     var4Lifetime1 = 320 + (48 + var7Lifetime2) * (var8Lifetime3 - 1);
-                    var26 = of.field_d[var8Lifetime3];
+                    var26 = MenuOverlay.field_d[var8Lifetime3];
                     var9Lifetime2 = var4Lifetime1 - (var7Lifetime2 / 2 + 5);
                     var10Lifetime2 = this.field_g - (WeightedObjectCache.field_f.field_s + 10);
                     var11 = var7Lifetime2 + 10;
@@ -715,7 +715,7 @@ final class BouncedownMenuEntry {
                       this.field_j = true;
                       this.field_k.field_n = this.field_m;
                       var13Lifetime1 = (var13Lifetime1 == 16729088) ? 16746632 : 16777096;
-                      if (n.field_m != 0) {
+                      if (RasterStateSnapshot.field_m != 0) {
                       }
                     }
                     if (CipherPacketBuffer.field_k == var8Lifetime3) {
@@ -790,7 +790,7 @@ final class BouncedownMenuEntry {
                 var3 != 0) {
                 this.field_k.field_n = this.field_m;
                 this.field_j = true;
-                if (n.field_m == 0) {
+                if (RasterStateSnapshot.field_m == 0) {
                 }
               }
               this.drawOutlinedCenteredText(this.field_g - 10, var5Lifetime1, var6Lifetime1.toUpperCase(), var4Lifetime1, 21641);
@@ -912,7 +912,7 @@ final class BouncedownMenuEntry {
                   if (Slime.field_a == 3) {
                     var15 += 20;
                   }
-                  var14Lifetime1 = var14Lifetime1 + 20 * this.drawOutlinedHeadingParagraph(240 - var15 + 30, 8840959, 480, 1, bb.field_a[var11], var14Lifetime1, 0, -300 + (560 + var15 * 2), 20066, 20);
+                  var14Lifetime1 = var14Lifetime1 + 20 * this.drawOutlinedHeadingParagraph(240 - var15 + 30, 8840959, 480, 1, AchievementDescriptions.field_a[var11], var14Lifetime1, 0, -300 + (560 + var15 * 2), 20066, 20);
                   var14Lifetime1 += 10;
                   var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(BufferedRandomAccessFile.field_g, new String[]{Integer.toString(PasswordValidator.field_j[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
                   var14Lifetime1 = var14Lifetime1 + this.drawOutlinedHeadingParagraph(270, 8840959, 480, 1, BufferedRandomAccessFile.replaceIndexedTextPlaceholders(AsyncAssetDownload.field_m, new String[]{Integer.toString(AlphaWidgetContainer.field_A[var11])}, (byte) -126), var14Lifetime1, 0, 260, 20066, 20) * 20;
@@ -995,14 +995,14 @@ final class BouncedownMenuEntry {
         }
         if (this.field_i >= 0) {
           if (this.field_k.field_o &&
-            n.field_m == 0) {
+            RasterStateSnapshot.field_m == 0) {
             this.field_j = false;
           }
           if (DialogMessagePane.field_C > 320 - var3 / 2 &&
             DialogMessagePane.field_C < 320 + var3 / 2 &&
             -WeightedObjectCache.field_f.field_s + this.field_g < StripedProgressWidget.field_y &&
             this.field_g > StripedProgressWidget.field_y &&
-            n.field_m == 0 &&
+            RasterStateSnapshot.field_m == 0 &&
             this.field_k.field_o) {
             this.field_k.field_n = this.field_m;
             this.field_j = true;
@@ -1021,7 +1021,7 @@ final class BouncedownMenuEntry {
             StripedProgressWidget.field_y >= var7 &&
             StripedProgressWidget.field_y < var7 + var9 &&
             this.field_k.field_o &&
-            n.field_m == 0) {
+            RasterStateSnapshot.field_m == 0) {
             this.field_j = true;
             this.field_k.field_n = this.field_m;
           }
@@ -1037,7 +1037,7 @@ final class BouncedownMenuEntry {
             decompiledFrameRemainder2 = false;
           }
           else {
-            if (n.field_m == 1) {
+            if (RasterStateSnapshot.field_m == 1) {
               boolean decompiledFrameRemainder1 = true;
               boolean decompiledFrameRemainder0 = true;
               stackIn_65_0 = 0;

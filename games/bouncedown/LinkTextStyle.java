@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class r implements WidgetRenderer {
+final class LinkTextStyle implements WidgetRenderer {
     static int[] field_c;
     private BitmapFont field_b;
     private int field_e;
     static String field_d;
     private int field_a;
 
-    final static int a(BitmapFont param0, String[] param1, String param2, int param3, int param4) {
+    final static int wrapTextByWidth(BitmapFont param0, String[] param1, String param2, int param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -179,13 +179,13 @@ final class r implements WidgetRenderer {
         }
     }
 
-    public r() {
+    public LinkTextStyle() {
         this.field_e = 1;
         this.field_b = FrameTimer.field_a;
         this.field_a = 1;
     }
 
-    r(BitmapFont param0, int param1, int param2) {
+    LinkTextStyle(BitmapFont param0, int param1, int param2) {
         try {
           this.field_b = param0;
           this.field_e = param2;
