@@ -140,8 +140,8 @@ final class EmailFormatValidator extends TextFieldValidator {
         var9 = Bounce.field_N;
         try {
           IntrusiveDequeCursor.field_f = true;
-          ne.field_u = param2;
-          if (ne.field_u == 0) {
+          QuickChatPhraseDefinition.field_u = param2;
+          if (QuickChatPhraseDefinition.field_u == 0) {
             var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_g, 1, ResourceArchive.field_a);
             var4 = 3 + var3_int;
             DropTargetWidgetContainer.field_E = new String[var4];
@@ -160,7 +160,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
             IterableNodeHashTable.field_a[var4 - 1] = 1;
             CipherPacketBuffer.field_n[1] = 5;
-          } else if (1 == ne.field_u) {
+          } else if (1 == QuickChatPhraseDefinition.field_u) {
             var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_g, 1, ResourceArchive.field_a);
             var4 = var3_int + 2;
             DropTargetWidgetContainer.field_E = new String[var4];
@@ -176,8 +176,8 @@ final class EmailFormatValidator extends TextFieldValidator {
             DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
             IterableNodeHashTable.field_a[var4 - 1] = 0;
             CipherPacketBuffer.field_n[0] = 5;
-          } else if (2 != ne.field_u) {
-            if (ne.field_u == 3) {
+          } else if (2 != QuickChatPhraseDefinition.field_u) {
+            if (QuickChatPhraseDefinition.field_u == 3) {
               if (DebouncedFieldValidator.field_e.privilegedTasksEnabled) {
                 var3_int = r.a(EditableTextField.field_E, ClientException.field_g, vg.field_f, param1 + 25699, ResourceArchive.field_a);
               } else {
@@ -197,7 +197,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
               IterableNodeHashTable.field_a[var4 - 1] = 0;
               CipherPacketBuffer.field_n[0] = 5;
-            } else if (ne.field_u == 4) {
+            } else if (QuickChatPhraseDefinition.field_u == 4) {
               var3_int = r.a(EditableTextField.field_E, ClientException.field_g, of.field_a, 1, ResourceArchive.field_a);
               var4 = var3_int + 2;
               IterableNodeHashTable.field_a = new int[var4];
@@ -214,7 +214,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               IterableNodeHashTable.field_a[-1 + var4] = 0;
               CipherPacketBuffer.field_n[0] = 5;
             } else {
-              if (5 != ne.field_u) {
+              if (5 != QuickChatPhraseDefinition.field_u) {
                 throw new IllegalArgumentException();
               }
               var3_int = r.a(EditableTextField.field_E, ClientException.field_g, pe.field_g, param1 + 25699, ResourceArchive.field_a);
@@ -336,7 +336,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
-          if (ne.field_u == 2) {
+          if (QuickChatPhraseDefinition.field_u == 2) {
             var10 = RegistrationAgreementPane.field_E;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
@@ -388,7 +388,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
             var4Lifetime3++;
           }
-          if (ne.field_u != 2) {
+          if (QuickChatPhraseDefinition.field_u != 2) {
             cf.field_f.a(param0, -125, qe.a(DialogMessagePane.field_C, (byte) -101, StripedProgressWidget.field_y), 0);
           } else {
             cf.field_f.a(param0, 99, -1, -1);

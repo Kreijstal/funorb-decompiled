@@ -146,10 +146,10 @@ final class hh extends IntrusiveNode {
     final static void c(byte param0) {
         if (param0 != -60) {
           field_q = (byte[]) null;
-          oh.a(94, 17);
+          NineSliceSprite.setPendingClientAction(94, 17);
           return;
         }
-        oh.a(94, 17);
+        NineSliceSprite.setPendingClientAction(94, 17);
     }
 
     hh() {

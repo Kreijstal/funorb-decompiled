@@ -6,9 +6,9 @@ final class kh {
     private ResourceArchive field_c;
     private ResourceArchive field_b;
 
-    final ne a(int param0, byte param1) {
+    final QuickChatPhraseDefinition a(int param0, byte param1) {
         byte[] var4 = null;
-        ne var3 = (ne) (this.field_a.get((long)param0, 1872));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_a.get((long)param0, 1872));
         if (var3 != null) {
           return var3;
         }
@@ -17,18 +17,18 @@ final class kh {
         } else {
           var4 = this.field_b.getFile(114, param0, 1);
         }
-        var3 = new ne();
+        var3 = new QuickChatPhraseDefinition();
         if (param1 > -88) {
-          return (ne) null;
+          return (QuickChatPhraseDefinition) null;
         }
         if (var4 != null) {
-          var3.a(-124, new PacketBuffer(var4));
+          var3.decode(-124, new PacketBuffer(var4));
         }
         if (32768 > param0) {
           this.field_a.put(var3, (long)param0, 1);
           return var3;
         }
-        var3.d(31680);
+        var3.markLinkedPhrasesAsExtended(31680);
         this.field_a.put(var3, (long)param0, 1);
         return var3;
     }

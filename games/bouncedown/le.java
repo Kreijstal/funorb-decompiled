@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class le {
-    static oh field_a;
+    static NineSliceSprite field_a;
 
     final static void detachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
@@ -17,7 +17,7 @@ final class le {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 != 90) {
-          field_a = (oh) null;
+          field_a = (NineSliceSprite) null;
         }
     }
 

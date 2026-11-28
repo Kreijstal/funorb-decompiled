@@ -316,7 +316,7 @@ final class BouncedownMenuEntry {
               return;
             }
             var4 = this.field_i + 1;
-            ne.field_w = 0;
+            QuickChatPhraseDefinition.field_w = 0;
             this.field_k.field_b = false;
             l.field_c = l.field_c - fa.field_c;
             bk.field_c = var4;
@@ -898,7 +898,7 @@ final class BouncedownMenuEntry {
                   this.drawOutlinedCenteredText(-228 + this.field_g, 16741888, lj.field_b[var11], 400, 21641);
                   var10Lifetime3Lifetime1 = 0;
                   if ((1 << var11 & var9Lifetime3) != 0) {
-                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + this.field_g - 228, 16741888, oh.field_f, 400, 21641);
+                    this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + this.field_g - 228, 16741888, NineSliceSprite.field_f, 400, 21641);
                   } else {
                     this.drawOutlinedCenteredText(WeightedObjectCache.field_f.field_s + (-228 + this.field_g), 16711680, b.field_c, 400, 21641);
                   }

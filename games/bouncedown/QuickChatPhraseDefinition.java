@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     private String[] field_p;
     private int[] field_t;
     static int field_w;
@@ -14,7 +14,7 @@ final class ne extends DualLinkNode {
     static String field_q;
     static int field_n;
 
-    final static short[] a(int param0, int param1, short[] param2, CipherPacketBuffer param3) {
+    final static short[] readPackedShortArray(int param0, int param1, short[] param2, CipherPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -73,7 +73,7 @@ final class ne extends DualLinkNode {
         }
     }
 
-    final String e(int param0) {
+    final String formatPhrasePreview(int param0) {
         int var4 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -92,7 +92,7 @@ final class ne extends DualLinkNode {
         return var2.toString();
     }
 
-    final static RgbSprite a(boolean param0) {
+    final static RgbSprite createFirstDecodedSprite(boolean param0) {
         int var4_int = 0;
         int var5 = Bounce.field_N;
         int var1 = ih.field_V[0] * NameCheckRequest.field_i[0];
@@ -104,12 +104,12 @@ final class ne extends DualLinkNode {
         RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], ae.field_c[0], ih.field_V[0], NameCheckRequest.field_i[0], var3);
         vb.a((byte) 122);
         if (!param0) {
-          ne.f(-101);
+          QuickChatPhraseDefinition.createLoginNameInput(-101);
         }
         return var4;
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void decode(int param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -126,7 +126,7 @@ final class ne extends DualLinkNode {
             if (var4 == 0) {
               return;
             }
-            this.a((byte) 18, param1, var4);
+            this.decodePhraseField((byte) 18, param1, var4);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -142,7 +142,7 @@ final class ne extends DualLinkNode {
         }
     }
 
-    final void d(int param0) {
+    final void markLinkedPhrasesAsExtended(int param0) {
         int var2 = 0;
         int var3 = Bounce.field_N;
         if (null != this.field_s) {
@@ -155,7 +155,7 @@ final class ne extends DualLinkNode {
         }
     }
 
-    final static boolean a(CharSequence param0, boolean param1, byte param2) {
+    final static boolean hasValidDisplayNameFormat(CharSequence param0, boolean param1, byte param2) {
         int var6 = 0;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -220,25 +220,25 @@ final class ne extends DualLinkNode {
         }
     }
 
-    final static ve f(int param0) {
+    final static ve createLoginNameInput(int param0) {
         if (param0 != 32768) {
           field_r = (IntrusiveDeque) null;
         }
         return new ve(bb.a(param0 - 32880), DebouncedFieldValidator.g((byte) 112));
     }
 
-    public static void c(byte param0) {
+    public static void clearStaticResources(byte param0) {
         field_q = null;
         if (param0 < 90) {
           CharSequence var2 = (CharSequence) null;
-          ne.a((CharSequence) null, false, (byte) 104);
+          QuickChatPhraseDefinition.hasValidDisplayNameFormat((CharSequence) null, false, (byte) 104);
         }
         field_v = null;
         field_m = null;
         field_r = null;
     }
 
-    private final void a(byte param0, PacketBuffer param1, int param2) {
+    private final void decodePhraseField(byte param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -249,7 +249,7 @@ final class ne extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        eh var7 = null;
+        QuickChatCommandType var7 = null;
         int var9 = 0;
         var9 = Bounce.field_N;
         try {
@@ -302,7 +302,7 @@ final class ne extends DualLinkNode {
         }
     }
 
-    ne() {
+    QuickChatPhraseDefinition() {
     }
 
     static {

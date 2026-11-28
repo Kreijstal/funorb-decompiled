@@ -170,7 +170,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             if (var7 == -1) {
               this.field_I.closeDialog(true);
             } else {
-              oh.a(104, this.field_J[var6_int]);
+              NineSliceSprite.setPendingClientAction(104, this.field_J[var6_int]);
             }
             break;
           }
@@ -219,7 +219,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           ValidationStatusIcon.field_E = ModalDialog.a("commonui", param0, false, "validation");
           GzipDecompressor.field_d = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo12", 127, param0, "commonui"));
           FrameTimer.field_a = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14", 122, param0, "commonui"));
-          ne.field_v = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14bold", 117, param0, "commonui"));
+          QuickChatPhraseDefinition.field_v = (BitmapFont) ((Object) WeightedCacheEntry.a(param2, "arezzo14bold", 117, param0, "commonui"));
           if (param1 <= 77) {
             field_E = (lj) null;
           }

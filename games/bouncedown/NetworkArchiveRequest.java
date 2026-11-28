@@ -48,32 +48,32 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var4 = re.a(38, param0) ? 1 : 0;
           var5 = new LogoMesh();
           var5.field_k = (short)param0.readBits(7, 16);
-          var5.field_g = ne.a(0, 16, var5.field_g, param0);
-          var5.field_C = ne.a(0, 16, var5.field_C, param0);
-          var5.field_J = ne.a(0, 16, var5.field_J, param0);
+          var5.field_g = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_g, param0);
+          var5.field_C = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_C, param0);
+          var5.field_J = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_J, param0);
           var5.field_L = (short)param0.readBits(7, 16);
-          var5.field_O = ne.a(0, 16, var5.field_O, param0);
-          var5.field_P = ne.a(0, 16, var5.field_P, param0);
-          var5.field_l = ne.a(0, 16, var5.field_l, param0);
+          var5.field_O = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_O, param0);
+          var5.field_P = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_P, param0);
+          var5.field_l = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_l, param0);
           if (var3 != 0) {
             var5.field_d = (short)param0.readBits(7, 16);
-            var5.field_f = ne.a(0, 16, var5.field_f, param0);
-            var5.field_i = ne.a(0, 16, var5.field_i, param0);
-            var5.field_x = ne.a(0, 16, var5.field_x, param0);
-            var5.field_F = ne.a(0, 16, var5.field_F, param0);
-            var5.field_I = ne.a(0, 16, var5.field_I, param0);
-            var5.field_Q = ne.a(0, 16, var5.field_Q, param0);
+            var5.field_f = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_f, param0);
+            var5.field_i = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_i, param0);
+            var5.field_x = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_x, param0);
+            var5.field_F = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_F, param0);
+            var5.field_I = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_I, param0);
+            var5.field_Q = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_Q, param0);
           }
           if (var4 != 0) {
             param0.readBits(7, 16);
-            var5.field_u = ne.a(0, 16, var5.field_u, param0);
-            var5.field_s = ne.a(0, 16, var5.field_s, param0);
-            var5.field_y = ne.a(0, 16, var5.field_y, param0);
-            var5.field_B = ne.a(0, 16, var5.field_B, param0);
-            var5.field_b = ne.a(0, 16, var5.field_b, param0);
+            var5.field_u = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_u, param0);
+            var5.field_s = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_s, param0);
+            var5.field_y = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_y, param0);
+            var5.field_B = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_B, param0);
+            var5.field_b = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_b, param0);
           }
           if (re.a(91, param0)) {
-            var5.field_p = ne.a(0, 16, var5.field_p, param0);
+            var5.field_p = QuickChatPhraseDefinition.readPackedShortArray(0, 16, var5.field_p, param0);
           }
           if (re.a(106, param0)) {
             var5.field_v = qg.a(true, var5.field_v, 16, param0);
@@ -223,7 +223,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           IntrusiveNode var3 = (IntrusiveNode) null;
           NetworkArchiveRequest.a((IntrusiveNode) null, (IntrusiveNode) null, 33);
         }
-        ne.field_r.addLast(1, var2);
+        QuickChatPhraseDefinition.field_r.addLast(1, var2);
         IntrusiveDequeCursor.a(2, param1);
         return var2;
     }

@@ -807,17 +807,17 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static eh a(int param0, int param1) {
-        eh[] var2;
+    final static QuickChatCommandType a(int param0, int param1) {
+        QuickChatCommandType[] var2;
         int var3;
         int var4;
-        eh[] var5;
+        QuickChatCommandType[] var5;
         var4 = Bounce.field_N;
         var5 = ge.a(true);
         var2 = var5;
         var3 = 0;
         if (param0 != 21314) {
-          return (eh) null;
+          return (QuickChatCommandType) null;
         }
         while (var3 < var5.length) {
           if (param1 == var5[var3].field_e) {

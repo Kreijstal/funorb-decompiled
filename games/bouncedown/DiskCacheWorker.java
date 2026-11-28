@@ -56,12 +56,12 @@ final class DiskCacheWorker implements Runnable {
             }
           } else {
             if (var2 != 0 &&
-              ne.field_u != 2) {
+              QuickChatPhraseDefinition.field_u != 2) {
               LabeledWidgetContainer.d((byte) 52);
             }
           }
           if (0 == var4 &&
-            ne.field_u == 2) {
+            QuickChatPhraseDefinition.field_u == 2) {
             var5 = fa.correctedCurrentTimeMillis(84) - gd.field_a;
             var7 = (int)((-var5 + 10999L) / 1000L);
             if (0 >= var7) {

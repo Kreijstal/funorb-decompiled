@@ -177,7 +177,7 @@ final class hf {
           }
           if (IterableNodeHashTable.field_g != -1) {
             var1_int = IterableNodeHashTable.field_g;
-            oh.a(-101, -1);
+            NineSliceSprite.setPendingClientAction(-101, -1);
             stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }

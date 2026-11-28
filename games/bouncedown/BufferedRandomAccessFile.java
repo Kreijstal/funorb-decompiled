@@ -697,7 +697,7 @@ final class BufferedRandomAccessFile {
               il.field_e[var18] = il.field_e[var18] + li.field_e[var15][var18];
             }
             TextHotspotBounds.a(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
-            eh.a(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);
+            QuickChatCommandType.shadeAndRasterizeLogoMesh(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

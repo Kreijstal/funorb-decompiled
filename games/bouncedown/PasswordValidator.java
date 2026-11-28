@@ -5,7 +5,7 @@ final class PasswordValidator extends TextFieldValidator {
     private EditableTextField field_l;
     private EditableTextField field_n;
     static boolean field_k;
-    static eh field_p;
+    static QuickChatCommandType field_p;
     static String[] field_m;
     static int[] field_j;
     static RgbSprite field_o;
@@ -202,7 +202,7 @@ final class PasswordValidator extends TextFieldValidator {
 
     static {
         field_m = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
-        field_p = new eh(13, 0, 1, 0);
+        field_p = new QuickChatCommandType(13, 0, 1, 0);
         field_j = new int[]{100, 200, 500, 100, 100, 200, 200, 200, 500, 1000};
     }
 }

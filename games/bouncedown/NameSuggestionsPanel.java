@@ -228,7 +228,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           java.applet.Applet var8 = null;
           var7 = Bounce.field_N;
           try {
-            if (oh.field_e) {
+            if (NineSliceSprite.field_e) {
               return true;
             }
             try {

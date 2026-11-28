@@ -129,7 +129,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_fb) {
             qc.a(DiskCacheWorker.b(0), 24, "tochangedisplayname.ws");
           } else {
-            oh.a(-52, 3);
+            NineSliceSprite.setPendingClientAction(-52, 3);
             this.closeDialog(true);
           }
           return;

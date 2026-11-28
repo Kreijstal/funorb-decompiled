@@ -3,7 +3,7 @@
  */
 class ji extends ng {
     private String field_c;
-    static eh field_d;
+    static QuickChatCommandType field_d;
     private long field_e;
 
     sb b(byte param0) {
@@ -40,6 +40,6 @@ class ji extends ng {
     }
 
     static {
-        field_d = new eh(8, 0, 4, 1);
+        field_d = new QuickChatCommandType(8, 0, 4, 1);
     }
 }

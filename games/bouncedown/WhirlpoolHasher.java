@@ -167,7 +167,7 @@ final class WhirlpoolHasher {
           if (!fi.b(param0 + 21921)) {
             if (sj.field_f != null &&
               sj.field_f.focusLost) {
-              eh.a(true);
+              QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
               MouseWheelInput.field_b.showDialog(new FullscreenStatusDialog(MouseWheelInput.field_b, FullscreenFocusCanvas.field_c), false);
             }
             return;
@@ -226,7 +226,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_h[var3Lifetime1] = hf.bitwiseXor(this.field_h[var3Lifetime1], eh.field_a[var4][IntHashTable.bitwiseAnd((int)(this.field_o[IntHashTable.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
+              this.field_h[var3Lifetime1] = hf.bitwiseXor(this.field_h[var3Lifetime1], QuickChatCommandType.field_a[var4][IntHashTable.bitwiseAnd((int)(this.field_o[IntHashTable.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -234,14 +234,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_o[var3Lifetime1Lifetime1] = this.field_h[var3Lifetime1Lifetime1];
           }
-          this.field_o[0] = hf.bitwiseXor(this.field_o[0], eh.field_d[var2Lifetime2]);
+          this.field_o[0] = hf.bitwiseXor(this.field_o[0], QuickChatCommandType.field_d[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_h[var3Lifetime1Lifetime2] = this.field_o[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_h[var3Lifetime1Lifetime2] = hf.bitwiseXor(this.field_h[var3Lifetime1Lifetime2], eh.field_a[var7][IntHashTable.bitwiseAnd((int)(this.field_k[IntHashTable.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_h[var3Lifetime1Lifetime2] = hf.bitwiseXor(this.field_h[var3Lifetime1Lifetime2], QuickChatCommandType.field_a[var7][IntHashTable.bitwiseAnd((int)(this.field_k[IntHashTable.bitwiseAnd(-var7 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var7++;
             }

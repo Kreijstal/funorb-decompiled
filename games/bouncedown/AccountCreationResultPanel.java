@@ -53,7 +53,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, ne.field_v, CachedArchiveSource.field_t, false, false);
+        super(param0, QuickChatPhraseDefinition.field_v, CachedArchiveSource.field_t, false, false);
         try {
           this.field_kb = param1;
         } catch (RuntimeException runtimeException) {
@@ -105,7 +105,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), ne.field_v, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), QuickChatPhraseDefinition.field_v, var4);
           if (param2.success) {
             if (param2.field_a) {
               this.replaceContent(10768, new RegistrationAgreementPane(this));

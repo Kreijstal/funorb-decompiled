@@ -9,7 +9,7 @@ final class LogoMesh {
     short[] field_f;
     short[] field_C;
     int[] field_h;
-    static eh field_M;
+    static QuickChatCommandType field_M;
     int field_e;
     int[] field_A;
     short[] field_P;
@@ -282,7 +282,7 @@ final class LogoMesh {
     }
 
     static {
-        field_M = new eh(7, 0, 1, 1);
+        field_M = new QuickChatCommandType(7, 0, 1, 1);
         field_m = "High score service unavailable";
         field_K = 10;
         field_q = -1;

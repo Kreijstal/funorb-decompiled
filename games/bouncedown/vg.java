@@ -27,7 +27,7 @@ final class vg implements WidgetRenderer {
         Exception var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
-        ne var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = Bounce.field_N;
         if (param1 != 3904) {
           vg.a((byte) 2);
@@ -72,7 +72,7 @@ final class vg implements WidgetRenderer {
         var5 = var8.readUnsignedShort(-1640531527);
         try {
           var9 = ag.field_a.a(var5, (byte) -127);
-          AlphaWidgetContainer.field_D = var9.e(99);
+          AlphaWidgetContainer.field_D = var9.formatPhrasePreview(99);
           if (!ArchiveIndex.field_i.equals(ja.field_b)) {
             stackIn_25_0 = var9.field_s;
           } else {

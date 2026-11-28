@@ -8,7 +8,7 @@ final class fb extends ih {
     String field_kb;
     static gi field_lb;
     String field_ob;
-    static eh field_pb;
+    static QuickChatCommandType field_pb;
 
     final static boolean e(byte param0) {
         int var2 = 0;
@@ -130,6 +130,6 @@ final class fb extends ih {
 
     static {
         field_nb = false;
-        field_pb = new eh(2, 4, 4, 0);
+        field_pb = new QuickChatCommandType(2, 4, 4, 0);
     }
 }

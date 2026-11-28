@@ -111,7 +111,7 @@ final class IntrusiveNodeHashTable {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        oh var6 = null;
+        NineSliceSprite var6 = null;
         Object stackIn_9_0 = null;
         lj stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
@@ -125,8 +125,8 @@ final class IntrusiveNodeHashTable {
           while (true) {
             if (var2_int <= var3) {
               if (param0 != -58) {
-                var6 = (oh) null;
-                IntrusiveNodeHashTable.a((oh) null, 104, 43, (oh) null, -71, (byte) 23);
+                var6 = (NineSliceSprite) null;
+                IntrusiveNodeHashTable.a((NineSliceSprite) null, 104, 43, (NineSliceSprite) null, -71, (byte) 23);
               }
               stackIn_14_0 = ContentTransitionDialog.field_R;
               return stackIn_14_0;
@@ -157,7 +157,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(oh param0, int param1, int param2, oh param3, int param4, byte param5) {
+    final static void a(NineSliceSprite param0, int param1, int param2, NineSliceSprite param3, int param4, byte param5) {
         try {
           if (param5 != 82) {
             IntrusiveNodeHashTable.clearStaticReferences(1);

@@ -122,7 +122,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   hh.c((byte) -60);
                 } else {
                   if (this.field_B) {
-                    oh.b(true);
+                    NineSliceSprite.showGuestPlayConfirmation(true);
                   } else {
                     ResizableModalDialog.h((byte) -124);
                   }

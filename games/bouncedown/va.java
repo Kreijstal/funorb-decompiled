@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class va {
-    static eh field_e;
+    static QuickChatCommandType field_e;
     static int field_b;
     static String field_g;
     static boolean field_f;
@@ -62,6 +62,6 @@ final class va {
     static {
         field_f = false;
         field_g = "Unpacking music";
-        field_e = new eh(10, 2, 2, 0);
+        field_e = new QuickChatCommandType(10, 2, 2, 0);
     }
 }

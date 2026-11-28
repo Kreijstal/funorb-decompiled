@@ -35,7 +35,7 @@ final class ej {
             if (100 <= param0 &&
               param0 <= 105) {
               var4 = param1;
-              oh.a((byte) -29, var4);
+              NineSliceSprite.updateNameSuggestions((byte) -29, var4);
               SocketConnector.field_c = GzipDecompressor.createAccountSuggestionsResult(false, param1);
               return;
             }
@@ -46,7 +46,7 @@ final class ej {
           stackIn_9_1 = !(13 <= cg.field_a);
           SocketConnector.field_c = r.createAccountSuccessResult(stackIn_8_0, stackIn_9_1);
           var6 = (String[]) null;
-          oh.a((byte) -29, (String[]) null);
+          NineSliceSprite.updateNameSuggestions((byte) -29, (String[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

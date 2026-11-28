@@ -222,7 +222,7 @@ final class ProxySocketConnector extends SocketConnector {
             if (param0 != 28282) {
               field_f = (String) null;
             }
-            oh.field_a = StandardContentDialog.field_bb;
+            NineSliceSprite.field_a = StandardContentDialog.field_bb;
             SingleChildWidgetContainer.field_y = SingleChildWidgetContainer.field_y + 1;
             if (ProgressDialog.field_R < 0) {
               var5 = 0;

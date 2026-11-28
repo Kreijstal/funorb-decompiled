@@ -6,7 +6,7 @@ final class TextLineMetrics {
     static ld field_d;
     int field_f;
     int[] field_a;
-    static eh field_e;
+    static QuickChatCommandType field_e;
     static int field_c;
 
     final int getRightX(byte param0) {
@@ -56,7 +56,7 @@ final class TextLineMetrics {
     }
 
     static {
-        field_e = new eh(6, 0, 4, 2);
+        field_e = new QuickChatCommandType(6, 0, 4, 2);
         field_c = -1;
     }
 }

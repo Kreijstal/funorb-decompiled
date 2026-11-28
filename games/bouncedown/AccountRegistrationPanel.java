@@ -62,14 +62,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param3 != 0) {
             if (param3 == 1) {
-              eh.a("privacy.ws", (byte) 21);
+              QuickChatCommandType.queueBrowserPage("privacy.ws", (byte) 21);
             } else {
               if (2 == param3) {
-                eh.a("conduct.ws", (byte) 21);
+                QuickChatCommandType.queueBrowserPage("conduct.ws", (byte) 21);
               }
             }
           } else {
-            eh.a("terms.ws", (byte) 21);
+            QuickChatCommandType.queueBrowserPage("terms.ws", (byte) 21);
           }
           if (param1 == 125) {
             return;
@@ -150,7 +150,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return;
           }
           if (param4 == this.field_K) {
-            oh.b(true);
+            NineSliceSprite.showGuestPlayConfirmation(true);
             return;
           }
           if (param4 != this.field_D) {

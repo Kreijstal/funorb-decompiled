@@ -266,7 +266,7 @@ abstract class GameClient extends AppletShell {
           if (Slime.field_a != 0) {
             FullscreenFocusCanvas.field_a = fa.a((byte) -76, DefaultTextWidgetRenderer.field_g);
           }
-          WhirlpoolHasher.field_i = jc.a(ne.field_n, false, 1, 0, true);
+          WhirlpoolHasher.field_i = jc.a(QuickChatPhraseDefinition.field_n, false, 1, 0, true);
           LayeredWidgetStyle.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
           IntrusiveDequeCursor.field_e = jc.a(b.field_a, false, 1, 0, true);
           j.field_j = WhirlpoolHasher.field_i;
@@ -442,7 +442,7 @@ abstract class GameClient extends AppletShell {
         AgeValidator.field_k = ek.createMouseWheelInput(0);
         l.a(0, MusicPatchEnvelope.field_h);
         FullscreenNoticeType.field_a = param0;
-        ne.field_n = param1;
+        QuickChatPhraseDefinition.field_n = param1;
         ContentTransitionDialog.field_Y = param4;
         DefaultTextWidgetRenderer.field_g = param7;
         if (param5 != 8764) {
@@ -450,7 +450,7 @@ abstract class GameClient extends AppletShell {
         }
         b.field_a = param2;
         this.initializePacketLengths((byte) 27);
-        oh.a(true);
+        NineSliceSprite.clearActiveFeatureFlags(true);
     }
 
     private final void initializePacketLengths(byte param0) {
@@ -500,7 +500,7 @@ abstract class GameClient extends AppletShell {
             field_s = -61;
           }
           if (var4 == 1) {
-            var5_int = hh.a(ne.f(32768), AwtRasterBuffer.a(30923), (byte) 99);
+            var5_int = hh.a(QuickChatPhraseDefinition.createLoginNameInput(32768), AwtRasterBuffer.a(30923), (byte) 99);
             if (var5_int != -1) {
               ej.a(var5_int, bi.field_l, ImageProducerRasterBuffer.field_o, 255);
               bi.field_l = null;

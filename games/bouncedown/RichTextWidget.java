@@ -116,7 +116,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (param1.field_a != 0 ||
             param1.field_k != 0) {
-            for (var2_int = 0; oh.field_c > var2_int; var2_int++) {
+            for (var2_int = 0; NineSliceSprite.field_c > var2_int; var2_int++) {
               var3 = ProgressMessageDialog.field_cb[var2_int];
               if (var3.field_h == 2 &&
                 param1.field_a == var3.field_a &&

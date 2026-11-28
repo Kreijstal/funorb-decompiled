@@ -191,7 +191,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param1 != -114) {
             AccountNameAvailabilityValidator.d(36);
           }
-          stackIn_17_0 = ne.field_q;
+          stackIn_17_0 = QuickChatPhraseDefinition.field_q;
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fh extends InteractiveWidget {
-    static eh field_C;
+    static QuickChatCommandType field_C;
     int field_I;
     int field_H;
     int field_J;
@@ -102,6 +102,6 @@ final class fh extends InteractiveWidget {
     }
 
     static {
-        field_C = new eh(15, 0, 1, 0);
+        field_C = new QuickChatCommandType(15, 0, 1, 0);
     }
 }

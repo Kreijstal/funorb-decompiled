@@ -88,7 +88,7 @@ final class jh extends DefaultTextWidgetRenderer {
         this.field_q = param2;
         this.field_w = param0;
         this.field_u = ih.field_T;
-        this.field_b = ne.field_v;
+        this.field_b = QuickChatPhraseDefinition.field_v;
         this.field_v = param1;
     }
 

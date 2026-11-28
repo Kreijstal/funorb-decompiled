@@ -33,7 +33,7 @@ abstract class ArchiveProvider {
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
     final static void a(byte param0) {
-        eh.a(true);
+        QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
         if (MusicPatchEnvelope.field_h != null) {
           ContentTransitionDialog.a(MusicPatchEnvelope.field_h, (byte) 86);
         }

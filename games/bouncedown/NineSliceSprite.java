@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oh {
+final class NineSliceSprite {
     static String[] field_d;
     static int field_c;
     static String field_f;
@@ -9,26 +9,26 @@ final class oh {
     static boolean field_e;
     private RgbSprite[] field_b;
 
-    public static void a(byte param0) {
+    public static void clearStaticText(byte param0) {
         if (param0 == -59) {
           field_f = null;
           field_d = null;
           return;
         }
         String[] var2 = (String[]) null;
-        oh.a((byte) -47, (String[]) null);
+        NineSliceSprite.updateNameSuggestions((byte) -47, (String[]) null);
         field_f = null;
         field_d = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawNineSlice(int param0, int param1, int param2, int param3, int param4) {
         ve.a(param4, param0, this.field_b, (byte) -96, param2, param1);
         if (param3 != -21907) {
           field_e = true;
         }
     }
 
-    final static void a(byte param0, String[] param1) {
+    final static void updateNameSuggestions(byte param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -60,19 +60,19 @@ final class oh {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void clearActiveFeatureFlags(boolean param0) {
         DebouncedFieldValidator.field_a = 0;
         if (!param0) {
           field_e = false;
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setPendingClientAction(int param0, int param1) {
         int var2 = -56 / ((param0 - 26) / 52);
         IterableNodeHashTable.field_g = param1;
     }
 
-    oh(RgbSprite[] param0) {
+    NineSliceSprite(RgbSprite[] param0) {
         try {
           this.field_b = param0;
         } catch (RuntimeException runtimeException) {
@@ -80,14 +80,14 @@ final class oh {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void showGuestPlayConfirmation(boolean param0) {
         TextLayout.field_c.replaceContent(10768, new GuestPlayConfirmationForm());
         if (!param0) {
-          oh.a(true);
+          NineSliceSprite.clearActiveFeatureFlags(true);
         }
     }
 
-    final static void a(int param0) {
+    final static void detectMaxHeapMegabytes(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           java.lang.reflect.Method var1 = null;

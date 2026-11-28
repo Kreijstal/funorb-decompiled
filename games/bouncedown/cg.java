@@ -1590,7 +1590,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 124, "create_username_available");
                 if (null != var2) {
-                  ne.field_q = c.a(0, var2);
+                  QuickChatPhraseDefinition.field_q = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 99, "create_alert_namelength");
                 if (null != var2) {
@@ -2272,7 +2272,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 109, "achieved");
                 if (var2 != null) {
-                  oh.field_f = c.a(param0 + 99, var2);
+                  NineSliceSprite.field_f = c.a(param0 + 99, var2);
                 }
                 var2 = AgeValidator.a((byte) 123, "orbpoints");
                 if (null != var2) {
@@ -2568,15 +2568,15 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 108, "members_expansion_benefits,0");
                 if (var2 != null) {
-                  oh.field_d[0] = c.a(0, var2);
+                  NineSliceSprite.field_d[0] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 96, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  oh.field_d[1] = c.a(0, var2);
+                  NineSliceSprite.field_d[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 122, "members_expansion_benefits,2");
                 if (null != var2) {
-                  oh.field_d[2] = c.a(0, var2);
+                  NineSliceSprite.field_d[2] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 121, "members_expansion_price_top");
                 if (var2 != null) {

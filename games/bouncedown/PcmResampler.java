@@ -31,7 +31,7 @@ final class PcmResampler {
 
     final static void a(byte param0) {
         kb.b(808);
-        oh.a(param0 + 110, 4);
+        NineSliceSprite.setPendingClientAction(param0 + 110, 4);
         if (param0 != -10) {
           field_a = (String) null;
         }
@@ -174,7 +174,7 @@ final class PcmResampler {
             PcmResampler.a((byte) -10);
           }
           if (c.a(param1, false, param3, param2)) {
-            return ne.a(true);
+            return QuickChatPhraseDefinition.createFirstDecodedSprite(true);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

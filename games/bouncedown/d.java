@@ -3,7 +3,7 @@
  */
 final class d extends InteractiveWidget {
     static int field_B;
-    static oh field_F;
+    static NineSliceSprite field_F;
     int field_C;
     private int field_E;
     private GrowableIntArray field_D;

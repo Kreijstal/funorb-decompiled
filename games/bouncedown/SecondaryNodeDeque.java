@@ -7,7 +7,7 @@ final class SecondaryNodeDeque implements Iterable {
     DualLinkNode sentinel;
     static String[] field_c;
     static volatile int field_d;
-    static eh field_b;
+    static QuickChatCommandType field_b;
 
     final void addLast(int param0, DualLinkNode param1) {
         RuntimeException var3 = null;
@@ -89,7 +89,7 @@ final class SecondaryNodeDeque implements Iterable {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -46) {
-          field_b = (eh) null;
+          field_b = (QuickChatCommandType) null;
           field_c = null;
           field_b = null;
           return;
@@ -127,6 +127,6 @@ final class SecondaryNodeDeque implements Iterable {
     static {
         field_c = new String[255];
         field_d = 0;
-        field_b = new eh(14, 0, 4, 1);
+        field_b = new QuickChatCommandType(14, 0, 4, 1);
     }
 }

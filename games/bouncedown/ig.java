@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ig {
-    static eh field_c;
+    static QuickChatCommandType field_c;
     static RgbSprite[] field_d;
-    static eh field_b;
+    static QuickChatCommandType field_b;
     static int field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -19,15 +19,15 @@ final class ig {
     final static void a(int param0) {
         WidgetTheme.field_g = false;
         ng.field_b = false;
-        oh.a(115, -1);
+        NineSliceSprite.setPendingClientAction(115, -1);
         int var1 = -119 % ((-17 - param0) / 32);
         RichTextWidget.field_F = wj.field_a;
         fh.field_B = wj.field_a;
     }
 
     static {
-        field_c = new eh(0, 2, 2, 1);
-        field_b = new eh(11, 0, 1, 2);
+        field_c = new QuickChatCommandType(0, 2, 2, 1);
+        field_b = new QuickChatCommandType(11, 0, 1, 2);
         field_a = 4;
     }
 }

@@ -52,7 +52,7 @@ final class IsaacRandom {
           return 5;
         }
         if (param0) {
-          var2 = ne.field_w;
+          var2 = QuickChatPhraseDefinition.field_w;
           if (var2 == 0) {
             return 0;
           }
@@ -120,11 +120,11 @@ final class IsaacRandom {
           if (var2 != 9) {
             return 0;
           }
-          ne.field_w = 0;
+          QuickChatPhraseDefinition.field_w = 0;
           return 0;
         }
         field_g = (IntrusiveDeque) null;
-        var2Lifetime1 = ne.field_w;
+        var2Lifetime1 = QuickChatPhraseDefinition.field_w;
         if (var2Lifetime1 == 0) {
           return 0;
         }
@@ -192,7 +192,7 @@ final class IsaacRandom {
         if (var2Lifetime1 != 9) {
           return 0;
         }
-        ne.field_w = 0;
+        QuickChatPhraseDefinition.field_w = 0;
         return 0;
     }
 

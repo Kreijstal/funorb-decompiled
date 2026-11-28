@@ -15,7 +15,7 @@ final class f {
         RuntimeException decompiledCaughtException = null;
         var4 = Bounce.field_N;
         try {
-          if (!ne.a(param1, param2, (byte) -33)) {
+          if (!QuickChatPhraseDefinition.hasValidDisplayNameFormat(param1, param2, (byte) -33)) {
             return false;
           }
           if (param0 <= 94) {

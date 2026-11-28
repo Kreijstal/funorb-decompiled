@@ -148,7 +148,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         String stackIn_26_0 = null;
         int stackIn_30_0 = 0;
         String stackIn_36_0 = null;
-        oh stackIn_47_0 = null;
+        NineSliceSprite stackIn_47_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -159,7 +159,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        oh var9 = null;
+        NineSliceSprite var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -170,7 +170,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return;
           }
           var2 = 0;
-          if (ne.field_u == 2) {
+          if (QuickChatPhraseDefinition.field_u == 2) {
             var3_long = fa.correctedCurrentTimeMillis(-23) - gd.field_a;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
@@ -189,7 +189,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               }
             }
             var6 = DropTargetWidgetContainer.field_E[var3];
-            if (ne.field_u == 2 &&
+            if (QuickChatPhraseDefinition.field_u == 2 &&
               var2 == 1) {
               if (StrongCacheEntry.field_r.length > RegistrationAgreementPane.field_E.length) {
                 stackIn_20_0 = StrongCacheEntry.field_r.length;
@@ -236,7 +236,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               }
               var9 = stackIn_47_0;
               if (var9 != null) {
-                var9.a(var1_int, -GameClient.field_z + var8Lifetime1, (GameClient.field_z << 1) + var7Lifetime1, param0 ^ -21909, (ConfirmedEmailAvailabilityValidator.field_m << 1) + pb.field_j);
+                var9.drawNineSlice(var1_int, -GameClient.field_z + var8Lifetime1, (GameClient.field_z << 1) + var7Lifetime1, param0 ^ -21909, (ConfirmedEmailAvailabilityValidator.field_m << 1) + pb.field_j);
               }
               var1_int = var1_int + ConfirmedEmailAvailabilityValidator.field_m;
             }

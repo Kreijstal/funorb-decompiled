@@ -13,12 +13,12 @@ final class ge {
         return (ph[]) null;
     }
 
-    final static eh[] a(boolean param0) {
+    final static QuickChatCommandType[] a(boolean param0) {
         if (param0) {
-          return new eh[]{ig.field_c, NameCheckRequest.field_c, fb.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, ji.field_d, il.field_c, va.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, fh.field_C};
+          return new QuickChatCommandType[]{ig.field_c, NameCheckRequest.field_c, fb.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, ji.field_d, il.field_c, va.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, fh.field_C};
         }
         ge.a(true);
-        return new eh[]{ig.field_c, NameCheckRequest.field_c, fb.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, ji.field_d, il.field_c, va.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, fh.field_C};
+        return new QuickChatCommandType[]{ig.field_c, NameCheckRequest.field_c, fb.field_pb, BouncedownMenu.field_f, TextLineMetrics.field_e, LogoMesh.field_M, ji.field_d, il.field_c, va.field_e, ig.field_b, AgeValidator.field_j, PasswordValidator.field_p, SecondaryNodeDeque.field_b, fh.field_C};
     }
 
     public static void clearStaticReferences(int param0) {

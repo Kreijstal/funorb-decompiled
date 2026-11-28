@@ -21,7 +21,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var21 = null;
         try {
-          ContentTransitionDialog.a(param5, param18, param19, new oh(param12), param8, param14, param15, param4, param2, param17, param11, (byte) 115, param13, param9, param3, param0, param20, param7, param1, new oh(param16), new oh(param6));
+          ContentTransitionDialog.a(param5, param18, param19, new NineSliceSprite(param12), param8, param14, param15, param4, param2, param17, param11, (byte) 115, param13, param9, param3, param0, param20, param7, param1, new NineSliceSprite(param16), new NineSliceSprite(param6));
           if (param10 > -27) {
             field_P = (PlatformTask) null;
           }

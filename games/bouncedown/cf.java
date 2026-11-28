@@ -3,7 +3,7 @@
  */
 final class cf {
     static RgbSprite field_c;
-    static oh field_g;
+    static NineSliceSprite field_g;
     static mi field_f;
     static SoundCache field_d;
     static int field_a;

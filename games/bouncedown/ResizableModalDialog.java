@@ -25,7 +25,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     final static void h(byte param0) {
-        oh.a(param0 + 23, 4);
+        NineSliceSprite.setPendingClientAction(param0 + 23, 4);
         if (param0 != -124) {
           field_G = -55;
         }

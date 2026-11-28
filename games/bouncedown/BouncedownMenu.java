@@ -4,7 +4,7 @@
 final class BouncedownMenu {
     private BouncedownMenuEntry[] field_m;
     static String field_j;
-    static eh field_f;
+    static QuickChatCommandType field_f;
     private BouncedownMenuEntry[] field_c;
     static String field_k;
     private BouncedownMenuEntry[] field_g;
@@ -469,9 +469,9 @@ final class BouncedownMenu {
                         }
                         if (var8 == 0) {
                           SlimeCollisionSupport.field_a = new int[1];
-                          eh.field_b = new String[1];
+                          QuickChatCommandType.field_b = new String[1];
                           SlimeCollisionSupport.field_a[0] = var11;
-                          eh.field_b[0] = var2[var8];
+                          QuickChatCommandType.field_b[0] = var2[var8];
                         }
                         var7 = 1;
                         this.field_c[var8].field_f = var12;
@@ -718,6 +718,6 @@ final class BouncedownMenu {
 
     static {
         field_j = "By clicking Create, you agree to the <%0><hotspot=0>Terms of Use</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
-        field_f = new eh(4, 1, 1, 1);
+        field_f = new QuickChatCommandType(4, 1, 1, 1);
     }
 }

@@ -5,7 +5,7 @@ final class NameCheckRequest {
     private boolean field_f;
     private String field_a;
     private boolean field_h;
-    static eh field_c;
+    static QuickChatCommandType field_c;
     static String field_e;
     static int[] field_i;
     static byte[][] field_b;
@@ -92,7 +92,7 @@ final class NameCheckRequest {
     }
 
     static {
-        field_c = new eh(1, 2, 2, 0);
+        field_c = new QuickChatCommandType(1, 2, 2, 0);
         field_b = new byte[1000][];
         field_g = new int[12];
         field_d = "Passwords must be between 5 and 20 letters and numbers";

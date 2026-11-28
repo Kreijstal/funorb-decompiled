@@ -303,15 +303,15 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         Throwable decompiledCaughtException = null;
         var1 = GzipDecompressor.field_c;
         synchronized (var1) {
-          if (StandardContentDialog.field_bb == oh.field_a) {
+          if (StandardContentDialog.field_bb == NineSliceSprite.field_a) {
             return false;
           }
-          lh.field_f = ModalDialogHost.field_A[oh.field_a];
-          ResourceArchive.field_d = fk.field_b[oh.field_a];
+          lh.field_f = ModalDialogHost.field_A[NineSliceSprite.field_a];
+          ResourceArchive.field_d = fk.field_b[NineSliceSprite.field_a];
           if (param0 != -15) {
             field_N = (ModalDialogHost) null;
           }
-          oh.field_a = 1 + oh.field_a & 127;
+          NineSliceSprite.field_a = 1 + NineSliceSprite.field_a & 127;
           stackIn_8_0 = true;
         }
         return stackIn_8_0;

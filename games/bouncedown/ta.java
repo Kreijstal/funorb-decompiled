@@ -35,7 +35,7 @@ final class ta {
 
     final static void a(byte param0, java.applet.Applet param1) {
         long var4 = 0L;
-        oh.field_e = true;
+        NineSliceSprite.field_e = true;
         String var2 = "tuhstatbut";
         String var3 = "rvnadlm";
         if (param0 != -118) {

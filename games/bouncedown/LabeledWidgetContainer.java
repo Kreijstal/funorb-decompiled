@@ -193,7 +193,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           var2 = var12.readUnsignedByte((byte) -92);
           if (0 == var2) {
-            var10 = eh.a(param0 ^ -1674);
+            var10 = QuickChatCommandType.createResponseValueArray(param0 ^ -1674);
             var16 = var10;
             var14 = var16;
             var3 = var14;
@@ -204,7 +204,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(Slime.xorIntegers(param0, -1789));
             }
-            var15 = (ld) (ne.field_r.beginForward((byte) -86));
+            var15 = (ld) (QuickChatPhraseDefinition.field_r.beginForward((byte) -86));
             if (var15 == null) {
               kc.a((byte) 18);
               return;
@@ -229,12 +229,12 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             kc.a((byte) 18);
             return;
           }
-          var13 = (ld) (ne.field_r.beginForward((byte) -118));
+          var13 = (ld) (QuickChatPhraseDefinition.field_r.beginForward((byte) -118));
           if (var13 == null) {
             kc.a((byte) 18);
             return;
           }
-          var13.field_i = eh.a(-117);
+          var13.field_i = QuickChatCommandType.createResponseValueArray(-117);
           var13.field_k = var13.field_i[0];
           var13.field_g = true;
           var13.unlink(2);

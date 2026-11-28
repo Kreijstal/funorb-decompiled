@@ -488,7 +488,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         try {
           va.field_f = param0;
           ng.field_b = true;
-          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, ne.field_v, param1, WidgetTheme.field_g, va.field_f);
+          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, QuickChatPhraseDefinition.field_v, param1, WidgetTheme.field_g, va.field_f);
           if (param2 != -1) {
             return;
           }
@@ -701,7 +701,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                oh.a(-117);
+                NineSliceSprite.detectMaxHeapMegabytes(-117);
                 this.d(12955);
                 SlimeCollisionSupport.field_d = w.a(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
                 this.initializeClient((byte) -6);

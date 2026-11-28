@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh {
+final class QuickChatCommandType {
     int field_e;
     static long[] field_d;
     int field_c;
@@ -12,7 +12,7 @@ final class eh {
         throw new IllegalStateException();
     }
 
-    final static void a(LogoMesh param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void shadeAndRasterizeLogoMesh(LogoMesh param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -119,7 +119,7 @@ final class eh {
           }
           if (param7 >= -77) {
             var41 = (LogoMesh) null;
-            eh.a((LogoMesh) null, 9, 103, 78, 54, -25, 73, 112);
+            QuickChatCommandType.shadeAndRasterizeLogoMesh((LogoMesh) null, 9, 103, 78, 54, -25, 73, 112);
           }
           var45 = 0;
           var13Lifetime1 = var45;
@@ -217,19 +217,19 @@ final class eh {
         }
     }
 
-    eh(int param0, int param1, int param2, int param3) {
+    QuickChatCommandType(int param0, int param1, int param2, int param3) {
         this.field_c = param3;
         this.field_e = param0;
     }
 
-    final static int[] a(int param0) {
+    final static int[] createResponseValueArray(int param0) {
         if (param0 >= -110) {
           field_b = (String[]) null;
         }
         return new int[8];
     }
 
-    final static void a(boolean param0) {
+    final static void exitFullscreenAndRestoreFocus(boolean param0) {
         if (sj.field_f == null) {
           return;
         }
@@ -241,27 +241,27 @@ final class eh {
         }
         if (!param0) {
           LogoMesh var2 = (LogoMesh) null;
-          eh.a((LogoMesh) null, 33, -117, 56, -22, 94, 101, 77);
+          QuickChatCommandType.shadeAndRasterizeLogoMesh((LogoMesh) null, 33, -117, 56, -22, 94, 101, 77);
         }
         MusicPatchEnvelope.field_h.requestFocus();
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticHashTablesAndText(byte param0) {
         field_d = null;
         field_b = null;
         if (param0 <= 51) {
-          eh.a(false);
+          QuickChatCommandType.exitFullscreenAndRestoreFocus(false);
         }
         field_a = (long[][]) null;
     }
 
-    final static void a(String param0, byte param1) {
+    final static void queueBrowserPage(String param0, byte param1) {
         try {
           if (param1 != 21) {
             field_d = (long[]) null;
           }
           LayeredWidgetStyle.field_j = param0;
-          oh.a(-92, 12);
+          NineSliceSprite.setPendingClientAction(-92, 12);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "eh.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

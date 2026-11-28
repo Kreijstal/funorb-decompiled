@@ -20,7 +20,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, oh param3) {
+    final static void a(int param0, int param1, int param2, NineSliceSprite param3) {
         cf.field_g = param3;
         AccountRegistrationPanel.field_H = param0;
         if (param1 != 0) {

@@ -119,17 +119,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             discarded$1 = this.getAgreementLinkOpeningTag(false);
           }
           if (0 == param3) {
-            eh.a("terms.ws", (byte) 21);
+            QuickChatCommandType.queueBrowserPage("terms.ws", (byte) 21);
             return;
           }
           if (1 == param3) {
-            eh.a("privacy.ws", (byte) 21);
+            QuickChatCommandType.queueBrowserPage("privacy.ws", (byte) 21);
             return;
           }
           if (param3 != 2) {
             return;
           }
-          eh.a("conduct.ws", (byte) 21);
+          QuickChatCommandType.queueBrowserPage("conduct.ws", (byte) 21);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

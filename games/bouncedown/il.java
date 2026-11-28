@@ -4,7 +4,7 @@
 final class il {
     static PcmSample[] field_a;
     static int[] field_d;
-    static eh field_c;
+    static QuickChatCommandType field_c;
     static int[] field_e;
     static DisplayNameSelectionPanel field_b;
 
@@ -121,6 +121,6 @@ final class il {
     static {
         field_d = new int[8192];
         field_a = new PcmSample[16];
-        field_c = new eh(9, 0, 4, 1);
+        field_c = new QuickChatCommandType(9, 0, 4, 1);
     }
 }

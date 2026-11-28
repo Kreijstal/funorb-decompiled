@@ -4,7 +4,7 @@
 final class AgeValidator extends TextFieldValidator {
     static int field_l;
     static MouseWheelInput field_k;
-    static eh field_j;
+    static QuickChatCommandType field_j;
 
     final static void a(String param0, int param1, float param2) {
         try {
@@ -159,7 +159,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 130) {
-            field_j = (eh) null;
+            field_j = (QuickChatCommandType) null;
           }
           if (param1.ensureIndexLoaded(77)) {
             stackIn_6_0 = param3 + " - " + param1.getArchiveLoadPercent(100) + "%";
@@ -199,6 +199,6 @@ final class AgeValidator extends TextFieldValidator {
 
     static {
         field_l = 0;
-        field_j = new eh(12, 0, 1, 0);
+        field_j = new QuickChatCommandType(12, 0, 1, 0);
     }
 }

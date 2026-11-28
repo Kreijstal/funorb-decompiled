@@ -172,7 +172,7 @@ public final class Bounce extends GameClient {
           ub.clearStaticReferences((byte) -104);
           mi.clearStaticReferences((byte) -122);
           fd.a(false);
-          oh.a((byte) -59);
+          NineSliceSprite.clearStaticText((byte) -59);
           oc.clearStaticReferences(false);
           BitmapFont.clearStaticReferences();
           DualLinkNode.clearStaticReferences((byte) 115);
@@ -232,7 +232,7 @@ public final class Bounce extends GameClient {
           IntrusiveDequeCursor.clearStaticReferences(17695);
           vk.a(3);
           re.clearStaticReferences(false);
-          ne.c((byte) 100);
+          QuickChatPhraseDefinition.clearStaticResources((byte) 100);
           WeightedObjectCache.clearStaticReferences(0);
           vd.clearStaticReferences(1567641170);
           ae.clearStaticReferences((byte) -119);
@@ -266,7 +266,7 @@ public final class Bounce extends GameClient {
           GrowableIntArray.clearStaticReferences(false);
           DraggableWidgetContainer.clearStaticReferences(-119);
           DropTargetWidgetContainer.a(true);
-          eh.a((byte) 106);
+          QuickChatCommandType.clearStaticHashTablesAndText((byte) 106);
           IterableNodeHashTable.clearStaticReferences(-1);
           SecondaryNodeDeque.clearStaticReferences((byte) -53);
           WeightedCacheEntry.clearDeclaredStaticReferences(54);
@@ -456,7 +456,7 @@ public final class Bounce extends GameClient {
           }
           if (256 < qa.field_h) {
             qa.field_h = 0;
-            ne.field_w = ne.field_w + 1;
+            QuickChatPhraseDefinition.field_w = QuickChatPhraseDefinition.field_w + 1;
           }
           if (1 == vk.field_b) {
             ta.field_c = ta.field_c + 0.001;
@@ -1411,7 +1411,7 @@ public final class Bounce extends GameClient {
         f.field_a.setRootStream(EmailFormatValidator.field_l);
         bk.field_c = 1;
         SlimeCollisionSupport.field_a = new int[1];
-        eh.field_b = null;
+        QuickChatCommandType.field_b = null;
         ld.field_l = new MidiPcmStream();
         if (param0 != -6) {
           return;
@@ -1691,7 +1691,7 @@ public final class Bounce extends GameClient {
               if (4 == LogoMesh.field_q ||
                 5 == LogoMesh.field_q ||
                 6 == LogoMesh.field_q) {
-                eh.field_b = null;
+                QuickChatCommandType.field_b = null;
                 this.prepareSinglePlayerScoreSubmission(false, fa.field_c);
               }
               LogoMesh.field_q = -1;
