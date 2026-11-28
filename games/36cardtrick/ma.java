@@ -153,7 +153,7 @@ final class ma {
         int var2;
         int var3;
         var3 = Main.field_T;
-        d.field_a = null;
+        ArchiveIndex.field_a = null;
         IterableNodeHashTable.field_c = 0;
         tf.field_r = null;
         var2 = LoginPanel.field_O;

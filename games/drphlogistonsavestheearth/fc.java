@@ -96,7 +96,7 @@ final class fc {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = nj.field_p;
+          var5 = WhirlpoolHasher.field_p;
           var5.writeCipheredByte(param2, -18392);
           var5.position = var5.position + 1;
           var4 = var5.position;

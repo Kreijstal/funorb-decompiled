@@ -387,7 +387,7 @@ final class DiskCacheWorker implements Runnable {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = nj.a(param0, param5, param1, false, param2, param4);
+          var8 = WhirlpoolHasher.a(param0, param5, param1, false, param2, param4);
           var6 = var8;
           if (var8 == null) {
             return null;

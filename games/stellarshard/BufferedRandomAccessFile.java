@@ -285,7 +285,7 @@ final class BufferedRandomAccessFile {
             return stackIn_2_0;
           }
           if (ProxyAuthenticationRequiredException.a(param2, (byte) -5, param0, param4)) {
-            stackIn_7_0 = we.a(param1.getFile(param4, 16, param0), 1);
+            stackIn_7_0 = WhirlpoolHasher.a(param1.getFile(param4, 16, param0), 1);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

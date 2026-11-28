@@ -7,7 +7,7 @@ final class gi extends pn implements Cloneable {
     private int field_o;
     private int field_p;
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -161,7 +161,7 @@ final class gi extends pn implements Cloneable {
           this.field_o = this.field_o + 1;
           if (param1 != 0) {
             var6 = (byte[]) null;
-            gi.a(103, (byte[]) null, -64);
+            gi.computeCrc32Prefix(103, (byte[]) null, -64);
           }
           if (fl.field_i.length * 2 <= this.field_o) {
             this.field_o = 0;

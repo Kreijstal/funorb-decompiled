@@ -24,11 +24,11 @@ final class ee {
         return this.field_a;
     }
 
-    final static byte[] a(int param0, int param1, int param2, byte[] param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, int param2, byte[] param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        vc var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -48,11 +48,11 @@ final class ee {
           } else {
             var4 = param3;
           }
-          var5 = new vc();
-          var5.a(100);
-          var5.a((byte) 48, var4, (long)(param1 * 8));
+          var5 = new WhirlpoolHasher();
+          var5.reset(100);
+          var5.updateBits((byte) 48, var4, (long)(param1 * 8));
           var6 = new byte[64];
-          var5.a(var6, (byte) 87, 0);
+          var5.finishDigest(var6, (byte) 87, 0);
           stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

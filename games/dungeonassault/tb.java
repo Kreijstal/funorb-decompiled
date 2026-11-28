@@ -35,9 +35,9 @@ final class tb {
         int var1 = -104 / ((-17 - param0) / 53);
         vj.field_c = null;
         no.field_a = 0;
-        ti.field_f = false;
+        CachedArchiveSource.field_f = false;
         fl.field_l = -1;
-        wa.field_c = -1;
+        IntrusiveNodeHashTable.field_c = -1;
     }
 
     final void a(DualLinkNode param0, long param1, int param2) {

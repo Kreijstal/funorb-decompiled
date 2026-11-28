@@ -294,7 +294,7 @@ abstract class ByteStorage {
         if (param0 <= 66) {
           return (ResourceArchive) null;
         }
-        return bf.a(false, param2, param1, param4, param3, -31);
+        return WhirlpoolHasher.a(false, param2, param1, param4, param3, -31);
     }
 
     final static int a(GridPoint param0, GridPoint param1, int param2) {

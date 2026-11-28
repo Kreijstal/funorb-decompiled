@@ -40,7 +40,7 @@ final class ll {
         vi.field_q = 0;
         vi.field_p = ByteStorage.field_c;
         ClientException.field_e = 0;
-        uj.field_d = 0;
+        ArchiveProvider.field_d = 0;
         ProgressMessageDialog.field_ob = new QuickChatMenu(2);
         if (param0 == 49) {
           ProgressMessageDialog.field_ob.a(-1, param1, kk.a(param0 + 10423, ef.field_j, MouseWheelInput.field_b), param0 - 134);

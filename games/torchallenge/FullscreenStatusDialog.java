@@ -59,18 +59,18 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     private final static boolean g(byte param0) {
         if (param0 <= 84) {
           FullscreenStatusDialog.a(true, 5, 82, -78);
-          if (null == tf.field_h) {
+          if (null == ArchiveIndex.field_h) {
             return false;
           }
-          if (tf.field_h.c(-1)) {
+          if (ArchiveIndex.field_h.c(-1)) {
             return true;
           }
           return false;
         }
-        if (null == tf.field_h) {
+        if (null == ArchiveIndex.field_h) {
           return false;
         }
-        if (tf.field_h.c(-1)) {
+        if (ArchiveIndex.field_h.c(-1)) {
           return true;
         }
         return false;

@@ -179,7 +179,7 @@ final class ja extends IntrusiveNode {
               f.field_a[var5 - 1] = 0;
               pj.field_l[0] = 5;
             } else if (pe.field_e == 4) {
-              var4 = DebouncedFieldValidator.a(tb.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
+              var4 = DebouncedFieldValidator.a(CachedArchiveSource.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ch.field_c);
               var5 = var4 + 2;
               f.field_a = new int[var5];
               rb.field_d = new String[var5];

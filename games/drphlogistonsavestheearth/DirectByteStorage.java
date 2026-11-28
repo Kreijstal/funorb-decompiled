@@ -104,7 +104,7 @@ final class DirectByteStorage extends ByteStorage {
         int var5 = 0;
         int var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var7 = nj.field_p;
+          var7 = WhirlpoolHasher.field_p;
           var8 = var7;
           var8.writeCipheredByte(param0, -18392);
           var8.position = var8.position + 1;

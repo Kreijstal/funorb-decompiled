@@ -112,8 +112,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             MouseInputHandler.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < tf.field_l.length) {
-              var2_int = tf.field_l[var2_int];
+              var2_int < ArchiveIndex.field_l.length) {
+              var2_int = ArchiveIndex.field_l[var2_int];
               if (0 != (var2_int & 128)) {
                 var2_int = -1;
               }
@@ -177,8 +177,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             MouseInputHandler.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < tf.field_l.length) {
-              var2_int = tf.field_l[var2_int] & -129;
+              var2_int < ArchiveIndex.field_l.length) {
+              var2_int = ArchiveIndex.field_l[var2_int] & -129;
             } else {
               var2_int = -1;
             }

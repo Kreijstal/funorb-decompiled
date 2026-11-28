@@ -75,8 +75,8 @@ final class de extends RuntimeException {
     final static void a(boolean param0, float param1, String param2, boolean param3) {
         try {
           if (null == StandardContentDialog.field_fb) {
-            StandardContentDialog.field_fb = new ProgressDialog(ug.field_A, jj.field_d);
-            ug.field_A.showDialog(-14579, StandardContentDialog.field_fb);
+            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+            CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
           }
           StandardContentDialog.field_fb.setProgress(param0, param2, 125, param1);
           SoftwareRasterizer.clearRaster();

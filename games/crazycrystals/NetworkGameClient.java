@@ -67,7 +67,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                         this.readSessionCookieUpdate(-8);
                       } else {
                         if (var2 == 8) {
-                          ah.a(ConfirmedEmailAvailabilityValidator.field_n, rk.field_b, -126, ResultScene.field_a);
+                          WhirlpoolHasher.a(ConfirmedEmailAvailabilityValidator.field_n, rk.field_b, -126, ResultScene.field_a);
                         } else {
                           if (var2 == 16) {
                             NetworkArchiveRequest.g(-1266);
@@ -425,7 +425,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         tn.e((byte) -127);
         rg.a(re.field_j, var2, -257);
         an.field_r = true;
-        ee.field_e = lo.correctedCurrentTimeMillis((byte) 88) + 15000L;
+        CachedArchiveSource.field_e = lo.correctedCurrentTimeMillis((byte) 88) + 15000L;
         return var2;
     }
 
@@ -496,7 +496,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             rg.a(hd.field_a, 2, -257);
             me.clearStaticReferences(20);
             an.field_r = true;
-            ee.field_e = 15000L + lo.correctedCurrentTimeMillis((byte) 107);
+            CachedArchiveSource.field_e = 15000L + lo.correctedCurrentTimeMillis((byte) 107);
           }
         }
         if (-1 == LabeledWidgetContainer.field_E ||
@@ -512,7 +512,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (LabeledWidgetContainer.field_E != -1 &&
             LabeledWidgetContainer.field_E != 0) {
-            ee.field_e = lo.correctedCurrentTimeMillis((byte) -65) + 15000L;
+            CachedArchiveSource.field_e = lo.correctedCurrentTimeMillis((byte) -65) + 15000L;
           }
         }
         if (-1 != LabeledWidgetContainer.field_E &&
@@ -562,7 +562,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if ((LabeledWidgetContainer.field_E != -1 &&
           LabeledWidgetContainer.field_E != 0 ||
           BoundedRandomAccessFile.c(-11)) &&
-          ee.field_e <= lo.correctedCurrentTimeMillis((byte) -86)) {
+          CachedArchiveSource.field_e <= lo.correctedCurrentTimeMillis((byte) -86)) {
           an.field_r = false;
           if (LabeledWidgetContainer.field_E != -1 &&
             LabeledWidgetContainer.field_E != 0) {

@@ -9,7 +9,7 @@ final class ea extends am {
 
     final static void a(boolean param0, byte param1, boolean param2) {
         String var4 = (String) null;
-        vb.a(param0, (String) null, param2, 4805);
+        IntHashTable.a(param0, (String) null, param2, 4805);
         if (param1 != 126) {
           ea.a(false, (byte) -96, true);
         }

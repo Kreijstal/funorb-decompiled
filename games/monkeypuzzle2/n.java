@@ -59,7 +59,7 @@ final class n {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         ki var5;
         float var6;
-        if (wd.field_h.size(-89) <= 0) {
+        if (ArchiveIndex.field_h.size(-89) <= 0) {
           if (param4 == -301) {
             return;
           }
@@ -73,7 +73,7 @@ final class n {
           n.clearStaticReferences(54);
           return;
         }
-        var5 = (ki) (wd.field_h.removeLast(4011));
+        var5 = (ki) (ArchiveIndex.field_h.removeLast(4011));
         var5.field_q = (float)(-48 + param3);
         var5.field_B = (float)param2;
         var6 = (float)(10.0 / Math.sqrt((double)(param0 * param0 + param1 * param1)));

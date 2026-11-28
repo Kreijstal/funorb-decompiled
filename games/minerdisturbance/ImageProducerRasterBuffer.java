@@ -67,11 +67,11 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return;
           }
           if (param2 < 100) {
-            IterableNodeHashTable.field_d = ij.createAccountErrorResult(param2, param1, true);
+            IterableNodeHashTable.field_d = CachedArchiveSource.createAccountErrorResult(param2, param1, true);
             return;
           }
           if (param2 > 105) {
-            IterableNodeHashTable.field_d = ij.createAccountErrorResult(param2, param1, true);
+            IterableNodeHashTable.field_d = CachedArchiveSource.createAccountErrorResult(param2, param1, true);
             return;
           }
           var7 = param3;

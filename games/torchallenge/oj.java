@@ -2659,7 +2659,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("fs_accept_beforeaccept", false);
                 if (null != var2) {
-                  kl.field_c = re.a(param0 ^ -17660, var2);
+                  ArchiveProvider.field_c = re.a(param0 ^ -17660, var2);
                 }
                 var2 = MusicPatchNode.a("fs_button_accept", false);
                 if (null != var2) {
@@ -2747,7 +2747,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("mb_achievement_count_2", false);
                 if (null != var2) {
-                  di.field_n = re.a(18990, var2);
+                  CachedArchiveSource.field_n = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("mb_exclusive_1", false);
                 if (null != var2) {
@@ -2755,7 +2755,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("mb_exclusive_2", false);
                 if (null != var2) {
-                  wi.field_b = re.a(18990, var2);
+                  IntHashTable.field_b = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("me_extra_benefits", false);
                 if (null != var2) {
@@ -2791,11 +2791,11 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("rating_mode_long_name,0", false);
                 if (null != var2) {
-                  td.field_c[0] = re.a(18990, var2);
+                  WhirlpoolHasher.field_c[0] = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("rating_mode_long_name,1", false);
                 if (null != var2) {
-                  td.field_c[1] = re.a(18990, var2);
+                  WhirlpoolHasher.field_c[1] = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("graphics_config_fixed_size", false);
                 if (var2 != null) {
@@ -2887,31 +2887,31 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("mustlogin3,1", false);
                 if (var2 != null) {
-                  tf.field_z[1] = re.a(18990, var2);
+                  ArchiveIndex.field_z[1] = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,2", false);
                 if (null != var2) {
-                  tf.field_z[2] = re.a(18990, var2);
+                  ArchiveIndex.field_z[2] = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,3", false);
                 if (var2 != null) {
-                  tf.field_z[3] = re.a(param0 + 22788, var2);
+                  ArchiveIndex.field_z[3] = re.a(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,4", false);
                 if (var2 != null) {
-                  tf.field_z[4] = re.a(param0 + 22788, var2);
+                  ArchiveIndex.field_z[4] = re.a(param0 + 22788, var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,5", false);
                 if (var2 != null) {
-                  tf.field_z[5] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ArchiveIndex.field_z[5] = re.a(TorChallenge.a(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,6", false);
                 if (var2 != null) {
-                  tf.field_z[6] = re.a(TorChallenge.a(param0, -17660), var2);
+                  ArchiveIndex.field_z[6] = re.a(TorChallenge.a(param0, -17660), var2);
                 }
                 var2 = MusicPatchNode.a("mustlogin3,7", false);
                 if (var2 != null) {
-                  tf.field_z[7] = re.a(18990, var2);
+                  ArchiveIndex.field_z[7] = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("discard", false);
                 if (null != var2) {
@@ -3098,12 +3098,12 @@ final class oj {
           var6 = param0.getParameter("currency");
           if (var6 != null &&
             Bzip2State.a((byte) -117, (CharSequence) ((Object) var6))) {
-            di.field_A = RegistrationAgreementPane.a((CharSequence) ((Object) var6), (byte) -102);
+            CachedArchiveSource.field_A = RegistrationAgreementPane.a((CharSequence) ((Object) var6), (byte) -102);
             if (var8 != 0) {
-              di.field_A = 2;
+              CachedArchiveSource.field_A = 2;
             }
           } else {
-            di.field_A = 2;
+            CachedArchiveSource.field_A = 2;
           }
           MatchingFieldValidator.field_u = param1;
           ea.field_c = param2;

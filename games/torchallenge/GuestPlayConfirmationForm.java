@@ -84,7 +84,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     final static void a(int param0) {
         ArchiveSourceManager.field_g = 0;
-        ha.field_d = 0;
+        IntrusiveNodeHashTable.field_d = 0;
         jj.field_d = false;
         cl.field_z = false;
         MidiNoteMask.field_m = false;
@@ -129,9 +129,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         eb.field_n = false;
         DropTargetWidgetContainer.field_F = 0;
         ii.field_e = false;
-        kl.field_a = false;
+        ArchiveProvider.field_a = false;
         ql.field_j = false;
-        td.field_e = 0;
+        WhirlpoolHasher.field_e = 0;
         bk.field_w = false;
         hb.field_f = 0;
         ti.field_d = 0;

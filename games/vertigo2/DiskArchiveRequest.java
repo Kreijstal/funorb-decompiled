@@ -166,11 +166,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
         int var39Lifetime1Lifetime1;
         var66 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (null == pq.field_c ||
-            !(pq.field_c.length >= param14)) {
+          if (null == IntHashTable.field_c ||
+            !(IntHashTable.field_c.length >= param14)) {
             var24_int = param14 + 100;
             Archive.field_c = new int[var24_int];
-            pq.field_c = new int[var24_int];
+            IntHashTable.field_c = new int[var24_int];
           }
           if (ba.field_e == null ||
             !(2 * param0 <= ba.field_e.length)) {
@@ -178,7 +178,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             ba.field_e = new int[var24_intLifetime1];
             la.field_d = new int[var24_intLifetime1];
           }
-          var24 = pq.field_c;
+          var24 = IntHashTable.field_c;
           if (wb.field_E == null) {
             wb.field_E = new int[16];
           }

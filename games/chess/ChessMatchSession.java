@@ -88,12 +88,12 @@ final class ChessMatchSession {
         }
         var3 = stackIn_10_0;
         SoftwareRasterizer.fillRectangle(0, param0 + AccountNameAvailabilityValidator.field_m.field_wb, 640, 480, 1);
-        stackIn_12_0 = qh.field_b;
-        stackIn_12_1 = qh.field_b;
+        stackIn_12_0 = IntHashTable.field_b;
+        stackIn_12_1 = IntHashTable.field_b;
         stackIn_13_2 = (var3 == 0) ? -2147483647 : -1;
         stackIn_12_1.field_N = stackIn_13_2;
         stackIn_12_0.field_H = stackIn_13_2;
-        qh.field_b.d((byte) -124);
+        IntHashTable.field_b.d((byte) -124);
     }
 
     private final String e(int param0) {
@@ -332,7 +332,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 179, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 178, 90, 42, 1);
         ph.field_l.a(8, 173);
-        RichTextWidget.a(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, da.field_y);
+        RichTextWidget.a(16777215, pg.field_v, 20, 186, 3, param0 + 166, 0, this.field_e / 50, 35, CachedArchiveSource.field_y);
         stackIn_14_0 = DirectByteStorage.field_g;
         stackIn_14_1 = var2;
         stackIn_14_2 = 111;
@@ -341,7 +341,7 @@ final class ChessMatchSession {
         SoftwareRasterizer.fillRectangleVerticalGradient(14, 121, 88, 40, 8750469, 5592405);
         SoftwareRasterizer.drawRectangleOutline(13, 120, 90, 42, 1);
         ph.field_l.a(8, 115);
-        RichTextWidget.a(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, da.field_y);
+        RichTextWidget.a(16711680, pg.field_v, 20, 128, 3, 60, 0, this.field_v / 50, 35, CachedArchiveSource.field_y);
         var4 = 4;
         var5 = 70;
         var6 = 30;
@@ -714,35 +714,35 @@ final class ChessMatchSession {
           this.a(69);
         }
         if (this.field_b) {
-          qh.field_b.field_q = AchievementNotification.field_l;
+          IntHashTable.field_b.field_q = AchievementNotification.field_l;
           if (!SocketConnector.field_f) {
             if (DisplayNameSelectionPanel.field_O <= 1) {
               if (DisplayNameSelectionPanel.field_O == 1) {
-                qh.field_b.field_q = ModalDialogHost.field_U;
+                IntHashTable.field_b.field_q = ModalDialogHost.field_U;
               } else {
-                qh.field_b.field_q = be.field_c;
+                IntHashTable.field_b.field_q = be.field_c;
               }
             } else {
-              qh.field_b.field_q = MatchingFieldValidator.a(SectorCacheStore.field_d, new String[]{Integer.toString(DisplayNameSelectionPanel.field_O)}, (byte) -67);
+              IntHashTable.field_b.field_q = MatchingFieldValidator.a(SectorCacheStore.field_d, new String[]{Integer.toString(DisplayNameSelectionPanel.field_O)}, (byte) -67);
             }
           }
-          qh.field_b.field_q = qh.field_b.field_q.toUpperCase();
-          var3 = 10 + jj.field_b.stringWidth(qh.field_b.field_q);
-          var4 = -qh.field_b.field_c + 108;
+          IntHashTable.field_b.field_q = IntHashTable.field_b.field_q.toUpperCase();
+          var3 = 10 + jj.field_b.stringWidth(IntHashTable.field_b.field_q);
+          var4 = -IntHashTable.field_b.field_c + 108;
           if (var3 < var4) {
-            qh.field_b.field_l = var4;
+            IntHashTable.field_b.field_l = var4;
             var3 = var4;
           }
           var5 = 0.05000000074505806f * (-0.5f + ((float)var3 - FullscreenFocusCanvas.field_h));
           FullscreenFocusCanvas.field_h = FullscreenFocusCanvas.field_h + var5;
-          qh.field_b.field_k = -2 - qh.field_b.field_c + AccountNameAvailabilityValidator.field_m.field_wb;
-          qh.field_b.field_i = 5;
-          qh.field_b.field_l = qh.field_b.field_c + (int)FullscreenFocusCanvas.field_h;
+          IntHashTable.field_b.field_k = -2 - IntHashTable.field_b.field_c + AccountNameAvailabilityValidator.field_m.field_wb;
+          IntHashTable.field_b.field_i = 5;
+          IntHashTable.field_b.field_l = IntHashTable.field_b.field_c + (int)FullscreenFocusCanvas.field_h;
         }
         if (this.field_b) {
           if (param0) {
-            qh.field_b.c((byte) -95);
-            if (qh.field_b.field_d) {
+            IntHashTable.field_b.c((byte) -95);
+            if (IntHashTable.field_b.field_d) {
               stackIn_23_0 = !(SocketConnector.field_f);
               SocketConnector.field_f = stackIn_23_0;
               if (SocketConnector.field_f) {
@@ -961,11 +961,11 @@ final class ChessMatchSession {
         }
         if (!DefaultTextWidgetRenderer.field_h) {
           ec.field_d.field_i = wc.field_s.field_i - (-wc.field_s.field_l + ec.field_d.field_l);
-          ec.field_d.field_k = qh.field_b.field_k;
+          ec.field_d.field_k = IntHashTable.field_b.field_k;
           if (ec.field_d.field_q == null) {
             rf.b(-124);
           }
-          df.a(ec.field_d, param0 - 16777215);
+          WhirlpoolHasher.a(ec.field_d, param0 - 16777215);
           ec.field_d.d((byte) 126);
         }
         if (sk.field_t >= 2 &&
@@ -1195,10 +1195,10 @@ final class ChessMatchSession {
           qb.field_a = stackIn_10_0;
           this.field_w = -1;
           wc.field_s = new eb(552, 10, 81, 24, vh.field_f);
-          df.a(wc.field_s, 0);
+          WhirlpoolHasher.a(wc.field_s, 0);
           EmailFormatValidator.field_n = new ta(554, 62, ng.field_b, me.field_d, (RgbSprite) null, false, true);
           hd.field_g = new ta(606, 62, tb.field_c, ProgressMessageDialog.field_rb, (RgbSprite) null, false, true);
-          rf.field_d = new ta(580, 37, be.field_d, df.field_e, (RgbSprite) null, false, true);
+          rf.field_d = new ta(580, 37, be.field_d, WhirlpoolHasher.field_e, (RgbSprite) null, false, true);
           b.field_b = new ta(580, 89, SingleChildWidgetContainer.field_G, ProgressMessageDialog.field_xb, (RgbSprite) null, false, true);
           nb.field_Fb = new wg(100, 100, 108, ContentTransitionDialog.field_bb[0], wh.field_c, ContentTransitionDialog.field_bb[1], dj.field_t, (RgbSprite) null);
           this.field_a = param3;

@@ -102,7 +102,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     final static void a(int param0, qn param1, int param2) {
-        CipherPacketBuffer var3 = vh.field_a;
+        CipherPacketBuffer var3 = CursorNodeHashTable.field_a;
         var3.writeCipheredByte(true, param0);
         var3.writeByte(118, 5);
         var3.writeByte(115, 0);

@@ -154,7 +154,7 @@ final class ml {
         }
     }
 
-    final static byte[] a(byte[] param0, byte param1) {
+    final static byte[] decompressArchiveContainer(byte[] param0, byte param1) {
         byte[] stackIn_21_0 = null;
         byte[] stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;

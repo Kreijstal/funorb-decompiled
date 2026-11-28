@@ -21,14 +21,14 @@ final class ba {
         } else {
           var1 = new qg[DialogMessagePane.field_K];
           for (var2 = 0; DialogMessagePane.field_K > var2; var2++) {
-            var1[var2] = new qg(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], fl.field_a[var2], vc.field_g);
+            var1[var2] = new qg(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], fl.field_a[var2], WhirlpoolHasher.field_g);
           }
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-127);
           return var1;
         }
         var1Lifetime1 = new qg[DialogMessagePane.field_K];
         for (var2Lifetime1 = 0; DialogMessagePane.field_K > var2Lifetime1; var2Lifetime1++) {
-          var1Lifetime1[var2Lifetime1] = new qg(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2Lifetime1], wc.field_a[var2Lifetime1], wh.field_b[var2Lifetime1], m.field_a[var2Lifetime1], fl.field_a[var2Lifetime1], vc.field_g);
+          var1Lifetime1[var2Lifetime1] = new qg(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2Lifetime1], wc.field_a[var2Lifetime1], wh.field_b[var2Lifetime1], m.field_a[var2Lifetime1], fl.field_a[var2Lifetime1], WhirlpoolHasher.field_g);
         }
         ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-127);
         return var1Lifetime1;

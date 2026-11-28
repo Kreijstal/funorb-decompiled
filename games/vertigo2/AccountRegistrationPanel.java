@@ -324,7 +324,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_U.field_q = dl.field_c;
         this.field_Q.field_q = jk.field_c;
         this.field_T.field_q = PacketBuffer.field_s;
-        this.field_R.field_q = pq.field_b;
+        this.field_R.field_q = IntHashTable.field_b;
         this.field_H.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_H));
         this.field_F.setFieldValidator(true, new EmailFormatValidator(this.field_F));
         this.field_L.setFieldValidator(true, new ConfirmedEmailAvailabilityValidator(this.field_L, this.field_F));

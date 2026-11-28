@@ -401,7 +401,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (var2 == 1) {
-            var15 = (dh) (vb.field_c.beginForward((byte) 74));
+            var15 = (dh) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
             if (var15 == null) {
               mc.a((byte) -128);
               return;
@@ -478,7 +478,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
         if (tb.field_b != var6Lifetime1 &&
           SocketArchiveNetworkClient.field_n != var6Lifetime1) {
-          if (pe.field_b == var6Lifetime1) {
+          if (ArchiveProvider.field_b == var6Lifetime1) {
             var16 = gh.field_n[2];
             var16.drawAdditive(var9, -(var16.field_o >> 1) + var10, 256);
           } else if (ii.field_e == var6Lifetime1) {

@@ -6,7 +6,7 @@ final class gn {
     static String field_c;
     static String field_a;
 
-    final static int a(int param0, byte[] param1, boolean param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -36,7 +36,7 @@ final class gn {
     final static Sprite[] a(int param0, int param1, int param2, boolean param3) {
         if (param3) {
           byte[] var5 = (byte[]) null;
-          gn.a(-10, (byte[]) null, false);
+          gn.computeCrc32Prefix(-10, (byte[]) null, false);
         }
         return lc.a(param2, 1, param1, param0, (byte) 127);
     }

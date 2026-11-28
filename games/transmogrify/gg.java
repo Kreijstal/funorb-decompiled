@@ -199,7 +199,7 @@ final class gg {
                   }
                 }
                 if (param5) {
-                  el.field_m[var23Lifetime2] = var27Lifetime1 >> DelayedPcmStream.field_m;
+                  ArchiveIndex.field_m[var23Lifetime2] = var27Lifetime1 >> DelayedPcmStream.field_m;
                   hi.field_h[var23Lifetime2] = var28Lifetime1 >> DelayedPcmStream.field_m;
                   rk.field_q[var23Lifetime2] = var29Lifetime1;
                 }
@@ -223,7 +223,7 @@ final class gg {
                   var24Lifetime1Lifetime1 = param4.field_j[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param4.field_a[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_c[var23Lifetime2];
-                  db.field_e[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + (var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1) >> 16);
+                  IntHashTable.field_e[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + (var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1) >> 16);
                   TextFieldValidator.field_i[var23Lifetime2] = var10 + (var13 * var24Lifetime1Lifetime1 - (-(var16 * var25Lifetime1Lifetime1) - var26Lifetime1Lifetime1 * var19) >> 16);
                   SocketConnector.field_c[var23Lifetime2] = (var14 * var24Lifetime1Lifetime1 + (var17 * var25Lifetime1Lifetime1 + var20 * var26Lifetime1Lifetime1) >> 16) + var11;
                   var24Lifetime1Lifetime1 = param4.field_g[var23Lifetime2];
@@ -236,7 +236,7 @@ final class gg {
                   var25Lifetime1Lifetime1 = param4.field_E[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param4.field_m[var23Lifetime2];
                   SoundCache.field_d[var23Lifetime2] = (var15 * var25Lifetime1Lifetime1 + var12 * var24Lifetime1Lifetime1 + var18 * var26Lifetime1Lifetime1 >> 16) + var9;
-                  rl.field_d[var23Lifetime2] = var10 + (var19 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1) >> 16);
+                  WhirlpoolHasher.field_d[var23Lifetime2] = var10 + (var19 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var13 * var24Lifetime1Lifetime1) >> 16);
                   NanoFrameTimer.field_g[var23Lifetime2] = (var14 * var24Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {

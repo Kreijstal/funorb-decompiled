@@ -81,7 +81,7 @@ final class rc {
 
     final static void c(int param0) {
         RichTextWidget.field_M = false;
-        ra.field_c.readUnsignedByte(true);
+        IntHashTable.field_c.readUnsignedByte(true);
         if (param0 != 16777215) {
           field_b = (java.applet.Applet) null;
         }
@@ -123,7 +123,7 @@ final class rc {
             stackIn_10_0 = 107;
             stackIn_11_1 = !(var4 < 0);
             var7 = rb.measureSelectedFontTextWidthWithIntGuard(stackIn_10_0, stackIn_11_1, var6);
-            var8 = -(var7 >> 1) + tm.field_e;
+            var8 = -(var7 >> 1) + ArchiveIndex.field_e;
             if (var4 >= 0) {
               var2 = var2 + SoundCache.field_j;
               if (var4 != RaiderDefinition.field_h.field_b) {

@@ -447,11 +447,11 @@ final class kb extends IntrusiveNode {
           if (-param1.field_h + param1.field_o <= 0) {
             boolean decompiledSharedTail0 = !(param1.field_n);
             if (!decompiledSharedTail0) {
-              FullscreenFocusCanvas.a(53, mh.field_a[54], (int)(96.0 * param1.field_v));
+              FullscreenFocusCanvas.a(53, IntrusiveNodeHashTable.field_a[54], (int)(96.0 * param1.field_v));
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
-              FullscreenFocusCanvas.a(11, mh.field_a[(int)(Math.random() * 5.0) + 49], (int)(96.0 * param1.field_v));
+              FullscreenFocusCanvas.a(11, IntrusiveNodeHashTable.field_a[(int)(Math.random() * 5.0) + 49], (int)(96.0 * param1.field_v));
             }
             param1.field_h = param1.field_h - param1.field_o;
             param1.field_o = 0;
@@ -1300,7 +1300,7 @@ final class kb extends IntrusiveNode {
                 do {
                   if (var4 == var6) {
                     this.field_f.a(3, this.field_g, (byte) -38, this.field_h);
-                    FullscreenFocusCanvas.a(113, mh.field_a[59], (int)(96.0 * this.field_u));
+                    FullscreenFocusCanvas.a(113, IntrusiveNodeHashTable.field_a[59], (int)(96.0 * this.field_u));
                     this.d(9);
                     this.field_C = -1;
                     break;
@@ -1666,7 +1666,7 @@ final class kb extends IntrusiveNode {
               boolean decompiledFrameRemainder3 = true;
               boolean decompiledFrameRemainder2 = true;
               boolean decompiledFrameRemainder1 = true;
-              FullscreenFocusCanvas.a(46, mh.field_a[var4], (int)(this.field_u * 96.0));
+              FullscreenFocusCanvas.a(46, IntrusiveNodeHashTable.field_a[var4], (int)(this.field_u * 96.0));
               this.field_v = this.field_v - 1;
               this.field_z = true;
               this.field_q = (int)(Math.atan2((double)(this.field_g - ((pd) (var2)).field_u), (double)(-((pd) (var2)).field_z + this.field_h)) * 65536.0 / 6.283185307179586);

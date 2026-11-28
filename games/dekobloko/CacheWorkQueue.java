@@ -13,7 +13,7 @@ final class CacheWorkQueue implements Runnable {
     private boolean booleanState0080;
     static String stringState0266;
 
-    final void performAction0738(byte byteArgument1) {
+    final void shutdown(byte byteArgument1) {
         try {
           int integerLocal1 = 0;
           integerLocal1 = 53 % ((byteArgument1 + 50) / 38);
@@ -87,11 +87,11 @@ final class CacheWorkQueue implements Runnable {
             }
             try {
               if (2 == archiveRequestManagerLocal3.integerState0207) {
-                archiveRequestManagerLocal3.mixedSupport069State0001.computeBoolean0898((byte) 43, archiveRequestManagerLocal3.byteArrayState0006, (int)archiveRequestManagerLocal3.longState0003, archiveRequestManagerLocal3.byteArrayState0006.length);
+                archiveRequestManagerLocal3.mixedSupport069State0001.write((byte) 43, archiveRequestManagerLocal3.byteArrayState0006, (int)archiveRequestManagerLocal3.longState0003, archiveRequestManagerLocal3.byteArrayState0006.length);
                 archiveRequestManagerLocal3.booleanState0173 = false;
               } else {
                 if (3 == archiveRequestManagerLocal3.integerState0207) {
-                  archiveRequestManagerLocal3.byteArrayState0006 = archiveRequestManagerLocal3.mixedSupport069State0001.computeByteArray0901((int)archiveRequestManagerLocal3.longState0003, (byte) 117);
+                  archiveRequestManagerLocal3.byteArrayState0006 = archiveRequestManagerLocal3.mixedSupport069State0001.read((int)archiveRequestManagerLocal3.longState0003, (byte) 117);
                   archiveRequestManagerLocal3.booleanState0173 = false;
                 } else {
                   archiveRequestManagerLocal3.booleanState0173 = false;
@@ -112,7 +112,7 @@ final class CacheWorkQueue implements Runnable {
         }
     }
 
-    private final void performAction0739(byte byteArgument1, ArchiveRequestManager archiveRequestManagerArgument2) {
+    private final void enqueue(byte byteArgument1, ArchiveRequestManager archiveRequestManagerArgument2) {
         synchronized (this.dualNodeDequeState0005) {
           int integerLocal1 = 78 % ((byteArgument1 + 34) / 50);
           this.dualNodeDequeState0005.addLast(archiveRequestManagerArgument2, -7267);
@@ -128,7 +128,7 @@ final class CacheWorkQueue implements Runnable {
         }
     }
 
-    final ArchiveRequestManager computeArchiveRequestManager0742(int integerArgument1, MixedSupport069 mixedSupport069Argument2, byte byteArgument3) {
+    final ArchiveRequestManager requestRead(int integerArgument1, SectorCacheStore mixedSupport069Argument2, byte byteArgument3) {
         ArchiveRequestManager archiveRequestManagerLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         String stringLocal3 = null;
@@ -147,7 +147,7 @@ final class CacheWorkQueue implements Runnable {
           }
           archiveRequestManagerLocal1.mixedSupport069State0001 = mixedSupport069Argument2;
           archiveRequestManagerLocal1.longState0003 = (long)integerArgument1;
-          this.performAction0739((byte) -115, archiveRequestManagerLocal1);
+          this.enqueue((byte) -115, archiveRequestManagerLocal1);
           stackArchiveRequestManagerLocal4 = archiveRequestManagerLocal1;
           return stackArchiveRequestManagerLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
@@ -164,7 +164,7 @@ final class CacheWorkQueue implements Runnable {
         }
     }
 
-    final ArchiveRequestManager computeArchiveRequestManager0744(int integerArgument1, MixedSupport069 mixedSupport069Argument2, byte[] byteArrayArgument3, byte byteArgument4) {
+    final ArchiveRequestManager requestWrite(int integerArgument1, SectorCacheStore mixedSupport069Argument2, byte[] byteArrayArgument3, byte byteArgument4) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         ArchiveRequestManager archiveRequestManagerLocal3 = null;
@@ -183,7 +183,7 @@ final class CacheWorkQueue implements Runnable {
           archiveRequestManagerLocal3.longState0003 = (long)integerArgument1;
           archiveRequestManagerLocal3.mixedSupport069State0001 = mixedSupport069Argument2;
           archiveRequestManagerLocal3.byteArrayState0006 = byteArrayArgument3;
-          this.performAction0739((byte) -121, archiveRequestManagerLocal3);
+          this.enqueue((byte) -121, archiveRequestManagerLocal3);
           stackArchiveRequestManagerLocal4 = archiveRequestManagerLocal3;
           return stackArchiveRequestManagerLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
@@ -206,7 +206,7 @@ final class CacheWorkQueue implements Runnable {
         }
     }
 
-    final ArchiveRequestManager computeArchiveRequestManager0743(int integerArgument1, MixedSupport069 mixedSupport069Argument2, int integerArgument3) {
+    final ArchiveRequestManager readNow(int integerArgument1, SectorCacheStore mixedSupport069Argument2, int integerArgument3) {
         ArchiveRequestManager archiveRequestManagerLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         Object objectLocal3 = null;
@@ -239,7 +239,7 @@ final class CacheWorkQueue implements Runnable {
             }
           }
           integerLocal4 = 84 % ((integerArgument3 - 77) / 46);
-          archiveRequestManagerLocal1.byteArrayState0006 = mixedSupport069Argument2.computeByteArray0901(integerArgument1, (byte) 49);
+          archiveRequestManagerLocal1.byteArrayState0006 = mixedSupport069Argument2.read(integerArgument1, (byte) 49);
           archiveRequestManagerLocal1.booleanState0173 = false;
           archiveRequestManagerLocal1.booleanState0172 = true;
           stackArchiveRequestManagerLocal8 = archiveRequestManagerLocal1;

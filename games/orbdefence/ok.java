@@ -17,11 +17,11 @@ final class ok {
 
     final static int a(byte param0) {
         if (param0 == 84) {
-          return (int)(1000000000L / vc.field_j);
+          return (int)(1000000000L / WhirlpoolHasher.field_j);
         }
         byte[] var2 = (byte[]) null;
         ok.a(-48, (byte[]) null);
-        return (int)(1000000000L / vc.field_j);
+        return (int)(1000000000L / WhirlpoolHasher.field_j);
     }
 
     final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, RgbSprite[] param11, int param12, int param13, int param14, RgbSprite[] param15, int param16, int param17, int param18, BitmapFont param19, BitmapFont param20) {
@@ -105,7 +105,7 @@ final class ok {
           if (param1 == null) {
             return null;
           }
-          var2 = new CoverageBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, vc.field_g, fl.field_a);
+          var2 = new CoverageBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, WhirlpoolHasher.field_g, fl.field_a);
           if (param0 != -3362) {
             var3 = (BitmapFont) null;
             ok.a(-59, 87, -24, (RgbSprite[]) null, 6, 29, -83, 20, 104, 36, 30, (RgbSprite[]) null, 1, -123, 74, (RgbSprite[]) null, 86, 93, -3, (BitmapFont) null, (BitmapFont) null);

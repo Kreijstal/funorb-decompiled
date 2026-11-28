@@ -521,2988 +521,2988 @@ abstract class ByteStorage {
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 AgeValidator.field_i = param0;
-                var2 = ah.a("loginm3", 5236);
+                var2 = WhirlpoolHasher.a("loginm3", 5236);
                 if (var2 != null) {
                   MouseWheelInput.field_f = fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("loginm2", 5236);
+                var2 = WhirlpoolHasher.a("loginm2", 5236);
                 if (null != var2) {
                   re.field_k = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("loginm1", 5236);
+                var2 = WhirlpoolHasher.a("loginm1", 5236);
                 if (null != var2) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("idlemessage20min", 5236);
+                var2 = WhirlpoolHasher.a("idlemessage20min", 5236);
                 if (var2 != null) {
                   hd.field_a = fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("error_js5crc", 5236);
+                var2 = WhirlpoolHasher.a("error_js5crc", 5236);
                 if (null != var2) {
                   gm.field_a = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("error_js5io", 5236);
+                var2 = WhirlpoolHasher.a("error_js5io", 5236);
                 if (null != var2) {
                   cj.field_C = fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("error_js5connect_full", 5236);
+                var2 = WhirlpoolHasher.a("error_js5connect_full", 5236);
                 if (null != var2) {
                   ao.field_a = fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("error_js5connect", 5236);
+                var2 = WhirlpoolHasher.a("error_js5connect", 5236);
                 if (var2 != null) {
                   AgeValidator.field_j = fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("login_gameupdated", 5236);
+                var2 = WhirlpoolHasher.a("login_gameupdated", 5236);
                 if (var2 != null) {
                   fm.field_o = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("create_unable", 5236);
+                var2 = WhirlpoolHasher.a("create_unable", 5236);
                 if (null != var2) {
                   bo.field_m = fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("create_ineligible", 5236);
+                var2 = WhirlpoolHasher.a("create_ineligible", 5236);
                 if (var2 != null) {
                   on.field_c = fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("usernameprompt", 5236);
+                var2 = WhirlpoolHasher.a("usernameprompt", 5236);
                 if (null != var2) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("passwordprompt", 5236);
+                var2 = WhirlpoolHasher.a("passwordprompt", 5236);
                 if (var2 != null) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("andagainprompt", 5236);
+                var2 = WhirlpoolHasher.a("andagainprompt", 5236);
                 if (null != var2) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("ticketing_read", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_read", 5236);
                 if (var2 != null) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("ticketing_ignore", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_ignore", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("ticketing_oneunread", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_oneunread", 5236);
                 if (var2 != null) {
                   ProxyAuthenticationRequiredException.field_a = fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("ticketing_xunread", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_xunread", 5236);
                 if (null != var2) {
                   gh.field_t = fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("ticketing_gotowebsite", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_gotowebsite", 5236);
                 if (null != var2) {
                   qe.field_h = fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("ticketing_waitingformessages", 5236);
+                var2 = WhirlpoolHasher.a("ticketing_waitingformessages", 5236);
                 if (null != var2) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("mu_chat_on", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_on", 5236);
                 if (null != var2) {
                   fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("mu_chat_friends", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_friends", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mu_chat_off", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_off", 5236);
                 if (var2 != null) {
                   fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("mu_chat_lobby", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_lobby", 5236);
                 if (null != var2) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("mu_chat_public", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_public", 5236);
                 if (null != var2) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("mu_chat_ignore", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_ignore", 5236);
                 if (var2 != null) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("mu_chat_tips", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_tips", 5236);
                 if (var2 != null) {
                   fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("mu_chat_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("mu_chat_private", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_private", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("mu_x_entered_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_entered_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("mu_x_joined_your_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_joined_your_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("mu_x_entered_other_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_entered_other_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("mu_x_left_lobby", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_left_lobby", 5236);
                 if (null != var2) {
                   fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("mu_x_lost_con", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_lost_con", 5236);
                 if (var2 != null) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("mu_x_cannot_join_full", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_cannot_join_full", 5236);
                 if (null != var2) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("mu_x_cannot_join_inprogress", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_cannot_join_inprogress", 5236);
                 if (var2 != null) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("mu_x_declined_invite", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_declined_invite", 5236);
                 if (null != var2) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("mu_x_withdrew_request", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_withdrew_request", 5236);
                 if (null != var2) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("mu_x_removed", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_removed", 5236);
                 if (var2 != null) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("mu_x_dropped_out", 5236);
+                var2 = WhirlpoolHasher.a("mu_x_dropped_out", 5236);
                 if (null != var2) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("mu_entered_other_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_entered_other_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("mu_game_is_full", 5236);
+                var2 = WhirlpoolHasher.a("mu_game_is_full", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("mu_game_has_started", 5236);
+                var2 = WhirlpoolHasher.a("mu_game_has_started", 5236);
                 if (null != var2) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("mu_you_declined_invite", 5236);
+                var2 = WhirlpoolHasher.a("mu_you_declined_invite", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("mu_invite_withdrawn", 5236);
+                var2 = WhirlpoolHasher.a("mu_invite_withdrawn", 5236);
                 if (var2 != null) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("mu_request_declined", 5236);
+                var2 = WhirlpoolHasher.a("mu_request_declined", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("mu_request_withdrawn", 5236);
+                var2 = WhirlpoolHasher.a("mu_request_withdrawn", 5236);
                 if (var2 != null) {
                   fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("mu_all_players_have_left", 5236);
+                var2 = WhirlpoolHasher.a("mu_all_players_have_left", 5236);
                 if (null != var2) {
                   fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("mu_lobby_name", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_name", 5236);
                 if (null != var2) {
                   fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("mu_lobby_rating", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_rating", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("mu_lobby_friend_add", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_friend_add", 5236);
                 if (var2 != null) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("mu_lobby_friend_rm", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_friend_rm", 5236);
                 if (var2 != null) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("mu_lobby_name_add", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_name_add", 5236);
                 if (var2 != null) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("mu_lobby_name_rm", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_name_rm", 5236);
                 if (var2 != null) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("mu_lobby_location", 5236);
+                var2 = WhirlpoolHasher.a("mu_lobby_location", 5236);
                 if (var2 != null) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("mu_gamelist_all_games", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_all_games", 5236);
                 if (var2 != null) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("mu_gamelist_status", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_status", 5236);
                 if (var2 != null) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("mu_gamelist_owner", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_owner", 5236);
                 if (null != var2) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("mu_gamelist_players", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_players", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("mu_gamelist_avg_rating", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_avg_rating", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("mu_gamelist_options", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_options", 5236);
                 if (null != var2) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("mu_gamelist_elapsed_time", 5236);
+                var2 = WhirlpoolHasher.a("mu_gamelist_elapsed_time", 5236);
                 if (null != var2) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("mu_play_rated", 5236);
+                var2 = WhirlpoolHasher.a("mu_play_rated", 5236);
                 if (null != var2) {
                   fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("mu_create_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mu_create_unrated", 5236);
                 if (var2 != null) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("mu_options", 5236);
+                var2 = WhirlpoolHasher.a("mu_options", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("mu_options_whocanjoin", 5236);
+                var2 = WhirlpoolHasher.a("mu_options_whocanjoin", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mu_options_players", 5236);
+                var2 = WhirlpoolHasher.a("mu_options_players", 5236);
                 if (null != var2) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("mu_options_dontmind", 5236);
+                var2 = WhirlpoolHasher.a("mu_options_dontmind", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("mu_options_allow_spectate", 5236);
+                var2 = WhirlpoolHasher.a("mu_options_allow_spectate", 5236);
                 if (var2 != null) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("mu_options_ratedgametype", 5236);
+                var2 = WhirlpoolHasher.a("mu_options_ratedgametype", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("yes", 5236);
+                var2 = WhirlpoolHasher.a("yes", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("no", 5236);
+                var2 = WhirlpoolHasher.a("no", 5236);
                 if (var2 != null) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("mu_invite_players", 5236);
+                var2 = WhirlpoolHasher.a("mu_invite_players", 5236);
                 if (var2 != null) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("close", 5236);
+                var2 = WhirlpoolHasher.a("close", 5236);
                 if (null != var2) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("add_x_to_friends", 5236);
+                var2 = WhirlpoolHasher.a("add_x_to_friends", 5236);
                 if (var2 != null) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("add_x_to_ignore", 5236);
+                var2 = WhirlpoolHasher.a("add_x_to_ignore", 5236);
                 if (var2 != null) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("rm_x_from_friends", 5236);
+                var2 = WhirlpoolHasher.a("rm_x_from_friends", 5236);
                 if (null != var2) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("rm_x_from_ignore", 5236);
+                var2 = WhirlpoolHasher.a("rm_x_from_ignore", 5236);
                 if (null != var2) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("send_pm_to_x", 5236);
+                var2 = WhirlpoolHasher.a("send_pm_to_x", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("send_qc_to_x", 5236);
+                var2 = WhirlpoolHasher.a("send_qc_to_x", 5236);
                 if (null != var2) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("send_pm", 5236);
+                var2 = WhirlpoolHasher.a("send_pm", 5236);
                 if (var2 != null) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("invite_accept_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("invite_accept_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("invite_decline_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("invite_decline_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("join_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("join_xs_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("join_request_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("join_request_xs_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("join_withdraw_request_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("join_withdraw_request_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("mu_gameopt_kick_x_from_this_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_gameopt_kick_x_from_this_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("mu_gameopt_withdraw_invite_to_x", 5236);
+                var2 = WhirlpoolHasher.a("mu_gameopt_withdraw_invite_to_x", 5236);
                 if (var2 != null) {
                   fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("mu_gameopt_accept_x_into_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_gameopt_accept_x_into_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("mu_gameopt_reject_x_from_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_gameopt_reject_x_from_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("mu_gameopt_invite_x_to_game", 5236);
+                var2 = WhirlpoolHasher.a("mu_gameopt_invite_x_to_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("report_x_for_abuse", 5236);
+                var2 = WhirlpoolHasher.a("report_x_for_abuse", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("unable_to_send_message_password_a", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_send_message_password_a", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("unable_to_send_message_password_b", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_send_message_password_b", 5236);
                 if (var2 != null) {
                   fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("mu_chat_lobby_show_all", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_lobby_show_all", 5236);
                 if (null != var2) {
                   fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("mu_chat_lobby_friends_only", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_lobby_friends_only", 5236);
                 if (var2 != null) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("mu_chat_lobby_friends", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_lobby_friends", 5236);
                 if (null != var2) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("mu_chat_lobby_hide", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_lobby_hide", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("mu_chat_game_show_all", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_game_show_all", 5236);
                 if (var2 != null) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("mu_chat_game_friends_only", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_game_friends_only", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("mu_chat_game_friends", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_game_friends", 5236);
                 if (var2 != null) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("mu_chat_game_hide", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_game_hide", 5236);
                 if (null != var2) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("mu_chat_pm_show_all", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_pm_show_all", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("mu_chat_pm_friends_only", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_pm_friends_only", 5236);
                 if (null != var2) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("mu_chat_pm_friends", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_pm_friends", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("mu_chat_invisible_and_silent_mode", 5236);
+                var2 = WhirlpoolHasher.a("mu_chat_invisible_and_silent_mode", 5236);
                 if (var2 != null) {
                   fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("you_have_been_removed_from_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("you_have_been_removed_from_xs_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("your_rating_is_x", 5236);
+                var2 = WhirlpoolHasher.a("your_rating_is_x", 5236);
                 if (var2 != null) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("you_are_on_x_server", 5236);
+                var2 = WhirlpoolHasher.a("you_are_on_x_server", 5236);
                 if (null != var2) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("rated_game", 5236);
+                var2 = WhirlpoolHasher.a("rated_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("unrated_game", 5236);
+                var2 = WhirlpoolHasher.a("unrated_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("rated_game_tips", 5236);
+                var2 = WhirlpoolHasher.a("rated_game_tips", 5236);
                 if (null != var2) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("searching_for_opponent_singular", 5236);
+                var2 = WhirlpoolHasher.a("searching_for_opponent_singular", 5236);
                 if (var2 != null) {
                   fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("searching_for_opponents_plural", 5236);
+                var2 = WhirlpoolHasher.a("searching_for_opponents_plural", 5236);
                 if (var2 != null) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("find_opponent_singular", 5236);
+                var2 = WhirlpoolHasher.a("find_opponent_singular", 5236);
                 if (null != var2) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("find_opponents_plural", 5236);
+                var2 = WhirlpoolHasher.a("find_opponents_plural", 5236);
                 if (null != var2) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("rated_game_tips_setup_singular", 5236);
+                var2 = WhirlpoolHasher.a("rated_game_tips_setup_singular", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("rated_game_tips_setup_plural", 5236);
+                var2 = WhirlpoolHasher.a("rated_game_tips_setup_plural", 5236);
                 if (null != var2) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("waiting_to_start_hint", 5236);
+                var2 = WhirlpoolHasher.a("waiting_to_start_hint", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("your_game", 5236);
+                var2 = WhirlpoolHasher.a("your_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("game_full", 5236);
+                var2 = WhirlpoolHasher.a("game_full", 5236);
                 if (var2 != null) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("join_requests_one", 5236);
+                var2 = WhirlpoolHasher.a("join_requests_one", 5236);
                 if (null != var2) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("join_requests_many", 5236);
+                var2 = WhirlpoolHasher.a("join_requests_many", 5236);
                 if (null != var2) {
                   fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("xs_game", 5236);
+                var2 = WhirlpoolHasher.a("xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("waiting_for_x_to_start_game", 5236);
+                var2 = WhirlpoolHasher.a("waiting_for_x_to_start_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("game_options_changed", 5236);
+                var2 = WhirlpoolHasher.a("game_options_changed", 5236);
                 if (null != var2) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("players_x_of_y", 5236);
+                var2 = WhirlpoolHasher.a("players_x_of_y", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("message_lobby", 5236);
+                var2 = WhirlpoolHasher.a("message_lobby", 5236);
                 if (null != var2) {
                   fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("quickchat_lobby", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_lobby", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("message_game", 5236);
+                var2 = WhirlpoolHasher.a("message_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("message_team", 5236);
+                var2 = WhirlpoolHasher.a("message_team", 5236);
                 if (var2 != null) {
                   fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("quickchat_game", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("kick", 5236);
+                var2 = WhirlpoolHasher.a("kick", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("inviting_x", 5236);
+                var2 = WhirlpoolHasher.a("inviting_x", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("x_wants_to_join", 5236);
+                var2 = WhirlpoolHasher.a("x_wants_to_join", 5236);
                 if (null != var2) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("accept", 5236);
+                var2 = WhirlpoolHasher.a("accept", 5236);
                 if (var2 != null) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("reject", 5236);
+                var2 = WhirlpoolHasher.a("reject", 5236);
                 if (var2 != null) {
                   fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("invite", 5236);
+                var2 = WhirlpoolHasher.a("invite", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("status_concluded", 5236);
+                var2 = WhirlpoolHasher.a("status_concluded", 5236);
                 if (null != var2) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("status_spectate", 5236);
+                var2 = WhirlpoolHasher.a("status_spectate", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("status_playing", 5236);
+                var2 = WhirlpoolHasher.a("status_playing", 5236);
                 if (var2 != null) {
                   fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("status_join", 5236);
+                var2 = WhirlpoolHasher.a("status_join", 5236);
                 if (null != var2) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("status_private", 5236);
+                var2 = WhirlpoolHasher.a("status_private", 5236);
                 if (null != var2) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("status_full", 5236);
+                var2 = WhirlpoolHasher.a("status_full", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("players_in_game", 5236);
+                var2 = WhirlpoolHasher.a("players_in_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("you_are_invited_to_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("you_are_invited_to_xs_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("asking_to_join_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("asking_to_join_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("who_can_join", 5236);
+                var2 = WhirlpoolHasher.a("who_can_join", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("you_can_join", 5236);
+                var2 = WhirlpoolHasher.a("you_can_join", 5236);
                 if (var2 != null) {
                   fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("you_can_ask_to_join", 5236);
+                var2 = WhirlpoolHasher.a("you_can_ask_to_join", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("you_cannot_join_in_progress", 5236);
+                var2 = WhirlpoolHasher.a("you_cannot_join_in_progress", 5236);
                 if (null != var2) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("you_can_spectate", 5236);
+                var2 = WhirlpoolHasher.a("you_can_spectate", 5236);
                 if (null != var2) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("you_can_not_spectate", 5236);
+                var2 = WhirlpoolHasher.a("you_can_not_spectate", 5236);
                 if (null != var2) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("spectate_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("spectate_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("hide_players_in_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("hide_players_in_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("show_players_in_xs_game", 5236);
+                var2 = WhirlpoolHasher.a("show_players_in_xs_game", 5236);
                 if (null != var2) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("connecting_to_friend_server_twoline", 5236);
+                var2 = WhirlpoolHasher.a("connecting_to_friend_server_twoline", 5236);
                 if (null != var2) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("loading", 5236);
+                var2 = WhirlpoolHasher.a("loading", 5236);
                 if (null != var2) {
                   vl.field_b = fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("offline", 5236);
+                var2 = WhirlpoolHasher.a("offline", 5236);
                 if (null != var2) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("multiconst_invite_only", 5236);
+                var2 = WhirlpoolHasher.a("multiconst_invite_only", 5236);
                 if (var2 != null) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("multiconst_clan", 5236);
+                var2 = WhirlpoolHasher.a("multiconst_clan", 5236);
                 if (null != var2) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("multiconst_friends", 5236);
+                var2 = WhirlpoolHasher.a("multiconst_friends", 5236);
                 if (null != var2) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("multiconst_similar_rating", 5236);
+                var2 = WhirlpoolHasher.a("multiconst_similar_rating", 5236);
                 if (null != var2) {
                   fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("multiconst_open", 5236);
+                var2 = WhirlpoolHasher.a("multiconst_open", 5236);
                 if (null != var2) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("no_options_available", 5236);
+                var2 = WhirlpoolHasher.a("no_options_available", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("reportabuse", 5236);
+                var2 = WhirlpoolHasher.a("reportabuse", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("presstabtochat", 5236);
+                var2 = WhirlpoolHasher.a("presstabtochat", 5236);
                 if (null != var2) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("pressf10toquickchat", 5236);
+                var2 = WhirlpoolHasher.a("pressf10toquickchat", 5236);
                 if (var2 != null) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("dob_chatdisabled", 5236);
+                var2 = WhirlpoolHasher.a("dob_chatdisabled", 5236);
                 if (null != var2) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("dob_enterforchat", 5236);
+                var2 = WhirlpoolHasher.a("dob_enterforchat", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("tab_hidechattemporarily", 5236);
+                var2 = WhirlpoolHasher.a("tab_hidechattemporarily", 5236);
                 if (null != var2) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("esc_cancelprivatemessage", 5236);
+                var2 = WhirlpoolHasher.a("esc_cancelprivatemessage", 5236);
                 if (var2 != null) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("esc_cancelthisline", 5236);
+                var2 = WhirlpoolHasher.a("esc_cancelthisline", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("privatequickchat_from_x", 5236);
+                var2 = WhirlpoolHasher.a("privatequickchat_from_x", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("privatequickchat_to_x", 5236);
+                var2 = WhirlpoolHasher.a("privatequickchat_to_x", 5236);
                 if (null != var2) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("privatechat_blankarea_explanation", 5236);
+                var2 = WhirlpoolHasher.a("privatechat_blankarea_explanation", 5236);
                 if (var2 != null) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("publicchat_unavailable_ratedgame", 5236);
+                var2 = WhirlpoolHasher.a("publicchat_unavailable_ratedgame", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("privatechat_friend_offline", 5236);
+                var2 = WhirlpoolHasher.a("privatechat_friend_offline", 5236);
                 if (var2 != null) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("privatechat_friend_notlisted", 5236);
+                var2 = WhirlpoolHasher.a("privatechat_friend_notlisted", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("chatviewscrolledup", 5236);
+                var2 = WhirlpoolHasher.a("chatviewscrolledup", 5236);
                 if (var2 != null) {
                   fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("thisisrunescapeclan", 5236);
+                var2 = WhirlpoolHasher.a("thisisrunescapeclan", 5236);
                 if (var2 != null) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("thisisrunescapeclan_notowner", 5236);
+                var2 = WhirlpoolHasher.a("thisisrunescapeclan_notowner", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("runescapeclan", 5236);
+                var2 = WhirlpoolHasher.a("runescapeclan", 5236);
                 if (var2 != null) {
                   fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("rated_membersonly", 5236);
+                var2 = WhirlpoolHasher.a("rated_membersonly", 5236);
                 if (var2 != null) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("gameopt_membersonly", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_membersonly", 5236);
                 if (null != var2) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("gameopt_1moreratedgame", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_1moreratedgame", 5236);
                 if (var2 != null) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("gameopt_moreratedgames", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_moreratedgames", 5236);
                 if (null != var2) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("gameopt_needrating", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_needrating", 5236);
                 if (var2 != null) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("gameopt_unratedonly", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_unratedonly", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("gameopt_notunlocked", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_notunlocked", 5236);
                 if (var2 != null) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("gameopt_cannotbecombined1", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_cannotbecombined1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("gameopt_cannotbecombined2", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_cannotbecombined2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("gameopt_playernotmember", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playernotmember", 5236);
                 if (var2 != null) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("gameopt_younotmember", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_younotmember", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("gameopt_playerneedsrating", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playerneedsrating", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("gameopt_youneedrating", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_youneedrating", 5236);
                 if (null != var2) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("gameopt_playerneedsratedgames", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playerneedsratedgames", 5236);
                 if (null != var2) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("gameopt_youneedratedgames", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_youneedratedgames", 5236);
                 if (null != var2) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("gameopt_playerneeds1ratedgame", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playerneeds1ratedgame", 5236);
                 if (null != var2) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("gameopt_youneed1ratedgame", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_youneed1ratedgame", 5236);
                 if (null != var2) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("gameopt_playerhasntunlocked", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playerhasntunlocked", 5236);
                 if (null != var2) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("gameopt_youhaventunlocked", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_youhaventunlocked", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("gameopt_trychanging1", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_trychanging1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("gameopt_trychanging2", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_trychanging2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("gameopt_needchanging1", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_needchanging1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("gameopt_needchanging2", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_needchanging2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("gameopt_mightchange", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_mightchange", 5236);
                 if (var2 != null) {
                   fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("gameopt_playersdontqualify", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playersdontqualify", 5236);
                 if (var2 != null) {
                   fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("gameopt_playersdontqualify_selectgametab", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_playersdontqualify_selectgametab", 5236);
                 if (var2 != null) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("gameopt_unselectedoptions", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_unselectedoptions", 5236);
                 if (var2 != null) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("gameopt_pleaseselectoption1", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_pleaseselectoption1", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("gameopt_pleaseselectoption2", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_pleaseselectoption2", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("gameopt_badnumplayers", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_badnumplayers", 5236);
                 if (var2 != null) {
                   fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("gameopt_inviteplayers_or_trychanging1", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_inviteplayers_or_trychanging1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("gameopt_inviteplayers_or_trychanging2", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_inviteplayers_or_trychanging2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("gameopt_novalidcombos", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_novalidcombos", 5236);
                 if (var2 != null) {
                   fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("gameopt_pleasetrychanging", 5236);
+                var2 = WhirlpoolHasher.a("gameopt_pleasetrychanging", 5236);
                 if (null != var2) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("ra_title", 5236);
+                var2 = WhirlpoolHasher.a("ra_title", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("ra_mutethisplayer", 5236);
+                var2 = WhirlpoolHasher.a("ra_mutethisplayer", 5236);
                 if (null != var2) {
                   fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("ra_suggestmute", 5236);
+                var2 = WhirlpoolHasher.a("ra_suggestmute", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("ra_intro", 5236);
+                var2 = WhirlpoolHasher.a("ra_intro", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("ra_intro_no_name", 5236);
+                var2 = WhirlpoolHasher.a("ra_intro_no_name", 5236);
                 if (null != var2) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("ra_explanation", 5236);
+                var2 = WhirlpoolHasher.a("ra_explanation", 5236);
                 if (null != var2) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("rule_pillar_0", 5236);
+                var2 = WhirlpoolHasher.a("rule_pillar_0", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("rule_0_0", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_0", 5236);
                 if (var2 != null) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("rule_0_1", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_1", 5236);
                 if (null != var2) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("rule_0_2", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_2", 5236);
                 if (null != var2) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("rule_0_3", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_3", 5236);
                 if (null != var2) {
                   fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("rule_0_4", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_4", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("rule_0_5", 5236);
+                var2 = WhirlpoolHasher.a("rule_0_5", 5236);
                 if (null != var2) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("rule_pillar_1", 5236);
+                var2 = WhirlpoolHasher.a("rule_pillar_1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("rule_1_0", 5236);
+                var2 = WhirlpoolHasher.a("rule_1_0", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("rule_1_1", 5236);
+                var2 = WhirlpoolHasher.a("rule_1_1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("rule_1_2", 5236);
+                var2 = WhirlpoolHasher.a("rule_1_2", 5236);
                 if (null != var2) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("rule_1_3", 5236);
+                var2 = WhirlpoolHasher.a("rule_1_3", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("rule_1_4", 5236);
+                var2 = WhirlpoolHasher.a("rule_1_4", 5236);
                 if (var2 != null) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("rule_pillar_2", 5236);
+                var2 = WhirlpoolHasher.a("rule_pillar_2", 5236);
                 if (null != var2) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("rule_2_0", 5236);
+                var2 = WhirlpoolHasher.a("rule_2_0", 5236);
                 if (var2 != null) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("rule_2_1", 5236);
+                var2 = WhirlpoolHasher.a("rule_2_1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("rule_2_2", 5236);
+                var2 = WhirlpoolHasher.a("rule_2_2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("createafreeaccount", 5236);
+                var2 = WhirlpoolHasher.a("createafreeaccount", 5236);
                 if (null != var2) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("cancel", 5236);
+                var2 = WhirlpoolHasher.a("cancel", 5236);
                 if (null != var2) {
                   GameAppletShell.field_k = fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("pleaselogintoplay", 5236);
+                var2 = WhirlpoolHasher.a("pleaselogintoplay", 5236);
                 if (null != var2) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("pleaselogin", 5236);
+                var2 = WhirlpoolHasher.a("pleaselogin", 5236);
                 if (null != var2) {
                   fa.a((byte) -67, var2);
                 }
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
-                var2 = ah.a("pleaselogin_member", 5236);
+                var2 = WhirlpoolHasher.a("pleaselogin_member", 5236);
                 if (var2 != null) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("invaliduserorpass", 5236);
+                var2 = WhirlpoolHasher.a("invaliduserorpass", 5236);
                 if (null != var2) {
                   al.field_d = fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("pleasetryagain", 5236);
+                var2 = WhirlpoolHasher.a("pleasetryagain", 5236);
                 if (var2 != null) {
                   SecondaryNodeDeque.field_a = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("pleasereenterpass", 5236);
+                var2 = WhirlpoolHasher.a("pleasereenterpass", 5236);
                 if (null != var2) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("playfreeversion", 5236);
+                var2 = WhirlpoolHasher.a("playfreeversion", 5236);
                 if (var2 != null) {
                   GameCanvas.field_b = fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("reloadgame", 5236);
+                var2 = WhirlpoolHasher.a("reloadgame", 5236);
                 if (var2 != null) {
                   PacketBuffer.field_i = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("toserverlist", 5236);
+                var2 = WhirlpoolHasher.a("toserverlist", 5236);
                 if (null != var2) {
                   ik.field_f = fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("tocustomersupport", 5236);
+                var2 = WhirlpoolHasher.a("tocustomersupport", 5236);
                 if (var2 != null) {
                   ValidationStatusIcon.field_C = fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("changedisplayname", 5236);
+                var2 = WhirlpoolHasher.a("changedisplayname", 5236);
                 if (null != var2) {
                   nk.field_k = fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("returntohomepage", 5236);
+                var2 = WhirlpoolHasher.a("returntohomepage", 5236);
                 if (null != var2) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("justplay", 5236);
+                var2 = WhirlpoolHasher.a("justplay", 5236);
                 if (null != var2) {
                   ip.field_b = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("justplay_excl", 5236);
+                var2 = WhirlpoolHasher.a("justplay_excl", 5236);
                 if (null != var2) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("login", 5236);
+                var2 = WhirlpoolHasher.a("login", 5236);
                 if (var2 != null) {
                   e.field_b = fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("goback", 5236);
+                var2 = WhirlpoolHasher.a("goback", 5236);
                 if (null != var2) {
                   ProfileDataRequest.field_i = fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("otheroptions", 5236);
+                var2 = WhirlpoolHasher.a("otheroptions", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("proceed", 5236);
+                var2 = WhirlpoolHasher.a("proceed", 5236);
                 if (var2 != null) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("connectingtoserver", 5236);
+                var2 = WhirlpoolHasher.a("connectingtoserver", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("pleasewait", 5236);
+                var2 = WhirlpoolHasher.a("pleasewait", 5236);
                 if (var2 != null) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("logging_in", 5236);
+                var2 = WhirlpoolHasher.a("logging_in", 5236);
                 if (var2 != null) {
                   AccountNameAvailabilityValidator.field_i = fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("reconnect", 5236);
+                var2 = WhirlpoolHasher.a("reconnect", 5236);
                 if (var2 != null) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("backtoerror", 5236);
+                var2 = WhirlpoolHasher.a("backtoerror", 5236);
                 if (null != var2) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("pleasecheckinternet", 5236);
+                var2 = WhirlpoolHasher.a("pleasecheckinternet", 5236);
                 if (null != var2) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("attemptingtoreconnect", 5236);
+                var2 = WhirlpoolHasher.a("attemptingtoreconnect", 5236);
                 if (null != var2) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("connectionlost_reconnecting", 5236);
+                var2 = WhirlpoolHasher.a("connectionlost_reconnecting", 5236);
                 if (null != var2) {
                   gg.field_b = fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("connectionlost_withreason", 5236);
+                var2 = WhirlpoolHasher.a("connectionlost_withreason", 5236);
                 if (var2 != null) {
                   am.field_a = fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("passwordverificationrequired", 5236);
+                var2 = WhirlpoolHasher.a("passwordverificationrequired", 5236);
                 if (null != var2) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("invalidpass", 5236);
+                var2 = WhirlpoolHasher.a("invalidpass", 5236);
                 if (var2 != null) {
                   cb.field_r = fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("retry", 5236);
+                var2 = WhirlpoolHasher.a("retry", 5236);
                 if (var2 != null) {
                   ba.field_l = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("back", 5236);
+                var2 = WhirlpoolHasher.a("back", 5236);
                 if (var2 != null) {
                   cf.field_h = fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("exitfullscreenmode", 5236);
+                var2 = WhirlpoolHasher.a("exitfullscreenmode", 5236);
                 if (null != var2) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("quittowebsite", 5236);
+                var2 = WhirlpoolHasher.a("quittowebsite", 5236);
                 if (null != var2) {
                   dn.field_c = fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("connectionrestored", 5236);
+                var2 = WhirlpoolHasher.a("connectionrestored", 5236);
                 if (null != var2) {
                   kj.field_c = fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("warning_ifyouquit", 5236);
+                var2 = WhirlpoolHasher.a("warning_ifyouquit", 5236);
                 if (var2 != null) {
                   sl.field_n = fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("warning_ifyouquitorleavepage", 5236);
+                var2 = WhirlpoolHasher.a("warning_ifyouquitorleavepage", 5236);
                 if (var2 != null) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("resubscribe_withoutlosing_fs", 5236);
+                var2 = WhirlpoolHasher.a("resubscribe_withoutlosing_fs", 5236);
                 if (var2 != null) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("resubscribe_withoutlosing", 5236);
+                var2 = WhirlpoolHasher.a("resubscribe_withoutlosing", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("customersupport_withoutlosing_fs", 5236);
+                var2 = WhirlpoolHasher.a("customersupport_withoutlosing_fs", 5236);
                 if (var2 != null) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("customersupport_withoutlosing", 5236);
+                var2 = WhirlpoolHasher.a("customersupport_withoutlosing", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("js5help_withoutlosing_fs", 5236);
+                var2 = WhirlpoolHasher.a("js5help_withoutlosing_fs", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("js5help_withoutlosing", 5236);
+                var2 = WhirlpoolHasher.a("js5help_withoutlosing", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("checkinternet_withoutlosing_fs", 5236);
+                var2 = WhirlpoolHasher.a("checkinternet_withoutlosing_fs", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("checkinternet_withoutlosing", 5236);
+                var2 = WhirlpoolHasher.a("checkinternet_withoutlosing", 5236);
                 if (var2 != null) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("create_intro", 5236);
+                var2 = WhirlpoolHasher.a("create_intro", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("create_sameaccounttip_unnamed", 5236);
+                var2 = WhirlpoolHasher.a("create_sameaccounttip_unnamed", 5236);
                 if (null != var2) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("dateofbirthprompt", 5236);
+                var2 = WhirlpoolHasher.a("dateofbirthprompt", 5236);
                 if (null != var2) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("fetchingcountrylist", 5236);
+                var2 = WhirlpoolHasher.a("fetchingcountrylist", 5236);
                 if (null != var2) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("countryprompt", 5236);
+                var2 = WhirlpoolHasher.a("countryprompt", 5236);
                 if (var2 != null) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("countrylisterror", 5236);
+                var2 = WhirlpoolHasher.a("countrylisterror", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("theonlypersonalquestions", 5236);
+                var2 = WhirlpoolHasher.a("theonlypersonalquestions", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("create_submittingdata", 5236);
+                var2 = WhirlpoolHasher.a("create_submittingdata", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("check", 5236);
+                var2 = WhirlpoolHasher.a("check", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("create_pleasechooseausername", 5236);
+                var2 = WhirlpoolHasher.a("create_pleasechooseausername", 5236);
                 if (var2 != null) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("create_usernameblurb", 5236);
+                var2 = WhirlpoolHasher.a("create_usernameblurb", 5236);
                 if (null != var2) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("checkingavailability", 5236);
+                var2 = WhirlpoolHasher.a("checkingavailability", 5236);
                 if (var2 != null) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("checking", 5236);
+                var2 = WhirlpoolHasher.a("checking", 5236);
                 if (null != var2) {
                   vo.field_b = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("create_namealreadytaken", 5236);
+                var2 = WhirlpoolHasher.a("create_namealreadytaken", 5236);
                 if (null != var2) {
                   fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("create_sameaccounttip_named", 5236);
+                var2 = WhirlpoolHasher.a("create_sameaccounttip_named", 5236);
                 if (var2 != null) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("create_nosuggestions", 5236);
+                var2 = WhirlpoolHasher.a("create_nosuggestions", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("create_alternativelygoback", 5236);
+                var2 = WhirlpoolHasher.a("create_alternativelygoback", 5236);
                 if (null != var2) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("create_available", 5236);
+                var2 = WhirlpoolHasher.a("create_available", 5236);
                 if (null != var2) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("create_willnowshowtermsandconditions", 5236);
+                var2 = WhirlpoolHasher.a("create_willnowshowtermsandconditions", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("fetchingterms", 5236);
+                var2 = WhirlpoolHasher.a("fetchingterms", 5236);
                 if (var2 != null) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("termserror", 5236);
+                var2 = WhirlpoolHasher.a("termserror", 5236);
                 if (var2 != null) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("create_iagree", 5236);
+                var2 = WhirlpoolHasher.a("create_iagree", 5236);
                 if (null != var2) {
                   fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("create_idisagree", 5236);
+                var2 = WhirlpoolHasher.a("create_idisagree", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("create_pleasescrolldowntoaccept", 5236);
+                var2 = WhirlpoolHasher.a("create_pleasescrolldowntoaccept", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("create_linkaddress", 5236);
+                var2 = WhirlpoolHasher.a("create_linkaddress", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("openinpopupwindow", 5236);
+                var2 = WhirlpoolHasher.a("openinpopupwindow", 5236);
                 if (null != var2) {
                   hp.field_r = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("create", 5236);
+                var2 = WhirlpoolHasher.a("create", 5236);
                 if (var2 != null) {
                   ok.field_i = fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("create_pleasechooseapassword", 5236);
+                var2 = WhirlpoolHasher.a("create_pleasechooseapassword", 5236);
                 if (var2 != null) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("create_passwordblurb", 5236);
+                var2 = WhirlpoolHasher.a("create_passwordblurb", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("create_nevergivepassword", 5236);
+                var2 = WhirlpoolHasher.a("create_nevergivepassword", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("creatingyouraccount", 5236);
+                var2 = WhirlpoolHasher.a("creatingyouraccount", 5236);
                 if (null != var2) {
                   vn.field_i = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("create_youmustaccept", 5236);
+                var2 = WhirlpoolHasher.a("create_youmustaccept", 5236);
                 if (var2 != null) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("create_passwordsdifferent", 5236);
+                var2 = WhirlpoolHasher.a("create_passwordsdifferent", 5236);
                 if (null != var2) {
                   fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("create_success", 5236);
+                var2 = WhirlpoolHasher.a("create_success", 5236);
                 if (null != var2) {
                   fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("day", 5236);
+                var2 = WhirlpoolHasher.a("day", 5236);
                 if (null != var2) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("month", 5236);
+                var2 = WhirlpoolHasher.a("month", 5236);
                 if (null != var2) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("year", 5236);
+                var2 = WhirlpoolHasher.a("year", 5236);
                 if (var2 != null) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("monthnames,0", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,0", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[0] = fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("monthnames,1", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,1", 5236);
                 if (null != var2) {
                   Bzip2State.field_E[1] = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("monthnames,2", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,2", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[2] = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("monthnames,3", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,3", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[3] = fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("monthnames,4", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,4", 5236);
                 if (null != var2) {
                   Bzip2State.field_E[4] = fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("monthnames,5", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,5", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[5] = fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("monthnames,6", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,6", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[6] = fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("monthnames,7", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,7", 5236);
                 if (null != var2) {
                   Bzip2State.field_E[7] = fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("monthnames,8", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,8", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[8] = fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("monthnames,9", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,9", 5236);
                 if (null != var2) {
                   Bzip2State.field_E[9] = fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("monthnames,10", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,10", 5236);
                 if (var2 != null) {
                   Bzip2State.field_E[10] = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("monthnames,11", 5236);
+                var2 = WhirlpoolHasher.a("monthnames,11", 5236);
                 if (null != var2) {
                   Bzip2State.field_E[11] = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("create_welcome", 5236);
+                var2 = WhirlpoolHasher.a("create_welcome", 5236);
                 if (var2 != null) {
                   BufferedSocket.field_h = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("create_u13_welcome", 5236);
+                var2 = WhirlpoolHasher.a("create_u13_welcome", 5236);
                 if (var2 != null) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("create_createanaccount", 5236);
+                var2 = WhirlpoolHasher.a("create_createanaccount", 5236);
                 if (var2 != null) {
                   LaserTraceCursor.field_d = fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("create_username", 5236);
+                var2 = WhirlpoolHasher.a("create_username", 5236);
                 if (null != var2) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("create_displayname", 5236);
+                var2 = WhirlpoolHasher.a("create_displayname", 5236);
                 if (var2 != null) {
                   TextLayout.field_c = fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("create_password", 5236);
+                var2 = WhirlpoolHasher.a("create_password", 5236);
                 if (var2 != null) {
                   fh.field_h = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("create_password_confirm", 5236);
+                var2 = WhirlpoolHasher.a("create_password_confirm", 5236);
                 if (null != var2) {
                   AccountServiceResult.field_c = fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("create_email", 5236);
+                var2 = WhirlpoolHasher.a("create_email", 5236);
                 if (null != var2) {
                   vm.field_h = fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("create_email_confirm", 5236);
+                var2 = WhirlpoolHasher.a("create_email_confirm", 5236);
                 if (var2 != null) {
                   sh.field_m = fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("create_age", 5236);
+                var2 = WhirlpoolHasher.a("create_age", 5236);
                 if (null != var2) {
                   ui.field_b = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("create_u13_email", 5236);
+                var2 = WhirlpoolHasher.a("create_u13_email", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("create_u13_email_confirm", 5236);
+                var2 = WhirlpoolHasher.a("create_u13_email_confirm", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("create_dob", 5236);
+                var2 = WhirlpoolHasher.a("create_dob", 5236);
                 if (null != var2) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("create_country", 5236);
+                var2 = WhirlpoolHasher.a("create_country", 5236);
                 if (null != var2) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("create_alternatives_header", 5236);
+                var2 = WhirlpoolHasher.a("create_alternatives_header", 5236);
                 if (null != var2) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("create_alternatives_select", 5236);
+                var2 = WhirlpoolHasher.a("create_alternatives_select", 5236);
                 if (var2 != null) {
                   fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("create_suggestions", 5236);
+                var2 = WhirlpoolHasher.a("create_suggestions", 5236);
                 if (null != var2) {
                   IntrusiveDeque.field_b = fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("create_more_suggestions", 5236);
+                var2 = WhirlpoolHasher.a("create_more_suggestions", 5236);
                 if (null != var2) {
                   qo.field_p = fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("create_select_alternative", 5236);
+                var2 = WhirlpoolHasher.a("create_select_alternative", 5236);
                 if (null != var2) {
                   fg.field_l = fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("create_optin_news", 5236);
+                var2 = WhirlpoolHasher.a("create_optin_news", 5236);
                 if (var2 != null) {
                   Bzip2State.field_j = fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("create_agreeterms", 5236);
+                var2 = WhirlpoolHasher.a("create_agreeterms", 5236);
                 if (var2 != null) {
                   el.field_h = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("create_u13terms", 5236);
+                var2 = WhirlpoolHasher.a("create_u13terms", 5236);
                 if (null != var2) {
                   cc.field_d = fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("login_username_email", 5236);
+                var2 = WhirlpoolHasher.a("login_username_email", 5236);
                 if (var2 != null) {
-                  ee.field_q = fa.a((byte) -100, var2);
+                  CachedArchiveSource.field_q = fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("login_username", 5236);
+                var2 = WhirlpoolHasher.a("login_username", 5236);
                 if (null != var2) {
                   to.field_e = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("login_email", 5236);
+                var2 = WhirlpoolHasher.a("login_email", 5236);
                 if (null != var2) {
                   ce.field_bb = fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("login_username_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_username_tooltip", 5236);
                 if (null != var2) {
                   tm.field_c = fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("login_password_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_password_tooltip", 5236);
                 if (null != var2) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("login_login_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_login_tooltip", 5236);
                 if (var2 != null) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("login_create_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_create_tooltip", 5236);
                 if (var2 != null) {
                   GameCanvas.field_c = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("login_justplay_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_justplay_tooltip", 5236);
                 if (null != var2) {
                   CipherPacketBuffer.field_o = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("login_back_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("login_back_tooltip", 5236);
                 if (var2 != null) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("login_no_displayname", 5236);
+                var2 = WhirlpoolHasher.a("login_no_displayname", 5236);
                 if (var2 != null) {
                   gg.field_a = fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("create_username_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_username_tooltip", 5236);
                 if (null != var2) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("create_username_hint", 5236);
+                var2 = WhirlpoolHasher.a("create_username_hint", 5236);
                 if (var2 != null) {
                   fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("create_displayname_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_displayname_tooltip", 5236);
                 if (null != var2) {
                   ac.field_k = fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("create_displayname_hint", 5236);
+                var2 = WhirlpoolHasher.a("create_displayname_hint", 5236);
                 if (var2 != null) {
                   fh.field_g = fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("create_password_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_password_tooltip", 5236);
                 if (null != var2) {
                   LevelProgressUpdate.field_l = fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("create_password_hint", 5236);
+                var2 = WhirlpoolHasher.a("create_password_hint", 5236);
                 if (var2 != null) {
                   ArchiveSourceManager.field_f = fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("create_password_confirm_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_password_confirm_tooltip", 5236);
                 if (var2 != null) {
                   ad.field_j = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("create_email_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_email_tooltip", 5236);
                 if (var2 != null) {
                   go.field_g = fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("create_email_confirm_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_email_confirm_tooltip", 5236);
                 if (var2 != null) {
                   dq.field_C = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("create_age_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_age_tooltip", 5236);
                 if (null != var2) {
                   tf.field_a = fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("create_optin_news_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_optin_news_tooltip", 5236);
                 if (var2 != null) {
                   ProgressMessageDialog.field_fb = fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("create_u13_email_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_u13_email_tooltip", 5236);
                 if (null != var2) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("create_u13_email_confirm_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_u13_email_confirm_tooltip", 5236);
                 if (var2 != null) {
                   fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("create_dob_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_dob_tooltip", 5236);
                 if (var2 != null) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("create_country_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_country_tooltip", 5236);
                 if (null != var2) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("create_optin_tooltip", 5236);
+                var2 = WhirlpoolHasher.a("create_optin_tooltip", 5236);
                 if (null != var2) {
                   fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("create_continue", 5236);
+                var2 = WhirlpoolHasher.a("create_continue", 5236);
                 if (var2 != null) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("create_username_unavailable", 5236);
+                var2 = WhirlpoolHasher.a("create_username_unavailable", 5236);
                 if (var2 != null) {
                   ResourceArchive.field_f = fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("create_username_available", 5236);
+                var2 = WhirlpoolHasher.a("create_username_available", 5236);
                 if (null != var2) {
                   ao.field_c = fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("create_alert_namelength", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_namelength", 5236);
                 if (var2 != null) {
                   SingleChildWidgetContainer.field_v = fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("create_alert_namechars", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_namechars", 5236);
                 if (null != var2) {
                   vg.field_c = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("create_alert_nameleadingspace", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_nameleadingspace", 5236);
                 if (var2 != null) {
                   on.field_a = fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("create_alert_doublespace", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_doublespace", 5236);
                 if (null != var2) {
                   fe.field_e = fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("create_alert_passchars", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passchars", 5236);
                 if (var2 != null) {
                   pb.field_c = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("create_alert_passrepeated", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passrepeated", 5236);
                 if (null != var2) {
                   fk.field_q = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("create_alert_passlength", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passlength", 5236);
                 if (var2 != null) {
                   dq.field_G = fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("create_alert_passcontainsname", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passcontainsname", 5236);
                 if (null != var2) {
                   tp.field_d = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("create_alert_passcontainsemail", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passcontainsemail", 5236);
                 if (null != var2) {
                   ConfirmedEmailAvailabilityValidator.field_k = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("create_alert_passcontainsname_partial", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_passcontainsname_partial", 5236);
                 if (var2 != null) {
                   rg.field_c = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("create_alert_checkname", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_checkname", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("create_alert_invalidemail", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_invalidemail", 5236);
                 if (null != var2) {
                   mg.field_f = fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("create_alert_email_unavailable", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_email_unavailable", 5236);
                 if (var2 != null) {
                   ai.field_l = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("create_alert_invaliddate", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_invaliddate", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("create_alert_invalidage", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_invalidage", 5236);
                 if (var2 != null) {
                   TextLineMetrics.field_d = fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("create_alert_yearrange", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_yearrange", 5236);
                 if (var2 != null) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("create_alert_mismatch", 5236);
+                var2 = WhirlpoolHasher.a("create_alert_mismatch", 5236);
                 if (null != var2) {
                   lj.field_a = fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("create_passwordvalid", 5236);
+                var2 = WhirlpoolHasher.a("create_passwordvalid", 5236);
                 if (null != var2) {
                   sl.field_u = fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("create_emailvalid", 5236);
+                var2 = WhirlpoolHasher.a("create_emailvalid", 5236);
                 if (null != var2) {
                   rl.field_f = fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("create_account_success", 5236);
+                var2 = WhirlpoolHasher.a("create_account_success", 5236);
                 if (null != var2) {
                   td.field_a = fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("invalid_name", 5236);
+                var2 = WhirlpoolHasher.a("invalid_name", 5236);
                 if (null != var2) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("cannot_add_yourself", 5236);
+                var2 = WhirlpoolHasher.a("cannot_add_yourself", 5236);
                 if (var2 != null) {
                   fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("unable_to_add_friend", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_add_friend", 5236);
                 if (null != var2) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("unable_to_add_ignore", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_add_ignore", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("unable_to_delete_friend", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_delete_friend", 5236);
                 if (var2 != null) {
                   fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("unable_to_delete_ignore", 5236);
+                var2 = WhirlpoolHasher.a("unable_to_delete_ignore", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("friendlistfull", 5236);
+                var2 = WhirlpoolHasher.a("friendlistfull", 5236);
                 if (null != var2) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("friendlistdupe", 5236);
+                var2 = WhirlpoolHasher.a("friendlistdupe", 5236);
                 if (var2 != null) {
                   fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("friendnotfound", 5236);
+                var2 = WhirlpoolHasher.a("friendnotfound", 5236);
                 if (null != var2) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("ignorelistfull", 5236);
+                var2 = WhirlpoolHasher.a("ignorelistfull", 5236);
                 if (var2 != null) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("ignorelistdupe", 5236);
+                var2 = WhirlpoolHasher.a("ignorelistdupe", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("ignorenotfound", 5236);
+                var2 = WhirlpoolHasher.a("ignorenotfound", 5236);
                 if (null != var2) {
                   fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("removeignorefirst", 5236);
+                var2 = WhirlpoolHasher.a("removeignorefirst", 5236);
                 if (var2 != null) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("removefriendfirst", 5236);
+                var2 = WhirlpoolHasher.a("removefriendfirst", 5236);
                 if (var2 != null) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("enterfriend_add", 5236);
+                var2 = WhirlpoolHasher.a("enterfriend_add", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("enterfriend_del", 5236);
+                var2 = WhirlpoolHasher.a("enterfriend_del", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("enterignore_add", 5236);
+                var2 = WhirlpoolHasher.a("enterignore_add", 5236);
                 if (var2 != null) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("enterignore_del", 5236);
+                var2 = WhirlpoolHasher.a("enterignore_del", 5236);
                 if (var2 != null) {
                   fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("text_removed_from_game", 5236);
+                var2 = WhirlpoolHasher.a("text_removed_from_game", 5236);
                 if (var2 != null) {
                   fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("text_lobby_pleaselogin_free", 5236);
+                var2 = WhirlpoolHasher.a("text_lobby_pleaselogin_free", 5236);
                 if (null != var2) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("opengl", 5236);
+                var2 = WhirlpoolHasher.a("opengl", 5236);
                 if (var2 != null) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("sse", 5236);
+                var2 = WhirlpoolHasher.a("sse", 5236);
                 if (var2 != null) {
                   fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("purejava", 5236);
+                var2 = WhirlpoolHasher.a("purejava", 5236);
                 if (null != var2) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("waitingfor_graphics", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_graphics", 5236);
                 if (var2 != null) {
                   re.field_n = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("waitingfor_models", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_models", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("waitingfor_fonts", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_fonts", 5236);
                 if (var2 != null) {
                   NetworkArchiveRequest.field_w = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("waitingfor_soundeffects", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_soundeffects", 5236);
                 if (var2 != null) {
                   rk.field_e = fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("waitingfor_music", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_music", 5236);
                 if (null != var2) {
                   jl.field_f = fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("waitingfor_instruments", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_instruments", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("waitingfor_levels", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_levels", 5236);
                 if (null != var2) {
                   vj.field_c = fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("waitingfor_extradata", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_extradata", 5236);
                 if (null != var2) {
                   gf.field_d = fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("waitingfor_languages", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_languages", 5236);
                 if (var2 != null) {
                   fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("waitingfor_textures", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_textures", 5236);
                 if (var2 != null) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("waitingfor_animations", 5236);
+                var2 = WhirlpoolHasher.a("waitingfor_animations", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("loading_graphics", 5236);
+                var2 = WhirlpoolHasher.a("loading_graphics", 5236);
                 if (var2 != null) {
                   ProfileDataRequest.field_j = fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("loading_models", 5236);
+                var2 = WhirlpoolHasher.a("loading_models", 5236);
                 if (null != var2) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("loading_fonts", 5236);
+                var2 = WhirlpoolHasher.a("loading_fonts", 5236);
                 if (null != var2) {
                   PasswordValidator.field_k = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("loading_soundeffects", 5236);
+                var2 = WhirlpoolHasher.a("loading_soundeffects", 5236);
                 if (null != var2) {
                   MenuOverlay.field_a = fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("loading_music", 5236);
+                var2 = WhirlpoolHasher.a("loading_music", 5236);
                 if (var2 != null) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("loading_instruments", 5236);
+                var2 = WhirlpoolHasher.a("loading_instruments", 5236);
                 if (var2 != null) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("loading_levels", 5236);
+                var2 = WhirlpoolHasher.a("loading_levels", 5236);
                 if (var2 != null) {
                   rh.field_e = fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("loading_extradata", 5236);
+                var2 = WhirlpoolHasher.a("loading_extradata", 5236);
                 if (var2 != null) {
                   ResultScenePhase.field_a = fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("loading_languages", 5236);
+                var2 = WhirlpoolHasher.a("loading_languages", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("loading_textures", 5236);
+                var2 = WhirlpoolHasher.a("loading_textures", 5236);
                 if (var2 != null) {
                   fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("loading_animations", 5236);
+                var2 = WhirlpoolHasher.a("loading_animations", 5236);
                 if (null != var2) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("unpacking_graphics", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_graphics", 5236);
                 if (null != var2) {
                   oi.field_b = fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("unpacking_models", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_models", 5236);
                 if (var2 != null) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("unpacking_soundeffects", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_soundeffects", 5236);
                 if (null != var2) {
                   BoundedRandomAccessFile.field_l = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("unpacking_music", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_music", 5236);
                 if (var2 != null) {
                   SecondaryNodeDeque.field_b = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("unpacking_levels", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_levels", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("unpacking_languages", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_languages", 5236);
                 if (var2 != null) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("unpacking_animations", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_animations", 5236);
                 if (null != var2) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("unpacking_toolkit", 5236);
+                var2 = WhirlpoolHasher.a("unpacking_toolkit", 5236);
                 if (var2 != null) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("instructions", 5236);
+                var2 = WhirlpoolHasher.a("instructions", 5236);
                 if (var2 != null) {
                   fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("tutorial", 5236);
+                var2 = WhirlpoolHasher.a("tutorial", 5236);
                 if (null != var2) {
                   ai.field_n = fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("playtutorial", 5236);
+                var2 = WhirlpoolHasher.a("playtutorial", 5236);
                 if (null != var2) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("sound_colon", 5236);
+                var2 = WhirlpoolHasher.a("sound_colon", 5236);
                 if (null != var2) {
                   fa.field_m = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("music_colon", 5236);
+                var2 = WhirlpoolHasher.a("music_colon", 5236);
                 if (null != var2) {
                   cc.field_b = fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("fullscreen", 5236);
+                var2 = WhirlpoolHasher.a("fullscreen", 5236);
                 if (null != var2) {
                   vl.field_e = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("screensize", 5236);
+                var2 = WhirlpoolHasher.a("screensize", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("highscores", 5236);
+                var2 = WhirlpoolHasher.a("highscores", 5236);
                 if (var2 != null) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("rankings", 5236);
+                var2 = WhirlpoolHasher.a("rankings", 5236);
                 if (null != var2) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("achievements", 5236);
+                var2 = WhirlpoolHasher.a("achievements", 5236);
                 if (var2 != null) {
                   nk.field_n = fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("achievementsthisgame", 5236);
+                var2 = WhirlpoolHasher.a("achievementsthisgame", 5236);
                 if (null != var2) {
                   PcmOutputWorker.field_a = fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("achievementsthissession", 5236);
+                var2 = WhirlpoolHasher.a("achievementsthissession", 5236);
                 if (null != var2) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("watchintroduction", 5236);
+                var2 = WhirlpoolHasher.a("watchintroduction", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("quit", 5236);
+                var2 = WhirlpoolHasher.a("quit", 5236);
                 if (var2 != null) {
                   AccountRegistrationPanel.field_C = fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("login_createaccount", 5236);
+                var2 = WhirlpoolHasher.a("login_createaccount", 5236);
                 if (var2 != null) {
                   AccountServiceResult.field_a = fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("tohighscores", 5236);
+                var2 = WhirlpoolHasher.a("tohighscores", 5236);
                 if (var2 != null) {
                   gm.field_b = fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("returntomainmenu", 5236);
+                var2 = WhirlpoolHasher.a("returntomainmenu", 5236);
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 if (var2 != null) {
                   ag.field_a = fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("returntopausemenu", 5236);
+                var2 = WhirlpoolHasher.a("returntopausemenu", 5236);
                 if (var2 != null) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("returntooptionsmenu_notpaused", 5236);
+                var2 = WhirlpoolHasher.a("returntooptionsmenu_notpaused", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("mainmenu", 5236);
+                var2 = WhirlpoolHasher.a("mainmenu", 5236);
                 if (null != var2) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("pausemenu", 5236);
+                var2 = WhirlpoolHasher.a("pausemenu", 5236);
                 if (null != var2) {
                   ResizableModalDialog.field_I = fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("optionsmenu_notpaused", 5236);
+                var2 = WhirlpoolHasher.a("optionsmenu_notpaused", 5236);
                 if (var2 != null) {
                   fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("menu", 5236);
+                var2 = WhirlpoolHasher.a("menu", 5236);
                 if (var2 != null) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("selectlevel", 5236);
+                var2 = WhirlpoolHasher.a("selectlevel", 5236);
                 if (var2 != null) {
                   b.field_b = fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("nextlevel", 5236);
+                var2 = WhirlpoolHasher.a("nextlevel", 5236);
                 if (null != var2) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("startgame", 5236);
+                var2 = WhirlpoolHasher.a("startgame", 5236);
                 if (null != var2) {
                   mh.field_m = fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("newgame", 5236);
+                var2 = WhirlpoolHasher.a("newgame", 5236);
                 if (var2 != null) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("resumegame", 5236);
+                var2 = WhirlpoolHasher.a("resumegame", 5236);
                 if (var2 != null) {
                   nc.field_k = fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("resumetutorial", 5236);
+                var2 = WhirlpoolHasher.a("resumetutorial", 5236);
                 if (var2 != null) {
                   fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("skip", 5236);
+                var2 = WhirlpoolHasher.a("skip", 5236);
                 if (var2 != null) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("skiptutorial", 5236);
+                var2 = WhirlpoolHasher.a("skiptutorial", 5236);
                 if (null != var2) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("skipending", 5236);
+                var2 = WhirlpoolHasher.a("skipending", 5236);
                 if (null != var2) {
                   nn.field_b = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("restartlevel", 5236);
+                var2 = WhirlpoolHasher.a("restartlevel", 5236);
                 if (var2 != null) {
                   DialogMessagePane.field_J = fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("endtest", 5236);
+                var2 = WhirlpoolHasher.a("endtest", 5236);
                 if (null != var2) {
                   fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("endgame", 5236);
+                var2 = WhirlpoolHasher.a("endgame", 5236);
                 if (null != var2) {
                   nd.field_k = fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("endtutorial", 5236);
+                var2 = WhirlpoolHasher.a("endtutorial", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("ok", 5236);
+                var2 = WhirlpoolHasher.a("ok", 5236);
                 if (var2 != null) {
                   hb.field_i = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("on", 5236);
+                var2 = WhirlpoolHasher.a("on", 5236);
                 if (var2 != null) {
                   fk.field_t = fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("off", 5236);
+                var2 = WhirlpoolHasher.a("off", 5236);
                 if (null != var2) {
                   LoginPanel.field_D = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("previous", 5236);
+                var2 = WhirlpoolHasher.a("previous", 5236);
                 if (var2 != null) {
                   fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("prev", 5236);
+                var2 = WhirlpoolHasher.a("prev", 5236);
                 if (var2 != null) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("next", 5236);
+                var2 = WhirlpoolHasher.a("next", 5236);
                 if (var2 != null) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("graphics_colon", 5236);
+                var2 = WhirlpoolHasher.a("graphics_colon", 5236);
                 if (var2 != null) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("hotseatmultiplayer", 5236);
+                var2 = WhirlpoolHasher.a("hotseatmultiplayer", 5236);
                 if (var2 != null) {
                   fa.a((byte) -80, var2);
                 }
-                var2 = ah.a("entermultiplayerlobby", 5236);
+                var2 = WhirlpoolHasher.a("entermultiplayerlobby", 5236);
                 if (null != var2) {
                   fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("singleplayergame", 5236);
+                var2 = WhirlpoolHasher.a("singleplayergame", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("returntogame", 5236);
+                var2 = WhirlpoolHasher.a("returntogame", 5236);
                 if (var2 != null) {
                   vm.field_e = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("endgameresign", 5236);
+                var2 = WhirlpoolHasher.a("endgameresign", 5236);
                 if (var2 != null) {
                   fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("offerdraw", 5236);
+                var2 = WhirlpoolHasher.a("offerdraw", 5236);
                 if (null != var2) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("canceldraw", 5236);
+                var2 = WhirlpoolHasher.a("canceldraw", 5236);
                 if (var2 != null) {
                   fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("acceptdraw", 5236);
+                var2 = WhirlpoolHasher.a("acceptdraw", 5236);
                 if (var2 != null) {
                   fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("resign", 5236);
+                var2 = WhirlpoolHasher.a("resign", 5236);
                 if (var2 != null) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("returntolobby", 5236);
+                var2 = WhirlpoolHasher.a("returntolobby", 5236);
                 if (null != var2) {
                   fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("cont", 5236);
+                var2 = WhirlpoolHasher.a("cont", 5236);
                 if (var2 != null) {
                   go.field_j = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("continue_spectating", 5236);
+                var2 = WhirlpoolHasher.a("continue_spectating", 5236);
                 if (null != var2) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("messages", 5236);
+                var2 = WhirlpoolHasher.a("messages", 5236);
                 if (var2 != null) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("graphics_fastest", 5236);
+                var2 = WhirlpoolHasher.a("graphics_fastest", 5236);
                 if (null != var2) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("graphics_medium", 5236);
+                var2 = WhirlpoolHasher.a("graphics_medium", 5236);
                 if (null != var2) {
                   fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("graphics_best", 5236);
+                var2 = WhirlpoolHasher.a("graphics_best", 5236);
                 if (var2 != null) {
                   fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("graphics_directx", 5236);
+                var2 = WhirlpoolHasher.a("graphics_directx", 5236);
                 if (var2 != null) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("graphics_opengl", 5236);
+                var2 = WhirlpoolHasher.a("graphics_opengl", 5236);
                 if (null != var2) {
                   fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("graphics_java", 5236);
+                var2 = WhirlpoolHasher.a("graphics_java", 5236);
                 if (null != var2) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("graphics_quality_high", 5236);
+                var2 = WhirlpoolHasher.a("graphics_quality_high", 5236);
                 if (null != var2) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("graphics_quality_low", 5236);
+                var2 = WhirlpoolHasher.a("graphics_quality_low", 5236);
                 if (null != var2) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("graphics_mode", 5236);
+                var2 = WhirlpoolHasher.a("graphics_mode", 5236);
                 if (null != var2) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("graphics_quality", 5236);
+                var2 = WhirlpoolHasher.a("graphics_quality", 5236);
                 if (null != var2) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("mode", 5236);
+                var2 = WhirlpoolHasher.a("mode", 5236);
                 if (var2 != null) {
                   fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("quality", 5236);
+                var2 = WhirlpoolHasher.a("quality", 5236);
                 if (var2 != null) {
                   fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("keys", 5236);
+                var2 = WhirlpoolHasher.a("keys", 5236);
                 if (null != var2) {
                   fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("objective", 5236);
+                var2 = WhirlpoolHasher.a("objective", 5236);
                 if (null != var2) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("currentobjective", 5236);
+                var2 = WhirlpoolHasher.a("currentobjective", 5236);
                 if (null != var2) {
                   fa.a((byte) -76, var2);
                 }
-                var2 = ah.a("pressescforpausemenu", 5236);
+                var2 = WhirlpoolHasher.a("pressescforpausemenu", 5236);
                 if (var2 != null) {
                   fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("pressescforpausemenuortoskiptutorial", 5236);
+                var2 = WhirlpoolHasher.a("pressescforpausemenuortoskiptutorial", 5236);
                 if (var2 != null) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("pressescforoptionsmenu_doesntpause", 5236);
+                var2 = WhirlpoolHasher.a("pressescforoptionsmenu_doesntpause", 5236);
                 if (null != var2) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("pressescforoptionsmenu_doesntpause_short", 5236);
+                var2 = WhirlpoolHasher.a("pressescforoptionsmenu_doesntpause_short", 5236);
                 if (null != var2) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("powerups", 5236);
+                var2 = WhirlpoolHasher.a("powerups", 5236);
                 if (null != var2) {
                   fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("latestlevel_suffix", 5236);
+                var2 = WhirlpoolHasher.a("latestlevel_suffix", 5236);
                 if (null != var2) {
                   DiskArchiveRequest.field_r = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("unreachedlevel_name", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_name", 5236);
                 if (var2 != null) {
                   sm.field_h = fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("unreachedlevel_cannotplayreason", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_cannotplayreason", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("unreachedlevel_cannotplayreason_shorter", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_cannotplayreason_shorter", 5236);
                 if (var2 != null) {
                   go.field_k = fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("unreachedworld_cannotplayreason", 5236);
+                var2 = WhirlpoolHasher.a("unreachedworld_cannotplayreason", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("memberslevel_name", 5236);
+                var2 = WhirlpoolHasher.a("memberslevel_name", 5236);
                 if (var2 != null) {
                   IntrusiveNodeHashTable.field_d = fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("memberslevel_cannotplayreason", 5236);
+                var2 = WhirlpoolHasher.a("memberslevel_cannotplayreason", 5236);
                 if (var2 != null) {
                   an.field_u = fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("membersworld_cannotplayreason", 5236);
+                var2 = WhirlpoolHasher.a("membersworld_cannotplayreason", 5236);
                 if (null != var2) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("unreachedlevel_createtip", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_createtip", 5236);
                 if (null != var2) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("unreachedlevel_createtip_line1", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_createtip_line1", 5236);
                 if (null != var2) {
                   me.field_d = fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("unreachedlevel_createtip_line2", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_createtip_line2", 5236);
                 if (null != var2) {
                   vo.field_a = fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("unreachedlevel_logintip", 5236);
+                var2 = WhirlpoolHasher.a("unreachedlevel_logintip", 5236);
                 if (var2 != null) {
                   TextLineMetrics.field_a = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("memberslevel_logintip", 5236);
+                var2 = WhirlpoolHasher.a("memberslevel_logintip", 5236);
                 if (var2 != null) {
                   vl.field_c = fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("displayname_none", 5236);
+                var2 = WhirlpoolHasher.a("displayname_none", 5236);
                 if (null != var2) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("levelxofy1", 5236);
+                var2 = WhirlpoolHasher.a("levelxofy1", 5236);
                 if (null != var2) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("levelxofy2", 5236);
+                var2 = WhirlpoolHasher.a("levelxofy2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("levelxofy", 5236);
+                var2 = WhirlpoolHasher.a("levelxofy", 5236);
                 if (var2 != null) {
                   lg.field_e = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("ingame_level", 5236);
+                var2 = WhirlpoolHasher.a("ingame_level", 5236);
                 if (var2 != null) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("mouseoveranicon", 5236);
+                var2 = WhirlpoolHasher.a("mouseoveranicon", 5236);
                 if (null != var2) {
                   cd.field_A = fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("notyetachieved", 5236);
+                var2 = WhirlpoolHasher.a("notyetachieved", 5236);
                 if (null != var2) {
                   fl.field_l = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("achieved", 5236);
+                var2 = WhirlpoolHasher.a("achieved", 5236);
                 if (null != var2) {
                   IsaacRandom.field_j = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("orbpoints", 5236);
+                var2 = WhirlpoolHasher.a("orbpoints", 5236);
                 if (null != var2) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("orbcoins", 5236);
+                var2 = WhirlpoolHasher.a("orbcoins", 5236);
                 if (null != var2) {
                   fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("orbpoints_colon", 5236);
+                var2 = WhirlpoolHasher.a("orbpoints_colon", 5236);
                 if (var2 != null) {
                   GzipDecompressor.field_d = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("orbcoins_colon", 5236);
+                var2 = WhirlpoolHasher.a("orbcoins_colon", 5236);
                 if (var2 != null) {
                   lc.field_b = fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("achieved_colon_description", 5236);
+                var2 = WhirlpoolHasher.a("achieved_colon_description", 5236);
                 if (null != var2) {
                   wn.field_a = fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("secretachievement", 5236);
+                var2 = WhirlpoolHasher.a("secretachievement", 5236);
                 if (null != var2) {
                   vh.field_n = fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("no_highscores", 5236);
+                var2 = WhirlpoolHasher.a("no_highscores", 5236);
                 if (var2 != null) {
                   CrazyCrystals.field_C = fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("hs_name", 5236);
+                var2 = WhirlpoolHasher.a("hs_name", 5236);
                 if (var2 != null) {
                   GuestPlayConfirmationForm.field_G = fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("hs_level", 5236);
+                var2 = WhirlpoolHasher.a("hs_level", 5236);
                 if (null != var2) {
                   fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("hs_fromlevel", 5236);
+                var2 = WhirlpoolHasher.a("hs_fromlevel", 5236);
                 if (null != var2) {
                   vn.field_m = fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("hs_tolevel", 5236);
+                var2 = WhirlpoolHasher.a("hs_tolevel", 5236);
                 if (var2 != null) {
                   tg.field_a = fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("hs_score", 5236);
+                var2 = WhirlpoolHasher.a("hs_score", 5236);
                 if (null != var2) {
                   AnimatedResultScene.field_d = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("hs_end", 5236);
+                var2 = WhirlpoolHasher.a("hs_end", 5236);
                 if (var2 != null) {
-                  ah.field_d = fa.a((byte) -73, var2);
+                  WhirlpoolHasher.field_d = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("ingame_score", 5236);
+                var2 = WhirlpoolHasher.a("ingame_score", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("score_colon", 5236);
+                var2 = WhirlpoolHasher.a("score_colon", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("mp_leavegame", 5236);
+                var2 = WhirlpoolHasher.a("mp_leavegame", 5236);
                 if (var2 != null) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("mp_offerrematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_offerrematch", 5236);
                 if (null != var2) {
                   fa.a((byte) -108, var2);
                 }
-                var2 = ah.a("mp_offerrematch_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_offerrematch_unrated", 5236);
                 if (var2 != null) {
                   fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("mp_acceptrematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_acceptrematch", 5236);
                 if (null != var2) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("mp_acceptrematch_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_acceptrematch_unrated", 5236);
                 if (null != var2) {
                   fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("mp_cancelrematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_cancelrematch", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("mp_cancelrematch_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_cancelrematch_unrated", 5236);
                 if (var2 != null) {
                   fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("mp_rematchnewgame", 5236);
+                var2 = WhirlpoolHasher.a("mp_rematchnewgame", 5236);
                 if (null != var2) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("mp_rematchnewgame_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_rematchnewgame_unrated", 5236);
                 if (null != var2) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("mp_x_wantstodraw", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_wantstodraw", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("mp_x_offersrematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_offersrematch", 5236);
                 if (var2 != null) {
                   fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("mp_x_offersrematch_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_offersrematch_unrated", 5236);
                 if (var2 != null) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mp_youofferrematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_youofferrematch", 5236);
                 if (null != var2) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("mp_youofferrematch_unrated", 5236);
+                var2 = WhirlpoolHasher.a("mp_youofferrematch_unrated", 5236);
                 if (null != var2) {
                   fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("mp_youofferdraw", 5236);
+                var2 = WhirlpoolHasher.a("mp_youofferdraw", 5236);
                 if (null != var2) {
                   fa.a((byte) -75, var2);
                 }
-                var2 = ah.a("mp_youresigned", 5236);
+                var2 = WhirlpoolHasher.a("mp_youresigned", 5236);
                 if (null != var2) {
                   fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("mp_youresigned_rematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_youresigned_rematch", 5236);
                 if (null != var2) {
                   fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("mp_x_hasresignedandleft", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_hasresignedandleft", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("mp_x_hasresigned_rematch", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_hasresigned_rematch", 5236);
                 if (var2 != null) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("mp_x_hasresigned", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_hasresigned", 5236);
                 if (var2 != null) {
                   fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("mp_x_hasleft", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_hasleft", 5236);
                 if (var2 != null) {
                   fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("mp_x_haswon", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_haswon", 5236);
                 if (var2 != null) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("mp_youhavewon", 5236);
+                var2 = WhirlpoolHasher.a("mp_youhavewon", 5236);
                 if (null != var2) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("mp_gamedrawn", 5236);
+                var2 = WhirlpoolHasher.a("mp_gamedrawn", 5236);
                 if (null != var2) {
                   fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mp_timeremaining", 5236);
+                var2 = WhirlpoolHasher.a("mp_timeremaining", 5236);
                 if (var2 != null) {
                   fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("mp_x_turn", 5236);
+                var2 = WhirlpoolHasher.a("mp_x_turn", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("mp_yourturn", 5236);
+                var2 = WhirlpoolHasher.a("mp_yourturn", 5236);
                 if (var2 != null) {
                   fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("gameover", 5236);
+                var2 = WhirlpoolHasher.a("gameover", 5236);
                 if (var2 != null) {
                   fa.a((byte) -109, var2);
                 }
-                var2 = ah.a("mp_hidechat", 5236);
+                var2 = WhirlpoolHasher.a("mp_hidechat", 5236);
                 if (null != var2) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("mp_showchat_nounread", 5236);
+                var2 = WhirlpoolHasher.a("mp_showchat_nounread", 5236);
                 if (var2 != null) {
                   fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("mp_showchat_unread1", 5236);
+                var2 = WhirlpoolHasher.a("mp_showchat_unread1", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("mp_showchat_unread2", 5236);
+                var2 = WhirlpoolHasher.a("mp_showchat_unread2", 5236);
                 if (var2 != null) {
                   fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("click_to_quickchat", 5236);
+                var2 = WhirlpoolHasher.a("click_to_quickchat", 5236);
                 if (var2 != null) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("autorespond", 5236);
+                var2 = WhirlpoolHasher.a("autorespond", 5236);
                 if (var2 != null) {
                   fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("quickchat_help", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_help", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("quickchat_help_title", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_help_title", 5236);
                 if (var2 != null) {
                   fa.a((byte) -85, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,0", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,0", 5236);
                 if (var2 != null) {
                   m.field_e[0] = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,1", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,1", 5236);
                 if (var2 != null) {
                   m.field_e[1] = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,2", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,2", 5236);
                 if (var2 != null) {
                   m.field_e[2] = fa.a((byte) -99, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,3", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,3", 5236);
                 if (var2 != null) {
                   m.field_e[3] = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,4", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,4", 5236);
                 if (var2 != null) {
                   m.field_e[4] = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_help,5", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_help,5", 5236);
                 if (var2 != null) {
                   m.field_e[5] = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,0", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,0", 5236);
                 if (null != var2) {
                   kb.field_c[0] = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,1", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,1", 5236);
                 if (null != var2) {
                   kb.field_c[1] = fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,2", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,2", 5236);
                 if (null != var2) {
                   kb.field_c[2] = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,3", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,3", 5236);
                 if (null != var2) {
                   kb.field_c[3] = fa.a((byte) -117, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,4", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,4", 5236);
                 if (null != var2) {
                   kb.field_c[4] = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("quickchat_shortcut_keys,5", 5236);
+                var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,5", 5236);
                 if (null != var2) {
                   kb.field_c[5] = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("keychar_the_character_under_questionmark", 5236);
+                var2 = WhirlpoolHasher.a("keychar_the_character_under_questionmark", 5236);
                 if (null != var2) {
                   NetworkArchiveRequest.decodeCp1252Byte(-35, var2[0]);
                 }
-                var2 = ah.a("rating_noratings", 5236);
+                var2 = WhirlpoolHasher.a("rating_noratings", 5236);
                 if (null != var2) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("rating_rating", 5236);
+                var2 = WhirlpoolHasher.a("rating_rating", 5236);
                 if (var2 != null) {
                   fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("rating_played", 5236);
+                var2 = WhirlpoolHasher.a("rating_played", 5236);
                 if (var2 != null) {
                   fa.a((byte) -115, var2);
                 }
-                var2 = ah.a("rating_won", 5236);
+                var2 = WhirlpoolHasher.a("rating_won", 5236);
                 if (var2 != null) {
                   fa.a((byte) -87, var2);
                 }
-                var2 = ah.a("rating_lost", 5236);
+                var2 = WhirlpoolHasher.a("rating_lost", 5236);
                 if (null != var2) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("rating_drawn", 5236);
+                var2 = WhirlpoolHasher.a("rating_drawn", 5236);
                 if (null != var2) {
                   fa.a((byte) -111, var2);
                 }
-                var2 = ah.a("benefits_fullscreen", 5236);
+                var2 = WhirlpoolHasher.a("benefits_fullscreen", 5236);
                 if (null != var2) {
                   mh.field_j = fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("benefits_noadverts", 5236);
+                var2 = WhirlpoolHasher.a("benefits_noadverts", 5236);
                 if (null != var2) {
                   ti.field_j = fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("benefits_price", 5236);
+                var2 = WhirlpoolHasher.a("benefits_price", 5236);
                 if (var2 != null) {
                   Bzip2State.field_C = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("members_expansion_benefits,0", 5236);
+                var2 = WhirlpoolHasher.a("members_expansion_benefits,0", 5236);
                 if (null != var2) {
                   cm.field_b[0] = fa.a((byte) -71, var2);
                 }
-                var2 = ah.a("members_expansion_benefits,1", 5236);
+                var2 = WhirlpoolHasher.a("members_expansion_benefits,1", 5236);
                 if (var2 != null) {
                   cm.field_b[1] = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("members_expansion_benefits,2", 5236);
+                var2 = WhirlpoolHasher.a("members_expansion_benefits,2", 5236);
                 if (null != var2) {
                   cm.field_b[2] = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("members_expansion_price_top", 5236);
+                var2 = WhirlpoolHasher.a("members_expansion_price_top", 5236);
                 if (null != var2) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("members_expansion_price_bottom", 5236);
+                var2 = WhirlpoolHasher.a("members_expansion_price_bottom", 5236);
                 if (var2 != null) {
                   fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("reconnect_lost_seq,0", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_lost_seq,0", 5236);
                 if (var2 != null) {
                   StripedProgressWidget.field_G[0] = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("reconnect_lost_seq,1", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_lost_seq,1", 5236);
                 if (var2 != null) {
                   StripedProgressWidget.field_G[1] = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("reconnect_lost_seq,2", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_lost_seq,2", 5236);
                 if (null != var2) {
                   StripedProgressWidget.field_G[2] = fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("reconnect_lost_seq,3", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_lost_seq,3", 5236);
                 if (var2 != null) {
                   StripedProgressWidget.field_G[3] = fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("reconnect_lost", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_lost", 5236);
                 if (var2 != null) {
                   fa.a((byte) -110, var2);
                 }
-                var2 = ah.a("reconnect_restored", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_restored", 5236);
                 if (var2 != null) {
                   fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("reconnect_please_check", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_please_check", 5236);
                 if (null != var2) {
                   fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("reconnect_wait", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_wait", 5236);
                 if (null != var2) {
                   fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("reconnect_retry", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_retry", 5236);
                 if (var2 != null) {
                   fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("reconnect_resume", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_resume", 5236);
                 if (var2 != null) {
                   fa.a((byte) -127, var2);
                 }
-                var2 = ah.a("reconnect_or", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_or", 5236);
                 if (null != var2) {
                   fa.a((byte) -81, var2);
                 }
-                var2 = ah.a("reconnect_exitfs", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_exitfs", 5236);
                 if (null != var2) {
                   fa.a((byte) -120, var2);
                 }
-                var2 = ah.a("reconnect_exitfs_quit", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_exitfs_quit", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("reconnect_quit", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_quit", 5236);
                 if (var2 != null) {
                   fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("reconnect_check_fs", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_check_fs", 5236);
                 if (null != var2) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("reconnect_check_nonfs", 5236);
+                var2 = WhirlpoolHasher.a("reconnect_check_nonfs", 5236);
                 if (var2 != null) {
                   fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("fs_accept_beforeaccept", 5236);
+                var2 = WhirlpoolHasher.a("fs_accept_beforeaccept", 5236);
                 if (null != var2) {
                   AccountCreationResultPanel.field_rb = fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("fs_button_accept", 5236);
+                var2 = WhirlpoolHasher.a("fs_button_accept", 5236);
                 if (var2 != null) {
                   qc.field_h = fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("fs_accept_afteraccept", 5236);
+                var2 = WhirlpoolHasher.a("fs_accept_afteraccept", 5236);
                 if (null != var2) {
                   jk.field_h = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("fs_button_cancel", 5236);
+                var2 = WhirlpoolHasher.a("fs_button_cancel", 5236);
                 if (null != var2) {
                   IntrusiveNode.field_a = fa.a((byte) -123, var2);
                 }
-                var2 = ah.a("fs_accept_aftercancel", 5236);
+                var2 = WhirlpoolHasher.a("fs_accept_aftercancel", 5236);
                 if (var2 != null) {
                   ca.field_g = fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("fs_accept_countdown_sing", 5236);
+                var2 = WhirlpoolHasher.a("fs_accept_countdown_sing", 5236);
                 if (var2 != null) {
                   rg.field_b = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("fs_accept_countdown_pl", 5236);
+                var2 = WhirlpoolHasher.a("fs_accept_countdown_pl", 5236);
                 if (null != var2) {
                   ModelMesh.field_t = fa.a((byte) -72, var2);
                 }
-                var2 = ah.a("fs_nonmember", 5236);
+                var2 = WhirlpoolHasher.a("fs_nonmember", 5236);
                 if (var2 != null) {
                   IntrusiveNodeHashTable.field_a = fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("fs_button_close", 5236);
+                var2 = WhirlpoolHasher.a("fs_button_close", 5236);
                 if (var2 != null) {
                   qo.field_o = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("fs_button_members", 5236);
+                var2 = WhirlpoolHasher.a("fs_button_members", 5236);
                 if (var2 != null) {
                   ig.field_m = fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("fs_unavailable", 5236);
+                var2 = WhirlpoolHasher.a("fs_unavailable", 5236);
                 if (param1 >= -53) {
                   field_b = (RgbSprite) null;
                 }
                 if (var2 != null) {
                   ib.field_m = fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("fs_unavailable_try_signed_applet", 5236);
+                var2 = WhirlpoolHasher.a("fs_unavailable_try_signed_applet", 5236);
                 if (null != var2) {
                   FullscreenStatusDialog.field_U = fa.a((byte) -67, var2);
                 }
-                var2 = ah.a("fs_focus", 5236);
+                var2 = WhirlpoolHasher.a("fs_focus", 5236);
                 if (null != var2) {
                   NameSuggestionsPanel.field_C = fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("fs_focus_or_resolution", 5236);
+                var2 = WhirlpoolHasher.a("fs_focus_or_resolution", 5236);
                 if (null != var2) {
                   CipherPacketBuffer.field_n = fa.a((byte) -79, var2);
                 }
-                var2 = ah.a("fs_timeout", 5236);
+                var2 = WhirlpoolHasher.a("fs_timeout", 5236);
                 if (null != var2) {
                   fn.field_i = fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("fs_button_tryagain", 5236);
+                var2 = WhirlpoolHasher.a("fs_button_tryagain", 5236);
                 if (var2 != null) {
                   ia.field_h = fa.a((byte) -101, var2);
                 }
-                var2 = ah.a("graphics_ui_fs_countdown", 5236);
+                var2 = WhirlpoolHasher.a("graphics_ui_fs_countdown", 5236);
                 if (null != var2) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("mb_caption_title", 5236);
+                var2 = WhirlpoolHasher.a("mb_caption_title", 5236);
                 if (null != var2) {
                   fp.field_d = fa.a((byte) -86, var2);
                 }
-                var2 = ah.a("mb_including_gamename", 5236);
+                var2 = WhirlpoolHasher.a("mb_including_gamename", 5236);
                 if (null != var2) {
                   nk.field_l = fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mb_full_access_1", 5236);
+                var2 = WhirlpoolHasher.a("mb_full_access_1", 5236);
                 if (var2 != null) {
                   qo.field_i = fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("mb_full_access_2", 5236);
+                var2 = WhirlpoolHasher.a("mb_full_access_2", 5236);
                 if (var2 != null) {
                   fj.field_a = fa.a((byte) -114, var2);
                 }
-                var2 = ah.a("mb_achievement_count_1", 5236);
+                var2 = WhirlpoolHasher.a("mb_achievement_count_1", 5236);
                 if (var2 != null) {
                   fq.field_z = fa.a((byte) -88, var2);
                 }
-                var2 = ah.a("mb_achievement_count_2", 5236);
+                var2 = WhirlpoolHasher.a("mb_achievement_count_2", 5236);
                 if (var2 != null) {
                   ro.field_s = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("mb_exclusive_1", 5236);
+                var2 = WhirlpoolHasher.a("mb_exclusive_1", 5236);
                 if (var2 != null) {
                   NanoFrameTimer.field_f = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("mb_exclusive_2", 5236);
+                var2 = WhirlpoolHasher.a("mb_exclusive_2", 5236);
                 if (var2 != null) {
                   IntrusiveNode.field_c = fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("me_extra_benefits", 5236);
+                var2 = WhirlpoolHasher.a("me_extra_benefits", 5236);
                 if (null != var2) {
                   fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("hs_friend_tip", 5236);
+                var2 = WhirlpoolHasher.a("hs_friend_tip", 5236);
                 if (null != var2) {
                   nl.field_g = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("hs_friend_tip_multi", 5236);
+                var2 = WhirlpoolHasher.a("hs_friend_tip_multi", 5236);
                 if (var2 != null) {
                   fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("hs_mode_name,0", 5236);
+                var2 = WhirlpoolHasher.a("hs_mode_name,0", 5236);
                 if (null != var2) {
                   EditableTextField.field_Q[0] = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("hs_mode_name,1", 5236);
+                var2 = WhirlpoolHasher.a("hs_mode_name,1", 5236);
                 if (null != var2) {
                   EditableTextField.field_Q[1] = fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("hs_mode_name,2", 5236);
+                var2 = WhirlpoolHasher.a("hs_mode_name,2", 5236);
                 if (null != var2) {
                   EditableTextField.field_Q[2] = fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("rating_mode_name,0", 5236);
+                var2 = WhirlpoolHasher.a("rating_mode_name,0", 5236);
                 if (null != var2) {
                   fj.field_b[0] = fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("rating_mode_name,1", 5236);
+                var2 = WhirlpoolHasher.a("rating_mode_name,1", 5236);
                 if (var2 != null) {
                   fj.field_b[1] = fa.a((byte) -69, var2);
                 }
-                var2 = ah.a("rating_mode_long_name,0", 5236);
+                var2 = WhirlpoolHasher.a("rating_mode_long_name,0", 5236);
                 if (null != var2) {
                   NetworkArchiveRequest.field_x[0] = fa.a((byte) -96, var2);
                 }
-                var2 = ah.a("rating_mode_long_name,1", 5236);
+                var2 = WhirlpoolHasher.a("rating_mode_long_name,1", 5236);
                 if (var2 != null) {
                   NetworkArchiveRequest.field_x[1] = fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("graphics_config_fixed_size", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_fixed_size", 5236);
                 if (var2 != null) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("graphics_config_resizable", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_resizable", 5236);
                 if (null != var2) {
                   fa.a((byte) -118, var2);
                 }
-                var2 = ah.a("graphics_config_fullscreen", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_fullscreen", 5236);
                 if (var2 != null) {
                   fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("graphics_config_done", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_done", 5236);
                 if (var2 != null) {
                   fa.a((byte) -68, var2);
                 }
-                var2 = ah.a("graphics_config_apply", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_apply", 5236);
                 if (var2 != null) {
                   fa.a((byte) -104, var2);
                 }
-                var2 = ah.a("graphics_config_title", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_title", 5236);
                 if (null != var2) {
                   fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("graphics_config_instruction", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_instruction", 5236);
                 if (null != var2) {
                   fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("graphics_config_need_memory", 5236);
+                var2 = WhirlpoolHasher.a("graphics_config_need_memory", 5236);
                 if (null != var2) {
                   fa.a((byte) -93, var2);
                 }
-                var2 = ah.a("pleasewait_dotdotdot", 5236);
+                var2 = WhirlpoolHasher.a("pleasewait_dotdotdot", 5236);
                 if (var2 != null) {
                   wp.field_a = fa.a((byte) -113, var2);
                 }
-                var2 = ah.a("serviceunavailable", 5236);
+                var2 = WhirlpoolHasher.a("serviceunavailable", 5236);
                 if (null != var2) {
                   FrameTimer.field_a = fa.a((byte) -107, var2);
                 }
-                var2 = ah.a("createtouse", 5236);
+                var2 = WhirlpoolHasher.a("createtouse", 5236);
                 if (null != var2) {
                   el.field_f = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("achievementsoffline", 5236);
+                var2 = WhirlpoolHasher.a("achievementsoffline", 5236);
                 if (var2 != null) {
                   fa.a((byte) -91, var2);
                 }
-                var2 = ah.a("warning", 5236);
+                var2 = WhirlpoolHasher.a("warning", 5236);
                 if (var2 != null) {
                   fa.a((byte) -128, var2);
                 }
-                var2 = ah.a("DEFAULT_PLAYER_NAME", 5236);
+                var2 = WhirlpoolHasher.a("DEFAULT_PLAYER_NAME", 5236);
                 if (var2 != null) {
                   StandardContentDialog.field_eb = fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("mustlogin1", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin1", 5236);
                 if (null != var2) {
-                  qg.field_o = fa.a((byte) -94, var2);
+                  ArchiveIndex.field_o = fa.a((byte) -94, var2);
                 }
-                var2 = ah.a("mustlogin2,1", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,1", 5236);
                 if (var2 != null) {
                   pf.field_m[1] = fa.a((byte) -63, var2);
                 }
-                var2 = ah.a("mustlogin2,2", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,2", 5236);
                 if (null != var2) {
                   pf.field_m[2] = fa.a((byte) -121, var2);
                 }
-                var2 = ah.a("mustlogin2,3", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,3", 5236);
                 if (var2 != null) {
                   pf.field_m[3] = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("mustlogin2,4", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,4", 5236);
                 if (null != var2) {
                   pf.field_m[4] = fa.a((byte) -92, var2);
                 }
-                var2 = ah.a("mustlogin2,5", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,5", 5236);
                 if (var2 != null) {
                   pf.field_m[5] = fa.a((byte) -112, var2);
                 }
-                var2 = ah.a("mustlogin2,6", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,6", 5236);
                 if (null != var2) {
                   pf.field_m[6] = fa.a((byte) -125, var2);
                 }
-                var2 = ah.a("mustlogin2,7", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin2,7", 5236);
                 if (var2 != null) {
                   pf.field_m[7] = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("mustlogin3,1", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,1", 5236);
                 if (null != var2) {
                   wh.field_a[1] = fa.a((byte) -98, var2);
                 }
-                var2 = ah.a("mustlogin3,2", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,2", 5236);
                 if (var2 != null) {
                   wh.field_a[2] = fa.a((byte) -122, var2);
                 }
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
-                var2 = ah.a("mustlogin3,3", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,3", 5236);
                 if (var2 != null) {
                   wh.field_a[3] = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("mustlogin3,4", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,4", 5236);
                 if (var2 != null) {
                   wh.field_a[4] = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("mustlogin3,5", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,5", 5236);
                 if (var2 != null) {
                   wh.field_a[5] = fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("mustlogin3,6", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,6", 5236);
                 if (var2 != null) {
                   wh.field_a[6] = fa.a((byte) -89, var2);
                 }
-                var2 = ah.a("mustlogin3,7", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin3,7", 5236);
                 if (var2 != null) {
                   wh.field_a[7] = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("discard", 5236);
+                var2 = WhirlpoolHasher.a("discard", 5236);
                 if (null != var2) {
                   fk.field_y = fa.a((byte) -65, var2);
                 }
-                var2 = ah.a("mustlogin4,1", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,1", 5236);
                 if (null != var2) {
                   PuzzleTile.field_h[1] = fa.a((byte) -70, var2);
                 }
-                var2 = ah.a("mustlogin4,2", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,2", 5236);
                 if (var2 != null) {
                   PuzzleTile.field_h[2] = fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("mustlogin4,3", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,3", 5236);
                 if (null != var2) {
                   PuzzleTile.field_h[3] = fa.a((byte) -124, var2);
                 }
-                var2 = ah.a("mustlogin4,4", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,4", 5236);
                 if (var2 != null) {
                   PuzzleTile.field_h[4] = fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("mustlogin4,5", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,5", 5236);
                 if (null != var2) {
                   PuzzleTile.field_h[5] = fa.a((byte) -90, var2);
                 }
-                var2 = ah.a("mustlogin4,6", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,6", 5236);
                 if (null != var2) {
                   PuzzleTile.field_h[6] = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("mustlogin4,7", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin4,7", 5236);
                 if (null != var2) {
                   PuzzleTile.field_h[7] = fa.a((byte) -66, var2);
                 }
-                var2 = ah.a("mustlogin_notloggedin", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_notloggedin", 5236);
                 if (var2 != null) {
                   fa.a((byte) -106, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,1", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,1", 5236);
                 if (var2 != null) {
                   qc.field_g[1] = fa.a((byte) -84, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,2", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,2", 5236);
                 if (var2 != null) {
                   qc.field_g[2] = fa.a((byte) -73, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,3", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,3", 5236);
                 if (var2 != null) {
                   qc.field_g[3] = fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,4", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,4", 5236);
                 if (null != var2) {
                   qc.field_g[4] = fa.a((byte) -102, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,5", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,5", 5236);
                 if (var2 != null) {
                   qc.field_g[5] = fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,6", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,6", 5236);
                 if (null != var2) {
                   qc.field_g[6] = fa.a((byte) -83, var2);
                 }
-                var2 = ah.a("mustlogin_alternate,7", 5236);
+                var2 = WhirlpoolHasher.a("mustlogin_alternate,7", 5236);
                 if (null != var2) {
                   qc.field_g[7] = fa.a((byte) -77, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,0", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,0", 5236);
                 if (var2 != null) {
                   qf.field_t[0] = fa.a((byte) -116, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,1", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,1", 5236);
                 if (null != var2) {
                   qf.field_t[1] = fa.a((byte) -103, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,2", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,2", 5236);
                 if (null != var2) {
                   qf.field_t[2] = fa.a((byte) -100, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,3", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,3", 5236);
                 if (null != var2) {
                   qf.field_t[3] = fa.a((byte) -97, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,4", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,4", 5236);
                 if (var2 != null) {
                   qf.field_t[4] = fa.a((byte) -82, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,5", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,5", 5236);
                 if (var2 != null) {
                   qf.field_t[5] = fa.a((byte) -119, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,6", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,6", 5236);
                 if (null != var2) {
                   qf.field_t[6] = fa.a((byte) -64, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,7", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,7", 5236);
                 if (null != var2) {
                   qf.field_t[7] = fa.a((byte) -78, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,8", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,8", 5236);
                 if (var2 != null) {
                   qf.field_t[8] = fa.a((byte) -105, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,9", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,9", 5236);
                 if (null != var2) {
                   qf.field_t[9] = fa.a((byte) -95, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,10", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,10", 5236);
                 if (var2 != null) {
                   qf.field_t[10] = fa.a((byte) -74, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,11", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,11", 5236);
                 if (null != var2) {
                   qf.field_t[11] = fa.a((byte) -126, var2);
                 }
-                var2 = ah.a("subscription_cost_monthly,12", 5236);
+                var2 = WhirlpoolHasher.a("subscription_cost_monthly,12", 5236);
                 if (var2 != null) {
                   qf.field_t[12] = fa.a((byte) -122, var2);
                 }
-                var2 = ah.a("sentence_separator", 5236);
+                var2 = WhirlpoolHasher.a("sentence_separator", 5236);
                 if (null != var2) {
                   fa.a((byte) -87, var2);
                 }

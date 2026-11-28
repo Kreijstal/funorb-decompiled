@@ -36,13 +36,13 @@ final class wf extends IntrusiveNode {
         if (param3 == 8192) {
           ResizableModalDialog.field_M = param1;
           hb.field_n = param0;
-          gi.field_a = param4;
+          WhirlpoolHasher.field_a = param4;
           return;
         }
         wf.a((byte) 47);
         ResizableModalDialog.field_M = param1;
         hb.field_n = param0;
-        gi.field_a = param4;
+        WhirlpoolHasher.field_a = param4;
     }
 
     private wf() throws Throwable {

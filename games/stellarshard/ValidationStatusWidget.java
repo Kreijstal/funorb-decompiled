@@ -493,14 +493,14 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (!TextFieldValidator.field_i.tryLoadGroupByName("commonui", (byte) -109)) {
           return am.field_e + " - " + TextFieldValidator.field_i.getGroupLoadPercentByName(0, "commonui") + "%";
         }
-        if (!wf.field_e.ensureIndexLoaded((byte) -36)) {
+        if (!ArchiveProvider.field_e.ensureIndexLoaded((byte) -36)) {
           return mb.field_c;
         }
         if (param0 != -1064120735) {
           field_L = (qd) null;
         }
-        if (!wf.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
-          return le.field_l + " - " + wf.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
+        if (!ArchiveProvider.field_e.tryLoadGroupByName("commonui", (byte) -109)) {
+          return le.field_l + " - " + ArchiveProvider.field_e.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!am.field_g.ensureIndexLoaded((byte) -36)) {
           return ve.field_b;

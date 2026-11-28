@@ -42,7 +42,7 @@ abstract class GameClientShell extends GameAppletShell {
         }
         GameAppletShell.b((byte) -81);
         FullscreenNoticeType.a(-116);
-        if (!kh.a(false) &&
+        if (!ArchiveIndex.a(false) &&
           af.field_b != 11) {
           lg.a(2);
         }
@@ -355,7 +355,7 @@ abstract class GameClientShell extends GameAppletShell {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var3 = 42 % ((18 - param0) / 48);
-          var2 = new BinaryBitmapFont(param1, kh.field_i, vi.field_b, gf.field_o, RichTextWidget.field_J, a.field_e);
+          var2 = new BinaryBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, gf.field_o, RichTextWidget.field_J, a.field_e);
           Bzip2State.a((byte) -21);
           stackIn_4_0 = var2;
           return stackIn_4_0;
@@ -725,7 +725,7 @@ abstract class GameClientShell extends GameAppletShell {
             al.a(nb.a(param2 + 107), 75);
           }
           if (var4 == 10) {
-            nj.field_p.writeCipheredByte(17, -18392);
+            WhirlpoolHasher.field_p.writeCipheredByte(17, -18392);
           }
           if (var4 == 11) {
             bf.a(63, nb.a(param2 - 75));

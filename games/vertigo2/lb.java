@@ -93,7 +93,7 @@ final class lb {
         try {
           var3 = new String[]{param0, uo.field_j, dm.field_Ib};
           var4 = new UiPanel[]{param1, wi.field_g, (UiPanel) ((Object) ao.field_O)};
-          this.field_b = new kl(0L, qr.field_m, var3, ab.field_d, var4, 0);
+          this.field_b = new kl(0L, qr.field_m, var3, ArchiveProvider.field_d, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

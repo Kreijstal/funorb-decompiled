@@ -208,7 +208,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     var28_double = -0.5 + ((double)var11 + var23);
                     var30_double = gj.a(var26_double, -4);
                     var32 = TextInputField.tileYToScreenY(param0 ^ 37, var28_double);
-                    var34 = 1.0 + Math.atan2((double)(-j.field_c) + var30_double, (double)(-rb.field_m) + var32) * 128.0 / 3.141592653589793;
+                    var34 = 1.0 + Math.atan2((double)(-j.field_c) + var30_double, (double)(-CachedArchiveSource.field_m) + var32) * 128.0 / 3.141592653589793;
                     if (MusicPatchPcmStream.field_l) {
                       var34 = 0.0;
                     }
@@ -226,19 +226,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
                     var36 = Math.abs(var36);
                     if (dn.field_i != ClientLookupTables.field_d && (!(ByteArrayPoolSupport.field_i < 0) ||
                       j.field_c != GameCanvas.field_g ||
-                      DiskArchiveRequest.field_A != rb.field_m ||
+                      DiskArchiveRequest.field_A != CachedArchiveSource.field_m ||
                       32.0 < Math.abs(var36))) {
                       var39Lifetime2.a(param0 + 164, var34, 8);
                       if (var36 > 1.0) {
                         GameCanvas.field_g = -2;
                       } else {
                         GameCanvas.field_g = j.field_c;
-                        DiskArchiveRequest.field_A = rb.field_m;
+                        DiskArchiveRequest.field_A = CachedArchiveSource.field_m;
                       }
                       decompiledFrameRemainder1 = false;
                     }
                     else {
-                      DiskArchiveRequest.field_A = rb.field_m;
+                      DiskArchiveRequest.field_A = CachedArchiveSource.field_m;
                       GameCanvas.field_g = j.field_c;
                     }
                     if (LabeledWidgetContainer.field_H != 2 &&
@@ -1358,14 +1358,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             f.a((byte) 119);
             eh.field_c.playSample(TextInputField.field_V[36], 100, uh.field_i);
           }
-          if (jm.field_e >= 0 &&
+          if (CursorNodeHashTable.field_e >= 0 &&
             var6Lifetime3 != 1) {
-            eh.field_c.playSample(TextInputField.field_V[5 + jm.field_e], 100, uh.field_i);
+            eh.field_c.playSample(TextInputField.field_V[5 + CursorNodeHashTable.field_e], 100, uh.field_i);
             if (UiWidget.field_k > 4) {
               eh.field_c.playSample(TextInputField.field_V[(int)(2.0 * Math.random()) + 10], 100, uh.field_i);
             }
             UiWidget.field_k = 0;
-            jm.field_e = -1;
+            CursorNodeHashTable.field_e = -1;
           }
           if (we.field_b >= 0 &&
             var6Lifetime3 != 6) {

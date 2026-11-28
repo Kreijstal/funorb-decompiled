@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ResourceArchive {
-    private kl field_a;
+    private ArchiveProvider field_a;
     static int[] field_j;
     private Object[] field_c;
     static int field_b;
-    private tf field_l;
+    private ArchiveIndex field_l;
     static int[][][] field_g;
     private boolean field_i;
     static LevelEntity[] field_n;
@@ -51,7 +51,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.a((byte) 90, wh.a((byte) 68, var4));
+          var3_int = this.field_l.field_p.findIndex((byte) 90, wh.a((byte) 68, var4));
           if (var3_int >= 0) {
             return true;
           }
@@ -154,7 +154,7 @@ final class ResourceArchive {
             this.tryLoadFileByName(79, (String) null, (String) null);
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.a((byte) 126, wh.a((byte) 68, var5));
+          var3_int = this.field_l.field_p.findIndex((byte) 126, wh.a((byte) 68, var5));
           stackIn_7_0 = this.tryLoadGroup(true, var3_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -208,7 +208,7 @@ final class ResourceArchive {
           var3_int = -64 % ((param1 + 10) / 36);
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4 = this.field_l.field_p.a((byte) 116, wh.a((byte) 68, var5));
+          var4 = this.field_l.field_p.findIndex((byte) 116, wh.a((byte) 68, var5));
           if (this.validateGroupId((byte) 27, var4)) {
             return var4;
           }
@@ -282,12 +282,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_l.field_p.a((byte) -39, wh.a((byte) 68, var6));
+          var4_int = this.field_l.field_p.findIndex((byte) -39, wh.a((byte) 68, var6));
           if (!this.validateGroupId((byte) 27, var4_int)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_l.field_s[var4_int].a((byte) 101, wh.a((byte) 68, var7));
+          var5 = this.field_l.field_s[var4_int].findIndex((byte) 101, wh.a((byte) 68, var7));
           stackIn_10_0 = this.getFile(var4_int, var5, 0);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -315,7 +315,7 @@ final class ResourceArchive {
           this.tryLoadFile(((int[]) (this.field_c[1]))[2], -17, ((int[]) (this.field_c[3]))[1]);
         }
         if (null == this.field_l) {
-          this.field_l = this.field_a.b(0);
+          this.field_l = this.field_a.loadIndex(0);
           if (this.field_l == null) {
             return false;
           }
@@ -327,9 +327,9 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, int param1) {
         if (this.field_i) {
-          this.field_c[param0] = this.field_a.a(param0, (byte) -72);
+          this.field_c[param0] = this.field_a.takeGroupData(param0, (byte) -72);
         } else {
-          this.field_c[param0] = ah.storeBytes(false, false, this.field_a.a(param0, (byte) -72));
+          this.field_c[param0] = ah.storeBytes(false, false, this.field_a.takeGroupData(param0, (byte) -72));
         }
         int var3 = -73 / ((-26 - param1) / 43);
     }
@@ -354,7 +354,7 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_l.field_p.a((byte) -57, wh.a((byte) 68, var6));
+          var4_int = this.field_l.field_p.findIndex((byte) -57, wh.a((byte) 68, var6));
           if (!this.validateGroupId((byte) 27, var4_int)) {
             return false;
           }
@@ -362,7 +362,7 @@ final class ResourceArchive {
             this.getFileCapacity(((int[]) (this.field_c[4]))[6], ((int[]) (this.field_c[1]))[0]);
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_l.field_s[var4_int].a((byte) 87, wh.a((byte) 68, var7));
+          var5 = this.field_l.field_s[var4_int].findIndex((byte) 87, wh.a((byte) 68, var7));
           stackIn_11_0 = this.tryLoadFile(var5, -109, var4_int);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -402,7 +402,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_l.field_p.a((byte) -120, wh.a((byte) 68, var4));
+          var3_int = this.field_l.field_p.findIndex((byte) -120, wh.a((byte) 68, var4));
           if (param0 < 99) {
             ResourceArchive.clearStaticReferences(30);
           }
@@ -520,7 +520,7 @@ final class ResourceArchive {
             var9 = ByteStorage.extractBytes((byte) -109, false, this.field_c[param3]);
           }
           try {
-            var36 = MusicPatchPcmStream.a(param1 - 1048551, var9);
+            var36 = MusicPatchPcmStream.decompressArchiveContainer(param1 - 1048551, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -530,7 +530,7 @@ final class ResourceArchive {
             stackIn_34_0 = var11_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param2 != null);
-            throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(k.a(var9, var9.length, 0)).append(" ").append(k.a(var9, -2 + var9.length, 0)).append(" ").append(this.field_l.field_t[param3]).append(" ").append(this.field_l.field_k).toString());
+            throw oj.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param3).append(" ").append(var9.length).append(" ").append(k.computeCrc32Prefix(var9, var9.length, 0)).append(" ").append(k.computeCrc32Prefix(var9, -2 + var9.length, 0)).append(" ").append(this.field_l.field_t[param3]).append(" ").append(this.field_l.field_k).toString());
           }
           if (this.field_i) {
             this.field_c[param3] = null;
@@ -729,7 +729,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_l.field_s[param0].a((byte) 116, wh.a((byte) 68, var5));
+          var4_int = this.field_l.field_s[param0].findIndex((byte) 116, wh.a((byte) 68, var5));
           if (param2 < 81) {
             this.getGroupCapacity((byte) 106);
           }
@@ -844,7 +844,7 @@ final class ResourceArchive {
         return this.getFileWithKeys((int[]) null, param0, -62, param1);
     }
 
-    ResourceArchive(kl param0, boolean param1, int param2) {
+    ResourceArchive(ArchiveProvider param0, boolean param1, int param2) {
         this.field_l = null;
         try {
           if (0 > param2 ||

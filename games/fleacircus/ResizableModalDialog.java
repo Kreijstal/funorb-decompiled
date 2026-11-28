@@ -39,7 +39,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param2) {
             ResizableModalDialog.clearStaticReferences(true);
           }
-          wa.field_l = param0;
+          WhirlpoolHasher.field_l = param0;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "jj.GB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

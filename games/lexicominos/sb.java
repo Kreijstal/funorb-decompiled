@@ -15,7 +15,7 @@ final class sb {
         MusicPatch.c(-6399);
         DualLinkNode.field_k = true;
         SectorCacheStore.field_g = true;
-        ug.field_A.closeAllDialogs(0);
+        CachedArchiveSource.field_A.closeAllDialogs(0);
         if (param0 >= -121) {
           return;
         }

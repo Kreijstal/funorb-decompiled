@@ -109,7 +109,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               this.field_s = this.field_s + 10;
               if (eh.b(119)) {
                 this.field_s = this.field_s + 20;
-                var3 = ti.field_v;
+                var3 = CachedArchiveSource.field_v;
               }
             } else {
               if (param1 == mc.field_x) {

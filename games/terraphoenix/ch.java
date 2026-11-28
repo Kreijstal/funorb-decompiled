@@ -738,7 +738,7 @@ final class ch {
                   return;
                 }
                 AccountRequestState.field_f.drawString(ab.field_e + od.field_c[var6_int].field_l + rl.field_a, -this.field_i + 362, 332, 0, -1);
-                AccountRequestState.field_f.drawString(bc.field_c + "15", 362 - this.field_i, 347, 0, -1);
+                AccountRequestState.field_f.drawString(IntHashTable.field_c + "15", 362 - this.field_i, 347, 0, -1);
                 AccountRequestState.field_f.drawString(ai.field_e + od.field_c[var6_int].field_s, -this.field_i + 362, 362, 0, -1);
               }
             } else {
@@ -818,7 +818,7 @@ final class ch {
           var9 = (int[]) null;
           ch.a(-64, -120, 87, (int[]) null, 24);
         }
-        il.a(1, StandardContentDialog.field_ib);
+        IntrusiveNodeHashTable.a(1, StandardContentDialog.field_ib);
         ob.b();
         SoftwareRasterizer.clearRaster();
         DebouncedFieldValidator.d(-2766);

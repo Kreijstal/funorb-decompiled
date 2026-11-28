@@ -167,47 +167,47 @@ final class q {
           }
           var2Lifetime16 = vh.a((byte) 76, "achievement_names,0");
           if (null != var2Lifetime16) {
-            da.field_m[0] = ad.a(-29410, var2Lifetime16);
+            CachedArchiveSource.field_m[0] = ad.a(-29410, var2Lifetime16);
           }
           var2Lifetime17 = vh.a((byte) 80, "achievement_names,1");
           if (null != var2Lifetime17) {
-            da.field_m[1] = ad.a(-29410, var2Lifetime17);
+            CachedArchiveSource.field_m[1] = ad.a(-29410, var2Lifetime17);
           }
           var2Lifetime18 = vh.a((byte) 119, "achievement_names,2");
           if (null != var2Lifetime18) {
-            da.field_m[2] = ad.a(-29410, var2Lifetime18);
+            CachedArchiveSource.field_m[2] = ad.a(-29410, var2Lifetime18);
           }
           var2Lifetime19 = vh.a((byte) 83, "achievement_names,3");
           if (null != var2Lifetime19) {
-            da.field_m[3] = ad.a(-29410, var2Lifetime19);
+            CachedArchiveSource.field_m[3] = ad.a(-29410, var2Lifetime19);
           }
           var2Lifetime20 = vh.a((byte) 53, "achievement_names,4");
           if (var2Lifetime20 != null) {
-            da.field_m[4] = ad.a(-29410, var2Lifetime20);
+            CachedArchiveSource.field_m[4] = ad.a(-29410, var2Lifetime20);
           }
           var2Lifetime21 = vh.a((byte) 102, "achievement_names,5");
           if (null != var2Lifetime21) {
-            da.field_m[5] = ad.a(-29410, var2Lifetime21);
+            CachedArchiveSource.field_m[5] = ad.a(-29410, var2Lifetime21);
           }
           var2Lifetime22 = vh.a((byte) 50, "achievement_names,6");
           if (var2Lifetime22 != null) {
-            da.field_m[6] = ad.a(-29410, var2Lifetime22);
+            CachedArchiveSource.field_m[6] = ad.a(-29410, var2Lifetime22);
           }
           var2Lifetime23 = vh.a((byte) 77, "achievement_names,7");
           if (null != var2Lifetime23) {
-            da.field_m[7] = ad.a(param0 - 29415, var2Lifetime23);
+            CachedArchiveSource.field_m[7] = ad.a(param0 - 29415, var2Lifetime23);
           }
           var2Lifetime24 = vh.a((byte) 75, "achievement_names,8");
           if (null != var2Lifetime24) {
-            da.field_m[8] = ad.a(-29410, var2Lifetime24);
+            CachedArchiveSource.field_m[8] = ad.a(-29410, var2Lifetime24);
           }
           var2Lifetime25 = vh.a((byte) 42, "achievement_names,9");
           if (null != var2Lifetime25) {
-            da.field_m[9] = ad.a(-29410, var2Lifetime25);
+            CachedArchiveSource.field_m[9] = ad.a(-29410, var2Lifetime25);
           }
           var2Lifetime26 = vh.a((byte) 56, "achievement_names,10");
           if (var2Lifetime26 != null) {
-            da.field_m[10] = ad.a(-29410, var2Lifetime26);
+            CachedArchiveSource.field_m[10] = ad.a(-29410, var2Lifetime26);
           }
           var2Lifetime27 = vh.a((byte) 61, "achievement_criteria,0");
           if (null != var2Lifetime27) {
@@ -287,7 +287,7 @@ final class q {
           }
           var2Lifetime46 = vh.a((byte) 85, "VICTORY_WHITE");
           if (null != var2Lifetime46) {
-            kl.field_l = ad.a(-29410, var2Lifetime46);
+            IntrusiveNodeHashTable.field_l = ad.a(-29410, var2Lifetime46);
           }
           var2Lifetime47 = vh.a((byte) 44, "VICTORY_BLACK");
           if (null != var2Lifetime47) {
@@ -406,7 +406,7 @@ final class q {
           }
           var2Lifetime75 = vh.a((byte) 48, "RATING_PER_DRAWN");
           if (var2Lifetime75 != null) {
-            kl.field_a = ad.a(-29410, var2Lifetime75);
+            IntrusiveNodeHashTable.field_a = ad.a(-29410, var2Lifetime75);
           }
           var2Lifetime76 = vh.a((byte) 84, "PERCENT");
           if (null != var2Lifetime76) {
@@ -629,10 +629,10 @@ final class q {
             cb.field_a = cb.field_a + (-Chess.field_E + ph.field_j.field_i);
             Chess.field_E = ph.field_j.field_i;
           }
-          if (ug.field_b > da.field_F) {
-            da.field_F = da.field_F + 1;
+          if (ug.field_b > CachedArchiveSource.field_F) {
+            CachedArchiveSource.field_F = CachedArchiveSource.field_F + 1;
           }
-          if (da.field_F <= 0) {
+          if (CachedArchiveSource.field_F <= 0) {
             return;
           }
           DebouncedFieldValidator.a((byte) -89);

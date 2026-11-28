@@ -535,7 +535,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         AccountNameAvailabilityValidator.field_o[MusicPatchEnvelope.field_d] = MusicPatchEnvelope.field_d;
         tl.field_d[MusicPatchEnvelope.field_d] = param3;
         if (!(param3 <= hc.field_j)) {
-          jl.field_d = param3;
+          ArchiveProvider.field_d = param3;
         }
         if (am.field_e > param3) {
           KeyboardListener.field_a = param3;
@@ -549,8 +549,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param2 != 9664) {
           field_t = (int[]) null;
         }
-        if (!(var7 <= jl.field_d)) {
-          jl.field_d = var7;
+        if (!(var7 <= ArchiveProvider.field_d)) {
+          ArchiveProvider.field_d = var7;
         }
         MusicPatchEnvelope.field_d = MusicPatchEnvelope.field_d + 1;
         if (KeyboardListener.field_a > var7) {

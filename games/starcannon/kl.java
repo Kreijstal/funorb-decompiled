@@ -45,7 +45,7 @@ final class kl {
         try {
           var2 = fh.a("jagex-last-login-method", param0, (byte) 120);
           if (var2 == null) {
-            stackIn_2_0 = ih.field_c;
+            stackIn_2_0 = IntrusiveNodeHashTable.field_c;
             return stackIn_2_0;
           }
           if (param1 != 84) {
@@ -56,7 +56,7 @@ final class kl {
           var4 = 0;
           while (true) {
             if (var4 >= var3.length) {
-              stackIn_12_0 = ih.field_c;
+              stackIn_12_0 = IntrusiveNodeHashTable.field_c;
               return stackIn_12_0;
             }
             var5 = var3[var4];

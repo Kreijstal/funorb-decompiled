@@ -128,7 +128,7 @@ final class mi {
           field_b = (String) null;
           g.field_Lb = dk.a(180, 1, "da_ingame_stealth");
           kj.field_o = dk.a(89, 1, "da_raid_win");
-          tm.field_b = dk.a(131, 1, "da_raid_lose");
+          ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
           gl.field_Ib = dk.a(200, 1, "da_stressing_music");
           dd.field_B = dk.a(100, 1, "da_defeat_monster");
           FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
@@ -137,7 +137,7 @@ final class mi {
         }
         g.field_Lb = dk.a(180, 1, "da_ingame_stealth");
         kj.field_o = dk.a(89, 1, "da_raid_win");
-        tm.field_b = dk.a(131, 1, "da_raid_lose");
+        ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
         gl.field_Ib = dk.a(200, 1, "da_stressing_music");
         dd.field_B = dk.a(100, 1, "da_defeat_monster");
         FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);

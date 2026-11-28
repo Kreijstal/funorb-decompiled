@@ -176,7 +176,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("ticketing_gotowebsite", param0 + 27194);
                 if (null != var2) {
-                  qa.field_b = dj.a(var2, false);
+                  ArchiveProvider.field_b = dj.a(var2, false);
                 }
                 var2 = rp.a("ticketing_waitingformessages", 67);
                 if (var2 != null) {
@@ -1729,7 +1729,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_account_success", 46);
                 if (null != var2) {
-                  wa.field_e = dj.a(var2, false);
+                  IntrusiveNodeHashTable.field_e = dj.a(var2, false);
                 }
                 var2 = rp.a("invalid_name", 56);
                 if (var2 != null) {
@@ -2763,7 +2763,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("fs_focus_or_resolution", param0 ^ -27020);
                 if (var2 != null) {
-                  ti.field_v = dj.a(var2, false);
+                  CachedArchiveSource.field_v = dj.a(var2, false);
                 }
                 var2 = rp.a("fs_timeout", 91);
                 if (null != var2) {
@@ -3350,7 +3350,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               UiWidget.a(ta.field_b, (byte) 108);
             }
             var7.drawRotatedAboutBilinear(112, 144, var7.field_E << 4, var7.field_G << 4, -this.field_O << 10, 4096);
-            ti.c(true);
+            CachedArchiveSource.c(true);
             ta.field_b.drawAdditive(-var7.field_E + var5_int, -var7.field_G + var6, 256);
             if (var11 == 0) {
               return;

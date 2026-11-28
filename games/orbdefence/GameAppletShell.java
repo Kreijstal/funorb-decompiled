@@ -236,7 +236,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    m.field_c = ArchiveNetworkClient.field_g.waitAndCountTicks(0, vc.field_j);
+                    m.field_c = ArchiveNetworkClient.field_g.waitAndCountTicks(0, WhirlpoolHasher.field_j);
                     stackIn_98_0 = 0;
                   }
                   var3 = stackIn_98_0;
@@ -654,8 +654,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           var2_long = ji.correctedCurrentTimeMillis(124);
-          var4 = jl.field_b[ab.field_f];
-          jl.field_b[ab.field_f] = var2_long;
+          var4 = ArchiveProvider.field_b[ab.field_f];
+          ArchiveProvider.field_b[ab.field_f] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
@@ -670,7 +670,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_f.setSize(RichTextLayout.field_k, th.field_e);
             field_f.setVisible(true);
             boolean decompiledSharedTail0 = (null != LabeledWidgetContainer.field_J &&
-              mh.field_b == null);
+              IntrusiveNodeHashTable.field_b == null);
             if (!decompiledSharedTail0) {
               field_f.setLocation(PasswordValidator.field_r, ih.field_a);
               decompiledSharedTail0 = (OrbDefence.field_D);
@@ -758,7 +758,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              vc.field_a = true;
+              WhirlpoolHasher.field_a = true;
             }
             return;
           }
@@ -790,8 +790,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_f.getParent().remove((java.awt.Component) ((Object) field_f));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (mh.field_b != null) {
-            var2 = mh.field_b;
+          if (IntrusiveNodeHashTable.field_b != null) {
+            var2 = IntrusiveNodeHashTable.field_b;
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -838,7 +838,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ti.field_cb = true;
           EmailFormatValidator.field_o = true;
           hh.field_c = true;
-          vc.field_a = false;
+          WhirlpoolHasher.field_a = false;
           dc.field_j = ji.correctedCurrentTimeMillis(107);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

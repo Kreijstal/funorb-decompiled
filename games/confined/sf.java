@@ -35,7 +35,7 @@ final class sf extends IntrusiveNode {
         int var2;
         var2 = 96 % ((param1 + 16) / 47);
         ej.field_b = false;
-        if (!tj.a(true)) {
+        if (!CachedArchiveSource.a(true)) {
           if (oj.field_B != 0) {
             kc.field_o = true;
           }
@@ -94,7 +94,7 @@ final class sf extends IntrusiveNode {
         if (param1 > -58) {
           field_p = (PcmSample) null;
           gk.field_u = null;
-          we.field_k = 0;
+          ArchiveIndex.field_k = 0;
           ol.field_a = null;
           var2 = fa.field_P;
           fa.field_P = tl.field_f;
@@ -181,7 +181,7 @@ final class sf extends IntrusiveNode {
           return 2;
         }
         gk.field_u = null;
-        we.field_k = 0;
+        ArchiveIndex.field_k = 0;
         ol.field_a = null;
         var2Lifetime1 = fa.field_P;
         fa.field_P = tl.field_f;

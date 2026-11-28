@@ -93,12 +93,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_o)).getFieldValidator(116);
             if (var3 != null &&
               var3.getValidationStatus(true) != ii.field_e) {
-              stackIn_7_0 = pe.field_b;
+              stackIn_7_0 = ArchiveProvider.field_b;
               return stackIn_7_0;
             }
           }
           if (!param0.equals(this.field_o.field_r)) {
-            stackIn_11_0 = pe.field_b;
+            stackIn_11_0 = ArchiveProvider.field_b;
           } else {
             stackIn_11_0 = ii.field_e;
           }

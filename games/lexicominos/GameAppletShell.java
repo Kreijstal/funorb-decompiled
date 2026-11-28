@@ -261,10 +261,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledCaughtException = decompiledCaughtParameter0;
             exception = (Exception) (Object) decompiledCaughtException;
           }
-          if (null != ug.field_y) {
+          if (null != CachedArchiveSource.field_y) {
             try {
-              ug.field_y.removeFocusListener((java.awt.event.FocusListener) (this));
-              ug.field_y.getParent().remove((java.awt.Component) ((Object) ug.field_y));
+              CachedArchiveSource.field_y.removeFocusListener((java.awt.event.FocusListener) (this));
+              CachedArchiveSource.field_y.getParent().remove((java.awt.Component) ((Object) CachedArchiveSource.field_y));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -375,10 +375,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
-          if (null != ug.field_y) {
-            ug.field_y.removeFocusListener((java.awt.event.FocusListener) (this));
-            ug.field_y.getParent().setBackground(java.awt.Color.black);
-            ug.field_y.getParent().remove((java.awt.Component) ((Object) ug.field_y));
+          if (null != CachedArchiveSource.field_y) {
+            CachedArchiveSource.field_y.removeFocusListener((java.awt.event.FocusListener) (this));
+            CachedArchiveSource.field_y.getParent().setBackground(java.awt.Color.black);
+            CachedArchiveSource.field_y.getParent().remove((java.awt.Component) ((Object) CachedArchiveSource.field_y));
           }
           boolean decompiledFrameRemainder0 = true;
           if (null != DraggableWidgetContainer.field_G) {
@@ -408,21 +408,21 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
-          ug.field_y = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
-          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) ug.field_y));
-          ug.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
-          ug.field_y.setVisible(true);
+          CachedArchiveSource.field_y = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
+          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) CachedArchiveSource.field_y));
+          CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
+          CachedArchiveSource.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == ProxyAuthenticationRequiredException.field_d);
           if (!decompiledSharedTail0) {
-            ug.field_y.setLocation(ef.field_e, ga.field_c);
+            CachedArchiveSource.field_y.setLocation(ef.field_e, ga.field_c);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = ProxyAuthenticationRequiredException.field_d.getInsets();
-            ug.field_y.setLocation(ef.field_e + var3.left, var3.top + ga.field_c);
+            CachedArchiveSource.field_y.setLocation(ef.field_e + var3.left, var3.top + ga.field_c);
           }
-          ug.field_y.addFocusListener((java.awt.event.FocusListener) (this));
-          ug.field_y.requestFocus();
+          CachedArchiveSource.field_y.addFocusListener((java.awt.event.FocusListener) (this));
+          CachedArchiveSource.field_y.requestFocus();
           if (param0 != 467) {
             field_b = (int[]) null;
           }
@@ -674,9 +674,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                na.b((byte) 114);
+                IntrusiveNodeHashTable.b((byte) 114);
                 this.f(467);
-                v.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) ug.field_y));
+                v.field_B = AccountRegistrationPanel.a(bk.field_d, (byte) 99, AccountCreationResultPanel.field_sb, (java.awt.Component) ((Object) CachedArchiveSource.field_y));
                 this.initializeClient(false);
                 SecondaryNodeDeque.field_a = v.c(65476);
                 do {
@@ -697,7 +697,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < jj.field_c)) {
                       this.renderAppletFrame(24344);
-                      AccountRequestState.a(ug.field_y, jh.field_a, 50);
+                      AccountRequestState.a(CachedArchiveSource.field_y, jh.field_a, 50);
                       break;
                     }
                     this.processClientTick(1);
@@ -784,17 +784,17 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             SectorCacheStore.field_b = true;
             MusicPatch.field_o = MusicPatch.field_o - 50;
-            ug.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
-            ug.field_y.setVisible(true);
+            CachedArchiveSource.field_y.setSize(AccountCreationResultPanel.field_sb, bk.field_d);
+            CachedArchiveSource.field_y.setVisible(true);
             boolean decompiledSharedTail0 = (null != ProxyAuthenticationRequiredException.field_d &&
               DraggableWidgetContainer.field_G == null);
             if (!decompiledSharedTail0) {
-              ug.field_y.setLocation(ef.field_e, ga.field_c);
+              CachedArchiveSource.field_y.setLocation(ef.field_e, ga.field_c);
               decompiledSharedTail0 = (Lexicominos.field_L);
             }
             if (decompiledSharedTail0) {
               var6 = ProxyAuthenticationRequiredException.field_d.getInsets();
-              ug.field_y.setLocation(var6.left + ef.field_e, var6.top + ga.field_c);
+              CachedArchiveSource.field_y.setLocation(var6.left + ef.field_e, var6.top + ga.field_c);
             }
           }
           this.renderClientFrame(18380);

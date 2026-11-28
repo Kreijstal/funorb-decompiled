@@ -23,7 +23,7 @@ final class ah {
         }
         kd.field_m = new ra(var2, param0);
         ba.field_i = kd.field_m;
-        if (wi.field_a == null) {
+        if (IntHashTable.field_a == null) {
           lb.d((byte) -81);
         }
         if (CrossfadingMidiPcmStream.field_m == null) {

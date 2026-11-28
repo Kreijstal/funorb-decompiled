@@ -41,7 +41,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var3 = wi.pollAccountNameCheck(param1, (byte) 123);
+            var3 = IntHashTable.pollAccountNameCheck(param1, (byte) 123);
             if (var3 != null &&
               var3.message == null) {
               this.nameAvailable = var3.success;
@@ -52,7 +52,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = tf.field_w;
+            stackIn_17_0 = ArchiveIndex.field_w;
           } else {
             stackIn_17_0 = SpriteLoader.field_c;
           }
@@ -110,7 +110,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var4 = wi.pollAccountNameCheck(param0, (byte) 97);
+            var4 = IntHashTable.pollAccountNameCheck(param0, (byte) 97);
             if (var4 == null) {
               return null;
             }

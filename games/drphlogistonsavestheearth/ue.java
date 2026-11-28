@@ -29,7 +29,7 @@ final class ue implements WidgetRenderer {
           if (Character.isISOControl(param0)) {
             return false;
           }
-          if (de.a(param0, -17321)) {
+          if (CachedArchiveSource.a(param0, -17321)) {
             return true;
           }
           var11 = oj.field_h;

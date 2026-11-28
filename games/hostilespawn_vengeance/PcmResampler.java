@@ -235,7 +235,7 @@ final class PcmResampler {
                         var21.a(true, 128, (int)var8.field_c, var3 - 12, -12 + var4);
                       } else {
                         if (var11Lifetime1 == 3) {
-                          var22 = bf.field_f[var8.field_w][var8.field_z % bf.field_f[var8.field_w].length];
+                          var22 = WhirlpoolHasher.field_f[var8.field_w][var8.field_z % WhirlpoolHasher.field_f[var8.field_w].length];
                           var22.a(true, 171, (int)var8.field_c, var3, var4);
                         } else {
                           if (var11Lifetime1 != 4) {

@@ -139,11 +139,11 @@ final class hf {
           }
           if (100 <= wg.field_w &&
             cl.field_d <= 0) {
-            stackIn_18_0 = df.field_c;
+            stackIn_18_0 = WhirlpoolHasher.field_c;
             return stackIn_18_0;
           }
           if (wg.field_w >= 200) {
-            stackIn_22_0 = df.field_c;
+            stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }
           if (va.a(param2, -19554)) {

@@ -3052,8 +3052,8 @@ final class LevelMap {
                       }
                       if (null != this.editor) {
                         var13Lifetime2 = 0;
-                        if (0 < tg.field_l) {
-                          var13Lifetime2 = var13Lifetime2 - tg.field_l * 48;
+                        if (0 < WhirlpoolHasher.field_l) {
+                          var13Lifetime2 = var13Lifetime2 - WhirlpoolHasher.field_l * 48;
                         }
                         if (this.editor.field_k >= var5 - 16 &&
                           16 + var5 >= this.editor.field_k &&

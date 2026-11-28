@@ -16,7 +16,7 @@ final class MoveEventAnimation extends MovementAnimation {
     private final void a(int param0, BattleCreature param1, int param2, boolean param3, int param4) {
         CreatureActor var6 = null;
         try {
-          var6 = this.field_s.b(param1, -23990);
+          var6 = this.field_s.getCreatureActor(param1, -23990);
           var6.field_s.field_s = param2;
           super.a(param2, param4, 27230);
           this.field_n = -50;
@@ -238,7 +238,7 @@ final class MoveEventAnimation extends MovementAnimation {
         RuntimeException var7 = null;
         try {
           var10 = this.field_p.resolveCreature(114, this.field_s.field_h);
-          var8 = this.field_s.b(var10, -23990);
+          var8 = this.field_s.getCreatureActor(var10, -23990);
           this.field_C = param2;
           if (this.field_C == 0) {
             this.field_t = 1;

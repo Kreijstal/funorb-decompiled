@@ -215,11 +215,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        pa var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -239,11 +239,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           } else {
             var4 = param0;
           }
-          var5 = new pa();
-          var5.a(-28530);
-          var5.a((long)(8 * param2), var4, (byte) 67);
+          var5 = new WhirlpoolHasher();
+          var5.reset(-28530);
+          var5.updateBits((long)(8 * param2), var4, (byte) 67);
           var6 = new byte[64];
-          var5.a(var6, 27892, 0);
+          var5.finishDigest(var6, 27892, 0);
           stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -272,10 +272,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param2 != 8) {
             var5 = (byte[]) null;
-            DefaultTextWidgetRenderer.a((byte[]) null, 124, -76, 56);
+            DefaultTextWidgetRenderer.whirlpoolDigest((byte[]) null, 124, -76, 56);
           }
           if (c.a(param1, false, param0, param3)) {
-            stackIn_6_0 = g.b(-8964);
+            stackIn_6_0 = ArchiveIndex.b(-8964);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -479,7 +479,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param2 != 51) {
             var5 = (byte[]) null;
-            DefaultTextWidgetRenderer.a((byte[]) null, 71, 51, -64);
+            DefaultTextWidgetRenderer.whirlpoolDigest((byte[]) null, 71, 51, -64);
           }
           stackIn_3_0 = this.getUnalignedTextOriginY((byte) 127, param1, param0, 0);
           return stackIn_3_0;
@@ -594,7 +594,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           this.getTextLayout(param1, 0);
           if (param0 != -79925823) {
             var4 = (byte[]) null;
-            DefaultTextWidgetRenderer.a((byte[]) null, 107, -74, -103);
+            DefaultTextWidgetRenderer.whirlpoolDigest((byte[]) null, 107, -74, -103);
           }
           stackIn_3_0 = param1.field_l.getMaxLineRightX(param0 ^ -79925859) - (-this.field_m - this.field_k);
           return stackIn_3_0;

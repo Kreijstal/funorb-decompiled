@@ -301,7 +301,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (RegistrationAgreementPane.field_T == var9) {
             var8 = GameSession.field_p;
           } else {
-            if (tj.field_n == var9) {
+            if (CachedArchiveSource.field_n == var9) {
               var8 = nm.field_D;
             }
           }

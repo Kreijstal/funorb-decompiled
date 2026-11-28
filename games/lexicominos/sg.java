@@ -46,7 +46,7 @@ final class sg {
               }
             }
             if (this.field_n == 4) {
-              System.out.println(el.field_c.field_C);
+              System.out.println(IntHashTable.field_c.field_C);
               this.field_n = 0;
             }
           }
@@ -276,7 +276,7 @@ final class sg {
           var8 = 58 + var7;
           if (var5 == 0) {
             KeyboardInputHandler.field_a.drawCentred(ProgressMessageDialog.field_mb, 155, var8, 16711680, -1);
-            this.a(e.field_u, 0, 91, var8);
+            this.a(ArchiveIndex.field_u, 0, 91, var8);
           } else {
             KeyboardInputHandler.field_a.drawCentred(ni.field_c, 155, var8, 0, -1);
             this.a(ef.field_d[this.field_e], 0, 91, var8);
@@ -590,7 +590,7 @@ final class sg {
                                       }
                                     } else {
                                       if (this.field_c.d(0)) {
-                                        el.field_c.a((byte) 99, 4);
+                                        IntHashTable.field_c.a((byte) 99, 4);
                                         BitPacketBuffer.field_o[2].setLoopCount(0);
                                         if (!AccountRequestState.a((byte) -118)) {
                                           stackIn_191_0 = this.field_k;
@@ -603,7 +603,7 @@ final class sg {
                                           }
                                           ((Lexicominos) (Object) stackIn_191_0).a((byte) stackIn_191_1, stackIn_191_2, stackIn_192_3, 0);
                                         } else {
-                                          stackIn_187_0 = ((MouseWheelInput.field_a | el.field_c.field_J) != 0) ? 6 : 0;
+                                          stackIn_187_0 = ((MouseWheelInput.field_a | IntHashTable.field_c.field_J) != 0) ? 6 : 0;
                                           var4_int = stackIn_187_0;
                                           this.field_k.a((byte) -47, param1, var4_int, var4_int);
                                         }
@@ -706,8 +706,8 @@ final class sg {
                 }
               }
               if (!TextLayout.field_a) {
-                if (el.field_c != null &&
-                  !el.field_c.a((byte) 94)) {
+                if (IntHashTable.field_c != null &&
+                  !IntHashTable.field_c.a((byte) 94)) {
                   this.field_k.a((byte) -105, param1, -1, 2);
                 } else {
                   DraggableWidgetContainer.field_N = null;
@@ -716,9 +716,9 @@ final class sg {
                     oe.field_a = 0;
                   }
                   AccountRequestState.field_d = null;
-                  el.field_c = new fc(this.field_k, id.field_w[rg.field_b], new Random());
+                  IntHashTable.field_c = new fc(this.field_k, id.field_w[rg.field_b], new Random());
                   this.field_k.a((byte) 126, param1, -1, 2);
-                  AccountRequestState.a(960000, el.field_c.field_I, -128);
+                  AccountRequestState.a(960000, IntHashTable.field_c.field_I, -128);
                 }
               } else {
                 this.field_k.a((byte) 127, param1, 8, 14);
@@ -885,7 +885,7 @@ final class sg {
               if (var12 != 0) {
                 ef.field_d[var11].drawQuarterSizeAveraged(var13, var14);
               } else {
-                e.field_u.drawQuarterSizeAveraged(var13, var14);
+                ArchiveIndex.field_u.drawQuarterSizeAveraged(var13, var14);
               }
               if (var3_int >= var13 &&
                 var3_int <= 32 + var13 &&
@@ -1229,7 +1229,7 @@ final class sg {
           }
           if (var8 > 0 &&
             var7 > 0) {
-            kc.a(var7, var8, SoftwareRasterizer.field_b, var6, param1, var10, param1 ^ 8, var5_int, param0.field_y, var9);
+            WhirlpoolHasher.a(var7, var8, SoftwareRasterizer.field_b, var6, param1, var10, param1 ^ 8, var5_int, param0.field_y, var9);
             return;
           }
           return;
@@ -1402,8 +1402,8 @@ final class sg {
           if (param0 != 1) {
             this.field_o = 75;
           }
-          if (na.field_a[this.field_d] != null) {
-            this.a(na.field_a[this.field_d], 0, 0, 0);
+          if (IntrusiveNodeHashTable.field_a[this.field_d] != null) {
+            this.a(IntrusiveNodeHashTable.field_a[this.field_d], 0, 0, 0);
           }
           for (var2_int = 0; var2_int < this.field_c.field_h; var2_int++) {
             if (this.a(var2_int, 0)) {
@@ -1440,12 +1440,12 @@ final class sg {
                     }
                     var7 += 27;
                   }
-                  if (((null != el.field_c)) &&
+                  if (((null != IntHashTable.field_c)) &&
                     ((var6 == -1))) {
                     var8 = og.field_c;
-                    var16 = el.field_c.field_m.field_h;
+                    var16 = IntHashTable.field_c.field_m.field_h;
                     KeyboardInputHandler.field_a.drawString(var8, 66, var7 + pa.field_d + (-pa.field_d + 24) / 2, 10161935, -1);
-                    KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(el.field_c.field_J), 301, pa.field_d + var7 + (-pa.field_d + 24) / 2, 10161935, -1);
+                    KeyboardInputHandler.field_a.drawRightAligned(Integer.toString(IntHashTable.field_c.field_J), 301, pa.field_d + var7 + (-pa.field_d + 24) / 2, 10161935, -1);
                     this.a(12 + var7 - var16.field_u / 2, param0 ^ -102, 64, var16, 36 - var16.field_p / 2);
                   }
                   decompiledFrameRemainder0 = false;
@@ -1480,7 +1480,7 @@ final class sg {
                   stackIn_54_2 = stackIn_51_2;
                   stackIn_54_3 = false;
                   stackIn_54_4 = -84;
-                  if (el.field_c.field_J == 0) {
+                  if (IntHashTable.field_c.field_J == 0) {
                     stackIn_55_0 = stackIn_54_0;
                     stackIn_55_1 = stackIn_54_1;
                     stackIn_55_2 = stackIn_54_2;
@@ -1507,7 +1507,7 @@ final class sg {
                   stackIn_62_2 = stackIn_58_2;
                   stackIn_62_3 = stackIn_58_3;
                   stackIn_62_4 = stackIn_59_4;
-                  if (0 == el.field_c.field_J) {
+                  if (0 == IntHashTable.field_c.field_J) {
                     stackIn_63_0 = stackIn_62_0;
                     stackIn_63_1 = stackIn_62_1;
                     stackIn_63_2 = stackIn_62_2;
@@ -1527,7 +1527,7 @@ final class sg {
                   stackIn_66_0 = var2_intLifetime1;
                   stackIn_66_1 = var3;
                   stackIn_66_2 = KeyboardInputHandler.field_a;
-                  if (el.field_c.field_J == 0) {
+                  if (IntHashTable.field_c.field_J == 0) {
                     stackIn_67_3 = 0;
                   } else {
                     stackIn_67_3 = 1;

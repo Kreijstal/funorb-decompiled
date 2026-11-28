@@ -580,7 +580,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var25Lifetime1Lifetime1 = param5.field_r[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_t[var23Lifetime2];
                   IntrusiveNode.field_g[var23Lifetime2] = var9 + (var24Lifetime1Lifetime1 * var12 + var25Lifetime1Lifetime1 * var15 + var26Lifetime1Lifetime1 * var18 >> 16);
-                  kc.field_l[var23Lifetime2] = (var19 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var24Lifetime1Lifetime1 * var13) >> 16) + var10;
+                  WhirlpoolHasher.field_l[var23Lifetime2] = (var19 * var26Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var24Lifetime1Lifetime1 * var13) >> 16) + var10;
                   MouseWheelInput.field_f[var23Lifetime2] = var11 + (var25Lifetime1Lifetime1 * var17 + (var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20) >> 16);
                   var23Lifetime2++;
                   if (var30 != 0) {

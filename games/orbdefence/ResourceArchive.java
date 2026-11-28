@@ -3,13 +3,13 @@
  */
 final class ResourceArchive {
     private int field_b;
-    private jl field_e;
+    private ArchiveProvider field_e;
     private boolean field_g;
     static int[] field_f;
     static String field_h;
     private Object[][] field_c;
     private Object[] field_a;
-    private hd field_i;
+    private ArchiveIndex field_i;
     static String field_d;
 
     private final synchronized byte[] getFileWithKeys(int param0, int[] param1, int param2, int param3) {
@@ -29,7 +29,7 @@ final class ResourceArchive {
           }
           var5 = null;
           if (param0 != -2) {
-            this.field_i = (hd) (((Object[]) (this.field_a[18]))[5]);
+            this.field_i = (ArchiveIndex) (((Object[]) (this.field_a[18]))[5]);
           }
           if ((this.field_c[param2] == null ||
             null == this.field_c[param2][param3]) &&
@@ -80,9 +80,9 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, int param1) {
         if (!this.field_g) {
-          this.field_a[param0] = fm.storeBytes(this.field_e.a(-15861, param0), 3, false);
+          this.field_a[param0] = fm.storeBytes(this.field_e.takeGroupData(-15861, param0), 3, false);
         } else {
-          this.field_a[param0] = this.field_e.a(-15861, param0);
+          this.field_a[param0] = this.field_e.takeGroupData(-15861, param0);
         }
         int var3 = -85 % ((param1 - 69) / 38);
     }
@@ -107,12 +107,12 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var6), -76);
+          var4_int = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var6), -76);
           if (!this.validateGroupId(var4_int, -7720)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_i.field_g[var4_int].a(ModalDialogHost.a((byte) 76, var7), -119);
+          var5 = this.field_i.field_g[var4_int].findIndex(ModalDialogHost.a((byte) 76, var7), -119);
           if (param2 != -1) {
             field_h = (String) (((Object[]) (this.field_a[26]))[11]);
           }
@@ -155,7 +155,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4 = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var5), -107);
+          var4 = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var5), -107);
           stackIn_4_0 = this.tryLoadGroup((byte) 118, var4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -239,7 +239,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4 = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var5), -121);
+          var4 = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var5), -121);
           stackIn_5_0 = this.getGroupLoadPercent((byte) -53, var4);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -272,7 +272,7 @@ final class ResourceArchive {
           param1 = param1.toLowerCase();
           var4 = 125 % ((param0 - 7) / 32);
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var5), -126);
+          var3_int = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var5), -126);
           if (var3_int >= 0) {
             return true;
           }
@@ -355,12 +355,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var6), -80);
+          var4_int = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var6), -80);
           if (!this.validateGroupId(var4_int, param1 - 7721)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_i.field_g[var4_int].a(ModalDialogHost.a((byte) 76, var7), -87);
+          var5 = this.field_i.field_g[var4_int].findIndex(ModalDialogHost.a((byte) 76, var7), -87);
           stackIn_10_0 = this.getFile(var4_int, false, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -388,7 +388,7 @@ final class ResourceArchive {
           return true;
         }
         if (null == this.field_i) {
-          this.field_i = this.field_e.a(-23879);
+          this.field_i = this.field_e.loadIndex(-23879);
           if (null == this.field_i) {
             return false;
           }
@@ -568,7 +568,7 @@ final class ResourceArchive {
             return false;
           }
           try {
-            var36 = nf.a(var9, param1 ^ 895);
+            var36 = nf.decompressArchiveContainer(var9, param1 ^ 895);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -578,7 +578,7 @@ final class ResourceArchive {
             stackIn_38_0 = var11_ref_RuntimeException;
             stackIn_38_1 = new StringBuilder();
             stackIn_39_2 = (param0 != null);
-            throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(eg.a(var9, 0, var9.length)).append(" ").append(eg.a(var9, 0, var9.length - 2)).append(" ").append(this.field_i.field_r[param2]).append(" ").append(this.field_i.field_p).toString());
+            throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(eg.computeCrc32Prefix(var9, 0, var9.length)).append(" ").append(eg.computeCrc32Prefix(var9, 0, var9.length - 2)).append(" ").append(this.field_i.field_r[param2]).append(" ").append(this.field_i.field_p).toString());
           }
           if (this.field_g) {
             this.field_a[param2] = null;
@@ -757,7 +757,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_i.field_g[param2].a(ModalDialogHost.a((byte) 76, var5), -109);
+          var4_int = this.field_i.field_g[param2].findIndex(ModalDialogHost.a((byte) 76, var5), -109);
           if (this.validateFileId(param2, true, var4_int)) {
             stackIn_10_0 = var4_int;
             return stackIn_10_0;
@@ -814,7 +814,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_i.field_o.a(ModalDialogHost.a((byte) 76, var4), -73);
+          var3_int = this.field_i.field_o.findIndex(ModalDialogHost.a((byte) 76, var4), -73);
           if (!this.validateGroupId(var3_int, param1 - 7720)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
@@ -863,7 +863,7 @@ final class ResourceArchive {
         return true;
     }
 
-    ResourceArchive(jl param0, boolean param1, int param2) {
+    ResourceArchive(ArchiveProvider param0, boolean param1, int param2) {
         this.field_i = null;
         try {
           if (param2 < 0 ||

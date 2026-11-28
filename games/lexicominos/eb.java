@@ -85,10 +85,10 @@ final class eb {
         if (af.field_b) {
           return null;
         }
-        if (dj.field_b > ug.field_m) {
+        if (dj.field_b > CachedArchiveSource.field_m) {
           return null;
         }
-        if (!(DefaultTextWidgetRenderer.field_j + dj.field_b <= ug.field_m)) {
+        if (!(DefaultTextWidgetRenderer.field_j + dj.field_b <= CachedArchiveSource.field_m)) {
           return nc.field_p;
         }
         return null;
@@ -347,7 +347,7 @@ final class eb {
                     try {
                         var7 = stackIn_13_0[stackIn_13_1];
                         var5_int = 255 & var7[rh.a(param3 + 14561, param1, var7.length)];
-                        param0[var6] = el.decodeCp1252Byte((byte)var5_int, (byte) 26);
+                        param0[var6] = IntHashTable.decodeCp1252Byte((byte)var5_int, (byte) 26);
                         var6++;
                         statePc = 9;
                         continue scanLoop1;

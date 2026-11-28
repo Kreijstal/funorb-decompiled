@@ -219,7 +219,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             if (param11 > -105) {
               ModalDialogHost.a(true, -74);
             }
-            cg.field_g = param12;
+            IntrusiveNodeHashTable.field_g = param12;
             BufferedSocket.field_m = param1;
             if (null != IntrusiveDeque.field_g.field_x) {
               try {

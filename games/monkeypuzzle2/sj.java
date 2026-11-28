@@ -221,7 +221,7 @@ final class sj {
           MouseWheelInput.field_a[1] = GuestPlayConfirmationForm.a(false, "", param3, "fish_b");
           MouseWheelInput.field_a[2] = GuestPlayConfirmationForm.a(false, "", param3, "fish_c");
           ContentTransitionDialog.field_U = GuestPlayConfirmationForm.a(false, "", param3, "eyes");
-          ie.field_b = GuestPlayConfirmationForm.a(false, "", param3, "achievements_large");
+          IntHashTable.field_b = GuestPlayConfirmationForm.a(false, "", param3, "achievements_large");
           NodeHashTableIterator.field_e = GuestPlayConfirmationForm.a(false, "", param3, "menu_frame");
           PasswordValidator.field_q = GuestPlayConfirmationForm.a(false, "", param3, "menu_monkey");
           ModalDialogHost.field_F = ma.a(param3, "menu_vine", 16711680, "");
@@ -256,7 +256,7 @@ final class sj {
             }
           }
           ac.field_a.setAsRasterTarget((byte) 113);
-          var17 = ie.field_b;
+          var17 = IntHashTable.field_b;
           for (var10_intLifetime3 = 0; var10_intLifetime3 < var17.length; var10_intLifetime3++) {
             var11_ref_le = var17[var10_intLifetime3];
             wh.a((byte) -114, var11_ref_le);

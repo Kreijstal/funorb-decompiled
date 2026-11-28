@@ -183,7 +183,7 @@ class InteractiveWidget extends UiWidget {
 
     final static void f(int param0) {
         DequeWidgetContainer.field_z = DraggableWidgetContainer.a((byte) 115);
-        ug.field_A = new ModalDialogHost();
+        CachedArchiveSource.field_A = new ModalDialogHost();
         if (param0 == 1) {
           jd.a(true, true, 37);
           return;

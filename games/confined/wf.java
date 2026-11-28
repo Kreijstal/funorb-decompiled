@@ -14,7 +14,7 @@ final class wf {
         var5 = Confined.field_J ? 1 : 0;
         try {
           var3_int = 117 % ((param0 + 35) / 33);
-          if (10 > we.field_c) {
+          if (10 > ArchiveIndex.field_c) {
             var4 = 0;
             if (AccountRequestState.field_f) {
               var4 = 1;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class Js5ArchiveManager {
-    private MixedSupport076[] mixedSupport076ArrayState0001;
+    private CachedArchiveSource[] mixedSupport076ArrayState0001;
     private PacketBuffer packetBufferState0005;
     static byte[] byteArrayState0017;
     private CacheWorkQueue cacheWorkQueueState0002;
@@ -54,7 +54,7 @@ final class Js5ArchiveManager {
         if (this.resourceSupport004State0002.booleanState0173) {
           return false;
         }
-        packetBufferLocal7 = new PacketBuffer(this.resourceSupport004State0002.computeByteArray0469((byte) 113));
+        packetBufferLocal7 = new PacketBuffer(this.resourceSupport004State0002.getData((byte) 113));
         packetBufferLocal7.position = 5;
         integerLocal2 = packetBufferLocal7.readUnsignedByte((byte) -69);
         packetBufferLocal7.position = packetBufferLocal7.position + integerLocal2 * 72;
@@ -76,26 +76,26 @@ final class Js5ArchiveManager {
         if (byteArrayLocal4.length != 65) {
           throw new RuntimeException();
         }
-        byteArrayLocal11 = MixedSupport132.computeByteArray1675(0, packetBufferLocal7.payload, 5, packetBufferLocal7.position - (byteArrayLocal10.length + 5));
+        byteArrayLocal11 = MixedSupport132.whirlpoolDigest(0, packetBufferLocal7.payload, 5, packetBufferLocal7.position - (byteArrayLocal10.length + 5));
         for (integerLocal1 = 0; integerLocal1 < 64; integerLocal1++) {
           if (byteArrayLocal11[integerLocal1] != byteArrayLocal4[integerLocal1 + 1]) {
             throw new RuntimeException();
           }
         }
-        this.mixedSupport076ArrayState0001 = new MixedSupport076[integerLocal2];
+        this.mixedSupport076ArrayState0001 = new CachedArchiveSource[integerLocal2];
         this.packetBufferState0005 = packetBufferLocal7;
         return true;
     }
 
-    final MixedSupport076 getArchiveProvider(byte byteArgument1, int integerArgument2, MixedSupport069 mixedSupport069Argument3, MixedSupport069 mixedSupport069Argument4, boolean booleanArgument5) {
+    final CachedArchiveSource getArchiveProvider(byte byteArgument1, int integerArgument2, SectorCacheStore mixedSupport069Argument3, SectorCacheStore mixedSupport069Argument4, boolean booleanArgument5) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = 0;
-        MixedSupport076 mixedSupport076Local5 = null;
+        CachedArchiveSource mixedSupport076Local5 = null;
         byte[] byteArrayLocal6 = null;
-        MixedSupport076 stackMixedSupport076Local7 = null;
-        MixedSupport076 stackMixedSupport076Local8 = null;
+        CachedArchiveSource stackMixedSupport076Local7 = null;
+        CachedArchiveSource stackMixedSupport076Local8 = null;
         RuntimeException stackRuntimeExceptionLocal9 = null;
         StringBuilder stackStringBuilderLocal10 = null;
         String stackStringLocal11 = null;
@@ -118,7 +118,7 @@ final class Js5ArchiveManager {
             integerLocal4 = this.packetBufferState0005.readInt(7553);
             byteArrayLocal6 = new byte[64];
             this.packetBufferState0005.readBytes(byteArrayLocal6, 0, (byte) 127, 64);
-            mixedSupport076Local5 = new MixedSupport076(integerArgument2, mixedSupport069Argument3, mixedSupport069Argument4, this.networkSupport003State0002, this.cacheWorkQueueState0002, integerLocal1, byteArrayLocal6, integerLocal4, booleanArgument5);
+            mixedSupport076Local5 = new CachedArchiveSource(integerArgument2, mixedSupport069Argument3, mixedSupport069Argument4, this.networkSupport003State0002, this.cacheWorkQueueState0002, integerLocal1, byteArrayLocal6, integerLocal4, booleanArgument5);
             this.mixedSupport076ArrayState0001[integerArgument2] = mixedSupport076Local5;
             stackMixedSupport076Local8 = mixedSupport076Local5;
             return stackMixedSupport076Local8;
@@ -196,7 +196,7 @@ final class Js5ArchiveManager {
         }
         for (integerLocal1 = 0; integerLocal1 < this.mixedSupport076ArrayState0001.length; integerLocal1++) {
           if (this.mixedSupport076ArrayState0001[integerLocal1] != null) {
-            this.mixedSupport076ArrayState0001[integerLocal1].performAction0951(16322);
+            this.mixedSupport076ArrayState0001[integerLocal1].pollGroupPrefetches(16322);
           }
         }
         integerLocal3 = 0;
@@ -205,7 +205,7 @@ final class Js5ArchiveManager {
         }
         while (integerLocal3 < this.mixedSupport076ArrayState0001.length) {
           if (null != this.mixedSupport076ArrayState0001[integerLocal3]) {
-            this.mixedSupport076ArrayState0001[integerLocal3].performAction0953(true);
+            this.mixedSupport076ArrayState0001[integerLocal3].pollBackgroundRequests(true);
           }
           integerLocal3++;
         }

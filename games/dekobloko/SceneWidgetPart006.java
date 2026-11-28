@@ -160,9 +160,9 @@ final class SceneWidgetPart006 extends SceneWidget {
             MixedSupport051.nodeDequeState0009 = null;
           }
           MixedSupport121.secondaryNodeHashTableState0005 = null;
-          if (MixedSupport091.nodeDequeState0021 != null) {
-            MixedSupport091.nodeDequeState0021.clear(113);
-            MixedSupport091.nodeDequeState0021 = null;
+          if (IntHashTable.nodeDequeState0021 != null) {
+            IntHashTable.nodeDequeState0021.clear(113);
+            IntHashTable.nodeDequeState0021 = null;
           }
           GameApplet.secondaryNodeHashTableState0002 = null;
           if (MixedSupport090.secondaryNodeHashTableState0004 == null) {

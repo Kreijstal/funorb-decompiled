@@ -88,7 +88,7 @@ abstract class LevelRenderable {
           DateInputWidget.field_H = param4;
           ea.field_e = param1;
           wn.field_d = param0;
-          ab.field_b = param3;
+          ArchiveProvider.field_b = param3;
           mp.field_f = null;
           AccountRegistrationPanel.field_S = param2;
           return true;

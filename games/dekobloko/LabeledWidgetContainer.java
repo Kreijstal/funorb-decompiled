@@ -189,9 +189,9 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             }
             integerLocal20++;
           }
-          MixedSupport003.integerState0018 = (PcmResampler.integerState0344 + MixedSupport076.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
+          MixedSupport003.integerState0018 = (PcmResampler.integerState0344 + CachedArchiveSource.integerState0433 << 1) * AccountCreationResultPanel.mixedSupport116State0004.integerState0756;
           MixedSupport035.integerState0219 = -(integerLocal18 >> 1) + (MixedSupport004.integerState0029 + integerLocal18);
-          ResourceSupport001.integerState0021 = MixedSupport004.integerState0029 - (integerLocal18 >> 1);
+          ArchiveIndex.integerState0021 = MixedSupport004.integerState0029 - (integerLocal18 >> 1);
           for (integerLocal21 = 0; integerLocal21 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal21++) {
             stackIntegerLocal5 = MixedSupport003.integerState0018;
             if (MixedSupport129.integerArrayState0211[integerLocal21] < 0) {

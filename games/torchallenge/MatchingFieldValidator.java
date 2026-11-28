@@ -108,7 +108,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_r instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator(-113);
             if (var3 != null &&
-              var3.getValidationStatus(97) != tf.field_w) {
+              var3.getValidationStatus(97) != ArchiveIndex.field_w) {
               stackIn_6_0 = SpriteLoader.field_c;
               return stackIn_6_0;
             }
@@ -116,7 +116,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!param1.equals(this.field_r.field_v)) {
             stackIn_10_0 = SpriteLoader.field_c;
           } else {
-            stackIn_10_0 = tf.field_w;
+            stackIn_10_0 = ArchiveIndex.field_w;
           }
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -192,7 +192,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_r instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator(-122);
             if (var3 != null) {
-              if (var3.getValidationStatus(110) == tf.field_w &&
+              if (var3.getValidationStatus(110) == ArchiveIndex.field_w &&
                 !param0.equals(this.field_r.field_v)) {
                 stackIn_10_0 = ki.field_c;
                 return stackIn_10_0;

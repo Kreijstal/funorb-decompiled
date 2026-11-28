@@ -18,7 +18,7 @@ final class ik {
             if (param1 != -27055) {
               ik.clearStaticReferences(false);
             }
-            if (tf.field_h != null) {
+            if (ArchiveIndex.field_h != null) {
               return;
             }
             if (lc.field_j) {
@@ -28,10 +28,10 @@ final class ik {
           }
           var2 = 1;
         } else {
-          if (tf.field_h == null) {
+          if (ArchiveIndex.field_h == null) {
             gi.field_d = ImageProducerRasterBuffer.a(0, ArchiveRequest.field_u, param1 + 27137, 640, 0, 480);
           } else {
-            gi.field_d = tf.field_h.a((byte) -88);
+            gi.field_d = ArchiveIndex.field_h.a((byte) -88);
             nb.a(2, true);
           }
           if (null == gi.field_d) {
@@ -44,7 +44,7 @@ final class ik {
         if (param1 != -27055) {
           ik.clearStaticReferences(false);
         }
-        if (tf.field_h != null) {
+        if (ArchiveIndex.field_h != null) {
           return;
         }
         if (lc.field_j) {

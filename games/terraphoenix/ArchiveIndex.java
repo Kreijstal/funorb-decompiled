@@ -4,7 +4,7 @@
 final class ArchiveIndex {
     static pg[] field_q;
     int field_j;
-    bc[] field_f;
+    IntHashTable[] field_f;
     static String[] field_c;
     int[] field_o;
     int field_i;
@@ -21,7 +21,7 @@ final class ArchiveIndex {
     int[][] field_r;
     private int[] field_l;
     static int field_e;
-    bc field_g;
+    IntHashTable field_g;
 
     public static void resetStaticState(byte param0) {
         field_q = null;
@@ -41,7 +41,7 @@ final class ArchiveIndex {
         return var1;
     }
 
-    private final void a(int param0, byte[] param1) {
+    private final void decode(int param0, byte[] param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -89,7 +89,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Terraphoenix.field_V;
         try {
-          var18 = new PacketBuffer(ByteArrayPoolSupport.a(-1, param1));
+          var18 = new PacketBuffer(ByteArrayPoolSupport.decompressArchiveContainer(-1, param1));
           var4 = var18.readUnsignedByte(-16384);
           if (5 <= var4 &&
             var4 <= 7) {
@@ -147,14 +147,14 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; this.field_s > var10Lifetime1Lifetime1; var10Lifetime1Lifetime1++) {
                 this.field_l[this.field_b[var10Lifetime1Lifetime1]] = var18.readInt((byte) -107);
               }
-              this.field_g = new bc(this.field_l);
+              this.field_g = new IntHashTable(this.field_l);
             }
             for (var10Lifetime2 = 0; this.field_s > var10Lifetime2; var10Lifetime2++) {
               this.field_h[this.field_b[var10Lifetime2]] = var18.readInt((byte) -107);
             }
             if (param0 < 37) {
               var17 = (byte[]) null;
-              this.a(107, (byte[]) null);
+              this.decode(107, (byte[]) null);
             }
             if (var7 != 0) {
               for (var10Lifetime3 = 0; this.field_s > var10Lifetime3; var10Lifetime3++) {
@@ -221,7 +221,7 @@ final class ArchiveIndex {
             }
             if (var6 != 0) {
               this.field_n = new int[1 + var9][];
-              this.field_f = new bc[1 + var9];
+              this.field_f = new IntHashTable[1 + var9];
               for (var10Lifetime6 = 0; this.field_s > var10Lifetime6; var10Lifetime6++) {
                 var11Lifetime1 = this.field_b[var10Lifetime6];
                 var12Lifetime1 = this.field_d[var11Lifetime1];
@@ -238,7 +238,7 @@ final class ArchiveIndex {
                   }
                   this.field_n[var11Lifetime1][var14Lifetime1] = var18.readInt((byte) -107);
                 }
-                this.field_f[var11Lifetime1] = new bc(this.field_n[var11Lifetime1]);
+                this.field_f[var11Lifetime1] = new IntHashTable(this.field_n[var11Lifetime1]);
               }
               return;
             }
@@ -262,7 +262,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_i = LabeledWidgetContainer.a(0, param0.length, param0);
+          this.field_i = LabeledWidgetContainer.computeCrc32Prefix(0, param0.length, param0);
           if (this.field_i != param1) {
             throw new RuntimeException();
           }
@@ -270,14 +270,14 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_a = tg.a(param0, param0.length, 0, 8);
+            this.field_a = WhirlpoolHasher.whirlpoolDigest(param0, param0.length, 0, 8);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (param2[var4_int] != this.field_a[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a(94, param0);
+          this.decode(94, param0);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "km.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

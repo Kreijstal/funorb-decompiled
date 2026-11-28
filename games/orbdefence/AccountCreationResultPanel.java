@@ -49,7 +49,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
         try {
           int var6_int = -48 % ((-3 - param0) / 62);
-          mh.b((byte) -57);
+          IntrusiveNodeHashTable.b((byte) -57);
           this.closeDialog(4210752);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "ig.M(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -114,10 +114,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton(ModalDialogHost.field_C, -34, (WidgetEventListener) (this));
             } else {
               if (param2.statusCode == 5) {
-                var5.addActionButton(vc.field_n, 11, -15858);
+                var5.addActionButton(WhirlpoolHasher.field_n, 11, -15858);
                 var5.addActionButton(ld.field_d, 17, -15858);
               } else {
-                var5.addActionButton(vc.field_i, -1, -15858);
+                var5.addActionButton(WhirlpoolHasher.field_i, -1, -15858);
               }
             }
             if (3 != param2.statusCode) {

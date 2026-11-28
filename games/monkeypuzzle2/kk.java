@@ -780,7 +780,7 @@ final class kk {
           stackIn_6_1 = array$0;
           stackIn_6_2 = 0;
           if (qb.field_b) {
-            stackIn_7_3 = ie.field_d;
+            stackIn_7_3 = IntHashTable.field_d;
           } else {
             stackIn_7_3 = qg.field_b;
           }

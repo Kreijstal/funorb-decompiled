@@ -15,7 +15,7 @@ class SpecialOrder extends CreatureOrder {
         field_o = null;
         if (param0) {
           byte[] var2 = (byte[]) null;
-          SpecialOrder.a(-123, (byte[]) null);
+          SpecialOrder.decompressArchiveContainer(-123, (byte[]) null);
         }
     }
 
@@ -39,7 +39,7 @@ class SpecialOrder extends CreatureOrder {
         super(4, param0, new CreatureRef(param1));
     }
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         byte[] stackIn_2_0 = null;
         byte[] stackIn_10_0 = null;
         byte[] stackIn_24_0 = null;

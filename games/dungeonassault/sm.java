@@ -99,7 +99,7 @@ final class sm {
             return false;
           }
           if (param1 != null &&
-            param1.length() >= wa.field_k) {
+            param1.length() >= IntrusiveNodeHashTable.field_k) {
             if (param1.length() > IntrusiveDeque.field_b) {
               return true;
             }

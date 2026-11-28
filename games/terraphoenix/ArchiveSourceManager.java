@@ -4,7 +4,7 @@
 final class ArchiveSourceManager {
     private ArchiveNetworkClient field_i;
     private NetworkArchiveRequest field_d;
-    private tb[] field_c;
+    private CachedArchiveSource[] field_c;
     private java.math.BigInteger field_e;
     static boolean field_b;
     private java.math.BigInteger field_g;
@@ -26,12 +26,12 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; var2 < this.field_c.length; var2++) {
           if (null != this.field_c[var2]) {
-            this.field_c[var2].d((byte) -21);
+            this.field_c[var2].pollGroupPrefetches((byte) -21);
           }
         }
         for (var2Lifetime1 = param0; var2Lifetime1 < this.field_c.length; var2Lifetime1++) {
           if (null != this.field_c[var2Lifetime1]) {
-            this.field_c[var2Lifetime1].e((byte) -51);
+            this.field_c[var2Lifetime1].pollBackgroundRequests((byte) -51);
           }
         }
     }
@@ -80,13 +80,13 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = tg.a(var10.payload, var10.position - var13.length - 5, 5, 8);
+        var15 = WhirlpoolHasher.whirlpoolDigest(var10.payload, var10.position - var13.length - 5, 5, 8);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[1 + var7] != var15[var7]) {
             throw new RuntimeException();
           }
         }
-        this.field_c = new tb[var3];
+        this.field_c = new CachedArchiveSource[var3];
         this.field_h = var10;
         return true;
     }
@@ -105,9 +105,9 @@ final class ArchiveSourceManager {
         }
     }
 
-    final tb getOrCreateArchiveSource(boolean param0, int param1, SectorCacheStore param2, SectorCacheStore param3, int param4) {
-        tb stackIn_9_0 = null;
-        tb stackIn_13_0 = null;
+    final CachedArchiveSource getOrCreateArchiveSource(boolean param0, int param1, SectorCacheStore param2, SectorCacheStore param3, int param4) {
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -117,7 +117,7 @@ final class ArchiveSourceManager {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        tb var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
         try {
           if (this.field_h == null) {
@@ -137,7 +137,7 @@ final class ArchiveSourceManager {
               this.field_g = (java.math.BigInteger) null;
             }
             this.field_h.readBytes(64, 0, 91, var13);
-            var9 = new tb(param1, param3, param2, this.field_i, this.field_a, var6_int, var13, var7, param0);
+            var9 = new CachedArchiveSource(param1, param3, param2, this.field_i, this.field_a, var6_int, var13, var7, param0);
             this.field_c[param1] = var9;
             stackIn_13_0 = var9;
             return stackIn_13_0;

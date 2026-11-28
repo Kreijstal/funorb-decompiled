@@ -11,7 +11,7 @@ final class nb {
     static int field_e;
     static java.awt.Image field_b;
 
-    final static int a(byte[] param0, int param1, byte param2) {
+    final static int computeCrc32Prefix(byte[] param0, int param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

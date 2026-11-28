@@ -154,7 +154,7 @@ final class pl {
             }
           }
           if (this.field_r > 0) {
-            tg.field_f = (this.field_r - nk.field_x) / 2;
+            IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
           }
           return;
         }
@@ -185,7 +185,7 @@ final class pl {
                 }
               }
               if (this.field_r > 0) {
-                tg.field_f = (this.field_r - nk.field_x) / 2;
+                IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
               }
               return;
             }
@@ -207,7 +207,7 @@ final class pl {
             if (this.field_r <= 0) {
               return;
             }
-            tg.field_f = (this.field_r - nk.field_x) / 2;
+            IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
             return;
           }
         }
@@ -220,12 +220,12 @@ final class pl {
               if (this.field_r <= 0) {
                 return;
               }
-              tg.field_f = (this.field_r - nk.field_x) / 2;
+              IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
               return;
             }
             this.field_l.a(var3Lifetime1, (byte) -82, var2);
             if (this.field_r > 0) {
-              tg.field_f = (this.field_r - nk.field_x) / 2;
+              IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
             }
             return;
           }
@@ -243,7 +243,7 @@ final class pl {
         if (this.field_r <= 0) {
           return;
         }
-        tg.field_f = (this.field_r - nk.field_x) / 2;
+        IntrusiveNodeHashTable.field_f = (this.field_r - nk.field_x) / 2;
         return;
     }
 
@@ -272,10 +272,10 @@ final class pl {
             return;
           }
           if (this.field_r > nk.field_x) {
-            tg.field_f = (-nk.field_x + this.field_r) / 2;
+            IntrusiveNodeHashTable.field_f = (-nk.field_x + this.field_r) / 2;
           } else {
             if (0 < this.field_r) {
-              tg.field_f = 0;
+              IntrusiveNodeHashTable.field_f = 0;
             }
           }
           if (this.field_o == nk.field_x &&
@@ -289,10 +289,10 @@ final class pl {
         if (!this.field_n) {
           if (this.field_r <= nk.field_x) {
             if (0 < this.field_r) {
-              tg.field_f = 0;
+              IntrusiveNodeHashTable.field_f = 0;
             }
           } else {
-            tg.field_f = (-nk.field_x + this.field_r) / 2;
+            IntrusiveNodeHashTable.field_f = (-nk.field_x + this.field_r) / 2;
           }
           if (this.field_o != nk.field_x) {
             this.field_l.a(this.field_t, (byte) -27, this.field_o);

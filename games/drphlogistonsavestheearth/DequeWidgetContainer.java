@@ -308,7 +308,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           if (hh.field_b == tl.field_O) {
             oe.field_a = null;
-            nj.field_p.position = 0;
+            WhirlpoolHasher.field_p.position = 0;
             if (param0 != null) {
               var9 = 0;
               MusicPatchPcmStream.field_n.position = 0;
@@ -324,16 +324,16 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               MusicPatchPcmStream.field_n.writeShort(param5, param4 - 17402);
               MusicPatchPcmStream.field_n.writeByte(param1, (byte) -88);
               MusicPatchPcmStream.field_n.writeByte(var9, (byte) -98);
-              nj.field_p.writeByte(18, (byte) -101);
-              nj.field_p.position = nj.field_p.position + 2;
-              var10 = nj.field_p.position;
+              WhirlpoolHasher.field_p.writeByte(18, (byte) -101);
+              WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 2;
+              var10 = WhirlpoolHasher.field_p.position;
               var11_ref_StringLifetime1 = ob.a((byte) 97, nb.a(param4 + 67));
               if (var11_ref_StringLifetime1 == null) {
                 var11_ref_StringLifetime1 = "";
               }
-              nj.field_p.writeString(var11_ref_StringLifetime1, -1);
-              i.a(nj.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
-              nj.field_p.backpatchShortLength(-2, -var10 + nj.field_p.position);
+              WhirlpoolHasher.field_p.writeString(var11_ref_StringLifetime1, -1);
+              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+              WhirlpoolHasher.field_p.backpatchShortLength(-2, -var10 + WhirlpoolHasher.field_p.position);
             } else {
               MusicPatchPcmStream.field_n.position = 0;
               MusicPatchPcmStream.field_n.writeInt(NetworkArchiveRequest.field_M.nextInt(), (byte) -77);
@@ -354,11 +354,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 stackIn_16_2 = var8;
               }
               ((PacketBuffer) (Object) stackIn_15_0).writePrefixedString(stackIn_15_1, stackIn_16_2);
-              nj.field_p.writeByte(16, (byte) -102);
-              nj.field_p.position = nj.field_p.position + 1;
-              var9 = nj.field_p.position;
-              i.a(nj.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
-              nj.field_p.backpatchByteLength(nj.field_p.position - var9, (byte) 87);
+              WhirlpoolHasher.field_p.writeByte(16, (byte) -102);
+              WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 1;
+              var9 = WhirlpoolHasher.field_p.position;
+              i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+              WhirlpoolHasher.field_p.backpatchByteLength(WhirlpoolHasher.field_p.position - var9, (byte) 87);
             }
             qj.a(-1, param4 + 14656);
             tl.field_O = eg.field_h;

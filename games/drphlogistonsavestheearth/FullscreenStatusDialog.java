@@ -34,7 +34,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             } else {
               if (param1 == NanoFrameTimer.field_e) {
-                var3 = de.field_z;
+                var3 = CachedArchiveSource.field_z;
                 this.field_k = this.field_k + 30;
               }
             }

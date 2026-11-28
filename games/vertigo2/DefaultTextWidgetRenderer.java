@@ -88,9 +88,9 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
               }
             } else {
               var12 = 7 * var9 + var10;
-              decompiledFrameRemainder0 = !(jl.field_a.length <= var12);
+              decompiledFrameRemainder0 = !(IntrusiveNodeHashTable.field_a.length <= var12);
               if (decompiledFrameRemainder0) {
-                var7 = jl.field_a[var12];
+                var7 = IntrusiveNodeHashTable.field_a[var12];
                 var8 = 39168;
                 if ((1 << var12 & mb.field_s) != 0) {
                   var11 = 1;

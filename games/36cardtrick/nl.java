@@ -61,7 +61,7 @@ final class nl {
           var3 = 0;
           if (var1_int != 0 &&
             TextFieldValidator.field_e.field_k >= 0) {
-            var3 = dd.field_j[TextFieldValidator.field_e.field_k];
+            var3 = WhirlpoolHasher.field_j[TextFieldValidator.field_e.field_k];
             if (var3 == 2) {
               re.c(3);
             } else if (var3 == 5) {

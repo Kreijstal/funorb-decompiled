@@ -109,34 +109,34 @@ final class NanoFrameTimer extends FrameTimer {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = param0.length - 2;
-          ih.field_b = var17.readUnsignedShort((byte) -126);
-          wk.field_b = new int[ih.field_b];
-          ld.field_e = new byte[ih.field_b][];
-          ql.field_b = new int[ih.field_b];
-          BufferedSocket.field_j = new int[ih.field_b];
-          Bzip2State.field_a = new int[ih.field_b];
-          cc.field_e = new boolean[ih.field_b];
-          Bzip2State.field_K = new byte[ih.field_b][];
-          var17.position = param0.length - (7 + ih.field_b * 8);
+          ArchiveProvider.field_b = var17.readUnsignedShort((byte) -126);
+          wk.field_b = new int[ArchiveProvider.field_b];
+          ld.field_e = new byte[ArchiveProvider.field_b][];
+          ql.field_b = new int[ArchiveProvider.field_b];
+          BufferedSocket.field_j = new int[ArchiveProvider.field_b];
+          Bzip2State.field_a = new int[ArchiveProvider.field_b];
+          cc.field_e = new boolean[ArchiveProvider.field_b];
+          Bzip2State.field_K = new byte[ArchiveProvider.field_b][];
+          var17.position = param0.length - (7 + ArchiveProvider.field_b * 8);
           NetworkArchiveRequest.field_y = var17.readUnsignedShort((byte) -122);
           FullscreenStatusDialog.field_U = var17.readUnsignedShort((byte) -100);
           var3 = (var17.readUnsignedByte((byte) 102) & 255) + 1;
-          for (var4 = 0; ih.field_b > var4; var4++) {
+          for (var4 = 0; ArchiveProvider.field_b > var4; var4++) {
             BufferedSocket.field_j[var4] = var16.readUnsignedShort((byte) -93);
           }
           var4Lifetime1 = 0;
           var5 = 22 % ((param1 - 19) / 47);
-          while (var4Lifetime1 < ih.field_b) {
+          while (var4Lifetime1 < ArchiveProvider.field_b) {
             Bzip2State.field_a[var4Lifetime1] = var17.readUnsignedShort((byte) -118);
             var4Lifetime1++;
           }
-          for (var4Lifetime2 = 0; ih.field_b > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; ArchiveProvider.field_b > var4Lifetime2; var4Lifetime2++) {
             ql.field_b[var4Lifetime2] = var17.readUnsignedShort((byte) -115);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < ih.field_b; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < ArchiveProvider.field_b; var4Lifetime3++) {
             wk.field_b[var4Lifetime3] = var17.readUnsignedShort((byte) -112);
           }
-          var17.position = -(3 * (-1 + var3)) + param0.length - 7 - ih.field_b * 8;
+          var17.position = -(3 * (-1 + var3)) + param0.length - 7 - ArchiveProvider.field_b * 8;
           EditableTextField.field_D = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             EditableTextField.field_D[var4Lifetime4] = var17.readUnsignedMedium((byte) 124);
@@ -145,7 +145,7 @@ final class NanoFrameTimer extends FrameTimer {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; var4Lifetime5 < ih.field_b; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; var4Lifetime5 < ArchiveProvider.field_b; var4Lifetime5++) {
             var5Lifetime1 = ql.field_b[var4Lifetime5];
             var6 = wk.field_b[var4Lifetime5];
             var7 = var6 * var5Lifetime1;

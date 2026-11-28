@@ -22,10 +22,10 @@ final class AccountRequestState {
     final static void a(boolean param0, byte param1) {
         if (param1 < 86) {
           field_a = (ih) null;
-          wa.a(param0, false, -96);
+          WhirlpoolHasher.a(param0, false, -96);
           return;
         }
-        wa.a(param0, false, -96);
+        WhirlpoolHasher.a(param0, false, -96);
     }
 
     public static void releaseStatics(byte param0) {

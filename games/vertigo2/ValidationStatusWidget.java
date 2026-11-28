@@ -348,12 +348,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             field_Z = 3;
           }
           if (AccountCreationResultPanel.field_qb == ArrayWidgetContainer.field_F &&
-            param0.equals(uk.field_u)) {
+            param0.equals(CachedArchiveSource.field_u)) {
             ArrayWidgetContainer.field_F = l.field_a;
             stackIn_11_0 = MatchingFieldValidator.field_p;
             return stackIn_11_0;
           }
-          uk.field_u = param0;
+          CachedArchiveSource.field_u = param0;
           MatchingFieldValidator.field_p = null;
           ArrayWidgetContainer.field_F = bf.field_b;
           stackIn_9_0 = null;

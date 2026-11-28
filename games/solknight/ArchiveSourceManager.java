@@ -72,7 +72,7 @@ final class ArchiveSourceManager {
           throw new RuntimeException();
         }
         var7 = -39 % ((11 - param0) / 35);
-        var16 = q.a(-var14.length + (var11.position - 5), 5, 87, var11.payload);
+        var16 = q.whirlpoolDigest(-var14.length + (var11.position - 5), 5, 87, var11.payload);
         for (var8 = 0; var8 < 64; var8++) {
           if (var16[var8] != var5[var8 + 1]) {
             throw new RuntimeException();
@@ -160,14 +160,14 @@ final class ArchiveSourceManager {
         }
         while (var2 < this.field_k.length) {
           if (this.field_k[var2] != null) {
-            this.field_k[var2].d(-1);
+            this.field_k[var2].pollGroupPrefetches(-1);
           }
           var2++;
         }
         for (var2Lifetime1 = 0; var2Lifetime1 < this.field_k.length; var2Lifetime1++) {
           stackIn_13_0 = this.field_k[var2Lifetime1];
           if (stackIn_13_0 != null) {
-            this.field_k[var2Lifetime1].e(18055);
+            this.field_k[var2Lifetime1].pollBackgroundRequests(18055);
           }
         }
     }

@@ -242,7 +242,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final boolean verifyTrailingCrc32(byte param0) {
         this.field_i = this.field_i - 4;
-        int var2 = hb.a(0, -120, this.field_n, this.field_i);
+        int var2 = hb.computeCrc32(0, -120, this.field_n, this.field_i);
         int var3 = this.readInt(8195);
         if (param0 != -4) {
           field_m = (int[]) null;
@@ -921,7 +921,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = hb.a(param0, -128, this.field_n, this.field_i);
+        int var3 = hb.computeCrc32(param0, -128, this.field_n, this.field_i);
         this.writeInt(var3, 25251);
         int var4 = 67 % ((param1 - 43) / 63);
         return var3;

@@ -340,7 +340,7 @@ final class BufferedSocket implements Runnable {
     final static boolean c(byte param0) {
         MusicPatchPcmStream.field_j = true;
         if (param0 == -23) {
-          ee.field_e = lo.correctedCurrentTimeMillis((byte) 81) + 15000L;
+          CachedArchiveSource.field_e = lo.correctedCurrentTimeMillis((byte) 81) + 15000L;
           return hp.field_s == 11 ? true : false;
         }
         return false;

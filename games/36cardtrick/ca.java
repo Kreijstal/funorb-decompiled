@@ -24,13 +24,13 @@ final class ca {
 
     final static void a(ResourceArchive param0, PcmStreamMixer param1, int param2, int param3) {
         try {
-          vb.field_b = SecondaryNodeDeque.a(22018) * param2 / 1000;
+          IntrusiveNodeHashTable.field_b = SecondaryNodeDeque.a(22018) * param2 / 1000;
           ArchiveNetworkClient.a(-114, param0);
           kk.a(-16998, param0);
           DiskArchiveRequest.a(param0, 0);
           pf.d(260);
           ri.a((byte) -124);
-          h.field_F = param3 - vb.field_b;
+          h.field_F = param3 - IntrusiveNodeHashTable.field_b;
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

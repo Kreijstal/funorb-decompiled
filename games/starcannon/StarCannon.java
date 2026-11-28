@@ -565,7 +565,7 @@ public final class StarCannon extends NetworkGameClient {
                 }
                 case 79: {
                     var9 = 10 * BitPacketBuffer.field_k;
-                    if (nf.field_l == 0) {
+                    if (WhirlpoolHasher.field_l == 0) {
                         /* Inlined CFG state: 81. */
                         {
                             var9 = var9 >> 2;
@@ -578,7 +578,7 @@ public final class StarCannon extends NetworkGameClient {
                     }
                 }
                 case 82: {
-                    if (nf.field_l == 2) {
+                    if (WhirlpoolHasher.field_l == 2) {
                         /* Inlined CFG state: 84. */
                         {
                             var9 = var9 << 1;
@@ -696,7 +696,7 @@ public final class StarCannon extends NetworkGameClient {
                     } else {
                         /* Inlined CFG state: 105. */
                         {
-                            if (nf.field_l != 2) {
+                            if (WhirlpoolHasher.field_l != 2) {
                                 statePc = 107;
                                 continue scanLoop1;
                             } else {
@@ -727,7 +727,7 @@ public final class StarCannon extends NetworkGameClient {
                             } else {
                                 /* Inlined CFG state: 109. */
                                 {
-                                    if (nf.field_l == 0) {
+                                    if (WhirlpoolHasher.field_l == 0) {
                                         /* Inlined CFG state: 113. */
                                         {
                                             var10_ref_String = d.field_n + var9 + jf.field_b;
@@ -737,7 +737,7 @@ public final class StarCannon extends NetworkGameClient {
                                     } else {
                                         /* Inlined CFG state: 110. */
                                         {
-                                            if (1 == nf.field_l) {
+                                            if (1 == WhirlpoolHasher.field_l) {
                                                 /* Inlined CFG state: 112. */
                                                 {
                                                     var10_ref_String = d.field_n + var9 + ArchiveNetworkClient.field_c;
@@ -768,7 +768,7 @@ public final class StarCannon extends NetworkGameClient {
                     if (DraggableWidgetContainer.field_C > 0) {
                         /* Inlined CFG state: 118. */
                         {
-                            var3 = 255 * dl.field_a / DraggableWidgetContainer.field_C;
+                            var3 = 255 * IntHashTable.field_a / DraggableWidgetContainer.field_C;
                             var4 = 0;
                             var5 = 0;
                             var6 = 0;
@@ -1203,11 +1203,11 @@ public final class StarCannon extends NetworkGameClient {
             var7 != 2 &&
             var7 != 3) {
             if (4 == var7) {
-              nf.field_e = var2 * 25 + 75;
+              WhirlpoolHasher.field_e = var2 * 25 + 75;
               AccountRegistrationPanel.field_y.addLast(122, new bf(var3, -64, var4, 4));
             } else {
               if (var7 == 5) {
-                nf.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 var4 = sh.b(param0 + 129, 128) + (var3 - 64);
                 for (var7 = 0; var7 < 5; var7++) {
                   var8 = new bf(var3, 64 * -var7 - 64, var4, 2);
@@ -1223,35 +1223,35 @@ public final class StarCannon extends NetworkGameClient {
               } else if (9 != var7 &&
                 11 != var7) {
                 if (var7 == 6) {
-                  nf.field_e = nf.field_e + 250;
+                  WhirlpoolHasher.field_e = WhirlpoolHasher.field_e + 250;
                   var7_ref_bf = new bf(320, -256, var4, 11);
                   AccountRegistrationPanel.field_y.addLast(param0 ^ -170, var7_ref_bf);
                   dg.field_l = 0;
                   ua.field_c = 2;
                   mj.a(255, 12, 0, 41, 100);
-                  ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                  ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.f();
                   ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                  ti.field_f.addListener(ResizableModalDialog.field_P);
+                  ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                   break regionExit1;
                 }
                 if (var7 == 10) {
-                  nf.field_e = nf.field_e + 250;
+                  WhirlpoolHasher.field_e = WhirlpoolHasher.field_e + 250;
                   var7_ref_bfLifetime1 = new bf(320, -256, var4, 15);
                   AccountRegistrationPanel.field_y.addLast(69, var7_ref_bfLifetime1);
                   dg.field_l = 0;
                   ua.field_c = 6;
                   mj.a(255, 12, 0, 41, 100);
-                  ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                  ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.f();
                   ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                  ti.field_f.addListener(ResizableModalDialog.field_P);
+                  ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                   ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                   break regionExit1;
                 }
                 if (7 == var7) {
-                  nf.field_e = 0;
+                  WhirlpoolHasher.field_e = 0;
                   for (var7 = 0; var7 < 5; var7++) {
                     var8 = new bf(var3, 64 * -var7 - 64, var4, 1);
                     stackIn_63_0 = var8;
@@ -1273,19 +1273,19 @@ public final class StarCannon extends NetworkGameClient {
                       dg.field_l = 0;
                       AccountRequestState.field_d = AccountRequestState.field_d + 1;
                       mj.a(255, param0 ^ -244, 0, 41, 100);
-                      ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                      ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                       ResizableModalDialog.field_P.f();
                       ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                      ti.field_f.addListener(ResizableModalDialog.field_P);
+                      ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                       ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                     }
                   } else {
-                    nf.field_e = 175;
+                    WhirlpoolHasher.field_e = 175;
                     AccountRegistrationPanel.field_y.addLast(82, new bf(var3, -64, var4, 4));
                   }
                   break regionExit1;
                 }
-                nf.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 var4 = sh.b(-128, 128) + (var3 - 64);
                 for (var7 = 0; 5 > var7; var7++) {
                   var8 = new bf(var3, 64 * -var7 - 64, var4, 2);
@@ -1299,7 +1299,7 @@ public final class StarCannon extends NetworkGameClient {
                   AccountRegistrationPanel.field_y.addLast(param0 ^ -145, var8);
                 }
               } else {
-                nf.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 for (var7 = -8; var7 < 8; var7++) {
                   var8 = new bf(var7 * 24 + 320, -Math.abs(-64 + var7 * 64), 320 + var7 * 24, 1);
                   stackIn_53_0 = var8;
@@ -1312,7 +1312,7 @@ public final class StarCannon extends NetworkGameClient {
             }
             break regionExit1;
           }
-          nf.field_e = var2 * 25 + 75;
+          WhirlpoolHasher.field_e = var2 * 25 + 75;
           AccountRegistrationPanel.field_y.addLast(122, new bf(var3, -64, var4, 4));
         }
         if (param0 != -256) {
@@ -1375,12 +1375,12 @@ public final class StarCannon extends NetworkGameClient {
                 if (4 != var7 &&
                   10 != var7) {
                   if (var7 == 6) {
-                    nf.field_e = 100;
+                    WhirlpoolHasher.field_e = 100;
                     var7_ref = null;
                     var8_int = 0;
                     while (true) {
                       stackIn_70_0 = var8_int;
-                      if (nf.field_l == 2) {
+                      if (WhirlpoolHasher.field_l == 2) {
                         stackIn_71_1 = 2;
                       } else {
                         stackIn_71_1 = 1;
@@ -1399,7 +1399,7 @@ public final class StarCannon extends NetworkGameClient {
                   }
                   if (decompiledFrameCompleted1) {
                     if (var7 == 7) {
-                      nf.field_e = 0;
+                      WhirlpoolHasher.field_e = 0;
                       for (var7 = 0; var7 < 5; var7++) {
                         AccountRegistrationPanel.field_y.addLast(126, new bf(var3, -64 + 64 * -var7, var4, 1));
                       }
@@ -1418,26 +1418,26 @@ public final class StarCannon extends NetworkGameClient {
                             AccountRequestState.field_d = AccountRequestState.field_d + 1;
                             dg.field_l = 0;
                             mj.a(255, 12, 0, 41, 100);
-                            ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                            ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                             ResizableModalDialog.field_P.f();
                             ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                            ti.field_f.addListener(ResizableModalDialog.field_P);
+                            ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                             ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                           }
                         } else {
-                          nf.field_e = 175;
+                          WhirlpoolHasher.field_e = 175;
                           AccountRegistrationPanel.field_y.addLast(77, new bf(var3, -64, var4, 4));
                         }
                         decompiledFrameRemainder0 = false;
                       }
                       else {
                         var5 = null;
-                        nf.field_e = 0;
+                        WhirlpoolHasher.field_e = 0;
                         var4 = -64 + var3 + sh.b(-127, 128);
                         var7 = 0;
                         while (true) {
                           stackIn_82_0 = ~var7;
-                          if (2 == nf.field_l) {
+                          if (2 == WhirlpoolHasher.field_l) {
                             stackIn_83_1 = 10;
                           } else {
                             stackIn_83_1 = 5;
@@ -1461,13 +1461,13 @@ public final class StarCannon extends NetworkGameClient {
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameCompleted1) &&
                   (decompiledFrameCompleted0)) {
-                  nf.field_e = 0;
+                  WhirlpoolHasher.field_e = 0;
                   for (var7 = 0; var7 < 5; var7++) {
                     AccountRegistrationPanel.field_y.addLast(param0 ^ 74, new bf(var3, -var7 * 64 - 64, var3, 1));
                   }
                 }
               } else {
-                nf.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 for (var7 = -8; var7 < 8; var7++) {
                   var8Lifetime2 = new bf(var7 * 24 + 320, -Math.abs(-64 + var7 * 64), 320 + var7 * 24, 1);
                   var8Lifetime2.field_p = true;
@@ -1482,12 +1482,12 @@ public final class StarCannon extends NetworkGameClient {
             if ((decompiledFrameRemainder0) &&
               (decompiledFrameCompleted1) &&
               (decompiledFrameCompleted0)) {
-              nf.field_e = 0;
+              WhirlpoolHasher.field_e = 0;
               var7_refLifetime1 = null;
               var8_intLifetime1 = 0;
               while (true) {
                 stackIn_50_0 = ~var8_intLifetime1;
-                if (nf.field_l == 2) {
+                if (WhirlpoolHasher.field_l == 2) {
                   stackIn_51_1 = 10;
                 } else {
                   stackIn_51_1 = 5;
@@ -1512,7 +1512,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         if ((decompiledFrameRemainder0) &&
           (decompiledFrameCompleted0)) {
-          nf.field_e = 0;
+          WhirlpoolHasher.field_e = 0;
           for (var7Lifetime1 = 0; var7Lifetime1 < 5; var7Lifetime1++) {
             var8Lifetime1 = new bf(var3, -64 + 64 * -var7Lifetime1, var4, 1);
             var8Lifetime1.field_p = true;
@@ -1625,7 +1625,7 @@ public final class StarCannon extends NetworkGameClient {
             BufferedSocket.a(4, (byte) -41, var5_ref);
           }
         }
-        nf.a(0, (byte) 95);
+        WhirlpoolHasher.a(0, (byte) 95);
         while (ll.a(s.field_k, (byte) -99)) {
           this.dispatchCommonPacket(true);
         }
@@ -1783,9 +1783,9 @@ public final class StarCannon extends NetworkGameClient {
           ma.a(GzipDecompressor.field_d, -13923, 75.0f);
           this.renderClientFrame((byte) 22);
           var3_ref = new SoundCache(lj.field_h, AccountNameAvailabilityValidator.field_p);
-          fb.field_t = dl.a(var3_ref, (byte) 84, "music/star cannon level 1 final", "", RichTextLayout.field_l);
-          TextFieldValidator.field_i = dl.a(var3_ref, (byte) 66, "music/star cannon level 2 final", "", RichTextLayout.field_l);
-          r.field_b = dl.a(var3_ref, (byte) -82, "music/star cannon boss final", "", RichTextLayout.field_l);
+          fb.field_t = IntHashTable.a(var3_ref, (byte) 84, "music/star cannon level 1 final", "", RichTextLayout.field_l);
+          TextFieldValidator.field_i = IntHashTable.a(var3_ref, (byte) 66, "music/star cannon level 2 final", "", RichTextLayout.field_l);
+          r.field_b = IntHashTable.a(var3_ref, (byte) -82, "music/star cannon boss final", "", RichTextLayout.field_l);
           AccountNameAvailabilityValidator.field_p = null;
           RichTextLayout.field_l = null;
           lj.field_h = null;
@@ -1799,7 +1799,7 @@ public final class StarCannon extends NetworkGameClient {
           AccountNameAvailabilityValidator.field_j = SecondaryNodeDequeIterator.a("destroyer", -121, "", ValidationStatusIcon.field_F);
           FullscreenFocusCanvas.field_e = SecondaryNodeDequeIterator.a("cruiser", param1 ^ -1484, "", ValidationStatusIcon.field_F);
           gf.field_a = SecondaryNodeDequeIterator.a("cannoneer", 116, "", ValidationStatusIcon.field_F);
-          dl.field_c = SecondaryNodeDequeIterator.a("playership", param1 + 1407, "", ValidationStatusIcon.field_F);
+          IntHashTable.field_c = SecondaryNodeDequeIterator.a("playership", param1 + 1407, "", ValidationStatusIcon.field_F);
           vc.field_m = SecondaryNodeDequeIterator.a("addons", 126, "", ValidationStatusIcon.field_F);
           SecondaryNodeDequeIterator.a("glows", 118, "", ValidationStatusIcon.field_F);
           sj.field_E = SecondaryNodeDequeIterator.a("boss", -36, "", ValidationStatusIcon.field_F);
@@ -1983,13 +1983,13 @@ public final class StarCannon extends NetworkGameClient {
         DelayedPcmStream.field_n = 0;
         AccountServiceResult.field_h = 0;
         hc.field_c = 0;
-        nf.field_e = 0;
+        WhirlpoolHasher.field_e = 0;
         eg.field_f = new wd(fb.field_t);
         gd.field_a = new wd(TextFieldValidator.field_i);
         ProxySocketConnector.field_h = new wd(r.field_b);
         ResizableModalDialog.field_P = eg.field_f;
         ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
-        ti.field_f.addListener(ResizableModalDialog.field_P);
+        ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
         ne.a(50, 39);
         ModalDialog.a(1, 50);
         fg.field_a = new jl[8];
@@ -2311,7 +2311,7 @@ public final class StarCannon extends NetworkGameClient {
               AccountRegistrationPanel.field_y.addLast(97, var3_ref_bf);
             }
             if (rj.field_h == 0) {
-              nf.field_e = -50;
+              WhirlpoolHasher.field_e = -50;
               if (10 == ua.field_c ||
                 ua.field_c == 12) {
                 var3Lifetime1 = sh.b(113, 640);
@@ -2343,7 +2343,7 @@ public final class StarCannon extends NetworkGameClient {
               stackIn_159_1Lifetime1 = ua.field_c;
               if (stackIn_159_0Lifetime1 == stackIn_159_1Lifetime1 ||
                 ua.field_c == 15) {
-                nf.field_e = -250;
+                WhirlpoolHasher.field_e = -250;
                 for (var3Lifetime1Lifetime1Lifetime1 = 0; 25 > var3Lifetime1Lifetime1Lifetime1; var3Lifetime1Lifetime1Lifetime1++) {
                   AccountRegistrationPanel.field_y.addLast(99, new bf(sh.b(-128, 640), -var3Lifetime1Lifetime1Lifetime1 * 25 - 128, sh.b(60, 128) + FrameTimer.field_e.field_f - 64, 18));
                 }
@@ -2366,7 +2366,7 @@ public final class StarCannon extends NetworkGameClient {
               if (ua.field_c == 5 ||
                 10 == ua.field_c ||
                 ua.field_c == 15) {
-                nf.field_e = -150;
+                WhirlpoolHasher.field_e = -150;
                 for (var3Lifetime1Lifetime2 = 0; 25 > var3Lifetime1Lifetime2; var3Lifetime1Lifetime2++) {
                   AccountRegistrationPanel.field_y.addLast(119, new bf(sh.b(76, 640), -128 + -var3Lifetime1Lifetime2 * 25, -64 + sh.b(-30, 128) + FrameTimer.field_e.field_f, 18));
                 }
@@ -2592,15 +2592,15 @@ public final class StarCannon extends NetworkGameClient {
           rj.field_h = 4;
         }
         if (rj.field_h == 3 &&
-          nf.field_l < 2) {
+          WhirlpoolHasher.field_l < 2) {
           il.field_i = il.field_i + (-4 + rj.field_h);
           rj.field_h = 4;
         }
         if (ua.field_c <= ResourceArchive.field_c[rj.field_h] &&
           FrameTimer.field_e.field_k > 0) {
-          nf.field_e = nf.field_e + 2;
+          WhirlpoolHasher.field_e = WhirlpoolHasher.field_e + 2;
         }
-        if (nf.field_e > 200) {
+        if (WhirlpoolHasher.field_e > 200) {
           if (rj.field_h == 0) {
             this.o(0);
           }
@@ -2617,7 +2617,7 @@ public final class StarCannon extends NetworkGameClient {
         if (dg.field_l < 96) {
           dg.field_l = dg.field_l + 1;
         }
-        dl.field_a = 0;
+        IntHashTable.field_a = 0;
         var3Lifetime3 = -64 / ((38 - param0) / 48);
         var9 = (bf) (AccountRegistrationPanel.field_y.beginForward(-3905));
         while (var9 != null) {
@@ -2747,7 +2747,7 @@ public final class StarCannon extends NetworkGameClient {
                   }
                 } else {
                   pg.a(true, (byte) -121);
-                  sa.a(nf.field_l + na.field_a * 3, 23820);
+                  sa.a(WhirlpoolHasher.field_l + na.field_a * 3, 23820);
                   fc.field_e = fc.field_e - (BitPacketBuffer.field_k << 1);
                   BitPacketBuffer.field_k = 0;
                   if (ValidationStatusIcon.field_H <= 0) {
@@ -3002,7 +3002,7 @@ public final class StarCannon extends NetworkGameClient {
             1 != var10 &&
             var10 != 4) {
             if (var10 == 5) {
-              nf.field_e = 0;
+              WhirlpoolHasher.field_e = 0;
               for (var10 = 0; var10 < 5; var10++) {
                 AccountRegistrationPanel.field_y.addLast(108, new bf(var3, 64 * -var10 - 64, var4, 1));
               }
@@ -3015,14 +3015,14 @@ public final class StarCannon extends NetworkGameClient {
                 if (var10 != 3 &&
                   var10 != 16) {
                   if (var10 == 8) {
-                    nf.field_e = 0;
+                    WhirlpoolHasher.field_e = 0;
                     for (var10 = -8; var10 <= 8; var10++) {
                       AccountRegistrationPanel.field_y.addLast(86, new bf(320 + var10 * 24, -Math.abs(-64 + 64 * var10), 320 + 24 * var10, 1));
                     }
                   } else {
                     if (var10 == 18) {
                       var6 = -64;
-                      nf.field_e = 0;
+                      WhirlpoolHasher.field_e = 0;
                       if (sh.b(param0 + 31, 2) == 0) {
                         var8 = 24;
                         var7 = 80;
@@ -3044,11 +3044,11 @@ public final class StarCannon extends NetworkGameClient {
                         if (var10 != 9 &&
                           var10 != 14) {
                           if (10 == var10) {
-                            nf.field_e = 50;
+                            WhirlpoolHasher.field_e = 50;
                             var10 = 0;
                             while (true) {
                               stackIn_106_0 = var10;
-                              if (nf.field_l == 2) {
+                              if (WhirlpoolHasher.field_l == 2) {
                                 stackIn_107_1 = 10;
                               } else {
                                 stackIn_107_1 = 5;
@@ -3062,11 +3062,11 @@ public final class StarCannon extends NetworkGameClient {
                           }
                           switch (var10) {
                             case 12:
-                              nf.field_e = -50;
+                              WhirlpoolHasher.field_e = -50;
                               AccountRegistrationPanel.field_y.addLast(78, new bf(var3, -64, var3, 12));
                               break regionExit1;
                             case 17:
-                              nf.field_e = -50;
+                              WhirlpoolHasher.field_e = -50;
                               AccountRegistrationPanel.field_y.addLast(61, new bf(32, -64, 32, 12));
                               AccountRegistrationPanel.field_y.addLast(84, new bf(608, -64, 608, 12));
                               break regionExit1;
@@ -3080,32 +3080,32 @@ public final class StarCannon extends NetworkGameClient {
                               AccountRequestState.field_d = AccountRequestState.field_d + 1;
                               dg.field_l = 0;
                               mj.a(255, 12, 0, 41, 100);
-                              ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                              ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                               ResizableModalDialog.field_P.f();
                               ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                              ti.field_f.addListener(ResizableModalDialog.field_P);
+                              ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                               ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                               break regionExit1;
                           }
                         }
-                        nf.field_e = 0;
+                        WhirlpoolHasher.field_e = 0;
                         for (var10 = 0; var10 < 5; var10++) {
                           AccountRegistrationPanel.field_y.addLast(95, new bf(var3, -64 + -var10 * 64, var4, 1));
                           AccountRegistrationPanel.field_y.addLast(94, new bf(-var3 + 640, 64 * -var10 - 64, -var4 + 640, 1));
                         }
                       } else {
-                        nf.field_e = 150;
+                        WhirlpoolHasher.field_e = 150;
                         AccountRegistrationPanel.field_y.addLast(81, new bf(var3, -64, var4, 3));
                       }
                     }
                   }
                   break regionExit1;
                 }
-                nf.field_e = 100;
+                WhirlpoolHasher.field_e = 100;
                 var10 = 0;
                 while (true) {
                   stackIn_77_0 = ~var10;
-                  if (2 == nf.field_l) {
+                  if (2 == WhirlpoolHasher.field_l) {
                     stackIn_78_1 = 2;
                   } else {
                     stackIn_78_1 = 1;
@@ -3118,7 +3118,7 @@ public final class StarCannon extends NetworkGameClient {
                   var11.field_h = (bf) (var5);
                   if (3 == var2) {
                     stackIn_82_0 = var11;
-                    stackIn_83_1 = (nf.field_l != 2);
+                    stackIn_83_1 = (WhirlpoolHasher.field_l != 2);
                     stackIn_82_0.field_p = stackIn_83_1;
                   }
                   var5 = var11;
@@ -3127,17 +3127,17 @@ public final class StarCannon extends NetworkGameClient {
                 }
               }
               if (decompiledFrameCompleted0) {
-                nf.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 var10 = 0;
                 while (true) {
-                  stackIn_60_0 = (2 == nf.field_l) ? 10 : 5;
+                  stackIn_60_0 = (2 == WhirlpoolHasher.field_l) ? 10 : 5;
                   if (stackIn_60_0 <= var10) {
                     break;
                   }
                   var15 = new bf(var3, -64 + -var10 * 64, var4, 2);
                   if (2 == var2) {
                     stackIn_65_0 = var15;
-                    stackIn_66_1 = (nf.field_l != 2);
+                    stackIn_66_1 = (WhirlpoolHasher.field_l != 2);
                     stackIn_65_0.field_p = stackIn_66_1;
                   }
                   var15.field_h = (bf) (var5);
@@ -3155,7 +3155,7 @@ public final class StarCannon extends NetworkGameClient {
             break regionExit1;
           }
           if (ua.field_c >= 4) {
-            nf.field_e = 0;
+            WhirlpoolHasher.field_e = 0;
             for (var10 = -3; var10 < 4; var10++) {
               AccountRegistrationPanel.field_y.addLast(param0 ^ 5, new bf(24 * var10 + 320, -Math.abs(var10 * 64 - 64), var10 * 7680, 1));
             }
@@ -3176,7 +3176,7 @@ public final class StarCannon extends NetworkGameClient {
             var14.field_n = sh.b(51, 16) - 8;
             var14.field_z = sh.b(-126, 64) + 32;
             var14.field_l = sh.b(-126, 36);
-            nf.field_e = var2 * 30 - (-25 - 50 * nf.field_l);
+            WhirlpoolHasher.field_e = var2 * 30 - (-25 - 50 * WhirlpoolHasher.field_l);
             AccountRegistrationPanel.field_y.addLast(param0 + 3, new bf(128 + sh.b(11, 384), -128, FrameTimer.field_e.field_f, 1));
           }
         }
@@ -3260,14 +3260,14 @@ public final class StarCannon extends NetworkGameClient {
         ma.clearStaticReferences((byte) 67);
         sg.clearStaticReferences(false);
         g.clearStaticReferences(-12837);
-        ak.clearStaticReferences((byte) 94);
+        ArchiveIndex.clearStaticReferences((byte) 94);
         GzipDecompressor.clearStaticReferences((byte) 59);
-        ti.a((byte) 13);
+        ArchiveProvider.a((byte) 13);
         SynthesizerVoice.clearStaticReferences();
         VorbisSample.clearStaticReferences();
         VorbisFloor.clearStaticReferences();
         SoundCache.clearStaticReferences((byte) 80);
-        ih.clearStaticReferences((byte) -125);
+        IntrusiveNodeHashTable.clearStaticReferences((byte) -125);
         jf.a(true);
         ua.clearStaticReferences(128);
         ne.a(-109);
@@ -3283,7 +3283,7 @@ public final class StarCannon extends NetworkGameClient {
         jh.b(126);
         NetworkArchiveRequest.clearDeclaredStaticReferences((byte) 108);
         DiskArchiveRequest.clearDeclaredStaticReferences(-64);
-        t.clearStaticReferences((byte) 113);
+        CachedArchiveSource.clearStaticReferences((byte) 113);
         BoundedRandomAccessFile.clearStaticReferences(0);
         la.clearStaticReferences((byte) 1);
         ArchiveRequest.clearStaticReferences(0);
@@ -3307,7 +3307,7 @@ public final class StarCannon extends NetworkGameClient {
         ai.clearStaticReferences(0);
         DelegatingCanvas.clearStaticReferences((byte) 56);
         te.a(-1);
-        dl.clearStaticReferences(true);
+        IntHashTable.clearStaticReferences(true);
         ByteStorage.resetStaticState((byte) 63);
         Bzip2Decompressor.clearStaticReferences();
         Bzip2State.clearStaticReferences(-4918);
@@ -3341,7 +3341,7 @@ public final class StarCannon extends NetworkGameClient {
         NanoFrameTimer.b(-22720);
         ImageProducerRasterBuffer.clearStaticReferences(0);
         jk.clearStaticReferences(-124);
-        nf.clearStaticReferences(-109);
+        WhirlpoolHasher.clearStaticReferences(-109);
         LabeledWidgetContainer.clearStaticReferences((byte) -95);
         EditableTextField.clearStaticReferences((byte) 73);
         ContentTransitionDialog.clearStaticReferences(-102);
@@ -3444,7 +3444,7 @@ public final class StarCannon extends NetworkGameClient {
           if (n.field_a != null) {
             stackIn_8_2 = true;
           } else {
-            stackIn_8_2 = dl.field_d;
+            stackIn_8_2 = IntHashTable.field_d;
           }
           ee.a(stackIn_7_0, (java.awt.Canvas) (stackIn_7_1), stackIn_8_2);
           return;
@@ -3604,16 +3604,16 @@ public final class StarCannon extends NetworkGameClient {
         nb.field_f = AudioOutput.createOutput(nb.field_e, (java.awt.Component) ((Object) DialogMessagePane.field_E), 0, 512);
         ea.field_d = AudioOutput.createOutput(nb.field_e, (java.awt.Component) ((Object) DialogMessagePane.field_E), 1, 22050);
         jk.field_k = new PcmStreamMixer();
-        ti.field_f = new PcmStreamMixer();
+        ArchiveProvider.field_f = new PcmStreamMixer();
         nb.field_f.setRootStream(jk.field_k);
-        ea.field_d.setRootStream(ti.field_f);
+        ea.field_d.setRootStream(ArchiveProvider.field_f);
         RichTextLayout.field_m = 0;
         bi.field_b = false;
         ByteArrayPoolSupport.field_b = 128;
         dg.field_l = 0;
         nb.field_g = 64;
         StandardContentDialog.field_gb = -2048;
-        nf.field_l = 0;
+        WhirlpoolHasher.field_l = 0;
         ua.field_c = -2;
         FullscreenFocusCanvas.field_d = 2;
         this.a(false, false, false, true, -752);
@@ -3716,7 +3716,7 @@ public final class StarCannon extends NetworkGameClient {
                 field_z = FullscreenStatusDialog.field_ab;
               } else {
                 oh.field_a = og.a(4, (byte) 113);
-                sa.a(nf.field_l + na.field_a * 3, 23820);
+                sa.a(WhirlpoolHasher.field_l + na.field_a * 3, 23820);
                 field_z = ff.field_o;
               }
               if (gh.f(-23093)) {
@@ -3811,7 +3811,7 @@ public final class StarCannon extends NetworkGameClient {
         if (var7 != 0 &&
           3 != var7) {
           if (var7 == 10) {
-            nf.field_e = 0;
+            WhirlpoolHasher.field_e = 0;
             var7 = -64;
             if (sh.b(-126, 2) == 0) {
               var8 = 80;
@@ -3840,7 +3840,7 @@ public final class StarCannon extends NetworkGameClient {
                   if (var7 != 6 &&
                     19 != var7) {
                     if (7 == var7) {
-                      nf.field_e = 0;
+                      WhirlpoolHasher.field_e = 0;
                       AccountRegistrationPanel.field_y.addLast(73, new bf(var3, -64, var4, 3));
                       AccountRegistrationPanel.field_y.addLast(64, new bf(640 - var3, -64, 640 - var3, 21));
                     } else {
@@ -3849,14 +3849,14 @@ public final class StarCannon extends NetworkGameClient {
                         if (var7 != 12 &&
                           var7 != 16) {
                           if (13 == var7) {
-                            nf.field_e = -50;
+                            WhirlpoolHasher.field_e = -50;
                             var7 = sh.b(-126, 180) + 32;
                             AccountRegistrationPanel.field_y.addLast(74, new bf(var7, -64, var7, 12));
                             var7 = 608 - sh.b(-128, 180);
                             AccountRegistrationPanel.field_y.addLast(56, new bf(var7, -64, var7, 12));
                           } else {
                             if (var7 == 17) {
-                              nf.field_e = -50;
+                              WhirlpoolHasher.field_e = -50;
                               AccountRegistrationPanel.field_y.addLast(82, new bf(32, -64, 32, 21));
                               if (sh.b(34, 2) == 0) {
                                 AccountRegistrationPanel.field_y.addLast(91, new bf(320, -32, 320, 18));
@@ -3868,11 +3868,11 @@ public final class StarCannon extends NetworkGameClient {
                               AccountRegistrationPanel.field_y.addLast(106, new bf(608, -64, 608, 21));
                             } else {
                               if (18 == var7) {
-                                nf.field_e = 150;
+                                WhirlpoolHasher.field_e = 150;
                                 AccountRegistrationPanel.field_y.addLast(76, new bf(var3, -64, var4, 3));
                                 var7 = 0;
                                 while (true) {
-                                  stackIn_104_0 = (2 == nf.field_l) ? 2 : 1;
+                                  stackIn_104_0 = (2 == WhirlpoolHasher.field_l) ? 2 : 1;
                                   if (stackIn_104_0 <= var7) {
                                     AccountRegistrationPanel.field_y.addLast(107, new bf(-var3 + 640, -64, 640 - var4, 3));
                                     decompiledFrameCompleted2 = false;
@@ -3891,20 +3891,20 @@ public final class StarCannon extends NetworkGameClient {
                                 AccountRequestState.field_d = AccountRequestState.field_d + 1;
                                 dg.field_l = 0;
                                 mj.a(255, 12, 0, 41, 100);
-                                ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                                ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                                 ResizableModalDialog.field_P.f();
                                 ResizableModalDialog.field_P = ProxySocketConnector.field_h;
-                                ti.field_f.addListener(ResizableModalDialog.field_P);
+                                ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                                 ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
                               }
                             }
                           }
                         } else {
-                          nf.field_e = 100;
+                          WhirlpoolHasher.field_e = 100;
                           AccountRegistrationPanel.field_y.addLast(75, new bf(var3, -64, -64 + sh.b(-1, 128), 5));
                         }
                       } else {
-                        nf.field_e = 0;
+                        WhirlpoolHasher.field_e = 0;
                         var7 = 0;
                         if (sh.b(62, 2) != 0) {
                           var9Lifetime1 = -24;
@@ -3925,14 +3925,14 @@ public final class StarCannon extends NetworkGameClient {
                       }
                     }
                   } else {
-                    nf.field_e = 0;
+                    WhirlpoolHasher.field_e = 0;
                     for (var7 = 0; 5 > var7; var7++) {
                       AccountRegistrationPanel.field_y.addLast(117, new bf(var3, -64 + -var7 * 64, var4, 1));
                     }
                     AccountRegistrationPanel.field_y.addLast(122, new bf(-var3 + 640, -64, -var3 + 640, 21));
                   }
                 } else {
-                  nf.field_e = 0;
+                  WhirlpoolHasher.field_e = 0;
                   for (var7 = 0; 5 > var7; var7++) {
                     AccountRegistrationPanel.field_y.addLast(81, new bf(var3, -64 + -var7 * 64, var4, 1));
                   }
@@ -3942,11 +3942,11 @@ public final class StarCannon extends NetworkGameClient {
               }
               if ((decompiledFrameRemainder0) &&
                 (decompiledFrameCompleted2)) {
-                nf.field_e = 175;
+                WhirlpoolHasher.field_e = 175;
                 var7 = 0;
                 while (true) {
                   stackIn_67_0 = var7;
-                  if (2 != nf.field_l) {
+                  if (2 != WhirlpoolHasher.field_l) {
                     stackIn_68_1 = 5;
                   } else {
                     stackIn_68_1 = 10;
@@ -3963,12 +3963,12 @@ public final class StarCannon extends NetworkGameClient {
             if ((decompiledFrameRemainder0) &&
               (decompiledFrameCompleted2) &&
               (decompiledFrameCompleted1)) {
-              nf.field_e = 0;
+              WhirlpoolHasher.field_e = 0;
               var4 = var3 + sh.b(-24, 128) - 64;
               var7 = 0;
               while (true) {
                 stackIn_58_0 = ~var7;
-                if (nf.field_l == 2) {
+                if (WhirlpoolHasher.field_l == 2) {
                   stackIn_59_1 = 10;
                 } else {
                   stackIn_59_1 = 5;
@@ -3992,7 +3992,7 @@ public final class StarCannon extends NetworkGameClient {
           (decompiledFrameCompleted2) &&
           (decompiledFrameCompleted1) &&
           (decompiledFrameCompleted0)) {
-          nf.field_e = 0;
+          WhirlpoolHasher.field_e = 0;
           for (var7Lifetime1 = -8; var7Lifetime1 < 8; var7Lifetime1++) {
             AccountRegistrationPanel.field_y.addLast(88, new bf(320 + var7Lifetime1 * 24, -Math.abs(-64 + var7Lifetime1 * 64), 24 * var7Lifetime1 + 320, 1));
           }

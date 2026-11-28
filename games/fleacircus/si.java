@@ -167,25 +167,25 @@ final class si {
             bf.field_b = bf.field_b + 1;
           }
           var2_int = -1;
-          if (wa.field_k == null) {
+          if (WhirlpoolHasher.field_k == null) {
             if (of.field_h != null) {
               var2_int = of.field_h.length;
             }
           } else {
-            var2_int = wa.field_k.length;
+            var2_int = WhirlpoolHasher.field_k.length;
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
             if (BufferedSocket.field_i < ByteStorage.field_g) {
               BufferedSocket.field_i = BufferedSocket.field_i + 1;
-              if (BufferedSocket.field_i > ByteStorage.field_c && (null == wa.field_k ||
-                null == wa.field_k[ql.field_o])) {
+              if (BufferedSocket.field_i > ByteStorage.field_c && (null == WhirlpoolHasher.field_k ||
+                null == WhirlpoolHasher.field_k[ql.field_o])) {
                 BufferedSocket.field_i = BufferedSocket.field_i - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (BufferedSocket.field_i >= ByteStorage.field_g &&
-                  null == wa.field_k[(1 + ql.field_o) % var2_int]) {
+                  null == WhirlpoolHasher.field_k[(1 + ql.field_o) % var2_int]) {
                   BufferedSocket.field_i = BufferedSocket.field_i - 1;
                 }
               }

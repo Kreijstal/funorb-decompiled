@@ -80,7 +80,7 @@ final class od extends am {
           od.b(-101, -66);
         }
         VertexMesh.field_u = null;
-        vb.field_d = null;
+        IntHashTable.field_d = null;
     }
 
     public od() {

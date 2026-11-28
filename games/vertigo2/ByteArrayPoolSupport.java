@@ -74,7 +74,7 @@ final class ByteArrayPoolSupport {
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
             if (!oc.a((char) var3, (byte) -115) &&
-              !ab.a(false, (char) var3)) {
+              !ArchiveProvider.a(false, (char) var3)) {
               return true;
             }
           }
@@ -186,11 +186,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
-          ff.field_b > 0) {
-          fieldTemp$2 = ff.field_b - 1;
-          ff.field_b = ff.field_b - 1;
+          ArchiveIndex.field_b > 0) {
+          fieldTemp$2 = ArchiveIndex.field_b - 1;
+          ArchiveIndex.field_b = ArchiveIndex.field_b - 1;
           var2_ref_byte__Lifetime2 = uo.field_f[fieldTemp$2];
-          uo.field_f[ff.field_b] = null;
+          uo.field_f[ArchiveIndex.field_b] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (BirthDateValidator.field_j != null) {

@@ -97,7 +97,7 @@ final class wd {
           if (null != MusicPatch.field_p) {
             ud.field_b.writePrefixedString(MusicPatch.field_p, (byte) -87);
           }
-          cg.a(fj.field_c, -111, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+          CachedArchiveSource.a(fj.field_c, -111, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
           ud.field_b.backpatchShortLength((byte) 119, -var6 + ud.field_b.position);
           SingleChildWidgetContainer.b((byte) 41, -1);
           return;

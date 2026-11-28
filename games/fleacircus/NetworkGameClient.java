@@ -192,7 +192,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ib.field_k = 1;
         }
         if (ib.field_k == 1) {
-          if (cg.field_y != 0) {
+          if (CachedArchiveSource.field_y != 0) {
             il.field_a = q.a(8192, df.field_a);
           }
           BoundedRandomAccessFile.field_d = uh.a(1, 26, false, true, ki.field_d);
@@ -228,10 +228,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           tb.field_c = false;
           ContentTransitionDialog.a(kc.field_d, oa.field_l, va.field_m, (byte) 28, BoundedRandomAccessFile.field_d);
           if (of.field_i ||
-            null != hc.field_d) {
+            null != IntrusiveNodeHashTable.field_d) {
             stackIn_100_0 = !(of.field_i);
             stackIn_103_1 = !(of.field_i);
-            fl.a(stackIn_100_0, stackIn_103_1, hc.field_d, -22175);
+            IntHashTable.a(stackIn_100_0, stackIn_103_1, IntrusiveNodeHashTable.field_d, -22175);
           }
           if (tg.field_j) {
             ak.a(38);
@@ -249,7 +249,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ib.field_k = 10;
         }
         if (10 == ib.field_k) {
-          if (cg.field_y != 0) {
+          if (CachedArchiveSource.field_y != 0) {
             TextLayout.field_a = q.a(8192, ll.field_s);
           }
           ib.field_k = 11;
@@ -576,10 +576,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         var10.pack();
         var10.dispose();
         this.setBackground(java.awt.Color.black);
-        cg.field_y = this.field_m;
-        ek.a(10, cg.field_y);
-        MusicPatch.a(22986, param2, cg.field_y, param3, fg.field_q, this.field_p, this.field_n, this.field_o, this.field_u, 5000, this.field_r, this.field_x, 5000, this.field_l);
-        ResourceArchive.initializeArchiveNetworkServices(cg.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, fg.field_q);
+        CachedArchiveSource.field_y = this.field_m;
+        ek.a(10, CachedArchiveSource.field_y);
+        MusicPatch.a(22986, param2, CachedArchiveSource.field_y, param3, fg.field_q, this.field_p, this.field_n, this.field_o, this.field_u, 5000, this.field_r, this.field_x, 5000, this.field_l);
+        ResourceArchive.initializeArchiveNetworkServices(CachedArchiveSource.field_y, this.field_r, 8737, param2, this.field_u, this.field_n, this.field_p, this.field_l, fg.field_q);
         vg.b((byte) 32);
         StandardContentDialog.field_pb = of.createMouseWheelInput(-21814);
         aj.a(0, ol.field_e);
@@ -668,7 +668,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = fleas.field_A ? 1 : 0;
-          var4 = GzipDecompressor.a(param0, cg.field_y, 10, al.field_f);
+          var4 = GzipDecompressor.a(param0, CachedArchiveSource.field_y, 10, al.field_f);
           if (var4 == 0) {
             throw new IllegalStateException();
           }

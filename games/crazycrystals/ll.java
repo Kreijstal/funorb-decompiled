@@ -89,7 +89,7 @@ final class ll {
               }
             }
             var10 = (kb) (rc.field_a.elementAt(uo.field_o));
-            qg.field_q = 0;
+            ArchiveIndex.field_q = 0;
             ProxyAuthenticationRequiredException.field_d = 0;
             MouseWheelInput.field_b = 0;
             var4 = var10.field_b;

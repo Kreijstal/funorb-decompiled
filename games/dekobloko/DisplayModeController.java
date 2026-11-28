@@ -368,7 +368,7 @@ final class DisplayModeController {
         int integerLocal6;
         ProxyAuthenticationRequiredException.integerArrayState0030[ValidatedTextField.integerState0556] = integerArgument1;
         MixedSupport017.integerArrayState0022[ValidatedTextField.integerState0556] = ValidatedTextField.integerState0556;
-        ResourceSupport001.integerArrayState0012[ValidatedTextField.integerState0556] = integerArgument4;
+        ArchiveIndex.integerArrayState0012[ValidatedTextField.integerState0556] = integerArgument4;
         if (RenderingSupport003.integerState0252 > integerArgument4) {
           BirthDateChatEnableForm.integerState0504 = integerArgument4;
         }

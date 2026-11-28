@@ -135,7 +135,7 @@ final class rd extends id {
               TriangleRasterizer.setProjectionCenter(var15, var16);
               var19 = (SoftwareModelMesh) (jk.field_c[this.field_Sb].createModel(96, 455, 0, 0, 256));
               jc.field_f[2] = (int)(8192.0 * this.field_C);
-              var19.projectAndDrawWithTransforms(tj.field_A, jc.field_f);
+              var19.projectAndDrawWithTransforms(CachedArchiveSource.field_A, jc.field_f);
               TriangleRasterizer.centerProjection();
             }
           }
@@ -415,7 +415,7 @@ final class rd extends id {
           this.field_Kb = param23;
           stackIn_32_1 = (param22);
           this.field_Rb = stackIn_32_1;
-          discarded$0 = new gk((TunnelEntity) (this), tk.field_c[param7]);
+          discarded$0 = new gk((TunnelEntity) (this), ArchiveProvider.field_c[param7]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -38,7 +38,7 @@ final class NanoFrameTimer extends FrameTimer {
         return var5;
     }
 
-    final static byte[] a(int param0, int param1, byte param2, byte[] param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, byte param2, byte[] param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var8 = 0;
@@ -49,7 +49,7 @@ final class NanoFrameTimer extends FrameTimer {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        df var5 = null;
+        WhirlpoolHasher var5 = null;
         int var6 = 0;
         byte[] var7 = null;
         var8 = Chess.field_G;
@@ -64,11 +64,11 @@ final class NanoFrameTimer extends FrameTimer {
             var4 = param3;
           }
           var6 = -88 / ((param2 - 55) / 51);
-          var5 = new df();
-          var5.a(94);
-          var5.a((byte) -122, var4, (long)(8 * param1));
+          var5 = new WhirlpoolHasher();
+          var5.reset(94);
+          var5.updateBits((byte) -122, var4, (long)(8 * param1));
           var7 = new byte[64];
-          var5.a(-115, 0, var7);
+          var5.finishDigest(-115, 0, var7);
           stackIn_7_0 = var7;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

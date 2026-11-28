@@ -11,9 +11,9 @@ final class tf extends wm {
     final static UiPanel b(byte param0) {
         if (param0 <= 90) {
           field_l = (LevelRenderer) null;
-          return uk.field_v.field_Nb;
+          return CachedArchiveSource.field_v.field_Nb;
         }
-        return uk.field_v.field_Nb;
+        return CachedArchiveSource.field_v.field_Nb;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

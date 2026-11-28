@@ -28,17 +28,17 @@ final class StripedProgressWidget extends UiWidget {
           EmailFormatValidator.field_j = param2;
         }
         if (param2 < og.field_b) {
-          t.field_u = param2;
+          CachedArchiveSource.field_u = param2;
         }
-        nf.field_b[DelayedPcmStream.field_p] = param4;
+        WhirlpoolHasher.field_b[DelayedPcmStream.field_p] = param4;
         MouseWheelSource.field_f[DelayedPcmStream.field_p] = param0;
         RichTextWidget.field_G[DelayedPcmStream.field_p] = param3;
         int var6 = 27 % ((-39 - param5) / 50);
         int var7 = param3 + (param4 + param0);
         int var8 = var7 != 0 ? param4 * 1000 / var7 : 0;
         fg.field_b[DelayedPcmStream.field_p] = var8;
-        if (!(var8 >= t.field_u)) {
-          t.field_u = var8;
+        if (!(var8 >= CachedArchiveSource.field_u)) {
+          CachedArchiveSource.field_u = var8;
         }
         if (EmailFormatValidator.field_j < var8) {
           EmailFormatValidator.field_j = var8;

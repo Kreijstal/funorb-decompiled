@@ -7,7 +7,7 @@ final class aj {
 
     final static void a(byte param0) {
         SpriteGeometry.field_t = null;
-        hf.field_b = null;
+        ArchiveProvider.field_b = null;
         sc.field_e = false;
         qc.field_e = null;
         if (param0 != 9) {

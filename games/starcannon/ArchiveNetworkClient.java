@@ -143,7 +143,7 @@ abstract class ArchiveNetworkClient {
                 tf.field_a = param1;
                 var2 = rd.a("loginm3", param0 - 167);
                 if (var2 != null) {
-                  ti.field_g = DualLinkNode.a(127, var2);
+                  ArchiveProvider.field_g = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.a("loginm2", 86);
                 if (var2 != null) {
@@ -1612,7 +1612,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("login_no_displayname", 110);
                 if (null != var2) {
-                  ih.field_f = DualLinkNode.a(118, var2);
+                  IntrusiveNodeHashTable.field_f = DualLinkNode.a(118, var2);
                 }
                 var2 = rd.a("create_username_tooltip", -82);
                 if (var2 != null) {

@@ -518,7 +518,7 @@ final class n {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7 != null) {
-              stackOut_53_0 = uh.a(var7, 200, var6);
+              stackOut_53_0 = IntrusiveNodeHashTable.a(var7, 200, var6);
               stackIn_61_0 = stackOut_53_0 ? 1 : 0;
               stackIn_54_0 = stackOut_53_0;
               decompiledFrameRemainder0 = (var8 == 0);

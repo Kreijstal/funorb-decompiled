@@ -52,7 +52,7 @@ final class ol {
 
     final static void a(byte param0) {
         int var1 = -89 / ((param0 + 59) / 35);
-        if (!fd.field_j) {
+        if (!WhirlpoolHasher.field_j) {
           throw new IllegalStateException();
         }
         ByteStorage.field_g = true;

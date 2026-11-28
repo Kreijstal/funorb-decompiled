@@ -46,7 +46,7 @@ final class ia {
             stackIn_12_0 = 3;
             return stackIn_12_0;
           }
-          if (ProgressDialog.field_X == oe.field_b) {
+          if (ProgressDialog.field_X == IntHashTable.field_b) {
             stackIn_15_0 = 1;
             return stackIn_15_0;
           }
@@ -54,7 +54,7 @@ final class ia {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (oe.field_b != IndexedSpriteState.field_h) {
+          if (IntHashTable.field_b != IndexedSpriteState.field_h) {
             stackIn_23_0 = -1;
             return stackIn_23_0;
           }

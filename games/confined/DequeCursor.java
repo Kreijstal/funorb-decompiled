@@ -59,7 +59,7 @@ final class DequeCursor {
     }
 
     final static void openStartupLogin(byte param0) {
-        if (!fd.field_j) {
+        if (!WhirlpoolHasher.field_j) {
           throw new IllegalStateException();
         }
         ByteStorage.field_g = true;

@@ -134,7 +134,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          nf.field_k = false;
+          WhirlpoolHasher.field_k = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -600,7 +600,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          nf.field_k = true;
+          WhirlpoolHasher.field_k = true;
           v.field_b = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -673,8 +673,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           DialogMessagePane.field_E.addFocusListener((java.awt.event.FocusListener) (this));
           DialogMessagePane.field_E.requestFocus();
-          nf.field_k = true;
-          dl.field_d = true;
+          WhirlpoolHasher.field_k = true;
+          IntHashTable.field_d = true;
           v.field_b = true;
           RegistrationAgreementPane.field_E = false;
           var3 = -95 / ((param0 + 36) / 45);
@@ -818,7 +818,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           var6 = this;
           synchronized (var6) {
-            dl.field_d = nf.field_k;
+            IntHashTable.field_d = WhirlpoolHasher.field_k;
           }
           this.updateClient(320);
           return;

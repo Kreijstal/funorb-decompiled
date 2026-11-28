@@ -332,10 +332,10 @@ final class BufferedSocket implements Runnable {
           cb.field_a = cb.field_a + (-Chess.field_E + ph.field_j.field_i);
           Chess.field_E = ph.field_j.field_i;
         }
-        if (da.field_F > 0) {
-          da.field_F = da.field_F - 1;
+        if (CachedArchiveSource.field_F > 0) {
+          CachedArchiveSource.field_F = CachedArchiveSource.field_F - 1;
         }
-        if (da.field_F > 0) {
+        if (CachedArchiveSource.field_F > 0) {
           DebouncedFieldValidator.a((byte) -89);
         }
     }

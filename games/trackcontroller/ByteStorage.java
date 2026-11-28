@@ -39,7 +39,7 @@ abstract class ByteStorage {
             var8 = ij.field_d.getOrCreateArchiveSource(103, param1, (DiskArchiveStore) (var6), param3, (DiskArchiveStore) (var7));
             var9 = 71 % ((param5 + 49) / 56);
             if (param2) {
-              var8.b(6054);
+              var8.prefetchAllGroups(6054);
             }
             stackIn_14_0 = new Archive(var8, param0, param4);
             return stackIn_14_0;

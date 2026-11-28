@@ -370,14 +370,14 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
                     for (var5_intLifetime2 = 0; var4.field_m > var5_intLifetime2; var5_intLifetime2++) {
                       var4.field_o[var5_intLifetime2].a(true, var4);
                     }
-                    var5 = (il) (rf.field_a.beginBackward((byte) -117));
+                    var5 = (il) (ArchiveProvider.field_a.beginBackward((byte) -117));
                     while (var5 != null) {
                       if (var5.field_j == var4 ||
                         var4 == var5.field_i) {
                         var5.unlink(-19822);
                         aj.field_b.addFirst(-8212, var5);
                       }
-                      var5 = (il) (rf.field_a.nextBackward((byte) 63));
+                      var5 = (il) (ArchiveProvider.field_a.nextBackward((byte) 63));
                     }
                     var4.field_E = true;
                     var4.field_m = 0;

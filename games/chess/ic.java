@@ -18,20 +18,20 @@ final class ic {
         of.field_g = lg.field_f;
         int var3 = 30 / ((73 - param0) / 38);
         if (param1 == 51) {
-          qh.field_c.field_c = 2;
-          qh.field_c.field_g = qh.field_c.field_g + 1;
+          IntHashTable.field_c.field_c = 2;
+          IntHashTable.field_c.field_g = IntHashTable.field_c.field_g + 1;
           lg.field_f = var2;
-          if (qh.field_c.field_g < 2) {
-            if (qh.field_c.field_g >= 2) {
+          if (IntHashTable.field_c.field_g < 2) {
+            if (IntHashTable.field_c.field_g >= 2) {
               if (param1 == 50) {
                 return 5;
               }
-              if (!(qh.field_c.field_g < 4)) {
+              if (!(IntHashTable.field_c.field_g < 4)) {
                 return 1;
               }
               return -1;
             }
-            if (!(qh.field_c.field_g < 4)) {
+            if (!(IntHashTable.field_c.field_g < 4)) {
               return 1;
             }
             return -1;
@@ -39,59 +39,59 @@ final class ic {
           if (param1 == 51) {
             return 2;
           }
-          if (qh.field_c.field_g >= 2) {
+          if (IntHashTable.field_c.field_g >= 2) {
             if (param1 == 50) {
               return 5;
             }
-            if (!(qh.field_c.field_g < 4)) {
+            if (!(IntHashTable.field_c.field_g < 4)) {
               return 1;
             }
             return -1;
           }
-          if (!(qh.field_c.field_g < 4)) {
+          if (!(IntHashTable.field_c.field_g < 4)) {
             return 1;
           }
           return -1;
         }
         if (param1 == 50) {
-          qh.field_c.field_c = 5;
-          qh.field_c.field_g = qh.field_c.field_g + 1;
+          IntHashTable.field_c.field_c = 5;
+          IntHashTable.field_c.field_g = IntHashTable.field_c.field_g + 1;
           lg.field_f = var2;
-          if (qh.field_c.field_g >= 2 &&
+          if (IntHashTable.field_c.field_g >= 2 &&
             param1 == 51) {
             return 2;
           }
-          if (qh.field_c.field_g >= 2) {
+          if (IntHashTable.field_c.field_g >= 2) {
             if (param1 == 50) {
               return 5;
             }
-            if (!(qh.field_c.field_g < 4)) {
+            if (!(IntHashTable.field_c.field_g < 4)) {
               return 1;
             }
             return -1;
           }
-          if (!(qh.field_c.field_g < 4)) {
+          if (!(IntHashTable.field_c.field_g < 4)) {
             return 1;
           }
           return -1;
         }
-        qh.field_c.field_c = 1;
-        qh.field_c.field_g = qh.field_c.field_g + 1;
+        IntHashTable.field_c.field_c = 1;
+        IntHashTable.field_c.field_g = IntHashTable.field_c.field_g + 1;
         lg.field_f = var2;
-        if (qh.field_c.field_g >= 2 &&
+        if (IntHashTable.field_c.field_g >= 2 &&
           param1 == 51) {
           return 2;
         }
-        if (qh.field_c.field_g >= 2) {
+        if (IntHashTable.field_c.field_g >= 2) {
           if (param1 == 50) {
             return 5;
           }
-          if (!(qh.field_c.field_g < 4)) {
+          if (!(IntHashTable.field_c.field_g < 4)) {
             return 1;
           }
           return -1;
         }
-        if (!(qh.field_c.field_g < 4)) {
+        if (!(IntHashTable.field_c.field_g < 4)) {
           return 1;
         }
         return -1;

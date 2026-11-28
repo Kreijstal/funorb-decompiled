@@ -143,7 +143,7 @@ final class ri {
 
     static {
         field_c = "Raider attacks.";
-        field_a = wa.b(-1);
+        field_a = IntrusiveNodeHashTable.b(-1);
         int[] var1 = field_a;
         var1[0] = mp.bitwiseOr(var1[0], 67108864);
         int[] var2 = field_a;

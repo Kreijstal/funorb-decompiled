@@ -251,7 +251,7 @@ abstract class TextLayout {
         return this.field_d.length;
     }
 
-    final static byte[] a(int param0, byte[] param1, byte param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, byte param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         byte[] var7 = null;
@@ -261,7 +261,7 @@ abstract class TextLayout {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        nf var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         try {
           if (param2 <= 57) {
@@ -276,11 +276,11 @@ abstract class TextLayout {
           } else {
             var4 = param1;
           }
-          var5 = new nf();
-          var5.a(5);
-          var5.a((long)(8 * param0), 614, var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset(5);
+          var5.updateBits((long)(8 * param0), 614, var4);
           var6 = new byte[64];
-          var5.a(0, 494486752, var6);
+          var5.finishDigest(0, 494486752, var6);
           stackIn_8_0 = var6;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

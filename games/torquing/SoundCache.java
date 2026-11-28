@@ -3,17 +3,17 @@
  */
 final class SoundCache {
     private ResourceArchive field_a;
-    private eb field_d;
+    private IntrusiveNodeHashTable field_d;
     private ResourceArchive field_b;
     static String field_f;
-    private eb field_e;
+    private IntrusiveNodeHashTable field_e;
     static String field_c;
 
     final PcmSample getSoundEffectByGroup(int param0, int param1, byte param2) {
         if (param2 == -84) {
           return this.loadSoundEffect((int[]) null, param2 ^ -21825, param0, param1);
         }
-        this.field_e = (eb) null;
+        this.field_e = (IntrusiveNodeHashTable) null;
         return this.loadSoundEffect((int[]) null, param2 ^ -21825, param0, param1);
     }
 
@@ -46,7 +46,7 @@ final class SoundCache {
           var5_int = ((param3 & -805302273) << 4 | param3 >>> 12) ^ param2;
           var5_int = var5_int | param3 << 16;
           var6 = (long)var5_int;
-          var8 = (PcmSample) (this.field_e.a(var6, (byte) 98));
+          var8 = (PcmSample) (this.field_e.findByKey(var6, (byte) 98));
           if (var8 != null) {
             stackIn_3_0 = var8;
             return stackIn_3_0;
@@ -66,7 +66,7 @@ final class SoundCache {
           }
           var10 = var9.toPcmSample();
           var8Lifetime1 = var10;
-          this.field_e.a(false, var6, var8Lifetime1);
+          this.field_e.put(false, var6, var8Lifetime1);
           if (param0 != null) {
             param0[0] = param0[0] - var10.data.length;
           }
@@ -183,7 +183,7 @@ final class SoundCache {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_19_0 = vb.a(4, var3[-1 + var3.length]);
+              stackIn_19_0 = IntHashTable.a(4, var3[-1 + var3.length]);
               return stackIn_19_0;
             }
             var6 = var4[var5];
@@ -229,7 +229,7 @@ final class SoundCache {
           var5_int = (param0 << 4 & 65528 | param0 >>> 12) ^ param1;
           var5_int = var5_int | param0 << 16;
           var6 = (long)var5_int ^ 4294967296L;
-          var8 = (PcmSample) (this.field_e.a(var6, (byte) 91));
+          var8 = (PcmSample) (this.field_e.findByKey(var6, (byte) 91));
           if (var8 != null) {
             stackIn_3_0 = var8;
             return stackIn_3_0;
@@ -239,21 +239,21 @@ final class SoundCache {
             return null;
           }
           var10 = -73 % ((param3 + 23) / 49);
-          var9 = (VorbisSample) (this.field_d.a(var6, (byte) 83));
+          var9 = (VorbisSample) (this.field_d.findByKey(var6, (byte) 83));
           if (var9 == null) {
             var9 = VorbisSample.load(this.field_a, param0, param1);
             if (var9 == null) {
               stackIn_11_0 = null;
               return (PcmSample) (stackIn_11_0);
             }
-            this.field_d.a(false, var6, var9);
+            this.field_d.put(false, var6, var9);
           }
           var8Lifetime1 = var9.decodeToPcm(param2);
           if (var8Lifetime1 == null) {
             return null;
           }
           var9.unlink(0);
-          this.field_e.a(false, var6, var8Lifetime1);
+          this.field_e.put(false, var6, var8Lifetime1);
           stackIn_17_0 = var8Lifetime1;
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -299,8 +299,8 @@ final class SoundCache {
     }
 
     SoundCache(ResourceArchive param0, ResourceArchive param1) {
-        this.field_d = new eb(256);
-        this.field_e = new eb(256);
+        this.field_d = new IntrusiveNodeHashTable(256);
+        this.field_e = new IntrusiveNodeHashTable(256);
         try {
           this.field_a = param1;
           this.field_b = param0;
@@ -320,7 +320,7 @@ final class SoundCache {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -66) {
-            this.field_e = (eb) null;
+            this.field_e = (IntrusiveNodeHashTable) null;
           }
           stackIn_3_0 = this.loadMusicSampleByName(param0, param2, (int[]) null, (byte) 115);
           return stackIn_3_0;

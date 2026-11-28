@@ -134,9 +134,9 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_G.setBounds(30, 13361, this.field_l - var3 >> 1, var3, this.field_p - (78 + 2 * var2));
         this.field_F.field_o = (WidgetEventListener) (this);
         this.field_G.field_o = (WidgetEventListener) (this);
-        this.field_G.field_m = wd.field_s;
+        this.field_G.field_m = ArchiveIndex.field_s;
         this.field_B.field_o = (WidgetEventListener) (this);
-        this.field_B.field_m = ca.field_n;
+        this.field_B.field_m = CachedArchiveSource.field_n;
         this.addChild((byte) -20, this.field_F);
         this.addChild((byte) -119, this.field_G);
         this.addChild((byte) -42, this.field_B);
@@ -313,26 +313,26 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               var20 = var8 * param5 / (var8 + var9) + param4;
               var18 = var8 * param5 / (var8 + var9) + param4;
             }
-            SoftwareRasterizer.saveClip(cg.field_d);
+            SoftwareRasterizer.saveClip(IntrusiveNodeHashTable.field_d);
             if (null != param3[0]) {
               SoftwareRasterizer.intersectClip(param0, param4, var16, var18);
               param3[0].draw(param0, param4);
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (null != param3[2]) {
               SoftwareRasterizer.intersectClip(var17, param4, var10, var18);
               param3[2].draw(var13, param4);
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (param3[6] != null) {
               SoftwareRasterizer.intersectClip(param0, var20, var16, var11);
               param3[6].draw(param0, var15);
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (param3[8] != null) {
               SoftwareRasterizer.intersectClip(var17, var20, var10, var11);
               param3[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (null != param3[1] &&
               param3[1].field_m != 0) {
@@ -340,7 +340,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               for (var21 = var12; var21 < var13; var21 = var21 + param3[1].field_m) {
                 param3[1].draw(var21, param4);
               }
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (param3[7] != null &&
               0 != param3[7].field_m) {
@@ -348,7 +348,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               for (var21Lifetime1 = var12; var13 > var21Lifetime1; var21Lifetime1 = var21Lifetime1 + param3[7].field_m) {
                 param3[7].draw(var21Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (null != param3[3] &&
               param3[3].field_n != 0) {
@@ -356,7 +356,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               for (var21Lifetime2 = var14; var15 > var21Lifetime2; var21Lifetime2 = var21Lifetime2 + param3[3].field_n) {
                 param3[3].draw(param0, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (null != param3[5] &&
               param3[5].field_n != 0) {
@@ -364,7 +364,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               for (var21Lifetime3 = var14; var15 > var21Lifetime3; var21Lifetime3 = var21Lifetime3 + param3[5].field_n) {
                 param3[5].draw(var13, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             if (null != param3[4] &&
               param3[4].field_m != 0) {
@@ -377,7 +377,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
                   param3[4].draw(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(cg.field_d);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_d);
             }
             return;
           }

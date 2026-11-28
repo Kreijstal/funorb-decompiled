@@ -31,7 +31,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             EmailFormatValidator.f(-25);
           }
           if (var3_int != 0) {
-            stackIn_9_0 = tf.field_w;
+            stackIn_9_0 = ArchiveIndex.field_w;
             return stackIn_9_0;
           }
           stackIn_7_0 = SpriteLoader.field_c;
@@ -104,7 +104,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param1 != 0) {
           return;
         }
-        gb.a(2, -66, SecondaryNodeDequeIterator.field_e, 32, ji.field_p, ji.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, tf.field_x, 24, 24, 8, 18, 320, 240);
+        gb.a(2, -66, SecondaryNodeDequeIterator.field_e, 32, ji.field_p, ji.field_p, param0, SecondaryNodeDequeIterator.field_e.field_x, ArchiveIndex.field_x, 24, 24, 8, 18, 320, 240);
     }
 
     final static String a(CharSequence param0, byte param1) {

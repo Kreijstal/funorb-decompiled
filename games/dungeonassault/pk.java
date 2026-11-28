@@ -58,11 +58,11 @@ final class pk extends kl {
         CipherPacketBuffer var15 = null;
         var9 = DungeonAssault.field_K;
         try {
-          var15 = ra.field_c;
+          var15 = IntHashTable.field_c;
           var3 = -99 % ((72 - param0) / 50);
           var2 = var15.readUnsignedByte(true);
           if (var2 == 0) {
-            var11 = wa.b(-1);
+            var11 = IntrusiveNodeHashTable.b(-1);
             var4 = var11;
             var10 = var11;
             var5 = var10;
@@ -98,7 +98,7 @@ final class pk extends kl {
             tl.a(-43);
             return;
           }
-          wa.b(-1);
+          IntrusiveNodeHashTable.b(-1);
           var14.unlink(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

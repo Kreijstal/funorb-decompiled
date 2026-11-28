@@ -228,8 +228,8 @@ final class DiskCacheWorker implements Runnable {
     final static void b(int param0) {
         hd.field_u.moveAllToFront(ri.field_b, param0 + 0);
         ok.field_a.moveAllToFront(ri.field_b, 0);
-        wd.field_h.moveAllToFront(ri.field_b, 0);
-        rf.field_a.moveAllToFront(aj.field_b, param0 + param0);
+        ArchiveIndex.field_h.moveAllToFront(ri.field_b, 0);
+        ArchiveProvider.field_a.moveAllToFront(aj.field_b, param0 + param0);
         RichTextLayout.field_m.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         ac.field_a.setAsRasterTarget((byte) 114);

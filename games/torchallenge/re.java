@@ -97,7 +97,7 @@ final class re extends lb {
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(-1 + var2_int) != 34) {
-              stackIn_13_0 = di.field_g;
+              stackIn_13_0 = CachedArchiveSource.field_g;
               return stackIn_13_0;
             }
             var3 = 0;
@@ -106,7 +106,7 @@ final class re extends lb {
               if (var5 != 92) {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_25_0 = di.field_g;
+                  stackIn_25_0 = CachedArchiveSource.field_g;
                   return stackIn_25_0;
                 }
                 var3 = 0;
@@ -133,13 +133,13 @@ final class re extends lb {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_40_0 = di.field_g;
+                stackIn_40_0 = CachedArchiveSource.field_g;
                 return stackIn_40_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (BufferedCacheFile.field_h.indexOf(var5Lifetime1) == -1) {
-                stackIn_44_0 = di.field_g;
+                stackIn_44_0 = CachedArchiveSource.field_g;
                 return stackIn_44_0;
               }
               var3Lifetime1 = 0;

@@ -81,15 +81,15 @@ final class af extends IntrusiveNode {
           return -1;
         }
         if (param0 == 1) {
-          if (param1 >= wc.field_y &&
-            param1 < ModalDialog.field_F.field_v + wc.field_y &&
+          if (param1 >= CachedArchiveSource.field_y &&
+            param1 < ModalDialog.field_F.field_v + CachedArchiveSource.field_y &&
             RasterBuffer.field_a <= param2 &&
             RasterBuffer.field_a + ModalDialog.field_F.field_y > param2) {
             return 0;
           }
         } else {
           field_l = 68;
-          if (param1 < wc.field_y) {
+          if (param1 < CachedArchiveSource.field_y) {
             if (param1 < cm.field_a) {
               return -1;
             }
@@ -104,7 +104,7 @@ final class af extends IntrusiveNode {
             }
             return 1;
           }
-          if (param1 >= ModalDialog.field_F.field_v + wc.field_y) {
+          if (param1 >= ModalDialog.field_F.field_v + CachedArchiveSource.field_y) {
             if (param1 < cm.field_a) {
               return -1;
             }

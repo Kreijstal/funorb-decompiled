@@ -29,7 +29,7 @@ abstract class MouseWheelInput {
             }
             var2 = 1;
           }
-          DebouncedFieldValidator.field_c.a((byte) 124, ha.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), ha.a(AgeValidator.field_m, ik.field_a, -39));
+          DebouncedFieldValidator.field_c.a((byte) 124, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -37), IntrusiveNodeHashTable.a(AgeValidator.field_m, ik.field_a, -39));
           if (DebouncedFieldValidator.field_c.c((byte) 92)) {
             var1_int = 1;
           }

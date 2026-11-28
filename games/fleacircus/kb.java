@@ -15,7 +15,7 @@ final class kb extends IntrusiveNode {
 
     final static void a(int param0, PcmStreamMixer param1, ResourceArchive param2, int param3) {
         SecondaryNodeDeque.field_c = DialogMessagePane.f((byte) 73) * param3 / 1000;
-        fl.a((byte) 101, param2);
+        IntHashTable.a((byte) 101, param2);
         if (param0 != -1) {
           return;
         }
@@ -30,7 +30,7 @@ final class kb extends IntrusiveNode {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1, byte param2, int param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -42,7 +42,7 @@ final class kb extends IntrusiveNode {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        wa var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         byte[] var10 = null;
         byte[] var11 = null;
@@ -61,13 +61,13 @@ final class kb extends IntrusiveNode {
           } else {
             var4 = param0;
           }
-          var5 = new wa();
-          var5.b(-124);
-          var5.a((byte) -127, (long)(param1 * 8), var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset(-124);
+          var5.updateBits((byte) -127, (long)(param1 * 8), var4);
           var11 = new byte[64];
           var10 = var11;
           var6 = var10;
-          var5.a(var11, 0, (byte) -85);
+          var5.finishDigest(var11, 0, (byte) -85);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

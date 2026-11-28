@@ -164,7 +164,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           var2_long = ud.correctedCurrentTimeMillis(2);
           if (0 != fh.field_d &&
-            0 > da.field_p) {
+            0 > CachedArchiveSource.field_p) {
             var4_ref_tf = (tf) (SingleChildWidgetContainer.field_I.beginBackward(-18110));
             if (var4_ref_tf != null &&
               var4_ref_tf.field_m < var2_long) {
@@ -193,7 +193,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
-        stackIn_20_0 = da.field_p;
+        stackIn_20_0 = CachedArchiveSource.field_p;
         try {
           while (true) {
             if (stackIn_20_0 < 0) {
@@ -201,9 +201,9 @@ final class EmailFormatValidator extends TextFieldValidator {
               if (!tk.a(param0 - 222, 1)) {
                 return false;
               }
-              da.field_p = tk.field_h.readCipheredByte(param0 ^ -31);
+              CachedArchiveSource.field_p = tk.field_h.readCipheredByte(param0 ^ -31);
               tk.field_h.position = 0;
-              StandardContentDialog.field_sb = param1[da.field_p];
+              StandardContentDialog.field_sb = param1[CachedArchiveSource.field_p];
             }
             if (!jl.a(false)) {
               return false;
@@ -212,8 +212,8 @@ final class EmailFormatValidator extends TextFieldValidator {
               AlphaWidgetContainer.field_T = wc.field_u;
               wc.field_u = hh.field_o;
               hh.field_o = wg.field_B;
-              wg.field_B = da.field_p;
-              da.field_p = -1;
+              wg.field_B = CachedArchiveSource.field_p;
+              CachedArchiveSource.field_p = -1;
               return true;
             }
             var4 = fh.field_d;
@@ -223,13 +223,13 @@ final class EmailFormatValidator extends TextFieldValidator {
                 var4 = 0;
               }
             }
-            var5 = new tf((long)var4 + var2_long, da.field_p, new byte[StandardContentDialog.field_sb]);
+            var5 = new tf((long)var4 + var2_long, CachedArchiveSource.field_p, new byte[StandardContentDialog.field_sb]);
             for (var6 = 0; var6 < StandardContentDialog.field_sb; var6++) {
               var5.field_j[var6] = tk.field_h.data[var6];
             }
             SingleChildWidgetContainer.field_I.addFirst((IntrusiveNode) (var5), (byte) -122);
-            da.field_p = -1;
-            stackIn_20_0 = da.field_p;
+            CachedArchiveSource.field_p = -1;
+            stackIn_20_0 = CachedArchiveSource.field_p;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

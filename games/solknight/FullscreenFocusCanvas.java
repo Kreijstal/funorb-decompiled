@@ -37,7 +37,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var5 = (sd) (IsaacRandom.field_b.beginBackward((byte) 51));
           while (var5 != null) {
-            fi.a(var5, param0, -24045);
+            WhirlpoolHasher.a(var5, param0, -24045);
             var5 = (sd) (IsaacRandom.field_b.nextBackward(-119));
           }
           return;

@@ -171,12 +171,12 @@ final class DualNodeDeque {
         integerLocal1 = 108 % ((-69 - byteArgument1) / 50);
         objectLocal3 = MixedSupport033.keyboardInputHandlerState0001;
         synchronized (objectLocal3) {
-          if (RichTextLayout.integerState0160 == MixedSupport115.integerState0746) {
+          if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;
           }
-          MixedSupport146.integerState0931 = MixedSupport099.integerArrayState0182[MixedSupport115.integerState0746];
-          ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[MixedSupport115.integerState0746];
-          MixedSupport115.integerState0746 = 1 + MixedSupport115.integerState0746 & 127;
+          MixedSupport146.integerState0931 = MixedSupport099.integerArrayState0182[ArchiveRequest.integerState0746];
+          ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[ArchiveRequest.integerState0746];
+          ArchiveRequest.integerState0746 = 1 + ArchiveRequest.integerState0746 & 127;
           stackBooleanLocal5 = true;
         }
         return stackBooleanLocal5;
@@ -235,12 +235,12 @@ final class DualNodeDeque {
         integerLocal1 = 108 % ((-69 - integerArgument1) / 50);
         objectLocal3 = MixedSupport033.keyboardInputHandlerState0001;
         synchronized (objectLocal3) {
-          if (RichTextLayout.integerState0160 == MixedSupport115.integerState0746) {
+          if (RichTextLayout.integerState0160 == ArchiveRequest.integerState0746) {
             return false;
           }
-          MixedSupport146.integerState0931 = MixedSupport099.integerArrayState0182[MixedSupport115.integerState0746];
-          ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[MixedSupport115.integerState0746];
-          MixedSupport115.integerState0746 = 1 + MixedSupport115.integerState0746 & 127;
+          MixedSupport146.integerState0931 = MixedSupport099.integerArrayState0182[ArchiveRequest.integerState0746];
+          ArchiveRequestManager.characterState0002 = ModalDialog.characterArrayState0003[ArchiveRequest.integerState0746];
+          ArchiveRequest.integerState0746 = 1 + ArchiveRequest.integerState0746 & 127;
           stackBooleanLocal5 = true;
         }
         return stackBooleanLocal5;

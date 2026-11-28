@@ -1191,7 +1191,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             fieldTemp$1 = ec.field_b;
             ec.field_b = ec.field_b + 1;
             var7_ref.field_hb = fieldTemp$1;
-            ti.field_a.addLast(121, var7_ref);
+            ArchiveProvider.field_a.addLast(121, var7_ref);
           }
           if (null != var4Lifetime1) {
             var4Lifetime1 = ((String) (var4Lifetime1)).intern();
@@ -1199,10 +1199,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           var7_ref.field_gb = (String) (var4Lifetime1);
           var7_ref.field_kb = var5_ref_StringLifetime1;
           var7_ref.unlink(4);
-          var8_ref = (ld) (ti.field_a.beginForward(-3905));
+          var8_ref = (ld) (ArchiveProvider.field_a.beginForward(-3905));
           while (var8_ref != null) {
             if (ff.a(80, var7_ref, var8_ref)) {
-              var8_ref = (ld) (ti.field_a.nextForward(-16913));
+              var8_ref = (ld) (ArchiveProvider.field_a.nextForward(-16913));
               if (var9 == 0) {
                 continue;
               }
@@ -1210,7 +1210,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             break;
           }
           if (null == var8_ref) {
-            ti.field_a.addLast(66, var7_ref);
+            ArchiveProvider.field_a.addLast(66, var7_ref);
             if (var9 == 0) {
               return;
             }

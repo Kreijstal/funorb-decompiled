@@ -24,7 +24,7 @@ final class ByteArrayPoolSupport {
             ByteArrayPoolSupport.acquireByteArray(true, -93);
           }
           if (rl.a(2884, param1, param2, param3)) {
-            return rg.b(0);
+            return IntHashTable.b(0);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

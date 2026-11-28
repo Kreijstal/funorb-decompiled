@@ -25,7 +25,7 @@ final class nn {
           hb.field_u[4] = RichTextLayout.field_j.toUpperCase();
           hb.field_u[10] = l.field_a;
           hb.field_u[13] = am.field_o;
-          hb.field_u[2] = vb.field_e;
+          hb.field_u[2] = IntHashTable.field_e;
           hb.field_u[6] = cd.field_b.toUpperCase();
           hb.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
           hb.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;
@@ -67,7 +67,7 @@ final class nn {
         hb.field_u[4] = RichTextLayout.field_j.toUpperCase();
         hb.field_u[10] = l.field_a;
         hb.field_u[13] = am.field_o;
-        hb.field_u[2] = vb.field_e;
+        hb.field_u[2] = IntHashTable.field_e;
         hb.field_u[6] = cd.field_b.toUpperCase();
         hb.field_u[3] = DelayedPcmStream.field_u.toUpperCase();
         hb.field_u[20] = ae.field_lb + " / " + qe.field_a + " / " + ai.field_m;

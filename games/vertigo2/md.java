@@ -66,7 +66,7 @@ final class md extends TextureOperator {
           int[] var3 = (int[]) null;
           md.a(-83, -41, (int[]) null, 88, -98);
         }
-        uk.d((byte) 71);
+        CachedArchiveSource.d((byte) 71);
     }
 
     final static boolean a(int param0, tp param1, tp param2) {

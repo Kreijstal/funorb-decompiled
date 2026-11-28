@@ -52,8 +52,8 @@ final class ij extends fk {
         if (param0 < -77) {
           gi.field_d.a(ArchiveRequest.field_u, -69);
           gi.field_d = null;
-          if (tf.field_h != null) {
-            tf.field_h.d(-1);
+          if (ArchiveIndex.field_h != null) {
+            ArchiveIndex.field_h.d(-1);
           }
           LabeledWidgetContainer.field_P.requestFocus();
           return;
@@ -61,8 +61,8 @@ final class ij extends fk {
         field_w = (k) null;
         gi.field_d.a(ArchiveRequest.field_u, -69);
         gi.field_d = null;
-        if (tf.field_h != null) {
-          tf.field_h.d(-1);
+        if (ArchiveIndex.field_h != null) {
+          ArchiveIndex.field_h.d(-1);
         }
         LabeledWidgetContainer.field_P.requestFocus();
     }

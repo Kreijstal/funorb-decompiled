@@ -33,7 +33,7 @@ final class lh extends DualLinkNode {
           t.field_b.processPointerInput(SpriteLoader.field_g, false, RandomAccessCacheFile.field_g, true);
           t.field_b.advanceDialogs(-91);
           while (DequeWidgetContainer.e((byte) -39)) {
-            t.field_b.processKeyInput(di.field_m, ModalDialog.field_J, 104);
+            t.field_b.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, 104);
           }
           if (-1 != ri.field_i) {
             var1_int = ri.field_i;

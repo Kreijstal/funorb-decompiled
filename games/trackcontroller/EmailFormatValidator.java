@@ -10,12 +10,12 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static String h(int param0) {
-        if (IndexedSpriteState.field_h == oe.field_b) {
+        if (IndexedSpriteState.field_h == IntHashTable.field_b) {
           return th.field_n;
         }
         if (param0 != 0) {
           field_m = (ba) null;
-          if (oe.field_b == ProgressDialog.field_X) {
+          if (IntHashTable.field_b == ProgressDialog.field_X) {
             return vh.field_p;
           }
           if (LabeledWidgetContainer.field_Q.b((byte) 121)) {
@@ -23,7 +23,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           return vh.field_p;
         }
-        if (oe.field_b == ProgressDialog.field_X) {
+        if (IntHashTable.field_b == ProgressDialog.field_X) {
           return vh.field_p;
         }
         if (LabeledWidgetContainer.field_Q.b((byte) 121)) {

@@ -19,7 +19,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         this.field_e = gk.correctedCurrentTimeMillis(57);
     }
 
-    final static byte[] a(int param0, byte param1, int param2, byte[] param3) {
+    final static byte[] whirlpoolDigest(int param0, byte param1, int param2, byte[] param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -30,7 +30,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        bd var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         byte[] var8 = null;
         byte[] var10 = null;
@@ -46,16 +46,16 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           } else {
             var4 = param3;
           }
-          var5 = new bd();
-          var5.a(8);
-          var5.a(var4, (long)(8 * param2), 127);
+          var5 = new WhirlpoolHasher();
+          var5.reset(8);
+          var5.updateBits(var4, (long)(8 * param2), 127);
           var11 = new byte[64];
           var10 = var11;
           var6 = var10;
-          var5.a(var11, 125, 0);
+          var5.finishDigest(var11, 125, 0);
           if (param1 > -85) {
             var8 = (byte[]) null;
-            DebouncedFieldValidator.a(-127, (byte) -38, -80, (byte[]) null);
+            DebouncedFieldValidator.whirlpoolDigest(-127, (byte) -38, -80, (byte[]) null);
           }
           stackIn_9_0 = var6;
           return stackIn_9_0;

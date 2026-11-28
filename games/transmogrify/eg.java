@@ -70,8 +70,8 @@ final class eg {
         var3 = Transmogrify.field_A ? 1 : 0;
         try {
           if (rd.field_f == -1 &&
-            el.field_d == -1) {
-            el.field_d = bk.field_a;
+            ArchiveIndex.field_d == -1) {
+            ArchiveIndex.field_d = bk.field_a;
             rd.field_f = PacketBuffer.field_j;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -113,7 +113,7 @@ final class eg {
               }
             }
             MouseInputHandler.field_d = rd.field_f;
-            og.field_e = el.field_d;
+            og.field_e = ArchiveIndex.field_d;
           }
           SocketArchiveNetworkClient.field_v = param0;
           if (param1 <= 121) {
@@ -122,7 +122,7 @@ final class eg {
           if (!lk.field_c &&
             ModalDialogHost.field_y < bk.field_d &&
             tl.field_a) {
-            og.field_e = el.field_d;
+            og.field_e = ArchiveIndex.field_d;
             MouseInputHandler.field_d = rd.field_f;
             ModalDialogHost.field_y = 0;
           }
@@ -132,7 +132,7 @@ final class eg {
             ModalDialogHost.field_y = 0;
             lk.field_c = false;
           }
-          el.field_d = -1;
+          ArchiveIndex.field_d = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

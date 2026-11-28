@@ -695,7 +695,7 @@ abstract class GameShell extends GameApplet {
           LevelGrid.b((byte) -51);
           qi.field_k = gj.field_a;
           BufferedSocket.field_d = false;
-          oe.a(oc.field_i, ei.field_i, ha.field_x, SingleChildWidgetContainer.field_G, -28484);
+          IntHashTable.a(oc.field_i, ei.field_i, ha.field_x, SingleChildWidgetContainer.field_G, -28484);
           if (StripedProgressWidget.field_B ||
             null != sk.field_h) {
             stackIn_100_0 = sk.field_h;

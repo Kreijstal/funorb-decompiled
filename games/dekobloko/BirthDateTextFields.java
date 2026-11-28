@@ -143,12 +143,12 @@ final class BirthDateTextFields extends BirthDateInput {
           DialogMessagePane.integerState0144 = DialogMessagePane.integerState0144 + (integerLocal1 >> 3);
           SceneWidgetPart012.integerState0783 = SceneWidgetPart012.integerState0783 + (packetBufferArgument2.readUnsignedShort(3) << 2);
           integerLocal2 = packetBufferArgument2.readUnsignedByte((byte) -59);
-          MixedSupport091.integerState0549 = (integerLocal2 & integerArgument1) << 15;
+          IntHashTable.integerState0549 = (integerLocal2 & integerArgument1) << 15;
           SceneWidgetPart012.integerState0783 = SceneWidgetPart012.integerState0783 + (integerLocal2 >> 6);
-          MixedSupport091.integerState0549 = MixedSupport091.integerState0549 + (packetBufferArgument2.readUnsignedByte((byte) -105) << 7);
+          IntHashTable.integerState0549 = IntHashTable.integerState0549 + (packetBufferArgument2.readUnsignedByte((byte) -105) << 7);
           integerLocal3 = packetBufferArgument2.readUnsignedByte((byte) -81);
           ReturnedShapeUpdate.integerState0877 = (1 & integerLocal3) << 16;
-          MixedSupport091.integerState0549 = MixedSupport091.integerState0549 + (integerLocal3 >> 1);
+          IntHashTable.integerState0549 = IntHashTable.integerState0549 + (integerLocal3 >> 1);
           ReturnedShapeUpdate.integerState0877 = ReturnedShapeUpdate.integerState0877 + packetBufferArgument2.readUnsignedShort(integerArgument1 - 60);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "pn.P(" + integerArgument1 + ',' + (packetBufferArgument2 != null ? "{...}" : "null") + ')');

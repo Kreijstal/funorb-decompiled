@@ -90,7 +90,7 @@ class InteractiveWidget extends UiComponent {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, kl.field_e.field_f, param1);
+        this(param0, ArchiveProvider.field_e.field_f, param1);
     }
 
     final boolean isFocused(int param0) {
@@ -292,7 +292,7 @@ class InteractiveWidget extends UiComponent {
         this.field_F = true;
         this.field_B = false;
         this.field_M = true;
-        this.field_q = kl.field_e.field_i;
+        this.field_q = ArchiveProvider.field_e.field_i;
     }
 
     static {

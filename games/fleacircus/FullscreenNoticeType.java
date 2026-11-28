@@ -190,7 +190,7 @@ final class FullscreenNoticeType {
           DualLinkNode.a(111);
           for (var3 = 39; var3 >= 0; var3--) {
             for (var4 = 20; 0 <= var4; var4--) {
-              var7 = fl.field_c[var3][var4];
+              var7 = IntHashTable.field_c[var3][var4];
               if (var7 != 2 &&
                 var7 != 7) {
                 if (var7 == 18) {
@@ -221,7 +221,7 @@ final class FullscreenNoticeType {
           }
           for (var3Lifetime1 = 39; 0 <= var3Lifetime1; var3Lifetime1--) {
             for (var4Lifetime1 = 20; 0 <= var4Lifetime1; var4Lifetime1--) {
-              var7Lifetime1 = fl.field_c[var3Lifetime1][var4Lifetime1];
+              var7Lifetime1 = IntHashTable.field_c[var3Lifetime1][var4Lifetime1];
               if (2 != var7Lifetime1 &&
                 var7Lifetime1 != 7) {
                 if (var7Lifetime1 != 0) {
@@ -234,17 +234,17 @@ final class FullscreenNoticeType {
           }
           for (var3Lifetime2 = 39; 0 <= var3Lifetime2; var3Lifetime2--) {
             for (var4Lifetime2 = 20; 0 <= var4Lifetime2; var4Lifetime2--) {
-              var7Lifetime2 = fl.field_c[var3Lifetime2][var4Lifetime2];
+              var7Lifetime2 = IntHashTable.field_c[var3Lifetime2][var4Lifetime2];
               if (var7Lifetime2 == 17 ||
                 var7Lifetime2 == 31) {
                 aj.field_t[var7Lifetime2 + 36].draw(16 * var3Lifetime2 - 4, 16 * var4Lifetime2 - 4);
-                if (fl.field_f) {
+                if (IntHashTable.field_f) {
                   var9Lifetime2 = 64 - PacketBuffer.field_j % 64;
                   SoftwareRasterizer.fillCircleAlpha(-2 + (var3Lifetime2 * 16 + 8), 16 * var4Lifetime2 + 6, var9Lifetime2 / 4, 16777215, 256 - 4 * var9Lifetime2);
                 }
               }
               if (var7Lifetime2 == 1 &&
-                fl.field_f) {
+                IntHashTable.field_f) {
                 var9Lifetime2Lifetime1 = PacketBuffer.field_j % 64;
                 SoftwareRasterizer.fillCircleAlpha(7 + var3Lifetime2 * 16, 8 + (-1 + 16 * var4Lifetime2), var9Lifetime2Lifetime1 / 4, 16777215, 256 - var9Lifetime2Lifetime1 * 4);
               }
@@ -263,7 +263,7 @@ final class FullscreenNoticeType {
               40 > var9Lifetime4 &&
               var10_int >= 0 &&
               var10_int < 21 &&
-              fl.field_c[var9Lifetime4][var10_int] == 0) {
+              IntHashTable.field_c[var9Lifetime4][var10_int] == 0) {
               var11 = var9Lifetime4 * 16 - 4;
               var12_int = var10_int * 16 - 4;
               var13_int = mh.field_u + 1;
@@ -367,7 +367,7 @@ final class FullscreenNoticeType {
           var16.drawString(var13, 35, var17 + 425 + var16.field_H, var18, var19);
           var16.drawString(var14, 120, 425 + var16.field_H, var18, var19);
           var16.drawString(var15, ol.field_f.field_l, 425 + var16.field_H, var18, var19);
-          var20 = wa.a(false);
+          var20 = WhirlpoolHasher.a(false);
           var21 = ModalDialog.a(lf.field_b, new String[]{var20}, true);
           var16.drawString(ModalDialog.a(var21, new String[]{"C8BA91"}, true), 120, var16.field_H + 425 + var17, var18, var19);
           ol.field_f.field_l = 250;
@@ -444,7 +444,7 @@ final class FullscreenNoticeType {
               SoftwareRasterizer.addRectangleVerticalGradient(4 + si.field_y.field_l, 1 + si.field_y.field_a, si.field_y.field_n - 7, si.field_y.field_d - 2, 65793 * var23Lifetime1, var24_intLifetime1 * 65793);
             }
           }
-          if (fl.field_f) {
+          if (IntHashTable.field_f) {
             for (var22Lifetime2 = ob.field_c.length - 1; var22Lifetime2 >= 1; var22Lifetime2--) {
               ob.field_c[var22Lifetime2].c(-105);
             }

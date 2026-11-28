@@ -36,7 +36,7 @@ final class wl {
           uh.field_Wb.position = uh.field_Wb.position + 2;
           var5_int = uh.field_Wb.position;
           uh.field_Wb.writeInt(ng.field_c, 0);
-          uh.field_Wb.writeLong((byte) -116, ff.field_d);
+          uh.field_Wb.writeLong((byte) -116, ArchiveIndex.field_d);
           var6 = 0;
           if (pl.field_i) {
             var6 = var6 | 1;

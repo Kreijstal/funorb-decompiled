@@ -36,7 +36,7 @@ final class hb extends PacketBuffer {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
         nc.field_b[ConfirmedEmailAvailabilityValidator.field_n] = param1;
         hl.field_f[ConfirmedEmailAvailabilityValidator.field_n] = ConfirmedEmailAvailabilityValidator.field_n;
-        gi.field_e[ConfirmedEmailAvailabilityValidator.field_n] = param3;
+        WhirlpoolHasher.field_e[ConfirmedEmailAvailabilityValidator.field_n] = param3;
         if (param3 > ModalDialogHost.field_G) {
           fe.field_g = param3;
         }

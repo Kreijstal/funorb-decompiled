@@ -52,7 +52,7 @@ final class uc {
         bh.field_j = param6 * 128 / param4;
         ValidationStatusIcon.field_I = (var13 - param1) * var8;
         nc.field_e = (var13 - param1) * var9;
-        cg.field_h = (var12 - param0) * var8;
+        IntrusiveNodeHashTable.field_h = (var12 - param0) * var8;
         Bzip2State.field_u = (var12 - param0) * var9;
         ak.field_u = param7;
         uc.a(param0, param1, param4, param5, 0, 0, var10, SoftwareRasterizer.field_i, var13 * SoftwareRasterizer.field_h + var12, param6, var8, var9, var13 - var15, var12 - var14, SoftwareRasterizer.field_h - (var14 - var12));
@@ -78,11 +78,11 @@ final class uc {
         int var16Lifetime1;
         int var16Lifetime2;
         while (param12 < 0) {
-          ti.field_a = cg.field_h;
-          gi.field_c = Bzip2State.field_u;
+          ti.field_a = IntrusiveNodeHashTable.field_h;
+          WhirlpoolHasher.field_c = Bzip2State.field_u;
           var15 = param13;
           while (var15 < 0) {
-            param1 = gi.field_c - ValidationStatusIcon.field_I >> 16;
+            param1 = WhirlpoolHasher.field_c - ValidationStatusIcon.field_I >> 16;
             if (param1 >= -param2 &&
               param1 <= param2) {
               param0 = ti.field_a + nc.field_e >> 16;
@@ -117,7 +117,7 @@ final class uc {
             var15++;
             param8++;
             ti.field_a = ti.field_a + param10;
-            gi.field_c = gi.field_c + param11;
+            WhirlpoolHasher.field_c = WhirlpoolHasher.field_c + param11;
           }
           param8 = param8 + param14;
           param12++;

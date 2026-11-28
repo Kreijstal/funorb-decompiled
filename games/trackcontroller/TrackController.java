@@ -117,7 +117,7 @@ public final class TrackController extends GameShell {
                 if (ProgressMessageDialog.s(123)) {
                   ib.field_a = 15;
                 } else {
-                  if (oe.field_e != 0) {
+                  if (IntHashTable.field_e != 0) {
                     ib.field_a = 16;
                   } else {
                     if (ValidationStatusIcon.field_L.score == 0) {
@@ -391,7 +391,7 @@ public final class TrackController extends GameShell {
         ta.clearStaticReferences(param0 ^ 13730);
         nh.clearStaticReferences(-104);
         kd.clearStaticReferences((byte) 86);
-        oe.clearStaticReferences(-1);
+        IntHashTable.clearStaticReferences(-1);
         ByteStorage.clearStaticReferences((byte) 125);
         Bzip2Decompressor.clearStaticReferences();
         IsaacRandom.clearStaticReferences(261211);
@@ -631,9 +631,9 @@ public final class TrackController extends GameShell {
           } else {
             if (BufferedCacheFile.field_e.field_j) {
               th.field_l = th.field_l | BufferedCacheFile.field_e.field_m;
-              oe.field_e = oe.field_e & ~BufferedCacheFile.field_e.field_m;
+              IntHashTable.field_e = IntHashTable.field_e & ~BufferedCacheFile.field_e.field_m;
               BufferedCacheFile.field_e = null;
-              if (oe.field_e == 0 &&
+              if (IntHashTable.field_e == 0 &&
                 16 == ib.field_a) {
                 ib.field_a = 11;
                 sc.field_g = 11;

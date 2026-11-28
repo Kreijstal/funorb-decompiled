@@ -81,7 +81,7 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
             return false;
           }
           ModalDialog.field_J = CrossfadingMidiPcmStream.field_C[ja.field_f];
-          di.field_m = ql.field_k[ja.field_f];
+          CachedArchiveSource.field_m = ql.field_k[ja.field_f];
           ja.field_f = ja.field_f + 1 & 127;
           var2 = 93 % ((param0 - 48) / 46);
           stackIn_6_0 = true;

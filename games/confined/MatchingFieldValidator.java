@@ -16,7 +16,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         int var5 = 0;
         int var6 = Confined.field_J ? 1 : 0;
         try {
-          var8 = vh.field_a;
+          var8 = CursorNodeHashTable.field_a;
           var9 = var8;
           var9.writeCipheredByte(true, param0);
           var9.position = var9.position + 1;

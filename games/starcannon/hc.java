@@ -24,7 +24,7 @@ final class hc {
         field_d = null;
     }
 
-    final static byte[] a(byte param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(byte param0, byte[] param1) {
         byte[] stackIn_2_0 = null;
         byte[] stackIn_22_0 = null;
         byte[] stackIn_24_0 = null;

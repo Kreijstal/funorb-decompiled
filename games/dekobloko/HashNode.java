@@ -49,7 +49,7 @@ class HashNode {
             if (objectLocal1 == null) {
               return;
             }
-            ResourceSupport001.performAction0044(-1, integerArgument1);
+            ArchiveIndex.performAction0044(-1, integerArgument1);
             objectLocal1 = NetworkSupport002.nodeDequeState0002.nextBackward(true);
             if (integerLocal2 != 0) {
               return;

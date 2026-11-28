@@ -236,10 +236,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 195) {
           return (String) null;
         }
-        if (wf.field_b == null) {
+        if (ArchiveProvider.field_b == null) {
           return "";
         }
-        return wf.field_b;
+        return ArchiveProvider.field_b;
     }
 
     final void pointerReleased(int param0, int param1, UiWidget param2, int param3, int param4, int param5) {

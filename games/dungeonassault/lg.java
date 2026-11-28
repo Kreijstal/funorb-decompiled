@@ -129,7 +129,7 @@ final class lg {
           tl.a(-63);
           return;
         }
-        CipherPacketBuffer var2 = ra.field_c;
+        CipherPacketBuffer var2 = IntHashTable.field_c;
         var2.readInt(-125);
         var2.readInt(-122);
         var2.readInt(-38);

@@ -89,7 +89,7 @@ final class MixedSupport129 extends HashNode {
             byteArrayLocal61 = mixedSupport138Local58.byteArrayState0033;
             GameAssets.performAction1497(byteArrayLocal61, -25724, 0, SceneWidgetPart008.integerArrayState0170, 0);
           } else {
-            MixedSupport069.performAction0900(2);
+            SectorCacheStore.performAction0900(2);
           }
           integerArrayLocal60 = new int[mixedSupport138Argument1.shortState0002];
           integerArrayLocal59 = integerArrayLocal60;
@@ -98,7 +98,7 @@ final class MixedSupport129 extends HashNode {
           integerArrayLocal65 = new int[mixedSupport138Argument1.shortState0002];
           integerArrayLocal63 = DropTargetWidgetContainer.integerArrayState0100;
           integerArrayLocal62 = MixedSupport009.integerArrayState0016;
-          integerArrayLocal64 = MixedSupport115.integerArrayState0205;
+          integerArrayLocal64 = ArchiveRequest.integerArrayState0205;
           for (integerLocal29 = 0; mixedSupport138Argument1.shortState0002 > integerLocal29; integerLocal29++) {
             integerLocal30 = integerArrayLocal62[integerLocal29] * integerArgument2 + integerArrayLocal63[integerLocal29] * integerArgument4 + integerArrayLocal64[integerLocal29] * integerArgument7 >> 8;
             if (integerLocal30 < 0) {

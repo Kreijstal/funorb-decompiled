@@ -1663,7 +1663,7 @@ final class PlayerShip extends MovingTunnelEntity {
             }
           }
           hc.field_u = null;
-          we.field_a = 0;
+          ArchiveIndex.field_a = 0;
           of.field_a = true;
           sg.f((byte) 99);
           return;

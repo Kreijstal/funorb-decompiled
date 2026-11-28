@@ -33,7 +33,7 @@ final class he extends IntrusiveNode {
           if (param1 <= 75) {
             return;
           }
-          db.field_a = AchievementNotice.field_l;
+          IntHashTable.field_a = AchievementNotice.field_l;
           if (255 == param3) {
             stackIn_12_0 = !(ab.field_j >= 13);
             de.field_a = de.createAccountSuccessResult(stackIn_12_0, (byte) -116);
@@ -492,7 +492,7 @@ final class he extends IntrusiveNode {
         ba.a(121, -1);
         int var1 = -100 % ((44 - param0) / 47);
         ArchiveRequest.field_v = RichTextLayout.field_n;
-        db.field_a = RichTextLayout.field_n;
+        IntHashTable.field_a = RichTextLayout.field_n;
     }
 
     static {

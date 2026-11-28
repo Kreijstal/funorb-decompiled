@@ -27,7 +27,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return;
         }
         try {
-          td.field_a = param2;
+          ArchiveProvider.field_a = param2;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "di.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

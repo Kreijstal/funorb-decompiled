@@ -20,15 +20,15 @@ final class SecondaryNodeDequeIterator implements Iterator {
     }
 
     final static void a(int param0, int param1) {
-        tg.field_i = param0 * 400 / 150;
+        IntrusiveNodeHashTable.field_i = param0 * 400 / 150;
         if (param1 == -20451) {
-          tg.field_g = 100 * param0 / 150;
-          tg.field_d = (param0 << 16) / 150;
+          IntrusiveNodeHashTable.field_g = 100 * param0 / 150;
+          IntrusiveNodeHashTable.field_d = (param0 << 16) / 150;
           return;
         }
         SecondaryNodeDequeIterator.clearStaticReferences(96);
-        tg.field_g = 100 * param0 / 150;
-        tg.field_d = (param0 << 16) / 150;
+        IntrusiveNodeHashTable.field_g = 100 * param0 / 150;
+        IntrusiveNodeHashTable.field_d = (param0 << 16) / 150;
     }
 
     public final boolean hasNext() {

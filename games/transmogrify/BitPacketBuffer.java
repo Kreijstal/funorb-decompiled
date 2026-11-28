@@ -12,8 +12,8 @@ final class BitPacketBuffer extends PacketBuffer {
             BitPacketBuffer.clearStaticReferences(75);
           }
           param0.setFocusTraversalKeysEnabled(false);
-          param0.addKeyListener(el.field_n);
-          param0.addFocusListener(el.field_n);
+          param0.addKeyListener(ArchiveIndex.field_n);
+          param0.addFocusListener(ArchiveIndex.field_n);
         } catch (RuntimeException runtimeException) {
           throw ch.wrapClientException((Throwable) ((Object) runtimeException), "hj.AB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -158,7 +158,7 @@ final class BitPacketBuffer extends PacketBuffer {
           if (param1 != -62) {
             BitPacketBuffer.clearStaticReferences(-31);
           }
-          if (rl.a(param2, 0, param3, param0)) {
+          if (WhirlpoolHasher.a(param2, 0, param3, param0)) {
             stackIn_6_0 = AccountRequestState.a((byte) 113);
             return stackIn_6_0;
           }

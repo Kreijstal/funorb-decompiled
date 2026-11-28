@@ -451,7 +451,7 @@ abstract class SessionGameApplet extends GameApplet {
           tb.field_a == 0) {
           stackIn_24_0 = (-1 != tb.field_a) ? 0 : 1;
           var3Lifetime1 = stackIn_24_0;
-          tb.field_a = rl.b((byte) -6);
+          tb.field_a = WhirlpoolHasher.b((byte) -6);
           if (var3Lifetime1 != 0 &&
             tb.field_a == 0 &&
             AlphaWidgetContainer.field_y == 11 &&
@@ -544,7 +544,7 @@ abstract class SessionGameApplet extends GameApplet {
               if (hg.field_a.tryLoadGroupByName((byte) 117, "")) {
                 ContextualRuntimeException.loadSharedInterfaceText(7, hg.field_a);
                 hg.field_a = null;
-                el.b(-6491);
+                ArchiveIndex.b(-6491);
               }
             } else {
               hg.field_a = null;
@@ -582,7 +582,7 @@ abstract class SessionGameApplet extends GameApplet {
           RasterBuffer.field_c = null;
           DelayedPcmStream.field_n = null;
           gh.a((java.applet.Applet) (this), (byte) -112);
-          el.b(-6491);
+          ArchiveIndex.b(-6491);
           ResizableModalDialog.field_L = 10;
         }
         if (10 == ResizableModalDialog.field_L) {
@@ -669,7 +669,7 @@ abstract class SessionGameApplet extends GameApplet {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = ConfirmedEmailAvailabilityValidator.a(be.c(70), ba.e(-45), (byte) -113);
+            var5_int = ConfirmedEmailAvailabilityValidator.a(CachedArchiveSource.c(70), ba.e(-45), (byte) -113);
             if (var5_int != -1) {
               he.a(wh.field_F, (byte) 89, Transmogrify.field_B, var5_int);
               Transmogrify.field_B = null;
@@ -681,9 +681,9 @@ abstract class SessionGameApplet extends GameApplet {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = ProxySocketConnector.a(this.field_n, RichTextWidget.h(44), mc.a((byte) 102), 2, wk.a((byte) -124), el.a(param0 ^ 2616), DiskCacheWorker.b(76));
+            var5_intLifetime1 = ProxySocketConnector.a(this.field_n, RichTextWidget.h(44), mc.a((byte) 102), 2, wk.a((byte) -124), ArchiveIndex.a(param0 ^ 2616), DiskCacheWorker.b(76));
             if (var5_intLifetime1 != -1) {
-              el.a(var5_intLifetime1, (byte) 33, Transmogrify.field_B, wh.field_F);
+              ArchiveIndex.a(var5_intLifetime1, (byte) 33, Transmogrify.field_B, wh.field_F);
               Transmogrify.field_B = null;
               wh.field_F = null;
             }

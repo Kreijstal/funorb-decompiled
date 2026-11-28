@@ -82,7 +82,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         try {
           if (this.field_E != param1) {
             if (param1 == this.field_F) {
-              ff.b((byte) -104);
+              ArchiveIndex.b((byte) -104);
             } else {
               if (param1 == this.field_H) {
                 AlphaWidgetContainer.i(0);

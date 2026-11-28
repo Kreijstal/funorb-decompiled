@@ -131,7 +131,7 @@ final class b {
               }
               ja.field_b = jc.field_g.readString(true);
               var12 = (CharSequence) ((Object) ja.field_b);
-              qe.field_e = ce.a(var12, 0);
+              qe.field_e = CachedArchiveSource.a(var12, 0);
               nb.field_d = jc.field_g.readUnsignedByte((byte) -94);
               pj.field_a = field_b;
               if (DraggableWidgetContainer.field_E.b((byte) -124) != BufferedRandomAccessFile.field_h) {
@@ -155,7 +155,7 @@ final class b {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(true, new Object[]{pa.a(l.field_b, 7)}, DiskCacheWorker.b(0), "zap");
+                  JavaScriptBridge.callWithArguments(true, new Object[]{WhirlpoolHasher.a(l.field_b, 7)}, DiskCacheWorker.b(0), "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -203,8 +203,8 @@ final class b {
                 stackIn_96_0 = 3;
                 return stackIn_96_0;
               }
-              var6_intLifetime2 = td.field_b;
-              td.field_b = wa.field_b;
+              var6_intLifetime2 = ArchiveProvider.field_b;
+              ArchiveProvider.field_b = wa.field_b;
               wa.field_b = var6_intLifetime2;
               fa.field_a = true;
             }

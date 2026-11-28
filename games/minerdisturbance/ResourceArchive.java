@@ -15,7 +15,7 @@ final class ResourceArchive {
 
     final synchronized boolean ensureIndexLoaded(byte param0) {
         if (this.field_f == null) {
-          this.field_f = this.field_g.a((byte) 53);
+          this.field_f = this.field_g.loadIndex((byte) 53);
           if (null == this.field_f) {
             return false;
           }
@@ -34,9 +34,9 @@ final class ResourceArchive {
           return;
         }
         if (this.field_d) {
-          this.field_i[param1] = this.field_g.a(113, param1);
+          this.field_i[param1] = this.field_g.takeGroupData(113, param1);
         } else {
-          this.field_i[param1] = qh.storeBytes((byte) 112, false, this.field_g.a(-125, param1));
+          this.field_i[param1] = qh.storeBytes((byte) 112, false, this.field_g.takeGroupData(-125, param1));
         }
     }
 
@@ -74,7 +74,7 @@ final class ResourceArchive {
           var4 = -47 % ((param0 - 66) / 59);
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var5, 0));
+          var3_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var5, 0));
           if (this.validateGroupId(var3_int, 0)) {
             return var3_int;
           }
@@ -151,7 +151,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var5, 0));
+          var3_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var5, 0));
           if (param0) {
             var4 = (String) null;
             this.getGroupIdByName(-56, (String) null);
@@ -289,7 +289,7 @@ final class ResourceArchive {
             var9 = sc.extractBytes(false, true, this.field_i[param0]);
           }
           try {
-            var36 = in.a(var9, 0);
+            var36 = in.decompressArchiveContainer(var9, 0);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -299,7 +299,7 @@ final class ResourceArchive {
             stackIn_37_0 = var11_ref_RuntimeException;
             stackIn_37_1 = new StringBuilder();
             stackIn_38_2 = (param3 != null);
-            throw lj.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(gn.a(var9.length, var9, true)).append(" ").append(gn.a(var9.length - 2, var9, true)).append(" ").append(this.field_f.field_h[param0]).append(" ").append(this.field_f.field_b).toString());
+            throw lj.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param0).append(" ").append(var9.length).append(" ").append(gn.computeCrc32Prefix(var9.length, var9, true)).append(" ").append(gn.computeCrc32Prefix(var9.length - 2, var9, true)).append(" ").append(this.field_f.field_h[param0]).append(" ").append(this.field_f.field_b).toString());
           }
           if (this.field_d) {
             this.field_i[param0] = null;
@@ -515,7 +515,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_f.field_n[param1].a((byte) -71, SocketConnector.a(var5, 0));
+          var4_int = this.field_f.field_n[param1].findIndex((byte) -71, SocketConnector.a(var5, 0));
           if (this.validateFileId(var4_int, param1, 0)) {
             stackIn_9_0 = var4_int;
             return stackIn_9_0;
@@ -577,12 +577,12 @@ final class ResourceArchive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var6, param2 ^ param2));
+          var4_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var6, param2 ^ param2));
           if (!this.validateGroupId(var4_int, param2 + 16675)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_f.field_n[var4_int].a((byte) -71, SocketConnector.a(var7, param2 + 16675));
+          var5 = this.field_f.field_n[var4_int].findIndex((byte) -71, SocketConnector.a(var7, param2 + 16675));
           stackIn_7_0 = this.tryLoadFile(var4_int, 4397, var5);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -678,7 +678,7 @@ final class ResourceArchive {
             ResourceArchive.playMusicTrack(22, (MusicTrack) null);
           }
           var5 = (CharSequence) ((Object) param1);
-          var3_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var5, 0));
+          var3_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var5, 0));
           stackIn_7_0 = this.tryLoadGroup(var3_int, 0);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -715,7 +715,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var4, 0));
+          var3_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var4, 0));
           stackIn_6_0 = this.getGroupLoadPercent(var3_int, true);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -753,13 +753,13 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_f.field_s.a((byte) -71, SocketConnector.a(var6, 0));
+          var4_int = this.field_f.field_s.findIndex((byte) -71, SocketConnector.a(var6, 0));
           if (!this.validateGroupId(var4_int, param1 ^ 0)) {
             stackIn_5_0 = null;
             return (byte[]) (stackIn_5_0);
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_f.field_n[var4_int].a((byte) -71, SocketConnector.a(var7, param1));
+          var5 = this.field_f.field_n[var4_int].findIndex((byte) -71, SocketConnector.a(var7, param1));
           stackIn_7_0 = this.getFile(false, var4_int, var5);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

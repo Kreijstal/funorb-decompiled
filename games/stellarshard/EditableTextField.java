@@ -318,7 +318,7 @@ class EditableTextField extends InteractiveWidget {
           var10 = var8;
           var3 = var10.readUnsignedByte(4);
           var10.j(8);
-          e.field_d = uh.a(var10, -1);
+          e.field_d = IntrusiveNodeHashTable.a(var10, -1);
           RegistrationAgreementPane.field_B = new n[var3];
           bi.field_s = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {

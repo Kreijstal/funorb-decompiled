@@ -70,8 +70,8 @@ final class ue {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -119 % ((param0 + 59) / 50);
-          wa.field_k = param1;
-          if (wa.field_k == null) {
+          WhirlpoolHasher.field_k = param1;
+          if (WhirlpoolHasher.field_k == null) {
             return;
           }
           if (param1.length < 3) {

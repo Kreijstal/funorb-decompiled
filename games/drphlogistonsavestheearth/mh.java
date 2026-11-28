@@ -14,7 +14,7 @@ final class mh {
         BitPacketBuffer var3 = null;
         try {
           int var4 = -117 % ((-28 - param1) / 32);
-          var3 = nj.field_p;
+          var3 = WhirlpoolHasher.field_p;
           var3.writeCipheredByte(param0, -18392);
           var3.writeByte(5, (byte) -99);
           var3.writeByte(0, (byte) -88);

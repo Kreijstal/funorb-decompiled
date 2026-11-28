@@ -579,7 +579,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           hc.field_f = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo14bold", 0, "commonui"));
           var17 = new RgbSprite(param0.getFileByName("button.gif", "", (byte) -116), (java.awt.Component) ((Object) AwtRasterBuffer.field_h));
           pa.a((byte) -94, param3, "commonui", "dropdown");
-          var5 = qa.a(15322, "screen_options", "commonui", param3);
+          var5 = ArchiveProvider.a(15322, "screen_options", "commonui", param3);
           d.field_c = new q[4];
           nf.field_v = new q[4];
           wo.field_a = new q[4];
@@ -637,7 +637,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           var12 = new RgbSprite(var17.field_y - var9 * 2, var9);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9, 0);
-          ti.c(true);
+          CachedArchiveSource.c(true);
           na.field_C = new RgbSprite[]{var15, var12, var11};
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1339,13 +1339,13 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
     }
 
     private final void initializeDungeonBoardArtwork(int param0) {
-        ol.field_a = new RgbSprite[4];
-        ol.field_a[0] = me.a(32, param0, 14, 0, 14);
-        ol.field_a[1] = me.a(32, 14, 0, 14, 14);
-        ol.field_a[2] = me.a(IntrusiveDeque.bitwiseXor(param0, 46), 0, 14, 14, 14);
-        ol.field_a[3] = me.a(32, 14, 14, 14, 0);
+        WhirlpoolHasher.field_a = new RgbSprite[4];
+        WhirlpoolHasher.field_a[0] = me.a(32, param0, 14, 0, 14);
+        WhirlpoolHasher.field_a[1] = me.a(32, 14, 0, 14, 14);
+        WhirlpoolHasher.field_a[2] = me.a(IntrusiveDeque.bitwiseXor(param0, 46), 0, 14, 14, 14);
+        WhirlpoolHasher.field_a[3] = me.a(32, 14, 14, 14, 0);
         if (!gl.field_Lb) {
-          ol.field_a = DungeonBuilderScreen.a(wk.a(ol.field_a, param0 - 14), 400);
+          WhirlpoolHasher.field_a = DungeonBuilderScreen.a(wk.a(WhirlpoolHasher.field_a, param0 - 14), 400);
         }
         if (gl.field_Lb) {
           this.field_u = (cl) ((Object) new sf((DungeonRaidScreen) null, 350, 261));
@@ -1365,7 +1365,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         SpriteGeometry.field_x = null;
         jn.field_a = null;
         dm.field_f = null;
-        ol.field_a = null;
+        WhirlpoolHasher.field_a = null;
         PackedBitSet.field_c = null;
         bd.field_g = null;
         SecondaryNodeDequeIterator.field_m = null;

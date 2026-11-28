@@ -112,7 +112,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (sp.field_c == null) {
             return false;
           }
-          if (pd.field_A == qa.field_c) {
+          if (pd.field_A == ArchiveProvider.field_c) {
             return true;
           }
           return false;
@@ -120,7 +120,7 @@ final class SecondaryNodeDeque implements Iterable {
         if (sp.field_c == null) {
           return false;
         }
-        if (pd.field_A == qa.field_c) {
+        if (pd.field_A == ArchiveProvider.field_c) {
           return true;
         }
         return false;

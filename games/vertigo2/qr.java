@@ -53,7 +53,7 @@ final class qr extends jq {
           var9 = 0;
           if (!MusicPatchNode.field_r &&
             FullscreenNoticeType.field_b > var5) {
-            var10_int = ab.a(0, var8_ref_tn.field_s);
+            var10_int = ArchiveProvider.a(0, var8_ref_tn.field_s);
             if (var8_ref_tn.a((byte) 44) >= var10_int && (var8_ref_tn.field_n ||
               !UiWidget.b(var8_ref_tn.field_a, 113))) {
               var9 = 1;

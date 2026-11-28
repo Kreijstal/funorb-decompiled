@@ -114,7 +114,7 @@ final class SecondaryNodeDeque implements Iterable {
             SecondaryNodeDeque.clearStaticReferences((byte) -114);
           }
           if (l.a(param1 ^ -24921, param2, param3, param0)) {
-            stackIn_6_0 = fi.b(255);
+            stackIn_6_0 = WhirlpoolHasher.b(255);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

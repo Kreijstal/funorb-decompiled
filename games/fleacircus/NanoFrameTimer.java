@@ -101,7 +101,7 @@ final class NanoFrameTimer extends FrameTimer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != null &&
-            param1.length() >= rf.field_d) {
+            param1.length() >= ArchiveIndex.field_d) {
             if (param1.length() > ResourceArchive.field_a) {
               return true;
             }

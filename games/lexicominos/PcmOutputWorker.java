@@ -27,11 +27,11 @@ final class PcmOutputWorker implements Runnable {
           if (bk.field_c != c.field_m) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(ug.field_A, param4);
+          var8 = new AccountCreationResultPanel(CachedArchiveSource.field_A, param4);
           if (param1 != 0) {
             field_a = (String) null;
           }
-          ug.field_A.showDialog(param1 - 14579, var8);
+          CachedArchiveSource.field_A.showDialog(param1 - 14579, var8);
           if (MatchingFieldValidator.f(256)) {
             var8.showAccountCreationConnectionFailure((byte) -92);
             return true;

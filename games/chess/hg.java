@@ -46,11 +46,11 @@ final class hg {
         int var12 = 0;
         var12 = Chess.field_G;
         try {
-          qh.field_g = param0;
+          IntHashTable.field_g = param0;
           wk.field_e = param9;
           NetworkGameClient.field_t = -1L;
           qa.field_e = param9.length;
-          DelegatingCanvas.field_f = new byte[(qh.field_g + 7) / 8];
+          DelegatingCanvas.field_f = new byte[(IntHashTable.field_g + 7) / 8];
           ud.field_b = false;
           pd.field_Rb = null;
           ib.field_d = null;

@@ -172,7 +172,7 @@ final class TextLineMetrics {
           Crc32Table.field_a.closeDialog(-94);
         }
         ti.field_e = new DisplayNameSelectionPanel();
-        vb.field_h.replaceContent(ti.field_e, (byte) 57);
+        IntrusiveNodeHashTable.field_h.replaceContent(ti.field_e, (byte) 57);
         if (param0 != 1) {
           wb var2 = (wb) null;
           TextLineMetrics.a((wb) null, -23, -72, 49, -91, 49);

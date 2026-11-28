@@ -105,7 +105,7 @@ abstract class ByteStorage {
             stackIn_6_0 = bf.field_a;
             return stackIn_6_0;
           }
-          var3 = hc.a((byte) -116);
+          var3 = IntrusiveNodeHashTable.a((byte) -116);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {

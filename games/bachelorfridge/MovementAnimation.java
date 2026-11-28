@@ -200,7 +200,7 @@ abstract class MovementAnimation extends AnimationNode {
         int var5;
         var5 = BachelorFridge.field_y;
         var4 = this.field_p.resolveCreature(64, this.field_s.field_h);
-        this.field_s.b(var4, -23990);
+        this.field_s.getCreatureActor(var4, -23990);
         if (param2 != 27230) {
           this.field_n = -76;
         }

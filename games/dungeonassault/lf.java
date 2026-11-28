@@ -137,7 +137,7 @@ final class lf extends kl {
         String var4_ref_StringLifetime1;
         var8 = DungeonAssault.field_K;
         try {
-          var1 = ra.field_c;
+          var1 = IntHashTable.field_c;
           var2 = var1.readUnsignedByte(true);
           if (var2 == 0) {
             if (null == lh.field_p) {

@@ -207,7 +207,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
             if (integerArgument1 != 19012) {
               mixedSupport132State0011 = (MixedSupport132) null;
             }
-            MixedSupport115.integerState0746 = RichTextLayout.integerState0160;
+            ArchiveRequest.integerState0746 = RichTextLayout.integerState0160;
             MixedSupport093.integerState0569 = MixedSupport093.integerState0569 + 1;
             if (MixedSupport147.integerState0933 < 0) {
               integerLocal6 = 0;

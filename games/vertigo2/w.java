@@ -128,7 +128,7 @@ final class w extends TextureOperator {
         }
     }
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;
@@ -138,7 +138,7 @@ final class w extends TextureOperator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 127 % ((param2 + 57) / 50);
-          stackIn_1_0 = om.a(param0, 0, param1, 255);
+          stackIn_1_0 = om.computeCrc32(param0, 0, param1, 255);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -171,7 +171,7 @@ final class w extends TextureOperator {
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
           tj.field_c = false;
-          uk.a(param2, param1, 121);
+          CachedArchiveSource.a(param2, param1, 121);
           var8 = new ei(0);
           while (!var8.a((byte) 70)) {
           }
@@ -213,7 +213,7 @@ final class w extends TextureOperator {
           var5 = 0;
           if (param3 <= 25) {
             var7 = (byte[]) null;
-            w.a(-39, (byte[]) null, -98);
+            w.computeCrc32Prefix(-39, (byte[]) null, -98);
           }
           while (var5 < 28) {
             AgeValidator.field_o[var5] = ap.field_b[var5].a((byte) -123, true);

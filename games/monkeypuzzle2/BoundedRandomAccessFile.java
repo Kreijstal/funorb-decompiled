@@ -130,7 +130,7 @@ final class BoundedRandomAccessFile {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_f.startsWith("win") &&
-              cg.a(param3, (byte) 30)) {
+              IntrusiveNodeHashTable.a(param3, (byte) 30)) {
               return;
             }
             try {

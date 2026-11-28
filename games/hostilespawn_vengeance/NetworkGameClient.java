@@ -82,7 +82,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           la.a(-29828, nl.field_c);
           m.a(param3, param1, gf.field_b, this.field_v, 5000, this.field_q, nl.field_c, 5000, this.field_m, this.field_x, this.field_o, -40, this.field_p, this.field_z);
           hh.a(nl.field_c, this.field_v, gf.field_b, this.field_p, this.field_o, this.field_q, this.field_m, param3, -1);
-          rb.e(-2);
+          CachedArchiveSource.e(-2);
           h.field_b = ti.createMouseWheelInput((byte) -55);
           ea.a(GameAppletShell.field_h, 0);
           PcmResampler.field_i = param6;
@@ -299,7 +299,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = fj.a(jm.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
+            var5_intLifetime1 = fj.a(CursorNodeHashTable.a((byte) 93), this.field_A, vf.l(-1), q.c(-1), SecondaryNodeDequeIterator.a(param1 - 125), (byte) -8, SpriteGeometry.d(param1 ^ -750938500));
             if (var5_intLifetime1 != -1) {
               gm.a(26991, km.field_x, ea.field_a, var5_intLifetime1);
               km.field_x = null;
@@ -455,7 +455,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 } else {
                   if (var3 != 5) {
                     if (var3 == 6) {
-                      rg.c(1);
+                      IntHashTable.c(1);
                     } else {
                       if (var3 == 7) {
                         this.readSessionCookieUpdate(-1431);

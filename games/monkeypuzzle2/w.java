@@ -79,7 +79,7 @@ final class w {
             for (var11 = param3; param2 > var11; var11++) {
               var12 = hl.field_f[var11];
               if (param4) {
-                stackIn_26_0 = gi.field_e[var12];
+                stackIn_26_0 = WhirlpoolHasher.field_e[var12];
               } else {
                 stackIn_26_0 = AccountServiceResult.field_c[var12];
               }
@@ -123,7 +123,7 @@ final class w {
         }
     }
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

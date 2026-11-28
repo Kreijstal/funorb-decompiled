@@ -2853,27 +2853,27 @@ final class MenuScreen {
                 (decompiledFrameRemainder1)) {
                 boolean decompiledFrameRemainder0 = true;
                 if (this.field_a.field_g == 2) {
-                  this.field_a.a(mj.field_k, -1);
+                  this.field_a.a(WhirlpoolHasher.field_k, -1);
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
                   if (this.field_a.field_g == -1) {
                     if (99 != e.field_f) {
-                      this.field_a.a(mj.field_k, -1);
+                      this.field_a.a(WhirlpoolHasher.field_k, -1);
                       if (var4 != 0) {
                         this.field_a.a(2, -1);
-                        mj.field_k = this.field_a.field_g;
+                        WhirlpoolHasher.field_k = this.field_a.field_g;
                         this.field_a.a(2, -1);
                       }
                     } else {
                       this.field_a.a(2, -1);
                       if (var4 != 0) {
-                        mj.field_k = this.field_a.field_g;
+                        WhirlpoolHasher.field_k = this.field_a.field_g;
                         this.field_a.a(2, -1);
                       }
                     }
                   } else {
-                    mj.field_k = this.field_a.field_g;
+                    WhirlpoolHasher.field_k = this.field_a.field_g;
                     this.field_a.a(2, -1);
                   }
                 }

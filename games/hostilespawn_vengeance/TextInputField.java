@@ -109,7 +109,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
             return null;
           }
           if (this.field_i != null) {
-            KeyboardInput.a(-128, rb.field_m, j.field_c - (this.field_Z - this.field_s));
+            KeyboardInput.a(-128, CachedArchiveSource.field_m, j.field_c - (this.field_Z - this.field_s));
             return this.field_i;
           }
           return null;
@@ -118,7 +118,7 @@ final class TextInputField extends EditableTextField implements FieldValidatorPr
           return null;
         }
         if (this.field_i != null) {
-          KeyboardInput.a(-128, rb.field_m, j.field_c - (this.field_Z - this.field_s));
+          KeyboardInput.a(-128, CachedArchiveSource.field_m, j.field_c - (this.field_Z - this.field_s));
           return this.field_i;
         }
         return null;

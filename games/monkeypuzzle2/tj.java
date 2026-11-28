@@ -83,7 +83,7 @@ final class tj {
         DiskCacheWorker.field_c = null;
         re.field_a = null;
         wi.field_b = null;
-        wd.field_g = false;
+        ArchiveIndex.field_g = false;
         if (param0 >= -2) {
           ResourceArchive var2 = (ResourceArchive) null;
           tj.a(-36, (ResourceArchive) null, -94, (byte) 124);

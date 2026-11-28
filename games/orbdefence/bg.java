@@ -27,7 +27,7 @@ final class bg {
         try {
           var3 = -9 / ((-1 - param0) / 56);
           var2 = new RgbSprite[9];
-          var2[4] = af.a(64, (byte) -51, param1);
+          var2[4] = IntHashTable.a(64, (byte) -51, param1);
           stackIn_1_0 = var2;
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MusicTrack extends IntrusiveNode {
-    ha field_j;
+    IntrusiveNodeHashTable field_j;
     byte[] field_i;
 
     final void releasePatchUsage() {
@@ -37,7 +37,7 @@ final class MusicTrack extends IntrusiveNode {
         if (this.field_j != null) {
           return;
         }
-        this.field_j = new ha(16);
+        this.field_j = new IntrusiveNodeHashTable(16);
         var20 = new int[16];
         var17 = var20;
         var1 = var17;
@@ -94,10 +94,10 @@ final class MusicTrack extends IntrusiveNode {
               var12Lifetime1 = var8 >> 16 & 127;
               if (var12Lifetime1 > 0) {
                 var13 = var18[var10Lifetime2];
-                var14 = (MidiNoteMask) (this.field_j.a((byte) 92, (long)var13));
+                var14 = (MidiNoteMask) (this.field_j.findByKey((byte) 92, (long)var13));
                 if (var14 == null) {
                   var14 = new MidiNoteMask(new byte[128]);
-                  this.field_j.a(-104, var14, (long)var13);
+                  this.field_j.put(-104, var14, (long)var13);
                 }
                 var14.field_o[var11Lifetime2] = (byte) 1;
               }

@@ -31,7 +31,7 @@ final class tl {
               return;
             }
             e.field_c = new CipherPacketBuffer(param2);
-            vh.field_a = new CipherPacketBuffer(param13);
+            CursorNodeHashTable.field_a = new CipherPacketBuffer(param13);
             ProxyAuthenticationRequiredException.field_b = param7;
             RichTextWidget.field_W = param8;
             d.field_d = param5;

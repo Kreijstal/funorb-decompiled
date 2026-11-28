@@ -281,11 +281,11 @@ final class dp extends TextureOperator {
                 UiPanel.field_eb[var5] = false;
                 var5++;
               }
-              fh.field_w = bd.field_f;
+              fh.field_w = WhirlpoolHasher.field_f;
             } else {
-              while (bd.field_f != fh.field_w) {
-                var2 = bq.field_D[bd.field_f];
-                bd.field_f = 127 & bd.field_f + 1;
+              while (WhirlpoolHasher.field_f != fh.field_w) {
+                var2 = bq.field_D[WhirlpoolHasher.field_f];
+                WhirlpoolHasher.field_f = 127 & WhirlpoolHasher.field_f + 1;
                 if (var2 >= 0) {
                   UiPanel.field_eb[var2] = true;
                   continue;

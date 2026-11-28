@@ -753,7 +753,7 @@ final class vl {
             param1.field_nb[param1.field_qb].d((byte) 37);
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_e), var9, 406 - this.field_f, 16777215, -1);
             SoftwareRasterizer.setClip(var9, 0, param1.field_nb[param1.field_qb].field_t * 3 + var9, 640);
-            tg.field_e.drawGrayModulated(var10, 416 - this.field_f, 16711680);
+            WhirlpoolHasher.field_e.drawGrayModulated(var10, 416 - this.field_f, 16711680);
             SoftwareRasterizer.resetClip();
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9 + 1, -this.field_f + 426, 0, -1);
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9 - 1, 416 + (-this.field_f + 10), 0, -1);
@@ -762,7 +762,7 @@ final class vl {
             AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_t), var9, 10 + (416 - this.field_f), 16711680, -1);
             var11 = 65793 * (int)(Math.sin(mm.field_f) * 120.0) + 7895160;
             SoftwareRasterizer.setClip(var9, 0, param1.field_nb[param1.field_qb].field_w * 3 + var9, 640);
-            tg.field_e.drawGrayModulated(var10, 432 - this.field_f, 255);
+            WhirlpoolHasher.field_e.drawGrayModulated(var10, 432 - this.field_f, 255);
             if (param1.field_nb[param1.field_qb].field_w != param1.field_nb[param1.field_qb].field_s) {
               SoftwareRasterizer.fillRectangleAlpha(var9, 432 - this.field_f, param1.field_nb[param1.field_qb].field_s * 3, 9, var11, 192);
               SoftwareRasterizer.fillRectangleAlpha(3 * param1.field_nb[param1.field_qb].field_s + var9, 432 - this.field_f, 3 * (-param1.field_nb[param1.field_qb].field_s + param1.field_nb[param1.field_qb].field_w), 9, var11 & 16711680, 192);
@@ -781,7 +781,7 @@ final class vl {
               AccountRequestState.field_f.drawString(Integer.toString(param1.field_nb[param1.field_qb].field_s), var9, 432 - (this.field_f - 10), 8421631, -1);
             }
             SoftwareRasterizer.setClip(var9, 0, param1.field_nb[param1.field_qb].field_u * 3 + var9, 640);
-            tg.field_e.drawGrayModulated(var10, 448 - this.field_f, 16776960);
+            WhirlpoolHasher.field_e.drawGrayModulated(var10, 448 - this.field_f, 16776960);
             if (param1.field_nb[param1.field_qb].field_w != param1.field_nb[param1.field_qb].field_s) {
               SoftwareRasterizer.fillRectangleAlpha(var9, 448 - this.field_f, param1.field_nb[param1.field_qb].field_v * 3, 9, var11, 192);
               SoftwareRasterizer.fillRectangleAlpha(param1.field_nb[param1.field_qb].field_v * 3 + var9, -this.field_f + 448, (param1.field_nb[param1.field_qb].field_u - param1.field_nb[param1.field_qb].field_v) * 3, 9, 16711680 & var11, 192);
@@ -797,7 +797,7 @@ final class vl {
               AccountRequestState.field_f.drawString(param1.field_nb[param1.field_qb].field_x + "/" + param1.field_nb[param1.field_qb].field_v, var9, 10 + (448 - this.field_f), var11, -1);
             }
             SoftwareRasterizer.setClip(var9, 0, 3 * param1.field_nb[param1.field_qb].field_B + var9, 640);
-            tg.field_e.drawGrayModulated(var10, 464 - this.field_f, 16777215);
+            WhirlpoolHasher.field_e.drawGrayModulated(var10, 464 - this.field_f, 16777215);
             SoftwareRasterizer.resetClip();
             AccountRequestState.field_f.drawString(param1.field_nb[param1.field_qb].field_B + "%", 1 + var9, 10 + (-this.field_f + 464), 0, -1);
             AccountRequestState.field_f.drawString(param1.field_nb[param1.field_qb].field_B + "%", var9 - 1, 10 + (464 - this.field_f), 0, -1);

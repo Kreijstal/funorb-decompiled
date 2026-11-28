@@ -259,7 +259,7 @@ final class aa extends UiPanel {
                 null != gd.field_j) {
                 var6 = 1;
               }
-              if (ab.a(0, var6) == 2) {
+              if (ArchiveProvider.a(0, var6) == 2) {
                 SecondaryNodeDequeIterator.a(var6, 1, param3, (byte) 119);
               }
               var8 = (String) null;

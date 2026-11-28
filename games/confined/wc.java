@@ -210,7 +210,7 @@ final class wc extends id {
           this.field_bc = new double[3 * var7_int];
           this.field_ic = new ProjectileRay[var7_int];
           for (var8_int = 0; var8_int < var7_int; var8_int++) {
-            this.field_ic[var8_int] = new ProjectileRay((TunnelEntity) (this), we.field_b, 117 * var8_int);
+            this.field_ic[var8_int] = new ProjectileRay((TunnelEntity) (this), ArchiveIndex.field_b, 117 * var8_int);
             this.field_bc[2 + 3 * var8_int] = -1.0;
           }
           this.g(-122, 0);

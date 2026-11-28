@@ -25,7 +25,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, SpriteState.field_o, ak.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, SpriteState.field_o, ArchiveIndex.field_h, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_w = new IntrusiveDeque();
     }
 

@@ -144,7 +144,7 @@ class RichTextWidget extends InteractiveWidget {
           var7 = var9.getTextOriginX((UiWidget) (this), param3, 0);
           var8 = var9.getTextOriginY(param0, 2, (UiWidget) (this));
           do {
-            tj.a(2 + var6.field_n, 1, -2 + var6.field_r + var7, var8 + (var6.field_m - 2), var6.field_w + 2);
+            CachedArchiveSource.a(2 + var6.field_n, 1, -2 + var6.field_r + var7, var8 + (var6.field_m - 2), var6.field_w + 2);
             var6 = var6.field_s;
           } while (var6 != null);
         }
@@ -293,10 +293,10 @@ class RichTextWidget extends InteractiveWidget {
                 stackIn_17_0 = jc.field_d.length;
               }
               var7 = stackIn_17_0;
-              if (tk.field_e.length <= tf.field_d.length) {
+              if (ArchiveProvider.field_e.length <= tf.field_d.length) {
                 stackIn_20_0 = tf.field_d.length;
               } else {
-                stackIn_20_0 = tk.field_e.length;
+                stackIn_20_0 = ArchiveProvider.field_e.length;
               }
               var8 = stackIn_20_0;
               if (var3 >= 6 &&

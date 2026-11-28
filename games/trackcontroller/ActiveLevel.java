@@ -51,7 +51,7 @@ final class ActiveLevel extends LevelGrid {
           return;
         }
         th.field_l = th.field_l | var4;
-        oe.field_e = oe.field_e | var4;
+        IntHashTable.field_e = IntHashTable.field_e | var4;
         this.field_s = this.field_s | var4;
         ka.field_d.addLast((byte) -123, new cf(param1, param0, this.field_R, this.field_bb, this.field_cb, this.field_E));
     }
@@ -611,7 +611,7 @@ final class ActiveLevel extends LevelGrid {
         }
         if (!ProgressMessageDialog.s(24)) {
           this.g(18);
-          if (oe.field_e != 0) {
+          if (IntHashTable.field_e != 0) {
             sc.field_g = 16;
           } else {
             if (0 != this.score) {
@@ -621,7 +621,7 @@ final class ActiveLevel extends LevelGrid {
             }
           }
         } else {
-          if ((this.score | oe.field_e) == 0) {
+          if ((this.score | IntHashTable.field_e) == 0) {
             sc.field_g = 0;
           } else {
             sc.field_g = 15;

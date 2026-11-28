@@ -49,7 +49,7 @@ final class hn extends kl {
           }
           ie.field_l.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          ti.c(true);
+          CachedArchiveSource.c(true);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hn.C(" + param0 + ')');
         }

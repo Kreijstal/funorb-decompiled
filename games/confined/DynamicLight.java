@@ -61,9 +61,9 @@ final class DynamicLight extends IntrusiveNode {
               } else {
                 PacketBuffer.field_o = ModalDialogHost.a(12831, param4, param2, false);
               }
-              vh.field_a.position = 0;
-              vh.field_a.writeByte(93, 14);
-              vh.field_a.writeByte(90, PacketBuffer.field_o.b((byte) -42).field_c);
+              CursorNodeHashTable.field_a.position = 0;
+              CursorNodeHashTable.field_a.writeByte(93, 14);
+              CursorNodeHashTable.field_a.writeByte(90, PacketBuffer.field_o.b((byte) -42).field_c);
               tb.a(-1, 111);
               lk.field_d = ModalDialog.field_U;
             }
@@ -148,7 +148,7 @@ final class DynamicLight extends IntrusiveNode {
               lk.field_d = wd.field_f;
               if (PacketBuffer.field_o.b((byte) -113) != IntrusiveNodeHashTable.field_a) {
                 if (PacketBuffer.field_o.b((byte) 126) == DefaultTextWidgetRenderer.field_e) {
-                  tj.field_n.a(ii.b(false), (byte) 49);
+                  CachedArchiveSource.field_n.a(ii.b(false), (byte) 49);
                 }
               } else {
                 RegistrationAgreementPane.field_T.a(ii.b(false), (byte) 49);
@@ -176,7 +176,7 @@ final class DynamicLight extends IntrusiveNode {
               if (sg.field_x > 0) {
                 d.field_d = true;
               }
-              vh.field_a.setCipherSeed(ha.field_c, -55);
+              CursorNodeHashTable.field_a.setCipherSeed(ha.field_c, -55);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 ha.field_c[var8Lifetime1] = ha.field_c[var8Lifetime1] + 50;
               }

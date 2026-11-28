@@ -79,7 +79,7 @@ final class MidiNoteMask extends IntrusiveNode {
           var14_intLifetime1 = var14_intLifetime1 + (int)((double)(-320 + j.field_c) * 0.5);
           var15 = (int)(((double)param6 + param8) * 24.0 - 240.0);
           uj.field_p.field_e = (9 * uj.field_p.field_e + var14_intLifetime1) / 10;
-          var15 = var15 + (int)(0.5 * (double)(rb.field_m - 240));
+          var15 = var15 + (int)(0.5 * (double)(CachedArchiveSource.field_m - 240));
           uj.field_p.field_g = (var15 + uj.field_p.field_g * 9) / 10;
           if (0 < tb.field_N) {
             tb.field_N = tb.field_N - 1;
@@ -87,7 +87,7 @@ final class MidiNoteMask extends IntrusiveNode {
             uj.field_p.field_g = uj.field_p.field_g + (int)(8.0 * (Math.random() - 0.5));
           }
           if (FullscreenNoticeType.field_c == 0) {
-            ii.field_d.setCoordinates((j.field_c + uj.field_p.field_e) / 24, 8360, (uj.field_p.field_g + rb.field_m) / 24);
+            ii.field_d.setCoordinates((j.field_c + uj.field_p.field_e) / 24, 8360, (uj.field_p.field_g + CachedArchiveSource.field_m) / 24);
           }
           var16 = param6 - 25;
           var17Lifetime1 = 25 + param6;

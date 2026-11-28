@@ -24,9 +24,9 @@ final class rj extends kc {
     final uj a(boolean param0) {
         if (!param0) {
           rj.clearStaticReferences((byte) -81);
-          return wa.field_g;
+          return WhirlpoolHasher.field_g;
         }
-        return wa.field_g;
+        return WhirlpoolHasher.field_g;
     }
 
     rj(String param0, String param1) {

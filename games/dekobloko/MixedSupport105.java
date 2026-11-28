@@ -52,9 +52,9 @@ final class MixedSupport105 implements WidgetRenderer {
           gameDomainSupport002Local5.integerState0178 = 372;
           renderingSupport007Local7.performAction0852(gameDomainSupport002Local5, 122);
         } else {
-          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 127);
-          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
-          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
+          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 127);
+          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 120);
+          renderingSupport007Local6.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 117);
           gameDomainSupport002Local1 = renderingSupport007Local6.gameDomainSupport002ArrayState0001[0];
           GameDomainSupport002 gameDomainSupport002Local8 = gameDomainSupport002Local1;
           gameDomainSupport002Local2 = renderingSupport007Local6.gameDomainSupport002ArrayState0001[1];

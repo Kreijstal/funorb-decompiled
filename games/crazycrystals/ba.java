@@ -11,7 +11,7 @@ final class ba extends ScoreModifier {
 
     final int countPlayerApplications(int param0, byte param1) {
         int var3 = 75 / ((param1 - 55) / 50);
-        return (1 << param0 & qg.field_q) != 0 ? 1 : 0;
+        return (1 << param0 & ArchiveIndex.field_q) != 0 ? 1 : 0;
     }
 
     final static void b(byte param0) {

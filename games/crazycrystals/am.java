@@ -154,11 +154,11 @@ final class am {
         var8 = CrazyCrystals.field_B;
         try {
           ge.field_d = ArchiveRequest.a("menuback", param0, 10, "");
-          ee.field_m = ArchiveRequest.a("menulogo", param0, 10, "");
-          me.field_b = ee.field_m.field_n / 2 - ee.field_m.field_v;
-          kf.field_c = ee.field_m.field_n / 2 - ee.field_m.field_v;
-          var3_int = -30 + ee.field_m.field_o;
-          var4 = ee.field_m.field_o;
+          CachedArchiveSource.field_m = ArchiveRequest.a("menulogo", param0, 10, "");
+          me.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
+          kf.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
+          var3_int = -30 + CachedArchiveSource.field_m.field_o;
+          var4 = CachedArchiveSource.field_m.field_o;
           if (ul.field_g != 0) {
             if (o.field_h.equals("top")) {
               var3_int = 0;
@@ -170,26 +170,26 @@ final class am {
             }
           }
           for (var5_int = var3_int; var5_int < var4; var5_int++) {
-            if (ee.field_m.field_t <= var5_int &&
-              ee.field_m.field_u + ee.field_m.field_t > var5_int) {
-              var6 = ee.field_m.field_l * (-ee.field_m.field_t + var5_int);
+            if (CachedArchiveSource.field_m.field_t <= var5_int &&
+              CachedArchiveSource.field_m.field_u + CachedArchiveSource.field_m.field_t > var5_int) {
+              var6 = CachedArchiveSource.field_m.field_l * (-CachedArchiveSource.field_m.field_t + var5_int);
               for (var7 = 0; kf.field_c > var7; var7++) {
-                if (ee.field_m.field_w[var7 + var6] == 0) {
+                if (CachedArchiveSource.field_m.field_w[var7 + var6] == 0) {
                   continue;
                 }
                 kf.field_c = var7;
                 break;
               }
-              for (var7 = -1 + ee.field_m.field_l; var7 > me.field_b; var7--) {
-                if (0 != ee.field_m.field_w[var7 + var6]) {
+              for (var7 = -1 + CachedArchiveSource.field_m.field_l; var7 > me.field_b; var7--) {
+                if (0 != CachedArchiveSource.field_m.field_w[var7 + var6]) {
                   me.field_b = var7;
                   break;
                 }
               }
             }
           }
-          kf.field_c = kf.field_c + ee.field_m.field_v;
-          me.field_b = me.field_b + ee.field_m.field_v;
+          kf.field_c = kf.field_c + CachedArchiveSource.field_m.field_v;
+          me.field_b = me.field_b + CachedArchiveSource.field_m.field_v;
           var5 = new PacketBuffer(param1.getFile(0, 0, 0));
           mi.field_A = new int[480];
           var6 = 0;
@@ -248,7 +248,7 @@ final class am {
         try {
           lc.field_a = param3 * sm.d((byte) -104) / 1000;
           nl.a(param2, 640);
-          lk.a(param2, (byte) 65);
+          ArchiveProvider.a(param2, (byte) 65);
           de.a((byte) -67, param2);
           fh.a(true);
           on.a(-85);

@@ -232,18 +232,18 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != 42) {
             field_y = -80;
           }
-          if (of.field_d == db.field_a) {
+          if (of.field_d == IntHashTable.field_a) {
             stackIn_4_0 = null;
             return (AccountServiceResult) (stackIn_4_0);
           }
-          if (db.field_a == AchievementNotice.field_l &&
+          if (IntHashTable.field_a == AchievementNotice.field_l &&
             param1.equals(RichTextLayout.field_g)) {
-            db.field_a = RichTextLayout.field_n;
+            IntHashTable.field_a = RichTextLayout.field_n;
             stackIn_11_0 = de.field_a;
             return stackIn_11_0;
           }
           RichTextLayout.field_g = param1;
-          db.field_a = of.field_d;
+          IntHashTable.field_a = of.field_d;
           de.field_a = null;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);

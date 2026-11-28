@@ -250,7 +250,7 @@ final class ra {
           if (param4 == 3 &&
             param2) {
             if (ub.field_i) {
-              SoftwareRasterizer.intersectClip(0, 0, 640, 480 - td.field_n);
+              SoftwareRasterizer.intersectClip(0, 0, 640, 480 - WhirlpoolHasher.field_n);
             }
             SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 25, this.field_a * 64, 14022908, 10533565);
             SoftwareRasterizer.fillRectangleVerticalGradient(615, 0, 25, 64 * this.field_a, 14022908, 10533565);
@@ -750,11 +750,11 @@ final class ra {
           }
           if (param4 == 6 &&
             ub.field_i) {
-            var18Lifetime1 = td.field_n >> 4;
-            if (0 < td.field_n - (var18Lifetime1 << 4)) {
+            var18Lifetime1 = WhirlpoolHasher.field_n >> 4;
+            if (0 < WhirlpoolHasher.field_n - (var18Lifetime1 << 4)) {
               var18Lifetime1++;
             }
-            var19Lifetime1 = 480 + (-td.field_n - 16);
+            var19Lifetime1 = 480 + (-WhirlpoolHasher.field_n - 16);
             StandardContentDialog.field_qb.fullWidth = SoftwareRasterizer.width;
             StandardContentDialog.field_qb.storedWidth = StandardContentDialog.field_qb.fullWidth;
             StandardContentDialog.field_qb.fullHeight = SoftwareRasterizer.height;

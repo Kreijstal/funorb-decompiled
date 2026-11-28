@@ -37,7 +37,7 @@ final class CachedArchiveSource extends ArchiveSource {
         return var3.getProgressPercent((byte) 43);
     }
 
-    final void a(byte param0) {
+    final void pollGroupPrefetches(byte param0) {
         AsyncRequest discarded$0 = null;
         AsyncRequest discarded$1 = null;
         IntrusiveNode var2;
@@ -48,9 +48,9 @@ final class CachedArchiveSource extends ArchiveSource {
           return;
         }
         if (param0 != -41) {
-          this.b(true);
+          this.pollBackgroundRequests(true);
         }
-        if (this.a(9) == null) {
+        if (this.loadIndex(9) == null) {
           return;
         }
         var2 = this.field_s.first(param0 + 43);
@@ -62,10 +62,10 @@ final class CachedArchiveSource extends ArchiveSource {
                 var2.unlink(-33);
               } else {
                 if (this.field_d[var3] == 0) {
-                  discarded$0 = this.a(1, (byte) -128, var3);
+                  discarded$0 = this.loadGroupRequest(1, (byte) -128, var3);
                 }
                 if (this.field_d[var3] == -1) {
-                  discarded$1 = this.a(2, (byte) -8, var3);
+                  discarded$1 = this.loadGroupRequest(2, (byte) -8, var3);
                 }
                 if (this.field_d[var3] == 1) {
                   var2.unlink(-108);
@@ -81,7 +81,7 @@ final class CachedArchiveSource extends ArchiveSource {
         }
     }
 
-    final void b(int param0) {
+    final void prefetchAllGroups(int param0) {
         if (null == this.field_w) {
           return;
         }
@@ -104,8 +104,8 @@ final class CachedArchiveSource extends ArchiveSource {
         return (java.applet.Applet) ((Object) f.field_c);
     }
 
-    final byte[] a(int param0, int param1) {
-        AsyncRequest var3 = this.a(0, (byte) 98, param1);
+    final byte[] takeGroupData(int param0, int param1) {
+        AsyncRequest var3 = this.loadGroupRequest(0, (byte) 98, param1);
         if (var3 == null) {
           return null;
         }
@@ -126,7 +126,7 @@ final class CachedArchiveSource extends ArchiveSource {
         field_f = null;
     }
 
-    final ArchiveIndex a(int param0) {
+    final ArchiveIndex loadIndex(int param0) {
         RuntimeException decompiledCaughtException = null;
         byte[] var2 = null;
         RuntimeException var3 = null;
@@ -197,13 +197,13 @@ final class CachedArchiveSource extends ArchiveSource {
           this.field_d = new byte[this.field_e.field_n];
         }
         if (param0 != 9) {
-          this.b(true);
+          this.pollBackgroundRequests(true);
         }
         this.field_t = null;
         return this.field_e;
     }
 
-    private final AsyncRequest a(int param0, byte param1, int param2) {
+    private final AsyncRequest loadGroupRequest(int param0, byte param1, int param2) {
         Object stackIn_60_0 = null;
         byte stackIn_92_0 = 0;
         int stackIn_92_1 = 0;
@@ -385,7 +385,7 @@ final class CachedArchiveSource extends ArchiveSource {
         return (AsyncRequest) (var4);
     }
 
-    final void b(boolean param0) {
+    final void pollBackgroundRequests(boolean param0) {
         AsyncRequest discarded$1 = null;
         AsyncRequest discarded$0 = null;
         AsyncRequest discarded$3 = null;
@@ -407,7 +407,7 @@ final class CachedArchiveSource extends ArchiveSource {
         boolean decompiledFrameRemainder3 = true;
         var5 = TrackController.field_F ? 1 : 0;
         if (null != this.field_r) {
-          if (this.a(9) == null) {
+          if (this.loadIndex(9) == null) {
             return;
           }
           if (this.field_j) {
@@ -416,7 +416,7 @@ final class CachedArchiveSource extends ArchiveSource {
             while (var3 != null) {
               var4 = (int)var3.key;
               if (0 == this.field_d[var4]) {
-                discarded$1 = this.a(1, (byte) 90, var4);
+                discarded$1 = this.loadGroupRequest(1, (byte) 90, var4);
               }
               if (this.field_d[var4] != 0) {
                 var3.unlink(-47);
@@ -432,7 +432,7 @@ final class CachedArchiveSource extends ArchiveSource {
               }
               if (this.field_i.field_a < 250) {
                 if (this.field_d[this.field_k] == 0) {
-                  discarded$0 = this.a(1, (byte) 2, this.field_k);
+                  discarded$0 = this.loadGroupRequest(1, (byte) 2, this.field_k);
                 }
                 if (this.field_d[this.field_k] == 0) {
                   var7 = new IntrusiveNode();
@@ -459,7 +459,7 @@ final class CachedArchiveSource extends ArchiveSource {
               while (var3Lifetime1 != null) {
                 var4Lifetime1 = (int)var3Lifetime1.key;
                 if (this.field_d[var4Lifetime1] != 1) {
-                  discarded$3 = this.a(2, (byte) 104, var4Lifetime1);
+                  discarded$3 = this.loadGroupRequest(2, (byte) 104, var4Lifetime1);
                 }
                 if (this.field_d[var4Lifetime1] != 1) {
                   var2_intLifetime1 = 0;
@@ -475,7 +475,7 @@ final class CachedArchiveSource extends ArchiveSource {
                 }
                 if (!this.field_g.isPrefetchQueueFull(-28419)) {
                   if (this.field_d[this.field_k] != 1) {
-                    discarded$2 = this.a(2, (byte) -120, this.field_k);
+                    discarded$2 = this.loadGroupRequest(2, (byte) -120, this.field_k);
                   }
                   if (this.field_d[this.field_k] != 1) {
                     var6 = new IntrusiveNode();

@@ -105,7 +105,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ResourceArchive.field_k = ValidationStatusIcon.field_P;
             }
             if (ResourceArchive.field_k == ValidationStatusIcon.field_P &&
-              gi.a(1, true)) {
+              ArchiveProvider.a(1, true)) {
               var6_int = AccountRequestState.field_a.readUnsignedByte(false);
               if (var6_int == 0) {
                 ResourceArchive.field_k = ef.field_h;
@@ -117,7 +117,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               AccountRequestState.field_a.position = 0;
             }
             if (ef.field_h == ResourceArchive.field_k &&
-              gi.a(8, true)) {
+              ArchiveProvider.a(8, true)) {
               ug.field_a = AccountRequestState.field_a.readLong(-71);
               AccountRequestState.field_a.position = 0;
               wd.a(param2, -120, cf.field_c, param4, param0);
@@ -125,7 +125,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             }
             boolean decompiledFrameRemainder0 = true;
             if (ArchiveRequest.field_w == ResourceArchive.field_k &&
-              gi.a(1, true)) {
+              ArchiveProvider.a(1, true)) {
               var6_intLifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
               be.field_a = var6_intLifetime1;
               AccountRequestState.field_a.position = 0;
@@ -173,9 +173,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 AccountRequestState.field_a.readUnsignedByte(false);
                 AccountRequestState.field_a.readInt((byte) 123);
                 ge.field_g = AccountRequestState.field_a.readUnsignedShort((byte) -117);
-                gi.field_c = new byte[ge.field_g];
+                ArchiveProvider.field_c = new byte[ge.field_g];
                 for (var8 = 0; ge.field_g > var8; var8++) {
-                  gi.field_c[var8] = AccountRequestState.field_a.readByte(-127);
+                  ArchiveProvider.field_c[var8] = AccountRequestState.field_a.readByte(-127);
                 }
               }
               b.field_e = AccountRequestState.field_a.readString(0);
@@ -183,7 +183,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
               ma.field_a = uk.a(92, var12);
               nb.field_h = AccountRequestState.field_a.readUnsignedByte(false);
               ResourceArchive.field_k = fh.field_b;
-              if (cf.field_c.a(true) == wa.field_g) {
+              if (cf.field_c.a(true) == WhirlpoolHasher.field_g) {
                 LabeledWidgetContainer.field_F.a(true, BoundedRandomAccessFile.getApplet((byte) -111));
               } else {
                 if (cf.field_c.a(true) == AccountServiceResult.field_i) {
@@ -371,7 +371,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           aj.field_q = param7;
           t.field_d = param0;
           kh.field_d = param5;
-          wa.field_m = param4;
+          WhirlpoolHasher.field_m = param4;
           pb.field_g = param3;
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "rb.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');

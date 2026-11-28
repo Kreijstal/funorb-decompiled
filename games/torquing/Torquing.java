@@ -193,7 +193,7 @@ public final class Torquing extends NetworkGameClient {
           DisplayNameSelectionPanel.clearStaticReferences(2147483647);
           a.clearStaticReferences(param0 ^ 4);
           tl.resetStaticState((byte) -110);
-          eb.clearStaticReferences((byte) -31);
+          IntrusiveNodeHashTable.clearStaticReferences((byte) -31);
           jl.clearStaticReferences(2);
           ap.clearStaticReferences();
           pa.clearStaticReferences((byte) -126);
@@ -244,7 +244,7 @@ public final class Torquing extends NetworkGameClient {
           uk.clearStaticReferences(0);
           DelegatingCanvas.a(-137);
           cn.resetStaticState(-1581);
-          vb.a(param0 ^ 41);
+          IntHashTable.a(param0 ^ 41);
           ByteStorage.clearStaticReferences(param0 - 110);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.a((byte) 44);
@@ -788,15 +788,15 @@ public final class Torquing extends NetworkGameClient {
               cf.a(6639);
               return false;
             }
-            if (vb.field_c[3] == null) {
-              vb.field_c[3] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_block").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[25] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_can").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[26] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_grave").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[27] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_roundtree").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[28] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_squaretree").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[29] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_statue").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[30] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_cone").createModel(80, 1365, -1, -12, 12));
-              vb.field_c[31] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_lights_tall_nopost").createModel(80, 1365, -1, -12, 12));
+            if (IntHashTable.field_c[3] == null) {
+              IntHashTable.field_c[3] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_block").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[25] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_can").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[26] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_grave").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[27] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_roundtree").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[28] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_squaretree").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[29] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_statue").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[30] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_cone").createModel(80, 1365, -1, -12, 12));
+              IntHashTable.field_c[31] = (LitModelMesh) (MeshGeometry.load(rl.field_a, "", "obstacles/bb_lights_tall_nopost").createModel(80, 1365, -1, -12, 12));
               ka.field_n[31][0] = 0;
               ka.field_n[31][4] = 0;
               ka.field_n[31][1] = 16;
@@ -1947,7 +1947,7 @@ public final class Torquing extends NetworkGameClient {
                   if (on.b(160)) {
                     mf.a(true);
                   } else {
-                    eb.a(-124);
+                    IntrusiveNodeHashTable.a(-124);
                   }
                   SectorCacheStore.field_e = SectorCacheStore.field_e | 1073741824;
                 }

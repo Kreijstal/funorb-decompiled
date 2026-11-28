@@ -235,7 +235,7 @@ final class MixedSupport020 extends HashNode {
                   if (!sceneWidgetPart012Local26.booleanState0187) {
                     sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598 = DefaultTextWidgetRenderer.stringState0003;
                   } else {
-                    sceneWidgetPart012Local26.sceneWidgetState0122.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(91, ResourceSupport001.stringState0010, new String[]{stringLocal34});
+                    sceneWidgetPart012Local26.sceneWidgetState0122.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(91, ArchiveIndex.stringState0010, new String[]{stringLocal34});
                     sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598 = MixedSupport127.stringState0553;
                     sceneWidgetPart012Local26.sceneWidgetState0120.stringState0598 = FullscreenCanvas.stringState0455;
                   }
@@ -661,7 +661,7 @@ final class MixedSupport020 extends HashNode {
             SoftwareFramebuffer.integerArrayState0259 = mixedSupport056Argument1.integerArrayState0065;
             LoginPanel.stringState0226 = mixedSupport056Argument1.stringState0238;
             IterableNodeCollection.integerState0802 = mixedSupport056Argument1.integerState0290;
-            MixedSupport086.longState0032 = mixedSupport056Argument1.longState0021;
+            IntrusiveNodeHashTable.longState0032 = mixedSupport056Argument1.longState0021;
           }
           MixedSupport107.performAction1406(mixedSupport056Argument1, -3);
           return;

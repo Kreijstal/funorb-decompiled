@@ -1,0 +1,322 @@
+/*
+ * Decompiled by CFR-JS 0.4.0.
+ */
+final class WhirlpoolHasher {
+    private int field_a;
+    private long[] field_e;
+    static uj field_g;
+    static int field_m;
+    private byte[] field_n;
+    static RgbSprite[] field_k;
+    static String field_p;
+    private long[] field_i;
+    private long[] field_j;
+    private int field_o;
+    static float field_l;
+    static String field_q;
+    private long[] field_b;
+    private byte[] field_c;
+    static String[] field_f;
+    static String field_d;
+    private long[] field_h;
+
+    final void reset(int param0) {
+        int var2 = 0;
+        int var3 = fleas.field_A ? 1 : 0;
+        int var2Lifetime1;
+        for (var2 = 0; var2 < 32; var2++) {
+          this.field_n[var2] = (byte) 0;
+        }
+        this.field_a = 0;
+        this.field_o = 0;
+        this.field_c[0] = (byte) 0;
+        var2Lifetime1 = 0;
+        if (param0 > -91) {
+          WhirlpoolHasher.clearStaticReferences(89);
+        }
+        while (var2Lifetime1 < 8) {
+          this.field_j[var2Lifetime1] = 0L;
+          var2Lifetime1++;
+        }
+    }
+
+    final static String a(boolean param0) {
+        int var1 = ProxyAuthenticationRequiredException.field_b;
+        if (var1 < 0) {
+          var1 = 0;
+        }
+        var1 = var1 / 50;
+        if (param0) {
+          WhirlpoolHasher.a(false, false, -70);
+        }
+        String var2 = 0 == (1 & PacketBuffer.field_j * 2 / 50) ? ":" : "<col=<%0>>:</col>";
+        String var3 = var2;
+        var3 = var2;
+        var3 = Integer.toString(var1 % 60);
+        if (1 == var3.length()) {
+          var3 = 0 + var3;
+        }
+        return var1 / 60 + var2 + var3;
+    }
+
+    final void updateBits(byte param0, long param1, byte[] param2) {
+        RuntimeException stackIn_28_0 = null;
+        StringBuilder stackIn_28_1 = null;
+        String stackIn_29_2 = null;
+        RuntimeException decompiledCaughtException = null;
+        int var5_int = 0;
+        RuntimeException var5 = null;
+        int var6 = 0;
+        int var7 = 0;
+        int var8 = 0;
+        long var9 = 0L;
+        int var11 = 0;
+        int var12 = 0;
+        int var13 = 0;
+        int var8Lifetime1;
+        var13 = fleas.field_A ? 1 : 0;
+        try {
+          var5_int = 0;
+          var6 = 7 & -(7 & (int)param1) + 8;
+          if (param0 >= -92) {
+            return;
+          }
+          var7 = 7 & this.field_o;
+          var9 = param1;
+          var11 = 31;
+          var12 = 0;
+          while (0 <= var11) {
+            var12 = var12 + (((int)var9 & 255) + (255 & this.field_n[var11]));
+            this.field_n[var11] = (byte)var12;
+            var9 = var9 >>> 8;
+            var12 = var12 >>> 8;
+            var11--;
+          }
+          while (param1 > 8L) {
+            var8 = param2[var5_int] << var6 & 255 | (param2[1 + var5_int] & 255) >>> -var6 + 8;
+            if (var8 >= 0 &&
+              var8 < 256) {
+              this.field_c[this.field_a] = (byte)TextLayout.bitwiseOr((int) this.field_c[this.field_a], var8 >>> var7);
+              this.field_a = this.field_a + 1;
+              this.field_o = this.field_o + (8 - var7);
+              if (this.field_o == 512) {
+                this.processBlock((byte) -125);
+                this.field_a = 0;
+                this.field_o = 0;
+              }
+              this.field_c[this.field_a] = (byte)sc.bitwiseAnd(var8 << -var7 + 8, 255);
+              param1 = param1 - 8L;
+              this.field_o = this.field_o + var7;
+              var5_int++;
+              continue;
+            }
+            throw new RuntimeException("LOGIC ERROR");
+          }
+          if (param1 <= 0L) {
+            var8Lifetime1 = 0;
+          } else {
+            var8Lifetime1 = 255 & param2[var5_int] << var6;
+            this.field_c[this.field_a] = (byte)TextLayout.bitwiseOr((int) this.field_c[this.field_a], var8Lifetime1 >>> var7);
+          }
+          if (8L > param1 + (long)var7) {
+            this.field_o = (int)((long)this.field_o + param1);
+          } else {
+            this.field_o = this.field_o + (-var7 + 8);
+            param1 = param1 - (long)(8 - var7);
+            this.field_a = this.field_a + 1;
+            if (512 == this.field_o) {
+              this.processBlock((byte) -128);
+              this.field_a = 0;
+              this.field_o = 0;
+            }
+            this.field_c[this.field_a] = (byte)sc.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_o = this.field_o + (int)param1;
+          }
+          return;
+        } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
+          decompiledCaughtException = decompiledCaughtParameter0;
+          var5 = decompiledCaughtException;
+          stackIn_28_0 = var5;
+          stackIn_28_1 = new StringBuilder().append("wa.E(").append(param0).append(',').append(param1).append(',');
+          if (param2 == null) {
+            stackIn_29_2 = "null";
+          } else {
+            stackIn_29_2 = "{...}";
+          }
+          throw pf.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+        }
+    }
+
+    public static void clearStaticReferences(int param0) {
+        field_k = null;
+        field_p = null;
+        field_d = null;
+        if (param0 != -1731) {
+          return;
+        }
+        field_f = null;
+        field_g = null;
+        field_q = null;
+    }
+
+    final void finishDigest(byte[] param0, int param1, byte param2) {
+        int fieldTemp$0 = 0;
+        int fieldTemp$1 = 0;
+        RuntimeException stackIn_16_0 = null;
+        StringBuilder stackIn_16_1 = null;
+        String stackIn_17_2 = null;
+        RuntimeException decompiledCaughtException = null;
+        int var4_int = 0;
+        RuntimeException var4 = null;
+        int var5 = 0;
+        long var6 = 0L;
+        int var8 = 0;
+        var8 = fleas.field_A ? 1 : 0;
+        try {
+          this.field_c[this.field_a] = (byte)TextLayout.bitwiseOr((int) this.field_c[this.field_a], 128 >>> sc.bitwiseAnd(7, this.field_o));
+          this.field_a = this.field_a + 1;
+          if (this.field_a > 32) {
+            while (this.field_a < 64) {
+              fieldTemp$0 = this.field_a;
+              this.field_a = this.field_a + 1;
+              this.field_c[fieldTemp$0] = (byte) 0;
+            }
+            this.processBlock((byte) -115);
+            this.field_a = 0;
+          }
+          if (param2 != -85) {
+            this.field_h = (long[]) null;
+          }
+          while (32 > this.field_a) {
+            fieldTemp$1 = this.field_a;
+            this.field_a = this.field_a + 1;
+            this.field_c[fieldTemp$1] = (byte) 0;
+          }
+          ArrayBlockSupport.copyBytes(this.field_n, 0, this.field_c, 32, 32);
+          this.processBlock((byte) -117);
+          var4_int = 0;
+          var5 = param1;
+          while (var4_int < 8) {
+            var6 = this.field_j[var4_int];
+            param0[var5] = (byte)(int)(var6 >>> 56);
+            param0[1 + var5] = (byte)(int)(var6 >>> 48);
+            param0[var5 + 2] = (byte)(int)(var6 >>> 40);
+            param0[var5 + 3] = (byte)(int)(var6 >>> 32);
+            param0[4 + var5] = (byte)(int)(var6 >>> 24);
+            param0[var5 + 5] = (byte)(int)(var6 >>> 16);
+            param0[6 + var5] = (byte)(int)(var6 >>> 8);
+            param0[7 + var5] = (byte)(int)var6;
+            var4_int++;
+            var5 += 8;
+          }
+          return;
+        } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
+          decompiledCaughtException = decompiledCaughtParameter0;
+          var4 = decompiledCaughtException;
+          stackIn_16_0 = var4;
+          stackIn_16_1 = new StringBuilder().append("wa.F(");
+          if (param0 == null) {
+            stackIn_17_2 = "null";
+          } else {
+            stackIn_17_2 = "{...}";
+          }
+          throw pf.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+        }
+    }
+
+    final static void a(boolean param0, boolean param1, int param2) {
+        int var3 = -32 / ((-43 - param2) / 32);
+        String var4 = (String) null;
+        IntHashTable.a(param1, param0, (String) null, -22175);
+    }
+
+    private final void processBlock(byte param0) {
+        long dupTemp$0 = 0L;
+        long arrayValue$1 = 0L;
+        int var2;
+        int var3;
+        int var4;
+        int var5;
+        int var6;
+        int var7;
+        int var2Lifetime1;
+        int var2Lifetime2;
+        int var2Lifetime3;
+        int var3Lifetime1;
+        int var4Lifetime1;
+        int var5Lifetime1;
+        int var3Lifetime1Lifetime1;
+        int var3Lifetime1Lifetime2;
+        int var3Lifetime1Lifetime3;
+        var6 = fleas.field_A ? 1 : 0;
+        var2 = 0;
+        var3 = 0;
+        while (var2 < 8) {
+          this.field_i[var2] = ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[6 + var3], 255L) << 8, ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[var3 + 5] << 16, 16711680L), ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd(255L, (long)this.field_c[3 + var3]) << 32, ik.bitwiseXor(ik.bitwiseXor(re.bitwiseAnd((long)this.field_c[1 + var3], 255L) << 48, (long)this.field_c[var3] << 56), re.bitwiseAnd(255L, (long)this.field_c[2 + var3]) << 40)), re.bitwiseAnd(255L, (long)this.field_c[4 + var3]) << 24))), re.bitwiseAnd((long)this.field_c[7 + var3], 255L));
+          var3 += 8;
+          var2++;
+        }
+        for (var2Lifetime1 = 0; var2Lifetime1 < 8; var2Lifetime1++) {
+          dupTemp$0 = this.field_j[var2Lifetime1];
+          arrayValue$1 = this.field_i[var2Lifetime1];
+          this.field_b[var2Lifetime1] = dupTemp$0;
+          this.field_h[var2Lifetime1] = ik.bitwiseXor(arrayValue$1, dupTemp$0);
+        }
+        for (var2Lifetime2 = 1; 10 >= var2Lifetime2; var2Lifetime2++) {
+          for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
+            this.field_e[var3Lifetime1] = 0L;
+            var4 = 0;
+            var5 = 56;
+            while (var4 < 8) {
+              this.field_e[var3Lifetime1] = ik.bitwiseXor(this.field_e[var3Lifetime1], BufferedSocket.field_f[var4][sc.bitwiseAnd(255, (int)(this.field_b[sc.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              var4++;
+              var5 -= 8;
+            }
+          }
+          for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
+            this.field_b[var3Lifetime1Lifetime1] = this.field_e[var3Lifetime1Lifetime1];
+          }
+          this.field_b[0] = ik.bitwiseXor(this.field_b[0], BufferedSocket.field_c[var2Lifetime2]);
+          for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
+            this.field_e[var3Lifetime1Lifetime2] = this.field_b[var3Lifetime1Lifetime2];
+            var7 = 0;
+            var4Lifetime1 = var7;
+            var5Lifetime1 = 56;
+            while (var7 < 8) {
+              this.field_e[var3Lifetime1Lifetime2] = ik.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], BufferedSocket.field_f[var7][sc.bitwiseAnd((int)(this.field_h[sc.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
+              var5Lifetime1 -= 8;
+              var7++;
+            }
+          }
+          for (var3Lifetime1Lifetime3 = 0; var3Lifetime1Lifetime3 < 8; var3Lifetime1Lifetime3++) {
+            this.field_h[var3Lifetime1Lifetime3] = this.field_e[var3Lifetime1Lifetime3];
+          }
+        }
+        if (param0 >= -86) {
+          WhirlpoolHasher.clearStaticReferences(31);
+        }
+        for (var2Lifetime3 = 0; 8 > var2Lifetime3; var2Lifetime3++) {
+          this.field_j[var2Lifetime3] = ik.bitwiseXor(this.field_j[var2Lifetime3], ik.bitwiseXor(this.field_h[var2Lifetime3], this.field_i[var2Lifetime3]));
+        }
+    }
+
+    WhirlpoolHasher() {
+        this.field_a = 0;
+        this.field_n = new byte[32];
+        this.field_i = new long[8];
+        this.field_j = new long[8];
+        this.field_e = new long[8];
+        this.field_c = new byte[64];
+        this.field_h = new long[8];
+        this.field_b = new long[8];
+        this.field_o = 0;
+    }
+
+    static {
+        field_g = new uj(3);
+        field_p = "<%0>One-touch wall:<%1> Acts like a normal wall, but are destroyed after being touched once, from the side, by a flea.";
+        field_f = new String[]{"Flea to the Circus", "Circus Performer", "Circus Act", "Circus Master", "Golden Fleas", "Master Flea", "Flea while you still can", "Lord of the Fleas", "Flea Lunch", "Fleadom", "Flea over troubled waters", "Frequent flea-er", "Sensi-flea", "Thought-flea", "Flea thinker", "Philoso-flea"};
+        field_q = "If you do nothing the game will revert to normal view in <%0> second.";
+        field_d = "Blocks can be used to bridge gaps or to block ways you don't want the fleas to go. Slopes can be chained together to help fleas reach new areas of the level. Fleas are very tough, and don't die if they fall too far. Be careful however: there are many ways for a flea to die!";
+    }
+}

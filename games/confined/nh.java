@@ -34,7 +34,7 @@ final class nh {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = vh.field_a;
+          var6 = CursorNodeHashTable.field_a;
           var6.writeCipheredByte(true, param2);
           var6.position = var6.position + 1;
           var4 = var6.position;

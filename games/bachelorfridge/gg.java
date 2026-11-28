@@ -26,7 +26,7 @@ final class gg {
             return stackIn_2_0;
           }
           if (param0) {
-            stackIn_7_0 = fp.field_f.stringWidth(param2);
+            stackIn_7_0 = CachedArchiveSource.field_f.stringWidth(param2);
             return stackIn_7_0;
           }
           stackIn_5_0 = CreaturePoseAnimation.field_o.stringWidth(param2);

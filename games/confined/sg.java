@@ -162,11 +162,11 @@ final class sg extends DualLinkNode {
           if (qn.field_v.field_h <= 0) {
           } else {
             if (!pa.field_c) {
-              TunnelMesh.field_J = new bj(0, 65535, qn.field_v.field_B.field_yb + bd.field_h, qn.field_v.field_J.field_o + we.field_g, -qn.field_v.field_h + d.field_a, rc.field_i, new int[]{-1 + (qn.field_v.field_J.field_o + qn.field_v.field_h * 25)});
+              TunnelMesh.field_J = new bj(0, 65535, qn.field_v.field_B.field_yb + bd.field_h, qn.field_v.field_J.field_o + ArchiveIndex.field_g, -qn.field_v.field_h + d.field_a, rc.field_i, new int[]{-1 + (qn.field_v.field_J.field_o + qn.field_v.field_h * 25)});
             } else {
-              TunnelMesh.field_J = new bj(1, 65534, bd.field_h + qn.field_v.field_B.field_yb, we.field_g + qn.field_v.field_J.field_o, -qn.field_v.field_h + d.field_a, rc.field_i, new int[]{qn.field_v.field_J.field_o + (qn.field_v.field_h * 25 - 1)});
+              TunnelMesh.field_J = new bj(1, 65534, bd.field_h + qn.field_v.field_B.field_yb, ArchiveIndex.field_g + qn.field_v.field_J.field_o, -qn.field_v.field_h + d.field_a, rc.field_i, new int[]{qn.field_v.field_J.field_o + (qn.field_v.field_h * 25 - 1)});
             }
-            if (!tj.a(true)) {
+            if (!CachedArchiveSource.a(true)) {
               r.a(TunnelMesh.field_J, -1, 3);
             }
             InteractiveWidget.field_K = true;

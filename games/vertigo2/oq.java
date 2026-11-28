@@ -140,7 +140,7 @@ final class oq extends qc {
               } else {
                 param1 = ValidationStatusIcon.field_M;
               }
-              eb.field_d.setAccountAndClearPassword((byte) -79, ff.field_u);
+              eb.field_d.setAccountAndClearPassword((byte) -79, ArchiveIndex.field_u);
             }
             var3_int = 1;
             if (param2 == 10) {

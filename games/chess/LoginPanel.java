@@ -447,7 +447,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             var4 = -BirthDateChatEnableForm.field_M + ud.correctedCurrentTimeMillis(2);
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
-              qh.a(false, true, 5);
+              IntHashTable.a(false, true, 5);
               var3 = 2;
             }
           }

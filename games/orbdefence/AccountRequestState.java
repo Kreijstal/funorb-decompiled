@@ -621,7 +621,7 @@ final class AccountRequestState {
           }
           var2Lifetime75 = jk.a(1, "ghostoname");
           if (var2Lifetime75 != null) {
-            jl.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime75, -12465);
+            ArchiveProvider.field_f = ProxyAuthenticationRequiredException.a(var2Lifetime75, -12465);
           }
           var2Lifetime76 = jk.a(1, "blamboname");
           if (null != var2Lifetime76) {

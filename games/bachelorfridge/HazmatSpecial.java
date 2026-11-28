@@ -4,7 +4,7 @@
 final class HazmatSpecial extends SpecialOrder {
     static MusicTrack field_p;
 
-    final static int a(byte[] param0, int param1, int param2) {
+    final static int computeCrc32Prefix(byte[] param0, int param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

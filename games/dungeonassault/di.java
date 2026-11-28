@@ -31,7 +31,7 @@ final class di {
         int[] var8 = null;
         var7 = DungeonAssault.field_K;
         try {
-          if (pd.field_A != qa.field_c) {
+          if (pd.field_A != ArchiveProvider.field_c) {
             return false;
           }
           if (param1 != -1) {
@@ -46,9 +46,9 @@ final class di {
               var2_long > var4_ref_ao.field_l) {
               var4_ref_ao.unlink(false);
               nj.field_b = var4_ref_ao.field_m.length;
-              ra.field_c.position = 0;
+              IntHashTable.field_c.position = 0;
               for (var5_int = 0; var5_int < nj.field_b; var5_int++) {
-                ra.field_c.payload[var5_int] = var4_ref_ao.field_m[var5_int];
+                IntHashTable.field_c.payload[var5_int] = var4_ref_ao.field_m[var5_int];
               }
               ProxyAuthenticationRequiredException.field_f = oc.field_E;
               oc.field_E = SpriteGeometry.field_C;
@@ -59,12 +59,12 @@ final class di {
           }
           while (true) {
             if (pp.field_J < 0) {
-              ra.field_c.position = 0;
+              IntHashTable.field_c.position = 0;
               if (!DraggableWidgetContainer.a(-12929, 1)) {
                 return false;
               }
-              pp.field_J = ra.field_c.readCipheredByte(255);
-              ra.field_c.position = 0;
+              pp.field_J = IntHashTable.field_c.readCipheredByte(255);
+              IntHashTable.field_c.position = 0;
               nj.field_b = param0[pp.field_J];
             }
             if (!AccountNameAvailabilityValidator.d((byte) -117)) {
@@ -87,7 +87,7 @@ final class di {
             }
             var5 = new ao((long)var4 + var2_long, pp.field_J, new byte[nj.field_b]);
             for (var6 = 0; nj.field_b > var6; var6++) {
-              var5.field_m[var6] = ra.field_c.payload[var6];
+              var5.field_m[var6] = IntHashTable.field_c.payload[var6];
             }
             MouseWheelInput.field_e.addFirst(var5, false);
             pp.field_J = -1;

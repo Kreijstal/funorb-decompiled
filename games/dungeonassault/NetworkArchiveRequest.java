@@ -16,7 +16,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static String e(int param0) {
-        if (ol.field_i == DelegatingCanvas.field_f) {
+        if (WhirlpoolHasher.field_i == DelegatingCanvas.field_f) {
           return td.field_d;
         }
         if (param0 != 7142) {

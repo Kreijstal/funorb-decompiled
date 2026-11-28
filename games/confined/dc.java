@@ -484,7 +484,7 @@ abstract class dc extends DualLinkNode {
         if (param0 != -14) {
           field_M = (String) null;
         }
-        stackIn_6_0 = (10 <= IntrusiveNode.field_e) && (we.field_c >= 13);
+        stackIn_6_0 = (10 <= IntrusiveNode.field_e) && (ArchiveIndex.field_c >= 13);
         return stackIn_6_0;
     }
 

@@ -192,7 +192,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             stringLocal5 = SoftwareFramebuffer.stringState0618;
           } else {
             if (null != mixedSupport016Argument2.stringArrayState0003) {
-              stringLocal5 = ResourceSupport003.stringState0381;
+              stringLocal5 = ArchiveProvider.stringState0381;
               if (this.uiComponentPart031State0002 != null) {
                 this.uiComponentPart031State0002.onNameSuggestionsRefreshRequested(25);
               }

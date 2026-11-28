@@ -3,7 +3,7 @@
  */
 final class ra {
     private int[] field_b;
-    static fc field_d;
+    static CursorNodeHashTable field_d;
     static String field_a;
     static BitmapFont field_c;
 
@@ -224,7 +224,7 @@ final class ra {
     }
 
     static {
-        field_d = new fc(16);
+        field_d = new CursorNodeHashTable(16);
         field_a = "Last Bomb";
     }
 }

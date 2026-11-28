@@ -178,7 +178,7 @@ final class BoundedRandomAccessFile {
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == StandardContentDialog.field_P) {
-            StandardContentDialog.field_P = pj.field_c.requestDirectSocket(ResourceArchive.field_h, td.field_b, 0);
+            StandardContentDialog.field_P = pj.field_c.requestDirectSocket(ResourceArchive.field_h, ArchiveProvider.field_b, 0);
           }
           if (StandardContentDialog.field_P.status == 0) {
             return false;

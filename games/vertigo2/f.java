@@ -40,7 +40,7 @@ final class f extends TextureOperator {
             bl.field_C = param9;
             DisplayNameSelectionPanel.field_P = param5;
             kj.field_B = param7;
-            ff.field_d = param0;
+            ArchiveIndex.field_d = param0;
             if (null != ArchiveSourceManager.field_g.field_k) {
               try {
                 as.field_d = new BufferedRandomAccessFile(ArchiveSourceManager.field_g.field_k, 64, 0);
@@ -166,27 +166,27 @@ final class f extends TextureOperator {
           }
           try {
             if (param0 == MusicPatch.field_t) {
-              pq.field_f = or.field_f.requestSocket(param0 - 108, MatchingFieldValidator.field_l, lm.field_H);
+              IntHashTable.field_f = or.field_f.requestSocket(param0 - 108, MatchingFieldValidator.field_l, lm.field_H);
               MusicPatch.field_t = MusicPatch.field_t + 1;
             }
             if (1 == MusicPatch.field_t) {
-              if (pq.field_f.status == 2) {
+              if (IntHashTable.field_f.status == 2) {
                 stackIn_14_0 = pl.a((byte) 11, -1);
                 return stackIn_14_0;
               }
-              if (pq.field_f.status == 1) {
+              if (IntHashTable.field_f.status == 1) {
                 MusicPatch.field_t = MusicPatch.field_t + 1;
               }
             }
             if (MusicPatch.field_t == 2) {
-              fn.field_y = new BufferedSocket((java.net.Socket) (pq.field_f.result), or.field_f);
+              fn.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), or.field_f);
               var2 = new PacketBuffer(13);
               jo.a(var2, od.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
               var2.writeByte(15, param0 - 85);
               var2.writeInt(MatchingFieldValidator.field_q, 0);
               fn.field_y.enqueueWrite(0, 13, 127, var2.payload);
               MusicPatch.field_t = MusicPatch.field_t + 1;
-              pq.field_e = 30000L + gk.correctedCurrentTimeMillis(param0 + 60);
+              IntHashTable.field_e = 30000L + gk.correctedCurrentTimeMillis(param0 + 60);
             }
             if (MusicPatch.field_t == 3) {
               if (fn.field_y.availableBytes(15166) > 0) {
@@ -197,7 +197,7 @@ final class f extends TextureOperator {
                 }
                 MusicPatch.field_t = MusicPatch.field_t + 1;
               } else {
-                if (pq.field_e < gk.correctedCurrentTimeMillis(param0 + 75)) {
+                if (IntHashTable.field_e < gk.correctedCurrentTimeMillis(param0 + 75)) {
                   stackIn_26_0 = pl.a((byte) 11, -2);
                   return stackIn_26_0;
                 }
@@ -207,7 +207,7 @@ final class f extends TextureOperator {
               return -1;
             }
             kb.field_e.attachSocket(fn.field_y, ni.field_f, -128);
-            pq.field_f = null;
+            IntHashTable.field_f = null;
             fn.field_y = null;
             MusicPatch.field_t = 0;
             stackIn_35_0 = 0;

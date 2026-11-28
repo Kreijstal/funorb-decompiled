@@ -23,7 +23,7 @@ public final class Bounce extends GameClient {
             AccountCreationResultPanel.field_pb = null;
             RichTextWidget.e((byte) -44);
           }
-          pa.field_c = fa.a((byte) -76, 1);
+          WhirlpoolHasher.field_c = fa.a((byte) -76, 1);
           IntrusiveNode.field_e = fa.a((byte) -76, 2);
           if (param0 != -16) {
             this.renderClientFrame(-122);
@@ -143,7 +143,7 @@ public final class Bounce extends GameClient {
           CipherPacketBuffer.clearStaticReferences(0);
           og.clearStaticReferences((byte) 106);
           f.clearStaticReferences(-7355);
-          uk.clearStaticReferences(113);
+          IntrusiveNodeHashTable.clearStaticReferences(113);
           MusicPatchNode.resetStaticState(0);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.resetStaticState(0);
@@ -162,7 +162,7 @@ public final class Bounce extends GameClient {
           DisplayNameSelectionPanel.clearStaticReferences((byte) -117);
           ve.clearStaticReferences((byte) 85);
           fk.resetStaticState((byte) 118);
-          g.a(6623);
+          ArchiveIndex.a(6623);
           GzipDecompressor.clearStaticReferences(-112);
           PcmResampler.clearStaticReferences(0);
           SynthesizerVoice.clearStaticReferences();
@@ -191,7 +191,7 @@ public final class Bounce extends GameClient {
           NetworkArchiveRequest.a(false);
           SectorCacheStore.resetStaticState(11826);
           DiskArchiveRequest.clearStaticReferences(-94);
-          ce.clearStaticReferences((byte) -49);
+          CachedArchiveSource.clearStaticReferences((byte) -49);
           BoundedRandomAccessFile.c(114);
           wb.clearStaticReferences((byte) 65);
           cf.clearStaticReferences(1);
@@ -213,7 +213,7 @@ public final class Bounce extends GameClient {
           hc.clearStaticReferences(true);
           DelegatingCanvas.clearStaticReferences((byte) -83);
           fi.clearStaticReferences(-14935);
-          da.clearStaticReferences(-87);
+          IntHashTable.clearStaticReferences(-87);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.resetStaticState((byte) 105);
           hh.resetStaticState(false);
@@ -245,7 +245,7 @@ public final class Bounce extends GameClient {
           MidiNoteMask.clearStaticReferences(false);
           MusicPatch.clearStaticReferences(0);
           MusicPatchEnvelope.clearStaticReferences(false);
-          pa.clearStaticReferences(37);
+          WhirlpoolHasher.clearStaticReferences(37);
           LabeledWidgetContainer.clearStaticReferences((byte) 123);
           EditableTextField.clearStaticReferences((byte) 94);
           ContentTransitionDialog.resetStaticState(-16167);
@@ -954,7 +954,7 @@ public final class Bounce extends GameClient {
                 }
                 return;
               }
-              if (!g.a(false)) {
+              if (!ArchiveIndex.a(false)) {
                 this.updateGameAndMenu(-124);
                 decompiledFrameRemainder0 = (var3 != 0);
               }
@@ -996,7 +996,7 @@ public final class Bounce extends GameClient {
             this.loadGameAssets(true, 3134);
           }
           do {
-            if (!ValidationStatusWidget.a(true, ce.field_n)) {
+            if (!ValidationStatusWidget.a(true, CachedArchiveSource.field_n)) {
               ByteArrayPoolSupport.a(0, true);
               break;
             }
@@ -1162,7 +1162,7 @@ public final class Bounce extends GameClient {
             sj.field_f = null;
             MusicPatchEnvelope.field_h.requestFocus();
           }
-          td.a((byte) 18);
+          ArchiveProvider.a((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1194,9 +1194,9 @@ public final class Bounce extends GameClient {
           SectorCacheStore.a(32459);
           qe.a((byte) -37, va.field_a);
           if (SlimeCollisionSupport.field_e != null) {
-            if (null != pa.field_c && (!pa.field_c.ensureIndexLoaded(-79) ||
-              !pa.field_c.tryLoadAllGroups((byte) -41))) {
-              AgeValidator.a(AgeValidator.a(nl.field_a, pa.field_c, 130, AppletShell.field_k), -99, 10.0f);
+            if (null != WhirlpoolHasher.field_c && (!WhirlpoolHasher.field_c.ensureIndexLoaded(-79) ||
+              !WhirlpoolHasher.field_c.tryLoadAllGroups((byte) -41))) {
+              AgeValidator.a(AgeValidator.a(nl.field_a, WhirlpoolHasher.field_c, 130, AppletShell.field_k), -99, 10.0f);
               return;
             }
             if (IntrusiveNode.field_e != null && (!IntrusiveNode.field_e.ensureIndexLoaded(51) ||
@@ -1236,14 +1236,14 @@ public final class Bounce extends GameClient {
             AgeValidator.a(SecondaryNodeDequeIterator.field_a, param1 - 3248, 85.0f);
             this.renderClientFrame(4);
             var3 = new PcmResampler(22050, AudioOutput.field_r);
-            il.field_a[0] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "dissolve1").toPcmSample().resample(var3);
-            il.field_a[3] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_grows").toPcmSample().resample(var3);
-            il.field_a[4] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_jump").toPcmSample().resample(var3);
-            il.field_a[5] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_jump_large").toPcmSample().resample(var3);
-            il.field_a[6] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_jump_small").toPcmSample().resample(var3);
-            il.field_a[7] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_land").toPcmSample().resample(var3);
-            il.field_a[8] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "slime_reduces").toPcmSample().resample(var3);
-            il.field_a[9] = SynthesizedSoundEffect.loadByName(pa.field_c, "", "squish").toPcmSample().resample(var3);
+            il.field_a[0] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "dissolve1").toPcmSample().resample(var3);
+            il.field_a[3] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_grows").toPcmSample().resample(var3);
+            il.field_a[4] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_jump").toPcmSample().resample(var3);
+            il.field_a[5] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_jump_large").toPcmSample().resample(var3);
+            il.field_a[6] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_jump_small").toPcmSample().resample(var3);
+            il.field_a[7] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_land").toPcmSample().resample(var3);
+            il.field_a[8] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "slime_reduces").toPcmSample().resample(var3);
+            il.field_a[9] = SynthesizedSoundEffect.loadByName(WhirlpoolHasher.field_c, "", "squish").toPcmSample().resample(var3);
             AgeValidator.a(SecondaryNodeDequeIterator.field_a, -21, 90.0f);
             this.renderClientFrame(4);
             il.field_a[11] = VorbisSample.loadByName(IntrusiveNode.field_e, "", "slime_eek").decodeAllToPcm().resample(var3);
@@ -1257,9 +1257,9 @@ public final class Bounce extends GameClient {
             AccountCreationResultPanel.field_mb = MusicTrack.load(SlimeCollisionSupport.field_e, "", "bounce down title screen");
             wj.field_c = MusicTrack.load(SlimeCollisionSupport.field_e, "", "bounce");
             SlimeCollisionSupport.field_e = null;
-            cf.field_d = new SoundCache(pa.field_c, IntrusiveNode.field_e);
+            cf.field_d = new SoundCache(WhirlpoolHasher.field_c, IntrusiveNode.field_e);
             IntrusiveNode.field_e = null;
-            pa.field_c = null;
+            WhirlpoolHasher.field_c = null;
             RichTextWidget.e((byte) -44);
             return;
           }
@@ -1340,7 +1340,7 @@ public final class Bounce extends GameClient {
           ph.field_b = nc.a("betterluck", ub.field_a, "", 0);
           if (SectorCacheStore.a(0, (byte) 88)) {
             RichTextLayout.field_q = nc.a("bg_halloween", ub.field_a, "", 0);
-            uk.field_f = SectorCacheStore.a(ub.field_a, "", (byte) 118, "bats");
+            IntrusiveNodeHashTable.field_f = SectorCacheStore.a(ub.field_a, "", (byte) 118, "bats");
             if (var5 != 0) {
               RichTextLayout.field_q = nc.a("background", ub.field_a, "", 0);
             }
@@ -1900,7 +1900,7 @@ public final class Bounce extends GameClient {
             decompiledSharedTail0 = (var9 != 0);
           }
           if ((decompiledSharedTail0) &&
-            (g.a(false))) {
+            (ArchiveIndex.a(false))) {
             stackIn_362_0 = 125;
             stackIn_363_1 = (null != sj.field_f);
             ha.a(stackIn_362_0, stackIn_363_1);

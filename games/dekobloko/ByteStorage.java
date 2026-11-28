@@ -25,7 +25,7 @@ abstract class ByteStorage {
           if (byteArgument3 >= 0) {
             ByteStorage.performAction1060((byte) 1);
           }
-          MixedSupport076.integerState0433 = integerArgument1;
+          CachedArchiveSource.integerState0433 = integerArgument1;
           PcmResampler.integerState0344 = integerArgument2;
           FullscreenCanvas.mixedSupport015State0004 = mixedSupport015Argument6;
           DebouncedFieldValidator.integerState0050 = integerArgument5;

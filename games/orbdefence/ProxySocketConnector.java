@@ -125,7 +125,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 >= -102) {
           ProxySocketConnector.clearStaticReferences(89);
         }
-        vc.field_g = null;
+        WhirlpoolHasher.field_g = null;
         wc.field_a = null;
         wh.field_b = null;
     }
@@ -398,7 +398,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 >= -102) {
           ProxySocketConnector.clearStaticReferences(89);
         }
-        vc.field_g = null;
+        WhirlpoolHasher.field_g = null;
         wc.field_a = null;
         wh.field_b = null;
     }

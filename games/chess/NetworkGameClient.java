@@ -583,7 +583,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (il.field_a == 11) {
           if (null != MidiNoteMask.field_o && (!MidiNoteMask.field_o.ensureIndexLoaded((byte) 123) ||
             !MidiNoteMask.field_o.tryLoadAllGroups((byte) -40))) {
-            nj.a(-20, da.a(ChessBoardState.field_a, DialogMessagePane.field_T, MidiNoteMask.field_o, -123), 0.0f);
+            nj.a(-20, CachedArchiveSource.a(ChessBoardState.field_a, DialogMessagePane.field_T, MidiNoteMask.field_o, -123), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -608,7 +608,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           hf.field_a) {
-          kl.a(DirectByteStorage.field_h, (byte) -114);
+          IntrusiveNodeHashTable.a(DirectByteStorage.field_h, (byte) -114);
           this.d((byte) 125);
           ca.a(13369344, DirectByteStorage.field_h);
         }

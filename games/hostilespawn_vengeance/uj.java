@@ -32,7 +32,7 @@ final class uj extends IntrusiveNode {
 
     final static void d(int param0) {
         int var1 = 31 % ((param0 - 46) / 46);
-        bf.field_d = null;
+        WhirlpoolHasher.field_d = null;
         TextInputField.field_X = null;
         ConfirmedEmailAvailabilityValidator.field_r = null;
         ja.field_e = (byte[][]) null;

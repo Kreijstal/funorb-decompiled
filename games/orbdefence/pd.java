@@ -299,7 +299,7 @@ final class pd extends IntrusiveNode {
         if (this.field_y != 12 &&
           this.field_s.field_f.field_e[this.field_t]) {
           if (this.field_f == 0) {
-            FullscreenFocusCanvas.a(param0 ^ 11, mh.field_a[57], (int)(this.field_v * 96.0));
+            FullscreenFocusCanvas.a(param0 ^ 11, IntrusiveNodeHashTable.field_a[57], (int)(this.field_v * 96.0));
           }
           gd.field_c = gd.field_c + 1;
           this.field_f = 2;

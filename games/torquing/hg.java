@@ -447,7 +447,7 @@ final class hg {
           }
           var2Lifetime81 = da.a((byte) 123, "soundcolon");
           if (null != var2Lifetime81) {
-            vb.field_e = SecondaryNodeDeque.a(var2Lifetime81, false);
+            IntHashTable.field_e = SecondaryNodeDeque.a(var2Lifetime81, false);
           }
           var2Lifetime82 = da.a((byte) -71, "musiccolon");
           if (var2Lifetime82 != null) {

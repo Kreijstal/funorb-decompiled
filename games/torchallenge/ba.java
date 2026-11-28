@@ -186,11 +186,11 @@ final class ba {
             TextLayout.field_e[var4Lifetime3] = var17.readUnsignedShort(false);
           }
           var17.position = -(var3 * 3) + 3 + (-(8 * vl.field_b) + param0.length - 7);
-          td.field_m = new int[var3];
+          WhirlpoolHasher.field_m = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            td.field_m[var4Lifetime4] = var17.readUnsignedMedium(0);
-            if (0 == td.field_m[var4Lifetime4]) {
-              td.field_m[var4Lifetime4] = 1;
+            WhirlpoolHasher.field_m[var4Lifetime4] = var17.readUnsignedMedium(0);
+            if (0 == WhirlpoolHasher.field_m[var4Lifetime4]) {
+              WhirlpoolHasher.field_m[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;

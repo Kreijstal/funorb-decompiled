@@ -190,7 +190,7 @@ final class dl {
         }
         if (f.field_i == BufferedRandomAccessFile.field_d) {
           BufferedRandomAccessFile.field_d = di.field_a;
-          return cg.field_a;
+          return IntrusiveNodeHashTable.field_a;
         }
         return null;
     }
@@ -238,7 +238,7 @@ final class dl {
           if (param0 != 11405) {
             field_b = false;
           }
-          var2 = new Sprite(param1.getFileByName("", "final_frame.jpg", 25), (java.awt.Component) ((Object) ie.field_e));
+          var2 = new Sprite(param1.getFileByName("", "final_frame.jpg", 25), (java.awt.Component) ((Object) IntHashTable.field_e));
           var3 = var2.field_k;
           var4 = var2.field_j;
           vf.a((byte) 127);

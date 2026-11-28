@@ -39,7 +39,7 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; var2 < this.field_f.length; var2++) {
           if (null != this.field_f[var2]) {
-            this.field_f[var2].c((byte) -94);
+            this.field_f[var2].pollGroupPrefetches((byte) -94);
           }
         }
         if (param0) {
@@ -49,7 +49,7 @@ final class ArchiveSourceManager {
         var2Lifetime1 = var4;
         while (var4 < this.field_f.length) {
           if (this.field_f[var4] != null) {
-            this.field_f[var4].b(-1);
+            this.field_f[var4].pollBackgroundRequests(-1);
           }
           var4++;
         }
@@ -161,7 +161,7 @@ final class ArchiveSourceManager {
         if (65 != var5.length) {
           throw new RuntimeException();
         }
-        var15 = NanoFrameTimer.a(5, var10.payload, -5 + (var10.position - var13.length), -81);
+        var15 = NanoFrameTimer.whirlpoolDigest(5, var10.payload, -5 + (var10.position - var13.length), -81);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[var7 + 1] != var15[var7]) {
             throw new RuntimeException();

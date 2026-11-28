@@ -26,7 +26,7 @@ final class BoundedRandomAccessFile {
     final static void a(int param0, int param1, boolean param2, RgbSprite[] param3) {
         try {
           ui.field_b = new pf(param3);
-          ak.field_z = param1;
+          CachedArchiveSource.field_z = param1;
           df.field_d = param0;
           jm.b(-1178583839);
           if (param2) {

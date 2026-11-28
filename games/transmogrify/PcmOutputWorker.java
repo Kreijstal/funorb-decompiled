@@ -33,7 +33,7 @@ final class PcmOutputWorker implements Runnable {
             }
             pg.sleepMillis(10L, -108);
             Object var5 = (Object) null;
-            db.a(this.field_b, (Object) null, -125);
+            IntHashTable.a(this.field_b, (Object) null, -125);
           }
         } catch (Exception exception) {
           String var6 = (String) null;

@@ -38,7 +38,7 @@ final class em extends ButtonWidget {
         try {
           Object var6 = null;
           Object var7 = null;
-          ca var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_12_0 = null;
           ResourceArchive stackIn_16_0 = null;
           Throwable decompiledCaughtException = null;
@@ -66,7 +66,7 @@ final class em extends ButtonWidget {
               return stackIn_12_0;
             }
             if (param2) {
-              var8.a(-1);
+              var8.prefetchAllGroups(-1);
             }
             stackIn_16_0 = new ResourceArchive(var8, param3, param4);
             return stackIn_16_0;

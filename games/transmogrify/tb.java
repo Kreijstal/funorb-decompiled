@@ -100,7 +100,7 @@ final class tb {
         String var3 = null;
         long var4 = 0L;
         try {
-          fl.field_c = param1;
+          IntrusiveNodeHashTable.field_c = param1;
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;

@@ -53,7 +53,7 @@ final class bl {
         this.field_i = AlphaWidgetContainer.field_D;
         this.field_k = MusicPatchPcmStream.field_n;
         this.field_j = DirectByteStorage.field_c;
-        this.field_c = g.field_i;
+        this.field_c = ArchiveIndex.field_i;
         this.field_g = ek.field_f;
         this.field_a = ImageProducerRasterBuffer.field_n;
         this.field_h = eg.field_o;

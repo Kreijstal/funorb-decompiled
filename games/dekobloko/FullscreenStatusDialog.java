@@ -306,9 +306,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           gameDomainSupport002Local6.integerState0174 = -(gameDomainSupport002Local6.integerState0176 / 2) + 320;
           renderingSupport007Local8.performAction0852(gameDomainSupport002Local6, 118);
         } else {
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 123);
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
-          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, MixedSupport115.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 111);
+          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[0], DefaultTextWidgetRenderer.renderingSupport009State0001), 123);
+          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[1], DefaultTextWidgetRenderer.renderingSupport009State0001), 118);
+          renderingSupport007Local7.performAction0852(new GameDomainSupport002(22, ArchiveRequest.stringArrayState0041[2], DefaultTextWidgetRenderer.renderingSupport009State0001), 111);
           gameDomainSupport002Local1 = renderingSupport007Local7.gameDomainSupport002ArrayState0001[0];
           GameDomainSupport002 gameDomainSupport002Local10 = gameDomainSupport002Local1;
           renderingSupport007Local7.gameDomainSupport002ArrayState0001[2].integerState0176 = 185;

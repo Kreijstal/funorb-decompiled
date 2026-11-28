@@ -26,7 +26,7 @@ final class SceneWidgetPart012 extends SceneWidget {
     String stringState0534;
     int integerState0786;
 
-    final static int computeInteger1606(int integerArgument1, int integerArgument2, byte[] byteArrayArgument3) {
+    final static int computeCrc32Prefix(int integerArgument1, int integerArgument2, byte[] byteArrayArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;

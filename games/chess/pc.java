@@ -224,7 +224,7 @@ final class pc extends ci {
             if (var16Lifetime2 < var17Lifetime2) {
               var16Lifetime2 = var17Lifetime2;
             }
-            var17Lifetime3 = param6.field_xb.stringWidth(qh.field_d);
+            var17Lifetime3 = param6.field_xb.stringWidth(IntHashTable.field_d);
             if (var16Lifetime2 < var17Lifetime3) {
               var16Lifetime2 = var17Lifetime3;
             }
@@ -272,7 +272,7 @@ final class pc extends ci {
               var17Lifetime4 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
-            var18Lifetime5 = this.a(qh.field_d, (byte) 108, param6, var18Lifetime5, var16Lifetime2, var28[2]);
+            var18Lifetime5 = this.a(IntHashTable.field_d, (byte) 108, param6, var18Lifetime5, var16Lifetime2, var28[2]);
             var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[13]);
             var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[21]);
             var18Lifetime5 = this.a(var28[2], var18Lifetime5, var16Lifetime2, (byte) -42, this.field_Jb[11]);

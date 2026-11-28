@@ -226,7 +226,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = var6Lifetime1 * 256 / 20;
           }
-          td.field_o.drawTransparentWithOpacity(15 + var3, var4 + 10, var5 * var7Lifetime1 >> 8);
+          WhirlpoolHasher.field_o.drawTransparentWithOpacity(15 + var3, var4 + 10, var5 * var7Lifetime1 >> 8);
         }
         return;
     }
@@ -422,7 +422,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           wl.a(-2681, param3);
           SoundCache.splitSpriteIntoVerticalPanels(true, param3);
           AccountRegistrationPanel.k(-50);
-          td.b((byte) 112);
+          WhirlpoolHasher.b((byte) 112);
           if (param0 != 127) {
             ResizableModalDialog.a(30, -88, 66, -60);
           }

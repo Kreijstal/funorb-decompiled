@@ -157,7 +157,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             DropTargetWidgetContainer.field_E[-2 + var4] = SocketArchiveNetworkClient.field_o;
             IterableNodeHashTable.field_a[var4 - 2] = 0;
             CipherPacketBuffer.field_n[0] = 4;
-            DropTargetWidgetContainer.field_E[-1 + var4] = uk.field_b;
+            DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
             IterableNodeHashTable.field_a[var4 - 1] = 1;
             CipherPacketBuffer.field_n[1] = 5;
           } else if (1 == ne.field_u) {
@@ -173,7 +173,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               DropTargetWidgetContainer.field_E[var5] = ClientException.field_g[var5];
             }
             DropTargetWidgetContainer.field_E[var4 - 2] = "";
-            DropTargetWidgetContainer.field_E[-1 + var4] = uk.field_b;
+            DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
             IterableNodeHashTable.field_a[var4 - 1] = 0;
             CipherPacketBuffer.field_n[0] = 5;
           } else if (2 != ne.field_u) {
@@ -194,7 +194,7 @@ final class EmailFormatValidator extends TextFieldValidator {
                 DropTargetWidgetContainer.field_E[var5] = ClientException.field_g[var5];
               }
               DropTargetWidgetContainer.field_E[-2 + var4] = "";
-              DropTargetWidgetContainer.field_E[-1 + var4] = uk.field_b;
+              DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
               IterableNodeHashTable.field_a[var4 - 1] = 0;
               CipherPacketBuffer.field_n[0] = 5;
             } else if (ne.field_u == 4) {
@@ -210,7 +210,7 @@ final class EmailFormatValidator extends TextFieldValidator {
                 DropTargetWidgetContainer.field_E[var5] = ClientException.field_g[var5];
               }
               DropTargetWidgetContainer.field_E[var4 - 2] = "";
-              DropTargetWidgetContainer.field_E[var4 - 1] = uk.field_b;
+              DropTargetWidgetContainer.field_E[var4 - 1] = IntrusiveNodeHashTable.field_b;
               IterableNodeHashTable.field_a[-1 + var4] = 0;
               CipherPacketBuffer.field_n[0] = 5;
             } else {
@@ -232,7 +232,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               DropTargetWidgetContainer.field_E[var4 - 2] = wa.field_f;
               IterableNodeHashTable.field_a[-2 + var4] = 0;
               CipherPacketBuffer.field_n[0] = 3;
-              DropTargetWidgetContainer.field_E[-1 + var4] = uk.field_b;
+              DropTargetWidgetContainer.field_E[-1 + var4] = IntrusiveNodeHashTable.field_b;
               IterableNodeHashTable.field_a[var4 - 1] = 1;
               CipherPacketBuffer.field_n[1] = 5;
             }

@@ -32,7 +32,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          MixedSupport069.performAction0902(-31, this.uiComponentPart024State0001.getDayOfMonth(-22079), this.uiComponentPart024State0001.getYear((byte) 48), this.uiComponentPart024State0001.getZeroBasedMonth(false));
+          SectorCacheStore.performAction0902(-31, this.uiComponentPart024State0001.getDayOfMonth(-22079), this.uiComponentPart024State0001.getYear((byte) 48), this.uiComponentPart024State0001.getZeroBasedMonth(false));
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "mf.H(" + byteArgument1 + ',' + integerArgument2 + ',' + (interactiveComponentArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }
@@ -49,7 +49,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         try {
           try {
             graphicsLocal1 = canvasArgument4.getGraphics();
-            MixedSupport076.framebufferState0001.performAction0421((byte) 54, graphicsLocal1, integerArgument2, integerArgument3);
+            CachedArchiveSource.framebufferState0001.performAction0421((byte) 54, graphicsLocal1, integerArgument2, integerArgument3);
             graphicsLocal1.dispose();
             if (integerArgument1 != 1) {
               stringState0349 = (String) null;
@@ -204,7 +204,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           EmailValidationError.sceneWidgetState0058 = new SceneWidget(0L, ModalDialog.sceneWidgetState0008, ProgressMessageDialog.stringState0206);
           SceneWidgetPart001.sceneWidgetState0006 = new SceneWidget(0L, ArchiveNetworkClient.sceneWidgetState0018, SceneWidgetPart001.stringState0057);
           MixedSupport047.sceneWidgetPart008State0003 = new SceneWidgetPart008(0L, new SceneWidget(0L, (SceneWidget) null), MixedSupport047.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002);
-          MixedSupport088.sceneWidgetState0092 = new SceneWidget(0L, MixedSupport021.sceneWidgetState0015, RenderingSupport012.stringState0442.toUpperCase());
+          MixedSupport088.sceneWidgetState0092 = new SceneWidget(0L, MixedSupport021.sceneWidgetState0015, WhirlpoolHasher.stringState0442.toUpperCase());
           MixedSupport088.sceneWidgetState0092.booleanState0212 = MixedSupport097.booleanState0133;
           stackSceneWidgetLocal5 = null;
           stackSceneWidgetLocal6 = null;

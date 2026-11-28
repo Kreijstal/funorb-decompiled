@@ -102,7 +102,7 @@ final class ca {
             }
             var2 = stackIn_77_0;
             stackIn_82_0 = (param0) && (m.h(param1 + 16109)) && (var2 == 0);
-            ff.a(stackIn_82_0, 11182);
+            ArchiveIndex.a(stackIn_82_0, 11182);
             if (var2 == 0) {
               return;
             }
@@ -123,7 +123,7 @@ final class ca {
         if (!LevelRenderer.field_b) {
           var2Lifetime1 = 0;
           if (!param0) {
-            ff.a(false, 11182);
+            ArchiveIndex.a(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_17_0 = 100;
               stackIn_18_1 = (param0) && (m.h(-121));
@@ -132,7 +132,7 @@ final class ca {
             return;
           }
           if (!m.h(param1 + 16109)) {
-            ff.a(false, 11182);
+            ArchiveIndex.a(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_27_0 = 100;
               stackIn_28_1 = (param0) && (m.h(-121));
@@ -140,7 +140,7 @@ final class ca {
             }
             return;
           }
-          ff.a((var2Lifetime1 == 0), 11182);
+          ArchiveIndex.a((var2Lifetime1 == 0), 11182);
           if (var2Lifetime1 != 0) {
             stackIn_39_0 = 100;
             stackIn_40_1 = (param0) && (m.h(-121));
@@ -151,7 +151,7 @@ final class ca {
         if (!MouseWheelInput.field_a) {
           var2Lifetime2 = 0;
           stackIn_48_0 = (param0) && (m.h(param1 + 16109)) && (var2Lifetime2 == 0);
-          ff.a(stackIn_48_0, 11182);
+          ArchiveIndex.a(stackIn_48_0, 11182);
           if (var2Lifetime2 != 0) {
             stackIn_53_0 = 100;
             stackIn_54_1 = (param0) && (m.h(-121));
@@ -161,7 +161,7 @@ final class ca {
         }
         var2Lifetime3 = 1;
         stackIn_61_0 = (param0) && (m.h(param1 + 16109)) && (var2Lifetime3 == 0);
-        ff.a(stackIn_61_0, 11182);
+        ArchiveIndex.a(stackIn_61_0, 11182);
         if (var2Lifetime3 == 0) {
           return;
         }

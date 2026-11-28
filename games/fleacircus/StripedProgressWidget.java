@@ -62,7 +62,7 @@ final class StripedProgressWidget extends UiComponent {
           return;
         }
         try {
-          cg.a((byte) -105, 12);
+          CachedArchiveSource.a((byte) -105, 12);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "lk.HA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

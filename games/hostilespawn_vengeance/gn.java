@@ -250,9 +250,9 @@ final class gn {
                 var14.drawWithOpacity(param1 - 32, -32 + param4, var12 / 2);
                 if (((param5[var11])) &&
                   (!(param1 - 24 > j.field_c)) &&
-                  (!(-24 + param4 > rb.field_m)) &&
+                  (!(-24 + param4 > CachedArchiveSource.field_m)) &&
                   (!(param1 + 24 < j.field_c)) &&
-                  (!(rb.field_m > 24 + param4))) {
+                  (!(CachedArchiveSource.field_m > 24 + param4))) {
                   if (var10.field_h >= 0 &&
                     var10.field_h < rf.field_s.length) {
                     pf.field_I = rf.field_s[var10.field_h];
@@ -281,9 +281,9 @@ final class gn {
                   var14.drawWithOpacity(-32 + param1, -32 + param4, var12 / 2);
                   if (((param5[var11])) &&
                     (!(j.field_c < param1 - 24)) &&
-                    (!(rb.field_m < -24 + param4)) &&
+                    (!(CachedArchiveSource.field_m < -24 + param4)) &&
                     (!(j.field_c > param1 + 24)) &&
-                    (!(rb.field_m > 24 + param4))) {
+                    (!(CachedArchiveSource.field_m > 24 + param4))) {
                     pf.field_I = NanoFrameTimer.field_n[var10.field_h];
                     lh.field_a = param1;
                     SpriteBase.field_d = param4 + 8;
@@ -307,9 +307,9 @@ final class gn {
                     var14.drawWithOpacity(-32 + param1, param4 - 32, var12 / 2);
                     if (param5[var11] &&
                       !(param1 - 24 > j.field_c) &&
-                      !(-24 + param4 > rb.field_m) &&
+                      !(-24 + param4 > CachedArchiveSource.field_m) &&
                       !(param1 + 24 < j.field_c) &&
-                      !(rb.field_m > 24 + param4)) {
+                      !(CachedArchiveSource.field_m > 24 + param4)) {
                       pf.field_I = bm.field_e[var10.field_h];
                       lh.field_a = param1;
                       SpriteBase.field_d = 8 + param4;

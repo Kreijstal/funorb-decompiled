@@ -90,7 +90,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_j[param2].a(0, bk.a(param1 ^ param1, var5));
+          var4_int = this.field_g.field_j[param2].findIndex(0, bk.a(param1 ^ param1, var5));
           if (this.validateFileId(param2, false, var4_int)) {
             return var4_int;
           }
@@ -127,7 +127,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.a(0, bk.a(param0 ^ param0, var4));
+          var3_int = this.field_g.field_e.findIndex(0, bk.a(param0 ^ param0, var4));
           stackIn_4_0 = this.getGroupLoadPercent((byte) 100, var3_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -184,12 +184,12 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_e.a(0, bk.a(0, var6));
+          var4_int = this.field_g.field_e.findIndex(0, bk.a(0, var6));
           if (!this.validateGroupId((byte) 98, var4_int)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_j[var4_int].a(0, bk.a(0, var7));
+          var5 = this.field_g.field_j[var4_int].findIndex(0, bk.a(0, var7));
           stackIn_11_0 = this.tryLoadFile(100, var4_int, var5);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -274,7 +274,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.a(0, bk.a(0, var4));
+          var3_int = this.field_g.field_e.findIndex(0, bk.a(0, var4));
           if (param0 < 69) {
             stackIn_6_0 = ((int[]) (((Object[]) (this.field_c[5]))[1]))[1];
             return stackIn_6_0;
@@ -331,7 +331,7 @@ final class Archive {
         if (null != this.field_g) {
           return true;
         }
-        this.field_g = this.field_j.c(-68);
+        this.field_g = this.field_j.loadIndex(-68);
         if (null == this.field_g) {
           return false;
         }
@@ -436,9 +436,9 @@ final class Archive {
           ((boolean[]) (this.field_c[2]))[21] = true;
         }
         if (this.field_h) {
-          this.field_c[param0] = this.field_j.a(param0, 0);
+          this.field_c[param0] = this.field_j.takeGroupData(param0, 0);
         } else {
-          this.field_c[param0] = w.storeBytes(this.field_j.a(param0, 0), (byte) 7, false);
+          this.field_c[param0] = w.storeBytes(this.field_j.takeGroupData(param0, 0), (byte) 7, false);
         }
     }
 
@@ -468,13 +468,13 @@ final class Archive {
           }
           param2 = param2.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_e.a(0, bk.a(0, var6));
+          var4_int = this.field_g.field_e.findIndex(0, bk.a(0, var6));
           if (!this.validateGroupId((byte) 106, var4_int)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param2);
-          var5 = this.field_g.field_j[var4_int].a(0, bk.a(0, var7));
+          var5 = this.field_g.field_j[var4_int].findIndex(0, bk.a(0, var7));
           stackIn_9_0 = this.getFile(var4_int, 12257, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -556,7 +556,7 @@ final class Archive {
             var13 = param6;
             var14 = param8;
             var15 = var17[var11] >> 1 & 8355711;
-            var10[var11] = (fi.bitwiseAnd(var14, 33448895) >> 17) + fi.bitwiseAnd(var12 >> 1, 16711680) - (-(fi.bitwiseAnd(var13, 33423626) >> 9) - var15);
+            var10[var11] = (WhirlpoolHasher.bitwiseAnd(var14, 33448895) >> 17) + WhirlpoolHasher.bitwiseAnd(var12 >> 1, 16711680) - (-(WhirlpoolHasher.bitwiseAnd(var13, 33423626) >> 9) - var15);
             param8 = param8 + param4;
             param7++;
             param9 = param9 + param5;
@@ -610,7 +610,7 @@ final class Archive {
           var3_int = -60 / ((param0 + 39) / 59);
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4 = this.field_g.field_e.a(0, bk.a(0, var5));
+          var4 = this.field_g.field_e.findIndex(0, bk.a(0, var5));
           if (var4 >= 0) {
             return true;
           }
@@ -743,7 +743,7 @@ final class Archive {
             var9 = tk.extractBytes((byte) -110, false, this.field_c[param2]);
           }
           try {
-            var36 = jh.a(var9, 6);
+            var36 = jh.decompressArchiveContainer(var9, 6);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -753,7 +753,7 @@ final class Archive {
             stackIn_38_0 = var11_ref_RuntimeException;
             stackIn_38_1 = new StringBuilder();
             stackIn_39_2 = (param1 != null);
-            throw MusicPatch.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(gl.a(var9.length, var9, 125)).append(" ").append(gl.a(var9.length - 2, var9, 125)).append(" ").append(this.field_g.field_b[param2]).append(" ").append(this.field_g.field_d).toString());
+            throw MusicPatch.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(gl.computeCrc32Prefix(var9.length, var9, 125)).append(" ").append(gl.computeCrc32Prefix(var9.length - 2, var9, 125)).append(" ").append(this.field_g.field_b[param2]).append(" ").append(this.field_g.field_d).toString());
           }
           if (this.field_h) {
             this.field_c[param2] = null;
@@ -933,7 +933,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_e.a(param0 ^ param0, bk.a(0, var4));
+          var3_int = this.field_g.field_e.findIndex(param0 ^ param0, bk.a(0, var4));
           stackIn_4_0 = this.tryLoadGroup(var3_int, -1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -153,7 +153,7 @@ class PacketBuffer extends IntrusiveNode {
             stackIn_2_0 = (BinaryBitmapFont) null;
             return stackIn_2_0;
           }
-          if (!rl.a(param4, 0, param3, param2)) {
+          if (!WhirlpoolHasher.a(param4, 0, param3, param2)) {
             return null;
           }
           stackIn_7_0 = ea.a(param1.getFile((byte) -93, param4, param3), 0);

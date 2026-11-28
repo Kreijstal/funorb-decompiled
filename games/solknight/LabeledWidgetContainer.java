@@ -120,8 +120,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             LabeledWidgetContainer.b(-18, 56, 85);
           }
           if (null == jb.field_d) {
-            if (qd.field_e != null) {
-              var2_int = qd.field_e.length;
+            if (IntrusiveNodeHashTable.field_e != null) {
+              var2_int = IntrusiveNodeHashTable.field_e.length;
             }
           } else {
             var2_int = jb.field_d.length;

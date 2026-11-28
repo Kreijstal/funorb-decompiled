@@ -119,7 +119,7 @@ final class lb extends DualLinkNode {
           ArchiveRequest.field_u[2] = (int)(param4 * (16.666666666666668 * (double)param2));
           ArchiveRequest.field_u[3] = -var7_int;
           ArchiveRequest.field_u[5] = var8;
-          var9.projectAndDrawWithTransforms(tj.field_A, ArchiveRequest.field_u);
+          var9.projectAndDrawWithTransforms(CachedArchiveSource.field_A, ArchiveRequest.field_u);
           TriangleRasterizer.centerProjection();
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "lb.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');

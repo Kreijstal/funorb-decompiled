@@ -361,7 +361,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           qi.field_b = 1 + qi.field_b & 31;
           var6 = this;
           synchronized (var6) {
-            ua.field_b = lh.field_f;
+            ua.field_b = ArchiveIndex.field_f;
             if (param0 >= -102) {
               this.processClientTick((byte) 48);
             }
@@ -609,7 +609,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           qd.field_j.addFocusListener((java.awt.event.FocusListener) (this));
           qd.field_j.requestFocus();
-          lh.field_f = true;
+          ArchiveIndex.field_f = true;
           ua.field_b = true;
           DropTargetWidgetContainer.field_F = true;
           if (param0 != 31178) {
@@ -702,7 +702,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          lh.field_f = true;
+          ArchiveIndex.field_f = true;
           DropTargetWidgetContainer.field_F = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -799,7 +799,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          lh.field_f = false;
+          ArchiveIndex.field_f = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

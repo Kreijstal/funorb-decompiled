@@ -11,7 +11,7 @@ final class SectorCacheStore {
     private int field_c;
     static String[] field_b;
 
-    final byte[] a(int param0, byte param1) {
+    final byte[] read(int param0, byte param1) {
         try {
           int var16 = 0;
           int incrementValue$0 = 0;
@@ -67,7 +67,7 @@ final class SectorCacheStore {
               while (true) {
                 if (var4_int <= var7) {
                   if (param1 != -5) {
-                    this.a(42, (byte) -46);
+                    this.read(42, (byte) -46);
                   }
                   stackIn_52_0 = var6;
                   return stackIn_52_0;
@@ -174,7 +174,7 @@ final class SectorCacheStore {
         }
     }
 
-    final boolean a(int param0, byte[] param1, int param2, int param3) {
+    final boolean write(int param0, byte[] param1, int param2, int param3) {
         Object var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -189,9 +189,9 @@ final class SectorCacheStore {
           synchronized (var5) {
             if (param3 <= param0 &&
               param0 <= this.field_e) {
-              var6 = this.a(param2, true, -15, param0, param1) ? 1 : 0;
+              var6 = this.writeSectorChain(param2, true, -15, param0, param1) ? 1 : 0;
               if (var6 == 0) {
-                var6 = this.a(param2, false, -31, param0, param1) ? 1 : 0;
+                var6 = this.writeSectorChain(param2, false, -31, param0, param1) ? 1 : 0;
               }
               stackIn_8_0 = var6;
             } else {
@@ -217,7 +217,7 @@ final class SectorCacheStore {
         return "" + this.field_c;
     }
 
-    private final boolean a(int param0, boolean param1, int param2, int param3, byte[] param4) {
+    private final boolean writeSectorChain(int param0, boolean param1, int param2, int param3, byte[] param4) {
         try {
           RuntimeException stackIn_70_0 = null;
           StringBuilder stackIn_70_1 = null;

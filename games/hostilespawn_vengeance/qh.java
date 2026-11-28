@@ -378,9 +378,9 @@ final class qh {
 
     final static void a(int param0, int param1, int param2) {
         int var3;
-        if (rg.field_d == null ||
-          !(param0 <= rg.field_d.length)) {
-          rg.field_d = new int[2 * param0];
+        if (IntHashTable.field_d == null ||
+          !(param0 <= IntHashTable.field_d.length)) {
+          IntHashTable.field_d = new int[2 * param0];
         }
         var3 = -43 % ((54 - param2) / 39);
         if (qa.field_d == null ||
@@ -544,10 +544,10 @@ final class qh {
           byte[] var15 = null;
           int var6_intLifetime1;
           var9 = HostileSpawn.field_I ? 1 : 0;
-          this.field_p = (rb.field_m + this.field_f) / 16;
+          this.field_p = (CachedArchiveSource.field_m + this.field_f) / 16;
           this.field_j = (this.field_t + j.field_c) / 16;
           if (this.field_r) {
-            this.field_p = rb.field_m / 16;
+            this.field_p = CachedArchiveSource.field_m / 16;
             this.field_j = j.field_c / 16;
           }
           var2 = 1;
@@ -618,9 +618,9 @@ final class qh {
             this.field_r = stackIn_35_1;
             if (!this.field_r) {
               if (8 > j.field_c / 16) {
-                this.field_b = j.field_c / 16 + 8 * (rb.field_m / 16);
+                this.field_b = j.field_c / 16 + 8 * (CachedArchiveSource.field_m / 16);
               } else {
-                this.field_b = 8 * (20 + rb.field_m / 16) - 9 + j.field_c / 16;
+                this.field_b = 8 * (20 + CachedArchiveSource.field_m / 16) - 9 + j.field_c / 16;
               }
             }
           }

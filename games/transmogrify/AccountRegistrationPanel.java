@@ -27,7 +27,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int var1 = 1;
         this.field_w = new bf("", (WidgetEventListener) null, var1 != 0);
         this.field_G = new InteractiveWidget(ModalDialogHost.field_A, (WidgetEventListener) null);
-        this.field_A = new InteractiveWidget(el.field_a, (WidgetEventListener) null);
+        this.field_A = new InteractiveWidget(ArchiveIndex.field_a, (WidgetEventListener) null);
         this.field_J.field_j = mf.field_a;
         this.field_y.field_j = aa.field_c;
         this.field_E.field_j = ProgressDialog.field_V;

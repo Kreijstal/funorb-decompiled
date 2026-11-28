@@ -22,7 +22,7 @@ abstract class NetworkGameClient extends GameApplet {
         int discarded$1 = 0;
         int discarded$3 = 0;
         int var3 = stellarshard.field_B;
-        if (vj.a(25424)) {
+        if (IntHashTable.a(25424)) {
           discarded$1 = this.processAccountUiActions(RichTextLayout.field_f != null ? true : false, false, true);
         } else {
           if (DiskCacheWorker.field_f >= 10) {
@@ -60,7 +60,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0) {
           return;
         }
-        wc.field_x[2] = true;
+        CachedArchiveSource.field_x[2] = true;
     }
 
     private final void initializePacketLengths(int param0) {
@@ -138,7 +138,7 @@ abstract class NetworkGameClient extends GameApplet {
               var5_intLifetime2 = SocketArchiveNetworkClient.a(wh.a((byte) 97), this.field_v, this.field_x, tc.c(-5), (byte) 74, false);
               if (var5_intLifetime2 != -1) {
                 if (0 == var5_intLifetime2) {
-                  al.field_b = we.field_a;
+                  al.field_b = WhirlpoolHasher.field_a;
                   db.a(127);
                   cg.field_a = false;
                   eg.field_d = 10;
@@ -179,7 +179,7 @@ abstract class NetworkGameClient extends GameApplet {
             StandardContentDialog.field_fb.f(17, 950);
           }
           if (11 == var4) {
-            wf.a(63, hf.a((byte) -7));
+            ArchiveProvider.a(63, hf.a((byte) -7));
           }
           if (var4 == 12) {
             gf.a(hf.a((byte) -125), kf.b(-940626896), 16729);
@@ -227,16 +227,16 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void enableDefaultPacketHandlers(byte param0, boolean param1) {
-        wc.field_x[3] = true;
-        wc.field_x[8] = param1;
-        wc.field_x[16] = true;
-        wc.field_x[18] = true;
-        wc.field_x[0] = true;
+        CachedArchiveSource.field_x[3] = true;
+        CachedArchiveSource.field_x[8] = param1;
+        CachedArchiveSource.field_x[16] = true;
+        CachedArchiveSource.field_x[18] = true;
+        CachedArchiveSource.field_x[0] = true;
         if (param0 < 126) {
           field_s = -20;
         }
-        wc.field_x[17] = true;
-        wc.field_x[7] = true;
+        CachedArchiveSource.field_x[17] = true;
+        CachedArchiveSource.field_x[7] = true;
     }
 
     final void initializeFramework(int param0, int param1, int param2, int param3, boolean param4, int param5, byte param6, int param7) {
@@ -272,7 +272,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 5978) {
           return;
         }
-        wc.field_x[4] = true;
+        CachedArchiveSource.field_x[4] = true;
     }
 
     private final void j(byte param0) {
@@ -291,7 +291,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void enablePacketOne(byte param0) {
         int var2 = -75 / ((35 - param0) / 59);
-        wc.field_x[1] = true;
+        CachedArchiveSource.field_x[1] = true;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -350,7 +350,7 @@ abstract class NetworkGameClient extends GameApplet {
             this.field_p = false;
             IntrusiveDeque.c(-2290);
             pk.a(4);
-            ContentTransitionDialog.a(2, -8440, wc.field_p);
+            ContentTransitionDialog.a(2, -8440, CachedArchiveSource.field_p);
             cm.a((byte) -117);
             BufferedRandomAccessFile.field_m = true;
             vc.field_a = ih.correctedCurrentTimeMillis((byte) -98) + 15000L;
@@ -443,11 +443,11 @@ abstract class NetworkGameClient extends GameApplet {
             StandardContentDialog.field_db = ContentTransitionDialog.a(1, ArchiveRequest.field_A);
           }
           TextFieldValidator.field_i = o.a(1, 2, nk.field_b, false, true);
-          wf.field_e = o.a(1, 2, ProgressMessageDialog.field_hb, false, true);
+          ArchiveProvider.field_e = o.a(1, 2, ProgressMessageDialog.field_hb, false, true);
           am.field_g = o.a(1, 2, vd.field_b, false, true);
           DiskCacheWorker.field_f = 2;
           fc.field_a = TextFieldValidator.field_i;
-          SpriteState.field_u = wf.field_e;
+          SpriteState.field_u = ArchiveProvider.field_e;
         }
         if (DiskCacheWorker.field_f == 2) {
           if (StandardContentDialog.field_db != null &&
@@ -467,13 +467,13 @@ abstract class NetworkGameClient extends GameApplet {
           }
         }
         if (DiskCacheWorker.field_f == 3 &&
-          ni.a(wf.field_e, am.field_g, TextFieldValidator.field_i, (byte) -104) &&
+          ni.a(ArchiveProvider.field_e, am.field_g, TextFieldValidator.field_i, (byte) -104) &&
           dj.a(am.field_g, (byte) -126)) {
           GrowableIntArray.b(-114);
           SoundCache.a(false);
           am.field_i = fl.field_c;
           PcmResampler.field_d = false;
-          hc.a(am.field_g, TextFieldValidator.field_i, wf.field_e, TextLineMetrics.field_f, (byte) -88);
+          hc.a(am.field_g, TextFieldValidator.field_i, ArchiveProvider.field_e, TextLineMetrics.field_f, (byte) -88);
           if (v.field_b ||
             null != IterableNodeHashTable.field_g) {
             stackIn_100_0 = !(v.field_b);
@@ -491,7 +491,7 @@ abstract class NetworkGameClient extends GameApplet {
           }
           ab.a(am.field_g, true, AccountRegistrationPanel.field_L, StandardContentDialog.field_cb);
           TextFieldValidator.field_i = null;
-          wf.field_e = null;
+          ArchiveProvider.field_e = null;
           am.field_g = null;
           aa.a((java.applet.Applet) (this), -106);
           RichTextWidget.g(-33);
@@ -536,7 +536,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.c(31178);
           StripedProgressWidget.a(qd.field_j, (byte) 118);
         }
-        if (wc.field_x[8]) {
+        if (CachedArchiveSource.field_x[8]) {
           o.b(-10834);
         }
     }
@@ -686,7 +686,7 @@ abstract class NetworkGameClient extends GameApplet {
         var4 = stellarshard.field_B;
         var2 = TextHotspotBounds.field_t;
         if (var2 < 64 &&
-          wc.field_x[var2]) {
+          CachedArchiveSource.field_x[var2]) {
           if (param0 != 6476) {
             return;
           }
@@ -779,33 +779,33 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 28) {
           return;
         }
-        wc.field_x[5] = true;
+        CachedArchiveSource.field_x[5] = true;
     }
 
     final int reconnectAndResendRequests(int param0) {
         int var2 = this.attemptReconnect(param0 + 15981);
         if (var2 == 0 ||
           var2 == 1) {
-          if (wc.field_x[1]) {
+          if (CachedArchiveSource.field_x[1]) {
             fa.a(2, param0 ^ 16064);
           }
-          if (wc.field_x[2]) {
+          if (CachedArchiveSource.field_x[2]) {
             TextLayout.a((byte) -128, 3);
           }
-          if (wc.field_x[3]) {
+          if (CachedArchiveSource.field_x[3]) {
             GuestPlayConfirmationForm.a(4, -91);
           }
-          if (wc.field_x[4]) {
+          if (CachedArchiveSource.field_x[4]) {
             DebouncedFieldValidator.a(5, 55);
           }
-          if (wc.field_x[5]) {
+          if (CachedArchiveSource.field_x[5]) {
             h.a(-96, 6);
           }
-          if (wc.field_x[6]) {
+          if (CachedArchiveSource.field_x[6]) {
             GzipDecompressor.a(7, (byte) -105);
           }
-          if (wc.field_x[8]) {
-            we.a((byte) 15);
+          if (CachedArchiveSource.field_x[8]) {
+            WhirlpoolHasher.a((byte) 15);
           }
         }
         if (param0 != -16028) {

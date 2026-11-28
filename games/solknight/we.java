@@ -242,9 +242,9 @@ final class we implements WidgetRenderer {
             pf.field_b.bindAsRenderTarget();
             var12.draw(18 - pf.field_b.field_s, 241 - pf.field_b.field_n);
             for (var7 = 0; ba.field_s.length > var7; var7++) {
-              qd.field_e[var7].bindAsRenderTarget();
-              ArchiveRequest.field_n.drawParagraph(ba.field_s[var7], 3, 3, qd.field_e[var7].field_p - 6, -6 + qd.field_e[var7].field_t, SocketArchiveNetworkClient.field_o, -1, 1, 1, ArchiveRequest.field_n.field_F + ArchiveRequest.field_n.field_s);
-              UiWidget.a(qd.field_e[var7].field_p, 0, qd.field_e[var7].field_t, 3, qd.field_e[var7], 0, 1, (byte) 21);
+              IntrusiveNodeHashTable.field_e[var7].bindAsRenderTarget();
+              ArchiveRequest.field_n.drawParagraph(ba.field_s[var7], 3, 3, IntrusiveNodeHashTable.field_e[var7].field_p - 6, -6 + IntrusiveNodeHashTable.field_e[var7].field_t, SocketArchiveNetworkClient.field_o, -1, 1, 1, ArchiveRequest.field_n.field_F + ArchiveRequest.field_n.field_s);
+              UiWidget.a(IntrusiveNodeHashTable.field_e[var7].field_p, 0, IntrusiveNodeHashTable.field_e[var7].field_t, 3, IntrusiveNodeHashTable.field_e[var7], 0, 1, (byte) 21);
             }
             ba.field_s = null;
             LabeledWidgetContainer.field_K = TextFieldValidator.field_e.copy();
@@ -434,7 +434,7 @@ final class we implements WidgetRenderer {
               var2Lifetime5 = stackIn_72_0 + (kb.a(stackIn_72_1, stackIn_73_2) * 40 >> 16);
               if (var2Lifetime5 <= 0) {
                 ac.a((byte) -125);
-                qd.field_e[field_h].draw(269, 340);
+                IntrusiveNodeHashTable.field_e[field_h].draw(269, 340);
                 return;
               }
               if (PacketBuffer.field_j > 269 - RichTextWidget.field_S.field_p &&
@@ -455,7 +455,7 @@ final class we implements WidgetRenderer {
             }
           }
           ac.a((byte) -125);
-          qd.field_e[field_h].draw(269, 340);
+          IntrusiveNodeHashTable.field_e[field_h].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -338,7 +338,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           }
           if (ByteArrayPoolSupport.b(122)) {
             this.k(-11);
-            if (!vj.a(25424)) {
+            if (!IntHashTable.a(25424)) {
               return;
             }
             this.a(false, (byte) -81);
@@ -714,7 +714,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             e.field_e = 1;
           }
           gf.field_c = 0;
-          lh.field_d = lh.field_d - 1;
+          ArchiveIndex.field_d = ArchiveIndex.field_d - 1;
           if (qi.level > 40) {
             e.field_e = 3;
           }
@@ -887,7 +887,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           if (0 != gh.field_c) {
             EmailFormatValidator.field_k = EmailFormatValidator.field_k - IntrusiveNode.field_i;
             si.field_gb = si.field_gb + 1;
-            hk.field_p = hk.field_p + lh.field_d;
+            hk.field_p = hk.field_p + ArchiveIndex.field_d;
             ed.field_b = ed.field_b + 1;
           }
           if (null != hf.field_i.beginForward(-97)) {
@@ -2917,9 +2917,9 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           am.clearStaticReferences(param0 ^ 36);
           hc.clearStaticReferences(param0 ^ -21153);
           lg.clearStaticReferences(param0 ^ 69);
-          lh.clearStaticReferences((byte) -16);
+          ArchiveIndex.clearStaticReferences((byte) -16);
           GzipDecompressor.clearStaticReferences(-127);
-          wf.clearStaticReferences(param0 + 227);
+          ArchiveProvider.clearStaticReferences(param0 + 227);
           PcmResampler.clearStaticReferences(param0 - 15392);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
@@ -2952,7 +2952,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           al.clearStaticReferences(param0 + 128);
           NetworkArchiveRequest.clearStaticReferences(param0 ^ -15);
           DiskArchiveRequest.clearStaticReferences(param0 + 186);
-          wc.clearStaticReferences(true);
+          CachedArchiveSource.clearStaticReferences(true);
           BoundedRandomAccessFile.a((byte) 37);
           rh.a(param0 + 26);
           ArchiveRequest.e(param0 + 16512);
@@ -2971,7 +2971,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           sb.clearStaticReferences((byte) 105);
           DelegatingCanvas.clearStaticReferences((byte) -92);
           e.clearStaticReferences(186);
-          vj.a((byte) 104);
+          IntHashTable.a((byte) 104);
           ByteStorage.b(64);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(true);
@@ -3004,7 +3004,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
           ImageProducerRasterBuffer.clearStaticReferences(2188);
           SoftwareModelMesh.clearStaticReferences();
           gh.clearStaticReferences((byte) 125);
-          we.clearStaticReferences((byte) 116);
+          WhirlpoolHasher.clearStaticReferences((byte) 116);
           ValidatedTextField.clearStaticReferences(0);
           EditableTextField.m(122);
           ContentTransitionDialog.clearStaticReferences(115);
@@ -3485,7 +3485,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             BufferedSocket.field_k = AccountServiceResult.a("", (byte) 98, bh.field_a, "slider");
             fg.field_P = AccountServiceResult.a("", (byte) 124, bh.field_a, "frame");
             fg.field_P[4] = null;
-            wc.field_s = qd.a(bh.field_a, "stel", "", (byte) 107);
+            CachedArchiveSource.field_s = qd.a(bh.field_a, "stel", "", (byte) 107);
             ValidatedTextField.field_R = qd.a(bh.field_a, "lar", "", (byte) 93);
             aa.field_b = qd.a(bh.field_a, "central_iceblock", "", (byte) 81);
             AccountServiceResult.a("", (byte) -32, bh.field_a, "menu");
@@ -3926,7 +3926,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
             this.field_H = (Quaternion) null;
           }
           if (mk.field_k > 0 &&
-            lh.a(DebouncedFieldValidator.field_d, (byte) 115)) {
+            ArchiveIndex.a(DebouncedFieldValidator.field_d, (byte) 115)) {
             DualLinkDequeIterator.field_e = wb.createFullscreenCanvas(0, -107, 480, DebouncedFieldValidator.field_d, 640, 0);
             if (null != DualLinkDequeIterator.field_e) {
               StripedProgressWidget.a(DualLinkDequeIterator.field_e, (byte) 121);
@@ -4415,11 +4415,11 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 wh.field_c = 2;
                 AccountCreationResultPanel.field_pb = 0;
                 aa.field_b = null;
-                wc.field_s = null;
+                CachedArchiveSource.field_s = null;
               }
               if (0 == wh.field_c) {
                 aa.field_b.a(0, 128, 310, (byte) -120, 90);
-                wc.field_s.a(0, 128, -AccountCreationResultPanel.field_pb + 320 - 10, (byte) -124, 90);
+                CachedArchiveSource.field_s.a(0, 128, -AccountCreationResultPanel.field_pb + 320 - 10, (byte) -124, 90);
                 ValidatedTextField.field_R.a(0, 128, 310 + AccountCreationResultPanel.field_pb, (byte) -119, 90);
               }
               if (wh.field_c == 1) {
@@ -4473,7 +4473,7 @@ public final class stellarshard extends NetworkGameClient implements TextureProv
                 var7_ref = PcmResampler.field_h;
               }
               if (e.field_e == 7) {
-                var7_ref = we.field_e;
+                var7_ref = WhirlpoolHasher.field_e;
               }
               if (e.field_e == 8) {
                 var7_ref = nb.field_O;

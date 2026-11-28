@@ -708,7 +708,7 @@ final class eg {
             if (decompiledFrameRemainder0) {
               if (this.field_h == 12) {
                 if (this.field_a == 500) {
-                  var5 = ij.a(0, '#', tj.field_E);
+                  var5 = ij.a(0, '#', CachedArchiveSource.field_E);
                   var2Lifetime1 = var5;
                   this.a(500, var5[1], 202, var5[2], var5[0], 1, -92);
                   if ((var3 != 0) && (103 == this.field_h &&
@@ -1399,7 +1399,7 @@ final class eg {
                       if (var8 > 256) {
                         var8 = 256;
                       }
-                      cj.a(6, param0 ^ -1717, 1, ni.field_a, var8);
+                      cj.a(6, param0 ^ -1717, 1, IntHashTable.field_a, var8);
                     }
                   }
                 }

@@ -131,11 +131,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_r == EditableTextField.field_L) {
               return;
             }
-            if (this.containsPointer(rb.field_m, j.field_c, 255, param1, param3) &&
+            if (this.containsPointer(CachedArchiveSource.field_m, j.field_c, 255, param1, param3) &&
               EditableTextField.field_L == 0) {
-              this.activateFromInput(rb.field_m - param1, true, j.field_c - param3, this.field_r);
+              this.activateFromInput(CachedArchiveSource.field_m - param1, true, j.field_c - param3, this.field_r);
             }
-            this.pointerReleased(j.field_c, param1, param3, rb.field_m, param0, 0);
+            this.pointerReleased(j.field_c, param1, param3, CachedArchiveSource.field_m, param0, 0);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ph.W(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

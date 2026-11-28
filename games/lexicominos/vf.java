@@ -61,7 +61,7 @@ final class vf extends IntrusiveNode {
     }
 
     final static void a(boolean param0, ResourceArchive param1) {
-        RgbSprite var2 = new RgbSprite(param1.getFileByName((byte) 127, "", "final_frame.jpg"), (java.awt.Component) ((Object) ug.field_y));
+        RgbSprite var2 = new RgbSprite(param1.getFileByName((byte) 127, "", "final_frame.jpg"), (java.awt.Component) ((Object) CachedArchiveSource.field_y));
         int var3 = var2.field_p;
         int var4 = var2.field_u;
         SoundCache.pushRasterState((byte) -126);

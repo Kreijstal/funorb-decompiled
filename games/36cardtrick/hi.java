@@ -209,7 +209,7 @@ final class hi {
           t.field_e = param0;
           if (!DebouncedFieldValidator.field_b &&
             DefaultTextWidgetRenderer.field_e > Main.field_G &&
-            d.field_s) {
+            ArchiveIndex.field_s) {
             ti.field_a = ug.field_h;
             Main.field_G = 0;
             ConfirmedEmailAvailabilityValidator.field_k = ca.field_a;

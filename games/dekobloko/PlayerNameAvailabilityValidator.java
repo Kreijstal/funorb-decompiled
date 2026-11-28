@@ -136,7 +136,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             stackStringLocal7 = MixedSupport029.stringState0147;
             return stackStringLocal7;
           }
-          stackStringLocal6 = ResourceSupport003.stringState0381;
+          stackStringLocal6 = ArchiveProvider.stringState0381;
           return stackStringLocal6;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal11 = caughtParameterLocal12;

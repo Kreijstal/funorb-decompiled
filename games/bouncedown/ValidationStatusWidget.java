@@ -288,7 +288,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         try {
           var2_int = 13 % ((param1 - 68) / 58);
           var3 = (CharSequence) ((Object) param0);
-          stackIn_1_0 = qe.field_e.equals(ce.a(var3, 0));
+          stackIn_1_0 = qe.field_e.equals(CachedArchiveSource.a(var3, 0));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

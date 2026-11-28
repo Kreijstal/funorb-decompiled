@@ -334,7 +334,7 @@ final class gi extends AcceleratingProjectile {
         if (!param2) {
           return (ResourceArchive) null;
         }
-        return we.a(param0, false, (byte) -125, param4, param3, param1);
+        return ArchiveIndex.a(param0, false, (byte) -125, param4, param3, param1);
     }
 
     static {

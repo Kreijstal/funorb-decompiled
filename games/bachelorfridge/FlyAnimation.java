@@ -55,14 +55,14 @@ final class FlyAnimation extends EventAnimation {
         if (this.field_F != 0) {
           var3 = this.field_G + this.field_F * this.field_v;
           var4 = this.field_x + this.field_B * this.field_F;
-          this.screen.field_s.c(18, -var4 + 240, -var3 + 320);
+          this.screen.field_s.setClampedBoardOrigin(18, -var4 + 240, -var3 + 320);
           return false;
         }
         this.d(58);
         MusicPatchPcmStream.a(192, -1, 3);
         var3Lifetime1 = this.field_G + this.field_F * this.field_v;
         var4Lifetime1 = this.field_x + this.field_B * this.field_F;
-        this.screen.field_s.c(18, -var4Lifetime1 + 240, -var3Lifetime1 + 320);
+        this.screen.field_s.setClampedBoardOrigin(18, -var4Lifetime1 + 240, -var3Lifetime1 + 320);
         return false;
     }
 
@@ -82,7 +82,7 @@ final class FlyAnimation extends EventAnimation {
         int var5 = 0;
         try {
           this.field_C = param1;
-          var6 = this.screen.field_s.a(this.field_C.field_u, (byte) -128, this.field_C.field_s);
+          var6 = this.screen.field_s.getTileScreenPosition(this.field_C.field_u, (byte) -128, this.field_C.field_s);
           this.field_x = var6.field_a - this.screen.field_s.field_B;
           this.field_G = -this.screen.field_s.field_b + var6.field_c;
           this.field_A = (1 & m.field_a.nextInt()) == 0 ? true : false;

@@ -384,11 +384,11 @@ public final class DungeonAssault extends NetworkGameClient {
               stackIn_254_0 = -55;
               stackIn_254_1 = ~hc.field_c;
               if (stackIn_254_0 == stackIn_254_1) {
-                var22 = wa.b(-1);
+                var22 = IntrusiveNodeHashTable.b(-1);
                 var18 = var22;
                 var2 = var18;
                 var10 = var2;
-                var4_ref_wj = ra.field_c;
+                var4_ref_wj = IntHashTable.field_c;
                 var5 = ((PacketBuffer) ((Object) var4_ref_wj)).readUnsignedByte(true);
                 for (var6 = 0; var6 < var5; var6++) {
                   var10[var6] = ((PacketBuffer) ((Object) var4_ref_wj)).readInt(-48);
@@ -424,7 +424,7 @@ public final class DungeonAssault extends NetworkGameClient {
               }
               if (hc.field_c == 55) {
                 var19 = gm.field_d;
-                gm.field_d = new PlayerDungeonProfile(ra.field_c, 19);
+                gm.field_d = new PlayerDungeonProfile(IntHashTable.field_c, 19);
                 if (mn.field_b == 4 ||
                   Bzip2State.field_z == 4) {
                   StandardContentDialog.j((byte) 59);
@@ -451,11 +451,11 @@ public final class DungeonAssault extends NetworkGameClient {
                   continue scanLoop1;
                 }
                 if (61 == hc.field_c) {
-                  var20 = ra.field_c.readPrefixedString(-21030);
-                  var3Lifetime2 = ra.field_c.readUnsignedShort(0);
-                  var4 = ra.field_c.readUnsignedByte(true);
-                  var5Lifetime1 = ra.field_c.readInt(-111);
-                  stackIn_220_0 = (ra.field_c.readUnsignedByte(true) != 1) ? 0 : 1;
+                  var20 = IntHashTable.field_c.readPrefixedString(-21030);
+                  var3Lifetime2 = IntHashTable.field_c.readUnsignedShort(0);
+                  var4 = IntHashTable.field_c.readUnsignedByte(true);
+                  var5Lifetime1 = IntHashTable.field_c.readInt(-111);
+                  stackIn_220_0 = (IntHashTable.field_c.readUnsignedByte(true) != 1) ? 0 : 1;
                   var6Lifetime1 = stackIn_220_0;
                   if (2 != Bzip2State.field_z) {
                     continue scanLoop1;
@@ -465,7 +465,7 @@ public final class DungeonAssault extends NetworkGameClient {
                 }
                 if (hc.field_c == 62) {
                   AccountRequestState.a((byte) 9);
-                  var21 = new CombatState(ra.field_c, true);
+                  var21 = new CombatState(IntHashTable.field_c, true);
                   if (null != ik.field_e &&
                     ik.field_e.field_Y.field_f == var21.field_f) {
                     ik.field_e = new DungeonRaidScreen(true, var21, ik.field_e);
@@ -497,12 +497,12 @@ public final class DungeonAssault extends NetworkGameClient {
                 AccountNameAvailabilityValidator.field_s = false;
                 continue scanLoop1;
               }
-              var2_intLifetime1 = ra.field_c.readUnsignedMedium(-123);
-              var3Lifetime3 = ra.field_c.readUnsignedMedium(-124);
-              var4Lifetime1 = ra.field_c.readUnsignedByte(true);
+              var2_intLifetime1 = IntHashTable.field_c.readUnsignedMedium(-123);
+              var3Lifetime3 = IntHashTable.field_c.readUnsignedMedium(-124);
+              var4Lifetime1 = IntHashTable.field_c.readUnsignedByte(true);
               var5_ref_di__ = new di[var4Lifetime1];
               for (var6Lifetime2 = 0; var4Lifetime1 > var6Lifetime2; var6Lifetime2++) {
-                var5_ref_di__[var6Lifetime2] = mm.a(ra.field_c, false);
+                var5_ref_di__[var6Lifetime2] = mm.a(IntHashTable.field_c, false);
               }
               stackIn_208_0 = var2_intLifetime1;
               stackIn_208_1 = var3Lifetime3;
@@ -692,7 +692,7 @@ public final class DungeonAssault extends NetworkGameClient {
           rj.clearStaticReferences(false);
           sa.clearStaticReferences(false);
           MidiPcmStream.e(0);
-          wa.c(23413);
+          IntrusiveNodeHashTable.clearStaticReferences(23413);
           MusicPatchNode.clearStaticReferences((byte) 16);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.resetStaticState(26609);
@@ -762,9 +762,9 @@ public final class DungeonAssault extends NetworkGameClient {
           ArchiveNetworkClient.clearStaticReferences((byte) 127);
           DiskCacheWorker.clearStaticReferences(-86);
           ArchiveSourceManager.clearStaticReferences(true);
-          tm.clearStaticReferences(-107);
+          ArchiveIndex.clearStaticReferences(-107);
           GzipDecompressor.clearStaticReferences(0);
-          qa.clearStaticReferences(-2544);
+          ArchiveProvider.clearStaticReferences(-2544);
           ld.clearStaticReferences(false);
           hc.resetStaticState(32);
           FullscreenStatusDialog.clearDeclaredStaticReferences(38);
@@ -784,7 +784,7 @@ public final class DungeonAssault extends NetworkGameClient {
           tb.clearStaticReferences((byte) -47);
           DelegatingCanvas.b((byte) 20);
           ik.clearStaticReferences(0);
-          ra.a((byte) -114);
+          IntHashTable.a((byte) -114);
           ByteStorage.clearStaticReferences((byte) 23);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.a((byte) 108);
@@ -831,7 +831,7 @@ public final class DungeonAssault extends NetworkGameClient {
           NetworkArchiveRequest.resetStaticState(true);
           SectorCacheStore.clearStaticReferences(1148357992);
           DiskArchiveRequest.clearDeclaredStaticReferences(96);
-          ti.clearStaticReferences(true);
+          CachedArchiveSource.clearStaticReferences(true);
           sh.clearStaticReferences(false);
           ArchiveRequest.d(21);
           LabeledWidgetContainer.clearStaticReferences(false);
@@ -856,7 +856,7 @@ public final class DungeonAssault extends NetworkGameClient {
           fk.clearStaticReferences(67);
           j.clearDeclaredStaticReferences((byte) -7);
           eb.clearDeclaredStaticReferences((byte) 86);
-          ol.clearStaticReferences((byte) -96);
+          WhirlpoolHasher.clearStaticReferences((byte) -96);
           RichTextLayout.clearStaticReferences((byte) -34);
           DirectByteStorage.clearStaticReferences(124);
           GrowableIntArray.a(-1);

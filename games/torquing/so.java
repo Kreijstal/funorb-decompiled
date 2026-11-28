@@ -129,7 +129,7 @@ final class so extends am {
             for (var18 = 0; 3 > var18; var18++) {
               mo.field_B[var18] = mo.field_B[var18] + eo.field_d[var15][var18];
             }
-            vb.a(var17, (byte) -77, false, od.field_t, mo.field_B, true, false);
+            IntHashTable.a(var17, (byte) -77, false, od.field_t, mo.field_B, true, false);
             rg.a(var7Lifetime1, var14, var17, var9Lifetime1, (byte) 126, var13Lifetime1, var12Lifetime1, var8Lifetime1);
           }
           return;

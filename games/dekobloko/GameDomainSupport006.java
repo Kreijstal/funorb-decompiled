@@ -59,9 +59,9 @@ class GameDomainSupport006 extends MixedSupport043 {
     final static int computeInteger1825(int integerArgument1) {
         if (integerArgument1 != 3) {
           stringState0624 = (String) null;
-          return -ResourceSupport001.integerState0021 + MixedSupport035.integerState0219;
+          return -ArchiveIndex.integerState0021 + MixedSupport035.integerState0219;
         }
-        return -ResourceSupport001.integerState0021 + MixedSupport035.integerState0219;
+        return -ArchiveIndex.integerState0021 + MixedSupport035.integerState0219;
     }
 
     MixedSupport048 computeMixedSupport0480543(int integerArgument1) {

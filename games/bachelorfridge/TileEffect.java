@@ -57,7 +57,7 @@ abstract class TileEffect {
         if (param1 != 0) {
           return;
         }
-        this.field_e.field_s.a(-1, param2, this.field_d, param0, this.field_c);
+        this.field_e.field_s.drawOwnedTerrainMarker(-1, param2, this.field_d, param0, this.field_c);
     }
 
     TileEffect(BattleScreen param0, int param1, int param2) {

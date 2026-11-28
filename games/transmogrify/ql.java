@@ -65,7 +65,7 @@ final class ql {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = PcmSampleStream.createForPlaybackRateWithScaledVolumeAndPan(param3, 100, param2, param4);
-          var6 = fl.a(var5, -11039, param1);
+          var6 = IntrusiveNodeHashTable.a(var5, -11039, param1);
           var7 = new od(var5, var6);
           if (param0 <= 100) {
             field_b = (int[]) null;

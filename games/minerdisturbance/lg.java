@@ -723,7 +723,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingMagma");
                 if (null != var2) {
-                  qm.field_n = FullscreenStatusDialog.a(var2, 52);
+                  WhirlpoolHasher.field_n = FullscreenStatusDialog.a(var2, 52);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "rankingPitLord");
                 if (var2 != null) {
@@ -1473,15 +1473,15 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialQuitWhileYoureAhead,0,0");
                 if (null != var2) {
-                  qm.field_g[0][0] = FullscreenStatusDialog.a(var2, 67);
+                  WhirlpoolHasher.field_g[0][0] = FullscreenStatusDialog.a(var2, 67);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialQuitWhileYoureAhead,0,1");
                 if (null != var2) {
-                  qm.field_g[0][1] = FullscreenStatusDialog.a(var2, -7);
+                  WhirlpoolHasher.field_g[0][1] = FullscreenStatusDialog.a(var2, -7);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialQuitWhileYoureAhead,0,2");
                 if (var2 != null) {
-                  qm.field_g[0][2] = FullscreenStatusDialog.a(var2, 102);
+                  WhirlpoolHasher.field_g[0][2] = FullscreenStatusDialog.a(var2, 102);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialLootTheDead,0,0");
                 if (var2 != null) {
@@ -1931,7 +1931,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_mine_down_right");
                 if (null != var2) {
-                  qm.field_a = var2[0] & 255;
+                  WhirlpoolHasher.field_a = var2[0] & 255;
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "keycode_cheat_up");
                 if (var2 != null) {

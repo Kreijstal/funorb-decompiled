@@ -276,7 +276,7 @@ final class GrowableIntArray {
           field_a = (String) null;
         }
         for (var4_int = 0; var4_int < var1; var4_int++) {
-          var3[var4_int] = vc.field_g[EditableTextField.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = WhirlpoolHasher.field_g[EditableTextField.bitwiseAnd(255, (int) var2[var4_int])];
         }
         RgbSprite var4 = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[0], wc.field_a[0], wh.field_b[0], m.field_a[0], var3);
         ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-125);

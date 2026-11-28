@@ -78,7 +78,7 @@ abstract class AwtRasterBuffer {
         try {
           Object var6 = null;
           Object var7 = null;
-          de var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_13_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -104,7 +104,7 @@ abstract class AwtRasterBuffer {
             }
             var8 = fl.field_a.getOrCreateArchiveSource(param1, param2, (SectorCacheStore) (var6), (SectorCacheStore) (var7), (byte) 75);
             if (param3) {
-              var8.f(107);
+              var8.prefetchAllGroups(107);
             }
             stackIn_13_0 = new ResourceArchive(var8, param0, param5);
             return stackIn_13_0;

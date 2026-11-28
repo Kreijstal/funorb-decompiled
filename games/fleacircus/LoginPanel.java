@@ -160,10 +160,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                 var3 = 123 - var4 / 2;
               }
             }
-            SoftwareRasterizer.fillRectangleAlpha(0, -4 + var3, var6.stringWidth(wa.field_f[var2.field_q]) + 64, 40, 16755200, 128);
-            SoftwareRasterizer.drawRectangleOutlineAlpha(0, var3 - 4, var6.stringWidth(wa.field_f[var2.field_q]) + 64, 40, 16746496, 128);
+            SoftwareRasterizer.fillRectangleAlpha(0, -4 + var3, var6.stringWidth(WhirlpoolHasher.field_f[var2.field_q]) + 64, 40, 16755200, 128);
+            SoftwareRasterizer.drawRectangleOutlineAlpha(0, var3 - 4, var6.stringWidth(WhirlpoolHasher.field_f[var2.field_q]) + 64, 40, 16746496, 128);
             il.field_d[var2.field_q].drawQuarterSizeAveraged(8, var3);
-            var6.drawString(wa.field_f[var2.field_q], 48, var3 + var7.field_H, 0, -1);
+            var6.drawString(WhirlpoolHasher.field_f[var2.field_q], 48, var3 + var7.field_H, 0, -1);
           }
           return;
         }

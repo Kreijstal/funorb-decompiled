@@ -107,7 +107,7 @@ final class bf {
             var3 = ClientException.field_d + NodeHashTableIterator.field_e;
             var4 = var2 / 32;
             var5 = var3 / 32;
-            qm.field_f = true;
+            WhirlpoolHasher.field_f = true;
             MidiPcmStream.field_X = MidiPcmStream.field_X + 1;
             if (tb.field_a == 1) {
               mh.field_e[var4][var5].field_U = MusicPatchPcmStream.field_x;
@@ -199,7 +199,7 @@ final class bf {
         var3Lifetime1 = ClientException.field_d + NodeHashTableIterator.field_e;
         var4Lifetime1 = var2Lifetime1 / 32;
         var5Lifetime1 = var3Lifetime1 / 32;
-        qm.field_f = true;
+        WhirlpoolHasher.field_f = true;
         MidiPcmStream.field_X = MidiPcmStream.field_X + 1;
         if (tb.field_a == 1) {
           mh.field_e[var4Lifetime1][var5Lifetime1].field_U = MusicPatchPcmStream.field_x;

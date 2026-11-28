@@ -86,7 +86,7 @@ final class rf {
           return;
         }
         ec.field_d.field_q = ModalDialogHost.field_R[9];
-        df.a(ec.field_d, 0);
+        WhirlpoolHasher.a(ec.field_d, 0);
     }
 
     final static int a(int param0, int param1) {

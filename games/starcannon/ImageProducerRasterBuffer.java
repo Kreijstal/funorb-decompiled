@@ -166,7 +166,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static int a(int param0, byte[] param1, byte param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -208,10 +208,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         int stackIn_22_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          ti.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, cl.field_j);
-          ti.field_b.advanceDialogs(-10597);
+          ArchiveProvider.field_b.processPointerInput((byte) -117, true, SecondaryNodeDequeIterator.field_h, cl.field_j);
+          ArchiveProvider.field_b.advanceDialogs(-10597);
           while (LabeledWidgetContainer.e((byte) 107)) {
-            ti.field_b.processKeyInput(lb.field_B, -119, StarCannon.field_E);
+            ArchiveProvider.field_b.processKeyInput(lb.field_B, -119, StarCannon.field_E);
           }
           if (md.field_a != -1) {
             var1_int = md.field_a;

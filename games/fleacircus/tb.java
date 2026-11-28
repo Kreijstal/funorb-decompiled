@@ -40,7 +40,7 @@ final class tb {
               for (var5_int = 0; pd.field_l > var5_int; var5_int++) {
                 AccountRequestState.field_a.payload[var5_int] = var4_ref_ha.field_r[var5_int];
               }
-              hc.field_j = rj.field_k;
+              IntrusiveNodeHashTable.field_j = rj.field_k;
               rj.field_k = vi.field_a;
               vi.field_a = be.field_a;
               be.field_a = var4_ref_ha.field_n;
@@ -54,7 +54,7 @@ final class tb {
           while (true) {
             if (il.field_h < 0) {
               AccountRequestState.field_a.position = 0;
-              if (!gi.a(1, true)) {
+              if (!ArchiveProvider.a(1, true)) {
                 return false;
               }
               il.field_h = AccountRequestState.field_a.f((byte) 47);
@@ -65,7 +65,7 @@ final class tb {
               return false;
             }
             if (RichTextWidget.field_P == 0) {
-              hc.field_j = rj.field_k;
+              IntrusiveNodeHashTable.field_j = rj.field_k;
               rj.field_k = vi.field_a;
               vi.field_a = be.field_a;
               be.field_a = il.field_h;

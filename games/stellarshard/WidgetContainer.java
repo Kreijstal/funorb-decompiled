@@ -574,7 +574,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(111, "idlemessage20min");
                 if (null != var2) {
-                  wc.field_p = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  CachedArchiveSource.field_p = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = ca.a(param1 + 101, "error_js5crc");
                 if (var2 != null) {
@@ -1663,7 +1663,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(98, "quittowebsite");
                 if (null != var2) {
-                  wc.field_z = GuestPlayConfirmationForm.a(0, var2);
+                  CachedArchiveSource.field_z = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(param1 ^ 92, "connectionrestored");
                 if (var2 != null) {
@@ -1831,7 +1831,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(96, "creatingyouraccount");
                 if (null != var2) {
-                  vj.field_b = GuestPlayConfirmationForm.a(0, var2);
+                  IntHashTable.field_b = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(120, "create_youmustaccept");
                 if (var2 != null) {
@@ -3181,7 +3181,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(85, "fs_button_cancel");
                 if (var2 != null) {
-                  wf.field_c = GuestPlayConfirmationForm.a(0, var2);
+                  ArchiveProvider.field_c = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(88, "fs_accept_aftercancel");
                 if (var2 != null) {

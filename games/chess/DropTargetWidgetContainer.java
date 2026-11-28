@@ -323,8 +323,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
                 stackIn_104_0 = 3;
                 return stackIn_104_0;
               }
-              var7Lifetime2 = qh.field_a;
-              qh.field_a = bk.field_n;
+              var7Lifetime2 = IntHashTable.field_a;
+              IntHashTable.field_a = bk.field_n;
               bk.field_n = var7Lifetime2;
               DirectByteStorage.field_f = true;
             }

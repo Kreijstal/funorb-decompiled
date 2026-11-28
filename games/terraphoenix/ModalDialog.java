@@ -41,7 +41,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (hf.field_y == null) {
           hf.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            il.a(1, hf.field_y);
+            IntrusiveNodeHashTable.a(1, hf.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -50,7 +50,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.field_G = 14;
-          il.a(1, hf.field_y);
+          IntrusiveNodeHashTable.a(1, hf.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -61,7 +61,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (this.width > hf.field_y.field_r) {
           hf.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            il.a(1, hf.field_y);
+            IntrusiveNodeHashTable.a(1, hf.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -70,7 +70,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.field_G = 14;
-          il.a(1, hf.field_y);
+          IntrusiveNodeHashTable.a(1, hf.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -81,7 +81,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (this.height > hf.field_y.field_t) {
           hf.field_y = new Sprite(this.width, this.height);
           if (param1 <= -106) {
-            il.a(1, hf.field_y);
+            IntrusiveNodeHashTable.a(1, hf.field_y);
             SoftwareRasterizer.clearRaster();
             this.drawDialogBackground(0, 0, (byte) 82);
             super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -90,7 +90,7 @@ abstract class ModalDialog extends WidgetContainer {
             return;
           }
           this.field_G = 14;
-          il.a(1, hf.field_y);
+          IntrusiveNodeHashTable.a(1, hf.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -99,7 +99,7 @@ abstract class ModalDialog extends WidgetContainer {
           return;
         }
         if (param1 <= -106) {
-          il.a(1, hf.field_y);
+          IntrusiveNodeHashTable.a(1, hf.field_y);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(0, 0, (byte) 82);
           super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);
@@ -108,7 +108,7 @@ abstract class ModalDialog extends WidgetContainer {
           return;
         }
         this.field_G = 14;
-        il.a(1, hf.field_y);
+        IntrusiveNodeHashTable.a(1, hf.field_y);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, (byte) 82);
         super.drawWidget(-param0 - this.x, -127, param2, -param3 - this.y);

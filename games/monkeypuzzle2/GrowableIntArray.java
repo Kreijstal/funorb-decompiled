@@ -170,7 +170,7 @@ final class GrowableIntArray {
           var1_int = 148;
           var2 = 1;
           var3 = -42 / ((param0 + 12) / 41);
-          var4_ref_ki = (ki) (wd.field_h.beginBackward((byte) -117));
+          var4_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
           while (var4_ref_ki != null) {
             if (var2 == 0) {
               var4_ref_ki.f(-7);
@@ -185,9 +185,9 @@ final class GrowableIntArray {
               var4_ref_ki.field_q = -100.0f;
               var4_ref_ki.field_B = -100.0f;
             }
-            var4_ref_ki = (ki) (wd.field_h.nextBackward((byte) 63));
+            var4_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
           }
-          if (wd.field_h.size(-113) < 6 &&
+          if (ArchiveIndex.field_h.size(-113) < 6 &&
             hd.field_u.isEmpty(11253) &&
             !ub.field_a &&
             !lc.field_f) {
@@ -245,7 +245,7 @@ final class GrowableIntArray {
             var13 = 0;
             var14 = 0;
             var15 = 0;
-            var16_ref_ki = (ki) (wd.field_h.beginForward(-1));
+            var16_ref_ki = (ki) (ArchiveIndex.field_h.beginForward(-1));
             while (var16_ref_ki != null) {
               if (var16_ref_ki.field_w == 6) {
                 var10++;
@@ -270,7 +270,7 @@ final class GrowableIntArray {
               } else {
                 var12++;
               }
-              var16_ref_ki = (ki) (wd.field_h.nextForward(true));
+              var16_ref_ki = (ki) (ArchiveIndex.field_h.nextForward(true));
             }
             if (var12 > 2 &&
               var9 > 1) {
@@ -300,7 +300,7 @@ final class GrowableIntArray {
             if (var9 <= 0) {
               return;
             }
-            while (wd.field_h.size(-65) < 6) {
+            while (ArchiveIndex.field_h.size(-65) < 6) {
               boolean decompiledFrameRemainder0 = true;
               var16 = -1;
               var17Lifetime1 = pf.a((byte) 22, var9);
@@ -357,7 +357,7 @@ final class GrowableIntArray {
               }
               var19_ref.field_q = -100.0f;
               var19_ref.field_B = -100.0f;
-              wd.field_h.addFirst(-8212, var19_ref);
+              ArchiveIndex.field_h.addFirst(-8212, var19_ref);
             }
             return;
           }

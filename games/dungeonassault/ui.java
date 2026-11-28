@@ -74,7 +74,7 @@ final class ui {
           if (param0 != 30592) {
             return;
           }
-          var27 = ra.field_c;
+          var27 = IntHashTable.field_c;
           var2 = var27.readUnsignedByte(true);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(param0 - 30592);

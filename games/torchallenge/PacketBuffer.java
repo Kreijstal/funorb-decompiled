@@ -299,7 +299,7 @@ class PacketBuffer extends IntrusiveNode {
               }
               LevelDecoder.field_a = id.field_b.readString(param5);
               var12 = (CharSequence) ((Object) LevelDecoder.field_a);
-              td.field_i = EmailFormatValidator.a(var12, (byte) 21);
+              WhirlpoolHasher.field_i = EmailFormatValidator.a(var12, (byte) 21);
               DraggableWidgetContainer.field_H = id.field_b.readUnsignedByte(-89);
               aj.field_c = qc.field_d;
               if (TextLineMetrics.field_c.a(true) == AccountCreationResultPanel.field_Db) {

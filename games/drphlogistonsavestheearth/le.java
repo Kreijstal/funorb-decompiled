@@ -61,16 +61,16 @@ final class le {
           u.a(MusicPatchPcmStream.field_n, (byte) -102);
           MusicPatchPcmStream.field_n.writeShort(param2, -17402);
           param0.a(MusicPatchPcmStream.field_n, param4 ^ 103);
-          nj.field_p.position = 0;
+          WhirlpoolHasher.field_p.position = 0;
           if (param3) {
-            nj.field_p.writeByte(18, (byte) -128);
+            WhirlpoolHasher.field_p.writeByte(18, (byte) -128);
           } else {
-            nj.field_p.writeByte(16, (byte) -105);
+            WhirlpoolHasher.field_p.writeByte(16, (byte) -105);
           }
-          nj.field_p.position = nj.field_p.position + 2;
-          var5_int = nj.field_p.position;
-          nj.field_p.writeInt(MatchingFieldValidator.field_t, (byte) 113);
-          nj.field_p.writeLong(DiskCacheWorker.field_i, (byte) -25);
+          WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 2;
+          var5_int = WhirlpoolHasher.field_p.position;
+          WhirlpoolHasher.field_p.writeInt(MatchingFieldValidator.field_t, (byte) 113);
+          WhirlpoolHasher.field_p.writeLong(DiskCacheWorker.field_i, (byte) -25);
           var6 = 0;
           if (ModalDialog.field_N) {
             var6 = var6 | 1;
@@ -84,17 +84,17 @@ final class le {
           if (cj.field_i != null) {
             var6 = var6 | 16;
           }
-          nj.field_p.writeByte(var6, (byte) -107);
+          WhirlpoolHasher.field_p.writeByte(var6, (byte) -107);
           var7 = ob.a((byte) 117, nb.a(-109));
           if (var7 == null) {
             var7 = "";
           }
-          nj.field_p.writeString(var7, -1);
+          WhirlpoolHasher.field_p.writeString(var7, -1);
           if (cj.field_i != null) {
-            nj.field_p.writePrefixedString(-23805, cj.field_i);
+            WhirlpoolHasher.field_p.writePrefixedString(-23805, cj.field_i);
           }
-          i.a(nj.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
-          nj.field_p.backpatchShortLength(-2, nj.field_p.position - var5_int);
+          i.a(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, a.field_b, d.field_a, 0);
+          WhirlpoolHasher.field_p.backpatchShortLength(-2, WhirlpoolHasher.field_p.position - var5_int);
           if (param4 != 16) {
             return;
           }

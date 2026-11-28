@@ -31,13 +31,13 @@ final class ShockwaveBlast extends ka {
               kl.field_G = new BufferedSocket((java.net.Socket) (mg.field_a.result), ld.field_k);
               var4 = e.field_c;
               var5 = var4;
-              vh.field_a.position = 0;
+              CursorNodeHashTable.field_a.position = 0;
               ProxyAuthenticationRequiredException.field_c = !param0 ? -1 : -2;
               pk.field_c = !param0 ? -1 : -2;
               qm.field_y = !param0 ? -1 : -2;
               lk.field_d = si.field_g;
               var5.position = 0;
-              StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, vh.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
+              StageDirector.writeConnectionHandshakeHeader(ProxyAuthenticationRequiredException.field_b, CursorNodeHashTable.field_a, InteractiveWidget.field_M, (byte) 40, qa.field_c);
               tb.a(-1, 116);
             } catch (IOException iOException) {
               lk.field_d = NetworkGameClient.field_q;

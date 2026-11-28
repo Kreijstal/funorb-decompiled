@@ -1265,7 +1265,7 @@ final class LevelEntity {
                     var11 != 0) {
                     this.field_a = 1;
                   }
-                  kl.field_a = true;
+                  ArchiveProvider.field_a = true;
                   if (this.type == 6) {
                     this.field_a = -this.field_a;
                   }
@@ -1361,7 +1361,7 @@ final class LevelEntity {
                   }
                 }
                 this.field_L = 0;
-                kl.field_a = false;
+                ArchiveProvider.field_a = false;
                 if (this.type != 5) {
                   this.field_D = 0;
                 }
@@ -1808,7 +1808,7 @@ final class LevelEntity {
               this.field_u = 0;
               this.field_D = 0;
               if (this.type == 0) {
-                kl.field_a = false;
+                ArchiveProvider.field_a = false;
                 if (this.field_L == 13) {
                   this.field_L = 0;
                 }
@@ -2122,7 +2122,7 @@ final class LevelEntity {
                 if (this.type == 0) {
                   if (0 != this.type ||
                     vj.field_c != 2 ||
-                    !kl.field_a) {
+                    !ArchiveProvider.field_a) {
                     if (!this.field_c &&
                       !this.field_N) {
                       this.field_j = true;
@@ -2151,7 +2151,7 @@ final class LevelEntity {
                   }
                   else {
                     if (this.field_Q == 0) {
-                      kl.field_a = false;
+                      ArchiveProvider.field_a = false;
                     } else {
                       this.field_j = true;
                     }
@@ -2380,7 +2380,7 @@ final class LevelEntity {
               if (this.field_D > 24) {
                 this.field_L = 0;
                 if (this.type == 0) {
-                  kl.field_a = false;
+                  ArchiveProvider.field_a = false;
                 }
               }
               if (vg.a(this.type, -1)) {
@@ -2429,7 +2429,7 @@ final class LevelEntity {
                 }
                 if (decompiledFrameRemainder10) {
                   this.field_L = 0;
-                  kl.field_a = false;
+                  ArchiveProvider.field_a = false;
                   this.H(param0 - 20);
                   decompiledFrameRemainder10 = (var5 != 0);
                 }
@@ -2659,7 +2659,7 @@ final class LevelEntity {
           if (this.field_L == 0 &&
             var3 != 0 &&
             var2_int == 2 &&
-            !kl.field_a) {
+            !ArchiveProvider.field_a) {
             return;
           }
           if (this.field_Q != 0) {
@@ -4169,7 +4169,7 @@ final class LevelEntity {
                 var10 == 0) {
                 kf.field_d = 1;
                 this.field_Q = 0;
-                td.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 this.h((byte) -1);
                 return;
               }
@@ -4210,7 +4210,7 @@ final class LevelEntity {
           if (this.w(param0 - 24849)) {
             kf.field_d = 1;
             this.h((byte) -1);
-            td.field_e = 0;
+            WhirlpoolHasher.field_e = 0;
             return;
           }
           kf.field_d = TextLayout.b((byte) 84, this.y);
@@ -4218,7 +4218,7 @@ final class LevelEntity {
             kf.field_d = 0;
           }
           if (kf.field_d != 4) {
-            td.field_e = 0;
+            WhirlpoolHasher.field_e = 0;
             this.h((byte) -1);
             return;
           }
@@ -4231,7 +4231,7 @@ final class LevelEntity {
             var11Lifetime3 = this.h(param0 - 51586);
             if (var11Lifetime3 < 0) {
               if (this.w(param0 ^ 24873)) {
-                td.field_e = 0;
+                WhirlpoolHasher.field_e = 0;
                 kf.field_d = 1;
                 if (kf.field_d != 4) {
                   this.h((byte) -1);
@@ -4260,7 +4260,7 @@ final class LevelEntity {
                 decompiledFrameRemainder0 = !(var15 > var14);
               }
               if (decompiledFrameRemainder0) {
-                stackIn_187_0 = (2 <= td.field_e) ? 0 : 1;
+                stackIn_187_0 = (2 <= WhirlpoolHasher.field_e) ? 0 : 1;
                 var16 = stackIn_187_0;
                 if (var16 == 0 &&
                   var10 != 0) {
@@ -4278,7 +4278,7 @@ final class LevelEntity {
                   this.field_h = this.field_h - this.field_M;
                   kf.field_d = 5;
                   this.field_Q = this.field_a * this.field_K;
-                  td.field_e = td.field_e + 1;
+                  WhirlpoolHasher.field_e = WhirlpoolHasher.field_e + 1;
                   this.field_kb = 0;
                 }
                 if (kf.field_d != 4) {
@@ -5506,8 +5506,8 @@ final class LevelEntity {
               var11Lifetime1 = -var20 + (64 * param7 / 256 + (-param0 + param3 * 64));
             }
           }
-          var9_intLifetime1 = var18 * (CrossfadingMidiPcmStream.a(1870096848, wi.field_a[var16], var12Lifetime1 << 16) >> 16) + 320;
-          var10Lifetime1 = 320 + var19 * (CrossfadingMidiPcmStream.a(1870096848, wi.field_a[var17], var12Lifetime1 << 16) >> 16);
+          var9_intLifetime1 = var18 * (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var16], var12Lifetime1 << 16) >> 16) + 320;
+          var10Lifetime1 = 320 + var19 * (CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var17], var12Lifetime1 << 16) >> 16);
           if (!vg.a(param5, param6 ^ -2658)) {
             if (this.field_I <= -var9_intLifetime1 + var10Lifetime1) {
               if (!(var10Lifetime1 - var9_intLifetime1 >= 64)) {
@@ -6603,7 +6603,7 @@ final class LevelEntity {
             NetworkArchiveRequest.field_B >= 10) {
             var3_int = MusicPatchEnvelope.field_d * 500;
           }
-          tf.field_o = tf.field_o + var3_int;
+          ArchiveIndex.field_o = ArchiveIndex.field_o + var3_int;
           GameScreen.field_c = GameScreen.field_c - var3_int;
           ub.field_j = ub.field_j - 1;
           pi.field_f = pi.field_f - DiskArchiveRequest.field_z;
@@ -7218,12 +7218,12 @@ final class LevelEntity {
                   var16 = var4_int + (((Sprite) (var11)).fullWidth >> 1);
                   var17 = 24;
                   var18 = var6 + (((Sprite) (var11)).fullHeight >> 1) - ((var17 >> 1) - 6);
-                  tf.field_x.drawCentred(var14_ref_String, var16, var18, 0, -1);
+                  ArchiveIndex.field_x.drawCentred(var14_ref_String, var16, var18, 0, -1);
                 }
               }
               if (this.type == 19 &&
                 ol.field_a) {
-                tf.field_x.drawString("X:" + this.x + " Y:" + this.y, var4_int, var6, 0, -1);
+                ArchiveIndex.field_x.drawString("X:" + this.x + " Y:" + this.y, var4_int, var6, 0, -1);
               }
               SoftwareRasterizer.restoreClip(bf.field_l);
               if (this.type != 13) {
@@ -9318,7 +9318,7 @@ final class LevelEntity {
                     if (decompiledFrameRemainder1) {
                       if (DropTargetWidgetContainer.field_F != 1) {
                         this.field_L = 0;
-                        kl.field_a = false;
+                        ArchiveProvider.field_a = false;
                         this.H(9);
                         decompiledFrameRemainder1 = (var15 != 0);
                       }
@@ -9345,7 +9345,7 @@ final class LevelEntity {
                           ValidationStatusIcon.field_P = true;
                           SocketConnector.field_f = true;
                         }
-                        kl.field_a = false;
+                        ArchiveProvider.field_a = false;
                         this.field_L = 0;
                         this.H(9);
                         decompiledFrameRemainder1 = (var15 != 0);
@@ -9400,7 +9400,7 @@ final class LevelEntity {
                   } else {
                     this.field_a = -this.field_a;
                   }
-                  kl.field_a = false;
+                  ArchiveProvider.field_a = false;
                   this.field_L = DropTargetWidgetContainer.field_F;
                   this.H(param0 ^ 11);
                   this.field_kb = var4;
@@ -9632,9 +9632,9 @@ final class LevelEntity {
             if (param0.type == 28 &&
               fh.field_e == 2) {
               if (!MidiNoteMask.field_m) {
-                ha.field_d = ha.field_d + 1;
-                if (ha.field_d >= 4) {
-                  ha.field_d = 0;
+                IntrusiveNodeHashTable.field_d = IntrusiveNodeHashTable.field_d + 1;
+                if (IntrusiveNodeHashTable.field_d >= 4) {
+                  IntrusiveNodeHashTable.field_d = 0;
                   ii.field_e = true;
                 }
               }

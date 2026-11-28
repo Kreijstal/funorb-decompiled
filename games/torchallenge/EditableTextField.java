@@ -72,7 +72,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_S = -1;
         this.field_T = 0L;
         try {
-          this.field_q = kl.field_e.field_m;
+          this.field_q = ArchiveProvider.field_e.field_m;
           this.field_bb = param2;
           this.setText(param0, true, (byte) -21);
           this.field_ab = true;

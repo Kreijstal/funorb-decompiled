@@ -144,13 +144,13 @@ final class IterableNodeCollection implements Iterable {
         IndexedSprite[] indexedSpriteArrayLocal17 = null;
         integerLocal16 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerLocal7 = -ResourceSupport001.integerState0021 + MixedSupport035.integerState0219;
-          ResourceSupport001.integerState0021 = -(integerLocal7 >> 1) + MixedSupport004.integerState0029;
+          integerLocal7 = -ArchiveIndex.integerState0021 + MixedSupport035.integerState0219;
+          ArchiveIndex.integerState0021 = -(integerLocal7 >> 1) + MixedSupport004.integerState0029;
           if (integerArgument1 != 32659) {
             indexedSpriteArrayLocal17 = (IndexedSprite[]) null;
             IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
           }
-          MixedSupport035.integerState0219 = ResourceSupport001.integerState0021 + integerLocal7;
+          MixedSupport035.integerState0219 = ArchiveIndex.integerState0021 + integerLocal7;
           MixedSupport111.integerState0721 = -(MixedSupport003.integerState0018 >> 1) + MixedSupport070.integerState0402;
           integerLocal9 = MixedSupport111.integerState0721;
           for (integerLocal1 = 0; integerLocal1 < AlphaWidgetContainer.stringArrayState0012.length; integerLocal1++) {
@@ -179,13 +179,13 @@ final class IterableNodeCollection implements Iterable {
               }
               mixedSupport015Local15 = stackMixedSupport015Local5;
               if (mixedSupport015Local15 != null) {
-                mixedSupport015Local15.drawNineSlice(integerLocal13 + (DebouncedFieldValidator.integerState0050 << 1), 97, -DebouncedFieldValidator.integerState0050 + integerLocal14, integerLocal9, (MixedSupport076.integerState0433 << 1) + BirthDateInput.integerState0835);
+                mixedSupport015Local15.drawNineSlice(integerLocal13 + (DebouncedFieldValidator.integerState0050 << 1), 97, -DebouncedFieldValidator.integerState0050 + integerLocal14, integerLocal9, (CachedArchiveSource.integerState0433 << 1) + BirthDateInput.integerState0835);
               }
-              integerLocal9 = integerLocal9 + MixedSupport076.integerState0433;
+              integerLocal9 = integerLocal9 + CachedArchiveSource.integerState0433;
             }
             if (integerLocal10 >= 0) {
               NetworkSupport001.bitmapFontState0003.drawString(stringLocal12, integerLocal14, AccountFieldStatusIndicator.integerState0576 + integerLocal9, integerLocal11, -1);
-              integerLocal9 = integerLocal9 + (MixedSupport076.integerState0433 + PcmResampler.integerState0344 + BirthDateInput.integerState0835);
+              integerLocal9 = integerLocal9 + (CachedArchiveSource.integerState0433 + PcmResampler.integerState0344 + BirthDateInput.integerState0835);
             } else {
               SoftwareFramebuffer.bitmapFontState0021.drawString(stringLocal12, integerLocal14, PlayerNamePrompt.integerState0267 + integerLocal9, integerLocal11, -1);
               integerLocal9 = integerLocal9 + ComponentDecorator.integerState0497;

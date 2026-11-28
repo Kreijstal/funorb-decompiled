@@ -17,7 +17,7 @@ final class kg {
             String var4 = (String) null;
             kg.a((String) null, (String) null, (byte) 89);
           }
-          t.field_h.replaceContent(20317, wi.field_c);
+          CachedArchiveSource.field_h.replaceContent(20317, wi.field_c);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "kg.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

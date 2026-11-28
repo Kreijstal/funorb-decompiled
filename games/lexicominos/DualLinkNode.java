@@ -15,55 +15,55 @@ class DualLinkNode extends IntrusiveNode {
         af.a(-56);
         if (param0) {
           field_i = (AccountRequestState) null;
-          if (null == ug.field_y) {
+          if (null == CachedArchiveSource.field_y) {
             rg.a(-124);
             hc.h(249);
             wa.a(-45);
-            if (!el.a(1)) {
+            if (!IntHashTable.a(1)) {
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
               return;
             }
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
-            kc.a(0, -1);
+            WhirlpoolHasher.a(0, -1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
-          jd.a(ug.field_y, 160);
+          jd.a(CachedArchiveSource.field_y, 160);
           rg.a(-124);
           hc.h(249);
           wa.a(-45);
-          if (el.a(1)) {
+          if (IntHashTable.a(1)) {
             SpriteGeometry.field_q.writeCipheredByte(1, 0);
-            kc.a(0, -1);
+            WhirlpoolHasher.a(0, -1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }
-        if (null != ug.field_y) {
-          jd.a(ug.field_y, 160);
+        if (null != CachedArchiveSource.field_y) {
+          jd.a(CachedArchiveSource.field_y, 160);
           rg.a(-124);
           hc.h(249);
           wa.a(-45);
-          if (!el.a(1)) {
+          if (!IntHashTable.a(1)) {
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
           SpriteGeometry.field_q.writeCipheredByte(1, 0);
-          kc.a(0, -1);
+          WhirlpoolHasher.a(0, -1);
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }
         rg.a(-124);
         hc.h(249);
         wa.a(-45);
-        if (!el.a(1)) {
+        if (!IntHashTable.a(1)) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
           return;
         }
         SpriteGeometry.field_q.writeCipheredByte(1, 0);
-        kc.a(0, -1);
+        WhirlpoolHasher.a(0, -1);
         ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
     }
 

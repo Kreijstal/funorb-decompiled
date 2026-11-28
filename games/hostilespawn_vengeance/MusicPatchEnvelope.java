@@ -169,15 +169,15 @@ final class MusicPatchEnvelope {
           var4 = mf.a(false, param2);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!rg.a((byte) -109, var4.charAt(0)) &&
-              !rg.a((byte) -109, var4.charAt(-1 + var4.length()))) {
+            if (!IntHashTable.a((byte) -109, var4.charAt(0)) &&
+              !IntHashTable.a((byte) -109, var4.charAt(-1 + var4.length()))) {
               var5 = 0;
               if (param1 != 12864) {
                 field_f = (RgbSprite) null;
               }
               for (var6 = 0; param2.length() > var6; var6++) {
                 var7 = param2.charAt(var6);
-                if (!rg.a((byte) -109, (char) var7)) {
+                if (!IntHashTable.a((byte) -109, (char) var7)) {
                   var5 = 0;
                 } else {
                   var5++;

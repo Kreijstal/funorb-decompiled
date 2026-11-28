@@ -29,7 +29,7 @@ final class bd extends wj {
         if (param0 != -184) {
           return (nk) null;
         }
-        return be.field_w;
+        return CachedArchiveSource.field_w;
     }
 
     static {

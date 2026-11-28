@@ -593,7 +593,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           this.field_R = new InteractiveWidget(DropTargetWidgetContainer.field_J, (WidgetEventListener) null);
           this.field_K.field_m = df.field_c;
           this.field_U.field_m = ImageProducerRasterBuffer.field_i;
-          this.field_H.field_m = cg.field_v;
+          this.field_H.field_m = CachedArchiveSource.field_v;
           this.field_F.field_m = nc.field_c;
           this.field_M.field_m = a.field_h;
           this.field_S.field_m = va.field_k;

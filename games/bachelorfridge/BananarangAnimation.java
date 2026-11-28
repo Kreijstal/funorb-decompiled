@@ -31,7 +31,7 @@ final class BananarangAnimation extends EventAnimation {
         FlySpecial.field_p = null;
         jla.field_d = null;
         a.field_n = null;
-        cga.field_r = null;
+        ArchiveRequest.field_r = null;
         RageSpecial.field_p = null;
         wq.field_k = null;
         ew.field_q = null;
@@ -149,10 +149,10 @@ final class BananarangAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           var3 = (-this.field_O + this.field_K << 16) * (-this.field_L + 6) / 6 + (this.field_O << 16);
           var4 = (-this.field_L + 6) * (-this.field_I + this.field_G << 16) / 6 + (this.field_I << 16);
-          var5 = this.screen.field_s.a(false, var4, var3);
+          var5 = this.screen.field_s.getFixedPointScreenPosition(false, var4, var3);
           var5.field_a = var5.field_a - this.screen.field_s.field_B;
           var5.field_c = var5.field_c - this.screen.field_s.field_b;
-          this.screen.field_s.c(2, -var5.field_a + 240, 320 - var5.field_c);
+          this.screen.field_s.setClampedBoardOrigin(2, -var5.field_a + 240, 320 - var5.field_c);
           return false;
         }
         this.field_O = this.field_K;
@@ -162,10 +162,10 @@ final class BananarangAnimation extends EventAnimation {
           this.field_L = this.field_L + 6;
           var3Lifetime1 = (-this.field_O + this.field_K << 16) * (-this.field_L + 6) / 6 + (this.field_O << 16);
           var4Lifetime1 = (-this.field_L + 6) * (-this.field_I + this.field_G << 16) / 6 + (this.field_I << 16);
-          var5Lifetime1 = this.screen.field_s.a(false, var4Lifetime1, var3Lifetime1);
+          var5Lifetime1 = this.screen.field_s.getFixedPointScreenPosition(false, var4Lifetime1, var3Lifetime1);
           var5Lifetime1.field_a = var5Lifetime1.field_a - this.screen.field_s.field_B;
           var5Lifetime1.field_c = var5Lifetime1.field_c - this.screen.field_s.field_b;
-          this.screen.field_s.c(2, -var5Lifetime1.field_a + 240, 320 - var5Lifetime1.field_c);
+          this.screen.field_s.setClampedBoardOrigin(2, -var5Lifetime1.field_a + 240, 320 - var5Lifetime1.field_c);
           return false;
         }
         this.f(-126);
@@ -451,7 +451,7 @@ final class BananarangAnimation extends EventAnimation {
         int var2 = (this.field_K << 16) + (-this.field_K + this.field_O << 16) * this.field_L / 6;
         if (param0 < -10) {
           var3 = this.field_L * (this.field_I - this.field_G << 16) / 6 + (this.field_G << 16);
-          var9 = this.screen.field_s.a(false, var3, var2);
+          var9 = this.screen.field_s.getFixedPointScreenPosition(false, var3, var2);
           var5 = 16;
           var6 = 64 - (var5 >> 2);
           var7 = 48 - (var5 >> 2);
@@ -461,7 +461,7 @@ final class BananarangAnimation extends EventAnimation {
         }
         this.field_J = (Sprite) null;
         var3Lifetime1 = this.field_L * (this.field_I - this.field_G << 16) / 6 + (this.field_G << 16);
-        aj var8 = this.screen.field_s.a(false, var3Lifetime1, var2);
+        aj var8 = this.screen.field_s.getFixedPointScreenPosition(false, var3Lifetime1, var2);
         var5Lifetime1 = 16;
         var6Lifetime1 = 64 - (var5Lifetime1 >> 2);
         var7Lifetime1 = 48 - (var5Lifetime1 >> 2);

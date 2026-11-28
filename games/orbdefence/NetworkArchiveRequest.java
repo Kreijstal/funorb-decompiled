@@ -72,7 +72,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var4 = (CharSequence) null;
             NetworkArchiveRequest.a((CharSequence) null, -84, 37);
           }
-          stackIn_3_0 = af.a(true, param0, -126, param1);
+          stackIn_3_0 = IntHashTable.a(true, param0, -126, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

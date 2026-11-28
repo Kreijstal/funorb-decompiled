@@ -35,7 +35,7 @@ final class oca extends BoardChange {
           return;
         }
         try {
-          param0.field_o.b(30996, this.field_q, this.field_m);
+          param0.field_o.markTileWithRedEffect(30996, this.field_q, this.field_m);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "oca.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

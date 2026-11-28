@@ -95,7 +95,7 @@ final class e {
           ai.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
           mo.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
-          ee.a(param2, "commonui", (byte) -92, "dropdown");
+          CachedArchiveSource.a(param2, "commonui", (byte) -92, "dropdown");
           var5 = ep.a(param2, "screen_options", "commonui", false);
           ik.field_g = new wj[param0];
           pn.field_i = new wj[4];

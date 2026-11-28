@@ -298,10 +298,10 @@ final class bl {
         MusicPatchPcmStream.field_n[3] = vh.field_i;
         MusicPatchPcmStream.field_n[11] = qf.field_h;
         MusicPatchPcmStream.field_n[15] = ha.field_j;
-        MusicPatchPcmStream.field_n[6] = jl.field_a;
+        MusicPatchPcmStream.field_n[6] = ArchiveProvider.field_a;
         MusicPatchPcmStream.field_n[14] = nf.field_l;
         MusicPatchPcmStream.field_n[16] = bm.field_c;
-        MusicPatchPcmStream.field_n[5] = jl.field_a;
+        MusicPatchPcmStream.field_n[5] = ArchiveProvider.field_a;
         MusicPatchPcmStream.field_n[12] = l.field_j;
         MusicPatchPcmStream.field_n[0] = k.field_e;
         MusicPatchPcmStream.field_n[4] = MusicPatchEnvelope.field_i;

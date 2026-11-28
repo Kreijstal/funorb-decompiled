@@ -42,7 +42,7 @@ final class SecondaryNodeDeque implements Iterable {
             TorChallenge.field_H.processPointerInput(e.field_m, param0, qa.field_b, true);
             TorChallenge.field_H.advanceDialogs(-86);
             while (DequeWidgetContainer.e((byte) -124)) {
-              TorChallenge.field_H.processKeyInput(di.field_m, ModalDialog.field_J, -58);
+              TorChallenge.field_H.processKeyInput(CachedArchiveSource.field_m, ModalDialog.field_J, -58);
             }
             return;
           }

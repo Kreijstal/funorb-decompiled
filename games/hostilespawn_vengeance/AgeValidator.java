@@ -171,8 +171,8 @@ final class AgeValidator extends TextFieldValidator {
           }
           var4 = 0;
           if (param1 == 1 &&
-            0 > jm.field_e) {
-            jm.field_e = (int)(5.0 * Math.random());
+            0 > CursorNodeHashTable.field_e) {
+            CursorNodeHashTable.field_e = (int)(5.0 * Math.random());
           }
           if (param1 == 6 &&
             0 > we.field_b) {
@@ -245,7 +245,7 @@ final class AgeValidator extends TextFieldValidator {
                   }
                 }
               } else {
-                eh.field_c.playSample(TextInputField.field_V[jm.field_e + 0], var5_int, var6);
+                eh.field_c.playSample(TextInputField.field_V[CursorNodeHashTable.field_e + 0], var5_int, var6);
                 UiWidget.field_k = UiWidget.field_k + 1;
               }
             }
@@ -354,7 +354,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -365,7 +365,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        bf var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
@@ -378,14 +378,14 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             var4 = param0;
           }
-          var5 = new bf();
+          var5 = new WhirlpoolHasher();
           if (param2 < 92) {
             field_p = (RgbSprite) null;
           }
-          var5.a((byte) 30);
-          var5.a((byte) 123, var4, (long)(param3 * 8));
+          var5.reset((byte) 30);
+          var5.updateBits((byte) 123, var4, (long)(param3 * 8));
           var6 = new byte[64];
-          var5.a(var6, 0, -6);
+          var5.finishDigest(var6, 0, -6);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

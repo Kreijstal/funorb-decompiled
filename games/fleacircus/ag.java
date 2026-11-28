@@ -63,7 +63,7 @@ final class ag {
         try {
           Object var6 = null;
           Object var7 = null;
-          cg var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -89,7 +89,7 @@ final class ag {
             }
             var8 = ByteArrayPoolSupport.field_e.getOrCreateArchiveSource(28742, param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param1);
             if (param0) {
-              var8.c(param5 - 78);
+              var8.prefetchAllGroups(param5 - 78);
             }
             stackIn_15_0 = new ResourceArchive(var8, param4, param3);
             return stackIn_15_0;

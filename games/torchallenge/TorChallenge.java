@@ -86,8 +86,8 @@ public final class TorChallenge extends GameClientBase {
           SpriteLoader.a(-127, "char_select_arrows", "", SingleChildWidgetContainer.field_C);
           ua.field_d = mh.a(param0 + 52, SingleChildWidgetContainer.field_C, "keys", "");
           EditableTextField.field_V = mh.a(113, SingleChildWidgetContainer.field_C, "keys2", "");
-          tf.field_j = SpriteLoader.a(-128, "achievements_large", "", SingleChildWidgetContainer.field_C);
-          var2 = tf.field_j;
+          ArchiveIndex.field_j = SpriteLoader.a(-128, "achievements_large", "", SingleChildWidgetContainer.field_C);
+          var2 = ArchiveIndex.field_j;
           var3_int = 0;
           do {
             if (var3_int >= var2.length) {
@@ -96,7 +96,7 @@ public final class TorChallenge extends GameClientBase {
               rd.field_i = SpriteLoader.a(param0 ^ -127, "interface_border", "", SingleChildWidgetContainer.field_C);
               InteractiveWidget.field_L = SpriteLoader.a(param0 - 128, "interface_score_health", "", SingleChildWidgetContainer.field_C);
               ph.field_h = SpriteLoader.a(-127, "interface_lives_remaining", "", SingleChildWidgetContainer.field_C);
-              di.field_t = SpriteLoader.a(-128, "interface_lives_heads", "", SingleChildWidgetContainer.field_C);
+              CachedArchiveSource.field_t = SpriteLoader.a(-128, "interface_lives_heads", "", SingleChildWidgetContainer.field_C);
               rc.field_p = SpriteLoader.a(-127, "interface_bo_energy", "", SingleChildWidgetContainer.field_C);
               ni.field_h = SpriteLoader.a(param0 - 128, "interface_sais_energy", "", SingleChildWidgetContainer.field_C);
               ba.field_d = SpriteLoader.a(-128, "interface_glovepunch_energy", "", SingleChildWidgetContainer.field_C);
@@ -213,8 +213,8 @@ public final class TorChallenge extends GameClientBase {
               qb.a((byte) 45, wh.field_f);
               ve.field_b = SpriteLoader.a(param0 - 128, "monk1", "", SingleChildWidgetContainer.field_C);
               qb.a((byte) 87, ve.field_b);
-              tf.field_a = SpriteLoader.a(param0 - 128, "monk2", "", SingleChildWidgetContainer.field_C);
-              qb.a((byte) 81, tf.field_a);
+              ArchiveIndex.field_a = SpriteLoader.a(param0 - 128, "monk2", "", SingleChildWidgetContainer.field_C);
+              qb.a((byte) 81, ArchiveIndex.field_a);
               RasterBuffer.field_d = SpriteLoader.a(param0 - 128, "monk3", "", SingleChildWidgetContainer.field_C);
               qb.a((byte) 23, RasterBuffer.field_d);
               hc.field_T = SpriteLoader.a(param0 ^ -127, "monk1_swooshes", "", SingleChildWidgetContainer.field_C);
@@ -303,7 +303,7 @@ public final class TorChallenge extends GameClientBase {
                           c.field_c[var7_int][var6_int][var8] = ve.field_b[var8 + var7_int * 6];
                         }
                         if (var6_int == 1) {
-                          c.field_c[var7_int][var6_int][var8] = tf.field_a[var8 + 6 * var7_int];
+                          c.field_c[var7_int][var6_int][var8] = ArchiveIndex.field_a[var8 + 6 * var7_int];
                         }
                         if (2 == var6_int) {
                           c.field_c[var7_int][var6_int][var8] = RasterBuffer.field_d[var8 + 6 * var7_int];
@@ -322,7 +322,7 @@ public final class TorChallenge extends GameClientBase {
               if (decompiledFrameRemainder3) {
                 ve.field_b = null;
                 RasterBuffer.field_d = null;
-                tf.field_a = null;
+                ArchiveIndex.field_a = null;
                 stackIn_113_0 = 0;
               }
               var6_int = stackIn_113_0;
@@ -427,8 +427,8 @@ public final class TorChallenge extends GameClientBase {
                   if (decompiledFrameRemainder1) {
                     ec.field_a = SpriteLoader.a(param0 - 129, "tour_icon", "", SingleChildWidgetContainer.field_C);
                     qb.a((byte) 21, ec.field_a);
-                    wi.field_d = SpriteLoader.a(-127, "coins", "", SingleChildWidgetContainer.field_C);
-                    qb.a((byte) 103, wi.field_d);
+                    IntHashTable.field_d = SpriteLoader.a(-127, "coins", "", SingleChildWidgetContainer.field_C);
+                    qb.a((byte) 103, IntHashTable.field_d);
                     be.field_f = SpriteLoader.a(-127, "tour_wall", "", SingleChildWidgetContainer.field_C);
                     SingleChildWidgetContainer.field_D = SpriteLoader.a(param0 ^ -127, "tour_wall2", "", SingleChildWidgetContainer.field_C);
                     af.field_a = SpriteLoader.a(-128, "tour_wall3", "", SingleChildWidgetContainer.field_C);
@@ -523,16 +523,16 @@ public final class TorChallenge extends GameClientBase {
                         }
                         var10_int = stackIn_235_0;
                         while (9 > var10_int) {
-                          dk.field_c[var9][var10_int] = wi.field_d[var10_int + var9 * 9];
+                          dk.field_c[var9][var10_int] = IntHashTable.field_d[var10_int + var9 * 9];
                           var10_int++;
                         }
                         var9++;
                         continue;
                       }
-                      wi.field_d = null;
+                      IntHashTable.field_d = null;
                       ResourceArchive.field_h = SpriteLoader.a(param0 - 128, "clouds", "", SingleChildWidgetContainer.field_C);
                       qb.a((byte) 86, ResourceArchive.field_h);
-                      var9 = tf.field_x.field_x + tf.field_x.field_K;
+                      var9 = ArchiveIndex.field_x.field_x + ArchiveIndex.field_x.field_K;
                       hh.field_b = new Sprite(var9, var9);
                       hh.field_b.bindAsRenderTarget();
                       DefaultTextWidgetRenderer.field_f.drawDownscaledAreaAveraged(0, 0, var9, var9);
@@ -1907,9 +1907,9 @@ public final class TorChallenge extends GameClientBase {
           ck.clearStaticReferences(255);
           LevelEntity.d(true);
           ra.clearStaticReferences((byte) 125);
-          tf.clearStaticReferences((byte) 106);
+          ArchiveIndex.clearStaticReferences((byte) 106);
           GzipDecoder.clearStaticReferences((byte) 102);
-          kl.clearStaticReferences(-102);
+          ArchiveProvider.clearStaticReferences(-102);
           le.clearStaticReferences(true);
           mg.a((byte) 113);
           vj.clearStaticReferences((byte) 95);
@@ -1947,7 +1947,7 @@ public final class TorChallenge extends GameClientBase {
           cg.clearStaticReferences((byte) -13);
           aj.clearStaticReferences(0);
           fh.resetStaticState((byte) -88);
-          wi.clearStaticReferences(1);
+          IntHashTable.clearStaticReferences(1);
           ByteStorage.a(8727);
           wc.clearStaticReferences((byte) -48);
           Bzip2Decompressor.clearStaticReferences();
@@ -1959,7 +1959,7 @@ public final class TorChallenge extends GameClientBase {
           NetworkArchiveRequest.clearStaticReferences(117);
           SectorCacheStore.clearStaticReferences((byte) -64);
           DiskArchiveRequest.clearDeclaredStaticReferences((byte) 99);
-          di.clearStaticReferences(false);
+          CachedArchiveSource.clearStaticReferences(false);
           RandomAccessCacheFile.clearStaticReferences(0);
           ai.resetStaticState(2048);
           ArchiveRequest.b(true);
@@ -2013,7 +2013,7 @@ public final class TorChallenge extends GameClientBase {
           MidiNoteMask.clearStaticReferences(2);
           ua.clearStaticReferences(102);
           ul.resetStaticState(-31397);
-          td.c(0);
+          WhirlpoolHasher.c(0);
           MusicPatch.clearStaticReferences(1012);
           MusicPatchEnvelope.a(true);
           LabeledWidgetContainer.releaseDeclaredStaticReferences(0);

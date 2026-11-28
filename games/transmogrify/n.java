@@ -5,11 +5,11 @@ final class n {
     static String field_b;
     static int submittedWordCount;
 
-    final static byte[] a(byte[] param0, int param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        rl var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -31,16 +31,16 @@ final class n {
           } else {
             var4 = param0;
           }
-          var5 = new rl();
+          var5 = new WhirlpoolHasher();
           if (param2 != -5705) {
             n.clearStaticReferences(true);
           }
-          var5.a(param2 + 21003);
-          var5.a(14027, (long)(param1 * 8), var4);
+          var5.reset(param2 + 21003);
+          var5.updateBits(14027, (long)(param1 * 8), var4);
           var10 = new byte[64];
           var9 = var10;
           var6 = var9;
-          var5.a(var10, param2 + 5821, 0);
+          var5.finishDigest(var10, param2 + 5821, 0);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

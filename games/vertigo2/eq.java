@@ -169,7 +169,7 @@ final class eq extends TextureOperator {
         while (param1 != 0L) {
           var7 = param1;
           param1 = param1 / 37L;
-          var9 = bd.field_d[(int)(var7 - param1 * 37L)];
+          var9 = WhirlpoolHasher.field_d[(int)(var7 - param1 * 37L)];
           if (95 == var9) {
             var10 = var6.length() - 1;
             var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

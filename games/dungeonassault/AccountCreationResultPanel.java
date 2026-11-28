@@ -181,7 +181,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           stackIn_4_1 = (param1);
           this.field_Rb = stackIn_4_1;
           if (param0.success) {
-            var4 = wa.field_e;
+            var4 = IntrusiveNodeHashTable.field_e;
           } else {
             if (null != param0.suggestions) {
               var4 = fp.field_a;

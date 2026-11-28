@@ -103,7 +103,7 @@ final class StripedProgressWidget extends UiWidget {
               var2 = new PacketBuffer(13);
               EmailFormatValidator.a(kn.field_q, WallTile.field_x, 12, var2, fk.field_v);
               var2.writeByte(true, 15);
-              var2.writeInt(ah.field_e, -16384);
+              var2.writeInt(WhirlpoolHasher.field_e, -16384);
               so.field_c.queueWrite(0, 114, var2.payload, 13);
               jh.field_e = jh.field_e + 1;
               TextFieldValidator.field_f = lo.correctedCurrentTimeMillis((byte) 114) + 30000L;
@@ -300,39 +300,39 @@ final class StripedProgressWidget extends UiWidget {
         var4 = -var3 + 264;
         if (uo.field_o != 0) {
           if (uo.field_o == 1) {
-            ah.a(ma.field_o, var4, 1, (byte) -53, 1);
-            ah.a(dn.field_b, var4, 9, (byte) 89, 9);
+            WhirlpoolHasher.a(ma.field_o, var4, 1, (byte) -53, 1);
+            WhirlpoolHasher.a(dn.field_b, var4, 9, (byte) 89, 9);
             aj.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
-            ah.a(fn.field_g, var4, 14, (byte) 116, 14);
+            WhirlpoolHasher.a(fn.field_g, var4, 14, (byte) 116, 14);
           } else {
             if (uo.field_o != 2) {
               if (uo.field_o == 3) {
-                ah.a(lp.field_c, var4, 5, (byte) 102, 5);
-                ah.a(cl.field_i, var4, 10, (byte) -67, 10);
-                ah.a(jp.field_b, var4, 13, (byte) 101, 13);
-                ah.a(hm.field_a, var4, 19, (byte) -57, 19);
+                WhirlpoolHasher.a(lp.field_c, var4, 5, (byte) 102, 5);
+                WhirlpoolHasher.a(cl.field_i, var4, 10, (byte) -67, 10);
+                WhirlpoolHasher.a(jp.field_b, var4, 13, (byte) 101, 13);
+                WhirlpoolHasher.a(hm.field_a, var4, 19, (byte) -57, 19);
               } else {
-                ah.a(g.field_a, var4, 3, (byte) 119, 3);
-                ah.a(hc.field_c, var4, 3, (byte) -71, 6);
+                WhirlpoolHasher.a(g.field_a, var4, 3, (byte) 119, 3);
+                WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
                 aj.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
                 aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, am.field_f);
                 aj.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, tn.field_o);
                 aj.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }
             } else {
-              ah.a(vp.field_g, var4, 2, (byte) -94, 1);
-              ah.a(rb.field_i, var4, 2, (byte) -67, 5);
-              ah.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
-              ah.a(fp.field_f, var4, 19, (byte) -38, 19);
-              ah.a(cb.field_q, var4, 24, (byte) 122, 24);
-              ah.a(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
+              WhirlpoolHasher.a(vp.field_g, var4, 2, (byte) -94, 1);
+              WhirlpoolHasher.a(rb.field_i, var4, 2, (byte) -67, 5);
+              WhirlpoolHasher.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
+              WhirlpoolHasher.a(fp.field_f, var4, 19, (byte) -38, 19);
+              WhirlpoolHasher.a(cb.field_q, var4, 24, (byte) 122, 24);
+              WhirlpoolHasher.a(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
             }
           }
         } else {
-          ah.a(ao.field_d, var4, 3, (byte) -115, 3);
-          ah.a(m.field_m, var4, 6, (byte) -38, 6);
-          ah.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
-          ah.a(cm.field_c, var4, 14, (byte) 86, 14);
+          WhirlpoolHasher.a(ao.field_d, var4, 3, (byte) -115, 3);
+          WhirlpoolHasher.a(m.field_m, var4, 6, (byte) -38, 6);
+          WhirlpoolHasher.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
+          WhirlpoolHasher.a(cm.field_c, var4, 14, (byte) 86, 14);
         }
     }
 

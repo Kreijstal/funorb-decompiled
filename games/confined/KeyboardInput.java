@@ -86,8 +86,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             cg.field_d = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              tj.field_z.length > var2_int) {
-              var2_int = tj.field_z[var2_int];
+              CachedArchiveSource.field_z.length > var2_int) {
+              var2_int = CachedArchiveSource.field_z[var2_int];
               if (0 != (128 & var2_int)) {
                 var2_int = -1;
               }
@@ -151,8 +151,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             cg.field_d = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
-              tj.field_z.length > var2_int) {
-              var2_int = tj.field_z[var2_int] & -129;
+              CachedArchiveSource.field_z.length > var2_int) {
+              var2_int = CachedArchiveSource.field_z[var2_int] & -129;
             } else {
               var2_int = -1;
             }

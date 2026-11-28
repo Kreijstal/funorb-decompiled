@@ -126,7 +126,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         stringState0123 = "Some special items will sit in your bucket until you activate them. To activate one, pop a shape next to it.";
         stringState0124 = "Invite only";
         stringArrayState0007 = new String[]{"Move back to the previous menu level.", "Return to the top level of the menu.", "Auto-respond to the last thing in your chat window.", "Open the Quick Chat menu.", "Repeat the last thing you said.", "Close the Quick Chat menu."};
-        MixedSupport076.performAction0945((byte) 125, 50);
+        CachedArchiveSource.performAction0945((byte) 125, 50);
         stringState0125 = "Hide game chat";
     }
 }

@@ -60,7 +60,7 @@ final class BattleScreen extends dfa {
     private CreatureSelectPanel field_y;
     private int field_E;
 
-    final void a(CreatureActor param0, byte param1) {
+    final void showCreatureDetails(CreatureActor param0, byte param1) {
         if (param0 == null) {
           return;
         }
@@ -69,7 +69,7 @@ final class BattleScreen extends dfa {
             CreatureActor var4 = (CreatureActor) null;
             this.a(-9, (CreatureActor) null, -49);
           }
-          this.a(param1 + 8007);
+          this.closeCreatureDetails(param1 + 8007);
           if (this.field_A == null) {
             this.field_A = new pfa(this, this.field_z, param0);
           }
@@ -79,7 +79,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void s(int param0) {
+    private final void updateTileEffects(int param0) {
         int var2 = 0;
         int var3 = 0;
         TileEffect var4;
@@ -99,7 +99,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final void m(int param0) {
+    final void clearCreatureSelection(int param0) {
         RasterBuffer.a(param0, 7758);
         this.field_l = false;
         lf.field_c = 1;
@@ -110,9 +110,9 @@ final class BattleScreen extends dfa {
         this.field_Z = null;
     }
 
-    final int a(int param0, int param1, int param2) {
+    final int getTerrainAt(int param0, int param1, int param2) {
         if (param0 != -18254) {
-          this.b(-102, 39);
+          this.beginAttackOrder(-102, 39);
         }
         return this.field_h.tiles[param2][param1].terrain;
     }
@@ -130,7 +130,7 @@ final class BattleScreen extends dfa {
         int var12;
         tia var13;
         var12 = BachelorFridge.field_y;
-        this.s(32307);
+        this.updateTileEffects(32307);
         var13 = (tia) (this.field_fb.beginForward((byte) 90));
         while (var13 != null) {
           if (!var13.a(-59)) {
@@ -193,10 +193,10 @@ final class BattleScreen extends dfa {
         return;
     }
 
-    private final void a(boolean param0, CreatureActor param1) {
+    private final void selectCreature(boolean param0, CreatureActor param1) {
         aj var5 = null;
         try {
-          this.m(10);
+          this.clearCreatureSelection(10);
           if (param0) {
             BattleState var4 = (BattleState) null;
             this.a((CreatureProfile[]) null, (BattleState) null, -93, 119);
@@ -206,8 +206,8 @@ final class BattleScreen extends dfa {
             RasterBuffer.a(33, 7758);
             this.field_q = param1.field_s.tileX;
             this.field_E = param1.field_s.tileY;
-            this.field_s.a((byte) -57, param1.field_s.tileY, param1.field_s.tileX);
-            var5 = this.field_s.a(param1.field_s.tileY, (byte) -91, param1.field_s.tileX);
+            this.field_s.centerBoardOnTile((byte) -57, param1.field_s.tileY, param1.field_s.tileX);
+            var5 = this.field_s.getTileScreenPosition(param1.field_s.tileY, (byte) -91, param1.field_s.tileX);
             this.field_W.c(-80 + var5.field_a, -40 + var5.field_c, -40);
             this.field_J = true;
             this.field_f = 5;
@@ -276,7 +276,7 @@ final class BattleScreen extends dfa {
           if (param4.field_s.statusId == 40) {
             param4.field_s.statusId = 0;
           }
-          this.a(param4, var7, param1, var6_int, (byte) -97);
+          this.relocateCreature(param4, var7, param1, var6_int, (byte) -97);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -298,7 +298,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void a(int param0, Sprite param1) {
+    private final void queueSpriteNotice(int param0, Sprite param1) {
         try {
           if (param0 != 3) {
             this.field_K = 121;
@@ -309,7 +309,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final CreatureActor b(BattleCreature param0, int param1) {
+    final CreatureActor getCreatureActor(BattleCreature param0, int param1) {
         CreatureActor var3 = null;
         RuntimeException var3_ref = null;
         CreatureActor stackIn_6_0 = null;
@@ -477,11 +477,11 @@ final class BattleScreen extends dfa {
         this.d((byte) 52);
         if (param0) {
           CreatureActor var3 = (CreatureActor) null;
-          this.b((CreatureActor) null, false);
+          this.findQueuedCreatureOrder((CreatureActor) null, false);
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void markTileWithRedEffect(int param0, int param1, int param2) {
         if (param0 != 30996) {
           return;
         }
@@ -558,12 +558,12 @@ final class BattleScreen extends dfa {
           var8 = (BasicMoveDefinition) (al.a(-98, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           if (var7Lifetime1 >= var8.field_w) {
             if (var10.field_s.getMoveMaxRange(87, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]) < var7Lifetime1) {
-              this.m(10);
+              this.clearCreatureSelection(10);
             } else {
               if ((var8.field_j == 80 ||
                 var8.field_j == 81) &&
                 this.field_h.tiles[this.field_N][this.field_H].occupant != null) {
-                this.m(10);
+                this.clearCreatureSelection(10);
                 lf.field_c = 0;
                 this.field_f = 5;
                 return;
@@ -584,7 +584,7 @@ final class BattleScreen extends dfa {
               Crc32Table.a(25, (byte) 114);
             }
           } else {
-            this.m(10);
+            this.clearCreatureSelection(10);
           }
           lf.field_c = 0;
           this.field_f = 5;
@@ -592,7 +592,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final boolean i(int param0) {
+    private final boolean hasActiveTileEffects(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
@@ -667,7 +667,7 @@ final class BattleScreen extends dfa {
         }
         if (param0 > -61) {
           var8 = (CreatureActor) null;
-          this.b((CreatureActor) null, true);
+          this.findQueuedCreatureOrder((CreatureActor) null, true);
         }
         CreatureActor.field_h.drawRightAligned(cd.field_o[-1 + this.field_h.field_o], 630, -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb, 0, -1);
         var3 = -(this.field_h.playerCount * 132) + 592;
@@ -711,7 +711,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void a(int param0, CreatureProfile[] param1) {
+    private final void createBattleControls(int param0, CreatureProfile[] param1) {
         try {
           this.field_z = mka.a(13558251, param0, 13558251, (byte) -128, jha.field_g, 13558251, 16777215, 13558251);
           this.field_z.field_db = BattleState.field_I;
@@ -733,7 +733,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void a(boolean param0, byte param1, MoveOrder param2, int param3) {
+    private final void setMoveOrderDirectionAndDistance(boolean param0, byte param1, MoveOrder param2, int param3) {
         if (param1 != -88) {
           return;
         }
@@ -782,7 +782,7 @@ final class BattleScreen extends dfa {
           this.field_s.b((byte) 81);
         }
         if (param1) {
-          this.h((byte) 126);
+          this.isCreatureDetailsOpen((byte) 126);
         }
         this.q(17);
         if (this.field_h.field_A == 0) {
@@ -803,7 +803,7 @@ final class BattleScreen extends dfa {
           if (this.field_j.isEmpty(12917) &&
             this.field_fb.isEmpty(12917)) {
             if (this.field_X.isEmpty(12917)) {
-              if (!this.i(108)) {
+              if (!this.hasActiveTileEffects(108)) {
                 if (this.field_h.field_r) {
                   this.e(-122);
                 }
@@ -858,27 +858,27 @@ final class BattleScreen extends dfa {
             if (var3 != 0) {
               if (InvincibleEvent.field_q[98] ||
                 InvincibleEvent.field_q[SlowAllEvent.field_r]) {
-                this.field_s.a(0, 8, 2962);
+                this.field_s.panBoardBy(0, 8, 2962);
                 var4 = 1;
               }
               if (InvincibleEvent.field_q[99] ||
                 InvincibleEvent.field_q[rq.field_g]) {
                 var4 = 1;
-                this.field_s.a(0, -8, 2962);
+                this.field_s.panBoardBy(0, -8, 2962);
               }
               if (InvincibleEvent.field_q[96] ||
                 InvincibleEvent.field_q[oq.field_a]) {
                 var4 = 1;
-                this.field_s.a(8, 0, 2962);
+                this.field_s.panBoardBy(8, 0, 2962);
               }
               if (InvincibleEvent.field_q[97] ||
                 InvincibleEvent.field_q[MartyrEvent.field_s]) {
-                this.field_s.a(-8, 0, 2962);
+                this.field_s.panBoardBy(-8, 0, 2962);
                 var4 = 1;
               }
             }
             if (nd.field_h == 4) {
-              this.field_s.a(mk.field_p - this.field_R, gd.field_m - this.field_t, 2962);
+              this.field_s.panBoardBy(mk.field_p - this.field_R, gd.field_m - this.field_t, 2962);
               this.field_t = gd.field_m;
               var4 = 1;
               this.field_R = mk.field_p;
@@ -971,7 +971,7 @@ final class BattleScreen extends dfa {
         SpecialMoveDefinition var4;
         if (param0 != 2) {
           var3 = (CreatureProfile[]) null;
-          this.a(28, (CreatureProfile[]) null);
+          this.createBattleControls(28, (CreatureProfile[]) null);
         }
         var4 = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.field_Z.moveId]);
         if (var4.c(0) == 0) {
@@ -1141,14 +1141,14 @@ final class BattleScreen extends dfa {
           !(this.field_h.height <= this.field_s.field_r)) {
           var2 = mk.field_p;
           var3 = gd.field_m;
-          var4 = this.a(-18254, this.field_s.field_r, this.field_s.field_q);
-          var5 = CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.a(-18254, this.field_s.field_r, this.field_s.field_q)].field_d, 100) + 20;
-          var6 = 20 + CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.a(-18254, this.field_s.field_r, this.field_s.field_q)].field_a, 100);
+          var4 = this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q);
+          var5 = CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_d, 100) + 20;
+          var6 = 20 + CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_a, 100);
           var5 = Math.max(var5, var6);
           if (640 < var2 + var5) {
             var2 = var2 + (640 - var2 - var5);
           }
-          var7 = 20 + CreatureActor.field_h.measureWrappedHeight(BuffVendorAnimation.field_w[this.a(-18254, this.field_s.field_r, this.field_s.field_q)].field_d, 100, 12) + CreatureActor.field_h.measureWrappedHeight(BuffVendorAnimation.field_w[this.a(-18254, this.field_s.field_r, this.field_s.field_q)].field_a, 100, 12);
+          var7 = 20 + CreatureActor.field_h.measureWrappedHeight(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_d, 100, 12) + CreatureActor.field_h.measureWrappedHeight(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_a, 100, 12);
           if (SoundCache.field_a.field_rb < var7 + var3) {
             var3 = var3 + (SoundCache.field_a.field_rb - var3 - var7);
           }
@@ -1237,7 +1237,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final CreatureOrder b(CreatureActor param0, boolean param1) {
+    final CreatureOrder findQueuedCreatureOrder(CreatureActor param0, boolean param1) {
         int var4 = 0;
         CreatureOrder[] var3 = null;
         CreatureOrder var5 = null;
@@ -1277,7 +1277,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final void a(CreatureActor param0, CreatureActor param1, boolean param2) {
+    final void swapCreatureTiles(CreatureActor param0, CreatureActor param1, boolean param2) {
         int var4_int = 0;
         int var5 = 0;
         if (!param0.field_s.canTraverseTerrain(this.field_h.tiles[param1.field_s.tileX][param1.field_s.tileY].terrain, param2)) {
@@ -1300,7 +1300,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final void b(byte param0) {
+    final void collectPendingBattleEvents(byte param0) {
         int var2 = 62 / ((param0 + 16) / 44);
         IntrusiveDeque var3 = this.field_h.field_U;
         var3.moveAllTo(this.field_X, 12632256);
@@ -1410,13 +1410,13 @@ final class BattleScreen extends dfa {
               var7_int = this.field_h.getCarriedFlagTeam((byte) 99, param0.field_s);
               this.field_h.field_c[var7_int] = new int[]{param0.field_s.tileX, param0.field_s.tileY};
             }
-            if (this.a((byte) -87, param0)) {
+            if (this.canReturnCarriedFlag((byte) -87, param0)) {
               var7Lifetime1 = new bu(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
               ((TileEffect) (var7Lifetime1)).a(0);
               this.field_h.returnFlagToBase(this.field_h.getCarriedFlagTeam((byte) 121, param0.field_s), (byte) 97);
               this.field_h.field_C[param0.field_s.ownerIndex] = this.field_h.field_C[param0.field_s.ownerIndex] + 1;
               param0.field_s.statusId = 0;
-              param0.a(this.c(param0.field_s.ownerIndex, 2271), 46, gka.field_r);
+              param0.a(this.getTeamColor(param0.field_s.ownerIndex, 2271), 46, gka.field_r);
             }
           }
           return;
@@ -1480,7 +1480,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void a(CreatureActor param0, int param1, CreatureActor param2, int param3, byte param4) {
+    private final void relocateCreature(CreatureActor param0, int param1, CreatureActor param2, int param3, byte param4) {
         try {
           param0.field_s.battle.tiles[param0.field_s.tileX][param0.field_s.tileY].occupant = null;
           if (param4 > -35) {
@@ -1501,13 +1501,13 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void a(int param0, String param1, int param2) {
+    private final void queueTextNotice(int param0, String param1, int param2) {
         boolean discarded$0 = false;
         try {
           this.field_S.addLast(new vca(ActorAnimation.field_u, param1, param0, 8192, 20, 30, 50, 80), true);
           if (param2 != -22468) {
             CreatureActor var5 = (CreatureActor) null;
-            discarded$0 = this.a((byte) -101, (CreatureActor) null);
+            discarded$0 = this.canReturnCarriedFlag((byte) -101, (CreatureActor) null);
           }
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.LA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -1526,7 +1526,7 @@ final class BattleScreen extends dfa {
         lg.a(true, 3, false);
     }
 
-    final void b(int param0, int param1) {
+    final void beginAttackOrder(int param0, int param1) {
         BasicMoveDefinition var5 = null;
         if (null != this.field_P) {
           if (!this.a(this.field_P.field_s, (byte) -107) ||
@@ -1537,7 +1537,7 @@ final class BattleScreen extends dfa {
           this.field_w = false;
           if (param1 != -1) {
             CreatureActor var4 = (CreatureActor) null;
-            this.a((CreatureActor) null, (byte) -47);
+            this.showCreatureDetails((CreatureActor) null, (byte) -47);
           }
           RasterBuffer.a(10, param1 ^ -7759);
           this.field_db = param0;
@@ -1549,7 +1549,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final boolean a(byte param0, CreatureActor param1) {
+    private final boolean canReturnCarriedFlag(byte param0, CreatureActor param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_11_0 = null;
@@ -1632,17 +1632,17 @@ final class BattleScreen extends dfa {
         if (this.field_h.field_r) {
           return;
         }
-        this.field_s.a(-22048);
+        this.field_s.rebuildCreatureDrawOrder(-22048);
         if (this.field_h.field_J - 1 != this.field_h.field_A) {
           if (this.field_M != 1) {
             if (this.field_M == 2) {
-              this.a(3, PetAttackAnimation.field_y);
+              this.queueSpriteNotice(3, PetAttackAnimation.field_y);
             }
           } else {
-            this.a(3, LoginPanel.field_C);
+            this.queueSpriteNotice(3, LoginPanel.field_C);
           }
         } else {
-          this.a(3, InvincibleEvent.field_r);
+          this.queueSpriteNotice(3, InvincibleEvent.field_r);
         }
         if (this.field_G != null) {
           var2 = null;
@@ -1668,7 +1668,7 @@ final class BattleScreen extends dfa {
         }
         this.field_h.assignTurnOrderIndices(-1);
         this.field_h.field_j = new CreatureOrder[this.field_h.playerCount][7];
-        this.j(-15503);
+        this.resetTurnOrders(-15503);
     }
 
     final static void a(byte param0, ema param1) {
@@ -1717,7 +1717,7 @@ final class BattleScreen extends dfa {
     final void a(int param0, int param1, CreatureActor param2, int param3) {
         try {
           if (param0 >= -118) {
-            this.b((byte) -56);
+            this.collectPendingBattleEvents((byte) -56);
           }
           this.a(132, (CreatureActor) null, param1, param3, param2);
         } catch (RuntimeException runtimeException) {
@@ -1793,7 +1793,7 @@ final class BattleScreen extends dfa {
         }
         this.field_h.assignTurnOrderIndices(-1);
         this.field_s = new BoardView(this);
-        this.j(-15503);
+        this.resetTurnOrders(-15503);
         if (AccountRequestState.field_a) {
           this.field_h.tiles[3][6].field_h = 20;
           this.field_h.tiles[3][6].terrain = 39;
@@ -1817,10 +1817,10 @@ final class BattleScreen extends dfa {
         }
         if (this.field_n != param1) {
           var4 = lga.a(true, new String[]{this.field_h.field_y[param1], Integer.toString(param2)}, pja.field_c);
-          this.a(16711680, var4, -22468);
+          this.queueTextNotice(16711680, var4, -22468);
         } else {
           var4 = lga.a(true, new String[]{Integer.toString(param2)}, ByteStorage.field_g);
-          this.a(65280, var4, -22468);
+          this.queueTextNotice(65280, var4, -22468);
         }
         if (param0 != 640) {
           this.field_P = (CreatureActor) null;
@@ -1872,7 +1872,7 @@ final class BattleScreen extends dfa {
             this.k(-1);
             this.field_w = false;
           } else {
-            this.m(param0 + 27);
+            this.clearCreatureSelection(param0 + 27);
           }
           this.field_f = 5;
           lf.field_c = 0;
@@ -1882,14 +1882,14 @@ final class BattleScreen extends dfa {
 
     final void a(int param0, CreatureActor param1, byte param2, int param3) {
         try {
-          this.a(param1, param3, (CreatureActor) null, param0, (byte) -126);
+          this.relocateCreature(param1, param3, (CreatureActor) null, param0, (byte) -126);
           int var5_int = 108 % ((-45 - param2) / 42);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final void a(int param0, CreatureActor[] param1, boolean param2) {
+    final void placePlayerRoster(int param0, CreatureActor[] param1, boolean param2) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -1933,7 +1933,7 @@ final class BattleScreen extends dfa {
             }
           }
           this.field_h.guardRosterInitialization(127);
-          this.j(-15503);
+          this.resetTurnOrders(-15503);
           this.field_e.a(0, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1981,7 +1981,7 @@ final class BattleScreen extends dfa {
         try {
           this.field_h = param1;
           this.field_n = param3;
-          this.a(13558251, param0);
+          this.createBattleControls(13558251, param0);
           this.field_o = new CreatureActor[this.field_h.playerCount][7];
           if (this.field_n >= 0) {
             this.field_G = this.field_o[this.field_n];
@@ -1999,7 +1999,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final boolean c(int param0) {
+    private final boolean hasPointerMovedPastClickThreshold(int param0) {
         int var2 = this.field_B - mk.field_p;
         if (param0 != -3985) {
           CreatureActor var4 = (CreatureActor) null;
@@ -2030,9 +2030,9 @@ final class BattleScreen extends dfa {
             }
             this.field_q = this.field_G[var3Lifetime1].field_s.tileX;
             this.field_E = this.field_G[var3Lifetime1].field_s.tileY;
-            this.a(false, this.a(this.field_E, false, this.field_q));
+            this.selectCreature(false, this.getCreatureActorAtTile(this.field_E, false, this.field_q));
             if (nd.field_h == 4) {
-              this.a(this.field_P, (byte) -52);
+              this.showCreatureDetails(this.field_P, (byte) -52);
             }
           }
         }
@@ -2061,7 +2061,7 @@ final class BattleScreen extends dfa {
         this.field_W.a(param0);
         if (this.field_P != null &&
           this.field_J) {
-          var4 = this.field_s.a(this.field_P.field_s.tileY, (byte) 56, this.field_P.field_s.tileX);
+          var4 = this.field_s.getTileScreenPosition(this.field_P.field_s.tileY, (byte) 56, this.field_P.field_s.tileX);
           this.field_W.b(-3, var4.field_c - 40, -90 + var4.field_a);
         }
         if (lf.field_c == 1 &&
@@ -2095,8 +2095,8 @@ final class BattleScreen extends dfa {
           (nd.field_h & 4) == 0 &&
           -1 != this.field_B &&
           !this.field_J) {
-          if (!this.c(-3985)) {
-            var5 = this.field_s.b(mk.field_p, 9, gd.field_m);
+          if (!this.hasPointerMovedPastClickThreshold(-3985)) {
+            var5 = this.field_s.findTileAtScreenPoint(mk.field_p, 9, gd.field_m);
             if (var5 != null) {
               this.field_q = var5.field_c;
               this.field_E = var5.field_a;
@@ -2107,7 +2107,7 @@ final class BattleScreen extends dfa {
               this.field_E < this.field_h.height &&
               this.field_h.tiles[this.field_q][this.field_E].occupant != null &&
               this.field_h.tiles[this.field_q][this.field_E].occupant.ownerIndex == this.field_n) {
-              this.a(this.a(this.field_E, false, this.field_q), (byte) -52);
+              this.showCreatureDetails(this.getCreatureActorAtTile(this.field_E, false, this.field_q), (byte) -52);
             } else {
               this.field_d = true;
               this.field_i = 150;
@@ -2119,8 +2119,8 @@ final class BattleScreen extends dfa {
           0 == (4 & nd.field_h) &&
           this.field_B != -1 &&
           this.field_J) {
-          if (!this.c(-3985)) {
-            this.m(10);
+          if (!this.hasPointerMovedPastClickThreshold(-3985)) {
+            this.clearCreatureSelection(10);
             RasterBuffer.a(34, 7758);
             this.field_f = 5;
           }
@@ -2158,7 +2158,7 @@ final class BattleScreen extends dfa {
               this.field_W.b((byte) 118);
             }
             if (this.field_W.field_l.field_R == 1) {
-              this.a(this.field_P, (byte) -52);
+              this.showCreatureDetails(this.field_P, (byte) -52);
               this.field_J = false;
               lf.field_c = 0;
             }
@@ -2211,7 +2211,7 @@ final class BattleScreen extends dfa {
               stackIn_114_2 = this;
               stackIn_114_4 = true;
             }
-            this.a(stackIn_113_1, this.a(stackIn_113_3, stackIn_114_4, this.field_q));
+            this.selectCreature(stackIn_113_1, this.getCreatureActorAtTile(stackIn_113_3, stackIn_114_4, this.field_q));
           }
         }
         if (this.field_d) {
@@ -2227,7 +2227,7 @@ final class BattleScreen extends dfa {
           !this.field_cb &&
           this.field_u <= 500) {
           if (null != this.field_Z) {
-            this.m(10);
+            this.clearCreatureSelection(10);
           }
           this.a((byte) 126);
           this.field_cb = true;
@@ -2280,7 +2280,7 @@ final class BattleScreen extends dfa {
           var4 = var3.field_s.getBaseMovementRange((byte) 127);
           var5 = (tv) (WhirlpoolDigest.field_e[var9.moveId]);
           if (param0 <= 103) {
-            this.b(102, -121);
+            this.beginAttackOrder(102, -121);
           }
           if (32 != var3.field_s.statusId &&
             this.field_h.field_E == 0 &&
@@ -2326,9 +2326,9 @@ final class BattleScreen extends dfa {
             }
             if (var6 != 0 &&
               Math.abs(var6) <= var4) {
-              this.a(true, (byte) -88, var10, var6);
+              this.setMoveOrderDirectionAndDistance(true, (byte) -88, var10, var6);
             } else {
-              this.m(10);
+              this.clearCreatureSelection(10);
               this.field_h.tiles[this.field_N][this.field_H].field_g = false;
             }
             decompiledFrameRemainder0 = false;
@@ -2368,15 +2368,15 @@ final class BattleScreen extends dfa {
               }
               if (0 != var6Lifetime1 &&
                 Math.abs(var6Lifetime1) <= var4) {
-                this.a(false, (byte) -88, var10, var6Lifetime1);
+                this.setMoveOrderDirectionAndDistance(false, (byte) -88, var10, var6Lifetime1);
               } else {
-                this.m(10);
+                this.clearCreatureSelection(10);
                 this.field_h.tiles[this.field_N][this.field_H].field_g = false;
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              this.m(10);
+              this.clearCreatureSelection(10);
               this.field_h.tiles[this.field_N][this.field_H].field_g = false;
             }
           }
@@ -2396,7 +2396,7 @@ final class BattleScreen extends dfa {
         int var2 = 63 / ((param0 - 66) / 46);
     }
 
-    final void a(int param0) {
+    final void closeCreatureDetails(int param0) {
         if (param0 != 7955) {
           return;
         }
@@ -2446,7 +2446,7 @@ final class BattleScreen extends dfa {
           this.field_e = new fs(this, param3);
           this.field_j = new IntrusiveDeque();
           this.field_X = new IntrusiveDeque();
-          this.j(-15503);
+          this.resetTurnOrders(-15503);
           this.field_S = new IntrusiveDeque();
           this.field_fb = new IntrusiveDeque();
           this.field_v = new int[255];
@@ -2492,7 +2492,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    final boolean h(byte param0) {
+    final boolean isCreatureDetailsOpen(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 115) {
           return true;
@@ -2513,7 +2513,7 @@ final class BattleScreen extends dfa {
             this.a(96, (CreatureActor) null, -66);
           }
           if (gf.field_k == 102) {
-            this.field_s.a((byte) -57, this.field_E, this.field_q);
+            this.field_s.centerBoardOnTile((byte) -57, this.field_E, this.field_q);
           }
           if (BananarangSpecial.field_r >= 2 &&
             gf.field_k == 50 &&
@@ -2550,14 +2550,14 @@ final class BattleScreen extends dfa {
         lg.a(true, var2, false);
     }
 
-    final CreatureActor a(int param0, boolean param1, int param2) {
+    final CreatureActor getCreatureActorAtTile(int param0, boolean param1, int param2) {
         if (param1) {
           this.field_X = (IntrusiveDeque) null;
         }
-        return this.b(this.field_h.tiles[param2][param0].occupant, -23990);
+        return this.getCreatureActor(this.field_h.tiles[param2][param0].occupant, -23990);
     }
 
-    final void a(byte param0, int param1) {
+    final void beginMoveOrder(byte param0, int param1) {
         boolean discarded$0 = false;
         tv var4 = null;
         if (this.field_P != null) {
@@ -2570,7 +2570,7 @@ final class BattleScreen extends dfa {
           this.field_w = false;
           this.field_l = true;
           if (param0 > -28) {
-            discarded$0 = this.c(107);
+            discarded$0 = this.hasPointerMovedPastClickThreshold(107);
           }
           this.field_db = param1;
           var4 = (tv) (al.a(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
@@ -2580,7 +2580,7 @@ final class BattleScreen extends dfa {
         }
     }
 
-    private final void j(int param0) {
+    private final void resetTurnOrders(int param0) {
         int var3 = 0;
         int var6 = 0;
         CreatureActor[][] var2;
@@ -2612,11 +2612,11 @@ final class BattleScreen extends dfa {
         }
         if (param0 != -15503) {
           var9 = (CreatureActor) null;
-          this.a((CreatureActor) null, -22, (CreatureActor) null, -20, (byte) -100);
+          this.relocateCreature((CreatureActor) null, -22, (CreatureActor) null, -20, (byte) -100);
         }
     }
 
-    final int c(int param0, int param1) {
+    final int getTeamColor(int param0, int param1) {
         int var4 = BachelorFridge.field_y;
         int var3 = 8421504;
         if (param1 != 2271) {

@@ -164,7 +164,7 @@ abstract class GameClient extends AppletShell {
         ve.b((byte) -91);
         if (!LoginPanel.k(-31077) &&
           ContentTransitionDialog.field_U != 11) {
-          pa.a((byte) -65);
+          WhirlpoolHasher.a((byte) -65);
         }
         if (AgeValidator.field_k != null) {
           va.field_a = AgeValidator.field_k.pollRotation(-83);
@@ -266,10 +266,10 @@ abstract class GameClient extends AppletShell {
           if (Slime.field_a != 0) {
             FullscreenFocusCanvas.field_a = fa.a((byte) -76, DefaultTextWidgetRenderer.field_g);
           }
-          pa.field_i = jc.a(ne.field_n, false, 1, 0, true);
+          WhirlpoolHasher.field_i = jc.a(ne.field_n, false, 1, 0, true);
           kg.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
           ea.field_e = jc.a(b.field_a, false, 1, 0, true);
-          j.field_j = pa.field_i;
+          j.field_j = WhirlpoolHasher.field_i;
           sa.field_k = 2;
         }
         if (sa.field_k == 2) {
@@ -290,13 +290,13 @@ abstract class GameClient extends AppletShell {
           }
         }
         if (sa.field_k == 3 &&
-          qi.a(ea.field_e, kg.field_b, (byte) -125, pa.field_i) &&
+          qi.a(ea.field_e, kg.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
           ee.a(ea.field_e, (byte) 106)) {
           qe.c(443111233);
           pb.clearStaticReferences(16);
-          pa.field_e = false;
+          WhirlpoolHasher.field_e = false;
           ea.field_c = NodeHashTableIterator.field_d;
-          td.a(1, ea.field_e, pa.field_i, kg.field_b, EditableTextField.field_B);
+          ArchiveProvider.a(1, ea.field_e, WhirlpoolHasher.field_i, kg.field_b, EditableTextField.field_B);
           if (qd.field_a ||
             BouncedownMenu.field_k != null) {
             stackIn_98_0 = 4;
@@ -313,7 +313,7 @@ abstract class GameClient extends AppletShell {
             qc.field_c = pb.c(0);
           }
           pj.a(ea.field_e, qc.field_c, false, kg.field_k);
-          pa.field_i = null;
+          WhirlpoolHasher.field_i = null;
           ea.field_e = null;
           kg.field_b = null;
           BoundedRandomAccessFile.a((java.applet.Applet) (this), -122);
@@ -436,7 +436,7 @@ abstract class GameClient extends AppletShell {
         this.setBackground(java.awt.Color.black);
         Slime.field_a = this.field_y;
         pd.a(true, Slime.field_a);
-        pa.a(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
+        WhirlpoolHasher.a(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
         rk.a(param3, this.field_q, this.field_r, 0, this.field_v, Slime.field_a, DebouncedFieldValidator.field_e, this.field_u, this.field_x);
         PacketBuffer.g(param5 - 8717);
         AgeValidator.field_k = ek.createMouseWheelInput(0);
@@ -454,25 +454,25 @@ abstract class GameClient extends AppletShell {
     }
 
     private final void initializePacketLengths(byte param0) {
-        ce.field_n[6] = -2;
-        ce.field_n[4] = -1;
-        ce.field_n[10] = -1;
-        ce.field_n[2] = -2;
-        ce.field_n[9] = -1;
+        CachedArchiveSource.field_n[6] = -2;
+        CachedArchiveSource.field_n[4] = -1;
+        CachedArchiveSource.field_n[10] = -1;
+        CachedArchiveSource.field_n[2] = -2;
+        CachedArchiveSource.field_n[9] = -1;
         if (param0 != 27) {
           this.initializePacketLengths((byte) 15);
         }
-        ce.field_n[8] = -2;
-        ce.field_n[13] = -1;
-        ce.field_n[16] = -1;
-        ce.field_n[12] = -1;
-        ce.field_n[11] = -1;
-        ce.field_n[1] = 16;
-        ce.field_n[18] = 1;
-        ce.field_n[7] = -1;
-        ce.field_n[17] = -1;
-        ce.field_n[3] = -1;
-        ce.field_n[5] = -1;
+        CachedArchiveSource.field_n[8] = -2;
+        CachedArchiveSource.field_n[13] = -1;
+        CachedArchiveSource.field_n[16] = -1;
+        CachedArchiveSource.field_n[12] = -1;
+        CachedArchiveSource.field_n[11] = -1;
+        CachedArchiveSource.field_n[1] = 16;
+        CachedArchiveSource.field_n[18] = 1;
+        CachedArchiveSource.field_n[7] = -1;
+        CachedArchiveSource.field_n[17] = -1;
+        CachedArchiveSource.field_n[3] = -1;
+        CachedArchiveSource.field_n[5] = -1;
     }
 
     private final int processAccountUiActions(boolean param0, boolean param1, boolean param2) {
@@ -556,7 +556,7 @@ abstract class GameClient extends AppletShell {
             tc.a(DiskCacheWorker.b(0), 6091);
           }
           if (var4 == 6 &&
-            pa.field_e) {
+            WhirlpoolHasher.field_e) {
             ContentTransitionDialog.field_U = 10;
           }
           if (7 == var4) {

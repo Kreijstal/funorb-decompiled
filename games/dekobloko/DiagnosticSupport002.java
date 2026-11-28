@@ -21,7 +21,7 @@ final class DiagnosticSupport002 extends RuntimeException {
         try {
           MixedSupport066.sceneWidgetState0068.stringState0598 = stringArgument8;
           if (2 == TextHotspotBounds.integerState0585) {
-            RenderingSupport001.sceneWidgetState0004.stringState0598 = ResourceSupport003.stringState0382;
+            RenderingSupport001.sceneWidgetState0004.stringState0598 = ArchiveProvider.stringState0382;
           } else {
             RenderingSupport001.sceneWidgetState0004.stringState0598 = SceneWidgetNode.stringState0318;
           }
@@ -64,9 +64,9 @@ final class DiagnosticSupport002 extends RuntimeException {
         try {
           LobbyRoomRow.booleanState0202 = true;
           MixedSupport033.sceneWidgetState0024.stringState0598 = stringArgument2;
-          integerLocal1 = MixedSupport076.framebufferState0001.integerState0190;
+          integerLocal1 = CachedArchiveSource.framebufferState0001.integerState0190;
           int integerLocal5 = 66 / ((byteArgument1 - 29) / 46);
-          integerLocal2 = MixedSupport076.framebufferState0001.integerState0191;
+          integerLocal2 = CachedArchiveSource.framebufferState0001.integerState0191;
           integerLocal3 = MixedSupport033.sceneWidgetState0024.bitmapFontState0020.textHeight(stringArgument2, 272, MixedSupport033.sceneWidgetState0024.integerState0908);
           integerLocal4 = 7 + integerLocal2 / 2 + (-110 - integerLocal3 / 2);
           SceneWidgetPart011.sceneWidgetState0115.performAction1764(320, 0, integerLocal4, -(integerLocal4 * 2) - 120 + integerLocal2, (integerLocal1 - 320) / 2);
@@ -118,7 +118,7 @@ final class DiagnosticSupport002 extends RuntimeException {
             stackMixedSupport061Local7 = GameApplet.mixedSupport061State0003;
             return stackMixedSupport061Local7;
           }
-          mixedSupport061ArrayLocal4 = MixedSupport091.computeMixedSupport061Array1147((byte) 27);
+          mixedSupport061ArrayLocal4 = IntHashTable.computeMixedSupport061Array1147((byte) 27);
           if (integerArgument2 != -10314) {
             integerState0339 = -54;
           }

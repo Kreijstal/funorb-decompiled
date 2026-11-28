@@ -124,7 +124,7 @@ final class jc {
             } else {
               var3_ref = new il(param2, param0, 32.0f);
             }
-            rf.field_a.addFirst(-8212, var3_ref);
+            ArchiveProvider.field_a.addFirst(-8212, var3_ref);
             if (param0.field_w == 0) {
               kc.b(true);
             } else {

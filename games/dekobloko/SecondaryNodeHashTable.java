@@ -171,8 +171,8 @@ final class SecondaryNodeHashTable {
           if (sceneWidgetArgument6.nodeDequeState0034 == null) {
             sceneWidgetArgument6.nodeDequeState0034 = new NodeDeque();
           }
-          MixedSupport091.nodeDequeState0021 = sceneWidgetArgument6.nodeDequeState0034;
-          MixedSupport091.nodeDequeState0021.clear(121);
+          IntHashTable.nodeDequeState0021 = sceneWidgetArgument6.nodeDequeState0034;
+          IntHashTable.nodeDequeState0021.clear(121);
           GameApplet.secondaryNodeHashTableState0002 = new SecondaryNodeHashTable(integerArgument9);
           MixedSupport089.integerState0547 = integerArgument8;
           SceneWidgetNode.longState0023 = 0L;

@@ -233,7 +233,7 @@ final class b {
         if (null == StripedProgressWidget.field_R) {
           return;
         }
-        kl.a(StripedProgressWidget.field_R, (byte) -114);
+        IntrusiveNodeHashTable.a(StripedProgressWidget.field_R, (byte) -114);
         StripedProgressWidget.field_R.exitFullscreen(MatchingFieldValidator.field_l, -3);
         if (!param0) {
           field_f = false;

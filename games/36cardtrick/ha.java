@@ -156,7 +156,7 @@ final class ha {
               cd.field_a = EmailFormatValidator.field_j.readLong(true);
               NanoFrameTimer.field_f = EmailFormatValidator.field_j.readUnsignedByte(-109);
               EmailFormatValidator.field_j.readUnsignedByte(-103);
-              d.field_c = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
+              ArchiveIndex.field_c = EmailFormatValidator.field_j.readUnsignedShort((byte) 72);
               var11 = EmailFormatValidator.field_j.readNullableString((byte) 29);
               var7 = EmailFormatValidator.field_j.readUnsignedByte(113);
               if (0 != (var7 & 1)) {
@@ -190,13 +190,13 @@ final class ha {
                   oj.field_e.a(PasswordValidator.g(-120), 0);
                 }
               } else {
-                ke.field_c.a(PasswordValidator.g(-125), 0);
+                IntHashTable.field_c.a(PasswordValidator.g(-125), 0);
               }
               UiWidget.field_w = false;
               if (var11 != null) {
                 UiWidget.a(PasswordValidator.g(-128), 0, var11);
               }
-              if (d.field_c <= 0 &&
+              if (ArchiveIndex.field_c <= 0 &&
                 !bi.field_c) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", -12151, PasswordValidator.g(-125));
@@ -212,7 +212,7 @@ final class ha {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (d.field_c > 0) {
+              if (ArchiveIndex.field_c > 0) {
                 RichTextWidget.field_F = true;
               }
               NetworkArchiveRequest.field_r.setCipherSeed(kb.field_e, 8);

@@ -94,7 +94,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           Object var6 = null;
           Object var7 = null;
           int var8 = 0;
-          ee var9 = null;
+          CachedArchiveSource var9 = null;
           ResourceArchive stackIn_14_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -118,7 +118,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             }
             var9 = GrowableIntArray.field_d.getOrCreateArchiveSource(64, (SectorCacheStore) (var6), param4, param0, (SectorCacheStore) (var7));
             if (param2) {
-              var9.b((byte) 125);
+              var9.prefetchAllGroups((byte) 125);
             }
             stackIn_14_0 = new ResourceArchive(var9, param3, param5);
             return stackIn_14_0;

@@ -194,7 +194,7 @@ final class MixedSupport068 extends HashNode {
         try {
           Object objectLocal1 = null;
           Object objectLocal2 = null;
-          MixedSupport076 mixedSupport076Local3 = null;
+          CachedArchiveSource mixedSupport076Local3 = null;
           ResourceArchive stackResourceArchiveLocal4 = null;
           ResourceArchive stackResourceArchiveLocal5 = null;
           Throwable caughtExceptionLocal6 = null;
@@ -208,7 +208,7 @@ final class MixedSupport068 extends HashNode {
             if (ModalDialog.platformServiceState0001.boundedRandomAccessFileState0001 != null) {
               ByteStorage.bufferedFileState0004 = new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileState0001, 5200, 0);
               ModalDialog.platformServiceState0001.boundedRandomAccessFileState0001 = null;
-              objectLocal1 = new MixedSupport069(255, ByteStorage.bufferedFileState0004, new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileState0003, 12000, 0), 2097152);
+              objectLocal1 = new SectorCacheStore(255, ByteStorage.bufferedFileState0004, new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileState0003, 12000, 0), 2097152);
             }
             if (ByteStorage.bufferedFileState0004 != null) {
               if (SceneWidgetPart005.bufferedFileArrayState0001 == null) {
@@ -218,11 +218,11 @@ final class MixedSupport068 extends HashNode {
                 SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3] = new BufferedFile(ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001[integerArgument3], 12000, 0);
                 ModalDialog.platformServiceState0001.boundedRandomAccessFileArrayState0001[integerArgument3] = null;
               }
-              objectLocal2 = new MixedSupport069(integerArgument3, ByteStorage.bufferedFileState0004, SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3], 2097152);
+              objectLocal2 = new SectorCacheStore(integerArgument3, ByteStorage.bufferedFileState0004, SceneWidgetPart005.bufferedFileArrayState0001[integerArgument3], 2097152);
             }
-            mixedSupport076Local3 = ProxySocketFactory.js5ArchiveManagerState0001.getArchiveProvider((byte) -86, integerArgument3, (MixedSupport069) (objectLocal2), (MixedSupport069) (objectLocal1), booleanArgument4);
+            mixedSupport076Local3 = ProxySocketFactory.js5ArchiveManagerState0001.getArchiveProvider((byte) -86, integerArgument3, (SectorCacheStore) (objectLocal2), (SectorCacheStore) (objectLocal1), booleanArgument4);
             if (booleanArgument6) {
-              mixedSupport076Local3.performAction0950((byte) 0);
+              mixedSupport076Local3.prefetchAllGroups((byte) 0);
             }
             stackResourceArchiveLocal5 = new ResourceArchive(mixedSupport076Local3, booleanArgument1, integerArgument2);
             return stackResourceArchiveLocal5;

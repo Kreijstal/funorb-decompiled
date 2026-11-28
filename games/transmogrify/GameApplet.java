@@ -651,7 +651,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(DebouncedFieldValidator.field_b > var3)) {
                       this.renderAppletFrame(-58);
-                      db.a(lk.field_b, AchievementNotice.field_k, -85);
+                      IntHashTable.a(lk.field_b, AchievementNotice.field_k, -85);
                       break;
                     }
                     this.processClientTick((byte) -98);

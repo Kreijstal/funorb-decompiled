@@ -80,7 +80,7 @@ final class dg {
         if (param0 != -2) {
           return false;
         }
-        stackIn_8_0 = (he.field_h == this) || (this == ug.field_q) || (gg.field_b == this);
+        stackIn_8_0 = (he.field_h == this) || (this == CachedArchiveSource.field_q) || (gg.field_b == this);
         return stackIn_8_0;
     }
 

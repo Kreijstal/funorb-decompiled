@@ -62,13 +62,13 @@ final class MixedSupport131 {
             for (integerLocal19 = 0; integerLocal19 < integerLocal7; integerLocal19++) {
               BirthDateTextFields.performAction1274(63, cipherPacketBufferLocal18);
               if (integerLocal19 == 0) {
-                mixedSupport020Local6.integerState0119 = MixedSupport091.integerState0549;
+                mixedSupport020Local6.integerState0119 = IntHashTable.integerState0549;
                 mixedSupport020Local6.integerState0120 = DialogMessagePane.integerState0144;
                 mixedSupport020Local6.integerState0118 = SceneWidgetPart012.integerState0783;
                 mixedSupport020Local6.integerState0117 = ReturnedShapeUpdate.integerState0877;
-                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, MixedSupport091.integerState0549);
+                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
               } else {
-                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, MixedSupport091.integerState0549);
+                DisplayModeController.performAction1438(integerLocal19, DialogMessagePane.integerState0144, -1, ReturnedShapeUpdate.integerState0877, SceneWidgetPart012.integerState0783, IntHashTable.integerState0549);
               }
             }
             MixedSupport097.performAction1215(integerLocal8, (byte) 6);
@@ -84,7 +84,7 @@ final class MixedSupport131 {
             while (integerLocal12 > integerLocal13) {
               integerLocal15 = MixedSupport017.integerArrayState0022[integerLocal13];
               stringArrayArrayLocal10[0][integerLocal14] = ResizableModalDialog.stringArrayState0046[integerLocal15];
-              integerArrayArrayLocal11[0][integerLocal14 * 4] = ResourceSupport001.integerArrayState0012[integerLocal15];
+              integerArrayArrayLocal11[0][integerLocal14 * 4] = ArchiveIndex.integerArrayState0012[integerLocal15];
               integerArrayArrayLocal11[0][1 + integerLocal14 * 4] = MixedSupport089.integerArrayState0173[integerLocal15];
               integerArrayArrayLocal11[0][2 + 4 * integerLocal14] = FullscreenNoticeType.integerArrayState0150[integerLocal15];
               integerArrayArrayLocal11[0][3 + integerLocal14 * 4] = ByteStorage.integerArrayState0157[integerLocal15];
@@ -102,7 +102,7 @@ final class MixedSupport131 {
             while (integerLocal12 > integerLocal20) {
               integerLocal22 = MixedSupport017.integerArrayState0022[integerLocal20 + integerLocal8];
               stringArrayArrayLocal10[1][integerLocal17] = ResizableModalDialog.stringArrayState0046[integerLocal22];
-              integerArrayArrayLocal11[1][integerLocal17 * 4] = ResourceSupport001.integerArrayState0012[integerLocal22];
+              integerArrayArrayLocal11[1][integerLocal17 * 4] = ArchiveIndex.integerArrayState0012[integerLocal22];
               integerArrayArrayLocal11[1][1 + 4 * integerLocal17] = MixedSupport089.integerArrayState0173[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 2] = FullscreenNoticeType.integerArrayState0150[integerLocal22];
               integerArrayArrayLocal11[1][4 * integerLocal17 + 3] = ByteStorage.integerArrayState0157[integerLocal22];

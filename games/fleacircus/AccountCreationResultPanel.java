@@ -124,7 +124,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, int param3, InteractiveWidget param4) {
         if (this.field_vb) {
-          wa.a(false, true, param3 - 370);
+          WhirlpoolHasher.a(false, true, param3 - 370);
           return;
         }
         try {

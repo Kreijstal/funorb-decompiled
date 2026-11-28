@@ -98,7 +98,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         ba[] var5;
         int var3Lifetime1;
         var4 = OrbDefence.field_D ? 1 : 0;
-        var5 = jl.a((byte) 60);
+        var5 = ArchiveProvider.a((byte) 60);
         var2 = var5;
         for (var3 = 0; var5.length > var3; var3++) {
           if (var5[var3].field_d == param0) {

@@ -294,7 +294,7 @@ abstract class dl extends DualLinkNode {
           }
           var2Lifetime45 = GzipDecompressor.a(10, "loadingHalloween");
           if (var2Lifetime45 != null) {
-            ih.field_c = eg.a(125, var2Lifetime45);
+            ArchiveProvider.field_c = eg.a(125, var2Lifetime45);
           }
           var2Lifetime46 = GzipDecompressor.a(10, "waitingHalloween");
           if (var2Lifetime46 != null) {
@@ -334,27 +334,27 @@ abstract class dl extends DualLinkNode {
           }
           var2Lifetime55 = GzipDecompressor.a(10, "instructions_pages,0");
           if (var2Lifetime55 != null) {
-            db.field_b[0] = eg.a(118, var2Lifetime55);
+            IntHashTable.field_b[0] = eg.a(118, var2Lifetime55);
           }
           var2Lifetime56 = GzipDecompressor.a(10, "instructions_pages,1");
           if (null != var2Lifetime56) {
-            db.field_b[1] = eg.a(93, var2Lifetime56);
+            IntHashTable.field_b[1] = eg.a(93, var2Lifetime56);
           }
           var2Lifetime57 = GzipDecompressor.a(10, "instructions_pages,2");
           if (var2Lifetime57 != null) {
-            db.field_b[2] = eg.a(93, var2Lifetime57);
+            IntHashTable.field_b[2] = eg.a(93, var2Lifetime57);
           }
           var2Lifetime58 = GzipDecompressor.a(10, "instructions_pages,3");
           if (null != var2Lifetime58) {
-            db.field_b[3] = eg.a(117, var2Lifetime58);
+            IntHashTable.field_b[3] = eg.a(117, var2Lifetime58);
           }
           var2Lifetime59 = GzipDecompressor.a(10, "instructions_pages,4");
           if (var2Lifetime59 != null) {
-            db.field_b[4] = eg.a(98, var2Lifetime59);
+            IntHashTable.field_b[4] = eg.a(98, var2Lifetime59);
           }
           var2Lifetime60 = GzipDecompressor.a(10, "instructions_pages,5");
           if (var2Lifetime60 != null) {
-            db.field_b[5] = eg.a(112, var2Lifetime60);
+            IntHashTable.field_b[5] = eg.a(112, var2Lifetime60);
           }
           var2Lifetime61 = GzipDecompressor.a(10, "submission_rack_label");
           if (var2Lifetime61 != null) {

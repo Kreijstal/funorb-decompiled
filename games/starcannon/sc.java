@@ -51,8 +51,8 @@ final class sc {
           }
           s.field_c = true;
           FullscreenStatusDialog.field_V = param0 ? true : false;
-          StripedProgressWidget.field_G = new ProgressMessageDialog(ti.field_b, AwtRasterBuffer.field_a, param2, ModalDialogHost.field_x, FullscreenStatusDialog.field_V);
-          ti.field_b.showDialog((byte) 85, (UiWidget) (StripedProgressWidget.field_G));
+          StripedProgressWidget.field_G = new ProgressMessageDialog(ArchiveProvider.field_b, AwtRasterBuffer.field_a, param2, ModalDialogHost.field_x, FullscreenStatusDialog.field_V);
+          ArchiveProvider.field_b.showDialog((byte) 85, (UiWidget) (StripedProgressWidget.field_G));
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "sc.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -410,7 +410,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             var3.d(2);
             this.field_b = (kl) ((Object) var3);
           }
-          t.a(1048576, tm.field_b, false, true);
+          t.a(1048576, ArchiveIndex.field_b, false, true);
         }
     }
 
@@ -451,7 +451,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
             if (var6 != null) {
-              var7 = qa.field_a[var6.field_j];
+              var7 = ArchiveProvider.field_a[var6.field_j];
               if (var6.field_e != var7[0] ||
                 var7[1] != var6.field_g ||
                 var6.field_f != var7[2] ||
@@ -2367,7 +2367,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     }
 
     final boolean handleRaidPacket(int param0) {
-        CipherPacketBuffer var2 = ra.field_c;
+        CipherPacketBuffer var2 = IntHashTable.field_c;
         if (hc.field_c == 59) {
           this.clearRaidActionCooldown(false);
           this.a((byte) -110, (PacketBuffer) (var2), false);
@@ -2484,7 +2484,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
         }
         this.field_r.field_n = (en) ((Object) new qf(lh.field_b, mo.field_f, fp.field_e));
-        this.field_t.field_n = (en) ((Object) new qf(qa.field_d, eb.field_I, jc.field_b));
+        this.field_t.field_n = (en) ((Object) new qf(ArchiveProvider.field_d, eb.field_I, jc.field_b));
         var3 = 14 / ((9 - param0) / 56);
         if (32 == this.field_Y.field_k) {
           this.field_N.field_n = (en) ((Object) new e(pb.field_H));
@@ -3013,7 +3013,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.buildRaidControls(18014);
           if (ByteArrayPoolSupport.field_g) {
             DiskCacheWorker.field_d = 0;
-            qa.field_a = new int[this.field_Y.field_A.length][];
+            ArchiveProvider.field_a = new int[this.field_Y.field_A.length][];
             var10 = this.field_Y.field_A;
             for (var4Lifetime1 = 0; var10.length > var4Lifetime1; var4Lifetime1++) {
               var11 = var10[var4Lifetime1];
@@ -3025,7 +3025,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 var6[0] = var11.field_n.field_m;
                 var6[2] = var11.field_n.field_b;
                 var6[3] = var11.field_n.field_o;
-                qa.field_a[var11.field_j] = var16;
+                ArchiveProvider.field_a[var11.field_j] = var16;
               }
             }
             fm.a(60, 0);

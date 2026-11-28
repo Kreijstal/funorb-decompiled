@@ -640,8 +640,8 @@ final class SoftwareModelMesh extends wj {
               }
               if (param1 &&
                 this.isPointInTriangleBounds(on.field_a + TriangleRasterizer.field_k, bj.field_q + TriangleRasterizer.field_f, field_J[var9], field_J[var10], field_J[var11], var12, var13, var14_int)) {
-                fieldTemp$13 = tk.field_g;
-                tk.field_g = tk.field_g + 1;
+                fieldTemp$13 = ArchiveProvider.field_g;
+                ArchiveProvider.field_g = ArchiveProvider.field_g + 1;
                 LabeledWidgetContainer.field_S[fieldTemp$13] = param2;
                 param1 = false;
               }

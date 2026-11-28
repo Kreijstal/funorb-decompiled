@@ -535,7 +535,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_K = new ButtonWidget(aj.field_d, (WidgetEventListener) null);
         this.field_N.field_m = DropTargetWidgetContainer.field_E;
         this.field_D.field_m = ResourceArchive.field_f;
-        this.field_I.field_m = rf.field_b;
+        this.field_I.field_m = ArchiveProvider.field_b;
         this.field_H.field_m = kd.field_d;
         this.field_J.field_m = BufferedSocket.field_h;
         this.field_F.field_m = ri.field_d;

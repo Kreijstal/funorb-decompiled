@@ -39,7 +39,7 @@ final class BoardView {
     private int[] field_v;
     private Sprite[] field_w;
 
-    private final void b(aj param0, int param1, int param2, int param3) {
+    private final void projectTileToScreen(aj param0, int param1, int param2, int param3) {
         try {
           param0.a(-1, 64 * (param3 - param1) + this.field_b, this.field_B + (param1 + param3) * 32);
           if (param2 != -3613) {
@@ -50,11 +50,11 @@ final class BoardView {
         }
     }
 
-    private final void a(int param0, aj param1, CreatureActor param2) {
+    private final void projectCreatureToScreen(int param0, aj param1, CreatureActor param2) {
         if (param2 == null) {
           return;
         }
-        this.a(param1, (param2.field_s.tileY << 16) + param2.field_r, param2.field_o + (param2.field_s.tileX << 16), -58);
+        this.projectFixedPointToScreen(param1, (param2.field_s.tileY << 16) + param2.field_r, param2.field_o + (param2.field_s.tileX << 16), -58);
         if (param0 > -109) {
           return;
         }
@@ -65,7 +65,7 @@ final class BoardView {
         }
     }
 
-    private final void b(int param0, aj param1) {
+    private final void drawPulsingTileOutline(int param0, aj param1) {
         this.field_u.drawWithOpacity(param1.field_c + 1, 1 + param1.field_a, 64);
         int var3_int = this.field_i.field_L >> 2;
         int var4 = this.field_v[this.field_i.field_L % 128 < 64 ? this.field_i.field_L % 128 : 127 - this.field_i.field_L % 128];
@@ -95,7 +95,7 @@ final class BoardView {
         }
     }
 
-    private final aj a(byte param0, CreatureActor param1) {
+    private final aj getCreatureScreenPosition(byte param0, CreatureActor param1) {
         RuntimeException var3 = null;
         aj stackIn_2_0 = null;
         aj stackIn_4_0 = null;
@@ -108,7 +108,7 @@ final class BoardView {
             stackIn_2_0 = (aj) null;
             return stackIn_2_0;
           }
-          this.a(-114, dp.field_l, param1);
+          this.projectCreatureToScreen(-114, dp.field_l, param1);
           stackIn_4_0 = dp.field_l;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -125,7 +125,7 @@ final class BoardView {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawOwnedTerrainMarker(int param0, int param1, int param2, int param3, int param4) {
         int var8 = 0;
         int var6;
         int var10;
@@ -143,13 +143,13 @@ final class BoardView {
             }
           }
           if (-1 != var6) {
-            this.field_p.drawGrayRampTinted(param1, param3, this.field_i.c(var6, 2271));
+            this.field_p.drawGrayRampTinted(param1, param3, this.field_i.getTeamColor(var6, 2271));
           }
         }
         if (param0 != -1) {
           this.field_p = (Sprite) null;
         }
-        this.field_i.a(-18254, param4, param2);
+        this.field_i.getTerrainAt(-18254, param4, param2);
     }
 
     private final void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
@@ -205,7 +205,7 @@ final class BoardView {
                         (!(var18 < 0)) &&
                         (!(this.field_a <= var17)) &&
                         (!(var18 >= this.field_z))) {
-                        var28 = this.a(var18, (byte) -108, var17);
+                        var28 = this.getTileScreenPosition(var18, (byte) -108, var17);
                         this.field_g.drawWithOpacity(1 + var28.field_c, 1 + var28.field_a, 128 - param6 * 20);
                       }
                       decompiledFrameRemainder0 = false;
@@ -224,7 +224,7 @@ final class BoardView {
                 var18 >= 0 &&
                 this.field_a > var17 &&
                 var18 < this.field_z)) {
-                var29 = this.a(var18, (byte) -108, var17);
+                var29 = this.getTileScreenPosition(var18, (byte) -108, var17);
                 this.field_g.drawWithOpacity(1 + var29.field_c, 1 + var29.field_a, 128 - param6 * 20);
               }
             }
@@ -268,13 +268,13 @@ final class BoardView {
         var19 = BachelorFridge.field_y;
         try {
           if (param0 != -64) {
-            this.a((byte) 70);
+            this.clampBoardOrigin((byte) 70);
           }
           if (param3 instanceof AttackOrder) {
             var6 = (AttackOrder) (param3);
             var7 = this.field_i.field_G[var6.creature.field_f].field_s;
             al.a(param0 - 60, var6.moveId);
-            var21 = new aj(this.a(var7.tileY, (byte) -96, var7.tileX));
+            var21 = new aj(this.getTileScreenPosition(var7.tileY, (byte) -96, var7.tileX));
             if (!param2) {
               return;
             }
@@ -331,7 +331,7 @@ final class BoardView {
                     var18 >= 0 &&
                     this.field_a > var17 &&
                     var18 < this.field_z) {
-                    var24 = this.a(var18, (byte) 106, var17);
+                    var24 = this.getTileScreenPosition(var18, (byte) 106, var17);
                     this.field_g.drawWithOpacity(var24.field_c, var24.field_a, -(param1 * 10) + 64);
                   }
                 }
@@ -354,7 +354,7 @@ final class BoardView {
         }
     }
 
-    private final void a(aj param0, int param1) {
+    private final void drawTiledBackground(aj param0, int param1) {
         int var4 = 0;
         int var3_int = 0;
         int var5 = 0;
@@ -476,7 +476,7 @@ final class BoardView {
         }
         if (!param0) {
           var6 = (aj) null;
-          this.a(false, (aj) null, 63);
+          this.drawTargetMarker(false, (aj) null, 63);
         }
     }
 
@@ -497,29 +497,29 @@ final class BoardView {
         param0 = param0 >> 8;
         for (var7 = param3; var7 < param2; var7++) {
           for (var8 = param1; var8 < param4; var8++) {
-            var9 = this.a(var8, (byte) -119, var7);
+            var9 = this.getTileScreenPosition(var8, (byte) -119, var7);
             this.field_A.drawAdditive(var9.field_c, var9.field_a, param0);
           }
         }
-        aj var11 = this.a(param4, (byte) -102, param2);
+        aj var11 = this.getTileScreenPosition(param4, (byte) -102, param2);
         this.field_E.drawAdditive(2 + var11.field_c, var11.field_a, param0);
         this.field_E.flipVertically();
-        aj var12 = this.a(param1 - 1, (byte) -117, -1 + param3);
+        aj var12 = this.getTileScreenPosition(param1 - 1, (byte) -117, -1 + param3);
         this.field_E.drawAdditive(2 + var12.field_c, var12.field_a, param0);
         this.field_E.flipVertically();
-        aj var13 = this.a(param4, (byte) -128, -1 + param3);
+        aj var13 = this.getTileScreenPosition(param4, (byte) -128, -1 + param3);
         this.field_l.drawAdditive(var13.field_c + 2, var13.field_a, param0);
         this.field_l.flipHorizontal();
-        aj var14 = this.a(param1 - 1, (byte) -111, param2);
+        aj var14 = this.getTileScreenPosition(param1 - 1, (byte) -111, param2);
         this.field_l.drawAdditive(var14.field_c, var14.field_a, param0);
         this.field_l.flipHorizontal();
         for (var8Lifetime1 = param1; param4 > var8Lifetime1; var8Lifetime1++) {
-          var15 = this.a(var8Lifetime1, (byte) -122, param2);
+          var15 = this.getTileScreenPosition(var8Lifetime1, (byte) -122, param2);
           this.field_H.drawAdditive(var15.field_c, -1 + var15.field_a, param0);
         }
         this.field_H.flipHorizontal();
         for (var8Lifetime2 = param3; var8Lifetime2 < param2; var8Lifetime2++) {
-          var16 = this.a(param4, (byte) 106, var8Lifetime2);
+          var16 = this.getTileScreenPosition(param4, (byte) 106, var8Lifetime2);
           this.field_H.drawAdditive(var16.field_c, var16.field_a, param0);
         }
         this.field_H.flipVertically();
@@ -527,12 +527,12 @@ final class BoardView {
           return;
         }
         for (var8Lifetime3 = param1; param4 > var8Lifetime3; var8Lifetime3++) {
-          var17 = this.a(var8Lifetime3, (byte) -101, -1 + param3);
+          var17 = this.getTileScreenPosition(var8Lifetime3, (byte) -101, -1 + param3);
           this.field_H.drawAdditive(var17.field_c, var17.field_a, param0);
         }
         this.field_H.flipHorizontal();
         for (var8Lifetime4 = param3; var8Lifetime4 < param2; var8Lifetime4++) {
-          var18 = this.a(-1 + param1, (byte) 62, var8Lifetime4);
+          var18 = this.getTileScreenPosition(-1 + param1, (byte) 62, var8Lifetime4);
           this.field_H.drawAdditive(var18.field_c, 1 + var18.field_a, param0);
         }
         this.field_H.flipVertically();
@@ -551,7 +551,7 @@ final class BoardView {
         int[] var22;
         var13 = BachelorFridge.field_y;
         var4 = -1;
-        var5 = this.a(param2, (byte) 115, param0);
+        var5 = this.getTileScreenPosition(param2, (byte) 115, param0);
         var6 = 1.5707963267948966 + 0.5 * ((double)((param2 * param0 << 2) + this.field_i.field_L) / 80.0);
         var8 = (int)(Math.sin(0.5 * ((double)(this.field_i.field_L + (param0 * param2 << 2)) / 80.0)) * 32.0);
         var9 = (int)(Math.cos(0.5 * ((double)(this.field_i.field_L + (param0 * param2 << 2)) / 80.0)) * 15.0);
@@ -565,29 +565,29 @@ final class BoardView {
         }
         if (param1 != 80) {
           var14 = (CreatureActor) null;
-          this.a(-31, (aj) null, (CreatureActor) null);
+          this.projectCreatureToScreen(-31, (aj) null, (CreatureActor) null);
         }
         if (-1 != var4) {
-          this.field_o.drawGrayRampTinted(var5.field_c, var5.field_a, this.field_i.c(var4, 2271));
+          this.field_o.drawGrayRampTinted(var5.field_c, var5.field_a, this.field_i.getTeamColor(var4, 2271));
           if (var9 < 0) {
             if (var6 % 3.141592653589793 > 2.0943951023931953) {
-              SleepAnimation.field_y[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 - (18 - var8), -18 + var5.field_a + 32 + var9, this.field_i.c(var4, 2271));
+              SleepAnimation.field_y[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 - (18 - var8), -18 + var5.field_a + 32 + var9, this.field_i.getTeamColor(var4, 2271));
             } else {
               if (!(1.0471975511965976 < var6 % 3.141592653589793)) {
-                SleepAnimation.field_y[5 + (this.field_i.field_L >> 3) % 5].drawTinted(var8 + 46 + var5.field_c, var9 + var5.field_a + 14, this.field_i.c(var4, 2271));
+                SleepAnimation.field_y[5 + (this.field_i.field_L >> 3) % 5].drawTinted(var8 + 46 + var5.field_c, var9 + var5.field_a + 14, this.field_i.getTeamColor(var4, 2271));
               } else {
-                SleepAnimation.field_y[(this.field_i.field_L >> 3) % 5].drawTinted(var8 - 18 + (var5.field_c + 64), var9 + (-18 + (32 + var5.field_a)), this.field_i.c(var4, param1 ^ 2191));
+                SleepAnimation.field_y[(this.field_i.field_L >> 3) % 5].drawTinted(var8 - 18 + (var5.field_c + 64), var9 + (-18 + (32 + var5.field_a)), this.field_i.getTeamColor(var4, param1 ^ 2191));
               }
             }
           } else {
             if (!(2.0943951023931953 < var6 % 3.141592653589793)) {
               if (1.0471975511965976 < var6 % 3.141592653589793) {
-                ik.field_h[(this.field_i.field_L >> 3) % 5].drawTinted(-18 + (var5.field_c + (64 + var8)), var9 + (var5.field_a + 14), this.field_i.c(var4, 2271));
+                ik.field_h[(this.field_i.field_L >> 3) % 5].drawTinted(-18 + (var5.field_c + (64 + var8)), var9 + (var5.field_a + 14), this.field_i.getTeamColor(var4, 2271));
               } else {
-                ik.field_h[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 + (-18 + var8), 32 + var5.field_a + (-18 + var9), this.field_i.c(var4, 2271));
+                ik.field_h[(this.field_i.field_L >> 3) % 5 + 10].drawTinted(var5.field_c + 64 + (-18 + var8), 32 + var5.field_a + (-18 + var9), this.field_i.getTeamColor(var4, 2271));
               }
             } else {
-              ik.field_h[(this.field_i.field_L >> 3) % 5 + 5].drawTinted(var8 + 64 + var5.field_c - 18, var9 + (-18 + (32 + var5.field_a)), this.field_i.c(var4, 2271));
+              ik.field_h[(this.field_i.field_L >> 3) % 5 + 5].drawTinted(var8 + 64 + var5.field_c - 18, var9 + (-18 + (32 + var5.field_a)), this.field_i.getTeamColor(var4, 2271));
             }
           }
         } else {
@@ -646,9 +646,9 @@ final class BoardView {
             return;
           }
           if (this.field_i.field_P != null) {
-            var17 = this.a(this.field_i.field_P.field_s.tileY, (byte) 49, this.field_i.field_P.field_s.tileX);
+            var17 = this.getTileScreenPosition(this.field_i.field_P.field_s.tileY, (byte) 49, this.field_i.field_P.field_s.tileX);
             param1 = var17;
-            this.b(25443, var17);
+            this.drawPulsingTileOutline(25443, var17);
             this.field_n.drawScaledAdditive(var17.field_c + 2, var17.field_a - 40 - 12, 32 + this.field_n.field_q, 32 + this.field_n.field_p, 192);
           }
           var18 = this.field_e;
@@ -657,7 +657,7 @@ final class BoardView {
             if (var5 != null && (!this.field_i.field_h.tiles[var5.field_s.tileX][var5.field_s.tileY].field_d ||
               this.field_i.field_n == var5.field_s.ownerIndex)) {
               var6 = var5.field_s;
-              var19 = this.a((byte) 106, var5);
+              var19 = this.getCreatureScreenPosition((byte) 106, var5);
               param1 = var19;
               if (!var5.field_s.isDown(126)) {
                 if (39 == var6.statusId) {
@@ -691,7 +691,7 @@ final class BoardView {
                 var9 = var19.field_a - 14;
                 var10 = (int)((double)var5.field_j / (double)var6.field_t * 100.0);
                 SoftwareRasterizer.fillCircle(-14 + var8, var9, 13, 65793);
-                cfa.a(var10, 13574, 14.199999809265137f, var8 - 14, this.field_i.c(var6.ownerIndex, 2271), var9);
+                cfa.a(var10, 13574, 14.199999809265137f, var8 - 14, this.field_i.getTeamColor(var6.ownerIndex, 2271), var9);
                 var11 = var6.field_t / 10;
                 var12 = 6.283185307179586 / (double)var11;
                 var14_double = 0.0;
@@ -701,10 +701,10 @@ final class BoardView {
                   var11--;
                 }
                 sia.field_g.draw(-28 + var8, var9 - 14);
-                if (this.field_i.b(var5, true) != null &&
+                if (this.field_i.findQueuedCreatureOrder(var5, true) != null &&
                   var5.field_s.ownerIndex == this.field_i.field_n) {
                   CreatureActor.field_h.drawCentred("" + var6.field_v, -16 + var8 + 2, -26 + (30 + var9), 2 + var6.ownerIndex, -1);
-                  var14 = this.field_i.b(var5, true).moveId;
+                  var14 = this.field_i.findQueuedCreatureOrder(var5, true).moveId;
                   stackIn_37_0 = var9 - 15;
                   if (this.field_i.field_L % 128 >= 64) {
                     stackIn_38_1 = -(this.field_i.field_L % 128) + 127;
@@ -807,23 +807,23 @@ final class BoardView {
             var5 = var4.field_s;
             var6 = var12.field_l;
             var7 = var12.field_i;
-            var8 = new aj(this.a(var5.tileY, (byte) 36, var5.tileX));
+            var8 = new aj(this.getTileScreenPosition(var5.tileY, (byte) 36, var5.tileX));
             if (3 != var7) {
               if (var7 != 1) {
                 if (var7 != 2) {
                   if (var7 != 4) {
-                    var9 = new aj(this.a(var5.tileY, (byte) 86, var5.tileX));
+                    var9 = new aj(this.getTileScreenPosition(var5.tileY, (byte) 86, var5.tileX));
                   } else {
-                    var9 = this.a(var5.tileY, (byte) -89, var5.tileX + var6);
+                    var9 = this.getTileScreenPosition(var5.tileY, (byte) -89, var5.tileX + var6);
                   }
                 } else {
-                  var9 = this.a(var5.tileY, (byte) -90, -var6 + var5.tileX);
+                  var9 = this.getTileScreenPosition(var5.tileY, (byte) -90, -var6 + var5.tileX);
                 }
               } else {
-                var9 = this.a(-var6 + var5.tileY, (byte) -105, var5.tileX);
+                var9 = this.getTileScreenPosition(-var6 + var5.tileY, (byte) -105, var5.tileX);
               }
             } else {
-              var9 = this.a(var6 + var5.tileY, (byte) 120, var5.tileX);
+              var9 = this.getTileScreenPosition(var6 + var5.tileY, (byte) 120, var5.tileX);
             }
             this.a(var5, var8, -32, var9, var7);
           }
@@ -845,16 +845,16 @@ final class BoardView {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void panBoardBy(int param0, int param1, int param2) {
         if (param2 != 2962) {
           this.field_E = (Sprite) null;
         }
         this.field_B = this.field_B + param1;
         this.field_b = this.field_b + param0;
-        this.a((byte) -97);
+        this.clampBoardOrigin((byte) -97);
     }
 
-    final void a(int param0) {
+    final void rebuildCreatureDrawOrder(int param0) {
         int var5 = 0;
         int var8 = 0;
         int[] var2;
@@ -903,7 +903,7 @@ final class BoardView {
         IncomingSpecial.sortObjectsByIntKeyWithIntGuard(this.field_e, 101, var15);
     }
 
-    private final void a(boolean param0, aj param1, int param2) {
+    private final void drawTargetMarker(boolean param0, aj param1, int param2) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -912,14 +912,14 @@ final class BoardView {
         try {
           if (this.field_q != -1 &&
             -1 != this.field_r) {
-            param1 = this.a(this.field_r, (byte) -97, this.field_q);
+            param1 = this.getTileScreenPosition(this.field_r, (byte) -97, this.field_q);
             if (param0) {
               SetFriendlyEffect.field_k.drawGrayRampTinted(22 + param1.field_c, 10 + param1.field_a, 65376);
             } else {
               SetFriendlyEffect.field_k.drawGrayRampTinted(param1.field_c + 22, param1.field_a + 10, 16711680);
             }
             if (param2 != 18503) {
-              this.a((byte) -63, -5, -59);
+              this.centerBoardOnTile((byte) -63, -5, -59);
             }
             return;
           }
@@ -938,15 +938,15 @@ final class BoardView {
         }
     }
 
-    final aj a(boolean param0, int param1, int param2) {
+    final aj getFixedPointScreenPosition(boolean param0, int param1, int param2) {
         if (param0) {
           this.field_H = (Sprite) null;
         }
-        this.a(dp.field_l, param1, param2, -80);
+        this.projectFixedPointToScreen(dp.field_l, param1, param2, -80);
         return dp.field_l;
     }
 
-    private final void a(aj param0, int param1, int param2, int param3) {
+    private final void projectFixedPointToScreen(aj param0, int param1, int param2, int param3) {
         try {
           param0.a(-1, ((-param1 + param2) * 128 >> 17) + this.field_b, (64 * (param2 + param1) >> 17) + this.field_B);
           if (param3 > -47) {
@@ -957,14 +957,14 @@ final class BoardView {
         }
     }
 
-    final void a(int param0, int param1, boolean param2, byte param3) {
+    final void setBoardOrigin(int param0, int param1, boolean param2, byte param3) {
         this.field_b = param0;
         if (param3 != -71) {
           return;
         }
         this.field_B = param1;
         if (param2) {
-          this.a((byte) 38);
+          this.clampBoardOrigin((byte) 38);
         }
     }
 
@@ -1116,13 +1116,13 @@ final class BoardView {
           if (this.field_i.field_h.tiles[var3][var4].occupant != null) {
             return;
           }
-          var6 = this.a(var4, (byte) -95, var3);
+          var6 = this.getTileScreenPosition(var4, (byte) -95, var3);
           var7 = (int)(Math.sin(0.5 * ((double)(this.field_i.field_L + (var4 * var3 << 2)) / 40.0)) * 30.0);
           var8 = (int)(Math.cos(0.5 * ((double)(this.field_i.field_L + (var3 * var4 << 2)) / 40.0)) * 15.0);
           if (var8 >= 0) {
-            MatchingFieldValidator.field_k[(this.field_i.field_L >> 2) % 2].drawTinted(var6.field_c + 56 + var7, var8 + (var6.field_a - 16), this.field_i.c(param0, 2271));
+            MatchingFieldValidator.field_k[(this.field_i.field_L >> 2) % 2].drawTinted(var6.field_c + 56 + var7, var8 + (var6.field_a - 16), this.field_i.getTeamColor(param0, 2271));
           } else {
-            IncomingAnimation.field_v[(this.field_i.field_L >> 2) % 2].drawTinted(64 + var6.field_c - (8 - var7), var6.field_a + (-16 + var8), this.field_i.c(param0, 2271));
+            IncomingAnimation.field_v[(this.field_i.field_L >> 2) % 2].drawTinted(64 + var6.field_c - (8 - var7), var6.field_a + (-16 + var8), this.field_i.getTeamColor(param0, 2271));
           }
           return;
         }
@@ -1340,13 +1340,13 @@ final class BoardView {
         }
     }
 
-    final void c(int param0, int param1, int param2) {
+    final void setClampedBoardOrigin(int param0, int param1, int param2) {
         this.field_b = param2;
         if (param0 <= 0) {
           this.field_G = (int[][]) null;
         }
         this.field_B = param1;
-        this.a((byte) -96);
+        this.clampBoardOrigin((byte) -96);
     }
 
     private final void c(byte param0) {
@@ -1394,7 +1394,7 @@ final class BoardView {
         while (var6 < 4) {
           this.field_w[var6] = new Sprite(128, 64);
           this.field_w[var6].bindAsRenderTarget();
-          this.field_p.drawGrayRampTinted(0, 0, this.field_i.c(var6, 2271));
+          this.field_p.drawGrayRampTinted(0, 0, this.field_i.getTeamColor(var6, 2271));
           var6++;
         }
         this.field_n = new Sprite(84, 84);
@@ -1479,7 +1479,7 @@ final class BoardView {
         }
     }
 
-    private final void a(byte param0) {
+    private final void clampBoardOrigin(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -1688,7 +1688,7 @@ final class BoardView {
           this.field_b = -(128 * (var3_int - var4) >> 17) + 256;
           this.field_B = 208 - ((var4 + var3_int) * 64 >> 17);
           this.field_B = this.field_B + param0.field_k;
-          this.a((byte) -89);
+          this.clampBoardOrigin((byte) -89);
           if (param1 < 87) {
             this.field_b = -9;
           }
@@ -1717,7 +1717,7 @@ final class BoardView {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          param1 = this.a(this.field_r, (byte) -95, this.field_q);
+          param1 = this.getTileScreenPosition(this.field_r, (byte) -95, this.field_q);
           if (this.field_i.field_h.tiles[this.field_q][this.field_r].isTraversableTerrain(-97) &&
             !this.field_i.field_h.isFlagBaseTile((byte) -101, this.field_i.field_n, this.field_q, this.field_r)) {
             this.field_m.drawWithOpacity(param1.field_c + 1, param1.field_a + 1, 64);
@@ -1851,18 +1851,18 @@ final class BoardView {
           var4 = this.field_i.field_L / 128 % (this.field_i.field_U + 1);
           var5 = (int)(Math.cos((double)var5 / 5.0 * 0.5) * 5.0);
         }
-        var25 = this.a(this.field_r, (byte) 116, this.field_q);
+        var25 = this.getTileScreenPosition(this.field_r, (byte) 116, this.field_q);
         var6 = var25;
-        this.a(var25, param0 + 32096);
+        this.drawTiledBackground(var25, param0 + 32096);
         this.a(false, var25);
         for (var7 = 0; this.field_G.length > var7; var7++) {
           var57 = this.field_G[var7];
-          var27 = this.a(var57[2], (byte) 120, var57[1]);
+          var27 = this.getTileScreenPosition(var57[2], (byte) 120, var57[1]);
           var6 = var27;
           vc.field_d[var57[0]].draw(var27.field_c, var27.field_a);
         }
         if (this.field_d > 0) {
-          var28 = this.a(-3, (byte) -97, (this.field_i.field_h.width >> 1) - 1);
+          var28 = this.getTileScreenPosition(-3, (byte) -97, (this.field_i.field_h.width >> 1) - 1);
           var6 = var28;
           du.field_b.draw(-42 + var28.field_c, -this.field_d + 106 + var28.field_a);
           var7Lifetime1 = var3;
@@ -1877,7 +1877,7 @@ final class BoardView {
           for (var8 = 0; this.field_z > var8; var8++) {
             if (this.field_i.field_h.isAdjacentToFlagBase(var7Lifetime2, 120, this.field_i.field_n, var8) &&
               this.field_i.field_h.tiles[var7Lifetime2][var8].isTraversableTerrain(-111)) {
-              var29 = this.a(var8, (byte) -98, var7Lifetime2);
+              var29 = this.getTileScreenPosition(var8, (byte) -98, var7Lifetime2);
               var6 = var29;
               this.field_w[this.field_i.field_n].drawWithOpacity(var29.field_c, var29.field_a, 64 - var3 * 10);
             }
@@ -1886,7 +1886,7 @@ final class BoardView {
         for (var7Lifetime3 = 0; this.field_a > var7Lifetime3; var7Lifetime3++) {
           for (var8Lifetime1 = 0; var8Lifetime1 < this.field_z; var8Lifetime1++) {
             if (this.field_I[var7Lifetime3][var8Lifetime1].terrain == 22) {
-              var31 = this.a(var8Lifetime1, (byte) 65, var7Lifetime3);
+              var31 = this.getTileScreenPosition(var8Lifetime1, (byte) 65, var7Lifetime3);
               var6 = var31;
               if (this.field_i.field_h.field_E != 1) {
                 if (this.field_i.field_h.field_E == 2) {
@@ -1901,7 +1901,7 @@ final class BoardView {
               }
             } else {
               if (39 == this.field_I[var7Lifetime3][var8Lifetime1].terrain) {
-                var30 = this.a(var8Lifetime1, (byte) -90, var7Lifetime3);
+                var30 = this.getTileScreenPosition(var8Lifetime1, (byte) -90, var7Lifetime3);
                 var6 = var30;
                 ip.field_f[1].draw(var30.field_c + 32, var30.field_a - 32);
               }
@@ -1920,7 +1920,7 @@ final class BoardView {
             if (this.field_i.field_h.tiles[var7Lifetime4][var8Lifetime3].field_m &&
               !this.field_i.field_h.tiles[var7Lifetime4][var8Lifetime3].field_d) {
               var9 = BuffVendorAnimation.field_w[this.field_i.field_h.tiles[var7Lifetime4][var8Lifetime3].terrain].field_f;
-              var34 = this.a(var8Lifetime3, (byte) -100, var7Lifetime4);
+              var34 = this.getTileScreenPosition(var8Lifetime3, (byte) -100, var7Lifetime4);
               var6 = var34;
               if (var9 != -1) {
                 nk.a(this.field_y, 40 + var34.field_c, var34.field_a + 16, 38, 24);
@@ -1937,7 +1937,7 @@ final class BoardView {
         }
         for (var7Lifetime5 = 0; var7Lifetime5 < this.field_z; var7Lifetime5++) {
           for (var8Lifetime4 = 0; this.field_a > var8Lifetime4; var8Lifetime4++) {
-            var35 = this.a(var7Lifetime5, (byte) -100, var8Lifetime4);
+            var35 = this.getTileScreenPosition(var7Lifetime5, (byte) -100, var8Lifetime4);
             var6 = var35;
             if (null != this.field_i.field_D[var8Lifetime4][var7Lifetime5]) {
               this.field_i.field_D[var8Lifetime4][var7Lifetime5].a(var35.field_a, 0, var35.field_c);
@@ -1976,13 +1976,13 @@ final class BoardView {
                 this.field_i.field_h.isFlagBaseTile((byte) -98, this.field_i.field_n, -var8Lifetime5 + var16, var17))) {
                 var11_int = 1;
               } else {
-                var37 = this.a(var17, (byte) -100, var16 - var8Lifetime5);
+                var37 = this.getTileScreenPosition(var17, (byte) -100, var16 - var8Lifetime5);
                 var6 = var37;
                 this.field_u.drawWithOpacity(var37.field_c, var37.field_a, -(10 * var3) + 128);
                 if (((-var8Lifetime5 + var16 == this.field_q)) &&
                   ((var17 == this.field_r))) {
                   var2 = 1;
-                  this.a(true, var37, 18503);
+                  this.drawTargetMarker(true, var37, 18503);
                 }
               }
               decompiledFrameRemainder3 = false;
@@ -1997,12 +1997,12 @@ final class BoardView {
                 this.field_i.field_h.isFlagBaseTile((byte) -127, this.field_i.field_n, var16, -var8Lifetime5 + var17))) {
                 var9Lifetime1 = 1;
               } else {
-                var38 = this.a(var17 - var8Lifetime5, (byte) -100, var16);
+                var38 = this.getTileScreenPosition(var17 - var8Lifetime5, (byte) -100, var16);
                 var6 = var38;
                 this.field_u.drawWithOpacity(var38.field_c, var38.field_a, 128 - 10 * var3);
                 if (((this.field_q == var16)) &&
                   ((this.field_r == var17 - var8Lifetime5))) {
-                  this.a(true, var38, 18503);
+                  this.drawTargetMarker(true, var38, 18503);
                   var2 = 1;
                 }
               }
@@ -2018,12 +2018,12 @@ final class BoardView {
                 this.field_i.field_h.isFlagBaseTile((byte) -100, this.field_i.field_n, var8Lifetime5 + var16, var17))) {
                 var12 = 1;
               } else {
-                var39 = this.a(var17, (byte) -118, var16 + var8Lifetime5);
+                var39 = this.getTileScreenPosition(var17, (byte) -118, var16 + var8Lifetime5);
                 var6 = var39;
                 this.field_u.drawWithOpacity(var39.field_c, var39.field_a, -(10 * var3) + 128);
                 if (((var16 + var8Lifetime5 == this.field_q)) &&
                   ((var17 == this.field_r))) {
-                  this.a(true, var39, param0 + 50598);
+                  this.drawTargetMarker(true, var39, param0 + 50598);
                   var2 = 1;
                 }
               }
@@ -2037,13 +2037,13 @@ final class BoardView {
               this.field_z - 1 >= var8Lifetime5 + var17 && (var15 != 0 ||
               this.field_I[var16][var17 + var8Lifetime5].isTraversableTerrain(-78) &&
               !this.field_i.field_h.isFlagBaseTile((byte) -121, this.field_i.field_n, var16, var17 + var8Lifetime5))) {
-              var40 = this.a(var17 + var8Lifetime5, (byte) 83, var16);
+              var40 = this.getTileScreenPosition(var17 + var8Lifetime5, (byte) 83, var16);
               var6 = var40;
               this.field_u.drawWithOpacity(var40.field_c, var40.field_a, -(10 * var3) + 128);
               if (((this.field_q == var16)) &&
                 ((var17 + var8Lifetime5 == this.field_r))) {
                 var2 = 1;
-                this.a(true, var40, 18503);
+                this.drawTargetMarker(true, var40, 18503);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -2056,7 +2056,7 @@ final class BoardView {
         if (var36 != null &&
           this.field_i.field_ab) {
           var41 = var36.field_s;
-          var6 = this.a(var41.tileY, (byte) -117, var41.tileX);
+          var6 = this.getTileScreenPosition(var41.tileY, (byte) -117, var41.tileX);
           var9Lifetime2 = var41.field_m[this.field_i.field_db];
           var10Lifetime1 = var41.field_o.field_g.field_b[var9Lifetime2];
           var11 = (BasicMoveDefinition) (al.a(-83, var10Lifetime1));
@@ -2074,7 +2074,7 @@ final class BoardView {
           while (1 + var12Lifetime1 > var13Lifetime1) {
             if (var19 == 0 &&
               var21 - var13Lifetime1 >= 0) {
-              var42 = this.a(var22, (byte) 97, -var13Lifetime1 + var21);
+              var42 = this.getTileScreenPosition(var22, (byte) 97, -var13Lifetime1 + var21);
               var6 = var42;
               if (var21 - var13Lifetime1 == this.field_q &&
                 var22 == this.field_r) {
@@ -2089,7 +2089,7 @@ final class BoardView {
             }
             if (var17Lifetime1 == 0 &&
               0 <= -var13Lifetime1 + var22) {
-              var43 = this.a(var22 - var13Lifetime1, (byte) 32, var21);
+              var43 = this.getTileScreenPosition(var22 - var13Lifetime1, (byte) 32, var21);
               var6 = var43;
               if (var21 == this.field_q &&
                 this.field_r == -var13Lifetime1 + var22) {
@@ -2104,7 +2104,7 @@ final class BoardView {
             }
             if (var20 == 0 &&
               this.field_a - 1 >= var13Lifetime1 + var21) {
-              var44 = this.a(var22, (byte) 50, var21 + var13Lifetime1);
+              var44 = this.getTileScreenPosition(var22, (byte) 50, var21 + var13Lifetime1);
               var6 = var44;
               if (this.field_q == var13Lifetime1 + var21 &&
                 var22 == this.field_r) {
@@ -2119,7 +2119,7 @@ final class BoardView {
             }
             if (var18 == 0 &&
               -1 + this.field_z >= var22 + var13Lifetime1) {
-              var45 = this.a(var13Lifetime1 + var22, (byte) 104, var21);
+              var45 = this.getTileScreenPosition(var13Lifetime1 + var22, (byte) 104, var21);
               var6 = var45;
               if (this.field_q == var21 &&
                 var22 + var13Lifetime1 == this.field_r) {
@@ -2142,7 +2142,7 @@ final class BoardView {
               var16Lifetime1++;
             }
             this.a(var15Lifetime1, true, var11.field_r, var16Lifetime1, var36.field_s.tileX, var36.field_s.tileY, var5);
-            this.a(true, var6, 18503);
+            this.drawTargetMarker(true, var6, 18503);
           }
         }
         if (var36 != null &&
@@ -2154,7 +2154,7 @@ final class BoardView {
                 if (this.field_q != -1 &&
                   -1 != this.field_r &&
                   null != this.field_i.field_h.tiles[this.field_q][this.field_r].occupant) {
-                  this.a(true, var6, param0 + 50598);
+                  this.drawTargetMarker(true, var6, param0 + 50598);
                   var2 = 1;
                 }
                 if (this.field_q != -1 &&
@@ -2163,28 +2163,28 @@ final class BoardView {
                   null != this.field_i.field_h.getCreatureAt(this.field_q, this.field_r, 121) &&
                   this.field_i.field_h.getCreatureAt(this.field_q, this.field_r, 116).field_A) {
                   var2 = 1;
-                  this.a(true, var6, 18503);
+                  this.drawTargetMarker(true, var6, 18503);
                 }
               }
             } else {
               if (this.field_q == 1 + var36.field_s.tileX &&
                 var36.field_s.tileY == this.field_r) {
                 var2 = 1;
-                this.a(true, var6, 18503);
+                this.drawTargetMarker(true, var6, 18503);
               } else {
                 if (this.field_q == var36.field_s.tileX - 1 &&
                   this.field_r == var36.field_s.tileY) {
                   var2 = 1;
-                  this.a(true, var6, 18503);
+                  this.drawTargetMarker(true, var6, 18503);
                 } else {
                   if (var36.field_s.tileX == this.field_q &&
                     1 + var36.field_s.tileY == this.field_r) {
                     var2 = 1;
-                    this.a(true, var6, 18503);
+                    this.drawTargetMarker(true, var6, 18503);
                   } else {
                     if (var36.field_s.tileX == this.field_q &&
                       -1 + var36.field_s.tileY == this.field_r) {
-                      this.a(true, var6, 18503);
+                      this.drawTargetMarker(true, var6, 18503);
                       var2 = 1;
                     }
                   }
@@ -2198,12 +2198,12 @@ final class BoardView {
               this.field_i.field_h.tiles[this.field_q][this.field_r].occupant == null &&
               this.field_i.field_h.tiles[this.field_q][this.field_r].isTraversableTerrain(-52)) {
               var2 = 1;
-              this.a(true, var6, 18503);
+              this.drawTargetMarker(true, var6, 18503);
             } else {
               if (this.field_q != -1 &&
                 this.field_r != -1 &&
                 var46_ref.field_j != 130) {
-                this.a(true, var6, 18503);
+                this.drawTargetMarker(true, var6, 18503);
                 var2 = 1;
               }
             }
@@ -2237,7 +2237,7 @@ final class BoardView {
           } else {
             if (this.field_i.field_Z != null &&
               var2 == 0) {
-              this.a(false, var6, param0 + 50598);
+              this.drawTargetMarker(false, var6, param0 + 50598);
             }
           }
         }
@@ -2249,7 +2249,7 @@ final class BoardView {
         }
         for (var8Lifetime8 = 0; var8Lifetime8 < this.field_i.field_h.width; var8Lifetime8++) {
           for (var9Lifetime3 = 0; var9Lifetime3 < this.field_i.field_h.height; var9Lifetime3++) {
-            var48 = this.a(var9Lifetime3, (byte) 124, var8Lifetime8);
+            var48 = this.getTileScreenPosition(var9Lifetime3, (byte) 124, var8Lifetime8);
             if (this.field_i.field_h.tiles[var8Lifetime8][var9Lifetime3].field_d) {
               co.field_b[4].drawWithOpacity(var48.field_c, -64 + (var48.field_a + (var3 >> 1)), 192);
             }
@@ -2257,7 +2257,7 @@ final class BoardView {
         }
         for (var8Lifetime9 = 0; this.field_z > var8Lifetime9; var8Lifetime9++) {
           for (var9Lifetime4 = 0; var9Lifetime4 < this.field_a; var9Lifetime4++) {
-            var49 = this.a(var8Lifetime9, (byte) 115, var9Lifetime4);
+            var49 = this.getTileScreenPosition(var8Lifetime9, (byte) 115, var9Lifetime4);
             if (this.field_i.field_D[var9Lifetime4][var8Lifetime9] != null) {
               this.field_i.field_D[var9Lifetime4][var8Lifetime9].a(var49.field_a, true, var49.field_c);
             }
@@ -2265,7 +2265,7 @@ final class BoardView {
         }
         var8_ref_tia = (tia) (this.field_i.field_fb.beginForward((byte) 90));
         while (var8_ref_tia != null) {
-          var50 = this.a((byte) 126, var8_ref_tia.field_h);
+          var50 = this.getCreatureScreenPosition((byte) 126, var8_ref_tia.field_h);
           var8_ref_tia.a(var50.field_a + 32, 25415, 64 + var50.field_c);
           var8_ref_tia = (tia) (this.field_i.field_fb.nextForward(0));
         }
@@ -2276,7 +2276,7 @@ final class BoardView {
         }
     }
 
-    final aj b(int param0, int param1, int param2) {
+    final aj findTileAtScreenPoint(int param0, int param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         aj var4;
@@ -2289,7 +2289,7 @@ final class BoardView {
         }
         for (var5 = -1 + this.field_z; var5 >= 0; var5--) {
           for (var6 = -1 + this.field_a; var6 >= 0; var6--) {
-            var4 = this.a(var5, (byte) 100, var6);
+            var4 = this.getTileScreenPosition(var5, (byte) 100, var6);
             if (this.field_p.isOpaqueAt(var4.field_c, var4.field_a, param0, param2)) {
               return new aj(var6, var5);
             }
@@ -2318,7 +2318,7 @@ final class BoardView {
         this.field_r = -1;
         for (var3 = 0; var3 < this.field_a; var3++) {
           for (var4 = 0; var4 < this.field_z; var4++) {
-            var7 = this.a(var4, (byte) 52, var3);
+            var7 = this.getTileScreenPosition(var4, (byte) 52, var3);
             if (lf.field_c != 0 &&
               this.field_p.isOpaqueAt(var7.field_c, var7.field_a, nfa.field_a, jc.field_r)) {
               this.field_s = var3;
@@ -2414,12 +2414,12 @@ final class BoardView {
         try {
           if (param0) {
             var5 = (aj) null;
-            this.b((aj) null, -117, -116, -84);
+            this.projectTileToScreen((aj) null, -117, -116, -84);
           }
           var3_int = this.field_i.field_h.field_E;
           if (1 == var3_int) {
             for (var3_int = 0; 1 + this.field_a > var3_int; var3_int++) {
-              var6 = this.a(this.field_z + 1, (byte) 27, var3_int);
+              var6 = this.getTileScreenPosition(this.field_z + 1, (byte) 27, var3_int);
               param1 = var6;
               if (var3_int != 0) {
                 as.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var6.field_c + 14, var6.field_a + 48, 128);
@@ -2428,7 +2428,7 @@ final class BoardView {
               }
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
-              var7 = this.a(var3_int, (byte) -116, this.field_a + 1);
+              var7 = this.getTileScreenPosition(var3_int, (byte) -116, this.field_a + 1);
               param1 = var7;
               if (var3_int == 0) {
                 ls.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var7.field_c + 14, 48 + var7.field_a, 128);
@@ -2436,30 +2436,30 @@ final class BoardView {
                 ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(var7.field_c + 14, var7.field_a + 48, 128);
               }
             }
-            var8 = this.a(this.field_z + 1, (byte) -114, 1 + this.field_a);
+            var8 = this.getTileScreenPosition(this.field_z + 1, (byte) -114, 1 + this.field_a);
             ls.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(14 + var8.field_c, 48 + var8.field_a, 128);
-            var9 = this.a(-1, (byte) -114, this.field_a + 1);
+            var9 = this.getTileScreenPosition(-1, (byte) -114, this.field_a + 1);
             ls.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var9.field_c, var9.field_a + 48, 128);
-            var10 = this.a(-1, (byte) 32, this.field_a);
+            var10 = this.getTileScreenPosition(-1, (byte) 32, this.field_a);
             ls.field_a[4 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var10.field_c, var10.field_a + 48, 128);
-            var11 = this.a(-1, (byte) -123, -1 + this.field_a);
+            var11 = this.getTileScreenPosition(-1, (byte) -123, -1 + this.field_a);
             ls.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(14 + var11.field_c, 48 + var11.field_a, 128);
-            var12 = this.a(0, (byte) -99, this.field_a);
+            var12 = this.getTileScreenPosition(0, (byte) -99, this.field_a);
             ls.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(4 + var12.field_c + 14, var12.field_a + 50, 128);
-            var13 = this.a(1 + this.field_z, (byte) -111, -1);
+            var13 = this.getTileScreenPosition(1 + this.field_z, (byte) -111, -1);
             as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var13.field_c, var13.field_a + 48, 128);
-            var14 = this.a(this.field_z, (byte) -113, -1);
+            var14 = this.getTileScreenPosition(this.field_z, (byte) -113, -1);
             as.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var14.field_c + 14, 48 + var14.field_a, 128);
-            var15 = this.a(this.field_z - 1, (byte) -123, -1);
+            var15 = this.getTileScreenPosition(this.field_z - 1, (byte) -123, -1);
             as.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(14 + var15.field_c, 48 + var15.field_a, 128);
-            var16 = this.a(this.field_z, (byte) 105, 0);
+            var16 = this.getTileScreenPosition(this.field_z, (byte) 105, 0);
             param1 = var16;
             as.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(14 + var16.field_c - 4, var16.field_a + 50, 128);
             return;
           }
           if (var3_int == 0) {
             for (var3_int = -1; this.field_a + 1 > var3_int; var3_int++) {
-              var17 = this.a(this.field_z + 1, (byte) -110, var3_int);
+              var17 = this.getTileScreenPosition(this.field_z + 1, (byte) -110, var3_int);
               param1 = var17;
               if (-1 == var3_int) {
                 as.field_a[1 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var17.field_c, var17.field_a + 48, 128);
@@ -2468,12 +2468,12 @@ final class BoardView {
               }
             }
             for (var3_int = -5; var3_int < -1; var3_int++) {
-              var18 = this.a(this.field_z + 1, (byte) 74, var3_int);
+              var18 = this.getTileScreenPosition(this.field_z + 1, (byte) 74, var3_int);
               param1 = var18;
               as.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(30 + var18.field_c, 40 + var18.field_a, 128);
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
-              var19 = this.a(var3_int, (byte) 72, this.field_a + 1);
+              var19 = this.getTileScreenPosition(var3_int, (byte) 72, this.field_a + 1);
               param1 = var19;
               if (var3_int == 0) {
                 ls.field_a[1 + 5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
@@ -2481,25 +2481,25 @@ final class BoardView {
                 ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
               }
             }
-            var20 = this.a(this.field_z + 1, (byte) 70, this.field_a + 1);
+            var20 = this.getTileScreenPosition(this.field_z + 1, (byte) 70, this.field_a + 1);
             ls.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(var20.field_c + 14, var20.field_a + 48, 128);
-            var21 = this.a(-1, (byte) 124, 1 + this.field_a);
+            var21 = this.getTileScreenPosition(-1, (byte) 124, 1 + this.field_a);
             ls.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var21.field_c + 14, var21.field_a + 48, 128);
-            var22 = this.a(-1, (byte) 58, this.field_a);
+            var22 = this.getTileScreenPosition(-1, (byte) 58, this.field_a);
             ls.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var22.field_c + 14, 48 + var22.field_a, 128);
-            var23 = this.a(-1, (byte) -95, -1 + this.field_a);
+            var23 = this.getTileScreenPosition(-1, (byte) -95, -1 + this.field_a);
             ls.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var23.field_c + 14, 48 + var23.field_a, 128);
-            var24 = this.a(0, (byte) 95, this.field_a);
+            var24 = this.getTileScreenPosition(0, (byte) 95, this.field_a);
             ls.field_a[this.field_i.field_h.field_E * 5 + 2].drawWithOpacity(14 + var24.field_c + 4, 50 + var24.field_a, 128);
-            param1 = this.a(1 + this.field_z, (byte) -104, -2);
-            param1 = this.a(this.field_z, (byte) 70, -1);
-            param1 = this.a(this.field_z - 1, (byte) -122, -1);
-            param1 = this.a(this.field_z, (byte) 51, 0);
+            param1 = this.getTileScreenPosition(1 + this.field_z, (byte) -104, -2);
+            param1 = this.getTileScreenPosition(this.field_z, (byte) 70, -1);
+            param1 = this.getTileScreenPosition(this.field_z - 1, (byte) -122, -1);
+            param1 = this.getTileScreenPosition(this.field_z, (byte) 51, 0);
             return;
           }
           if (var3_int == 2) {
             for (var3_int = 0; var3_int < 1 + this.field_a; var3_int++) {
-              var25 = this.a(this.field_z + 1, (byte) -110, var3_int);
+              var25 = this.getTileScreenPosition(this.field_z + 1, (byte) -110, var3_int);
               param1 = var25;
               if (var3_int == 0) {
                 as.field_a[this.field_i.field_h.field_E * 5 + 1].drawWithOpacity(16 + var25.field_c, var25.field_a - 32, 128);
@@ -2508,7 +2508,7 @@ final class BoardView {
               }
             }
             for (var3_int = 0; this.field_z + 1 > var3_int; var3_int++) {
-              var26 = this.a(var3_int, (byte) -112, this.field_a + 1);
+              var26 = this.getTileScreenPosition(var3_int, (byte) -112, this.field_a + 1);
               param1 = var26;
               if (0 == var3_int) {
                 ls.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var26.field_c + 16, -32 + var26.field_a, 128);
@@ -2516,23 +2516,23 @@ final class BoardView {
                 ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(16 + var26.field_c, var26.field_a - 32, 128);
               }
             }
-            var27 = this.a(1 + this.field_z, (byte) -108, 1 + this.field_a);
+            var27 = this.getTileScreenPosition(1 + this.field_z, (byte) -108, 1 + this.field_a);
             ls.field_a[3 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var27.field_c + 16, -32 + var27.field_a, 128);
-            var28 = this.a(-1, (byte) -114, this.field_a + 1);
+            var28 = this.getTileScreenPosition(-1, (byte) -114, this.field_a + 1);
             ls.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(var28.field_c + 16, var28.field_a - 32, 128);
-            var29 = this.a(-1, (byte) 42, this.field_a);
+            var29 = this.getTileScreenPosition(-1, (byte) 42, this.field_a);
             ls.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var29.field_c + 16, -32 + var29.field_a, 128);
-            var30 = this.a(-1, (byte) 101, this.field_a - 1);
+            var30 = this.getTileScreenPosition(-1, (byte) 101, this.field_a - 1);
             ls.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(16 + var30.field_c, -32 + var30.field_a, 128);
-            var31 = this.a(0, (byte) -111, this.field_a);
+            var31 = this.getTileScreenPosition(0, (byte) -111, this.field_a);
             ls.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var31.field_c + 16, -32 + var31.field_a, 128);
-            var32 = this.a(this.field_z + 1, (byte) 88, -1);
+            var32 = this.getTileScreenPosition(this.field_z + 1, (byte) 88, -1);
             as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var32.field_c + 16, -32 + var32.field_a, 128);
-            var33 = this.a(this.field_z, (byte) 71, -1);
+            var33 = this.getTileScreenPosition(this.field_z, (byte) 71, -1);
             as.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var33.field_c, -32 + var33.field_a, 128);
-            var34 = this.a(-1 + this.field_z, (byte) -95, -1);
+            var34 = this.getTileScreenPosition(-1 + this.field_z, (byte) -95, -1);
             as.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(16 + var34.field_c, -32 + var34.field_a, 128);
-            var35 = this.a(this.field_z, (byte) -96, 0);
+            var35 = this.getTileScreenPosition(this.field_z, (byte) -96, 0);
             param1 = var35;
             as.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(16 + var35.field_c, var35.field_a - 32, 128);
           }
@@ -2551,19 +2551,19 @@ final class BoardView {
         }
     }
 
-    final aj a(int param0, byte param1, int param2) {
+    final aj getTileScreenPosition(int param0, byte param1, int param2) {
         int var4 = 9 % ((-31 - param1) / 58);
-        this.b(dp.field_l, param0, -3613, param2);
+        this.projectTileToScreen(dp.field_l, param0, -3613, param2);
         return dp.field_l;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void centerBoardOnTile(byte param0, int param1, int param2) {
         if (param0 != -57) {
           return;
         }
         this.field_b = 256 - (128 * (param2 - param1) >> 1);
         this.field_B = 208 - ((param1 + param2) * 64 >> 1);
-        this.a((byte) -127);
+        this.clampBoardOrigin((byte) -127);
     }
 
     final void a(int param0, int param1) {
@@ -2606,16 +2606,16 @@ final class BoardView {
           this.a(true);
           this.c((byte) -124);
           if (this.field_i.field_n < 0) {
-            this.a((byte) -57, this.field_z >> 1, this.field_a >> 1);
+            this.centerBoardOnTile((byte) -57, this.field_z >> 1, this.field_a >> 1);
           } else {
             var2_intLifetime1 = 0;
             var3 = 0;
             var10 = this.field_i.field_h.field_L.b(this.field_i.field_n, -60);
             var3 = var10[0][1];
             var2_intLifetime1Lifetime1 = var10[0][0];
-            this.a((byte) -57, var3, var2_intLifetime1Lifetime1);
+            this.centerBoardOnTile((byte) -57, var3, var2_intLifetime1Lifetime1);
           }
-          this.a(-22048);
+          this.rebuildCreatureDrawOrder(-22048);
           this.field_G = new int[4][3];
           for (var2_intLifetime2 = 0; var2_intLifetime2 < 4; var2_intLifetime2++) {
             var3 = DiveBomberAnimation.a(9, this.field_i.field_h.field_w, -2147483648);

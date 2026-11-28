@@ -210,7 +210,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             var9 = param0;
             var10 = param2;
             for (var11 = param3; param5 > var11; var11++) {
-              var12 = ol.field_k[var11];
+              var12 = WhirlpoolHasher.field_k[var11];
               if (!param6) {
                 stackIn_24_0 = TextHotspotBounds.field_n[var12];
               } else {
@@ -218,10 +218,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
               var13 = stackIn_24_0;
               if (var7_int < var13) {
-                ol.field_k[var11] = ol.field_k[var8];
+                WhirlpoolHasher.field_k[var11] = WhirlpoolHasher.field_k[var8];
                 incrementValue$0 = var8;
                 var8++;
-                ol.field_k[incrementValue$0] = var12;
+                WhirlpoolHasher.field_k[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -238,11 +238,11 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           for (var7_intLifetime1 = param5 - 1; param3 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param3; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = ol.field_k[var8Lifetime1];
-              var10Lifetime1 = ol.field_k[1 + var8Lifetime1];
+              var9Lifetime1 = WhirlpoolHasher.field_k[var8Lifetime1];
+              var10Lifetime1 = WhirlpoolHasher.field_k[1 + var8Lifetime1];
               if (FullscreenNoticeType.a(2, param6, var9Lifetime1, var10Lifetime1)) {
-                ol.field_k[var8Lifetime1] = var10Lifetime1;
-                ol.field_k[var8Lifetime1 + 1] = var9Lifetime1;
+                WhirlpoolHasher.field_k[var8Lifetime1] = var10Lifetime1;
+                WhirlpoolHasher.field_k[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }

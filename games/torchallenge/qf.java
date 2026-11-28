@@ -67,7 +67,7 @@ final class qf {
         if (param3) {
           var5++;
         }
-        return tf.field_z[var5];
+        return ArchiveIndex.field_z[var5];
     }
 
     static {
@@ -90,6 +90,6 @@ final class qf {
         if (param3) {
           var5++;
         }
-        return tf.field_z[var5];
+        return ArchiveIndex.field_z[var5];
     }
 }

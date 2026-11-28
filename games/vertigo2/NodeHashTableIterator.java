@@ -196,7 +196,7 @@ final class NodeHashTableIterator implements Iterator {
                   gd.field_j != null) {
                   var5 = 1;
                 }
-                if (ab.a(0, var5) == 2) {
+                if (ArchiveProvider.a(0, var5) == 2) {
                   SecondaryNodeDequeIterator.a(var5, 1, param0, (byte) 118);
                 }
                 tf.a(ui.field_g, ea.field_b, -117, var4_ref_String, param1, -1);

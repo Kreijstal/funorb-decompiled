@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class on extends qf {
-    static eb field_e;
+    static IntrusiveNodeHashTable field_e;
     static String field_d;
     static String field_b;
     static int field_c;
@@ -37,14 +37,14 @@ final class on extends qf {
 
     final static boolean b(int param0) {
         if (param0 != 160) {
-          field_e = (eb) null;
+          field_e = (IntrusiveNodeHashTable) null;
           return FullscreenStatusDialog.field_R;
         }
         return FullscreenStatusDialog.field_R;
     }
 
     static {
-        field_e = new eb(64);
+        field_e = new IntrusiveNodeHashTable(64);
         field_c = 160;
     }
 }

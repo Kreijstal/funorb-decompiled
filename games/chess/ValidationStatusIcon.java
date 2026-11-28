@@ -261,7 +261,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           try {
             tk.field_h = new BitPacketBuffer(param5);
             EditableTextField.field_U = new BitPacketBuffer(param9);
-            qh.field_a = param4;
+            IntHashTable.field_a = param4;
             if (param8 > -91) {
               field_M = (char[]) null;
             }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ArchiveSourceManager {
-    private ce[] field_h;
+    private CachedArchiveSource[] field_h;
     private java.math.BigInteger field_e;
     private ArchiveNetworkClient field_d;
     private PacketBuffer field_f;
@@ -11,9 +11,9 @@ final class ArchiveSourceManager {
     private NetworkArchiveRequest field_g;
     private java.math.BigInteger field_b;
 
-    final ce getOrCreateArchiveSource(boolean param0, SectorCacheStore param1, SectorCacheStore param2, int param3, int param4) {
-        ce stackIn_10_0 = null;
-        ce stackIn_14_0 = null;
+    final CachedArchiveSource getOrCreateArchiveSource(boolean param0, SectorCacheStore param1, SectorCacheStore param2, int param3, int param4) {
+        CachedArchiveSource stackIn_10_0 = null;
+        CachedArchiveSource stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -23,7 +23,7 @@ final class ArchiveSourceManager {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        ce var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
         try {
           if (this.field_f == null) {
@@ -43,7 +43,7 @@ final class ArchiveSourceManager {
             var7 = this.field_f.readInt(-3);
             var13 = new byte[64];
             this.field_f.readBytes((byte) 125, 64, var13, 0);
-            var9 = new ce(param3, param1, param2, this.field_d, this.field_a, var6_int, var13, var7, param0);
+            var9 = new CachedArchiveSource(param3, param1, param2, this.field_d, this.field_a, var6_int, var13, var7, param0);
             this.field_h[param3] = var9;
             stackIn_14_0 = var9;
             return stackIn_14_0;
@@ -79,7 +79,7 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; var2 < this.field_h.length; var2++) {
           if (null != this.field_h[var2]) {
-            this.field_h[var2].d(param0 + 19188);
+            this.field_h[var2].pollGroupPrefetches(param0 + 19188);
           }
         }
         if (param0 != -16840) {
@@ -87,7 +87,7 @@ final class ArchiveSourceManager {
         }
         for (var2Lifetime1 = 0; var2Lifetime1 < this.field_h.length; var2Lifetime1++) {
           if (null != this.field_h[var2Lifetime1]) {
-            this.field_h[var2Lifetime1].c(98);
+            this.field_h[var2Lifetime1].pollBackgroundRequests(98);
           }
         }
     }
@@ -142,13 +142,13 @@ final class ArchiveSourceManager {
         if (var6.length != 65) {
           throw new RuntimeException();
         }
-        var15 = DefaultTextWidgetRenderer.a(var3.payload, 5, -5 + (var3.position - var13.length), 0);
+        var15 = DefaultTextWidgetRenderer.whirlpoolDigest(var3.payload, 5, -5 + (var3.position - var13.length), 0);
         for (var8 = 0; var8 < 64; var8++) {
           if (var15[var8] != var6[var8 + 1]) {
             throw new RuntimeException();
           }
         }
-        this.field_h = new ce[var4];
+        this.field_h = new CachedArchiveSource[var4];
         this.field_f = var3;
         return true;
     }

@@ -1405,7 +1405,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = wg.a("create_password", 0);
                 if (var2 != null) {
-                  qf.field_a = mj.a((byte) 69, var2);
+                  IntHashTable.field_a = mj.a((byte) 69, var2);
                 }
                 var2 = wg.a("create_password_confirm", 0);
                 if (null != var2) {
@@ -1613,11 +1613,11 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = wg.a("create_alert_passlength", 0);
                 if (var2 != null) {
-                  nj.field_e = mj.a((byte) -96, var2);
+                  WhirlpoolHasher.field_e = mj.a((byte) -96, var2);
                 }
                 var2 = wg.a("create_alert_passcontainsname", param0 ^ 7);
                 if (var2 != null) {
-                  nj.field_c = mj.a((byte) 68, var2);
+                  WhirlpoolHasher.field_c = mj.a((byte) 68, var2);
                 }
                 var2 = wg.a("create_alert_passcontainsemail", 0);
                 if (null != var2) {
@@ -2703,7 +2703,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = wg.a("fs_timeout", 0);
                 if (null != var2) {
-                  de.field_z = mj.a((byte) -117, var2);
+                  CachedArchiveSource.field_z = mj.a((byte) -117, var2);
                 }
                 var2 = wg.a("fs_button_tryagain", 0);
                 if (var2 != null) {
@@ -3106,7 +3106,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           a.field_c = eb.field_d[param1];
           int var2_int = 55 % ((param0 - 57) / 55);
           TextLineMetrics.field_d = ph.field_f[param1];
-          LabeledWidgetContainer.field_J = tg.field_c[param1];
+          LabeledWidgetContainer.field_J = IntrusiveNodeHashTable.field_c[param1];
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "jd.E(" + param0 + ',' + param1 + ')');
         }

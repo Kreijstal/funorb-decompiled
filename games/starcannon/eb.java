@@ -89,8 +89,8 @@ final class eb {
             var12 = new Sprite(195, 221);
             var6 = var12.field_u / 2;
             var12.bindAsRenderTarget();
-            gi.field_b.drawCentred(fb.a(NetworkArchiveRequest.field_x, -103, new String[]{t.field_q}), var6, 40, 16777215, -1);
-            ah.field_d.drawCentred(fb.a(ic.field_c, 118, new String[]{t.field_q}), var6, 60, 16777215, -1);
+            gi.field_b.drawCentred(fb.a(NetworkArchiveRequest.field_x, -103, new String[]{CachedArchiveSource.field_q}), var6, 40, 16777215, -1);
+            ah.field_d.drawCentred(fb.a(ic.field_c, 118, new String[]{CachedArchiveSource.field_q}), var6, 60, 16777215, -1);
             gi.field_b.drawCentred(fb.a(DequeWidgetContainer.field_t, 118, new String[]{ClientException.field_c}), var6, 110, 16777215, -1);
             ah.field_d.drawCentred(fb.a(vg.field_a, -15, new String[]{ClientException.field_c}), var6, 130, 16777215, -1);
             gi.field_b.drawCentred(be.field_a, var6, 180, 16777215, -1);
@@ -249,7 +249,7 @@ final class eb {
             } else {
               stackIn_49_2 = 4;
             }
-            var3Lifetime4 = (stackIn_48_0 * ti.b(stackIn_48_1 << stackIn_49_2, 2047) >> 16) + 40;
+            var3Lifetime4 = (stackIn_48_0 * ArchiveProvider.b(stackIn_48_1 << stackIn_49_2, 2047) >> 16) + 40;
             if (var3Lifetime4 > 0) {
               pc.field_a.drawAdditive(230, 389, var3Lifetime4);
               pc.field_a.drawAdditive(232, 389, var3Lifetime4);
@@ -281,7 +281,7 @@ final class eb {
             ma.field_b.draw(586, var2Lifetime4);
             if (var2Lifetime4 < la.field_c &&
               ge.field_b.field_v + var2Lifetime4 > la.field_c) {
-              var3Lifetime5 = (ti.b(Bzip2State.field_a << 4, 2047) * 40 >> 16) + 40;
+              var3Lifetime5 = (ArchiveProvider.b(Bzip2State.field_a << 4, 2047) * 40 >> 16) + 40;
               if (0 < var3Lifetime5) {
                 if (269 - ge.field_b.field_u < pe.field_d &&
                   pe.field_d < 269) {

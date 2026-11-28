@@ -129,18 +129,18 @@ final class BoundedRandomAccessFile {
     final static boolean c(int param0) {
         if (param0 != 0) {
           field_f = -6;
-          if (ij.field_o == null) {
+          if (CachedArchiveSource.field_o == null) {
             return false;
           }
-          if (ij.field_o.d(-127)) {
+          if (CachedArchiveSource.field_o.d(-127)) {
             return true;
           }
           return false;
         }
-        if (ij.field_o == null) {
+        if (CachedArchiveSource.field_o == null) {
           return false;
         }
-        if (ij.field_o.d(-127)) {
+        if (CachedArchiveSource.field_o.d(-127)) {
           return true;
         }
         return false;

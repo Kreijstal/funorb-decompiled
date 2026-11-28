@@ -115,7 +115,7 @@ abstract class TextLayout {
               SpriteGeometry.field_q.position = 0;
               SpriteGeometry.field_q.writeByte(14, param1 + 24);
               SpriteGeometry.field_q.writeByte(fa.field_b.a((byte) 45).field_b, -1);
-              kc.a(-1, -1);
+              WhirlpoolHasher.a(-1, -1);
               AgeValidator.field_m = rb.field_d;
             }
             if (AgeValidator.field_m == rb.field_d &&
@@ -164,10 +164,10 @@ abstract class TextLayout {
               }
               if (decompiledFrameRemainder0) {
                 a.field_c = -1;
-                AgeValidator.field_m = ug.field_q;
+                AgeValidator.field_m = CachedArchiveSource.field_q;
               }
             }
-            if (AgeValidator.field_m == ug.field_q &&
+            if (AgeValidator.field_m == CachedArchiveSource.field_q &&
               NetworkArchiveRequest.d(param1 ^ -27)) {
               MusicPatchEnvelope.field_f = ig.field_a.readLong((byte) -110);
               vb.field_i = ig.field_a.readUnsignedByte(true);
@@ -191,9 +191,9 @@ abstract class TextLayout {
                 ig.field_a.readUnsignedByte(true);
                 ig.field_a.readInt((byte) 19);
                 ef.field_f = ig.field_a.readUnsignedShort(-1698573656);
-                kc.field_d = new byte[ef.field_f];
+                WhirlpoolHasher.field_d = new byte[ef.field_f];
                 for (var8 = 0; ef.field_f > var8; var8++) {
-                  kc.field_d[var8] = ig.field_a.readByte(true);
+                  WhirlpoolHasher.field_d[var8] = ig.field_a.readByte(true);
                 }
               }
               og.field_c = ig.field_a.readString(false);

@@ -107,7 +107,7 @@ final class qh extends DefaultTextWidgetRenderer {
         var10.field_c = 50;
         var10.field_k = 500;
         int var3 = 20 + var10.field_c + var10.field_b;
-        if (!tj.a(true)) {
+        if (!CachedArchiveSource.a(true)) {
           var10.a((byte) -83, new bd(18, ca.field_s, pn.field_a));
           var10.a((byte) -84, new bd(18, ProxyAuthenticationRequiredException.field_a, pn.field_a));
           var8.a((byte) -103, new bd(19, dn.field_e[0], pn.field_a));
@@ -150,7 +150,7 @@ final class qh extends DefaultTextWidgetRenderer {
         }
         var12.field_j = 320 - var12.field_f / 2;
         var10.a((byte) -60, var12);
-        if (tj.a(true)) {
+        if (CachedArchiveSource.a(true)) {
           var10.a(param0, 26206, 0);
         } else {
           var10.a(param0, 26206, 2 + WingPod.field_W);

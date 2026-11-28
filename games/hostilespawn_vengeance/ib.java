@@ -211,7 +211,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat11", (byte) -122);
                 if (var2 != null) {
-                  rg.field_c = PcmResampler.a(122, var2);
+                  IntHashTable.field_c = PcmResampler.a(122, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat10", (byte) -126);
                 if (var2 != null) {

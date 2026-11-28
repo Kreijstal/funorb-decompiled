@@ -530,7 +530,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[16] = FrameTimer.field_a;
         PasswordValidator.field_i[9] = wi.field_x;
         PasswordValidator.field_i[13] = AlphaWidgetContainer.field_M;
-        PasswordValidator.field_i[12] = qm.field_g;
+        PasswordValidator.field_i[12] = WhirlpoolHasher.field_g;
         PasswordValidator.field_i[20] = SocketConnector.field_c;
         PasswordValidator.field_i[25] = pc.field_e;
         PasswordValidator.field_i[29] = DebouncedFieldValidator.field_d;

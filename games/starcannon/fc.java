@@ -53,9 +53,9 @@ final class fc {
         int var9Lifetime1;
         try {
           DelayedPcmStream.field_o = SecondaryNodeDequeIterator.a("frame_top", 112, "commonui", param3);
-          ti.field_e = SecondaryNodeDequeIterator.a("frame_bottom", 122, "commonui", param3);
+          ArchiveProvider.field_e = SecondaryNodeDequeIterator.a("frame_bottom", 122, "commonui", param3);
           jk.field_g = DequeWidgetContainer.a("commonui", 63, "jagex_logo_grey", param3);
-          t.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
+          CachedArchiveSource.field_r = SecondaryNodeDequeIterator.a("button", 94, "commonui", param3);
           FrameTimer.field_g = hb.a(-990, "commonui", param3, "validation");
           nb.field_b = (BitmapFont) ((Object) ai.a(param3, "commonui", true, "arezzo12", param1));
           nb.field_c = (BitmapFont) ((Object) ai.a(param3, "commonui", true, "arezzo14", param1));
@@ -101,7 +101,7 @@ final class fc {
           var12.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
           wf.a(-80);
-          t.field_r = new Sprite[]{var16, var12, var11};
+          CachedArchiveSource.field_r = new Sprite[]{var16, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "fc.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

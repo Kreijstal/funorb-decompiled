@@ -573,7 +573,7 @@ class ci extends ei {
         try {
           Object var6 = null;
           Object var7 = null;
-          da var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -599,7 +599,7 @@ class ci extends ei {
             }
             var8 = FullscreenStatusDialog.field_fb.getOrCreateArchiveSource((byte) 14, param4, param1, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param3) {
-              var8.a((byte) 108);
+              var8.prefetchAllGroups((byte) 108);
             }
             stackIn_15_0 = new ResourceArchive(var8, param5, param2);
             return stackIn_15_0;

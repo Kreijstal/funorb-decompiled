@@ -78,7 +78,7 @@ final class ff extends nh {
         try {
           var10 = PcmResampler.field_e.a(32767, var6);
           IntrusiveDequeCursor.field_b = var10.e(0);
-          if (!oe.field_d.equals(wf.field_b)) {
+          if (!oe.field_d.equals(ArchiveProvider.field_b)) {
             stackIn_23_0 = var10.field_y;
           } else {
             stackIn_23_0 = null;

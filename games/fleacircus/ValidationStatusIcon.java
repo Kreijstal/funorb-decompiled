@@ -117,7 +117,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_unable", 0);
                 if (null != var2) {
-                  rf.field_q = ab.a(0, var2);
+                  ArchiveIndex.field_q = ab.a(0, var2);
                 }
                 var2 = ad.a("create_ineligible", 0);
                 if (null != var2) {
@@ -1583,7 +1583,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("create_email_confirm_tooltip", 0);
                 if (null != var2) {
-                  cg.field_v = ab.a(0, var2);
+                  CachedArchiveSource.field_v = ab.a(0, var2);
                 }
                 var2 = ad.a("create_age_tooltip", 0);
                 if (var2 != null) {
@@ -2705,7 +2705,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("fs_accept_countdown_sing", 0);
                 if (var2 != null) {
-                  wa.field_q = ab.a(0, var2);
+                  WhirlpoolHasher.field_q = ab.a(0, var2);
                 }
                 var2 = ad.a("fs_accept_countdown_pl", 0);
                 if (null != var2) {
@@ -2946,31 +2946,31 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("mustlogin4,1", 0);
                 if (null != var2) {
-                  gi.field_a[1] = ab.a(0, var2);
+                  ArchiveProvider.field_a[1] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,2", 0);
                 if (var2 != null) {
-                  gi.field_a[2] = ab.a(0, var2);
+                  ArchiveProvider.field_a[2] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,3", 0);
                 if (var2 != null) {
-                  gi.field_a[3] = ab.a(0, var2);
+                  ArchiveProvider.field_a[3] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,4", 0);
                 if (null != var2) {
-                  gi.field_a[4] = ab.a(0, var2);
+                  ArchiveProvider.field_a[4] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,5", 0);
                 if (var2 != null) {
-                  gi.field_a[5] = ab.a(0, var2);
+                  ArchiveProvider.field_a[5] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,6", 0);
                 if (null != var2) {
-                  gi.field_a[6] = ab.a(0, var2);
+                  ArchiveProvider.field_a[6] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin4,7", 0);
                 if (var2 != null) {
-                  gi.field_a[7] = ab.a(0, var2);
+                  ArchiveProvider.field_a[7] = ab.a(0, var2);
                 }
                 var2 = ad.a("mustlogin_notloggedin", 0);
                 if (var2 != null) {

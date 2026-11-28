@@ -170,7 +170,7 @@ final class NumericDateInputWidget extends DateInputWidget {
               if (var5.field_tb != 0) {
                 gh.a(var5, (byte) 42, var4_int);
               }
-              var6 = ab.a(0, var4_int);
+              var6 = ArchiveProvider.a(0, var4_int);
               w.field_C[var4_int].field_Db = kb.field_d[var6];
               LabeledWidgetContainer.field_M[var4_int].field_S = ba.field_f[var6];
             }
@@ -236,7 +236,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           param2 = param2 + this.x;
           param3 = param3 + this.y;
           this.drawDateFieldLabel(param3, -626, param2, this.field_N, MusicPatchEnvelope.field_m);
-          this.drawDateFieldLabel(param3, -626, param2, this.field_T, ff.field_v);
+          this.drawDateFieldLabel(param3, -626, param2, this.field_T, ArchiveIndex.field_v);
           this.drawDateFieldLabel(param3, -626, param2, this.field_R, ArrayWidgetContainer.field_C);
           return;
         }

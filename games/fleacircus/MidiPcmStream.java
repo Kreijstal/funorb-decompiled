@@ -18,7 +18,7 @@ final class MidiPcmStream extends PcmStream {
     int[] field_p;
     private int[] field_T;
     private MusicPatchNode[][] field_A;
-    private hc field_S;
+    private IntrusiveNodeHashTable field_S;
     static int field_M;
     private int[] field_o;
     private int[] field_z;
@@ -418,7 +418,7 @@ final class MidiPcmStream extends PcmStream {
 
     final static void b(boolean param0) {
         ValidationStatusWidget.field_R = new String[]{fj.field_a, pb.field_h, tb.field_b, mh.field_v, NodeHashTableIterator.field_b, PcmOutputWorker.field_d, vj.field_a};
-        kb.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, hf.field_f, MidiNoteMask.field_j}, new String[]{hc.field_f, ModalDialog.a(si.field_o, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ia.field_o, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), vg.field_v, UiComponent.field_q, ea.field_c, cl.field_c, wa.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(fl.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(oc.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(DiskCacheWorker.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ArchiveRequest.field_u, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(kl.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(ArchiveNetworkClient.field_i, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(hc.field_c, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(pl.field_i, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(oe.field_b, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ProxyAuthenticationRequiredException.field_h, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(re.field_b, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(kf.field_j, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(lg.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(MouseWheelInput.field_c, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(SocketConnector.field_f, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(StandardContentDialog.field_lb, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(gm.field_ib, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(RichTextLayout.field_l, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(cj.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, kb.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
+        kb.field_k = new String[][]{new String[]{ProxyAuthenticationRequiredException.field_a, hf.field_f, MidiNoteMask.field_j}, new String[]{IntrusiveNodeHashTable.field_f, ModalDialog.a(si.field_o, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ia.field_o, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), vg.field_v, UiComponent.field_q, ea.field_c, cl.field_c, WhirlpoolHasher.field_d}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(IntHashTable.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(oc.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(DiskCacheWorker.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ArchiveRequest.field_u, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(kl.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(ArchiveNetworkClient.field_i, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(IntrusiveNodeHashTable.field_c, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(pl.field_i, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(oe.field_b, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(ProxyAuthenticationRequiredException.field_h, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(re.field_b, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(kf.field_j, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(lg.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{DequeWidgetContainer.field_D, ModalDialog.a(MouseWheelInput.field_c, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(SocketConnector.field_f, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(StandardContentDialog.field_lb, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true), ModalDialog.a(gm.field_ib, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(RichTextLayout.field_l, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0), ModalDialog.a(cj.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true)}, new String[]{ResizableModalDialog.field_V, SocketArchiveNetworkClient.field_t, DropTargetWidgetContainer.field_E}, new String[]{AgeValidator.field_q, kb.field_n, IntrusiveDeque.field_g, EmailFormatValidator.field_o}};
         String var21 = ModalDialog.a(ProxySocketConnector.field_o, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
         String var1 = var21;
         String var2 = ModalDialog.a(ak.field_g, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
@@ -434,7 +434,7 @@ final class MidiPcmStream extends PcmStream {
         String var12 = ModalDialog.a(ByteStorage.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
         String var13 = ModalDialog.a(DropTargetWidgetContainer.field_F, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
         String var14 = ModalDialog.a(ti.field_b, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0);
-        String var15 = ModalDialog.a(wa.field_p, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
+        String var15 = ModalDialog.a(WhirlpoolHasher.field_p, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
         String var16 = ModalDialog.a(ByteArrayPoolSupport.field_a, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
         String var17 = ModalDialog.a(DebouncedFieldValidator.field_d, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, param0);
         String var18 = ModalDialog.a(fi.field_k, new String[]{ti.field_a, AccountCreationResultPanel.field_xb}, true);
@@ -774,7 +774,7 @@ final class MidiPcmStream extends PcmStream {
             var5 = (MusicPatchNode) (this.field_O.field_n.nextBackward(6));
           }
         }
-        var10 = (MusicPatch) (this.field_S.a((long)this.field_T[param1], -1110));
+        var10 = (MusicPatch) (this.field_S.findByKey((long)this.field_T[param1], -1110));
         var11 = var10;
         if (var11 == null) {
           return;
@@ -875,14 +875,14 @@ final class MidiPcmStream extends PcmStream {
           if (param3 > 0) {
             var7 = new int[]{param3};
           }
-          var8 = (MidiNoteMask) (param4.field_j.a(true));
+          var8 = (MidiNoteMask) (param4.field_j.first(true));
           while (var8 != null) {
             var9 = (int)var8.field_c;
-            var12 = (MusicPatch) (this.field_S.a((long)var9, -1110));
+            var12 = (MusicPatch) (this.field_S.findByKey((long)var9, -1110));
             if (var12 == null) {
               var13 = ub.loadMusicPatch(var9, (byte) -95, param1);
               if (var13 != null) {
-                this.field_S.a(var13, true, (long)var9);
+                this.field_S.put(var13, true, (long)var9);
                 if (!var13.prepareSamples(param0, var8.field_l, false, (int[]) (var7))) {
                   var6_int = 0;
                 }
@@ -892,11 +892,11 @@ final class MidiPcmStream extends PcmStream {
             } else {
               if (!var12.prepareSamples(param0, var8.field_l, false, (int[]) (var7))) {
                 var6_int = 0;
-                var8 = (MidiNoteMask) (param4.field_j.b((byte) 107));
+                var8 = (MidiNoteMask) (param4.field_j.next((byte) 107));
                 continue;
               }
             }
-            var8 = (MidiNoteMask) (param4.field_j.b((byte) 107));
+            var8 = (MidiNoteMask) (param4.field_j.next((byte) 107));
           }
           if (var6_int != 0) {
             param4.releasePatchUsage();
@@ -1360,7 +1360,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_w = 1000000;
         this.field_G = new MidiFileReader();
         this.field_O = new MusicPatchPcmStream(this);
-        this.field_S = new hc(128);
+        this.field_S = new IntrusiveNodeHashTable(128);
         this.setChannelGain(256, true, -1);
         this.resetPlaybackChannels(-1, true);
     }

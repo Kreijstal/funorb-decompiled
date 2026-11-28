@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class DiskCacheRequest extends cga {
+final class DiskCacheRequest extends ArchiveRequest {
     SectorCacheStore field_w;
     int field_v;
     static hk field_u;
@@ -9,7 +9,7 @@ final class DiskCacheRequest extends cga {
     static boolean field_x;
     byte[] field_t;
 
-    final byte[] d(byte param0) {
+    final byte[] getData(byte param0) {
         if (this.field_n) {
           throw new RuntimeException();
         }
@@ -26,7 +26,7 @@ final class DiskCacheRequest extends cga {
         int var1 = -13 / ((40 - param0) / 62);
     }
 
-    final int e(int param0) {
+    final int getProgressPercent(int param0) {
         if (param0 != -6298) {
           return 65;
         }

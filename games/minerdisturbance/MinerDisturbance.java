@@ -204,7 +204,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               SoftwareRasterizer.clearRaster();
             }
             stackIn_46_0 = !(ValidatedTextField.field_V);
-            ij.field_p = stackIn_46_0;
+            CachedArchiveSource.field_p = stackIn_46_0;
             if (!ValidatedTextField.field_V &&
               il.e(-31391) &&
               SectorCacheStore.field_e) {
@@ -642,7 +642,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           if (pl.field_h == 15) {
             MidiPcmStream.field_Z = 0;
             pk.field_i = 15;
-            ij.field_p = false;
+            CachedArchiveSource.field_p = false;
             if (var5 == 0) {
               return;
             }
@@ -718,7 +718,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               }
               if (!ValidatedTextField.field_V &&
                 pk.field_i != pl.field_h &&
-                ij.field_p &&
+                CachedArchiveSource.field_p &&
                 MidiPcmStream.field_Z > 512) {
                 pk.field_i = pl.field_h;
               }
@@ -730,7 +730,7 @@ public final class MinerDisturbance extends NetworkGameClient {
             }
             if (!ValidatedTextField.field_V &&
               pk.field_i != pl.field_h &&
-              ij.field_p &&
+              CachedArchiveSource.field_p &&
               MidiPcmStream.field_Z > 512) {
               pk.field_i = pl.field_h;
             }
@@ -3706,7 +3706,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           }
           regionExit9: {
             var15 = stackIn_2688_0;
-            if (d.field_b && (GuestPlayConfirmationForm.field_O[qm.field_a] ||
+            if (d.field_b && (GuestPlayConfirmationForm.field_O[WhirlpoolHasher.field_a] ||
               var8Lifetime4 != 0 &&
               GuestPlayConfirmationForm.field_O[97] &&
               GuestPlayConfirmationForm.field_O[99])) {
@@ -4207,7 +4207,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 GzipDecompressor.field_a = jn.a("bubble", -29553, "", fl.field_f);
                 jn.a("highscorearrow", -29553, "", fl.field_f);
                 ValidationStatusIcon.field_J = bb.a("worm_gums", fl.field_f, -123, "");
-                ij.field_t = bb.a("worm_skin", fl.field_f, -102, "");
+                CachedArchiveSource.field_t = bb.a("worm_skin", fl.field_f, -102, "");
                 te.field_c = md.a("worm_teeth", fl.field_f, 10, "");
                 nb.field_a = new Sprite[te.field_c.length];
                 break;
@@ -4406,7 +4406,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                         }
                         if (decompiledFrameRemainder0) {
                           if (a.field_c < 500000) {
-                            ce.field_d.drawCentred(qm.field_n, param2, param3, param0, -1);
+                            ce.field_d.drawCentred(WhirlpoolHasher.field_n, param2, param3, param0, -1);
                             var5[7].b(var6, 0);
                             if (ne.a(false) != 6 &&
                               ne.a(false) != 3) {
@@ -4808,7 +4808,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           NetworkArchiveRequest.releaseDeclaredStaticReferences(256);
           SectorCacheStore.a((byte) -116);
           DiskArchiveRequest.releaseDeclaredStaticReferences(param0 + 125);
-          ij.clearStaticReferences(true);
+          CachedArchiveSource.clearStaticReferences(true);
           BoundedRandomAccessFile.clearStaticReferences(param0);
           si.clearStaticReferences((byte) -128);
           kc.clearStaticReferences(param0 ^ 16575);
@@ -4883,7 +4883,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           vk.clearStaticReferences(119);
           tm.a((byte) -107);
           SynthesizerVoice.clearStaticReferences();
-          qm.clearStaticReferences(-31434);
+          WhirlpoolHasher.clearStaticReferences(-31434);
           s.clearDeclaredStaticReferences(param0 - 117);
           ne.a(2);
           nh.clearStaticReferences((byte) -76);
@@ -5761,7 +5761,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         try {
           if (param1 > 0 &&
             !kj.a(false) &&
-            !qm.field_f) {
+            !WhirlpoolHasher.field_f) {
             boolean decompiledSharedTail0 = (0 != cm.field_o);
             if (!decompiledSharedTail0) {
               tj.a(ac.field_b, 65529, GuestPlayConfirmationForm.field_M, (byte) -66, MidiPcmStream.field_X, new int[]{param1}, 6, vh.field_g, 3);
@@ -6340,7 +6340,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           this.field_U = 0;
           this.field_E = 0;
           this.field_I = 0;
-          qm.field_f = false;
+          WhirlpoolHasher.field_f = false;
           if (cm.field_o == 1) {
             ProgressMessageDialog.field_sb = ProgressMessageDialog.field_sb + ProgressMessageDialog.field_sb / 2;
           }
@@ -6831,25 +6831,25 @@ public final class MinerDisturbance extends NetworkGameClient {
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("megaslg")) {
                 stackIn_205_0 = !(BoundedRandomAccessFile.field_d);
                 BoundedRandomAccessFile.field_d = stackIn_205_0;
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("watrbmb")) {
                 stackIn_213_0 = !(dg.field_b);
                 dg.field_b = stackIn_213_0;
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("fartbmb")) {
                 stackIn_221_0 = !(rj.field_b);
                 rj.field_b = stackIn_221_0;
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("oilybmb")) {
                 stackIn_229_0 = !(nk.field_p);
                 nk.field_p = stackIn_229_0;
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("lavafld")) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 je.field_u = je.field_N[cm.field_o];
                 je.k();
               }
@@ -6858,19 +6858,19 @@ public final class MinerDisturbance extends NetworkGameClient {
                 RegistrationAgreementPane.field_M = stackIn_240_0;
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("hamyths")) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 SocketArchiveNetworkClient.field_p[jf.b((byte) 123)] = new gf(16, 4, 9);
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("owalrus")) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 SocketArchiveNetworkClient.field_p[jf.b((byte) 92)] = new gf(16, 4, 19);
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("bigloot")) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 SocketArchiveNetworkClient.field_p[jf.b((byte) 66)] = new gf(16, 4, 12);
               }
               if (ConfirmedEmailAvailabilityValidator.field_i.equalsIgnoreCase("imgreat")) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 var6Lifetime1Lifetime2 = a.field_c;
                 if (0 == a.field_c) {
                   a.field_c = a.field_c + 999;
@@ -7028,12 +7028,12 @@ public final class MinerDisturbance extends NetworkGameClient {
                 }
               }
               if (~ByteStorage.field_a == ~lj.field_t) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 hf.field_t = hf.field_t + 4;
                 mh.field_e[NanoFrameTimer.field_k][hf.field_t].field_a = false;
               }
               if (~lj.field_t == ~ProxyAuthenticationRequiredException.field_a) {
-                qm.field_f = true;
+                WhirlpoolHasher.field_f = true;
                 hf.field_t = hf.field_t - 4;
                 mh.field_e[NanoFrameTimer.field_k][hf.field_t].field_a = false;
               }

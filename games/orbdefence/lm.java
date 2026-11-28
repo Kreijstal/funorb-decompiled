@@ -66,7 +66,7 @@ final class lm {
                 this.var3 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                ak.field_y = param1;
+                CachedArchiveSource.field_y = param1;
                 var2 = CrossfadingMidiPcmStream.a(15136, "loginm3");
                 if (var2 != null) {
                   ee.field_c = ProxyAuthenticationRequiredException.a(var2, -12465);
@@ -1055,7 +1055,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "pleasetryagain");
                 if (null != var2) {
-                  mh.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  IntrusiveNodeHashTable.field_f = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "pleasereenterpass");
                 if (var2 != null) {
@@ -1067,7 +1067,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "reloadgame");
                 if (var2 != null) {
-                  vc.field_n = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
+                  WhirlpoolHasher.field_n = ProxyAuthenticationRequiredException.a(var2, param0 ^ -12485);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "toserverlist");
                 if (null != var2) {
@@ -1159,7 +1159,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "back");
                 if (var2 != null) {
-                  vc.field_i = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  WhirlpoolHasher.field_i = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "exitfullscreenmode");
                 if (null != var2) {
@@ -1686,7 +1686,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "create_passwordvalid");
                 if (var2 != null) {
-                  vc.field_b = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  WhirlpoolHasher.field_b = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "create_emailvalid");
                 if (null != var2) {
@@ -2000,7 +2000,7 @@ final class lm {
                 }
                 var2 = CrossfadingMidiPcmStream.a(param0 + 15020, "menu");
                 if (null != var2) {
-                  jl.field_a = ProxyAuthenticationRequiredException.a(var2, -12465);
+                  ArchiveProvider.field_a = ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
                 var2 = CrossfadingMidiPcmStream.a(15136, "selectlevel");
                 if (var2 != null) {
@@ -3052,7 +3052,7 @@ final class lm {
                 if (null != var2) {
                   ProxyAuthenticationRequiredException.a(var2, -12465);
                 }
-                ak.field_y = null;
+                CachedArchiveSource.field_y = null;
             }
             void run() {
                 var3 = OrbDefence.field_D ? 1 : 0;
@@ -3117,7 +3117,7 @@ final class lm {
               }
               var6 = stackIn_15_0;
               while (var3 > var6) {
-                var5[var6] = vc.field_g[EditableTextField.bitwiseAnd(255, (int) var4[var6])];
+                var5[var6] = WhirlpoolHasher.field_g[EditableTextField.bitwiseAnd(255, (int) var4[var6])];
                 var6++;
               }
               var1[var2] = new RgbSprite(ModalDialog.field_B, MusicPatchNode.field_r, jd.field_g[var2], wc.field_a[var2], wh.field_b[var2], m.field_a[var2], var5);

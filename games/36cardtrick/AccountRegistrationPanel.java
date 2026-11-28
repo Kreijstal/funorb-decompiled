@@ -371,7 +371,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           stackIn_6_0 = var3;
           stackIn_7_1 = !(param0);
           var4 = ((FieldValidator) (Object) stackIn_6_0).getValidationStatus(stackIn_7_1);
-          if (pe.field_b == var4) {
+          if (ArchiveProvider.field_b == var4) {
             return false;
           }
           if (tb.field_b == var4) {

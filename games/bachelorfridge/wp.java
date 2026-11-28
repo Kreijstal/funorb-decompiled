@@ -28,7 +28,7 @@ final class wp extends tga {
           param1 >= var6.height) {
           return;
         }
-        CreatureActor var7 = var8.a(param1, false, param2);
+        CreatureActor var7 = var8.getCreatureActorAtTile(param1, false, param2);
         if (var7 == null) {
           return;
         }

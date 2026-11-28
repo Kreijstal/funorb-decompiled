@@ -114,11 +114,11 @@ final class MusicPatchPcmStream extends PcmStream {
               mf.field_d = new int[param2 * 2];
             }
           }
-          if (wa.field_m == null) {
-            wa.field_m = new int[param2 * 2];
+          if (IntrusiveNodeHashTable.field_m == null) {
+            IntrusiveNodeHashTable.field_m = new int[param2 * 2];
           } else {
-            if (param2 > wa.field_m.length) {
-              wa.field_m = new int[param2 * 2];
+            if (param2 > IntrusiveNodeHashTable.field_m.length) {
+              IntrusiveNodeHashTable.field_m = new int[param2 * 2];
             }
           }
           if (null == CrossfadingMidiPcmStream.field_w) {
@@ -127,9 +127,9 @@ final class MusicPatchPcmStream extends PcmStream {
               !(param2 <= TextHotspotBounds.field_n.length)) {
               TextHotspotBounds.field_n = new int[param2 * 2];
             }
-            if (ol.field_k == null ||
-              !(param2 + param1 <= ol.field_k.length)) {
-              ol.field_k = new int[2 * (param1 + param2)];
+            if (WhirlpoolHasher.field_k == null ||
+              !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+              WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
             }
             if (tf.field_e == null ||
               !(param2 <= tf.field_e.length)) {
@@ -142,9 +142,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 <= TextHotspotBounds.field_n.length)) {
                 TextHotspotBounds.field_n = new int[param2 * 2];
               }
-              if (ol.field_k == null ||
-                !(param2 + param1 <= ol.field_k.length)) {
-                ol.field_k = new int[2 * (param1 + param2)];
+              if (WhirlpoolHasher.field_k == null ||
+                !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+                WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
               if (tf.field_e == null ||
                 !(param2 <= tf.field_e.length)) {
@@ -155,15 +155,15 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 <= TextHotspotBounds.field_n.length)) {
                 TextHotspotBounds.field_n = new int[param2 * 2];
               }
-              if (ol.field_k == null) {
-                ol.field_k = new int[2 * (param1 + param2)];
+              if (WhirlpoolHasher.field_k == null) {
+                WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 if (tf.field_e == null ||
                   !(param2 <= tf.field_e.length)) {
                   tf.field_e = new boolean[param2 * 2];
                 }
               } else {
-                if (param2 + param1 > ol.field_k.length) {
-                  ol.field_k = new int[2 * (param1 + param2)];
+                if (param2 + param1 > WhirlpoolHasher.field_k.length) {
+                  WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                   if (tf.field_e == null ||
                     !(param2 <= tf.field_e.length)) {
                     tf.field_e = new boolean[param2 * 2];
@@ -193,9 +193,9 @@ final class MusicPatchPcmStream extends PcmStream {
               !(param2 <= mf.field_d.length)) {
               mf.field_d = new int[param2 * 2];
             }
-            if (wa.field_m == null ||
-              !(param2 <= wa.field_m.length)) {
-              wa.field_m = new int[param2 * 2];
+            if (IntrusiveNodeHashTable.field_m == null ||
+              !(param2 <= IntrusiveNodeHashTable.field_m.length)) {
+              IntrusiveNodeHashTable.field_m = new int[param2 * 2];
             }
             if (null == CrossfadingMidiPcmStream.field_w) {
               CrossfadingMidiPcmStream.field_w = new int[param2 * 2];
@@ -203,9 +203,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 <= TextHotspotBounds.field_n.length)) {
                 TextHotspotBounds.field_n = new int[param2 * 2];
               }
-              if (ol.field_k == null ||
-                !(param2 + param1 <= ol.field_k.length)) {
-                ol.field_k = new int[2 * (param1 + param2)];
+              if (WhirlpoolHasher.field_k == null ||
+                !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+                WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
               if (tf.field_e == null ||
                 !(param2 <= tf.field_e.length)) {
@@ -218,9 +218,9 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 <= TextHotspotBounds.field_n.length)) {
                   TextHotspotBounds.field_n = new int[param2 * 2];
                 }
-                if (ol.field_k == null ||
-                  !(param2 + param1 <= ol.field_k.length)) {
-                  ol.field_k = new int[2 * (param1 + param2)];
+                if (WhirlpoolHasher.field_k == null ||
+                  !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+                  WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 }
                 if (tf.field_e == null ||
                   !(param2 <= tf.field_e.length)) {
@@ -231,15 +231,15 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 <= TextHotspotBounds.field_n.length)) {
                   TextHotspotBounds.field_n = new int[param2 * 2];
                 }
-                if (ol.field_k == null) {
-                  ol.field_k = new int[2 * (param1 + param2)];
+                if (WhirlpoolHasher.field_k == null) {
+                  WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                   if (tf.field_e == null ||
                     !(param2 <= tf.field_e.length)) {
                     tf.field_e = new boolean[param2 * 2];
                   }
                 } else {
-                  if (param2 + param1 > ol.field_k.length) {
-                    ol.field_k = new int[2 * (param1 + param2)];
+                  if (param2 + param1 > WhirlpoolHasher.field_k.length) {
+                    WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                     if (tf.field_e == null ||
                       !(param2 <= tf.field_e.length)) {
                       tf.field_e = new boolean[param2 * 2];
@@ -269,9 +269,9 @@ final class MusicPatchPcmStream extends PcmStream {
               !(param2 <= mf.field_d.length)) {
               mf.field_d = new int[param2 * 2];
             }
-            if (wa.field_m == null ||
-              !(param2 <= wa.field_m.length)) {
-              wa.field_m = new int[param2 * 2];
+            if (IntrusiveNodeHashTable.field_m == null ||
+              !(param2 <= IntrusiveNodeHashTable.field_m.length)) {
+              IntrusiveNodeHashTable.field_m = new int[param2 * 2];
             }
             if (null == CrossfadingMidiPcmStream.field_w) {
               CrossfadingMidiPcmStream.field_w = new int[param2 * 2];
@@ -279,9 +279,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 <= TextHotspotBounds.field_n.length)) {
                 TextHotspotBounds.field_n = new int[param2 * 2];
               }
-              if (ol.field_k == null ||
-                !(param2 + param1 <= ol.field_k.length)) {
-                ol.field_k = new int[2 * (param1 + param2)];
+              if (WhirlpoolHasher.field_k == null ||
+                !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+                WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
               if (tf.field_e == null) {
                 tf.field_e = new boolean[param2 * 2];
@@ -297,9 +297,9 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 <= TextHotspotBounds.field_n.length)) {
                   TextHotspotBounds.field_n = new int[param2 * 2];
                 }
-                if (ol.field_k == null ||
-                  !(param2 + param1 <= ol.field_k.length)) {
-                  ol.field_k = new int[2 * (param1 + param2)];
+                if (WhirlpoolHasher.field_k == null ||
+                  !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
+                  WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 }
                 if (tf.field_e == null ||
                   !(param2 <= tf.field_e.length)) {
@@ -310,11 +310,11 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 <= TextHotspotBounds.field_n.length)) {
                   TextHotspotBounds.field_n = new int[param2 * 2];
                 }
-                if (ol.field_k == null) {
-                  ol.field_k = new int[2 * (param1 + param2)];
+                if (WhirlpoolHasher.field_k == null) {
+                  WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 } else {
-                  if (param2 + param1 > ol.field_k.length) {
-                    ol.field_k = new int[2 * (param1 + param2)];
+                  if (param2 + param1 > WhirlpoolHasher.field_k.length) {
+                    WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                   }
                 }
                 if (tf.field_e == null) {

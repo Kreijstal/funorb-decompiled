@@ -424,7 +424,7 @@ abstract class ByteStorage {
           } else {
             var20Lifetime6 = SocketConnector.field_k;
           }
-          tf.field_x.drawCentred(Integer.toString(var20Lifetime6), var10Lifetime4 + param0, param1 + var11Lifetime4 + ((var13Lifetime2 - var18Lifetime1 >> 1) + 18), 0, -1);
+          ArchiveIndex.field_x.drawCentred(Integer.toString(var20Lifetime6), var10Lifetime4 + param0, param1 + var11Lifetime4 + ((var13Lifetime2 - var18Lifetime1 >> 1) + 18), 0, -1);
           if (param4 != 0 &&
             param4 != 1) {
             if (param4 == 2) {
@@ -433,7 +433,7 @@ abstract class ByteStorage {
               var9 = DualLinkNode.field_j + (o.field_l / 50 + 1);
               var10Lifetime5 = af.field_f[0];
               var13Lifetime3 = af.field_f[3];
-              tf.field_x.drawString(var9, 13 + var10Lifetime5, (var13Lifetime3 - var18Lifetime1 >> 1) + (var11Lifetime5 + 18), 0, -1);
+              ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5, (var13Lifetime3 - var18Lifetime1 >> 1) + (var11Lifetime5 + 18), 0, -1);
             }
           } else {
             var21Lifetime2 = 0;
@@ -442,7 +442,7 @@ abstract class ByteStorage {
               var21Lifetime2Lifetime1 = 100 * (AccountServiceResult.field_k % 1000);
               var22Lifetime2Lifetime1 = AccountServiceResult.field_k % 500 / 200;
             } else {
-              var21Lifetime2Lifetime1 = tf.field_o;
+              var21Lifetime2Lifetime1 = ArchiveIndex.field_o;
               var22Lifetime2Lifetime1 = MusicPatchEnvelope.field_d;
             }
             var10Lifetime5 = af.field_f[0];
@@ -450,7 +450,7 @@ abstract class ByteStorage {
             var11Lifetime5 = af.field_f[1];
             var13Lifetime3 = af.field_f[3];
             var12Lifetime5 = af.field_f[2];
-            tf.field_x.drawString(var9, 13 + var10Lifetime5 + param0, param1 + var11Lifetime5 + (var13Lifetime3 - var18Lifetime1 >> 1) + 18, 0, -1);
+            ArchiveIndex.field_x.drawString(var9, 13 + var10Lifetime5 + param0, param1 + var11Lifetime5 + (var13Lifetime3 - var18Lifetime1 >> 1) + 18, 0, -1);
             if (1 < var22Lifetime2Lifetime1) {
               var11Lifetime5 = SecondaryNodeDequeIterator.field_e.field_x + ((var13Lifetime3 - SecondaryNodeDequeIterator.field_e.field_K - SecondaryNodeDequeIterator.field_e.field_x >> 1) + var11Lifetime5);
               var29 = vj.field_b + var22Lifetime2Lifetime1;

@@ -182,7 +182,7 @@ final class aa {
           } else {
             stackIn_55_9 = 32;
           }
-          RichTextWidget.a(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_51_7, stackIn_51_8 | stackIn_55_9, da.field_y);
+          RichTextWidget.a(stackIn_51_0, stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_51_4, stackIn_51_5, stackIn_51_6, stackIn_51_7, stackIn_51_8 | stackIn_55_9, CachedArchiveSource.field_y);
           stackIn_57_0 = 16711680;
           stackIn_57_1 = pg.field_v;
           stackIn_57_2 = 10 + (320 + var2);
@@ -198,7 +198,7 @@ final class aa {
           } else {
             stackIn_61_8 = 0;
           }
-          RichTextWidget.a(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_57_4, stackIn_57_5, stackIn_57_6, stackIn_57_7, stackIn_61_8 | 3, da.field_y);
+          RichTextWidget.a(stackIn_57_0, stackIn_57_1, stackIn_57_2, stackIn_57_3, stackIn_57_4, stackIn_57_5, stackIn_57_6, stackIn_57_7, stackIn_61_8 | 3, CachedArchiveSource.field_y);
         }
         if (this.field_c < dc.field_n.length &&
           dc.field_n[this.field_c] != null) {
@@ -518,7 +518,7 @@ final class aa {
           return;
         }
         if (12 == var7) {
-          var8 = da.field_C[tk.field_e];
+          var8 = CachedArchiveSource.field_C[tk.field_e];
           var9_ref_String = var8;
           var9_ref_StringLifetime2 = var8;
         }
@@ -1878,7 +1878,7 @@ final class aa {
           }
           var13 = 0;
           while (true) {
-            if (!(var13 < da.field_m.length)) {
+            if (!(var13 < CachedArchiveSource.field_m.length)) {
               var10Lifetime1 = 16 + (var5 + param2);
               var11 = 210 + var21.field_q;
               this.field_d = 0;
@@ -1945,7 +1945,7 @@ final class aa {
           boolean decompiledFrameCompleted0 = true;
           var13Lifetime1 = stackIn_66_0;
           if (-1 != var13Lifetime1) {
-            var21.drawCentred("<u=000001>" + da.field_m[var13Lifetime1] + "</u>", param2 + 320, 210, 1, -1);
+            var21.drawCentred("<u=000001>" + CachedArchiveSource.field_m[var13Lifetime1] + "</u>", param2 + 320, 210, 1, -1);
             if (PcmOutputWorker.a(param0 + 18207)) {
               jj.field_b.drawCentred(DateInputWidget.field_N, 320 + param2, var11, 1, -1);
             }
@@ -2146,7 +2146,7 @@ final class aa {
                 var31.drawRightAligned(ChessBoardRenderer.field_y, var9Lifetime1 - 150, var14, var15, -1);
                 var31.drawCentred(ModalDialogHost.field_O, -115 + var9Lifetime1, var14, var15, -1);
                 var31.drawCentred(mh.field_g, var9Lifetime1 - 65, var14, var15, -1);
-                var31.drawCentred(kl.field_a, var9Lifetime1 - 15, var14, var15, -1);
+                var31.drawCentred(IntrusiveNodeHashTable.field_a, var9Lifetime1 - 15, var14, var15, -1);
                 SoftwareRasterizer.drawHorizontalLineAlpha(-35 + var8, 1 + var14, 50 + var9Lifetime1 - var8, 1, 128);
                 SoftwareRasterizer.drawHorizontalLineAlpha(var8 - 35, var14 + 1 + 2, -var8 + var9Lifetime1 + 50, 1, 128);
                 var14 += 20;
@@ -2446,11 +2446,11 @@ final class aa {
           aa.a((java.applet.Applet) null, -125, (String) null);
         }
         nb.b(0, 25);
-        qh.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
-        stackIn_57_0 = qh.field_b;
+        IntHashTable.field_b.field_J = (BitmapFont) ((Object) jj.field_b);
+        stackIn_57_0 = IntHashTable.field_b;
         stackIn_59_1 = (DefaultTextWidgetRenderer.field_h) || (pk.field_j);
         stackIn_57_0.field_C = stackIn_59_1;
-        qh.field_b.d((byte) -2);
+        IntHashTable.field_b.d((byte) -2);
     }
 
     private final void b(int param0) {

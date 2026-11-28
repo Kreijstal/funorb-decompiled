@@ -241,7 +241,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             decompiledFrameRemainder0 = !(param0.equals(vj.field_c));
           }
           if (decompiledFrameRemainder0) {
-            if (!ti.field_f) {
+            if (!CachedArchiveSource.field_f) {
               if (no.field_a >= MusicPatchNode.field_z) {
                 stackIn_18_0 = (no.field_a < ConfirmedEmailAvailabilityValidator.field_p + MusicPatchNode.field_z) ? 1 : 0;
               } else {
@@ -254,7 +254,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (param0 == null) {
               no.field_a = 0;
             } else {
-              if (ti.field_f) {
+              if (CachedArchiveSource.field_f) {
                 no.field_a = MusicPatchNode.field_z;
               } else {
                 if (var2_int == 0) {
@@ -264,28 +264,28 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 }
               }
             }
-            wa.field_c = mm.field_q;
+            IntrusiveNodeHashTable.field_c = mm.field_q;
             if (param0 == null) {
               if (var2_int != 0) {
-                ti.field_f = true;
+                CachedArchiveSource.field_f = true;
               }
             } else {
-              ti.field_f = false;
+              CachedArchiveSource.field_f = false;
             }
             fl.field_l = vl.field_m;
           }
-          if (!ti.field_f &&
+          if (!CachedArchiveSource.field_f &&
             no.field_a < MusicPatchNode.field_z &&
             cp.field_U) {
             fl.field_l = vl.field_m;
             no.field_a = 0;
-            wa.field_c = mm.field_q;
+            IntrusiveNodeHashTable.field_c = mm.field_q;
           }
           vj.field_c = param0;
-          if (ti.field_f &&
+          if (CachedArchiveSource.field_f &&
             NanoFrameTimer.field_i == no.field_a) {
             no.field_a = 0;
-            ti.field_f = false;
+            CachedArchiveSource.field_f = false;
           }
           vl.field_m = -1;
           var2_intLifetime1 = 76 % ((param1 + 27) / 44);

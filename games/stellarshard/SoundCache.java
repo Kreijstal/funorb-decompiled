@@ -4,12 +4,12 @@
 final class SoundCache {
     static boolean field_a;
     static long field_h;
-    private uh field_e;
+    private IntrusiveNodeHashTable field_e;
     static String field_g;
     static String field_c;
     private ResourceArchive field_b;
     private ResourceArchive field_d;
-    private uh field_f;
+    private IntrusiveNodeHashTable field_f;
 
     final PcmSample getMusicSampleByGroup(byte param0, int param1, int param2) {
         int var4 = -50 % ((param0 + 10) / 50);
@@ -263,7 +263,7 @@ final class SoundCache {
           var5_int = ((param0 & -2147479553) << 4 | param0 >>> 12) ^ param3;
           var5_int = var5_int | param0 << 16;
           var6 = (long)var5_int;
-          var8 = (PcmSample) (this.field_f.a(var6, 74));
+          var8 = (PcmSample) (this.field_f.findByKey(var6, 74));
           if (var8 != null) {
             stackIn_2_0 = var8;
             return stackIn_2_0;
@@ -284,7 +284,7 @@ final class SoundCache {
           }
           var11 = var9.toPcmSample();
           var8Lifetime1 = var11;
-          this.field_f.a(var8Lifetime1, var6, 1);
+          this.field_f.put(var8Lifetime1, var6, 1);
           if (param1 != null) {
             param1[0] = param1[0] - var11.field_n.length;
           }
@@ -331,7 +331,7 @@ final class SoundCache {
           var5_int = param0 ^ (param1 >>> 12 | 65523 & param1 << 4);
           var5_int = var5_int | param1 << 16;
           var6 = (long)var5_int ^ 4294967296L;
-          var8 = (PcmSample) (this.field_f.a(var6, -105));
+          var8 = (PcmSample) (this.field_f.findByKey(var6, -105));
           if (var8 != null) {
             stackIn_2_0 = var8;
             return stackIn_2_0;
@@ -341,21 +341,21 @@ final class SoundCache {
             stackIn_6_0 = null;
             return (PcmSample) (stackIn_6_0);
           }
-          var9 = (VorbisSample) (this.field_e.a(var6, param3 ^ -125));
+          var9 = (VorbisSample) (this.field_e.findByKey(var6, param3 ^ -125));
           if (var9 == null) {
             var9 = VorbisSample.load(this.field_d, param1, param0);
             if (var9 == null) {
               stackIn_11_0 = null;
               return (PcmSample) (stackIn_11_0);
             }
-            this.field_e.a(var9, var6, param3 + 0);
+            this.field_e.put(var9, var6, param3 + 0);
           }
           var8Lifetime1 = var9.decodeToPcm(param2);
           if (var8Lifetime1 == null) {
             return null;
           }
           var9.unlink(20);
-          this.field_f.a(var8Lifetime1, var6, param3);
+          this.field_f.put(var8Lifetime1, var6, param3);
           stackIn_17_0 = var8Lifetime1;
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -382,8 +382,8 @@ final class SoundCache {
     }
 
     SoundCache(ResourceArchive param0, ResourceArchive param1) {
-        this.field_e = new uh(256);
-        this.field_f = new uh(256);
+        this.field_e = new IntrusiveNodeHashTable(256);
+        this.field_f = new IntrusiveNodeHashTable(256);
         try {
           this.field_b = param0;
           this.field_d = param1;

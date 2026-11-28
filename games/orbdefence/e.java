@@ -72,7 +72,7 @@ final class e {
           return;
         }
         try {
-          ak.field_z = param1;
+          CachedArchiveSource.field_z = param1;
           df.field_d = param2;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "e.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

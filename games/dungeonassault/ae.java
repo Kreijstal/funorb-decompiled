@@ -193,7 +193,7 @@ final class ae {
           ProgressMessageDialog.field_Hb = true;
           AccountNameAvailabilityValidator.field_t = param1;
           if (AccountNameAvailabilityValidator.field_t == 0) {
-            var3_int = KeyboardInput.a(n.field_c, (byte) 96, qj.field_e, wa.field_l, DelegatingCanvas.field_k);
+            var3_int = KeyboardInput.a(n.field_c, (byte) 96, qj.field_e, IntrusiveNodeHashTable.field_l, DelegatingCanvas.field_k);
             var4 = var3_int + 3;
             DungeonRaidScreen.field_A = new String[var4];
             to.field_c = new int[var4];
@@ -212,7 +212,7 @@ final class ae {
             to.field_c[var4 - 1] = 1;
             n.field_g[1] = 5;
           } else if (AccountNameAvailabilityValidator.field_t == 1) {
-            var3_int = KeyboardInput.a(n.field_c, (byte) -114, qj.field_e, wa.field_l, DelegatingCanvas.field_k);
+            var3_int = KeyboardInput.a(n.field_c, (byte) -114, qj.field_e, IntrusiveNodeHashTable.field_l, DelegatingCanvas.field_k);
             var4 = var3_int + 2;
             to.field_c = new int[var4];
             DungeonRaidScreen.field_A = new String[var4];
@@ -230,9 +230,9 @@ final class ae {
           } else if (AccountNameAvailabilityValidator.field_t != 2) {
             if (AccountNameAvailabilityValidator.field_t == 3) {
               if (i.field_A.privilegedTasksEnabled) {
-                var3_int = KeyboardInput.a(n.field_c, (byte) 120, qj.field_e, wa.field_l, NanoFrameTimer.field_g);
+                var3_int = KeyboardInput.a(n.field_c, (byte) 120, qj.field_e, IntrusiveNodeHashTable.field_l, NanoFrameTimer.field_g);
               } else {
-                var3_int = KeyboardInput.a(n.field_c, (byte) -46, qj.field_e, wa.field_l, oh.field_a);
+                var3_int = KeyboardInput.a(n.field_c, (byte) -46, qj.field_e, IntrusiveNodeHashTable.field_l, oh.field_a);
               }
               var4 = 2 + var3_int;
               DungeonRaidScreen.field_A = new String[var4];
@@ -249,7 +249,7 @@ final class ae {
               to.field_c[-1 + var4] = 0;
               n.field_g[0] = 5;
             } else if (AccountNameAvailabilityValidator.field_t == 4) {
-              var3_int = KeyboardInput.a(n.field_c, (byte) 101, qj.field_e, wa.field_l, jg.field_b);
+              var3_int = KeyboardInput.a(n.field_c, (byte) 101, qj.field_e, IntrusiveNodeHashTable.field_l, jg.field_b);
               var4 = var3_int + 2;
               to.field_c = new int[var4];
               DungeonRaidScreen.field_A = new String[var4];
@@ -268,7 +268,7 @@ final class ae {
               if (AccountNameAvailabilityValidator.field_t != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = KeyboardInput.a(n.field_c, (byte) -68, qj.field_e, wa.field_l, SecondaryNodeDequeIterator.field_g);
+              var3_int = KeyboardInput.a(n.field_c, (byte) -68, qj.field_e, IntrusiveNodeHashTable.field_l, SecondaryNodeDequeIterator.field_g);
               var4 = 3 + var3_int;
               to.field_c = new int[var4];
               DungeonRaidScreen.field_A = new String[var4];
@@ -288,7 +288,7 @@ final class ae {
               n.field_g[1] = 5;
             }
           } else {
-            var3_int = KeyboardInput.a(n.field_c, (byte) 125, qj.field_e, wa.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, ef.field_b, param2 ^ -30497));
+            var3_int = KeyboardInput.a(n.field_c, (byte) 125, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, ef.field_b, param2 ^ -30497));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(qj.field_e[var5])) {
@@ -305,7 +305,7 @@ final class ae {
             cp.field_Q = new String[-1 + (-var4 + var3_int)];
             ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, cp.field_Q, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = KeyboardInput.a(n.field_c, (byte) 84, qj.field_e, wa.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, bn.field_i, param2 ^ -30497));
+            var3_int = KeyboardInput.a(n.field_c, (byte) 84, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.a(new String[]{"<br><%0><br>"}, bn.field_i, param2 ^ -30497));
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(qj.field_e[var5])) {
                 continue;

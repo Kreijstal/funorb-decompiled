@@ -14,10 +14,10 @@ final class e {
         int var5Lifetime1;
         int var6Lifetime1;
         if (param0) {
-          if (gi.field_e[param2] < gi.field_e[param1]) {
+          if (WhirlpoolHasher.field_e[param2] < WhirlpoolHasher.field_e[param1]) {
             return true;
           }
-          if (gi.field_e[param1] < gi.field_e[param2]) {
+          if (WhirlpoolHasher.field_e[param1] < WhirlpoolHasher.field_e[param2]) {
             return false;
           }
           if (AccountServiceResult.field_c[param1] > AccountServiceResult.field_c[param2]) {
@@ -43,10 +43,10 @@ final class e {
         if (AccountServiceResult.field_c[param1] < AccountServiceResult.field_c[param2]) {
           return false;
         }
-        if (gi.field_e[param1] > gi.field_e[param2]) {
+        if (WhirlpoolHasher.field_e[param1] > WhirlpoolHasher.field_e[param2]) {
           return true;
         }
-        if (gi.field_e[param2] > gi.field_e[param1]) {
+        if (WhirlpoolHasher.field_e[param2] > WhirlpoolHasher.field_e[param1]) {
           return false;
         }
         var4Lifetime1 = rb.field_fb[param2] + jc.field_a[param2] + DebouncedFieldValidator.field_c[param2];

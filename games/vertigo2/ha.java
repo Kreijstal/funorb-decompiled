@@ -82,7 +82,7 @@ final class ha {
           gm.field_c[1] = DiskCacheWorker.field_k;
           gm.field_c[0] = fh.field_x;
           gm.field_c[2] = fa.field_q;
-          gm.field_c[4] = pq.field_g;
+          gm.field_c[4] = IntHashTable.field_g;
           gm.field_c[3] = ve.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
           hr.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, kc.field_c);
@@ -109,7 +109,7 @@ final class ha {
           ok.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
           tp.field_Nb = new UiPanel(0L, kl.field_Ib, eq.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
-          uk.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
+          CachedArchiveSource.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
           b.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
           b.field_h.field_lb = MidiPcmStream.field_S;
           stackIn_6_0 = null;
@@ -137,7 +137,7 @@ final class ha {
           }
           ja.field_b.b(tp.field_Nb, 122);
           ja.field_b.b(MouseInputHandler.field_b, 120);
-          ja.field_b.b(uk.field_v, 123);
+          ja.field_b.b(CachedArchiveSource.field_v, 123);
           if (MidiPcmStream.field_S) {
             ud.field_A.b(b.field_h, 118);
           }

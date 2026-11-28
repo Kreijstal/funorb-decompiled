@@ -46,7 +46,7 @@ final class fd {
         RuntimeException var1_ref = null;
         var4 = Transmogrify.field_A ? 1 : 0;
         try {
-          var1 = el.field_n;
+          var1 = ArchiveIndex.field_n;
           synchronized (var1) {
             if (!param0) {
               field_f = 1;

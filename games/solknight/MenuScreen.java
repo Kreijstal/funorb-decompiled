@@ -823,7 +823,7 @@ final class MenuScreen {
         if (ClientException.field_b >= 250) {
           return;
         }
-        qd.field_f[this.field_d].draw(10, 11);
+        IntrusiveNodeHashTable.field_f[this.field_d].draw(10, 11);
         var2Lifetime1 = 224;
         var3Lifetime1 = 416;
         var4 = ah.field_i[this.field_d];
@@ -867,7 +867,7 @@ final class MenuScreen {
                         var9Lifetime1 = 118;
                         var10Lifetime1 = var9Lifetime1 - 10 >> 1;
                         var11Lifetime1 = -37 + (-var8 + 480) + var10Lifetime1 >> 1;
-                        fi.a(var9Lifetime1, true, 1, 230, 638, var8, var11Lifetime1);
+                        WhirlpoolHasher.a(var9Lifetime1, true, 1, 230, 638, var8, var11Lifetime1);
                         BufferedSocket.field_b.drawCentred(Integer.toString(100 * ImageProducerRasterBuffer.field_m), 112, -103 + (var11Lifetime1 + 155), 16777215, -1);
                         SocketConnector.field_g.drawParagraph(ValidatedTextField.field_X, 112, 57 + var11Lifetime1, 0, 0, 16777215, -1, 1, 0, SocketConnector.field_g.field_F + SocketConnector.field_g.field_s);
                         if (ob.field_l > 0) {
@@ -901,7 +901,7 @@ final class MenuScreen {
                       var11Lifetime1Lifetime1 = 118;
                       var12 = -10 + var11Lifetime1Lifetime1 >> 1;
                       var13 = -37 + (480 + (-var10Lifetime1Lifetime1 + var12)) >> 1;
-                      fi.a(var11Lifetime1Lifetime1, true, 1, 230, 638, var10Lifetime1Lifetime1, var13);
+                      WhirlpoolHasher.a(var11Lifetime1Lifetime1, true, 1, 230, 638, var10Lifetime1Lifetime1, var13);
                       BufferedSocket.field_b.drawParagraph(LoginPanel.a(he.field_e, new String[]{Integer.toString(1 + var8)}, -63), 222, -32 + var13, 194, 82, 16776960, 16777215, 1, 1, BufferedSocket.field_b.field_F + BufferedSocket.field_b.field_s);
                       BufferedSocket.field_b.drawCentred(Integer.toString(ImageProducerRasterBuffer.field_m * 100), 112, var13 + 52, 16777215, -1);
                       SocketConnector.field_g.drawParagraph(ValidatedTextField.field_X, 112, var13 + 57, 0, 0, 16777215, -1, 1, 0, SocketConnector.field_g.field_s + SocketConnector.field_g.field_F);
@@ -951,7 +951,7 @@ final class MenuScreen {
                 }
                 break regionExit1;
               }
-              fi.a(118, true, 1, 398, 638, 277, 129);
+              WhirlpoolHasher.a(118, true, 1, 398, 638, 277, 129);
               stackIn_37_1 = (7 == this.field_d);
               this.a(stackIn_37_1, param0 - 590);
             } else {

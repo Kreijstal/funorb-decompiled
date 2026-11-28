@@ -12,11 +12,11 @@ final class AccountServiceResult {
     String[] suggestions;
     boolean field_i;
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        fd var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -37,15 +37,15 @@ final class AccountServiceResult {
           } else {
             var4 = param1;
           }
-          var5 = new fd();
+          var5 = new WhirlpoolHasher();
           if (param3 != -26879) {
             stackIn_8_0 = (byte[]) null;
             return stackIn_8_0;
           }
-          var5.b((byte) -78);
-          var5.a((long)(param2 * 8), param3 ^ -26871, var4);
+          var5.reset((byte) -78);
+          var5.updateBits((long)(param2 * 8), param3 ^ -26871, var4);
           var6 = new byte[64];
-          var5.a(var6, 0, (byte) 3);
+          var5.finishDigest(var6, 0, (byte) 3);
           stackIn_10_0 = var6;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -62,7 +62,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

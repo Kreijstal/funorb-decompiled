@@ -287,7 +287,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           DebouncedFieldValidator.performAction0085(-21, -85, -33);
         }
         if (!(MixedSupport062.correctedCurrentTimeMillis(4) >= this.longState0001 + 350L)) {
-          return MixedSupport076.validationStatusState0004;
+          return CachedArchiveSource.validationStatusState0004;
         }
         return this.evaluateValidationStatus(integerArgument1 - 25870);
     }
@@ -297,9 +297,9 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           !(ProxyAuthenticationRequiredException.integerArrayState0030.length >= integerArgument2)) {
           ProxyAuthenticationRequiredException.integerArrayState0030 = new int[2 * integerArgument2];
         }
-        if (ResourceSupport001.integerArrayState0012 == null ||
-          !(ResourceSupport001.integerArrayState0012.length >= integerArgument2)) {
-          ResourceSupport001.integerArrayState0012 = new int[integerArgument2 * 2];
+        if (ArchiveIndex.integerArrayState0012 == null ||
+          !(ArchiveIndex.integerArrayState0012.length >= integerArgument2)) {
+          ArchiveIndex.integerArrayState0012 = new int[integerArgument2 * 2];
         }
         if (MixedSupport089.integerArrayState0173 == null ||
           !(MixedSupport089.integerArrayState0173.length >= integerArgument2)) {

@@ -7,7 +7,7 @@ final class FullscreenNoticeType {
     static int field_b;
 
     final static void a(byte param0, int param1, int param2) {
-        el.field_d = param2;
+        ArchiveIndex.field_d = param2;
         rd.field_f = param1;
         if (param0 < 106) {
           FullscreenNoticeType.a((byte) 102, -98, 95);

@@ -58,7 +58,7 @@ class IntrusiveNode {
           if (qh.field_s == -1 &&
             hn.field_b == -1) {
             qh.field_s = j.field_c;
-            hn.field_b = rb.field_m;
+            hn.field_b = CachedArchiveSource.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {

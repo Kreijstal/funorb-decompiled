@@ -84,7 +84,7 @@ abstract class TextLayout {
         try {
           var2 = new fa(param0, param0);
           IntroSequenceScreen.field_v.addFirst(var2, false);
-          wa.field_j.addChildStream(param0);
+          IntrusiveNodeHashTable.field_j.addChildStream(param0);
           if (param1 != 0) {
             var3 = (String) null;
             TextLayout.a((String) null, false, -33L, false, (String) null);
@@ -204,14 +204,14 @@ abstract class TextLayout {
           if (PcmOutputWorker.field_b != null) {
             try {
               PcmOutputWorker.field_b.seek(0L, -26296);
-              PcmOutputWorker.field_b.write(ra.field_c.position, -79, 24, ra.field_c.payload);
+              PcmOutputWorker.field_b.write(IntHashTable.field_c.position, -79, 24, IntHashTable.field_c.payload);
             } catch (Exception exception) {
             }
           }
           if (param0) {
             return;
           }
-          ra.field_c.position = ra.field_c.position + 24;
+          IntHashTable.field_c.position = IntHashTable.field_c.position + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

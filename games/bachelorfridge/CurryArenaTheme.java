@@ -62,10 +62,10 @@ final class CurryArenaTheme extends ArenaTheme {
         try {
           var3 = new aj(0, 0);
           for (var4 = -1; var4 < param0.field_a - 1; var4++) {
-            var6 = param0.a(0, (byte) 100, var4);
+            var6 = param0.getTileScreenPosition(0, (byte) 100, var4);
             this.field_b[18 + var4 % 3].draw(var6.field_c + 128, var6.field_a);
             this.field_b[2 + var4 % 3].draw(var6.field_c + 128, -64 + var6.field_a);
-            var7 = param0.a(param0.field_z, (byte) -96, var4);
+            var7 = param0.getTileScreenPosition(param0.field_z, (byte) -96, var4);
             if (var4 > 0) {
               this.field_b[var4 % 2 + 42].draw(var7.field_c, var7.field_a);
             }
@@ -75,7 +75,7 @@ final class CurryArenaTheme extends ArenaTheme {
           }
           var4Lifetime1 = -1;
           while (var4Lifetime1 < -1 + param0.field_z) {
-            var8 = param0.a(var4Lifetime1, (byte) -103, 0);
+            var8 = param0.getTileScreenPosition(var4Lifetime1, (byte) -103, 0);
             var3Lifetime1 = var8;
             stackIn_16_0 = ~(param0.field_z - 2);
             stackIn_16_1 = ~var4Lifetime1;
@@ -85,7 +85,7 @@ final class CurryArenaTheme extends ArenaTheme {
             if (var4Lifetime1 >= 0) {
               this.field_b[9 + var4Lifetime1 % 3 + 1].draw(var8.field_c - 128, var8.field_a - 64);
             }
-            var9 = param0.a(var4Lifetime1, (byte) 119, param0.field_a);
+            var9 = param0.getTileScreenPosition(var4Lifetime1, (byte) 119, param0.field_a);
             if (0 < var4Lifetime1) {
               this.field_b[34 + var4Lifetime1 % 3].draw(var9.field_c, var9.field_a);
             }
@@ -94,16 +94,16 @@ final class CurryArenaTheme extends ArenaTheme {
             }
             var4Lifetime1++;
           }
-          var10 = param0.a(0, (byte) 107, 0);
+          var10 = param0.getTileScreenPosition(0, (byte) 107, 0);
           this.field_a[0].draw(-128 + var10.field_c, -128 + var10.field_a);
-          var3Lifetime2 = param0.a(0, (byte) 77, param0.field_a);
+          var3Lifetime2 = param0.getTileScreenPosition(0, (byte) 77, param0.field_a);
           if (param1 != -13319) {
             CurryArenaTheme.releaseStatics(-107);
           }
           this.field_a[3].draw(var3Lifetime2.field_c - 64, 32 + var3Lifetime2.field_a - 128);
-          var11 = param0.a(param0.field_z, (byte) 118, param0.field_a);
+          var11 = param0.getTileScreenPosition(param0.field_z, (byte) 118, param0.field_a);
           this.field_a[2].draw(-128 + var11.field_c, var11.field_a - 64);
-          var12 = param0.a(param0.field_z, (byte) 43, 0);
+          var12 = param0.getTileScreenPosition(param0.field_z, (byte) 43, 0);
           this.field_a[1].draw(-128 + (var12.field_c - 64), 32 + (var12.field_a - 128));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

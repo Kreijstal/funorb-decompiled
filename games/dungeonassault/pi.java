@@ -181,16 +181,16 @@ final class pi {
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (sp.field_e == ol.field_i) {
+        if (sp.field_e == WhirlpoolHasher.field_i) {
           throw new IllegalStateException();
         }
         if (param0 != 80) {
           field_g = (String) null;
         }
-        if (ol.field_i != SecondaryNodeDeque.field_b) {
+        if (WhirlpoolHasher.field_i != SecondaryNodeDeque.field_b) {
           return null;
         }
-        ol.field_i = sp.field_e;
+        WhirlpoolHasher.field_i = sp.field_e;
         return MouseInput.field_b;
     }
 

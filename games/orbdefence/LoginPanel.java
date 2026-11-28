@@ -280,7 +280,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = vc.field_i;
+              stackIn_18_3 = WhirlpoolHasher.field_i;
             }
             this.field_A = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_J) {

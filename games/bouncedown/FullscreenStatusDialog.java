@@ -45,7 +45,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_i = 50;
           var4.field_j = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(GzipDecompressor.field_d, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, true);
-          this.field_Q = this.createCloseButton(-20017, (WidgetEventListener) (this), uk.field_b);
+          this.field_Q = this.createCloseButton(-20017, (WidgetEventListener) (this), IntrusiveNodeHashTable.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

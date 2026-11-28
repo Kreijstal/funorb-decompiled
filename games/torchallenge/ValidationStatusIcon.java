@@ -144,7 +144,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var2 = mh.a(122, SingleChildWidgetContainer.field_C, "font", "");
           ProxySocketConnector.field_p = id.a(var10, var2, 256);
           var3 = vh.a(var2, 2, 33, var10, 16301089, 8015912);
-          tf.field_x = (BitmapFont) ((Object) var3);
+          ArchiveIndex.field_x = (BitmapFont) ((Object) var3);
           if (param0 < 101) {
             ValidationStatusIcon.clearDeclaredStaticReferences((byte) 15);
           }
@@ -270,7 +270,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (SpriteLoader.field_c == var8) {
             var14 = ub.field_f[2];
             var14.drawAdditiveWithIntensity(var5 - (var14.storedWidth >> 1), var6 - (var14.storedHeight >> 1), 256);
-          } else if (var8 == tf.field_w) {
+          } else if (var8 == ArchiveIndex.field_w) {
             var13 = ub.field_f[1];
             var13.drawAdditiveWithIntensity(-(var13.storedWidth >> 1) + var5, var6 - (var13.storedHeight >> 1), 256);
           }

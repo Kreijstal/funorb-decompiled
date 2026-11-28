@@ -335,7 +335,7 @@ final class bf extends IntrusiveNode {
                   this.field_r = 256;
                   if (!MouseInput.a(119)) {
                     pg.a(true, (byte) -98);
-                    sa.a(nf.field_l + 3 * na.field_a, 23820);
+                    sa.a(WhirlpoolHasher.field_l + 3 * na.field_a, 23820);
                     fc.field_e = fc.field_e - (BitPacketBuffer.field_k << 1);
                     BitPacketBuffer.field_k = 0;
                   } else {
@@ -1474,7 +1474,7 @@ final class bf extends IntrusiveNode {
               fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, gg.field_e, 0);
               d.field_b.backpatchByteLength(d.field_b.position - var9, 31700);
             }
-            nf.a(-1, (byte) 95);
+            WhirlpoolHasher.a(-1, (byte) 95);
             r.field_c = eb.field_a;
           }
           if (eb.field_a == r.field_c &&
@@ -1545,7 +1545,7 @@ final class bf extends IntrusiveNode {
               if (30000L >= kg.b((byte) -71)) {
                 UiWidget.field_r = va.field_o;
               } else {
-                UiWidget.field_r = ti.field_g;
+                UiWidget.field_r = ArchiveProvider.field_g;
               }
               eb.field_f = false;
               stackIn_61_0 = 249;
@@ -2376,10 +2376,10 @@ final class bf extends IntrusiveNode {
                 var5 += 2;
               }
               if (0 < SpriteState.field_p &&
-                !ti.field_d) {
+                !ArchiveProvider.field_d) {
                 SoftwareRasterizer.fillCircleAlpha(var4, this.field_u, SpriteState.field_p, 65535, -(SpriteState.field_p * 255 / eg.field_l) + 256);
               } else if (0 < ha.field_d &&
-                !ti.field_d) {
+                !ArchiveProvider.field_d) {
                 for (var9 = 0; 314 > var9; var9 += 16) {
                   var10 = var4 + (int)(Math.cos((double)(var9 + ha.field_d) / 50.1) * (double)ha.field_d);
                   var11 = (int)(Math.sin((double)(var9 + ha.field_d) / 50.1) * (double)ha.field_d) + this.field_u;
@@ -2398,15 +2398,15 @@ final class bf extends IntrusiveNode {
               switch (var9) {
                 case 5:
                   if (DraggableWidgetContainer.field_G % 2 == 0 ||
-                    ti.field_d) {
-                    dl.field_c[this.field_v].draw(-16 + var4, this.field_u - 16);
+                    ArchiveProvider.field_d) {
+                    IntHashTable.field_c[this.field_v].draw(-16 + var4, this.field_u - 16);
                   }
                   ValidationStatusIcon.field_C[var5].drawTintedGray(-4 + var4, 7 + this.field_u, 16711680);
                   break;
                 case 20:
                   if (DraggableWidgetContainer.field_G % 2 == 0 ||
-                    ti.field_d) {
-                    dl.field_c[this.field_v].draw(var4 - 16, -16 + this.field_u);
+                    ArchiveProvider.field_d) {
+                    IntHashTable.field_c[this.field_v].draw(var4 - 16, -16 + this.field_u);
                   }
                   ValidationStatusIcon.field_C[var5].drawTintedGray(var4 - var6, 3 + this.field_u, 16711680);
                   ValidationStatusIcon.field_C[var5].drawTintedGray(var4 - (-4 + var6), this.field_u + 3, 16711680);
@@ -2417,8 +2417,8 @@ final class bf extends IntrusiveNode {
                   ValidationStatusIcon.field_C[var5].drawTintedGray(-var6 + 2 + var4, this.field_u + 3, 16711680);
                   ValidationStatusIcon.field_C[var5].drawTintedGray(var6 + (var4 - 10), this.field_u + 3, 16711680);
                   if (0 == DraggableWidgetContainer.field_G % 2 ||
-                    ti.field_d) {
-                    dl.field_c[this.field_v].draw(-16 + var4, -16 + this.field_u);
+                    ArchiveProvider.field_d) {
+                    IntHashTable.field_c[this.field_v].draw(-16 + var4, -16 + this.field_u);
                   }
                   ValidationStatusIcon.field_C[var5].drawTintedGray(var4 - 4, 7 + this.field_u, 16711680);
                   break;
@@ -2426,10 +2426,10 @@ final class bf extends IntrusiveNode {
                   ValidationStatusIcon.field_C[var5].drawTintedGray(-var6 + (2 + var4), 3 + this.field_u, 16711680);
                   ValidationStatusIcon.field_C[var5].drawTintedGray(var6 + (-10 + var4), 3 + this.field_u, 16711680);
                   if (DraggableWidgetContainer.field_G % 2 != 0 &&
-                    !ti.field_d) {
+                    !ArchiveProvider.field_d) {
                     break;
                   }
-                  dl.field_c[this.field_v].draw(-16 + var4, this.field_u - 16);
+                  IntHashTable.field_c[this.field_v].draw(-16 + var4, this.field_u - 16);
                   break;
                 default:
                   break;
@@ -2521,7 +2521,7 @@ final class bf extends IntrusiveNode {
         }
         if (this.field_q == 15) {
           this.field_k = 50 * AccountRequestState.field_d + 500 << 2;
-          if (nf.field_l == 2) {
+          if (WhirlpoolHasher.field_l == 2) {
             this.field_k = AccountRequestState.field_d * 50 + 750 << 2;
           }
           if (rj.field_h == 3) {

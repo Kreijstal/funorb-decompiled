@@ -6,8 +6,8 @@ final class g {
     static String[] field_b;
 
     final static void a(int param0) {
-        if (null != ti.field_b) {
-          ti.field_b.snapAndPruneDialogs(param0 - 21975);
+        if (null != ArchiveProvider.field_b) {
+          ArchiveProvider.field_b.snapAndPruneDialogs(param0 - 21975);
           if (param0 != 21975) {
             g.a(99);
             if (null != GrowableIntArray.field_f) {

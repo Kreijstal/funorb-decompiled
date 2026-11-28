@@ -48,7 +48,7 @@ abstract class pb {
           em.field_g = param6;
           WallTile.field_x = param8;
           kn.field_q = param2;
-          ah.field_e = param7;
+          WhirlpoolHasher.field_e = param7;
           cb.field_m = param0;
           cc.field_a = param1;
           CrazyCrystals.field_D = param3;

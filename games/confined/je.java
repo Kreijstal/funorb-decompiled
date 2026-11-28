@@ -142,7 +142,7 @@ final class je extends DefaultTextWidgetRenderer {
         this.field_x = param1;
         this.field_u = em.field_d;
         this.field_y = param0;
-        this.field_a = fd.field_k;
+        this.field_a = WhirlpoolHasher.field_k;
     }
 
     static {

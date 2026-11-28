@@ -95,7 +95,7 @@ final class vp {
           SpriteGeometry.field_p[var1_int] = 0L;
         }
         for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-          v.field_a[var1_intLifetime1] = 0L;
+          IntHashTable.field_a[var1_intLifetime1] = 0L;
         }
         if (param0 <= 101) {
           return;

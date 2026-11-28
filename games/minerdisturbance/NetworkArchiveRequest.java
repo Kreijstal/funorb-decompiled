@@ -82,14 +82,14 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (100 > param3) {
-            vk.field_g = ij.createAccountErrorResult(param3, param0, true);
+            vk.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
             return;
           }
           if (param3 <= 105) {
             vk.field_g = StandardContentDialog.createAccountSuggestionsResult(124, param1);
             return;
           }
-          vk.field_g = ij.createAccountErrorResult(param3, param0, true);
+          vk.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

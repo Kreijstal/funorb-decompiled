@@ -88,7 +88,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         objectLocal11 = null;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         validationStatusLocal1 = this.callbackContract011State0003.getValidationStatus(20350);
-        if (validationStatusLocal1 == MixedSupport076.validationStatusState0004) {
+        if (validationStatusLocal1 == CachedArchiveSource.validationStatusState0004) {
           stringLocal6 = RichTextWidget.stringState0451;
           if (!stringLocal6.equals(this.stringState0078)) {
             this.stringState0078 = stringLocal6;
@@ -102,7 +102,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             uiComponentLocal5 = (UiComponent) null;
             this.takeFocus(true, (UiComponent) null);
             integerLocal3 = callbackContract012Local12.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local12.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-            if (MixedSupport076.validationStatusState0004 != validationStatusLocal1 &&
+            if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal1 &&
               DiagnosticSupport002.validationStatusState0002 != validationStatusLocal1) {
               if (validationStatusLocal1 == ReturnedShapeUpdate.validationStatusState0005) {
                 rgbSpriteLocal8 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
@@ -134,7 +134,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             return;
           }
           integerLocal46 = callbackContract012Local12.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local12.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-          if (MixedSupport076.validationStatusState0004 != validationStatusLocal1 &&
+          if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal1 &&
             DiagnosticSupport002.validationStatusState0002 != validationStatusLocal1) {
             if (validationStatusLocal1 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal18 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
@@ -190,7 +190,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             uiComponentLocal54 = (UiComponent) null;
             this.takeFocus(true, (UiComponent) null);
             integerLocal37 = callbackContract012Local33.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local33.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-            if (MixedSupport076.validationStatusState0004 != validationStatusLocal52 &&
+            if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal52 &&
               DiagnosticSupport002.validationStatusState0002 != validationStatusLocal52) {
               if (validationStatusLocal52 == ReturnedShapeUpdate.validationStatusState0005) {
                 rgbSpriteLocal21 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
@@ -222,7 +222,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
             return;
           }
           integerLocal49 = callbackContract012Local33.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local33.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-          if (MixedSupport076.validationStatusState0004 != validationStatusLocal52 &&
+          if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal52 &&
             DiagnosticSupport002.validationStatusState0002 != validationStatusLocal52) {
             if (validationStatusLocal52 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal24 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
@@ -269,7 +269,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         integerLocal36 = this.integerState0110 + integerArgument1;
         if (integerArgument2 < -103) {
           integerLocal38 = callbackContract012Local34.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local34.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-          if (MixedSupport076.validationStatusState0004 != validationStatusLocal53 &&
+          if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal53 &&
             DiagnosticSupport002.validationStatusState0002 != validationStatusLocal53) {
             if (validationStatusLocal53 == ReturnedShapeUpdate.validationStatusState0005) {
               rgbSpriteLocal30 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];
@@ -311,7 +311,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         uiComponentLocal55 = (UiComponent) null;
         this.takeFocus(true, (UiComponent) null);
         integerLocal39 = callbackContract012Local34.getTextOriginY(integerArgument4, 0, (UiComponent) (this)) + (callbackContract012Local34.getTextLayout((UiComponent) (this), (byte) 44).getLayoutHeight(-1) >> 1);
-        if (MixedSupport076.validationStatusState0004 != validationStatusLocal53 &&
+        if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal53 &&
           DiagnosticSupport002.validationStatusState0002 != validationStatusLocal53) {
           if (validationStatusLocal53 == ReturnedShapeUpdate.validationStatusState0005) {
             rgbSpriteLocal27 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];

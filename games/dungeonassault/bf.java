@@ -238,7 +238,7 @@ final class bf {
         int var11Lifetime1;
         var12 = DungeonAssault.field_K;
         try {
-          var13 = ra.field_c;
+          var13 = IntHashTable.field_c;
           var15 = var13;
           var2 = var15.readUnsignedByte(true);
           if (param0 != 19664) {
@@ -279,14 +279,14 @@ final class bf {
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = ol.field_k[var9];
+              var11 = WhirlpoolHasher.field_k[var9];
               var6[0][var10] = ah.field_c[var11];
               var19[0][var10 * 4] = i.field_t[var11];
               var19[0][1 + var10 * 4] = mf.field_d[var11];
-              var19[0][2 + var10 * 4] = wa.field_m[var11];
+              var19[0][2 + var10 * 4] = IntrusiveNodeHashTable.field_m[var11];
               var19[0][4 * var10 + 3] = CrossfadingMidiPcmStream.field_w[var11];
               if (eh.a(true, ah.field_c[var11]) &&
-                wa.field_m[var11] + mf.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
+                IntrusiveNodeHashTable.field_m[var11] + mf.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -297,14 +297,14 @@ final class bf {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = ol.field_k[var9Lifetime1 + var5];
+              var11Lifetime1 = WhirlpoolHasher.field_k[var9Lifetime1 + var5];
               var6[1][var14] = ah.field_c[var11Lifetime1];
               var19[1][var14 * 4] = i.field_t[var11Lifetime1];
               var19[1][4 * var14 + 1] = mf.field_d[var11Lifetime1];
-              var19[1][4 * var14 + 2] = wa.field_m[var11Lifetime1];
+              var19[1][4 * var14 + 2] = IntrusiveNodeHashTable.field_m[var11Lifetime1];
               var19[1][var14 * 4 + 3] = CrossfadingMidiPcmStream.field_w[var11Lifetime1];
               if (eh.a(true, ah.field_c[var11Lifetime1]) &&
-                CrossfadingMidiPcmStream.field_w[var11Lifetime1] + wa.field_m[var11Lifetime1] + mf.field_d[var11Lifetime1] == 0) {
+                CrossfadingMidiPcmStream.field_w[var11Lifetime1] + IntrusiveNodeHashTable.field_m[var11Lifetime1] + mf.field_d[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

@@ -46,7 +46,7 @@ final class lf {
         try {
           Object var6 = null;
           Object var7 = null;
-          uc var8 = null;
+          CachedArchiveSource var8 = null;
           PacketBuffer var9 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
@@ -74,7 +74,7 @@ final class lf {
             }
             var8 = ja.field_b.getOrCreateArchiveSource(param3, 72, param5, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param1) {
-              var8.a(param4 ^ 25408);
+              var8.prefetchAllGroups(param4 ^ 25408);
             }
             stackIn_15_0 = new ResourceArchive(var8, param0, param2);
             return stackIn_15_0;
@@ -95,7 +95,7 @@ final class lf {
           return;
         }
         try {
-          uc.a(param1, param2, param4.position, (byte) 0, 0, param0, param4.payload);
+          CachedArchiveSource.a(param1, param2, param4.position, (byte) 0, 0, param0, param4.payload);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "lf.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

@@ -8,11 +8,11 @@ final class ti {
     static String field_c;
     static DisplayNameSelectionPanel field_e;
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        dd var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -32,11 +32,11 @@ final class ti {
           } else {
             var4 = param1;
           }
-          var5 = new dd();
-          var5.a((byte) 98);
-          var5.a((long)(8 * param2), (byte) 124, var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset((byte) 98);
+          var5.updateBits((long)(8 * param2), (byte) 124, var4);
           var6 = new byte[64];
-          var5.a(param3 ^ 5319, var6, param3);
+          var5.finishDigest(param3 ^ 5319, var6, param3);
           stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -66,7 +66,7 @@ final class ti {
         try {
           if (param2 != 0) {
             var4 = (byte[]) null;
-            ti.a(-112, (byte[]) null, -39, 50);
+            ti.whirlpoolDigest(-112, (byte[]) null, -39, 50);
           }
           stackIn_3_0 = ValidationStatusWidget.a((String) null, param0, param1, 0, 0, param2 + 18, false);
           return stackIn_3_0;

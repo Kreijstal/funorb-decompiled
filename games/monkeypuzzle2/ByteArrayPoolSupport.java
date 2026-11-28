@@ -158,13 +158,13 @@ final class ByteArrayPoolSupport {
           50 > var6) {
           if (var6 < 20) {
             var7 = var6 * 256 / 20;
-            ca.field_f.drawAdditive(var3, var4, var7);
+            CachedArchiveSource.field_f.drawAdditive(var3, var4, var7);
           } else {
             if (var6 < 30) {
-              ca.field_f.drawAdditive(var3, var4, 256);
+              CachedArchiveSource.field_f.drawAdditive(var3, var4, 256);
             } else {
               var7 = (50 - var6) * 256 / 20;
-              ca.field_f.drawAdditive(var3, var4, var7);
+              CachedArchiveSource.field_f.drawAdditive(var3, var4, var7);
             }
           }
         }

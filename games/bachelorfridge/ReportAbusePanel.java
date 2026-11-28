@@ -23,7 +23,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(MouseWheelInput.field_b, (WidgetListener) null);
         this.field_C = new InteractiveWidget(SuperSpeedAllAnimation.field_x, (WidgetListener) null);
-        this.field_F = new InteractiveWidget(tja.field_b, (WidgetListener) null);
+        this.field_F = new InteractiveWidget(ArchiveProvider.field_b, (WidgetListener) null);
         ff var1 = new ff();
         this.field_E.renderer = (WidgetRenderer) ((Object) var1);
         this.field_C.renderer = (WidgetRenderer) ((Object) var1);

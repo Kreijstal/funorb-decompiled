@@ -67,7 +67,7 @@ final class rf implements Runnable {
           DebouncedFieldValidator.field_c = GzipInflater.field_a;
           eg.field_b = r.field_s;
           ij.field_e = vd.field_s;
-          d.field_s = oa.field_d;
+          ArchiveIndex.field_s = oa.field_d;
           if (param0 > -48) {
             rf.clearStaticReferences(-41);
           }
@@ -125,7 +125,7 @@ final class rf implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_a.getFile() + "\n\n"));
-              var3.write(dd.encodeCp1252Bytes(var5, (byte) -127));
+              var3.write(WhirlpoolHasher.encodeCp1252Bytes(var5, (byte) -127));
               this.field_h = new DataInputStream(var4.getInputStream());
             }
             this.field_c.position = 0;

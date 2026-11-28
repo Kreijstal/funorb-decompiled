@@ -96,7 +96,7 @@ final class tl extends eh {
             }
             return MouseWheelInput.field_c[this.field_r];
           }
-          var2 = (Model) (on.field_e.a((long)this.field_k, (byte) 94));
+          var2 = (Model) (on.field_e.findByKey((long)this.field_k, (byte) 94));
           if (var2 == null) {
             var8 = new Model(MouseWheelInput.field_c[this.field_r], true, false, true, true);
             var10 = var8;
@@ -119,11 +119,11 @@ final class tl extends eh {
                 var8.field_l.field_m[var4] = (short)var3;
               }
             }
-            on.field_e.a(false, (long)this.field_k, var10);
+            on.field_e.put(false, (long)this.field_k, var10);
           }
           return var2;
         }
-        var2Lifetime1 = (Model) (og.field_k.a((long)this.field_k, (byte) 117));
+        var2Lifetime1 = (Model) (og.field_k.findByKey((long)this.field_k, (byte) 117));
         if (var2Lifetime1 == null) {
           var7 = new Model(MouseWheelInput.field_c[this.field_r], true, false, true, true);
           var9 = var7;
@@ -165,7 +165,7 @@ final class tl extends eh {
               var9.field_l.field_m[var5] = (short)UiWidget.a(ie.bitwiseAnd((int) var7.field_l.field_m[var5], var4Lifetime1), var3Lifetime1);
             }
           }
-          og.field_k.a(false, (long)this.field_k, var9);
+          og.field_k.put(false, (long)this.field_k, var9);
         }
         return var2Lifetime1;
     }

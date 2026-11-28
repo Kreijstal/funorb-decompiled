@@ -86,7 +86,7 @@ class ai extends em {
             return stackIn_5_0;
           }
           if (lk.field_d == si.field_g) {
-            vh.field_a.position = 0;
+            CursorNodeHashTable.field_a.position = 0;
             ca.field_o = null;
             if (param1 == null) {
               ByteStorage.field_c.position = 0;
@@ -106,11 +106,11 @@ class ai extends em {
                 stackIn_20_1 = var8;
               }
               ((PacketBuffer) (Object) stackIn_19_0).writePrefixedString(stackIn_20_1, (byte) 28);
-              vh.field_a.writeByte(110, 16);
-              vh.field_a.position = vh.field_a.position + 1;
-              var9 = vh.field_a.position;
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, vh.field_a, 0, an.field_r);
-              vh.field_a.backpatchByteLength(25859, vh.field_a.position - var9);
+              CursorNodeHashTable.field_a.writeByte(110, 16);
+              CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 1;
+              var9 = CursorNodeHashTable.field_a.position;
+              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, an.field_r);
+              CursorNodeHashTable.field_a.backpatchByteLength(25859, CursorNodeHashTable.field_a.position - var9);
             } else {
               var9 = 0;
               if (param3) {
@@ -126,16 +126,16 @@ class ai extends em {
               ByteStorage.field_c.writeShort(param0, 8);
               ByteStorage.field_c.writeByte(114, param4);
               ByteStorage.field_c.writeByte(117, var9);
-              vh.field_a.writeByte(101, 18);
-              vh.field_a.position = vh.field_a.position + 2;
-              var10 = vh.field_a.position;
+              CursorNodeHashTable.field_a.writeByte(101, 18);
+              CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
+              var10 = CursorNodeHashTable.field_a.position;
               var11_ref_StringLifetime4 = pa.a(ii.b(false), 59);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
-              vh.field_a.writeString(var11_ref_StringLifetime4, 123);
-              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, vh.field_a, 0, an.field_r);
-              vh.field_a.backpatchShortLength(-var10 + vh.field_a.position, -109);
+              CursorNodeHashTable.field_a.writeString(var11_ref_StringLifetime4, 123);
+              ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, 0, an.field_r);
+              CursorNodeHashTable.field_a.backpatchShortLength(-var10 + CursorNodeHashTable.field_a.position, -109);
             }
             tb.a(-1, 123);
             lk.field_d = dg.field_p;

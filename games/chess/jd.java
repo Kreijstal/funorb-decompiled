@@ -55,8 +55,8 @@ final class jd {
           int var3 = 0;
           var3 = Chess.field_G;
           try {
-            if (qh.field_c != null) {
-              qh.field_c.close((byte) -103);
+            if (IntHashTable.field_c != null) {
+              IntHashTable.field_c.close((byte) -103);
             }
             if (null != RegistrationAgreementPane.field_O) {
               RegistrationAgreementPane.field_O.shutdown(3);

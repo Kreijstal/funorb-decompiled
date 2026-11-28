@@ -20,7 +20,7 @@ final class WhirlpoolDigest {
     private long[] field_k;
     private long[] field_j;
 
-    final void a(byte[] param0, long param1, int param2) {
+    final void updateBits(byte[] param0, long param1, int param2) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -61,7 +61,7 @@ final class WhirlpoolDigest {
               this.field_i = this.field_i + 1;
               this.field_l = this.field_l + (8 - var7);
               if (this.field_l == 512) {
-                this.b(-2);
+                this.processBlock(-2);
                 this.field_l = 0;
                 this.field_i = 0;
               }
@@ -84,7 +84,7 @@ final class WhirlpoolDigest {
             param1 = param1 - (long)(8 - var7);
             this.field_l = this.field_l + (-var7 + 8);
             if (this.field_l == 512) {
-              this.b(-2);
+              this.processBlock(-2);
               this.field_l = 0;
               this.field_i = 0;
             }
@@ -141,7 +141,7 @@ final class WhirlpoolDigest {
         return true;
     }
 
-    final void a(byte[] param0, int param1, int param2) {
+    final void finishDigest(byte[] param0, int param1, int param2) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         RuntimeException stackIn_16_0 = null;
@@ -166,7 +166,7 @@ final class WhirlpoolDigest {
               this.field_i = this.field_i + 1;
               this.field_g[fieldTemp$0] = (byte) 0;
             }
-            this.b(-2);
+            this.processBlock(-2);
             this.field_i = 0;
           }
           while (this.field_i < 32) {
@@ -175,7 +175,7 @@ final class WhirlpoolDigest {
             this.field_g[fieldTemp$1] = (byte) 0;
           }
           ArrayBlockSupport.copyByteRange(this.field_n, 0, this.field_g, 32, 32);
-          this.b(-2);
+          this.processBlock(-2);
           var4_int = 0;
           var5 = param1;
           while (8 > var4_int) {
@@ -206,7 +206,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final void a(int param0) {
+    final void reset(int param0) {
         int var2 = 0;
         int var3 = TrackController.field_F ? 1 : 0;
         int var2Lifetime1;
@@ -235,7 +235,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    private final void b(int param0) {
+    private final void processBlock(int param0) {
         long dupTemp$0 = 0L;
         long arrayValue$1 = 0L;
         int var2;

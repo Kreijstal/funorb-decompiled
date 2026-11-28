@@ -225,11 +225,11 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException var2 = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          var5 = (m) (gi.field_l.beginBackward((byte) -117));
+          var5 = (m) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
           var3 = 65 / ((param1 + 27) / 57);
           while (var5 != null) {
             oe.a(var5, param0, (byte) -95);
-            var5 = (m) (gi.field_l.nextBackward((byte) 63));
+            var5 = (m) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

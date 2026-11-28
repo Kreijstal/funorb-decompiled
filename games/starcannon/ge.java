@@ -100,7 +100,7 @@ final class ge {
 
     final static mj[] b(byte param0) {
         if (param0 == 35) {
-          return new mj[]{p.field_a, SecondaryNodeDeque.field_b, ih.field_c};
+          return new mj[]{p.field_a, SecondaryNodeDeque.field_b, IntrusiveNodeHashTable.field_c};
         }
         return (mj[]) null;
     }

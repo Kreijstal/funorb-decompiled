@@ -62,7 +62,7 @@ final class kf {
           if (ArchiveRequest.field_y <= 0) {
             if (!(0 >= NumericDateInputWidget.field_P) ||
               !(0 >= mp.field_b)) {
-              if (null == jl.field_g) {
+              if (null == IntrusiveNodeHashTable.field_g) {
                 stackIn_122_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_123_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_122_0).b(stackIn_123_1, 0);
@@ -70,7 +70,7 @@ final class kf {
                 stackIn_127_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_126_0).b(stackIn_127_1, 0);
               } else {
-                jl.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
+                IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
                 stackIn_131_0 = AccountNameAvailabilityValidator.field_o;
                 stackIn_132_1 = (param1) && (!BufferedRandomAccessFile.field_g);
                 ((UiPanel) (Object) stackIn_131_0).b(stackIn_132_1, 0);
@@ -80,8 +80,8 @@ final class kf {
               }
             }
           } else {
-            if (jl.field_g != null) {
-              jl.field_g.drawOpaque(ca.field_h.field_wb, 0);
+            if (IntrusiveNodeHashTable.field_g != null) {
+              IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
             }
             stackIn_85_0 = ca.field_h;
             stackIn_86_1 = (param1) && (!ce.field_c);
@@ -94,7 +94,7 @@ final class kf {
               ln.d(-28558);
               return;
             }
-            if (null == jl.field_g) {
+            if (null == IntrusiveNodeHashTable.field_g) {
               stackIn_97_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_98_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_97_0).b(stackIn_98_1, 0);
@@ -102,7 +102,7 @@ final class kf {
               stackIn_102_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_101_0).b(stackIn_102_1, 0);
             } else {
-              jl.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
+              IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               stackIn_106_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_107_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_106_0).b(stackIn_107_1, 0);
@@ -117,7 +117,7 @@ final class kf {
         var3 = (java.applet.Applet) null;
         kf.a((byte) -91, (java.applet.Applet) null);
         if (ArchiveRequest.field_y > 0) {
-          if (jl.field_g == null) {
+          if (IntrusiveNodeHashTable.field_g == null) {
             stackIn_6_0 = ca.field_h;
             stackIn_7_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_6_0).b(stackIn_7_1, 0);
@@ -126,8 +126,8 @@ final class kf {
             ((UiPanel) (Object) stackIn_10_0).b(stackIn_11_1, 0);
             if (!(0 >= NumericDateInputWidget.field_P) ||
               !(0 >= mp.field_b)) {
-              if (null != jl.field_g) {
-                jl.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
+              if (null != IntrusiveNodeHashTable.field_g) {
+                IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               }
               stackIn_19_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_20_1 = (param1) && (!BufferedRandomAccessFile.field_g);
@@ -139,7 +139,7 @@ final class kf {
             ln.d(-28558);
             return;
           }
-          jl.field_g.drawOpaque(ca.field_h.field_wb, 0);
+          IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
           stackIn_29_0 = ca.field_h;
           stackIn_30_1 = (param1) && (!ce.field_c);
           ((UiPanel) (Object) stackIn_29_0).b(stackIn_30_1, 0);
@@ -148,7 +148,7 @@ final class kf {
           ((UiPanel) (Object) stackIn_33_0).b(stackIn_34_1, 0);
         }
         if (0 < NumericDateInputWidget.field_P) {
-          if (null == jl.field_g) {
+          if (null == IntrusiveNodeHashTable.field_g) {
             stackIn_40_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_41_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_40_0).b(stackIn_41_1, 0);
@@ -156,7 +156,7 @@ final class kf {
             stackIn_45_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_44_0).b(stackIn_45_1, 0);
           } else {
-            jl.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
+            IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
             stackIn_49_0 = AccountNameAvailabilityValidator.field_o;
             stackIn_50_1 = (param1) && (!BufferedRandomAccessFile.field_g);
             ((UiPanel) (Object) stackIn_49_0).b(stackIn_50_1, 0);
@@ -166,7 +166,7 @@ final class kf {
           }
         } else {
           if (0 < mp.field_b) {
-            if (null == jl.field_g) {
+            if (null == IntrusiveNodeHashTable.field_g) {
               stackIn_62_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_63_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_62_0).b(stackIn_63_1, 0);
@@ -174,7 +174,7 @@ final class kf {
               stackIn_67_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_66_0).b(stackIn_67_1, 0);
             } else {
-              jl.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
+              IntrusiveNodeHashTable.field_g.drawOpaque(AccountNameAvailabilityValidator.field_o.field_wb, 0);
               stackIn_71_0 = AccountNameAvailabilityValidator.field_o;
               stackIn_72_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_71_0).b(stackIn_72_1, 0);

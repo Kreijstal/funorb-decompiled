@@ -1220,7 +1220,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("pleasetryagain", 24);
                 if (var2 != null) {
-                  jm.field_h = PcmResampler.a(126, var2);
+                  CursorNodeHashTable.field_h = PcmResampler.a(126, var2);
                 }
                 var2 = vj.a("pleasereenterpass", 24);
                 if (var2 != null) {

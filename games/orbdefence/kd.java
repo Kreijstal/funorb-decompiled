@@ -28,18 +28,18 @@ final class kd {
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
-        RgbSprite dupTemp$0 = af.a(param0, (byte) -50, param4);
+        RgbSprite dupTemp$0 = IntHashTable.a(param0, (byte) -50, param4);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        RgbSprite dupTemp$1 = af.a(param0, (byte) -95, param3);
+        RgbSprite dupTemp$1 = IntHashTable.a(param0, (byte) -95, param3);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param1 != 0) {
-          var6[4] = af.a(64, (byte) -54, param1);
+          var6[4] = IntHashTable.a(64, (byte) -54, param1);
         }
         if (param2 < 20) {
           kd.clearStaticReferences((byte) 65);

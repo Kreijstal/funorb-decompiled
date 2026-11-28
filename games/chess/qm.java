@@ -455,7 +455,7 @@ final class qm {
         }
         if (hm.field_g) {
           dn.a(true);
-          df.a((byte) 102);
+          WhirlpoolHasher.a((byte) 102);
           if (6 == IntrusiveDeque.field_f &&
             vk.field_b == 0) {
             IntrusiveDeque.field_f = 0;

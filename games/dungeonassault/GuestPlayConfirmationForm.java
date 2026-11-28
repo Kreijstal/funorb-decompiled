@@ -274,7 +274,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_N = "The <%0> lets loose his first attack with ferocious rage!";
         field_M = 0;
         field_X = 0;
-        field_P = wa.b(-1);
+        field_P = IntrusiveNodeHashTable.b(-1);
         int[] var1 = field_P;
         var1[0] = mp.bitwiseOr(var1[0], 131072);
         int[] var2 = field_P;

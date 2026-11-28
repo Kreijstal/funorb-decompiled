@@ -42,8 +42,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_e.seek((long)(6 * param2), 0);
-                  this.field_e.readFully(0, 6, (byte) 72, wi.field_c);
-                  var7_int = (65280 & wi.field_c[4] << 8) + (((wi.field_c[3] & 255) << 16) + (255 & wi.field_c[5]));
+                  this.field_e.readFully(0, 6, (byte) 72, IntHashTable.field_c);
+                  var7_int = (65280 & IntHashTable.field_c[4] << 8) + (((IntHashTable.field_c[3] & 255) << 16) + (255 & IntHashTable.field_c[5]));
                   if (var7_int <= 0 ||
                     !((long)var7_int <= (this.field_c.length(param1 ^ -20) / 520L))) {
                     return false;
@@ -54,14 +54,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                wi.field_c[2] = (byte)param0;
-                wi.field_c[4] = (byte)(var7_int >> 8);
-                wi.field_c[1] = (byte)(param0 >> 8);
-                wi.field_c[0] = (byte)(param0 >> 16);
-                wi.field_c[3] = (byte)(var7_int >> 16);
-                wi.field_c[5] = (byte)var7_int;
+                IntHashTable.field_c[2] = (byte)param0;
+                IntHashTable.field_c[4] = (byte)(var7_int >> 8);
+                IntHashTable.field_c[1] = (byte)(param0 >> 8);
+                IntHashTable.field_c[0] = (byte)(param0 >> 16);
+                IntHashTable.field_c[3] = (byte)(var7_int >> 16);
+                IntHashTable.field_c[5] = (byte)var7_int;
                 this.field_e.seek((long)(param2 * 6), 0);
-                this.field_e.write(-4573, 0, wi.field_c, 6);
+                this.field_e.write(-4573, 0, IntHashTable.field_c, 6);
                 var8 = 0;
                 if (param1 != -6) {
                   return false;
@@ -75,7 +75,7 @@ final class SectorCacheStore {
                       this.field_c.seek((long)(520 * var7_int), 0);
                       if (param2 <= 65535) {
                         try {
-                          this.field_c.readFully(0, 8, (byte) 29, wi.field_c);
+                          this.field_c.readFully(0, 8, (byte) 29, IntHashTable.field_c);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -85,13 +85,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (wi.field_c[2] << 8 & 65280) + (255 & wi.field_c[3]);
-                        var13 = 255 & wi.field_c[7];
-                        var11 = (wi.field_c[1] & 255) + ((255 & wi.field_c[0]) << 8);
-                        var10 = (16711680 & wi.field_c[4] << 16) + (wi.field_c[5] << 8 & 65280) + (255 & wi.field_c[6]);
+                        var12 = (IntHashTable.field_c[2] << 8 & 65280) + (255 & IntHashTable.field_c[3]);
+                        var13 = 255 & IntHashTable.field_c[7];
+                        var11 = (IntHashTable.field_c[1] & 255) + ((255 & IntHashTable.field_c[0]) << 8);
+                        var10 = (16711680 & IntHashTable.field_c[4] << 16) + (IntHashTable.field_c[5] << 8 & 65280) + (255 & IntHashTable.field_c[6]);
                       } else {
                         try {
-                          this.field_c.readFully(0, 10, (byte) 68, wi.field_c);
+                          this.field_c.readFully(0, 10, (byte) 68, IntHashTable.field_c);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -101,10 +101,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var10 = (65280 & wi.field_c[7] << 8) + ((255 & wi.field_c[6]) << 16) + (255 & wi.field_c[8]);
-                        var11 = (255 & wi.field_c[3]) + ((wi.field_c[2] & 255) << 8) + (wi.field_c[0] << 24 & -16777216) + (16711680 & wi.field_c[1] << 16);
-                        var12 = (wi.field_c[5] & 255) + (65280 & wi.field_c[4] << 8);
-                        var13 = wi.field_c[9] & 255;
+                        var10 = (65280 & IntHashTable.field_c[7] << 8) + ((255 & IntHashTable.field_c[6]) << 16) + (255 & IntHashTable.field_c[8]);
+                        var11 = (255 & IntHashTable.field_c[3]) + ((IntHashTable.field_c[2] & 255) << 8) + (IntHashTable.field_c[0] << 24 & -16777216) + (16711680 & IntHashTable.field_c[1] << 16);
+                        var12 = (IntHashTable.field_c[5] & 255) + (65280 & IntHashTable.field_c[4] << 8);
+                        var13 = IntHashTable.field_c[9] & 255;
                       }
                       if ((param2 == var11 &&
                         var9 == var12 &&
@@ -131,18 +131,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param2 > 65535) {
-                      wi.field_c[5] = (byte)var9;
-                      wi.field_c[6] = (byte)(var10 >> 16);
-                      wi.field_c[7] = (byte)(var10 >> 8);
-                      wi.field_c[4] = (byte)(var9 >> 8);
-                      wi.field_c[8] = (byte)var10;
-                      wi.field_c[9] = (byte)this.field_b;
-                      wi.field_c[2] = (byte)(param2 >> 8);
-                      wi.field_c[3] = (byte)param2;
-                      wi.field_c[0] = (byte)(param2 >> 24);
-                      wi.field_c[1] = (byte)(param2 >> 16);
+                      IntHashTable.field_c[5] = (byte)var9;
+                      IntHashTable.field_c[6] = (byte)(var10 >> 16);
+                      IntHashTable.field_c[7] = (byte)(var10 >> 8);
+                      IntHashTable.field_c[4] = (byte)(var9 >> 8);
+                      IntHashTable.field_c[8] = (byte)var10;
+                      IntHashTable.field_c[9] = (byte)this.field_b;
+                      IntHashTable.field_c[2] = (byte)(param2 >> 8);
+                      IntHashTable.field_c[3] = (byte)param2;
+                      IntHashTable.field_c[0] = (byte)(param2 >> 24);
+                      IntHashTable.field_c[1] = (byte)(param2 >> 16);
                       this.field_c.seek((long)(var7_int * 520), 0);
-                      this.field_c.write(-4573, 0, wi.field_c, 10);
+                      this.field_c.write(-4573, 0, IntHashTable.field_c, 10);
                       var11 = -var8 + param0;
                       if (var11 > 510) {
                         var11 = 510;
@@ -150,16 +150,16 @@ final class SectorCacheStore {
                       this.field_c.write(-4573, var8, param3, var11);
                       var8 = var8 + var11;
                     } else {
-                      wi.field_c[3] = (byte)var9;
-                      wi.field_c[1] = (byte)param2;
-                      wi.field_c[5] = (byte)(var10 >> 8);
-                      wi.field_c[2] = (byte)(var9 >> 8);
-                      wi.field_c[7] = (byte)this.field_b;
-                      wi.field_c[6] = (byte)var10;
-                      wi.field_c[4] = (byte)(var10 >> 16);
-                      wi.field_c[0] = (byte)(param2 >> 8);
+                      IntHashTable.field_c[3] = (byte)var9;
+                      IntHashTable.field_c[1] = (byte)param2;
+                      IntHashTable.field_c[5] = (byte)(var10 >> 8);
+                      IntHashTable.field_c[2] = (byte)(var9 >> 8);
+                      IntHashTable.field_c[7] = (byte)this.field_b;
+                      IntHashTable.field_c[6] = (byte)var10;
+                      IntHashTable.field_c[4] = (byte)(var10 >> 16);
+                      IntHashTable.field_c[0] = (byte)(param2 >> 8);
                       this.field_c.seek((long)(var7_int * 520), 0);
-                      this.field_c.write(param1 ^ 4569, 0, wi.field_c, 8);
+                      this.field_c.write(param1 ^ 4569, 0, IntHashTable.field_c, 8);
                       var11 = -var8 + param0;
                       if (var11 > 512) {
                         var11 = 512;
@@ -234,9 +234,9 @@ final class SectorCacheStore {
                 return null;
               }
               this.field_e.seek((long)(6 * param0), 0);
-              this.field_e.readFully(0, 6, (byte) 46, wi.field_c);
-              var4_int = (wi.field_c[2] & 255) + ((wi.field_c[0] & 255) << 16) + ((wi.field_c[1] & 255) << 8);
-              var5 = (wi.field_c[5] & 255) + ((255 & wi.field_c[4]) << 8) + ((255 & wi.field_c[3]) << 16);
+              this.field_e.readFully(0, 6, (byte) 46, IntHashTable.field_c);
+              var4_int = (IntHashTable.field_c[2] & 255) + ((IntHashTable.field_c[0] & 255) << 16) + ((IntHashTable.field_c[1] & 255) << 8);
+              var5 = (IntHashTable.field_c[5] & 255) + ((255 & IntHashTable.field_c[4]) << 8) + ((255 & IntHashTable.field_c[3]) << 16);
               var6 = -54 % ((-63 - param1) / 40);
               if (var4_int < 0) {
                 return null;
@@ -265,21 +265,21 @@ final class SectorCacheStore {
                   if (var10 > 510) {
                     var10 = 510;
                   }
-                  this.field_c.readFully(0, var10 + var15, (byte) 69, wi.field_c);
-                  var12 = ((255 & wi.field_c[4]) << 8) + (255 & wi.field_c[5]);
-                  var14 = 255 & wi.field_c[9];
-                  var11 = ((wi.field_c[2] & 255) << 8) + (((255 & wi.field_c[1]) << 16) + ((wi.field_c[0] & 255) << 24)) + (255 & wi.field_c[3]);
-                  var13 = (wi.field_c[8] & 255) + (65280 & wi.field_c[7] << 8) + (16711680 & wi.field_c[6] << 16);
+                  this.field_c.readFully(0, var10 + var15, (byte) 69, IntHashTable.field_c);
+                  var12 = ((255 & IntHashTable.field_c[4]) << 8) + (255 & IntHashTable.field_c[5]);
+                  var14 = 255 & IntHashTable.field_c[9];
+                  var11 = ((IntHashTable.field_c[2] & 255) << 8) + (((255 & IntHashTable.field_c[1]) << 16) + ((IntHashTable.field_c[0] & 255) << 24)) + (255 & IntHashTable.field_c[3]);
+                  var13 = (IntHashTable.field_c[8] & 255) + (65280 & IntHashTable.field_c[7] << 8) + (16711680 & IntHashTable.field_c[6] << 16);
                 } else {
                   if (512 < var10) {
                     var10 = 512;
                   }
                   var15 = 8;
-                  this.field_c.readFully(0, var15 + var10, (byte) 98, wi.field_c);
-                  var12 = (255 & wi.field_c[3]) + (65280 & wi.field_c[2] << 8);
-                  var13 = (255 & wi.field_c[6]) + (((wi.field_c[4] & 255) << 16) + (wi.field_c[5] << 8 & 65280));
-                  var14 = wi.field_c[7] & 255;
-                  var11 = (wi.field_c[1] & 255) + ((255 & wi.field_c[0]) << 8);
+                  this.field_c.readFully(0, var15 + var10, (byte) 98, IntHashTable.field_c);
+                  var12 = (255 & IntHashTable.field_c[3]) + (65280 & IntHashTable.field_c[2] << 8);
+                  var13 = (255 & IntHashTable.field_c[6]) + (((IntHashTable.field_c[4] & 255) << 16) + (IntHashTable.field_c[5] << 8 & 65280));
+                  var14 = IntHashTable.field_c[7] & 255;
+                  var11 = (IntHashTable.field_c[1] & 255) + ((255 & IntHashTable.field_c[0]) << 8);
                 }
                 if (var11 != param0) {
                   return null;
@@ -304,7 +304,7 @@ final class SectorCacheStore {
                 for (var17 = var15; var16 > var17; var17++) {
                   incrementValue$2 = var8;
                   var8++;
-                  var7[incrementValue$2] = wi.field_c[var17];
+                  var7[incrementValue$2] = IntHashTable.field_c[var17];
                 }
               }
               stackIn_49_0 = var7;
@@ -519,7 +519,7 @@ final class SectorCacheStore {
           }
           if (1 != var2) {
             if (var2 != 2) {
-              td.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
+              WhirlpoolHasher.a("A1: " + ck.a(-13299), (Throwable) null, (byte) -74);
               ob.b(-87);
             } else {
               var16_ref = (ql) (ji.field_q.first((byte) 125));

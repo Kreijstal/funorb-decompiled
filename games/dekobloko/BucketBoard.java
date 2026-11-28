@@ -1327,7 +1327,7 @@ final class BucketBoard {
                   RenderingSupport004.integerState0257 = RenderingSupport004.integerState0257 - 1;
                   this.nodeDequeState0018.addFirst(new MixedSupport112(true, this.boardWidth * 128, -384 + integerLocal1 * 256, integerLocal17, LoginCredentials.integerArrayState0115, -2 + integerLocal16, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(85, MixedSupport094.stringState0395, new String[]{Integer.toString(integerLocal16)}), " = <b>", Integer.toString(integerLocal17)}), 2777);
                 }
-                integerLocal18 = MixedSupport076.computeInteger0952(32085, this.integerState0491);
+                integerLocal18 = CachedArchiveSource.computeInteger0952(32085, this.integerState0491);
                 if (0 < integerLocal18) {
                   integerLocal2 = RenderingSupport004.integerState0257;
                   RenderingSupport004.integerState0257 = RenderingSupport004.integerState0257 - 1;

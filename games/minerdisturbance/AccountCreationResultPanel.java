@@ -137,7 +137,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(ij.createAccountErrorResult(248, gn.field_c, true), 11, true);
+        this.showAccountCreationResult(CachedArchiveSource.createAccountErrorResult(248, gn.field_c, true), 11, true);
         if (param0 != 23101) {
           this.field_yb = true;
         }

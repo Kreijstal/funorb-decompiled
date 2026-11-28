@@ -39,7 +39,7 @@ final class Bzip2State {
 
     final static void a(byte param0) {
         RichTextWidget.field_J = null;
-        kh.field_i = null;
+        ArchiveIndex.field_i = null;
         gf.field_o = null;
         vi.field_b = null;
         MouseInput.field_a = null;

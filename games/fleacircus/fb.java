@@ -30,7 +30,7 @@ final class fb {
           }
           if (-1 != cl.field_b) {
             var1_int = cl.field_b;
-            cg.a((byte) -105, -1);
+            CachedArchiveSource.a((byte) -105, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

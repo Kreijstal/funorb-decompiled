@@ -195,7 +195,7 @@ final class MixedSupport036 {
               MixedSupport119.networkSupport003State0003.close((byte) 117);
             }
             if (NetworkArchiveRequestManager.cacheWorkQueueState0003 != null) {
-              NetworkArchiveRequestManager.cacheWorkQueueState0003.performAction0738((byte) -98);
+              NetworkArchiveRequestManager.cacheWorkQueueState0003.shutdown((byte) -98);
             }
             if (null != ByteStorage.bufferedFileState0004) {
               try {

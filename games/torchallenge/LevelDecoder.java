@@ -39,8 +39,8 @@ final class LevelDecoder {
           ol.field_h > 0) {
           fieldTemp$3 = ol.field_h - 1;
           ol.field_h = ol.field_h - 1;
-          var2_ref_byte__ = di.field_E[fieldTemp$3];
-          di.field_E[ol.field_h] = null;
+          var2_ref_byte__ = CachedArchiveSource.field_E[fieldTemp$3];
+          CachedArchiveSource.field_E[ol.field_h] = null;
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&

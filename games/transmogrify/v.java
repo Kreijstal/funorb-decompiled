@@ -78,7 +78,7 @@ final class v {
         }
     }
 
-    final static int a(byte[] param0, int param1, byte param2) {
+    final static int computeCrc32Prefix(byte[] param0, int param1, byte param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

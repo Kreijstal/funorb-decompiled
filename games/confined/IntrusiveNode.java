@@ -57,7 +57,7 @@ class IntrusiveNode {
           fa.field_Q = (BitmapFont) ((Object) ej.a("arezzo12", param3, param2, "commonui", 0));
           gm.field_cb = (BitmapFont) ((Object) ej.a("arezzo14", param3, param2, "commonui", 0));
           int var4_int = -4 % ((68 - param1) / 50);
-          fd.field_k = (BitmapFont) ((Object) ej.a("arezzo14bold", param3, param2, "commonui", 0));
+          WhirlpoolHasher.field_k = (BitmapFont) ((Object) ej.a("arezzo14bold", param3, param2, "commonui", 0));
           var5 = new RgbSprite(param0.getFileByName(110, "button.gif", ""), (java.awt.Component) ((Object) fb.field_b));
           TunnelEntity.a(param3, "commonui", "dropdown", (byte) 112);
           var6 = StageDirector.loadIndexedSpriteGroup("commonui", (byte) 90, "screen_options", param3);
@@ -130,7 +130,7 @@ class IntrusiveNode {
 
     final static void b(byte param0) {
         String var2 = (String) null;
-        tj.a(-1, "", (String) null);
+        CachedArchiveSource.a(-1, "", (String) null);
         int var1 = -49 / ((82 - param0) / 34);
     }
 

@@ -57,7 +57,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (param0 != 10) {
           this.replaceContent((byte) 67, (UiWidget) null);
           if (fl.field_c != this.field_O) {
-            this.field_O = ie.field_c;
+            this.field_O = IntHashTable.field_c;
             this.field_X = 0;
             this.installContent(this.field_T, 6);
             this.field_T = null;
@@ -67,7 +67,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         if (fl.field_c != this.field_O) {
-          this.field_O = ie.field_c;
+          this.field_O = IntHashTable.field_c;
           this.field_X = 0;
           this.installContent(this.field_T, 6);
           this.field_T = null;
@@ -148,7 +148,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           this.snapDialogAnimation(false);
           return super.advanceDialogAnimation(-23913);
         }
-        if (this.field_O != ie.field_c) {
+        if (this.field_O != IntHashTable.field_c) {
           if (param0 == -23913) {
             return super.advanceDialogAnimation(-23913);
           }
@@ -345,7 +345,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (null != this.field_O) {
-          if (ie.field_c != this.field_O) {
+          if (IntHashTable.field_c != this.field_O) {
             this.setCenteredSize(12 + this.field_V + this.field_T.field_p, (byte) -11, this.field_T.field_l + 12);
             this.installContent(this.field_T, 6);
           } else {

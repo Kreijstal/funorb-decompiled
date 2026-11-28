@@ -4,14 +4,14 @@
 final class ArchiveIndex {
     static boolean field_o;
     byte[][] field_l;
-    da[] field_n;
+    IntHashTable[] field_n;
     int field_c;
     int[] field_d;
     static int field_k;
     private byte[] field_a;
     int[] field_f;
     int[] field_q;
-    da field_s;
+    IntHashTable field_s;
     int field_b;
     int[][] field_p;
     int field_r;
@@ -280,7 +280,7 @@ final class ArchiveIndex {
         }
     }
 
-    private final void a(int param0, byte[] param1) {
+    private final void decode(int param0, byte[] param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -326,7 +326,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = MinerDisturbance.field_ab;
         try {
-          var17 = new PacketBuffer(in.a(param1, param0 - 2));
+          var17 = new PacketBuffer(in.decompressArchiveContainer(param1, param0 - 2));
           var4 = var17.readUnsignedByte((byte) -54);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -384,7 +384,7 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; var10Lifetime1Lifetime1 < this.field_g; var10Lifetime1Lifetime1++) {
                 this.field_m[this.field_t[var10Lifetime1Lifetime1]] = var17.readInt((byte) 119);
               }
-              this.field_s = new da(this.field_m);
+              this.field_s = new IntHashTable(this.field_m);
             }
             for (var10Lifetime2 = 0; this.field_g > var10Lifetime2; var10Lifetime2++) {
               this.field_h[this.field_t[var10Lifetime2]] = var17.readInt((byte) 49);
@@ -457,7 +457,7 @@ final class ArchiveIndex {
               }
             }
             if (var6 != 0) {
-              this.field_n = new da[var9 + 1];
+              this.field_n = new IntHashTable[var9 + 1];
               this.field_i = new int[var9 + 1][];
               for (var10Lifetime5 = 0; this.field_g > var10Lifetime5; var10Lifetime5++) {
                 var11Lifetime1 = this.field_t[var10Lifetime5];
@@ -475,7 +475,7 @@ final class ArchiveIndex {
                   }
                   this.field_i[var11Lifetime1][var14Lifetime1] = var17.readInt((byte) 100);
                 }
-                this.field_n[var11Lifetime1] = new da(this.field_i[var11Lifetime1]);
+                this.field_n[var11Lifetime1] = new IntHashTable(this.field_i[var11Lifetime1]);
               }
               return;
             }
@@ -553,7 +553,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_b = gn.a(param0.length, param0, true);
+          this.field_b = gn.computeCrc32Prefix(param0.length, param0, true);
           if (param1 != this.field_b) {
             throw new RuntimeException();
           }
@@ -561,14 +561,14 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_a = wb.a(param0.length, 0, param0, 18738);
+            this.field_a = wb.whirlpoolDigest(param0.length, 0, param0, 18738);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_a[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a(2, param0);
+          this.decode(2, param0);
         } catch (RuntimeException runtimeException) {
           throw lj.wrapClientException((Throwable) ((Object) runtimeException), "g.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

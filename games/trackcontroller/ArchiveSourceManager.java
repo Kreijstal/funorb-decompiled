@@ -31,7 +31,7 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; this.field_g.length > var2; var2++) {
           if (this.field_g[var2] != null) {
-            this.field_g[var2].a((byte) -41);
+            this.field_g[var2].pollGroupPrefetches((byte) -41);
           }
         }
         if (param0 != 95) {
@@ -40,7 +40,7 @@ final class ArchiveSourceManager {
         for (var2Lifetime1 = 0; var2Lifetime1 < this.field_g.length; var2Lifetime1++) {
           stackIn_15_0 = this.field_g[var2Lifetime1];
           if (stackIn_15_0 != null) {
-            this.field_g[var2Lifetime1].b(false);
+            this.field_g[var2Lifetime1].pollBackgroundRequests(false);
           }
         }
     }

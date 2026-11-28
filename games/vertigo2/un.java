@@ -53,7 +53,7 @@ final class un extends UiPanel {
               if (oc.a((char) var2, (byte) -109)) {
                 discarded$16 = this.field_Kb.append((char) var2);
               } else {
-                if (ab.a(false, (char) var2)) {
+                if (ArchiveProvider.a(false, (char) var2)) {
                   discarded$17 = this.field_Kb.append((char) var2);
                 }
               }
@@ -92,7 +92,7 @@ final class un extends UiPanel {
               }
               return true;
             }
-            if (ab.a(false, (char) var2)) {
+            if (ArchiveProvider.a(false, (char) var2)) {
               discarded$21 = this.field_Kb.append((char) var2);
               if (param0 != 1) {
                 discarded$22 = this.l(-66);
@@ -194,7 +194,7 @@ final class un extends UiPanel {
             }
             return true;
           }
-          if (ab.a(false, (char) var2Lifetime1)) {
+          if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
             discarded$12 = this.field_Kb.append((char) var2Lifetime1);
             if (param0 != 1) {
               discarded$13 = this.l(-66);
@@ -245,7 +245,7 @@ final class un extends UiPanel {
           if (oc.a((char) var2Lifetime1, (byte) -109)) {
             discarded$6 = this.field_Kb.append((char) var2Lifetime1);
           } else {
-            if (ab.a(false, (char) var2Lifetime1)) {
+            if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
               discarded$7 = this.field_Kb.append((char) var2Lifetime1);
             }
           }
@@ -283,7 +283,7 @@ final class un extends UiPanel {
           }
           return true;
         }
-        if (ab.a(false, (char) var2Lifetime1)) {
+        if (ArchiveProvider.a(false, (char) var2Lifetime1)) {
           discarded$2 = this.field_Kb.append((char) var2Lifetime1);
           if (param0 != 1) {
             discarded$3 = this.l(-66);

@@ -95,7 +95,7 @@ final class wj {
               TextFieldValidator.field_l.position = 0;
               TextFieldValidator.field_l.writeByte(14, 28);
               TextFieldValidator.field_l.writeByte(NameSuggestionsPanel.field_K.c(0).field_c, -115);
-              bc.a(-1, 0);
+              IntHashTable.a(-1, 0);
               mh.field_a = s.field_c;
             }
             if (param1 != 29398) {

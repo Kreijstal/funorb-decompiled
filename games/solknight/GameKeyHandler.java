@@ -63,7 +63,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               ProgressMessageDialog.field_qb[fg.field_b] = ~var2_int;
               fg.field_b = 127 & fg.field_b + 1;
-              if (fg.field_b == qd.field_d) {
+              if (fg.field_b == IntrusiveNodeHashTable.field_d) {
                 fg.field_b = -1;
               }
             }
@@ -110,7 +110,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               ProgressMessageDialog.field_qb[fg.field_b] = var2_int;
               fg.field_b = fg.field_b + 1 & 127;
-              if (qd.field_d == fg.field_b) {
+              if (IntrusiveNodeHashTable.field_d == fg.field_b) {
                 fg.field_b = -1;
               }
             }

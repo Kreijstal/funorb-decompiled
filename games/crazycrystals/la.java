@@ -128,7 +128,7 @@ final class la {
             var2Lifetime1 = SoftwareRasterizer.field_l;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-            var14 = AgeValidator.a(new String[]{qf.field_t[v.field_d]}, Bzip2State.field_C, 3);
+            var14 = AgeValidator.a(new String[]{qf.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
             var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
             var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
             var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;

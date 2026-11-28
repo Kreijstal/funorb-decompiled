@@ -66,7 +66,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_9_0 = ii.field_e;
             return stackIn_9_0;
           }
-          stackIn_7_0 = pe.field_b;
+          stackIn_7_0 = ArchiveProvider.field_b;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             ji.field_a.freezeNormalProgressAnimation(true);
           }
           var1 = -127 / ((param0 - 12) / 41);
-          vb.a((byte) 44);
+          IntrusiveNodeHashTable.a((byte) 44);
           return;
         }
         sd.field_c.snapAndPruneDialogs(true);
@@ -102,7 +102,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           ji.field_a.freezeNormalProgressAnimation(true);
         }
         var1Lifetime1 = -127 / ((param0 - 12) / 41);
-        vb.a((byte) 44);
+        IntrusiveNodeHashTable.a((byte) 44);
     }
 
     final String getValidationMessage(String param0, boolean param1) {
@@ -114,7 +114,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, -81) == pe.field_b) {
+          if (this.getValidationStatus(param0, -81) == ArchiveProvider.field_b) {
             stackIn_2_0 = ha.field_c;
             return stackIn_2_0;
           }

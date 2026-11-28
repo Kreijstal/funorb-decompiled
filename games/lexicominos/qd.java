@@ -56,11 +56,11 @@ final class qd {
         EditableTextField.field_E = var8.readUnsignedByte(true);
         LabeledWidgetContainer.field_P = var8.readLong((byte) 8);
         if (2 != kb.field_a) {
-          kc.field_c = 0;
+          WhirlpoolHasher.field_c = 0;
           PcmOutputWorker.field_g = 0;
         } else {
           PcmOutputWorker.field_g = var8.readUnsignedShort(-1698573656);
-          kc.field_c = var8.readUnsignedMedium(86);
+          WhirlpoolHasher.field_c = var8.readUnsignedMedium(86);
         }
         stackIn_9_0 = (1 != var8.readUnsignedByte(true)) ? 0 : 1;
         var4 = stackIn_9_0;

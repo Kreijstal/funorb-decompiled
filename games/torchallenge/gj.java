@@ -285,7 +285,7 @@ final class gj {
               MusicPatchNode.field_s[var8] = -1;
             }
             MusicPatchNode.field_s[1] = 0;
-            MatchingFieldValidator.field_s[0] = kl.field_c;
+            MatchingFieldValidator.field_s[0] = ArchiveProvider.field_c;
             ProgressDialog.field_db = new int[2];
             MatchingFieldValidator.field_s[1] = ua.field_a;
             MatchingFieldValidator.field_s[2] = MusicPatch.field_i;
@@ -386,7 +386,7 @@ final class gj {
           if (2 == RandomAccessCacheFile.field_c) {
             DebouncedFieldValidator.field_c.a((byte) -86, param2, -1, -1);
           } else {
-            DebouncedFieldValidator.field_c.a((byte) 13, param2, 0, ha.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
+            DebouncedFieldValidator.field_c.a((byte) 13, param2, 0, IntrusiveNodeHashTable.a(ph.field_d, ConfirmedEmailAvailabilityValidator.field_u, -36));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

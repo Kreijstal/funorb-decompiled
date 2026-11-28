@@ -414,7 +414,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_u.drawString(this.resolveDisplayText(param5, -444136767), this.getUnalignedTextOriginX(param3, param6, param5, -109), this.getUnalignedTextOriginY(param4, param5, param7, -16736) + var12, param2, param1);
             }
           }
-          ti.c(true);
+          CachedArchiveSource.c(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -475,7 +475,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             d.a(param0.field_q + param4, param0.field_v + param2 + param0.field_s, param0.field_q + param4 + param0.field_x, param2 + param0.field_v, false);
             hl.field_a.a(var10, var12, var11, var10, this.field_j, true);
-            ti.c(true);
+            CachedArchiveSource.c(true);
           }
           if (param3 != -1) {
             field_h = (String[]) null;
@@ -750,7 +750,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               var16 = stackIn_19_0;
               hl.field_a.a(var16 - var15, this.getUnalignedTextOriginX(param1, var15, param3, -75), param3.field_A + (this.field_e + (param2 - (-param3.field_v - var14.field_m))), this.field_t, -85, this.field_t >>> 24, var14.field_c);
             }
-            ti.c(true);
+            CachedArchiveSource.c(true);
             return;
           }
           return;

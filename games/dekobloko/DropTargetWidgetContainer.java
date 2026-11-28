@@ -106,7 +106,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
           MixedSupport101.integerState0591 = integerArgument6;
           ValidationStatusIcon.integerState0240 = integerArgument3;
           ProxyAuthenticationRequiredException.integerState0125 = integerArgument4;
-          MixedSupport076.integerState0429 = integerArgument5;
+          CachedArchiveSource.integerState0429 = integerArgument5;
           UiComponent.integerState0106 = integerArgument2;
           MouseInput.rgbSpriteState0073 = rgbSpriteArgument8;
           if (integerArgument7 != 8192) {

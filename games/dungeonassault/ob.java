@@ -199,7 +199,7 @@ final class ob extends ok {
           PlayerDungeonProfile.field_C.bindAsRenderTarget();
           var2.drawOpaque(0, -dm.field_g.field_v);
           PlayerDungeonProfile.field_C.field_A = dm.field_g.field_v;
-          ti.c(true);
+          CachedArchiveSource.c(true);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ob.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

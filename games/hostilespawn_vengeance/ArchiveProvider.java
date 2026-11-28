@@ -10,9 +10,9 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    abstract ArchiveIndex c(int param0);
+    abstract ArchiveIndex loadIndex(int param0);
 
-    abstract byte[] a(byte param0, int param1);
+    abstract byte[] takeGroupData(byte param0, int param1);
 
     final static boolean a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param4 <= 47) {

@@ -4,7 +4,7 @@
 abstract class ArchiveSource {
     static String[] field_a;
 
-    abstract ArchiveIndex b(byte param0);
+    abstract ArchiveIndex loadIndex(byte param0);
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
@@ -15,7 +15,7 @@ abstract class ArchiveSource {
         int var4 = 0;
         String var8 = null;
         int var5 = Torquing.field_u;
-        String var6 = "(" + UrlRequest.field_d + " " + eb.field_f + " " + wk.field_h + ") " + fa.field_e;
+        String var6 = "(" + UrlRequest.field_d + " " + IntrusiveNodeHashTable.field_f + " " + wk.field_h + ") " + fa.field_e;
         String var1 = var6;
         if (param0 > ~oo.field_a) {
           var1 = var6 + ":";
@@ -48,7 +48,7 @@ abstract class ArchiveSource {
         field_a = null;
     }
 
-    abstract byte[] a(int param0, boolean param1);
+    abstract byte[] takeGroupData(int param0, boolean param1);
 
     static {
     }

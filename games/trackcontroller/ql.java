@@ -36,14 +36,14 @@ final class ql extends dd {
     public static void c(int param0) {
         if (param0 != 42) {
           byte[] var2 = (byte[]) null;
-          ql.a(39, (byte[]) null, 29);
+          ql.computeCrc32Prefix(39, (byte[]) null, 29);
           field_q = null;
           return;
         }
         field_q = null;
     }
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

@@ -28,7 +28,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         ProgressDialog.a(this.field_D, this.field_s, DebouncedFieldValidator.field_e, jh.field_a, this.field_r, (byte) -92, param7, this.field_q, this.field_B);
         ValidationStatusWidget.g(false);
         NanoFrameTimer.field_c = bl.createMouseWheelInput(115);
-        ha.a(ug.field_y, (byte) 76);
+        ha.a(CachedArchiveSource.field_y, (byte) 76);
         BitPacketBuffer.field_m = param6;
         BoundedRandomAccessFile.field_d = param0;
         ll.field_f = param1;
@@ -221,7 +221,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     sc.a(256, (byte) -93, ib.field_b);
                   } else {
                     if (nc.field_r != 5) {
-                      sc.a(256, (byte) 111, e.field_g);
+                      sc.a(256, (byte) 111, ArchiveIndex.field_g);
                     } else {
                       sc.a(5, (byte) 96, DebouncedFieldValidator.field_f);
                     }
@@ -346,9 +346,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           EditableTextField.field_O) {
-          jd.a(ug.field_y, 160);
+          jd.a(CachedArchiveSource.field_y, 160);
           this.f(param1 ^ -468);
-          ha.a(ug.field_y, (byte) 105);
+          ha.a(CachedArchiveSource.field_y, (byte) 105);
         }
         if (ij.field_o[8]) {
           ProgressDialog.g(true);
@@ -468,7 +468,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (MusicPatchPcmStream.field_o) {
           return -1;
         }
-        var2 = TextLayout.a(el.b(1), (byte) -25, this.field_y, true, dg.a(false), this.field_A);
+        var2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, true, dg.a(false), this.field_A);
         if (param0 >= -85) {
           this.field_s = -83;
         }
@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = il.a(this.field_A, dg.a(false), el.b(param1 ^ 1), TextLayout.b(25594), tf.a((byte) -101), 103, a.c(true));
+            var5_intLifetime1 = il.a(this.field_A, dg.a(false), IntHashTable.b(param1 ^ 1), TextLayout.b(25594), tf.a((byte) -101), 103, a.c(true));
             if (var5_intLifetime1 != -1) {
               ByteStorage.a(var5_intLifetime1, -6258, MusicPatch.field_p, fc.field_S);
               fc.field_S = null;
@@ -570,7 +570,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               ArchiveRequest.e((byte) 86);
             }
             if (!param0) {
-              var5_intLifetime2 = TextLayout.a(el.b(1), (byte) -25, this.field_y, false, dg.a(false), this.field_A);
+              var5_intLifetime2 = TextLayout.a(IntHashTable.b(1), (byte) -25, this.field_y, false, dg.a(false), this.field_A);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   sc.a(var5_intLifetime2, (byte) 58, MusicPatch.field_p);
@@ -628,10 +628,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                 var12 = MatchingFieldValidator.field_m.a((byte) -65);
                 if (var12 != null) {
                   var7 = NetworkArchiveRequest.decodeCp1252String(var12.position, var12.payload, (byte) 16, 0);
-                  hf.a(var7, (byte) 110);
+                  ArchiveProvider.a(var7, (byte) 110);
                 } else {
                   var9 = (String) null;
-                  hf.a((String) null, (byte) 122);
+                  ArchiveProvider.a((String) null, (byte) 122);
                 }
                 MatchingFieldValidator.field_m = null;
               }
@@ -640,7 +640,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5 = (Exception) (Object) decompiledCaughtException;
               uj.a("S1", (Throwable) ((Object) var5), 1);
               var10 = (String) null;
-              hf.a((String) null, (byte) 118);
+              ArchiveProvider.a((String) null, (byte) 118);
               MatchingFieldValidator.field_m = null;
             }
           }

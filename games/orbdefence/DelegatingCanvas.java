@@ -231,7 +231,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         try {
           Object var6 = null;
           Object var7 = null;
-          ak var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_17_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -257,7 +257,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             }
             var8 = TextLineMetrics.field_b.getOrCreateArchiveSource(param5, param2, false, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param4) {
-              var8.d((byte) 111);
+              var8.prefetchAllGroups((byte) 111);
             }
             stackIn_17_0 = new ResourceArchive(var8, param0, param3);
             return stackIn_17_0;

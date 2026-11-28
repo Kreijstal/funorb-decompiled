@@ -292,7 +292,7 @@ final class f {
               0 < this.field_x) {
               var2_intLifetime2 = 1;
               var4 = 1;
-              MouseInputListener.a(mh.field_a[var3Lifetime2 + 31], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[var3Lifetime2 + 31], (byte) -11);
               if (var3Lifetime2 == 1) {
                 var2_intLifetime2 = 4;
               }
@@ -606,8 +606,8 @@ final class f {
                   if (var4_ref_pdLifetime1.field_y != 8) {
                     var4_ref_pdLifetime1.field_o = 0;
                   }
-                  MouseInputListener.a(mh.field_a[55], (byte) -11);
-                  hd.field_j = fd.field_d;
+                  MouseInputListener.a(IntrusiveNodeHashTable.field_a[55], (byte) -11);
+                  ArchiveIndex.field_j = fd.field_d;
                   wl.field_a = 320;
                   ProxySocketConnector.field_f = 240;
                   var3Lifetime1 = 1;

@@ -1167,8 +1167,8 @@ final class ChessBoardRenderer extends ChessBoardState {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          da.a(param1, 0, param2, 0, 0, -2, param0);
-          da.a(param2, 0, param0, 0, 0, -2, param1);
+          CachedArchiveSource.a(param1, 0, param2, 0, 0, -2, param0);
+          CachedArchiveSource.a(param2, 0, param0, 0, 0, -2, param1);
           ValidationStatusIcon.a(param0, 0, param3 + 16841);
           ValidationStatusIcon.a(param1, 0, 16801);
           ValidationStatusIcon.a(param2, 0, 16801);

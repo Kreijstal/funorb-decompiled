@@ -142,7 +142,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           lb.a(param7, param12, -101, param15);
           hh.b(param10, param6, param1, param13, 0);
           l.a(param0, (byte) 127, param4);
-          uk.a(param3, param18, param9, param19, param17, (byte) 82);
+          IntrusiveNodeHashTable.a(param3, param18, param9, param19, param17, (byte) 82);
           var21_int = 16 % ((0 - param11) / 41);
           SecondaryNodeDequeIterator.a(param16, 0, param14, param20);
           ValidatedTextField.a(param2, param8, param5, (byte) 102);

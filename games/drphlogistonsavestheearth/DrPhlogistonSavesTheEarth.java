@@ -63,7 +63,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           we.a(RichTextWidget.field_O, -106, 82.0f);
           ModalDialog.field_P = ProxyAuthenticationRequiredException.a("", kf.field_d, "weapongattlinggun", true);
           le.field_d = ProxyAuthenticationRequiredException.a("", kf.field_d, "weapongattlinggun2", true);
-          qf.field_b = ProxyAuthenticationRequiredException.a("", kf.field_d, "weapongattlinggun3", param0);
+          IntHashTable.field_b = ProxyAuthenticationRequiredException.a("", kf.field_d, "weapongattlinggun3", param0);
           BitPacketBuffer.field_p = ProxyAuthenticationRequiredException.a("", kf.field_d, "weaponhomingmissile", true);
           nc.field_K = ProxyAuthenticationRequiredException.a("", kf.field_d, "weaponbomb", true);
           f.field_i = SocketArchiveNetworkClient.a("", kf.field_d, -116, "weaponmegacannonshot");
@@ -240,9 +240,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           }
           EmailFormatValidator.field_x = EmailFormatValidator.field_x + 1;
           lf.field_b = lf.field_b + 1;
-          if (kh.a(false)) {
+          if (ArchiveIndex.a(false)) {
             this.updateLoginFlow(-128);
-            if (kh.a(false)) {
+            if (ArchiveIndex.a(false)) {
               if (bj.a(13)) {
                 discarded$0 = this.b(false, -111);
               }
@@ -537,7 +537,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ck.clearStaticReferences(7268);
           IntrusiveNode.clearStaticReferences(10589);
           MidiPcmStream.clearDeclaredStaticReferences(-921185753);
-          tg.clearStaticReferences(0);
+          IntrusiveNodeHashTable.clearStaticReferences(0);
           MusicPatchNode.clearStaticReferences((byte) -8);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.clearDeclaredStaticReferences(-112);
@@ -553,9 +553,9 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           rg.clearStaticReferences((byte) -20);
           di.clearStaticReferences((byte) 27);
           ea.clearStaticReferences(0);
-          kh.clearStaticReferences((byte) -63);
+          ArchiveIndex.clearStaticReferences((byte) -63);
           GzipDecompressor.clearStaticReferences((byte) 5);
-          wd.clearStaticReferences(99);
+          ArchiveProvider.clearStaticReferences(99);
           eg.clearStaticReferences(-1);
           qj.clearStaticReferences((byte) -126);
           ModalDialogHost.clearStaticReferences((byte) 52);
@@ -597,7 +597,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           NetworkArchiveRequest.clearStaticReferences((byte) -113);
           SectorCacheStore.a(0);
           DiskArchiveRequest.clearStaticReferences((byte) 119);
-          de.clearDeclaredStaticReferences(117);
+          CachedArchiveSource.clearDeclaredStaticReferences(117);
           BoundedRandomAccessFile.clearStaticReferences(-79);
           c.clearStaticReferences((byte) -58);
           ArchiveRequest.clearDeclaredStaticReferences(30);
@@ -620,7 +620,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           hm.c(-99);
           DelegatingCanvas.clearStaticReferences((byte) 50);
           rc.a(2);
-          qf.clearStaticReferences((byte) 64);
+          IntHashTable.clearStaticReferences((byte) 64);
           ByteStorage.clearStaticReferences(67);
           Bzip2Decompressor.clearStaticReferences();
           lc.resetStaticState((byte) 111);
@@ -654,7 +654,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MidiNoteMask.clearStaticReferences((byte) -4);
           wb.b(34);
           gg.b(-339514552);
-          nj.b(0);
+          WhirlpoolHasher.b(0);
           MusicPatch.clearDeclaredStaticReferences(-15877);
           MusicPatchEnvelope.clearStaticReferences(param0);
           LabeledWidgetContainer.resetStaticState(3);
@@ -906,7 +906,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             stackIn_5_0 = DiskCacheWorker.field_g;
           }
           var2 = stackIn_5_0;
-          if (kh.a(false)) {
+          if (ArchiveIndex.a(false)) {
             if (null == ArchiveSourceManager.field_l) {
               stackIn_12_0 = DequeWidgetContainer.field_C;
             } else {
@@ -1011,7 +1011,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
             LabeledWidgetContainer.drawModalOverlayWithIntGuard(stackIn_86_0, stackIn_87_1);
           }
-          if (nj.field_j >= 2) {
+          if (WhirlpoolHasher.field_j >= 2) {
             a.field_g.drawString(qj.field_c + " lps", 15, 15, 16777215, 65793);
           }
           DrPhlogistonSavesTheEarth.a(param0, -74, (java.awt.Canvas) (var2), 0);
@@ -1656,7 +1656,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           sg.field_e.h();
           uk.field_h.h();
           MouseWheelInput.field_f.h();
-          nj.field_o.h();
+          WhirlpoolHasher.field_o.h();
           MusicPatchNode.field_w.h();
           b.field_k.h();
           ArchiveRequest.field_C.setAsRasterTarget(107);
@@ -1850,7 +1850,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               bg.field_t = ij.a("aliendeathprobe", (byte) 73, kf.field_d, "");
               LabeledWidgetContainer.field_S = ij.a("aliendeathglider", (byte) 113, kf.field_d, "");
               mj.field_w = this.a((byte) -105, LabeledWidgetContainer.field_S);
-              wd.field_f = ij.a("aliendoomglider", (byte) 114, kf.field_d, "");
+              ArchiveProvider.field_f = ij.a("aliendoomglider", (byte) 114, kf.field_d, "");
               ImageProducerRasterBuffer.field_n = ij.a("alienshredder", (byte) 118, kf.field_d, "");
               t.field_c = ij.a("alienassaultbot", (byte) 127, kf.field_d, "");
               NetworkArchiveRequest.field_Q = ij.a("aliendropship", (byte) 58, kf.field_d, "");
@@ -1935,10 +1935,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
             }
           }
           BoundedRandomAccessFile.field_c = ij.a("alienattackcopter", (byte) 113, kf.field_d, "");
-          wd.field_a = ij.a("aliendoomcopter", (byte) 118, kf.field_d, "");
+          ArchiveProvider.field_a = ij.a("aliendoomcopter", (byte) 118, kf.field_d, "");
           sd.field_c = ij.a("alienflyingbattlestation", (byte) 111, kf.field_d, "");
           GuestPlayConfirmationForm.field_R = ij.a("alienalienbattleship", (byte) 84, kf.field_d, "");
-          nj.field_d = ij.a("alien_meteor", (byte) 82, kf.field_d, "");
+          WhirlpoolHasher.field_d = ij.a("alien_meteor", (byte) 82, kf.field_d, "");
           wi.field_c = ij.a("alien_abductor", (byte) 94, kf.field_d, "");
           LoginPanel.field_O = ij.a("scenery_tile_tesla_coil", (byte) 64, kf.field_d, "");
           u.field_a = this.a(-1745, 2, eh.a("", (byte) -55, kf.field_d, "scenery_tile_tesla_coil_broken"));
@@ -1975,7 +1975,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ByteStorage.field_b[0].c();
           sj.field_f = sf.field_m;
           DropTargetWidgetContainer.field_I = be.b(eh.a("", (byte) -47, kf.field_d, "scenery_tile_mothership_missile_launcher"), 32);
-          qf.field_g = this.a(-1745, 4, eh.a("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
+          IntHashTable.field_g = this.a(-1745, 4, eh.a("", (byte) -78, kf.field_d, "scenery_tile_mothership_docking_platform_broken"));
           ValidatedTextField.field_W = ij.a("scenery_tile_mothership_gun_turret_broken", (byte) 114, kf.field_d, "");
           tl.field_I = new he[1];
           tl.field_I[0] = ValidatedTextField.field_W[0].e();
@@ -2008,7 +2008,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           this.a(102, ResizableModalDialog.field_bb);
           this.a(86, sf.field_m);
           this.a(107, sj.field_f);
-          this.a(81, qf.field_g);
+          this.a(81, IntHashTable.field_g);
           this.a(99, ValidatedTextField.field_W);
           this.a(98, eg.field_f);
           MouseWheelInput.field_a = ij.a("human_abductee_male", (byte) 67, kf.field_d, "");
@@ -2274,7 +2274,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
               sg.field_e = eh.a("", (byte) -103, kf.field_d, "background_bath");
               uk.field_h = eh.a("", (byte) -52, kf.field_d, "background_london");
               MouseWheelInput.field_f = eh.a("", (byte) -121, kf.field_d, "background_brighton");
-              nj.field_o = eh.a("", (byte) -97, kf.field_d, "midground_earth");
+              WhirlpoolHasher.field_o = eh.a("", (byte) -97, kf.field_d, "midground_earth");
               hc.field_K = SocketArchiveNetworkClient.a("", kf.field_d, -116, "background_space");
               dupTemp$1 = hc.field_K[1];
               dupTemp$1.field_D = dupTemp$1.field_D + 800;
@@ -2300,10 +2300,10 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           MusicPatchNode.field_w = eh.a("", (byte) -89, kf.field_d, "midground_alien");
           b.field_k = eh.a("", (byte) -45, kf.field_d, "midground_alien_8");
           MatchingFieldValidator.field_v = eh.a("", (byte) -77, kf.field_d, "midground_alien_9");
-          kh.field_e = eh.a("", (byte) -116, kf.field_d, "playership");
-          kh.field_e.d(3);
-          MusicPatchEnvelope.field_e = kh.field_e.field_k;
-          MusicPatchPcmStream.field_l = kh.field_e.field_d;
+          ArchiveIndex.field_e = eh.a("", (byte) -116, kf.field_d, "playership");
+          ArchiveIndex.field_e.d(3);
+          MusicPatchEnvelope.field_e = ArchiveIndex.field_e.field_k;
+          MusicPatchPcmStream.field_l = ArchiveIndex.field_e.field_d;
           MusicPatchPcmStream.field_p = MusicPatchPcmStream.field_l / 2;
           MusicPatchEnvelope.field_q = MusicPatchEnvelope.field_e / 2;
           ArchiveSourceManager.field_f = this.a(eh.a("", (byte) -85, kf.field_d, "scenery_tile_earth_1"), (byte) 88);
@@ -2324,7 +2324,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           rh.field_f = this.a(eh.a("", (byte) -109, kf.field_d, "scenery_tile_earth_1_rubble"), (byte) -34);
           sd.field_d = this.a(eh.a("", (byte) -112, kf.field_d, "scenery_tile_earth_2_rubble"), (byte) 110);
           tb.field_b = this.a(eh.a("", (byte) -78, kf.field_d, "scenery_tile_earth_3_rubble"), (byte) -20);
-          qf.field_e = this.a(eh.a("", (byte) -36, kf.field_d, "scenery_tile_earth_4_rubble"), (byte) -48);
+          IntHashTable.field_e = this.a(eh.a("", (byte) -36, kf.field_d, "scenery_tile_earth_4_rubble"), (byte) -48);
           dm.field_z = this.a(eh.a("", (byte) -76, kf.field_d, "scenery_tile_earth_5_rubble"), (byte) -23);
           AccountCreationResultPanel.field_Cb = this.a(eh.a("", (byte) -107, kf.field_d, "scenery_tile_earth_6_rubble"), (byte) 90);
           ValidationStatusIcon.field_L = this.a(eh.a("", (byte) -77, kf.field_d, "scenery_tile_earth_7_rubble"), (byte) -97);

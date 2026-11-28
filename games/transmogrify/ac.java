@@ -133,7 +133,7 @@ final class ac extends kk {
           if (param3) {
             field_j = -83L;
           }
-          if (rl.a(param1, 0, param0, param2)) {
+          if (WhirlpoolHasher.a(param1, 0, param0, param2)) {
             return lk.a(true);
           }
           return null;

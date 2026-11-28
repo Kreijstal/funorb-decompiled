@@ -83,7 +83,7 @@ final class qc {
         field_f = null;
     }
 
-    final static byte[] a(byte[] param0, int param1, byte param2, int param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -94,7 +94,7 @@ final class qc {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        td var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         var7 = TorChallenge.field_F ? 1 : 0;
         try {
@@ -110,11 +110,11 @@ final class qc {
           if (param2 >= -39) {
             qc.a(-60);
           }
-          var5 = new td();
-          var5.a((byte) 0);
-          var5.a((long)(param1 * 8), 19668, var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset((byte) 0);
+          var5.updateBits((long)(param1 * 8), 19668, var4);
           var6 = new byte[64];
-          var5.a(var6, -6, 0);
+          var5.finishDigest(var6, -6, 0);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

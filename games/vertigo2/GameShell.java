@@ -111,7 +111,7 @@ abstract class GameShell extends GameApplet {
                   }
                 }
               } else {
-                oq.a((byte) 102, ab.field_c, 256);
+                oq.a((byte) 102, ArchiveProvider.field_c, 256);
               }
               ValidatedTextField.field_R = true;
             }
@@ -296,7 +296,7 @@ abstract class GameShell extends GameApplet {
             throw new IllegalStateException();
           }
           if (1 == var4) {
-            var5 = jl.a(jd.a(false), ie.q(20), (byte) -126);
+            var5 = IntrusiveNodeHashTable.a(jd.a(false), ie.q(20), (byte) -126);
             if (-1 != var5) {
               eq.a(AgeValidator.field_m, nk.field_Kb, var5, 0);
               nk.field_Kb = null;
@@ -556,7 +556,7 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               if (var2 == 18) {
-                                pq.a((byte) 111);
+                                IntHashTable.a((byte) 111);
                                 return;
                               }
                               HuffmanCodec.a((Throwable) null, "MGS1: " + or.a(115), 0);

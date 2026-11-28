@@ -48,9 +48,9 @@ final class fg extends IntrusiveNode {
           oe.field_a = 0;
           for (var2 = 0; var2 < 40; var2++) {
             for (var3 = 0; var3 < 21; var3++) {
-              var4 = fl.field_c[var2][var3];
+              var4 = IntHashTable.field_c[var2][var3];
               if (var4 == 15) {
-                fl.field_c[var2][var3 + 2] = (char)7;
+                IntHashTable.field_c[var2][var3 + 2] = (char)7;
               }
               if (1 == var4) {
                 rk.field_s = 8 + 16 * var2;
@@ -93,7 +93,7 @@ final class fg extends IntrusiveNode {
                 var4 == 31) {
                 Bzip2State.a(var3, 126, 31, var2, 17);
               }
-              var5 = fl.field_c[var2][var3];
+              var5 = IntHashTable.field_c[var2][var3];
               for (var6 = 0; var6 < 4; var6++) {
                 for (var7 = 0; var7 < 4; var7++) {
                   if (var5 != 0) {

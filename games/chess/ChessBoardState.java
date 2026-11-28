@@ -33,7 +33,7 @@ class ChessBoardState {
             pg.field_s = qk.field_h;
             DequeWidgetContainer.field_D = false;
           }
-          if (da.a(qk.field_h, true)) {
+          if (CachedArchiveSource.a(qk.field_h, true)) {
             var4_int = 0;
             ae.field_e[qk.field_h].a((byte) 123, param1, var4_int);
           }
@@ -1381,14 +1381,14 @@ class ChessBoardState {
         this.field_k = -1;
         this.field_n = new boolean[]{true, true, true, true};
         this.field_g = new byte[16];
-        this.field_f = new int[df.field_i.length];
+        this.field_f = new int[WhirlpoolHasher.field_i.length];
         this.field_m = -1;
         this.field_d = new boolean[64];
         this.field_j = -1;
         this.field_o = 0;
         this.field_h = new oj[]{};
         try {
-          ArrayBlockSupport.copyIntRange(df.field_i, 0, this.field_f, 0, df.field_i.length);
+          ArrayBlockSupport.copyIntRange(WhirlpoolHasher.field_i, 0, this.field_f, 0, WhirlpoolHasher.field_i.length);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "uk.<init>()");
         }

@@ -52,7 +52,7 @@ final class fu extends AnimationNode {
         int var4 = 75 / ((71 - param0) / 47);
         int var3 = var2.field_c;
         int var5 = var2.field_a;
-        this.field_m.field_s.a(var3, var5, true, (byte) -71);
+        this.field_m.field_s.setBoardOrigin(var3, var5, true, (byte) -71);
         int fieldTemp$0 = this.field_o + 1;
         this.field_o = this.field_o + 1;
         if (25.0 < (double)fieldTemp$0) {

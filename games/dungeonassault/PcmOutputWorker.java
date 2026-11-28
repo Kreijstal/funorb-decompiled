@@ -27,7 +27,7 @@ final class PcmOutputWorker implements Runnable {
         if (param0 != 1) {
           field_e = (ph) null;
         }
-        if (ti.field_f) {
+        if (CachedArchiveSource.field_f) {
           return null;
         }
         if (no.field_a < MusicPatchNode.field_z) {

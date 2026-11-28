@@ -34,7 +34,7 @@ final class TextLineMetrics {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
-        rg.field_d[SingleChildWidgetContainer.field_z] = param0;
+        IntHashTable.field_d[SingleChildWidgetContainer.field_z] = param0;
         PasswordValidator.field_s[SingleChildWidgetContainer.field_z] = SingleChildWidgetContainer.field_z;
         qa.field_d[SingleChildWidgetContainer.field_z] = param1;
         if (!(param1 <= rf.field_c)) {

@@ -111,7 +111,7 @@ final class hc extends ui {
               wc.a(ArchiveNetworkClient.field_m, SpriteGeometry.field_q, ContentTransitionDialog.field_T, (byte) 111, of.field_a);
               SpriteGeometry.field_q.backpatchByteLength(SpriteGeometry.field_q.position - var9, (byte) -128);
             }
-            kc.a(-1, param3 ^ 30761);
+            WhirlpoolHasher.a(-1, param3 ^ 30761);
             AgeValidator.field_m = TextLayout.field_e;
           }
           if (param3 != -30762) {
@@ -128,7 +128,7 @@ final class hc extends ui {
             } else {
               if (var9Lifetime1 == 248) {
                 sa.a((byte) 108, RichTextLayout.c(-14047));
-                MusicPatch.field_p = el.field_d;
+                MusicPatch.field_p = IntHashTable.field_d;
                 ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-88);
                 fb.field_p = false;
                 stackIn_33_0 = var9Lifetime1;

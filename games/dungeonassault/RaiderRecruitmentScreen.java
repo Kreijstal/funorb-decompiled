@@ -486,7 +486,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     }
 
     final static void a(byte param0) {
-        CrossfadingMidiPcmStream.field_u = ra.field_c.readString(param0 ^ -92);
+        CrossfadingMidiPcmStream.field_u = IntHashTable.field_c.readString(param0 ^ -92);
         CharSequence var2 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
         nn.field_k = jm.a(param0, var2);
     }

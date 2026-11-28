@@ -526,7 +526,7 @@ final class MusicPatchPcmStream extends PcmStream {
         if (param0 <= 13) {
           field_x = (String) null;
         }
-        return ab.field_b;
+        return ArchiveProvider.field_b;
     }
 
     final int getSchedulingCost() {

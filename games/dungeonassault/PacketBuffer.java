@@ -1471,11 +1471,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_abilities,0", false);
                 if (null != var2) {
-                  qa.field_e[0] = dj.a(var2, false);
+                  ArchiveProvider.field_e[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_abilities,1", false);
                 if (var2 != null) {
-                  qa.field_e[1] = dj.a(var2, param1);
+                  ArchiveProvider.field_e[1] = dj.a(var2, param1);
                 }
                 var2 = gm.a("tutorial_modifiers,0", param1);
                 if (var2 != null) {
@@ -2089,7 +2089,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_imp", param1);
                 if (var2 != null) {
-                  ti.field_n = dj.a(var2, false);
+                  CachedArchiveSource.field_n = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_stone_golem", false);
                 if (var2 != null) {
@@ -3263,7 +3263,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_bounty_protection", false);
                 if (null != var2) {
-                  ra.field_a = dj.a(var2, param1);
+                  IntHashTable.field_a = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_bounty_claimed", param1);
                 if (var2 != null) {
@@ -3449,7 +3449,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_flee_coloured", false);
                 if (null != var2) {
-                  qa.field_d = dj.a(var2, false);
+                  ArchiveProvider.field_d = dj.a(var2, false);
                 }
                 var2 = gm.a("text_advance_coloured", false);
                 if (var2 != null) {
@@ -3733,7 +3733,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_no_raids", false);
                 if (var2 != null) {
-                  wa.field_f = dj.a(var2, false);
+                  IntrusiveNodeHashTable.field_f = dj.a(var2, false);
                 }
                 var2 = gm.a("text_outcome", false);
                 if (null != var2) {

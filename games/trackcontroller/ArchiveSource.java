@@ -7,7 +7,7 @@ abstract class ArchiveSource {
     static volatile int liveMouseY;
     private static String field_z;
 
-    abstract byte[] a(int param0, int param1);
+    abstract byte[] takeGroupData(int param0, int param1);
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
@@ -18,7 +18,7 @@ abstract class ArchiveSource {
         }
     }
 
-    abstract ArchiveIndex a(int param0);
+    abstract ArchiveIndex loadIndex(int param0);
 
     static {
         field_z = "wi.J(";

@@ -61,7 +61,7 @@ class hl extends lc {
         if (ib.field_k < 2) {
           return 0;
         }
-        if (cg.field_y == 0) {
+        if (CachedArchiveSource.field_y == 0) {
           if (!BoundedRandomAccessFile.field_d.ensureIndexLoaded((byte) -115)) {
             return 20;
           }

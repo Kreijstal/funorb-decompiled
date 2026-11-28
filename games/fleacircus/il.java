@@ -28,13 +28,13 @@ final class il {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, param0, 367, 141, 0);
-          if (null == wa.field_k) {
+          if (null == WhirlpoolHasher.field_k) {
             if (DropTargetWidgetContainer.field_H != null) {
               DropTargetWidgetContainer.field_H.drawParagraph(MouseWheelInput.field_a, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = wa.field_k[ql.field_o];
+          var6 = WhirlpoolHasher.field_k[ql.field_o];
           if (var6 == null) {
             if (DropTargetWidgetContainer.field_H != null) {
               DropTargetWidgetContainer.field_H.drawParagraph(MouseWheelInput.field_a, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
@@ -43,7 +43,7 @@ final class il {
             var6.draw(245, 199);
           }
           if (BufferedSocket.field_i < ByteStorage.field_c) {
-            var7 = wa.field_k[t.field_a];
+            var7 = WhirlpoolHasher.field_k[t.field_a];
             if (var7 != null) {
               var2_int = BufferedSocket.field_i * (60 + var7.field_x) / ByteStorage.field_c;
               var3 = var2_int - 30;
@@ -58,8 +58,8 @@ final class il {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (wa.field_k.length > var5) {
-              var8 = wa.field_k[var5];
+            while (WhirlpoolHasher.field_k.length > var5) {
+              var8 = WhirlpoolHasher.field_k[var5];
               if (var8 != null && (var8.field_x != 365 ||
                 var8.field_r != 139)) {
                 if (var2 != null) {

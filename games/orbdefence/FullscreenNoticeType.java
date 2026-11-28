@@ -87,7 +87,7 @@ final class FullscreenNoticeType {
           if (param1 == null) {
             return null;
           }
-          var2 = new PalettedBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, vc.field_g, fl.field_a);
+          var2 = new PalettedBitmapFont(param1, jd.field_g, wc.field_a, wh.field_b, m.field_a, WhirlpoolHasher.field_g, fl.field_a);
           ProxySocketConnector.clearIndexedSpriteDecodeBuffersWithIntGuard(-118);
           if (param0) {
             var3 = (byte[]) null;

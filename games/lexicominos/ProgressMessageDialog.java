@@ -189,7 +189,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final void showConnectionFailure(int param0) {
         this.field_gb.setColours(4210752, 2121792, 120);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_jb, la.field_a);
-        var2.addActionButton(e.field_e, param0, 124);
+        var2.addActionButton(ArchiveIndex.field_e, param0, 124);
         this.replaceContent(117, var2);
     }
 

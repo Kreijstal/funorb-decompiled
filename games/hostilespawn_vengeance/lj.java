@@ -40,7 +40,7 @@ abstract class lj extends DualLinkNode {
             }
             var2 = 1;
           }
-          NameSuggestionsPanel.field_F.a((byte) -102, sd.a(2, j.field_c, rb.field_m), sd.a(2, ec.field_a, rc.field_b));
+          NameSuggestionsPanel.field_F.a((byte) -102, sd.a(2, j.field_c, CachedArchiveSource.field_m), sd.a(2, ec.field_a, rc.field_b));
           if (NameSuggestionsPanel.field_F.b(0)) {
             var1_int = 1;
           }

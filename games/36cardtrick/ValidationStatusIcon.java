@@ -36,7 +36,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (!param0) {
             field_G = (String[]) null;
           }
-          var4 = (fd) (vb.field_e.beginForward((byte) 74));
+          var4 = (fd) (IntrusiveNodeHashTable.field_e.beginForward((byte) 74));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -260,7 +260,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           hb.field_c.drawAdditive(var5 - var16.field_l, -var16.field_k + var6, 256);
           return;
         }
-        if (pe.field_b == var8) {
+        if (ArchiveProvider.field_b == var8) {
           var13 = gh.field_n[2];
           var13.drawAdditive(var5 - (var13.field_p >> 1), -(var13.field_o >> 1) + var6, 256);
           return;

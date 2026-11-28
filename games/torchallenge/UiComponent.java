@@ -586,11 +586,11 @@ class UiComponent extends IntrusiveNode {
           }
           break;
         }
-        var5 = wi.b(param0 + 1);
+        var5 = IntHashTable.b(param0 + 1);
         if (var5 == null) {
           return;
         }
-        kl.field_e.a(ul.field_n, var5, bi.field_h, -45);
+        ArchiveProvider.field_e.a(ul.field_n, var5, bi.field_h, -45);
     }
 
     boolean takeFocus(UiComponent param0, int param1) {
@@ -753,7 +753,7 @@ class UiComponent extends IntrusiveNode {
     }
 
     UiComponent(String param0, WidgetEventListener param1) {
-        this(param0, kl.field_e.field_q, param1);
+        this(param0, ArchiveProvider.field_e.field_q, param1);
     }
 
     final void refreshLayout(byte param0) {

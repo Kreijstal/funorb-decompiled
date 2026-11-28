@@ -670,7 +670,7 @@ class UiWidget extends IntrusiveNode {
         int var3 = 0;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var1 = nj.field_p;
+          var1 = WhirlpoolHasher.field_p;
           if (param0 <= 45) {
             return;
           }
@@ -681,7 +681,7 @@ class UiWidget extends IntrusiveNode {
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             nc.a((byte) -95, var1);
-            nj.field_p.backpatchByteLength(-var2 + var1.position, (byte) 87);
+            WhirlpoolHasher.field_p.backpatchByteLength(-var2 + var1.position, (byte) 87);
             if (var3 != 0) {
               return;
             }

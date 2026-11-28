@@ -441,8 +441,8 @@ final class RichTextLayout extends TextLayout {
         } else {
           if (param2 > nc.field_b.length) {
             nc.field_b = new int[2 * param2];
-            if (gi.field_e == null) {
-              gi.field_e = new int[param2 * 2];
+            if (WhirlpoolHasher.field_e == null) {
+              WhirlpoolHasher.field_e = new int[param2 * 2];
               if (param0 != 2) {
                 var4 = (String) null;
                 RichTextLayout.a(-117, (String) null);
@@ -472,7 +472,7 @@ final class RichTextLayout extends TextLayout {
                 gb.field_h = new boolean[param2 * 2];
               }
             } else {
-              if (gi.field_e.length >= param2) {
+              if (WhirlpoolHasher.field_e.length >= param2) {
                 if (param0 != 2) {
                   var4 = (String) null;
                   RichTextLayout.a(-117, (String) null);
@@ -502,7 +502,7 @@ final class RichTextLayout extends TextLayout {
                   gb.field_h = new boolean[param2 * 2];
                 }
               } else {
-                gi.field_e = new int[param2 * 2];
+                WhirlpoolHasher.field_e = new int[param2 * 2];
                 if (param0 != 2) {
                   var4 = (String) null;
                   RichTextLayout.a(-117, (String) null);
@@ -541,9 +541,9 @@ final class RichTextLayout extends TextLayout {
             return;
           }
         }
-        if (gi.field_e == null ||
-          !(gi.field_e.length >= param2)) {
-          gi.field_e = new int[param2 * 2];
+        if (WhirlpoolHasher.field_e == null ||
+          !(WhirlpoolHasher.field_e.length >= param2)) {
+          WhirlpoolHasher.field_e = new int[param2 * 2];
         }
         if (param0 != 2) {
           var4Lifetime1 = (String) null;

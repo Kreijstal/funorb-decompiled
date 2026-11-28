@@ -957,7 +957,7 @@ final class LevelScreen extends ib {
                 return;
               }
               if (DualLinkDequeIterator.field_e == null) {
-                if (!lh.a(DebouncedFieldValidator.field_d, (byte) -119)) {
+                if (!ArchiveIndex.a(DebouncedFieldValidator.field_d, (byte) -119)) {
                   stackIn_120_0 = (param0) ? 16777215 : 8421504;
                   var5_int = stackIn_120_0;
                 }
@@ -1404,7 +1404,7 @@ final class LevelScreen extends ib {
               } else {
                 DebouncedFieldValidator.a(dj.field_c, 8, -1, false, 320, var2_int, 415);
               }
-              var3_ref_String = sg.field_d + qi.level + wc.field_l + ue.field_a;
+              var3_ref_String = sg.field_d + qi.level + CachedArchiveSource.field_l + ue.field_a;
               l.field_f.drawParagraph(var3_ref_String, -1, 260, 640, 180, 0, -1, 1, 1, l.field_f.field_N);
               l.field_f.drawParagraph(var3_ref_String, 1, 260, 640, 180, 0, -1, 1, 1, l.field_f.field_N);
               l.field_f.drawParagraph(var3_ref_String, 0, 259, 640, 180, 0, -1, 1, 1, l.field_f.field_N);
@@ -1511,7 +1511,7 @@ final class LevelScreen extends ib {
             qj.field_a.drawString(PcmResampler.field_h, 68 + var2_intLifetime1, 12 + var3Lifetime1Lifetime1, 16777215, -1);
             e.field_g[7].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
-            qj.field_a.drawString(we.field_e, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
+            qj.field_a.drawString(WhirlpoolHasher.field_e, var2_intLifetime1 + 68, 12 + var3Lifetime1Lifetime1, 16777215, -1);
             e.field_g[9].draw(var2_intLifetime1, var3Lifetime1Lifetime1);
             var3Lifetime1Lifetime1 += 40;
             qj.field_a.drawString(te.field_b, 68 + var2_intLifetime1, var3Lifetime1Lifetime1 + 12, 16777215, -1);
@@ -1650,7 +1650,7 @@ final class LevelScreen extends ib {
                           var10 == 10 &&
                           0 < ue.field_a) {
                           var11 = ue.field_a;
-                          var12 = wf.field_b;
+                          var12 = ArchiveProvider.field_b;
                           var2_intLifetime2 = 16777215;
                           var12 = vg.field_s + (String) (var12);
                         }
@@ -1824,7 +1824,7 @@ final class LevelScreen extends ib {
                           uf.field_g.draw(132, var9Lifetime2);
                         }
                         var9Lifetime2 = var9Lifetime2 + qj.field_a.field_N;
-                        qj.field_a.drawParagraph(hc.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + wf.field_d[var7Lifetime2] + "<br><br>" + dd.field_b + am.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
+                        qj.field_a.drawParagraph(hc.field_t[var7Lifetime2] + "<br><br>" + bb.field_h + ArchiveProvider.field_d[var7Lifetime2] + "<br><br>" + dd.field_b + am.field_d[var7Lifetime2], 280, -qj.field_a.field_N + var9Lifetime2, 228, 92, 10742263, -1, 1, 1, 2 + qj.field_a.field_N);
                         var10Lifetime1 = am.field_d[var7Lifetime2];
                         var11 = 0;
                         while (var10Lifetime1 > var11) {

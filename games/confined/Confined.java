@@ -132,9 +132,9 @@ public final class Confined extends NetworkGameClient {
           af.clearStaticReferences((byte) -91);
           uc.clearDeclaredStaticReferences(-127);
           cm.clearStaticReferences();
-          we.a((byte) -21);
+          ArchiveIndex.a((byte) -21);
           GzipDecompressor.clearStaticReferences(-121);
-          tk.clearStaticReferences(15866);
+          ArchiveProvider.clearStaticReferences(15866);
           ne.clearStaticReferences((byte) 39);
           cf.releaseDeclaredStaticReferences(119);
           vm.clearStaticReferences(true);
@@ -147,7 +147,7 @@ public final class Confined extends NetworkGameClient {
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           SoundCache.clearStaticReferences(27244);
-          vh.clearStaticReferences(false);
+          CursorNodeHashTable.clearStaticReferences(false);
           ji.clearStaticReferences((byte) 102);
           ic.clearStaticReferences((byte) 19);
           CipherPacketBuffer.clearStaticReferences(-1);
@@ -168,12 +168,12 @@ public final class Confined extends NetworkGameClient {
           NetworkArchiveRequest.clearStaticReferences(false);
           SectorCacheStore.a(param0 ^ 128);
           DiskArchiveRequest.clearStaticReferences((byte) 81);
-          tj.clearDeclaredStaticReferences(-125);
+          CachedArchiveSource.clearDeclaredStaticReferences(-125);
           BoundedRandomAccessFile.clearStaticReferences(param0 - 191);
           im.clearStaticReferences(false);
           ArchiveRequest.clearStaticReferences(-114);
           IsaacRandom.resetStaticState(-1);
-          ni.clearStaticReferences(false);
+          IntHashTable.clearStaticReferences(false);
           ByteStorage.clearStaticReferences(param0 ^ param0);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(79);
@@ -227,7 +227,7 @@ public final class Confined extends NetworkGameClient {
           nm.h(3981);
           r.clearStaticReferences(107);
           lk.clearStaticReferences(false);
-          fd.clearStaticReferences((byte) -122);
+          WhirlpoolHasher.clearStaticReferences((byte) -122);
           LabeledWidgetContainer.clearDeclaredStaticReferences(param0 ^ 179);
           ValidatedTextField.clearDeclaredStaticReferences(-9466);
           EditableTextField.clearStaticReferences(false);
@@ -382,7 +382,7 @@ public final class Confined extends NetworkGameClient {
                 this.c(false);
               }
             }
-            if (!tj.a(true)) {
+            if (!CachedArchiveSource.a(true)) {
               do {
                 var2 = (sf) (DebouncedFieldValidator.field_c.removeFirst(param0 ^ -2));
                 if (var2 == null) {
@@ -624,22 +624,22 @@ public final class Confined extends NetworkGameClient {
               PolygonScanlineRasterizer.addPolygonEdges(mm.field_bb[var17_int], 0, mm.field_eb[var17_int].length);
               var17_int++;
             } while (var23 == 0);
-            var17 = fd.field_e.field_z;
-            fd.field_e.field_z = SoftwareRasterizer.field_h;
+            var17 = WhirlpoolHasher.field_e.field_z;
+            WhirlpoolHasher.field_e.field_z = SoftwareRasterizer.field_h;
             var18Lifetime1 = 128;
             if (StandardContentDialog.field_tb > 2800 &&
               StandardContentDialog.field_tb < 2850) {
               var18Lifetime1 = var18Lifetime1 + (-2800 + StandardContentDialog.field_tb) * (2850 - StandardContentDialog.field_tb) * 127 / 625;
             }
             TunnelEntity.b(var18Lifetime1, 3);
-            fd.field_e.field_z = var17;
+            WhirlpoolHasher.field_e.field_z = var17;
           }
           if (hc.field_u != null &&
             (KeyboardInput.field_f & 32) == 0) {
             pn.field_a.drawRightAligned(hc.field_u, 632, 364, 16777215, -1);
           }
           if (of.field_a &&
-            0 == (32 & we.field_a)) {
+            0 == (32 & ArchiveIndex.field_a)) {
             TunnelCamera.field_I.drawCentred(qk.field_b, 320, 196, 16777215, -1);
           }
           if (pa.field_b >= 0 &&
@@ -786,7 +786,7 @@ public final class Confined extends NetworkGameClient {
           }
           if ((decompiledSharedTail0) &&
             (ka.h((byte) 92))) {
-            tk.a((byte) -108, var3 != 0);
+            ArchiveProvider.a((byte) -108, var3 != 0);
           }
           if (0 < FullscreenNoticeType.field_e) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, FullscreenNoticeType.field_e * 256 / 20);
@@ -878,8 +878,8 @@ public final class Confined extends NetworkGameClient {
             WingPod.field_Y.scaleToRadius(204);
             GameSession.field_f = MeshData.load(ka.field_N, "", "missiles/cluster");
             GameSession.field_f.scaleToRadius(204);
-            tk.field_a = MeshData.load(ka.field_N, "", "missiles/cluster-shell");
-            tk.field_a.scaleToRadius(102);
+            ArchiveProvider.field_a = MeshData.load(ka.field_N, "", "missiles/cluster-shell");
+            ArchiveProvider.field_a.scaleToRadius(102);
             u.field_T = MeshData.load(ka.field_N, "", "missiles/nuclear");
             u.field_T.scaleToRadius(256);
             ri.field_c = MeshData.load(ka.field_N, "", "mines/basic");
@@ -1091,19 +1091,19 @@ public final class Confined extends NetworkGameClient {
           if (di.field_a == null) {
             jc.a(jb.field_r, param0 + 10360, 83.0f);
             this.renderClientFrame(param0 ^ -51295);
-            tk.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient").toPcmSample();
-            tk.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-2").toPcmSample();
-            tk.field_c[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-3").toPcmSample();
-            tk.field_c[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-4").toPcmSample();
-            tk.field_c[4] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient").toPcmSample();
-            tk.field_c[5] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-2").toPcmSample();
-            tk.field_c[6] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-3").toPcmSample();
-            tk.field_c[7] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-4").toPcmSample();
-            tk.field_c[8] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "electrocuter-ambient").toPcmSample();
-            tk.field_c[9] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient").toPcmSample();
-            tk.field_c[10] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-2").toPcmSample();
-            tk.field_c[11] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-3").toPcmSample();
-            tk.field_c[12] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-4").toPcmSample();
+            ArchiveProvider.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient").toPcmSample();
+            ArchiveProvider.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[3] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-ambient-4").toPcmSample();
+            ArchiveProvider.field_c[4] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient").toPcmSample();
+            ArchiveProvider.field_c[5] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[6] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[7] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-armed-ambient-4").toPcmSample();
+            ArchiveProvider.field_c[8] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "electrocuter-ambient").toPcmSample();
+            ArchiveProvider.field_c[9] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient").toPcmSample();
+            ArchiveProvider.field_c[10] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-2").toPcmSample();
+            ArchiveProvider.field_c[11] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-3").toPcmSample();
+            ArchiveProvider.field_c[12] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "swarmer-ambient-4").toPcmSample();
             ic.field_c[0] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode").toPcmSample();
             ic.field_c[1] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode-2").toPcmSample();
             ic.field_c[2] = SynthesizedSoundEffect.loadByName(jd.field_b, "", "saucer-explode-3").toPcmSample();
@@ -1131,7 +1131,7 @@ public final class Confined extends NetworkGameClient {
             ih.field_e = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-fire").toPcmSample();
             ProjectileRay.field_fb = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-ambient").toPcmSample();
             FrameTimer.field_e = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shot-hit").toPcmSample();
-            we.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-laser-ambient").toPcmSample();
+            ArchiveIndex.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-laser-ambient").toPcmSample();
             SingleChildWidgetContainer.g(-4258);
             return;
           }
@@ -1224,9 +1224,9 @@ public final class Confined extends NetworkGameClient {
           DampedProjectile.a((byte) -35, 50);
           TriangleRasterizer.setClip(0, 0, 640, 376);
           TriangleRasterizer.rebuildPaletteWithGamma(ua.a(true));
-          ni.field_a = RawPcmStream.createForPlaybackRate(rj.field_b, 100, 0);
-          ni.field_a.setLoopCount(-1);
-          cb.field_a.addChildStream(ni.field_a);
+          IntHashTable.field_a = RawPcmStream.createForPlaybackRate(rj.field_b, 100, 0);
+          IntHashTable.field_a.setLoopCount(-1);
+          cb.field_a.addChildStream(IntHashTable.field_a);
           SectorCacheStore.field_f = RawPcmStream.createForPlaybackRate(rj.field_b, 47, 0);
           SectorCacheStore.field_f.setLoopCount(-1);
           cb.field_a.addChildStream(SectorCacheStore.field_f);
@@ -1383,12 +1383,12 @@ public final class Confined extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder2 = true;
           if (FullscreenNoticeType.field_e == 20 &&
-            !tj.a(true)) {
+            !CachedArchiveSource.a(true)) {
             if (null != TunnelMesh.field_J) {
               r.a(TunnelMesh.field_J, -1, 3);
             }
             if (fi.field_a == 1) {
-              tj.a(true, 480);
+              CachedArchiveSource.a(true, 480);
               decompiledFrameRemainder2 = (var3 != 0);
             }
             if (decompiledFrameRemainder2) {
@@ -1427,7 +1427,7 @@ public final class Confined extends NetworkGameClient {
               qh.c(4);
             }
             if (3 == var2_int) {
-              tj.a(true, 480);
+              CachedArchiveSource.a(true, 480);
             }
             if (var2_int == 4) {
               ol.a(1, (byte) 115, true);
@@ -1597,7 +1597,7 @@ public final class Confined extends NetworkGameClient {
             hc.field_u = null;
           }
           if (of.field_a) {
-            we.field_a = we.field_a + 1;
+            ArchiveIndex.field_a = ArchiveIndex.field_a + 1;
           }
           if (ej.field_b &&
             0 <= StandardContentDialog.field_tb &&

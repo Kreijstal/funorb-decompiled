@@ -40,7 +40,7 @@ final class la extends ca {
                 param1 = vg.a(new String[]{param1}, 21, Bzip2State.field_o);
               }
               if (DirectByteStorage.field_i) {
-                param1 = jm.field_h;
+                param1 = CursorNodeHashTable.field_h;
               }
               AccountServiceResult.field_d.showResult(param0, 17, param1);
             }
@@ -287,10 +287,10 @@ final class la extends ca {
 
     final static s b(boolean param0) {
         if (!param0) {
-          return new s(jm.a((byte) 93), hm.c(8));
+          return new s(CursorNodeHashTable.a((byte) 93), hm.c(8));
         }
         field_h = (RgbSprite) null;
-        return new s(jm.a((byte) 93), hm.c(8));
+        return new s(CursorNodeHashTable.a((byte) 93), hm.c(8));
     }
 
     public static void clearStaticReferences(byte param0) {

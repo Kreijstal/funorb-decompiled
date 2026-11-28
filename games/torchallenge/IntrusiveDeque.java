@@ -151,9 +151,9 @@ final class IntrusiveDeque {
             ValidationStatusIcon.field_R.drawCentred(ni.a(new String[]{kg.field_db}, 0, gh.field_v), var6, 40, 16777215, -1);
             StripedProgressWidget.field_G.drawCentred(ni.a(new String[]{kg.field_db}, 0, FrameTimer.field_d), var6, 60, 16777215, -1);
             ValidationStatusIcon.field_R.drawCentred(ni.a(new String[]{LevelEntity.field_J}, 0, ConfirmedEmailAvailabilityValidator.field_t), var6, 110, 16777215, -1);
-            StripedProgressWidget.field_G.drawCentred(ni.a(new String[]{LevelEntity.field_J}, 0, di.field_n), var6, 130, 16777215, -1);
+            StripedProgressWidget.field_G.drawCentred(ni.a(new String[]{LevelEntity.field_J}, 0, CachedArchiveSource.field_n), var6, 130, 16777215, -1);
             ValidationStatusIcon.field_R.drawCentred(ub.field_m, var6, 180, 16777215, -1);
-            StripedProgressWidget.field_G.drawCentred(wi.field_b, var6, 200, 16777215, -1);
+            StripedProgressWidget.field_G.drawCentred(IntHashTable.field_b, var6, 200, 16777215, -1);
             GuestPlayConfirmationForm.a(var12.storedWidth, 0, 4, var12.storedHeight, 3, var12, 0, 1);
             me.field_e.bindAsRenderTarget();
             var12.drawTransparent(-me.field_e.offsetX + 18, -me.field_e.offsetY + 241);
@@ -183,7 +183,7 @@ final class IntrusiveDeque {
             var2Lifetime1 = SoftwareRasterizer.width;
             var3Lifetime1 = SoftwareRasterizer.height;
             SoftwareRasterizer.saveClip(ck.field_c);
-            var14 = ni.a(new String[]{nk.field_g[di.field_A]}, 0, ClientException.field_f);
+            var14 = ni.a(new String[]{nk.field_g[CachedArchiveSource.field_A]}, 0, ClientException.field_f);
             var5 = ValidationStatusIcon.field_R.maxLineWidth(var14, IterableNodeHashTable.field_f);
             var6Lifetime1 = ValidationStatusIcon.field_R.textHeight(var14, IterableNodeHashTable.field_f, ValidationStatusIcon.field_R.field_K + ValidationStatusIcon.field_R.field_x);
             var7Lifetime1 = (IterableNodeHashTable.field_f - var5) / 2 + ModalDialogHost.field_J;

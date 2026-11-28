@@ -302,7 +302,7 @@ public final class Main extends NetworkGameClient {
                       ra.field_d = sk.a(4, (byte) 125);
                       if (0 < AgeValidator.field_m &&
                         !ImageProducerRasterBuffer.field_n) {
-                        this.field_P = pk.a(fb.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, vb.field_a[this.field_C], ByteArrayStore.field_b, rj.field_p, BufferedRandomAccessFile.field_c, (byte) 80, 3);
+                        this.field_P = pk.a(fb.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, IntrusiveNodeHashTable.field_a[this.field_C], ByteArrayStore.field_b, rj.field_p, BufferedRandomAccessFile.field_c, (byte) 80, 3);
                       }
                       dj.field_a = (byte)(ProgressDialog.field_X >> 8);
                       if (var3 != 0) {
@@ -1094,7 +1094,7 @@ public final class Main extends NetworkGameClient {
           if (AgeValidator.field_m > 0 &&
             !ImageProducerRasterBuffer.field_n &&
             !dl.d(0)) {
-            this.field_P = pk.a(fb.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, vb.field_a[this.field_C], ByteArrayStore.field_b, rj.field_p, BufferedRandomAccessFile.field_c, (byte) 70, 3);
+            this.field_P = pk.a(fb.field_c[this.field_C], new int[]{(AgeValidator.field_m << 8) + RichTextWidget.field_J}, ProgressMessageDialog.field_ob, IntrusiveNodeHashTable.field_a[this.field_C], ByteArrayStore.field_b, rj.field_p, BufferedRandomAccessFile.field_c, (byte) 70, 3);
           }
           AccountRequestState.a((byte) 53, lc.field_a[0]);
           this.a(11246, 6, 3, false);
@@ -1683,7 +1683,7 @@ public final class Main extends NetworkGameClient {
             return stackIn_71_0;
           }
           if (EditableTextField.field_H != null) {
-            vb.field_k = DelegatingCanvas.a(-126, "unachieved", "basic", EditableTextField.field_H);
+            IntrusiveNodeHashTable.field_k = DelegatingCanvas.a(-126, "unachieved", "basic", EditableTextField.field_H);
             DraggableWidgetContainer.field_D = DelegatingCanvas.a(-128, "orbcoin", "basic", EditableTextField.field_H);
             EditableTextField.field_H = null;
             stackIn_74_0 = 1;
@@ -1765,7 +1765,7 @@ public final class Main extends NetworkGameClient {
           var9_int = 0;
           do {
             if (var8.length <= var9_int) {
-              ij.a(vb.field_k, (byte) 124);
+              ij.a(IntrusiveNodeHashTable.field_k, (byte) 124);
               mg.field_j = new RgbSprite[9];
               dupTemp$0 = new RgbSprite(4, 4);
               mg.field_j[8] = dupTemp$0;
@@ -1853,8 +1853,8 @@ public final class Main extends NetworkGameClient {
           var22 = DelegatingCanvas.a(-128, "menucactus", "", mh.field_c);
           var23 = DelegatingCanvas.a(-127, "logocactus", "", mh.field_c);
           TextFieldValidator.field_i = DelegatingCanvas.a(-128, "screw", "", mh.field_c);
-          d.field_u[0] = var12.copy();
-          d.field_u[0].bindAsRenderTarget();
+          ArchiveIndex.field_u[0] = var12.copy();
+          ArchiveIndex.field_u[0].bindAsRenderTarget();
           re.a(16777215, 0, 0, (byte) 111, var16);
           re.a(16777215, 0, 0, (byte) 118, var17);
           re.a(16777215, 0, 0, (byte) 60, var18);
@@ -1864,8 +1864,8 @@ public final class Main extends NetworkGameClient {
           DelegatingCanvas.a(-128, "maintitle", "", mh.field_c).draw(0, 0);
           DelegatingCanvas.a(-126, "mmextra1", "", mh.field_c).draw(0, 0);
           DelegatingCanvas.a(-128, "mmextra2", "", mh.field_c).draw(0, 0);
-          d.field_u[1] = var12.copy();
-          d.field_u[1].bindAsRenderTarget();
+          ArchiveIndex.field_u[1] = var12.copy();
+          ArchiveIndex.field_u[1].bindAsRenderTarget();
           re.a(16777215, 0, 0, (byte) 71, var16);
           re.a(16777215, 0, 0, (byte) 94, var17);
           re.a(16777215, 0, 0, (byte) 118, var20);
@@ -1874,9 +1874,9 @@ public final class Main extends NetworkGameClient {
           DelegatingCanvas.a(-128, "pausetitle", "", mh.field_c).draw(0, 0);
           DelegatingCanvas.a(-126, "pmextra1", "", mh.field_c).draw(0, 0);
           DelegatingCanvas.a(-128, "pmextra2", "", mh.field_c).draw(0, 0);
-          d.field_u[2] = DelegatingCanvas.a(-126, "titlescreen", "", mh.field_c);
-          d.field_u[3] = var12.copy();
-          d.field_u[3].bindAsRenderTarget();
+          ArchiveIndex.field_u[2] = DelegatingCanvas.a(-126, "titlescreen", "", mh.field_c);
+          ArchiveIndex.field_u[3] = var12.copy();
+          ArchiveIndex.field_u[3].bindAsRenderTarget();
           SoftwareRasterizer.setClip(153, 105, 491, 397);
           mg.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.resetClip();
@@ -1922,8 +1922,8 @@ public final class Main extends NetworkGameClient {
           RgbSprite.copyTransparentSpriteRegion(var24, Crc32Table.field_d[5], -var25 + 640, var26, 0, 0, var25, -(2 * var26) + 480);
           RgbSprite.copyTransparentSpriteRegion(var24, Crc32Table.field_d[4], var25, var26, 0, 0, -(var25 * 2) + 640, 480 - var25 * 2);
           var24_ref = null;
-          d.field_u[4] = var12.copy();
-          d.field_u[4].bindAsRenderTarget();
+          ArchiveIndex.field_u[4] = var12.copy();
+          ArchiveIndex.field_u[4].bindAsRenderTarget();
           re.a(16777215, 0, 0, (byte) 83, var15);
           re.a(16777215, 0, 0, (byte) 111, var16);
           re.a(16777215, 0, 0, (byte) 118, var17);
@@ -1959,7 +1959,7 @@ public final class Main extends NetworkGameClient {
           SocketArchiveNetworkClient.a(16777215, vk.field_j, -1, 39, 6697779, 113);
           SocketArchiveNetworkClient.a(16777215, GuestPlayConfirmationForm.field_D, -1, 98, 6697779, 162);
           SocketArchiveNetworkClient.a(16777215, ti.field_b, -1, 15, 6697779, 262);
-          SocketArchiveNetworkClient.a(16777215, uc.field_o, -1, 36, 6697779, 313);
+          SocketArchiveNetworkClient.a(16777215, CachedArchiveSource.field_o, -1, 36, 6697779, 313);
           f.field_a = var12.copy();
           f.field_a.bindAsRenderTarget();
           re.a(16777215, 0, 0, (byte) 100, var15);
@@ -2114,9 +2114,9 @@ public final class Main extends NetworkGameClient {
           cj.clearStaticReferences((byte) 110);
           vg.clearStaticReferences((byte) -72);
           sb.a(false);
-          d.clearStaticReferences(true);
+          ArchiveIndex.clearStaticReferences(true);
           GzipInflater.a((byte) -117);
-          pe.clearStaticReferences((byte) -72);
+          ArchiveProvider.clearStaticReferences((byte) -72);
           wf.a(param0 ^ 3);
           al.clearStaticReferences((byte) -70);
           hk.a(121);
@@ -2134,7 +2134,7 @@ public final class Main extends NetworkGameClient {
           VorbisSample.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
           SoundCache.clearStaticReferences(-1703274388);
-          vb.clearStaticReferences(-1);
+          IntrusiveNodeHashTable.clearStaticReferences(-1);
           rj.resetStaticState(param0 ^ 72);
           me.a((byte) -128);
           tc.a((byte) -119);
@@ -2150,7 +2150,7 @@ public final class Main extends NetworkGameClient {
           BitPacketBuffer.clearStaticReferences(106);
           i.clearStaticReferences(62);
           sk.clearStaticReferences(-12865);
-          ke.clearStaticReferences((byte) -124);
+          IntHashTable.clearStaticReferences((byte) -124);
           ByteArrayStore.clearStaticReferences(-118);
           ri.clearStaticReferences(-2);
           Bzip2Decompressor.clearStaticReferences();
@@ -2160,7 +2160,7 @@ public final class Main extends NetworkGameClient {
           NetworkArchiveRequest.clearStaticReferences(false);
           SectorCacheStore.clearStaticReferences(true);
           DiskArchiveRequest.clearStaticReferences(-78);
-          uc.b(param0 ^ 0);
+          CachedArchiveSource.b(param0 ^ 0);
           ud.clearStaticReferences(21316);
           ArchiveRequest.clearStaticReferences((byte) 103);
           kk.clearStaticReferences(false);
@@ -2207,7 +2207,7 @@ public final class Main extends NetworkGameClient {
           ImageProducerRasterBuffer.resetStaticState(param0 ^ -14143);
           hi.clearStaticReferences(0);
           PcmOutputWorker.clearStaticAssetReferences(true);
-          dd.clearStaticReferences(false);
+          WhirlpoolHasher.clearStaticReferences(false);
           LabeledWidgetContainer.clearStaticReferences((byte) 41);
           EditableTextField.o(-31141);
           ContentTransitionDialog.clearStaticReferences((byte) 116);

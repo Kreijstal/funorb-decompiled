@@ -3,8 +3,8 @@
  */
 final class ResourceArchive {
     static nj[] field_d;
-    private e field_g;
-    private hf field_h;
+    private ArchiveIndex field_g;
+    private ArchiveProvider field_h;
     static int field_a;
     private boolean field_i;
     static int field_e;
@@ -31,7 +31,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.a(-20075, na.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
           if (param1 != -89) {
             stackIn_6_0 = -87;
             return stackIn_6_0;
@@ -64,7 +64,7 @@ final class ResourceArchive {
 
     final synchronized boolean ensureIndexLoaded(int param0) {
         if (null == this.field_g) {
-          this.field_g = this.field_h.a(false);
+          this.field_g = this.field_h.loadIndex(false);
           if (this.field_g == null) {
             return false;
           }
@@ -96,7 +96,7 @@ final class ResourceArchive {
             this.field_c = 26;
           }
           var5 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_c[param2].a(-20075, na.a(param1 ^ -1076540, var5));
+          var4_int = this.field_g.field_c[param2].findIndex(-20075, IntrusiveNodeHashTable.a(param1 ^ -1076540, var5));
           if (this.validateFileId(true, param2, var4_int)) {
             stackIn_9_0 = var4_int;
             return stackIn_9_0;
@@ -167,7 +167,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.a(-20075, na.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
           stackIn_6_0 = this.getGroupLoadPercent((byte) -113, var3_int);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -276,9 +276,9 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, boolean param1) {
         if (this.field_i) {
-          this.field_j[param0] = this.field_h.a(param0, param1);
+          this.field_j[param0] = this.field_h.takeGroupData(param0, param1);
         } else {
-          this.field_j[param0] = DebouncedFieldValidator.storeBytes(136, this.field_h.a(param0, param1), false);
+          this.field_j[param0] = DebouncedFieldValidator.storeBytes(136, this.field_h.takeGroupData(param0, param1), false);
         }
         if (!param1) {
           field_f = ((int[]) (((Object[]) (this.field_j[13]))[1]))[8];
@@ -300,7 +300,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.a(-20075, na.a(param1 ^ 1059338, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param1 ^ 1059338, var4));
           if (param1 == 10762) {
             stackIn_8_0 = this.tryLoadGroup(5, var3_int);
             return stackIn_8_0;
@@ -381,13 +381,13 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param2);
-          var4_int = this.field_g.field_b.a(-20075, na.a(param0 ^ 1048703, var6));
+          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param0 ^ 1048703, var6));
           if (!this.validateGroupId(var4_int, 127)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_c[var4_int].a(-20075, na.a(param0 + 1048449, var7));
+          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.a(param0 + 1048449, var7));
           stackIn_9_0 = this.getFile(var4_int, -27493, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -478,12 +478,12 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_b.a(-20075, na.a(param2 ^ -1048577, var6));
+          var4_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(param2 ^ -1048577, var6));
           if (!this.validateGroupId(var4_int, 126)) {
             return false;
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_g.field_c[var4_int].a(-20075, na.a(1048576, var7));
+          var5 = this.field_g.field_c[var4_int].findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var7));
           stackIn_11_0 = this.tryLoadFile(var4_int, (byte) 78, var5);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -523,7 +523,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_b.a(-20075, na.a(1048576, var4));
+          var3_int = this.field_g.field_b.findIndex(-20075, IntrusiveNodeHashTable.a(1048576, var4));
           if (var3_int >= 0) {
             return true;
           }
@@ -679,7 +679,7 @@ final class ResourceArchive {
             var10 = ByteStorage.extractBytes(this.field_j[param0], (byte) -74, false);
           }
           try {
-            var37 = qk.a(65, var10);
+            var37 = qk.decompressArchiveContainer(65, var10);
             var28 = var37;
             var24 = var28;
             var44 = var24;
@@ -689,7 +689,7 @@ final class ResourceArchive {
             stackIn_34_0 = var12_ref_RuntimeException;
             stackIn_34_1 = new StringBuilder();
             stackIn_35_2 = (param2 != null);
-            throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param0).append(" ").append(var10.length).append(" ").append(oe.a(88, var10, var10.length)).append(" ").append(oe.a(-91, var10, -2 + var10.length)).append(" ").append(this.field_g.field_r[param0]).append(" ").append(this.field_g.field_i).toString());
+            throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(" ").append(param0).append(" ").append(var10.length).append(" ").append(oe.computeCrc32Prefix(88, var10, var10.length)).append(" ").append(oe.computeCrc32Prefix(-91, var10, -2 + var10.length)).append(" ").append(this.field_g.field_r[param0]).append(" ").append(this.field_g.field_i).toString());
           }
           if (this.field_i) {
             this.field_j[param0] = null;
@@ -819,7 +819,7 @@ final class ResourceArchive {
         }
     }
 
-    ResourceArchive(hf param0, boolean param1, int param2) {
+    ResourceArchive(ArchiveProvider param0, boolean param1, int param2) {
         this.field_g = null;
         try {
           if (param2 < 0 ||

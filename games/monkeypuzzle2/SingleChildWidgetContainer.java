@@ -446,7 +446,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         int var7Lifetime1Lifetime1;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          wd.field_g = true;
+          ArchiveIndex.field_g = true;
           SoundCache.field_b = param2;
           if (0 == SoundCache.field_b) {
             var3_int = TextLayout.a(fe.field_a, rk.field_h, ContentTransitionDialog.field_P, true, vi.field_b);
@@ -672,7 +672,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             if (gh.field_a[var4Lifetime2] >= 0) {
               stackIn_119_1 = hb.field_n;
             } else {
-              stackIn_119_1 = gi.field_a;
+              stackIn_119_1 = WhirlpoolHasher.field_a;
             }
             ConfirmedEmailAvailabilityValidator.field_s = stackIn_118_0 + stackIn_119_1;
           }
@@ -683,7 +683,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           while (BoundedRandomAccessFile.field_k.length > var4Lifetime3) {
             var6Lifetime1 = gh.field_a[var4Lifetime3];
             if (var6Lifetime1 < 0) {
-              var5Lifetime3 = var5Lifetime3 + gi.field_a;
+              var5Lifetime3 = var5Lifetime3 + WhirlpoolHasher.field_a;
             } else {
               var7Lifetime2 = AccountNameAvailabilityValidator.measureSelectedFontTextWidthWithIntGuard(-115, BoundedRandomAccessFile.field_k[var4Lifetime3], true);
               var8Lifetime1 = jc.field_b - (var7Lifetime2 >> 1);

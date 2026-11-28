@@ -200,7 +200,7 @@ final class an extends DefaultTextWidgetRenderer {
             }
           }
           this.field_A.a(0, param1, param3, param2, this);
-          ti.c(true);
+          CachedArchiveSource.c(true);
           if (param0 != 34) {
             var10 = (RgbSprite[]) null;
             this.a(117, (RgbSprite[]) null, 121);

@@ -121,13 +121,13 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException var2_ref = null;
         var3 = Torquing.field_u;
         try {
-          var4 = (ni) (vb.field_f.beginBackward(0));
+          var4 = (ni) (IntHashTable.field_f.beginBackward(0));
           if (!param0) {
             DropTargetWidgetContainer.g((byte) -33);
           }
           while (var4 != null) {
             l.a(var4, param1, 1);
-            var4 = (ni) (vb.field_f.nextBackward(-24059));
+            var4 = (ni) (IntHashTable.field_f.nextBackward(-24059));
           }
           var2 = qf.field_a.beginBackward(0);
           while (var2 != null) {

@@ -74,7 +74,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           } else {
             this.field_D = new InteractiveWidget(EmailFormatValidator.field_l, (WidgetEventListener) null);
-            this.field_J = new InteractiveWidget(wc.field_z, (WidgetEventListener) null);
+            this.field_J = new InteractiveWidget(CachedArchiveSource.field_z, (WidgetEventListener) null);
             this.field_Q.field_E = false;
           }
           this.field_Q.field_u = (WidgetRenderer) ((Object) new vg(10000536));

@@ -87,7 +87,7 @@ final class od {
             eg.a(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-                if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+                if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
                   return true;
                 }
                 var4 = (gn) null;
@@ -115,7 +115,7 @@ final class od {
             eg.a(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-                if (ti.field_A == DefaultTextWidgetRenderer.field_s) {
+                if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime5 = (gn) null;
                   KeyboardInput.a(false, 0, (gn) null);
                 }
@@ -148,7 +148,7 @@ final class od {
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-            if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+            if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
             var4Lifetime6 = (gn) null;
@@ -205,7 +205,7 @@ final class od {
             eg.a(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-                if (ti.field_A == DefaultTextWidgetRenderer.field_s) {
+                if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime1 = (gn) null;
                   KeyboardInput.a(false, 0, (gn) null);
                 }
@@ -232,7 +232,7 @@ final class od {
             eg.a(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-                if (ti.field_A == DefaultTextWidgetRenderer.field_s) {
+                if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime1Lifetime1 = (gn) null;
                   KeyboardInput.a(false, 0, (gn) null);
                 }
@@ -265,7 +265,7 @@ final class od {
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-            if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+            if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
             var4Lifetime1Lifetime2 = (gn) null;
@@ -327,7 +327,7 @@ final class od {
             eg.a(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-                if (ti.field_A == DefaultTextWidgetRenderer.field_s) {
+                if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime2 = (gn) null;
                   KeyboardInput.a(false, 0, (gn) null);
                 }
@@ -360,7 +360,7 @@ final class od {
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-            if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+            if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
             var4Lifetime2Lifetime1 = (gn) null;
@@ -387,7 +387,7 @@ final class od {
             return true;
           }
           if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-            if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+            if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
             var4Lifetime3 = (gn) null;
@@ -414,7 +414,7 @@ final class od {
           return true;
         }
         if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
-          if (ti.field_A != DefaultTextWidgetRenderer.field_s) {
+          if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
             return true;
           }
           var4Lifetime4 = (gn) null;

@@ -363,7 +363,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           rd.field_h = true;
           am.field_g = param1;
           if (am.field_g == 0) {
-            var3_int = v.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = 3 + var3_int;
             ub.field_b = new int[var4];
             je.field_i = new String[var4];
@@ -382,7 +382,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ub.field_b[-1 + var4] = 1;
             sn.field_a[1] = 5;
           } else if (am.field_g == 1) {
-            var3_int = v.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = var3_int + 2;
             ub.field_b = new int[var4];
             je.field_i = new String[var4];
@@ -400,9 +400,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else if (am.field_g != 2) {
             if (3 == am.field_g) {
               if (ResultScene.field_a.privilegedTasksEnabled) {
-                var3_int = v.a(ec.field_m, ib.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+                var3_int = IntHashTable.a(ec.field_m, ib.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               } else {
-                var3_int = v.a(ec.field_m, FullscreenStatusDialog.field_U, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+                var3_int = IntHashTable.a(ec.field_m, FullscreenStatusDialog.field_U, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               }
               var4 = var3_int + 2;
               ub.field_b = new int[var4];
@@ -419,7 +419,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               ub.field_b[-1 + var4] = 0;
               sn.field_a[0] = 5;
             } else if (am.field_g == 4) {
-              var3_int = v.a(ec.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+              var3_int = IntHashTable.a(ec.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 2;
               ub.field_b = new int[var4];
               je.field_i = new String[var4];
@@ -438,7 +438,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (am.field_g != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = v.a(ec.field_m, fn.field_i, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+              var3_int = IntHashTable.a(ec.field_m, fn.field_i, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 3;
               je.field_i = new String[var4];
               ub.field_b = new int[var4];
@@ -458,7 +458,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               sn.field_a[1] = 5;
             }
           } else {
-            var3_int = v.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {
@@ -474,7 +474,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, jl.field_a, 0, var4);
             lo.field_c = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, lo.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = v.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.a(ec.field_m, AgeValidator.a(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {

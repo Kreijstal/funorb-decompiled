@@ -23,7 +23,7 @@ final class ao {
         try {
           var1 = uf.field_c;
           synchronized (var1) {
-            td.field_d = ah.field_g;
+            td.field_d = WhirlpoolHasher.field_g;
             jf.field_a = jf.field_a + 1;
             if (param0 >= -32) {
               return;
@@ -47,7 +47,7 @@ final class ao {
                 MusicPatchEnvelope.field_k[var2] = true;
               }
             }
-            ah.field_g = LabeledWidgetContainer.field_A;
+            WhirlpoolHasher.field_g = LabeledWidgetContainer.field_A;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

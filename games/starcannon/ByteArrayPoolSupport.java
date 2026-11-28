@@ -96,12 +96,12 @@ final class ByteArrayPoolSupport {
         if (null != ResizableModalDialog.field_O) {
           for (var2 = 0; var2 < ProxySocketConnector.field_e.length; var2++) {
             if (ProxySocketConnector.field_e[var2] == param1 &&
-              nf.field_i[var2] > 0) {
-              dupTemp$6 = nf.field_i[var2] - 1;
+              WhirlpoolHasher.field_i[var2] > 0) {
+              dupTemp$6 = WhirlpoolHasher.field_i[var2] - 1;
               arrayValue$7 = ResizableModalDialog.field_O[var2];
-              nf.field_i[var2] = dupTemp$6;
+              WhirlpoolHasher.field_i[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              ResizableModalDialog.field_O[var2][nf.field_i[var2]] = null;
+              ResizableModalDialog.field_O[var2][WhirlpoolHasher.field_i[var2]] = null;
               return var3;
             }
           }

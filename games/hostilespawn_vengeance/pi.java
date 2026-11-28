@@ -6,7 +6,7 @@ final class pi {
     static RgbSprite[] field_a;
     static RgbSprite field_c;
 
-    final static int a(int param0, int param1, byte[] param2) {
+    final static int computeCrc32Prefix(int param0, int param1, byte[] param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -16,7 +16,7 @@ final class pi {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 31465) {
-            stackIn_4_0 = hb.a(0, -109, param2, param0);
+            stackIn_4_0 = hb.computeCrc32(0, -109, param2, param0);
             return stackIn_4_0;
           }
           stackIn_2_0 = -46;

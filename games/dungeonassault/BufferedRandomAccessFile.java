@@ -210,7 +210,7 @@ final class BufferedRandomAccessFile {
           if (param0) {
             field_j = (int[]) null;
           }
-          var9 = ra.field_c;
+          var9 = IntHashTable.field_c;
           var2 = var9.readUnsignedByte(true);
           var3 = var9.readUnsignedByte(true);
           if (var2 == 0) {

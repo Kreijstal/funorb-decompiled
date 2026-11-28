@@ -85,30 +85,30 @@ final class PowerUpPickup extends MovingTunnelEntity {
             return 1;
           }
           try {
-            if (0 == we.field_k) {
+            if (0 == ArchiveIndex.field_k) {
               ol.field_a = ek.field_p.requestDirectSocket(fa.field_P, -96, Bzip2State.field_n);
-              we.field_k = we.field_k + 1;
+              ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
             }
-            if (we.field_k == 1) {
+            if (ArchiveIndex.field_k == 1) {
               if (ol.field_a.status == 2) {
                 stackIn_17_0 = sf.a(-1, (byte) -121);
                 return stackIn_17_0;
               }
               if (ol.field_a.status == 1) {
-                we.field_k = we.field_k + 1;
+                ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               }
             }
-            if (2 == we.field_k) {
+            if (2 == ArchiveIndex.field_k) {
               gk.field_u = new BufferedSocket((java.net.Socket) (ol.field_a.result), ek.field_p);
               var2 = new PacketBuffer(13);
               StageDirector.writeConnectionHandshakeHeader(AgeValidator.field_k, var2, hc.field_n, (byte) 40, wi.field_c);
               var2.writeByte(93, 15);
               var2.writeInt(-103, RegistrationAgreementPane.field_L);
               gk.field_u.queueWrite(13, false, var2.payload, 0);
-              we.field_k = we.field_k + 1;
+              ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               fl.field_a = ri.correctedCurrentTimeMillis(-3) + 30000L;
             }
-            if (we.field_k == 3) {
+            if (ArchiveIndex.field_k == 3) {
               if (gk.field_u.availableBytes((byte) -109) <= 0) {
                 if (fl.field_a < ri.correctedCurrentTimeMillis(-3)) {
                   stackIn_31_0 = sf.a(-2, (byte) -80);
@@ -120,16 +120,16 @@ final class PowerUpPickup extends MovingTunnelEntity {
                   stackIn_27_0 = sf.a(var1_int, (byte) -67);
                   return stackIn_27_0;
                 }
-                we.field_k = we.field_k + 1;
+                ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               }
             }
-            if (we.field_k != 4) {
+            if (ArchiveIndex.field_k != 4) {
               return -1;
             }
             om.field_s.attachSocket(Confined.field_L, gk.field_u, (byte) -65);
             gk.field_u = null;
             ol.field_a = null;
-            we.field_k = 0;
+            ArchiveIndex.field_k = 0;
             stackIn_35_0 = 0;
             return stackIn_35_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {

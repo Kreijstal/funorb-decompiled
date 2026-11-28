@@ -117,7 +117,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         this.a((byte) -107);
         var2 = TextLineMetrics.field_h[this.field_B];
-        var3 = 640 - tm.field_p.field_y >> 1;
+        var3 = 640 - ArchiveIndex.field_p.field_y >> 1;
         for (var4 = 0; this.field_x.field_i > var4; var4++) {
           if (this.d(var4, -7228)) {
             this.a(false, var4);
@@ -920,7 +920,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         SoftwareRasterizer.setClip(41, 48, 599, 416);
         if (mn.field_b != 8 &&
           mn.field_b != 9) {
-          tm.field_p.draw(640 - tm.field_p.field_y >> 1, 0);
+          ArchiveIndex.field_p.draw(640 - ArchiveIndex.field_p.field_y >> 1, 0);
         }
         SoftwareRasterizer.restoreClip(kd.field_g);
         jh.b();
@@ -1001,7 +1001,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (this.field_B == 8 ||
           this.field_B == 9 ||
           10 == mn.field_b) {
-          ra.a(0);
+          IntHashTable.a(0);
         }
     }
 

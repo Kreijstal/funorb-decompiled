@@ -33,7 +33,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           im.field_e = null;
           if (!gl.field_Lb) {
             AccountNameAvailabilityValidator.e(108);
-            ra.c(8);
+            IntHashTable.c(8);
           } else {
             li.b(-107);
             MusicPatchEnvelope.a(param0 ^ -98);

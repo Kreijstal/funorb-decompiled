@@ -328,7 +328,7 @@ final class m extends ue {
                   if (-1 + this.field_t != var12) {
                     stackIn_38_1 = Integer.toString(var12 + 1);
                   } else {
-                    stackIn_38_1 = ah.field_d;
+                    stackIn_38_1 = WhirlpoolHasher.field_d;
                   }
                   ((BinaryBitmapFont) (Object) stackIn_37_0).drawRightAligned(stackIn_38_1, 440, 161 + 20 * var8, var9, -1);
                   go.field_l.drawRightAligned(Integer.toString(var10), 560, 161 + 20 * var8, var9, -1);
@@ -344,7 +344,7 @@ final class m extends ue {
               go.field_l.drawRightAligned(Integer.toString(MusicPatch.field_q + 1), 340, 366, 16777215, -1);
               stackIn_46_0 = go.field_l;
               if (this.field_t - 1 == oc.field_b) {
-                stackIn_47_1 = ah.field_d;
+                stackIn_47_1 = WhirlpoolHasher.field_d;
               } else {
                 stackIn_47_1 = Integer.toString(1 + oc.field_b);
               }

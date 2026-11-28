@@ -294,7 +294,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (param2 != 256) {
               stackIn_13_0 = var6;
               if (!this.field_lb) {
-                stackIn_14_1 = uc.field_r;
+                stackIn_14_1 = CachedArchiveSource.field_r;
               } else {
                 stackIn_14_1 = tc.field_c;
               }

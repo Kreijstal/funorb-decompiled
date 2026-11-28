@@ -123,13 +123,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = MinerDisturbance.field_ab;
-        if (ij.field_o != null) {
+        if (CachedArchiveSource.field_o != null) {
           if (kf.field_d == null) {
-            var6 = da.b(24255);
+            var6 = IntHashTable.b(24255);
             var4 = var6.getSize();
-            ij.field_o.a(false, var4.height, var4.width);
+            CachedArchiveSource.field_o.a(false, var4.height, var4.width);
           }
-          ij.field_o.c(565);
+          CachedArchiveSource.field_o.c(565);
         }
         mh.b(114);
         EmailFormatValidator.f(10525);
@@ -148,7 +148,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_z = false;
             si.a(-75);
             eb.a((byte) -96);
-            da.a(true, le.field_a, 2);
+            IntHashTable.a(true, le.field_a, 2);
             AlphaWidgetContainer.c((byte) -62);
             nd.field_e = true;
             PcmOutputWorker.field_f = 15000L + sf.correctedCurrentTimeMillis((byte) -58);
@@ -179,18 +179,18 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (fh.field_b >= 10) {
               eb.a((byte) -110);
               if (tb.field_f == 3) {
-                da.a(true, ResizableModalDialog.field_N, 256);
+                IntHashTable.a(true, ResizableModalDialog.field_N, 256);
               } else {
                 if (tb.field_f == 4) {
-                  da.a(true, kc.field_e, 256);
+                  IntHashTable.a(true, kc.field_e, 256);
                 } else {
                   if (tb.field_f == 2) {
-                    da.a(true, MusicPatchEnvelope.field_k, 256);
+                    IntHashTable.a(true, MusicPatchEnvelope.field_k, 256);
                   } else {
                     if (tb.field_f != 5) {
-                      da.a(true, kj.field_b, 256);
+                      IntHashTable.a(true, kj.field_b, 256);
                     } else {
-                      da.a(true, rd.field_e, 5);
+                      IntHashTable.a(true, rd.field_e, 5);
                     }
                   }
                 }
@@ -242,7 +242,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           hj.field_i = eb.a(true, fn.field_p, false, 1, true);
           pb.field_r = eb.a(true, DropTargetWidgetContainer.field_N, false, 1, true);
-          oh.field_C = eb.a(true, da.field_c, false, 1, true);
+          oh.field_C = eb.a(true, IntHashTable.field_c, false, 1, true);
           s.field_P = pb.field_r;
           af.field_u = 2;
           field_q = hj.field_i;
@@ -284,7 +284,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             km.a((byte) -69);
           }
           if (hj.field_o == null) {
-            hj.field_o = da.a(param1 - 17950);
+            hj.field_o = IntHashTable.a(param1 - 17950);
             tm.field_I = ModalDialogHost.f((byte) -67);
           }
           fi.a((byte) 104, oh.field_C, hj.field_o, tm.field_I);
@@ -370,7 +370,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.showErrorPage((byte) -120, "reconnect");
           }
           eb.a((byte) -33);
-          da.a(true, TextLayout.field_g, var2);
+          IntHashTable.a(true, TextLayout.field_g, var2);
           nd.field_e = true;
           PcmOutputWorker.field_f = 15000L + sf.correctedCurrentTimeMillis((byte) -89);
           return var2;
@@ -551,7 +551,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         pf.field_e = oh.createMouseWheelInput((byte) 119);
         ab.a((byte) -13, ef.field_c);
         DropTargetWidgetContainer.field_N = param5;
-        da.field_c = param7;
+        IntHashTable.field_c = param7;
         fn.field_p = param4;
         TextLineMetrics.field_f = param6;
         s.field_Q = param3;
@@ -613,7 +613,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5_intLifetime2 = re.a(this.field_A, false, this.field_p, fc.b((byte) 127), false, ii.b((byte) 126));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
-                  da.a(true, TextLayout.field_g, var5_intLifetime2);
+                  IntHashTable.a(true, TextLayout.field_g, var5_intLifetime2);
                   TextLayout.field_g = null;
                 } else {
                   jn.field_n = ne.field_Q;
@@ -640,7 +640,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             fh.field_b = 10;
           }
           if (var4 == 7) {
-            tg.a((byte) -114, RichTextLayout.c(-112));
+            IntrusiveNodeHashTable.a((byte) -114, RichTextLayout.c(-112));
           }
           if (var4 == 8) {
             DequeWidgetContainer.a(13569, RichTextLayout.c(-112));

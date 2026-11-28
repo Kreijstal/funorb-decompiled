@@ -227,10 +227,10 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             if (1 == var2) {
               var3 = var10.readInt((byte) -59);
-              var4_ref_ni = (ni) (vb.field_f.beginBackward(param0 ^ 10078));
+              var4_ref_ni = (ni) (IntHashTable.field_f.beginBackward(param0 ^ 10078));
               while (var4_ref_ni != null) {
                 if (var3 != var4_ref_ni.field_k) {
-                  var4_ref_ni = (ni) (vb.field_f.nextBackward(-24059));
+                  var4_ref_ni = (ni) (IntHashTable.field_f.nextBackward(-24059));
                   continue;
                 }
                 break;

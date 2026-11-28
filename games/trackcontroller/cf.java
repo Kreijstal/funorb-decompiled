@@ -15,7 +15,7 @@ final class cf extends IntrusiveNode {
         if (param0 != 41) {
           field_p = (int[]) null;
         }
-        return oe.field_b == ProgressDialog.field_X ? true : false;
+        return IntHashTable.field_b == ProgressDialog.field_X ? true : false;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -56,12 +56,12 @@ final class cf extends IntrusiveNode {
             field_m = (String) null;
           }
           var5 = new WhirlpoolDigest();
-          var5.a(param3 + 6185);
-          var5.a(var4, (long)(param2 * 8), 30654);
+          var5.reset(param3 + 6185);
+          var5.updateBits(var4, (long)(param2 * 8), 30654);
           var10 = new byte[64];
           var9 = var10;
           var6 = var9;
-          var5.a(var10, 0, -513);
+          var5.finishDigest(var10, 0, -513);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

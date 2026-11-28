@@ -267,7 +267,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
         String var1 = ni.a(param0);
         eb.field_b = new LoginPanel(var1, (String) null, true, false, false);
-        ug.field_A.showDialog(-14579, di.field_x);
+        CachedArchiveSource.field_A.showDialog(-14579, di.field_x);
         di.field_x.replaceContent(126, eb.field_b);
         di.field_x.finishResize(!param0 ? true : false);
     }

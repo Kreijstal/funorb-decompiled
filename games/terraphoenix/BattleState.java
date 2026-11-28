@@ -3892,7 +3892,7 @@ final class BattleState {
         var19 = Terraphoenix.field_V;
         try {
           var3_int = li.field_a ? 1 : 0;
-          tg.field_l = -1;
+          WhirlpoolHasher.field_l = -1;
           RichTextLayout.field_t = 0;
           li.field_a = false;
           if (!this.field_u) {
@@ -3900,16 +3900,16 @@ final class BattleState {
             return;
           }
           if (this.field_q != null) {
-            tg.field_l = -1;
+            WhirlpoolHasher.field_l = -1;
             if (null != this.field_q.tile.field_C) {
               if (this.field_q.tile.field_C.field_C != null) {
-                tg.field_l = 1 + this.field_q.field_E;
+                WhirlpoolHasher.field_l = 1 + this.field_q.field_E;
               }
               if (this.field_q.tile.field_C.field_b != -1) {
-                tg.field_l = this.field_q.field_E;
+                WhirlpoolHasher.field_l = this.field_q.field_E;
               }
             }
-            tg.field_l = eg.field_p;
+            WhirlpoolHasher.field_l = eg.field_p;
           }
           var4 = 0;
           stackIn_22_0 = (hl.field_a) ? 0 : 1;

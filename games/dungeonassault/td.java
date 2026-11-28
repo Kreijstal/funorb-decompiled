@@ -40,7 +40,7 @@ final class td {
         String stackIn_26_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ol.field_i != sp.field_e) {
+          if (WhirlpoolHasher.field_i != sp.field_e) {
             return false;
           }
           if (!param2) {
@@ -57,7 +57,7 @@ final class td {
           NetworkGameClient.field_E = param1;
           wk.field_g = param5;
           AgeValidator.field_m = param6;
-          ol.field_i = DelegatingCanvas.field_f;
+          WhirlpoolHasher.field_i = DelegatingCanvas.field_f;
           NodeHashTableIterator.field_i = param3;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

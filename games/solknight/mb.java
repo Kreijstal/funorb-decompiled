@@ -44,7 +44,7 @@ final class mb {
             field_b = (ff) null;
           }
           IsaacRandom.field_b.addFirst(var5, -7044);
-          fi.a(var5, param4, -24045);
+          WhirlpoolHasher.a(var5, param4, -24045);
           stackIn_16_0 = var5;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

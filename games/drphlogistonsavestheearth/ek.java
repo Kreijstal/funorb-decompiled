@@ -49,30 +49,30 @@ final class ek extends IntrusiveNode {
           IOException var2 = null;
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
-          if (null == de.field_q) {
-            de.field_q = DraggableWidgetContainer.field_I.requestDirectSocket(ml.field_n, TextFieldValidator.field_o, 105);
+          if (null == CachedArchiveSource.field_q) {
+            CachedArchiveSource.field_q = DraggableWidgetContainer.field_I.requestDirectSocket(ml.field_n, TextFieldValidator.field_o, 105);
           }
-          if (de.field_q.status == 0) {
+          if (CachedArchiveSource.field_q.status == 0) {
             return false;
           }
           dupTemp$0 = la.correctedCurrentTimeMillis(false);
           ck.field_e = dupTemp$0;
           StandardContentDialog.field_rb = dupTemp$0;
-          if (de.field_q.status != 1) {
+          if (CachedArchiveSource.field_q.status != 1) {
             tl.field_O = sg.field_b;
           } else {
             try {
-              uj.field_j = new BufferedSocket((java.net.Socket) (de.field_q.result), DraggableWidgetContainer.field_I);
+              uj.field_j = new BufferedSocket((java.net.Socket) (CachedArchiveSource.field_q.result), DraggableWidgetContainer.field_I);
               var4 = LabeledWidgetContainer.field_N;
               var5 = var4;
-              nj.field_p.position = 0;
+              WhirlpoolHasher.field_p.position = 0;
               stackIn_10_0 = (!param1) ? -1 : -2;
               DefaultTextWidgetRenderer.field_q = stackIn_10_0;
               gg.field_l = stackIn_10_0;
               field_h = stackIn_10_0;
               var5.position = 0;
               tl.field_O = hh.field_b;
-              FullscreenFocusCanvas.a(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, nj.field_p);
+              FullscreenFocusCanvas.a(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
               qj.a(-1, 14656);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,14 +81,14 @@ final class ek extends IntrusiveNode {
               if (!param0) {
                 return false;
               }
-              de.field_q = null;
+              CachedArchiveSource.field_q = null;
               return true;
             }
           }
           if (!param0) {
             return false;
           }
-          de.field_q = null;
+          CachedArchiveSource.field_q = null;
           return true;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

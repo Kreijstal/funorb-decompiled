@@ -190,7 +190,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_L = new tg("", (WidgetEventListener) null, var1 != 0);
-        this.field_R = new InteractiveWidget(qg.field_b, (WidgetEventListener) null);
+        this.field_R = new InteractiveWidget(IntHashTable.field_b, (WidgetEventListener) null);
         this.field_D = new InteractiveWidget(MidiPcmStream.field_F, (WidgetEventListener) null);
         this.field_P.field_z = ql.field_u;
         this.field_I.field_z = GameKeyHandler.field_d;

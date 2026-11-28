@@ -54,7 +54,7 @@ final class TranslatedUiText {
                 Sprite.resourceArchiveState0010 = resourceArchiveState0012;
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("loginm3", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport069.stringState0311 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  SectorCacheStore.stringState0311 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("loginm2", -15192);
                 if (byteArrayState0015 != null) {
@@ -302,7 +302,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("mu_play_rated", -15192);
                 if (null != byteArrayState0015) {
-                  RenderingSupport012.stringState0442 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  WhirlpoolHasher.stringState0442 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("mu_create_unrated", -15192);
                 if (byteArrayState0015 != null) {
@@ -526,7 +526,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("waiting_to_start_hint", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport069.stringState0310 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  SectorCacheStore.stringState0310 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("your_game", -15192);
                 if (null != byteArrayState0015) {
@@ -590,7 +590,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("x_wants_to_join", -15192);
                 if (byteArrayState0015 != null) {
-                  ResourceSupport001.stringState0010 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveIndex.stringState0010 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("accept", -15192);
                 if (byteArrayState0015 != null) {
@@ -638,7 +638,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("asking_to_join_xs_game", -15192);
                 if (null != byteArrayState0015) {
-                  RenderingSupport012.stringState0440 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  WhirlpoolHasher.stringState0440 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("who_can_join", -15192);
                 if (byteArrayState0015 != null) {
@@ -738,7 +738,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("esc_cancelprivatemessage", -15192);
                 if (byteArrayState0015 != null) {
-                  ResourceSupport003.stringState0382 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveProvider.stringState0382 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("esc_cancelthisline", -15192);
                 if (null != byteArrayState0015) {
@@ -1428,11 +1428,11 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_email_confirm", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport091.stringState0378 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  IntHashTable.stringState0378 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_age", -15192);
                 if (byteArrayState0015 != null) {
-                  RenderingSupport012.stringState0444 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  WhirlpoolHasher.stringState0444 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_u13_email", -15192);
                 if (null != byteArrayState0015) {
@@ -1512,7 +1512,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("login_justplay_tooltip", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport069.stringState0312 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  SectorCacheStore.stringState0312 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("login_back_tooltip", -15192);
                 if (null != byteArrayState0015) {
@@ -1552,7 +1552,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_email_tooltip", -15192);
                 if (byteArrayState0015 != null) {
-                  ResourceSupport001.stringState0011 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveIndex.stringState0011 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_email_confirm_tooltip", -15192);
                 if (byteArrayState0015 != null) {
@@ -1592,7 +1592,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_username_unavailable", -15192);
                 if (null != byteArrayState0015) {
-                  ResourceSupport003.stringState0381 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveProvider.stringState0381 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_username_available", -15192);
                 if (null != byteArrayState0015) {
@@ -1636,7 +1636,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_passcontainsname_partial", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport086.stringState0364 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  IntrusiveNodeHashTable.stringState0364 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_checkname", -15192);
                 if (null != byteArrayState0015) {
@@ -1644,7 +1644,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_invalidemail", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport086.stringState0363 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  IntrusiveNodeHashTable.stringState0363 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_email_unavailable", -15192);
                 if (byteArrayState0015 != null) {
@@ -1660,7 +1660,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_yearrange", -15192);
                 if (null != byteArrayState0015) {
-                  ResourceSupport001.stringState0009 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveIndex.stringState0009 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("create_alert_mismatch", -15192);
                 if (byteArrayState0015 != null) {
@@ -1692,7 +1692,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("unable_to_add_ignore", -15192);
                 if (byteArrayState0015 != null) {
-                  RenderingSupport012.stringState0441 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  WhirlpoolHasher.stringState0441 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("unable_to_delete_friend", -15192);
                 if (null != byteArrayState0015) {
@@ -1772,7 +1772,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("waitingfor_graphics", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport086.stringState0365 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  IntrusiveNodeHashTable.stringState0365 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("waitingfor_models", -15192);
                 if (null != byteArrayState0015) {
@@ -1936,7 +1936,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("achievementsthissession", -15192);
                 if (null != byteArrayState0015) {
-                  ResourceSupport001.stringState0013 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveIndex.stringState0013 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("watchintroduction", -15192);
                 if (null != byteArrayState0015) {
@@ -2309,7 +2309,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("no_highscores", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport076.stringState0326 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  CachedArchiveSource.stringState0326 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("hs_name", -15192);
                 if (null != byteArrayState0015) {
@@ -2773,15 +2773,15 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("hs_mode_name,0", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport115.stringArrayState0041[0] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveRequest.stringArrayState0041[0] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("hs_mode_name,1", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport115.stringArrayState0041[1] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveRequest.stringArrayState0041[1] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("hs_mode_name,2", -15192);
                 if (null != byteArrayState0015) {
-                  MixedSupport115.stringArrayState0041[2] = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  ArchiveRequest.stringArrayState0041[2] = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("rating_mode_name,0", -15192);
                 if (byteArrayState0015 != null) {

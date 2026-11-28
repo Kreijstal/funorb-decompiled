@@ -91,10 +91,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         DraggableWidgetContainer.field_N.bindAsRenderTarget();
         var10.drawTransparent(var2Lifetime2, var3Lifetime2);
         var10.drawFlippedHorizontal(var2Lifetime2 + var4Lifetime2 / 2 - 2, var3Lifetime2);
-        var7 = di.field_t[vj.field_c].fullHeight;
-        var6 = di.field_t[vj.field_c].fullWidth;
+        var7 = CachedArchiveSource.field_t[vj.field_c].fullHeight;
+        var6 = CachedArchiveSource.field_t[vj.field_c].fullWidth;
         var8 = null;
-        di.field_t[vj.field_c].drawTransparent(var2Lifetime2 + (-var6 + var4Lifetime2 / 2) / 2 + 2, (var5Lifetime2 - var7) / 2 + var3Lifetime2);
+        CachedArchiveSource.field_t[vj.field_c].drawTransparent(var2Lifetime2 + (-var6 + var4Lifetime2 / 2) / 2 + 2, (var5Lifetime2 - var7) / 2 + var3Lifetime2);
         if (0 != param0 &&
           param0 != 2) {
           if (param0 == 1) {

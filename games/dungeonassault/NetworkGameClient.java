@@ -191,7 +191,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ko.a(true, 5);
           }
           if (CombatState.field_w[5]) {
-            ol.a(8, 6);
+            WhirlpoolHasher.a(8, 6);
           }
           if (CombatState.field_w[6]) {
             CrossfadingMidiPcmStream.a(7, (byte) -112);
@@ -391,7 +391,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             RaiderRecruitmentScreen.a((byte) 59);
                           }
                         } else {
-                          Raider.queueReflectionCheck(-5, ra.field_c, i.field_A, nj.field_b);
+                          Raider.queueReflectionCheck(-5, IntHashTable.field_c, i.field_A, nj.field_b);
                         }
                       } else {
                         this.readSessionCookieUpdate(8);
@@ -420,11 +420,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -28859) {
           this.reconnectAndResendRequests((byte) 39);
         }
-        int var2 = ra.field_c.readUnsignedByte(true);
+        int var2 = IntHashTable.field_c.readUnsignedByte(true);
         int var3 = (var2 & 1) != 0 ? 1 : 0;
         int var4 = nj.field_b - 1;
         byte[] var5 = new byte[var4];
-        ra.field_c.readCipheredBytes(0, (byte) 95, var4, var5);
+        IntHashTable.field_c.readCipheredBytes(0, (byte) 95, var4, var5);
         oe.a((byte) 121, var3 != 0, DebouncedFieldValidator.c(true), dj.a(var5, false));
     }
 

@@ -21,7 +21,7 @@ final class ua {
         RuntimeException decompiledCaughtException = null;
         var6 = CrazyCrystals.field_B;
         try {
-          var2 = ah.a(true, param1, "jagex-last-login-method");
+          var2 = WhirlpoolHasher.a(true, param1, "jagex-last-login-method");
           if (var2 == null) {
             stackIn_3_0 = je.field_b;
             return stackIn_3_0;

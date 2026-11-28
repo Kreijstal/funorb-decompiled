@@ -14,7 +14,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (el.field_n != null) {
+          if (ArchiveIndex.field_n != null) {
             vd.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -72,7 +72,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (el.field_n != null) {
+          if (ArchiveIndex.field_n != null) {
             TileRack.field_b = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -84,10 +84,10 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != el.field_n) {
+          if (null != ArchiveIndex.field_n) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 && 65535 != var2_int &&
-              el.isSupportedCp1252KeyCharacter(-9904, (char) var2_int)) {
+              ArchiveIndex.isSupportedCp1252KeyCharacter(-9904, (char) var2_int)) {
               var3 = 127 & ArchiveSourceManager.field_i + 1;
               if (PasswordValidator.field_l != var3) {
                 GrowableIntArray.field_c[ArchiveSourceManager.field_i] = -1;
@@ -115,7 +115,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (el.field_n != null) {
+          if (ArchiveIndex.field_n != null) {
             vd.field_a = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&

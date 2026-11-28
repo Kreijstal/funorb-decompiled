@@ -8,8 +8,8 @@ final class SoundCache {
     private ResourceArchive field_c;
     static String field_g;
     static int field_h;
-    private jm field_b;
-    private jm field_e;
+    private CursorNodeHashTable field_b;
+    private CursorNodeHashTable field_e;
 
     private final PcmSample loadMusicSample(int[] param0, int param1, int param2, byte param3) {
         int var5_int = 0;
@@ -31,7 +31,7 @@ final class SoundCache {
           var5_int = param2 ^ (param1 >>> 12 | (-1610608641 & param1) << 4);
           var5_int = var5_int | param1 << 16;
           var6 = (long)var5_int ^ 4294967296L;
-          var8 = (PcmSample) (this.field_e.a(false, var6));
+          var8 = (PcmSample) (this.field_e.findByKey(false, var6));
           if (var8 != null) {
             stackIn_3_0 = var8;
             return stackIn_3_0;
@@ -40,14 +40,14 @@ final class SoundCache {
             0 >= param0[0]) {
             return null;
           }
-          var9 = (VorbisSample) (this.field_b.a(false, var6));
+          var9 = (VorbisSample) (this.field_b.findByKey(false, var6));
           if (var9 == null) {
             var9 = VorbisSample.load(this.field_c, param1, param2);
             if (var9 == null) {
               stackIn_11_0 = null;
               return (PcmSample) (stackIn_11_0);
             }
-            this.field_b.a(-122, var6, var9);
+            this.field_b.put(-122, var6, var9);
           }
           var8Lifetime1 = var9.decodeToPcm(param0);
           if (param3 != 97) {
@@ -59,7 +59,7 @@ final class SoundCache {
             return (PcmSample) (stackIn_18_0);
           }
           var9.unlink(126);
-          this.field_e.a(param3 ^ -21, var6, var8Lifetime1);
+          this.field_e.put(param3 ^ -21, var6, var8Lifetime1);
           stackIn_20_0 = var8Lifetime1;
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -96,7 +96,7 @@ final class SoundCache {
           var5_int = param3 ^ ((-1879044097 & param1) << 4 | param1 >>> 12);
           var5_int = var5_int | param1 << 16;
           var6 = (long)var5_int;
-          var8 = (PcmSample) (this.field_e.a(false, var6));
+          var8 = (PcmSample) (this.field_e.findByKey(false, var6));
           if (var8 != null) {
             stackIn_2_0 = var8;
             return stackIn_2_0;
@@ -112,7 +112,7 @@ final class SoundCache {
           }
           var11 = var9.toPcmSample();
           var8Lifetime1 = var11;
-          this.field_e.a(-107, var6, var8Lifetime1);
+          this.field_e.put(-107, var6, var8Lifetime1);
           if (param2 != null) {
             param2[0] = param2[0] - var11.field_k.length;
           }
@@ -618,8 +618,8 @@ final class SoundCache {
     }
 
     SoundCache(ResourceArchive param0, ResourceArchive param1) {
-        this.field_b = new jm(256);
-        this.field_e = new jm(256);
+        this.field_b = new CursorNodeHashTable(256);
+        this.field_e = new CursorNodeHashTable(256);
         try {
           this.field_f = param0;
           this.field_c = param1;

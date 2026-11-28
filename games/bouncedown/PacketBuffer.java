@@ -364,7 +364,7 @@ class PacketBuffer extends IntrusiveNode {
     final static void a(RgbSprite[] param0, int param1, int param2, byte param3) {
         try {
           cf.field_g = new oh(param0);
-          td.field_a = param1;
+          ArchiveProvider.field_a = param1;
           if (param3 != -126) {
             field_j = (RgbSprite) null;
           }

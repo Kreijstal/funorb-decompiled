@@ -63,9 +63,9 @@ abstract class pk {
         int var4 = 0;
         int var2 = 101 / ((23 - param1) / 42);
         cb.field_a = param0;
-        if (da.field_F != ug.field_b) {
+        if (CachedArchiveSource.field_F != ug.field_b) {
           var3 = ug.field_b * ug.field_b;
-          var4 = var3 - da.field_F * da.field_F;
+          var4 = var3 - CachedArchiveSource.field_F * CachedArchiveSource.field_F;
           param0 = param0 + var4 * (Chess.field_E - param0) / var3;
         }
         AccountNameAvailabilityValidator.field_m.a(fl.field_x, 640, -2147483648, 120, param0);

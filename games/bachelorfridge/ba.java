@@ -407,7 +407,7 @@ final class ba extends mv {
           var7.playAnimation(-1, var4.field_o);
         }
         var5 = this.field_o.creature.resolveCreature(124, this.field_p.field_h);
-        this.field_p.field_s.a((byte) -57, var5.tileY, var5.tileX);
+        this.field_p.field_s.centerBoardOnTile((byte) -57, var5.tileY, var5.tileX);
         int fieldTemp$0 = this.field_j - 1;
         this.field_j = this.field_j - 1;
         if (fieldTemp$0 < 0) {

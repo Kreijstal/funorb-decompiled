@@ -41,7 +41,7 @@ final class ia extends IntrusiveNode {
         return var3;
     }
 
-    final static int a(boolean param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(boolean param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

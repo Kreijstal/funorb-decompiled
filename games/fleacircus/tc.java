@@ -289,7 +289,7 @@ final class tc {
             return false;
           }
           for (var3_int = 0; param1.length() > var3_int; var3_int++) {
-            if (!gi.a(45, param1.charAt(var3_int))) {
+            if (!ArchiveProvider.a(45, param1.charAt(var3_int))) {
               return false;
             }
           }

@@ -85,9 +85,9 @@ final class rb extends ue {
             else {
               IntrusiveDeque.a(0, ArchiveRequest.a("main", EditableTextField.field_L, param0 + 2, "benefits"), LabeledWidgetContainer.field_G);
               sj.a(ArchiveRequest.a("crystal", EditableTextField.field_L, 10, "benefits"), -2, 17, 10, 107, 71, 40, 2500, (byte) 113);
-              var3 = new RgbSprite(ee.field_m.field_n / 3 + 6, 6 + ee.field_m.field_o / 3);
+              var3 = new RgbSprite(CachedArchiveSource.field_m.field_n / 3 + 6, 6 + CachedArchiveSource.field_m.field_o / 3);
               var3.bindAsRenderTarget();
-              ee.field_m.drawDownscaledAreaAveraged(3, 3, ee.field_m.field_n / 3, ee.field_m.field_o / 3);
+              CachedArchiveSource.field_m.drawDownscaledAreaAveraged(3, 3, CachedArchiveSource.field_m.field_n / 3, CachedArchiveSource.field_m.field_o / 3);
               MusicPatch.field_o.setAsRasterTarget(6945);
               hb.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
               TextHotspotBounds.a(param0 ^ -12, var3);

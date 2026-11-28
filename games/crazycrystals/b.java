@@ -242,7 +242,7 @@ final class b {
         return stackIn_6_0;
     }
 
-    final static byte[] a(byte[] param0, int param1) {
+    final static byte[] decompressArchiveContainer(byte[] param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -284,9 +284,9 @@ final class b {
               if (var3 == 1) {
                 Bzip2Decompressor.decompress(var13, var5, param0, var4, 9);
               } else {
-                var7 = qg.field_s;
+                var7 = ArchiveIndex.field_s;
                 synchronized (var7) {
-                  qg.field_s.decompress(var13, var9, -19515);
+                  ArchiveIndex.field_s.decompress(var13, var9, -19515);
                 }
               }
               stackIn_21_0 = var6;

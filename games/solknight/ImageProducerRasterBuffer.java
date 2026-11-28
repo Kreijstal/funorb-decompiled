@@ -63,7 +63,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               var5_int = var11.length << 2;
             }
             for (var7 = 0; var7 < var5_int; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(255) << fi.bitwiseAnd(var7 << 8, 768));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(255) << WhirlpoolHasher.bitwiseAnd(var7 << 8, 768));
             }
             var4_ref_fj.unlink(10);
             return;

@@ -20,7 +20,7 @@ final class vl extends hl {
     }
 
     final static String c(int param0) {
-        if (DelegatingCanvas.field_f == ol.field_i) {
+        if (DelegatingCanvas.field_f == WhirlpoolHasher.field_i) {
           return NodeHashTableIterator.field_i;
         }
         if (DelegatingCanvas.field_f == SpriteAnimationPlayer.field_d) {

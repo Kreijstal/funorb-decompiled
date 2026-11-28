@@ -28,7 +28,7 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = Terraphoenix.field_V;
         int var2 = this.height >> 1;
         Sprite var3 = new Sprite(var2, this.height);
-        il.a(1, var3);
+        IntrusiveNodeHashTable.a(1, var3);
         for (var4 = param0; var4 < this.height; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((this.height - var4) * var4);
@@ -83,7 +83,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        il.a(1, var14);
+        IntrusiveNodeHashTable.a(1, var14);
         int var5 = this.height >> 1;
         if (param1 != -27888) {
           return (Sprite) null;
@@ -131,7 +131,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           MessageKeys.a(false);
           if (SoftwareRasterizer.field_b <= param2 + this.field_C.field_r) {
-            il.a(1, this.field_I);
+            IntrusiveNodeHashTable.a(1, this.field_I);
             param0.draw(-this.field_A, 0);
             param0.draw(2 * this.field_K - this.field_A, 0);
             this.field_z.drawMultiply(0, 0);
@@ -139,7 +139,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_I.draw(param2, param1);
           }
           if (SoftwareRasterizer.field_f >= -this.field_C.field_r + var5_int) {
-            il.a(1, this.field_I);
+            IntrusiveNodeHashTable.a(1, this.field_I);
             for (var7 = -this.field_C.field_r + (this.width + this.field_A); 2 * this.field_K < var7; var7 = var7 - 2 * this.field_K) {
             }
             param0.draw(-var7, 0);

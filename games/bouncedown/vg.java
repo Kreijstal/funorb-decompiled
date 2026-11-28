@@ -51,9 +51,9 @@ final class vg implements WidgetRenderer {
         var4 = stackIn_11_0;
         qc.field_b = var8.readString(true);
         if (var4 != 0) {
-          g.field_i = var8.readString(true);
+          ArchiveIndex.field_i = var8.readString(true);
         } else {
-          g.field_i = qc.field_b;
+          ArchiveIndex.field_i = qc.field_b;
         }
         if (eg.field_o == 1) {
           var8.readUnsignedShort(-1640531527);
@@ -73,7 +73,7 @@ final class vg implements WidgetRenderer {
         try {
           var9 = ag.field_a.a(var5, (byte) -127);
           AlphaWidgetContainer.field_D = var9.e(99);
-          if (!g.field_i.equals(ja.field_b)) {
+          if (!ArchiveIndex.field_i.equals(ja.field_b)) {
             stackIn_25_0 = var9.field_s;
           } else {
             stackIn_25_0 = null;

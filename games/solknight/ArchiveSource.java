@@ -36,9 +36,9 @@ abstract class ArchiveSource {
         }
     }
 
-    abstract ArchiveIndex c(int param0);
+    abstract ArchiveIndex loadIndex(int param0);
 
-    abstract byte[] a(int param0, int param1);
+    abstract byte[] takeGroupData(int param0, int param1);
 
     final static void a(int param0, int param1, int param2, int param3, int[] param4) {
         int[] var5 = null;
@@ -65,7 +65,7 @@ abstract class ArchiveSource {
             var5 = var9;
             var6 = param1;
             var7 = param3;
-            var9[var6] = var7 + fi.bitwiseAnd(var9[var6] >> 1, 8355711);
+            var9[var6] = var7 + WhirlpoolHasher.bitwiseAnd(var9[var6] >> 1, 8355711);
             param1++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

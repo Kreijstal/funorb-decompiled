@@ -506,7 +506,7 @@ final class ld {
         stackIn_6_1 = (sd.field_a.field_H == 0) ? false : true;
         stackIn_8_2 = -125;
         stackIn_9_3 = (sd.field_a.levelNumber == 0) ? false : true;
-        var4 = nj.a(stackIn_3_0, stackIn_6_1, stackIn_8_2, stackIn_9_3);
+        var4 = WhirlpoolHasher.a(stackIn_3_0, stackIn_6_1, stackIn_8_2, stackIn_9_3);
         if (var4 == null) {
           var4 = ProgressDialog.field_nb[7];
         }
@@ -963,7 +963,7 @@ final class ld {
         if (param0 != 0) {
           this.field_a = -108;
         }
-        return -4 > kh.field_c % 12 ? 16711680 : 0;
+        return -4 > ArchiveIndex.field_c % 12 ? 16711680 : 0;
     }
 
     private final void c(boolean param0) {
@@ -1245,7 +1245,7 @@ final class ld {
         if (this.field_a == 0) {
           this.field_a = mh.field_f;
         }
-        kh.field_c = kh.field_c + 1;
+        ArchiveIndex.field_c = ArchiveIndex.field_c + 1;
         if (param0 != -14689) {
           field_b = -52L;
         }
@@ -1377,7 +1377,7 @@ final class ld {
         var7 = var5;
         if (var7 == 0) {
           if (this.field_e.e(-748)) {
-            if (nj.field_j >= 2 &&
+            if (WhirlpoolHasher.field_j >= 2 &&
               ck.field_f[82]) {
               if (null == nb.field_a) {
                 nb.field_a = ResourceArchive.createTerrainProfileBuffer((byte) 74);
@@ -1542,7 +1542,7 @@ final class ld {
                                                                   0 < hb.field_g) {
                                                                   this.a(3, 1);
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1552,7 +1552,7 @@ final class ld {
                                                                   hb.field_g > 0) {
                                                                   this.a(5, 1);
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1562,10 +1562,10 @@ final class ld {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(7, param1 ^ 81);
                                                                   } else {
-                                                                    kh.field_c = -50;
+                                                                    ArchiveIndex.field_c = -50;
                                                                   }
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1576,7 +1576,7 @@ final class ld {
                                                                   hb.field_g > 0) {
                                                                   this.a(8, 1);
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1586,10 +1586,10 @@ final class ld {
                                                                   if (hb.field_g > 0) {
                                                                     this.a(6, 1);
                                                                   } else {
-                                                                    kh.field_c = -50;
+                                                                    ArchiveIndex.field_c = -50;
                                                                   }
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1599,7 +1599,7 @@ final class ld {
                                                                   0 < hb.field_g) {
                                                                   this.a(4, param1 - 79);
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
@@ -1608,14 +1608,14 @@ final class ld {
                                                                 if (gf.field_D >= 2) {
                                                                   this.a(2, 1);
                                                                 } else {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 }
                                                               }
                                                               break;
                                                             case 27:
                                                               if (this.field_e.e(-748)) {
                                                                 if (gf.field_D < 1) {
-                                                                  kh.field_c = -50;
+                                                                  ArchiveIndex.field_c = -50;
                                                                 } else {
                                                                   this.a(1, 1);
                                                                 }

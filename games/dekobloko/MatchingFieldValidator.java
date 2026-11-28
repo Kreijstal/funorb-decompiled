@@ -420,7 +420,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           ClientException.sceneWidgetArrayState0001 = new SceneWidget[5];
           MusicTrack.sceneWidgetArrayState0007 = new SceneWidget[5];
           NodeHashTable.sceneWidgetArrayState0004 = new SceneWidget[5];
-          MixedSupport076.sceneWidgetArrayState0002 = new SceneWidget[5];
+          CachedArchiveSource.sceneWidgetArrayState0002 = new SceneWidget[5];
           integerLocal33 = 0;
           boolean naturalLoopExitLocal36 = false;
           while (!(naturalLoopExitLocal36 = (integerLocal33 >= 5))) {
@@ -449,11 +449,11 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 MusicTrack.sceneWidgetArrayState0007[integerLocal33] = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032, stringLocal34);
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal33] = new SceneWidget(0L, (SceneWidget) null);
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal33].integerState0885 = 1;
-                MixedSupport076.sceneWidgetArrayState0002[integerLocal33] = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
-                MixedSupport076.sceneWidgetArrayState0002[integerLocal33].integerState0885 = 1;
+                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33] = new SceneWidget(0L, MixedSupport040.sceneWidgetState0032);
+                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33].integerState0885 = 1;
                 ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(MusicTrack.sceneWidgetArrayState0007[integerLocal33], -16834);
                 ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(NodeHashTable.sceneWidgetArrayState0004[integerLocal33], byteArgument11 - 16937);
-                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(MixedSupport076.sceneWidgetArrayState0002[integerLocal33], -16834);
+                ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1768(CachedArchiveSource.sceneWidgetArrayState0002[integerLocal33], -16834);
                 ClientException.sceneWidgetArrayState0001[integerLocal33].performAction1774(-64);
                 RichTextLayout.sceneWidgetState0021.performAction1768(ClientException.sceneWidgetArrayState0001[integerLocal33], byteArgument11 ^ -16807);
                 ClientException.integerState0140 = ClientException.integerState0140 + 1;

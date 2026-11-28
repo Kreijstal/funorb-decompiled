@@ -45,7 +45,7 @@ final class ae {
           if (!param3) {
             field_c = (String) null;
           }
-          if (rl.a(param2, 0, param0, param1)) {
+          if (WhirlpoolHasher.a(param2, 0, param0, param1)) {
             return f.a(0);
           }
           return null;

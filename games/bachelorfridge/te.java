@@ -27,7 +27,7 @@ final class te extends TileEffect {
               te.c(26);
             }
             if (null != oea.field_q) {
-              oea.field_q.a((byte) -36);
+              oea.field_q.shutdown((byte) -36);
             }
             if (null != f.field_a) {
               try {

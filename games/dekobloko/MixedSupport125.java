@@ -103,22 +103,22 @@ final class MixedSupport125 extends MixedSupport140 {
             return;
           }
           if (0L == longArgument1 % 10L) {
-            RenderingSupport012.sleepIgnoringInterrupts(-1L + longArgument1, -124);
-            RenderingSupport012.sleepIgnoringInterrupts(1L, -109);
+            WhirlpoolHasher.sleepIgnoringInterrupts(-1L + longArgument1, -124);
+            WhirlpoolHasher.sleepIgnoringInterrupts(1L, -109);
             return;
           }
-          RenderingSupport012.sleepIgnoringInterrupts(longArgument1, -111);
+          WhirlpoolHasher.sleepIgnoringInterrupts(longArgument1, -111);
           return;
         }
         if (longArgument1 <= 0L) {
           return;
         }
         if (0L == longArgument1 % 10L) {
-          RenderingSupport012.sleepIgnoringInterrupts(-1L + longArgument1, -124);
-          RenderingSupport012.sleepIgnoringInterrupts(1L, -109);
+          WhirlpoolHasher.sleepIgnoringInterrupts(-1L + longArgument1, -124);
+          WhirlpoolHasher.sleepIgnoringInterrupts(1L, -109);
           return;
         }
-        RenderingSupport012.sleepIgnoringInterrupts(longArgument1, -111);
+        WhirlpoolHasher.sleepIgnoringInterrupts(longArgument1, -111);
     }
 
     final static void performAction1625(byte byteArgument1) {

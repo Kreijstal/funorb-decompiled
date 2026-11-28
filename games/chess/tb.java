@@ -20,7 +20,7 @@ final class tb {
           if (param0 <= 62) {
             field_f = (tk) null;
           }
-          stackIn_3_0 = da.a(param1, -2, 0, param1.length);
+          stackIn_3_0 = CachedArchiveSource.a(param1, -2, 0, param1.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -69,9 +69,9 @@ class ah extends qf {
     final static String c(int param0) {
         if (param0 != 2048) {
           ah.a((byte) -71, 109);
-          return eb.field_c;
+          return IntrusiveNodeHashTable.field_c;
         }
-        return eb.field_c;
+        return IntrusiveNodeHashTable.field_c;
     }
 
     public static void b(int param0) {

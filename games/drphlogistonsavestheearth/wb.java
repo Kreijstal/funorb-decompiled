@@ -39,7 +39,7 @@ final class wb {
           }
           TextLayout.field_d = param3;
           rh.field_e = param5;
-          qf.field_d = param2;
+          IntHashTable.field_d = param2;
           ByteStorage.field_c = new RgbSprite[param4.length];
           for (var7 = 0; var7 < param4.length; var7++) {
             ByteStorage.field_c[var7] = new RgbSprite(317, 34);

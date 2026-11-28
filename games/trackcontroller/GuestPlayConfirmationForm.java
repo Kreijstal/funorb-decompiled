@@ -2069,7 +2069,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "achievements");
                 if (var2 != null) {
-                  oe.field_d = ta.a(32200, var2);
+                  IntHashTable.field_d = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "achievementsthisgame");
                 if (null != var2) {

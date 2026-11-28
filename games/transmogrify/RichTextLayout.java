@@ -50,10 +50,10 @@ final class RichTextLayout extends TextLayout {
         if (param0) {
           return;
         }
-        if (null != el.field_n) {
-          var1 = el.field_n;
+        if (null != ArchiveIndex.field_n) {
+          var1 = ArchiveIndex.field_n;
           synchronized (var1) {
-            el.field_n = null;
+            ArchiveIndex.field_n = null;
           }
         }
     }

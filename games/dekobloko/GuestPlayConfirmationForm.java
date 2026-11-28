@@ -29,7 +29,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         this.interactiveComponentState0009.callbackContract006State0001 = (WidgetEventListener) (this);
         this.interactiveComponentState0009.stringState0080 = MixedSupport123.stringState0541;
         this.interactiveComponentState0007.callbackContract006State0001 = (WidgetEventListener) (this);
-        this.interactiveComponentState0007.stringState0080 = MixedSupport069.stringState0312;
+        this.interactiveComponentState0007.stringState0080 = SectorCacheStore.stringState0312;
         this.addChild(this.interactiveComponentState0008, (byte) -55);
         this.addChild(this.interactiveComponentState0009, (byte) -55);
         this.addChild(this.interactiveComponentState0007, (byte) -55);

@@ -73,14 +73,14 @@ final class FullscreenNoticeType {
 
     final static void a(String param0, boolean param1, int param2, boolean param3) {
         qb.b(-1);
-        ti.field_b.closeAllDialogs(26756);
+        ArchiveProvider.field_b.closeAllDialogs(26756);
         if (param2 != 0) {
           return;
         }
         try {
           wi.field_c = new LoginPanel(StandardContentDialog.field_hb, (String) null, ModalDialogHost.field_x, param1, param3);
-          t.field_h = new StandardContentDialog(ti.field_b, wi.field_c);
-          ti.field_b.showDialog((byte) 102, (UiWidget) (t.field_h));
+          CachedArchiveSource.field_h = new StandardContentDialog(ArchiveProvider.field_b, wi.field_c);
+          ArchiveProvider.field_b.showDialog((byte) 102, (UiWidget) (CachedArchiveSource.field_h));
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "ae.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

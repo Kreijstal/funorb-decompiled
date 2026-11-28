@@ -45,7 +45,7 @@ class DualLinkNode extends IntrusiveNode {
             field_k = (String) null;
           }
           if (0 == fleas.field_E) {
-            if (!fl.field_f) {
+            if (!IntHashTable.field_f) {
               return;
             }
             var3 = 1;
@@ -66,7 +66,7 @@ class DualLinkNode extends IntrusiveNode {
               ej.field_a[2].c(95);
               var2 = 20;
               var1_int = 4;
-              if (fl.field_c[var2][var1_int] != 0) {
+              if (IntHashTable.field_c[var2][var1_int] != 0) {
                 var3Lifetime1 = 3;
                 ea.a(var4, (byte) -101, var1_int, var3Lifetime1, var3Lifetime1, var2);
               }

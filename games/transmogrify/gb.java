@@ -173,7 +173,7 @@ final class gb {
             if (param0 == 8) {
               param0 = 2;
               if (lb.field_d) {
-                param2 = ih.field_a;
+                param2 = ArchiveProvider.field_a;
               } else {
                 param2 = wj.field_k;
               }

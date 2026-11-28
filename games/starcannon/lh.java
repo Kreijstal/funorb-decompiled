@@ -98,13 +98,13 @@ final class lh {
           var6 < 50) {
           if (var6 < 20) {
             var7 = var6 * 256 / 20;
-            ak.field_f.drawAdditive(var3, var4, var7);
+            ArchiveIndex.field_f.drawAdditive(var3, var4, var7);
           } else {
             if (var6 >= 30) {
               var7 = 256 * (-var6 + 50) / 20;
-              ak.field_f.drawAdditive(var3, var4, var7);
+              ArchiveIndex.field_f.drawAdditive(var3, var4, var7);
             } else {
-              ak.field_f.drawAdditive(var3, var4, 256);
+              ArchiveIndex.field_f.drawAdditive(var3, var4, 256);
             }
           }
         }

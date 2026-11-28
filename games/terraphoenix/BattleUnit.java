@@ -2005,7 +2005,7 @@ final class BattleUnit {
           if (this.field_t == 9) {
             var6 = this.j(32);
           }
-          if (tg.field_l >= this.field_E &&
+          if (WhirlpoolHasher.field_l >= this.field_E &&
             var6 != null) {
             if (this.field_C == 1 &&
               this.field_k &&

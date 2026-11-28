@@ -45,7 +45,7 @@ abstract class FrameTimer {
         RuntimeException var4 = null;
         var5 = DungeonAssault.field_K;
         try {
-          ol.field_i = SecondaryNodeDeque.field_b;
+          WhirlpoolHasher.field_i = SecondaryNodeDeque.field_b;
           if (param0 != 255) {
             if (100 > param0) {
               MouseInput.field_b = DungeonBuilderScreen.createAccountErrorResult(param0, param3, -28323);
@@ -156,7 +156,7 @@ abstract class FrameTimer {
 
     static {
         field_a = "Orc Warrior";
-        field_c = wa.b(-1);
+        field_c = IntrusiveNodeHashTable.b(-1);
         field_b = "Demon Lord";
     }
 }

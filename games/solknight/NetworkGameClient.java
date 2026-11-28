@@ -156,7 +156,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
             var8 = d.field_b.getOrCreateArchiveSource(-65, (SectorCacheStore) (var7), param3, (SectorCacheStore) (var6), param1);
             if (param5) {
-              var8.a((byte) 0);
+              var8.prefetchAllGroups((byte) 0);
             }
             if (param0 != 2097152) {
               field_A = (int[]) null;
@@ -374,7 +374,7 @@ abstract class NetworkGameClient extends GameApplet {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = gl.a(fi.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
+            var5_intLifetime1 = gl.a(WhirlpoolHasher.a((byte) 84), 140, rg.a(0), ta.a((byte) -23), this.field_r, RandomAccessCacheFile.b(-1), lc.b(false));
             if (-1 != var5_intLifetime1) {
               ff.a(var5_intLifetime1, -114, LabeledWidgetContainer.field_O, DiskArchiveRequest.field_v);
               LabeledWidgetContainer.field_O = null;
@@ -388,7 +388,7 @@ abstract class NetworkGameClient extends GameApplet {
               ti.a((byte) -126);
             }
             if (!param1) {
-              var5_intLifetime2 = MusicPatch.a(rg.a(0), this.field_r, false, this.field_o, fi.a((byte) 84), 0);
+              var5_intLifetime2 = MusicPatch.a(rg.a(0), this.field_r, false, this.field_o, WhirlpoolHasher.a((byte) 84), 0);
               if (-1 != var5_intLifetime2) {
                 if (0 != var5_intLifetime2) {
                   dd.a((byte) 83, DiskArchiveRequest.field_v, var5_intLifetime2);
@@ -935,7 +935,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (MidiNoteMask.field_i) {
           return -1;
         }
-        var2 = MusicPatch.a(rg.a(0), this.field_r, true, this.field_o, fi.a((byte) 84), 0);
+        var2 = MusicPatch.a(rg.a(0), this.field_r, true, this.field_o, WhirlpoolHasher.a((byte) 84), 0);
         if (var2 == -1) {
           return -1;
         }

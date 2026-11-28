@@ -64,13 +64,13 @@ abstract class ArenaTheme {
           }
           for (var4 = 0; param0.field_z > var4; var4++) {
             for (var5 = 0; var5 < param0.field_a; var5++) {
-              var7 = param0.a(var4, (byte) 45, var5);
+              var7 = param0.getTileScreenPosition(var4, (byte) 45, var5);
               this.a(var5, var4, param0, var7.field_a, var7.field_c, false);
             }
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < 2 + param0.field_z; var4Lifetime1++) {
             for (var5Lifetime1 = 0; var5Lifetime1 < 2 + param0.field_a; var5Lifetime1++) {
-              var8 = param0.a(var4Lifetime1, (byte) -103, var5Lifetime1);
+              var8 = param0.getTileScreenPosition(var4Lifetime1, (byte) -103, var5Lifetime1);
               if (param0.field_j[var5Lifetime1][var4Lifetime1].terrain == 1) {
                 this.a(var5Lifetime1, false, var8.field_c, var4Lifetime1, param0, -32 + var8.field_a);
               }
@@ -78,7 +78,7 @@ abstract class ArenaTheme {
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < param0.field_z; var4Lifetime2++) {
             for (var5Lifetime2 = 0; param0.field_a > var5Lifetime2; var5Lifetime2++) {
-              var9 = param0.a(var4Lifetime2, (byte) 48, var5Lifetime2);
+              var9 = param0.getTileScreenPosition(var4Lifetime2, (byte) 48, var5Lifetime2);
               if (param0.field_I[var5Lifetime2][var4Lifetime2].field_a != -1 &&
                 !param0.field_I[var5Lifetime2][var4Lifetime2].field_d) {
                 this.a(var4Lifetime2, var9, var5Lifetime2, (byte) -35, param0);

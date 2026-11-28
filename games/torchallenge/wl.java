@@ -74,13 +74,13 @@ final class wl {
             }
             if (RichTextLayout.field_g >= 2) {
               var8 = "FPS:" + oh.field_e;
-              tf.field_x.drawRightAligned(var8, 636, 80, 0, -1);
+              ArchiveIndex.field_x.drawRightAligned(var8, 636, 80, 0, -1);
               var3 = Runtime.getRuntime().totalMemory();
               var5 = Runtime.getRuntime().freeMemory();
               var9 = (-var5 + var3) / 1024L + " kB / " + var3 / 1024L + " kB";
-              tf.field_x.drawRightAligned(var9, 636, 100, 0, -1);
+              ArchiveIndex.field_x.drawRightAligned(var9, 636, 100, 0, -1);
               if (g.a(84, 0)) {
-                tf.field_x.drawRightAligned("" + RegistrationAgreementPane.field_J, 636, 120, 0, -1);
+                ArchiveIndex.field_x.drawRightAligned("" + RegistrationAgreementPane.field_J, 636, 120, 0, -1);
               }
             }
             stackIn_34_0 = 140;
@@ -106,10 +106,10 @@ final class wl {
     }
 
     final void c(byte param0) {
-        if (tf.field_o > 0 &&
+        if (ArchiveIndex.field_o > 0 &&
           !PasswordValidator.field_p &&
           null == kf.field_a) {
-          kf.field_a = wi.a(GameScreen.field_c, pa.field_x, new int[]{tf.field_o}, (byte) 77, 31, ac.field_d, ae.field_z, 65504, 3);
+          kf.field_a = IntHashTable.a(GameScreen.field_c, pa.field_x, new int[]{ArchiveIndex.field_o}, (byte) 77, 31, ac.field_d, ae.field_z, 65504, 3);
         }
         int var2 = 123 % ((param0 - 34) / 54);
     }
@@ -236,9 +236,9 @@ final class wl {
         }
         BufferedSocket.field_p.x(96);
         while (DequeWidgetContainer.e((byte) 120)) {
-          ac.field_d = ac.field_d ^ 1 << tf.field_o;
+          ac.field_d = ac.field_d ^ 1 << ArchiveIndex.field_o;
           pi.field_a = pi.field_a - ub.field_j;
-          ae.field_z = ae.field_z ^ 1 << tf.field_o;
+          ae.field_z = ae.field_z ^ 1 << ArchiveIndex.field_o;
           DiskArchiveRequest.field_z = DiskArchiveRequest.field_z - 1;
           if (this.field_f &&
             nj.field_c[82] &&
@@ -433,14 +433,14 @@ final class wl {
             this.field_g = false;
           }
           if (!gh.field_x) {
-            td.field_n = PacketBuffer.field_r[ea.field_e];
+            WhirlpoolHasher.field_n = PacketBuffer.field_r[ea.field_e];
             var3 = ba.field_i.field_a * 64;
             var4 = var3 - BufferedSocket.field_p.field_z;
-            if (td.field_n > var4 &&
-              td.field_n > 0) {
-              td.field_n = td.field_n - var4;
-              aa.field_g = aa.field_g + td.field_n;
-              this.field_e = this.field_e + td.field_n;
+            if (WhirlpoolHasher.field_n > var4 &&
+              WhirlpoolHasher.field_n > 0) {
+              WhirlpoolHasher.field_n = WhirlpoolHasher.field_n - var4;
+              aa.field_g = aa.field_g + WhirlpoolHasher.field_n;
+              this.field_e = this.field_e + WhirlpoolHasher.field_n;
               ub.field_i = true;
             }
           }
@@ -506,7 +506,7 @@ final class wl {
         int var4 = 112 % ((param0 + 31) / 32);
         ul var20_ref = (ul) (NetworkArchiveRequest.field_D.first((byte) 106));
         ul var2 = var20_ref;
-        int var13 = tf.field_j[0].storedHeight >> 2;
+        int var13 = ArchiveIndex.field_j[0].storedHeight >> 2;
         Sprite[] var14 = InteractiveWidget.field_L;
         int var15 = var14[0].storedWidth;
         int var16 = var14[0].storedHeight;
@@ -515,7 +515,7 @@ final class wl {
         if (var2 != null) {
           var18 = fk.field_t;
           var7 = 220;
-          var5 = tf.field_x.stringWidth(BufferedSocket.field_n[var20_ref.field_i]);
+          var5 = ArchiveIndex.field_x.stringWidth(BufferedSocket.field_n[var20_ref.field_i]);
           if (80 > var18) {
             var17 = -32 + var18 / 2;
           } else {
@@ -534,12 +534,12 @@ final class wl {
           var10 = var16 + 1;
           var8 = var15;
           GzipDecoder.drawNineSlice(var14, var12, var11, (byte) -78, var9, var7);
-          tf.field_j[var20_ref.field_i].drawQuarterSize(var8 + var7, var10 + var9);
+          ArchiveIndex.field_j[var20_ref.field_i].drawQuarterSize(var8 + var7, var10 + var9);
           var6 = 24;
           var8Lifetime1 = var15 + 40;
           var3 = BufferedSocket.field_n[var20_ref.field_i];
           var10Lifetime1 = -(var6 >> 1) + (1 + (var16 + (var13 >> 1) + 18));
-          tf.field_x.drawString(var3, var8Lifetime1 + var7, var10Lifetime1 + var9, 0, -1);
+          ArchiveIndex.field_x.drawString(var3, var8Lifetime1 + var7, var10Lifetime1 + var9, 0, -1);
           return;
         }
     }
@@ -618,7 +618,7 @@ final class wl {
         this.field_f = stackIn_3_1;
         ae.field_z = 16;
         DebouncedFieldValidator.field_b = param2;
-        tf.field_o = 0;
+        ArchiveIndex.field_o = 0;
         ac.field_d = 8;
         AccountServiceResult.field_k = 0;
         GameScreen.field_c = -1089027477;
@@ -645,7 +645,7 @@ final class wl {
           var5Lifetime1 = -1 + (ea.field_e - 5 << 1);
         }
         ba.field_i = new ra(var6Lifetime1, var5Lifetime1);
-        if (wi.field_a == null) {
+        if (IntHashTable.field_a == null) {
           lb.d((byte) -79);
         }
         if (null == CrossfadingMidiPcmStream.field_m) {

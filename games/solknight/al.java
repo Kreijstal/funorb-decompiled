@@ -44,7 +44,7 @@ final class al extends IntrusiveNode {
           }
           if (null == param1.field_g) {
           }
-          qg.a(param1, (byte) -92);
+          IntHashTable.a(param1, (byte) -92);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

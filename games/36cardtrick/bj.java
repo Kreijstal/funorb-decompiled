@@ -47,7 +47,7 @@ final class bj {
         if (!param0) {
           return false;
         }
-        stackIn_6_0 = (this.field_t <= ValidatedTextField.field_Q) && (0 < d.field_c);
+        stackIn_6_0 = (this.field_t <= ValidatedTextField.field_Q) && (0 < ArchiveIndex.field_c);
         return stackIn_6_0;
     }
 
@@ -64,7 +64,7 @@ final class bj {
         if (DiskCacheWorker.field_a != null) {
           return;
         }
-        if (d.field_c <= 0) {
+        if (ArchiveIndex.field_c <= 0) {
           this.field_k = false;
         }
         if (this.field_k) {

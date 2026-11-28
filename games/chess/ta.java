@@ -216,8 +216,8 @@ final class ta extends pk {
     }
 
     final static void b(int param0) {
-        qh.field_c.field_g = param0;
-        qh.field_c.field_c = 0;
+        IntHashTable.field_c.field_g = param0;
+        IntHashTable.field_c.field_c = 0;
     }
 
     static {

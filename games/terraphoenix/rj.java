@@ -88,8 +88,8 @@ final class rj {
               return true;
             }
             var4 = GameApplet.field_d;
-            if (tb.field_u != 0.0) {
-              var4 = (int)((double)var4 + LabeledWidgetContainer.field_H.nextGaussian() * tb.field_u);
+            if (CachedArchiveSource.field_u != 0.0) {
+              var4 = (int)((double)var4 + LabeledWidgetContainer.field_H.nextGaussian() * CachedArchiveSource.field_u);
               if (var4 < 0) {
                 var4 = 0;
               }

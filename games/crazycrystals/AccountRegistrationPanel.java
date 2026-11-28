@@ -350,16 +350,16 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var7 = (CharSequence) ((Object) param1);
           var3_long = DualLinkNode.a(true, var7);
-          var5 = (MusicTrack) (ra.field_d.a(var3_long, 0));
+          var5 = (MusicTrack) (ra.field_d.findByKey(var3_long, 0));
           if (var5 == null) {
-            var5 = (MusicTrack) (ah.field_a.a(var3_long, 0));
+            var5 = (MusicTrack) (WhirlpoolHasher.field_a.findByKey(var3_long, 0));
             if (var5 == null) {
               var5 = MusicTrack.load(mg.field_c, param1, "");
               if (var5 == null) {
                 stackIn_4_0 = null;
                 return (MusicTrack) (stackIn_4_0);
               }
-              ah.field_a.a(-22072, var3_long, var5);
+              WhirlpoolHasher.field_a.put(-22072, var3_long, var5);
               stackIn_6_0 = null;
               return (MusicTrack) (stackIn_6_0);
             }
@@ -376,7 +376,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             if (!((MidiPcmStream) (Object) stackIn_9_0).prepareTrackSamples(stackIn_9_1, stackIn_9_2, stackIn_9_3, stackIn_9_4, stackIn_10_5)) {
               return null;
             }
-            ra.field_d.a(-22072, var3_long, var5);
+            ra.field_d.put(-22072, var3_long, var5);
           }
           var6 = -4 % ((param2 + 64) / 35);
           stackIn_15_0 = var5;

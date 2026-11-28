@@ -53,7 +53,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (3 != param2) {
             if (param2 != 4) {
               if (param2 == 6) {
-                var6.addActionButton(da.field_c, 9, (byte) 106);
+                var6.addActionButton(IntHashTable.field_c, 9, (byte) 106);
               } else {
                 if (param2 != 9) {
                   this.replaceContent(10768, var6);

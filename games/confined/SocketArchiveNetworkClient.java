@@ -222,7 +222,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     final static void a(byte param0, int param1, ca param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = vh.field_a;
+          var3 = CursorNodeHashTable.field_a;
           var3.writeCipheredByte(true, param1);
           var3.writeByte(111, 2);
           var3.writeByte(100, 0);

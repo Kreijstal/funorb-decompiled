@@ -25,7 +25,7 @@ final class GzipDecompressor {
     final static void a(int param0) {
         DisplayNameSelectionPanel.field_M = TextHotspotBounds.c((byte) 105);
         nb.field_a = new ModalDialogHost();
-        wa.a(true, true, 30);
+        WhirlpoolHasher.a(true, true, 30);
         if (param0 >= -53) {
           GzipDecompressor.a(true, 123, -100, 21);
         }

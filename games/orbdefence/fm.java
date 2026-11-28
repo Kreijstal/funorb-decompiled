@@ -69,7 +69,7 @@ final class fm {
             nl.field_e = fk.a(me.field_g, "blurbpane", -63, "benefits");
             rl.field_a = fk.a(me.field_g, "button", -53, "benefits");
             rh.field_b = fk.a(me.field_g, "signup_text", param0 - 143, "benefits");
-            hd.field_e = fk.a(me.field_g, "menu_text", -109, "benefits");
+            ArchiveIndex.field_e = fk.a(me.field_g, "menu_text", -109, "benefits");
             bl.field_n = fk.a(me.field_g, "button_frame", -76, "benefits");
             field_b = fk.a(me.field_g, "arrow", param0 - 201, "benefits");
             MidiPcmStream.field_m = (BitmapFont) ((Object) ConfirmedEmailAvailabilityValidator.a("large_font", "benefits", -121, sf.field_q, me.field_g));
@@ -219,8 +219,8 @@ final class fm {
             lc.field_w = null;
           }
           SoftwareRasterizer.saveClip(rh.field_e);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, uh.field_a, hd.field_t);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, uh.field_a, hd.field_t);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, uh.field_a, ArchiveIndex.field_t);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, uh.field_a, ArchiveIndex.field_t);
           if (vg.field_i != null) {
             vg.field_i.draw(0, 0);
           }
@@ -268,7 +268,7 @@ final class fm {
           if (null != rl.field_a &&
             bl.field_n != null) {
             rl.field_a.draw(434, 390);
-            hd.field_e.draw(0, 0);
+            ArchiveIndex.field_e.draw(0, 0);
             if (ArchiveRequest.field_k.field_h == 1) {
               ld.a(-4 + rl.field_a.field_o, param0 - 155, 64, 392, 436, 7 * rl.field_a.field_k / 12);
             }

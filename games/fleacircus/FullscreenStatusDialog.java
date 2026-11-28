@@ -183,25 +183,25 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4 += 2;
           if (!param2) {
             if (param0 >= 0) {
-              return gi.field_a[var4];
+              return ArchiveProvider.field_a[var4];
             }
             return (String) null;
           }
           var4++;
           if (param0 >= 0) {
-            return gi.field_a[var4];
+            return ArchiveProvider.field_a[var4];
           }
           return (String) null;
         }
         if (param2) {
           var4++;
           if (param0 >= 0) {
-            return gi.field_a[var4];
+            return ArchiveProvider.field_a[var4];
           }
           return (String) null;
         }
         if (param0 >= 0) {
-          return gi.field_a[var4];
+          return ArchiveProvider.field_a[var4];
         }
         return (String) null;
     }

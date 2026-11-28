@@ -249,8 +249,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != 2648) {
             field_k = (String) null;
           }
-          var4 = v.field_a[ak.field_m];
-          v.field_a[ak.field_m] = var2_long;
+          var4 = IntHashTable.field_a[ak.field_m];
+          IntHashTable.field_a[ak.field_m] = var2_long;
           ak.field_m = 31 & ak.field_m + 1;
           if (var4 != 0L &&
             var2_long > var4) {

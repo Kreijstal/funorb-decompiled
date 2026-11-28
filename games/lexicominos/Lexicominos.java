@@ -76,7 +76,7 @@ public final class Lexicominos extends NetworkGameClient {
         int var8Lifetime1;
         var17 = field_L ? 1 : 0;
         try {
-          if (kc.field_m[0] == null) {
+          if (WhirlpoolHasher.field_m[0] == null) {
             if (BitPacketBuffer.field_p.ensureIndexLoaded(-61) &&
               BitPacketBuffer.field_p.tryLoadGroupByName("basic", 10762)) {
               if (!BitPacketBuffer.field_p.tryLoadGroupByName("roman20", param0 + 10848)) {
@@ -115,20 +115,20 @@ public final class Lexicominos extends NetworkGameClient {
                                   return false;
                                 }
                                 MusicPatchPcmStream.c(true);
-                                kc.field_m[0] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "turnover_page").decodeAllToPcm();
-                                kc.field_m[1] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "drop_book").decodeAllToPcm();
-                                kc.field_m[4] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x2").decodeAllToPcm();
-                                kc.field_m[5] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x3").decodeAllToPcm();
-                                kc.field_m[6] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x4").decodeAllToPcm();
-                                kc.field_m[7] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x5").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[0] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "turnover_page").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[1] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "drop_book").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[4] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x2").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[5] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x3").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[6] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x4").decodeAllToPcm();
+                                WhirlpoolHasher.field_m[7] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x5").decodeAllToPcm();
                                 var3_ref = VorbisSample.loadByName(GrowableIntArray.field_a, "", "score_increase_loop").decodeAllToPcm();
                                 var4_ref_ke = VorbisSample.loadByName(GrowableIntArray.field_a, "", "score_increase_stop").decodeAllToPcm();
-                                kc.field_m[2] = aj.a((byte) -42, var4_ref_ke, var3_ref);
-                                BitPacketBuffer.field_o[2] = PcmSampleStream.createForPlaybackRate(kc.field_m[2], 100, 128);
-                                kc.field_m[8] = SoundEffect.loadByName(hc.field_gb, "", "lexi_block_stop").toPcmSample();
+                                WhirlpoolHasher.field_m[2] = aj.a((byte) -42, var4_ref_ke, var3_ref);
+                                BitPacketBuffer.field_o[2] = PcmSampleStream.createForPlaybackRate(WhirlpoolHasher.field_m[2], 100, 128);
+                                WhirlpoolHasher.field_m[8] = SoundEffect.loadByName(hc.field_gb, "", "lexi_block_stop").toPcmSample();
                                 vb.field_r = new SoundCache(hc.field_gb, GrowableIntArray.field_a);
-                                kc.field_m[9] = vb.field_r.getMusicSampleByName((byte) -80, "drum_075_claves");
-                                BitPacketBuffer.field_o[9] = PcmSampleStream.createForPlaybackRate(kc.field_m[9], 100, 128);
+                                WhirlpoolHasher.field_m[9] = vb.field_r.getMusicSampleByName((byte) -80, "drum_075_claves");
+                                BitPacketBuffer.field_o[9] = PcmSampleStream.createForPlaybackRate(WhirlpoolHasher.field_m[9], 100, 128);
                                 SectorCacheStore.b(5);
                                 return false;
                               }
@@ -150,10 +150,10 @@ public final class Lexicominos extends NetworkGameClient {
                     ModalDialog.a(16, qg.a((byte) 100, ga.field_a, ni.field_d, 0, DiskArchiveRequest.field_y), 5.0f);
                     return false;
                   }
-                  ModalDialog.a(param0 + 102, rh.a(hc.field_gb, (byte) 37, "", MusicPatchPcmStream.field_p, e.field_h), 4.0f);
+                  ModalDialog.a(param0 + 102, rh.a(hc.field_gb, (byte) 37, "", MusicPatchPcmStream.field_p, ArchiveIndex.field_h), 4.0f);
                   return false;
                 }
-                ModalDialog.a(param0 + 102, rh.a(GrowableIntArray.field_a, (byte) 122, "", MusicPatchPcmStream.field_p, e.field_h), 1.0f);
+                ModalDialog.a(param0 + 102, rh.a(GrowableIntArray.field_a, (byte) 122, "", MusicPatchPcmStream.field_p, ArchiveIndex.field_h), 1.0f);
                 return false;
               }
               ModalDialog.a(16, rh.a(gg.field_d, (byte) 37, "roman20", v.field_t, ValidationStatusWidget.field_P), 0.0f);
@@ -198,7 +198,7 @@ public final class Lexicominos extends NetworkGameClient {
           }
           if (null != BitPacketBuffer.field_p) {
             ob.field_e = df.a("basic", "orbcoin", BitPacketBuffer.field_p, (byte) -70);
-            e.field_u = df.a("basic", "unachieved", BitPacketBuffer.field_p, (byte) -41);
+            ArchiveIndex.field_u = df.a("basic", "unachieved", BitPacketBuffer.field_p, (byte) -41);
             KeyboardInputHandler.field_a = hb.a(gg.field_d, 246, "roman20", "", BitPacketBuffer.field_p);
             mk.field_h = hb.a(gg.field_d, 246, "roman12", "", BitPacketBuffer.field_p);
             FrameTimer.field_a = hb.a(SectorCacheStore.field_d, "scorefont", "", ci.field_e, -2569);
@@ -218,13 +218,13 @@ public final class Lexicominos extends NetworkGameClient {
             }
             if (ci.field_a == null) {
               if (qc.field_d == null) {
-                qc.field_d = el.a(0, AlphaWidgetContainer.field_H);
+                qc.field_d = IntHashTable.a(0, AlphaWidgetContainer.field_H);
                 v.field_B.setAsRasterTarget(1);
                 SectorCacheStore.b(5);
                 return false;
               }
               if (null == ne.field_b) {
-                ne.field_b = el.a(0, SocketConnector.field_c);
+                ne.field_b = IntHashTable.a(0, SocketConnector.field_c);
                 v.field_B.setAsRasterTarget(1);
                 SectorCacheStore.b(param0 ^ -81);
                 return false;
@@ -290,7 +290,7 @@ public final class Lexicominos extends NetworkGameClient {
               var6Lifetime1 = 0;
               while (!(id.field_w.length <= var6Lifetime1)) {
                 id.field_w[var6Lifetime1] = new oj(SectorCacheStore.field_d, ci.field_e, var5[var6Lifetime1]);
-                stackOut_253_0 = ug.field_s.equals(id.field_w[var6Lifetime1].field_k);
+                stackOut_253_0 = CachedArchiveSource.field_s.equals(id.field_w[var6Lifetime1].field_k);
                 stackIn_261_0 = stackOut_253_0;
                 stackIn_254_0 = stackOut_253_0;
                 if (var17 != 0) {
@@ -417,7 +417,7 @@ public final class Lexicominos extends NetworkGameClient {
           var7_int = stackIn_150_0;
           do {
             if (!(ef.field_d.length > var7_int)) {
-              MouseWheelInput.a((byte) -102, e.field_u);
+              MouseWheelInput.a((byte) -102, ArchiveIndex.field_u);
               fc.field_e = new RgbSprite[ef.field_d.length];
               StripedProgressWidget.field_A = new RgbSprite[ef.field_d.length];
               break;
@@ -448,7 +448,7 @@ public final class Lexicominos extends NetworkGameClient {
                 continue;
               }
             } else {
-              DebouncedFieldValidator.field_b = this.a(param0 ^ -62, e.field_u);
+              DebouncedFieldValidator.field_b = this.a(param0 ^ -62, ArchiveIndex.field_u);
               fl.field_c = DebouncedFieldValidator.field_b.copy();
               stackIn_170_0 = fl.field_c.field_y;
             }
@@ -492,8 +492,8 @@ public final class Lexicominos extends NetworkGameClient {
                 ij.field_n[7] = df.a("", "achgameleft", SectorCacheStore.field_d, (byte) -93);
                 ij.field_n[6] = ij.field_n[0];
                 dupTemp$3 = df.a("", "instright", SectorCacheStore.field_d, (byte) -40);
-                na.field_a[3] = dupTemp$3;
-                na.field_a[12] = dupTemp$3;
+                IntrusiveNodeHashTable.field_a[3] = dupTemp$3;
+                IntrusiveNodeHashTable.field_a[12] = dupTemp$3;
                 break;
               }
               fg.field_e[var7_int] = new RgbSprite(32, 32);
@@ -623,7 +623,7 @@ public final class Lexicominos extends NetworkGameClient {
           }
           if (param3 < 0 ||
             var8 != 0) {
-            el.field_c.d(param0 ^ 22018);
+            IntHashTable.field_c.d(param0 ^ 22018);
           }
           param1.bindAsRenderTarget();
           if (param0 != 22110) {
@@ -631,7 +631,7 @@ public final class Lexicominos extends NetworkGameClient {
           }
           PasswordValidator.field_m.drawOpaque(0, 0);
           if (0 > param3) {
-            el.field_c.b((byte) 62);
+            IntHashTable.field_c.b((byte) 62);
           }
           if (0 <= param3 ||
             var8 != 0) {
@@ -967,7 +967,7 @@ public final class Lexicominos extends NetworkGameClient {
           vg.resetStaticState(0);
           PcmOutputWorker.resetStaticState((byte) -61);
           MidiPcmStream.c(true);
-          na.clearStaticReferences(true);
+          IntrusiveNodeHashTable.clearStaticReferences(true);
           MusicPatchNode.clearStaticReferences(param0 + 29073);
           MidiTrackReader.clearStaticReferences();
           MusicPatchPcmStream.clearStaticReferences((byte) 37);
@@ -975,9 +975,9 @@ public final class Lexicominos extends NetworkGameClient {
           wh.clearStaticReferences(param0 - 167);
           bk.resetStaticState((byte) 98);
           ob.clearStaticReferences(122);
-          e.resetStaticState(param0 - 78);
+          ArchiveIndex.resetStaticState(param0 - 78);
           GzipDecompressor.clearStaticReferences(11);
-          hf.clearDeclaredStaticReferences(param0 - 16006);
+          ArchiveProvider.clearDeclaredStaticReferences(param0 - 16006);
           jl.clearStaticReferences(-15699);
           fl.clearStaticReferences(false);
           jj.clearStaticReferences(100);
@@ -1016,7 +1016,7 @@ public final class Lexicominos extends NetworkGameClient {
           NetworkArchiveRequest.clearStaticReferences((byte) -63);
           SectorCacheStore.resetStaticState(param0 ^ 72);
           DiskArchiveRequest.f((byte) -12);
-          ug.clearStaticReferences(64);
+          CachedArchiveSource.clearStaticReferences(64);
           vh.a((byte) 119);
           ArchiveRequest.clearStaticReferences(false);
           ce.a(-5602);
@@ -1034,7 +1034,7 @@ public final class Lexicominos extends NetworkGameClient {
           ui.clearStaticReferences(-1);
           he.a(-1);
           DelegatingCanvas.clearStaticReferences(-63);
-          el.clearStaticReferences(true);
+          IntHashTable.clearStaticReferences(true);
           ByteStorage.clearStaticReferences((byte) -125);
           Bzip2Decoder.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) 28);
@@ -1069,7 +1069,7 @@ public final class Lexicominos extends NetworkGameClient {
           we.clearStaticReferences((byte) -128);
           vf.a((byte) -53);
           ac.a(param0 - 75);
-          kc.clearStaticReferences(0);
+          WhirlpoolHasher.clearStaticReferences(0);
           MusicPatch.c(false);
           MusicPatchEnvelope.clearStaticReferences(870040769);
           LabeledWidgetContainer.h(-127);
@@ -1180,8 +1180,8 @@ public final class Lexicominos extends NetworkGameClient {
         try {
           this.initializeFramework(12, 13, false, 10, 5000, 0, 11, 2);
           AudioOutput.configureAudio(22050, true, 10);
-          ce.field_b = AudioOutput.createOutput(jh.field_a, (java.awt.Component) ((Object) ug.field_y), 0, 4096);
-          DefaultTextWidgetRenderer.field_h = AudioOutput.createOutput(jh.field_a, (java.awt.Component) ((Object) ug.field_y), 1, 2048);
+          ce.field_b = AudioOutput.createOutput(jh.field_a, (java.awt.Component) ((Object) CachedArchiveSource.field_y), 0, 4096);
+          DefaultTextWidgetRenderer.field_h = AudioOutput.createOutput(jh.field_a, (java.awt.Component) ((Object) CachedArchiveSource.field_y), 1, 2048);
           MusicPatch.field_j = new PcmStreamMixer();
           DefaultTextWidgetRenderer.field_h.setRootStream(MusicPatch.field_j);
           CrossfadingMidiPcmStream.field_n = new CrossfadingMidiPcmStream();
@@ -1238,7 +1238,7 @@ public final class Lexicominos extends NetworkGameClient {
           }
           do {
             if (!td.a(fg.field_f, param0)) {
-              kc.a(0, -1);
+              WhirlpoolHasher.a(0, -1);
               break;
             }
             this.dispatchCommonPacket(-6721);
@@ -1338,7 +1338,7 @@ public final class Lexicominos extends NetworkGameClient {
           if (ff.field_b != null) {
             stackIn_5_0 = ff.field_b;
           } else {
-            stackIn_5_0 = ug.field_y;
+            stackIn_5_0 = CachedArchiveSource.field_y;
           }
           var2 = stackIn_5_0;
           if (lh.b(-24921)) {
@@ -1694,13 +1694,13 @@ public final class Lexicominos extends NetworkGameClient {
                   }
                 }
                 if (!AccountRequestState.a((byte) -115)) {
-                  if (el.field_c != null &&
-                    el.field_c.field_J > 0 &&
-                    !el.field_c.field_h) {
-                    AccountRequestState.field_d = GrowableIntArray.a(65526, 9, el.field_c.field_i, 3, el.field_c.field_f, (byte) 56, el.field_c.field_R, new int[]{el.field_c.field_J * 64 + el.field_c.field_m.field_i}, el.field_c.field_a);
+                  if (IntHashTable.field_c != null &&
+                    IntHashTable.field_c.field_J > 0 &&
+                    !IntHashTable.field_c.field_h) {
+                    AccountRequestState.field_d = GrowableIntArray.a(65526, 9, IntHashTable.field_c.field_i, 3, IntHashTable.field_c.field_f, (byte) 56, IntHashTable.field_c.field_R, new int[]{IntHashTable.field_c.field_J * 64 + IntHashTable.field_c.field_m.field_i}, IntHashTable.field_c.field_a);
                   }
                   DraggableWidgetContainer.field_N = ud.a(1, -118, 10, 3, 9);
-                  ImageProducerRasterBuffer.field_j = hf.field_a;
+                  ImageProducerRasterBuffer.field_j = ArchiveProvider.field_a;
                   if (7 == ImageProducerRasterBuffer.field_j &&
                     MouseWheelInput.field_a == 0) {
                     ImageProducerRasterBuffer.field_j = 1;
@@ -1725,10 +1725,10 @@ public final class Lexicominos extends NetworkGameClient {
               if (~BitPacketBuffer.field_r == ~ImageProducerRasterBuffer.field_j) {
                 if (ImageProducerRasterBuffer.field_j != -1) {
                   vg.field_d[ImageProducerRasterBuffer.field_j].a((byte) -88);
-                  if (el.field_c == null) {
+                  if (IntHashTable.field_c == null) {
                     break regionExit1;
                   }
-                  el.field_c.b(2);
+                  IntHashTable.field_c.b(2);
                   if (var4 == 0) {
                     break regionExit1;
                   }
@@ -1755,33 +1755,33 @@ public final class Lexicominos extends NetworkGameClient {
                     } else {
                       if (ci.isAcceptedTextInputCharacter(true, IsaacRandom.field_b)) {
                         discarded$3 = sk.field_a.append(IsaacRandom.field_b);
-                        if (na.a(1048576, (CharSequence) ((Object) sk.field_a)) == -26658124) {
+                        if (IntrusiveNodeHashTable.a(1048576, (CharSequence) ((Object) sk.field_a)) == -26658124) {
                           stackIn_265_0 = !(SingleChildWidgetContainer.field_B);
                           SingleChildWidgetContainer.field_B = stackIn_265_0;
                           ob.a(0, sk.field_a, (byte) 22, ' ');
                         } else {
-                          if (na.a(1048576, (CharSequence) ((Object) sk.field_a)) == -1039745817) {
+                          if (IntrusiveNodeHashTable.a(1048576, (CharSequence) ((Object) sk.field_a)) == -1039745817) {
                             SingleChildWidgetContainer.field_B = false;
                             ob.a(0, sk.field_a, (byte) 22, ' ');
                           }
                         }
                       }
                     }
-                    if (null != el.field_c &&
+                    if (null != IntHashTable.field_c &&
                       MouseInputHandler.field_b == 50 &&
-                      el.field_c.field_d < 16) {
-                      el.field_c.field_t = el.field_c.field_t + 8;
-                      var3 = (el.field_c.field_t >> 3) + 1;
-                      if (el.field_c.field_d < var3) {
-                        el.field_c.field_d = el.field_c.field_d + 1;
-                        el.field_c.field_s = 0;
-                        if (1 == (el.field_c.field_d & 1)) {
-                          AccountRequestState.a(40000 * el.field_c.field_d + 960000, el.field_c.field_I, -127);
+                      IntHashTable.field_c.field_d < 16) {
+                      IntHashTable.field_c.field_t = IntHashTable.field_c.field_t + 8;
+                      var3 = (IntHashTable.field_c.field_t >> 3) + 1;
+                      if (IntHashTable.field_c.field_d < var3) {
+                        IntHashTable.field_c.field_d = IntHashTable.field_c.field_d + 1;
+                        IntHashTable.field_c.field_s = 0;
+                        if (1 == (IntHashTable.field_c.field_d & 1)) {
+                          AccountRequestState.a(40000 * IntHashTable.field_c.field_d + 960000, IntHashTable.field_c.field_I, -127);
                         }
                       }
                     }
-                    if (null != el.field_c &&
-                      el.field_c.field_T) {
+                    if (null != IntHashTable.field_c &&
+                      IntHashTable.field_c.field_T) {
                       stackIn_296_0 = System.out;
                       stackIn_296_1 = new StringBuilder().append("keycode=").append(MouseInputHandler.field_b).append("; keychar=");
                       stackIn_296_2 = IsaacRandom.field_b;
@@ -1791,35 +1791,35 @@ public final class Lexicominos extends NetworkGameClient {
                         IsaacRandom.field_b <= 90) {
                         var3 = 0;
                         while (var3 < 4) {
-                          el.field_c.field_Q.field_h[var3] = IsaacRandom.field_b;
+                          IntHashTable.field_c.field_Q.field_h[var3] = IsaacRandom.field_b;
                           var3++;
                         }
-                        el.field_c.field_h = true;
+                        IntHashTable.field_c.field_h = true;
                         continue;
                       }
                       if (IsaacRandom.field_b >= 49 &&
                         55 >= IsaacRandom.field_b) {
-                        el.field_c.field_Q = new ha(el.field_c, -49 + IsaacRandom.field_b, el.field_c.field_Q.field_h);
-                        el.field_c.field_h = true;
+                        IntHashTable.field_c.field_Q = new ha(IntHashTable.field_c, -49 + IsaacRandom.field_b, IntHashTable.field_c.field_Q.field_h);
+                        IntHashTable.field_c.field_h = true;
                         continue;
                       }
                     }
-                    if (null != el.field_c &&
+                    if (null != IntHashTable.field_c &&
                       IsaacRandom.field_b == 102) {
-                      el.field_c.field_T = true;
+                      IntHashTable.field_c.field_T = true;
                     }
-                    if (el.field_c != null &&
+                    if (IntHashTable.field_c != null &&
                       IsaacRandom.field_b == 117) {
-                      el.field_c.field_T = false;
+                      IntHashTable.field_c.field_T = false;
                     }
-                    if (el.field_c == null) {
+                    if (IntHashTable.field_c == null) {
                       continue;
                     }
                     if (IsaacRandom.field_b != 105) {
                       continue;
                     }
-                    stackIn_333_0 = el.field_c;
-                    stackIn_334_1 = !(el.field_c.field_D);
+                    stackIn_333_0 = IntHashTable.field_c;
+                    stackIn_334_1 = !(IntHashTable.field_c.field_D);
                     stackIn_333_0.field_D = stackIn_334_1;
                     continue;
                   }
@@ -1830,7 +1830,7 @@ public final class Lexicominos extends NetworkGameClient {
                   stackIn_336_1 = -1;
                 }
                 if (((stackIn_336_0 ^ stackIn_336_1) == 0)) {
-                  el.field_c.e(1);
+                  IntHashTable.field_c.e(1);
                 }
                 break regionExit1;
               }
@@ -1840,8 +1840,8 @@ public final class Lexicominos extends NetworkGameClient {
                 vg.field_d[ImageProducerRasterBuffer.field_j].field_m.b(2);
               }
               if (ImageProducerRasterBuffer.field_j >= 0 &&
-                el.field_c != null) {
-                el.field_c.b(2);
+                IntHashTable.field_c != null) {
+                IntHashTable.field_c.b(2);
               }
               if ((SpriteGeometry.field_v - 20) * cg.field_j >= 20) {
                 if (BitPacketBuffer.field_r == -2) {
@@ -2210,7 +2210,7 @@ public final class Lexicominos extends NetworkGameClient {
             var6 = 0;
             while (true) {
               if (var6 < id.field_w.length) {
-                stackOut_16_0 = ug.field_s.equals(id.field_w[var6].field_k);
+                stackOut_16_0 = CachedArchiveSource.field_s.equals(id.field_w[var6].field_k);
                 stackIn_57_0 = stackOut_16_0 ? 1 : 0;
                 stackIn_17_0 = stackOut_16_0;
                 if (var8 != 0) {
@@ -2250,7 +2250,7 @@ public final class Lexicominos extends NetworkGameClient {
               stackIn_43_2 = (0 != MouseWheelInput.field_a);
               stackIn_46_3 = false;
               stackIn_46_4 = 52;
-              stackIn_47_5 = (el.field_c.field_J != 0);
+              stackIn_47_5 = (IntHashTable.field_c.field_J != 0);
               var6Lifetime1Lifetime1 = stackIn_42_0 + ((BinaryBitmapFont) (Object) stackIn_42_1).lineCount(FullscreenStatusDialog.a(stackIn_43_2, stackIn_46_3, stackIn_46_4, stackIn_47_5), 254) * var7;
               qc.field_c[6] = var6Lifetime1Lifetime1;
               stackIn_50_0 = ProgressDialog.field_U;
@@ -2261,7 +2261,7 @@ public final class Lexicominos extends NetworkGameClient {
               stackIn_50_5 = false;
               stackIn_50_6 = -95;
               stackIn_51_7 = (MouseWheelInput.field_a != 0);
-              stackIn_55_8 = (0 != el.field_c.field_J);
+              stackIn_55_8 = (0 != IntHashTable.field_c.field_J);
               stackIn_50_0[stackIn_50_1] = stackIn_50_2 + (stackIn_50_3 + ((BinaryBitmapFont) (Object) stackIn_50_4).lineCount(ac.a(stackIn_50_5, stackIn_50_6, stackIn_51_7, stackIn_55_8), 254) * var7);
             }
           }

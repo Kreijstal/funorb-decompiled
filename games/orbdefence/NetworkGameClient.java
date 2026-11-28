@@ -136,7 +136,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (param0) {
               fa.field_a = false;
             } else {
-              var5_intLifetime2 = vc.a(this.field_z, this.field_o, param1 ^ 77, am.b(param1 ^ 60), false, uh.b(4));
+              var5_intLifetime2 = WhirlpoolHasher.a(this.field_z, this.field_o, param1 ^ 77, am.b(param1 ^ 60), false, uh.b(4));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   BitPacketBuffer.showLobbyDialog(ValidationStatusWidget.field_Y, (byte) -115, var5_intLifetime2);
@@ -285,7 +285,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (11 != var2 &&
                               12 != var2) {
                               if (var2 == 13) {
-                                vc.b(-48);
+                                WhirlpoolHasher.b(-48);
                                 return;
                               }
                               if (var2 == 17) {
@@ -587,7 +587,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (vh.field_n == 3 &&
           dk.a(1, og.field_g, DebouncedFieldValidator.field_b, am.field_b) &&
           SpriteGeometry.a(DebouncedFieldValidator.field_b, 26810)) {
-          ak.b(22176);
+          CachedArchiveSource.b(22176);
           IterableNodeHashTable.a(-96);
           tl.field_e = cj.field_c;
           pa.field_b = false;
@@ -650,7 +650,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (!param1 &&
-          vc.field_a) {
+          WhirlpoolHasher.field_a) {
           ContentTransitionDialog.a(GameAppletShell.field_f, 118);
           this.e(99);
           l.a(GameAppletShell.field_f, -123);
@@ -762,7 +762,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (fa.field_a) {
           return -1;
         }
-        var2 = vc.a(this.field_z, this.field_o, -114, am.b(-70), true, uh.b(4));
+        var2 = WhirlpoolHasher.a(this.field_z, this.field_o, -114, am.b(-70), true, uh.b(4));
         if (var2 == -1) {
           return -1;
         }

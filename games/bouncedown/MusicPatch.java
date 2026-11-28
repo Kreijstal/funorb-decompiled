@@ -403,7 +403,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(-10937);
             }
-            this.field_n[var23] = (short)(this.field_n[var23] + (da.bitwiseAnd(-1 + var22, 2) << 14));
+            this.field_n[var23] = (short)(this.field_n[var23] + (IntHashTable.bitwiseAnd(-1 + var22, 2) << 14));
             this.field_p[var23] = var22;
             var20Lifetime2--;
           }

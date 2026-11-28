@@ -20,7 +20,7 @@ final class gd extends pu {
     final static void a(int param0, int param1, int param2, byte param3, Sprite param4, int param5, int param6, int param7, BitmapFont param8, int param9, int param10) {
         try {
           IterableDualLinkDeque.field_b = param1;
-          cga.field_p = param7;
+          ArchiveRequest.field_p = param7;
           vc.field_c = param0;
           StatusEffectInfo.field_c = param2;
           BuffVendorAnimation.field_B = param4;

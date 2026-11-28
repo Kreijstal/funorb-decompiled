@@ -126,9 +126,9 @@ final class PizzaArenaTheme extends ArenaTheme {
         try {
           var3 = new aj(0, 0);
           for (var4 = -1; var4 < param0.field_a - 1; var4++) {
-            var7 = param0.a(0, (byte) 70, var4);
+            var7 = param0.getTileScreenPosition(0, (byte) 70, var4);
             this.field_b[2 + var4 % 3].draw(var7.field_c + 128, var7.field_a);
-            var8 = param0.a(param0.field_z, (byte) -128, var4);
+            var8 = param0.getTileScreenPosition(param0.field_z, (byte) -128, var4);
             if (var4 > 0) {
               this.field_b[25 + var4 % 2].draw(var8.field_c, var8.field_a);
             }
@@ -137,14 +137,14 @@ final class PizzaArenaTheme extends ArenaTheme {
             }
           }
           for (var4Lifetime1 = -1; -1 + param0.field_z > var4Lifetime1; var4Lifetime1++) {
-            var9 = param0.a(var4Lifetime1, (byte) -104, 0);
+            var9 = param0.getTileScreenPosition(var4Lifetime1, (byte) -104, 0);
             if ((param0.field_z - 2) > var4Lifetime1) {
               this.field_b[9 + var4Lifetime1 % 3 + 1].draw(var9.field_c - 128, var9.field_a);
             }
             if (var4Lifetime1 >= 0) {
               this.field_b[49].draw(-128 + var9.field_c, -64 + var9.field_a);
             }
-            var10 = param0.a(var4Lifetime1, (byte) 47, param0.field_a);
+            var10 = param0.getTileScreenPosition(var4Lifetime1, (byte) 47, param0.field_a);
             if (var4Lifetime1 > 0) {
               this.field_b[var4Lifetime1 % 3 + 17].draw(var10.field_c, var10.field_a);
             }
@@ -157,7 +157,7 @@ final class PizzaArenaTheme extends ArenaTheme {
           }
           for (var4Lifetime2 = -3; var4Lifetime2 > -8; var4Lifetime2--) {
             for (var5 = 0; 1 + param0.field_z > var5; var5++) {
-              var11 = param0.a(var5, (byte) 72, var4Lifetime2);
+              var11 = param0.getTileScreenPosition(var5, (byte) 72, var4Lifetime2);
               if (0 == var5) {
                 this.field_b[48].draw(var11.field_c + 64, -32 + var11.field_a);
               }
@@ -167,13 +167,13 @@ final class PizzaArenaTheme extends ArenaTheme {
               this.field_b[49].draw(var11.field_c, var11.field_a);
             }
           }
-          var12 = param0.a(0, (byte) -90, 0);
+          var12 = param0.getTileScreenPosition(0, (byte) -90, 0);
           this.field_a[0].draw(var12.field_c - 128, -128 + var12.field_a);
-          var13 = param0.a(0, (byte) 98, param0.field_a);
+          var13 = param0.getTileScreenPosition(0, (byte) 98, param0.field_a);
           this.field_a[3].draw(var13.field_c - 64, -128 + (var13.field_a + 32));
-          var14 = param0.a(param0.field_z, (byte) 35, param0.field_a);
+          var14 = param0.getTileScreenPosition(param0.field_z, (byte) 35, param0.field_a);
           this.field_a[2].draw(-128 + var14.field_c, -64 + var14.field_a);
-          var15 = param0.a(param0.field_z, (byte) -98, 0);
+          var15 = param0.getTileScreenPosition(param0.field_z, (byte) -98, 0);
           this.field_a[1].draw(-192 + var15.field_c, 32 + (-128 + var15.field_a));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

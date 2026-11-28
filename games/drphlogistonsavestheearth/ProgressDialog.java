@@ -145,7 +145,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + ji.field_f;
             if (var4 >= 0) {
               if (wg.field_k.field_f != var4) {
-                stackIn_47_0 = wd.field_c;
+                stackIn_47_0 = ArchiveProvider.field_c;
               } else {
                 stackIn_47_0 = ue.field_a;
               }

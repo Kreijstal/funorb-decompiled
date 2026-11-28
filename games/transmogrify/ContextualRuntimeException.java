@@ -1115,7 +1115,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("goback", (byte) 116);
                 if (var2 != null) {
-                  el.field_a = eg.a(95, var2);
+                  ArchiveIndex.field_a = eg.a(95, var2);
                 }
                 var2 = kb.a("otheroptions", (byte) 119);
                 if (null != var2) {
@@ -1167,7 +1167,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("invalidpass", (byte) 111);
                 if (var2 != null) {
-                  ih.field_a = eg.a(112, var2);
+                  ArchiveProvider.field_a = eg.a(112, var2);
                 }
                 var2 = kb.a("retry", (byte) 121);
                 if (null != var2) {
@@ -1906,7 +1906,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("unpacking_music", (byte) 106);
                 if (null != var2) {
-                  db.field_f = eg.a(83, var2);
+                  IntHashTable.field_f = eg.a(83, var2);
                 }
                 var2 = kb.a("unpacking_levels", (byte) 117);
                 if (null != var2) {
@@ -2312,7 +2312,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.a("achieved", (byte) 109);
                 if (var2 != null) {
-                  rl.field_i = eg.a(109, var2);
+                  WhirlpoolHasher.field_i = eg.a(109, var2);
                 }
                 var2 = kb.a("orbpoints", (byte) 108);
                 if (null != var2) {

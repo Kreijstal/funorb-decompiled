@@ -61,28 +61,28 @@ final class sg {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
-        ti.field_j[oe.field_c] = param1;
-        ValidatedTextField.field_Y[oe.field_c] = oe.field_c;
+        ti.field_j[IntHashTable.field_c] = param1;
+        ValidatedTextField.field_Y[IntHashTable.field_c] = IntHashTable.field_c;
         if (param5 != -733) {
           return;
         }
-        SpriteState.field_u[oe.field_c] = param4;
+        SpriteState.field_u[IntHashTable.field_c] = param4;
         if (GzipDecompressor.field_d < param4) {
           DiskCacheWorker.field_b = param4;
         }
         if (!(DraggableWidgetContainer.field_U <= param4)) {
           mj.field_d = param4;
         }
-        ii.field_q[oe.field_c] = param0;
-        qf.field_a[oe.field_c] = param2;
-        qi.field_b[oe.field_c] = param3;
+        ii.field_q[IntHashTable.field_c] = param0;
+        qf.field_a[IntHashTable.field_c] = param2;
+        qi.field_b[IntHashTable.field_c] = param3;
         int var6 = param3 + (param2 + param0);
         int var7 = var6 == 0 ? 0 : param0 * 1000 / var6;
-        TextLineMetrics.field_e[oe.field_c] = var7;
+        TextLineMetrics.field_e[IntHashTable.field_c] = var7;
         if (var7 < mj.field_d) {
           mj.field_d = var7;
         }
-        oe.field_c = oe.field_c + 1;
+        IntHashTable.field_c = IntHashTable.field_c + 1;
         if (var7 > DiskCacheWorker.field_b) {
           DiskCacheWorker.field_b = var7;
         }

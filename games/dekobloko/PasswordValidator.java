@@ -68,7 +68,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackStringLocal11;
           }
           if (MixedSupport061.computeBoolean0732(stringLocal3, stringLocal5, (byte) -126)) {
-            stackStringLocal12 = MixedSupport086.stringState0364;
+            stackStringLocal12 = IntrusiveNodeHashTable.stringState0364;
             return stackStringLocal12;
           }
           if (!LoginPanel.computeBoolean0627(stringLocal5, (byte) -11, stringLocal3)) {

@@ -24,17 +24,17 @@ final class MixedSupport079 {
         }
         if (integerLocal1 != 2) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
-          ResourceSupport003.integerState0555 = -1;
+          ArchiveProvider.integerState0555 = -1;
           return;
         }
         if (null == MixedSupport139.sceneWidgetPart004State0001.stringState0598) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
-          ResourceSupport003.integerState0555 = -1;
+          ArchiveProvider.integerState0555 = -1;
           return;
         }
         if (MixedSupport139.sceneWidgetPart004State0001.stringState0598.equals("")) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
-          ResourceSupport003.integerState0555 = -1;
+          ArchiveProvider.integerState0555 = -1;
           return;
         }
         if (MixedSupport139.sceneWidgetPart004State0001.stringState0598.charAt(0) != 91) {
@@ -46,27 +46,27 @@ final class MixedSupport079 {
           stringLocal2 = MixedSupport139.sceneWidgetPart004State0001.stringState0598;
         }
         objectLocal6 = null;
-        if (ResourceSupport003.integerState0555 == 0) {
+        if (ArchiveProvider.integerState0555 == 0) {
           objectLocal6 = MixedSupport107.computeString1403(integerArgument3, integerArgument2 + 0, stringLocal2);
         }
-        if (ResourceSupport003.integerState0555 == 1) {
+        if (ArchiveProvider.integerState0555 == 1) {
           objectLocal6 = RegistrationAgreementPane.computeString1033(integerArgument3, stringLocal2, false);
         }
-        if (ResourceSupport003.integerState0555 == 2) {
+        if (ArchiveProvider.integerState0555 == 2) {
           objectLocal6 = ArchiveNetworkClient.computeString0351(stringLocal2, 127, integerArgument3);
         }
-        if (ResourceSupport003.integerState0555 == 3) {
+        if (ArchiveProvider.integerState0555 == 3) {
           objectLocal6 = InputAdapter003.computeString1491(stringLocal2, stringLocal2, integerArgument3, (byte) 125);
         }
         if (objectLocal6 == null) {
           MixedSupport139.sceneWidgetPart004State0001 = null;
-          ResourceSupport003.integerState0555 = -1;
+          ArchiveProvider.integerState0555 = -1;
           return;
         }
         stringLocal4 = (String) null;
         ContentTransitionDialog.performAction0184(stringLocal2, (String) null, (String) (objectLocal6), (byte) -37, 2, 0);
         MixedSupport139.sceneWidgetPart004State0001 = null;
-        ResourceSupport003.integerState0555 = -1;
+        ArchiveProvider.integerState0555 = -1;
         return;
     }
 

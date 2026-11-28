@@ -5,7 +5,7 @@ final class ArchiveIndex {
     private int[] field_i;
     private int field_h;
     int field_l;
-    qg[] field_j;
+    IntHashTable[] field_j;
     int[] field_o;
     int[][] field_a;
     int[] field_f;
@@ -13,7 +13,7 @@ final class ArchiveIndex {
     private byte[] field_c;
     int field_d;
     int[] field_b;
-    qg field_e;
+    IntHashTable field_e;
     byte[][] field_q;
     static int field_g;
     int field_m;
@@ -22,7 +22,7 @@ final class ArchiveIndex {
     static String field_n;
     private int[][] field_k;
 
-    private final void a(byte param0, byte[] param1) {
+    private final void decode(byte param0, byte[] param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -69,7 +69,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = SolKnight.field_L ? 1 : 0;
         try {
-          var17 = new PacketBuffer(jh.a(param1, 6));
+          var17 = new PacketBuffer(jh.decompressArchiveContainer(param1, 6));
           var4 = var17.readUnsignedByte(255);
           if (5 <= var4 &&
             var4 <= 7) {
@@ -130,7 +130,7 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; var10Lifetime1Lifetime1 < this.field_h; var10Lifetime1Lifetime1++) {
                 this.field_i[this.field_f[var10Lifetime1Lifetime1]] = var17.readInt(true);
               }
-              this.field_e = new qg(this.field_i);
+              this.field_e = new IntHashTable(this.field_i);
             }
             for (var10Lifetime2 = 0; var10Lifetime2 < this.field_h; var10Lifetime2++) {
               this.field_b[this.field_f[var10Lifetime2]] = var17.readInt(true);
@@ -199,7 +199,7 @@ final class ArchiveIndex {
               }
             }
             if (var6 != 0) {
-              this.field_j = new qg[var9 + 1];
+              this.field_j = new IntHashTable[var9 + 1];
               this.field_k = new int[var9 + 1][];
               for (var10Lifetime6 = 0; var10Lifetime6 < this.field_h; var10Lifetime6++) {
                 var11Lifetime1 = this.field_f[var10Lifetime6];
@@ -217,7 +217,7 @@ final class ArchiveIndex {
                   }
                   this.field_k[var11Lifetime1][var14Lifetime1] = var17.readInt(true);
                 }
-                this.field_j[var11Lifetime1] = new qg(this.field_k[var11Lifetime1]);
+                this.field_j[var11Lifetime1] = new IntHashTable(this.field_k[var11Lifetime1]);
               }
               return;
             }
@@ -274,7 +274,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_d = gl.a(param0.length, param0, 119);
+          this.field_d = gl.computeCrc32Prefix(param0.length, param0, 119);
           if (this.field_d != param1) {
             throw new RuntimeException();
           }
@@ -282,14 +282,14 @@ final class ArchiveIndex {
             if (64 != param2.length) {
               throw new RuntimeException();
             }
-            this.field_c = q.a(param0.length, 0, 89, param0);
+            this.field_c = q.whirlpoolDigest(param0.length, 0, 89, param0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_c[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a((byte) -88, param0);
+          this.decode((byte) -88, param0);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

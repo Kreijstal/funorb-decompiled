@@ -88,7 +88,7 @@ final class ah {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (hf.field_c.indexOf(var5Lifetime1) == -1) {
+              if (ArchiveProvider.field_c.indexOf(var5Lifetime1) == -1) {
                 stackIn_47_0 = ll.field_a;
                 return stackIn_47_0;
               }

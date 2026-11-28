@@ -69,7 +69,7 @@ final class hd {
         java.awt.Graphics var10 = null;
         try {
           try {
-            var9 = ug.field_y.getGraphics();
+            var9 = CachedArchiveSource.field_y.getGraphics();
             if (null == af.field_a) {
               af.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -82,7 +82,7 @@ final class hd {
             }
             try {
               if (ArchiveNetworkClient.field_g == null) {
-                ArchiveNetworkClient.field_g = ug.field_y.createImage(304, 34);
+                ArchiveNetworkClient.field_g = CachedArchiveSource.field_y.createImage(304, 34);
               }
               var10 = ArchiveNetworkClient.field_g.getGraphics();
               var10.setColor(param4);
@@ -121,7 +121,7 @@ final class hd {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            ug.field_y.repaint();
+            CachedArchiveSource.field_y.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {

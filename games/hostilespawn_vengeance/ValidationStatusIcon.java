@@ -605,7 +605,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (hg.field_e == 1) {
               var17Lifetime2 = 0;
               if ((j.field_c != -1 ||
-                rb.field_m != -1 ||
+                CachedArchiveSource.field_m != -1 ||
                 rc.field_e == 0) && var17Lifetime2 == 0) {
                 MidiNoteMask.a(var5, var2, var4, var7, (byte) 15, var9, var8, var24, var15, var13, var23, var3);
               }
@@ -665,7 +665,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                       stackIn_255_1Lifetime1Lifetime1 = null;
                       stackIn_254_3 = true;
                     }
-                    if (ResizableModalDialog.a(stackIn_251_2, stackIn_254_3, false, rg.a((byte) -54)) != null) {
+                    if (ResizableModalDialog.a(stackIn_251_2, stackIn_254_3, false, IntHashTable.a((byte) -54)) != null) {
                       stackIn_257_0 = null;
                       stackIn_257_1 = null;
                       stackIn_257_2 = 9;
@@ -765,7 +765,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   }
                   stackIn_295_0Lifetime1Lifetime2 = null;
                   stackIn_295_1Lifetime1Lifetime2 = null;
-                  if (ResizableModalDialog.a(stackIn_290_2, stackIn_293_3, false, rg.a((byte) 124)) != null) {
+                  if (ResizableModalDialog.a(stackIn_290_2, stackIn_293_3, false, IntHashTable.a((byte) 124)) != null) {
                     stackIn_296_0 = null;
                     stackIn_296_1 = null;
                     stackIn_296_2 = 9;

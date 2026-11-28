@@ -147,7 +147,7 @@ final class AgeValidator extends TextFieldValidator {
             if (0 != var7) {
               if (var7 >= 128 &&
                 var7 < 160) {
-                var8 = wf.field_a[var7 - 128];
+                var8 = ArchiveProvider.field_a[var7 - 128];
                 if (var8 == 0) {
                   var8 = 63;
                 }

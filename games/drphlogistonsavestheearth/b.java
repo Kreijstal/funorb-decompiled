@@ -217,7 +217,7 @@ final class b extends IntrusiveNode {
         throw new Error();
     }
 
-    final static byte[] a(int param0, int param1, byte[] param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, byte[] param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -229,7 +229,7 @@ final class b extends IntrusiveNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        nj var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -246,11 +246,11 @@ final class b extends IntrusiveNode {
           } else {
             var4 = param2;
           }
-          var5 = new nj();
-          var5.a(true);
-          var5.a((byte) -115, var4, (long)(param3 * 8));
+          var5 = new WhirlpoolHasher();
+          var5.reset(true);
+          var5.updateBits((byte) -115, var4, (long)(param3 * 8));
           var6 = new byte[64];
-          var5.a(0, (byte) -114, var6);
+          var5.finishDigest(0, (byte) -114, var6);
           stackIn_10_0 = var6;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

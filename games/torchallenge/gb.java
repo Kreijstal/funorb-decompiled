@@ -37,7 +37,7 @@ final class gb {
           if (param0 != -28993) {
             gb.clearStaticReferences(16);
           }
-          var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, td.field_m, h.field_a);
+          var2 = new CoverageBitmapFont(param1, GameApplet.field_e, ImageProducerRasterBuffer.field_t, MusicPatchPcmStream.field_r, TextLayout.field_e, WhirlpoolHasher.field_m, h.field_a);
           p.a(0);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -78,7 +78,7 @@ final class gb {
           var3 = 0;
           while (true) {
             if (var3 >= var2_int) {
-              stackIn_13_0 = di.field_g;
+              stackIn_13_0 = CachedArchiveSource.field_g;
               return stackIn_13_0;
             }
             var4 = param1.charAt(var3);

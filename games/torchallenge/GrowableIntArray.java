@@ -135,7 +135,7 @@ final class GrowableIntArray {
             if (var4 >= 0) {
               var1_int = var1_int + uc.field_Y;
               if (var4 != DebouncedFieldValidator.field_c.field_j) {
-                stackIn_44_0 = tf.field_f;
+                stackIn_44_0 = ArchiveIndex.field_f;
               } else {
                 stackIn_44_0 = kk.field_e;
               }
@@ -197,16 +197,16 @@ final class GrowableIntArray {
             }
             IntrusiveNode.a(var1[1], var1[2], var1[8] + var1[6], param0 ^ -26, var1[3], var3, var9);
           }
-          UiComponent.field_s = tf.field_x.stringWidth(we.field_c[12][0]);
+          UiComponent.field_s = ArchiveIndex.field_x.stringWidth(we.field_c[12][0]);
           if (param0 != -98) {
             field_j = (DisplayNameSelectionPanel) null;
           }
-          var3Lifetime1 = tf.field_x.stringWidth(we.field_c[13][0]);
+          var3Lifetime1 = ArchiveIndex.field_x.stringWidth(we.field_c[13][0]);
           if (UiComponent.field_s < var3Lifetime1) {
             UiComponent.field_s = var3Lifetime1;
           }
-          var4 = tf.field_x.field_t + tf.field_x.field_K + 4;
-          EmailFormatValidator.field_q[6] = var4 + tf.field_x.field_x + (200 + tf.field_x.field_K);
+          var4 = ArchiveIndex.field_x.field_t + ArchiveIndex.field_x.field_K + 4;
+          EmailFormatValidator.field_q[6] = var4 + ArchiveIndex.field_x.field_x + (200 + ArchiveIndex.field_x.field_K);
           ea.field_d[6] = 33 + 2 * var4;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

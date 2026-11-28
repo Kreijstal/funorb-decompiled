@@ -16,7 +16,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     final static String a(byte param0, int param1) {
         int var2 = -95 % ((param0 - 72) / 37);
-        return param1 + "/" + db.field_b.length;
+        return param1 + "/" + IntHashTable.field_b.length;
     }
 
     final static tf[] d(int param0) {

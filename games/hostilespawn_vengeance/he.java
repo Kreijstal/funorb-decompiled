@@ -31,7 +31,7 @@ final class he extends ch {
         }
         IndexedSprite[] var1 = new IndexedSprite[sc.field_c];
         for (var2 = 0; sc.field_c > var2; var2++) {
-          var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], ja.field_e[var2], bf.field_d);
+          var1[var2] = new IndexedSprite(ra.field_a, GameCanvas.field_e, th.field_Jb[var2], LabeledWidgetContainer.field_O[var2], TextInputField.field_X[var2], ConfirmedEmailAvailabilityValidator.field_r[var2], ja.field_e[var2], WhirlpoolHasher.field_d);
         }
         uj.d(113);
         return var1;

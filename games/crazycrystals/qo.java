@@ -12,7 +12,7 @@ final class qo extends el {
     static String field_o;
 
     final static void c(byte param0) {
-        v.field_c = 0;
+        IntHashTable.field_c = 0;
         if (param0 != 107) {
           field_o = (String) null;
         }

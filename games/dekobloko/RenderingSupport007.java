@@ -579,7 +579,7 @@ final class RenderingSupport007 {
         if (integerArgument1 < 49) {
           this.booleanState0095 = false;
         }
-        RgbSprite rgbSpriteLocal2 = MixedSupport086.rgbSpriteState0036;
+        RgbSprite rgbSpriteLocal2 = IntrusiveNodeHashTable.rgbSpriteState0036;
         rgbSpriteLocal2.draw(320 - rgbSpriteLocal2.integerState0254 / 2, -(integerLocal1 >> 2) + (50 - rgbSpriteLocal2.integerState0260 / 2));
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
         GameplayControls.performAction1749(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
@@ -738,7 +738,7 @@ final class RenderingSupport007 {
           integerLocal6 = 16777215;
           MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + 20 * integerLocal1, 1 + integerLocal1 + ".", integerLocal6, integerLocal2 + 115);
         }
-        objectLocal5 = MixedSupport076.stringState0326;
+        objectLocal5 = CachedArchiveSource.stringState0326;
         integerLocal17 = 1;
         if (null != this.mixedSupport068State0001) {
           if (this.mixedSupport068State0001.booleanState0091) {
@@ -860,7 +860,7 @@ final class RenderingSupport007 {
         integerLocal19 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal6 = -(this.integerState0369 >> 2) + (-(this.integerState0363 * (this.integerState0363 * 640) / 400) + 640);
         this.performAction0856(false, 15764);
-        rgbSpriteLocal7 = ResourceSupport001.rgbSpriteState0004;
+        rgbSpriteLocal7 = ArchiveIndex.rgbSpriteState0004;
         rgbSpriteLocal7.draw(-(rgbSpriteLocal7.integerState0254 / 2) + 320, -(rgbSpriteLocal7.integerState0260 / 2) + (45 - (integerLocal6 >> 2)));
         if (this.mixedSupport020State0001 == null &&
           !StandardContentDialog.computeBoolean1242(-30146)) {
@@ -1346,7 +1346,7 @@ final class RenderingSupport007 {
                     stackSceneWidgetPart012Local1.booleanState0186 = stackBooleanLocal2;
                     sceneWidgetPart012Local18.integerState0780 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -29);
                     sceneWidgetPart012Local18.integerState0782 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -79);
-                    MixedSupport091.nodeDequeState0021.addFirst(sceneWidgetPart012Local18, 2777);
+                    IntHashTable.nodeDequeState0021.addFirst(sceneWidgetPart012Local18, 2777);
                     return;
                   }
                   if (19 == integerLocal9) {
@@ -1444,11 +1444,11 @@ final class RenderingSupport007 {
             NetworkArchiveRequest.performAction1249(sceneWidgetPart013Local34, (byte) -50);
             return;
           }
-          sceneWidgetPart012Local12 = (SceneWidgetPart012) (MixedSupport091.nodeDequeState0021.beginBackward((byte) 117));
+          sceneWidgetPart012Local12 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.beginBackward((byte) 117));
           while (sceneWidgetPart012Local12 != null) {
             sceneWidgetPart012Local12.unlink((byte) 110);
             sceneWidgetPart012Local12.unlinkSecondary((byte) 73);
-            sceneWidgetPart012Local12 = (SceneWidgetPart012) (MixedSupport091.nodeDequeState0021.nextBackward(true));
+            sceneWidgetPart012Local12 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.nextBackward(true));
           }
           sceneWidgetPart012Local47 = (SceneWidgetPart012) (MixedSupport090.secondaryNodeHashTableState0004.first(-9443));
           while (sceneWidgetPart012Local47 != null) {
@@ -1556,13 +1556,13 @@ final class RenderingSupport007 {
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
         integerLocal5 = RenderingSupport001.computeInteger0135((byte) 107, MixedSupport048.mixedSupport072State0001, MixedSupport036.integerState0222, this.mixedSupport068State0001);
         MixedSupport042.performAction0537(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
-        MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport086.stringState0362, 16777215, integerLocal2 + 400);
+        MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
         MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, MixedSupport117.stringState0516, 16777215, 545 + integerLocal2);
         for (integerLocal1 = 0; integerLocal1 < 10; integerLocal1++) {
           integerLocal7 = 16777215;
           MixedSupport072.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, 1 + integerLocal1 + ".", integerLocal7, integerLocal2 + 115);
         }
-        objectLocal6 = MixedSupport076.stringState0326;
+        objectLocal6 = CachedArchiveSource.stringState0326;
         integerLocal18 = 1;
         if (null != this.mixedSupport068State0001) {
           if (this.mixedSupport068State0001.booleanState0091) {

@@ -198,7 +198,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     }
 
     final static void a(boolean param0) {
-        ek var1 = (ek) (tg.field_g.removeLast((byte) -114));
+        ek var1 = (ek) (IntrusiveNodeHashTable.field_g.removeLast((byte) -114));
         if (var1 == null) {
           var1 = new ek();
         }

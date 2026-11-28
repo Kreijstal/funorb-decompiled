@@ -62,7 +62,7 @@ final class bj {
           return;
         }
         try {
-          var3 = nj.field_p;
+          var3 = WhirlpoolHasher.field_p;
           var3.writeCipheredByte(param0, -18392);
           var3.writeByte(2, (byte) -126);
           var3.writeByte(0, (byte) -128);
@@ -73,7 +73,7 @@ final class bj {
     }
 
     final static void a(int param0, int param1) {
-        BitPacketBuffer var2 = nj.field_p;
+        BitPacketBuffer var2 = WhirlpoolHasher.field_p;
         var2.writeCipheredByte(param1, -18392);
         var2.writeByte(1, (byte) -117);
         var2.writeByte(2, (byte) -115);

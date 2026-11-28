@@ -10,11 +10,11 @@ abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_v;
     boolean field_r;
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        kc var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -34,14 +34,14 @@ abstract class ArchiveRequest extends DualLinkNode {
           } else {
             var4 = param1;
           }
-          var5 = new kc();
-          var5.a((byte) 119);
+          var5 = new WhirlpoolHasher();
+          var5.reset((byte) 119);
           if (param2 > -42) {
             ArchiveRequest.e((byte) -111);
           }
-          var5.a((long)(param3 * 8), var4, -24893);
+          var5.updateBits((long)(param3 * 8), var4, -24893);
           var6 = new byte[64];
-          var5.a(0, false, var6);
+          var5.finishDigest(0, false, var6);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

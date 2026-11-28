@@ -256,7 +256,7 @@ final class Level {
                 decompiledFrameRemainder0 = !(31 < var57.field_r);
               }
               if (decompiledFrameRemainder0) {
-                var58 = vb.field_c[var57.field_r];
+                var58 = IntHashTable.field_c[var57.field_r];
                 var25 = -var57.field_g[0] + param1[0];
                 var27 = param1[1] - var57.field_g[1];
                 var29 = -var57.field_g[2] + param1[2];
@@ -1076,7 +1076,7 @@ final class Level {
             }
             var8 = BufferedSocket.field_n.getOrCreateArchiveSource((SectorCacheStore) (var7), (byte) 101, param2, (SectorCacheStore) (var6), param0);
             if (param4) {
-              var8.d(-118);
+              var8.prefetchAllGroups(-118);
             }
             stackIn_14_0 = new ResourceArchive(var8, param1, param5);
             return stackIn_14_0;

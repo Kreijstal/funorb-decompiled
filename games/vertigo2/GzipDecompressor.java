@@ -71,7 +71,7 @@ final class GzipDecompressor {
         if (param0 != -15922) {
           return (ve[]) null;
         }
-        return new ve[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, f.field_H, kk.field_e, ValidatedTextField.field_Y, bd.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, bp.field_y, kq.field_Lb, rp.field_f, nb.field_B};
+        return new ve[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, f.field_H, kk.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, bp.field_y, kq.field_Lb, rp.field_f, nb.field_B};
     }
 
     final void decompress(PacketBuffer param0, byte param1, byte[] param2) {

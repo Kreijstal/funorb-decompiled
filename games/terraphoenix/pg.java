@@ -192,7 +192,7 @@ final class pg {
           if (var2 != 9) {
             return;
           }
-          this.field_d = tb.field_x;
+          this.field_d = CachedArchiveSource.field_x;
           this.field_c[0] = 10;
           this.field_g[0] = 0;
           this.field_c[1] = 10;

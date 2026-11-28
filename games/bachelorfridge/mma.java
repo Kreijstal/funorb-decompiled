@@ -123,7 +123,7 @@ final class mma {
                   sea.field_j = true;
                 }
               }
-              if (cr.field_b) {
+              if (IntHashTable.field_b) {
                 ig.field_m.readUnsignedByte(16711935);
                 ig.field_m.readUnsignedByte(16711935);
                 ig.field_m.readInt(-64);

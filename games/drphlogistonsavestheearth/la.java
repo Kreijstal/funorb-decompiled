@@ -80,7 +80,7 @@ final class la {
           }
           SecondaryNodeDeque.field_d = param5;
           ue.field_a = param2;
-          wd.field_c = param4;
+          ArchiveProvider.field_c = param4;
           LoginPanel.field_N = param3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

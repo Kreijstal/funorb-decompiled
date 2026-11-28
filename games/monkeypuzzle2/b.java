@@ -174,7 +174,7 @@ abstract class b extends DualLinkNode {
                   var25Lifetime1 = param4.field_H[var23Lifetime2];
                   var26Lifetime1 = param4.field_J[var23Lifetime2];
                   me.field_j[var23Lifetime2] = (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16) + var9;
-                  gi.field_j[var23Lifetime2] = (var13 * var24Lifetime1 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16) + var10;
+                  WhirlpoolHasher.field_j[var23Lifetime2] = (var13 * var24Lifetime1 + (var16 * var25Lifetime1 + var19 * var26Lifetime1) >> 16) + var10;
                   wk.field_e[var23Lifetime2] = (var26Lifetime1 * var20 + (var24Lifetime1 * var14 + var25Lifetime1 * var17) >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
@@ -225,7 +225,7 @@ abstract class b extends DualLinkNode {
             stackIn_67_0 = var8;
             stackIn_67_1 = -10;
           }
-          rf.a(stackIn_67_0, stackIn_67_1, var7_int, param3, param4);
+          ArchiveProvider.a(stackIn_67_0, stackIn_67_1, var7_int, param3, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

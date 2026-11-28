@@ -97,7 +97,7 @@ abstract class FrameTimer {
         int var3 = 0;
         int var4 = Terraphoenix.field_V;
         Sprite var1 = new Sprite(540, 140);
-        il.a(1, var1);
+        IntrusiveNodeHashTable.a(1, var1);
         ob.b();
         SoftwareRasterizer.clearRaster();
         if (!param0) {

@@ -80,7 +80,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "error_js5connect");
                 if (var2 != null) {
-                  e.field_g = ni.a((byte) -55, var2);
+                  ArchiveIndex.field_g = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "login_gameupdated");
                 if (null != var2) {
@@ -88,7 +88,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "create_unable");
                 if (null != var2) {
-                  el.field_d = ni.a((byte) -55, var2);
+                  IntHashTable.field_d = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_ineligible");
                 if (var2 != null) {
@@ -1783,7 +1783,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "waitingfor_soundeffects");
                 if (var2 != null) {
-                  e.field_h = ni.a((byte) -55, var2);
+                  ArchiveIndex.field_h = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "waitingfor_music");
                 if (null != var2) {
@@ -2077,7 +2077,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "returntogame");
                 if (var2 != null) {
-                  e.field_e = ni.a((byte) -55, var2);
+                  ArchiveIndex.field_e = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "endgameresign");
                 if (var2 != null) {
@@ -2533,7 +2533,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "keychar_the_character_under_questionmark");
                 if (null != var2) {
-                  el.decodeCp1252Byte(var2[0], (byte) 26);
+                  IntHashTable.decodeCp1252Byte(var2[0], (byte) 26);
                 }
                 var2 = StandardContentDialog.a(33, "rating_noratings");
                 if (null != var2) {
@@ -3093,7 +3093,7 @@ abstract class kb {
         try {
           var2 = nj.a((byte) 117, "jagex-last-login-method", param1);
           if (null == var2) {
-            stackIn_3_0 = el.field_b;
+            stackIn_3_0 = IntHashTable.field_b;
             return stackIn_3_0;
           }
           var3 = Bzip2State.b((byte) -100);
@@ -3120,7 +3120,7 @@ abstract class kb {
           if (stackIn_14_0 > -15) {
             field_a = -65;
           }
-          stackIn_18_0 = el.field_b;
+          stackIn_18_0 = IntHashTable.field_b;
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

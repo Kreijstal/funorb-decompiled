@@ -84,7 +84,7 @@ final class ByteArrayPoolSupport {
                     if (255 >= var16) {
                       var19 = SoftwareRasterizer.field_f[var9];
                       var20 = (16711935 & var19) * var17 + var16 * (16711935 & var18) >> 8 & 16711935;
-                      SoftwareRasterizer.field_f[var9] = fi.bitwiseAnd(fi.bitwiseAnd(var19, 65280) * var17 + fi.bitwiseAnd(var18, 65280) * var16 >> 8, 65280) + var20;
+                      SoftwareRasterizer.field_f[var9] = WhirlpoolHasher.bitwiseAnd(WhirlpoolHasher.bitwiseAnd(var19, 65280) * var17 + WhirlpoolHasher.bitwiseAnd(var18, 65280) * var16 >> 8, 65280) + var20;
                     } else {
                       SoftwareRasterizer.field_f[var9] = var18;
                     }

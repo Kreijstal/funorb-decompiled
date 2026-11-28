@@ -108,14 +108,14 @@ final class bk {
         int var4Lifetime20Lifetime1;
         int var4Lifetime20Lifetime2;
         if (fleas.field_E == 0 &&
-          fl.field_f) {
+          IntHashTable.field_f) {
           var1 = (int)(ma.a((double)PacketBuffer.field_j / 50.0, param0 + 58) * 32.0);
           var2 = 1;
           if (tj.field_a != 0) {
             if (tj.field_a == 2) {
               var4 = 20;
               var3 = 4;
-              if (0 != fl.field_c[var4][var3]) {
+              if (0 != IntHashTable.field_c[var4][var3]) {
                 var2 = 3;
                 ej.a(var2, var3, var1, (byte) -54, var4, var2);
               }
@@ -188,22 +188,22 @@ final class bk {
           }
           var3Lifetime1 = 17;
           var4Lifetime1 = 24;
-          if (fl.field_c[var4Lifetime1][var3Lifetime1] == 0) {
+          if (IntHashTable.field_c[var4Lifetime1][var3Lifetime1] == 0) {
             ej.a(var2, var3Lifetime1, var1, (byte) 64, var4Lifetime1, var2);
           }
           var3Lifetime2 = 18;
           var4Lifetime2 = 25;
-          if (fl.field_c[var4Lifetime2][var3Lifetime2] == 0) {
+          if (IntHashTable.field_c[var4Lifetime2][var3Lifetime2] == 0) {
             ej.a(var2, var3Lifetime2, var1, (byte) 76, var4Lifetime2, var2);
           }
           var3Lifetime3 = 19;
           var4Lifetime3 = 26;
-          if (fl.field_c[var4Lifetime3][var3Lifetime3] == 0) {
+          if (IntHashTable.field_c[var4Lifetime3][var3Lifetime3] == 0) {
             ej.a(var2, var3Lifetime3, var1, (byte) 58, var4Lifetime3, var2);
             if (tj.field_a == 2) {
               var4Lifetime3 = 20;
               var3Lifetime3 = 4;
-              if (0 != fl.field_c[var4Lifetime3][var3Lifetime3]) {
+              if (0 != IntHashTable.field_c[var4Lifetime3][var3Lifetime3]) {
                 var2 = 3;
                 ej.a(var2, var3Lifetime3, var1, (byte) -54, var4Lifetime3, var2);
               }
@@ -277,7 +277,7 @@ final class bk {
           if (tj.field_a == 2) {
             var4Lifetime4 = 20;
             var3Lifetime4 = 4;
-            if (0 != fl.field_c[var4Lifetime4][var3Lifetime4]) {
+            if (0 != IntHashTable.field_c[var4Lifetime4][var3Lifetime4]) {
               var2Lifetime1 = 3;
               ej.a(var2Lifetime1, var3Lifetime4, var1, (byte) -54, var4Lifetime4, var2Lifetime1);
             }

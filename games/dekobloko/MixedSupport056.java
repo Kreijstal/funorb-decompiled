@@ -28,7 +28,7 @@ final class MixedSupport056 {
             return 1;
           }
           if (2 == ThemeTips.integerState0351 &&
-            RenderingSupport012.computeBoolean1345(this.stringState0238, 3)) {
+            WhirlpoolHasher.computeBoolean1345(this.stringState0238, 3)) {
             return 1;
           }
           if (byteArgument1 == 94) {
@@ -93,7 +93,7 @@ final class MixedSupport056 {
         this.integerState0291 = Bzip2State.integerState0873;
         this.longState0021 = MixedSupport036.longState0015;
         this.stringState0244 = MixedSupport106.stringState0456;
-        this.stringState0243 = ResourceSupport001.stringState0012;
+        this.stringState0243 = ArchiveIndex.stringState0012;
         this.integerState0286 = MixedSupport058.integerState0318;
         this.integerState0288 = MixedSupport121.integerState0777;
         if (!booleanArgument1) {

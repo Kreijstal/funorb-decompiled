@@ -3,7 +3,7 @@
  */
 final class MusicTrack extends IntrusiveNode {
     byte[] field_i;
-    qd field_h;
+    IntrusiveNodeHashTable field_h;
 
     final static MusicTrack load(Archive param0, String param1, String param2) {
         byte[] var3 = param0.getFileByName(4, param1, param2);
@@ -45,7 +45,7 @@ final class MusicTrack extends IntrusiveNode {
         if (this.field_h != null) {
           return;
         }
-        this.field_h = new qd(16);
+        this.field_h = new IntrusiveNodeHashTable(16);
         var20 = new int[16];
         var17 = var20;
         var1 = var17;
@@ -102,10 +102,10 @@ final class MusicTrack extends IntrusiveNode {
               var12Lifetime1 = var8 >> 16 & 127;
               if (var12Lifetime1 > 0) {
                 var13 = var18[var10Lifetime2];
-                var14 = (MidiNoteMask) (this.field_h.a(true, (long)var13));
+                var14 = (MidiNoteMask) (this.field_h.findByKey(true, (long)var13));
                 if (var14 == null) {
                   var14 = new MidiNoteMask(new byte[128]);
-                  this.field_h.a((byte) 114, var14, (long)var13);
+                  this.field_h.put((byte) 114, var14, (long)var13);
                 }
                 var14.field_k[var11Lifetime2] = (byte) 1;
               }

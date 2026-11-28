@@ -174,7 +174,7 @@ final class BufferedCacheFile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -29) {
-            stackIn_4_0 = oe.a(param1, (byte) -70, false);
+            stackIn_4_0 = IntHashTable.a(param1, (byte) -70, false);
             return stackIn_4_0;
           }
           stackIn_2_0 = (String) null;

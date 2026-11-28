@@ -37,7 +37,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (this.getValidationStatus(stringArgument1, (byte) -40) != ReturnedShapeUpdate.validationStatusState0005) {
             return MixedSupport077.stringState0331;
           }
-          stackStringLocal3 = MixedSupport086.stringState0363;
+          stackStringLocal3 = IntrusiveNodeHashTable.stringState0363;
           return stackStringLocal3;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal7 = caughtParameterLocal8;

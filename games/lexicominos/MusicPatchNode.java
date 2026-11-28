@@ -73,7 +73,7 @@ final class MusicPatchNode extends IntrusiveNode {
     }
 
     final static void a(byte param0) {
-        ug.field_m = 0;
+        CachedArchiveSource.field_m = 0;
         nc.field_p = null;
         af.field_b = false;
         vf.field_r = -1;

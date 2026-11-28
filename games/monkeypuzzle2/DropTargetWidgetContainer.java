@@ -220,10 +220,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var2_ref = (ki) (ok.field_a.nextBackward((byte) 63));
           }
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            var7 = (il) (rf.field_a.beginBackward((byte) -117));
+            var7 = (il) (ArchiveProvider.field_a.beginBackward((byte) -117));
             while (var7 != null) {
               var7.e(5);
-              var7 = (il) (rf.field_a.nextBackward((byte) 63));
+              var7 = (il) (ArchiveProvider.field_a.nextBackward((byte) 63));
             }
           }
           var2_refLifetime1 = (ki) (ok.field_a.beginBackward((byte) -117));

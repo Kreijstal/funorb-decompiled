@@ -127,7 +127,7 @@ final class gk {
             bj.a(0, var5);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
-            var8 = oe.field_c;
+            var8 = IntHashTable.field_c;
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {

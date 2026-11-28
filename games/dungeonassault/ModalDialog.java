@@ -35,7 +35,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, false);
         super.drawWidget(param0, -param1 - this.field_q, param2, -this.field_v - param3);
-        ti.c(true);
+        CachedArchiveSource.c(true);
         np.field_F.drawWithOpacity(param1 + this.field_q, param3 + this.field_v, this.field_U);
     }
 

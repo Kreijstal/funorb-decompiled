@@ -10,7 +10,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     private IntrusiveDeque deque;
     static String field_e;
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         byte[] stackIn_7_0 = null;
         byte[] stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
@@ -109,7 +109,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           var2 = ml.a("jagex-last-login-method", (byte) 79, param0);
           if (var2 == null) {
-            stackIn_3_0 = tk.field_f;
+            stackIn_3_0 = ArchiveProvider.field_f;
             return stackIn_3_0;
           }
           var3 = TextHotspotBounds.b(68);
@@ -119,7 +119,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           }
           while (true) {
             if (var4 >= var3.length) {
-              stackIn_12_0 = tk.field_f;
+              stackIn_12_0 = ArchiveProvider.field_f;
               return stackIn_12_0;
             }
             var5 = var3[var4];

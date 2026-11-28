@@ -158,7 +158,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var19.drawAdditiveWithIntensity(var9, -(var19.storedHeight >> 1) + var10, 256);
               return;
             }
-            if (var6 != tf.field_w) {
+            if (var6 != ArchiveIndex.field_w) {
               return;
             }
             var20 = ub.field_f[1];
@@ -204,7 +204,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var38.drawAdditiveWithIntensity(var9Lifetime1, -(var38.storedHeight >> 1) + var10Lifetime1, 256);
               return;
             }
-            if (var6 != tf.field_w) {
+            if (var6 != ArchiveIndex.field_w) {
               return;
             }
             var39 = ub.field_f[1];
@@ -271,7 +271,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var27.drawAdditiveWithIntensity(var9Lifetime2, -(var27.storedHeight >> 1) + var10Lifetime2, 256);
             return;
           }
-          if (var6Lifetime1 != tf.field_w) {
+          if (var6Lifetime1 != ArchiveIndex.field_w) {
             return;
           }
           var30 = ub.field_f[1];

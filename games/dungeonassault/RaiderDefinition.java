@@ -158,7 +158,7 @@ final class RaiderDefinition {
           }
           qj.a((byte) 102);
           SpriteAnimationPlayer.field_d = sp.field_e;
-          ol.field_i = sp.field_e;
+          WhirlpoolHasher.field_i = sp.field_e;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "h.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

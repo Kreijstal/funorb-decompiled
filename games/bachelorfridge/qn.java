@@ -61,13 +61,13 @@ final class qn extends TileEffect {
         RuntimeException var6 = null;
         var11 = BachelorFridge.field_y;
         try {
-          var6_int = cr.a(an.field_q, param2, ha.field_n, 0);
-          var7 = cr.a(an.field_q, param5, ha.field_n, 0);
+          var6_int = IntHashTable.a(an.field_q, param2, ha.field_n, 0);
+          var7 = IntHashTable.a(an.field_q, param5, ha.field_n, 0);
           if (param4 <= 28) {
             qn.releaseStatics((byte) -62);
           }
-          var8 = cr.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
-          var9 = cr.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
+          var8 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
+          var9 = IntHashTable.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
           for (var10 = var6_int; var10 <= var7; var10++) {
             hba.a(param3, var8, tj.field_b[var10], 7, var9);
           }

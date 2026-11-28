@@ -72,7 +72,7 @@ final class fe {
           for (var2_int = 0; MusicPatchEnvelope.field_d > var2_int; var2_int++) {
             AccountNameAvailabilityValidator.field_o[var2_int + param0] = var2_int;
           }
-          TextLayout.a(param0 + param0, KeyboardListener.field_a, false, jl.field_d, param0 + MusicPatchEnvelope.field_d, param0, -116);
+          TextLayout.a(param0 + param0, KeyboardListener.field_a, false, ArchiveProvider.field_d, param0 + MusicPatchEnvelope.field_d, param0, -116);
           if (MusicPatchEnvelope.field_d <= param0) {
             return;
           }

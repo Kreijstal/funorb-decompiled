@@ -60,7 +60,7 @@ final class hj {
     }
 
     final static void a(int param0, int param1, int param2) {
-        lh.field_d = lh.field_d + param1;
+        ArchiveIndex.field_d = ArchiveIndex.field_d + param1;
         lg.field_f = lg.field_f + ed.field_b * param1;
         int var3 = param2 << param1;
         if ((var3 & ScorePopup.field_d) != 0) {
@@ -73,10 +73,10 @@ final class hj {
           return;
         }
         if (DualLinkNode.a(-1)) {
-          ue.field_c.addLast(-47, new kl(param1, param0, hk.field_p, lg.field_f, lh.field_d, ed.field_b));
+          ue.field_c.addLast(-47, new kl(param1, param0, hk.field_p, lg.field_f, ArchiveIndex.field_d, ed.field_b));
           return;
         }
-        vj.a(lh.field_d, ed.field_b, (byte) 15, hk.field_p, lg.field_f, param1, param0, 4);
+        IntHashTable.a(ArchiveIndex.field_d, ed.field_b, (byte) 15, hk.field_p, lg.field_f, param1, param0, 4);
     }
 
     public static void clearStaticReferences(int param0) {

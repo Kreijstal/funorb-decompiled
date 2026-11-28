@@ -284,8 +284,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               stackIn_65_0 = 249;
               return stackIn_65_0;
             }
-            var9Lifetime3 = cg.field_g;
-            cg.field_g = BufferedSocket.field_m;
+            var9Lifetime3 = IntrusiveNodeHashTable.field_g;
+            IntrusiveNodeHashTable.field_g = BufferedSocket.field_m;
             DequeCursor.field_e = true;
             BufferedSocket.field_m = var9Lifetime3;
           }

@@ -341,7 +341,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var9Lifetime1;
         var13 = SolKnight.field_L ? 1 : 0;
         try {
-          fi.field_a = SecondaryNodeDeque.a(param3, -18362, "frame_top", "commonui");
+          WhirlpoolHasher.field_a = SecondaryNodeDeque.a(param3, -18362, "frame_top", "commonui");
           ProxySocketConnector.field_l = SecondaryNodeDeque.a(param3, -18362, "frame_bottom", "commonui");
           fa.field_b = Asteroid.a("jagex_logo_grey", "commonui", param3, (byte) -125);
           RichTextLayout.field_i = SecondaryNodeDeque.a(param3, -18362, "button", "commonui");
@@ -647,7 +647,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               }
             }
           } else {
-            var6.addActionButton(7, qd.field_a, 1);
+            var6.addActionButton(7, IntrusiveNodeHashTable.field_a, 1);
           }
           this.replaceContent(-3399, var6);
           return;

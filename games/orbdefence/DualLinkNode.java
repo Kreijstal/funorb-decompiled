@@ -102,7 +102,7 @@ class DualLinkNode extends IntrusiveNode {
               ml.field_j = th.a(103, (CharSequence) ((Object) var6));
             }
           }
-          hd.field_t = param0;
+          ArchiveIndex.field_t = param0;
           var7 = -51 / ((param1 - 18) / 56);
           NodeHashTableIterator.field_d = param5;
           uh.field_a = param4;

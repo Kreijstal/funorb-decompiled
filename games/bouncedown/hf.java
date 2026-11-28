@@ -34,7 +34,7 @@ final class hf {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = ce.a(var6, 0);
+          var2 = CachedArchiveSource.a(var6, 0);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (fb) (stackIn_10_0);
@@ -45,7 +45,7 @@ final class hf {
           }
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_ob);
-            var4 = ce.a(var7, 0);
+            var4 = CachedArchiveSource.a(var7, 0);
             if (var4.equals(var2)) {
               stackIn_18_0 = var3;
               return stackIn_18_0;

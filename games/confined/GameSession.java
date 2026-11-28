@@ -318,7 +318,7 @@ final class GameSession {
         }
         if (!of.field_a) {
           this.field_h = this.field_h + param1;
-          we.field_g = we.field_g + param1;
+          ArchiveIndex.field_g = ArchiveIndex.field_g + param1;
         }
     }
 
@@ -601,7 +601,7 @@ final class GameSession {
           var5.collectEntityLights(var8, (byte) -86);
           var5 = (TunnelEntity) (this.field_g.nextBackward((byte) -59));
         }
-        fd.c((byte) 35);
+        WhirlpoolHasher.c((byte) 35);
         ProjectileRay var6 = (ProjectileRay) (this.field_b.beginBackward(false));
         while (var6 != null) {
           var6.a(var8, 4);
@@ -1533,7 +1533,7 @@ final class GameSession {
         this.field_g.addFirst(this.field_m, -1);
         this.field_J.configureCurrentStage(12631, false);
         bd.field_h = 40;
-        we.field_g = 120;
+        ArchiveIndex.field_g = 120;
         rc.field_i = 1;
         d.field_a = 256;
     }

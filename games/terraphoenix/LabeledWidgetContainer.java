@@ -28,7 +28,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         return var3;
     }
 
-    final static int a(int param0, int param1, byte[] param2) {
+    final static int computeCrc32Prefix(int param0, int param1, byte[] param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

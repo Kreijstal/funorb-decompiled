@@ -57,7 +57,7 @@ final class t {
         var2 += 40;
         MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true), 320, var2, var3, var4);
         int var7 = -113 % ((param0 - 12) / 34);
-        String var6 = ModalDialog.a(fleas.field_I, new String[]{wa.a(false)}, true);
+        String var6 = ModalDialog.a(fleas.field_I, new String[]{WhirlpoolHasher.a(false)}, true);
         MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(var6, new String[]{"0"}, true), 320, var2 + MatchingFieldValidator.field_p.field_N, var3, var4);
     }
 
@@ -344,7 +344,7 @@ final class t {
         var6 = stackIn_5_0;
         var7 = 0;
         var8 = -1;
-        for (var9 = 0; var9 < wa.field_f.length; var9++) {
+        for (var9 = 0; var9 < WhirlpoolHasher.field_f.length; var9++) {
           regionExit1: {
             if ((var6 & 1 << var9) != 0) {
               il.field_d[var9].drawQuarterSizeAveraged(var4, var5);
@@ -400,7 +400,7 @@ final class t {
         }
         if (var8 != -1) {
           var9Lifetime2 = var15.field_N;
-          var15.drawCentred(wa.field_f[var8], 320, 230, 0, -1);
+          var15.drawCentred(WhirlpoolHasher.field_f[var8], 320, 230, 0, -1);
           stackIn_54_0 = (0 == (var6 & 1 << var8)) ? 0 : 1;
           var10 = stackIn_54_0;
           stackIn_56_0 = StripedProgressWidget.field_Q;
@@ -420,13 +420,13 @@ final class t {
           var11 = 200;
           var11 += 60;
           StripedProgressWidget.field_Q.drawParagraph(NameSuggestionsPanel.field_J[var8], 100, var11, 320, 100, 0, -1, 0, 0, StripedProgressWidget.field_Q.field_N - 7);
-          var12 = ii.field_a + 100 * rf.field_c[var8];
+          var12 = ii.field_a + 100 * ArchiveIndex.field_c[var8];
           var4Lifetime1 = 100;
           var15.drawString(var12, 100, ia.field_j[4] - (int)((double)var15.field_N * 1.5), 0, -1);
           var11 = var11 + var9Lifetime2;
           var15.drawString(me.field_e, 100, -(int)(0.5 * (double)var15.field_N) + ia.field_j[4], 0, -1);
           var4Lifetime1 = var4Lifetime1 + var15.stringWidth(me.field_e);
-          for (var13 = 0; rf.field_c[var8] > var13; var13++) {
+          for (var13 = 0; ArchiveIndex.field_c[var8] > var13; var13++) {
             FullscreenFocusCanvas.field_a.draw(var4Lifetime1, ia.field_j[4] - (-var15.field_K + var15.field_N) - (var15.field_H - (int)((double)var15.field_N * 0.5)));
             var4Lifetime1 = var4Lifetime1 + FullscreenFocusCanvas.field_a.field_w / 3;
           }
@@ -635,10 +635,10 @@ final class t {
         }
         var4 = ResourceArchive.field_c.field_l + ResourceArchive.field_c.field_n + 20;
         var5 = ResourceArchive.field_c.field_D.field_N + ResourceArchive.field_c.field_a;
-        var6 = fl.field_b.field_w / 4;
-        var7 = fl.field_b.field_t / 4;
+        var6 = IntHashTable.field_b.field_w / 4;
+        var7 = IntHashTable.field_b.field_t / 4;
         RegistrationAgreementPane.a(var5 - 6, ad.field_b, param0 + 25267, -6 + var4, ResourceArchive.field_c.field_d - 17, pf.field_a.field_w + 12);
-        if (null != fl.field_b) {
+        if (null != IntHashTable.field_b) {
           var8_int = -(mf.field_g.field_x / 4) + var6 / 2 + (var4 + 13);
           var9_int = -(mf.field_g.field_t / 4) + var5 + 14 + var7 / 2;
           if (var2 == 0) {
@@ -647,7 +647,7 @@ final class t {
             MatchingFieldValidator.field_p.drawCentred(FullscreenNoticeType.field_b, var6 + var4 - 12, -15 + (var5 - (-var7 - 14)), 0, -1);
             cb.field_u.drawHalfSize(var8_int, var9_int);
           } else {
-            fl.field_b.drawQuarterSizeAveraged(var4 + 13, var5 + 14);
+            IntHashTable.field_b.drawQuarterSizeAveraged(var4 + 13, var5 + 14);
           }
           if (var3 != 0) {
             mf.field_g.drawHalfSize(var8_int, var9_int);
@@ -1189,9 +1189,9 @@ final class t {
           }
         }
         if (this.field_i == 3) {
-          DequeWidgetContainer.field_A.field_t = fl.field_f;
+          DequeWidgetContainer.field_A.field_t = IntHashTable.field_f;
           DequeWidgetContainer.field_A.c(106);
-          fl.field_f = DequeWidgetContainer.field_A.field_t;
+          IntHashTable.field_f = DequeWidgetContainer.field_A.field_t;
         }
         if (this.field_i == 10) {
           if (ProxyAuthenticationRequiredException.field_b <= 30) {

@@ -263,7 +263,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("error_js5crc", false);
                 if (null != var2) {
-                  ab.field_c = in.a(0, var2);
+                  ArchiveProvider.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("error_js5io", false);
                 if (var2 != null) {
@@ -679,7 +679,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("you_are_on_x_server", false);
                 if (var2 != null) {
-                  pq.field_a = in.a(param0 ^ 0, var2);
+                  IntHashTable.field_a = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("rated_game", false);
                 if (null != var2) {
@@ -899,11 +899,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("multiconst_open", false);
                 if (null != var2) {
-                  pq.field_g = in.a(0, var2);
+                  IntHashTable.field_g = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("no_options_available", false);
                 if (null != var2) {
-                  uk.field_y = in.a(param0 ^ 0, var2);
+                  CachedArchiveSource.field_y = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("reportabuse", false);
                 if (var2 != null) {
@@ -947,7 +947,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("privatechat_blankarea_explanation", false);
                 if (null != var2) {
-                  bd.field_g = in.a(0, var2);
+                  WhirlpoolHasher.field_g = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("publicchat_unavailable_ratedgame", false);
                 if (null != var2) {
@@ -1533,7 +1533,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("month", false);
                 if (var2 != null) {
-                  ff.field_v = in.a(0, var2);
+                  ArchiveIndex.field_v = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("year", false);
                 if (var2 != null) {
@@ -1757,7 +1757,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_optin_news_tooltip", false);
                 if (var2 != null) {
-                  pq.field_b = in.a(0, var2);
+                  IntHashTable.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_u13_email_tooltip", false);
                 if (var2 != null) {
@@ -2742,7 +2742,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("rating_played", false);
                 if (var2 != null) {
-                  jl.field_h = in.a(0, var2);
+                  IntrusiveNodeHashTable.field_h = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("rating_won", false);
                 if (null != var2) {
@@ -2790,19 +2790,19 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("reconnect_lost_seq,0", false);
                 if (null != var2) {
-                  ff.field_n[0] = in.a(param0 + 0, var2);
+                  ArchiveIndex.field_n[0] = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("reconnect_lost_seq,1", false);
                 if (var2 != null) {
-                  ff.field_n[1] = in.a(0, var2);
+                  ArchiveIndex.field_n[1] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("reconnect_lost_seq,2", false);
                 if (var2 != null) {
-                  ff.field_n[2] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
+                  ArchiveIndex.field_n[2] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
                 }
                 var2 = ArchiveNetworkClient.a("reconnect_lost_seq,3", false);
                 if (var2 != null) {
-                  ff.field_n[3] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
+                  ArchiveIndex.field_n[3] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
                 }
                 var2 = ArchiveNetworkClient.a("reconnect_lost", false);
                 if (var2 != null) {
@@ -3050,7 +3050,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mustlogin1", false);
                 if (null != var2) {
-                  jl.field_f = in.a(param0 + 0, var2);
+                  IntrusiveNodeHashTable.field_f = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mustlogin2,1", false);
                 if (null != var2) {

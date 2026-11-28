@@ -81,7 +81,7 @@ final class pf {
           var5 = null;
           if (ba.field_d == 2) {
             wi.field_g.field_lb = true;
-            IterableNodeHashTable.field_a.field_S = Vertigo2.a(new String[]{ClientException.field_d}, pq.field_a, 0);
+            IterableNodeHashTable.field_a.field_S = Vertigo2.a(new String[]{ClientException.field_d}, IntHashTable.field_a, 0);
             h.field_D.field_Lb.field_Lb.field_S = null;
             var6 = null;
             var7 = (tp) (var4.beginBackward((byte) 100));

@@ -193,7 +193,7 @@ final class ai implements Runnable {
           rh var3 = (rh) null;
           ai.a((rh) null, false, (String) null, 83, (rh) null, (byte) -124, -103);
         }
-        return (1 << param1 & v.field_c) != 0 ? true : false;
+        return (1 << param1 & IntHashTable.field_c) != 0 ? true : false;
     }
 
     final static boolean a(byte param0, String param1) {
@@ -211,7 +211,7 @@ final class ai implements Runnable {
             ai.a((byte) -21, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = lk.field_b.equals(fe.a(60136, var4));
+          stackIn_3_0 = ArchiveProvider.field_b.equals(fe.a(60136, var4));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -380,7 +380,7 @@ final class ai implements Runnable {
             } else {
               var9_ref_String = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               if (var9_ref_String != null) {
-                ah.a(-72, var9_ref_String, le.b((byte) -20));
+                WhirlpoolHasher.a(-72, var9_ref_String, le.b((byte) -20));
               }
             }
             jj.a(4);

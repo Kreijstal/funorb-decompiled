@@ -24,7 +24,7 @@ final class cc {
             stackIn_2_0 = (Sprite[]) null;
             return stackIn_2_0;
           }
-          if (rl.a(param0, 0, param3, param1)) {
+          if (WhirlpoolHasher.a(param0, 0, param3, param1)) {
             stackIn_7_0 = bc.a((byte) 106);
             return stackIn_7_0;
           }

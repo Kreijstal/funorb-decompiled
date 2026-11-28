@@ -52,7 +52,7 @@ final class ol extends TextureOperator {
             0 != param0.length()) {
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_8_0 = ab.field_a;
+              stackIn_8_0 = ArchiveProvider.field_a;
               return stackIn_8_0;
             }
             var3 = param0.substring(0, var2_int);

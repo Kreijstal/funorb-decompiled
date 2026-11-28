@@ -17,7 +17,7 @@ final class tc extends IntrusiveNode {
             tc.c(-10);
           }
           ai.field_a = param3;
-          tf.field_f = param0;
+          ArchiveIndex.field_f = param0;
           uc.field_Y = param5;
           ni.field_i = param4;
         } catch (RuntimeException runtimeException) {

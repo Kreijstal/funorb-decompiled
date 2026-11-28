@@ -106,7 +106,7 @@ final class bl {
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 3; var1_intLifetime1++) {
             IterableNodeHashTable.field_f[var1_intLifetime1] = rc.a("", sb.field_a, "main_right_0" + (var1_intLifetime1 + 1), (byte) 71);
           }
-          tm.field_p = oh.a(hj.field_Z, "", 11091, "menu_block");
+          ArchiveIndex.field_p = oh.a(hj.field_Z, "", 11091, "menu_block");
           MusicPatchEnvelope.field_j = oh.a(hj.field_Z, "", 11091, "menu_button");
           le.field_f = oh.a(hj.field_Z, "", 11091, "menu_moss_top_left");
           e.field_j = oh.a(hj.field_Z, "", 11091, "menu_moss_top_right");
@@ -207,7 +207,7 @@ final class bl {
             }
           }
           ac.field_w = new ph(var4, var10);
-          PacketBuffer.field_j = qa.a(15322, "achievements_large", "", hj.field_Z);
+          PacketBuffer.field_j = ArchiveProvider.a(15322, "achievements_large", "", hj.field_Z);
           IntrusiveDeque.a(97, f.field_a);
           IntrusiveDeque.a(98, PlayerDungeonProfile.field_o);
           cf.field_f = new RgbSprite(32, 32);
@@ -427,7 +427,7 @@ final class bl {
             } else {
               ub.field_o = fb.field_g;
             }
-            ub.field_o = nf.a(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) qa.field_b)}, (byte) 34);
+            ub.field_o = nf.a(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ArchiveProvider.field_b)}, (byte) 34);
           }
           a.field_n.closeDialog((byte) 79);
           hl.a(true);
@@ -491,10 +491,10 @@ final class bl {
           ArchiveRequest.field_w = fa.a((byte) -127, var1, ArchiveRequest.field_w);
           MenuScreen.field_w = fa.a((byte) -128, var2, MenuScreen.field_w);
         }
-        ti.field_A.b(204 + ArchiveRequest.field_w, MenuScreen.field_w - 28, (byte) 4);
+        CachedArchiveSource.field_A.b(204 + ArchiveRequest.field_w, MenuScreen.field_w - 28, (byte) 4);
         tk.field_k.b(ArchiveRequest.field_w - 7, 20 + MenuScreen.field_w + ProgressDialog.field_kb, (byte) 4);
         PacketBuffer.field_n.b(7 + (ArchiveRequest.field_w + 200), MenuScreen.field_w + (ProgressDialog.field_kb + 22), (byte) 4);
-        stackIn_22_0 = ti.field_A;
+        stackIn_22_0 = CachedArchiveSource.field_A;
         stackIn_23_1 = (null == DisplayNameSelectionPanel.field_L) ? false : true;
         stackIn_22_0.field_w = stackIn_23_1;
         stackIn_25_0 = tk.field_k;

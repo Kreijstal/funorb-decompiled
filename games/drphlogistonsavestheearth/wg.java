@@ -60,10 +60,10 @@ final class wg {
         }
         if (!this.field_q) {
           if (fg.field_h < this.field_i) {
-            tg.field_b = (-fg.field_h + this.field_i) / 2;
+            IntrusiveNodeHashTable.field_b = (-fg.field_h + this.field_i) / 2;
           } else {
             if (0 < this.field_i) {
-              tg.field_b = 0;
+              IntrusiveNodeHashTable.field_b = 0;
             }
           }
           if (this.field_p == fg.field_h &&
@@ -209,7 +209,7 @@ final class wg {
             }
           }
           if (0 < this.field_i) {
-            tg.field_b = (this.field_i - fg.field_h) / 2;
+            IntrusiveNodeHashTable.field_b = (this.field_i - fg.field_h) / 2;
           }
           return;
         }
@@ -301,7 +301,7 @@ final class wg {
           }
         }
         if (0 < this.field_i) {
-          tg.field_b = (this.field_i - fg.field_h) / 2;
+          IntrusiveNodeHashTable.field_b = (this.field_i - fg.field_h) / 2;
         }
         return;
     }

@@ -156,7 +156,7 @@ final class StampedeAnimation extends EventAnimation {
           param2 < this.screen.field_h.width &&
           param1 >= 0 &&
           param1 < this.screen.field_h.height) {
-          var4 = this.screen.a(param1, false, param2);
+          var4 = this.screen.getCreatureActorAtTile(param1, false, param2);
           if (var4 != null) {
             this.field_v.addLast(new mg(var4), true);
           }

@@ -143,7 +143,7 @@ final class kf implements WidgetRenderer {
             var61 = var45.field_g;
             k.a(var61, 0, tg.field_a, false, 0);
           } else {
-            vj.b((byte) 124);
+            IntHashTable.b((byte) 124);
           }
           var55 = new int[param6.field_D];
           var50 = var55;

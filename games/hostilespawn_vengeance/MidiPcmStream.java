@@ -14,7 +14,7 @@ class MidiPcmStream extends PcmStream {
     private int[] field_w;
     private int[] field_T;
     private int[] field_n;
-    private jm field_I;
+    private CursorNodeHashTable field_I;
     int[] field_C;
     private int[] field_o;
     private int[] field_E;
@@ -112,16 +112,16 @@ class MidiPcmStream extends PcmStream {
           if (param0 > 0) {
             var7 = new int[]{param0};
           }
-          var8 = (MidiNoteMask) (param1.field_i.a(-104));
+          var8 = (MidiNoteMask) (param1.field_i.first(-104));
           while (var8 != null) {
             var9 = (int)var8.field_c;
-            var12 = (MusicPatch) (this.field_I.a(false, (long)var9));
+            var12 = (MusicPatch) (this.field_I.findByKey(false, (long)var9));
             if (var12 == null) {
               var13 = ne.loadMusicPatch(param2, -19, var9);
               if (var13 == null) {
                 var6_int = 0;
               } else {
-                this.field_I.a(-116, (long)var9, var13);
+                this.field_I.put(-116, (long)var9, var13);
                 if (!var13.prepareSamples((int[]) (var7), var8.field_h, param3, -20752)) {
                   var6_int = 0;
                 }
@@ -129,11 +129,11 @@ class MidiPcmStream extends PcmStream {
             } else {
               if (!var12.prepareSamples((int[]) (var7), var8.field_h, param3, -20752)) {
                 var6_int = 0;
-                var8 = (MidiNoteMask) (param1.field_i.b(-1));
+                var8 = (MidiNoteMask) (param1.field_i.next(-1));
                 continue;
               }
             }
-            var8 = (MidiNoteMask) (param1.field_i.b(-1));
+            var8 = (MidiNoteMask) (param1.field_i.next(-1));
           }
           if (var6_int != 0) {
             param1.releasePatchUsage();
@@ -754,7 +754,7 @@ class MidiPcmStream extends PcmStream {
             var5 = (MusicPatchNode) (this.field_B.field_t.nextBackward((byte) 124));
           }
         }
-        var10 = (MusicPatch) (this.field_I.a(false, (long)this.field_n[param2]));
+        var10 = (MusicPatch) (this.field_I.findByKey(false, (long)this.field_n[param2]));
         var11 = var10;
         if (var11 == null) {
           return;
@@ -1276,7 +1276,7 @@ class MidiPcmStream extends PcmStream {
         this.field_m = 256;
         this.field_G = new MidiFileReader();
         this.field_B = new MusicPatchPcmStream(this);
-        this.field_I = new jm(128);
+        this.field_I = new CursorNodeHashTable(128);
         this.setChannelVolumeScale(256, -1, (byte) -76);
         this.resetPlaybackChannels(true, 2065687494);
     }

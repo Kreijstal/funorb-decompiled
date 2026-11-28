@@ -2164,7 +2164,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_EQUIP_ACTION", (byte) 71);
                 if (null != var2) {
-                  fp.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CachedArchiveSource.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_CONFIRM_ACTIONS", (byte) 120);
                 if (null != var2) {

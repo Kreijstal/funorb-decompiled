@@ -755,9 +755,9 @@ final class re {
             }
             if (hb.a(var5, bm.field_b, false)) {
               if (!(var4 <= j.field_c) ||
-                !(param1 <= rb.field_m) ||
+                !(param1 <= CachedArchiveSource.field_m) ||
                 !((var4 + 32) > j.field_c) ||
-                !(rb.field_m < 32 + param1)) {
+                !(CachedArchiveSource.field_m < 32 + param1)) {
                 fj.field_Kb[var5].drawQuarterSizeAveraged(var4, param1);
               } else {
                 fj.field_Kb[var5].drawScaled(-6 + var4, param1 - 6, 44, 44);
@@ -1589,7 +1589,7 @@ final class re {
                   if (StandardContentDialog.p(3)) {
                     stackIn_156_0 = (MidiPcmStream.field_r != 0);
                     stackIn_159_1 = !(DelayedPacket.field_q.isEmpty(-20049));
-                    if (ResizableModalDialog.a(stackIn_156_0, stackIn_159_1, false, rg.a((byte) -51)) != null) {
+                    if (ResizableModalDialog.a(stackIn_156_0, stackIn_159_1, false, IntHashTable.a((byte) -51)) != null) {
                       this.field_s = 9;
                     }
                   }
@@ -1986,7 +1986,7 @@ final class re {
                   ib.a(bm.field_c, MidiPcmStream.field_r, rl.field_c, 109);
                   cf.field_s = 0;
                 }
-                rg.a((byte) -21);
+                IntHashTable.a((byte) -21);
                 StandardContentDialog.a((byte) -117, rl.field_c);
                 decompiledFrameRemainder0 = (var7 != 0);
               }
@@ -2103,7 +2103,7 @@ final class re {
               if (FullscreenStatusDialog.field_ab != 1) {
                 break;
               }
-              PasswordValidator.a(true, 256, rb.field_s);
+              PasswordValidator.a(true, 256, CachedArchiveSource.field_s);
               break;
             }
           }
@@ -3271,8 +3271,8 @@ final class re {
               if (!this.field_K &&
                 e.field_c[var8] < j.field_c &&
                 e.field_c[var8] + pk.field_e[var8] > j.field_c &&
-                rb.field_m > sj.field_h[var8] &&
-                rb.field_m < (sj.field_h[var8] + 30)) {
+                CachedArchiveSource.field_m > sj.field_h[var8] &&
+                CachedArchiveSource.field_m < (sj.field_h[var8] + 30)) {
                 this.field_u = true;
                 this.field_t = var8;
               }
@@ -3402,7 +3402,7 @@ final class re {
                 var5 = 394;
                 var9 = 500;
                 var11 = 0;
-                if (var5 <= rb.field_m &&
+                if (var5 <= CachedArchiveSource.field_m &&
                   j.field_c < -20 + var9) {
                   var10 = 0;
                 }
@@ -3462,8 +3462,8 @@ final class re {
                           ((var10 != 0)) &&
                           (!((320 - var6 / 2) >= j.field_c)) &&
                           (!(var6 / 2 + 320 <= j.field_c)) &&
-                          (!(rb.field_m <= (7 + (-AccountRegistrationPanel.field_L.field_y + var5)))) &&
-                          (!(rb.field_m >= (-6 + AccountRegistrationPanel.field_L.field_F + var5)))) {
+                          (!(CachedArchiveSource.field_m <= (7 + (-AccountRegistrationPanel.field_L.field_y + var5)))) &&
+                          (!(CachedArchiveSource.field_m >= (-6 + AccountRegistrationPanel.field_L.field_F + var5)))) {
                           this.field_t = var13;
                           this.field_u = true;
                         }
@@ -3471,8 +3471,8 @@ final class re {
                         if (!this.field_K &&
                           var10 != 0 &&
                           dd.field_o[param0] == ja.field_h) {
-                          if ((!(7 + (-AccountRegistrationPanel.field_L.field_y + var5) > rb.field_m)) &&
-                            (!(rb.field_m >= (30 + (var5 - AccountRegistrationPanel.field_L.field_y) + 7)))) {
+                          if ((!(7 + (-AccountRegistrationPanel.field_L.field_y + var5) > CachedArchiveSource.field_m)) &&
+                            (!(CachedArchiveSource.field_m >= (30 + (var5 - AccountRegistrationPanel.field_L.field_y) + 7)))) {
                             if (var13 == 0) {
                               if (var9 - 32 > j.field_c) {
                                 break regionExit1;
@@ -3507,8 +3507,8 @@ final class re {
                       var10 != 0 &&
                       j.field_c > -(var6 / 2) + 320 &&
                       j.field_c < 320 + var6 / 2 &&
-                      rb.field_m > 7 + (var5 - AccountRegistrationPanel.field_L.field_y) &&
-                      rb.field_m < (-6 + (var5 + AccountRegistrationPanel.field_L.field_F)))) {
+                      CachedArchiveSource.field_m > 7 + (var5 - AccountRegistrationPanel.field_L.field_y) &&
+                      CachedArchiveSource.field_m < (-6 + (var5 + AccountRegistrationPanel.field_L.field_F)))) {
                       if (0 != var13 && (!(j.field_c < 320) ||
                         var13 != 1)) {
                         if ((!(j.field_c <= 320)) &&
@@ -3697,16 +3697,16 @@ final class re {
         if (param1 == 9) {
           stackIn_15_0 = (MidiPcmStream.field_r != 0);
           stackIn_18_1 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-          if (ResizableModalDialog.a(stackIn_15_0, stackIn_18_1, false, rg.a((byte) -117)) != null) {
+          if (ResizableModalDialog.a(stackIn_15_0, stackIn_18_1, false, IntHashTable.a((byte) -117)) != null) {
             stackIn_21_0 = new String[]{ch.field_d.toLowerCase()};
             stackIn_21_1 = 74;
             stackIn_21_2 = new StringBuilder();
             stackIn_22_3 = (MidiPcmStream.field_r == 0) ? false : true;
             stackIn_25_4 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-            stackIn_27_2 = ((StringBuilder) (Object) stackIn_21_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_22_3, stackIn_25_4, false, rg.a((byte) 121)), -51, '#')[0]).append(" ");
+            stackIn_27_2 = ((StringBuilder) (Object) stackIn_21_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_22_3, stackIn_25_4, false, IntHashTable.a((byte) 121)), -51, '#')[0]).append(" ");
             stackIn_28_3 = (0 == MidiPcmStream.field_r) ? false : true;
             stackIn_31_4 = (DelayedPacket.field_q.isEmpty(-20049)) ? false : true;
-            var14 = vg.a(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, rg.a((byte) 122)), -119, '#')[1]).toString());
+            var14 = vg.a(stackIn_21_0, stackIn_21_1, ((StringBuilder) (Object) stackIn_27_2).append(RichTextWidget.a(ResizableModalDialog.a(stackIn_28_3, stackIn_31_4, false, IntHashTable.a((byte) 122)), -119, '#')[1]).toString());
             ValidationStatusWidget.field_Z.drawParagraph(var14.toUpperCase(), 70, 165, 500, -8 + (-164 + param2), 16711680, -1, 1, 2, 12);
           }
         }
@@ -3955,7 +3955,7 @@ final class re {
             var4 = AgeValidator.field_q;
           }
           if (rl.field_c == 7) {
-            var4 = rg.field_c;
+            var4 = IntHashTable.field_c;
           }
           if (rl.field_c == 8) {
             var4 = DefaultTextWidgetRenderer.field_c;
@@ -4952,7 +4952,7 @@ final class re {
         vf.k(-8255);
         sa.a(5);
         if (9 == this.field_d) {
-          if (rg.a((byte) -95)) {
+          if (IntHashTable.a((byte) -95)) {
           }
           if (this.field_d == 9) {
             this.field_d = 10;
@@ -5121,7 +5121,7 @@ final class re {
         if (!param0) {
           this.field_p = 256;
           this.field_d = 4;
-          if (rg.a((byte) -85)) {
+          if (IntHashTable.a((byte) -85)) {
             this.field_d = 6;
             if (HostileSpawn.field_I) {
               if (1 == hg.field_e) {

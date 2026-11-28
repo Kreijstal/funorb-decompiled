@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SoundCache {
-    private MixedSupport086 mixedSupport086State0002;
+    private IntrusiveNodeHashTable mixedSupport086State0002;
     static String stringState0430;
     private ResourceArchive resourceArchiveState0017;
     static String stringState0431;
     static String stringState0432;
     private ResourceArchive resourceArchiveState0018;
-    private MixedSupport086 mixedSupport086State0003;
+    private IntrusiveNodeHashTable mixedSupport086State0003;
 
     final RawSound getSoundEffectByName(String stringArgument1, String stringArgument2, int integerArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
@@ -21,7 +21,7 @@ final class SoundCache {
         RuntimeException caughtExceptionLocal8 = null;
         try {
           if (integerArgument3 != 0) {
-            this.mixedSupport086State0002 = (MixedSupport086) null;
+            this.mixedSupport086State0002 = (IntrusiveNodeHashTable) null;
           }
           stackRawSoundLocal2 = this.loadSoundEffectByName(stringArgument1, (int[]) null, stringArgument2, true);
           return stackRawSoundLocal2;
@@ -317,7 +317,7 @@ final class SoundCache {
         try {
           integerLocal1 = this.resourceArchiveState0017.getGroupIdByName(-1, stringArgument1);
           if (!booleanArgument4) {
-            this.mixedSupport086State0002 = (MixedSupport086) null;
+            this.mixedSupport086State0002 = (IntrusiveNodeHashTable) null;
           }
           if (0 > integerLocal1) {
             return null;
@@ -378,7 +378,7 @@ final class SoundCache {
           integerLocal12 = integerArgument1 ^ (65532 & integerArgument3 << 4 | integerArgument3 >>> 12);
           integerLocal12 = integerLocal12 | integerArgument3 << 16;
           longLocal14 = 4294967296L ^ (long)integerLocal12;
-          rawSoundLocal15 = (RawSound) (this.mixedSupport086State0003.computeHashNode1108(longLocal14, 126));
+          rawSoundLocal15 = (RawSound) (this.mixedSupport086State0003.findByKey(longLocal14, 126));
           if (rawSoundLocal15 != null) {
             stackRawSoundLocal2 = rawSoundLocal15;
             return stackRawSoundLocal2;
@@ -388,7 +388,7 @@ final class SoundCache {
             stackObjectLocal3 = null;
             return (RawSound) (stackObjectLocal3);
           }
-          cachedVorbisSampleLocal1 = (VorbisSample) (this.mixedSupport086State0002.computeHashNode1108(longLocal14, 55));
+          cachedVorbisSampleLocal1 = (VorbisSample) (this.mixedSupport086State0002.findByKey(longLocal14, 55));
           vorbisSampleLocal17 = cachedVorbisSampleLocal1;
           vorbisSampleLocal16 = cachedVorbisSampleLocal1;
           if (vorbisSampleLocal17 == null) {
@@ -397,7 +397,7 @@ final class SoundCache {
               stackObjectLocal4 = null;
               return (RawSound) (stackObjectLocal4);
             }
-            this.mixedSupport086State0002.performAction1109(longLocal14, integerArgument4 ^ 15026, vorbisSampleLocal16);
+            this.mixedSupport086State0002.put(longLocal14, integerArgument4 ^ 15026, vorbisSampleLocal16);
           }
           if (integerArgument4 != -15027) {
             stackRawSoundLocal5 = (RawSound) null;
@@ -409,7 +409,7 @@ final class SoundCache {
             return (RawSound) (stackObjectLocal6);
           }
           vorbisSampleLocal16.unlink((byte) 101);
-          this.mixedSupport086State0003.performAction1109(longLocal14, -1, rawSoundLocal18);
+          this.mixedSupport086State0003.put(longLocal14, -1, rawSoundLocal18);
           stackRawSoundLocal7 = rawSoundLocal18;
           return stackRawSoundLocal7;
         } catch (java.lang.RuntimeException caughtParameterLocal19) {
@@ -450,7 +450,7 @@ final class SoundCache {
             stringState0432 = (String) null;
           }
           longLocal4 = (long)integerLocal2;
-          cachedRawSoundLocal1 = (RawSound) (this.mixedSupport086State0003.computeHashNode1108(longLocal4, 106));
+          cachedRawSoundLocal1 = (RawSound) (this.mixedSupport086State0003.findByKey(longLocal4, 106));
           rawSoundLocal8 = cachedRawSoundLocal1;
           rawSoundLocal5 = cachedRawSoundLocal1;
           if (rawSoundLocal8 != null) {
@@ -468,7 +468,7 @@ final class SoundCache {
           }
           rawSoundLocal7 = soundEffectLocal6.toPcmSample();
           rawSoundLocal16 = rawSoundLocal7;
-          this.mixedSupport086State0003.performAction1109(longLocal4, -1, rawSoundLocal16);
+          this.mixedSupport086State0003.put(longLocal4, -1, rawSoundLocal16);
           if (integerArrayArgument3 != null) {
             integerArrayArgument3[0] = integerArrayArgument3[0] - rawSoundLocal7.byteArrayState0028.length;
           }
@@ -496,8 +496,8 @@ final class SoundCache {
     }
 
     SoundCache(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2) {
-        this.mixedSupport086State0002 = new MixedSupport086(256);
-        this.mixedSupport086State0003 = new MixedSupport086(256);
+        this.mixedSupport086State0002 = new IntrusiveNodeHashTable(256);
+        this.mixedSupport086State0003 = new IntrusiveNodeHashTable(256);
         try {
           this.resourceArchiveState0018 = resourceArchiveArgument2;
           this.resourceArchiveState0017 = resourceArchiveArgument1;

@@ -181,11 +181,11 @@ final class BoundedRandomAccessFile {
               var11 = jk.field_c[var9];
               var6[0][var10] = DiskCacheWorker.field_f[var11];
               var19[0][var10 * 4] = AwtRasterBuffer.field_f[var11];
-              var19[0][1 + var10 * 4] = nf.field_b[var11];
+              var19[0][1 + var10 * 4] = WhirlpoolHasher.field_b[var11];
               var19[0][2 + 4 * var10] = MouseWheelSource.field_f[var11];
               var19[0][4 * var10 + 3] = RichTextWidget.field_G[var11];
               if (ByteArrayPoolSupport.a(DiskCacheWorker.field_f[var11], 0) &&
-                0 == nf.field_b[var11] + (MouseWheelSource.field_f[var11] + RichTextWidget.field_G[var11])) {
+                0 == WhirlpoolHasher.field_b[var11] + (MouseWheelSource.field_f[var11] + RichTextWidget.field_G[var11])) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -200,11 +200,11 @@ final class BoundedRandomAccessFile {
               var11Lifetime1 = jk.field_c[var13 + var5];
               var6[1][var14] = DiskCacheWorker.field_f[var11Lifetime1];
               var19[1][4 * var14] = AwtRasterBuffer.field_f[var11Lifetime1];
-              var19[1][1 + 4 * var14] = nf.field_b[var11Lifetime1];
+              var19[1][1 + 4 * var14] = WhirlpoolHasher.field_b[var11Lifetime1];
               var19[1][2 + 4 * var14] = MouseWheelSource.field_f[var11Lifetime1];
               var19[1][4 * var14 + 3] = RichTextWidget.field_G[var11Lifetime1];
               if (ByteArrayPoolSupport.a(DiskCacheWorker.field_f[var11Lifetime1], 0) &&
-                nf.field_b[var11Lifetime1] + MouseWheelSource.field_f[var11Lifetime1] + RichTextWidget.field_G[var11Lifetime1] == 0) {
+                WhirlpoolHasher.field_b[var11Lifetime1] + MouseWheelSource.field_f[var11Lifetime1] + RichTextWidget.field_G[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

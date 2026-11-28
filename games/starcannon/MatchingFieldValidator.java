@@ -456,7 +456,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           var2Lifetime63 = BoundedRandomAccessFile.a("shieldtext", (byte) -124);
           if (null != var2Lifetime63) {
-            t.field_x = DualLinkNode.a(113, var2Lifetime63);
+            CachedArchiveSource.field_x = DualLinkNode.a(113, var2Lifetime63);
           }
           var2Lifetime64 = BoundedRandomAccessFile.a("enginetext", (byte) -124);
           if (var2Lifetime64 != null) {

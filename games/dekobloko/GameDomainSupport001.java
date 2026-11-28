@@ -155,7 +155,7 @@ final class GameDomainSupport001 {
           TranslatedUiText.sceneWidgetState0086 = new SceneWidget(0L, sceneWidgetLocal28);
           TranslatedUiText.sceneWidgetState0086.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 116, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "heading"));
           MixedSupport143.sceneWidgetState0146 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport143.sceneWidgetState0146.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(false, 120, false, 8421504, 4210752, -26198);
+          MixedSupport143.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 120, false, 8421504, 4210752, -26198);
           ProxyAuthenticationRequiredException.sceneWidgetState0017 = new SceneWidget(0L, (SceneWidget) null);
           ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, 114, 6316128, 6316128);
           MixedSupport005.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
@@ -169,16 +169,16 @@ final class GameDomainSupport001 {
           FullscreenStatusDialog.sceneWidgetState0053.rgbSpriteState0070 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "closebutton", "lobby", 8192);
           FullscreenStatusDialog.sceneWidgetState0053.rgbSpriteState0067 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "closebutton_mouseover", "lobby", 8192);
           MixedSupport057.sceneWidgetState0051 = new SceneWidget(0L, sceneWidgetLocal28);
-          MixedSupport057.sceneWidgetState0051.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(true, 40, true, 3815994, 2039583, -26198);
+          MixedSupport057.sceneWidgetState0051.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(true, 40, true, 3815994, 2039583, -26198);
           MixedSupport039.sceneWidgetState0029 = new SceneWidget(0L, sceneWidgetLocal30);
           MixedSupport039.sceneWidgetState0029.integerState0893 = 2;
-          MixedSupport039.sceneWidgetState0029.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(false, 30, true, 3815994, 2039583, -26198);
+          MixedSupport039.sceneWidgetState0029.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 30, true, 3815994, 2039583, -26198);
           ModalDialog.sceneWidgetState0008 = new SceneWidget(0L, sceneWidgetLocal30);
           ModalDialog.sceneWidgetState0008.integerState0893 = 2;
-          ModalDialog.sceneWidgetState0008.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(false, 30, false, 3815994, 2039583, -26198);
+          ModalDialog.sceneWidgetState0008.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 30, false, 3815994, 2039583, -26198);
           ArchiveNetworkClient.sceneWidgetState0018 = new SceneWidget(0L, sceneWidgetLocal30);
           ArchiveNetworkClient.sceneWidgetState0018.integerState0893 = 2;
-          ArchiveNetworkClient.sceneWidgetState0018.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(true, 30, false, 3815994, 2039583, -26198);
+          ArchiveNetworkClient.sceneWidgetState0018.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(true, 30, false, 3815994, 2039583, -26198);
           MixedSupport125.sceneWidgetState0125 = new SceneWidget(0L, (SceneWidget) null);
           MixedSupport125.sceneWidgetState0125.bitmapFontState0020 = (BitmapFont) ((Object) MixedSupport121.renderingSupport009State0006);
           MixedSupport125.sceneWidgetState0125.integerState0908 = ComponentContainer.integerState0377;
@@ -195,10 +195,10 @@ final class GameDomainSupport001 {
           sceneWidgetLocal35.integerState0910 = 16777215;
           sceneWidgetLocal35.bitmapFontState0020 = (BitmapFont) ((Object) renderingSupport009Local27);
           MixedSupport036.sceneWidgetState0028 = new SceneWidget(0L, MixedSupport125.sceneWidgetState0125);
-          MixedSupport036.sceneWidgetState0028.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(booleanArgument1, 16, false, 2236962, 2236962, -26198);
+          MixedSupport036.sceneWidgetState0028.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(booleanArgument1, 16, false, 2236962, 2236962, -26198);
           MixedSupport036.sceneWidgetState0028.integerState0893 = 2;
           InputAdapter003.sceneWidgetState0110 = new SceneWidget(0L, MixedSupport125.sceneWidgetState0125);
-          InputAdapter003.sceneWidgetState0110.rgbSpriteArrayState0033 = RenderingSupport012.computeRgbSpriteArray1346(false, 16, false, 1513239, 1513239, -26198);
+          InputAdapter003.sceneWidgetState0110.rgbSpriteArrayState0033 = WhirlpoolHasher.computeRgbSpriteArray1346(false, 16, false, 1513239, 1513239, -26198);
           InputAdapter003.sceneWidgetState0110.integerState0893 = 2;
           MixedSupport036.sceneWidgetState0027 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0028);
           MixedSupport036.sceneWidgetState0027.performAction1766(-118, NameSuggestionsPanel.sceneWidgetState0019);
@@ -291,11 +291,11 @@ final class GameDomainSupport001 {
           TextLayout.sceneWidgetState0011.rgbSpriteArrayState0035 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "slideregion_mouseover", "lobby", 8192), 32169);
           TextLayout.sceneWidgetState0011.rgbSpriteArrayState0036 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "slideregion_mouseheld", "lobby", 8192), 32169);
           TextLayout.sceneWidgetState0011.rgbSpriteArrayState0034 = NodeDeque.computeRgbSpriteArray1736(DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "slideregion_disabled", "lobby", 8192), 32169);
-          MixedSupport086.sceneWidgetState0088 = new SceneWidget(0L, (SceneWidget) null);
-          MixedSupport086.sceneWidgetState0088.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 122, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar"));
-          MixedSupport086.sceneWidgetState0088.rgbSpriteArrayState0035 = RenderingSupport002.computeRgbSpriteArray0239((byte) 118, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_mouseover"));
-          MixedSupport086.sceneWidgetState0088.rgbSpriteArrayState0036 = RenderingSupport002.computeRgbSpriteArray0239((byte) 118, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_mouseheld"));
-          MixedSupport086.sceneWidgetState0088.rgbSpriteArrayState0034 = RenderingSupport002.computeRgbSpriteArray0239((byte) 124, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_disabled"));
+          IntrusiveNodeHashTable.sceneWidgetState0088 = new SceneWidget(0L, (SceneWidget) null);
+          IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 122, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar"));
+          IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0035 = RenderingSupport002.computeRgbSpriteArray0239((byte) 118, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_mouseover"));
+          IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0036 = RenderingSupport002.computeRgbSpriteArray0239((byte) 118, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_mouseheld"));
+          IntrusiveNodeHashTable.sceneWidgetState0088.rgbSpriteArrayState0034 = RenderingSupport002.computeRgbSpriteArray0239((byte) 124, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "dragbar_disabled"));
           MixedSupport098.sceneWidgetState0096 = new SceneWidget(0L, (SceneWidget) null);
           MixedSupport098.sceneWidgetState0096.rgbSpriteState0070 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "upbutton", "lobby", 8192);
           MixedSupport098.sceneWidgetState0096.rgbSpriteState0067 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "upbutton_mouseover", "lobby", 8192);
@@ -306,7 +306,7 @@ final class GameDomainSupport001 {
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0067 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_mouseover", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0066 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_mouseheld", "lobby", 8192);
           DisplayNameSelectionPanel.sceneWidgetState0014.rgbSpriteState0065 = DropTargetWidgetContainer.computeRgbSprite0704(resourceArchiveArgument2, "downbutton_disabled", "lobby", 8192);
-          MixedSupport123.sceneWidgetPart006State0002 = new SceneWidgetPart006(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, MixedSupport086.sceneWidgetState0088);
+          MixedSupport123.sceneWidgetPart006State0002 = new SceneWidgetPart006(0L, MixedSupport098.sceneWidgetState0096, DisplayNameSelectionPanel.sceneWidgetState0014, TextLayout.sceneWidgetState0011, IntrusiveNodeHashTable.sceneWidgetState0088);
           DropTargetWidgetContainer.sceneWidgetPart010State0002 = new SceneWidgetPart010(0L, (SceneWidget) null, MixedSupport047.sceneWidgetState0038, MixedSupport123.sceneWidgetPart006State0002, ComponentDecorator.sceneWidgetState0077, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal41) {

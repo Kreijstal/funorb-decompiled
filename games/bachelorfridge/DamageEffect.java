@@ -98,7 +98,7 @@ final class DamageEffect extends EventEffect {
             }
           }
           if (this.field_k == 48) {
-            param1.a(param0, this.target.resolveCreatureView(-27449, param1), false);
+            param1.swapCreatureTiles(param0, this.target.resolveCreatureView(-27449, param1), false);
           }
           if (this.field_k == 49) {
             var11.setTerrainInDirection(1, var6, 15, param3, -113);

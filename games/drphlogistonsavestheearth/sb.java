@@ -120,30 +120,30 @@ final class sb {
         if (DiskCacheWorker.field_g != null) {
           hb.a(param0 ^ -72, DiskCacheWorker.field_g);
           oe.b(-19495);
-          de.e(-86);
+          CachedArchiveSource.e(-86);
           MouseWheelInput.b((byte) -120);
           if (param0 != 67) {
             field_d = (PlatformTaskDispatcher) null;
             if (DrPhlogistonSavesTheEarth.t(18137)) {
-              nj.field_p.writeCipheredByte(1, param0 - 18459);
+              WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
               qj.a(0, param0 + 14589);
             }
             eg.a((byte) 126);
             return;
           }
           if (DrPhlogistonSavesTheEarth.t(18137)) {
-            nj.field_p.writeCipheredByte(1, param0 - 18459);
+            WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
           eg.a((byte) 126);
           return;
         }
         oe.b(-19495);
-        de.e(-86);
+        CachedArchiveSource.e(-86);
         MouseWheelInput.b((byte) -120);
         if (param0 == 67) {
           if (DrPhlogistonSavesTheEarth.t(18137)) {
-            nj.field_p.writeCipheredByte(1, param0 - 18459);
+            WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
             qj.a(0, param0 + 14589);
           }
           eg.a((byte) 126);
@@ -151,7 +151,7 @@ final class sb {
         }
         field_d = (PlatformTaskDispatcher) null;
         if (DrPhlogistonSavesTheEarth.t(18137)) {
-          nj.field_p.writeCipheredByte(1, param0 - 18459);
+          WhirlpoolHasher.field_p.writeCipheredByte(1, param0 - 18459);
           qj.a(0, param0 + 14589);
         }
         eg.a((byte) 126);

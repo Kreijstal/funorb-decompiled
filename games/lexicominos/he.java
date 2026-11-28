@@ -94,7 +94,7 @@ final class he {
           }
           if (param1.field_N > 0 &&
             param1.field_J != null) {
-            ug.a((byte) 122);
+            CachedArchiveSource.a((byte) 122);
           }
           ArchiveNetworkClient.field_i = 0;
           var8 = 0;

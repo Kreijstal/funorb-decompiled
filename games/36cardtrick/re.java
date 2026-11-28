@@ -1022,7 +1022,7 @@ final class re {
         if (9 == this.field_i) {
           var2 = 200;
           var3 = qa.field_b.field_x + qa.field_b.field_q;
-          var2 = var2 + (var3 * qa.field_b.lineCount(d.field_e, 389) + 6);
+          var2 = var2 + (var3 * qa.field_b.lineCount(ArchiveIndex.field_e, 389) + 6);
           var2 = var2 + (qa.field_b.lineCount(dh.getSaveResultsLoginPromptWithIntGuard(0 != nb.field_e ? true : false, -94, false, AgeValidator.field_m != 0 ? true : false), 389) * var3 + 6);
           cj.field_l[this.field_i] = var2 - 33;
           kb.field_b[this.field_i] = this.b(0, (byte) 17) + 12 + qa.field_b.lineCount(PasswordValidator.a(110, AgeValidator.field_m != 0 ? true : false, 0 != nb.field_e ? true : false, false), 389) * var3;
@@ -1118,7 +1118,7 @@ final class re {
           }
           td.field_c[-5 + this.field_i].drawOpaque(198, 33);
         } else {
-          ae.a(d.field_u[this.field_i], 0, param2, 32, param0);
+          ae.a(ArchiveIndex.field_u[this.field_i], 0, param2, 32, param0);
         }
         if (param1 != 0) {
           return;
@@ -1153,7 +1153,7 @@ final class re {
                   for (var11 = 0; var27.length > var11; var11++) {
                     var12 = var27[var11];
                     if ((db.field_m & 1 << var12) == 0) {
-                      vb.field_k.drawQuarterSizeAveraged(var9, var5);
+                      IntrusiveNodeHashTable.field_k.drawQuarterSizeAveraged(var9, var5);
                     } else {
                       ResourceArchive.field_a[var12].drawQuarterSizeAveraged(var9, var5);
                     }
@@ -1192,7 +1192,7 @@ final class re {
                   stackIn_57_0 = ((1 << var4Lifetime1 & db.field_m) == 0) ? 0 : 1;
                   var8 = stackIn_57_0;
                   if (var8 == 0) {
-                    vb.field_k.draw(248, var7Lifetime2 - qa.field_b.field_s);
+                    IntrusiveNodeHashTable.field_k.draw(248, var7Lifetime2 - qa.field_b.field_s);
                   } else {
                     ResourceArchive.field_a[var4Lifetime1].draw(248, var7Lifetime2 - qa.field_b.field_s);
                   }
@@ -1229,7 +1229,7 @@ final class re {
                 if (9 == this.field_i) {
                   var4Lifetime1Lifetime1 = 200;
                   var5Lifetime1 = qa.field_b.field_q + qa.field_b.field_x;
-                  var4Lifetime1Lifetime1 = var4Lifetime1Lifetime1 + (6 + var5Lifetime1 * qa.field_b.drawParagraph(d.field_e, 211, var4Lifetime1Lifetime1, 389, 1000, 0, -1, 1, 0, var5Lifetime1));
+                  var4Lifetime1Lifetime1 = var4Lifetime1Lifetime1 + (6 + var5Lifetime1 * qa.field_b.drawParagraph(ArchiveIndex.field_e, 211, var4Lifetime1Lifetime1, 389, 1000, 0, -1, 1, 0, var5Lifetime1));
                   stackIn_72_0 = var4Lifetime1Lifetime1;
                   stackIn_72_1 = 6;
                   stackIn_72_2 = var5Lifetime1;

@@ -8,7 +8,7 @@ final class ArchiveIndex {
     byte[][] field_g;
     int field_p;
     static String field_t;
-    oe[] field_e;
+    IntHashTable[] field_e;
     int[][] field_r;
     int[] field_a;
     static int field_i;
@@ -17,13 +17,13 @@ final class ArchiveIndex {
     private int field_s;
     static int field_m;
     int[] field_f;
-    oe field_q;
+    IntHashTable field_q;
     int field_k;
     int field_n;
     int[] field_d;
     static boolean field_h;
 
-    private final void a(byte param0, byte[] param1) {
+    private final void decode(byte param0, byte[] param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -70,7 +70,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = TrackController.field_F ? 1 : 0;
         try {
-          var17 = new PacketBuffer(UiWidget.a(-128, param1));
+          var17 = new PacketBuffer(UiWidget.decompressArchiveContainer(-128, param1));
           var4 = var17.readUnsignedByte(16383);
           if (5 <= var4 &&
             var4 <= 7) {
@@ -131,7 +131,7 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; var10Lifetime1Lifetime1 < this.field_s; var10Lifetime1Lifetime1++) {
                 this.field_o[this.field_f[var10Lifetime1Lifetime1]] = var17.readInt((byte) 113);
               }
-              this.field_q = new oe(this.field_o);
+              this.field_q = new IntHashTable(this.field_o);
             }
             for (var10Lifetime2 = 0; var10Lifetime2 < this.field_s; var10Lifetime2++) {
               this.field_b[this.field_f[var10Lifetime2]] = var17.readInt((byte) 113);
@@ -200,7 +200,7 @@ final class ArchiveIndex {
               }
             }
             if (var6 != 0) {
-              this.field_e = new oe[1 + var9];
+              this.field_e = new IntHashTable[1 + var9];
               this.field_c = new int[1 + var9][];
               for (var10Lifetime6 = 0; this.field_s > var10Lifetime6; var10Lifetime6++) {
                 var11Lifetime1 = this.field_f[var10Lifetime6];
@@ -218,7 +218,7 @@ final class ArchiveIndex {
                   }
                   this.field_c[var11Lifetime1][var14Lifetime1] = var17.readInt((byte) 113);
                 }
-                this.field_e[var11Lifetime1] = new oe(this.field_c[var11Lifetime1]);
+                this.field_e[var11Lifetime1] = new IntHashTable(this.field_c[var11Lifetime1]);
               }
               return;
             }
@@ -249,7 +249,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_p = ql.a(0, param0, param0.length);
+          this.field_p = ql.computeCrc32Prefix(0, param0, param0.length);
           if (this.field_p != param1) {
             throw new RuntimeException();
           }
@@ -264,7 +264,7 @@ final class ArchiveIndex {
               }
             }
           }
-          this.a((byte) -2, param0);
+          this.decode((byte) -2, param0);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "pc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

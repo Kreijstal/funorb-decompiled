@@ -11,7 +11,7 @@ final class pg extends IntrusiveNode {
 
     final static void a(boolean param0, byte param1) {
         na.field_a = BitPacketBuffer.field_k * 10;
-        if (nf.field_l != 0) {
+        if (WhirlpoolHasher.field_l != 0) {
           if (param1 > -39) {
             pg.a(true, (byte) -105);
           }
@@ -19,7 +19,7 @@ final class pg extends IntrusiveNode {
           na.field_a = na.field_a >> 2;
           if (param1 > -39) {
             pg.a(true, (byte) -105);
-            if (2 == nf.field_l) {
+            if (2 == WhirlpoolHasher.field_l) {
               na.field_a = na.field_a << 1;
             }
             if (param0) {
@@ -41,7 +41,7 @@ final class pg extends IntrusiveNode {
             return;
           }
         }
-        if (2 == nf.field_l) {
+        if (2 == WhirlpoolHasher.field_l) {
           na.field_a = na.field_a << 1;
         }
         if (!param0) {

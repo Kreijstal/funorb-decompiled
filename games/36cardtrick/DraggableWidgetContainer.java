@@ -254,7 +254,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           var2Lifetime36 = wf.a("time", -19073);
           if (null != var2Lifetime36) {
-            uc.field_o = GzipInflater.a(var2Lifetime36, (byte) 103);
+            CachedArchiveSource.field_o = GzipInflater.a(var2Lifetime36, (byte) 103);
           }
           var2Lifetime37 = wf.a("instructions_text", -19073);
           if (var2Lifetime37 != null) {
@@ -262,7 +262,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           var2Lifetime38 = wf.a("login_create", -19073);
           if (null != var2Lifetime38) {
-            dd.field_e = GzipInflater.a(var2Lifetime38, (byte) 117);
+            WhirlpoolHasher.field_e = GzipInflater.a(var2Lifetime38, (byte) 117);
           }
           var2Lifetime39 = wf.a("empty_string", -19073);
           if (var2Lifetime39 != null) {

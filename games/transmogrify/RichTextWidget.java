@@ -232,7 +232,7 @@ class RichTextWidget extends InteractiveWidget {
         if (!dl.field_l.b(-26753)) {
           return dl.field_l.a((byte) 85);
         }
-        if (db.field_a == of.field_d) {
+        if (IntHashTable.field_a == of.field_d) {
           return dl.field_l.a((byte) -85);
         }
         int var1 = 25 % ((-59 - param0) / 35);

@@ -98,7 +98,7 @@ final class pc {
         Throwable var3 = null;
         boolean stackIn_6_0 = false;
         Throwable decompiledCaughtException = null;
-        var1 = el.field_n;
+        var1 = ArchiveIndex.field_n;
         synchronized (var1) {
           if (bf.field_B == PasswordValidator.field_l) {
             return false;

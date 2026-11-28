@@ -46,7 +46,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
                 param0 = FrameTimer.field_c;
               }
               param1 = 2;
-              DraggableWidgetContainer.field_O.setAccountAndClearPassword((byte) 37, qf.field_c);
+              DraggableWidgetContainer.field_O.setAccountAndClearPassword((byte) 37, IntHashTable.field_c);
             }
             if (param1 == 10) {
               ByteStorage.a((byte) -31);

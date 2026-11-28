@@ -35,7 +35,7 @@ abstract class d extends DualLinkNode {
           if (param1 != 31) {
             field_r = (ProgressDialog) null;
           }
-          eb.field_c = param0;
+          IntrusiveNodeHashTable.field_c = param0;
           od.b(param1 + 97, 12);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "d.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

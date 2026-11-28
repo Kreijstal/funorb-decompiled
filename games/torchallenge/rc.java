@@ -268,7 +268,7 @@ class rc extends DualLinkNode {
               return;
             }
             if (var2 != 4) {
-              td.a("F1: " + ck.a(-13299), (Throwable) null, (byte) -70);
+              WhirlpoolHasher.a("F1: " + ck.a(-13299), (Throwable) null, (byte) -70);
               ob.b(-128);
               return;
             }

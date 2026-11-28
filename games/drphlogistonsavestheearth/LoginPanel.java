@@ -258,7 +258,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild(dupTemp$0, (byte) 53);
           this.field_m = this.field_m + (((UiWidget) ((Object) var12)).field_k + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, -20 + this.field_w, 25, this.field_M, false, 80, 3, var7, 16777215, qf.field_a);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_m, -20 + this.field_w, 25, this.field_M, false, 80, 3, var7, 16777215, IntHashTable.field_a);
           var13 = dupTemp$1;
           this.addChild(dupTemp$1, (byte) 77);
           this.field_m = this.field_m + (((UiWidget) ((Object) var13)).field_k + 5);

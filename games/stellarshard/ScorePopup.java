@@ -162,7 +162,7 @@ final class ScorePopup {
             var4 = PcmResampler.field_h;
           }
           if (this.value == -7) {
-            var4 = we.field_e;
+            var4 = WhirlpoolHasher.field_e;
           }
           if (this.value == -8) {
             var4 = pe.field_a;

@@ -147,7 +147,7 @@ final class GrowableIntArray {
         if (param0 > -12) {
           return;
         }
-        wc.field_C = null;
+        CachedArchiveSource.field_C = null;
     }
 
     private GrowableIntArray() throws Throwable {

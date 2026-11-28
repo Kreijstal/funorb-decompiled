@@ -978,10 +978,10 @@ final class LevelRun {
             this.enableGyroBrake(14);
           }
           SceneMeshBatch.a(MouseWheelInput.field_c[7], 80, 1365, -1, -12, 12);
-          var10 = (Model) (on.field_e.c((byte) -122));
+          var10 = (Model) (on.field_e.first((byte) -122));
           while (var10 != null) {
             SceneMeshBatch.a(var10, 80, 1365, -1, -12, 12);
-            var10 = (Model) (on.field_e.b((byte) -110));
+            var10 = (Model) (on.field_e.next((byte) -110));
           }
           for (var3Lifetime1 = 9; var3Lifetime1 <= 16; var3Lifetime1++) {
             discarded$0 = this.field_C;
@@ -1285,10 +1285,10 @@ final class LevelRun {
           this.field_a[9] = var9_int;
           this.field_a[5] = -var9_int;
           this.field_P.field_h.a(MouseWheelInput.field_c[1], this.field_a);
-          var38 = (Model) (on.field_e.c((byte) -119));
+          var38 = (Model) (on.field_e.first((byte) -119));
           while (var38 != null) {
             this.field_P.field_h.a(var38, this.field_a);
-            var38 = (Model) (on.field_e.b((byte) 72));
+            var38 = (Model) (on.field_e.next((byte) 72));
           }
           for (var10 = 9; var10 <= 16; var10++) {
             this.field_P.field_h.a(MouseWheelInput.field_c[var10], this.field_a);

@@ -28,7 +28,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_ib = param1;
           if (this.field_ib != null) {
-            var3_int = fd.field_k.textHeight(this.field_ib, 260, fd.field_k.field_C);
+            var3_int = WhirlpoolHasher.field_k.textHeight(this.field_ib, 260, WhirlpoolHasher.field_k.field_C);
             this.setCenteredSize(-68, var3_int + 150, 300);
           }
           this.field_kb = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -152,18 +152,18 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int param0, byte param1, int param2) {
         super.drawDialogBackground(param0, (byte) -112, param2);
-        fd.field_k.drawCentred(this.field_mb, param0 + (this.field_F >> 1), param2 + 103, 16777215, -1);
+        WhirlpoolHasher.field_k.drawCentred(this.field_mb, param0 + (this.field_F >> 1), param2 + 103, 16777215, -1);
         if (param1 < -58) {
           if (this.field_ib != null) {
             SoftwareRasterizer.drawHorizontalLine(20 + param0, param2 + 120 - 7, 260, 8421504);
-            fd.field_k.drawParagraph(this.field_ib, param0 + 20, param2 + 128, 260, 100, 16777215, -1, 1, 0, fd.field_k.field_C);
+            WhirlpoolHasher.field_k.drawParagraph(this.field_ib, param0 + 20, param2 + 128, 260, 100, 16777215, -1, 1, 0, WhirlpoolHasher.field_k.field_C);
           }
           return;
         }
         this.field_ib = (String) null;
         if (this.field_ib != null) {
           SoftwareRasterizer.drawHorizontalLine(20 + param0, param2 + 120 - 7, 260, 8421504);
-          fd.field_k.drawParagraph(this.field_ib, param0 + 20, param2 + 128, 260, 100, 16777215, -1, 1, 0, fd.field_k.field_C);
+          WhirlpoolHasher.field_k.drawParagraph(this.field_ib, param0 + 20, param2 + 128, 260, 100, 16777215, -1, 1, 0, WhirlpoolHasher.field_k.field_C);
         }
     }
 

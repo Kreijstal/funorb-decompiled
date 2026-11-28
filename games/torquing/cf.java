@@ -8,7 +8,7 @@ final class cf {
     static volatile boolean field_c;
     static int field_e;
     static int field_g;
-    private eb field_h;
+    private IntrusiveNodeHashTable field_h;
     private int field_i;
     private gb field_d;
 
@@ -60,7 +60,7 @@ final class cf {
               var5.unlinkSecondary(param2 ^ 0);
             }
           }
-          this.field_h.a(false, param0, param1);
+          this.field_h.put(false, param0, param1);
           this.field_d.a((byte) 122, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -79,9 +79,9 @@ final class cf {
 
     final DualLinkNode a(long param0, int param1) {
         if (param1 != 4604) {
-          this.field_h = (eb) null;
+          this.field_h = (IntrusiveNodeHashTable) null;
         }
-        DualLinkNode var4 = (DualLinkNode) (this.field_h.a(param0, (byte) 89));
+        DualLinkNode var4 = (DualLinkNode) (this.field_h.findByKey(param0, (byte) 89));
         if (var4 != null) {
           this.field_d.a((byte) 118, var4);
         }
@@ -95,7 +95,7 @@ final class cf {
         this.field_i = param0;
         for (var2 = 1; var2 + var2 < param0; var2 = var2 + var2) {
         }
-        this.field_h = new eb(var2);
+        this.field_h = new IntrusiveNodeHashTable(var2);
     }
 
     static {

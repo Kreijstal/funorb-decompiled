@@ -122,7 +122,7 @@ final class ri implements WidgetRenderer {
               if (!param2) {
                 stackIn_24_0 = l.field_a[var12];
               } else {
-                stackIn_24_0 = qg.field_c[var12];
+                stackIn_24_0 = IntHashTable.field_c[var12];
               }
               var13 = stackIn_24_0;
               if (var13 > var7_int) {

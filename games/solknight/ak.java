@@ -42,12 +42,12 @@ final class ak {
           Asteroid.field_f = param1;
           id.field_a = param0;
           SocketArchiveNetworkClient.field_o = param4;
-          qd.field_e = new Sprite[param2.length];
+          IntrusiveNodeHashTable.field_e = new Sprite[param2.length];
           if (!param3) {
             field_d = (String[]) null;
           }
           for (var7 = 0; param2.length > var7; var7++) {
-            qd.field_e[var7] = new Sprite(317, 34);
+            IntrusiveNodeHashTable.field_e[var7] = new Sprite(317, 34);
           }
           ba.field_s = param2;
           return;

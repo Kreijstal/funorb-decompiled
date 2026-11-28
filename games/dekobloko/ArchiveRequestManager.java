@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ArchiveRequestManager extends MixedSupport115 {
+final class ArchiveRequestManager extends ArchiveRequest {
     byte[] byteArrayState0006;
     static char characterState0002;
     static String[] stringArrayState0013;
     static long longState0011;
     static String stringState0156;
     int integerState0207;
-    MixedSupport069 mixedSupport069State0001;
+    SectorCacheStore mixedSupport069State0001;
 
-    final byte[] computeByteArray0469(byte byteArgument1) {
+    final byte[] getData(byte byteArgument1) {
         if (this.booleanState0173) {
           throw new RuntimeException();
         }

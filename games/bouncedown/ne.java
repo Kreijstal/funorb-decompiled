@@ -99,7 +99,7 @@ final class ne extends DualLinkNode {
         byte[] var2 = ph.field_c[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var4_int < var1; var4_int++) {
-          var3[var4_int] = LeaderboardSubmission.field_k[da.bitwiseAnd(255, (int) var2[var4_int])];
+          var3[var4_int] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var2[var4_int])];
         }
         RgbSprite var4 = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[0], ae.field_c[0], ih.field_V[0], qh.field_i[0], var3);
         vb.a((byte) 122);
@@ -175,7 +175,7 @@ final class ne extends DualLinkNode {
           var3_int = param0.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = ce.a(param0, param2 ^ -33);
+            var4 = CachedArchiveSource.a(param0, param2 ^ -33);
             if (var4 != null &&
               var4.length() >= 1) {
               if (param2 != -33) {

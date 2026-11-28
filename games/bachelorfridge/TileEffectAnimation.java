@@ -66,7 +66,7 @@ final class TileEffectAnimation extends AnimationNode {
           if (vs.field_c) {
             var6 = var6 | 1;
           }
-          if (cr.field_b) {
+          if (IntHashTable.field_b) {
             var6 = var6 | 4;
           }
           if (param3) {
@@ -142,23 +142,23 @@ final class TileEffectAnimation extends AnimationNode {
         int var16Lifetime2;
         var18 = BachelorFridge.field_y;
         try {
-          var12 = cr.a(an.field_q, param7, ha.field_n, 0);
-          var13 = cr.a(an.field_q, param2, ha.field_n, 0);
-          var14 = cr.a(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
+          var12 = IntHashTable.a(an.field_q, param7, ha.field_n, 0);
+          var13 = IntHashTable.a(an.field_q, param2, ha.field_n, 0);
+          var14 = IntHashTable.a(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
           if (param1 < 43) {
             field_j = (String[][]) null;
           }
-          var15 = cr.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
-          var8_int = cr.a(an.field_q, param6 + param7, ha.field_n, 0);
-          var9 = cr.a(an.field_q, param2 - param6, ha.field_n, 0);
+          var15 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
+          var8_int = IntHashTable.a(an.field_q, param6 + param7, ha.field_n, 0);
+          var9 = IntHashTable.a(an.field_q, param2 - param6, ha.field_n, 0);
           for (var16 = var12; var8_int > var16; var16++) {
             hba.a(param3, var14, tj.field_b[var16], 7, var15);
           }
           for (var16Lifetime1 = var13; var16Lifetime1 > var9; var16Lifetime1--) {
             hba.a(param3, var14, tj.field_b[var16Lifetime1], 7, var15);
           }
-          var10 = cr.a(DualLinkNode.field_l, param6 + param4, SnowAnimation.field_x, 0);
-          var11 = cr.a(DualLinkNode.field_l, param0 - param6, SnowAnimation.field_x, 0);
+          var10 = IntHashTable.a(DualLinkNode.field_l, param6 + param4, SnowAnimation.field_x, 0);
+          var11 = IntHashTable.a(DualLinkNode.field_l, param0 - param6, SnowAnimation.field_x, 0);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
             var22 = tj.field_b[var16Lifetime2];
             hba.a(param3, var14, var22, 7, var10);

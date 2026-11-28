@@ -11,7 +11,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
     final void initializeClient(int param0) {
         try {
           this.initializeFramework(24, 10, 0, 9, -25172, false, 11, 8);
-          v.a(22050, true, 512, rc.field_k, (java.awt.Component) ((Object) ie.field_e));
+          v.a(22050, true, 512, rc.field_k, (java.awt.Component) ((Object) IntHashTable.field_e));
           this.configureOptionalPacketHandlers(true, 4472, true, false, false);
           he.e(0);
           int var2_int = 56 / ((param0 - 32) / 33);
@@ -118,9 +118,9 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           BitmapFont.clearStaticReferences();
           nl.clearStaticReferences((byte) -118);
           dh.clearStaticReferences(-14955);
-          wd.clearStaticReferences(0);
+          ArchiveIndex.clearStaticReferences(0);
           GzipDecompressor.clearStaticReferences(-32);
-          rf.a(true);
+          ArchiveProvider.a(true);
           gd.clearStaticReferences(-81);
           int var2_int = 32 % ((param0 + 60) / 56);
           fi.clearStaticReferences(-128);
@@ -165,9 +165,9 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           NetworkArchiveRequest.clearDeclaredStaticReferences(8364);
           SectorCacheStore.clearStaticReferences(-4435);
           DiskArchiveRequest.b((byte) 20);
-          ca.clearStaticReferences(-1);
+          CachedArchiveSource.clearStaticReferences(-1);
           ArchiveRequest.clearStaticReferences((byte) -61);
-          cg.resetStaticState((byte) -115);
+          IntrusiveNodeHashTable.resetStaticState((byte) -115);
           tl.clearStaticReferences((byte) -17);
           FullscreenStatusDialog.releaseDeclaredStaticReferences(7993);
           wk.clearStaticReferences(false);
@@ -187,7 +187,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           q.resetStaticState((byte) 74);
           ii.clearStaticReferences((byte) 120);
           vd.clearStaticReferences(112);
-          ie.clearStaticReferences((byte) -107);
+          IntHashTable.clearStaticReferences((byte) -107);
           ByteStorage.clearStaticReferences(-123);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.resetStaticState(0);
@@ -226,7 +226,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           ei.a(-22787);
           ok.clearStaticReferences((byte) 123);
           uc.clearStaticReferences(-2355);
-          gi.b(8);
+          WhirlpoolHasher.b(8);
           PcmOutputWorker.clearStaticReferences((byte) -7);
           il.clearStaticReferences(false);
           ci.clearStaticReferences((byte) -128);
@@ -320,7 +320,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
         var4 = field_F ? 1 : 0;
         try {
           if (null == AwtRasterBuffer.field_f) {
-            stackIn_5_0 = ie.field_e;
+            stackIn_5_0 = IntHashTable.field_e;
           } else {
             stackIn_5_0 = AwtRasterBuffer.field_f;
           }
@@ -546,7 +546,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                       if (ok.a(false)) {
                         MouseInputHandler.field_b = di.field_c;
                       } else {
-                        cg.a(false);
+                        IntrusiveNodeHashTable.a(false);
                         if (null != DebouncedFieldValidator.field_f) {
                           DebouncedFieldValidator.field_f.c((byte) 4);
                         }
@@ -572,7 +572,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
                 }
               }
             } else {
-              cg.a(false);
+              IntrusiveNodeHashTable.a(false);
               IntrusiveDeque.a(false, 31645);
               if (this.m(0) &&
                 FrameTimer.field_b <= 0) {
@@ -796,7 +796,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           gj.a((byte) -31);
           if (!ok.a(false)) {
             FullscreenStatusDialog.field_S = PcmResampler.a(41, 10, 3, 1, -46);
-            cg.a(false);
+            IntrusiveNodeHashTable.a(false);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

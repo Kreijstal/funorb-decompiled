@@ -207,7 +207,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("create_unable", 4);
                 if (var2 != null) {
-                  fi.field_j = Archive.decodeCp1252(true, var2);
+                  WhirlpoolHasher.field_j = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("create_ineligible", param0 - 26704);
                 if (null != var2) {
@@ -1171,7 +1171,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("toserverlist", 4);
                 if (null != var2) {
-                  qd.field_a = Archive.decodeCp1252(true, var2);
+                  IntrusiveNodeHashTable.field_a = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("tocustomersupport", param0 ^ 26704);
                 if (null != var2) {
@@ -1421,7 +1421,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("create", param0 ^ 26704);
                 if (null != var2) {
-                  qg.field_b = Archive.decodeCp1252(true, var2);
+                  IntHashTable.field_b = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("create_pleasechooseapassword", param0 ^ 26704);
                 if (null != var2) {

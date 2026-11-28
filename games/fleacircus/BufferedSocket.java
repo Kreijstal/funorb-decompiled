@@ -112,7 +112,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void g(int param0) {
-        cg.a((byte) -105, param0);
+        CachedArchiveSource.a((byte) -105, param0);
     }
 
     public final void run() {
@@ -268,9 +268,9 @@ final class BufferedSocket implements Runnable {
         int var2_intLifetime1;
         int var2_intLifetime2;
         try {
-          rf.field_l = param1.readUnsignedShort((byte) 72) << 5;
+          ArchiveIndex.field_l = param1.readUnsignedShort((byte) 72) << 5;
           var2_int = param1.readUnsignedByte(false);
-          rf.field_l = rf.field_l + (var2_int >> 3);
+          ArchiveIndex.field_l = ArchiveIndex.field_l + (var2_int >> 3);
           wd.field_c = var2_int << 18 & 1835008;
           wd.field_c = wd.field_c + (param1.readUnsignedShort((byte) -112) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(false);

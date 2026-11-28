@@ -87,7 +87,7 @@ final class cj implements WidgetRenderer {
           if (!param3.isFocused((byte) -1)) {
             return;
           }
-          tj.a(-4 + param3.field_z, 1, var6_int + 2, var7 + 2, param3.field_F - 4);
+          CachedArchiveSource.a(-4 + param3.field_z, 1, var6_int + 2, var7 + 2, param3.field_F - 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

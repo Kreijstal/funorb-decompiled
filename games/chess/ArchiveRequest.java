@@ -199,7 +199,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[24] = DequeWidgetContainer.field_H;
         ModalDialogHost.field_R[14] = ao.field_c;
         ModalDialogHost.field_R[0] = jf.field_e;
-        ModalDialogHost.field_R[11] = kl.field_f;
+        ModalDialogHost.field_R[11] = IntrusiveNodeHashTable.field_f;
         ModalDialogHost.field_R[23] = LoginPanel.field_P;
         ModalDialogHost.field_R[31] = ue.field_b;
         ModalDialogHost.field_R[19] = ti.field_a;
@@ -213,7 +213,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         ModalDialogHost.field_R[25] = ac.field_p;
         ModalDialogHost.field_R[1] = qa.field_a;
         ec.field_d = new eb(0, 0, 120, 24, ModalDialogHost.field_R[9]);
-        qh.field_b = new eb(0, 0, 120, 24, AchievementNotification.field_l);
+        IntHashTable.field_b = new eb(0, 0, 120, 24, AchievementNotification.field_l);
     }
 
     ArchiveRequest() {

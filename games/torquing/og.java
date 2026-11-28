@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class og extends IntrusiveNode {
-    static eb field_k;
+    static IntrusiveNodeHashTable field_k;
     static String field_m;
     int field_l;
     int field_j;
@@ -85,6 +85,6 @@ final class og extends IntrusiveNode {
     }
 
     static {
-        field_k = new eb(64);
+        field_k = new IntrusiveNodeHashTable(64);
     }
 }

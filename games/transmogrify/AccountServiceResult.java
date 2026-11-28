@@ -20,8 +20,8 @@ final class AccountServiceResult {
         int[] var5 = null;
         int var6 = 0;
         int var7 = Transmogrify.field_A ? 1 : 0;
-        Sprite[] var1 = new Sprite[ih.field_b];
-        for (var2 = 0; ih.field_b > var2; var2++) {
+        Sprite[] var1 = new Sprite[ArchiveProvider.field_b];
+        for (var2 = 0; ArchiveProvider.field_b > var2; var2++) {
           var3 = ql.field_b[var2] * wk.field_b[var2];
           var4 = Bzip2State.field_K[var2];
           var5 = new int[var3];

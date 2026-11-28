@@ -128,7 +128,7 @@ final class RichTextLayout extends TextLayout {
           }
           fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, gg.field_e, 0);
           d.field_b.backpatchShortLength((byte) 88, -var5_int + d.field_b.position);
-          nf.a(-1, (byte) 95);
+          WhirlpoolHasher.a(-1, (byte) 95);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

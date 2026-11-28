@@ -57,7 +57,7 @@ final class lg {
               this.field_e = true;
             } else {
               if (var2 == 3) {
-                this.field_i = uj.field_e;
+                this.field_i = ArchiveProvider.field_e;
                 this.field_g = 100;
                 this.field_e = true;
                 this.field_d = 50;

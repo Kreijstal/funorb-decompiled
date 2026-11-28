@@ -349,7 +349,7 @@ final class cj extends qf implements Cloneable {
                 }
                 case 9: {
                     try {
-                        qg.field_q = qg.field_q | 1 << var6;
+                        ArchiveIndex.field_q = ArchiveIndex.field_q | 1 << var6;
                         statePc = 10;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_9) {

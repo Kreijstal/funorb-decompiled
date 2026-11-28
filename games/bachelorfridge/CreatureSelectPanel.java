@@ -197,7 +197,7 @@ final class CreatureSelectPanel {
               continue;
             }
           } else {
-            if (!this.field_f.h((byte) 115) && (lf.field_c == 1 ||
+            if (!this.field_f.isCreatureDetailsOpen((byte) 115) && (lf.field_c == 1 ||
               2 == lf.field_c)) {
               var2_int = -1;
               var3 = 0;
@@ -236,7 +236,7 @@ final class CreatureSelectPanel {
                   if (decompiledFrameRemainder0) {
                     if (this.field_c >= this.field_f.field_h.field_k) {
                       if (var6 != 0) {
-                        this.field_f.a(var3_ref_ad, (byte) -52);
+                        this.field_f.showCreatureDetails(var3_ref_ad, (byte) -52);
                       }
                       if (this.field_c == 0 ||
                         !MartyrAnimation.field_x) {
@@ -305,7 +305,7 @@ final class CreatureSelectPanel {
                         var10 = var2;
                         var11 = var9;
                         IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_63_0, stackIn_63_1, var11);
-                        this.field_f.a(this.field_e, var10, false);
+                        this.field_f.placePlayerRoster(this.field_e, var10, false);
                         System.gc();
                         this.field_d = true;
                         this.field_g.field_u = false;
@@ -321,7 +321,7 @@ final class CreatureSelectPanel {
                     break;
                   }
                 }
-                this.field_f.a(var3_ref_ad, (byte) -52);
+                this.field_f.showCreatureDetails(var3_ref_ad, (byte) -52);
                 if (this.field_c == 0 ||
                   !MartyrAnimation.field_x) {
                   this.field_g.field_u = false;
@@ -389,7 +389,7 @@ final class CreatureSelectPanel {
                   var10Lifetime4 = var2Lifetime4;
                   var11Lifetime4 = var9Lifetime4;
                   IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_96_0, stackIn_96_1, var11Lifetime4);
-                  this.field_f.a(this.field_e, var10Lifetime4, false);
+                  this.field_f.placePlayerRoster(this.field_e, var10Lifetime4, false);
                   System.gc();
                   this.field_d = true;
                   this.field_g.field_u = false;
@@ -447,7 +447,7 @@ final class CreatureSelectPanel {
               var10Lifetime1 = var2Lifetime1;
               var11Lifetime1 = var9Lifetime1;
               IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_208_0Lifetime1, stackIn_208_1Lifetime1, var11Lifetime1);
-              this.field_f.a(this.field_e, var10Lifetime1, false);
+              this.field_f.placePlayerRoster(this.field_e, var10Lifetime1, false);
               System.gc();
               this.field_d = true;
               this.field_g.field_u = false;
@@ -487,7 +487,7 @@ final class CreatureSelectPanel {
                 var10Lifetime1Lifetime1 = var2Lifetime1Lifetime1;
                 var11Lifetime1Lifetime1 = var9Lifetime1Lifetime1;
                 IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_157_0, stackIn_157_1, var11Lifetime1Lifetime1);
-                this.field_f.a(this.field_e, var10Lifetime1Lifetime1, false);
+                this.field_f.placePlayerRoster(this.field_e, var10Lifetime1Lifetime1, false);
                 System.gc();
                 this.field_d = true;
                 this.field_g.field_u = false;
@@ -557,7 +557,7 @@ final class CreatureSelectPanel {
             var10Lifetime2Lifetime2 = var2Lifetime2;
             var11Lifetime2Lifetime2 = var9Lifetime2;
             IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_183_0, stackIn_183_1, var11Lifetime2Lifetime2);
-            this.field_f.a(this.field_e, var10Lifetime2Lifetime2, false);
+            this.field_f.placePlayerRoster(this.field_e, var10Lifetime2Lifetime2, false);
             System.gc();
             this.field_d = true;
             this.field_g.field_u = false;
@@ -637,7 +637,7 @@ final class CreatureSelectPanel {
           var10Lifetime3Lifetime2 = var2Lifetime3;
           var11Lifetime3Lifetime2 = var9Lifetime3;
           IncomingSpecial.sortObjectsByIntKeyWithIntGuard(stackIn_130_0, stackIn_130_1, var11Lifetime3Lifetime2);
-          this.field_f.a(this.field_e, var10Lifetime3Lifetime2, false);
+          this.field_f.placePlayerRoster(this.field_e, var10Lifetime3Lifetime2, false);
           System.gc();
           this.field_d = true;
           this.field_g.field_u = false;

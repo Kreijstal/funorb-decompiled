@@ -22,7 +22,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 != DebouncedFieldValidator.field_g) {
-            if (param1 != cg.field_c) {
+            if (param1 != IntrusiveNodeHashTable.field_c) {
               if (ma.field_b == param1) {
                 this.field_p = this.field_p + 30;
                 var3 = mg.field_r;

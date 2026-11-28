@@ -58,18 +58,18 @@ final class wb {
           FrameTimer.a(ByteStorage.field_c, param3 - 25420);
           ByteStorage.field_c.writeShort(param0, 8);
           param1.a(ByteStorage.field_c, (byte) 108);
-          vh.field_a.position = 0;
+          CursorNodeHashTable.field_a.position = 0;
           if (!param2) {
-            vh.field_a.writeByte(112, 16);
+            CursorNodeHashTable.field_a.writeByte(112, 16);
           }
           if (param2 ||
             Confined.field_J) {
-            vh.field_a.writeByte(105, 18);
+            CursorNodeHashTable.field_a.writeByte(105, 18);
           }
-          vh.field_a.position = vh.field_a.position + 2;
-          var5_int = vh.field_a.position;
-          vh.field_a.writeInt(param3 - 25571, wm.field_db);
-          vh.field_a.writeLong(mc.field_a, (byte) 104);
+          CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
+          var5_int = CursorNodeHashTable.field_a.position;
+          CursorNodeHashTable.field_a.writeInt(param3 - 25571, wm.field_db);
+          CursorNodeHashTable.field_a.writeLong(mc.field_a, (byte) 104);
           var6 = 0;
           if (d.field_d) {
             var6 = var6 | 1;
@@ -83,17 +83,17 @@ final class wb {
           if (ag.field_e != null) {
             var6 = var6 | 16;
           }
-          vh.field_a.writeByte(124, var6);
+          CursorNodeHashTable.field_a.writeByte(124, var6);
           var7 = pa.a(ii.b(false), 59);
           if (null == var7) {
             var7 = "";
           }
-          vh.field_a.writeString(var7, 121);
+          CursorNodeHashTable.field_a.writeString(var7, 121);
           if (ag.field_e != null) {
-            vh.field_a.writePrefixedString(ag.field_e, (byte) 113);
+            CursorNodeHashTable.field_a.writePrefixedString(ag.field_e, (byte) 113);
           }
-          ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, vh.field_a, param3 ^ param3, an.field_r);
-          vh.field_a.backpatchShortLength(vh.field_a.position - var5_int, -20);
+          ArchiveNetworkClient.a(ByteStorage.field_c, hk.field_a, CursorNodeHashTable.field_a, param3 ^ param3, an.field_r);
+          CursorNodeHashTable.field_a.backpatchShortLength(CursorNodeHashTable.field_a.position - var5_int, -20);
           tb.a(-1, 105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2410,7 +2410,7 @@ final class wb {
                 }
                 var2 = ha.a("hs_level", (byte) 22);
                 if (var2 != null) {
-                  tk.field_d = va.a(param0 ^ 6, var2);
+                  ArchiveProvider.field_d = va.a(param0 ^ 6, var2);
                 }
                 var2 = ha.a("hs_fromlevel", (byte) 50);
                 if (null != var2) {

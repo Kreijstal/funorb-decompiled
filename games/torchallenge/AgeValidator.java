@@ -169,7 +169,7 @@ final class AgeValidator extends TextFieldValidator {
           var3_int = RegistrationAgreementPane.a(var5, (byte) -125);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            return tf.field_w;
+            return ArchiveIndex.field_w;
           }
           stackIn_9_0 = SpriteLoader.field_c;
           return stackIn_9_0;

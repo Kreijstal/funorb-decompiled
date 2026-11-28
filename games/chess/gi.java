@@ -47,7 +47,7 @@ final class gi {
             le var7 = (le) null;
             gi.a(-26, (le) null, 18, false, (le) null, 96);
           }
-          kl.field_i = param2;
+          IntrusiveNodeHashTable.field_i = param2;
           ie.field_b = param4;
           in.field_d = param1;
           m.field_d = param0;

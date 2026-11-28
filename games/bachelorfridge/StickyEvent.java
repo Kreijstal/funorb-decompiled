@@ -1169,7 +1169,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "justplay");
                 if (var2 != null) {
-                  tja.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArchiveProvider.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "justplay_excl");
                 if (null != var2) {

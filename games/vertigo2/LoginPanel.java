@@ -354,7 +354,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                 }
               }
             } else {
-              ff.b((byte) -104);
+              ArchiveIndex.b((byte) -104);
             }
           }
           return;

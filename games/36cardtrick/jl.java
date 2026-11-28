@@ -69,7 +69,7 @@ final class jl extends ff {
         var8 = Main.field_T;
         try {
           if (param1 == null) {
-            stackIn_3_0 = ke.field_b;
+            stackIn_3_0 = IntHashTable.field_b;
             return stackIn_3_0;
           }
           var3_int = param1.length();
@@ -106,10 +106,10 @@ final class jl extends ff {
               stackIn_18_0 = AccountRegistrationPanel.field_P;
               return stackIn_18_0;
             }
-            stackIn_13_0 = ke.field_b;
+            stackIn_13_0 = IntHashTable.field_b;
             return stackIn_13_0;
           }
-          stackIn_8_0 = ke.field_b;
+          stackIn_8_0 = IntHashTable.field_b;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

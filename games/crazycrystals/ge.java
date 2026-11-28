@@ -27,7 +27,7 @@ final class ge {
         Throwable decompiledCaughtException = null;
         var1_ref = uf.field_c;
         synchronized (var1_ref) {
-          if (ah.field_g == td.field_d) {
+          if (WhirlpoolHasher.field_g == td.field_d) {
             return false;
           }
           if (param0 > -1) {

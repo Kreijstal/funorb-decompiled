@@ -4,7 +4,7 @@
 final class ByteArrayPoolSupport {
     static int field_a;
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -85,11 +85,11 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime2;
         if (param1 == 100 &&
           0 < nl.field_b) {
-          fieldTemp$4 = il.field_b;
+          fieldTemp$4 = IntrusiveNodeHashTable.field_b;
           fieldTemp$5 = nl.field_b - 1;
           nl.field_b = nl.field_b - 1;
           var2_ref_byte__ = fieldTemp$4[fieldTemp$5];
-          il.field_b[nl.field_b] = null;
+          IntrusiveNodeHashTable.field_b[nl.field_b] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

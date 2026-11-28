@@ -13,7 +13,7 @@ final class hm extends TextureOperator {
     static String field_B;
     static String field_H;
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         byte[] stackIn_2_0 = null;
         byte[] stackIn_22_0 = null;
         byte[] stackIn_24_0 = null;

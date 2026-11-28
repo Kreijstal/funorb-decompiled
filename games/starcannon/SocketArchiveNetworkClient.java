@@ -451,7 +451,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                         stackIn_42_0Lifetime1 = var16 << 4;
                         stackIn_42_1Lifetime1 = -var17;
                         var18 = stackIn_42_0Lifetime1 - stackIn_42_1Lifetime1;
-                        ih.field_d[var18] = var8;
+                        IntrusiveNodeHashTable.field_d[var18] = var8;
                         jf.field_a[var16] = 1 + var17;
                         if (0 < param2.field_O &&
                           null != param2.field_u) {

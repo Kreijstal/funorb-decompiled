@@ -135,7 +135,7 @@ final class vb extends il {
             } else {
               if (var9Lifetime1 == 248) {
                 wb.a(ia.g(-103), (byte) -79);
-                DiskArchiveRequest.field_v = fi.field_j;
+                DiskArchiveRequest.field_v = WhirlpoolHasher.field_j;
                 je.a(false);
                 je.field_c = false;
                 stackIn_32_0 = var9Lifetime1;
@@ -170,7 +170,7 @@ final class vb extends il {
             }
           }
           if (bj.field_a == AccountRequestState.field_e &&
-            qd.b((byte) 125)) {
+            IntrusiveNodeHashTable.b((byte) 125)) {
             if (ob.field_h != 255) {
               DiskArchiveRequest.field_v = AlphaWidgetContainer.field_N.readString(15);
             } else {
@@ -277,7 +277,7 @@ final class vb extends il {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = GuestPlayConfirmationForm.field_H[fi.bitwiseAnd((int) var21[var6], 255)];
+              var10[var6] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var21[var6], 255)];
             }
             var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, ph.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var22);
           } else {
@@ -289,7 +289,7 @@ final class vb extends il {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = ProxySocketConnector.bitwiseOr(GuestPlayConfirmationForm.field_H[fi.bitwiseAnd((int) var21[var7], 255)], fi.bitwiseAnd((int) var16[var7], 255) << 24);
+              var6_ref_int__[var7] = ProxySocketConnector.bitwiseOr(GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var21[var7], 255)], WhirlpoolHasher.bitwiseAnd((int) var16[var7], 255) << 24);
             }
             var1[var2] = (Sprite) ((Object) new ArgbSprite(MouseInputHandler.field_a, we.field_e, ph.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var17));
           }

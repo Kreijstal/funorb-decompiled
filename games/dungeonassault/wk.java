@@ -190,7 +190,7 @@ final class wk {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }
-          if (ol.field_i != DelegatingCanvas.field_f) {
+          if (WhirlpoolHasher.field_i != DelegatingCanvas.field_f) {
             return -1;
           }
           stackIn_25_0 = 2;

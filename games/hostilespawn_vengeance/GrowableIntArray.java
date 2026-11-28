@@ -213,7 +213,7 @@ final class GrowableIntArray {
             if (2 < param1.field_p) {
               param1.field_z = param1.field_z + 1;
               param1.field_p = 0;
-              if (bf.field_f[1].length <= param1.field_z) {
+              if (WhirlpoolHasher.field_f[1].length <= param1.field_z) {
                 param1.field_z = 0;
               }
             }

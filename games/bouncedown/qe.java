@@ -122,7 +122,7 @@ final class qe extends ng {
               return stackIn_15_0;
             }
           }
-          stackIn_18_0 = uk.a(-58, var3[var3.length - 1]);
+          stackIn_18_0 = IntrusiveNodeHashTable.a(-58, var3[var3.length - 1]);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -200,7 +200,7 @@ final class qe extends ng {
         if (param0 != 443111233) {
           qe.a((byte) -62, -23);
         }
-        pa.field_a = null;
+        WhirlpoolHasher.field_a = null;
         nb.field_b = null;
     }
 

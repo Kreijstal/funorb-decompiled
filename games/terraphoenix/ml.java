@@ -9,7 +9,7 @@ final class ml extends hb {
     final static String e(int param0) {
         if (param0 != 19290) {
           ml.clearStaticReferences((byte) 51);
-          if (uj.field_c) {
+          if (ArchiveProvider.field_c) {
             return null;
           }
           if (MusicPatch.field_l > ga.field_j) {
@@ -20,7 +20,7 @@ final class ml extends hb {
           }
           return null;
         }
-        if (uj.field_c) {
+        if (ArchiveProvider.field_c) {
           return null;
         }
         if (MusicPatch.field_l > ga.field_j) {

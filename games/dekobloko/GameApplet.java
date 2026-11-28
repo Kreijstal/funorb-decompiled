@@ -285,8 +285,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int integerLocal7 = 0;
         try {
           longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
-          longLocal3 = MixedSupport115.longArrayState0009[GameDomainSupport002.integerState0180];
-          MixedSupport115.longArrayState0009[GameDomainSupport002.integerState0180] = longLocal2;
+          longLocal3 = ArchiveRequest.longArrayState0009[GameDomainSupport002.integerState0180];
+          ArchiveRequest.longArrayState0009[GameDomainSupport002.integerState0180] = longLocal2;
           if (longLocal3 != 0L &&
             longLocal3 < longLocal2) {
             integerLocal7 = (int)(-longLocal3 + longLocal2);
@@ -549,9 +549,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object objectLocal6 = null;
         try {
           longLocal2 = MixedSupport062.correctedCurrentTimeMillis(4);
-          longLocal3 = SceneWidgetPart006.longArrayState0003[MixedSupport076.integerState0435];
-          SceneWidgetPart006.longArrayState0003[MixedSupport076.integerState0435] = longLocal2;
-          MixedSupport076.integerState0435 = 31 & 1 + MixedSupport076.integerState0435;
+          longLocal3 = SceneWidgetPart006.longArrayState0003[CachedArchiveSource.integerState0435];
+          SceneWidgetPart006.longArrayState0003[CachedArchiveSource.integerState0435] = longLocal2;
+          CachedArchiveSource.integerState0435 = 31 & 1 + CachedArchiveSource.integerState0435;
           if (longLocal3 != 0L &&
             longLocal3 >= longLocal2) {
           }
@@ -686,7 +686,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 NodeHashTable.performAction1505(1);
                 this.performAction0680((byte) 125);
-                MixedSupport076.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(MixedSupport090.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(MixedSupport090.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 this.initializeGame(false);
                 NodeHashTableIterator.mixedSupport059State0001 = MixedSupport031.computeMixedSupport0590417((byte) 63);
                 do {

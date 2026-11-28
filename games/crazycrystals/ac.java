@@ -42,11 +42,11 @@ final class ac extends nf {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1, int param2, byte param3) {
+    final static byte[] whirlpoolDigest(byte[] param0, int param1, int param2, byte param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        ah var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -67,15 +67,15 @@ final class ac extends nf {
           } else {
             var4 = param0;
           }
-          var5 = new ah();
-          var5.b((byte) 117);
-          var5.a((byte) -82, (long)(8 * param2), var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset((byte) 117);
+          var5.updateBits((byte) -82, (long)(8 * param2), var4);
           if (param3 != -127) {
             stackIn_8_0 = (byte[]) null;
             return stackIn_8_0;
           }
           var6 = new byte[64];
-          var5.a(var6, true, 0);
+          var5.finishDigest(var6, true, 0);
           stackIn_10_0 = var6;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

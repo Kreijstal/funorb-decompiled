@@ -473,7 +473,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime55 = MouseInputHandler.a(95, "example_help_text");
           if (null != var2Lifetime55) {
-            kl.field_f = re.a(param1 + 18990, var2Lifetime55);
+            ArchiveProvider.field_f = re.a(param1 + 18990, var2Lifetime55);
           }
           var2Lifetime56 = MouseInputHandler.a(95, "seal");
           if (null != var2Lifetime56) {
@@ -605,19 +605,19 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime88 = MouseInputHandler.a(95, "ITEM_NAMES,0");
           if (null != var2Lifetime88) {
-            kl.field_d[0] = re.a(18990, var2Lifetime88);
+            ArchiveProvider.field_d[0] = re.a(18990, var2Lifetime88);
           }
           var2Lifetime89 = MouseInputHandler.a(95, "ITEM_NAMES,1");
           if (null != var2Lifetime89) {
-            kl.field_d[1] = re.a(TorChallenge.a(param1, 18990), var2Lifetime89);
+            ArchiveProvider.field_d[1] = re.a(TorChallenge.a(param1, 18990), var2Lifetime89);
           }
           var2Lifetime90 = MouseInputHandler.a(95, "ITEM_NAMES,2");
           if (var2Lifetime90 != null) {
-            kl.field_d[2] = re.a(TorChallenge.a(param1, 18990), var2Lifetime90);
+            ArchiveProvider.field_d[2] = re.a(TorChallenge.a(param1, 18990), var2Lifetime90);
           }
           var2Lifetime91 = MouseInputHandler.a(95, "ITEM_NAMES,3");
           if (var2Lifetime91 != null) {
-            kl.field_d[3] = re.a(18990, var2Lifetime91);
+            ArchiveProvider.field_d[3] = re.a(18990, var2Lifetime91);
           }
           var2Lifetime92 = MouseInputHandler.a(95, "HELP_TEXT,0,0");
           if (null != var2Lifetime92) {
@@ -972,7 +972,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var2Lifetime179 = MouseInputHandler.a(95, "NOT_AVAILABLE");
           if (var2Lifetime179 != null) {
-            di.field_B = re.a(18990, var2Lifetime179);
+            CachedArchiveSource.field_B = re.a(18990, var2Lifetime179);
           }
           var2Lifetime180 = MouseInputHandler.a(95, "INTERFACE_INSTRUCTIONS,0");
           if (var2Lifetime180 != null) {
@@ -1215,7 +1215,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!this.field_o) {
             stackIn_12_0 = SpriteLoader.field_c;
           } else {
-            stackIn_12_0 = tf.field_w;
+            stackIn_12_0 = ArchiveIndex.field_w;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

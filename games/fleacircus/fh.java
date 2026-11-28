@@ -13,7 +13,7 @@ final class fh {
     final static void a(int param0) {
         SectorCacheStore.field_c = false;
         MouseWheelInput.field_d = false;
-        cg.a((byte) -105, -1);
+        CachedArchiveSource.a((byte) -105, -1);
         if (param0 == -55) {
           cb.field_v = ql.field_l;
           StandardContentDialog.field_kb = ql.field_l;

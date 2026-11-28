@@ -84,7 +84,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(9, SecondaryNodeDeque.field_d, 1);
               }
             } else {
-              var5.addActionButton(7, qd.field_a, 1);
+              var5.addActionButton(7, IntrusiveNodeHashTable.field_a, 1);
             }
           } else {
             if (param2.field_f) {

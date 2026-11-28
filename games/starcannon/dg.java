@@ -21,7 +21,7 @@ final class dg extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        ti.field_c = -1;
+        ArchiveProvider.field_c = -1;
         if (param0 != 11199) {
           return;
         }

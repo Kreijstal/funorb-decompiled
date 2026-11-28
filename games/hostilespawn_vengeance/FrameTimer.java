@@ -324,7 +324,7 @@ abstract class FrameTimer {
               if ((5 & ProxySocketFactory.field_m) == 0 &&
                 j.field_c >= -7 + var5Lifetime1 &&
                 j.field_c < ti.field_j.field_z + var5Lifetime1 + 9 &&
-                rb.field_m < ti.field_j.field_A + var6Lifetime1) {
+                CachedArchiveSource.field_m < ti.field_j.field_A + var6Lifetime1) {
                 ri.field_h = var1_intLifetime2;
               }
               var7Lifetime1 = 0;

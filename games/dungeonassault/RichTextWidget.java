@@ -173,7 +173,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (pd.field_A == ik.field_b &&
               DraggableWidgetContainer.a(-12929, 1)) {
-              var6_int = ra.field_c.readUnsignedByte(true);
+              var6_int = IntHashTable.field_c.readUnsignedByte(true);
               if (var6_int != 0) {
                 hc.field_c = var6_int;
                 nj.field_b = -1;
@@ -181,20 +181,20 @@ class RichTextWidget extends InteractiveWidget {
               } else {
                 pd.field_A = MouseInput.field_c;
               }
-              ra.field_c.position = 0;
+              IntHashTable.field_c.position = 0;
             }
             if (MouseInput.field_c == pd.field_A &&
               DraggableWidgetContainer.a(-12929, 8)) {
-              o.field_j = ra.field_c.readLong((byte) 105);
-              ra.field_c.position = 0;
+              o.field_j = IntHashTable.field_c.readLong((byte) 105);
+              IntHashTable.field_c.position = 0;
               ClientException.a(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
               pd.field_A = rp.field_d;
             }
             boolean decompiledFrameRemainder0 = true;
             if (rp.field_d == pd.field_A &&
               DraggableWidgetContainer.a(-12929, 1)) {
-              var6_intLifetime1 = ra.field_c.readUnsignedByte(true);
-              ra.field_c.position = 0;
+              var6_intLifetime1 = IntHashTable.field_c.readUnsignedByte(true);
+              IntHashTable.field_c.position = 0;
               hc.field_c = var6_intLifetime1;
               pd.field_E = null;
               if (0 != var6_intLifetime1 &&
@@ -221,12 +221,12 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (k.field_e == pd.field_A &&
               AccountNameAvailabilityValidator.d((byte) -86)) {
-              MusicPatchPcmStream.field_s = ra.field_c.readLong((byte) 53);
-              ResourceArchive.field_k = ra.field_c.readUnsignedByte(true);
-              ra.field_c.readUnsignedByte(true);
-              pb.field_G = ra.field_c.readUnsignedShort(0);
-              var6 = ra.field_c.readNullableString(true);
-              var7 = ra.field_c.readUnsignedByte(true);
+              MusicPatchPcmStream.field_s = IntHashTable.field_c.readLong((byte) 53);
+              ResourceArchive.field_k = IntHashTable.field_c.readUnsignedByte(true);
+              IntHashTable.field_c.readUnsignedByte(true);
+              pb.field_G = IntHashTable.field_c.readUnsignedShort(0);
+              var6 = IntHashTable.field_c.readNullableString(true);
+              var7 = IntHashTable.field_c.readUnsignedByte(true);
               if ((1 & var7) != 0) {
                 TextLayout.b(false);
               }
@@ -239,20 +239,20 @@ class RichTextWidget extends InteractiveWidget {
                 }
               }
               if (fa.field_j) {
-                ra.field_c.readUnsignedByte(true);
-                ra.field_c.readUnsignedByte(true);
-                ra.field_c.readInt(-59);
-                ao.field_k = ra.field_c.readUnsignedShort(0);
-                ti.field_q = new byte[ao.field_k];
+                IntHashTable.field_c.readUnsignedByte(true);
+                IntHashTable.field_c.readUnsignedByte(true);
+                IntHashTable.field_c.readInt(-59);
+                ao.field_k = IntHashTable.field_c.readUnsignedShort(0);
+                CachedArchiveSource.field_q = new byte[ao.field_k];
                 for (var8 = 0; var8 < ao.field_k; var8++) {
-                  ti.field_q[var8] = ra.field_c.readByte((byte) 2);
+                  CachedArchiveSource.field_q[var8] = IntHashTable.field_c.readByte((byte) 2);
                 }
               }
-              CrossfadingMidiPcmStream.field_u = ra.field_c.readString(-98);
+              CrossfadingMidiPcmStream.field_u = IntHashTable.field_c.readString(-98);
               var11 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
               nn.field_k = jm.a((byte) 59, var11);
-              ContentTransitionDialog.field_sb = ra.field_c.readUnsignedByte(true);
-              pd.field_A = qa.field_c;
+              ContentTransitionDialog.field_sb = IntHashTable.field_c.readUnsignedByte(true);
+              pd.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.b(65) != pe.field_j) {
                 if (MatchingFieldValidator.field_n.b(-104) == MidiPcmStream.field_w) {
                   gg.field_c.a(64, DebouncedFieldValidator.c(true));
@@ -287,7 +287,7 @@ class RichTextWidget extends InteractiveWidget {
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 n.field_f[var8Lifetime1] = n.field_f[var8Lifetime1] + 50;
               }
-              ra.field_c.setCipherSeed(n.field_f, (byte) -108);
+              IntHashTable.field_c.setCipherSeed(n.field_f, (byte) -108);
               stackIn_77_0 = hc.field_c;
               return stackIn_77_0;
             }
@@ -303,7 +303,7 @@ class RichTextWidget extends InteractiveWidget {
               if (hc.field_c == 7) {
                 hc.field_c = 3;
               }
-              SocketArchiveNetworkClient.field_v = ra.field_c.readString(-96);
+              SocketArchiveNetworkClient.field_v = IntHashTable.field_c.readString(-96);
               ResourceArchive.field_e = false;
               stackIn_87_0 = hc.field_c;
               return stackIn_87_0;

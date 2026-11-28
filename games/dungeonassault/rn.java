@@ -21,7 +21,7 @@ final class rn {
         field_e = null;
     }
 
-    final static byte[] a(int param0, int param1, int param2, byte[] param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, int param2, byte[] param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -32,7 +32,7 @@ final class rn {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4_ref = null;
-        ol var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         var7 = DungeonAssault.field_K;
         try {
@@ -45,11 +45,11 @@ final class rn {
           } else {
             var4 = param3;
           }
-          var5 = new ol();
-          var5.b(param2 ^ 116);
-          var5.a((long)(param0 * param2), 17567, var4);
+          var5 = new WhirlpoolHasher();
+          var5.reset(param2 ^ 116);
+          var5.updateBits((long)(param0 * param2), 17567, var4);
           var6 = new byte[64];
-          var5.a((byte) -88, var6, 0);
+          var5.finishDigest((byte) -88, var6, 0);
           stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

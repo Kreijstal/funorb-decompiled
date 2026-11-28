@@ -160,7 +160,7 @@ final class df implements WidgetRenderer {
           }
           var4 = var16.readUnsignedByte(4);
           if (var4 != 0) {
-            SocketArchiveNetworkClient.field_t[0] = wf.field_b;
+            SocketArchiveNetworkClient.field_t[0] = ArchiveProvider.field_b;
             var5 = var3.field_t;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               SocketArchiveNetworkClient.field_t[var6_int] = var14.readString((byte) 93);

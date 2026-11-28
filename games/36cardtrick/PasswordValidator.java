@@ -160,18 +160,18 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_l.field_r.toLowerCase();
           var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_4_0 = pe.field_b;
+            stackIn_4_0 = ArchiveProvider.field_b;
             return stackIn_4_0;
           }
           if (!f.a(var4, 125, var3)) {
-            stackIn_8_0 = pe.field_b;
+            stackIn_8_0 = ArchiveProvider.field_b;
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(param0, 0)) {
             stackIn_13_0 = ii.field_e;
             return stackIn_13_0;
           }
-          stackIn_11_0 = pe.field_b;
+          stackIn_11_0 = ArchiveProvider.field_b;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

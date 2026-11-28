@@ -13,7 +13,7 @@ final class j extends IntrusiveNode {
         try {
           Object var6 = null;
           Object var7 = null;
-          ce var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_16_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -39,7 +39,7 @@ final class j extends IntrusiveNode {
             }
             var8 = ih.field_Q.getOrCreateArchiveSource(param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param3, -18023);
             if (param0) {
-              var8.b((byte) -124);
+              var8.prefetchAllGroups((byte) -124);
             }
             stackIn_16_0 = new ResourceArchive(var8, param4, param5);
             return stackIn_16_0;

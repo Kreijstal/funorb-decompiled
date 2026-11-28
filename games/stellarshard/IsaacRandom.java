@@ -204,7 +204,7 @@ final class IsaacRandom {
         try {
           Object var6 = null;
           Object var7 = null;
-          wc var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_16_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -230,7 +230,7 @@ final class IsaacRandom {
             }
             var8 = mc.field_c.getOrCreateArchiveSource(64, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param4, param2);
             if (param3) {
-              var8.d(2);
+              var8.prefetchAllGroups(2);
             }
             stackIn_16_0 = new ResourceArchive(var8, param5, param0);
             return stackIn_16_0;

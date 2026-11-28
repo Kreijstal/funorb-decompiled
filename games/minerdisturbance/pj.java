@@ -246,10 +246,10 @@ final class pj implements uj {
         int var3;
         var3 = MinerDisturbance.field_ab;
         if (field_a > 0) {
-          if (null == ij.field_o) {
+          if (null == CachedArchiveSource.field_o) {
             kf.field_d = pe.a((byte) -124, 640, 0, 480, 0, qa.field_a);
           } else {
-            kf.field_d = ij.field_o.a((byte) -70);
+            kf.field_d = CachedArchiveSource.field_o.a((byte) -70);
             le.a((byte) -128, 2);
           }
           if (null != kf.field_d) {
@@ -264,7 +264,7 @@ final class pj implements uj {
         if (param1 > -117) {
           return;
         }
-        if (ij.field_o == null &&
+        if (CachedArchiveSource.field_o == null &&
           ArchiveRequest.field_w) {
           GuestPlayConfirmationForm.a(126, param0, var2);
         }

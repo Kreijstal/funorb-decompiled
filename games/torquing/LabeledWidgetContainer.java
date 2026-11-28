@@ -246,7 +246,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (vk.field_E == null) {
             if (lh.field_J) {
               if (lc.h((byte) -76) > 30000L) {
-                pl.field_u = eb.field_h;
+                pl.field_u = IntrusiveNodeHashTable.field_h;
               } else {
                 pl.field_u = GrowableIntArray.field_e;
               }

@@ -40,7 +40,7 @@ final class d {
         if (param1 <= 40) {
           d.a(-103, -28, 93, -59, false);
         }
-        var8 = ra.field_c;
+        var8 = IntHashTable.field_c;
         var3 = var8.readUnsignedByte(true);
         GzipDecompressor.field_a = 127 & var3;
         stackIn_5_0 = ((128 & var3) != 0);

@@ -334,7 +334,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           if (null == GameSession.bufferedSocketState0002) {
             if (SceneWidgetPart006.booleanState0083) {
               if (30000L < MixedSupport117.computeLong1528(-1)) {
-                EditableTextField.stringState0483 = MixedSupport069.stringState0311;
+                EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
               } else {
                 EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
               }

@@ -177,7 +177,7 @@ final class jl {
                 stackIn_79_3 = true;
                 stackIn_80_4 = (BitPacketBuffer.field_k != 0);
                 stackIn_83_5 = (0 != ValidationStatusIcon.field_H);
-                var8Lifetime1 = stackIn_79_0 + ((BinaryBitmapFont) (Object) stackIn_79_1).stringWidth(dl.b(stackIn_79_2, stackIn_79_3, stackIn_80_4, stackIn_83_5));
+                var8Lifetime1 = stackIn_79_0 + ((BinaryBitmapFont) (Object) stackIn_79_1).stringWidth(IntHashTable.b(stackIn_79_2, stackIn_79_3, stackIn_80_4, stackIn_83_5));
                 if (var4Lifetime1 > -(var8Lifetime1 >> 1) + 320) {
                   var4Lifetime1 = 320 - (var8Lifetime1 >> 1);
                 }
@@ -188,7 +188,7 @@ final class jl {
                 stackIn_89_1 = false;
                 stackIn_90_2 = (BitPacketBuffer.field_k != 0);
                 stackIn_93_3 = (ValidationStatusIcon.field_H != 0);
-                var8Lifetime1 = ((BinaryBitmapFont) (Object) stackIn_89_0).stringWidth(dl.a(stackIn_89_1, stackIn_90_2, stackIn_93_3, false)) + 10;
+                var8Lifetime1 = ((BinaryBitmapFont) (Object) stackIn_89_0).stringWidth(IntHashTable.a(stackIn_89_1, stackIn_90_2, stackIn_93_3, false)) + 10;
                 if ((320 - (var8Lifetime1 >> 1)) < var4Lifetime1) {
                   var4Lifetime1 = 320 - (var8Lifetime1 >> 1);
                 }
@@ -270,12 +270,12 @@ final class jl {
                 stackIn_113_2 = true;
                 stackIn_114_3 = (BitPacketBuffer.field_k != 0);
                 stackIn_117_4 = (0 != ValidationStatusIcon.field_H);
-                ((BinaryBitmapFont) (Object) stackIn_113_0).drawCentred(dl.b(stackIn_113_1, stackIn_113_2, stackIn_114_3, stackIn_117_4), 320, 24 + (var12Lifetime1 * 3 + var11Lifetime1), 65535, -1);
+                ((BinaryBitmapFont) (Object) stackIn_113_0).drawCentred(IntHashTable.b(stackIn_113_1, stackIn_113_2, stackIn_114_3, stackIn_117_4), 320, 24 + (var12Lifetime1 * 3 + var11Lifetime1), 65535, -1);
                 stackIn_119_0 = DropTargetWidgetContainer.field_y;
                 stackIn_119_1 = false;
                 stackIn_120_2 = (BitPacketBuffer.field_k != 0);
                 stackIn_123_3 = (ValidationStatusIcon.field_H != 0);
-                ((BinaryBitmapFont) (Object) stackIn_119_0).drawCentred(dl.a(stackIn_119_1, stackIn_120_2, stackIn_123_3, false), 320, var12Lifetime1 * 4 + var11Lifetime1 + 48, 65535, -1);
+                ((BinaryBitmapFont) (Object) stackIn_119_0).drawCentred(IntHashTable.a(stackIn_119_1, stackIn_120_2, stackIn_123_3, false), 320, var12Lifetime1 * 4 + var11Lifetime1 + 48, 65535, -1);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -412,7 +412,7 @@ final class jl {
                 DropTargetWidgetContainer.field_w[pd.field_a * 8 + 4].c(var4, -6 + var3);
                 var3 = var3 + (14 + 14 * DropTargetWidgetContainer.field_y.drawParagraph(hb.field_g, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14));
                 DropTargetWidgetContainer.field_w[6 + 8 * pd.field_a].c(var4, var3 - 6);
-                var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(t.field_x, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) * 14);
+                var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(CachedArchiveSource.field_x, 40 + var4, var3, -40 + var5, var6, 49407, -1, 0, 0, 14) * 14);
                 DropTargetWidgetContainer.field_w[pd.field_a * 8 + 7].c(var4, var3 - 6);
                 var3 = var3 + (14 + DropTargetWidgetContainer.field_y.drawParagraph(TextHotspotBounds.field_i, 40 + var4, var3, var5 - 40, var6, 49407, -1, 0, 0, 14) * 14);
                 DropTargetWidgetContainer.field_w[8 * pd.field_a + 3].c(var4, var3 - 6);
@@ -548,16 +548,16 @@ final class jl {
         var7 = jh.field_c[this.field_f][param2];
         var8 = mj.field_c[var7];
         if (19 == var7) {
-          if (nf.field_l == 0) {
+          if (WhirlpoolHasher.field_l == 0) {
             var8 = ConfirmedEmailAvailabilityValidator.field_k;
           }
-          if (nf.field_l == 1) {
+          if (WhirlpoolHasher.field_l == 1) {
             if (!param1) {
               var6 = 16777088;
             }
             var8 = ProxySocketConnector.field_g;
           }
-          if (2 == nf.field_l) {
+          if (2 == WhirlpoolHasher.field_l) {
             if (!param1) {
               var6 = 16711808;
             }
@@ -591,9 +591,9 @@ final class jl {
           var7 != 13) {
           var10.drawCentred(var8, (var9 >> 1) + var5, var4 + var10.field_p, var6, -1);
         } else {
-          var11 = ak.field_e + 64 + 9;
+          var11 = ArchiveIndex.field_e + 64 + 9;
           var12 = (var9 - var11 >> 1) + var5;
-          var12 = var12 + (8 + ak.field_e);
+          var12 = var12 + (8 + ArchiveIndex.field_e);
           var13 = 7 + var4;
           var14 = 6783897;
           SoftwareRasterizer.drawHorizontalLine(2 + var12, var13, 64, var14);
@@ -684,16 +684,16 @@ final class jl {
                     if (var5 != 2) {
                       if (var5 == 19) {
                         if (this.field_e.d(-1)) {
-                          nf.field_l = nf.field_l + 1;
-                          if (nf.field_l == 3) {
-                            nf.field_l = 0;
+                          WhirlpoolHasher.field_l = WhirlpoolHasher.field_l + 1;
+                          if (WhirlpoolHasher.field_l == 3) {
+                            WhirlpoolHasher.field_l = 0;
                           }
                           mj.a(255, 12, 0, 12, 50);
                         }
                         if (this.field_e.b(-18433)) {
-                          nf.field_l = nf.field_l - 1;
-                          if (nf.field_l == -1) {
-                            nf.field_l = 2;
+                          WhirlpoolHasher.field_l = WhirlpoolHasher.field_l - 1;
+                          if (WhirlpoolHasher.field_l == -1) {
+                            WhirlpoolHasher.field_l = 2;
                           }
                           mj.a(255, 12, 0, 12, 50);
                         }
@@ -724,8 +724,8 @@ final class jl {
                             nb.field_g = 64;
                           }
                           if (this.field_e.c(0)) {
-                            var6 = 9 + (64 + ak.field_e);
-                            var7 = (this.a(param2, param0) + this.c((byte) 77, param0) - var6 >> 1) + ak.field_e + 8;
+                            var6 = 9 + (64 + ArchiveIndex.field_e);
+                            var7 = (this.a(param2, param0) + this.c((byte) 77, param0) - var6 >> 1) + ArchiveIndex.field_e + 8;
                             var8 = pe.field_d - var7;
                             if (0 < var8) {
                               if (var8 < 64) {
@@ -762,8 +762,8 @@ final class jl {
                               ByteArrayPoolSupport.field_b = 128;
                             }
                             if (this.field_e.c(0)) {
-                              var6 = 64 + (ak.field_e + 9);
-                              var7 = 8 + ((-var6 + (this.a(true, param0) + this.c((byte) 123, param0)) >> 1) + ak.field_e);
+                              var6 = 64 + (ArchiveIndex.field_e + 9);
+                              var7 = 8 + ((-var6 + (this.a(true, param0) + this.c((byte) 123, param0)) >> 1) + ArchiveIndex.field_e);
                               var8 = -var7 + pe.field_d << 1;
                               if (var8 <= 0) {
                                 ByteArrayPoolSupport.field_b = 0;
@@ -942,7 +942,7 @@ final class jl {
               na.field_a = 0;
               TextFieldValidator.field_h = 0;
               wg.field_e = 0;
-              AccountRequestState.field_d = nf.field_l + 1;
+              AccountRequestState.field_d = WhirlpoolHasher.field_l + 1;
               if (a.field_a) {
                 il.field_i = il.field_i - 1;
                 a.field_a = false;
@@ -952,7 +952,7 @@ final class jl {
               gi.field_g = true;
               m.field_f = null;
               ValidationStatusIcon.field_H = 0;
-              if (nf.field_l == 2) {
+              if (WhirlpoolHasher.field_l == 2) {
                 jk.field_j = 1;
               }
               fc.field_e = fc.field_e - (BitPacketBuffer.field_k << 1);
@@ -991,20 +991,20 @@ final class jl {
                 FullscreenFocusCanvas.field_c[var5] = null;
               }
               RichTextLayout.field_m = 0;
-              nf.field_e = 0;
+              WhirlpoolHasher.field_e = 0;
               StandardContentDialog.field_gb = 0;
-              if (nf.field_l > 0) {
+              if (WhirlpoolHasher.field_l > 0) {
                 RichTextLayout.field_m = 1;
               }
               if (null != ResizableModalDialog.field_P) {
-                ti.field_f.removeOwnedListener(ResizableModalDialog.field_P);
+                ArchiveProvider.field_f.removeOwnedListener(ResizableModalDialog.field_P);
                 ResizableModalDialog.field_P.f();
                 if (eg.field_f != ResizableModalDialog.field_P) {
                   ResizableModalDialog.field_P = eg.field_f;
                 } else {
                   ResizableModalDialog.field_P = gd.field_a;
                 }
-                ti.field_f.addListener(ResizableModalDialog.field_P);
+                ArchiveProvider.field_f.addListener(ResizableModalDialog.field_P);
                 ResizableModalDialog.field_P.a(ByteArrayPoolSupport.field_b);
               }
               mj.a(255, 12, 0, 12, 50);

@@ -74,13 +74,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             null != dm.field_d &&
             dm.field_d.ensureIndexLoaded(param0 ^ 28418) &&
             dm.field_d.tryLoadGroupByName(param0 ^ -28417, "benefits")) {
-            dg.field_a = il.a("headline", "benefits", sj.field_f, -1);
-            hb.field_m = il.a("blurbpane", "benefits", sj.field_f, -1);
-            lm.field_e = il.a("button", "benefits", sj.field_f, -1);
-            MidiNoteMask.field_p = il.a("signup_text", "benefits", sj.field_f, -1);
-            pc.field_d = il.a("menu_text", "benefits", sj.field_f, -1);
-            IntrusiveNode.field_f = il.a("button_frame", "benefits", sj.field_f, -1);
-            ig.field_a = il.a("arrow", "benefits", sj.field_f, -1);
+            dg.field_a = IntrusiveNodeHashTable.a("headline", "benefits", sj.field_f, -1);
+            hb.field_m = IntrusiveNodeHashTable.a("blurbpane", "benefits", sj.field_f, -1);
+            lm.field_e = IntrusiveNodeHashTable.a("button", "benefits", sj.field_f, -1);
+            MidiNoteMask.field_p = IntrusiveNodeHashTable.a("signup_text", "benefits", sj.field_f, -1);
+            pc.field_d = IntrusiveNodeHashTable.a("menu_text", "benefits", sj.field_f, -1);
+            IntrusiveNode.field_f = IntrusiveNodeHashTable.a("button_frame", "benefits", sj.field_f, -1);
+            ig.field_a = IntrusiveNodeHashTable.a("arrow", "benefits", sj.field_f, -1);
             Archive.field_i = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "large_font"));
             ja.field_m = (BitmapFont) ((Object) ByteArrayPoolSupport.a((byte) 94, dm.field_d, "benefits", sj.field_f, "small_font"));
             var27 = SoftwareRasterizer.field_i;
@@ -98,7 +98,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12.bindAsRenderTarget();
             Archive.field_i.drawCentred(MessageKeys.a(new String[]{df.field_L}, param0 - 28419, ModalDialogHost.field_J), var6, 40, 16777215, -1);
             ja.field_m.drawCentred(MessageKeys.a(new String[]{df.field_L}, -1, ga.field_a), var6, 60, 16777215, -1);
-            Archive.field_i.drawCentred(MessageKeys.a(new String[]{EmailFormatValidator.field_o}, -1, uj.field_b), var6, 110, 16777215, -1);
+            Archive.field_i.drawCentred(MessageKeys.a(new String[]{EmailFormatValidator.field_o}, -1, ArchiveProvider.field_b), var6, 110, 16777215, -1);
             ja.field_m.drawCentred(MessageKeys.a(new String[]{EmailFormatValidator.field_o}, param0 - 28419, bd.field_j), var6, 130, 16777215, -1);
             Archive.field_i.drawCentred(sl.field_c, var6, 180, 16777215, -1);
             ja.field_m.drawCentred(DirectByteStorage.field_k, var6, 200, 16777215, -1);
@@ -433,11 +433,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (this.field_U != null &&
             this.field_U.field_r >= var11 &&
             this.field_U.field_t >= var12) {
-            il.a(1, this.field_U);
+            IntrusiveNodeHashTable.a(1, this.field_U);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_U = new Sprite(var11, var12);
-            il.a(1, this.field_U);
+            IntrusiveNodeHashTable.a(1, this.field_U);
           }
           var16.drawRotatedAbout(112, 144, var16.field_q << 4, var16.field_u << 4, -this.field_W << 10, 4096);
           MessageKeys.a(false);

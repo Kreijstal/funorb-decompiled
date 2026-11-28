@@ -445,7 +445,7 @@ final class fj extends le {
         if (this.field_Hb != 0) {
           return false;
         }
-        if (this.field_Mb.field_mb + this.field_Mb.field_z > rb.field_m) {
+        if (this.field_Mb.field_mb + this.field_Mb.field_z > CachedArchiveSource.field_m) {
           this.field_Hb = 3;
           return true;
         }
@@ -483,7 +483,7 @@ final class fj extends le {
         if (this.field_Hb != 0) {
           return false;
         }
-        if (this.field_Mb.field_N + this.field_Mb.field_sb + (this.field_Mb.field_z + this.field_Mb.field_mb) <= rb.field_m) {
+        if (this.field_Mb.field_N + this.field_Mb.field_sb + (this.field_Mb.field_z + this.field_Mb.field_mb) <= CachedArchiveSource.field_m) {
           this.field_Hb = 3;
           return true;
         }

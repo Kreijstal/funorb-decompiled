@@ -66,8 +66,8 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           try {
             var9 = k.field_d.getGraphics();
-            if (vb.field_d == null) {
-              vb.field_d = new java.awt.Font("Helvetica", 1, 13);
+            if (IntHashTable.field_d == null) {
+              IntHashTable.field_d = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param2) {
               var9.setColor(java.awt.Color.black);
@@ -88,7 +88,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(param0 * 3 + 2, 2, -(param0 * 3) + 300, 30);
-              var10.setFont(vb.field_d);
+              var10.setFont(IntHashTable.field_d);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param4, (-(6 * param4.length()) + 304) / 2, 22);
               var9.drawImage(VertexMesh.field_u, wk.field_d / 2 - 152, -18 + MouseInputHandler.field_a / 2, (java.awt.image.ImageObserver) null);
@@ -103,14 +103,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
               var9.setColor(java.awt.Color.black);
               var9.drawRect(1 + var7, 1 + var8, 301, 31);
               var9.fillRect(2 + (var7 + 3 * param0), var8 + 2, 300 - param0 * 3, 30);
-              var9.setFont(vb.field_d);
+              var9.setFont(IntHashTable.field_d);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param4, var7 + (-(6 * param4.length()) + 304) / 2, var8 + 22);
             }
             if (null == rh.field_a) {
               return;
             }
-            var9.setFont(vb.field_d);
+            var9.setFont(IntHashTable.field_d);
             var9.setColor(java.awt.Color.white);
             var9.drawString(rh.field_a, wk.field_d / 2 - rh.field_a.length() * 6 / 2, MouseInputHandler.field_a / 2 - 26);
             return;

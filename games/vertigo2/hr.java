@@ -58,15 +58,15 @@ final class hr extends TextureOperator {
           return wn.field_d;
         }
         if (ArrayWidgetContainer.field_F == bf.field_b) {
-          return uk.field_u;
+          return CachedArchiveSource.field_u;
         }
         if (param0 > -85) {
           field_D = -44;
         }
         if (!cl.field_c.a((byte) -86)) {
-          return uk.field_u;
+          return CachedArchiveSource.field_u;
         }
-        return ff.field_u;
+        return ArchiveIndex.field_u;
     }
 
     final static int i(int param0) {
@@ -291,7 +291,7 @@ final class hr extends TextureOperator {
         if (this.field_E == 2) {
           this.b((byte) 125);
         }
-        uk.d((byte) 66);
+        CachedArchiveSource.d((byte) 66);
         this.g(1);
         if (param0 > -98) {
           hr.h(104);

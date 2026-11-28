@@ -69,7 +69,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(-31805, 11, gj.field_s);
-            var6.addActionButton(-31805, 17, wc.field_z);
+            var6.addActionButton(-31805, 17, CachedArchiveSource.field_z);
           }
           if (param2 != 77) {
             return;

@@ -21,7 +21,7 @@ final class cf {
     }
 
     final static void a(int param0, String param1) {
-        System.out.println("Error: " + kl.a(param1, "\n", 0, "%0a"));
+        System.out.println("Error: " + ArchiveProvider.a(param1, "\n", 0, "%0a"));
         if (param0 != 1) {
           int[] var3 = (int[]) null;
           cf.a(41, (int[]) null, (int[]) null, -115, false);

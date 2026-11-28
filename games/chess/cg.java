@@ -21,7 +21,7 @@ final class cg {
             field_b = (byte[][]) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = da.a(0, param1, (String) null, param0, 0, (byte) -70, false);
+          stackIn_3_0 = CachedArchiveSource.a(0, param1, (String) null, param0, 0, (byte) -70, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -102,7 +102,7 @@ final class cg {
           }
           var6 = stackIn_4_0;
           if (TextLineMetrics.field_g == 0) {
-            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, da.field_A, 480);
+            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = 3 + var7;
             bd.field_e = new String[var8];
             ec.field_l = new int[var8];
@@ -111,7 +111,7 @@ final class cg {
             }
             ModalDialog.field_L = new int[2];
             for (var9 = 0; var7 > var9; var9++) {
-              bd.field_e[var9] = da.field_A[var9];
+              bd.field_e[var9] = CachedArchiveSource.field_A[var9];
             }
             bd.field_e[-3 + var8] = "";
             bd.field_e[var8 - 2] = var6;
@@ -124,7 +124,7 @@ final class cg {
             if (TextLineMetrics.field_g != 1) {
               throw new IllegalArgumentException();
             }
-            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, da.field_A, 480);
+            var7 = TextFieldValidator.a(var11, -9224, sj.field_d, CachedArchiveSource.field_A, 480);
             var8 = var7 + 2;
             bd.field_e = new String[var8];
             ec.field_l = new int[var8];
@@ -133,7 +133,7 @@ final class cg {
             }
             ModalDialog.field_L = new int[1];
             for (var9 = 0; var9 < var7; var9++) {
-              bd.field_e[var9] = da.field_A[var9];
+              bd.field_e[var9] = CachedArchiveSource.field_A[var9];
             }
             bd.field_e[-2 + var8] = "";
             bd.field_e[var8 - 1] = sj.field_m;

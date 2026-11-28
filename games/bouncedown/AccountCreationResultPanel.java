@@ -53,7 +53,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, ne.field_v, ce.field_t, false, false);
+        super(param0, ne.field_v, CachedArchiveSource.field_t, false, false);
         try {
           this.field_kb = param1;
         } catch (RuntimeException runtimeException) {
@@ -127,7 +127,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addActionButton(oc.field_c, 7, (byte) 80);
             } else {
               if (param2.statusCode == 6) {
-                var5.addActionButton(da.field_c, 9, (byte) 93);
+                var5.addActionButton(IntHashTable.field_c, 9, (byte) 93);
               }
             }
           }

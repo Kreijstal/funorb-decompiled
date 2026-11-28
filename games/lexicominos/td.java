@@ -126,8 +126,8 @@ final class td {
               return true;
             }
             var4 = sc.field_f;
-            if (0.0 != ug.field_u) {
-              var4 = (int)((double)var4 + q.field_a.nextGaussian() * ug.field_u);
+            if (0.0 != CachedArchiveSource.field_u) {
+              var4 = (int)((double)var4 + q.field_a.nextGaussian() * CachedArchiveSource.field_u);
               if (var4 < 0) {
                 var4 = 0;
               }

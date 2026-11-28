@@ -288,7 +288,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
               var5 = 32;
               ba.field_i = new ra(var5, var4);
             }
-            if (wi.field_a == null) {
+            if (IntHashTable.field_a == null) {
               lb.d((byte) -77);
             }
             if (null == CrossfadingMidiPcmStream.field_m) {
@@ -338,7 +338,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 var5Lifetime1 = 32;
                 ba.field_i = new ra(var5Lifetime1, var4);
               }
-              if (null == wi.field_a) {
+              if (null == IntHashTable.field_a) {
                 lb.d((byte) -112);
               }
               if (null == CrossfadingMidiPcmStream.field_m) {

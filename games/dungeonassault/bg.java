@@ -567,7 +567,7 @@ final class bg extends DungeonAssaultScreen {
               var5 = StandardContentDialog.a(new String[]{gh.a(((di) (var2)).field_h, (byte) -114)}, mi.field_c, 30496);
             } else {
               var12 = gh.a((int)(1000.0 * var7), (byte) -112);
-              var5 = StandardContentDialog.a(new String[]{gh.a(((di) (var2)).field_h, (byte) -112), var12, gh.a(var4, (byte) -109)}, ra.field_a, 30496);
+              var5 = StandardContentDialog.a(new String[]{gh.a(((di) (var2)).field_h, (byte) -112), var12, gh.a(var4, (byte) -109)}, IntHashTable.field_a, 30496);
             }
           } else {
             if (!(0.0 < var7)) {

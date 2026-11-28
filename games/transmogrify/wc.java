@@ -133,7 +133,7 @@ final class wc {
               }
               if (!param4) {
                 stackIn_43_0 = ((var8 & 4) != 0);
-                el.field_g = stackIn_43_0;
+                ArchiveIndex.field_g = stackIn_43_0;
                 stackIn_46_0 = ((8 & var8) != 0);
                 ub.field_d = stackIn_46_0;
                 if (!ub.field_d) {
@@ -152,7 +152,7 @@ final class wc {
               NodeHashTableIterator.field_a = WordLanguage.field_l.readString(12248);
               var12 = (CharSequence) ((Object) NodeHashTableIterator.field_a);
               NanoFrameTimer.field_e = BitPacketBuffer.normalizePlayerName((byte) -128, var12);
-              db.field_d = WordLanguage.field_l.readUnsignedByte((byte) 123);
+              IntHashTable.field_d = WordLanguage.field_l.readUnsignedByte((byte) 123);
               InteractiveWidget.field_z = FullscreenStatusDialog.field_Q;
               if (FullscreenStatusDialog.field_V.a(-184) != wh.field_I) {
                 if (FullscreenStatusDialog.field_V.a(-184) == ValidatedTextField.field_G) {
@@ -166,7 +166,7 @@ final class wc {
                 v.a(0, var7_ref_String, ha.b(121));
               }
               if (0 >= wj.field_o &&
-                !el.field_g) {
+                !ArchiveIndex.field_g) {
                 try {
                   JavaScriptBridge.callWithoutArguments(ha.b(87), false, "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {

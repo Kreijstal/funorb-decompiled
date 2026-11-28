@@ -169,7 +169,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_A = param0;
           this.field_H = new InteractiveWidget(BufferedSocket.field_i, (WidgetEventListener) null);
           this.field_H.field_j = (WidgetRenderer) ((Object) new jh());
-          var7 = BufferedRandomAccessFile.a(pa.field_b, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(false)}, (byte) -126);
+          var7 = BufferedRandomAccessFile.a(WhirlpoolHasher.field_b, new String[]{this.getAgreementLinkOpeningTag(false), this.getAgreementLinkClosingTag(false)}, (byte) -126);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(FrameTimer.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, FrameTimer.field_a.field_s, -1, 2147483647, true);
           this.field_B = new RichTextWidget(var7, var4);

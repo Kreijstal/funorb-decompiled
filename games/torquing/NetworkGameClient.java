@@ -48,7 +48,7 @@ abstract class NetworkGameClient extends GameApplet {
         try {
           var1 = FrameTimer.field_b;
           synchronized (var1) {
-            IntrusiveNode.field_g = mj.field_d;
+            IntrusiveNode.field_g = WhirlpoolHasher.field_d;
             po.field_w = po.field_w + 1;
             if (0 > hb.field_y) {
               for (var2 = 0; var2 < 112; var2++) {
@@ -66,7 +66,7 @@ abstract class NetworkGameClient extends GameApplet {
                 FullscreenStatusDialog.field_P[~var2] = false;
               }
             }
-            mj.field_d = IsaacCipher.field_d;
+            WhirlpoolHasher.field_d = IsaacCipher.field_d;
           }
           if (param0 > -26) {
             NetworkGameClient.m(67);
@@ -243,7 +243,7 @@ abstract class NetworkGameClient extends GameApplet {
             stackIn_100_0 = !(ra.field_a);
             stackIn_102_1 = vo.field_c;
             stackIn_103_2 = !(ra.field_a);
-            vb.a(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
+            IntHashTable.a(stackIn_100_0, stackIn_102_1, stackIn_103_2, param0 ^ 4818);
           }
           if (ii.field_n) {
             eh.c((byte) 90);
@@ -518,7 +518,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (gk.field_a) {
           return -1;
         }
-        int var2 = vb.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, true, this.field_j, this.field_q);
+        int var2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, true, this.field_j, this.field_q);
         if (var2 == -1) {
           return -1;
         }
@@ -672,7 +672,7 @@ abstract class NetworkGameClient extends GameApplet {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = Torquing.field_u;
-          var4 = vb.a(da.field_g, ImageProducerRasterBuffer.field_i, param0, 32);
+          var4 = IntHashTable.a(da.field_g, ImageProducerRasterBuffer.field_i, param0, 32);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -704,7 +704,7 @@ abstract class NetworkGameClient extends GameApplet {
               jl.b((byte) 106);
             }
             if (!param1) {
-              var5_intLifetime2 = vb.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, false, this.field_j, this.field_q);
+              var5_intLifetime2 = IntHashTable.a(DialogMessagePane.i(17543), AccountRegistrationPanel.i(20), (byte) 27, false, this.field_j, this.field_q);
               if (-1 != var5_intLifetime2) {
                 if (var5_intLifetime2 != 0) {
                   dc.a(var5_intLifetime2, pl.field_u, 2);

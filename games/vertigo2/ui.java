@@ -337,7 +337,7 @@ final class ui {
               field_b.field_pb = false;
             }
             if (field_b.field_pb) {
-              var1 = Vertigo2.a(new String[]{var3, ea.field_b}, bd.field_g, -113);
+              var1 = Vertigo2.a(new String[]{var3, ea.field_b}, WhirlpoolHasher.field_g, -113);
             }
           }
           stackIn_105_0 = var1;

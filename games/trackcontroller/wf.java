@@ -38,7 +38,7 @@ final class wf {
           th.field_n = param1;
           MouseWheelInput.field_c = null;
           DebouncedFieldValidator.field_e = param5;
-          IndexedSpriteState.field_h = oe.field_b;
+          IndexedSpriteState.field_h = IntHashTable.field_b;
           SocketArchiveRequestConnection.field_o = param6;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

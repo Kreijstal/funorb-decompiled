@@ -99,7 +99,7 @@ final class hi {
           var1_int = rf.field_c;
           var2 = param0;
           if (ResourceArchive.field_a == 2) {
-            var3_long = -ug.field_x + rf.correctedCurrentTimeMillis(param0 + 0);
+            var3_long = -CachedArchiveSource.field_x + rf.correctedCurrentTimeMillis(param0 + 0);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -119,8 +119,8 @@ final class hi {
             var6 = MouseWheelInput.field_g[var3];
             if (ResourceArchive.field_a == 2 &&
               var2 == 1) {
-              if (hf.field_b.length > SpriteGeometry.field_t.length) {
-                stackIn_16_0 = hf.field_b.length;
+              if (ArchiveProvider.field_b.length > SpriteGeometry.field_t.length) {
+                stackIn_16_0 = ArchiveProvider.field_b.length;
               } else {
                 stackIn_16_0 = SpriteGeometry.field_t.length;
               }

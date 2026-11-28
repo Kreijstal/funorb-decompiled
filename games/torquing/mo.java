@@ -109,7 +109,7 @@ final class mo extends am {
               var5.position = 0;
               ef.field_a = TextHotspotBounds.field_o;
               UrlRequest.field_d = !param1 ? -1 : -2;
-              eb.field_f = !param1 ? -1 : -2;
+              IntrusiveNodeHashTable.field_f = !param1 ? -1 : -2;
               wk.field_h = !param1 ? -1 : -2;
               IntrusiveNode.a(vg.field_j, 107, tp.field_i, wa.field_d, SocketConnector.field_d);
               DropTargetWidgetContainer.a((byte) -95, -1);

@@ -66,7 +66,7 @@ class ok extends ko {
 
     final void a(int param0, boolean param1) {
         im.field_a = !param1 ? true : false;
-        ti.field_i = !param1 ? true : false;
+        CachedArchiveSource.field_i = !param1 ? true : false;
         this.a(SoftwareRasterizer.field_c, 0, 7183, 0, true, SoftwareRasterizer.field_i);
         if (param0 != -2) {
           this.field_sb = 49;
@@ -521,7 +521,7 @@ class ok extends ko {
         var11 = SoftwareRasterizer.field_e;
         SoftwareRasterizer.intersectClip(this.field_zb, this.field_ub, this.field_ob + this.field_zb, this.field_B + this.field_ub);
         var12 = 0;
-        if (!ti.field_i &&
+        if (!CachedArchiveSource.field_i &&
           param4 &&
           no.field_d != 0 &&
           SoftwareRasterizer.field_j <= SoundCache.field_c &&
@@ -557,7 +557,7 @@ class ok extends ko {
           im.field_a = true;
         }
         if (var12 != 0) {
-          ti.field_i = true;
+          CachedArchiveSource.field_i = true;
         }
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_I != 0 &&

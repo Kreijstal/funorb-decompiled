@@ -163,7 +163,7 @@ final class TextLinkRegion extends IntrusiveNode {
             }
             if (var8 < 0) {
               var9_intLifetime2 = -var8;
-              cga.field_p = cga.field_p - var9_intLifetime2;
+              ArchiveRequest.field_p = ArchiveRequest.field_p - var9_intLifetime2;
               BuffVendorAnimation.field_B.field_o = BuffVendorAnimation.field_B.field_o + 2 * var9_intLifetime2;
               vc.field_c = vc.field_c + var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime2;
@@ -174,7 +174,7 @@ final class TextLinkRegion extends IntrusiveNode {
               var9_intLifetime3 = -BuffVendorAnimation.field_B.field_o + (var6Lifetime1 + var8);
               BuffVendorAnimation.field_B.field_o = BuffVendorAnimation.field_B.field_o + var9_intLifetime3 * 2;
               vc.field_c = vc.field_c + var9_intLifetime3;
-              cga.field_p = cga.field_p - var9_intLifetime3;
+              ArchiveRequest.field_p = ArchiveRequest.field_p - var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
               BuffVendorAnimation.field_B.field_u = BuffVendorAnimation.field_B.field_u + var9_intLifetime3;
@@ -188,7 +188,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var9.draw(0, 0);
             is.field_c = new Sprite(640, 480);
             is.field_c.bindAsRenderTarget();
-            BuffVendorAnimation.field_B.drawRotated(sha.field_m + (BuffVendorAnimation.field_B.field_n >> 1), cga.field_p + (BuffVendorAnimation.field_B.field_o >> 1), IterableDualLinkDeque.field_b, 4096);
+            BuffVendorAnimation.field_B.drawRotated(sha.field_m + (BuffVendorAnimation.field_B.field_n >> 1), ArchiveRequest.field_p + (BuffVendorAnimation.field_B.field_o >> 1), IterableDualLinkDeque.field_b, 4096);
             BuffVendorAnimation.field_B = null;
             is.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var28, var2Lifetime1, var3Lifetime1);

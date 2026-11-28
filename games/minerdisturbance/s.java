@@ -33,7 +33,7 @@ final class s extends InteractiveWidget {
             stackIn_3_0 = 65;
             return stackIn_3_0;
           }
-          mb.field_b.processPointerInput(true, da.field_d, TextLineMetrics.field_a, 0);
+          mb.field_b.processPointerInput(true, IntHashTable.field_d, TextLineMetrics.field_a, 0);
           mb.field_b.advanceDialogs(param0 + 27655);
           while (mm.b((byte) 76)) {
             mb.field_b.processKeyInput((byte) -65, lj.field_t, ud.field_c);

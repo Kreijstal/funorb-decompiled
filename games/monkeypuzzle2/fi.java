@@ -9,8 +9,8 @@ final class fi {
 
     final static void b(int param0) {
         ArchiveNetworkClient.e((byte) 102);
-        if (ie.field_e != null) {
-          ValidationStatusIcon.a(ie.field_e, (byte) -118);
+        if (IntHashTable.field_e != null) {
+          ValidationStatusIcon.a(IntHashTable.field_e, (byte) -118);
         }
         cb.b(true);
         MatchingFieldValidator.c(false);

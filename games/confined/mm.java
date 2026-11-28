@@ -192,11 +192,11 @@ final class mm extends AcceleratingProjectile {
           stackIn_5_0 = (!(var8 * param3.field_P + param3.field_H * var10 + param3.field_N * var12 > 0.0)) ? 0 : 1;
           var14 = stackIn_5_0;
           if (var14 != 0) {
-            this.a(tk.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.a(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           pa.a(this.field_E - var8 * this.field_C, 0.2 * this.field_C, (byte) -11, 256, -(var12 * this.field_C) + this.field_D, this.field_t - this.field_C * var10, wb.field_a, param1, param3);
           if (var14 == 0) {
-            this.a(tk.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
+            this.a(ArchiveProvider.field_a, this.field_ab, param4, (byte) 64, param1, param0, param3, 512);
           }
           if (param2 > -5) {
             this.field_ib = (TunnelEntity) null;

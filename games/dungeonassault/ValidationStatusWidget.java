@@ -104,7 +104,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         MenuScreen.field_t = false;
         sn.a(49, param0);
         SpriteAnimationPlayer.field_d = sp.field_e;
-        ol.field_i = sp.field_e;
+        WhirlpoolHasher.field_i = sp.field_e;
     }
 
     final static pp a(int param0, int param1, BitmapFont param2, RgbSprite param3, int param4, String param5) {
@@ -287,7 +287,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             UiWidget.a(this.field_V, (byte) -79);
           }
           var14.drawRotatedAboutBilinear(112, 144, var14.field_E << 4, var14.field_G << 4, -this.field_X << 10, 4096);
-          ti.c(true);
+          CachedArchiveSource.c(true);
           this.field_V.drawAdditive(var9 - (var14.field_E >> 1), -var14.field_G + var10, 256);
         }
     }

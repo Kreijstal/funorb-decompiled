@@ -88,7 +88,7 @@ final class rr extends AnimationNode {
     final void d(int param0) {
         int var2 = this.field_w * this.field_q + this.field_p;
         int var3 = this.field_u + this.field_k * this.field_w;
-        this.field_j.field_s.c(107, 240 - var3, param0 - var2);
+        this.field_j.field_s.setClampedBoardOrigin(107, 240 - var3, param0 - var2);
     }
 
     final static void a(int param0, IntrusiveDeque param1, int param2, Random param3) {
@@ -210,7 +210,7 @@ final class rr extends AnimationNode {
           this.field_o = param1;
           this.field_v = param2;
           this.field_n = param3;
-          var7 = this.field_j.field_s.a(this.field_n, (byte) 114, this.field_v);
+          var7 = this.field_j.field_s.getTileScreenPosition(this.field_n, (byte) 114, this.field_v);
           this.field_p = -this.field_j.field_s.field_b + var7.field_c;
           this.field_k = 2;
           this.field_u = -this.field_j.field_s.field_B + var7.field_a;

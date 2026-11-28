@@ -91,7 +91,7 @@ final class MixedSupport057 {
         }
     }
 
-    final static byte[] computeByteArray0685(byte[] byteArrayArgument1, int integerArgument2) {
+    final static byte[] decompressArchiveContainer(byte[] byteArrayArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -116,8 +116,8 @@ final class MixedSupport057 {
           integerLocal2 = packetBufferLocal8.readUnsignedByte((byte) -119);
           integerLocal4 = -11 / ((-4 - integerArgument2) / 59);
           integerLocal3 = packetBufferLocal8.readInt(7553);
-          if (integerLocal3 >= 0 && (ResourceSupport001.integerState0025 == 0 ||
-            !(integerLocal3 > ResourceSupport001.integerState0025))) {
+          if (integerLocal3 >= 0 && (ArchiveIndex.integerState0025 == 0 ||
+            !(integerLocal3 > ArchiveIndex.integerState0025))) {
             if (integerLocal2 == 0) {
               byteArrayLocal12 = new byte[integerLocal3];
               byteArrayLocal10 = byteArrayLocal12;
@@ -127,8 +127,8 @@ final class MixedSupport057 {
               return stackByteArrayLocal14;
             }
             integerLocal5 = packetBufferLocal8.readInt(7553);
-            if (integerLocal5 >= 0 && (ResourceSupport001.integerState0025 == 0 ||
-              !(ResourceSupport001.integerState0025 < integerLocal5))) {
+            if (integerLocal5 >= 0 && (ArchiveIndex.integerState0025 == 0 ||
+              !(ArchiveIndex.integerState0025 < integerLocal5))) {
               byteArrayLocal11 = new byte[integerLocal5];
               byteArrayLocal9 = byteArrayLocal11;
               byteArrayLocal7 = byteArrayLocal9;

@@ -30,7 +30,7 @@ final class MidiPcmStream extends PcmStream {
     private int[] field_P;
     static String field_F;
     private int[] field_D;
-    private qd field_C;
+    private IntrusiveNodeHashTable field_C;
     private long field_E;
     private int field_u;
     private int field_G;
@@ -68,14 +68,14 @@ final class MidiPcmStream extends PcmStream {
           if (param0 > 0) {
             var7 = new int[]{param0};
           }
-          var8_ref_ee = (MidiNoteMask) (param1.field_h.b(0));
+          var8_ref_ee = (MidiNoteMask) (param1.field_h.first(0));
           while (var8_ref_ee != null) {
             var9 = (int)var8_ref_ee.key;
-            var12 = (MusicPatch) (this.field_C.a(true, (long)var9));
+            var12 = (MusicPatch) (this.field_C.findByKey(true, (long)var9));
             if (var12 == null) {
               var13 = ImageProducerRasterBuffer.loadMusicPatch(-1803587230, var9, param3);
               if (var13 != null) {
-                this.field_C.a((byte) 122, var13, (long)var9);
+                this.field_C.put((byte) 122, var13, (long)var9);
                 if (!var13.prepareSamples(param2, (int[]) (var7), var8_ref_ee.field_k, -124)) {
                   var6_int = 0;
                 }
@@ -85,11 +85,11 @@ final class MidiPcmStream extends PcmStream {
             } else {
               if (!var12.prepareSamples(param2, (int[]) (var7), var8_ref_ee.field_k, -124)) {
                 var6_int = 0;
-                var8_ref_ee = (MidiNoteMask) (param1.field_h.c((byte) 118));
+                var8_ref_ee = (MidiNoteMask) (param1.field_h.next((byte) 118));
                 continue;
               }
             }
-            var8_ref_ee = (MidiNoteMask) (param1.field_h.c((byte) 118));
+            var8_ref_ee = (MidiNoteMask) (param1.field_h.next((byte) 118));
           }
           var8 = 25 / ((param4 + 49) / 43);
           if (var6_int != 0) {
@@ -339,7 +339,7 @@ final class MidiPcmStream extends PcmStream {
             var5 = (MusicPatchNode) (this.field_Q.field_m.nextForward((byte) 94));
           }
         }
-        var10 = (MusicPatch) (this.field_C.a(true, (long)this.field_v[param0]));
+        var10 = (MusicPatch) (this.field_C.findByKey(true, (long)this.field_v[param0]));
         var11 = var10;
         var12 = var11;
         if (var11 == null) {
@@ -482,11 +482,11 @@ final class MidiPcmStream extends PcmStream {
               for (var2 = 0; var2 < 112; var2++) {
                 fh.field_d[var2] = false;
               }
-              fg.field_b = qd.field_d;
+              fg.field_b = IntrusiveNodeHashTable.field_d;
             } else {
-              while (qd.field_d != fg.field_b) {
-                var2 = ProgressMessageDialog.field_qb[qd.field_d];
-                qd.field_d = 127 & qd.field_d + 1;
+              while (IntrusiveNodeHashTable.field_d != fg.field_b) {
+                var2 = ProgressMessageDialog.field_qb[IntrusiveNodeHashTable.field_d];
+                IntrusiveNodeHashTable.field_d = 127 & IntrusiveNodeHashTable.field_d + 1;
                 if (var2 < 0) {
                   fh.field_d[~var2] = false;
                   continue;
@@ -543,7 +543,7 @@ final class MidiPcmStream extends PcmStream {
         if (param0 >= -113) {
           this.isMidiReady(58);
         }
-        this.field_B[param2] = fi.bitwiseAnd(param1, -128);
+        this.field_B[param2] = WhirlpoolHasher.bitwiseAnd(param1, -128);
         this.setProgram(param2, 28152, param1);
     }
 
@@ -647,10 +647,10 @@ final class MidiPcmStream extends PcmStream {
         if (!param0) {
           return;
         }
-        MusicPatch var4 = (MusicPatch) (this.field_C.b(0));
+        MusicPatch var4 = (MusicPatch) (this.field_C.first(0));
         while (var4 != null) {
           var4.releaseSampleIds(6890);
-          var4 = (MusicPatch) (this.field_C.c((byte) 122));
+          var4 = (MusicPatch) (this.field_C.next((byte) 122));
         }
     }
 
@@ -782,44 +782,44 @@ final class MidiPcmStream extends PcmStream {
         var5Lifetime4 = 127 & param0 >> 8;
         var6Lifetime3 = param0 >> 16 & 127;
         if (var5Lifetime4 == 0) {
-          this.field_B[var4Lifetime4] = fi.bitwiseAnd(-2080769, this.field_B[var4Lifetime4]) + (var6Lifetime3 << 14);
+          this.field_B[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(-2080769, this.field_B[var4Lifetime4]) + (var6Lifetime3 << 14);
         }
         if (var5Lifetime4 == 32) {
-          this.field_B[var4Lifetime4] = (var6Lifetime3 << 7) + fi.bitwiseAnd(this.field_B[var4Lifetime4], -16257);
+          this.field_B[var4Lifetime4] = (var6Lifetime3 << 7) + WhirlpoolHasher.bitwiseAnd(this.field_B[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 1) {
-          this.field_W[var4Lifetime4] = (var6Lifetime3 << 7) + fi.bitwiseAnd(-16257, this.field_W[var4Lifetime4]);
+          this.field_W[var4Lifetime4] = (var6Lifetime3 << 7) + WhirlpoolHasher.bitwiseAnd(-16257, this.field_W[var4Lifetime4]);
         }
         if (33 == var5Lifetime4) {
-          this.field_W[var4Lifetime4] = fi.bitwiseAnd(this.field_W[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_W[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_W[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (var5Lifetime4 == 5) {
-          this.field_S[var4Lifetime4] = fi.bitwiseAnd(-16257, this.field_S[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_S[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(-16257, this.field_S[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 37) {
-          this.field_S[var4Lifetime4] = fi.bitwiseAnd(this.field_S[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_S[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_S[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (var5Lifetime4 == 7) {
-          this.field_I[var4Lifetime4] = (var6Lifetime3 << 7) + fi.bitwiseAnd(this.field_I[var4Lifetime4], -16257);
+          this.field_I[var4Lifetime4] = (var6Lifetime3 << 7) + WhirlpoolHasher.bitwiseAnd(this.field_I[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 39) {
-          this.field_I[var4Lifetime4] = fi.bitwiseAnd(-128, this.field_I[var4Lifetime4]) + var6Lifetime3;
+          this.field_I[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(-128, this.field_I[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 10) {
-          this.field_w[var4Lifetime4] = fi.bitwiseAnd(this.field_w[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+          this.field_w[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_w[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 42) {
-          this.field_w[var4Lifetime4] = var6Lifetime3 + fi.bitwiseAnd(this.field_w[var4Lifetime4], -128);
+          this.field_w[var4Lifetime4] = var6Lifetime3 + WhirlpoolHasher.bitwiseAnd(this.field_w[var4Lifetime4], -128);
         }
         if (11 == var5Lifetime4) {
-          this.field_r[var4Lifetime4] = (var6Lifetime3 << 7) + fi.bitwiseAnd(this.field_r[var4Lifetime4], -16257);
+          this.field_r[var4Lifetime4] = (var6Lifetime3 << 7) + WhirlpoolHasher.bitwiseAnd(this.field_r[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 43) {
-          this.field_r[var4Lifetime4] = fi.bitwiseAnd(this.field_r[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_r[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_r[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (64 == var5Lifetime4) {
           if (var6Lifetime3 < 64) {
-            this.field_U[var4Lifetime4] = fi.bitwiseAnd(this.field_U[var4Lifetime4], -2);
+            this.field_U[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_U[var4Lifetime4], -2);
           } else {
             this.field_U[var4Lifetime4] = ProxySocketConnector.bitwiseOr(this.field_U[var4Lifetime4], 1);
           }
@@ -827,22 +827,22 @@ final class MidiPcmStream extends PcmStream {
         if (var5Lifetime4 == 65) {
           if (64 > var6Lifetime3) {
             this.releaseUnmappedVoices(40, var4Lifetime4);
-            this.field_U[var4Lifetime4] = fi.bitwiseAnd(this.field_U[var4Lifetime4], -3);
+            this.field_U[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_U[var4Lifetime4], -3);
           } else {
             this.field_U[var4Lifetime4] = ProxySocketConnector.bitwiseOr(this.field_U[var4Lifetime4], 2);
           }
         }
         if (99 == var5Lifetime4) {
-          this.field_o[var4Lifetime4] = fi.bitwiseAnd(this.field_o[var4Lifetime4], 127) + (var6Lifetime3 << 7);
+          this.field_o[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_o[var4Lifetime4], 127) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 98) {
-          this.field_o[var4Lifetime4] = fi.bitwiseAnd(this.field_o[var4Lifetime4], 16256) + var6Lifetime3;
+          this.field_o[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_o[var4Lifetime4], 16256) + var6Lifetime3;
         }
         if (101 == var5Lifetime4) {
-          this.field_o[var4Lifetime4] = (var6Lifetime3 << 7) + (16384 + fi.bitwiseAnd(127, this.field_o[var4Lifetime4]));
+          this.field_o[var4Lifetime4] = (var6Lifetime3 << 7) + (16384 + WhirlpoolHasher.bitwiseAnd(127, this.field_o[var4Lifetime4]));
         }
         if (100 == var5Lifetime4) {
-          this.field_o[var4Lifetime4] = fi.bitwiseAnd(this.field_o[var4Lifetime4], 16256) + (16384 + var6Lifetime3);
+          this.field_o[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_o[var4Lifetime4], 16256) + (16384 + var6Lifetime3);
         }
         if (120 == var5Lifetime4) {
           this.removeChannelVoices(var4Lifetime4, (byte) -122);
@@ -856,25 +856,25 @@ final class MidiPcmStream extends PcmStream {
         if (var5Lifetime4 == 6) {
           var7 = this.field_o[var4Lifetime4];
           if (16384 == var7) {
-            this.field_t[var4Lifetime4] = fi.bitwiseAnd(-16257, this.field_t[var4Lifetime4]) + (var6Lifetime3 << 7);
+            this.field_t[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(-16257, this.field_t[var4Lifetime4]) + (var6Lifetime3 << 7);
           }
         }
         if (var5Lifetime4 == 38) {
           var7Lifetime1 = this.field_o[var4Lifetime4];
           if (var7Lifetime1 == 16384) {
-            this.field_t[var4Lifetime4] = var6Lifetime3 + fi.bitwiseAnd(this.field_t[var4Lifetime4], -128);
+            this.field_t[var4Lifetime4] = var6Lifetime3 + WhirlpoolHasher.bitwiseAnd(this.field_t[var4Lifetime4], -128);
           }
         }
         if (var5Lifetime4 == 16) {
-          this.field_z[var4Lifetime4] = fi.bitwiseAnd(-16257, this.field_z[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_z[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(-16257, this.field_z[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (48 == var5Lifetime4) {
-          this.field_z[var4Lifetime4] = fi.bitwiseAnd(this.field_z[var4Lifetime4], -128) + var6Lifetime3;
+          this.field_z[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_z[var4Lifetime4], -128) + var6Lifetime3;
         }
         if (81 == var5Lifetime4) {
           if (var6Lifetime3 < 64) {
             this.resetChannelVoicePhases(-4222, var4Lifetime4);
-            this.field_U[var4Lifetime4] = fi.bitwiseAnd(this.field_U[var4Lifetime4], -5);
+            this.field_U[var4Lifetime4] = WhirlpoolHasher.bitwiseAnd(this.field_U[var4Lifetime4], -5);
           } else {
             this.field_U[var4Lifetime4] = ProxySocketConnector.bitwiseOr(this.field_U[var4Lifetime4], 4);
           }
@@ -1113,7 +1113,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = 0;
         var3Lifetime1 = var5;
         while (var5 < 16) {
-          this.field_B[var5] = fi.bitwiseAnd(-128, this.field_P[var5]);
+          this.field_B[var5] = WhirlpoolHasher.bitwiseAnd(-128, this.field_P[var5]);
           var5++;
         }
     }
@@ -1332,7 +1332,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_q = 256;
         this.field_H = new MidiFileReader();
         this.field_Q = new MusicPatchPcmStream(this);
-        this.field_C = new qd(128);
+        this.field_C = new IntrusiveNodeHashTable(128);
         this.setChannelGain(256, -1, -129);
         this.resetPlaybackChannels(128, true);
     }

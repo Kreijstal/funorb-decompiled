@@ -48,7 +48,7 @@ final class vg {
         int var7 = Transmogrify.field_A ? 1 : 0;
         String[] var8 = new String[16];
         String[] var3 = var8;
-        int var4 = IntrusiveNode.field_d.wrapText(db.field_b[ra.field_a], lk.field_e, var3);
+        int var4 = IntrusiveNode.field_d.wrapText(IntHashTable.field_b[ra.field_a], lk.field_e, var3);
         int var5 = 0;
         int var6 = 156 + param0;
         while (var4 > var5) {
@@ -73,11 +73,11 @@ final class vg {
             return false;
           }
           if (2 == param0 &&
-            ra.field_a == -1 + db.field_b.length) {
+            ra.field_a == -1 + IntHashTable.field_b.length) {
             return false;
           }
           if (param0 == 3 &&
-            -1 + db.field_b.length != ra.field_a) {
+            -1 + IntHashTable.field_b.length != ra.field_a) {
             return false;
           }
           if (param0 == 3) {
@@ -206,7 +206,7 @@ final class vg {
           stackIn_46_0 = ((var6 & 1 << var8) == 0) ? 0 : 1;
           var10 = stackIn_46_0;
           if (var10 != 0) {
-            IntrusiveNode.field_d.drawCentred(rl.field_i, 438, 206 + (var9Lifetime1 + param2), 0, -1);
+            IntrusiveNode.field_d.drawCentred(WhirlpoolHasher.field_i, 438, 206 + (var9Lifetime1 + param2), 0, -1);
           } else {
             IntrusiveNode.field_d.drawCentred(LoginPanel.field_x, 438, var9Lifetime1 + 206 + param2, 16711680, -1);
           }
@@ -256,7 +256,7 @@ final class vg {
           var3 = this.field_j.field_d;
         }
         if (this.field_i == 1 && this.field_j.field_d != -1 &&
-          be.field_q != -1) {
+          CachedArchiveSource.field_q != -1) {
           var3 = this.field_j.field_d;
         }
         if (this.field_i == 3) {
@@ -549,7 +549,7 @@ final class vg {
                     if (!(!this.a(param1, false))) {
                       ByteArrayPoolSupport.a((byte) 127, FullscreenFocusCanvas.field_d[0]);
                       ra.field_a = ra.field_a + 1;
-                      if ((-1 + db.field_b.length == ra.field_a)) {
+                      if ((-1 + IntHashTable.field_b.length == ra.field_a)) {
                         if (wc.field_d != 1 &&
                           wc.field_d != 7) {
                           this.field_j.field_d = 3;

@@ -49,7 +49,7 @@ final class jh {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1) {
+    final static byte[] decompressArchiveContainer(byte[] param0, int param1) {
         byte[] stackIn_9_0 = null;
         byte[] stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;

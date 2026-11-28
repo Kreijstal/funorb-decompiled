@@ -23,8 +23,8 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, -64) == pe.field_b) {
-            stackIn_3_0 = d.field_j;
+          if (this.getValidationStatus(param0, -64) == ArchiveProvider.field_b) {
+            stackIn_3_0 = ArchiveIndex.field_j;
             return stackIn_3_0;
           }
           if (!param1) {
@@ -142,7 +142,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!pg.a(false, var4)) {
-            stackIn_3_0 = pe.field_b;
+            stackIn_3_0 = ArchiveProvider.field_b;
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
@@ -156,7 +156,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_13_0 = ii.field_e;
             return stackIn_13_0;
           }
-          stackIn_11_0 = pe.field_b;
+          stackIn_11_0 = ArchiveProvider.field_b;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

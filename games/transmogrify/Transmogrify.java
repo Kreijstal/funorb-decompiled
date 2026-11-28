@@ -100,10 +100,10 @@ public final class Transmogrify extends SessionGameApplet {
                 MatchingFieldValidator.b((byte) -27);
                 GzipDecompressor.a(-117);
                 ud.field_a = true;
-                if (((be.field_q == 6)) &&
+                if (((CachedArchiveSource.field_q == 6)) &&
                   ((0 == hc.field_u))) {
                   qf.field_d = 2;
-                  be.field_q = 2;
+                  CachedArchiveSource.field_q = 2;
                 }
               } else {
                 vf.a((byte) -123, 100.0f, gk.field_a);
@@ -158,7 +158,7 @@ public final class Transmogrify extends SessionGameApplet {
                     ByteStorage.a(true, true);
                   }
                   if (!FullscreenStatusDialog.c(true)) {
-                    MusicPatchPcmStream.field_l[be.field_q].a(true, 256);
+                    MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].a(true, 256);
                   }
                 }
               }
@@ -295,19 +295,19 @@ public final class Transmogrify extends SessionGameApplet {
             if (1 != lb.field_i) {
               if (2 == lb.field_i) {
                 if (IntrusiveDeque.b((byte) 104)) {
-                  be.field_q = DirectByteStorage.field_i;
+                  CachedArchiveSource.field_q = DirectByteStorage.field_i;
                 } else {
                   kb.field_n = l.a((byte) 12, 4);
                   IsaacRandom.b(true);
                   FullscreenNoticeType.field_c = NetworkArchiveRequest.a(29, (byte) 114, 3, 10, 1);
-                  be.field_q = DraggableWidgetContainer.field_y;
+                  CachedArchiveSource.field_q = DraggableWidgetContainer.field_y;
                 }
-                if (be.field_q == -2) {
-                  be.field_q = 0;
+                if (CachedArchiveSource.field_q == -2) {
+                  CachedArchiveSource.field_q = 0;
                   ByteStorage.a(true, true);
                 }
                 lb.field_i = 3;
-                qf.field_d = be.field_q;
+                qf.field_d = CachedArchiveSource.field_q;
               } else {
                 MidiPcmStream.field_q = MidiPcmStream.field_q - 1;
                 if (MidiPcmStream.field_q == 0) {
@@ -326,15 +326,15 @@ public final class Transmogrify extends SessionGameApplet {
               }
             }
           } else {
-            if (~be.field_q == ~qf.field_d) {
-              if (be.field_q == -1) {
+            if (~CachedArchiveSource.field_q == ~qf.field_d) {
+              if (CachedArchiveSource.field_q == -1) {
                 ia.d(80);
                 if (qf.field_d == 1) {
                   oh.field_j = oh.field_j + 1;
                   DropTargetWidgetContainer.field_z = 0;
                 }
               } else {
-                MusicPatchPcmStream.field_l[be.field_q].c((byte) 122);
+                MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].c((byte) 122);
                 if (oh.field_j > 2 &&
                   n.submittedWordCount < 10) {
                   wk.field_c = wk.field_c + 1;
@@ -347,8 +347,8 @@ public final class Transmogrify extends SessionGameApplet {
               if (16 != fieldTemp$0) {
                 if (MidiPcmStream.field_q == 1 &&
                   qf.field_d >= 0) {
-                  if (-1 != be.field_q) {
-                    MusicPatchPcmStream.field_l[qf.field_d].a(MusicPatchPcmStream.field_l[be.field_q].field_j.field_f, param0 ^ 10923);
+                  if (-1 != CachedArchiveSource.field_q) {
+                    MusicPatchPcmStream.field_l[qf.field_d].a(MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].field_j.field_f, param0 ^ 10923);
                   } else {
                     MusicPatchPcmStream.field_l[qf.field_d].a(false, 256);
                   }
@@ -433,10 +433,10 @@ public final class Transmogrify extends SessionGameApplet {
                   }
                 }
               } else {
-                if (2 == be.field_q) {
+                if (2 == CachedArchiveSource.field_q) {
                   FullscreenNoticeType.field_c = null;
                 }
-                if (be.field_q == 5 &&
+                if (CachedArchiveSource.field_q == 5 &&
                   IntrusiveDeque.b((byte) 99)) {
                   ArchiveRequest.unlockedAchievementMask = 0;
                   hc.field_u = 0;
@@ -444,8 +444,8 @@ public final class Transmogrify extends SessionGameApplet {
                   SecondaryNodeDeque.field_g = 0;
                 }
                 MidiPcmStream.field_q = 0;
-                be.field_q = qf.field_d;
-                if (be.field_q == 0) {
+                CachedArchiveSource.field_q = qf.field_d;
+                if (CachedArchiveSource.field_q == 0) {
                   MidiNoteMask.a(17099, true, bd.field_u[6]);
                 }
               }
@@ -516,20 +516,20 @@ public final class Transmogrify extends SessionGameApplet {
             ng.a(false, (java.awt.Canvas) (var11));
             return;
           }
-          if (be.field_q != qf.field_d) {
+          if (CachedArchiveSource.field_q != qf.field_d) {
             if (qf.field_d == -1) {
               kd.a(param0 ^ 15706, 0);
             } else {
               MusicPatchPcmStream.field_l[qf.field_d].d(param0 ^ 29608, 0);
             }
-            if (be.field_q != -1) {
-              MusicPatchPcmStream.field_l[be.field_q].d(param0 ^ 29608, (MidiPcmStream.field_q << 1) - (MidiPcmStream.field_q << 5));
+            if (CachedArchiveSource.field_q != -1) {
+              MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].d(param0 ^ 29608, (MidiPcmStream.field_q << 1) - (MidiPcmStream.field_q << 5));
             } else {
               kd.a(98, (MidiPcmStream.field_q << 1) - (MidiPcmStream.field_q << 5));
             }
           } else {
-            if (be.field_q != -1) {
-              MusicPatchPcmStream.field_l[be.field_q].d(param0 + 4456, 0);
+            if (CachedArchiveSource.field_q != -1) {
+              MusicPatchPcmStream.field_l[CachedArchiveSource.field_q].d(param0 + 4456, 0);
               if (tl.field_d < 169) {
                 if (tl.field_d < 151) {
                   RichTextLayout.field_h.drawOpaque(0, 0);
@@ -685,15 +685,15 @@ public final class Transmogrify extends SessionGameApplet {
                 pc.field_a.tryLoadAllGroups(param0 ^ -32065)) {
                 if (BoundedRandomAccessFile.field_h.ensureIndexLoaded((byte) -116) &&
                   BoundedRandomAccessFile.field_h.tryLoadAllGroups(32031)) {
-                  if (be.field_n.ensureIndexLoaded((byte) -117) &&
-                    be.field_n.tryLoadAllGroups(32031)) {
+                  if (CachedArchiveSource.field_n.ensureIndexLoaded((byte) -117) &&
+                    CachedArchiveSource.field_n.tryLoadAllGroups(32031)) {
                     if (ta.field_d.ensureIndexLoaded((byte) -115) &&
                       ta.field_d.tryLoadAllGroups(32031)) {
                       if (oi.field_g.ensureIndexLoaded((byte) -128) &&
                         oi.field_g.tryLoadGroupByName((byte) 123, "")) {
                         if (AccountRegistrationPanel.a(false, 0) && (!oi.field_g.ensureIndexLoaded((byte) -113) ||
                           !oi.field_g.tryLoadGroupByName((byte) 121, "halloween"))) {
-                          vf.a((byte) 36, 50.0f, DialogMessagePane.a(q.field_e, (byte) 114, ih.field_c, oi.field_g, "halloween"));
+                          vf.a((byte) 36, 50.0f, DialogMessagePane.a(q.field_e, (byte) 114, ArchiveProvider.field_c, oi.field_g, "halloween"));
                           return false;
                         }
                         if (kk.field_a.ensureIndexLoaded((byte) -118) &&
@@ -733,7 +733,7 @@ public final class Transmogrify extends SessionGameApplet {
                             FullscreenFocusCanvas.field_d[7] = SynthesizedSoundEffect.loadByName(pc.field_a, "", "trans07_popup_warning").toPcmSample();
                             InteractiveWidget.field_u = PcmSampleStream.createForPlaybackRate(FullscreenFocusCanvas.field_d[1], 100, 255);
                             pc.field_a = null;
-                            el.b(-6491);
+                            ArchiveIndex.b(-6491);
                             return false;
                           }
                           vf.a((byte) -4, 54.0f, MouseWheelInput.a(l.field_a, (byte) -38));
@@ -748,7 +748,7 @@ public final class Transmogrify extends SessionGameApplet {
                     vf.a((byte) -128, 49.0f, DialogMessagePane.a(i.field_d, (byte) 97, kh.field_e, ta.field_d, ""));
                     return false;
                   }
-                  vf.a((byte) 25, 48.0f, ImageProducerRasterBuffer.a(kh.field_e, be.field_n, 0, i.field_d, 32389));
+                  vf.a((byte) 25, 48.0f, ImageProducerRasterBuffer.a(kh.field_e, CachedArchiveSource.field_n, 0, i.field_d, 32389));
                   return false;
                 }
                 vf.a((byte) -10, 2.0f, DialogMessagePane.a(i.field_d, (byte) 74, kh.field_e, BoundedRandomAccessFile.field_h, ""));
@@ -771,11 +771,11 @@ public final class Transmogrify extends SessionGameApplet {
             FullscreenFocusCanvas.field_d[8] = SocketConnector.a(FullscreenFocusCanvas.field_d[10].field_l.length, 0, var4, FullscreenFocusCanvas.field_d[10]);
             FullscreenFocusCanvas.field_d[12] = SocketConnector.a(FullscreenFocusCanvas.field_d[10].field_l.length, 0, var3_int, FullscreenFocusCanvas.field_d[10]);
             BoundedRandomAccessFile.field_h = null;
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (null != ta.field_d) {
-            vf.a((byte) -125, 75.0f, db.field_f);
+            vf.a((byte) -125, 75.0f, IntHashTable.field_f);
             this.renderFrame(15648);
             bd.field_u = new MusicTrack[10];
             bd.field_u[0] = MusicTrack.load(ta.field_d, "", "transmogrify intro jingle");
@@ -789,20 +789,20 @@ public final class Transmogrify extends SessionGameApplet {
             bd.field_u[8] = MusicTrack.load(ta.field_d, "", "transmogrify complete ok jingle");
             bd.field_u[9] = MusicTrack.load(ta.field_d, "", "transmogrify complete poor jingle");
             ta.field_d = null;
-            el.b(param0 - 6395);
+            ArchiveIndex.b(param0 - 6395);
             return false;
           }
-          if (be.field_n != null) {
+          if (CachedArchiveSource.field_n != null) {
             for (var3_intLifetime1 = 0; 10 > var3_intLifetime1; var3_intLifetime1++) {
               if (bd.field_u[var3_intLifetime1] != null &&
-                !GuestPlayConfirmationForm.field_D.prepareTrackSamples(176400, false, rc.field_a, bd.field_u[var3_intLifetime1], be.field_n)) {
+                !GuestPlayConfirmationForm.field_D.prepareTrackSamples(176400, false, rc.field_a, bd.field_u[var3_intLifetime1], CachedArchiveSource.field_n)) {
                 return false;
               }
             }
             GuestPlayConfirmationForm.field_D.releasePatchSampleIds(true);
             rc.field_a = null;
-            be.field_n = null;
-            el.b(-6491);
+            CachedArchiveSource.field_n = null;
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (null == gb.field_a &&
@@ -810,7 +810,7 @@ public final class Transmogrify extends SessionGameApplet {
             vf.a((byte) -125, 92.0f, ha.field_b);
             this.renderFrame(param0 ^ -15744);
             gb.field_a = MusicPatchPcmStream.a((byte) -43, AccountNameAvailabilityValidator.field_k, "", "arialish20");
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (RichTextWidget.field_A == null) {
@@ -865,7 +865,7 @@ public final class Transmogrify extends SessionGameApplet {
               IntrusiveNode.field_d.drawCentred(mc.countdownLabels[var8_int], var5_int >> 1, IntrusiveNode.field_d.field_y + 2, 1, -1);
             }
             DualLinkNode.field_k.setAsRasterTarget(param0 + 199);
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (param0 != -96) {
@@ -913,7 +913,7 @@ public final class Transmogrify extends SessionGameApplet {
             SecondaryNodeDeque.field_d.draw(219, 14);
             DualLinkNode.field_k.setAsRasterTarget(param0 ^ -47);
             rk.field_r[7] = rk.field_r[1];
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (rk.field_r[0] == null) {
@@ -971,16 +971,16 @@ public final class Transmogrify extends SessionGameApplet {
             hk.a(IntrusiveNode.field_d, param0 + 98, 400, IntrusiveNode.field_d);
             MusicPatchPcmStream.a(16, (byte) 108, 8, 2, new pg(SecondaryNodeDeque.field_h), new pg(eh.field_c));
             vf.a(new pg(ModalDialog.field_B), 10, 10, param0 + 211);
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return false;
           }
           if (l.field_a == null) {
             for (var3_intLifetime2 = 0; var3_intLifetime2 < 8; var3_intLifetime2++) {
               MusicPatchPcmStream.field_l[var3_intLifetime2] = new vg(var3_intLifetime2);
             }
-            be.field_q = 0;
+            CachedArchiveSource.field_q = 0;
             ek.a(118);
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
             return true;
           }
           vf.a((byte) -11, 93.0f, EmailFormatValidator.field_k);
@@ -1031,7 +1031,7 @@ public final class Transmogrify extends SessionGameApplet {
           l.field_a = null;
           TextLayout.field_c[2].field_h = 8 + var6.field_c.field_D;
           kk.field_a = null;
-          el.b(param0 ^ 6405);
+          ArchiveIndex.b(param0 ^ 6405);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1111,12 +1111,12 @@ public final class Transmogrify extends SessionGameApplet {
           if (null != nk.field_d) {
             dl.a(nk.field_d, (byte) 119);
             nk.field_d = null;
-            el.b(-6491);
+            ArchiveIndex.b(-6491);
           }
           oi.field_g = MatchingFieldValidator.a((byte) -82, 1);
           pc.field_a = MatchingFieldValidator.a((byte) -82, 2);
           BoundedRandomAccessFile.field_h = MatchingFieldValidator.a((byte) -82, 3);
-          be.field_n = MatchingFieldValidator.a((byte) -82, 4);
+          CachedArchiveSource.field_n = MatchingFieldValidator.a((byte) -82, 4);
           ta.field_d = MatchingFieldValidator.a((byte) -82, 5);
           l.field_a = MatchingFieldValidator.a((byte) -82, 6);
           kk.field_a = MatchingFieldValidator.a((byte) -82, 7);
@@ -1191,9 +1191,9 @@ public final class Transmogrify extends SessionGameApplet {
           BitmapFont.clearStaticReferences();
           tb.clearStaticReferences(true);
           fj.clearStaticReferences((byte) -101);
-          el.clearStaticReferences((byte) 99);
+          ArchiveIndex.clearStaticReferences((byte) 99);
           GzipDecompressor.clearStaticReferences(69);
-          ih.clearStaticReferences((byte) -46);
+          ArchiveProvider.clearStaticReferences((byte) -46);
           WordDictionary.resetStaticState(1);
           lb.clearStaticReferences((byte) 103);
           il.clearStaticReferences((byte) -24);
@@ -1238,13 +1238,13 @@ public final class Transmogrify extends SessionGameApplet {
           bk.clearStaticReferences(-123);
           NetworkArchiveRequest.clearStaticReferences(124);
           SectorCacheStore.clearStaticReferences((byte) 116);
-          be.c((byte) 113);
+          CachedArchiveSource.c((byte) 113);
           BoundedRandomAccessFile.clearStaticReferences(54);
           eg.a((byte) 66);
           ArchiveRequest.clearStaticReferences(true);
           SocketConnector.clearStaticReferences(0);
-          rl.clearStaticReferences(7);
-          db.a(8192);
+          WhirlpoolHasher.clearStaticReferences(7);
+          IntHashTable.a(8192);
           ByteStorage.clearStaticReferences(48);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -37);

@@ -1502,11 +1502,11 @@ final class ll {
                 }
                 var2 = te.a("login_create_tooltip", -87);
                 if (var2 != null) {
-                  wd.field_s = TextLineMetrics.a(var2, (byte) 95);
+                  ArchiveIndex.field_s = TextLineMetrics.a(var2, (byte) 95);
                 }
                 var2 = te.a("login_justplay_tooltip", -85);
                 if (var2 != null) {
-                  ca.field_n = TextLineMetrics.a(var2, (byte) -95);
+                  CachedArchiveSource.field_n = TextLineMetrics.a(var2, (byte) -95);
                 }
                 var2 = te.a("login_back_tooltip", -39);
                 if (null != var2) {
@@ -1550,7 +1550,7 @@ final class ll {
                 }
                 var2 = te.a("create_email_confirm_tooltip", -103);
                 if (null != var2) {
-                  rf.field_b = TextLineMetrics.a(var2, (byte) 112);
+                  ArchiveProvider.field_b = TextLineMetrics.a(var2, (byte) 112);
                 }
                 var2 = te.a("create_age_tooltip", param0 ^ -99);
                 if (null != var2) {
@@ -2036,7 +2036,7 @@ final class ll {
                 }
                 var2 = te.a("on", -51);
                 if (null != var2) {
-                  ie.field_d = TextLineMetrics.a(var2, (byte) 94);
+                  IntHashTable.field_d = TextLineMetrics.a(var2, (byte) 94);
                 }
                 var2 = te.a("off", -83);
                 if (var2 != null) {

@@ -19,7 +19,7 @@ final class WhirlpoolDigest {
     static String field_m;
     static String field_j;
 
-    final void b(boolean param0) {
+    final void reset(boolean param0) {
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
         int var2Lifetime1;
@@ -37,7 +37,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final void a(byte[] param0, long param1, int param2) {
+    final void updateBits(byte[] param0, long param1, int param2) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -75,7 +75,7 @@ final class WhirlpoolDigest {
               this.field_l = this.field_l + (-var7 + 8);
               this.field_c = this.field_c + 1;
               if (this.field_l == 512) {
-                this.a(false);
+                this.processBlock(false);
                 this.field_c = 0;
                 this.field_l = 0;
               }
@@ -98,7 +98,7 @@ final class WhirlpoolDigest {
             param1 = param1 - (long)(8 - var7);
             this.field_c = this.field_c + 1;
             if (this.field_l == 512) {
-              this.a(false);
+              this.processBlock(false);
               this.field_c = 0;
               this.field_l = 0;
             }
@@ -122,7 +122,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final void a(int param0, int param1, byte[] param2) {
+    final void finishDigest(int param0, int param1, byte[] param2) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         RuntimeException stackIn_14_0 = null;
@@ -145,7 +145,7 @@ final class WhirlpoolDigest {
               this.field_c = this.field_c + 1;
               this.field_i[fieldTemp$0] = (byte) 0;
             }
-            this.a(false);
+            this.processBlock(false);
             this.field_c = 0;
           }
           while (this.field_c < 32) {
@@ -154,7 +154,7 @@ final class WhirlpoolDigest {
             this.field_i[fieldTemp$1] = (byte) 0;
           }
           ArrayOperations.copy(this.field_k, 0, this.field_i, 32, 32);
-          this.a(false);
+          this.processBlock(false);
           var6 = -122 % ((param0 - 10) / 46);
           var4_int = 0;
           var5 = param1;
@@ -217,7 +217,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void processBlock(boolean param0) {
         long dupTemp$0 = 0L;
         long arrayValue$1 = 0L;
         int var2;
@@ -281,7 +281,7 @@ final class WhirlpoolDigest {
         }
         var2Lifetime3 = 0;
         if (param0) {
-          this.a(true);
+          this.processBlock(true);
         }
         while (var2Lifetime3 < 8) {
           this.field_h[var2Lifetime3] = gv.bitwiseXor(this.field_h[var2Lifetime3], gv.bitwiseXor(this.field_n[var2Lifetime3], this.field_o[var2Lifetime3]));

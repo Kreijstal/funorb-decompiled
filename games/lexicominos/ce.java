@@ -144,296 +144,296 @@ final class ce {
         byte[] var2Lifetime63;
         try {
           BitPacketBuffer.field_u = param1;
-          var2 = e.a("defaultlang", true);
+          var2 = ArchiveIndex.a("defaultlang", true);
           if (var2 != null) {
-            ug.field_s = ni.a((byte) -55, var2);
+            CachedArchiveSource.field_s = ni.a((byte) -55, var2);
           }
-          var2Lifetime1 = e.a("waitingfor_animations", true);
+          var2Lifetime1 = ArchiveIndex.a("waitingfor_animations", true);
           if (null != var2Lifetime1) {
             MouseWheelInput.field_e = ni.a((byte) -55, var2Lifetime1);
           }
-          var2Lifetime2 = e.a("loading_animations", true);
+          var2Lifetime2 = ArchiveIndex.a("loading_animations", true);
           if (null != var2Lifetime2) {
             AlphaWidgetContainer.field_F = ni.a((byte) -55, var2Lifetime2);
           }
-          var2Lifetime3 = e.a("unpacking_animations", true);
+          var2Lifetime3 = ArchiveIndex.a("unpacking_animations", true);
           if (null != var2Lifetime3) {
             qa.field_b = ni.a((byte) -55, var2Lifetime3);
           }
-          var2Lifetime4 = e.a("achievement_names,0", true);
+          var2Lifetime4 = ArchiveIndex.a("achievement_names,0", true);
           if (var2Lifetime4 != null) {
             df.field_d[0] = ni.a((byte) -55, var2Lifetime4);
           }
           if (param0) {
             ce.a(-91, 19);
           }
-          var2Lifetime5 = e.a("achievement_names,1", true);
+          var2Lifetime5 = ArchiveIndex.a("achievement_names,1", true);
           if (null != var2Lifetime5) {
             df.field_d[1] = ni.a((byte) -55, var2Lifetime5);
           }
-          var2Lifetime6 = e.a("achievement_names,2", true);
+          var2Lifetime6 = ArchiveIndex.a("achievement_names,2", true);
           if (null != var2Lifetime6) {
             df.field_d[2] = ni.a((byte) -55, var2Lifetime6);
           }
-          var2Lifetime7 = e.a("achievement_names,3", true);
+          var2Lifetime7 = ArchiveIndex.a("achievement_names,3", true);
           if (null != var2Lifetime7) {
             df.field_d[3] = ni.a((byte) -55, var2Lifetime7);
           }
-          var2Lifetime8 = e.a("achievement_names,4", true);
+          var2Lifetime8 = ArchiveIndex.a("achievement_names,4", true);
           if (null != var2Lifetime8) {
             df.field_d[4] = ni.a((byte) -55, var2Lifetime8);
           }
-          var2Lifetime9 = e.a("achievement_names,5", true);
+          var2Lifetime9 = ArchiveIndex.a("achievement_names,5", true);
           if (null != var2Lifetime9) {
             df.field_d[5] = ni.a((byte) -55, var2Lifetime9);
           }
-          var2Lifetime10 = e.a("achievement_names,6", true);
+          var2Lifetime10 = ArchiveIndex.a("achievement_names,6", true);
           if (var2Lifetime10 != null) {
             df.field_d[6] = ni.a((byte) -55, var2Lifetime10);
           }
           stackIn_44_0 = "achievement_names,7";
           stackIn_45_1 = !(param0);
-          var2Lifetime11 = e.a(stackIn_44_0, stackIn_45_1);
+          var2Lifetime11 = ArchiveIndex.a(stackIn_44_0, stackIn_45_1);
           if (null != var2Lifetime11) {
             df.field_d[7] = ni.a((byte) -55, var2Lifetime11);
           }
-          var2Lifetime12 = e.a("achievement_names,8", true);
+          var2Lifetime12 = ArchiveIndex.a("achievement_names,8", true);
           if (null != var2Lifetime12) {
             df.field_d[8] = ni.a((byte) -55, var2Lifetime12);
           }
           stackIn_55_0 = "achievement_names,9";
           stackIn_56_1 = !(param0);
-          var2Lifetime13 = e.a(stackIn_55_0, stackIn_56_1);
+          var2Lifetime13 = ArchiveIndex.a(stackIn_55_0, stackIn_56_1);
           if (var2Lifetime13 != null) {
             df.field_d[9] = ni.a((byte) -55, var2Lifetime13);
           }
-          var2Lifetime14 = e.a("achievement_names,10", true);
+          var2Lifetime14 = ArchiveIndex.a("achievement_names,10", true);
           if (null != var2Lifetime14) {
             df.field_d[10] = ni.a((byte) -55, var2Lifetime14);
           }
-          var2Lifetime15 = e.a("achievement_names,11", true);
+          var2Lifetime15 = ArchiveIndex.a("achievement_names,11", true);
           if (var2Lifetime15 != null) {
             df.field_d[11] = ni.a((byte) -55, var2Lifetime15);
           }
-          var2Lifetime16 = e.a("achievement_names,12", true);
+          var2Lifetime16 = ArchiveIndex.a("achievement_names,12", true);
           if (null != var2Lifetime16) {
             df.field_d[12] = ni.a((byte) -55, var2Lifetime16);
           }
-          var2Lifetime17 = e.a("achievement_names,13", true);
+          var2Lifetime17 = ArchiveIndex.a("achievement_names,13", true);
           if (var2Lifetime17 != null) {
             df.field_d[13] = ni.a((byte) -55, var2Lifetime17);
           }
           stackIn_77_0 = "achievement_names,14";
           stackIn_78_1 = !(param0);
-          var2Lifetime18 = e.a(stackIn_77_0, stackIn_78_1);
+          var2Lifetime18 = ArchiveIndex.a(stackIn_77_0, stackIn_78_1);
           if (var2Lifetime18 != null) {
             df.field_d[14] = ni.a((byte) -55, var2Lifetime18);
           }
           stackIn_84_0 = "achievement_names,15";
           stackIn_85_1 = !(param0);
-          var2Lifetime19 = e.a(stackIn_84_0, stackIn_85_1);
+          var2Lifetime19 = ArchiveIndex.a(stackIn_84_0, stackIn_85_1);
           if (null != var2Lifetime19) {
             df.field_d[15] = ni.a((byte) -55, var2Lifetime19);
           }
-          var2Lifetime20 = e.a("achievement_criteria,0", true);
+          var2Lifetime20 = ArchiveIndex.a("achievement_criteria,0", true);
           if (var2Lifetime20 != null) {
             hc.field_ib[0] = ni.a((byte) -55, var2Lifetime20);
           }
-          var2Lifetime21 = e.a("achievement_criteria,1", true);
+          var2Lifetime21 = ArchiveIndex.a("achievement_criteria,1", true);
           if (var2Lifetime21 != null) {
             hc.field_ib[1] = ni.a((byte) -55, var2Lifetime21);
           }
-          var2Lifetime22 = e.a("achievement_criteria,2", true);
+          var2Lifetime22 = ArchiveIndex.a("achievement_criteria,2", true);
           if (null != var2Lifetime22) {
             hc.field_ib[2] = ni.a((byte) -55, var2Lifetime22);
           }
-          var2Lifetime23 = e.a("achievement_criteria,3", true);
+          var2Lifetime23 = ArchiveIndex.a("achievement_criteria,3", true);
           if (var2Lifetime23 != null) {
             hc.field_ib[3] = ni.a((byte) -55, var2Lifetime23);
           }
           stackIn_106_0 = "achievement_criteria,4";
           stackIn_107_1 = !(param0);
-          var2Lifetime24 = e.a(stackIn_106_0, stackIn_107_1);
+          var2Lifetime24 = ArchiveIndex.a(stackIn_106_0, stackIn_107_1);
           if (var2Lifetime24 != null) {
             hc.field_ib[4] = ni.a((byte) -55, var2Lifetime24);
           }
           stackIn_114_0 = "achievement_criteria,5";
           stackIn_115_1 = !(param0);
-          var2Lifetime25 = e.a(stackIn_114_0, stackIn_115_1);
+          var2Lifetime25 = ArchiveIndex.a(stackIn_114_0, stackIn_115_1);
           if (var2Lifetime25 != null) {
             hc.field_ib[5] = ni.a((byte) -55, var2Lifetime25);
           }
-          var2Lifetime26 = e.a("achievement_criteria,6", true);
+          var2Lifetime26 = ArchiveIndex.a("achievement_criteria,6", true);
           if (var2Lifetime26 != null) {
             hc.field_ib[6] = ni.a((byte) -55, var2Lifetime26);
           }
           stackIn_126_0 = "achievement_criteria,7";
           stackIn_127_1 = !(param0);
-          var2Lifetime27 = e.a(stackIn_126_0, stackIn_127_1);
+          var2Lifetime27 = ArchiveIndex.a(stackIn_126_0, stackIn_127_1);
           if (null != var2Lifetime27) {
             hc.field_ib[7] = ni.a((byte) -55, var2Lifetime27);
           }
-          var2Lifetime28 = e.a("achievement_criteria,8", true);
+          var2Lifetime28 = ArchiveIndex.a("achievement_criteria,8", true);
           if (null != var2Lifetime28) {
             hc.field_ib[8] = ni.a((byte) -55, var2Lifetime28);
           }
-          var2Lifetime29 = e.a("achievement_criteria,9", true);
+          var2Lifetime29 = ArchiveIndex.a("achievement_criteria,9", true);
           if (var2Lifetime29 != null) {
             hc.field_ib[9] = ni.a((byte) -55, var2Lifetime29);
           }
           stackIn_141_0 = "achievement_criteria,10";
           stackIn_142_1 = !(param0);
-          var2Lifetime30 = e.a(stackIn_141_0, stackIn_142_1);
+          var2Lifetime30 = ArchiveIndex.a(stackIn_141_0, stackIn_142_1);
           if (null != var2Lifetime30) {
             hc.field_ib[10] = ni.a((byte) -55, var2Lifetime30);
           }
-          var2Lifetime31 = e.a("achievement_criteria,11", true);
+          var2Lifetime31 = ArchiveIndex.a("achievement_criteria,11", true);
           if (null != var2Lifetime31) {
             hc.field_ib[11] = ni.a((byte) -55, var2Lifetime31);
           }
           stackIn_151_0 = "achievement_criteria,12";
           stackIn_152_1 = !(param0);
-          var2Lifetime32 = e.a(stackIn_151_0, stackIn_152_1);
+          var2Lifetime32 = ArchiveIndex.a(stackIn_151_0, stackIn_152_1);
           if (var2Lifetime32 != null) {
             hc.field_ib[12] = ni.a((byte) -55, var2Lifetime32);
           }
-          var2Lifetime33 = e.a("achievement_criteria,13", true);
+          var2Lifetime33 = ArchiveIndex.a("achievement_criteria,13", true);
           if (var2Lifetime33 != null) {
             hc.field_ib[13] = ni.a((byte) -55, var2Lifetime33);
           }
-          var2Lifetime34 = e.a("achievement_criteria,14", true);
+          var2Lifetime34 = ArchiveIndex.a("achievement_criteria,14", true);
           if (var2Lifetime34 != null) {
             hc.field_ib[14] = ni.a((byte) -55, var2Lifetime34);
           }
-          var2Lifetime35 = e.a("achievement_criteria,15", true);
+          var2Lifetime35 = ArchiveIndex.a("achievement_criteria,15", true);
           if (null != var2Lifetime35) {
             hc.field_ib[15] = ni.a((byte) -55, var2Lifetime35);
           }
-          var2Lifetime36 = e.a("gameover", true);
+          var2Lifetime36 = ArchiveIndex.a("gameover", true);
           if (var2Lifetime36 != null) {
             ga.field_b = ni.a((byte) -55, var2Lifetime36);
           }
-          var2Lifetime37 = e.a("instructions_p1,0", true);
+          var2Lifetime37 = ArchiveIndex.a("instructions_p1,0", true);
           if (var2Lifetime37 != null) {
             TextFieldValidator.field_j[0] = ni.a((byte) -55, var2Lifetime37);
           }
-          var2Lifetime38 = e.a("instructions_p1,1", true);
+          var2Lifetime38 = ArchiveIndex.a("instructions_p1,1", true);
           if (var2Lifetime38 != null) {
             TextFieldValidator.field_j[1] = ni.a((byte) -55, var2Lifetime38);
           }
-          var2Lifetime39 = e.a("instructions_p3,0", true);
+          var2Lifetime39 = ArchiveIndex.a("instructions_p3,0", true);
           if (null != var2Lifetime39) {
             oj.field_c[0] = ni.a((byte) -55, var2Lifetime39);
           }
-          var2Lifetime40 = e.a("instructions_p3,1", true);
+          var2Lifetime40 = ArchiveIndex.a("instructions_p3,1", true);
           if (var2Lifetime40 != null) {
             oj.field_c[1] = ni.a((byte) -55, var2Lifetime40);
           }
-          var2Lifetime41 = e.a("instructions_p3,2", true);
+          var2Lifetime41 = ArchiveIndex.a("instructions_p3,2", true);
           if (var2Lifetime41 != null) {
             oj.field_c[2] = ni.a((byte) -55, var2Lifetime41);
           }
-          var2Lifetime42 = e.a("instructions_p3,3", true);
+          var2Lifetime42 = ArchiveIndex.a("instructions_p3,3", true);
           if (var2Lifetime42 != null) {
             oj.field_c[3] = ni.a((byte) -55, var2Lifetime42);
           }
-          var2Lifetime43 = e.a("instructions_p4,0", true);
+          var2Lifetime43 = ArchiveIndex.a("instructions_p4,0", true);
           if (null != var2Lifetime43) {
             TextLayout.field_b[0] = ni.a((byte) -55, var2Lifetime43);
           }
-          var2Lifetime44 = e.a("instructions_p4,1", true);
+          var2Lifetime44 = ArchiveIndex.a("instructions_p4,1", true);
           if (null != var2Lifetime44) {
             TextLayout.field_b[1] = ni.a((byte) -55, var2Lifetime44);
           }
           stackIn_200_0 = "_1of4";
           stackIn_201_1 = !(param0);
-          var2Lifetime45 = e.a(stackIn_200_0, stackIn_201_1);
+          var2Lifetime45 = ArchiveIndex.a(stackIn_200_0, stackIn_201_1);
           if (var2Lifetime45 != null) {
             MusicPatchNode.field_D = ni.a((byte) -55, var2Lifetime45);
           }
           stackIn_208_0 = "_2of4";
           stackIn_209_1 = !(param0);
-          var2Lifetime46 = e.a(stackIn_208_0, stackIn_209_1);
+          var2Lifetime46 = ArchiveIndex.a(stackIn_208_0, stackIn_209_1);
           if (var2Lifetime46 != null) {
             NanoFrameTimer.field_k = ni.a((byte) -55, var2Lifetime46);
           }
-          var2Lifetime47 = e.a("_3of4", true);
+          var2Lifetime47 = ArchiveIndex.a("_3of4", true);
           if (null != var2Lifetime47) {
             bl.field_a = ni.a((byte) -55, var2Lifetime47);
           }
-          var2Lifetime48 = e.a("_4of4", true);
+          var2Lifetime48 = ArchiveIndex.a("_4of4", true);
           if (var2Lifetime48 != null) {
             ModalDialogHost.field_E = ni.a((byte) -55, var2Lifetime48);
           }
           stackIn_224_0 = "tutorial_p1";
           stackIn_225_1 = !(param0);
-          var2Lifetime49 = e.a(stackIn_224_0, stackIn_225_1);
+          var2Lifetime49 = ArchiveIndex.a(stackIn_224_0, stackIn_225_1);
           if (null != var2Lifetime49) {
             RichTextLayout.field_n = ni.a((byte) -55, var2Lifetime49);
           }
           stackIn_232_0 = "tutorial_p2";
           stackIn_233_1 = !(param0);
-          var2Lifetime50 = e.a(stackIn_232_0, stackIn_233_1);
+          var2Lifetime50 = ArchiveIndex.a(stackIn_232_0, stackIn_233_1);
           if (null != var2Lifetime50) {
             TriangleMesh.field_D = ni.a((byte) -55, var2Lifetime50);
           }
-          var2Lifetime51 = e.a("tutorial_p3", true);
+          var2Lifetime51 = ArchiveIndex.a("tutorial_p3", true);
           if (var2Lifetime51 != null) {
             tf.field_b = ni.a((byte) -55, var2Lifetime51);
           }
           stackIn_242_0 = "tutorial_p4";
           stackIn_243_1 = !(param0);
-          var2Lifetime52 = e.a(stackIn_242_0, stackIn_243_1);
+          var2Lifetime52 = ArchiveIndex.a(stackIn_242_0, stackIn_243_1);
           if (var2Lifetime52 != null) {
             RichTextLayout.field_q = ni.a((byte) -55, var2Lifetime52);
           }
-          var2Lifetime53 = e.a("END", true);
+          var2Lifetime53 = ArchiveIndex.a("END", true);
           if (var2Lifetime53 != null) {
             sj.field_l = ni.a((byte) -55, var2Lifetime53);
           }
-          var2Lifetime54 = e.a("OF", true);
+          var2Lifetime54 = ArchiveIndex.a("OF", true);
           if (null != var2Lifetime54) {
             eb.field_a = ni.a((byte) -55, var2Lifetime54);
           }
           stackIn_257_0 = "TUTORIAL";
           stackIn_258_1 = !(param0);
-          var2Lifetime55 = e.a(stackIn_257_0, stackIn_258_1);
+          var2Lifetime55 = ArchiveIndex.a(stackIn_257_0, stackIn_258_1);
           if (null != var2Lifetime55) {
             td.field_g = ni.a((byte) -55, var2Lifetime55);
           }
-          var2Lifetime56 = e.a("xquest", true);
+          var2Lifetime56 = ArchiveIndex.a("xquest", true);
           if (null != var2Lifetime56) {
             id.field_t = ni.a((byte) -55, var2Lifetime56);
           }
-          var2Lifetime57 = e.a("tutorialp1_word1", true);
+          var2Lifetime57 = ArchiveIndex.a("tutorialp1_word1", true);
           if (var2Lifetime57 != null) {
             bj.field_a = ni.a((byte) -55, var2Lifetime57);
           }
-          var2Lifetime58 = e.a("tutorialp2_word1", true);
+          var2Lifetime58 = ArchiveIndex.a("tutorialp2_word1", true);
           if (null != var2Lifetime58) {
             StripedProgressWidget.field_L = ni.a((byte) -55, var2Lifetime58);
           }
           stackIn_277_0 = "tutorialp3_word1";
           stackIn_278_1 = !(param0);
-          var2Lifetime59 = e.a(stackIn_277_0, stackIn_278_1);
+          var2Lifetime59 = ArchiveIndex.a(stackIn_277_0, stackIn_278_1);
           if (var2Lifetime59 != null) {
             c.field_n = ni.a((byte) -55, var2Lifetime59);
           }
-          var2Lifetime60 = e.a("tutorialp3_word2", true);
+          var2Lifetime60 = ArchiveIndex.a("tutorialp3_word2", true);
           if (var2Lifetime60 != null) {
             ProxySocketConnector.field_d = ni.a((byte) -55, var2Lifetime60);
           }
-          var2Lifetime61 = e.a("tutorialp3_word3", true);
+          var2Lifetime61 = ArchiveIndex.a("tutorialp3_word3", true);
           if (var2Lifetime61 != null) {
             LabeledWidgetContainer.field_G = ni.a((byte) -55, var2Lifetime61);
           }
           stackIn_290_0 = "keycode_rotate_1";
           stackIn_291_1 = !(param0);
-          var2Lifetime62 = e.a(stackIn_290_0, stackIn_291_1);
+          var2Lifetime62 = ArchiveIndex.a(stackIn_290_0, stackIn_291_1);
           if (var2Lifetime62 != null) {
             sa.field_c = var2Lifetime62[0] & 255;
           }
-          var2Lifetime63 = e.a("keycode_antirotate_1", true);
+          var2Lifetime63 = ArchiveIndex.a("keycode_antirotate_1", true);
           if (null != var2Lifetime63) {
             GzipDecompressor.field_e = var2Lifetime63[0] & 255;
           }

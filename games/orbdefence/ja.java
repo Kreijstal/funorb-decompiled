@@ -371,7 +371,7 @@ final class ja {
                 continue;
               }
               rh.a((byte) -74, -1, false);
-              MouseInputListener.a(mh.field_a[44], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
               stackIn_32_0 = (tc.field_b > 0) ? 0 : 7;
               ProxyAuthenticationRequiredException.field_e = stackIn_32_0;
               continue;
@@ -522,16 +522,16 @@ final class ja {
         var9 = OrbDefence.field_D ? 1 : 0;
         var4 = vh.field_q[this.field_a][param0];
         if (this.field_f.a((byte) -1)) {
-          MouseInputListener.a(mh.field_a[0], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
           if ((var9 != 0) &&
             (~this.field_g != ~var4)) {
             this.field_g = var4;
-            MouseInputListener.a(mh.field_a[30], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[30], (byte) -11);
           }
         } else {
           if (~this.field_g != ~var4) {
             this.field_g = var4;
-            MouseInputListener.a(mh.field_a[30], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[30], (byte) -11);
           }
         }
         regionExit1: {
@@ -670,7 +670,7 @@ final class ja {
               var9 == 0) {
               break regionExit1;
             }
-            MouseInputListener.a(mh.field_a[44], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
             SingleChildWidgetContainer.field_x = null;
             DropTargetWidgetContainer.field_A = null;
             il.field_f = new nk(-19 + var4);
@@ -703,7 +703,7 @@ final class ja {
             if (!this.field_f.a((byte) -1)) {
               break regionExit1;
             }
-            MouseInputListener.a(mh.field_a[44], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
             SingleChildWidgetContainer.field_x = null;
             DropTargetWidgetContainer.field_A = null;
             il.field_f = new nk(0);
@@ -761,7 +761,7 @@ final class ja {
             if (!this.field_f.a((byte) -1)) {
               break regionExit1;
             }
-            MouseInputListener.a(mh.field_a[44], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[44], (byte) -11);
             rh.a((byte) -24, -1, param2);
             stackIn_91_0 = (tc.field_b <= 0) ? 7 : 0;
             ProxyAuthenticationRequiredException.field_e = stackIn_91_0;
@@ -927,19 +927,19 @@ final class ja {
             (decompiledFrameRemainder3)) {
             if (this.field_f.c(-119)) {
               ce.a(0, (byte) -127);
-              MouseInputListener.a(mh.field_a[0], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.b(false)) {
               ce.a(256, (byte) -119);
-              MouseInputListener.a(mh.field_a[0], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.e(106)) {
               id.a(74);
-              MouseInputListener.a(mh.field_a[0], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (this.field_f.b((byte) 127)) {
               NetworkGameClient.b(!param1);
-              MouseInputListener.a(mh.field_a[0], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
             if (!this.field_f.c((byte) 126)) {
               break regionExit1;
@@ -968,7 +968,7 @@ final class ja {
               }
             }
             if (0 >= this.field_j) {
-              MouseInputListener.a(mh.field_a[0], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
               this.field_j = 25;
             }
             if (var9 == 0) {
@@ -1060,7 +1060,7 @@ final class ja {
               break regionExit1;
             }
             boolean decompiledFrameRemainder0 = true;
-            MouseInputListener.a(mh.field_a[45], (byte) -11);
+            MouseInputListener.a(IntrusiveNodeHashTable.field_a[45], (byte) -11);
             if (!n.b((byte) 73)) {
               il.field_f.c(-1);
               SingleChildWidgetContainer.field_x = null;

@@ -27,7 +27,7 @@ final class pb extends le {
           if (this.field_Ib != 0) {
             return false;
           }
-          if (this.field_Mb.field_z + this.field_Mb.field_mb > rb.field_m) {
+          if (this.field_Mb.field_z + this.field_Mb.field_mb > CachedArchiveSource.field_m) {
             this.field_Ib = 3;
             return true;
           }
@@ -36,7 +36,7 @@ final class pb extends le {
         if (this.field_Ib != 0) {
           return false;
         }
-        if (this.field_Mb.field_z + this.field_Mb.field_mb > rb.field_m) {
+        if (this.field_Mb.field_z + this.field_Mb.field_mb > CachedArchiveSource.field_m) {
           this.field_Ib = 3;
           return true;
         }
@@ -156,7 +156,7 @@ final class pb extends le {
           if (0 != this.field_Ib) {
             return false;
           }
-          if (rb.field_m < this.field_Mb.field_N + this.field_Mb.field_z + (this.field_Mb.field_mb + this.field_Mb.field_sb)) {
+          if (CachedArchiveSource.field_m < this.field_Mb.field_N + this.field_Mb.field_z + (this.field_Mb.field_mb + this.field_Mb.field_sb)) {
             return false;
           }
           this.field_Ib = 3;
@@ -165,7 +165,7 @@ final class pb extends le {
         if (0 != this.field_Ib) {
           return false;
         }
-        if (rb.field_m >= this.field_Mb.field_N + this.field_Mb.field_z + (this.field_Mb.field_mb + this.field_Mb.field_sb)) {
+        if (CachedArchiveSource.field_m >= this.field_Mb.field_N + this.field_Mb.field_z + (this.field_Mb.field_mb + this.field_Mb.field_sb)) {
           this.field_Ib = 3;
           return true;
         }

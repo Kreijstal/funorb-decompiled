@@ -472,7 +472,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                       }
                     }
                     if (var12 != 0) {
-                      var31 = MatchingFieldValidator.a(da.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(uj.field_k[var7][var9])}, (byte) -74);
+                      var31 = MatchingFieldValidator.a(CachedArchiveSource.field_B, new String[]{Integer.toString(ModalDialogHost.field_W), Integer.toString(uj.field_k[var7][var9])}, (byte) -74);
                       var22 = var31;
                       var25 = var22;
                       var22 = var25;

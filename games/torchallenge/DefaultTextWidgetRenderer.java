@@ -121,7 +121,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIn_20_0 = var18.getXForTextOffset(param0 ^ -105, var9);
               }
               var15 = stackIn_20_0;
-              kl.field_e.a(4, var15 - var14, this.field_q, var13.field_e, param5.field_i + param1 - (-this.field_a - param5.field_j - var13.field_d), this.getUnalignedTextOriginX(param4, var14, param5, true), this.field_q >>> 24);
+              ArchiveProvider.field_e.a(4, var15 - var14, this.field_q, var13.field_e, param5.field_i + param1 - (-this.field_a - param5.field_j - var13.field_d), this.getUnalignedTextOriginX(param4, var14, param5, true), this.field_q >>> 24);
             }
             ie.b((byte) -9);
           }
@@ -380,7 +380,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
             DefaultTextWidgetRenderer.a(param2.field_l + param1 + param2.field_i, param2.field_m + param0, param2.field_i + param1, param2.field_p + (param2.field_m + param0), 1);
-            kl.field_e.a(var10, var11, (byte) -106, var10, this.field_c, var12);
+            ArchiveProvider.field_e.a(var10, var11, (byte) -106, var10, this.field_c, var12);
             ie.b((byte) -9);
           }
           if (param4 <= 60) {

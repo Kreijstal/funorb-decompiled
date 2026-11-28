@@ -200,7 +200,7 @@ abstract class uk {
             Crc32Table.field_a.closeDialog(-101);
           }
           i.field_a = new LoginPanel(param0, param2, false, true, true);
-          vb.field_h.replaceContent(i.field_a, (byte) 106);
+          IntrusiveNodeHashTable.field_h.replaceContent(i.field_a, (byte) 106);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "uk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

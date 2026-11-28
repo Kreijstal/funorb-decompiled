@@ -351,7 +351,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (this.field_H) {
                     GuestPlayConfirmationForm.a((byte) -82);
                   } else {
-                    qd.a((byte) -13);
+                    IntrusiveNodeHashTable.a((byte) -13);
                   }
                 } else {
                   AccountRegistrationPanel.h(15);

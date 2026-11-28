@@ -32,7 +32,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_I[var6_int];
             if (var7 != -1) {
-              cg.a((byte) -105, this.field_I[var6_int]);
+              CachedArchiveSource.a((byte) -105, this.field_I[var6_int]);
             } else {
               this.field_L.closeDialog(-22645);
             }
@@ -171,17 +171,17 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             var8 = 16 * var4 + 16;
             var7 = 16 * var3 + 20;
             var6 = var4 * 16;
-            if (fl.field_c[var3][var4] != 14 &&
-              fl.field_c[var3][var4] != 28) {
+            if (IntHashTable.field_c[var3][var4] != 14 &&
+              IntHashTable.field_c[var3][var4] != 28) {
               me.field_i[var1_int] = 1;
             }
             var5 = var3 * 16;
-            while (qg.a(fl.field_c[var2][var4], -48)) {
+            while (qg.a(IntHashTable.field_c[var2][var4], -48)) {
               var5 -= 16;
               var2--;
             }
             var2Lifetime1 = var3 + 1;
-            while (qg.a(fl.field_c[var2Lifetime1][var4], -117)) {
+            while (qg.a(IntHashTable.field_c[var2Lifetime1][var4], -117)) {
               var2Lifetime1++;
               var7 += 16;
             }

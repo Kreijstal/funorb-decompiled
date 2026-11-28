@@ -116,7 +116,7 @@ final class pfa {
               CreaturePoseAnimation.field_o.drawText(var6, var8Lifetime1, gaa.field_k + var1_int, var5, -1);
               var1_int = var1_int + FlyAnimation.field_z;
             } else {
-              fp.field_f.drawText(var6, var8Lifetime1, var1_int + JaggrabDownloader.field_f, var5, -1);
+              CachedArchiveSource.field_f.drawText(var6, var8Lifetime1, var1_int + JaggrabDownloader.field_f, var5, -1);
               var1_int = var1_int + (um.field_d + (cba.field_d + DialogMessagePane.field_D));
             }
           }
@@ -225,7 +225,7 @@ final class pfa {
         }
         this.field_d.a(19842, true);
         if (1 == this.field_d.field_R) {
-          this.field_c.a(7955);
+          this.field_c.closeCreatureDetails(7955);
           lf.field_c = 0;
           this.field_d.field_R = 0;
         }

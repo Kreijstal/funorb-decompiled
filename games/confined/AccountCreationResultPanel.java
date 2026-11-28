@@ -42,7 +42,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), fd.field_k, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), WhirlpoolHasher.field_k, var4);
           if (!param2.success) {
             if (!this.field_Gb) {
               if (param2.statusCode != 5) {
@@ -146,7 +146,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, fd.field_k, un.field_d, false, false);
+        super(param0, WhirlpoolHasher.field_k, un.field_d, false, false);
         try {
           this.field_Hb = param1;
         } catch (RuntimeException runtimeException) {

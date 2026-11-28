@@ -126,7 +126,7 @@ final class eh {
             var5 = var28.readUnsignedByte(4);
             if (var5 != 0) {
               var6 = var4.field_q;
-              DelegatingCanvas.field_e[0].field_e = wf.field_b;
+              DelegatingCanvas.field_e[0].field_e = ArchiveProvider.field_b;
               DelegatingCanvas.field_e[0].field_d = null;
               var7 = var4.field_r;
               DelegatingCanvas.field_e[0].field_a = false;
@@ -175,7 +175,7 @@ final class eh {
                   }
                   if (var21 != null &&
                     hk.a(param0 + 101, var21)) {
-                    var8[1][var13] = wf.field_b;
+                    var8[1][var13] = ArchiveProvider.field_b;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
                     var13++;

@@ -552,7 +552,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = lb.a(-110);
         if (var5 != null) {
-          ArchiveNetworkClient.field_j.b(ua.field_a, -128, var5, ti.field_c);
+          ArchiveNetworkClient.field_j.b(ua.field_a, -128, var5, ArchiveProvider.field_c);
         }
     }
 

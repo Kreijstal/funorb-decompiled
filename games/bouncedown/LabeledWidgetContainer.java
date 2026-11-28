@@ -216,7 +216,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return;
           }
           if (1 == var2) {
-            var11 = (ke) (uk.field_d.beginForward((byte) -72));
+            var11 = (ke) (IntrusiveNodeHashTable.field_d.beginForward((byte) -72));
             if (var11 != null) {
               var11.unlink(2);
               return;

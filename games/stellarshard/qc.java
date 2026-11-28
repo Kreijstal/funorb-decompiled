@@ -357,7 +357,7 @@ final class qc {
             stellarshard.field_L[2] = vl.field_i;
             stellarshard.field_L[5] = "";
             stellarshard.field_L[4] = tk.field_a;
-            stellarshard.field_L[3] = wf.field_c;
+            stellarshard.field_L[3] = ArchiveProvider.field_c;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_60_0 = stellarshard.field_L;
               stackIn_60_1 = var8Lifetime2 + 6;

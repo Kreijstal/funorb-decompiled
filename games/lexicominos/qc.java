@@ -12,7 +12,7 @@ final class qc {
     final static void a(int param0, int param1, int param2) {
         int var3 = -15 % ((-43 - param2) / 61);
         SpriteGeometry.field_v = 0;
-        hf.field_a = param1;
+        ArchiveProvider.field_a = param1;
         hc.field_db = param0;
         je.field_a = 1;
     }

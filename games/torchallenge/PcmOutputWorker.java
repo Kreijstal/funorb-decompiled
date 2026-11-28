@@ -27,7 +27,7 @@ final class PcmOutputWorker implements Runnable {
         try {
           Object var6 = null;
           Object var7 = null;
-          di var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_16_0 = null;
           Throwable decompiledCaughtException = null;
           if (param3 <= 91) {
@@ -53,7 +53,7 @@ final class PcmOutputWorker implements Runnable {
             }
             var8 = wf.field_i.getOrCreateArchiveSource(param0, (SectorCacheStore) (var7), param4, (byte) 15, (SectorCacheStore) (var6));
             if (param5) {
-              var8.d(14);
+              var8.prefetchAllGroups(14);
             }
             stackIn_16_0 = new ResourceArchive(var8, param1, param2);
             return stackIn_16_0;
@@ -95,7 +95,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          td.a((String) null, (Throwable) ((Object) exception), (byte) -123);
+          WhirlpoolHasher.a((String) null, (Throwable) ((Object) exception), (byte) -123);
         } finally {
           this.field_f = false;
         }

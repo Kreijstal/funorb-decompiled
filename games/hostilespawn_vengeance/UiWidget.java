@@ -52,7 +52,7 @@ class UiWidget extends IntrusiveNode {
               var5_ref_int__ = new int[var1];
               var6 = 0;
               while (var6 < var1) {
-                var5_ref_int__[var6] = ll.bitwiseOr(PcmOutputWorker.bitwiseAnd(255, (int) var16[var6]) << 24, bf.field_d[PcmOutputWorker.bitwiseAnd((int) var17[var6], 255)]);
+                var5_ref_int__[var6] = ll.bitwiseOr(PcmOutputWorker.bitwiseAnd(255, (int) var16[var6]) << 24, WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var17[var6], 255)]);
                 var6++;
                 if (var7 == 0) {
                   continue;
@@ -67,7 +67,7 @@ class UiWidget extends IntrusiveNode {
             var9 = new int[var1];
             var5 = 0;
             while (var1 > var5) {
-              var9[var5] = bf.field_d[PcmOutputWorker.bitwiseAnd((int) var17[var5], 255)];
+              var9[var5] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var17[var5], 255)];
               var5++;
               if (var7 == 0) {
                 continue;
@@ -85,7 +85,7 @@ class UiWidget extends IntrusiveNode {
               var5_ref_int__ = new int[var1];
               var6 = 0;
               while (var6 < var1) {
-                var5_ref_int__[var6] = ll.bitwiseOr(PcmOutputWorker.bitwiseAnd(255, (int) var14[var6]) << 24, bf.field_d[PcmOutputWorker.bitwiseAnd((int) var15[var6], 255)]);
+                var5_ref_int__[var6] = ll.bitwiseOr(PcmOutputWorker.bitwiseAnd(255, (int) var14[var6]) << 24, WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var15[var6], 255)]);
                 var6++;
                 if (var7 == 0) {
                   continue;
@@ -100,7 +100,7 @@ class UiWidget extends IntrusiveNode {
             var9 = new int[var1];
             var5 = 0;
             while (var1 > var5) {
-              var9[var5] = bf.field_d[PcmOutputWorker.bitwiseAnd((int) var15[var5], 255)];
+              var9[var5] = WhirlpoolHasher.field_d[PcmOutputWorker.bitwiseAnd((int) var15[var5], 255)];
               var5++;
               if (var7 == 0) {
                 continue;
@@ -156,7 +156,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (ll.field_c != 0 &&
           var5 != 0) {
-          this.handleWheel(rb.field_m, param0, param3, 0, this, j.field_c, ll.field_c);
+          this.handleWheel(CachedArchiveSource.field_m, param0, param3, 0, this, j.field_c, ll.field_c);
         }
         if (pf.field_o == 0) {
           if (EditableTextField.field_L != 0) {
@@ -177,7 +177,7 @@ class UiWidget extends IntrusiveNode {
             UiWidget.d((byte) 54);
             return param2;
           }
-          this.pointerReleased(j.field_c, param0, param3, rb.field_m, this, param1 - 8799);
+          this.pointerReleased(j.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
           var11 = DiskArchiveRequest.field_D;
           if (var11 != null) {
             if (var11.field_p instanceof WidgetDropListener) {
@@ -214,7 +214,7 @@ class UiWidget extends IntrusiveNode {
               UiWidget.d((byte) 54);
               return param2;
             }
-            this.pointerReleased(j.field_c, param0, param3, rb.field_m, this, param1 - 8799);
+            this.pointerReleased(j.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
             var8 = DiskArchiveRequest.field_D;
             if (var8 != null) {
               if (var8.field_p instanceof WidgetDropListener) {
@@ -235,7 +235,7 @@ class UiWidget extends IntrusiveNode {
           this.blur((byte) 47);
           if (EditableTextField.field_L == 0 &&
             mn.field_c != 0) {
-            this.pointerReleased(j.field_c, param0, param3, rb.field_m, this, param1 - 8799);
+            this.pointerReleased(j.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
             var10 = DiskArchiveRequest.field_D;
             if (var10 != null) {
               if (var10.field_p instanceof WidgetDropListener) {
@@ -277,7 +277,7 @@ class UiWidget extends IntrusiveNode {
           UiWidget.d((byte) 54);
           return param2;
         }
-        this.pointerReleased(j.field_c, param0, param3, rb.field_m, this, param1 - 8799);
+        this.pointerReleased(j.field_c, param0, param3, CachedArchiveSource.field_m, this, param1 - 8799);
         var9 = DiskArchiveRequest.field_D;
         if (var9 != null) {
           if (var9.field_p instanceof WidgetDropListener) {
@@ -572,7 +572,7 @@ class UiWidget extends IntrusiveNode {
           if (param2 != 0) {
             return;
           }
-          var5_int = this.containsPointer(rb.field_m, j.field_c, 255, param1, param3) ? 1 : 0;
+          var5_int = this.containsPointer(CachedArchiveSource.field_m, j.field_c, 255, param1, param3) ? 1 : 0;
           stackIn_5_0 = (this.field_u) ? 0 : 1;
           if (var5_int != 0) {
             stackIn_8_1 = 0;

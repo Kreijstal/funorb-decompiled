@@ -65,7 +65,7 @@ final class wj {
             return;
           }
           if (1 != var2) {
-            td.a("LR1: " + ck.a(-13299), (Throwable) null, (byte) -80);
+            WhirlpoolHasher.a("LR1: " + ck.a(-13299), (Throwable) null, (byte) -80);
             ob.b(param0 ^ -363);
             return;
           }

@@ -15,7 +15,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static RgbSprite[] field_ib;
 
     final void resizeCompleted(int param0) {
-        if (bf.field_j == this.field_ab) {
+        if (WhirlpoolHasher.field_j == this.field_ab) {
           return;
         }
         this.field_gb = 0;
@@ -43,8 +43,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           boolean decompiledFrameRemainder0 = true;
           this.field_bb = param0;
           if (this.field_ab != oa.field_k) {
-            if (this.field_ab != bf.field_j) {
-              this.field_ab = bf.field_j;
+            if (this.field_ab != WhirlpoolHasher.field_j) {
+              this.field_ab = WhirlpoolHasher.field_j;
               this.field_gb = 0;
               decompiledFrameRemainder0 = !(HostileSpawn.field_I);
             }
@@ -152,7 +152,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (this.field_ab == null) {
             return super.advanceDialogAnimation(65393);
           }
-          if (bf.field_j != this.field_ab) {
+          if (WhirlpoolHasher.field_j != this.field_ab) {
             if (this.field_ab == u.field_d) {
               fieldTemp$7 = this.field_gb + 1;
               this.field_gb = this.field_gb + 1;
@@ -208,7 +208,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (this.field_ab == null) {
           return super.advanceDialogAnimation(65393);
         }
-        if (bf.field_j != this.field_ab) {
+        if (WhirlpoolHasher.field_j != this.field_ab) {
           if (this.field_ab != u.field_d) {
             return super.advanceDialogAnimation(65393);
           }

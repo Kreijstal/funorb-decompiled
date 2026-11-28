@@ -35,7 +35,7 @@ abstract class MouseWheelInput {
           }
           var2_long = je.correctedCurrentTimeMillis(1);
           if (0 != rh.field_i &&
-            qg.field_a < 0) {
+            IntHashTable.field_a < 0) {
             var4_ref_sa = (sa) (SecondaryNodeDequeIterator.field_h.beginBackward((byte) 51));
             if (var4_ref_sa != null &&
               var2_long > var4_ref_sa.field_h) {
@@ -64,7 +64,7 @@ abstract class MouseWheelInput {
           }
           throw MusicPatch.wrapClientException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param1).append(')').toString());
         }
-        stackIn_21_0 = qg.field_a;
+        stackIn_21_0 = IntHashTable.field_a;
         try {
           while (true) {
             if (stackIn_21_0 < 0) {
@@ -72,19 +72,19 @@ abstract class MouseWheelInput {
               if (!bf.c(114, 1)) {
                 return false;
               }
-              qg.field_a = AlphaWidgetContainer.field_N.readCipheredByte(27310);
+              IntHashTable.field_a = AlphaWidgetContainer.field_N.readCipheredByte(27310);
               AlphaWidgetContainer.field_N.position = 0;
-              AlphaWidgetContainer.field_O = param0[qg.field_a];
+              AlphaWidgetContainer.field_O = param0[IntHashTable.field_a];
             }
-            if (!qd.b((byte) 127)) {
+            if (!IntrusiveNodeHashTable.b((byte) 127)) {
               return false;
             }
             if (rh.field_i == 0) {
               FullscreenStatusDialog.field_U = MouseInputHandler.field_b;
               MouseInputHandler.field_b = FullscreenFocusCanvas.field_e;
               FullscreenFocusCanvas.field_e = ob.field_h;
-              ob.field_h = qg.field_a;
-              qg.field_a = -1;
+              ob.field_h = IntHashTable.field_a;
+              IntHashTable.field_a = -1;
               return true;
             }
             var4 = rh.field_i;
@@ -94,13 +94,13 @@ abstract class MouseWheelInput {
                 var4 = 0;
               }
             }
-            var5 = new sa(var2_long + (long)var4, qg.field_a, new byte[AlphaWidgetContainer.field_O]);
+            var5 = new sa(var2_long + (long)var4, IntHashTable.field_a, new byte[AlphaWidgetContainer.field_O]);
             for (var6 = 0; var6 < AlphaWidgetContainer.field_O; var6++) {
               var5.field_k[var6] = AlphaWidgetContainer.field_N.payload[var6];
             }
             SecondaryNodeDequeIterator.field_h.addFirst(var5, -7044);
-            qg.field_a = -1;
-            stackIn_21_0 = qg.field_a;
+            IntHashTable.field_a = -1;
+            stackIn_21_0 = IntHashTable.field_a;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

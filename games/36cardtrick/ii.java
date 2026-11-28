@@ -26,8 +26,8 @@ final class ii {
           return;
         }
         try {
-          vb.field_c.addLast(param0, 27362);
-          ke.a(param0, param1, 21719);
+          IntrusiveNodeHashTable.field_c.addLast(param0, 27362);
+          IntHashTable.a(param0, param1, 21719);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "ii.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

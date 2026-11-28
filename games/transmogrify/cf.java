@@ -41,11 +41,11 @@ final class cf extends IntrusiveNode {
 
     final static boolean d(int param0) {
         if (param0 == 4819119) {
-          return db.field_a == of.field_d ? true : false;
+          return IntHashTable.field_a == of.field_d ? true : false;
         }
         Object var2 = (Object) null;
         cf.extractBytes((Object) null, true, (byte) 13);
-        return db.field_a == of.field_d ? true : false;
+        return IntHashTable.field_a == of.field_d ? true : false;
     }
 
     final static void a(int param0, int param1) {
@@ -66,7 +66,7 @@ final class cf extends IntrusiveNode {
           dl.field_l.a(false, false);
           DequeWidgetContainer.a(param0, param1, param2, 2394342);
           eg.a(81);
-          db.field_a = RichTextLayout.field_n;
+          IntHashTable.field_a = RichTextLayout.field_n;
           ArchiveRequest.field_v = RichTextLayout.field_n;
         } catch (RuntimeException runtimeException) {
           throw ch.wrapClientException((Throwable) ((Object) runtimeException), "cf.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');

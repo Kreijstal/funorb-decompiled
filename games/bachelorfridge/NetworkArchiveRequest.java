@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkArchiveRequest extends cga {
+final class NetworkArchiveRequest extends ArchiveRequest {
     PacketBuffer field_v;
     int field_u;
     static String field_w;
@@ -64,7 +64,7 @@ final class NetworkArchiveRequest extends cga {
         }
     }
 
-    final int e(int param0) {
+    final int getProgressPercent(int param0) {
         if (this.field_v == null) {
           return 0;
         }
@@ -345,7 +345,7 @@ final class NetworkArchiveRequest extends cga {
         int var1 = -78 / ((param0 - 45) / 53);
     }
 
-    final byte[] d(byte param0) {
+    final byte[] getData(byte param0) {
         if (this.field_n) {
           throw new RuntimeException();
         }

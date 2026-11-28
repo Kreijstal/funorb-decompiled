@@ -193,18 +193,18 @@ final class ProjectileRay extends dc {
 
     final static void h(int param0) {
         int var1 = 57 % ((0 - param0) / 62);
-        tj.field_z[45] = 26;
-        tj.field_z[46] = 72;
-        tj.field_z[44] = 71;
-        tj.field_z[91] = 42;
-        tj.field_z[92] = 74;
-        tj.field_z[59] = 57;
-        tj.field_z[520] = 59;
-        tj.field_z[222] = 58;
-        tj.field_z[192] = 28;
-        tj.field_z[61] = 27;
-        tj.field_z[93] = 43;
-        tj.field_z[47] = 73;
+        CachedArchiveSource.field_z[45] = 26;
+        CachedArchiveSource.field_z[46] = 72;
+        CachedArchiveSource.field_z[44] = 71;
+        CachedArchiveSource.field_z[91] = 42;
+        CachedArchiveSource.field_z[92] = 74;
+        CachedArchiveSource.field_z[59] = 57;
+        CachedArchiveSource.field_z[520] = 59;
+        CachedArchiveSource.field_z[222] = 58;
+        CachedArchiveSource.field_z[192] = 28;
+        CachedArchiveSource.field_z[61] = 27;
+        CachedArchiveSource.field_z[93] = 43;
+        CachedArchiveSource.field_z[47] = 73;
     }
 
     private final boolean a(double param0, byte param1, boolean param2, double param3, double param4, double param5, double param6, double param7, double param8, double param9, double param10) {

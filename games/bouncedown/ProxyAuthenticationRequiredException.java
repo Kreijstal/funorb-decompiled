@@ -91,7 +91,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             var13 = param8;
             var14 = param7;
             var15 = 8355711 & var17[var11] >> 1;
-            var10[var11] = var15 + da.bitwiseAnd(var14 >> 17, 255) + (da.bitwiseAnd(var12 >> 1, 16711680) + (da.bitwiseAnd(33423384, var13) >> 9));
+            var10[var11] = var15 + IntHashTable.bitwiseAnd(var14 >> 17, 255) + (IntHashTable.bitwiseAnd(var12 >> 1, 16711680) + (IntHashTable.bitwiseAnd(33423384, var13) >> 9));
             param1++;
             param2 = param2 + param4;
             param7 = param7 + param6;
@@ -135,7 +135,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (!pg.field_c) {
           throw new IllegalStateException();
         }
-        pa.field_e = true;
+        WhirlpoolHasher.field_e = true;
         IsaacRandom.a(true, -1402584374);
         if (param0 == -6144) {
           ContentTransitionDialog.field_U = 0;

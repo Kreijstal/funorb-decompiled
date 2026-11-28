@@ -81,27 +81,27 @@ final class tb {
           if (null != kl.field_G) {
             if (0 <= param0) {
               decompiledFrameRemainder0 = (wd.field_f == lk.field_d);
-              if ((decompiledFrameRemainder0) && (0 == vh.field_a.position &&
+              if ((decompiledFrameRemainder0) && (0 == CursorNodeHashTable.field_a.position &&
                 (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3))) {
-                vh.field_a.writeCipheredByte(true, param0);
+                CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
               }
             } else {
-              if (0 == vh.field_a.position &&
+              if (0 == CursorNodeHashTable.field_a.position &&
                 (DiskCacheWorker.field_a + 10000L) < ri.correctedCurrentTimeMillis(-3)) {
-                vh.field_a.writeCipheredByte(true, param0);
+                CursorNodeHashTable.field_a.writeCipheredByte(true, param0);
               }
             }
             if (decompiledFrameRemainder0) {
-              if (vh.field_a.position > 0) {
+              if (CursorNodeHashTable.field_a.position > 0) {
                 try {
-                  kl.field_G.queueWrite(vh.field_a.position, false, vh.field_a.payload, 0);
+                  kl.field_G.queueWrite(CursorNodeHashTable.field_a.position, false, CursorNodeHashTable.field_a.payload, 0);
                   DiskCacheWorker.field_a = ri.correctedCurrentTimeMillis(-3);
                 } catch (java.io.IOException decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var2 = (IOException) (Object) decompiledCaughtException;
                   dc.d(118);
                 }
-                vh.field_a.position = 0;
+                CursorNodeHashTable.field_a.position = 0;
               }
               if (param1 <= 103) {
                 var3 = (fg) null;
@@ -110,7 +110,7 @@ final class tb {
               return;
             }
           }
-          vh.field_a.position = 0;
+          CursorNodeHashTable.field_a.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

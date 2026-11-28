@@ -13,9 +13,9 @@ final class fb {
     final static PcmStreamMixer b(byte param0) {
         if (param0 <= 119) {
           field_a = (String) null;
-          return wa.field_j;
+          return IntrusiveNodeHashTable.field_j;
         }
-        return wa.field_j;
+        return IntrusiveNodeHashTable.field_j;
     }
 
     final static Boolean a(byte param0) {

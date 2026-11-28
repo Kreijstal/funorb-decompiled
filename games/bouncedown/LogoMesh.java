@@ -138,10 +138,10 @@ final class LogoMesh {
           return 0;
         }
         if (0 == Slime.field_a) {
-          if (!pa.field_i.ensureIndexLoaded(-102)) {
+          if (!WhirlpoolHasher.field_i.ensureIndexLoaded(-102)) {
             return 20;
           }
-          if (!pa.field_i.tryLoadGroupByName("commonui", false)) {
+          if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
             return 40;
           }
           if (!kg.field_b.ensureIndexLoaded(108)) {
@@ -168,10 +168,10 @@ final class LogoMesh {
               return 29;
             }
           }
-          if (!pa.field_i.ensureIndexLoaded(-101)) {
+          if (!WhirlpoolHasher.field_i.ensureIndexLoaded(-101)) {
             return 43;
           }
-          if (!pa.field_i.tryLoadGroupByName("commonui", false)) {
+          if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
             return 57;
           }
           if (!kg.field_b.ensureIndexLoaded(98)) {

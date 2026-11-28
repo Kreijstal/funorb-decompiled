@@ -155,7 +155,7 @@ final class FoodShopPanel {
             kaa.field_l[1].draw(param0, 72);
           }
           this.field_d = this.field_d + 1;
-          cga.field_r.draw(param0 + (640 - this.field_b), 0);
+          ArchiveRequest.field_r.draw(param0 + (640 - this.field_b), 0);
           vl.field_c.draw(-this.field_b + (656 + param0), 56);
           var3 = 0;
           do {

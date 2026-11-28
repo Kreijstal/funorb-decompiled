@@ -741,7 +741,7 @@ final class GameScreen {
                 hb.field_c.drawQuarterSize(var5_int + var15, var16 + var6 + var23);
               } else if (pa.field_s[ok.field_b][var27]) {
                 DisplayNameSelectionPanel.field_M[2].drawTransparent(var5_int, var23 + var6);
-                tf.field_x.drawCentred(Integer.toString(1 + var27), var5_int + (DisplayNameSelectionPanel.field_M[2].fullWidth >> 1), var23 - 2 + (9 + (DisplayNameSelectionPanel.field_M[2].fullHeight >> 1)) + var6, var17, -1);
+                ArchiveIndex.field_x.drawCentred(Integer.toString(1 + var27), var5_int + (DisplayNameSelectionPanel.field_M[2].fullWidth >> 1), var23 - 2 + (9 + (DisplayNameSelectionPanel.field_M[2].fullHeight >> 1)) + var6, var17, -1);
               } else {
                 je.field_b.drawQuarterSize(-1 + (var5_int + var15), var23 + (var6 + var16));
               }
@@ -1357,7 +1357,7 @@ final class GameScreen {
           var23 = 0;
           if (param15) {
             var24 = 2048 * (param5 % param3) / param3;
-            var23 = CrossfadingMidiPcmStream.a(1870096848, wi.field_a[var24], param14 << 16) >> 16;
+            var23 = CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var24], param14 << 16) >> 16;
           }
           var18Lifetime2 = param10[1] + var23;
           var17_intLifetime2 = param10[0];
@@ -1879,7 +1879,7 @@ final class GameScreen {
                   }
                 }
               } else {
-                tf.field_j[var20].drawQuarterSize(var15, var16);
+                ArchiveIndex.field_j[var20].drawQuarterSize(var15, var16);
               }
               if (decompiledFrameRemainder0) {
                 if (var15 <= ConfirmedEmailAvailabilityValidator.field_u &&
@@ -1942,7 +1942,7 @@ final class GameScreen {
             var19 = this.field_b;
           }
           if (var19 == -1) {
-            tf.field_x.drawCentred(kk.field_c, 320, -var7 + (var14Lifetime1 / 2 + var21 - (var20 - 18)), 0, -1);
+            ArchiveIndex.field_x.drawCentred(kk.field_c, 320, -var7 + (var14Lifetime1 / 2 + var21 - (var20 - 18)), 0, -1);
             if (!GameClientBase.p(-99)) {
               return;
             }
@@ -1961,11 +1961,11 @@ final class GameScreen {
           var13 = 2 * var5 + var9 * (2 * var11 + var6Lifetime2);
           var6Lifetime3 = 128;
           if (var23 == 0) {
-            tf.field_x.drawCentred(IntrusiveNode.field_a, 320, 4 + (var14Lifetime2 + var16), 0, -1);
+            ArchiveIndex.field_x.drawCentred(IntrusiveNode.field_a, 320, 4 + (var14Lifetime2 + var16), 0, -1);
           }
           if (var23 != 0 ||
             var28 != 0) {
-            tf.field_x.drawCentred(cd.field_p, 320, var14Lifetime2 + var16 + 4, 0, -1);
+            ArchiveIndex.field_x.drawCentred(cd.field_p, 320, var14Lifetime2 + var16 + 4, 0, -1);
           }
           var15 = var15 + var5;
           var8Lifetime3 = 128;
@@ -1978,23 +1978,23 @@ final class GameScreen {
                 if (var28 != 0) {
                   hb.field_c.drawTransparent(var15, var16);
                   je.field_b.drawTransparent(var15, var16);
-                  tf.field_j[var19].drawTransparent(var15, var16);
+                  ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
                 }
               } else {
                 hb.field_c.drawTransparent(var15, var16);
                 if (var28 != 0) {
                   je.field_b.drawTransparent(var15, var16);
-                  tf.field_j[var19].drawTransparent(var15, var16);
+                  ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
                 }
               }
             } else {
               je.field_b.drawTransparent(var15, var16);
               if (var28 != 0) {
-                tf.field_j[var19].drawTransparent(var15, var16);
+                ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
               }
             }
           } else {
-            tf.field_j[var19].drawTransparent(var15, var16);
+            ArchiveIndex.field_j[var19].drawTransparent(var15, var16);
           }
           var24 = new String[16];
           var13 = 2 * var6Lifetime3;
@@ -2003,7 +2003,7 @@ final class GameScreen {
           }
           var25 = SecondaryNodeDequeIterator.field_e.wrapText(jc.field_j[var19], new int[]{var13}, var24);
           var15 = var22 + (var6Lifetime3 + var15);
-          tf.field_x.drawString(BufferedSocket.field_n[var19], var15, var21, 0, -1);
+          ArchiveIndex.field_x.drawString(BufferedSocket.field_n[var19], var15, var21, 0, -1);
           var21 = var21 + var20;
           var12Lifetime1 = SecondaryNodeDequeIterator.field_e.field_x + SecondaryNodeDequeIterator.field_e.field_K;
           var20 = var12Lifetime1 + 2;
@@ -2556,7 +2556,7 @@ final class GameScreen {
                 var20 = 425;
                 var11 = RandomAccessCacheFile.field_e;
                 var26 = 350;
-                var16 = td.field_j;
+                var16 = WhirlpoolHasher.field_j;
                 var5 = 6831816;
                 var19 = 25;
                 var8 = 50;
@@ -2772,27 +2772,27 @@ final class GameScreen {
                       }
                     }
                     if (decompiledFrameRemainder1) {
-                      var2_intLifetime2 = tf.field_x.stringWidth(qc.field_e);
-                      stackIn_85_0 = tf.field_x;
+                      var2_intLifetime2 = ArchiveIndex.field_x.stringWidth(qc.field_e);
+                      stackIn_85_0 = ArchiveIndex.field_x;
                       stackIn_85_1 = false;
                       stackIn_85_2 = 8586514;
-                      stackIn_86_3 = (tf.field_o != 0);
+                      stackIn_86_3 = (ArchiveIndex.field_o != 0);
                       stackIn_90_4 = (eh.field_l != 0);
                       var3_intLifetime2 = ((BitmapFont) (Object) stackIn_85_0).stringWidth(ModalDialogHost.a(stackIn_85_1, stackIn_85_2, stackIn_86_3, stackIn_90_4));
                       if (var3_intLifetime2 > var2_intLifetime2) {
                         var2_intLifetime2 = var3_intLifetime2;
                       }
-                      stackIn_97_0 = tf.field_x;
+                      stackIn_97_0 = ArchiveIndex.field_x;
                       stackIn_97_1 = 96;
                       stackIn_98_2 = (eh.field_l != 0);
-                      stackIn_102_3 = (tf.field_o != 0);
+                      stackIn_102_3 = (ArchiveIndex.field_o != 0);
                       var3_intLifetime3 = ((BitmapFont) (Object) stackIn_97_0).stringWidth(qf.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_97_1, stackIn_98_2, stackIn_102_3, false));
                       if (var3_intLifetime3 > var2_intLifetime2) {
                         var2_intLifetime2 = var3_intLifetime3;
                       }
-                      stackIn_109_0 = tf.field_x;
+                      stackIn_109_0 = ArchiveIndex.field_x;
                       stackIn_109_1 = false;
-                      stackIn_110_2 = (0 != tf.field_o);
+                      stackIn_110_2 = (0 != ArchiveIndex.field_o);
                       stackIn_114_3 = (eh.field_l != 0);
                       var3_intLifetime4 = ((BitmapFont) (Object) stackIn_109_0).stringWidth(ArchiveNetworkClient.a(stackIn_109_1, stackIn_110_2, stackIn_114_3, false));
                       if (var3_intLifetime4 > var2_intLifetime2) {
@@ -2810,21 +2810,21 @@ final class GameScreen {
                       var8 = 208;
                       var9 = 28;
                       var10 = 0;
-                      tf.field_x.drawCentred(qc.field_e, 320, var8, var10, -1);
-                      stackIn_121_0 = tf.field_x;
+                      ArchiveIndex.field_x.drawCentred(qc.field_e, 320, var8, var10, -1);
+                      stackIn_121_0 = ArchiveIndex.field_x;
                       stackIn_121_1 = false;
                       stackIn_121_2 = 8586514;
-                      stackIn_122_3 = (tf.field_o != 0);
+                      stackIn_122_3 = (ArchiveIndex.field_o != 0);
                       stackIn_126_4 = (eh.field_l != 0);
                       ((BitmapFont) (Object) stackIn_121_0).drawCentred(ModalDialogHost.a(stackIn_121_1, stackIn_121_2, stackIn_122_3, stackIn_126_4), 320, var9 + var8, var10, -1);
-                      stackIn_129_0 = tf.field_x;
+                      stackIn_129_0 = ArchiveIndex.field_x;
                       stackIn_129_1 = -15;
                       stackIn_130_2 = (eh.field_l != 0);
-                      stackIn_134_3 = (tf.field_o != 0);
+                      stackIn_134_3 = (ArchiveIndex.field_o != 0);
                       ((BitmapFont) (Object) stackIn_129_0).drawCentred(qf.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_129_1, stackIn_130_2, stackIn_134_3, false), 320, -18 + 2 * var9 + (var8 + 63), var10, -1);
-                      stackIn_137_0 = tf.field_x;
+                      stackIn_137_0 = ArchiveIndex.field_x;
                       stackIn_137_1 = false;
-                      stackIn_138_2 = (tf.field_o != 0);
+                      stackIn_138_2 = (ArchiveIndex.field_o != 0);
                       stackIn_142_3 = (0 != eh.field_l);
                       ((BitmapFont) (Object) stackIn_137_0).drawCentred(ArchiveNetworkClient.a(stackIn_137_1, stackIn_138_2, stackIn_142_3, false), 320, 108 + var9 * 2 + (var8 + 18), var10, -1);
                       decompiledFrameRemainder1 = (var11 != 0);
@@ -2954,10 +2954,10 @@ final class GameScreen {
           SecondaryNodeDequeIterator.a(116);
           if (2 <= RichTextLayout.field_g) {
             var3 = "FPS:" + oh.field_e;
-            tf.field_x.drawRightAligned(var3, 636, 80, 0, -1);
+            ArchiveIndex.field_x.drawRightAligned(var3, 636, 80, 0, -1);
             var4 = Runtime.getRuntime().totalMemory();
             var6 = Runtime.getRuntime().freeMemory();
-            tf.field_x.drawRightAligned((var4 - var6) / 1024L + " kB / " + var4 / 1024L + " kB", 636, 100, 0, -1);
+            ArchiveIndex.field_x.drawRightAligned((var4 - var6) / 1024L + " kB / " + var4 / 1024L + " kB", 636, 100, 0, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3189,12 +3189,12 @@ final class GameScreen {
         try {
           if (param6 >= 0) {
             if (param2 == 0) {
-              this.a(di.field_t[param6], param7, param0, false, param4, (ge) null);
+              this.a(CachedArchiveSource.field_t[param6], param7, param0, false, param4, (ge) null);
               if (var10 != 0) {
-                di.field_t[param6].drawTransparent(param0, param7);
+                CachedArchiveSource.field_t[param6].drawTransparent(param0, param7);
               }
             } else {
-              di.field_t[param6].drawTransparent(param0, param7);
+              CachedArchiveSource.field_t[param6].drawTransparent(param0, param7);
             }
           }
           if (param3 != 13) {
@@ -3204,22 +3204,22 @@ final class GameScreen {
           if (param5 >= 0) {
             boolean decompiledSharedTail0 = (1 == param2);
             if (!decompiledSharedTail0) {
-              di.field_t[param5].drawTransparent(param0, param7);
+              CachedArchiveSource.field_t[param5].drawTransparent(param0, param7);
               decompiledSharedTail0 = (var10 != 0);
             }
             if (decompiledSharedTail0) {
-              this.a(di.field_t[param5], param7, param0, false, param4, (ge) null);
+              this.a(CachedArchiveSource.field_t[param5], param7, param0, false, param4, (ge) null);
             }
           }
           param0 += 30;
           if (0 <= param1) {
             if (param2 != 2) {
-              di.field_t[param1].drawTransparent(param0, param7);
+              CachedArchiveSource.field_t[param1].drawTransparent(param0, param7);
               if (var10 == 0) {
                 return;
               }
             }
-            this.a(di.field_t[param1], param7, param0, false, param4, (ge) null);
+            this.a(CachedArchiveSource.field_t[param1], param7, param0, false, param4, (ge) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -4479,7 +4479,7 @@ final class GameScreen {
           var22 = 0;
           if (param13) {
             var23 = param10 % param14 * 2048 / param14;
-            var22 = CrossfadingMidiPcmStream.a(1870096848, wi.field_a[var23], param9 << 16) >> 16;
+            var22 = CrossfadingMidiPcmStream.a(1870096848, IntHashTable.field_a[var23], param9 << 16) >> 16;
           }
           var18Lifetime2 = param11[1] + var22;
           var17_intLifetime2 = param11[0];
@@ -4952,7 +4952,7 @@ final class GameScreen {
                   var16 = we.field_c[28][0];
               }
               var17 = 24;
-              tf.field_x.drawCentred(var16, (var14 >> 1) + var2_int, 18 + (var3 + (-var17 + var5 >> 1)), 0, -1);
+              ArchiveIndex.field_x.drawCentred(var16, (var14 >> 1) + var2_int, 18 + (var3 + (-var17 + var5 >> 1)), 0, -1);
               var3 = TextLayout.field_d[8][3] + TextLayout.field_d[8][8];
               var2_int = LabeledWidgetContainer.field_I[var13][0];
               var4 = LabeledWidgetContainer.field_I[var13][2];
@@ -5024,7 +5024,7 @@ final class GameScreen {
                   var16 = we.field_c[28][0];
               }
               var17 = 24;
-              tf.field_x.drawCentred(var16, var2_int + (var14 >> 1), var3 + ((var5 - var17 >> 1) + 18), 0, -1);
+              ArchiveIndex.field_x.drawCentred(var16, var2_int + (var14 >> 1), var3 + ((var5 - var17 >> 1) + 18), 0, -1);
               var3 = TextLayout.field_d[8][8] + TextLayout.field_d[8][3];
               var2_int = LabeledWidgetContainer.field_I[var13][0];
               var5 = jj.field_a[ok.field_b].fullHeight;
@@ -5104,7 +5104,7 @@ final class GameScreen {
           }
           var8 = var7[0] + me.field_a[ok.field_b] + var7[1];
           var9 = 384;
-          var10 = tf.field_x.lineCount(var8, var9);
+          var10 = ArchiveIndex.field_x.lineCount(var8, var9);
           var11 = 26;
           var12 = var11 * var10;
           var13 = -var9 + 640 >> 1;
@@ -5129,13 +5129,13 @@ final class GameScreen {
           }
           if (var18 >= 0) {
             ch.a(var18, -(2 * var15) + var13, -(2 * var16) + var14, var12 + 4 * var16, true, var9 + 4 * var15, ph.field_m);
-            tf.field_x.drawParagraphAlpha(var8, var13, var14, var9, var12, 0, -1, var18, 0, 0, 26);
+            ArchiveIndex.field_x.drawParagraphAlpha(var8, var13, var14, var9, var12, 0, -1, var18, 0, 0, 26);
             if (var20 == 0) {
               return;
             }
           }
           GzipDecoder.drawNineSlice(ph.field_m, var16 * 4 + var12, 4 * var15 + var9, (byte) -66, -(var16 * 2) + var14, var13 - var15 * 2);
-          tf.field_x.drawParagraph(var8, var13, var14, var9, var12, 0, -1, 0, 0, 26);
+          ArchiveIndex.field_x.drawParagraph(var8, var13, var14, var9, var12, 0, -1, 0, 0, 26);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -5474,7 +5474,7 @@ final class GameScreen {
           var10 = RasterBuffer.helpTopicTitles[TextFieldValidator.field_j];
           var2_int = DebouncedFieldValidator.field_i[0].fullWidth + 63;
           var3 = 129 - (-var5 + 6) + (DebouncedFieldValidator.field_i[0].fullHeight + 8);
-          tf.field_x.drawString(var10, var2_int, var3, 0, -1);
+          ArchiveIndex.field_x.drawString(var10, var2_int, var3, 0, -1);
           if (ol.field_b[TextFieldValidator.field_j] != null) {
             var11_ref_String__ = new String[16];
             var12 = SecondaryNodeDequeIterator.field_e.wrapText(ol.field_b[TextFieldValidator.field_j], new int[]{-32 - DebouncedFieldValidator.field_i[2].fullWidth + (-DebouncedFieldValidator.field_i[0].fullWidth + 557)}, var11_ref_String__);
@@ -5726,7 +5726,7 @@ final class GameScreen {
                           ec.field_a[0].drawTransparent(var2_intLifetime1, var3);
                           var6Lifetime1Lifetime1 = 8 + (var2_intLifetime1 + ec.field_a[0].fullWidth);
                           var7Lifetime1Lifetime1 = SecondaryNodeDequeIterator.field_e.field_x + ((ec.field_a[0].storedHeight - var8) / 2 + var3);
-                          ProxySocketConnector.field_p.drawString(kl.field_d[0], var6Lifetime1Lifetime1, var7Lifetime1Lifetime1, 8015912, -1);
+                          ProxySocketConnector.field_p.drawString(ArchiveProvider.field_d[0], var6Lifetime1Lifetime1, var7Lifetime1Lifetime1, 8015912, -1);
                           var3 = -ec.field_a[1].fullHeight + (-ec.field_a[1].storedHeight + ec.field_a[1].fullHeight) / 2 - 2 + (var3 + ec.field_a[0].fullHeight / 2);
                           var2_intLifetime1 = 32 + var4 / 2 + (16 + (DebouncedFieldValidator.field_i[0].fullWidth + 47) - (-ec.field_a[1].storedWidth + ec.field_a[1].fullWidth) / 2);
                           if (kf.field_b == 3) {
@@ -5760,11 +5760,11 @@ final class GameScreen {
                             ec.field_a[6].drawTransparent(var6Lifetime1Lifetime2, var3);
                             var7Lifetime1Lifetime2 = SecondaryNodeDequeIterator.field_e.field_x + 8 + (ec.field_a[6].fullHeight + var3);
                             var6Lifetime1Lifetime2 = ec.field_a[6].fullHeight / 2 + var6Lifetime1Lifetime2;
-                            ProxySocketConnector.field_p.drawCentred(kl.field_d[1], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
+                            ProxySocketConnector.field_p.drawCentred(ArchiveProvider.field_d[1], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
                             var6Lifetime1Lifetime2 = (-ec.field_a[7 + ok.field_b].fullWidth + var4 / 4) / 2 + var4 / 2 + (var2_intLifetime1 + 16);
                             ec.field_a[7 + ok.field_b].drawTransparent(var6Lifetime1Lifetime2, var3);
                             var6Lifetime1Lifetime2 = var6Lifetime1Lifetime2 + ec.field_a[7 + ok.field_b].fullHeight / 2;
-                            ProxySocketConnector.field_p.drawCentred(kl.field_d[2], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
+                            ProxySocketConnector.field_p.drawCentred(ArchiveProvider.field_d[2], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
                             decompiledFrameRemainder0 = (var21 != 0);
                           }
                           if ((decompiledFrameRemainder0) &&
@@ -5775,7 +5775,7 @@ final class GameScreen {
                             ec.field_a[5].drawTransparent(var6Lifetime1Lifetime2, var3);
                             var6Lifetime1Lifetime2 = var6Lifetime1Lifetime2 + ec.field_a[5].fullWidth / 2;
                             var7Lifetime1Lifetime2 = 8 + (var3 + ec.field_a[5].fullHeight + SecondaryNodeDequeIterator.field_e.field_x);
-                            ProxySocketConnector.field_p.drawCentred(kl.field_d[3], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
+                            ProxySocketConnector.field_p.drawCentred(ArchiveProvider.field_d[3], var6Lifetime1Lifetime2, var7Lifetime1Lifetime2, 8015912, -1);
                             var11Lifetime2Lifetime4 = AccountServiceResult.field_k % 240;
                             if (119 <= var11Lifetime2Lifetime4) {
                               var6Lifetime1Lifetime2 = var4 / 2 + var2_intLifetime1;
@@ -5787,7 +5787,7 @@ final class GameScreen {
                             }
                             if (119 > var11Lifetime2Lifetime4 ||
                               var21 != 0) {
-                              MatchingFieldValidator.field_v = kl.field_f;
+                              MatchingFieldValidator.field_v = ArchiveProvider.field_f;
                               AgeValidator.field_q = gh.field_y;
                               cd.field_c = 1;
                             }
@@ -5831,7 +5831,7 @@ final class GameScreen {
                           var17Lifetime2 = 0;
                         } else {
                           var17Lifetime2 = 16711680;
-                          var16 = p.field_c[var19Lifetime1][0] + di.field_B;
+                          var16 = p.field_c[var19Lifetime1][0] + CachedArchiveSource.field_B;
                         }
                         var3 = 14 + var19Lifetime1 * 38 + (40 + SecondaryNodeDequeIterator.field_e.field_x) + 129 + DebouncedFieldValidator.field_i[0].fullHeight;
                         var2_intLifetime1 = var9 + (DebouncedFieldValidator.field_i[0].fullWidth + 47);
@@ -6003,7 +6003,7 @@ final class GameScreen {
             ~this.screenId != ~cf.field_b) {
             var17 = 0;
           }
-          var19 = tf.field_x;
+          var19 = ArchiveIndex.field_x;
           var20 = var19.field_x;
           var20Lifetime1 = 18;
           var21 = -var20Lifetime1 - ba.field_b[6].storedHeight + (-ba.field_b[0].storedHeight + var13) - var19.field_K;
@@ -6237,7 +6237,7 @@ final class GameScreen {
                         if (null != var15) {
                           SecondaryNodeDequeIterator.field_e.drawString(var15, 162 + var10, var12Lifetime1, var14, -1);
                         }
-                        SecondaryNodeDequeIterator.field_e.drawRightAligned(Integer.toString(tf.field_o), 477, var12Lifetime1, var14, -1);
+                        SecondaryNodeDequeIterator.field_e.drawRightAligned(Integer.toString(ArchiveIndex.field_o), 477, var12Lifetime1, var14, -1);
                       }
                       if (var17 != 0) {
                         var2 = this.a(var4, var3, (byte) 6, SecondaryNodeDequeIterator.field_e);
@@ -6895,7 +6895,7 @@ final class GameScreen {
             }
             ProxyAuthenticationRequiredException.a((byte) 71);
             MusicPatchEnvelope.field_d = 1;
-            tf.field_o = 0;
+            ArchiveIndex.field_o = 0;
             stackIn_21_0 = param0;
             break;
           }

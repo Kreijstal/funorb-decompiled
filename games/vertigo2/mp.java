@@ -56,7 +56,7 @@ final class mp {
             if (DebouncedFieldValidator.field_f != 11) {
               return false;
             }
-            if (!ff.field_m) {
+            if (!ArchiveIndex.field_m) {
               return false;
             }
             if (ModalDialog.field_E == 2 &&
@@ -97,7 +97,7 @@ final class mp {
           return true;
         }
         if (DebouncedFieldValidator.field_f == 11 &&
-          ff.field_m) {
+          ArchiveIndex.field_m) {
           if (ModalDialog.field_E == 2 &&
             !rm.a((byte) -126, ba.field_a, FullscreenFocusCanvas.field_b)) {
             return false;

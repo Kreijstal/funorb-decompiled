@@ -640,14 +640,14 @@ final class ProxySocketConnector extends SocketConnector {
           if (param0) {
             return;
           }
-          var1 = vh.field_a;
+          var1 = CursorNodeHashTable.field_a;
           while (wi.a(param0)) {
             var1.writeCipheredByte(true, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             md.a(var1, (byte) 126);
-            vh.field_a.backpatchByteLength(25859, -var2 + var1.position);
+            CursorNodeHashTable.field_a.backpatchByteLength(25859, -var2 + var1.position);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

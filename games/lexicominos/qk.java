@@ -9,14 +9,14 @@ final class qk {
         field_a = null;
         if (param0) {
           byte[] var2 = (byte[]) null;
-          qk.a(29, (byte[]) null);
+          qk.decompressArchiveContainer(29, (byte[]) null);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         byte[] stackIn_7_0 = null;
         byte[] stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;

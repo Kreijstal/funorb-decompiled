@@ -38,7 +38,7 @@ final class nc extends ue {
         int var7Lifetime1;
         int var7Lifetime2;
         this.field_f.b(8);
-        var11 = qg.field_o;
+        var11 = ArchiveIndex.field_o;
         stackIn_3_0 = (InteractiveWidget.field_y != 0);
         stackIn_6_1 = (null == this.field_i) ? false : true;
         var3 = gm.a(stackIn_3_0, stackIn_6_1, true, 12184);

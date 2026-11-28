@@ -56,10 +56,10 @@ class DualLinkNode extends IntrusiveNode {
         int var4;
         int var5;
         if (param2) {
-          if (qg.field_c[param0] < qg.field_c[param3]) {
+          if (IntHashTable.field_c[param0] < IntHashTable.field_c[param3]) {
             return true;
           }
-          if (qg.field_c[param3] < qg.field_c[param0]) {
+          if (IntHashTable.field_c[param3] < IntHashTable.field_c[param0]) {
             return false;
           }
           if (l.field_a[param0] < l.field_a[param3]) {
@@ -75,10 +75,10 @@ class DualLinkNode extends IntrusiveNode {
           if (l.field_a[param0] > l.field_a[param3]) {
             return false;
           }
-          if (qg.field_c[param0] < qg.field_c[param3]) {
+          if (IntHashTable.field_c[param0] < IntHashTable.field_c[param3]) {
             return true;
           }
-          if (qg.field_c[param3] < qg.field_c[param0]) {
+          if (IntHashTable.field_c[param3] < IntHashTable.field_c[param0]) {
             return false;
           }
         }

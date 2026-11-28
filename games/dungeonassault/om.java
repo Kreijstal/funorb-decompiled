@@ -112,7 +112,7 @@ final class om {
           GrowableIntArray.a(bl.field_j, (byte) 51, ba.field_h);
           eg.a(80, 15, 16744576, 40, 5, rj.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
           ib.a(-4, g.field_Gb);
-          wa.a(123, sh.field_a);
+          IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

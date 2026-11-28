@@ -7,13 +7,13 @@ final class o {
 
     final static void a(byte param0) {
         IntrusiveDeque.field_c[15] = nh.field_d;
-        IntrusiveDeque.field_c[17] = oe.field_d;
+        IntrusiveDeque.field_c[17] = IntHashTable.field_d;
         IntrusiveDeque.field_c[2] = ConfirmedEmailAvailabilityValidator.field_r;
         IntrusiveDeque.field_c[25] = ModalDialogHost.field_J;
         IntrusiveDeque.field_c[9] = ButtonWidget.field_H;
         IntrusiveDeque.field_c[5] = q.field_j;
         IntrusiveDeque.field_c[11] = nh.field_d;
-        IntrusiveDeque.field_c[18] = oe.field_d;
+        IntrusiveDeque.field_c[18] = IntHashTable.field_d;
         IntrusiveDeque.field_c[1] = jd.field_h;
         IntrusiveDeque.field_c[20] = rd.field_i;
         IntrusiveDeque.field_c[12] = null;

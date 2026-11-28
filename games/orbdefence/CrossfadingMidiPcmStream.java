@@ -31,7 +31,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           if (param0 != 15136) {
             field_j = (RgbSprite) null;
           }
-          stackIn_3_0 = ak.field_y.getFileByName(param1, 1, "");
+          stackIn_3_0 = CachedArchiveSource.field_y.getFileByName(param1, 1, "");
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -37,7 +37,7 @@ final class ak {
         if (!param0) {
           field_d = (IntrusiveDeque) null;
         }
-        String var6 = "(" + hc.field_j + " " + rj.field_k + " " + vi.field_a + ") " + be.field_a;
+        String var6 = "(" + IntrusiveNodeHashTable.field_j + " " + rj.field_k + " " + vi.field_a + ") " + be.field_a;
         String var1 = var6;
         if (pd.field_l > 0) {
           var1 = var6 + ":";
@@ -167,7 +167,7 @@ final class ak {
               ud.field_b.writeByte(-11, 16);
               ud.field_b.position = ud.field_b.position + 1;
               var9 = ud.field_b.position;
-              cg.a(fj.field_c, -120, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(fj.field_c, -120, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
               ud.field_b.backpatchByteLength((byte) -31, ud.field_b.position - var9);
             } else {
               var9 = 0;
@@ -192,14 +192,14 @@ final class ak {
                 var11_ref_StringLifetime4 = "";
               }
               ud.field_b.writeString(param1 - 15147, var11_ref_StringLifetime4);
-              cg.a(fj.field_c, -126, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
+              CachedArchiveSource.a(fj.field_c, -126, sd.field_i, ud.field_b, MusicPatchEnvelope.field_k);
               ud.field_b.backpatchShortLength((byte) 121, -var10 + ud.field_b.position);
             }
             SingleChildWidgetContainer.b((byte) 41, -1);
             ResourceArchive.field_k = ue.field_c;
           }
           if (ResourceArchive.field_k == ue.field_c &&
-            gi.a(1, true)) {
+            ArchiveProvider.a(1, true)) {
             var9Lifetime1 = AccountRequestState.field_a.readUnsignedByte(false);
             AccountRequestState.field_a.position = 0;
             if (100 <= var9Lifetime1 &&
@@ -209,7 +209,7 @@ final class ak {
             } else {
               if (248 == var9Lifetime1) {
                 ImageProducerRasterBuffer.a(14, BoundedRandomAccessFile.getApplet((byte) -80));
-                fh.field_a = rf.field_q;
+                fh.field_a = ArchiveIndex.field_q;
                 BufferedRandomAccessFile.c(-28354);
                 aa.field_q = false;
                 stackIn_35_0 = var9Lifetime1;
@@ -220,7 +220,7 @@ final class ak {
                 pd.field_l = -1;
                 be.field_a = var9Lifetime1;
               } else {
-                gi.a(cm.b(param1 ^ 15059), true);
+                ArchiveProvider.a(cm.b(param1 ^ 15059), true);
                 InteractiveWidget.field_A = new Boolean(sd.a(AccountRequestState.field_a, 16448));
                 AccountRequestState.field_a.position = 0;
               }
@@ -228,10 +228,10 @@ final class ak {
           }
           if (u.field_b == ResourceArchive.field_k) {
             var9Lifetime2 = 2;
-            if (gi.a(var9Lifetime2, true)) {
+            if (ArchiveProvider.a(var9Lifetime2, true)) {
               var10Lifetime1 = AccountRequestState.field_a.readUnsignedShort((byte) -111);
               AccountRequestState.field_a.position = 0;
-              if (gi.a(var10Lifetime1, true)) {
+              if (ArchiveProvider.a(var10Lifetime1, true)) {
                 var11 = tc.field_e.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   tc.field_e[var12] = AccountRequestState.field_a.readPrefixedString(-84);
@@ -304,7 +304,7 @@ final class ak {
 
     final static void a(int param0) {
         FullscreenStatusDialog.n(-125);
-        cg.a((byte) -105, 4);
+        CachedArchiveSource.a((byte) -105, 4);
         if (param0 <= 37) {
           ak.a(50);
         }

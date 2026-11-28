@@ -21,9 +21,9 @@ final class sl {
         try {
           if (LoginPanel.field_H < 10) {
             var3_int = 0;
-            if (il.field_e) {
+            if (IntrusiveNodeHashTable.field_e) {
               var3_int = 1;
-              il.field_e = false;
+              IntrusiveNodeHashTable.field_e = false;
             }
             sa.a(-26, vb.b((byte) -27), GrowableIntArray.a(-1), DialogMessagePane.field_H, var3_int != 0);
           } else {

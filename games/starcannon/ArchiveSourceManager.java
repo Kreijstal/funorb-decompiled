@@ -8,7 +8,7 @@ final class ArchiveSourceManager {
     private DiskCacheWorker field_f;
     private java.math.BigInteger field_b;
     private ArchiveNetworkClient field_g;
-    private t[] field_e;
+    private CachedArchiveSource[] field_e;
 
     final boolean loadMasterIndex(int param0) {
         int var7 = 0;
@@ -55,13 +55,13 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var14 = TextLayout.a(-5 - var12.length + var9.position, var9.payload, (byte) 93, 5);
+        var14 = TextLayout.whirlpoolDigest(-5 - var12.length + var9.position, var9.payload, (byte) 93, 5);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[1 + var7] != var14[var7]) {
             throw new RuntimeException();
           }
         }
-        this.field_e = new t[var3];
+        this.field_e = new CachedArchiveSource[var3];
         this.field_d = var9;
         return true;
     }
@@ -70,15 +70,15 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final t getOrCreateArchiveSource(boolean param0, int param1, SectorCacheStore param2, int param3, SectorCacheStore param4) {
+    final CachedArchiveSource getOrCreateArchiveSource(boolean param0, int param1, SectorCacheStore param2, int param3, SectorCacheStore param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        t var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
-        t stackIn_9_0 = null;
-        t stackIn_12_0 = null;
-        t stackIn_14_0 = null;
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_12_0 = null;
+        CachedArchiveSource stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -92,7 +92,7 @@ final class ArchiveSourceManager {
           if (0 <= param3 &&
             param3 < this.field_e.length) {
             if (param1 >= -61) {
-              stackIn_9_0 = (t) null;
+              stackIn_9_0 = (CachedArchiveSource) null;
               return stackIn_9_0;
             }
             if (null != this.field_e[param3]) {
@@ -104,7 +104,7 @@ final class ArchiveSourceManager {
             var7 = this.field_d.readInt((byte) -118);
             var13 = new byte[64];
             this.field_d.readBytes(64, (byte) 88, var13, 0);
-            var9 = new t(param3, param2, param4, this.field_g, this.field_f, var6_int, var13, var7, param0);
+            var9 = new CachedArchiveSource(param3, param2, param4, this.field_g, this.field_f, var6_int, var13, var7, param0);
             this.field_e[param3] = var9;
             stackIn_14_0 = var9;
             return stackIn_14_0;
@@ -139,7 +139,7 @@ final class ArchiveSourceManager {
     final void pollArchiveSources(byte param0) {
         int var2;
         int var3;
-        t stackIn_19_0 = null;
+        CachedArchiveSource stackIn_19_0 = null;
         int var2Lifetime1;
         var3 = StarCannon.field_A;
         if (param0 != -71) {
@@ -150,13 +150,13 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; this.field_e.length > var2; var2++) {
           if (this.field_e[var2] != null) {
-            this.field_e[var2].b(0);
+            this.field_e[var2].pollGroupPrefetches(0);
           }
         }
         for (var2Lifetime1 = 0; var2Lifetime1 < this.field_e.length; var2Lifetime1++) {
           if (null != this.field_e[var2Lifetime1]) {
             stackIn_19_0 = this.field_e[var2Lifetime1];
-            ((t) (Object) stackIn_19_0).d((byte) -12);
+            ((CachedArchiveSource) (Object) stackIn_19_0).pollBackgroundRequests((byte) -12);
           }
         }
     }

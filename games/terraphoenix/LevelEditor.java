@@ -105,26 +105,26 @@ final class LevelEditor {
               }
               var3 = this.map.tiles[IntrusiveNode.field_c][vf.field_a];
             }
-            if (tg.field_l > 0 &&
+            if (WhirlpoolHasher.field_l > 0 &&
               var3 != null) {
               if (null != var3.field_C &&
-                tg.field_l > var3.field_r) {
+                WhirlpoolHasher.field_l > var3.field_r) {
                 var3 = var3.field_C;
               }
               if (var3.field_C != null &&
-                var3.field_r < tg.field_l) {
+                var3.field_r < WhirlpoolHasher.field_l) {
                 var3 = var3.field_C;
               }
               if (null != var3.field_C &&
-                tg.field_l > var3.field_r) {
+                WhirlpoolHasher.field_l > var3.field_r) {
                 var3 = var3.field_C;
               }
               if (var3.field_C != null &&
-                var3.field_r < tg.field_l) {
+                var3.field_r < WhirlpoolHasher.field_l) {
                 var3 = var3.field_C;
               }
               while (true) {
-                if (var3.field_r >= tg.field_l) {
+                if (var3.field_r >= WhirlpoolHasher.field_l) {
                   break;
                 }
                 var3.field_C = new MapTile(IntrusiveNode.field_c, vf.field_a, 1 + var3.field_r, this.map);
@@ -293,26 +293,26 @@ final class LevelEditor {
         }
         boolean decompiledFrameRemainder0 = true;
         boolean decompiledFrameCompleted0 = true;
-        if (tg.field_l > 0 &&
+        if (WhirlpoolHasher.field_l > 0 &&
           var2 != null) {
           if (null != var2.field_C &&
-            var2.field_r < tg.field_l) {
+            var2.field_r < WhirlpoolHasher.field_l) {
             var2 = var2.field_C;
           }
           if (null != var2.field_C &&
-            var2.field_r < tg.field_l) {
+            var2.field_r < WhirlpoolHasher.field_l) {
             var2 = var2.field_C;
           }
           if (null != var2.field_C &&
-            var2.field_r < tg.field_l) {
+            var2.field_r < WhirlpoolHasher.field_l) {
             var2 = var2.field_C;
           }
           if (var2.field_C != null &&
-            var2.field_r < tg.field_l) {
+            var2.field_r < WhirlpoolHasher.field_l) {
             var2 = var2.field_C;
           }
           while (true) {
-            if (tg.field_l <= var2.field_r) {
+            if (WhirlpoolHasher.field_l <= var2.field_r) {
               break;
             }
             var2.field_C = new MapTile(IntrusiveNode.field_c, vf.field_a, 1 + var2.field_r, this.map);
@@ -492,7 +492,7 @@ final class LevelEditor {
         FrameTimer.field_f.drawString(PasswordValidator.field_n[this.field_c], 24, 24, 0, -1);
         if (this.map != null) {
           FrameTimer.field_f.drawString("MAP: " + this.map.field_b + " x " + this.map.field_e, 24, 48, 16711935, -1);
-          FrameTimer.field_f.drawString("Level:" + tg.field_l, 24, 72, 16711935, -1);
+          FrameTimer.field_f.drawString("Level:" + WhirlpoolHasher.field_l, 24, 72, 16711935, -1);
           this.map.d(-125);
           if (var7 != 0) {
             FrameTimer.field_f.drawString("MAP IS NULL", 24, 48, 16711680, -1);

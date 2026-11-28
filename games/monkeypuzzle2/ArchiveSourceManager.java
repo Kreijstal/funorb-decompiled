@@ -3,7 +3,7 @@
  */
 final class ArchiveSourceManager {
     private DiskCacheWorker field_c;
-    private ca[] field_g;
+    private CachedArchiveSource[] field_g;
     private java.math.BigInteger field_d;
     private PacketBuffer field_f;
     static ArchiveSourceManager field_h;
@@ -64,12 +64,12 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = ie.a(-51, var10.payload, -5 + var10.position - var13.length, 5);
+        var15 = IntHashTable.whirlpoolDigest(-51, var10.payload, -5 + var10.position - var13.length, 5);
         var7 = 0;
         while (true) {
           if (var7 >= 64) {
             this.field_f = var10;
-            this.field_g = new ca[var3];
+            this.field_g = new CachedArchiveSource[var3];
             return true;
           }
           stackIn_22_0 = ~var15[var7];
@@ -101,7 +101,7 @@ final class ArchiveSourceManager {
           }
           if (var3 == 0) {
             if (null != this.field_g[var2]) {
-              this.field_g[var2].b(-1);
+              this.field_g[var2].pollGroupPrefetches(-1);
             }
             var2++;
             continue;
@@ -111,7 +111,7 @@ final class ArchiveSourceManager {
         while (var2 < this.field_g.length) {
           if (var3 == 0) {
             if (this.field_g[var2] != null) {
-              this.field_g[var2].c(16311);
+              this.field_g[var2].pollBackgroundRequests(16311);
             }
             var2++;
             continue;
@@ -273,9 +273,9 @@ final class ArchiveSourceManager {
         field_h = null;
     }
 
-    final ca getOrCreateArchiveSource(int param0, SectorCacheStore param1, int param2, SectorCacheStore param3, boolean param4) {
-        ca stackIn_9_0 = null;
-        ca stackIn_13_0 = null;
+    final CachedArchiveSource getOrCreateArchiveSource(int param0, SectorCacheStore param1, int param2, SectorCacheStore param3, boolean param4) {
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -285,7 +285,7 @@ final class ArchiveSourceManager {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        ca var9 = null;
+        CachedArchiveSource var9 = null;
         SectorCacheStore var10 = null;
         byte[] var14 = null;
         try {
@@ -307,7 +307,7 @@ final class ArchiveSourceManager {
             }
             var14 = new byte[64];
             this.field_f.readBytes(var14, 64, -86, 0);
-            var9 = new ca(param2, param3, param1, this.field_e, this.field_c, var6_int, var14, var7, param4);
+            var9 = new CachedArchiveSource(param2, param3, param1, this.field_e, this.field_c, var6_int, var14, var7, param4);
             this.field_g[param2] = var9;
             stackIn_13_0 = var9;
             return stackIn_13_0;

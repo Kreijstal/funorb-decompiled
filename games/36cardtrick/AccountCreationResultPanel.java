@@ -103,7 +103,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             if (!this.field_ub) {
               if (param0.statusCode != 5) {
-                var5.addActionButton(uc.field_r, -1, param2 ^ -121);
+                var5.addActionButton(CachedArchiveSource.field_r, -1, param2 ^ -121);
               } else {
                 var5.addActionButton(NetworkArchiveRequest.field_p, 11, -14);
                 var5.addActionButton(pg.field_f, 17, -14);
@@ -155,7 +155,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static void a(java.awt.Canvas param0, byte param1) {
         pk.detachKeyboardListeners((byte) -107, (java.awt.Component) ((Object) param0));
-        d.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
+        ArchiveIndex.detachMouseListeners((java.awt.Component) ((Object) param0), 0);
         if (param1 >= -52) {
           return;
         }

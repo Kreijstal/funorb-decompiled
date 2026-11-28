@@ -281,7 +281,7 @@ final class hc extends InteractiveWidget {
             var6.unlink(true);
             return;
           }
-          td.a("HS1: " + ck.a(param0 - 13182), (Throwable) null, (byte) -92);
+          WhirlpoolHasher.a("HS1: " + ck.a(param0 - 13182), (Throwable) null, (byte) -92);
           ob.b(-89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -292,9 +292,9 @@ final class hc extends InteractiveWidget {
     }
 
     private hc(String param0, WidgetEventListener param1) {
-        this(param0, kl.field_e.field_f, param1);
+        this(param0, ArchiveProvider.field_e.field_f, param1);
         try {
-          this.field_q = kl.field_e.field_l;
+          this.field_q = ArchiveProvider.field_e.field_l;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -328,7 +328,7 @@ final class hc extends InteractiveWidget {
     private hc(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_q = kl.field_e.field_l;
+          this.field_q = ArchiveProvider.field_e.field_l;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "hc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

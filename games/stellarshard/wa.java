@@ -29,7 +29,7 @@ final class wa {
             return true;
           }
           if (param0 != 0) {
-            var6 = wf.field_a;
+            var6 = ArchiveProvider.field_a;
             var2 = var6;
             for (var3 = 0; var6.length > var3; var3++) {
               var4 = var6[var3];

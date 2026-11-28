@@ -18,7 +18,7 @@ final class vo extends DefaultTextWidgetRenderer {
         try {
           Object var6 = null;
           Object var7 = null;
-          uk var8 = null;
+          CachedArchiveSource var8 = null;
           String var9 = null;
           Archive stackIn_17_0 = null;
           Throwable decompiledCaughtException = null;
@@ -42,7 +42,7 @@ final class vo extends DefaultTextWidgetRenderer {
             }
             var8 = pd.field_c.getOrCreateArchiveSource(18162, (SectorCacheStore) (var6), param0, param3, (SectorCacheStore) (var7));
             if (param4) {
-              var8.a((byte) 81);
+              var8.prefetchAllGroups((byte) 81);
             }
             if (param1 < 116) {
               var9 = (String) null;

@@ -45,7 +45,7 @@ final class dj {
           RuntimeException var15_ref = null;
           PacketBuffer var16 = null;
           try {
-            ra.field_c = new CipherPacketBuffer(param10);
+            IntHashTable.field_c = new CipherPacketBuffer(param10);
             ac.field_B = new CipherPacketBuffer(param1);
             ld.field_g = param9;
             MouseInput.field_g = param8;

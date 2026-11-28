@@ -77,10 +77,10 @@ final class tb implements WidgetRenderer {
         RuntimeException var2_ref = null;
         var4 = Main.field_T;
         try {
-          var5 = (dh) (vb.field_c.beginForward((byte) 74));
+          var5 = (dh) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
           while (var5 != null) {
-            ke.a(var5, param0, 21719);
-            var5 = (dh) (vb.field_c.nextForward((byte) -104));
+            IntHashTable.a(var5, param0, 21719);
+            var5 = (dh) (IntrusiveNodeHashTable.field_c.nextForward((byte) -104));
           }
           var2 = ue.field_b.beginForward((byte) 74);
           var3 = -54 / ((param1 + 65) / 51);

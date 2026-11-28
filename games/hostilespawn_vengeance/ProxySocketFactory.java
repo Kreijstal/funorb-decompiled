@@ -288,9 +288,9 @@ final class ProxySocketFactory extends SocketFactory {
                   if (var7_int > var29Lifetime1) {
                     var7_int = var29Lifetime1;
                   }
-                  rb.field_p[var23Lifetime2] = var29Lifetime1;
+                  CachedArchiveSource.field_p[var23Lifetime2] = var29Lifetime1;
                 } else {
-                  rb.field_p[var23Lifetime2] = -2147483648;
+                  CachedArchiveSource.field_p[var23Lifetime2] = -2147483648;
                 }
                 if (param5) {
                   DualLinkNode.field_m[var23Lifetime2] = var27Lifetime1 >> SocketArchiveNetworkClient.field_w;

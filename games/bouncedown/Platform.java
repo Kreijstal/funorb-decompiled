@@ -86,7 +86,7 @@ final class Platform {
                   var5 = 3.14 * (double)var4 + (0.05 * this.field_h + this.field_c);
                   var7 = (int)(Math.abs(this.field_h) / 10.0 + (double)var4) % 4;
                   var8 = 16 + this.field_b;
-                  uk.field_f[var7].draw((int)(this.field_c + (double)param1 + Math.sin(var5) * (double)(4 * var8) - (double)(uk.field_f[var7].field_t / 2)), (int)(this.field_h + Math.cos((double)(1 + var4) * var5) * (double)var8 - (double)(4 * this.field_b)));
+                  IntrusiveNodeHashTable.field_f[var7].draw((int)(this.field_c + (double)param1 + Math.sin(var5) * (double)(4 * var8) - (double)(IntrusiveNodeHashTable.field_f[var7].field_t / 2)), (int)(this.field_h + Math.cos((double)(1 + var4) * var5) * (double)var8 - (double)(4 * this.field_b)));
                 }
               }
             }

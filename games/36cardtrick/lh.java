@@ -76,7 +76,7 @@ final class lh {
         }
         if (0 == this.field_j) {
           if (!this.field_h &&
-            !d.field_s) {
+            !ArchiveIndex.field_s) {
             return;
           }
           if (0 > param0) {

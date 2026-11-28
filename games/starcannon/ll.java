@@ -24,7 +24,7 @@ final class ll {
           }
           var2_long = dd.correctedCurrentTimeMillis(param1 + 198);
           if (jl.field_h != 0 &&
-            0 > t.field_C) {
+            0 > CachedArchiveSource.field_C) {
             var4_ref_q = (q) (ProxyAuthenticationRequiredException.field_e.beginForward(-3905));
             if (var4_ref_q != null &&
               var2_long > var4_ref_q.field_g) {
@@ -45,14 +45,14 @@ final class ll {
             field_a = (String) null;
           }
           while (true) {
-            if (t.field_C < 0) {
+            if (CachedArchiveSource.field_C < 0) {
               RichTextLayout.field_p.position = 0;
               if (!NetworkGameClient.a(125, 1)) {
                 return false;
               }
-              t.field_C = RichTextLayout.field_p.readCipheredByte(255);
+              CachedArchiveSource.field_C = RichTextLayout.field_p.readCipheredByte(255);
               RichTextLayout.field_p.position = 0;
-              il.field_g = param0[t.field_C];
+              il.field_g = param0[CachedArchiveSource.field_C];
             }
             if (!Bzip2State.a(false)) {
               return false;
@@ -61,8 +61,8 @@ final class ll {
               wc.field_i = hh.field_a;
               hh.field_a = SecondaryNodeDeque.field_d;
               SecondaryNodeDeque.field_d = SocketArchiveNetworkClient.field_t;
-              SocketArchiveNetworkClient.field_t = t.field_C;
-              t.field_C = -1;
+              SocketArchiveNetworkClient.field_t = CachedArchiveSource.field_C;
+              CachedArchiveSource.field_C = -1;
               return true;
             }
             var4 = jl.field_h;
@@ -72,12 +72,12 @@ final class ll {
                 var4 = 0;
               }
             }
-            var5 = new q(var2_long + (long)var4, t.field_C, new byte[il.field_g]);
+            var5 = new q(var2_long + (long)var4, CachedArchiveSource.field_C, new byte[il.field_g]);
             for (var6 = 0; var6 < il.field_g; var6++) {
               var5.field_k[var6] = RichTextLayout.field_p.payload[var6];
             }
             ProxyAuthenticationRequiredException.field_e.addLast(80, var5);
-            t.field_C = -1;
+            CachedArchiveSource.field_C = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -579,7 +579,7 @@ class EditableTextField extends InteractiveWidget {
         byte[] var13 = null;
         var6 = DungeonAssault.field_K;
         try {
-          var9 = ra.field_c;
+          var9 = IntHashTable.field_c;
           if (param0 != -5705) {
             field_T = -87;
           }

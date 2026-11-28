@@ -112,7 +112,7 @@ final class qi {
         field_b = null;
     }
 
-    final static byte[] a(byte[] param0, int param1) {
+    final static byte[] decompressArchiveContainer(byte[] param0, int param1) {
         byte[] stackIn_21_0 = null;
         byte[] stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
@@ -135,7 +135,7 @@ final class qi {
         try {
           if (param1 != -22518) {
             var9 = (byte[]) null;
-            qi.a((byte[]) null, -34);
+            qi.decompressArchiveContainer((byte[]) null, -34);
           }
           var10 = new PacketBuffer(param0);
           var3 = var10.readUnsignedByte(false);

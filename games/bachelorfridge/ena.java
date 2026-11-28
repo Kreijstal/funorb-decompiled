@@ -26,7 +26,7 @@ final class ena extends pu {
         int var2_intLifetime2;
         System.gc();
         gna.f((byte) -98);
-        cga.field_r = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "freezer_side");
+        ArchiveRequest.field_r = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "freezer_side");
         kja.field_e = FullHealEvent.a("ice_cube", param1, "basic", (byte) 113);
         jla.field_d = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_mid");
         vl.field_c = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_top");

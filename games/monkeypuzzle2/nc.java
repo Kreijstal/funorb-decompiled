@@ -57,7 +57,7 @@ final class nc {
             nc.a((ResourceArchive) null, -50);
           }
           for (var4 = 0; var4 < var3; var4++) {
-            WidgetContainer.field_x[var4] = gi.a(param1 - 114, var9);
+            WidgetContainer.field_x[var4] = WhirlpoolHasher.a(param1 - 114, var9);
           }
           var11.q(param1 ^ -110);
           var10 = 0;

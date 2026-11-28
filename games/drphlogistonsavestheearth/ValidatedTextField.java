@@ -154,7 +154,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     final static void a(boolean param0, String param1, String param2, byte param3) {
         try {
-          qf.field_c = param1;
+          IntHashTable.field_c = param1;
           nd.field_K = param2;
           if (param3 != -11) {
             ResourceArchive var5 = (ResourceArchive) null;

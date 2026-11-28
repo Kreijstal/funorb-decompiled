@@ -302,7 +302,7 @@ final class AgeValidator extends TextFieldValidator {
           lf.a(param0);
           if (od.b(255)) {
             TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
-            bc.a(0, 0);
+            IntHashTable.a(0, 0);
             WidgetContainer.g(-17464);
             return;
           }
@@ -321,7 +321,7 @@ final class AgeValidator extends TextFieldValidator {
           return;
         }
         TextFieldValidator.field_l.writeCipheredByte(-17410, 1);
-        bc.a(0, 0);
+        IntHashTable.a(0, 0);
         WidgetContainer.g(-17464);
     }
 
@@ -360,7 +360,7 @@ final class AgeValidator extends TextFieldValidator {
               BitPacketBuffer.field_r = stackIn_12_0;
               var5.position = 0;
               EditableTextField.a(gi.field_v, -25563, TextFieldValidator.field_l, MessageKeys.field_d, hb.field_i);
-              bc.a(-1, 0);
+              IntHashTable.a(-1, 0);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

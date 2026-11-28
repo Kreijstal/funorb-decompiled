@@ -245,7 +245,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              td.a((String) null, (Throwable) (var1), (byte) -128);
+              WhirlpoolHasher.a((String) null, (Throwable) (var1), (byte) -128);
               this.redirectToErrorPage((byte) -127, "crash");
             }
             this.shutdownApplet(0, true);
@@ -564,7 +564,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8 = decompiledCaughtException;
-              td.a((String) null, var8, (byte) -69);
+              WhirlpoolHasher.a((String) null, var8, (byte) -69);
               this.redirectToErrorPage((byte) -124, "crash");
             }
             return;

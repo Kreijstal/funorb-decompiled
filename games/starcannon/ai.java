@@ -190,9 +190,9 @@ final class ai {
             !(AwtRasterBuffer.field_f.length >= param2)) {
             AwtRasterBuffer.field_f = new int[param2 * 2];
           }
-          if (nf.field_b == null ||
-            !(param2 <= nf.field_b.length)) {
-            nf.field_b = new int[param2 * 2];
+          if (WhirlpoolHasher.field_b == null ||
+            !(param2 <= WhirlpoolHasher.field_b.length)) {
+            WhirlpoolHasher.field_b = new int[param2 * 2];
           }
           if (null == MouseWheelSource.field_f ||
             !(param2 <= MouseWheelSource.field_f.length)) {
@@ -281,9 +281,9 @@ final class ai {
               !(AwtRasterBuffer.field_f.length >= param2)) {
               AwtRasterBuffer.field_f = new int[param2 * 2];
             }
-            if (nf.field_b == null ||
-              !(param2 <= nf.field_b.length)) {
-              nf.field_b = new int[param2 * 2];
+            if (WhirlpoolHasher.field_b == null ||
+              !(param2 <= WhirlpoolHasher.field_b.length)) {
+              WhirlpoolHasher.field_b = new int[param2 * 2];
             }
             if (null == MouseWheelSource.field_f ||
               !(param2 <= MouseWheelSource.field_f.length)) {
@@ -372,9 +372,9 @@ final class ai {
               !(AwtRasterBuffer.field_f.length >= param2)) {
               AwtRasterBuffer.field_f = new int[param2 * 2];
             }
-            if (nf.field_b == null ||
-              !(param2 <= nf.field_b.length)) {
-              nf.field_b = new int[param2 * 2];
+            if (WhirlpoolHasher.field_b == null ||
+              !(param2 <= WhirlpoolHasher.field_b.length)) {
+              WhirlpoolHasher.field_b = new int[param2 * 2];
             }
             if (null == MouseWheelSource.field_f ||
               !(param2 <= MouseWheelSource.field_f.length)) {
@@ -469,7 +469,7 @@ final class ai {
           }
         }
         lh.field_s = -2147483648;
-        t.field_u = 2147483647;
+        CachedArchiveSource.field_u = 2147483647;
         DelayedPcmStream.field_p = 0;
         og.field_b = 2147483647;
         EmailFormatValidator.field_j = -2147483648;

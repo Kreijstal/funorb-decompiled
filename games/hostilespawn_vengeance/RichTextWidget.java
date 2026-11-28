@@ -247,7 +247,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_J = null;
           if (this.field_u) {
             var5_int = -this.field_v - param3 + j.field_c;
-            var6 = -param1 + rb.field_m - this.field_m;
+            var6 = -param1 + CachedArchiveSource.field_m - this.field_m;
             this.field_J = this.findHotspotAt(-2, var6, var5_int);
           }
           return;

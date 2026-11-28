@@ -206,9 +206,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ArchiveSourceManager.field_o = ArchiveSourceManager.field_o + 1;
             EditableTextField.field_L = AccountRegistrationPanel.field_I;
             j.field_c = lc.field_d;
-            rb.field_m = cm.field_b;
-            SectorCacheStore.field_d = rg.field_e;
-            rg.field_e = param0;
+            CachedArchiveSource.field_m = cm.field_b;
+            SectorCacheStore.field_d = IntHashTable.field_e;
+            IntHashTable.field_e = param0;
             pf.field_o = dc.field_d;
             ec.field_a = rf.field_o;
             rc.field_b = pa.field_l;

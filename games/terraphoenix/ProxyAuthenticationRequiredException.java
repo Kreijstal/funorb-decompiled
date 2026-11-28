@@ -14,7 +14,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int[] field_a;
 
     final static void b(int param0) {
-        uj.field_c = false;
+        ArchiveProvider.field_c = false;
         ea.field_m = -1;
         ga.field_j = 0;
         if (param0 > 77) {

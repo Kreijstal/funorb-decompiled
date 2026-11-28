@@ -668,7 +668,7 @@ final class GameAssets {
           }
           byteArrayLocal62 = MixedSupport067.computeByteArray0840(-29, "hs_stage");
           if (null != byteArrayLocal62) {
-            MixedSupport086.stringState0362 = MixedSupport105.computeString1370(byteArrayLocal62, 2);
+            IntrusiveNodeHashTable.stringState0362 = MixedSupport105.computeString1370(byteArrayLocal62, 2);
           }
           byteArrayLocal63 = MixedSupport067.computeByteArray0840(-38, "stage_x");
           if (byteArrayLocal63 != null) {
@@ -1344,7 +1344,7 @@ final class GameAssets {
           }
           byteArrayLocal231 = MixedSupport067.computeByteArray0840(-97, "to_activate_specials");
           if (null != byteArrayLocal231) {
-            RenderingSupport012.stringState0443 = MixedSupport105.computeString1370(byteArrayLocal231, 2);
+            WhirlpoolHasher.stringState0443 = MixedSupport105.computeString1370(byteArrayLocal231, 2);
           }
           byteArrayLocal232 = MixedSupport067.computeByteArray0840(-49, "premultiplayer_tutorial,0");
           if (null != byteArrayLocal232) {

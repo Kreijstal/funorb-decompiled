@@ -120,7 +120,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           Object var6 = null;
           Object var7 = null;
           int var8 = 0;
-          ij var9 = null;
+          CachedArchiveSource var9 = null;
           ResourceArchive stackIn_12_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -144,7 +144,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var9 = ValidatedTextField.field_U.getOrCreateArchiveSource(param1, (SectorCacheStore) (var7), param2, 0, (SectorCacheStore) (var6));
             if (param3) {
-              var9.b(-37);
+              var9.prefetchAllGroups(-37);
             }
             stackIn_12_0 = new ResourceArchive(var9, param4, param5);
             return stackIn_12_0;

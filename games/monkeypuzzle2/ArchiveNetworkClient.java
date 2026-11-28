@@ -163,7 +163,7 @@ abstract class ArchiveNetworkClient {
           ci.field_a.e(0);
         }
         if (param0 > 98) {
-          ie.field_e.requestFocus();
+          IntHashTable.field_e.requestFocus();
           return;
         }
     }

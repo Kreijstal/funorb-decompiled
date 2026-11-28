@@ -10,11 +10,11 @@ final class la {
     static Archive field_e;
     static String field_c;
     private ak field_h;
-    private jl field_g;
+    private IntrusiveNodeHashTable field_g;
     private int field_j;
 
     final DualLinkNode a(long param0, boolean param1) {
-        DualLinkNode var4 = (DualLinkNode) (this.field_g.a(param0, (byte) 64));
+        DualLinkNode var4 = (DualLinkNode) (this.field_g.findByKey(param0, (byte) 64));
         if (param1) {
           field_i = (ej) null;
           if (var4 != null) {
@@ -85,7 +85,7 @@ final class la {
               var5.unlinkSecondary(-109);
             }
           }
-          this.field_g.a(param1, param2, false);
+          this.field_g.put(param1, param2, false);
           this.field_h.a(false, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -127,7 +127,7 @@ final class la {
         this.field_j = param0;
         for (var2 = 1; var2 + var2 < param0; var2 = var2 + var2) {
         }
-        this.field_g = new jl(var2);
+        this.field_g = new IntrusiveNodeHashTable(var2);
     }
 
     static {

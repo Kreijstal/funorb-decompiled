@@ -268,20 +268,20 @@ final class jb {
         }
         if (al.field_d != 1) {
           if (null == this.field_f &&
-            !tj.a(true)) {
+            !CachedArchiveSource.a(true)) {
             this.field_f = om.a(0, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_f;
         } else {
           if (null == this.field_d &&
-            !tj.a(true)) {
+            !CachedArchiveSource.a(true)) {
             this.field_d = om.a(1, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_d;
         }
         var3 = DiskCacheWorker.a(WingPod.field_W, var2, 113, TunnelMesh.field_J);
         pn.field_a.drawString(IntrusiveNodeHashTable.field_b, 125, 29 + this.field_c, 4243584, -1);
-        pn.field_a.drawRightAligned(tk.field_d, 400, 29 + this.field_c, 4243584, -1);
+        pn.field_a.drawRightAligned(ArchiveProvider.field_d, 400, 29 + this.field_c, 4243584, -1);
         pn.field_a.drawRightAligned(e.field_d, 545, this.field_c + 29, 4243584, -1);
         for (var4_int = 0; var4_int < 10; var4_int++) {
           var5 = 4243584;
@@ -345,7 +345,7 @@ final class jb {
         if (var4 != null) {
           pn.field_a.drawCentred((String) (var4), 320, 144 + this.field_c, 4243584, -1);
         }
-        if (tj.a(true)) {
+        if (CachedArchiveSource.a(true)) {
           pn.field_a.drawCentred(oc.field_b, 320, this.field_c + 259, 4243584, -1);
         } else {
           if (var5Lifetime1 != 0) {
@@ -420,7 +420,7 @@ final class jb {
             return;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (!tj.a(true)) {
+          if (!CachedArchiveSource.a(true)) {
             this.field_p.h((byte) -128);
             if (this.field_p.field_i != 0 &&
               1 != this.field_p.field_i) {
@@ -613,7 +613,7 @@ final class jb {
         } else {
           pn.field_a.drawCentred(InteractiveWidget.field_J, 320, this.field_c + 36, 4243584, -1);
         }
-        if (tj.a(true)) {
+        if (CachedArchiveSource.a(true)) {
           pn.field_a.drawCentred(oc.field_b, 320, 190 + this.field_c, 4243584, -1);
         }
         if (var2 == 5 &&
@@ -1366,7 +1366,7 @@ final class jb {
           if (null != dn.field_d) {
             qh.c(param0 + 4);
           } else {
-            tj.a(param1, 480);
+            CachedArchiveSource.a(param1, 480);
           }
           this.e((byte) -128);
           return true;

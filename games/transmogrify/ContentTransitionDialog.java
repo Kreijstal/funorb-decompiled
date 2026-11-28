@@ -178,8 +178,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final static void detachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
-          param1.removeKeyListener(el.field_n);
-          param1.removeFocusListener(el.field_n);
+          param1.removeKeyListener(ArchiveIndex.field_n);
+          param1.removeFocusListener(ArchiveIndex.field_n);
           TileRack.field_b = -1;
           if (param0 < 36) {
             field_S = (al) null;

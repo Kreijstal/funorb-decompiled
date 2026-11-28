@@ -74,7 +74,7 @@ abstract class SpriteState extends DualLinkNode {
 
     abstract void rotateNearest(int param0, int param1, int param2, int param3, int param4, int param5);
 
-    final static int a(byte param0, int param1, byte[] param2) {
+    final static int computeCrc32Prefix(byte param0, int param1, byte[] param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

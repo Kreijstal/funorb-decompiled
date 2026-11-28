@@ -16,7 +16,7 @@ final class TeleportAnimation extends EventAnimation {
         this.field_n.field_p = 0;
     }
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         int var7 = 0;
@@ -41,10 +41,10 @@ final class TeleportAnimation extends EventAnimation {
             var4 = param1;
           }
           var5 = new WhirlpoolDigest();
-          var5.b(true);
-          var5.a(var4, (long)(param0 * param3), 0);
+          var5.reset(true);
+          var5.updateBits(var4, (long)(param0 * param3), 0);
           var6 = new byte[64];
-          var5.a(65, 0, var6);
+          var5.finishDigest(65, 0, var6);
           stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

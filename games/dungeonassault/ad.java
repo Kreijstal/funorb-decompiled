@@ -222,11 +222,11 @@ final class ad {
             }
             var21 = stackIn_38_0;
             var22 = nj.field_g[var15Lifetime1];
-            var23 = ra.field_b[var15Lifetime1];
+            var23 = IntHashTable.field_b[var15Lifetime1];
             var24 = nj.field_g[var16];
-            var25 = ra.field_b[var16];
+            var25 = IntHashTable.field_b[var16];
             var26 = nj.field_g[var17];
-            var27 = ra.field_b[var17];
+            var27 = IntHashTable.field_b[var17];
             if (var19 == var18 &&
               var19 == var20) {
               var28 = var55[var18];

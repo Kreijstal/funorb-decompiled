@@ -83,7 +83,7 @@ final class bg extends IntrusiveNode {
             t.field_d = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "blurbpane", true);
             r.field_b = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "button", true);
             eg.field_d = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "signup_text", true);
-            nj.field_f = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "menu_text", true);
+            WhirlpoolHasher.field_f = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "menu_text", true);
             DualLinkNode.field_r = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "button_frame", true);
             ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.a("benefits", ce.field_a, "arrow", true);
             md.field_a = (BitmapFont) ((Object) kc.a(sb.field_g, ce.field_a, "benefits", 125, "large_font"));
@@ -236,8 +236,8 @@ final class bg extends IntrusiveNode {
             sa.field_e = null;
           }
           SoftwareRasterizer.saveClip(ha.field_d);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, qf.field_d, TextLayout.field_d);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, qf.field_d, TextLayout.field_d);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, IntHashTable.field_d, TextLayout.field_d);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, IntHashTable.field_d, TextLayout.field_d);
           if (null != DelegatingCanvas.field_c) {
             DelegatingCanvas.field_c.draw(0, 0);
           }
@@ -281,7 +281,7 @@ final class bg extends IntrusiveNode {
           if (null != r.field_b &&
             DualLinkNode.field_r != null) {
             r.field_b.draw(434, 390);
-            nj.field_f.draw(0, 0);
+            WhirlpoolHasher.field_f.draw(0, 0);
             if (ArchiveRequest.field_w.field_f == 1) {
               TextHotspotBounds.a(7 * r.field_b.field_w / 12, -4 + r.field_b.field_y, 392, 64, (byte) -73, 436);
             }
@@ -296,7 +296,7 @@ final class bg extends IntrusiveNode {
               var1_int + ByteArrayPoolSupport.field_c.field_w > ob.field_g) {
               var2Lifetime5 = 40 + (ModalDialogHost.b(0, ModalDialogHost.field_L << 4) * 40 >> 16);
               if (var2Lifetime5 <= 0) {
-                wd.b(139);
+                ArchiveProvider.b(139);
                 ByteStorage.field_c[MusicPatch.field_k].draw(269, 340);
                 return;
               }
@@ -317,7 +317,7 @@ final class bg extends IntrusiveNode {
               }
             }
           }
-          wd.b(139);
+          ArchiveProvider.b(139);
           ByteStorage.field_c[MusicPatch.field_k].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

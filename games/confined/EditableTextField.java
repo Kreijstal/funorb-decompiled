@@ -401,7 +401,7 @@ class EditableTextField extends InteractiveWidget {
     }
 
     final static String k(int param0) {
-        if (2 > we.field_c) {
+        if (2 > ArchiveIndex.field_c) {
           return fb.field_c;
         }
         if (null != IntrusiveNodeHashTableIterator.field_f) {

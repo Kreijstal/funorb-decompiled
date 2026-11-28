@@ -63,10 +63,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param2 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (null == wc.field_C) {
-                wc.field_C = qd.field_j.createImage(304, 34);
+              if (null == CachedArchiveSource.field_C) {
+                CachedArchiveSource.field_C = qd.field_j.createImage(304, 34);
               }
-              var10 = wc.field_C.getGraphics();
+              var10 = CachedArchiveSource.field_C.getGraphics();
               var10.setColor(param2);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param3, 30);
@@ -76,7 +76,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var10.setFont(RegistrationAgreementPane.field_F);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (-(6 * param0.length()) + 304) / 2, 22);
-              var9.drawImage(wc.field_C, TextFieldValidator.field_j / 2 - 152, -18 + td.field_d / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(CachedArchiveSource.field_C, TextFieldValidator.field_j / 2 - 152, -18 + td.field_d / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;

@@ -100,7 +100,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_A)).field_D) &&
             this.field_r == 1) {
             var5_int = -param3 + (-this.field_L + j.field_c);
-            var6 = -this.field_I + (rb.field_m - param1);
+            var6 = -this.field_I + (CachedArchiveSource.field_m - param1);
             if (var5_int != this.field_v ||
               this.field_m != var6) {
               this.field_m = var6;

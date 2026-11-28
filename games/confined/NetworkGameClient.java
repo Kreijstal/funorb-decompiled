@@ -62,7 +62,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (!ag.field_h) {
             this.showErrorPage("reconnect", false);
           }
-          vh.b(-4749);
+          CursorNodeHashTable.b(-4749);
           fh.a(var2, (byte) -1, PasswordValidator.field_k);
           eg.field_l = true;
           ClientException.field_e = ri.correctedCurrentTimeMillis(-3) + 15000L;
@@ -86,7 +86,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         boolean decompiledFrameRemainder0 = true;
         var3 = Confined.field_J ? 1 : 0;
         if (!dc.f(-14)) {
-          if (we.field_c < 10) {
+          if (ArchiveIndex.field_c < 10) {
             var2 = -4 % ((-48 - param0) / 60);
             decompiledFrameRemainder0 = false;
           }
@@ -153,7 +153,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(qk.a((byte) -58) <= var3)) {
             this.field_m = false;
             dc.d(param0 ^ 6);
-            vh.b(-4749);
+            CursorNodeHashTable.b(-4749);
             fh.a(2, (byte) -1, ii.field_g);
             TextLineMetrics.clearStaticReferences((byte) -4);
             eg.field_l = true;
@@ -178,7 +178,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (-1 != ch.field_c &&
           0 != ch.field_c) {
-          if (10 > we.field_c) {
+          if (10 > ArchiveIndex.field_c) {
             if (ch.field_c != 3) {
               if (ch.field_c != 4) {
                 if (ch.field_c != 2) {
@@ -198,7 +198,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           } else {
             if (IntrusiveNode.field_e >= 10) {
-              vh.b(param0 ^ -4835);
+              CursorNodeHashTable.b(param0 ^ -4835);
               if (ch.field_c == 3) {
                 fh.a(256, (byte) -1, FrameTimer.field_a);
               } else {
@@ -235,21 +235,21 @@ abstract class NetworkGameClient extends GameAppletShell {
           !rj.b(28404)) {
           mk.field_o = false;
         }
-        if (we.field_c == 0 &&
+        if (ArchiveIndex.field_c == 0 &&
           ImageProducerRasterBuffer.c((byte) 6)) {
-          we.field_c = 1;
+          ArchiveIndex.field_c = 1;
         }
-        if (we.field_c == 1) {
+        if (ArchiveIndex.field_c == 1) {
           if (0 != hc.field_m) {
             IntrusiveNodeHashTableIterator.field_f = cc.a(si.field_h, -14245);
           }
           wc.field_Wb = gi.a(gd.field_n, false, true, 1, true);
           field_r = gi.a(wg.field_e, false, true, 1, true);
           tf.field_k = gi.a(TunnelMesh.field_z, false, true, 1, true);
-          we.field_c = 2;
+          ArchiveIndex.field_c = 2;
           pb.field_e = wc.field_Wb;
         }
-        if (we.field_c == 2) {
+        if (ArchiveIndex.field_c == 2) {
           if (null != IntrusiveNodeHashTableIterator.field_f &&
             IntrusiveNodeHashTableIterator.field_f.ensureIndexLoaded(0)) {
             if (IntrusiveNodeHashTableIterator.field_f.hasGroupName("", -4308)) {
@@ -263,10 +263,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (null == IntrusiveNodeHashTableIterator.field_f) {
-            we.field_c = 3;
+            ArchiveIndex.field_c = 3;
           }
         }
-        if (we.field_c == 3 &&
+        if (ArchiveIndex.field_c == 3 &&
           TextHotspotBounds.a(wc.field_Wb, tf.field_k, field_r, param0 ^ 117) &&
           qn.a(tf.field_k, -1)) {
           bd.b(param0 ^ -4585);
@@ -295,31 +295,31 @@ abstract class NetworkGameClient extends GameAppletShell {
           wc.field_Wb = null;
           ClientException.a((java.applet.Applet) (this), 3);
           SingleChildWidgetContainer.g(-4258);
-          we.field_c = 10;
+          ArchiveIndex.field_c = 10;
         }
-        if (we.field_c == 10) {
+        if (ArchiveIndex.field_c == 10) {
           if (hc.field_m != 0) {
             UiWidget.field_u = cc.a(cf.field_ib, param0 ^ -14283);
           }
-          we.field_c = 11;
+          ArchiveIndex.field_c = 11;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (we.field_c == 11) {
+        if (ArchiveIndex.field_c == 11) {
           if (UiWidget.field_u != null && (!UiWidget.field_u.ensureIndexLoaded(param0 ^ 110) ||
             !UiWidget.field_u.tryLoadAllGroups(25057))) {
             jc.a(ka.a(UiWidget.field_u, hc.field_s, -12, b.field_k), 10265, 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
-            we.field_c = 12;
+            ArchiveIndex.field_c = 12;
             DiskCacheWorker.field_d = true;
           }
         }
-        if (we.field_c == 12 &&
+        if (ArchiveIndex.field_c == 12 &&
           !DiskCacheWorker.field_d) {
-          we.field_c = 13;
+          ArchiveIndex.field_c = 13;
         }
-        if (we.field_c == 13) {
+        if (ArchiveIndex.field_c == 13) {
           var3Lifetime2 = 1;
           if (null != dg.field_n) {
             stackIn_131_0 = (!dg.field_n.a(-1)) ? 0 : 1;
@@ -327,7 +327,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             jc.a(dg.field_n.field_e, 10265, dg.field_n.field_g);
           }
           if (var3Lifetime2 != 0) {
-            we.field_c = 20;
+            ArchiveIndex.field_c = 20;
           }
         }
         if (!param1 &&
@@ -555,7 +555,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           NetworkGameClient.b((byte) -65);
         }
         hc.field_m = this.field_z;
-        fd.a(30177, hc.field_m);
+        WhirlpoolHasher.a(30177, hc.field_m);
         tl.a(this.field_C, this.field_y, 5000, hc.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
         ng.a(this.field_A, this.field_n, 24774, this.field_B, hc.field_m, this.field_C, ki.field_d, this.field_y, param1);
         ProjectileRay.h(-66);
@@ -785,7 +785,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 } else {
                   field_p = DequeCursor.field_d;
                   WingPod.m(-31574);
-                  fd.field_j = false;
+                  WhirlpoolHasher.field_j = false;
                   IntrusiveNode.field_e = 10;
                 }
               }
@@ -795,7 +795,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 4) {
             if (!d.field_d) {
-              fd.field_j = true;
+              WhirlpoolHasher.field_j = true;
               IntrusiveNode.field_e = 10;
             } else {
               pe.a(ii.b(false), (byte) 11);
@@ -821,7 +821,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             pe.a(-59, ii.b(false));
           }
           if (var4 == 10) {
-            vh.field_a.writeCipheredByte(true, 17);
+            CursorNodeHashTable.field_a.writeCipheredByte(true, 17);
           }
           if (var4 == 11) {
             AlphaWidgetContainer.a((byte) 102, ii.b(false));
@@ -838,10 +838,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                 var12 = cg.field_e.a(-4);
                 if (var12 == null) {
                   var9 = (String) null;
-                  tk.a(13, (String) null);
+                  ArchiveProvider.a(13, (String) null);
                 } else {
                   var7 = ProjectileRay.decodeCp1252String(var12.payload, var12.position, 0, 0);
-                  tk.a(13, var7);
+                  ArchiveProvider.a(13, var7);
                 }
                 cg.field_e = null;
               }
@@ -850,7 +850,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5 = (Exception) (Object) decompiledCaughtException;
               ShockwaveBlast.a("S1", true, (Throwable) ((Object) var5));
               var10 = (String) null;
-              tk.a(13, (String) null);
+              ArchiveProvider.a(13, (String) null);
               cg.field_e = null;
             }
           }

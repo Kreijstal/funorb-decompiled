@@ -63,9 +63,9 @@ final class f extends IntrusiveNode {
               } else {
                 AlphaWidgetContainer.field_H = wi.a(param4, 7957, false, param3);
               }
-              nj.field_p.position = 0;
-              nj.field_p.writeByte(14, (byte) -107);
-              nj.field_p.writeByte(AlphaWidgetContainer.field_H.b((byte) -98).field_c, (byte) -115);
+              WhirlpoolHasher.field_p.position = 0;
+              WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
+              WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.b((byte) -98).field_c, (byte) -115);
               qj.a(-1, 14656);
               tl.field_O = i.field_b;
             }
@@ -117,7 +117,7 @@ final class f extends IntrusiveNode {
             if (sg.field_d == tl.field_O &&
               GameAppletShell.d(-29427)) {
               ld.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
-              nj.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
+              WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               hb.field_g = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
               var7_ref_String = LabeledWidgetContainer.field_N.readNullableString(715718304);
@@ -178,7 +178,7 @@ final class f extends IntrusiveNode {
               if (0 < hb.field_g) {
                 ModalDialog.field_N = true;
               }
-              nj.field_p.setCipherSeed((byte) -101, PcmOutputWorker.field_b);
+              WhirlpoolHasher.field_p.setCipherSeed((byte) -101, PcmOutputWorker.field_b);
               for (var9Lifetime1 = 0; 4 > var9Lifetime1; var9Lifetime1++) {
                 PcmOutputWorker.field_b[var9Lifetime1] = PcmOutputWorker.field_b[var9Lifetime1] + 50;
               }

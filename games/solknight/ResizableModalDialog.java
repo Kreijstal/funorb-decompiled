@@ -156,7 +156,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         fa.field_b.draw(param0 - (-this.field_t + 90), param2 + 10);
-        je.a(fi.field_a, 5 + param0, param2 + 35, this.field_t - 10, (byte) 93);
+        je.a(WhirlpoolHasher.field_a, 5 + param0, param2 + 35, this.field_t - 10, (byte) 93);
         je.a(ProxySocketConnector.field_l, param0, -22 + (this.field_x + param2), this.field_t, (byte) 114);
         var7Lifetime2 = 127;
         var4Lifetime2 = -79 + this.field_x;
@@ -207,9 +207,9 @@ abstract class ResizableModalDialog extends ModalDialog {
           !(param1 <= EditableTextField.field_I.length)) {
           EditableTextField.field_I = new int[2 * param1];
         }
-        if (qg.field_c == null ||
-          !(param1 <= qg.field_c.length)) {
-          qg.field_c = new int[2 * param1];
+        if (IntHashTable.field_c == null ||
+          !(param1 <= IntHashTable.field_c.length)) {
+          IntHashTable.field_c = new int[2 * param1];
         }
         if (null == eh.field_a ||
           !(param1 <= eh.field_a.length)) {

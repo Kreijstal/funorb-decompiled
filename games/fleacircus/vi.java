@@ -223,7 +223,7 @@ final class vi {
     }
 
     final static void c(byte param0) {
-        cg.a((byte) -105, 17);
+        CachedArchiveSource.a((byte) -105, 17);
         if (param0 >= -77) {
           vi.b((byte) -17);
         }

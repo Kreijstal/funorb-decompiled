@@ -210,8 +210,8 @@ final class vb implements WidgetRenderer {
               stackIn_60_0 = 249;
               return stackIn_60_0;
             }
-            var10Lifetime2 = td.field_b;
-            td.field_b = wa.field_b;
+            var10Lifetime2 = ArchiveProvider.field_b;
+            ArchiveProvider.field_b = wa.field_b;
             fa.field_a = true;
             wa.field_b = var10Lifetime2;
           }

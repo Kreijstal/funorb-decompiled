@@ -99,10 +99,10 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (j.field_c >= param4 + param3) {
           return false;
         }
-        if (param0 > rb.field_m) {
+        if (param0 > CachedArchiveSource.field_m) {
           return false;
         }
-        if (param0 + param2 > rb.field_m) {
+        if (param0 + param2 > CachedArchiveSource.field_m) {
           return true;
         }
         return false;

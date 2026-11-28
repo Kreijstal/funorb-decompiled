@@ -28,7 +28,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (var2 == 0 ||
           var2 == 1) {
           if (el.field_D[1]) {
-            ti.a(57, 2);
+            ArchiveProvider.a(57, 2);
           }
           if (el.field_D[2]) {
             ce.a(3, param0 - 106);
@@ -264,7 +264,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
               }
             } else {
-              ak.a(70);
+              ArchiveIndex.a(70);
             }
           }
           return;

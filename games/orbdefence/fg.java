@@ -26,7 +26,7 @@ class fg extends DefaultTextWidgetRenderer {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
           if (null == ia.field_f) {
-            ia.field_f = ef.field_i.requestDirectSocket(eg.field_v, 0, jl.field_e);
+            ia.field_f = ef.field_i.requestDirectSocket(eg.field_v, 0, ArchiveProvider.field_e);
           }
           if (ia.field_f.status == 0) {
             return false;

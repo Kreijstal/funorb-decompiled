@@ -237,7 +237,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (this.field_F) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = tja.field_b;
+              stackIn_18_3 = ArchiveProvider.field_b;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;

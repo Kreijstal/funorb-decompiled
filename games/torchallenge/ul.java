@@ -84,7 +84,7 @@ final class ul extends IntrusiveNode {
           var8 = var41;
           var65 = new int[param5.field_c];
           var63 = DialogMessagePane.field_S;
-          var64 = kl.field_b;
+          var64 = ArchiveProvider.field_b;
           var62 = kd.field_o;
           for (var13 = 0; param5.field_c > var13; var13++) {
             var14 = var62[var13] * param6 + (param0 * var63[var13] + var64[var13] * param1) >> 8;
@@ -251,7 +251,7 @@ final class ul extends IntrusiveNode {
     }
 
     final static void c(int param0) {
-        kl.field_e = ByteStorage.b(param0 ^ 1259);
+        ArchiveProvider.field_e = ByteStorage.b(param0 ^ 1259);
         t.field_b = new ModalDialogHost();
         if (param0 != -1247) {
           return;

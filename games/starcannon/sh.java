@@ -191,7 +191,7 @@ final class sh extends fh {
                   var26Lifetime1Lifetime1 = param4.field_r[var23Lifetime2];
                   pd.field_d[var23Lifetime2] = (var18 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 + var12 * var24Lifetime1Lifetime1 >> 16) + var9;
                   SecondaryNodeDequeIterator.field_c[var23Lifetime2] = var10 + (var25Lifetime1Lifetime1 * var16 + (var13 * var24Lifetime1Lifetime1 + var19 * var26Lifetime1Lifetime1) >> 16);
-                  ih.field_g[var23Lifetime2] = var11 + (var26Lifetime1Lifetime1 * var20 + (var14 * var24Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1) >> 16);
+                  IntrusiveNodeHashTable.field_g[var23Lifetime2] = var11 + (var26Lifetime1Lifetime1 * var20 + (var14 * var24Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1) >> 16);
                   var23Lifetime2++;
                   if (var31 != 0) {
                     decompiledFrameCompleted0 = false;

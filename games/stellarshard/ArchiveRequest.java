@@ -21,11 +21,11 @@ abstract class ArchiveRequest extends DualLinkNode {
         SpriteState.field_r = true;
         IsaacRandom.field_d.closeAllDialogs((byte) 67);
         if (param0 >= 57) {
-          we.a(false, 12757, ak.field_b);
+          WhirlpoolHasher.a(false, 12757, ak.field_b);
           return;
         }
         ArchiveRequest.a(117, 22, -7);
-        we.a(false, 12757, ak.field_b);
+        WhirlpoolHasher.a(false, 12757, ak.field_b);
     }
 
     abstract byte[] getData(int param0);

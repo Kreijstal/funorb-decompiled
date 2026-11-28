@@ -62,7 +62,7 @@ final class uj implements Runnable {
         }
         fd.b(-82);
         km.b(-100);
-        af.a(109);
+        IntHashTable.a(109);
         if (uj.a((byte) -36)) {
           uk.field_b.writeCipheredByte(1, -53);
           bh.a(0, -1);

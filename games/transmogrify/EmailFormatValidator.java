@@ -25,7 +25,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           RuntimeException var2_ref2 = null;
           var7 = Transmogrify.field_A ? 1 : 0;
           try {
-            if (fl.field_c) {
+            if (IntrusiveNodeHashTable.field_c) {
               return true;
             }
             try {

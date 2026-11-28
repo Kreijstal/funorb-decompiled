@@ -303,7 +303,7 @@ final class hh {
           if (2 == be.field_e) {
             NameSuggestionsPanel.field_F.a(param2, 0, -1, -1);
           } else {
-            NameSuggestionsPanel.field_F.a(param2, 0, sd.a(2, j.field_c, rb.field_m), 0);
+            NameSuggestionsPanel.field_F.a(param2, 0, sd.a(2, j.field_c, CachedArchiveSource.field_m), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

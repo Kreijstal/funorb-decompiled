@@ -18,7 +18,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           super.finishResize(param0);
           return;
         }
-        if (fl.field_e != this.field_fb) {
+        if (IntHashTable.field_e != this.field_fb) {
           this.setCenteredSize(this.field_ib.field_j + (this.field_gb + 12), (byte) -128, this.field_ib.field_u + 12);
           this.installContent(this.field_ib, 115);
         } else {
@@ -62,7 +62,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation(-57);
         }
         if (this.field_fb != rk.field_w) {
-          if (this.field_fb != fl.field_e) {
+          if (this.field_fb != IntHashTable.field_e) {
             var2Lifetime1 = -59 / ((38 - param0) / 49);
             return super.advanceDialogAnimation(-57);
           }
@@ -98,7 +98,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_eb = 0;
-        this.field_fb = fl.field_e;
+        this.field_fb = IntHashTable.field_e;
         this.installContent(this.field_ib, 99);
         this.field_hb.field_F = 0;
         this.field_ib = null;

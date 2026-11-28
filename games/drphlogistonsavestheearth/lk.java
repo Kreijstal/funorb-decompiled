@@ -100,7 +100,7 @@ class lk extends u {
           a.field_e = new byte[ModalDialog.field_M][];
           ModalDialog.field_O = new boolean[ModalDialog.field_M];
           ll.field_o = new byte[ModalDialog.field_M][];
-          kh.field_i = new int[ModalDialog.field_M];
+          ArchiveIndex.field_i = new int[ModalDialog.field_M];
           RichTextWidget.field_J = new int[ModalDialog.field_M];
           gf.field_o = new int[ModalDialog.field_M];
           var17.position = -(ModalDialog.field_M * 8) + (-7 + param0.length);
@@ -108,7 +108,7 @@ class lk extends u {
           RegistrationAgreementPane.field_K = var17.readUnsignedShort(-788751192);
           var3 = (var17.readUnsignedByte(31760) & 255) + 1;
           for (var4 = 0; ModalDialog.field_M > var4; var4++) {
-            kh.field_i[var4] = var16.readUnsignedShort(-788751192);
+            ArchiveIndex.field_i[var4] = var16.readUnsignedShort(-788751192);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < ModalDialog.field_M; var4Lifetime1++) {
             vi.field_b[var4Lifetime1] = var17.readUnsignedShort(-788751192);

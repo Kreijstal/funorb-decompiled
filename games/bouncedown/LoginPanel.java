@@ -369,7 +369,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(boolean param0) {
-        if (td.a(1) ||
+        if (ArchiveProvider.a(1) ||
           !(this.field_I.field_h.length() <= 0) &&
           !(0 >= this.field_z.field_h.length())) {
           AccountServiceResult.a(-8742, this.field_I.field_h, this.field_z.field_h);

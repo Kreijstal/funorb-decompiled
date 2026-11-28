@@ -105,7 +105,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 9) {
           IntrusiveDeque.a('O', 32, 30);
         }

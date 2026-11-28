@@ -91,7 +91,7 @@ final class jh {
               var5.position = 0;
               r.field_c = ua.field_b;
               SocketConnector.a(r.field_d, 32, d.field_b, bf.field_s, ValidationStatusIcon.field_A);
-              nf.a(-1, (byte) 95);
+              WhirlpoolHasher.a(-1, (byte) 95);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

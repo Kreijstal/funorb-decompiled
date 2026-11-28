@@ -238,7 +238,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_A = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(nb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, nb.field_c.field_p, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(ih.field_f, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(IntrusiveNodeHashTable.field_f, var1, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(rc.field_b, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(ta.field_d, (WidgetEventListener) null);
         this.field_A.field_p = ld.field_jb;

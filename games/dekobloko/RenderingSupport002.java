@@ -166,7 +166,7 @@ final class RenderingSupport002 {
         int integerLocal3 = 0;
         int[] integerArrayLocal4 = MixedSupport090.rgbSpriteArrayArrayArrayState0001[integerArgument1][integerArgument2][integerArgument3].integerArrayState0024;
         byte[] byteArrayLocal5 = MixedSupport047.indexedSpriteArrayState0003[integerArgument3].byteArrayState0021;
-        int[] integerArrayLocal6 = ResourceSupport001.rgbSpriteState0003.integerArrayState0024;
+        int[] integerArrayLocal6 = ArchiveIndex.rgbSpriteState0003.integerArrayState0024;
         int integerLocal7 = 0;
         int integerLocal8 = 0;
         for (integerLocal1 = 0; integerLocal1 < 18; integerLocal1++) {
@@ -180,8 +180,8 @@ final class RenderingSupport002 {
           }
           integerLocal7 += 36;
         }
-        ResourceSupport001.rgbSpriteState0003.drawWithIntensity(integerArgument4 + integerArgument6, integerArgument5 + integerArgument7, 128);
-        ResourceSupport001.rgbSpriteState0003.draw(integerArgument4, integerArgument5);
+        ArchiveIndex.rgbSpriteState0003.drawWithIntensity(integerArgument4 + integerArgument6, integerArgument5 + integerArgument7, 128);
+        ArchiveIndex.rgbSpriteState0003.draw(integerArgument4, integerArgument5);
     }
 
     final static RgbSprite[] computeRgbSpriteArray0239(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {

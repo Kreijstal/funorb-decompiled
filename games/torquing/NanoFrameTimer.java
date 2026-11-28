@@ -104,7 +104,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param0 != -13) {
             NanoFrameTimer.clearDeclaredStaticReferences(-95);
           }
-          if (IntrusiveNode.field_g == mj.field_d) {
+          if (IntrusiveNode.field_g == WhirlpoolHasher.field_d) {
             return false;
           }
           e.field_f = ol.field_c[IntrusiveNode.field_g];
@@ -115,11 +115,11 @@ final class NanoFrameTimer extends FrameTimer {
         return stackIn_8_0;
     }
 
-    final static byte[] a(int param0, byte[] param1, int param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, byte[] param1, int param2, int param3) {
         int var5_int = 0;
         byte[] var4 = null;
         RuntimeException var4_ref = null;
-        mj var5 = null;
+        WhirlpoolHasher var5 = null;
         byte[] var6 = null;
         int var7 = 0;
         byte[] var8 = null;
@@ -142,11 +142,11 @@ final class NanoFrameTimer extends FrameTimer {
           if (param3 > -68) {
             field_m = (String) null;
           }
-          var5 = new mj();
-          var5.a((byte) 0);
-          var5.a(var4, (long)(param2 * 8), (byte) 95);
+          var5 = new WhirlpoolHasher();
+          var5.reset((byte) 0);
+          var5.updateBits(var4, (long)(param2 * 8), (byte) 95);
           var6 = new byte[64];
-          var5.a(0, var6, 128);
+          var5.finishDigest(0, var6, 128);
           stackIn_9_0 = var6;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

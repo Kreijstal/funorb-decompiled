@@ -119,7 +119,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_15_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (oe.field_b == IndexedSpriteState.field_h) {
+          if (IntHashTable.field_b == IndexedSpriteState.field_h) {
             stackIn_2_0 = TextHotspotBounds.field_l;
             return stackIn_2_0;
           }
@@ -130,7 +130,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             stackIn_8_0 = LabeledWidgetContainer.field_Q.a((byte) 63);
             return stackIn_8_0;
           }
-          if (oe.field_b == ProgressDialog.field_X) {
+          if (IntHashTable.field_b == ProgressDialog.field_X) {
             stackIn_13_0 = LabeledWidgetContainer.field_Q.a((byte) 63);
             return stackIn_13_0;
           }

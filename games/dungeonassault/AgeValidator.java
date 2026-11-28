@@ -715,7 +715,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[24].field_t = var4Lifetime58;
           }
           var3_ref_StringLifetime59 = AccountCreationResultPanel.field_Vb;
-          var4Lifetime59 = ti.field_n;
+          var4Lifetime59 = CachedArchiveSource.field_n;
           var5Lifetime25 = (String) null;
           if (null != gh.field_i[25]) {
             gh.field_i[25].field_z = var3_ref_StringLifetime59;
@@ -856,7 +856,7 @@ final class AgeValidator extends TextFieldValidator {
           InteractiveWidget.field_H.a("<col=7B633A>" + eg.field_f + "</col>", 116, "detect");
           InteractiveWidget.field_H.a(lh.field_b, -114, "charge");
           InteractiveWidget.field_H.a(LoginPanel.field_L, param0 + 23391, "advance");
-          InteractiveWidget.field_H.a(qa.field_d, 66, "flee");
+          InteractiveWidget.field_H.a(ArchiveProvider.field_d, 66, "flee");
           InteractiveWidget.field_H.a(PasswordValidator.field_m, 69, "useskill");
           InteractiveWidget.field_H.a("<img=1>", 104, "command");
           InteractiveWidget.field_H.a("<col=FF0000>", -117, "highlight");
@@ -1170,24 +1170,24 @@ final class AgeValidator extends TextFieldValidator {
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(rp.field_e);
           }
-          if (ol.field_b != null &&
+          if (WhirlpoolHasher.field_b != null &&
             TextLineMetrics.field_l != null) {
             var30 = SoftwareRasterizer.field_b;
             var2Lifetime3 = SoftwareRasterizer.field_i;
             var3Lifetime3 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(rp.field_e);
             var4 = 6 + TextLineMetrics.field_l.maxLineWidth(rp.field_h, 640);
-            var5Lifetime1 = 20 + ol.field_b.field_E + var4;
+            var5Lifetime1 = 20 + WhirlpoolHasher.field_b.field_E + var4;
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
-            var7Lifetime2 = ol.field_b.field_E + (var6Lifetime2 + 20);
+            var7Lifetime2 = WhirlpoolHasher.field_b.field_E + (var6Lifetime2 + 20);
             ModalDialog.field_Q.bindAsRenderTarget();
             TextLineMetrics.field_l.drawString(rp.field_h, var7Lifetime2 - ModalDialog.field_Q.field_w, TextLineMetrics.field_l.field_H + 155 - (ModalDialog.field_Q.field_A - TextLineMetrics.field_l.field_E), 16777215, -1);
             StripedProgressWidget.a(1, 3, var4, ModalDialog.field_Q, -ModalDialog.field_Q.field_w + (var7Lifetime2 - 4), 50, -ModalDialog.field_Q.field_A + 155, false);
-            var8Lifetime1 = -((-TextLineMetrics.field_l.field_E - TextLineMetrics.field_l.field_H + (-3 + ol.field_b.field_G)) / 2) + (155 - ModalDialog.field_Q.field_A);
-            ol.field_b.draw(-ModalDialog.field_Q.field_w + var6Lifetime2, var8Lifetime1);
+            var8Lifetime1 = -((-TextLineMetrics.field_l.field_E - TextLineMetrics.field_l.field_H + (-3 + WhirlpoolHasher.field_b.field_G)) / 2) + (155 - ModalDialog.field_Q.field_A);
+            WhirlpoolHasher.field_b.draw(-ModalDialog.field_Q.field_w + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(rp.field_e);
-            ol.field_b = null;
+            WhirlpoolHasher.field_b = null;
           }
           SoftwareRasterizer.saveClip(rp.field_e);
           var1_int = -53 / ((param0 + 30) / 57);

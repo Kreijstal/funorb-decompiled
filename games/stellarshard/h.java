@@ -176,7 +176,7 @@ final class h {
             var8 = (CharSequence) ((Object) param3);
             var4_long = nd.a(var8, (byte) -35);
           }
-          stackIn_6_0 = wf.a(var4_long, (String) (var6), -79, param0, param2);
+          stackIn_6_0 = ArchiveProvider.a(var4_long, (String) (var6), -79, param0, param2);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

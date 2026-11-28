@@ -2754,11 +2754,11 @@ final class pc {
               }
               if (!stackIn_13_0 ||
                 !(var17 * var14 - var16 * var15 >= 0)) {
-                var12Lifetime1 = rb.field_p[var9];
+                var12Lifetime1 = CachedArchiveSource.field_p[var9];
                 if (-2147483648 != var12Lifetime1) {
-                  var13Lifetime1 = rb.field_p[var10];
+                  var13Lifetime1 = CachedArchiveSource.field_p[var10];
                   if (-2147483648 != var13Lifetime1) {
-                    var14 = rb.field_p[var11];
+                    var14 = CachedArchiveSource.field_p[var11];
                     if (var14 != -2147483648) {
                       var15 = var14 + (var12Lifetime1 - (-var13Lifetime1 + var6));
                       stackIn_26_0 = -1 + mn.field_a.length;

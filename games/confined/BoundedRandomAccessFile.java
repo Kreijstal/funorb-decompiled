@@ -19,7 +19,7 @@ final class BoundedRandomAccessFile {
     }
 
     final static void a(int param0, int param1) {
-        CipherPacketBuffer var2 = vh.field_a;
+        CipherPacketBuffer var2 = CursorNodeHashTable.field_a;
         var2.writeCipheredByte(true, param1);
         var2.writeByte(87, 1);
         var2.writeByte(115, 2);

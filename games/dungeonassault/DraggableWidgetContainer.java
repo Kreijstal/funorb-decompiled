@@ -254,7 +254,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
 
     final static boolean a(int param0, int param1) {
         try {
-          if (ra.field_c.position >= param1) {
+          if (IntHashTable.field_c.position >= param1) {
             return true;
           }
           if (null == sp.field_c) {
@@ -262,16 +262,16 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           int var2_int = sp.field_c.availableBytes(0);
           if (0 < var2_int) {
-            if (-ra.field_c.position + param1 < var2_int) {
-              var2_int = -ra.field_c.position + param1;
+            if (-IntHashTable.field_c.position + param1 < var2_int) {
+              var2_int = -IntHashTable.field_c.position + param1;
             }
-            sp.field_c.readFully(ra.field_c.payload, false, var2_int, ra.field_c.position);
+            sp.field_c.readFully(IntHashTable.field_c.payload, false, var2_int, IntHashTable.field_c.position);
             EmailFormatValidator.field_o = kd.correctedCurrentTimeMillis(param0 ^ 15127);
-            ra.field_c.position = ra.field_c.position + var2_int;
-            if (!(param1 <= ra.field_c.position)) {
+            IntHashTable.field_c.position = IntHashTable.field_c.position + var2_int;
+            if (!(param1 <= IntHashTable.field_c.position)) {
               return false;
             }
-            ra.field_c.position = 0;
+            IntHashTable.field_c.position = 0;
             return true;
           }
           try {

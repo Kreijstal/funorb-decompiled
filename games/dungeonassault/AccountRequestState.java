@@ -10,9 +10,9 @@ final class AccountRequestState {
           int var8_int = 6 % ((-86 - param5) / 39);
           ub.field_n = AudioOutput.createOutput(param7, param4, 0, param3);
           AchievementIconEntry.field_n = AudioOutput.createOutput(param7, param4, 1, param6);
-          wa.field_j = new PcmStreamMixer();
+          IntrusiveNodeHashTable.field_j = new PcmStreamMixer();
           DialogMessagePane.field_U = param6;
-          AchievementIconEntry.field_n.setRootStream(wa.field_j);
+          AchievementIconEntry.field_n.setRootStream(IntrusiveNodeHashTable.field_j);
           FullscreenFocusCanvas.field_b = param1;
           FullscreenFocusCanvas.field_b.setVolume(DelegatingCanvas.field_d, 256);
           ub.field_n.setRootStream(FullscreenFocusCanvas.field_b);
@@ -56,7 +56,7 @@ final class AccountRequestState {
             nf.field_A = false;
             ik.field_e = null;
           }
-          if (wa.field_a) {
+          if (IntrusiveNodeHashTable.field_a) {
             DualLinkNode.field_i = new IntrusiveDeque();
             var4 = FrameTimer.field_c;
             var1 = var4;
@@ -71,7 +71,7 @@ final class AccountRequestState {
               var5[var6] = 0;
               var6++;
             }
-            wa.field_a = false;
+            IntrusiveNodeHashTable.field_a = false;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "af.B(" + param0 + ')');

@@ -114,7 +114,7 @@ final class MixedSupport063 {
               if (!booleanArgument2) {
                 stackIntegerLocal3 = NineSliceSprite.integerArrayState0020[integerLocal10];
               } else {
-                stackIntegerLocal3 = ResourceSupport001.integerArrayState0012[integerLocal10];
+                stackIntegerLocal3 = ArchiveIndex.integerArrayState0012[integerLocal10];
               }
               integerLocal11 = stackIntegerLocal3;
               if (integerLocal5 >= integerLocal11) {

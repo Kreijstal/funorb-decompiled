@@ -256,7 +256,7 @@ final class MixedSupport138 {
               }
               stackSceneWidgetLocal4.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(stackIntegerLocal5, stackStringLocal6, new String[]{MixedSupport087.sceneWidgetState0091.stringState0598});
               ComponentDecorator.sceneWidgetState0078.booleanState0212 = true;
-              MixedSupport121.sceneWidgetState0117.stringState0598 = MixedSupport069.stringState0310;
+              MixedSupport121.sceneWidgetState0117.stringState0598 = SectorCacheStore.stringState0310;
               LobbyRoomRow.booleanState0207 = true;
               if (MixedSupport009.integerArrayArrayState0004 != null) {
                 MixedSupport046.booleanState0052 = false;

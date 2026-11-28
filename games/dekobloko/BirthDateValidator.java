@@ -76,7 +76,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
               return (String) (stackObjectLocal8);
             }
           } else {
-            stackStringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(99, ResourceSupport001.stringState0009, new String[]{"1890", Integer.toString(integerLocal5 - 3)});
+            stackStringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(99, ArchiveIndex.stringState0009, new String[]{"1890", Integer.toString(integerLocal5 - 3)});
             return stackStringLocal7;
           }
         } catch (java.lang.NumberFormatException caughtParameterLocal10) {
@@ -212,7 +212,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (MixedSupport020.uiComponentPart012State0001 != null) {
             MixedSupport020.uiComponentPart012State0001.closeDialog(8);
           }
-          stringLocal1 = RenderingSupport012.computeString1341((byte) 103);
+          stringLocal1 = WhirlpoolHasher.computeString1341((byte) 103);
           MixedSupport025.uiComponentPart013State0001 = new LoginPanel(stringLocal1, (String) null, booleanArgument1, false, false);
           MixedSupport005.uiComponentPart016State0001.showDialog((byte) -107, LabeledWidgetContainer.uiComponentPart023State0001);
           LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(MixedSupport025.uiComponentPart013State0001, (byte) 101);
@@ -233,7 +233,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (integerArgument3 >= -46) {
             BirthDateValidator.clearStaticReferences(8);
           }
-          MixedSupport076.resourceArchiveState0011 = resourceArchiveArgument1;
+          CachedArchiveSource.resourceArchiveState0011 = resourceArchiveArgument1;
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "qf.G(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + integerArgument3 + ')');
         }

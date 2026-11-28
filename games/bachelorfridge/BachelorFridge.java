@@ -662,7 +662,7 @@ public final class BachelorFridge extends NetworkGameClient {
         eu.releaseStatics(false);
         ArchiveIndex.releaseStatics(-67);
         GzipDecompressor.releaseStatics(-1);
-        tja.releaseStatics(8192);
+        ArchiveProvider.releaseStatics(8192);
         mba.releaseStatics(-90);
         DualLinkNode.releaseStatics((byte) 114);
         st.releaseStatics((byte) 120);
@@ -752,10 +752,10 @@ public final class BachelorFridge extends NetworkGameClient {
         NetworkArchiveRequest.releaseStatics(97);
         SectorCacheStore.a(255);
         DiskCacheRequest.releaseStatics(103);
-        fp.releaseStatics(12);
+        CachedArchiveSource.releaseStatics(12);
         fg.releaseStatics((byte) 127);
         gg.releaseStatics((byte) -106);
-        cga.releaseStatics(true);
+        ArchiveRequest.releaseStatics(true);
         CurryArenaTheme.releaseStatics(50);
         PizzaArenaTheme.releaseStatics(35);
         MidiNote.resetStaticState((byte) 73);
@@ -792,7 +792,7 @@ public final class BachelorFridge extends NetworkGameClient {
         SocketConnector.releaseStatics(1);
         ProxyAuthenticationRequiredException.releaseStatics(-10132);
         WhirlpoolDigest.releaseStatics(107);
-        cr.resetStaticState(21592);
+        IntHashTable.resetStaticState(21592);
         ByteStorage.releaseStatics(76);
         Bzip2Decoder.releaseStatics();
         Bzip2State.releaseStatics(98);

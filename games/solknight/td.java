@@ -85,7 +85,7 @@ final class td implements WidgetRenderer {
             while (var8 > var9) {
               var11 = RasterBuffer.field_e[var9];
               var6[0][var10] = cg.field_a[var11];
-              var20[0][var10 * 4] = qg.field_c[var11];
+              var20[0][var10 * 4] = IntHashTable.field_c[var11];
               var20[0][var10 * 4 + 1] = eh.field_a[var11];
               var20[0][2 + 4 * var10] = ResizableModalDialog.field_M[var11];
               var20[0][4 * var10 + 3] = ma.field_n[var11];
@@ -103,7 +103,7 @@ final class td implements WidgetRenderer {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = RasterBuffer.field_e[var9Lifetime1 + var5];
               var6[1][var15] = cg.field_a[var11Lifetime1];
-              var20[1][4 * var15] = qg.field_c[var11Lifetime1];
+              var20[1][4 * var15] = IntHashTable.field_c[var11Lifetime1];
               var20[1][1 + 4 * var15] = eh.field_a[var11Lifetime1];
               var20[1][2 + 4 * var15] = ResizableModalDialog.field_M[var11Lifetime1];
               var20[1][3 + var15 * 4] = ma.field_n[var11Lifetime1];

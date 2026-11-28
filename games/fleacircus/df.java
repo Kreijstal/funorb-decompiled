@@ -19,9 +19,9 @@ final class df {
         try {
           EditableTextField.field_S = EditableTextField.field_S + 1;
           if (~kb.field_r == param0 &&
-            rf.field_a == -1) {
+            ArchiveIndex.field_a == -1) {
             kb.field_r = ag.field_f;
-            rf.field_a = kc.field_b;
+            ArchiveIndex.field_a = kc.field_b;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 == null) {
@@ -54,7 +54,7 @@ final class df {
               }
             }
             aa.field_t = kb.field_r;
-            DebouncedFieldValidator.field_f = rf.field_a;
+            DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             if (param1 == null) {
               if (var2_int != 0) {
                 ok.field_w = true;
@@ -67,7 +67,7 @@ final class df {
             ContentTransitionDialog.field_db > EditableTextField.field_S &&
             pl.field_c) {
             aa.field_t = kb.field_r;
-            DebouncedFieldValidator.field_f = rf.field_a;
+            DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             EditableTextField.field_S = 0;
           }
           ByteArrayPoolSupport.field_b = param1;
@@ -77,7 +77,7 @@ final class df {
             ok.field_w = false;
             EditableTextField.field_S = 0;
           }
-          rf.field_a = -1;
+          ArchiveIndex.field_a = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -137,7 +137,7 @@ final class BoundedRandomAccessFile {
           field_e = -128;
           return;
         }
-        var1 = db.field_d;
+        var1 = IntHashTable.field_d;
         if (var1 > 0) {
           if (var1 != 1) {
             tg.field_c = ij.a(ArchiveNetworkClient.field_d, new String[]{Integer.toString(var1)}, (byte) -78);

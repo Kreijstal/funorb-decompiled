@@ -147,7 +147,7 @@ final class uo {
         try {
           Object var6 = null;
           Object var7 = null;
-          ti var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_12_0 = null;
           ResourceArchive stackIn_17_0 = null;
           Throwable decompiledCaughtException = null;
@@ -175,7 +175,7 @@ final class uo {
               return stackIn_12_0;
             }
             if (param0) {
-              var8.d(param4 ^ 30326);
+              var8.prefetchAllGroups(param4 ^ 30326);
             }
             stackIn_17_0 = new ResourceArchive(var8, param2, param1);
             return stackIn_17_0;

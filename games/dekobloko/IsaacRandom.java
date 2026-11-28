@@ -227,10 +227,10 @@ final class IsaacRandom {
         int integerLocal1;
         int integerLocal2;
         if (booleanArgument2) {
-          if (ResourceSupport001.integerArrayState0012[integerArgument4] < ResourceSupport001.integerArrayState0012[integerArgument3]) {
+          if (ArchiveIndex.integerArrayState0012[integerArgument4] < ArchiveIndex.integerArrayState0012[integerArgument3]) {
             return true;
           }
-          if (ResourceSupport001.integerArrayState0012[integerArgument3] < ResourceSupport001.integerArrayState0012[integerArgument4]) {
+          if (ArchiveIndex.integerArrayState0012[integerArgument3] < ArchiveIndex.integerArrayState0012[integerArgument4]) {
             return false;
           }
           if (NineSliceSprite.integerArrayState0020[integerArgument4] < NineSliceSprite.integerArrayState0020[integerArgument3]) {
@@ -246,10 +246,10 @@ final class IsaacRandom {
           if (NineSliceSprite.integerArrayState0020[integerArgument4] > NineSliceSprite.integerArrayState0020[integerArgument3]) {
             return false;
           }
-          if (ResourceSupport001.integerArrayState0012[integerArgument4] < ResourceSupport001.integerArrayState0012[integerArgument3]) {
+          if (ArchiveIndex.integerArrayState0012[integerArgument4] < ArchiveIndex.integerArrayState0012[integerArgument3]) {
             return true;
           }
-          if (ResourceSupport001.integerArrayState0012[integerArgument4] > ResourceSupport001.integerArrayState0012[integerArgument3]) {
+          if (ArchiveIndex.integerArrayState0012[integerArgument4] > ArchiveIndex.integerArrayState0012[integerArgument3]) {
             return false;
           }
         }

@@ -107,7 +107,7 @@ abstract class NetworkGameClient extends GameApplet {
             LoginPanel.a(false, 5);
           }
           if (eg.field_k[5]) {
-            wd.a(6, true);
+            ArchiveIndex.a(6, true);
           }
           if (eg.field_k[6]) {
             ImageProducerRasterBuffer.a(7, (byte) 63);
@@ -561,9 +561,9 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (!param1 &&
           aj.field_c) {
-          ValidationStatusIcon.a(ie.field_e, (byte) -115);
+          ValidationStatusIcon.a(IntHashTable.field_e, (byte) -115);
           this.a(false);
-          af.a(20, ie.field_e);
+          af.a(20, IntHashTable.field_e);
         }
         if (eg.field_k[8]) {
           ei.b(param0 - 91);
@@ -634,7 +634,7 @@ abstract class NetworkGameClient extends GameApplet {
         ii.a(rc.field_k, this.field_u, this.field_x, fe.field_h, this.field_r, param0, this.field_p, this.field_v, -2045);
         sj.a(92);
         DisplayNameSelectionPanel.field_A = cf.createMouseWheelInput(param4 + 25427);
-        af.a(20, ie.field_e);
+        af.a(20, IntHashTable.field_e);
         BoundedRandomAccessFile.field_g = param3;
         FullscreenFocusCanvas.field_e = param1;
         SecondaryNodeDequeIterator.field_e = param7;

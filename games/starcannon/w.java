@@ -229,8 +229,8 @@ final class w extends DefaultTextWidgetRenderer {
         }
         try {
           if (GrowableIntArray.field_f == null) {
-            GrowableIntArray.field_f = new ProgressDialog(ti.field_b, sg.field_n);
-            ti.field_b.showDialog((byte) 93, (UiWidget) (GrowableIntArray.field_f));
+            GrowableIntArray.field_f = new ProgressDialog(ArchiveProvider.field_b, sg.field_n);
+            ArchiveProvider.field_b.showDialog((byte) 93, (UiWidget) (GrowableIntArray.field_f));
           }
           GrowableIntArray.field_f.setProgress(param0, param2, param3, true);
           SoftwareRasterizer.clearRaster();

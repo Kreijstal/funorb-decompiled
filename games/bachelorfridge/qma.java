@@ -13,7 +13,7 @@ final class qma extends pu {
           Throwable decompiledCaughtException = null;
           Object var6 = null;
           Object var7 = null;
-          fp var8 = null;
+          CachedArchiveSource var8 = null;
           try {
             try {
               var6 = null;
@@ -39,7 +39,7 @@ final class qma extends pu {
               }
               var8 = ga.field_c.getOrCreateArchiveSource(param2, param5, (SectorCacheStore) (var7), (SectorCacheStore) (var6), 64);
               if (param4) {
-                var8.a((byte) 90);
+                var8.prefetchAllGroups((byte) 90);
               }
               stackIn_16_0 = new ResourceArchive(var8, param0, param3);
               return stackIn_16_0;

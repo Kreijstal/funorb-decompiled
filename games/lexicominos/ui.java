@@ -70,7 +70,7 @@ class ui extends cf {
             var4 = param1.substring(1 + var2_int);
             var5 = ah.a(var3, (byte) 111);
             if (var5 == null) {
-              return e.a(var4, -101);
+              return ArchiveIndex.a(var4, -101);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;

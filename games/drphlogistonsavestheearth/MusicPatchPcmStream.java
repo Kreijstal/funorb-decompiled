@@ -120,7 +120,7 @@ final class MusicPatchPcmStream extends PcmStream {
             }
             var18 = var14;
             var19 = var15;
-            SoftwareRasterizer.saveClip(tg.field_i);
+            SoftwareRasterizer.saveClip(IntrusiveNodeHashTable.field_i);
             if (var18 > var19) {
               var19 = var8 * param1 / (var8 + var9) + param0;
               var18 = var8 * param1 / (var8 + var9) + param0;
@@ -128,22 +128,22 @@ final class MusicPatchPcmStream extends PcmStream {
             if (param3[0] != null) {
               SoftwareRasterizer.intersectClip(param5, param0, var16, var18);
               param3[0].draw(param5, param0);
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (param3[2] != null) {
               SoftwareRasterizer.intersectClip(var17, param0, var10, var18);
               param3[2].draw(var13, param0);
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (null != param3[6]) {
               SoftwareRasterizer.intersectClip(param5, var19, var16, var11);
               param3[6].draw(param5, var15);
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (null != param3[8]) {
               SoftwareRasterizer.intersectClip(var17, var19, var10, var11);
               param3[8].draw(var13, var15);
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (param3[1] != null &&
               0 != param3[1].field_z) {
@@ -151,7 +151,7 @@ final class MusicPatchPcmStream extends PcmStream {
               for (var20 = var12; var20 < var13; var20 = var20 + param3[1].field_z) {
                 param3[1].draw(var20, param0);
               }
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (param3[7] != null &&
               param3[7].field_z != 0) {
@@ -159,7 +159,7 @@ final class MusicPatchPcmStream extends PcmStream {
               for (var20Lifetime1 = var12; var13 > var20Lifetime1; var20Lifetime1 = var20Lifetime1 + param3[7].field_z) {
                 param3[7].draw(var20Lifetime1, var15);
               }
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (null != param3[3] &&
               param3[3].field_C != 0) {
@@ -167,7 +167,7 @@ final class MusicPatchPcmStream extends PcmStream {
               for (var20Lifetime2 = var14; var20Lifetime2 < var15; var20Lifetime2 = var20Lifetime2 + param3[3].field_C) {
                 param3[3].draw(param5, var20Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (null != param3[5] &&
               param3[5].field_C != 0) {
@@ -175,7 +175,7 @@ final class MusicPatchPcmStream extends PcmStream {
               for (var20Lifetime3 = var14; var15 > var20Lifetime3; var20Lifetime3 = var20Lifetime3 + param3[5].field_C) {
                 param3[5].draw(var13, var20Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
             }
             if (null != param3[4] &&
               param3[4].field_z != 0 &&
@@ -186,7 +186,7 @@ final class MusicPatchPcmStream extends PcmStream {
                   param3[4].draw(var21, var20Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(tg.field_i);
+              SoftwareRasterizer.restoreClip(IntrusiveNodeHashTable.field_i);
               return;
             }
             return;

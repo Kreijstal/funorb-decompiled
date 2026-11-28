@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class ArchiveSourceManager {
-    private di[] field_b;
+    private CachedArchiveSource[] field_b;
     private PacketBuffer field_f;
     private DiskCacheWorker field_j;
     static Sprite field_e;
@@ -20,9 +20,9 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final di getOrCreateArchiveSource(int param0, SectorCacheStore param1, boolean param2, byte param3, SectorCacheStore param4) {
-        di stackIn_9_0 = null;
-        di stackIn_13_0 = null;
+    final CachedArchiveSource getOrCreateArchiveSource(int param0, SectorCacheStore param1, boolean param2, byte param3, SectorCacheStore param4) {
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -32,7 +32,7 @@ final class ArchiveSourceManager {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        di var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
         try {
           if (this.field_f == null) {
@@ -52,7 +52,7 @@ final class ArchiveSourceManager {
             var7 = this.field_f.readInt(97);
             var13 = new byte[64];
             this.field_f.readBytes(84, var13, 64, 0);
-            var9 = new di(param0, param1, param4, this.field_c, this.field_j, var6_int, var13, var7, param2);
+            var9 = new CachedArchiveSource(param0, param1, param4, this.field_c, this.field_j, var6_int, var13, var7, param2);
             this.field_b[param0] = var9;
             stackIn_13_0 = var9;
             return stackIn_13_0;
@@ -141,14 +141,14 @@ final class ArchiveSourceManager {
           }
         }
         if (!param0) {
-          td.field_q = kk.a(var9, -77, 80);
+          WhirlpoolHasher.field_q = kk.a(var9, -77, 80);
           eb.field_k = null;
           return new bf(param0);
         }
         var5 = var9.readUnsignedShort(false);
         try {
           var10 = ie.field_a.a(var5, (byte) -104);
-          td.field_q = var10.b(true);
+          WhirlpoolHasher.field_q = var10.b(true);
           if (SpriteLoader.field_b.equals(LevelDecoder.field_a)) {
             stackIn_24_0 = null;
           } else {
@@ -158,9 +158,9 @@ final class ArchiveSourceManager {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          td.a("CC1", (Throwable) ((Object) var6), (byte) -80);
+          WhirlpoolHasher.a("CC1", (Throwable) ((Object) var6), (byte) -80);
           eb.field_k = null;
-          td.field_q = null;
+          WhirlpoolHasher.field_q = null;
         }
         return new bf(param0);
     }
@@ -168,7 +168,7 @@ final class ArchiveSourceManager {
     final void pollArchiveSources(byte param0) {
         int var2;
         int var3;
-        di stackIn_12_0 = null;
+        CachedArchiveSource stackIn_12_0 = null;
         int var2Lifetime1;
         var3 = TorChallenge.field_F ? 1 : 0;
         if (this.field_b == null) {
@@ -176,13 +176,13 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; this.field_b.length > var2; var2++) {
           if (this.field_b[var2] != null) {
-            this.field_b[var2].a((byte) -112);
+            this.field_b[var2].pollGroupPrefetches((byte) -112);
           }
         }
         for (var2Lifetime1 = 0; this.field_b.length > var2Lifetime1; var2Lifetime1++) {
           stackIn_12_0 = this.field_b[var2Lifetime1];
           if (stackIn_12_0 != null) {
-            this.field_b[var2Lifetime1].c(-91);
+            this.field_b[var2Lifetime1].pollBackgroundRequests(-91);
           }
         }
         if (param0 < -94) {
@@ -237,7 +237,7 @@ final class ArchiveSourceManager {
           if (var5.length != 65) {
             throw new RuntimeException();
           }
-          var14 = qc.a(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+          var14 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
           var9 = var14;
           var7 = 0;
           if (param0 != -11982) {
@@ -249,7 +249,7 @@ final class ArchiveSourceManager {
             }
             var7++;
           }
-          this.field_b = new di[var3];
+          this.field_b = new CachedArchiveSource[var3];
           this.field_f = var10;
           return true;
         }
@@ -258,7 +258,7 @@ final class ArchiveSourceManager {
           if (var5Lifetime1.length != 65) {
             throw new RuntimeException();
           }
-          var15 = qc.a(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+          var15 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
           var9Lifetime1 = var15;
           var7Lifetime1 = 0;
           if (param0 != -11982) {
@@ -270,7 +270,7 @@ final class ArchiveSourceManager {
             }
             var7Lifetime1++;
           }
-          this.field_b = new di[var3];
+          this.field_b = new CachedArchiveSource[var3];
           this.field_f = var10;
           return true;
         }
@@ -280,7 +280,7 @@ final class ArchiveSourceManager {
         if (var5Lifetime2.length != 65) {
           throw new RuntimeException();
         }
-        var17 = qc.a(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
+        var17 = qc.whirlpoolDigest(var10.payload, -5 + (-var13.length + var10.position), (byte) -66, 5);
         var7Lifetime2 = 0;
         if (param0 != -11982) {
           return false;
@@ -291,7 +291,7 @@ final class ArchiveSourceManager {
           }
           var7Lifetime2++;
         }
-        this.field_b = new di[var3];
+        this.field_b = new CachedArchiveSource[var3];
         this.field_f = var10;
         return true;
     }

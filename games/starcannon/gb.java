@@ -81,7 +81,7 @@ final class gb extends DefaultTextWidgetRenderer {
         this.field_t = param0;
         this.field_f = AwtRasterBuffer.field_a;
         this.field_s = param1;
-        this.field_u = t.field_r;
+        this.field_u = CachedArchiveSource.field_r;
         this.field_q = param2;
     }
 

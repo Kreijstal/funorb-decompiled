@@ -51,7 +51,7 @@ final class l {
         field_b = null;
     }
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;

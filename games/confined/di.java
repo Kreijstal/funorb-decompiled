@@ -212,7 +212,7 @@ final class di {
         }
         oj.field_B = oj.field_B | 1 << param2;
         qn.field_v.field_u.addLast((IntrusiveNode) (new an(param2)), (byte) -110);
-        DebouncedFieldValidator.field_c.addLast((IntrusiveNode) (new sf(param2, param1, qn.field_v.field_B.field_yb + bd.field_h, we.field_g + qn.field_v.field_J.field_o, d.field_a - qn.field_v.field_h, rc.field_i)), (byte) 73);
+        DebouncedFieldValidator.field_c.addLast((IntrusiveNode) (new sf(param2, param1, qn.field_v.field_B.field_yb + bd.field_h, ArchiveIndex.field_g + qn.field_v.field_J.field_o, d.field_a - qn.field_v.field_h, rc.field_i)), (byte) 73);
     }
 
     static {

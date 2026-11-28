@@ -96,7 +96,7 @@ final class gj {
           }
           ea.a(ga.field_o, nc.field_c, 0, dj.field_c, TextFieldValidator.field_l);
           TextFieldValidator.field_l.backpatchShortLength(-var5_int + TextFieldValidator.field_l.position, -20125);
-          bc.a(-1, param2 - 1);
+          IntHashTable.a(-1, param2 - 1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -177,7 +177,7 @@ final class gj {
         try {
           pe.a(param3, param4, 48, param17);
           aj.a(param7, -19605, param5, param15, param12);
-          tb.a(param8, param2 ^ 21361, param19);
+          CachedArchiveSource.a(param8, param2 ^ 21361, param19);
           LoginPanel.a(param0, param1, param13, param9, -128, param11);
           PasswordValidator.a(param10, param14, param16, -1);
           if (param2 != 0) {

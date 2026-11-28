@@ -110,10 +110,10 @@ final class ec extends TextureOperator {
     final void a(int param0) {
         if (param0 >= -98) {
           ec.clearStaticReferences((byte) 102);
-          uk.d((byte) 106);
+          CachedArchiveSource.d((byte) 106);
           return;
         }
-        uk.d((byte) 106);
+        CachedArchiveSource.d((byte) 106);
     }
 
     final void a(byte param0, int param1, PacketBuffer param2) {

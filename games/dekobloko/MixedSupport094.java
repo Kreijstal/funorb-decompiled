@@ -140,7 +140,7 @@ final class MixedSupport094 implements WidgetRenderer {
                   integerLocal26 = mixedSupport138Argument7.shortArrayState0007[integerLocal23];
                   DropTargetWidgetContainer.integerArrayState0100[integerLocal23] = integerLocal26 * integerLocal20 + (integerLocal17 * integerLocal25 + integerLocal24 * integerLocal14) >> 16;
                   MixedSupport009.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
-                  MixedSupport115.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
+                  ArchiveRequest.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
                   integerLocal23++;
                   break scanLoop1;
                 }
@@ -227,7 +227,7 @@ final class MixedSupport094 implements WidgetRenderer {
                 integerLocal26 = mixedSupport138Argument7.shortArrayState0007[integerLocal23];
                 DropTargetWidgetContainer.integerArrayState0100[integerLocal23] = integerLocal26 * integerLocal20 + (integerLocal17 * integerLocal25 + integerLocal24 * integerLocal14) >> 16;
                 MixedSupport009.integerArrayState0016[integerLocal23] = integerLocal21 * integerLocal26 + integerLocal15 * integerLocal24 + integerLocal25 * integerLocal18 >> 16;
-                MixedSupport115.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
+                ArchiveRequest.integerArrayState0205[integerLocal23] = integerLocal25 * integerLocal19 + integerLocal16 * integerLocal24 + integerLocal26 * integerLocal22 >> 16;
                 integerLocal23++;
               } while (integerLocal35 == 0);
             }

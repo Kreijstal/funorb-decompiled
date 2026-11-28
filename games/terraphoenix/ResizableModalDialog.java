@@ -58,10 +58,10 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var5 = 0;
         var5 = Terraphoenix.field_V;
         try {
-          uj.field_d = uj.field_d + 65536;
-          while (65536 <= li.a(uj.field_d, -117, ByteStorage.field_e)) {
+          ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
+          while (65536 <= li.a(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
-            uj.field_d = uj.field_d - ByteStorage.field_e;
+            ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
           if (param0 > -100) {
             field_R = false;
@@ -496,10 +496,10 @@ abstract class ResizableModalDialog extends ModalDialog {
         int var5 = 0;
         var5 = Terraphoenix.field_V;
         try {
-          uj.field_d = uj.field_d + 65536;
-          while (65536 <= li.a(uj.field_d, -117, ByteStorage.field_e)) {
+          ArchiveProvider.field_d = ArchiveProvider.field_d + 65536;
+          while (65536 <= li.a(ArchiveProvider.field_d, -117, ByteStorage.field_e)) {
             ClientException.field_e = ClientException.field_e + 1;
-            uj.field_d = uj.field_d - ByteStorage.field_e;
+            ArchiveProvider.field_d = ArchiveProvider.field_d - ByteStorage.field_e;
           }
           if (param0 > -100) {
             field_R = false;

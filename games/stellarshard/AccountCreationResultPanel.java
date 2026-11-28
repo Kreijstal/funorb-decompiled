@@ -16,7 +16,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, DualLinkDequeIterator.field_c, vj.field_b, false, false);
+        super(param0, DualLinkDequeIterator.field_c, IntHashTable.field_b, false, false);
         try {
           this.field_nb = param1;
         } catch (RuntimeException runtimeException) {
@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (!this.field_lb) {
               if (5 == param0.statusCode) {
                 var5.addActionButton(param1 - 22910, 11, gj.field_s);
-                var5.addActionButton(-31805, 17, wc.field_z);
+                var5.addActionButton(-31805, 17, CachedArchiveSource.field_z);
               } else {
                 var5.addActionButton(-31805, -1, bk.field_e);
               }

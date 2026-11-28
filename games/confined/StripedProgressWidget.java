@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param0 != 109) {
           return 118;
         }
-        if (we.field_c < 2) {
+        if (ArchiveIndex.field_c < 2) {
           return 0;
         }
         if (hc.field_m == 0) {

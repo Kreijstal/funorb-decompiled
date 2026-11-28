@@ -13,7 +13,7 @@ final class p {
         ImageProducerRasterBuffer.field_t = null;
         h.field_a = (byte[][]) null;
         GameApplet.field_e = null;
-        td.field_m = null;
+        WhirlpoolHasher.field_m = null;
         TextLayout.field_e = null;
         MusicPatchPcmStream.field_r = null;
         if (param0 != 0) {
@@ -56,8 +56,8 @@ final class p {
         if (var9 > 1024) {
           var11 = -var11;
         }
-        var12 = wi.field_a[var8];
-        var13 = wi.field_a[var9];
+        var12 = IntHashTable.field_a[var8];
+        var13 = IntHashTable.field_a[var9];
         SocketConnector.field_l[param3][param2][0][0] = 320 + var10 * (CrossfadingMidiPcmStream.a(1870096848, var12, 23592960) >> 16);
         SocketConnector.field_l[param3][param2][0][1] = 320 + var11 * (CrossfadingMidiPcmStream.a(1870096848, var13, 23592960) >> 16);
         SocketConnector.field_l[param3][param2][1][0] = (CrossfadingMidiPcmStream.a(1870096848, var12, 19398656) >> 16) * var10 + 320;
@@ -150,8 +150,8 @@ final class p {
               return true;
             }
             var4 = IntrusiveDeque.field_b;
-            if (0.0 != tf.field_i) {
-              var4 = (int)((double)var4 + id.field_a.nextGaussian() * tf.field_i);
+            if (0.0 != ArchiveIndex.field_i) {
+              var4 = (int)((double)var4 + id.field_a.nextGaussian() * ArchiveIndex.field_i);
               if (var4 < 0) {
                 var4 = 0;
               }

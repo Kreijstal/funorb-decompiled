@@ -192,7 +192,7 @@ final class mh {
         try {
           Object var6 = null;
           Object var7 = null;
-          be var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 != -26159) {
@@ -218,7 +218,7 @@ final class mh {
             }
             var8 = BufferedRandomAccessFile.field_j.getOrCreateArchiveSource(param5, param3, 24108, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param1) {
-              var8.a(true);
+              var8.prefetchAllGroups(true);
             }
             stackIn_15_0 = new ResourceArchive(var8, param2, param4);
             return stackIn_15_0;

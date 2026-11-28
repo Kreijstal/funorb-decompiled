@@ -160,7 +160,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 > -64) {
           field_n = (he[]) null;
         }
-        tg.field_g.addLast(var1, 255);
+        IntrusiveNodeHashTable.field_g.addLast(var1, 255);
     }
 
     public SocketArchiveNetworkClient() {

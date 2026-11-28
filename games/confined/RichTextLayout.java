@@ -961,7 +961,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime84 = wm.a("intro13_ChargeCannon2", (byte) 88);
           if (null != var2Lifetime84) {
-            tj.field_E = va.a(0, var2Lifetime84);
+            CachedArchiveSource.field_E = va.a(0, var2Lifetime84);
           }
           var2Lifetime85 = wm.a("intro14_ThisIsTheExtentOfOurKnowledge", (byte) 127);
           if (var2Lifetime85 != null) {
@@ -1157,7 +1157,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime133 = wm.a("extraLives", (byte) 81);
           if (null != var2Lifetime133) {
-            tj.field_F = va.a(0, var2Lifetime133);
+            CachedArchiveSource.field_F = va.a(0, var2Lifetime133);
           }
           var2Lifetime134 = wm.a("dataSheet_PowerUpAttractor", (byte) 75);
           if (null != var2Lifetime134) {

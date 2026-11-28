@@ -48,7 +48,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               kb.field_l = false;
               var3_int = 1;
             }
-            GuestPlayConfirmationForm.a(BufferedSocket.field_a, (byte) -119, be.b(71), mh.b(100), var3_int != 0);
+            GuestPlayConfirmationForm.a(BufferedSocket.field_a, (byte) -119, CachedArchiveSource.b(71), mh.b(100), var3_int != 0);
           }
           if (param1 <= 63) {
             var5 = (java.awt.Canvas) null;

@@ -203,7 +203,7 @@ final class ka extends IntrusiveNode {
             }
             IndexedSpriteLayer.field_e = new int[2];
             wh.field_z[1] = EmailFormatValidator.field_m;
-            wh.field_z[0] = vb.field_b;
+            wh.field_z[0] = IntHashTable.field_b;
             ProgressMessageDialog.field_Z[1] = 0;
             IndexedSpriteLayer.field_e[1] = 2;
             IndexedSpriteLayer.field_e[0] = 5;

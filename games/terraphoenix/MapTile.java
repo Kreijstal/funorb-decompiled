@@ -653,17 +653,17 @@ final class MapTile {
             this.field_p = this.field_p - 4;
           }
           if (ModalDialogHost.field_H &&
-            this.field_r == tg.field_l) {
+            this.field_r == WhirlpoolHasher.field_l) {
             var9 = null;
             if (param5 &&
-              tg.field_l == this.field_r) {
+              WhirlpoolHasher.field_l == this.field_r) {
               var9 = DialogMessagePane.field_J;
               DialogMessagePane.field_J.bindAsRenderTarget();
               SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
               k.field_f.setAsRasterTarget(0);
             }
             var8 = -(this.field_l * 48 / 100) + param3;
-            if (tg.field_l < this.field_r) {
+            if (WhirlpoolHasher.field_l < this.field_r) {
               if (null != this.field_C) {
                 param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
                 param5 = false;
@@ -672,7 +672,7 @@ final class MapTile {
               return stackIn_44_0;
             }
             if (!PacketBuffer.field_j &&
-              tg.field_l != this.field_r) {
+              WhirlpoolHasher.field_l != this.field_r) {
               if (this.field_C != null) {
                 param1 = this.field_C.a(param0, param1, param2, param3, (byte) 125, param5);
                 param5 = false;
@@ -681,7 +681,7 @@ final class MapTile {
               return stackIn_51_0;
             }
             var10 = 1;
-            if (tg.field_l > this.field_r) {
+            if (WhirlpoolHasher.field_l > this.field_r) {
               stackIn_57_0 = (this.field_u) ? 0 : 1;
               var10 = stackIn_57_0;
             }
@@ -914,13 +914,13 @@ final class MapTile {
           var8Lifetime1 = -(this.field_l * 48 / 100) + param3;
           var9Lifetime1 = null;
           if (param5 &&
-            tg.field_l == this.field_r) {
+            WhirlpoolHasher.field_l == this.field_r) {
             var9Lifetime1 = DialogMessagePane.field_J;
             DialogMessagePane.field_J.bindAsRenderTarget();
             SoftwareRasterizer.fillRectangle(0, 0, 128, 160, 0);
             k.field_f.setAsRasterTarget(0);
           }
-          if (tg.field_l < this.field_r) {
+          if (WhirlpoolHasher.field_l < this.field_r) {
             if (this.unit != null) {
             }
             if (this.field_C != null) {
@@ -930,7 +930,7 @@ final class MapTile {
             return stackIn_215_0;
           }
           if (!PacketBuffer.field_j &&
-            this.field_r != tg.field_l) {
+            this.field_r != WhirlpoolHasher.field_l) {
             if (null == this.unit) {
             }
             if (null != this.field_C) {
@@ -940,7 +940,7 @@ final class MapTile {
             return stackIn_223_0;
           }
           var10Lifetime1 = 1;
-          if (this.field_r < tg.field_l) {
+          if (this.field_r < WhirlpoolHasher.field_l) {
             stackIn_229_0 = (this.field_u) ? 0 : 1;
             var10Lifetime1 = stackIn_229_0;
           }
@@ -1129,7 +1129,7 @@ final class MapTile {
                 if (var7_int != 0) {
                   var11_intLifetime1Lifetime1 = (int)(Math.sin((double)this.field_A + 2.0 * mm.field_f - (double)this.field_n) * 64.0 + 192.0);
                 }
-                if (this.field_r < tg.field_l) {
+                if (this.field_r < WhirlpoolHasher.field_l) {
                   var11_intLifetime1Lifetime1 -= 64;
                 }
                 if (var9Lifetime1 != null) {
@@ -1156,7 +1156,7 @@ final class MapTile {
                 this.field_A == IntrusiveNode.field_c &&
                 vf.field_a == this.field_n) {
                 var11_intLifetime1Lifetime2 = 32768;
-                if (this.field_r == tg.field_l) {
+                if (this.field_r == WhirlpoolHasher.field_l) {
                   var11_intLifetime1Lifetime2 = 65280;
                 }
                 SoftwareRasterizer.fillRectangleAlpha(param0 - 32, -16 + var8Lifetime1, 64, 32, var11_intLifetime1Lifetime2, 128);

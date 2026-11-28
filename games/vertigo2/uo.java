@@ -146,13 +146,13 @@ final class uo {
         var53 = null;
         var41 = Vertigo2.field_L ? 1 : 0;
         try {
-          stackIn_3_0 = uk.field_v;
+          stackIn_3_0 = CachedArchiveSource.field_v;
           stackIn_3_1 = param5 * (8 + Archive.field_f * 4);
           stackIn_3_2 = 2;
           stackIn_3_3 = param3;
-          stackIn_4_4 = (AlphaWidgetContainer.field_M == uk.field_v);
+          stackIn_4_4 = (AlphaWidgetContainer.field_M == CachedArchiveSource.field_v);
           var7_int = ((od) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -56, (Archive.field_f + 2) * 2) ? 1 : 0;
-          var8 = uk.field_v.field_Nb.field_M;
+          var8 = CachedArchiveSource.field_v.field_Nb.field_M;
           var9 = gk.correctedCurrentTimeMillis(param6 + 109);
           var11 = null;
           if (param6 != 0) {
@@ -324,7 +324,7 @@ final class uo {
             var12.field_Rb.field_db = 0;
             var30 = var12.field_Rb;
             var30.field_Fb = 0;
-            var12.field_Fb = uk.field_v.field_Nb.field_Fb;
+            var12.field_Fb = CachedArchiveSource.field_v.field_Nb.field_Fb;
             var31 = 0;
             var32 = var12.field_Nb;
             if (!var12.k(param6 + 4043)) {
@@ -509,7 +509,7 @@ final class uo {
               var12.field_kb = var31 - var12.field_db;
             }
             if (var13 != 0) {
-              uk.field_v.field_Nb.a((byte) 109, (UiPanel) (var11), var12, 2);
+              CachedArchiveSource.field_v.field_Nb.a((byte) 109, (UiPanel) (var11), var12, 2);
             }
             for (var34_intLifetime2 = 0; ol.field_A > var34_intLifetime2; var34_intLifetime2++) {
               if (var12.field_Zb[var34_intLifetime2].field_pb) {

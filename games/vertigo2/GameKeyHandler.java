@@ -43,7 +43,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var2_int >= 0) {
               bq.field_D[fh.field_w] = ~var2_int;
               fh.field_w = 127 & fh.field_w + 1;
-              if (bd.field_f == fh.field_w) {
+              if (WhirlpoolHasher.field_f == fh.field_w) {
                 fh.field_w = -1;
               }
             }
@@ -125,7 +125,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             var2_int >= 0) {
             bq.field_D[fh.field_w] = var2_int;
             fh.field_w = fh.field_w + 1 & 127;
-            if (fh.field_w == bd.field_f) {
+            if (fh.field_w == WhirlpoolHasher.field_f) {
               fh.field_w = -1;
             }
           }

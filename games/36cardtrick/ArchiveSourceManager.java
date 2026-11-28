@@ -9,7 +9,7 @@ final class ArchiveSourceManager {
     private ArchiveNetworkClient field_b;
     static int field_f;
     private PacketBuffer field_e;
-    private uc[] field_h;
+    private CachedArchiveSource[] field_h;
     private java.math.BigInteger field_g;
     static int[] field_i;
     static int field_d;
@@ -62,25 +62,25 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        var15 = ti.a(5, var10.payload, var10.position - var13.length - 5, 0);
+        var15 = ti.whirlpoolDigest(5, var10.payload, var10.position - var13.length - 5, 0);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[1 + var7] != var15[var7]) {
             throw new RuntimeException();
           }
         }
-        this.field_h = new uc[var3];
+        this.field_h = new CachedArchiveSource[var3];
         this.field_e = var10;
         return true;
     }
 
-    final uc getOrCreateArchiveSource(int param0, int param1, boolean param2, SectorCacheStore param3, SectorCacheStore param4) {
+    final CachedArchiveSource getOrCreateArchiveSource(int param0, int param1, boolean param2, SectorCacheStore param3, SectorCacheStore param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        uc var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
-        uc stackIn_9_0 = null;
-        uc stackIn_11_0 = null;
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -102,7 +102,7 @@ final class ArchiveSourceManager {
             var7 = this.field_e.readInt((byte) 125);
             var13 = new byte[64];
             this.field_e.readBytes(63, var13, 0, 64);
-            var9 = new uc(param0, param4, param3, this.field_b, this.field_j, var6_int, var13, var7, param2);
+            var9 = new CachedArchiveSource(param0, param4, param3, this.field_b, this.field_j, var6_int, var13, var7, param2);
             this.field_h[param0] = var9;
             stackIn_11_0 = var9;
             return stackIn_11_0;
@@ -191,12 +191,12 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; var2 < this.field_h.length; var2++) {
           if (null != this.field_h[var2]) {
-            this.field_h[var2].c((byte) 118);
+            this.field_h[var2].pollGroupPrefetches((byte) 118);
           }
         }
         for (var2Lifetime1 = 0; var2Lifetime1 < this.field_h.length; var2Lifetime1++) {
           if (null != this.field_h[var2Lifetime1]) {
-            this.field_h[var2Lifetime1].c(-3028);
+            this.field_h[var2Lifetime1].pollBackgroundRequests(-3028);
           }
         }
     }

@@ -39,7 +39,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent(param0 - 25, param1)) {
-            return tf.field_w;
+            return ArchiveIndex.field_w;
           }
           stackIn_13_0 = SpriteLoader.field_c;
           return stackIn_13_0;

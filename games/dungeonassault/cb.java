@@ -41,14 +41,14 @@ final class cb {
           for (var9 = 0; var9 < 4; var9++) {
             var8[var9] = rp.field_g.nextInt();
           }
-          if (null == wa.field_b ||
-            !(wa.field_b.payload.length >= var7_int)) {
-            wa.field_b = new PacketBuffer(var7_int);
+          if (null == IntrusiveNodeHashTable.field_b ||
+            !(IntrusiveNodeHashTable.field_b.payload.length >= var7_int)) {
+            IntrusiveNodeHashTable.field_b = new PacketBuffer(var7_int);
           }
-          wa.field_b.position = 0;
-          wa.field_b.writeBytes(param2, 1, param1, param6);
-          wa.field_b.padWithZeros(param4 - 5468, var7_int);
-          wa.field_b.encryptXtea(var13, true);
+          IntrusiveNodeHashTable.field_b.position = 0;
+          IntrusiveNodeHashTable.field_b.writeBytes(param2, 1, param1, param6);
+          IntrusiveNodeHashTable.field_b.padWithZeros(param4 - 5468, var7_int);
+          IntrusiveNodeHashTable.field_b.encryptXtea(var13, true);
           if (t.field_d == null ||
             !(t.field_d.payload.length >= 100)) {
             t.field_d = new PacketBuffer(100);
@@ -64,7 +64,7 @@ final class cb {
           t.field_d.writeShort(param1, param4 ^ -5422);
           t.field_d.applyRsa(param0, 2, param5);
           param3.writeBytes(t.field_d.payload, 1, t.field_d.position, 0);
-          param3.writeBytes(wa.field_b.payload, param4 ^ 5470, wa.field_b.position, 0);
+          param3.writeBytes(IntrusiveNodeHashTable.field_b.payload, param4 ^ 5470, IntrusiveNodeHashTable.field_b.position, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -316,7 +316,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (!this.field_nb) {
             qg.a("tochangedisplayname.ws", BoundedRandomAccessFile.getApplet((byte) -72), 0);
           } else {
-            cg.a((byte) -105, 3);
+            CachedArchiveSource.a((byte) -105, 3);
             this.closeDialog(-22645);
           }
           if (param3 != 248) {

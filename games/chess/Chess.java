@@ -260,9 +260,9 @@ public final class Chess extends NetworkGameClient {
         }
         r.field_Eb = r.field_Eb + 1;
         tl.k(31553);
-        if (qh.field_b != null &&
-          qh.field_b.field_J == null) {
-          df.a(qh.field_b, 0);
+        if (IntHashTable.field_b != null &&
+          IntHashTable.field_b.field_J == null) {
+          WhirlpoolHasher.a(IntHashTable.field_b, 0);
         }
         TriangleRasterizer.useRasterClip();
         TriangleRasterizer.setProjectionCenter(370, ec.c((byte) -63) + 240);
@@ -652,7 +652,7 @@ public final class Chess extends NetworkGameClient {
         ph.field_l = ValidationStatusIcon.a("clock", 8221, "", mm.field_d);
         DirectByteStorage.field_g = ValidationStatusIcon.a("clock_button", 8221, "", mm.field_d);
         pg.field_v = qm.a(param0 ^ 17, "", "clock_numbers", mm.field_d);
-        da.field_y = ValidationStatusIcon.a("clock_display_separator", 8221, "", mm.field_d);
+        CachedArchiveSource.field_y = ValidationStatusIcon.a("clock_display_separator", 8221, "", mm.field_d);
     }
 
     final void renderFrame(boolean param0) {
@@ -766,7 +766,7 @@ public final class Chess extends NetworkGameClient {
         stackIn_7_0 = (1 != qm.field_g) ? 14 : 28;
         var2Lifetime1 = stackIn_7_0;
         am.field_c = new SoftwareModelMesh[var2Lifetime1];
-        da.field_w = new MeshData[var2Lifetime1];
+        CachedArchiveSource.field_w = new MeshData[var2Lifetime1];
         tf.field_l = new MeshData[var2Lifetime1];
         ChessBoardRenderer.field_u = new SoftwareModelMesh[var2Lifetime1];
         var3 = qm.field_g;
@@ -777,7 +777,7 @@ public final class Chess extends NetworkGameClient {
             }
             if (null != tf.field_l[var3]) {
               ChessBoardRenderer.field_u[var3] = (SoftwareModelMesh) (tf.field_l[var3].createModel(96, 1365, 5, -10, 5));
-              am.field_c[var3] = (SoftwareModelMesh) (da.field_w[var3].createModel(96, 1365, 5, -10, 5));
+              am.field_c[var3] = (SoftwareModelMesh) (CachedArchiveSource.field_w[var3].createModel(96, 1365, 5, -10, 5));
             }
           }
         } else {
@@ -787,8 +787,8 @@ public final class Chess extends NetworkGameClient {
             if (var3 == 13) {
               tf.field_l[var3] = new MeshData(new MeshData[]{tf.field_l[11]}, 1);
               tf.field_l[var3].rotateY180();
-              da.field_w[var3] = new MeshData(new MeshData[]{da.field_w[11]}, 1);
-              da.field_w[var3].rotateY180();
+              CachedArchiveSource.field_w[var3] = new MeshData(new MeshData[]{CachedArchiveSource.field_w[11]}, 1);
+              CachedArchiveSource.field_w[var3].rotateY180();
             }
             if (fc.field_e[var3] != null) {
               this.loadPieceModelVariant(2, "", fc.field_e[var3], true, var3, fc.field_d[var3]);
@@ -807,34 +807,34 @@ public final class Chess extends NetworkGameClient {
                 }
               }
               ChessBoardRenderer.field_u[var3] = (SoftwareModelMesh) (tf.field_l[var3].createModel(96, 1365, 5, -10, 5));
-              am.field_c[var3] = (SoftwareModelMesh) (da.field_w[var3].createModel(96, 1365, 5, -10, 5));
+              am.field_c[var3] = (SoftwareModelMesh) (CachedArchiveSource.field_w[var3].createModel(96, 1365, 5, -10, 5));
             }
           }
         }
         this.buildBoardOverlayGeometry(0);
-        kl.field_k[0] = null;
+        IntrusiveNodeHashTable.field_k[0] = null;
         var3 = qm.field_g;
         if (1 == var3) {
-          kl.field_k[1] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_pawn_halloween");
-          kl.field_k[4] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_rook_halloween");
-          kl.field_k[2] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_knight_halloween");
-          kl.field_k[3] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_bishop_halloween");
-          kl.field_k[5] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_queen_halloween");
-          kl.field_k[6] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_king_halloween");
+          IntrusiveNodeHashTable.field_k[1] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_pawn_halloween");
+          IntrusiveNodeHashTable.field_k[4] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_rook_halloween");
+          IntrusiveNodeHashTable.field_k[2] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_knight_halloween");
+          IntrusiveNodeHashTable.field_k[3] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_bishop_halloween");
+          IntrusiveNodeHashTable.field_k[5] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_queen_halloween");
+          IntrusiveNodeHashTable.field_k[6] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/white_king_halloween");
         } else {
           if (var3 != 0) {
           }
-          kl.field_k[1] = MeshData.load(lg.field_b, "", "white_pawn");
-          kl.field_k[4] = MeshData.load(lg.field_b, "", "white_rook");
-          kl.field_k[2] = MeshData.load(lg.field_b, "", "white_knight");
-          kl.field_k[3] = MeshData.load(lg.field_b, "", "white_bishop");
-          kl.field_k[5] = MeshData.load(lg.field_b, "", "white_queen");
-          kl.field_k[6] = MeshData.load(lg.field_b, "", "white_king_gold_crown");
+          IntrusiveNodeHashTable.field_k[1] = MeshData.load(lg.field_b, "", "white_pawn");
+          IntrusiveNodeHashTable.field_k[4] = MeshData.load(lg.field_b, "", "white_rook");
+          IntrusiveNodeHashTable.field_k[2] = MeshData.load(lg.field_b, "", "white_knight");
+          IntrusiveNodeHashTable.field_k[3] = MeshData.load(lg.field_b, "", "white_bishop");
+          IntrusiveNodeHashTable.field_k[5] = MeshData.load(lg.field_b, "", "white_queen");
+          IntrusiveNodeHashTable.field_k[6] = MeshData.load(lg.field_b, "", "white_king_gold_crown");
         }
         RichTextWidget.field_N[0] = null;
         for (var3 = 1; var3 <= 6; var3++) {
-          RichTextWidget.field_N[var3] = (SoftwareModelMesh) (kl.field_k[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
-          n.field_b[var3] = new MeshData(new MeshData[]{kl.field_k[var3]}, 1);
+          RichTextWidget.field_N[var3] = (SoftwareModelMesh) (IntrusiveNodeHashTable.field_k[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
+          n.field_b[var3] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var3]}, 1);
           dupTemp$0 = n.field_b[var3].field_j;
           var10 = dupTemp$0;
           var4_ref_short__Lifetime1 = dupTemp$0;
@@ -843,7 +843,7 @@ public final class Chess extends NetworkGameClient {
           }
           n.field_b[var3].transformVertices(this.field_H);
           jj.field_c[var3] = (SoftwareModelMesh) (n.field_b[var3].createModel(NameSuggestionsPanel.field_P[qm.field_g], ProgressMessageDialog.field_sb[qm.field_g], 5, -10, 5));
-          MusicPatchEnvelope.field_c[var3] = new MeshData(new MeshData[]{kl.field_k[var3]}, 1);
+          MusicPatchEnvelope.field_c[var3] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var3]}, 1);
           for (var5 = MusicPatchEnvelope.field_c[var3].field_h - 1; var5 >= 0; var5--) {
             MusicPatchEnvelope.field_c[var3].field_C[var5] = -MusicPatchEnvelope.field_c[var3].field_C[var5];
           }
@@ -856,34 +856,34 @@ public final class Chess extends NetworkGameClient {
         if (var3 != 1) {
           if (var3 == 0) {
           }
-          kl.field_k[1] = MeshData.load(lg.field_b, "", "black_pawn2_lighter");
-          kl.field_k[4] = MeshData.load(lg.field_b, "", "black_rook2_lighter");
-          kl.field_k[2] = MeshData.load(lg.field_b, "", "black_knight2_lighter");
-          kl.field_k[3] = MeshData.load(lg.field_b, "", "black_bishop2_lighter");
-          kl.field_k[5] = MeshData.load(lg.field_b, "", "black_queen_lighter");
-          kl.field_k[6] = MeshData.load(lg.field_b, "", "black_king_red_crown2_lighter");
+          IntrusiveNodeHashTable.field_k[1] = MeshData.load(lg.field_b, "", "black_pawn2_lighter");
+          IntrusiveNodeHashTable.field_k[4] = MeshData.load(lg.field_b, "", "black_rook2_lighter");
+          IntrusiveNodeHashTable.field_k[2] = MeshData.load(lg.field_b, "", "black_knight2_lighter");
+          IntrusiveNodeHashTable.field_k[3] = MeshData.load(lg.field_b, "", "black_bishop2_lighter");
+          IntrusiveNodeHashTable.field_k[5] = MeshData.load(lg.field_b, "", "black_queen_lighter");
+          IntrusiveNodeHashTable.field_k[6] = MeshData.load(lg.field_b, "", "black_king_red_crown2_lighter");
         } else {
-          kl.field_k[1] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_pawn_halloween");
-          kl.field_k[4] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_rook_halloween");
-          kl.field_k[2] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_knight_halloween");
-          kl.field_k[3] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_bishop_halloween");
-          kl.field_k[5] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_queen_halloween");
-          kl.field_k[6] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_king_halloween");
+          IntrusiveNodeHashTable.field_k[1] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_pawn_halloween");
+          IntrusiveNodeHashTable.field_k[4] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_rook_halloween");
+          IntrusiveNodeHashTable.field_k[2] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_knight_halloween");
+          IntrusiveNodeHashTable.field_k[3] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_bishop_halloween");
+          IntrusiveNodeHashTable.field_k[5] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_queen_halloween");
+          IntrusiveNodeHashTable.field_k[6] = MeshData.load(lg.field_b, "halloween_chess_foreground", "halloween_chess_pieces/black_king_halloween");
         }
         var3 = -19 % ((26 - param0) / 45);
         ad.field_f[0] = null;
         var3 = NameSuggestionsPanel.field_P[qm.field_g];
         var4 = ProgressMessageDialog.field_sb[qm.field_g];
         for (var5 = 1; var5 <= 6; var5++) {
-          ad.field_f[var5] = (SoftwareModelMesh) (kl.field_k[var5].createModel(var3, var4, 5, -10, 5));
-          n.field_b[var5] = new MeshData(new MeshData[]{kl.field_k[var5]}, 1);
+          ad.field_f[var5] = (SoftwareModelMesh) (IntrusiveNodeHashTable.field_k[var5].createModel(var3, var4, 5, -10, 5));
+          n.field_b[var5] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var5]}, 1);
           var6 = n.field_b[var5].field_j;
           for (var7_int = n.field_b[var5].field_j.length - 1; var7_int >= 0; var7_int--) {
             var6[var7_int] = (short)0;
           }
           n.field_b[var5].transformVertices(this.field_H);
           ig.field_f[var5] = (SoftwareModelMesh) (n.field_b[var5].createModel(var3, var4, 5, -10, 5));
-          MusicPatchEnvelope.field_c[var5] = new MeshData(new MeshData[]{kl.field_k[var5]}, 1);
+          MusicPatchEnvelope.field_c[var5] = new MeshData(new MeshData[]{IntrusiveNodeHashTable.field_k[var5]}, 1);
           var11 = -1 + MusicPatchEnvelope.field_c[var5].field_h;
           var7_intLifetime1 = var11;
           while (var11 >= 0) {
@@ -895,8 +895,8 @@ public final class Chess extends NetworkGameClient {
           MusicPatchEnvelope.field_c[var5].field_P = var7;
           GzipInflater.field_c[var5] = (SoftwareModelMesh) (MusicPatchEnvelope.field_c[var5].createModel(var3 * 4, var4 / 4, 5, 10, 5));
         }
-        for (var5 = -1 + kl.field_k.length; 0 <= var5; var5--) {
-          kl.field_k[var5] = null;
+        for (var5 = -1 + IntrusiveNodeHashTable.field_k.length; 0 <= var5; var5--) {
+          IntrusiveNodeHashTable.field_k[var5] = null;
         }
         for (var5 = n.field_b.length - 1; var5 >= 0; var5--) {
           n.field_b[var5] = null;
@@ -968,7 +968,7 @@ public final class Chess extends NetworkGameClient {
         SoftwareRasterizer.fillRoundedRectangle(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 4, 1647364);
         PolygonScanlineRasterizer.fillPolygon(var4, 255);
         be.field_d = var6.copy();
-        df.field_e = var3.copy();
+        WhirlpoolHasher.field_e = var3.copy();
         var6.rotateClockwise();
         var3.rotateClockwise();
         tb.field_c = var6.copy();
@@ -1243,21 +1243,21 @@ public final class Chess extends NetworkGameClient {
         try {
           tf.field_l[param4] = MeshData.load(lg.field_b, param1, param2);
           tf.field_l[param4].scaleVertices(param5, param5, param5, param0);
-          da.field_w[param4] = new MeshData(new MeshData[]{tf.field_l[param4]}, 1);
+          CachedArchiveSource.field_w[param4] = new MeshData(new MeshData[]{tf.field_l[param4]}, 1);
           if (!param3) {
             return;
           }
-          var13 = da.field_w[param4].field_j;
+          var13 = CachedArchiveSource.field_w[param4].field_j;
           var12 = var13;
           var11 = var12;
           var7 = var11;
           var8 = new byte[var13.length];
-          for (var9 = da.field_w[param4].field_j.length - 1; var9 >= 0; var9--) {
+          for (var9 = CachedArchiveSource.field_w[param4].field_j.length - 1; var9 >= 0; var9--) {
             var11[var9] = (short)0;
             var8[var9] = (byte)-36;
           }
-          da.field_w[param4].field_D = var8;
-          da.field_w[param4].transformVertices(this.field_H);
+          CachedArchiveSource.field_w[param4].field_D = var8;
+          CachedArchiveSource.field_w[param4].transformVertices(this.field_H);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1340,7 +1340,7 @@ public final class Chess extends NetworkGameClient {
                 if (Bzip2State.field_l) {
                   ChessBoardState.a(qk.field_h, false, 28333, -4);
                 }
-                if (da.a(qk.field_h, true)) {
+                if (CachedArchiveSource.a(qk.field_h, true)) {
                   de.a(-31645);
                 }
               }
@@ -1388,12 +1388,12 @@ public final class Chess extends NetworkGameClient {
                   var3 = 1;
                 }
                 if (-1 != IntrusiveDeque.field_f &&
-                  da.a(IntrusiveDeque.field_f, true)) {
+                  CachedArchiveSource.a(IntrusiveDeque.field_f, true)) {
                   ae.field_e[IntrusiveDeque.field_f].a((byte) -110);
                 }
               } else {
                 if (IntrusiveDeque.field_f != -2) {
-                  if (da.a(IntrusiveDeque.field_f, true)) {
+                  if (CachedArchiveSource.a(IntrusiveDeque.field_f, true)) {
                     if (!pk.field_j) {
                       ae.field_e[IntrusiveDeque.field_f].a((byte) -125);
                     } else {
@@ -1612,7 +1612,7 @@ public final class Chess extends NetworkGameClient {
         nb.f((byte) -33);
         pc.clearDeclaredStaticReferences(0);
         r.clearDeclaredStaticReferences(92);
-        kl.a((byte) -66);
+        IntrusiveNodeHashTable.clearStaticReferences((byte) -66);
         MusicPatchNode.a(27265);
         MidiFileReader.clearStaticReferences();
         MusicPatchPcmStream.c((byte) 124);
@@ -1690,7 +1690,7 @@ public final class Chess extends NetworkGameClient {
         NetworkArchiveRequest.resetStaticState((byte) 109);
         SectorCacheStore.clearStaticReferences((byte) 84);
         DiskArchiveRequest.clearDeclaredStaticReferences(-7588);
-        da.e(16);
+        CachedArchiveSource.e(16);
         jh.clearStaticReferences((byte) -93);
         ArchiveRequest.clearStaticReferences(-115);
         sl.clearStaticReferences((byte) 59);
@@ -1706,7 +1706,7 @@ public final class Chess extends NetworkGameClient {
         la.clearStaticReferences(69);
         DelegatingCanvas.clearStaticReferences(-20905);
         qm.clearStaticReferences((byte) -6);
-        qh.clearStaticReferences(-99);
+        IntHashTable.clearStaticReferences(-99);
         ByteStorage.clearStaticReferences(-24420);
         Bzip2Decompressor.clearStaticReferences();
         Bzip2State.clearStaticReferences(256);
@@ -1745,7 +1745,7 @@ public final class Chess extends NetworkGameClient {
         SynthesizerVoice.clearStaticReferences();
         MidiNoteMask.resetStaticState(5239);
         cl.clearStaticReferences(12);
-        df.clearStaticReferences(-6);
+        WhirlpoolHasher.clearStaticReferences(-6);
         PcmOutputWorker.clearStaticReferences((byte) 116);
         MusicPatch.c((byte) -101);
         MusicPatchEnvelope.clearStaticReferences(7);
@@ -1983,7 +1983,7 @@ public final class Chess extends NetworkGameClient {
                                       SocketArchiveNetworkClient.f(0);
                                       return false;
                                     }
-                                    nj.a(-20, da.a(ld.field_a, SocketConnector.field_g, ca.field_b, -62), 80.0f);
+                                    nj.a(-20, CachedArchiveSource.a(ld.field_a, SocketConnector.field_g, ca.field_b, -62), 80.0f);
                                     return false;
                                   }
                                   nj.a(param0 ^ -19745, DropTargetWidgetContainer.a(HuffmanCodec.field_d, "lobby", nc.field_P, ByteStorage.field_b, (byte) 126), 17.0f);

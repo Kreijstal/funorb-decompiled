@@ -57,7 +57,7 @@ final class qi {
             if (decompiledFrameRemainder1) {
               AgeValidator.field_m = 0;
             }
-            ti.field_c = a.field_e;
+            ArchiveProvider.field_c = a.field_e;
             ua.field_a = dg.field_n;
             if (param1 == null) {
               if (var2_int != 0) {
@@ -72,7 +72,7 @@ final class qi {
             ProxyAuthenticationRequiredException.field_a > AgeValidator.field_m &&
             SectorCacheStore.field_d) {
             ua.field_a = dg.field_n;
-            ti.field_c = a.field_e;
+            ArchiveProvider.field_c = a.field_e;
             AgeValidator.field_m = 0;
           }
           a.field_e = -1;

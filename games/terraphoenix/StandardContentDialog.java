@@ -14,7 +14,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           Object var6 = null;
           Object var7 = null;
-          tb var8 = null;
+          CachedArchiveSource var8 = null;
           Archive stackIn_17_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -40,7 +40,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             }
             var8 = i.field_a.getOrCreateArchiveSource(param2, param4, (SectorCacheStore) (var6), (SectorCacheStore) (var7), 115);
             if (param3) {
-              var8.c((byte) 2);
+              var8.prefetchAllGroups((byte) 2);
             }
             stackIn_17_0 = new Archive(var8, param5, param1);
             return stackIn_17_0;

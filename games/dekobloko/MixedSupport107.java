@@ -201,7 +201,7 @@ final class MixedSupport107 {
             stackStringLocal7 = NodeHashTable.stringState0506;
             return stackStringLocal7;
           }
-          if (RenderingSupport012.computeBoolean1345(stringArgument3, integerArgument2 ^ 3)) {
+          if (WhirlpoolHasher.computeBoolean1345(stringArgument3, integerArgument2 ^ 3)) {
             stackStringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(111, MixedSupport033.stringState0162, new String[]{stringArgument3});
             return stackStringLocal8;
           }

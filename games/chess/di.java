@@ -134,13 +134,13 @@ final class di extends ci {
               var9 = stackIn_45_0;
               var1_int = var1_int + MouseWheelInput.field_b;
               if (var9 != null) {
-                var9.a(-m.field_d + var8Lifetime1, var7Lifetime1 + (m.field_d << 1), (kl.field_i << 1) + vh.field_c, true, var1_int);
+                var9.a(-m.field_d + var8Lifetime1, var7Lifetime1 + (m.field_d << 1), (IntrusiveNodeHashTable.field_i << 1) + vh.field_c, true, var1_int);
               }
-              var1_int = var1_int + kl.field_i;
+              var1_int = var1_int + IntrusiveNodeHashTable.field_i;
             }
             if (var4 >= 0) {
               ce.field_a.drawString(var6, var8Lifetime1, var1_int + StripedProgressWidget.field_S, var5, -1);
-              var1_int = var1_int + (vh.field_c + kl.field_i + MouseWheelInput.field_b);
+              var1_int = var1_int + (vh.field_c + IntrusiveNodeHashTable.field_i + MouseWheelInput.field_b);
             } else {
               AwtRasterBuffer.field_d.drawString(var6, var8Lifetime1, var1_int + b.field_d, var5, -1);
               var1_int = var1_int + fd.field_n;

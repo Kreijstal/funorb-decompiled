@@ -142,7 +142,7 @@ final class NodeDeque {
         try {
           NodeHashTableIterator.mixedSupport059State0001.resetTiming(-30693);
           for (integerLocal1 = 0; integerLocal1 < 32; integerLocal1++) {
-            MixedSupport115.longArrayState0009[integerLocal1] = 0L;
+            ArchiveRequest.longArrayState0009[integerLocal1] = 0L;
           }
           for (integerLocal6 = 0; integerLocal6 < 32; integerLocal6++) {
             SceneWidgetPart006.longArrayState0003[integerLocal6] = 0L;

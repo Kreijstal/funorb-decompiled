@@ -521,12 +521,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             boolean decompiledSharedTail0 = (null != nd.field_f &&
               null == hd.field_h);
             if (!decompiledSharedTail0) {
-              ef.field_c.setLocation(tg.field_f, AccountNameAvailabilityValidator.field_j);
+              ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
               decompiledSharedTail0 = (MinerDisturbance.field_ab != 0);
             }
             if (decompiledSharedTail0) {
               var6 = nd.field_f.getInsets();
-              ef.field_c.setLocation(var6.left + tg.field_f, var6.top + AccountNameAvailabilityValidator.field_j);
+              ef.field_c.setLocation(var6.left + IntrusiveNodeHashTable.field_f, var6.top + AccountNameAvailabilityValidator.field_j);
             }
           }
           this.renderClientFrame(false);
@@ -658,12 +658,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ef.field_c.setVisible(true);
           if (var2 == nd.field_f) {
             var4 = nd.field_f.getInsets();
-            ef.field_c.setLocation(var4.left + tg.field_f, var4.top + AccountNameAvailabilityValidator.field_j);
+            ef.field_c.setLocation(var4.left + IntrusiveNodeHashTable.field_f, var4.top + AccountNameAvailabilityValidator.field_j);
             if (var5 != 0) {
-              ef.field_c.setLocation(tg.field_f, AccountNameAvailabilityValidator.field_j);
+              ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
             }
           } else {
-            ef.field_c.setLocation(tg.field_f, AccountNameAvailabilityValidator.field_j);
+            ef.field_c.setLocation(IntrusiveNodeHashTable.field_f, AccountNameAvailabilityValidator.field_j);
           }
           ef.field_c.addFocusListener((java.awt.event.FocusListener) (this));
           ef.field_c.requestFocus();
@@ -807,8 +807,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (null != PcmOutputWorker.field_h) {
-                ij.field_v = ij.field_v + 1;
-                if (ij.field_v < 3) {
+                CachedArchiveSource.field_v = CachedArchiveSource.field_v + 1;
+                if (CachedArchiveSource.field_v < 3) {
                   this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                   return;
                 }
@@ -820,7 +820,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               BoundedRandomAccessFile.field_h = param5;
               nk.field_x = param0;
               TextLayout.field_h = param0;
-              tg.field_f = 0;
+              IntrusiveNodeHashTable.field_f = 0;
               AccountNameAvailabilityValidator.field_j = 0;
               if (param3 != 3) {
                 field_m = (Sprite) null;

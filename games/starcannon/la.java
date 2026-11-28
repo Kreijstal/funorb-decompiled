@@ -62,7 +62,7 @@ final class la {
         vf.a(79);
         if (IsaacRandom.b(param0 - 127)) {
           d.field_b.writeCipheredByte((byte) 76, 1);
-          nf.a(0, (byte) 95);
+          WhirlpoolHasher.a(0, (byte) 95);
         }
         ec.a((byte) 27);
     }

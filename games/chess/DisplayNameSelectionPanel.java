@@ -508,7 +508,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               !var12.l(param0 ^ 21486)) {
               if (var12.field_Gb.field_L == 0) {
                 if (0 == var12.field_Ub.field_L) {
-                  da.a(var12, ag.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
+                  CachedArchiveSource.a(var12, ag.field_f, 0, 0, TextHotspotBounds.field_m, param1, false);
                 } else {
                   fd.a(param3, -109, var12.field_Yb);
                 }

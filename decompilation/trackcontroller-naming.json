@@ -916,6 +916,14 @@
       "renamedSymbol": "C:AudioOutput"
     },
     {
+      "symbol": "C:oe",
+      "originalName": "oe",
+      "to": "IntHashTable",
+      "evidence": "Maps integer name hashes to archive group or file positions with open addressing.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:IntHashTable"
+    },
+    {
       "symbol": "C:og",
       "originalName": "og",
       "to": "AccountCreationResultPanel",
@@ -2412,6 +2420,14 @@
       "renamedSymbol": "M:UiWidget.processPointerInput(IZZI)Z"
     },
     {
+      "symbol": "M:al.a(I[B)[B",
+      "originalName": "a",
+      "to": "decompressArchiveContainer",
+      "evidence": "Source-purpose review: Reads the compression type and lengths, checks size limits, and copies the stored payload or dispatches to Bzip2 or gzip.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:UiWidget.decompressArchiveContainer(I[B)[B"
+    },
+    {
       "symbol": "M:al.a(JJ)J",
       "originalName": "a",
       "to": "bitwiseAnd",
@@ -2946,6 +2962,38 @@
       "evidence": "Complete cleanup statement proof reviewed: 7 null writes to 6 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 e8fc277926241c4b669e28290d6f30db29c9d35cb83d0a81359af869d9a10c72.",
       "confidence": "reviewed",
       "renamedSymbol": "M:WhirlpoolDigest.clearStaticReferences(B)V"
+    },
+    {
+      "symbol": "M:bf.a(I)V",
+      "originalName": "a",
+      "to": "reset",
+      "evidence": "Source-purpose review: Zeros the bit-length accumulator, buffered bit count, block state, and digest words.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolDigest.reset(I)V"
+    },
+    {
+      "symbol": "M:bf.a([BII)V",
+      "originalName": "a",
+      "to": "finishDigest",
+      "evidence": "Source-purpose review: Pads the final block, appends the accumulated bit length, and writes the digest bytes to the caller’s output buffer.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolDigest.finishDigest([BII)V"
+    },
+    {
+      "symbol": "M:bf.a([BJI)V",
+      "originalName": "a",
+      "to": "updateBits",
+      "evidence": "Source-purpose review: Appends the given bit count to the running digest, processing each complete 512-bit message block.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolDigest.updateBits([BJI)V"
+    },
+    {
+      "symbol": "M:bf.b(I)V",
+      "originalName": "b",
+      "to": "processBlock",
+      "evidence": "Source-purpose review: Packs the current block into words and applies the ten Whirlpool rounds and feed-forward to the digest state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WhirlpoolDigest.processBlock(I)V"
     },
     {
       "symbol": "M:bg.a(I)V",
@@ -4932,12 +4980,60 @@
       "renamedSymbol": "M:DualLinkNode.unlinkSecondary(I)V"
     },
     {
+      "symbol": "M:gd.a(B)V",
+      "originalName": "a",
+      "to": "pollGroupPrefetches",
+      "evidence": "Source-purpose review: Processes individually queued groups and advances their disk checks and prefetch requests.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.pollGroupPrefetches(B)V"
+    },
+    {
+      "symbol": "M:gd.a(I)Lpc;",
+      "originalName": "a",
+      "to": "loadIndex",
+      "evidence": "Source-purpose review: Loads and validates the archive index and keeps it available for subsequent group requests.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.loadIndex(I)LArchiveIndex;"
+    },
+    {
+      "symbol": "M:gd.a(IBI)Ltk;",
+      "originalName": "a",
+      "to": "loadGroupRequest",
+      "evidence": "Source-purpose review: Looks up or issues the requested group operation and verifies completed data before returning it.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;"
+    },
+    {
+      "symbol": "M:gd.a(II)[B",
+      "originalName": "a",
+      "to": "takeGroupData",
+      "evidence": "Source-purpose review: Returns the available packed group bytes and removes the finished request.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.takeGroupData(II)[B"
+    },
+    {
+      "symbol": "M:gd.b(I)V",
+      "originalName": "b",
+      "to": "prefetchAllGroups",
+      "evidence": "Source-purpose review: Enables prefetching across the archive and initializes the pending group queue.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.prefetchAllGroups(I)V"
+    },
+    {
       "symbol": "M:gd.b(II)I",
       "originalName": "b",
       "to": "getGroupRequestProgressPercent",
       "evidence": "Source-purpose review: Looks up the pending request by group ID and returns its progress, or zero when absent. A final int other than -21770 clears an instance field before lookup.",
       "confidence": "reviewed",
       "renamedSymbol": "M:CachedArchiveSource.getGroupRequestProgressPercent(II)I"
+    },
+    {
+      "symbol": "M:gd.b(Z)V",
+      "originalName": "b",
+      "to": "pollBackgroundRequests",
+      "evidence": "Source-purpose review: Scans groups for disk validation and prefetch work and expires completed requests.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CachedArchiveSource.pollBackgroundRequests(Z)V"
     },
     {
       "symbol": "M:ge.a(BCLal;I)Z",
@@ -7929,7 +8025,15 @@
       "to": "clearStaticReferences",
       "evidence": "Complete cleanup statement proof reviewed: 2 null writes to 2 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 3586661a7ebad2c9f98f14760566353dc2bf8d57b831ab2bdd6be5c0c69288d7.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:oe.clearStaticReferences(I)V"
+      "renamedSymbol": "M:IntHashTable.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:oe.a(II)I",
+      "originalName": "a",
+      "to": "findIndex",
+      "evidence": "Source-purpose review: Looks up an integer key in the table, probing consecutive slots and returning its stored index or -1.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IntHashTable.findIndex(II)I"
     },
     {
       "symbol": "M:of.a(ILjava/applet/Applet;)V",
@@ -8418,6 +8522,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 3 null writes to 3 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 a149fe11013bfda74aa04b9aa4b26fde4ab36b10d3362e2b503b9c327c65f5f3.",
       "confidence": "reviewed",
       "renamedSymbol": "M:pb.clearStaticReferences(Z)V"
+    },
+    {
+      "symbol": "M:pc.a(B[B)V",
+      "originalName": "a",
+      "to": "decode",
+      "evidence": "Source-purpose review: Parses the archive format, group and file identifiers, checksums and optional name hashes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArchiveIndex.decode(B[B)V"
     },
     {
       "symbol": "M:pc.a(Z)V",
@@ -9098,6 +9210,14 @@
       "evidence": "Complete wrapper/extractor, storage instance contracts and copy helpers reviewed from pinned source. Preserve null/type handling, byte[] alias versus optional copy, direct storage allocation, exact caller-dependent thresholds/arguments, every guard and exception ordering. Extraction int guard22692 precedes input checks. Wrapper null/large-array cases precede arithmetic. Clone arithmetic executes after full copy.",
       "confidence": "reviewed",
       "renamedSymbol": "M:qk.storeBytes([BZB)Ljava/lang/Object;"
+    },
+    {
+      "symbol": "M:ql.a(I[BI)I",
+      "originalName": "a",
+      "to": "computeCrc32Prefix",
+      "evidence": "Source-purpose review: Computes the CRC-32 of the requested prefix by passing a zero start offset to the range routine.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ql.computeCrc32Prefix(I[BI)I"
     },
     {
       "symbol": "M:ql.c(BLal;)Ljava/lang/String;",
@@ -11058,6 +11178,22 @@
       "evidence": "PcmStream.b mixes into the buffer while field_k is set and otherwise skips the same sample count.",
       "confidence": "reviewed",
       "renamedSymbol": "M:PcmStream.skip(I)V"
+    },
+    {
+      "symbol": "M:wi.a(I)Lpc;",
+      "originalName": "a",
+      "to": "loadIndex",
+      "evidence": "Source-purpose review: Defines the corresponding archive provider operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArchiveSource.loadIndex(I)LArchiveIndex;"
+    },
+    {
+      "symbol": "M:wi.a(II)[B",
+      "originalName": "a",
+      "to": "takeGroupData",
+      "evidence": "Source-purpose review: Defines the corresponding archive provider operation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ArchiveSource.takeGroupData(II)[B"
     },
     {
       "symbol": "M:wi.a(Z)V",
@@ -13365,9 +13501,9 @@
     },
     {
       "symbol": "C:oe",
-      "renamedSymbol": "C:oe",
+      "renamedSymbol": "C:IntHashTable",
       "originalName": "oe",
-      "renamedName": "oe",
+      "renamedName": "IntHashTable",
       "declaration": {
         "file": "oe.java",
         "start": 50,
@@ -28017,7 +28153,7 @@
     },
     {
       "symbol": "F:oe.field_a:[I",
-      "renamedSymbol": "F:oe.field_a:[I",
+      "renamedSymbol": "F:IntHashTable.field_a:[I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -28028,7 +28164,7 @@
     },
     {
       "symbol": "F:oe.field_b:Lle;",
-      "renamedSymbol": "F:oe.field_b:LAccountRequestState;",
+      "renamedSymbol": "F:IntHashTable.field_b:LAccountRequestState;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -28039,7 +28175,7 @@
     },
     {
       "symbol": "F:oe.field_c:I",
-      "renamedSymbol": "F:oe.field_c:I",
+      "renamedSymbol": "F:IntHashTable.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -28050,7 +28186,7 @@
     },
     {
       "symbol": "F:oe.field_d:Ljava/lang/String;",
-      "renamedSymbol": "F:oe.field_d:Ljava/lang/String;",
+      "renamedSymbol": "F:IntHashTable.field_d:Ljava/lang/String;",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -28061,7 +28197,7 @@
     },
     {
       "symbol": "F:oe.field_e:I",
-      "renamedSymbol": "F:oe.field_e:I",
+      "renamedSymbol": "F:IntHashTable.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -28776,7 +28912,7 @@
     },
     {
       "symbol": "F:pc.field_e:[Loe;",
-      "renamedSymbol": "F:ArchiveIndex.field_e:[Loe;",
+      "renamedSymbol": "F:ArchiveIndex.field_e:[LIntHashTable;",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -28908,7 +29044,7 @@
     },
     {
       "symbol": "F:pc.field_q:Loe;",
-      "renamedSymbol": "F:ArchiveIndex.field_q:Loe;",
+      "renamedSymbol": "F:ArchiveIndex.field_q:LIntHashTable;",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -40227,7 +40363,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#0",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#0",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -40238,7 +40374,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#1",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#1",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -40249,7 +40385,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#10",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#10",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#10",
       "originalName": "stackIn_27_0",
       "renamedName": "stackIn_27_0",
       "declaration": {
@@ -40260,7 +40396,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#11",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#11",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#11",
       "originalName": "stackIn_27_1",
       "renamedName": "stackIn_27_1",
       "declaration": {
@@ -40271,7 +40407,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#12",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#12",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#12",
       "originalName": "stackIn_28_2",
       "renamedName": "stackIn_28_2",
       "declaration": {
@@ -40282,7 +40418,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#13",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#13",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#13",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -40293,7 +40429,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#14",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#14",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#14",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -40304,7 +40440,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#15",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#15",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -40315,7 +40451,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#2",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#2",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -40326,7 +40462,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#3",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#3",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#3",
       "originalName": "var5_ref_byte__",
       "renamedName": "var5_ref_byte__",
       "declaration": {
@@ -40337,7 +40473,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#4",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#4",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -40348,7 +40484,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#5",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#5",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#5",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -40359,7 +40495,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#6",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#6",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#6",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -40370,7 +40506,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#7",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#7",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#7",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -40381,7 +40517,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#8",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#8",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#8",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -40392,7 +40528,7 @@
     },
     {
       "symbol": "L:al.a(I[B)[B#9",
-      "renamedSymbol": "L:UiWidget.a(I[B)[B#9",
+      "renamedSymbol": "L:UiWidget.decompressArchiveContainer(I[B)[B#9",
       "originalName": "stackIn_24_0",
       "renamedName": "stackIn_24_0",
       "declaration": {
@@ -44726,7 +44862,7 @@
     },
     {
       "symbol": "L:bf.a(I)V#0",
-      "renamedSymbol": "L:WhirlpoolDigest.a(I)V#0",
+      "renamedSymbol": "L:WhirlpoolDigest.reset(I)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -44737,7 +44873,7 @@
     },
     {
       "symbol": "L:bf.a(I)V#1",
-      "renamedSymbol": "L:WhirlpoolDigest.a(I)V#1",
+      "renamedSymbol": "L:WhirlpoolDigest.reset(I)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -44748,7 +44884,7 @@
     },
     {
       "symbol": "L:bf.a(I)V#2",
-      "renamedSymbol": "L:WhirlpoolDigest.a(I)V#2",
+      "renamedSymbol": "L:WhirlpoolDigest.reset(I)V#2",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -44770,7 +44906,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#0",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#0",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#0",
       "originalName": "fieldTemp$0",
       "renamedName": "fieldTemp$0",
       "declaration": {
@@ -44781,7 +44917,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#1",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#1",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#1",
       "originalName": "fieldTemp$1",
       "renamedName": "fieldTemp$1",
       "declaration": {
@@ -44792,7 +44928,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#10",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#10",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#10",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -44803,7 +44939,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#11",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#11",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -44814,7 +44950,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#2",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#2",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#2",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -44825,7 +44961,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#3",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#3",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#3",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -44836,7 +44972,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#4",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#4",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#4",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -44847,7 +44983,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#5",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#5",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -44858,7 +44994,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#6",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#6",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#6",
       "originalName": "var4_int",
       "renamedName": "var4_int",
       "declaration": {
@@ -44869,7 +45005,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#7",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#7",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#7",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -44880,7 +45016,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#8",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#8",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#8",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -44891,7 +45027,7 @@
     },
     {
       "symbol": "L:bf.a([BII)V#9",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BII)V#9",
+      "renamedSymbol": "L:WhirlpoolDigest.finishDigest([BII)V#9",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -44902,7 +45038,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#0",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#0",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#0",
       "originalName": "stackIn_25_0",
       "renamedName": "stackIn_25_0",
       "declaration": {
@@ -44913,7 +45049,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#1",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#1",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#1",
       "originalName": "stackIn_25_1",
       "renamedName": "stackIn_25_1",
       "declaration": {
@@ -44924,7 +45060,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#10",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#10",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#10",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -44935,7 +45071,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#11",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#11",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#11",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -44946,7 +45082,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#12",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#12",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#12",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -44957,7 +45093,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#13",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#13",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#13",
       "originalName": "var8Lifetime1",
       "renamedName": "var8Lifetime1",
       "declaration": {
@@ -44968,7 +45104,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#14",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#14",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#14",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -44979,7 +45115,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#2",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#2",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#2",
       "originalName": "stackIn_26_2",
       "renamedName": "stackIn_26_2",
       "declaration": {
@@ -44990,7 +45126,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#3",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#3",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#3",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -45001,7 +45137,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#4",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#4",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#4",
       "originalName": "var5_int",
       "renamedName": "var5_int",
       "declaration": {
@@ -45012,7 +45148,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#5",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#5",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -45023,7 +45159,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#6",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#6",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -45034,7 +45170,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#7",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#7",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -45045,7 +45181,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#8",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#8",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#8",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -45056,7 +45192,7 @@
     },
     {
       "symbol": "L:bf.a([BJI)V#9",
-      "renamedSymbol": "L:WhirlpoolDigest.a([BJI)V#9",
+      "renamedSymbol": "L:WhirlpoolDigest.updateBits([BJI)V#9",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -45067,7 +45203,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#0",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#0",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#0",
       "originalName": "dupTemp$0",
       "renamedName": "dupTemp$0",
       "declaration": {
@@ -45078,7 +45214,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#1",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#1",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#1",
       "originalName": "arrayValue$1",
       "renamedName": "arrayValue$1",
       "declaration": {
@@ -45089,7 +45225,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#10",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#10",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#10",
       "originalName": "var2Lifetime3",
       "renamedName": "var2Lifetime3",
       "declaration": {
@@ -45100,7 +45236,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#11",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#11",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#11",
       "originalName": "var3Lifetime1",
       "renamedName": "var3Lifetime1",
       "declaration": {
@@ -45111,7 +45247,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#12",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#12",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#12",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -45122,7 +45258,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#13",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#13",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#13",
       "originalName": "var5Lifetime1",
       "renamedName": "var5Lifetime1",
       "declaration": {
@@ -45133,7 +45269,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#14",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#14",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#14",
       "originalName": "var3Lifetime1Lifetime1",
       "renamedName": "var3Lifetime1Lifetime1",
       "declaration": {
@@ -45144,7 +45280,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#15",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#15",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#15",
       "originalName": "var3Lifetime1Lifetime2",
       "renamedName": "var3Lifetime1Lifetime2",
       "declaration": {
@@ -45155,7 +45291,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#16",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#16",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#16",
       "originalName": "var3Lifetime1Lifetime3",
       "renamedName": "var3Lifetime1Lifetime3",
       "declaration": {
@@ -45166,7 +45302,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#2",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#2",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -45177,7 +45313,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#3",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#3",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -45188,7 +45324,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#4",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#4",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -45199,7 +45335,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#5",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#5",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -45210,7 +45346,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#6",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#6",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -45221,7 +45357,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#7",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#7",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#7",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -45232,7 +45368,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#8",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#8",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#8",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -45243,7 +45379,7 @@
     },
     {
       "symbol": "L:bf.b(I)V#9",
-      "renamedSymbol": "L:WhirlpoolDigest.b(I)V#9",
+      "renamedSymbol": "L:WhirlpoolDigest.processBlock(I)V#9",
       "originalName": "var2Lifetime2",
       "renamedName": "var2Lifetime2",
       "declaration": {
@@ -65351,7 +65487,7 @@
     },
     {
       "symbol": "L:gd.a(B)V#0",
-      "renamedSymbol": "L:CachedArchiveSource.a(B)V#0",
+      "renamedSymbol": "L:CachedArchiveSource.pollGroupPrefetches(B)V#0",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -65362,7 +65498,7 @@
     },
     {
       "symbol": "L:gd.a(B)V#1",
-      "renamedSymbol": "L:CachedArchiveSource.a(B)V#1",
+      "renamedSymbol": "L:CachedArchiveSource.pollGroupPrefetches(B)V#1",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -65373,7 +65509,7 @@
     },
     {
       "symbol": "L:gd.a(B)V#2",
-      "renamedSymbol": "L:CachedArchiveSource.a(B)V#2",
+      "renamedSymbol": "L:CachedArchiveSource.pollGroupPrefetches(B)V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -65384,7 +65520,7 @@
     },
     {
       "symbol": "L:gd.a(B)V#3",
-      "renamedSymbol": "L:CachedArchiveSource.a(B)V#3",
+      "renamedSymbol": "L:CachedArchiveSource.pollGroupPrefetches(B)V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -65395,7 +65531,7 @@
     },
     {
       "symbol": "L:gd.a(B)V#4",
-      "renamedSymbol": "L:CachedArchiveSource.a(B)V#4",
+      "renamedSymbol": "L:CachedArchiveSource.pollGroupPrefetches(B)V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -65406,7 +65542,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#0",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#0",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#0",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -65417,7 +65553,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#1",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#1",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -65428,7 +65564,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#2",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#2",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -65439,7 +65575,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#3",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#3",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -65450,7 +65586,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#4",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#4",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -65461,7 +65597,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#5",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#5",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#5",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -65472,7 +65608,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#6",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#6",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#6",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -65483,7 +65619,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#7",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#7",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -65494,7 +65630,7 @@
     },
     {
       "symbol": "L:gd.a(I)Lpc;#8",
-      "renamedSymbol": "L:CachedArchiveSource.a(I)LArchiveIndex;#8",
+      "renamedSymbol": "L:CachedArchiveSource.loadIndex(I)LArchiveIndex;#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -65505,7 +65641,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#0",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#0",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#0",
       "originalName": "stackIn_60_0",
       "renamedName": "stackIn_60_0",
       "declaration": {
@@ -65516,7 +65652,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#1",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#1",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#1",
       "originalName": "stackIn_92_0",
       "renamedName": "stackIn_92_0",
       "declaration": {
@@ -65527,7 +65663,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#10",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#10",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#10",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -65538,7 +65674,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#11",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#11",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#11",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -65549,7 +65685,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#12",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#12",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#12",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -65560,7 +65696,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#13",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#13",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#13",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -65571,7 +65707,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#14",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#14",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#14",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -65582,7 +65718,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#15",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#15",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#15",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -65593,7 +65729,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#16",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#16",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#16",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -65604,7 +65740,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#17",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#17",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#17",
       "originalName": "var28",
       "renamedName": "var28",
       "declaration": {
@@ -65615,7 +65751,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#18",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#18",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#18",
       "originalName": "var29",
       "renamedName": "var29",
       "declaration": {
@@ -65626,7 +65762,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#19",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#19",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#19",
       "originalName": "var30",
       "renamedName": "var30",
       "declaration": {
@@ -65637,7 +65773,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#2",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#2",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#2",
       "originalName": "stackIn_92_1",
       "renamedName": "stackIn_92_1",
       "declaration": {
@@ -65648,7 +65784,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#20",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#20",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#20",
       "originalName": "var31",
       "renamedName": "var31",
       "declaration": {
@@ -65659,7 +65795,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#21",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#21",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#21",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -65670,7 +65806,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#22",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#22",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#22",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -65681,7 +65817,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#3",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#3",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#3",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -65692,7 +65828,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#4",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#4",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -65703,7 +65839,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#5",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#5",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -65714,7 +65850,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#6",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#6",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#6",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -65725,7 +65861,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#7",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#7",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#7",
       "originalName": "var7_int",
       "renamedName": "var7_int",
       "declaration": {
@@ -65736,7 +65872,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#8",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#8",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#8",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -65747,7 +65883,7 @@
     },
     {
       "symbol": "L:gd.a(IBI)Ltk;#9",
-      "renamedSymbol": "L:CachedArchiveSource.a(IBI)LAsyncRequest;#9",
+      "renamedSymbol": "L:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#9",
       "originalName": "var7_ref",
       "renamedName": "var7_ref",
       "declaration": {
@@ -65758,7 +65894,7 @@
     },
     {
       "symbol": "L:gd.a(II)[B#0",
-      "renamedSymbol": "L:CachedArchiveSource.a(II)[B#0",
+      "renamedSymbol": "L:CachedArchiveSource.takeGroupData(II)[B#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -65769,7 +65905,7 @@
     },
     {
       "symbol": "L:gd.a(II)[B#1",
-      "renamedSymbol": "L:CachedArchiveSource.a(II)[B#1",
+      "renamedSymbol": "L:CachedArchiveSource.takeGroupData(II)[B#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -65791,7 +65927,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#0",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#0",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#0",
       "originalName": "discarded$1",
       "renamedName": "discarded$1",
       "declaration": {
@@ -65802,7 +65938,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#1",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#1",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#1",
       "originalName": "discarded$0",
       "renamedName": "discarded$0",
       "declaration": {
@@ -65813,7 +65949,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#10",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#10",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#10",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -65824,7 +65960,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#11",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#11",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#11",
       "originalName": "var2_intLifetime1",
       "renamedName": "var2_intLifetime1",
       "declaration": {
@@ -65835,7 +65971,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#12",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#12",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#12",
       "originalName": "var4Lifetime1",
       "renamedName": "var4Lifetime1",
       "declaration": {
@@ -65846,7 +65982,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#13",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#13",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#13",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -65857,7 +65993,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#14",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#14",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#14",
       "originalName": "var3Lifetime1",
       "renamedName": "var3Lifetime1",
       "declaration": {
@@ -65868,7 +66004,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#15",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#15",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#15",
       "originalName": "decompiledFrameRemainder1",
       "renamedName": "decompiledFrameRemainder1",
       "declaration": {
@@ -65879,7 +66015,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#16",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#16",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#16",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -65890,7 +66026,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#17",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#17",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#17",
       "originalName": "decompiledFrameRemainder2",
       "renamedName": "decompiledFrameRemainder2",
       "declaration": {
@@ -65901,7 +66037,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#18",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#18",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#18",
       "originalName": "decompiledFrameRemainder3",
       "renamedName": "decompiledFrameRemainder3",
       "declaration": {
@@ -65912,7 +66048,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#2",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#2",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#2",
       "originalName": "discarded$3",
       "renamedName": "discarded$3",
       "declaration": {
@@ -65923,7 +66059,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#3",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#3",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#3",
       "originalName": "discarded$2",
       "renamedName": "discarded$2",
       "declaration": {
@@ -65934,7 +66070,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#4",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#4",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#4",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -65945,7 +66081,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#5",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#5",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#5",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -65956,7 +66092,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#6",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#6",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#6",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -65967,7 +66103,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#7",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#7",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#7",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -65978,7 +66114,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#8",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#8",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#8",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -65989,7 +66125,7 @@
     },
     {
       "symbol": "L:gd.b(Z)V#9",
-      "renamedSymbol": "L:CachedArchiveSource.b(Z)V#9",
+      "renamedSymbol": "L:CachedArchiveSource.pollBackgroundRequests(Z)V#9",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -104423,7 +104559,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#0",
-      "renamedSymbol": "L:oe.<init>([I)V#0",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#0",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -104434,7 +104570,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#1",
-      "renamedSymbol": "L:oe.<init>([I)V#1",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -104445,7 +104581,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#2",
-      "renamedSymbol": "L:oe.<init>([I)V#2",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -104456,7 +104592,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#3",
-      "renamedSymbol": "L:oe.<init>([I)V#3",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#3",
       "originalName": "stackIn_16_0",
       "renamedName": "stackIn_16_0",
       "declaration": {
@@ -104467,7 +104603,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#4",
-      "renamedSymbol": "L:oe.<init>([I)V#4",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#4",
       "originalName": "stackIn_16_1",
       "renamedName": "stackIn_16_1",
       "declaration": {
@@ -104478,7 +104614,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#5",
-      "renamedSymbol": "L:oe.<init>([I)V#5",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#5",
       "originalName": "stackIn_17_2",
       "renamedName": "stackIn_17_2",
       "declaration": {
@@ -104489,7 +104625,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#6",
-      "renamedSymbol": "L:oe.<init>([I)V#6",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -104500,7 +104636,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#7",
-      "renamedSymbol": "L:oe.<init>([I)V#7",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#7",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -104511,7 +104647,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#8",
-      "renamedSymbol": "L:oe.<init>([I)V#8",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#8",
       "originalName": "var3Lifetime1",
       "renamedName": "var3Lifetime1",
       "declaration": {
@@ -104522,7 +104658,7 @@
     },
     {
       "symbol": "L:oe.<init>([I)V#9",
-      "renamedSymbol": "L:oe.<init>([I)V#9",
+      "renamedSymbol": "L:IntHashTable.<init>([I)V#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -104533,7 +104669,7 @@
     },
     {
       "symbol": "L:oe.a(II)I#0",
-      "renamedSymbol": "L:oe.a(II)I#0",
+      "renamedSymbol": "L:IntHashTable.findIndex(II)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -104544,7 +104680,7 @@
     },
     {
       "symbol": "L:oe.a(II)I#1",
-      "renamedSymbol": "L:oe.a(II)I#1",
+      "renamedSymbol": "L:IntHashTable.findIndex(II)I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -104555,7 +104691,7 @@
     },
     {
       "symbol": "L:oe.a(II)I#2",
-      "renamedSymbol": "L:oe.a(II)I#2",
+      "renamedSymbol": "L:IntHashTable.findIndex(II)I#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -104566,7 +104702,7 @@
     },
     {
       "symbol": "L:oe.a(II)I#3",
-      "renamedSymbol": "L:oe.a(II)I#3",
+      "renamedSymbol": "L:IntHashTable.findIndex(II)I#3",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -104577,7 +104713,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -104588,7 +104724,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -104599,7 +104735,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#10",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#10",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#10",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -104610,7 +104746,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#11",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#11",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#11",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -104621,7 +104757,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -104632,7 +104768,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#3",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#3",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#3",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -104643,7 +104779,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#4",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#4",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#4",
       "originalName": "stackIn_5_0",
       "renamedName": "stackIn_5_0",
       "declaration": {
@@ -104654,7 +104790,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#5",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#5",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#5",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -104665,7 +104801,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#6",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#6",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#6",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -104676,7 +104812,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#7",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#7",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#7",
       "originalName": "stackIn_17_1",
       "renamedName": "stackIn_17_1",
       "declaration": {
@@ -104687,7 +104823,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#8",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#8",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#8",
       "originalName": "stackIn_18_2",
       "renamedName": "stackIn_18_2",
       "declaration": {
@@ -104698,7 +104834,7 @@
     },
     {
       "symbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#9",
-      "renamedSymbol": "L:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#9",
+      "renamedSymbol": "L:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#9",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -104709,7 +104845,7 @@
     },
     {
       "symbol": "L:oe.a(ZLkk;Lkk;Lkk;I)V#0",
-      "renamedSymbol": "L:oe.a(ZLArchive;LArchive;LArchive;I)V#0",
+      "renamedSymbol": "L:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -104720,7 +104856,7 @@
     },
     {
       "symbol": "L:oe.a(ZLkk;Lkk;Lkk;I)V#1",
-      "renamedSymbol": "L:oe.a(ZLArchive;LArchive;LArchive;I)V#1",
+      "renamedSymbol": "L:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#1",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -109065,7 +109201,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#0",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#0",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#0",
       "originalName": "dupTemp$0",
       "renamedName": "dupTemp$0",
       "declaration": {
@@ -109076,7 +109212,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#1",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#1",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#1",
       "originalName": "dupTemp$1",
       "renamedName": "dupTemp$1",
       "declaration": {
@@ -109087,7 +109223,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#10",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#10",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#10",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -109098,7 +109234,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#11",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#11",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#11",
       "originalName": "stackIn_101_0",
       "renamedName": "stackIn_101_0",
       "declaration": {
@@ -109109,7 +109245,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#12",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#12",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#12",
       "originalName": "stackIn_101_1",
       "renamedName": "stackIn_101_1",
       "declaration": {
@@ -109120,7 +109256,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#13",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#13",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#13",
       "originalName": "stackIn_102_2",
       "renamedName": "stackIn_102_2",
       "declaration": {
@@ -109131,7 +109267,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#14",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#14",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#14",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -109142,7 +109278,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#15",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#15",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#15",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -109153,7 +109289,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#16",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#16",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#16",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -109164,7 +109300,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#17",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#17",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#17",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -109175,7 +109311,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#18",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#18",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#18",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -109186,7 +109322,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#19",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#19",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#19",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -109197,7 +109333,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#2",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#2",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#2",
       "originalName": "array$2",
       "renamedName": "array$2",
       "declaration": {
@@ -109208,7 +109344,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#20",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#20",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#20",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -109219,7 +109355,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#21",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#21",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#21",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -109230,7 +109366,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#22",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#22",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#22",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -109241,7 +109377,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#23",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#23",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#23",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -109252,7 +109388,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#24",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#24",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#24",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -109263,7 +109399,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#25",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#25",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#25",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -109274,7 +109410,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#26",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#26",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#26",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -109285,7 +109421,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#27",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#27",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#27",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -109296,7 +109432,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#28",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#28",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#28",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -109307,7 +109443,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#29",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#29",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#29",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -109318,7 +109454,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#3",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#3",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#3",
       "originalName": "dupTemp$3",
       "renamedName": "dupTemp$3",
       "declaration": {
@@ -109329,7 +109465,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#30",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#30",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#30",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -109340,7 +109476,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#31",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#31",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#31",
       "originalName": "var8Lifetime1",
       "renamedName": "var8Lifetime1",
       "declaration": {
@@ -109351,7 +109487,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#32",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#32",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#32",
       "originalName": "var10Lifetime1",
       "renamedName": "var10Lifetime1",
       "declaration": {
@@ -109362,7 +109498,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#33",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#33",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#33",
       "originalName": "var10Lifetime2",
       "renamedName": "var10Lifetime2",
       "declaration": {
@@ -109373,7 +109509,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#34",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#34",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#34",
       "originalName": "var10Lifetime3",
       "renamedName": "var10Lifetime3",
       "declaration": {
@@ -109384,7 +109520,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#35",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#35",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#35",
       "originalName": "var10Lifetime4",
       "renamedName": "var10Lifetime4",
       "declaration": {
@@ -109395,7 +109531,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#36",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#36",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#36",
       "originalName": "var10Lifetime5",
       "renamedName": "var10Lifetime5",
       "declaration": {
@@ -109406,7 +109542,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#37",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#37",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#37",
       "originalName": "var10Lifetime6",
       "renamedName": "var10Lifetime6",
       "declaration": {
@@ -109417,7 +109553,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#38",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#38",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#38",
       "originalName": "var13Lifetime1",
       "renamedName": "var13Lifetime1",
       "declaration": {
@@ -109428,7 +109564,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#39",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#39",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#39",
       "originalName": "var14Lifetime1",
       "renamedName": "var14Lifetime1",
       "declaration": {
@@ -109439,7 +109575,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#4",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#4",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#4",
       "originalName": "dupTemp$4",
       "renamedName": "dupTemp$4",
       "declaration": {
@@ -109450,7 +109586,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#40",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#40",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#40",
       "originalName": "var11Lifetime1",
       "renamedName": "var11Lifetime1",
       "declaration": {
@@ -109461,7 +109597,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#41",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#41",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#41",
       "originalName": "var12Lifetime1",
       "renamedName": "var12Lifetime1",
       "declaration": {
@@ -109472,7 +109608,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#42",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#42",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#42",
       "originalName": "var10Lifetime1Lifetime1",
       "renamedName": "var10Lifetime1Lifetime1",
       "declaration": {
@@ -109483,7 +109619,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#43",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#43",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#43",
       "originalName": "var13Lifetime1Lifetime1",
       "renamedName": "var13Lifetime1Lifetime1",
       "declaration": {
@@ -109494,7 +109630,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#44",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#44",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#44",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -109505,7 +109641,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#5",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#5",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#5",
       "originalName": "array$5",
       "renamedName": "array$5",
       "declaration": {
@@ -109516,7 +109652,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#6",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#6",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#6",
       "originalName": "dupTemp$6",
       "renamedName": "dupTemp$6",
       "declaration": {
@@ -109527,7 +109663,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#7",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#7",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#7",
       "originalName": "dupTemp$7",
       "renamedName": "dupTemp$7",
       "declaration": {
@@ -109538,7 +109674,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#8",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#8",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#8",
       "originalName": "array$8",
       "renamedName": "array$8",
       "declaration": {
@@ -109549,7 +109685,7 @@
     },
     {
       "symbol": "L:pc.a(B[B)V#9",
-      "renamedSymbol": "L:ArchiveIndex.a(B[B)V#9",
+      "renamedSymbol": "L:ArchiveIndex.decode(B[B)V#9",
       "originalName": "stackIn_11_0",
       "renamedName": "stackIn_11_0",
       "declaration": {
@@ -119526,7 +119662,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#0",
-      "renamedSymbol": "L:ql.a(I[BI)I#0",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -119537,7 +119673,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#1",
-      "renamedSymbol": "L:ql.a(I[BI)I#1",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#1",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -119548,7 +119684,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#2",
-      "renamedSymbol": "L:ql.a(I[BI)I#2",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#2",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -119559,7 +119695,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#3",
-      "renamedSymbol": "L:ql.a(I[BI)I#3",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#3",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -119570,7 +119706,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#4",
-      "renamedSymbol": "L:ql.a(I[BI)I#4",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#4",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -119581,7 +119717,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#5",
-      "renamedSymbol": "L:ql.a(I[BI)I#5",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -119592,7 +119728,7 @@
     },
     {
       "symbol": "L:ql.a(I[BI)I#6",
-      "renamedSymbol": "L:ql.a(I[BI)I#6",
+      "renamedSymbol": "L:ql.computeCrc32Prefix(I[BI)I#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -150293,9 +150429,9 @@
     },
     {
       "symbol": "M:al.a(I[B)[B",
-      "renamedSymbol": "M:UiWidget.a(I[B)[B",
+      "renamedSymbol": "M:UiWidget.decompressArchiveContainer(I[B)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "decompressArchiveContainer",
       "declaration": {
         "file": "al.java",
         "start": 485,
@@ -151294,9 +151430,9 @@
     },
     {
       "symbol": "M:bf.a(I)V",
-      "renamedSymbol": "M:WhirlpoolDigest.a(I)V",
+      "renamedSymbol": "M:WhirlpoolDigest.reset(I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "reset",
       "declaration": {
         "file": "bf.java",
         "start": 7260,
@@ -151316,9 +151452,9 @@
     },
     {
       "symbol": "M:bf.a([BII)V",
-      "renamedSymbol": "M:WhirlpoolDigest.a([BII)V",
+      "renamedSymbol": "M:WhirlpoolDigest.finishDigest([BII)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "finishDigest",
       "declaration": {
         "file": "bf.java",
         "start": 4715,
@@ -151327,9 +151463,9 @@
     },
     {
       "symbol": "M:bf.a([BJI)V",
-      "renamedSymbol": "M:WhirlpoolDigest.a([BJI)V",
+      "renamedSymbol": "M:WhirlpoolDigest.updateBits([BJI)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "updateBits",
       "declaration": {
         "file": "bf.java",
         "start": 491,
@@ -151338,9 +151474,9 @@
     },
     {
       "symbol": "M:bf.b(I)V",
-      "renamedSymbol": "M:WhirlpoolDigest.b(I)V",
+      "renamedSymbol": "M:WhirlpoolDigest.processBlock(I)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "processBlock",
       "declaration": {
         "file": "bf.java",
         "start": 8143,
@@ -156189,9 +156325,9 @@
     },
     {
       "symbol": "M:gd.a(B)V",
-      "renamedSymbol": "M:CachedArchiveSource.a(B)V",
+      "renamedSymbol": "M:CachedArchiveSource.pollGroupPrefetches(B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pollGroupPrefetches",
       "declaration": {
         "file": "gd.java",
         "start": 944,
@@ -156200,9 +156336,9 @@
     },
     {
       "symbol": "M:gd.a(I)Lpc;",
-      "renamedSymbol": "M:CachedArchiveSource.a(I)LArchiveIndex;",
+      "renamedSymbol": "M:CachedArchiveSource.loadIndex(I)LArchiveIndex;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadIndex",
       "declaration": {
         "file": "gd.java",
         "start": 3202,
@@ -156211,9 +156347,9 @@
     },
     {
       "symbol": "M:gd.a(IBI)Ltk;",
-      "renamedSymbol": "M:CachedArchiveSource.a(IBI)LAsyncRequest;",
+      "renamedSymbol": "M:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadGroupRequest",
       "declaration": {
         "file": "gd.java",
         "start": 5874,
@@ -156222,9 +156358,9 @@
     },
     {
       "symbol": "M:gd.a(II)[B",
-      "renamedSymbol": "M:CachedArchiveSource.a(II)[B",
+      "renamedSymbol": "M:CachedArchiveSource.takeGroupData(II)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "takeGroupData",
       "declaration": {
         "file": "gd.java",
         "start": 2701,
@@ -156244,9 +156380,9 @@
     },
     {
       "symbol": "M:gd.b(I)V",
-      "renamedSymbol": "M:CachedArchiveSource.b(I)V",
+      "renamedSymbol": "M:CachedArchiveSource.prefetchAllGroups(I)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "prefetchAllGroups",
       "declaration": {
         "file": "gd.java",
         "start": 2155,
@@ -156266,9 +156402,9 @@
     },
     {
       "symbol": "M:gd.b(Z)V",
-      "renamedSymbol": "M:CachedArchiveSource.b(Z)V",
+      "renamedSymbol": "M:CachedArchiveSource.pollBackgroundRequests(Z)V",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "pollBackgroundRequests",
       "declaration": {
         "file": "gd.java",
         "start": 12455,
@@ -163999,9 +164135,9 @@
     },
     {
       "symbol": "M:oe.<init>([I)V",
-      "renamedSymbol": "M:oe.<init>([I)V",
+      "renamedSymbol": "M:IntHashTable.<init>([I)V",
       "originalName": "oe",
-      "renamedName": "oe",
+      "renamedName": "IntHashTable",
       "declaration": {
         "file": "oe.java",
         "start": 2040,
@@ -164010,7 +164146,7 @@
     },
     {
       "symbol": "M:oe.a(I)V",
-      "renamedSymbol": "M:oe.clearStaticReferences(I)V",
+      "renamedSymbol": "M:IntHashTable.clearStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -164021,9 +164157,9 @@
     },
     {
       "symbol": "M:oe.a(II)I",
-      "renamedSymbol": "M:oe.a(II)I",
+      "renamedSymbol": "M:IntHashTable.findIndex(II)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "findIndex",
       "declaration": {
         "file": "oe.java",
         "start": 4488,
@@ -164032,7 +164168,7 @@
     },
     {
       "symbol": "M:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;",
-      "renamedSymbol": "M:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;",
+      "renamedSymbol": "M:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164043,7 +164179,7 @@
     },
     {
       "symbol": "M:oe.a(ZLkk;Lkk;Lkk;I)V",
-      "renamedSymbol": "M:oe.a(ZLArchive;LArchive;LArchive;I)V",
+      "renamedSymbol": "M:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164967,9 +165103,9 @@
     },
     {
       "symbol": "M:pc.a(B[B)V",
-      "renamedSymbol": "M:ArchiveIndex.a(B[B)V",
+      "renamedSymbol": "M:ArchiveIndex.decode(B[B)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "decode",
       "declaration": {
         "file": "pc.java",
         "start": 514,
@@ -166694,9 +166830,9 @@
     },
     {
       "symbol": "M:ql.a(I[BI)I",
-      "renamedSymbol": "M:ql.a(I[BI)I",
+      "renamedSymbol": "M:ql.computeCrc32Prefix(I[BI)I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "computeCrc32Prefix",
       "declaration": {
         "file": "ql.java",
         "start": 1490,
@@ -172579,9 +172715,9 @@
     },
     {
       "symbol": "M:wi.a(I)Lpc;",
-      "renamedSymbol": "M:ArchiveSource.a(I)LArchiveIndex;",
+      "renamedSymbol": "M:ArchiveSource.loadIndex(I)LArchiveIndex;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "loadIndex",
       "declaration": {
         "file": "wi.java",
         "start": 412,
@@ -172590,9 +172726,9 @@
     },
     {
       "symbol": "M:wi.a(II)[B",
-      "renamedSymbol": "M:ArchiveSource.a(II)[B",
+      "renamedSymbol": "M:ArchiveSource.takeGroupData(II)[B",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "takeGroupData",
       "declaration": {
         "file": "wi.java",
         "start": 194,
@@ -174526,7 +174662,7 @@
     },
     {
       "symbol": "P:al.a(I[B)[B#0",
-      "renamedSymbol": "P:UiWidget.a(I[B)[B#0",
+      "renamedSymbol": "P:UiWidget.decompressArchiveContainer(I[B)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -174537,7 +174673,7 @@
     },
     {
       "symbol": "P:al.a(I[B)[B#1",
-      "renamedSymbol": "P:UiWidget.a(I[B)[B#1",
+      "renamedSymbol": "P:UiWidget.decompressArchiveContainer(I[B)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -176418,7 +176554,7 @@
     },
     {
       "symbol": "P:bf.a(I)V#0",
-      "renamedSymbol": "P:WhirlpoolDigest.a(I)V#0",
+      "renamedSymbol": "P:WhirlpoolDigest.reset(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -176451,7 +176587,7 @@
     },
     {
       "symbol": "P:bf.a([BII)V#0",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BII)V#0",
+      "renamedSymbol": "P:WhirlpoolDigest.finishDigest([BII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -176462,7 +176598,7 @@
     },
     {
       "symbol": "P:bf.a([BII)V#1",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BII)V#1",
+      "renamedSymbol": "P:WhirlpoolDigest.finishDigest([BII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -176473,7 +176609,7 @@
     },
     {
       "symbol": "P:bf.a([BII)V#2",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BII)V#2",
+      "renamedSymbol": "P:WhirlpoolDigest.finishDigest([BII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -176484,7 +176620,7 @@
     },
     {
       "symbol": "P:bf.a([BJI)V#0",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BJI)V#0",
+      "renamedSymbol": "P:WhirlpoolDigest.updateBits([BJI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -176495,7 +176631,7 @@
     },
     {
       "symbol": "P:bf.a([BJI)V#1",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BJI)V#1",
+      "renamedSymbol": "P:WhirlpoolDigest.updateBits([BJI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -176506,7 +176642,7 @@
     },
     {
       "symbol": "P:bf.a([BJI)V#2",
-      "renamedSymbol": "P:WhirlpoolDigest.a([BJI)V#2",
+      "renamedSymbol": "P:WhirlpoolDigest.updateBits([BJI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -176517,7 +176653,7 @@
     },
     {
       "symbol": "P:bf.b(I)V#0",
-      "renamedSymbol": "P:WhirlpoolDigest.b(I)V#0",
+      "renamedSymbol": "P:WhirlpoolDigest.processBlock(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189871,7 +190007,7 @@
     },
     {
       "symbol": "P:gd.a(B)V#0",
-      "renamedSymbol": "P:CachedArchiveSource.a(B)V#0",
+      "renamedSymbol": "P:CachedArchiveSource.pollGroupPrefetches(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189882,7 +190018,7 @@
     },
     {
       "symbol": "P:gd.a(I)Lpc;#0",
-      "renamedSymbol": "P:CachedArchiveSource.a(I)LArchiveIndex;#0",
+      "renamedSymbol": "P:CachedArchiveSource.loadIndex(I)LArchiveIndex;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189893,7 +190029,7 @@
     },
     {
       "symbol": "P:gd.a(IBI)Ltk;#0",
-      "renamedSymbol": "P:CachedArchiveSource.a(IBI)LAsyncRequest;#0",
+      "renamedSymbol": "P:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189904,7 +190040,7 @@
     },
     {
       "symbol": "P:gd.a(IBI)Ltk;#1",
-      "renamedSymbol": "P:CachedArchiveSource.a(IBI)LAsyncRequest;#1",
+      "renamedSymbol": "P:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -189915,7 +190051,7 @@
     },
     {
       "symbol": "P:gd.a(IBI)Ltk;#2",
-      "renamedSymbol": "P:CachedArchiveSource.a(IBI)LAsyncRequest;#2",
+      "renamedSymbol": "P:CachedArchiveSource.loadGroupRequest(IBI)LAsyncRequest;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -189926,7 +190062,7 @@
     },
     {
       "symbol": "P:gd.a(II)[B#0",
-      "renamedSymbol": "P:CachedArchiveSource.a(II)[B#0",
+      "renamedSymbol": "P:CachedArchiveSource.takeGroupData(II)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189937,7 +190073,7 @@
     },
     {
       "symbol": "P:gd.a(II)[B#1",
-      "renamedSymbol": "P:CachedArchiveSource.a(II)[B#1",
+      "renamedSymbol": "P:CachedArchiveSource.takeGroupData(II)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -189959,7 +190095,7 @@
     },
     {
       "symbol": "P:gd.b(I)V#0",
-      "renamedSymbol": "P:CachedArchiveSource.b(I)V#0",
+      "renamedSymbol": "P:CachedArchiveSource.prefetchAllGroups(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -189992,7 +190128,7 @@
     },
     {
       "symbol": "P:gd.b(Z)V#0",
-      "renamedSymbol": "P:CachedArchiveSource.b(Z)V#0",
+      "renamedSymbol": "P:CachedArchiveSource.pollBackgroundRequests(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207361,7 +207497,7 @@
     },
     {
       "symbol": "P:oe.<init>([I)V#0",
-      "renamedSymbol": "P:oe.<init>([I)V#0",
+      "renamedSymbol": "P:IntHashTable.<init>([I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207372,7 +207508,7 @@
     },
     {
       "symbol": "P:oe.a(I)V#0",
-      "renamedSymbol": "P:oe.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:IntHashTable.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207383,7 +207519,7 @@
     },
     {
       "symbol": "P:oe.a(II)I#0",
-      "renamedSymbol": "P:oe.a(II)I#0",
+      "renamedSymbol": "P:IntHashTable.findIndex(II)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207394,7 +207530,7 @@
     },
     {
       "symbol": "P:oe.a(II)I#1",
-      "renamedSymbol": "P:oe.a(II)I#1",
+      "renamedSymbol": "P:IntHashTable.findIndex(II)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -207405,7 +207541,7 @@
     },
     {
       "symbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
-      "renamedSymbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
+      "renamedSymbol": "P:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207416,7 +207552,7 @@
     },
     {
       "symbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
-      "renamedSymbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
+      "renamedSymbol": "P:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -207427,7 +207563,7 @@
     },
     {
       "symbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
-      "renamedSymbol": "P:oe.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
+      "renamedSymbol": "P:IntHashTable.a(Ljava/lang/CharSequence;BZ)Ljava/lang/String;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -207438,7 +207574,7 @@
     },
     {
       "symbol": "P:oe.a(ZLkk;Lkk;Lkk;I)V#0",
-      "renamedSymbol": "P:oe.a(ZLArchive;LArchive;LArchive;I)V#0",
+      "renamedSymbol": "P:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -207449,7 +207585,7 @@
     },
     {
       "symbol": "P:oe.a(ZLkk;Lkk;Lkk;I)V#1",
-      "renamedSymbol": "P:oe.a(ZLArchive;LArchive;LArchive;I)V#1",
+      "renamedSymbol": "P:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -207460,7 +207596,7 @@
     },
     {
       "symbol": "P:oe.a(ZLkk;Lkk;Lkk;I)V#2",
-      "renamedSymbol": "P:oe.a(ZLArchive;LArchive;LArchive;I)V#2",
+      "renamedSymbol": "P:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -207471,7 +207607,7 @@
     },
     {
       "symbol": "P:oe.a(ZLkk;Lkk;Lkk;I)V#3",
-      "renamedSymbol": "P:oe.a(ZLArchive;LArchive;LArchive;I)V#3",
+      "renamedSymbol": "P:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -207482,7 +207618,7 @@
     },
     {
       "symbol": "P:oe.a(ZLkk;Lkk;Lkk;I)V#4",
-      "renamedSymbol": "P:oe.a(ZLArchive;LArchive;LArchive;I)V#4",
+      "renamedSymbol": "P:IntHashTable.a(ZLArchive;LArchive;LArchive;I)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -210177,7 +210313,7 @@
     },
     {
       "symbol": "P:pc.a(B[B)V#0",
-      "renamedSymbol": "P:ArchiveIndex.a(B[B)V#0",
+      "renamedSymbol": "P:ArchiveIndex.decode(B[B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -210188,7 +210324,7 @@
     },
     {
       "symbol": "P:pc.a(B[B)V#1",
-      "renamedSymbol": "P:ArchiveIndex.a(B[B)V#1",
+      "renamedSymbol": "P:ArchiveIndex.decode(B[B)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -214819,7 +214955,7 @@
     },
     {
       "symbol": "P:ql.a(I[BI)I#0",
-      "renamedSymbol": "P:ql.a(I[BI)I#0",
+      "renamedSymbol": "P:ql.computeCrc32Prefix(I[BI)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -214830,7 +214966,7 @@
     },
     {
       "symbol": "P:ql.a(I[BI)I#1",
-      "renamedSymbol": "P:ql.a(I[BI)I#1",
+      "renamedSymbol": "P:ql.computeCrc32Prefix(I[BI)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -214841,7 +214977,7 @@
     },
     {
       "symbol": "P:ql.a(I[BI)I#2",
-      "renamedSymbol": "P:ql.a(I[BI)I#2",
+      "renamedSymbol": "P:ql.computeCrc32Prefix(I[BI)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -227403,7 +227539,7 @@
     },
     {
       "symbol": "P:wi.a(I)Lpc;#0",
-      "renamedSymbol": "P:ArchiveSource.a(I)LArchiveIndex;#0",
+      "renamedSymbol": "P:ArchiveSource.loadIndex(I)LArchiveIndex;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -227414,7 +227550,7 @@
     },
     {
       "symbol": "P:wi.a(II)[B#0",
-      "renamedSymbol": "P:ArchiveSource.a(II)[B#0",
+      "renamedSymbol": "P:ArchiveSource.takeGroupData(II)[B#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -227425,7 +227561,7 @@
     },
     {
       "symbol": "P:wi.a(II)[B#1",
-      "renamedSymbol": "P:ArchiveSource.a(II)[B#1",
+      "renamedSymbol": "P:ArchiveSource.takeGroupData(II)[B#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -227726,7 +227862,7 @@
       "original": "TrackController.java",
       "renamed": "TrackController.java",
       "inputSha256": "49d744ca886e6641bafaca916524c2cb5d5fa26126d63ff119698b88cb016b28",
-      "outputSha256": "95ae37164e4df09a6a43fa4f1e78014de147903ce0dad979723bf266752ae41f",
+      "outputSha256": "ecb63ef895f8305f0bd6d0822aeaeb26852ca7fde298c96a2a0a76cc9704566b",
       "edits": [
         {
           "start": 100,
@@ -228063,6 +228199,13 @@
           "symbol": "C:jj",
           "original": "jj",
           "renamed": "ProgressMessageDialog"
+        },
+        {
+          "start": 4083,
+          "end": 4085,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 4190,
@@ -229498,6 +229641,13 @@
           "symbol": "M:kd.a(B)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 11755,
+          "end": 11757,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 11758,
@@ -230991,6 +231141,20 @@
           "renamed": "BufferedCacheFile"
         },
         {
+          "start": 17916,
+          "end": 17918,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 17929,
+          "end": 17931,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 17943,
           "end": 17945,
           "symbol": "C:il",
@@ -231003,6 +231167,13 @@
           "symbol": "C:il",
           "original": "il",
           "renamed": "BufferedCacheFile"
+        },
+        {
+          "start": 18014,
+          "end": 18016,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 18222,
@@ -235201,7 +235372,7 @@
       "original": "al.java",
       "renamed": "UiWidget.java",
       "inputSha256": "0e5e1a31deb461e22aa07218e2dce7fee93091febf54499cc66050be3a8e7289",
-      "outputSha256": "200f7ec0dd918f148fb74f4e3f88c8a5ae82a0f06863e0e1a5ee28736d9519d0",
+      "outputSha256": "2629e12b7cdd974f299355ec61d0315ab78ce41ea59737349a32cc3672d97b13",
       "edits": [
         {
           "start": 65,
@@ -235265,6 +235436,13 @@
           "symbol": "C:ng",
           "original": "ng",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 485,
+          "end": 486,
+          "symbol": "M:al.a(I[B)[B",
+          "original": "a",
+          "renamed": "decompressArchiveContainer"
         },
         {
           "start": 695,
@@ -235918,6 +236096,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 14673,
+          "end": 14674,
+          "symbol": "M:al.a(I[B)[B",
+          "original": "a",
+          "renamed": "decompressArchiveContainer"
+        },
+        {
           "start": 15074,
           "end": 15076,
           "symbol": "C:tc",
@@ -236028,6 +236213,13 @@
           "symbol": "C:al",
           "original": "al",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 17130,
+          "end": 17131,
+          "symbol": "M:al.a(I[B)[B",
+          "original": "a",
+          "renamed": "decompressArchiveContainer"
         },
         {
           "start": 17184,
@@ -240657,7 +240849,7 @@
       "original": "bf.java",
       "renamed": "WhirlpoolDigest.java",
       "inputSha256": "c281933608012fc5383a5da7f045f50a9ab1a832b7a2f96a463d242aef6f3e4b",
-      "outputSha256": "42870d3b224230a5e17e69fe8a74bbdf22c3bf23e4b2e3da0f57be803cb5838d",
+      "outputSha256": "8a01af6dabe70fac8b790c5ddf989410d9e0350da6b4dbb706375114f3af938d",
       "edits": [
         {
           "start": 69,
@@ -240681,6 +240873,13 @@
           "renamed": "IndexedSprite"
         },
         {
+          "start": 491,
+          "end": 492,
+          "symbol": "M:bf.a([BJI)V",
+          "original": "a",
+          "renamed": "updateBits"
+        },
+        {
           "start": 1779,
           "end": 1781,
           "symbol": "C:ok",
@@ -240693,6 +240892,13 @@
           "symbol": "M:ok.a(II)I",
           "original": "a",
           "renamed": "bitwiseOr"
+        },
+        {
+          "start": 1999,
+          "end": 2000,
+          "symbol": "M:bf.b(I)V",
+          "original": "b",
+          "renamed": "processBlock"
         },
         {
           "start": 2139,
@@ -240721,6 +240927,13 @@
           "symbol": "M:ok.a(II)I",
           "original": "a",
           "renamed": "bitwiseOr"
+        },
+        {
+          "start": 2897,
+          "end": 2898,
+          "symbol": "M:bf.b(I)V",
+          "original": "b",
+          "renamed": "processBlock"
         },
         {
           "start": 3029,
@@ -240842,6 +241055,13 @@
           "renamed": "IterableNodeHashTable"
         },
         {
+          "start": 4715,
+          "end": 4716,
+          "symbol": "M:bf.a([BII)V",
+          "original": "a",
+          "renamed": "finishDigest"
+        },
+        {
           "start": 5239,
           "end": 5241,
           "symbol": "C:ok",
@@ -240870,6 +241090,13 @@
           "renamed": "bitwiseAnd"
         },
         {
+          "start": 5664,
+          "end": 5665,
+          "symbol": "M:bf.b(I)V",
+          "original": "b",
+          "renamed": "processBlock"
+        },
+        {
           "start": 5908,
           "end": 5910,
           "symbol": "C:pd",
@@ -240884,6 +241111,13 @@
           "renamed": "copyByteRange"
         },
         {
+          "start": 5968,
+          "end": 5969,
+          "symbol": "M:bf.b(I)V",
+          "original": "b",
+          "renamed": "processBlock"
+        },
+        {
           "start": 7046,
           "end": 7048,
           "symbol": "C:sl",
@@ -240896,6 +241130,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 7260,
+          "end": 7261,
+          "symbol": "M:bf.a(I)V",
+          "original": "a",
+          "renamed": "reset"
         },
         {
           "start": 7890,
@@ -240924,6 +241165,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 8143,
+          "end": 8144,
+          "symbol": "M:bf.b(I)V",
+          "original": "b",
+          "renamed": "processBlock"
         },
         {
           "start": 8743,
@@ -242810,7 +243058,7 @@
       "original": "bj.java",
       "renamed": "bj.java",
       "inputSha256": "b270dcbab5a9e9912eb134f78b9f6de866b1806a49218b6de12ec0af5e1c8004",
-      "outputSha256": "ddd9f64d1d145ffd6205697c9fd9dff47576a7e72a264fef0bfb5780fcafa190",
+      "outputSha256": "86609e5f6b1a72bd84c1a9a0df4125e17495c6e0c436c5c649a74fdb2c8fa148",
       "edits": [
         {
           "start": 120,
@@ -242848,6 +243096,20 @@
           "renamed": "GzipDecompressor"
         },
         {
+          "start": 650,
+          "end": 652,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 717,
+          "end": 719,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 755,
           "end": 757,
           "symbol": "C:lf",
@@ -242860,6 +243122,27 @@
           "symbol": "C:sd",
           "original": "sd",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 886,
+          "end": 888,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 928,
+          "end": 930,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 963,
+          "end": 965,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 1214,
@@ -245801,7 +246084,7 @@
       "original": "cf.java",
       "renamed": "cf.java",
       "inputSha256": "ab98ee7cfa7af023e78cdb17af658d7c6d5a5a246a8969403e8d50894e6a5239",
-      "outputSha256": "fad8d386d45d07b736eaa86619b344f56c343114d6e6e7cd0561357b91d20adf",
+      "outputSha256": "6834427adcd115b23f04964ebd81bf6048796d084685ff5e4394b1fc3885c9b9",
       "edits": [
         {
           "start": 61,
@@ -245809,6 +246092,13 @@
           "symbol": "C:fc",
           "original": "fc",
           "renamed": "IntrusiveNode"
+        },
+        {
+          "start": 351,
+          "end": 353,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 365,
@@ -245844,6 +246134,27 @@
           "symbol": "C:bf",
           "original": "bf",
           "renamed": "WhirlpoolDigest"
+        },
+        {
+          "start": 1575,
+          "end": 1576,
+          "symbol": "M:bf.a(I)V",
+          "original": "a",
+          "renamed": "reset"
+        },
+        {
+          "start": 1608,
+          "end": 1609,
+          "symbol": "M:bf.a([BJI)V",
+          "original": "a",
+          "renamed": "updateBits"
+        },
+        {
+          "start": 1738,
+          "end": 1739,
+          "symbol": "M:bf.a([BII)V",
+          "original": "a",
+          "renamed": "finishDigest"
         },
         {
           "start": 2279,
@@ -245887,7 +246198,7 @@
       "original": "ch.java",
       "renamed": "GameShell.java",
       "inputSha256": "cb861a0f7a64cd9ac5744ebfd1a3a0e60284fe192a73d2d049a008640a0463d8",
-      "outputSha256": "f9e79edcd25502b84f1bd4ffd7b60183d8b9137b52c718bc6036c06e56b53f0e",
+      "outputSha256": "937e2b4afdd261aaeacb0b10b5171231e505cfacc4a64a51cc0a9b612d5113d9",
       "edits": [
         {
           "start": 53,
@@ -247239,6 +247550,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "BufferedSocket"
+        },
+        {
+          "start": 21967,
+          "end": 21969,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 22008,
@@ -261320,7 +261638,7 @@
       "original": "fh.java",
       "renamed": "ByteStorage.java",
       "inputSha256": "ac84913b274693ac7bcaf9295ed92a6da3dea690d516a8eb72862ebc5c6f3c6f",
-      "outputSha256": "7178f8d68b2127143b964ca810fa01debf7c074fb70eb159c4ffb4633bb3ad45",
+      "outputSha256": "6cbbd24f56e6f1d20824879ea39447ade48d00076310a0a48a2ba3d6b71d5adc",
       "edits": [
         {
           "start": 72,
@@ -261454,6 +261772,13 @@
           "symbol": "C:hf",
           "original": "hf",
           "renamed": "DiskArchiveStore"
+        },
+        {
+          "start": 1464,
+          "end": 1465,
+          "symbol": "M:gd.b(I)V",
+          "original": "b",
+          "renamed": "prefetchAllGroups"
         },
         {
           "start": 1518,
@@ -263014,7 +263339,7 @@
       "original": "gd.java",
       "renamed": "CachedArchiveSource.java",
       "inputSha256": "7b5b457da91282158125d6d362af27a9bd3f2f637082137d255e7bab5612362d",
-      "outputSha256": "eba33cbccd94985c397c7d3cccb9d11e8acc487c2d0b4b539e4bcd123813e129",
+      "outputSha256": "65423b73300db0951c61db6e029665e3aa75ce81724491920d628c5787316924",
       "edits": [
         {
           "start": 50,
@@ -263150,6 +263475,13 @@
           "renamed": "getProgressPercent"
         },
         {
+          "start": 944,
+          "end": 945,
+          "symbol": "M:gd.a(B)V",
+          "original": "a",
+          "renamed": "pollGroupPrefetches"
+        },
+        {
           "start": 969,
           "end": 971,
           "symbol": "C:tk",
@@ -263171,6 +263503,20 @@
           "renamed": "IntrusiveNode"
         },
         {
+          "start": 1232,
+          "end": 1233,
+          "symbol": "M:gd.b(Z)V",
+          "original": "b",
+          "renamed": "pollBackgroundRequests"
+        },
+        {
+          "start": 1268,
+          "end": 1269,
+          "symbol": "M:gd.a(I)Lpc;",
+          "original": "a",
+          "renamed": "loadIndex"
+        },
+        {
           "start": 1340,
           "end": 1341,
           "symbol": "M:ja.b(I)Lfc;",
@@ -263190,6 +263536,20 @@
           "symbol": "M:fc.a(I)V",
           "original": "a",
           "renamed": "unlink"
+        },
+        {
+          "start": 1686,
+          "end": 1687,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
+        },
+        {
+          "start": 1814,
+          "end": 1815,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
         },
         {
           "start": 1925,
@@ -263220,6 +263580,13 @@
           "renamed": "next"
         },
         {
+          "start": 2155,
+          "end": 2156,
+          "symbol": "M:gd.b(I)V",
+          "original": "b",
+          "renamed": "prefetchAllGroups"
+        },
+        {
           "start": 2291,
           "end": 2293,
           "symbol": "C:tk",
@@ -263241,11 +263608,25 @@
           "renamed": "CachedArchiveSource"
         },
         {
+          "start": 2701,
+          "end": 2702,
+          "symbol": "M:gd.a(II)[B",
+          "original": "a",
+          "renamed": "takeGroupData"
+        },
+        {
           "start": 2737,
           "end": 2739,
           "symbol": "C:tk",
           "original": "tk",
           "renamed": "AsyncRequest"
+        },
+        {
+          "start": 2752,
+          "end": 2753,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
         },
         {
           "start": 2865,
@@ -263281,6 +263662,13 @@
           "symbol": "C:pc",
           "original": "pc",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 3202,
+          "end": 3203,
+          "symbol": "M:gd.a(I)Lpc;",
+          "original": "a",
+          "renamed": "loadIndex"
         },
         {
           "start": 3637,
@@ -263388,11 +263776,25 @@
           "renamed": "enqueueRequest"
         },
         {
+          "start": 5769,
+          "end": 5770,
+          "symbol": "M:gd.b(Z)V",
+          "original": "b",
+          "renamed": "pollBackgroundRequests"
+        },
+        {
           "start": 5871,
           "end": 5873,
           "symbol": "C:tk",
           "original": "tk",
           "renamed": "AsyncRequest"
+        },
+        {
+          "start": 5874,
+          "end": 5875,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
         },
         {
           "start": 6340,
@@ -263689,6 +264091,13 @@
           "renamed": "AsyncRequest"
         },
         {
+          "start": 12455,
+          "end": 12456,
+          "symbol": "M:gd.b(Z)V",
+          "original": "b",
+          "renamed": "pollBackgroundRequests"
+        },
+        {
           "start": 12483,
           "end": 12485,
           "symbol": "C:tk",
@@ -263759,6 +264168,13 @@
           "renamed": "IntrusiveNode"
         },
         {
+          "start": 13138,
+          "end": 13139,
+          "symbol": "M:gd.a(I)Lpc;",
+          "original": "a",
+          "renamed": "loadIndex"
+        },
+        {
           "start": 13274,
           "end": 13275,
           "symbol": "M:ja.b(I)Lfc;",
@@ -263773,6 +264189,13 @@
           "renamed": "key"
         },
         {
+          "start": 13435,
+          "end": 13436,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
+        },
+        {
           "start": 13540,
           "end": 13541,
           "symbol": "M:fc.a(I)V",
@@ -263785,6 +264208,13 @@
           "symbol": "M:ja.a(I)Lfc;",
           "original": "a",
           "renamed": "next"
+        },
+        {
+          "start": 14029,
+          "end": 14030,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
         },
         {
           "start": 14161,
@@ -263822,6 +264252,13 @@
           "renamed": "key"
         },
         {
+          "start": 14987,
+          "end": 14988,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
+        },
+        {
           "start": 15192,
           "end": 15193,
           "symbol": "M:fc.a(I)V",
@@ -263841,6 +264278,13 @@
           "symbol": "M:ae.c(I)Z",
           "original": "c",
           "renamed": "isPrefetchQueueFull"
+        },
+        {
+          "start": 15656,
+          "end": 15657,
+          "symbol": "M:gd.a(IBI)Ltk;",
+          "original": "a",
+          "renamed": "loadGroupRequest"
         },
         {
           "start": 15797,
@@ -265541,7 +265985,7 @@
       "original": "gk.java",
       "renamed": "gk.java",
       "inputSha256": "934356f8aae8596dd178e5d78dc9bbb3d0f9fb18bfef37245a0df363455ff25d",
-      "outputSha256": "cc2f7ea14975827bca37065400b3be412d4e7170e10c13dd518b67912451787a",
+      "outputSha256": "c7f4cd2f37962852ec675656b12136447de5df33f835d36271c67fad52993afc",
       "edits": [
         {
           "start": 66,
@@ -265654,6 +266098,13 @@
           "symbol": "C:tk",
           "original": "tk",
           "renamed": "AsyncRequest"
+        },
+        {
+          "start": 4592,
+          "end": 4594,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 4705,
@@ -271069,7 +271520,7 @@
       "original": "ia.java",
       "renamed": "ia.java",
       "inputSha256": "460662b07cf1c34c59d48c48addf14cc7ca3807d27a21d21d946ba331577394b",
-      "outputSha256": "c5ca946386f3637a1ddf6110323432cd12f3ca1c98cc47f5997bc0954744694c",
+      "outputSha256": "9448b2658d69189434ad5c1b106c4d6f4032fdca5a775fcdcd4a7a34ea7b7942",
       "edits": [
         {
           "start": 66,
@@ -271177,11 +271628,25 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 1322,
+          "end": 1324,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 1426,
           "end": 1428,
           "symbol": "C:sa",
           "original": "sa",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 1543,
+          "end": 1545,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 1557,
@@ -275146,7 +275611,7 @@
       "original": "il.java",
       "renamed": "BufferedCacheFile.java",
       "inputSha256": "419ed9ec240dda53458a2bff6db74efb9bccbc1d551470c124fcb5dc94008bf0",
-      "outputSha256": "170ddd2b14fcbe1f71c34b42f2246cf0916249de4f1219ee371fd58ace3abf3c",
+      "outputSha256": "67a4c330e99c86cfed294d94898736b9507d5496421ffd8716f47d6107c40770",
       "edits": [
         {
           "start": 69,
@@ -275266,6 +275731,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 7209,
+          "end": 7211,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 7805,
@@ -280966,7 +281438,7 @@
       "original": "kj.java",
       "renamed": "kj.java",
       "inputSha256": "932f8fe5b0653a45b8511ae4fa1c4f19ba65a7e391fb1d133ebb4c5fbfb83ccb",
-      "outputSha256": "2b57cb0cab19938698c53b53f2e723e7fea1019fe5552fa08fb7a62a39ab1eb2",
+      "outputSha256": "7085e8302c33e76bd2f7262fd6abd7c6554d21dbf4da571181a3188f40bcefaf",
       "edits": [
         {
           "start": 61,
@@ -281088,6 +281560,13 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 1564,
+          "end": 1566,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 1630,
           "end": 1632,
           "symbol": "C:nj",
@@ -281151,6 +281630,13 @@
           "renamed": "ProgressDialog"
         },
         {
+          "start": 2061,
+          "end": 2063,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 2121,
           "end": 2123,
           "symbol": "C:nj",
@@ -281198,7 +281684,7 @@
       "original": "kk.java",
       "renamed": "Archive.java",
       "inputSha256": "b81ffecdf09b66c9f30e36ef1f4768cfbe373d4a83ab7a733c01beacead690f5",
-      "outputSha256": "a7af97db2659eaf3af2909cdeaaa4ecf29ba5eb0fce5d591811f598c2ccef24c",
+      "outputSha256": "9ddc014039011701b0bc06216684ce341439be91fb1a8d74652cfa20ae49333a",
       "edits": [
         {
           "start": 50,
@@ -281411,6 +281897,13 @@
           "renamed": "validateGroupId"
         },
         {
+          "start": 5349,
+          "end": 5350,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 5351,
           "end": 5353,
           "symbol": "C:hk",
@@ -281474,6 +281967,13 @@
           "renamed": "ensureIndexLoaded"
         },
         {
+          "start": 7741,
+          "end": 7742,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 7743,
           "end": 7745,
           "symbol": "C:hk",
@@ -281486,6 +281986,13 @@
           "symbol": "M:kk.c(II)Z",
           "original": "c",
           "renamed": "validateGroupId"
+        },
+        {
+          "start": 7962,
+          "end": 7963,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
         },
         {
           "start": 7964,
@@ -281535,6 +282042,13 @@
           "symbol": "M:kk.a([IZII)[B",
           "original": "a",
           "renamed": "getFileWithKeys"
+        },
+        {
+          "start": 9735,
+          "end": 9736,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
         },
         {
           "start": 9737,
@@ -281621,6 +282135,13 @@
           "renamed": "getGroupIdByName"
         },
         {
+          "start": 11605,
+          "end": 11606,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 11607,
           "end": 11609,
           "symbol": "C:hk",
@@ -281705,11 +282226,25 @@
           "renamed": "loadPackedGroup"
         },
         {
+          "start": 13906,
+          "end": 13907,
+          "symbol": "M:wi.a(II)[B",
+          "original": "a",
+          "renamed": "takeGroupData"
+        },
+        {
           "start": 13974,
           "end": 13975,
           "symbol": "M:qk.a([BZB)Ljava/lang/Object;",
           "original": "a",
           "renamed": "storeBytes"
+        },
+        {
+          "start": 13989,
+          "end": 13990,
+          "symbol": "M:wi.a(II)[B",
+          "original": "a",
+          "renamed": "takeGroupData"
         },
         {
           "start": 14068,
@@ -281761,6 +282296,13 @@
           "renamed": "ensureIndexLoaded"
         },
         {
+          "start": 15717,
+          "end": 15718,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 15719,
           "end": 15721,
           "symbol": "C:hk",
@@ -281773,6 +282315,13 @@
           "symbol": "M:kk.c(II)Z",
           "original": "c",
           "renamed": "validateGroupId"
+        },
+        {
+          "start": 15940,
+          "end": 15941,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
         },
         {
           "start": 15942,
@@ -281817,6 +282366,13 @@
           "renamed": "ensureIndexLoaded"
         },
         {
+          "start": 17436,
+          "end": 17437,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 17438,
           "end": 17440,
           "symbol": "C:hk",
@@ -281850,6 +282406,13 @@
           "symbol": "M:kk.c(I)Z",
           "original": "c",
           "renamed": "ensureIndexLoaded"
+        },
+        {
+          "start": 18401,
+          "end": 18402,
+          "symbol": "M:wi.a(I)Lpc;",
+          "original": "a",
+          "renamed": "loadIndex"
         },
         {
           "start": 18680,
@@ -281943,6 +282506,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 22550,
+          "end": 22551,
+          "symbol": "M:al.a(I[B)[B",
+          "original": "a",
+          "renamed": "decompressArchiveContainer"
+        },
+        {
           "start": 23024,
           "end": 23026,
           "symbol": "C:sl",
@@ -281955,6 +282525,20 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 23208,
+          "end": 23209,
+          "symbol": "M:ql.a(I[BI)I",
+          "original": "a",
+          "renamed": "computeCrc32Prefix"
+        },
+        {
+          "start": 23255,
+          "end": 23256,
+          "symbol": "M:ql.a(I[BI)I",
+          "original": "a",
+          "renamed": "computeCrc32Prefix"
         },
         {
           "start": 23740,
@@ -282097,6 +282681,13 @@
           "renamed": "ensureIndexLoaded"
         },
         {
+          "start": 29292,
+          "end": 29293,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
+        },
+        {
           "start": 29294,
           "end": 29296,
           "symbol": "C:hk",
@@ -282173,7 +282764,7 @@
       "original": "l.java",
       "renamed": "EmailFormatValidator.java",
       "inputSha256": "d0f74dff02b4abc8c7266119e27ab15558f38fd4c7ad0622bef55f93e57d13fa",
-      "outputSha256": "bcc2c8c26efa0ae8987df0ed9c5812ec270a8e8a6e462055b78c4081f8663731",
+      "outputSha256": "bc4fd8dee4dad77b7596ac13ce1cbc0670998f83d9d3ea26e7263968d751683e",
       "edits": [
         {
           "start": 50,
@@ -282211,6 +282802,20 @@
           "renamed": "IndexedSpriteState"
         },
         {
+          "start": 231,
+          "end": 233,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 356,
+          "end": 358,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 370,
           "end": 372,
           "symbol": "C:rk",
@@ -282223,6 +282828,13 @@
           "symbol": "C:sa",
           "original": "sa",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 563,
+          "end": 565,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 577,
@@ -291420,7 +292032,7 @@
       "original": "mg.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1d966ea7c21f0b236b9e7fb8a64f352ad290f268c5dd3bfb6366fc020599c70c",
-      "outputSha256": "8738230b4bdb0cbaedce0da04bf4b776bf54e1eef1cf83184f44adb5b8edf362",
+      "outputSha256": "62db8b69493d4e865c3cb5cf97dafd5e4a6658966c33090ade37b1aa1a03d99b",
       "edits": [
         {
           "start": 50,
@@ -293481,6 +294093,13 @@
           "renamed": "ActiveLevel"
         },
         {
+          "start": 26349,
+          "end": 26351,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 26425,
           "end": 26427,
           "symbol": "C:qh",
@@ -293528,6 +294147,13 @@
           "symbol": "C:tc",
           "original": "tc",
           "renamed": "RandomAccessCacheFile"
+        },
+        {
+          "start": 28161,
+          "end": 28163,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 28253,
@@ -294572,6 +295198,13 @@
           "renamed": "font"
         },
         {
+          "start": 42042,
+          "end": 42044,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 42095,
           "end": 42097,
           "symbol": "C:ua",
@@ -294656,6 +295289,13 @@
           "renamed": "score"
         },
         {
+          "start": 42463,
+          "end": 42465,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 42516,
           "end": 42518,
           "symbol": "C:ua",
@@ -294731,6 +295371,13 @@
           "symbol": "F:ri.field_O:I",
           "original": "field_O",
           "renamed": "score"
+        },
+        {
+          "start": 42873,
+          "end": 42875,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 42926,
@@ -294996,6 +295643,13 @@
           "renamed": "ActiveLevel"
         },
         {
+          "start": 45735,
+          "end": 45737,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 45911,
           "end": 45938,
           "symbol": "M:si.$cfr$intArgs$a$e9dea5688aa5(II)V",
@@ -295241,6 +295895,20 @@
           "renamed": "score"
         },
         {
+          "start": 54263,
+          "end": 54265,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 54903,
+          "end": 54905,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 55154,
           "end": 55156,
           "symbol": "C:ua",
@@ -295358,6 +296026,13 @@
           "symbol": "C:pc",
           "original": "pc",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 63602,
+          "end": 63604,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 63677,
@@ -302355,7 +303030,7 @@
       "original": "o.java",
       "renamed": "o.java",
       "inputSha256": "ab901283d5f64bda10775dc96da8a741e64882be94688b3a2dc08dbcaaf13610",
-      "outputSha256": "152695c055abf653bb0fc2140666a56b175ebedfefb744c084de48eded6a1d03",
+      "outputSha256": "9511ec4a26ee7a3679683c3fc9ea298017e6582a3deefbe5609373c03b270fb8",
       "edits": [
         {
           "start": 153,
@@ -302370,6 +303045,13 @@
           "symbol": "C:ja",
           "original": "ja",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 207,
+          "end": 209,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 227,
@@ -302433,6 +303115,13 @@
           "symbol": "C:ja",
           "original": "ja",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 425,
+          "end": 427,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 445,
@@ -304180,10 +304869,17 @@
     },
     {
       "original": "oe.java",
-      "renamed": "oe.java",
+      "renamed": "IntHashTable.java",
       "inputSha256": "d4639ba3f3f6d74169d59464148ed7837c4dfa5c23628a4989d2d8a1e5489ad2",
-      "outputSha256": "a6a1b68c68acbdb129ce7fabba1f5f0f3ace0410cac31a26b964b7134da79866",
+      "outputSha256": "c54f713ece2ecc20cd4161bcd380404ea1dc78403d974145a6fe2219a788be3f",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
         {
           "start": 141,
           "end": 143,
@@ -304197,6 +304893,13 @@
           "symbol": "M:oe.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 957,
+          "end": 959,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 1030,
@@ -304225,6 +304928,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 2040,
+          "end": 2042,
+          "symbol": "M:oe.<init>([I)V",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 3545,
@@ -304290,6 +305000,13 @@
           "renamed": "DiskArchiveStore"
         },
         {
+          "start": 4077,
+          "end": 4079,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 4144,
           "end": 4146,
           "symbol": "C:rk",
@@ -304316,6 +305033,13 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 4488,
+          "end": 4489,
+          "symbol": "M:oe.a(II)I",
+          "original": "a",
+          "renamed": "findIndex"
         },
         {
           "start": 5122,
@@ -307968,7 +308692,7 @@
       "original": "pc.java",
       "renamed": "ArchiveIndex.java",
       "inputSha256": "9d751ee5b5a288babb1241cecd84586299e67001497c82dcba4cfee212059e3c",
-      "outputSha256": "396942e0a9210bf152b6461030561a667394370102210e3798e3b928c8df6b4a",
+      "outputSha256": "2c6de555b94ed48d2094d1795b1656b576f7f01b757588fa5f983c60b0cf25f0",
       "edits": [
         {
           "start": 50,
@@ -307976,6 +308700,27 @@
           "symbol": "C:pc",
           "original": "pc",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 190,
+          "end": 192,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 397,
+          "end": 399,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 514,
+          "end": 515,
+          "symbol": "M:pc.a(B[B)V",
+          "original": "a",
+          "renamed": "decode"
         },
         {
           "start": 1394,
@@ -307997,6 +308742,13 @@
           "symbol": "C:al",
           "original": "al",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 1912,
+          "end": 1913,
+          "symbol": "M:al.a(I[B)[B",
+          "original": "a",
+          "renamed": "decompressArchiveContainer"
         },
         {
           "start": 1953,
@@ -308055,6 +308807,13 @@
           "renamed": "readInt"
         },
         {
+          "start": 4296,
+          "end": 4298,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 4481,
           "end": 4482,
           "symbol": "M:be.e(B)I",
@@ -308104,11 +308863,25 @@
           "renamed": "readUnsignedShort"
         },
         {
+          "start": 7343,
+          "end": 7345,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 8394,
           "end": 8395,
           "symbol": "M:be.e(B)I",
           "original": "e",
           "renamed": "readInt"
+        },
+        {
+          "start": 8478,
+          "end": 8480,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 9094,
@@ -308139,11 +308912,25 @@
           "renamed": "ArchiveIndex"
         },
         {
+          "start": 9486,
+          "end": 9487,
+          "symbol": "M:ql.a(I[BI)I",
+          "original": "a",
+          "renamed": "computeCrc32Prefix"
+        },
+        {
           "start": 9768,
           "end": 9769,
           "symbol": "M:cf.a(I[BII)[B",
           "original": "a",
           "renamed": "whirlpoolDigest"
+        },
+        {
+          "start": 10031,
+          "end": 10032,
+          "symbol": "M:pc.a(B[B)V",
+          "original": "a",
+          "renamed": "decode"
         },
         {
           "start": 10123,
@@ -315695,7 +316482,7 @@
       "original": "qk.java",
       "renamed": "qk.java",
       "inputSha256": "fd4806af1b5bb3c3577b4fa8ae278f4645c7325e8f338db2e668379c45b4f8bb",
-      "outputSha256": "7731f6bde3fcfa82e2e12210ed6ca7c7ce4509c61c44ce3c1b9bffa84a160693",
+      "outputSha256": "9dae736528d36431b8f76d874b22680b9c17c4655f2fcbe08ff9fc3b92e640dc",
       "edits": [
         {
           "start": 61,
@@ -315710,6 +316497,13 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "GrowableIntArray"
+        },
+        {
+          "start": 358,
+          "end": 360,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 372,
@@ -315731,6 +316525,13 @@
           "symbol": "C:lf",
           "original": "lf",
           "renamed": "ValidatedTextField"
+        },
+        {
+          "start": 480,
+          "end": 482,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 494,
@@ -315990,7 +316791,7 @@
       "original": "ql.java",
       "renamed": "ql.java",
       "inputSha256": "b42995525f0d1b95490d3ac6aa9da6a3c79398f960d550d87d16e10e6cbe7431",
-      "outputSha256": "2664ebdaeca6882d0ea513704be958b1bfaef5d57118e6fa3502a885b4290670",
+      "outputSha256": "b0c19a19eb2b71f6e39b7a950802c591586488f6cf49b4f4c86619b5ed7dcdae",
       "edits": [
         {
           "start": 111,
@@ -316047,6 +316848,20 @@
           "symbol": "M:sl.a(Ljava/lang/Throwable;Ljava/lang/String;)Lnl;",
           "original": "a",
           "renamed": "toClientException"
+        },
+        {
+          "start": 1358,
+          "end": 1359,
+          "symbol": "M:ql.a(I[BI)I",
+          "original": "a",
+          "renamed": "computeCrc32Prefix"
+        },
+        {
+          "start": 1490,
+          "end": 1491,
+          "symbol": "M:ql.a(I[BI)I",
+          "original": "a",
+          "renamed": "computeCrc32Prefix"
         },
         {
           "start": 1886,
@@ -318100,7 +318915,7 @@
       "original": "re.java",
       "renamed": "GameApplet.java",
       "inputSha256": "f0e397977ac1a0f4a9efefe99bd28839a0a5341e0a41ba14154d28437d7222fa",
-      "outputSha256": "2504d34a2a1a69d517c8963c1c8c78db2ec5ac93620c9c98f6d2405b69d4c928",
+      "outputSha256": "c688f77ac8b8dd079e5a44e53ab3825cc0227bdd369d3f28d7eabb23dac7f528",
       "edits": [
         {
           "start": 60,
@@ -318264,6 +319079,13 @@
           "renamed": "toClientException"
         },
         {
+          "start": 4411,
+          "end": 4413,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 4425,
           "end": 4427,
           "symbol": "C:fd",
@@ -318297,6 +319119,13 @@
           "symbol": "C:sa",
           "original": "sa",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 4737,
+          "end": 4739,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 4751,
@@ -320211,7 +321040,7 @@
       "original": "ri.java",
       "renamed": "ActiveLevel.java",
       "inputSha256": "edabddc46b2e6a2367a80c44d28b3fdaca9b91c3c81158c5ccacf75c054d42b8",
-      "outputSha256": "3a5519b405c9dd0c36192dc9382ee03202d3458855c2562f5672faed0b392632",
+      "outputSha256": "84616d344682dba2be4400b9f39c5963317c9657b8fab97f2e8c8ef232ad0e6d",
       "edits": [
         {
           "start": 50,
@@ -320310,6 +321139,20 @@
           "symbol": "M:ri.a(III)V",
           "original": "a",
           "renamed": "unlockAchievement"
+        },
+        {
+          "start": 1320,
+          "end": 1322,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 1333,
+          "end": 1335,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 1415,
@@ -321567,6 +322410,13 @@
           "renamed": "ProgressMessageDialog"
         },
         {
+          "start": 19541,
+          "end": 19543,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 19634,
           "end": 19641,
           "symbol": "F:ri.field_O:I",
@@ -321579,6 +322429,13 @@
           "symbol": "F:ri.field_O:I",
           "original": "field_O",
           "renamed": "score"
+        },
+        {
+          "start": 19800,
+          "end": 19802,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 19940,
@@ -328116,7 +328973,7 @@
       "original": "sf.java",
       "renamed": "GuestPlayConfirmationForm.java",
       "inputSha256": "f8ee2a92c2d52359d95b227838766cf09d51eef90becfbd92ea7d42bebc1d97e",
-      "outputSha256": "5a33d29a234dd18f07c04e59f38d302abfaccae58ceae66a46f715e571388749",
+      "outputSha256": "676f3e9ec89d26aa164730dd256efc8ed478689ff8515628ea7864c5b7eebf22",
       "edits": [
         {
           "start": 50,
@@ -332256,6 +333113,13 @@
           "renamed": "TextLineMetrics"
         },
         {
+          "start": 77091,
+          "end": 77093,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 77164,
           "end": 77166,
           "symbol": "C:va",
@@ -334900,7 +335764,7 @@
       "original": "sg.java",
       "renamed": "sg.java",
       "inputSha256": "8c52bd1f2c0b901dd4042fdc3751a579a1e26edf8728f7fbd2f4b3eccc545b6c",
-      "outputSha256": "6ec15b2785b3fc88e3db5168154f7455a3b115621745c97ae726b01a2c3d3bac",
+      "outputSha256": "f889487d4195e1ca685349caae73534da0c10e7a74c4a95897d81c6405c42e10",
       "edits": [
         {
           "start": 79,
@@ -334980,6 +335844,13 @@
           "renamed": "toClientException"
         },
         {
+          "start": 2131,
+          "end": 2133,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 2161,
           "end": 2163,
           "symbol": "C:lf",
@@ -334987,11 +335858,32 @@
           "renamed": "ValidatedTextField"
         },
         {
+          "start": 2172,
+          "end": 2174,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 2186,
+          "end": 2188,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 2264,
           "end": 2265,
           "symbol": "C:g",
           "original": "g",
           "renamed": "SpriteState"
+        },
+        {
+          "start": 2274,
+          "end": 2276,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 2308,
@@ -335015,11 +335907,53 @@
           "renamed": "DraggableWidgetContainer"
         },
         {
+          "start": 2471,
+          "end": 2473,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 2512,
+          "end": 2514,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 2553,
+          "end": 2555,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 2687,
           "end": 2689,
           "symbol": "C:va",
           "original": "va",
           "renamed": "TextLineMetrics"
+        },
+        {
+          "start": 2698,
+          "end": 2700,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 2798,
+          "end": 2800,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
+          "start": 2811,
+          "end": 2813,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 2846,
@@ -338767,7 +339701,7 @@
       "original": "tk.java",
       "renamed": "AsyncRequest.java",
       "inputSha256": "7c66f02ea51012060da455ec841f4fc5fdda093fec5df3a6bec5df5ce140f5a2",
-      "outputSha256": "4a68854c8b0d594385b32de333d2ccab2d0e559e22d969c5c37316ff6d3b0b87",
+      "outputSha256": "c5889af5d2a323e3e9b1f6cecb25246ebdc6bdbb1180c903b9bb0404f3d129c5",
       "edits": [
         {
           "start": 53,
@@ -339125,6 +340059,13 @@
           "symbol": "C:vi",
           "original": "vi",
           "renamed": "GzipDecompressor"
+        },
+        {
+          "start": 6923,
+          "end": 6925,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
         },
         {
           "start": 6947,
@@ -349819,7 +350760,7 @@
       "original": "wf.java",
       "renamed": "wf.java",
       "inputSha256": "59245621dcf10f911bfd4f03ff8e03ec1f0e1a50efc62144c5159e503bde2486",
-      "outputSha256": "a3b4fa856d57cc2b71084c79dab0e4c8cd20f5005b96c6f6d788a031b1a73c08",
+      "outputSha256": "745f632a73836cecf3ee2909c111baedfa41905d675b11cb2b5a0a35225d317d",
       "edits": [
         {
           "start": 158,
@@ -349927,6 +350868,13 @@
           "renamed": "IndexedSpriteState"
         },
         {
+          "start": 1297,
+          "end": 1299,
+          "symbol": "C:oe",
+          "original": "oe",
+          "renamed": "IntHashTable"
+        },
+        {
           "start": 1319,
           "end": 1321,
           "symbol": "C:da",
@@ -350023,7 +350971,7 @@
       "original": "wg.java",
       "renamed": "ArchiveSourceManager.java",
       "inputSha256": "256580c6e33b21bba73add57adb52639011e3b6e576cf6c89e7444ac1029fc7e",
-      "outputSha256": "b9ee57556ca52020064cbcf7f7c37a70340edd46692f367ff337a7907a9660ff",
+      "outputSha256": "2c7d6a2ff9bf932a536a67786501a72e735764329a026375b7a3a9216bbfa084",
       "edits": [
         {
           "start": 50,
@@ -350110,11 +351058,25 @@
           "renamed": "CachedArchiveSource"
         },
         {
+          "start": 868,
+          "end": 869,
+          "symbol": "M:gd.a(B)V",
+          "original": "a",
+          "renamed": "pollGroupPrefetches"
+        },
+        {
           "start": 948,
           "end": 949,
           "symbol": "M:wg.a(B)V",
           "original": "a",
           "renamed": "pollArchiveSources"
+        },
+        {
+          "start": 1193,
+          "end": 1194,
+          "symbol": "M:gd.b(Z)V",
+          "original": "b",
+          "renamed": "pollBackgroundRequests"
         },
         {
           "start": 1236,
@@ -350620,7 +351582,7 @@
       "original": "wi.java",
       "renamed": "ArchiveSource.java",
       "inputSha256": "f1417c06a1f68be22800caaf49ff157923260c3766c99e92e33345ffdcc5b436",
-      "outputSha256": "15d34dfb3c06e2b346063d7794150b774352801afc9555bbf817b27abbdaff0e",
+      "outputSha256": "c462dd39b3b605d7c558ed123a03aed90a9a641ec9fc6aef3c8645917e560f34",
       "edits": [
         {
           "start": 53,
@@ -350635,6 +351597,13 @@
           "symbol": "F:wi.field_a:I",
           "original": "field_a",
           "renamed": "liveMouseY"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "symbol": "M:wi.a(II)[B",
+          "original": "a",
+          "renamed": "takeGroupData"
         },
         {
           "start": 239,
@@ -350670,6 +351639,13 @@
           "symbol": "C:pc",
           "original": "pc",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 412,
+          "end": 413,
+          "symbol": "M:wi.a(I)Lpc;",
+          "original": "a",
+          "renamed": "loadIndex"
         },
         {
           "start": 525,
@@ -351196,10 +352172,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/trackcontroller"
     },
-    "rulesSha256": "fb60ff1a1f8f5ed97e0fc5bf4081950acadaae3114bc0b4e0071606b7e0f324a",
+    "rulesSha256": "d46a0a294b90c409bfb54fcdf31484e6a3d649d9f909c07e817e0c5a65f7b957",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "78a266fb3e910cf36289bf150b4632ec135a3d86382a63cb13b8e75c7d49ce74",
-    "outputTreeSha256": "66a29f49c540e7426e28e29d05de77e5db8a4d88489328e58a015dcb4c03ac9f",
+    "outputTreeSha256": "f3e7df7ac4c6f6735d1cb953a0ed34ac7be8c795d4755281d707bc5fd72ccc85",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

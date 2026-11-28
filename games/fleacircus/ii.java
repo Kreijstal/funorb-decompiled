@@ -151,7 +151,7 @@ final class ii {
           if (param0 != 12969) {
             ii.resetStaticState(77);
           }
-          stackIn_3_0 = gi.a(param1, true, 0, 10);
+          stackIn_3_0 = ArchiveProvider.a(param1, true, 0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

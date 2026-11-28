@@ -85,11 +85,11 @@ final class ea {
     }
 
     final static void a(int param0) {
-        ti.field_b.closeAllDialogs(26756);
+        ArchiveProvider.field_b.closeAllDialogs(26756);
         if (null == GrowableIntArray.field_f) {
-          GrowableIntArray.field_f = new ProgressDialog(ti.field_b, sg.field_n);
+          GrowableIntArray.field_f = new ProgressDialog(ArchiveProvider.field_b, sg.field_n);
         }
-        ti.field_b.showDialog((byte) 81, (UiWidget) (GrowableIntArray.field_f));
+        ArchiveProvider.field_b.showDialog((byte) 81, (UiWidget) (GrowableIntArray.field_f));
         if (param0 > -19) {
           ea.clearStaticReferences((byte) -78);
         }

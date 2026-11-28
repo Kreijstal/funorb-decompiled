@@ -188,7 +188,7 @@ final class kb {
           var44 = 0;
           var13Lifetime1 = var44;
           while (var44 < wj.field_e) {
-            var14Lifetime1 = ih.field_d[var44];
+            var14Lifetime1 = IntrusiveNodeHashTable.field_d[var44];
             var15Lifetime1 = param3.field_z[var14Lifetime1];
             var16 = param3.field_c[var14Lifetime1];
             var17 = param3.field_y[var14Lifetime1];

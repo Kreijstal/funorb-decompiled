@@ -187,7 +187,7 @@ final class rj {
                   var25Lifetime1Lifetime1 = param3.field_l[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param3.field_C[var23Lifetime2];
                   EmailFormatValidator.field_r[var23Lifetime2] = (var25Lifetime1Lifetime1 * var15 + var24Lifetime1Lifetime1 * var12 + var18 * var26Lifetime1Lifetime1 >> 16) + var9;
-                  tf.field_u[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + (var24Lifetime1Lifetime1 * var13 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
+                  ArchiveIndex.field_u[var23Lifetime2] = (var25Lifetime1Lifetime1 * var16 + (var24Lifetime1Lifetime1 * var13 + var19 * var26Lifetime1Lifetime1) >> 16) + var10;
                   AccountServiceResult.field_d[var23Lifetime2] = (var24Lifetime1Lifetime1 * var14 - (-(var25Lifetime1Lifetime1 * var17) - var20 * var26Lifetime1Lifetime1) >> 16) + var11;
                   var24Lifetime1Lifetime1 = param3.field_A[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param3.field_o[var23Lifetime2];
@@ -234,7 +234,7 @@ final class rj {
                   var20 = param3.field_r[var18];
                   var21Lifetime2 = param3.field_D[var18];
                   DialogMessagePane.field_S[var18] = var12 * var20 + (var19 * var9 + var15 * var21Lifetime2) >> 16;
-                  kl.field_b[var18] = var16 * var21Lifetime2 + var10 * var19 + var13 * var20 >> 16;
+                  ArchiveProvider.field_b[var18] = var16 * var21Lifetime2 + var10 * var19 + var13 * var20 >> 16;
                   kd.field_o[var18] = var21Lifetime2 * var17 + var11 * var19 + var14 * var20 >> 16;
                   var18++;
                 }

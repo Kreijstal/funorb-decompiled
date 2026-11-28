@@ -20,7 +20,7 @@ class mh {
         int var2;
         int var3;
         var3 = Main.field_T;
-        if (d.field_c > param0) {
+        if (ArchiveIndex.field_c > param0) {
           if (DropTargetWidgetContainer.field_A != null) {
             DiskCacheWorker.field_a = DropTargetWidgetContainer.field_A.c(-1);
             vd.a(2, -1);

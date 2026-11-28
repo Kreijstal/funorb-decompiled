@@ -119,7 +119,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (!this.field_E) {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = uc.field_r;
+              stackIn_19_3 = CachedArchiveSource.field_r;
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
@@ -165,7 +165,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = LabeledWidgetContainer.field_F;
           var9 = ma.a(PasswordValidator.g(-122), -3825);
-          if (ke.field_c == var9) {
+          if (IntHashTable.field_c == var9) {
             var8 = ja.field_d;
           } else {
             if (oj.field_e == var9) {

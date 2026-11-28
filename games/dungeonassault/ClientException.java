@@ -65,11 +65,11 @@ final class ClientException extends RuntimeException {
             if (var19 == 0) {
               if (stackIn_10_0) {
                 var12 = nj.field_g[var9];
-                var13 = ra.field_b[var9];
+                var13 = IntHashTable.field_b[var9];
                 var14 = -var12 + nj.field_g[var10];
                 var15 = nj.field_g[var11] - var12;
-                var16 = -var13 + ra.field_b[var10];
-                var17 = -var13 + ra.field_b[var11];
+                var16 = -var13 + IntHashTable.field_b[var10];
+                var17 = -var13 + IntHashTable.field_b[var11];
               }
               if (!stackIn_10_0 ||
                 !(-(var15 * var16) + var17 * var14 >= 0)) {

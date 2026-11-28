@@ -240,9 +240,9 @@ final class LevelSession {
           }
           this.a((byte) 0, var4);
           MouseWheelInput.field_f.d(var4, 0);
-          var3 = 2 * nj.field_o.field_d;
-          nj.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
-          nj.field_o.d((int)(-((double)(var9 * (-640 + var3)) / var7) + (double)(var3 / 2)), 0);
+          var3 = 2 * WhirlpoolHasher.field_o.field_d;
+          WhirlpoolHasher.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
+          WhirlpoolHasher.field_o.d((int)(-((double)(var9 * (-640 + var3)) / var7) + (double)(var3 / 2)), 0);
           if (var16 == 0) {
             return;
           }
@@ -259,9 +259,9 @@ final class LevelSession {
           }
           this.a((byte) 0, var4);
           sg.field_e.d(var4, 0);
-          var3 = nj.field_o.field_d * 2;
-          nj.field_o.d((int)((double)(-var9 * (-640 + var3)) / var7), 0);
-          nj.field_o.d((int)((double)(var3 / 2) - (double)(var9 * (var3 - 640)) / var7), 0);
+          var3 = WhirlpoolHasher.field_o.field_d * 2;
+          WhirlpoolHasher.field_o.d((int)((double)(-var9 * (-640 + var3)) / var7), 0);
+          WhirlpoolHasher.field_o.d((int)((double)(var3 / 2) - (double)(var9 * (var3 - 640)) / var7), 0);
           if (var16 == 0) {
             return;
           }
@@ -292,9 +292,9 @@ final class LevelSession {
         }
         this.a((byte) 0, var4);
         uk.field_h.d(var4, 0);
-        var3 = 2 * nj.field_o.field_d;
-        nj.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
-        nj.field_o.d((int)((double)(var3 / 2) - (double)((var3 - 640) * var9) / var7), 0);
+        var3 = 2 * WhirlpoolHasher.field_o.field_d;
+        WhirlpoolHasher.field_o.d((int)((double)((var3 - 640) * -var9) / var7), 0);
+        WhirlpoolHasher.field_o.d((int)((double)(var3 / 2) - (double)((var3 - 640) * var9) / var7), 0);
         return;
 
     }
@@ -979,7 +979,7 @@ final class LevelSession {
         he var6 = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         if (0 >= this.field_fb) {
-          var5 = kh.field_e;
+          var5 = ArchiveIndex.field_e;
           var2 = var5;
           if (this.field_y) {
             var5.c(-var5.field_a + (int)this.field_N, (int)this.field_D - var5.field_f, 128, this.field_r);
@@ -1733,7 +1733,7 @@ final class LevelSession {
         }
         boolean decompiledFrameRemainder2 = true;
         if (!ck.field_f[82] &&
-          !ck.field_f[nj.field_a] ||
+          !ck.field_f[WhirlpoolHasher.field_a] ||
           !this.n(param0 ^ 176)) {
           if (this.field_u > 50) {
             this.a(23, (byte) 113);
@@ -1769,7 +1769,7 @@ final class LevelSession {
           this.field_M.setSamplePosition(-1);
         }
         boolean decompiledFrameRemainder1 = true;
-        if (nj.field_j >= 2) {
+        if (WhirlpoolHasher.field_j >= 2) {
           if (!this.field_W) {
             this.field_W = ck.field_f[12];
             decompiledFrameRemainder1 = (var3 != 0);
@@ -2600,7 +2600,7 @@ final class LevelSession {
             var4 = sa.field_g + this.field_H;
             cb.field_b.drawCentredAlpha(var4, 320, 250, 16777215, -1, var2Lifetime1);
             if (0 < this.field_R) {
-              var5 = kh.field_o + this.field_T + af.field_c + this.field_X + DefaultTextWidgetRenderer.field_h + this.field_R;
+              var5 = ArchiveIndex.field_o + this.field_T + af.field_c + this.field_X + DefaultTextWidgetRenderer.field_h + this.field_R;
               cb.field_b.drawCentredAlpha(var5, 320, 255 + cb.field_b.field_x, 16777215, -1, var2Lifetime1);
               if (var2Lifetime1 > 200) {
                 if (this.field_R <= 29) {

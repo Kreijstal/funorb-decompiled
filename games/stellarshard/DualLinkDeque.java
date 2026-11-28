@@ -153,7 +153,7 @@ final class DualLinkDeque implements Iterable {
           fa.field_p = param4;
           if (param0 < 39) {
             byte[] var10 = (byte[]) null;
-            DualLinkDeque.a(7, (byte[]) null, -15);
+            DualLinkDeque.computeCrc32Prefix(7, (byte[]) null, -15);
           }
           od.field_v = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ib.field_k = new DiskCacheWorker(param4);
@@ -167,7 +167,7 @@ final class DualLinkDeque implements Iterable {
         return (Iterator) ((Object) new DualLinkDequeIterator(this));
     }
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         RuntimeException var3 = null;
         byte[] var4 = null;
         int stackIn_3_0 = 0;
@@ -178,7 +178,7 @@ final class DualLinkDeque implements Iterable {
         try {
           if (param2 != 0) {
             var4 = (byte[]) null;
-            DualLinkDeque.a(-89, (byte[]) null, 45);
+            DualLinkDeque.computeCrc32Prefix(-89, (byte[]) null, 45);
           }
           stackIn_3_0 = jj.computeCrc32(0, param1, param0, -64);
           return stackIn_3_0;

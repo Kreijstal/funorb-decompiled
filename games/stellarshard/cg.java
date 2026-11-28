@@ -52,7 +52,7 @@ final class cg {
           ArchiveRequest.a(param0, param3, -126);
           NetworkArchiveRequest.a(14835, param13, param20, param11, param2, param7);
           jb.a(param16, param6, param1, -100);
-          uh.a(11130, param18, param14, param15);
+          IntrusiveNodeHashTable.a(11130, param18, param14, param15);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

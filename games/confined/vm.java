@@ -88,11 +88,11 @@ final class vm extends HomingProjectile {
                 iOException = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (vh.field_e != null) {
-              for (var1_int = 0; vh.field_e.length > var1_int; var1_int++) {
-                if (vh.field_e[var1_int] != null) {
+            if (CursorNodeHashTable.field_e != null) {
+              for (var1_int = 0; CursorNodeHashTable.field_e.length > var1_int; var1_int++) {
+                if (CursorNodeHashTable.field_e[var1_int] != null) {
                   try {
-                    vh.field_e[var1_int].close(-96);
+                    CursorNodeHashTable.field_e[var1_int].close(-96);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2 = (IOException) (Object) decompiledCaughtException;

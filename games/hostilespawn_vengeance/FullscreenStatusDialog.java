@@ -162,11 +162,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             ConfirmedEmailAvailabilityValidator.field_r[var4Lifetime3] = var18.readUnsignedShort(8);
           }
           var18.field_i = 3 - var3 * 3 + param1.length - (7 + 8 * sc.field_c);
-          bf.field_d = new int[var3];
+          WhirlpoolHasher.field_d = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            bf.field_d[var4Lifetime4] = var18.readUnsignedMedium(92);
-            if (0 == bf.field_d[var4Lifetime4]) {
-              bf.field_d[var4Lifetime4] = 1;
+            WhirlpoolHasher.field_d[var4Lifetime4] = var18.readUnsignedMedium(92);
+            if (0 == WhirlpoolHasher.field_d[var4Lifetime4]) {
+              WhirlpoolHasher.field_d[var4Lifetime4] = 1;
             }
           }
           var18.field_i = 0;

@@ -94,7 +94,7 @@ final class hl {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
-          var6 = nj.field_p;
+          var6 = WhirlpoolHasher.field_p;
           var6.writeCipheredByte(param2, -18392);
           var6.position = var6.position + 1;
           var4 = var6.position;

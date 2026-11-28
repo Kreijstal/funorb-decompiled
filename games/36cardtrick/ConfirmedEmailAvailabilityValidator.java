@@ -59,11 +59,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param1) {
             this.field_j = (String) null;
           }
-          if (this.field_o.getValidationStatus(param0, -79) == pe.field_b) {
+          if (this.field_o.getValidationStatus(param0, -79) == ArchiveProvider.field_b) {
             stackIn_5_0 = this.field_o.getValidationMessage(param0, param1);
             return stackIn_5_0;
           }
-          if (this.getValidationStatus(param0, -99) != pe.field_b) {
+          if (this.getValidationStatus(param0, -99) != ArchiveProvider.field_b) {
             stackIn_10_0 = gi.field_g;
             return stackIn_10_0;
           }
@@ -97,8 +97,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param1 >= -58) {
             ConfirmedEmailAvailabilityValidator.clearDeclaredStaticReferences(126);
           }
-          if (this.field_o.getValidationStatus(param0, -61) == pe.field_b) {
-            stackIn_5_0 = pe.field_b;
+          if (this.field_o.getValidationStatus(param0, -61) == ArchiveProvider.field_b) {
+            stackIn_5_0 = ArchiveProvider.field_b;
             return stackIn_5_0;
           }
           if (!param0.equals(this.field_j)) {
@@ -113,7 +113,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_m) {
             stackIn_16_0 = ii.field_e;
           } else {
-            stackIn_16_0 = pe.field_b;
+            stackIn_16_0 = ArchiveProvider.field_b;
           }
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

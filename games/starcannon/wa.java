@@ -79,7 +79,7 @@ final class wa implements WidgetRenderer {
         if (!param0) {
           return;
         }
-        ti.field_b.drawAllLayers(0, (byte) -98, 0);
+        ArchiveProvider.field_b.drawAllLayers(0, (byte) -98, 0);
     }
 
     final static void a(int param0, int param1, int param2, int param3, String[] param4, java.applet.Applet param5) {
@@ -96,10 +96,10 @@ final class wa implements WidgetRenderer {
         RuntimeException var6 = null;
         var9 = StarCannon.field_A;
         try {
-          t.field_q = param5.getParameter("overxgames");
+          CachedArchiveSource.field_q = param5.getParameter("overxgames");
           var6_int = -29 / ((param1 + 30) / 42);
-          if (t.field_q == null) {
-            t.field_q = "0";
+          if (CachedArchiveSource.field_q == null) {
+            CachedArchiveSource.field_q = "0";
           }
           ClientException.field_c = param5.getParameter("overxachievements");
           if (ClientException.field_c == null) {

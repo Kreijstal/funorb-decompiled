@@ -55,7 +55,7 @@ final class ga {
         }
         if (null == ProgressDialog.field_gb &&
           TextHotspotBounds.field_r) {
-          qh.a(false, param0, var2);
+          IntHashTable.a(false, param0, var2);
         }
     }
 

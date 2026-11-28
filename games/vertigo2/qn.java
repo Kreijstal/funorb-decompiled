@@ -55,7 +55,7 @@ final class qn extends IntrusiveNode {
         try {
           var2_int = param0.length();
           if (0 == var2_int) {
-            stackIn_4_0 = ab.field_a;
+            stackIn_4_0 = ArchiveProvider.field_a;
             return stackIn_4_0;
           }
           if (var2_int > 64) {

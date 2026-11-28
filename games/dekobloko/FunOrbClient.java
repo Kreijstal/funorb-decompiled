@@ -102,7 +102,7 @@ abstract class FunOrbClient extends GameApplet {
                   }
                 }
               } else {
-                ResourceSupport003.booleanState0126 = false;
+                ArchiveProvider.booleanState0126 = false;
               }
             }
             if (integerLocal7 == 4) {
@@ -302,7 +302,7 @@ abstract class FunOrbClient extends GameApplet {
               MixedSupport048.performAction0583(false);
               ArchiveNetworkClient.performAction0345(MixedSupport007.stringState0035, integerArgument2 ^ -11, 2);
               EmailValidationError.clearStaticReferences((byte) 84);
-              ResourceSupport003.booleanState0126 = true;
+              ArchiveProvider.booleanState0126 = true;
               PlayerBoardUpdateQueue.longState0026 = MixedSupport062.correctedCurrentTimeMillis(integerArgument2 + 15) + 15000L;
             }
           }
@@ -362,7 +362,7 @@ abstract class FunOrbClient extends GameApplet {
                     }
                   }
                 }
-                ResourceSupport003.booleanState0126 = true;
+                ArchiveProvider.booleanState0126 = true;
               }
             }
           }
@@ -370,7 +370,7 @@ abstract class FunOrbClient extends GameApplet {
             SceneWidgetPart010.integerState0722 != 0 ||
             RichTextLayout.computeBoolean0398((byte) -112)) &&
             MixedSupport062.correctedCurrentTimeMillis(4) >= PlayerBoardUpdateQueue.longState0026) {
-            ResourceSupport003.booleanState0126 = false;
+            ArchiveProvider.booleanState0126 = false;
             if (SceneWidgetPart010.integerState0722 != -1 &&
               0 != SceneWidgetPart010.integerState0722) {
               SceneWidgetPart010.integerState0722 = -1;
@@ -461,16 +461,16 @@ abstract class FunOrbClient extends GameApplet {
           if (ContentTransitionDialog.integerState0091 == 11) {
             if (null != GameDomainSupport006.resourceArchiveState0027 && (!GameDomainSupport006.resourceArchiveState0027.ensureIndexLoaded((byte) 121) ||
               !GameDomainSupport006.resourceArchiveState0027.tryLoadAllGroups(false))) {
-              RichTextWidget.performAction1359(0.0f, -78, ResourceSupport001.computeString0045(GameDomainSupport006.resourceArchiveState0027, MixedSupport037.stringState0174, true, MixedSupport028.stringState0137));
+              RichTextWidget.performAction1359(0.0f, -78, ArchiveIndex.computeString0045(GameDomainSupport006.resourceArchiveState0027, MixedSupport037.stringState0174, true, MixedSupport028.stringState0137));
               frameRemainderLocal17 = false;
             }
             else {
               ContentTransitionDialog.integerState0091 = 12;
-              ResourceSupport003.booleanState0127 = true;
+              ArchiveProvider.booleanState0127 = true;
             }
           }
           if (12 == ContentTransitionDialog.integerState0091 &&
-            !ResourceSupport003.booleanState0127) {
+            !ArchiveProvider.booleanState0127) {
             ContentTransitionDialog.integerState0091 = 13;
           }
           if (ContentTransitionDialog.integerState0091 == 13) {
@@ -680,7 +680,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal2 = -1;
             return stackIntegerLocal2;
           }
-          if (ResourceSupport003.booleanState0126) {
+          if (ArchiveProvider.booleanState0126) {
             stackIntegerLocal3 = -1;
             return stackIntegerLocal3;
           }
@@ -696,7 +696,7 @@ abstract class FunOrbClient extends GameApplet {
             }
             MixedSupport048.performAction0583(false);
             ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, integerArgument1 ^ integerArgument1, integerLocal8);
-            ResourceSupport003.booleanState0126 = true;
+            ArchiveProvider.booleanState0126 = true;
             PlayerBoardUpdateQueue.longState0026 = 15000L + MixedSupport062.correctedCurrentTimeMillis(4);
             stackIntegerLocal6 = integerLocal8;
             return stackIntegerLocal6;
@@ -956,7 +956,7 @@ abstract class FunOrbClient extends GameApplet {
               SecondaryNodeDequeIterator.performAction0361(-111, 3);
             }
             if (PasswordValidator.booleanArrayState0010[3]) {
-              ResourceSupport003.performAction1165(false, 4);
+              ArchiveProvider.performAction1165(false, 4);
             }
             if (PasswordValidator.booleanArrayState0010[4]) {
               MixedSupport143.performAction1777(3, 5);

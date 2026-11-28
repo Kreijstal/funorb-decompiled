@@ -15,12 +15,12 @@ final class ArchiveIndex {
     int field_s;
     static rk field_n;
     int[][] field_h;
-    qh[] field_j;
+    IntHashTable[] field_j;
     private int[][] field_m;
     static String field_d;
     int field_c;
     int[] field_p;
-    qh field_e;
+    IntHashTable field_e;
     static MeshData field_i;
 
     final static void a(byte param0) {
@@ -61,7 +61,7 @@ final class ArchiveIndex {
         field_n = null;
     }
 
-    private final void a(byte[] param0, byte param1) {
+    private final void decode(byte[] param0, byte param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -107,7 +107,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Chess.field_G;
         try {
-          var17 = new PacketBuffer(dj.a(param0, 119));
+          var17 = new PacketBuffer(dj.decompressArchiveContainer(param0, 119));
           var4 = var17.readUnsignedByte(-117);
           if (var4 >= 5 &&
             7 >= var4) {
@@ -165,7 +165,7 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; var10Lifetime1Lifetime1 < this.field_k; var10Lifetime1Lifetime1++) {
                 this.field_f[this.field_q[var10Lifetime1Lifetime1]] = var17.readInt((byte) -114);
               }
-              this.field_e = new qh(this.field_f);
+              this.field_e = new IntHashTable(this.field_f);
             }
             for (var10Lifetime2 = 0; var10Lifetime2 < this.field_k; var10Lifetime2++) {
               this.field_p[this.field_q[var10Lifetime2]] = var17.readInt((byte) -116);
@@ -242,7 +242,7 @@ final class ArchiveIndex {
             }
             if (var6 != 0) {
               this.field_m = new int[1 + var9][];
-              this.field_j = new qh[var9 + 1];
+              this.field_j = new IntHashTable[var9 + 1];
               for (var10Lifetime5 = 0; this.field_k > var10Lifetime5; var10Lifetime5++) {
                 var11Lifetime1 = this.field_q[var10Lifetime5];
                 var12Lifetime1 = this.field_l[var11Lifetime1];
@@ -259,7 +259,7 @@ final class ArchiveIndex {
                   }
                   this.field_m[var11Lifetime1][var14Lifetime1] = var17.readInt((byte) -97);
                 }
-                this.field_j[var11Lifetime1] = new qh(this.field_m[var11Lifetime1]);
+                this.field_j[var11Lifetime1] = new IntHashTable(this.field_m[var11Lifetime1]);
               }
               return;
             }
@@ -289,7 +289,7 @@ final class ArchiveIndex {
           ec.field_f = ad.a(var5, -2);
           TextHotspotBounds.field_p = param1;
           int var4_int = -59 % ((param2 - 54) / 48);
-          df.a(true);
+          WhirlpoolHasher.a(true);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "lj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -298,7 +298,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_c = IsaacCipher.a(param0, 21106, param0.length);
+          this.field_c = IsaacCipher.computeCrc32Prefix(param0, 21106, param0.length);
           if (this.field_c != param1) {
             throw new RuntimeException();
           }
@@ -306,14 +306,14 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_r = NanoFrameTimer.a(0, param0.length, (byte) 124, param0);
+            this.field_r = NanoFrameTimer.whirlpoolDigest(0, param0.length, (byte) 124, param0);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_r[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a(param0, (byte) 50);
+          this.decode(param0, (byte) 50);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "lj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

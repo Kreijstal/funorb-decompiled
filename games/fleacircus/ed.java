@@ -126,9 +126,9 @@ final class ed {
             var3Lifetime1 = SoftwareRasterizer.field_k;
             SoftwareRasterizer.saveClip(ab.field_c);
             var14 = ModalDialog.a(hb.field_q, new String[]{SoundCache.field_g[di.field_d]}, true);
-            var5 = ql.field_k.maxLineWidth(var14, wa.field_m);
-            var6Lifetime1 = ql.field_k.textHeight(var14, wa.field_m, ql.field_k.field_K + ql.field_k.field_H);
-            var7Lifetime1 = MidiPcmStream.field_V + (wa.field_m - var5) / 2;
+            var5 = ql.field_k.maxLineWidth(var14, WhirlpoolHasher.field_m);
+            var6Lifetime1 = ql.field_k.textHeight(var14, WhirlpoolHasher.field_m, ql.field_k.field_K + ql.field_k.field_H);
+            var7Lifetime1 = MidiPcmStream.field_V + (WhirlpoolHasher.field_m - var5) / 2;
             var5 += 6;
             var8 = (-var6Lifetime1 + bh.field_l) / 2 + IterableNodeHashTable.field_i;
             var7Lifetime1 -= 3;
@@ -173,7 +173,7 @@ final class ed {
             pb.field_g.normalizeCanvas();
             var9 = new RgbSprite(pb.field_g.field_x, pb.field_g.field_r);
             var9.bindAsRenderTarget();
-            ql.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, wa.field_m, bh.field_l, 16777215, -1, 1, 1, ql.field_k.field_H + ql.field_k.field_K);
+            ql.field_k.drawParagraph(var14, MidiPcmStream.field_V, IterableNodeHashTable.field_i, WhirlpoolHasher.field_m, bh.field_l, 16777215, -1, 1, 1, ql.field_k.field_H + ql.field_k.field_K);
             rg.a(0, var9, var9.field_x, var9.field_r, 1, -14, 3, 0);
             pb.field_g.bindAsRenderTarget();
             var9.draw(0, 0);

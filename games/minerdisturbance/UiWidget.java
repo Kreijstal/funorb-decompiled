@@ -350,7 +350,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 0) {
                   return true;
                 }
-                tg.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                 return param0;
               }
               if (nb.field_f == 0) {
@@ -358,7 +358,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 0) {
                   return true;
                 }
-                tg.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                 return param0;
               }
               this.pointerReleased(param2, NodeHashTableIterator.field_e, nk.field_w, param1, this, 0);
@@ -373,7 +373,7 @@ class UiWidget extends IntrusiveNode {
               if (param3 != 0) {
                 return true;
               }
-              tg.a(-95, this.getTooltipText(-27867));
+              IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
               return param0;
             }
             this.handleWheel(param1, ki.field_n, NodeHashTableIterator.field_e, nk.field_w, (byte) -123, this, param2);
@@ -397,7 +397,7 @@ class UiWidget extends IntrusiveNode {
                     if (param3 != 0) {
                       return true;
                     }
-                    tg.a(-95, this.getTooltipText(-27867));
+                    IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                     return param0;
                   }
                   if (!(var10.field_y instanceof WidgetDropListener)) {
@@ -406,7 +406,7 @@ class UiWidget extends IntrusiveNode {
                     if (param3 != 0) {
                       return true;
                     }
-                    tg.a(-95, this.getTooltipText(-27867));
+                    IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                     return param0;
                   }
                   ((WidgetDropListener) (var10.field_y)).widgetDropped(27055, (DropTargetWidgetContainer) null, var10);
@@ -415,14 +415,14 @@ class UiWidget extends IntrusiveNode {
                   if (param3 != 0) {
                     return true;
                   }
-                  tg.a(-95, this.getTooltipText(-27867));
+                  IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                   return param0;
                 }
                 nb.field_f = CipherPacketBuffer.field_B;
                 if (param3 != 0) {
                   return true;
                 }
-                tg.a(-95, this.getTooltipText(-27867));
+                IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
                 return param0;
               }
             }
@@ -441,7 +441,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 0) {
               return true;
             }
-            tg.a(-95, this.getTooltipText(-27867));
+            IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
             return param0;
           }
         }
@@ -449,7 +449,7 @@ class UiWidget extends IntrusiveNode {
         if (param3 != 0) {
           return true;
         }
-        tg.a(-95, this.getTooltipText(-27867));
+        IntrusiveNodeHashTable.a(-95, this.getTooltipText(-27867));
         return param0;
     }
 

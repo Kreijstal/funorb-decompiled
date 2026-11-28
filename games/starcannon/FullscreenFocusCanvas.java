@@ -114,7 +114,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           return;
         }
         n.field_l = new DisplayNameSelectionPanel();
-        t.field_h.replaceContent(20317, n.field_l);
+        CachedArchiveSource.field_h.replaceContent(20317, n.field_l);
     }
 
     public final void paint(java.awt.Graphics param0) {
@@ -165,7 +165,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
               d.field_b.position = 0;
               d.field_b.writeByte(14, -51);
               d.field_b.writeByte(jh.field_h.b((byte) 1).field_j, -92);
-              nf.a(-1, (byte) 95);
+              WhirlpoolHasher.a(-1, (byte) 95);
               r.field_c = wc.field_d;
             }
             if (param4 != -1) {
@@ -309,7 +309,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             if (m.field_b == null) {
               if (eb.field_f) {
                 if (kg.b((byte) -71) > 30000L) {
-                  UiWidget.field_r = ti.field_g;
+                  UiWidget.field_r = ArchiveProvider.field_g;
                 } else {
                   UiWidget.field_r = va.field_o;
                 }

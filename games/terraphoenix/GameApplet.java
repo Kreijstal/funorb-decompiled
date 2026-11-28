@@ -55,7 +55,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (MusicPatchEnvelope.field_f == this &&
             !ArchiveSourceManager.field_f) {
-            il.field_e = true;
+            IntrusiveNodeHashTable.field_e = true;
             if (bh.field_f &&
               ll.correctedCurrentTimeMillis(1000) - SpriteState.field_x > 1000L) {
               var2 = param0.getClipBounds();
@@ -521,7 +521,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           fieldTemp$1 = q.field_Db;
           q.field_Db = q.field_Db + 1;
           if (50 < fieldTemp$1) {
-            il.field_e = true;
+            IntrusiveNodeHashTable.field_e = true;
             q.field_Db = q.field_Db - 50;
             DisplayNameSelectionPanel.field_G.setSize(ja.field_j, wc.field_p);
             DisplayNameSelectionPanel.field_G.setVisible(true);
@@ -673,7 +673,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DisplayNameSelectionPanel.field_G.requestFocus();
           uk.field_c = true;
           ProxyAuthenticationRequiredException.field_d = true;
-          il.field_e = true;
+          IntrusiveNodeHashTable.field_e = true;
           ai.field_h = false;
           SpriteState.field_x = ll.correctedCurrentTimeMillis(1000);
           return;
@@ -832,7 +832,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           ProxyAuthenticationRequiredException.field_d = true;
-          il.field_e = true;
+          IntrusiveNodeHashTable.field_e = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

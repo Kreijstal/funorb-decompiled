@@ -745,7 +745,7 @@ final class gi {
           if (param3 != 3) {
             field_h = 67;
           }
-          stackIn_3_0 = tb.a(param1, var8, var7, param2, param0, (byte) 96, param4);
+          stackIn_3_0 = CachedArchiveSource.a(param1, var8, var7, param2, param0, (byte) 96, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1189,7 +1189,7 @@ final class gi {
         try {
           BattleState.field_p = ig.a(param0, 0, "frame_top", "commonui");
           qb.field_f = ig.a(param0, 0, "frame_bottom", "commonui");
-          hd.field_o = il.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
+          hd.field_o = IntrusiveNodeHashTable.a("jagex_logo_grey", "commonui", param0, param3 + 2039);
           i.field_c = ig.a(param0, 0, "button", "commonui");
           AccountRequestState.field_c = IterableNodeHashTable.a("validation", (byte) -90, "commonui", param0);
           ra.field_l = (BitmapFont) ((Object) ec.a("commonui", 8192, param1, param0, "arezzo12"));

@@ -448,13 +448,13 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
               }
               if (((SceneWidget) (stackObjectLocal12)).integerState0891 != 0) {
                 MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0106.integerState0915, MixedSupport051.stringState0213, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
-                ResourceSupport003.integerState0555 = 0;
+                ArchiveProvider.integerState0555 = 0;
               }
               if (MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0891 == 0) {
                 break;
               }
               MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0892, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0886, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0896, MixedSupport066.sceneWidgetPart010State0003.sceneWidgetState0107.integerState0915, MixedSupport040.stringState0180, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
-              ResourceSupport003.integerState0555 = 1;
+              ArchiveProvider.integerState0555 = 1;
               break;
             }
           }

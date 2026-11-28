@@ -60,7 +60,7 @@ final class kq extends UiPanel {
         int var8Lifetime1;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (this.field_Tb == 0) {
-          this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Nb, (Sprite) null, uk.field_y);
+          this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Nb, (Sprite) null, CachedArchiveSource.field_y);
           this.field_Wb[this.field_Tb].field_ab = 1;
           this.b(this.field_Wb[this.field_Tb], 125);
           this.field_Mb[this.field_Tb] = -1;

@@ -110,10 +110,10 @@ final class qm extends oj {
 
     final static ResourceArchive b(int param0, int param1) {
         if (param0 == 1) {
-          return bf.a(false, true, param1, 1, false, 84);
+          return WhirlpoolHasher.a(false, true, param1, 1, false, 84);
         }
         field_P = (RgbSprite) null;
-        return bf.a(false, true, param1, 1, false, 84);
+        return WhirlpoolHasher.a(false, true, param1, 1, false, 84);
     }
 
     static {

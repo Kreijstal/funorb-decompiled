@@ -115,7 +115,7 @@ final class MixedSupport106 {
             MixedSupport053.integerState0272 != UiComponentPart002.integerArrayState0014[0]) {
             MixedSupport053.integerState0272 = UiComponentPart002.integerArrayState0014[0];
           }
-          ResourceSupport001.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, MixedSupport053.integerState0272, 0, true);
+          ArchiveIndex.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, MixedSupport053.integerState0272, 0, true);
         }
         if (UiComponent.sceneWidgetState0009.integerState0891 != 0) {
           LobbyRoomRow.booleanState0202 = false;
@@ -145,7 +145,7 @@ final class MixedSupport106 {
         RuntimeException caughtExceptionLocal9 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          MixedSupport005.uiComponentPart016State0001.processPointerInput(ResourceSupport003.integerState0554, true, ComponentContainer.integerState0379, 29166);
+          MixedSupport005.uiComponentPart016State0001.processPointerInput(ArchiveProvider.integerState0554, true, ComponentContainer.integerState0379, 29166);
           MixedSupport005.uiComponentPart016State0001.advanceDialogs(0);
           while (DualNodeDeque.computeBoolean0027(-128)) {
             MixedSupport005.uiComponentPart016State0001.processKeyInput(MixedSupport146.integerState0931, ArchiveRequestManager.characterState0002, (byte) 123);

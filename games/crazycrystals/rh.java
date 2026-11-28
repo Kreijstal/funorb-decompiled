@@ -134,7 +134,7 @@ final class rh {
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new rh(vg.b((byte) -29), lk.b(param0 - 359));
+        return new rh(vg.b((byte) -29), ArchiveProvider.b(param0 - 359));
     }
 
     rh(String param0, boolean param1) {

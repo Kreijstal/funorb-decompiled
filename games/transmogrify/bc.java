@@ -67,11 +67,11 @@ final class bc {
         byte[] var21;
         int[] var22;
         var8 = Transmogrify.field_A ? 1 : 0;
-        var1 = new Sprite[ih.field_b];
+        var1 = new Sprite[ArchiveProvider.field_b];
         if (param0 <= 34) {
           return (Sprite[]) null;
         }
-        for (var2 = 0; ih.field_b > var2; var2++) {
+        for (var2 = 0; ArchiveProvider.field_b > var2; var2++) {
           var3 = ql.field_b[var2] * wk.field_b[var2];
           var21 = Bzip2State.field_K[var2];
           if (!cc.field_e[var2]) {

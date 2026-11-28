@@ -275,7 +275,7 @@ final class PlayerDungeonProfile {
 
     final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
-          wa.field_l = param2;
+          IntrusiveNodeHashTable.field_l = param2;
           i.field_x = param0;
           n.field_c = param1;
           PackedBitSet.setLayoutCenter((byte) -52, SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_c / param3);

@@ -68,9 +68,9 @@ final class DessertArenaTheme extends ArenaTheme {
         try {
           var3 = new aj(0, 0);
           for (var4 = 0; var4 < param0.field_a - 1; var4++) {
-            var6 = param0.a(0, (byte) -103, var4);
+            var6 = param0.getTileScreenPosition(0, (byte) -103, var4);
             this.field_b[2 + (var4 % 3 + 1)].draw(var6.field_c + 128, var6.field_a);
-            var7 = param0.a(param0.field_z, (byte) 121, var4);
+            var7 = param0.getTileScreenPosition(param0.field_z, (byte) 121, var4);
             if (var4 > 0) {
               this.field_b[25].draw(var7.field_c, var7.field_a);
             }
@@ -82,14 +82,14 @@ final class DessertArenaTheme extends ArenaTheme {
           }
           var4Lifetime1 = 0;
           while (param0.field_z - 1 > var4Lifetime1) {
-            var8 = param0.a(var4Lifetime1, (byte) 108, 0);
+            var8 = param0.getTileScreenPosition(var4Lifetime1, (byte) 108, 0);
             var3Lifetime1 = var8;
             stackIn_16_0 = var4Lifetime1;
             stackIn_16_1 = param0.field_z - 2;
             if (stackIn_16_0 < stackIn_16_1) {
               this.field_b[var4Lifetime1 % 3 + 8 + 1].draw(-128 + var8.field_c, var8.field_a);
             }
-            var9 = param0.a(var4Lifetime1, (byte) 64, param0.field_a);
+            var9 = param0.getTileScreenPosition(var4Lifetime1, (byte) 64, param0.field_a);
             if (var4Lifetime1 > 0) {
               this.field_b[17].draw(var9.field_c, var9.field_a);
             }
@@ -100,16 +100,16 @@ final class DessertArenaTheme extends ArenaTheme {
             }
             var4Lifetime1++;
           }
-          var10 = param0.a(0, (byte) -104, 0);
+          var10 = param0.getTileScreenPosition(0, (byte) -104, 0);
           this.field_a[0].draw(-128 + var10.field_c, var10.field_a - 128);
-          var11 = param0.a(0, (byte) 91, param0.field_a);
+          var11 = param0.getTileScreenPosition(0, (byte) 91, param0.field_a);
           this.field_a[3].draw(var11.field_c - 64, var11.field_a - 128 + 32);
-          var3Lifetime2 = param0.a(param0.field_z, (byte) 66, param0.field_a);
+          var3Lifetime2 = param0.getTileScreenPosition(param0.field_z, (byte) 66, param0.field_a);
           if (param1 != -13319) {
             return;
           }
           this.field_a[2].draw(-128 + var3Lifetime2.field_c, var3Lifetime2.field_a - 64);
-          var12 = param0.a(param0.field_z, (byte) 122, 0);
+          var12 = param0.getTileScreenPosition(param0.field_z, (byte) 122, 0);
           this.field_a[1].draw(var12.field_c - 192, 32 + var12.field_a - 128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -219,7 +219,7 @@ final class DiskCacheWorker implements Runnable {
         if (ArchiveRequest.field_v == of.field_d) {
           return kk.field_g;
         }
-        if (db.field_a == of.field_d) {
+        if (IntHashTable.field_a == of.field_d) {
           return RichTextLayout.field_g;
         }
         if (!dl.field_l.b(-26753)) {

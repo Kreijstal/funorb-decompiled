@@ -58,7 +58,7 @@ final class kj extends IntrusiveNode {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ProgressDialog.field_X == oe.field_b) {
+          if (ProgressDialog.field_X == IntHashTable.field_b) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
@@ -74,7 +74,7 @@ final class kj extends IntrusiveNode {
           }
           vh.field_p = param0;
           ByteStorage.field_c = null;
-          ProgressDialog.field_X = oe.field_b;
+          ProgressDialog.field_X = IntHashTable.field_b;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

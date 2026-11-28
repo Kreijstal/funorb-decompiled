@@ -19,7 +19,7 @@ final class ef {
             return true;
           }
           if (k.field_e != this) {
-            return this == qa.field_c ? true : false;
+            return this == ArchiveProvider.field_c ? true : false;
           }
           return true;
         }
@@ -29,7 +29,7 @@ final class ef {
         if (k.field_e == this) {
           return true;
         }
-        if (this != qa.field_c) {
+        if (this != ArchiveProvider.field_c) {
           return false;
         }
         return true;

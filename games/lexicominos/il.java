@@ -59,7 +59,7 @@ final class il {
         try {
           Object var6 = null;
           Object var7 = null;
-          ug var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
           try {
@@ -85,7 +85,7 @@ final class il {
               il.a(false, -117, false, -23, true, 38);
             }
             if (param4) {
-              var8.c(11002);
+              var8.prefetchAllGroups(11002);
             }
             stackIn_15_0 = new ResourceArchive(var8, param0, param5);
             return stackIn_15_0;

@@ -40,7 +40,7 @@ final class fn extends IntrusiveNode {
             }
             if (1 == tl.field_m) {
               if (ArchiveRequest.field_B.status == 2) {
-                stackIn_15_0 = tg.a(-1, -106);
+                stackIn_15_0 = IntrusiveNodeHashTable.a(-1, -106);
                 return stackIn_15_0;
               }
               if (ArchiveRequest.field_B.status == 1) {
@@ -50,7 +50,7 @@ final class fn extends IntrusiveNode {
             if (tl.field_m == 2) {
               mb.field_c = new BufferedSocket((java.net.Socket) (ArchiveRequest.field_B.result), ProgressDialog.field_fb);
               var2 = new PacketBuffer(13);
-              le.a(da.field_a, var2, ph.field_f, i.field_a, -91);
+              le.a(IntHashTable.field_a, var2, ph.field_f, i.field_a, -91);
               var2.writeByte(15, 25564);
               var2.writeInt((byte) 120, MusicPatchPcmStream.field_y);
               mb.field_c.queueWrite((byte) 104, var2.payload, 13, 0);
@@ -61,13 +61,13 @@ final class fn extends IntrusiveNode {
               if (mb.field_c.availableBytes(0) > 0) {
                 var1_int = mb.field_c.readSingleByte(false);
                 if (var1_int != 0) {
-                  stackIn_29_0 = tg.a(var1_int, -118);
+                  stackIn_29_0 = IntrusiveNodeHashTable.a(var1_int, -118);
                   return stackIn_29_0;
                 }
                 tl.field_m = tl.field_m + 1;
               } else {
                 if (sf.correctedCurrentTimeMillis((byte) -5) > sk.field_a) {
-                  stackIn_26_0 = tg.a(-2, -115);
+                  stackIn_26_0 = IntrusiveNodeHashTable.a(-2, -115);
                   return stackIn_26_0;
                 }
               }
@@ -85,7 +85,7 @@ final class fn extends IntrusiveNode {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return tg.a(-3, -74);
+            return IntrusiveNodeHashTable.a(-3, -74);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -271,7 +271,7 @@ final class fn extends IntrusiveNode {
         int var4Lifetime1;
         int var4Lifetime2;
         int[] var3Lifetime1;
-        if (qm.field_f) {
+        if (WhirlpoolHasher.field_f) {
           return;
         }
         if (null == sj.field_d) {

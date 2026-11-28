@@ -42,11 +42,11 @@ final class DiskCacheWorker implements Runnable {
             }
             try {
               if (var7.field_v == 2) {
-                var7.field_w.a(var7.field_t.length, var7.field_t, (int)var7.secondaryKey, 0);
+                var7.field_w.write(var7.field_t.length, var7.field_t, (int)var7.secondaryKey, 0);
                 var7.field_n = false;
               } else {
                 if (var7.field_v == 3) {
-                  var7.field_t = var7.field_w.a((int)var7.secondaryKey, (byte) -5);
+                  var7.field_t = var7.field_w.read((int)var7.secondaryKey, (byte) -5);
                   var7.field_n = false;
                 } else {
                   var7.field_n = false;
@@ -67,7 +67,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final void a(byte param0) {
+    final void shutdown(byte param0) {
         try {
           this.field_c = true;
           synchronized (this.field_e) {
@@ -88,7 +88,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final DiskCacheRequest a(SectorCacheStore param0, byte param1, int param2) {
+    final DiskCacheRequest requestRead(SectorCacheStore param0, byte param1, int param2) {
         DiskCacheRequest var4 = null;
         RuntimeException var4_ref = null;
         DiskCacheRequest stackIn_2_0 = null;
@@ -103,7 +103,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_w = param0;
           var4.secondaryKey = (long)param2;
           var4.field_q = false;
-          this.a(var4, -6778);
+          this.enqueue(var4, -6778);
           if (param1 <= -108) {
             stackIn_4_0 = var4;
             return stackIn_4_0;
@@ -200,7 +200,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    private final void a(DiskCacheRequest param0, int param1) {
+    private final void enqueue(DiskCacheRequest param0, int param1) {
         synchronized (this.field_e) {
           if (param1 != -6778) {
             this.field_a = (Thread) null;
@@ -211,7 +211,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final DiskCacheRequest a(int param0, byte param1, SectorCacheStore param2) {
+    final DiskCacheRequest readNow(int param0, byte param1, SectorCacheStore param2) {
         DiskCacheRequest var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -244,7 +244,7 @@ final class DiskCacheWorker implements Runnable {
               var7 = (DiskCacheRequest) (this.field_e.a((byte) 122));
             }
           }
-          var4.field_t = param2.a(param0, (byte) -5);
+          var4.field_t = param2.read(param0, (byte) -5);
           var4.field_q = true;
           var4.field_n = false;
           stackIn_16_0 = var4;
@@ -263,7 +263,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final DiskCacheRequest a(SectorCacheStore param0, byte[] param1, int param2, int param3) {
+    final DiskCacheRequest requestWrite(SectorCacheStore param0, byte[] param1, int param2, int param3) {
         DiskCacheRequest var5 = null;
         RuntimeException var5_ref = null;
         DiskCacheRequest stackIn_3_0 = null;
@@ -280,7 +280,7 @@ final class DiskCacheWorker implements Runnable {
           var5.secondaryKey = (long)param2;
           var5.field_w = param0;
           var5.field_t = param1;
-          this.a(var5, -6778);
+          this.enqueue(var5, -6778);
           if (param3 != 5) {
             field_d = -92;
           }

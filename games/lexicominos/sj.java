@@ -22,7 +22,7 @@ final class sj extends IntrusiveNode {
         int var3 = 0;
         var3 = Lexicominos.field_L ? 1 : 0;
         try {
-          ug.field_m = ug.field_m + 1;
+          CachedArchiveSource.field_m = CachedArchiveSource.field_m + 1;
           if (~ProxySocketConnector.field_e == param0 &&
             fk.field_e == -1) {
             ProxySocketConnector.field_e = bk.field_b;
@@ -36,8 +36,8 @@ final class sj extends IntrusiveNode {
           }
           if (decompiledFrameRemainder0) {
             if (!af.field_b) {
-              if (ug.field_m >= dj.field_b) {
-                stackIn_16_0 = (dj.field_b + DefaultTextWidgetRenderer.field_j > ug.field_m) ? 1 : 0;
+              if (CachedArchiveSource.field_m >= dj.field_b) {
+                stackIn_16_0 = (dj.field_b + DefaultTextWidgetRenderer.field_j > CachedArchiveSource.field_m) ? 1 : 0;
               } else {
                 stackIn_16_0 = 0;
               }
@@ -46,15 +46,15 @@ final class sj extends IntrusiveNode {
             }
             var2_int = stackIn_16_0;
             if (param1 == null) {
-              ug.field_m = 0;
+              CachedArchiveSource.field_m = 0;
             } else {
               if (af.field_b) {
-                ug.field_m = dj.field_b;
+                CachedArchiveSource.field_m = dj.field_b;
               } else {
                 if (var2_int == 0) {
-                  ug.field_m = 0;
+                  CachedArchiveSource.field_m = 0;
                 } else {
-                  ug.field_m = dj.field_b;
+                  CachedArchiveSource.field_m = dj.field_b;
                 }
               }
             }
@@ -69,18 +69,18 @@ final class sj extends IntrusiveNode {
             bf.field_g = ProxySocketConnector.field_e;
           }
           if (!af.field_b &&
-            dj.field_b > ug.field_m &&
+            dj.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
-            ug.field_m = 0;
+            CachedArchiveSource.field_m = 0;
             vf.field_r = fk.field_e;
             bf.field_g = ProxySocketConnector.field_e;
           }
           nc.field_p = param1;
           fk.field_e = -1;
           if (af.field_b &&
-            ug.field_m == v.field_u) {
+            CachedArchiveSource.field_m == v.field_u) {
             af.field_b = false;
-            ug.field_m = 0;
+            CachedArchiveSource.field_m = 0;
           }
           ProxySocketConnector.field_e = -1;
           return;

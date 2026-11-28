@@ -7,7 +7,7 @@ abstract class ArchiveProvider {
     static IntrusiveDeque field_c;
     static String field_a;
 
-    abstract ArchiveIndex a(byte param0);
+    abstract ArchiveIndex loadIndex(byte param0);
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
@@ -21,7 +21,7 @@ abstract class ArchiveProvider {
         field_c = null;
     }
 
-    abstract byte[] a(int param0, int param1);
+    abstract byte[] takeGroupData(int param0, int param1);
 
     abstract int getGroupRequestProgressPercent(byte param0, int param1);
 

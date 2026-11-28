@@ -103,7 +103,7 @@ final class lfa extends k {
                 ((BattleScreen) (var1)).field_g = ((BattleUpdate) (((BattleScreen) (var1)).field_h.field_U.beginBackward(6))).field_j;
               }
               ((BattleScreen) (var1)).field_m = false;
-              ((BattleScreen) (var1)).b((byte) -117);
+              ((BattleScreen) (var1)).collectPendingBattleEvents((byte) -117);
               ((BattleScreen) (var1)).field_cb = false;
               ((BattleScreen) (var1)).field_e.a((byte) 75);
               return true;
@@ -140,7 +140,7 @@ final class lfa extends k {
                 if (!((BattleScreen) (var1)).field_h.field_N) {
                   ((BattleScreen) (var1)).f((byte) 50);
                 }
-                ((BattleScreen) (var1)).m(10);
+                ((BattleScreen) (var1)).clearCreatureSelection(10);
               }
               return true;
             }

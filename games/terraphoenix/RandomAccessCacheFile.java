@@ -174,7 +174,7 @@ final class RandomAccessCacheFile {
             decompiledFrameRemainder0 = (null == cc.field_j);
           }
           if (decompiledFrameRemainder0) {
-            if (!uj.field_c) {
+            if (!ArchiveProvider.field_c) {
               if (MusicPatch.field_l <= ga.field_j) {
                 stackIn_18_0 = (MusicPatch.field_l + fh.field_h > ga.field_j) ? 1 : 0;
               } else {
@@ -185,7 +185,7 @@ final class RandomAccessCacheFile {
             }
             boolean decompiledFrameRemainder1 = true;
             var2_int = stackIn_18_0;
-            if (param1 != null && (uj.field_c ||
+            if (param1 != null && (ArchiveProvider.field_c ||
               var2_int != 0)) {
               ga.field_j = MusicPatch.field_l;
               decompiledFrameRemainder1 = false;
@@ -195,15 +195,15 @@ final class RandomAccessCacheFile {
             }
             if (param1 == null) {
               if (var2_int != 0) {
-                uj.field_c = true;
+                ArchiveProvider.field_c = true;
               }
             } else {
-              uj.field_c = false;
+              ArchiveProvider.field_c = false;
             }
             ea.field_m = BufferedSocket.field_k;
             lb.field_b = ll.field_a;
           }
-          if (!uj.field_c &&
+          if (!ArchiveProvider.field_c &&
             MusicPatch.field_l > ga.field_j &&
             ja.field_l) {
             ga.field_j = 0;
@@ -213,10 +213,10 @@ final class RandomAccessCacheFile {
           cc.field_j = param1;
           ll.field_a = -1;
           var2_intLifetime1 = 92 / ((param0 + 28) / 44);
-          if (uj.field_c &&
+          if (ArchiveProvider.field_c &&
             ga.field_j == PacketBuffer.field_l) {
             ga.field_j = 0;
-            uj.field_c = false;
+            ArchiveProvider.field_c = false;
           }
           BufferedSocket.field_k = -1;
           return;

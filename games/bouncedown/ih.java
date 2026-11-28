@@ -70,10 +70,10 @@ class ih extends fd {
         RuntimeException var2_ref = null;
         var3 = Bounce.field_N;
         try {
-          var4 = (ke) (uk.field_d.beginForward((byte) -107));
+          var4 = (ke) (IntrusiveNodeHashTable.field_d.beginForward((byte) -107));
           while (var4 != null) {
             qh.a(var4, param0, -22762);
-            var4 = (ke) (uk.field_d.nextForward((byte) -127));
+            var4 = (ke) (IntrusiveNodeHashTable.field_d.nextForward((byte) -127));
           }
           if (param1 != -1) {
             field_X = -78;
@@ -118,7 +118,7 @@ class ih extends fd {
           var3_int = param1.length();
           if (1 <= var3_int &&
             12 >= var3_int) {
-            var4 = ce.a(param1, 0);
+            var4 = CachedArchiveSource.a(param1, 0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!f.a(var4.charAt(0), param2) &&

@@ -42,7 +42,7 @@ abstract class AwtRasterBuffer {
           }
           for (var1_int = 0; var1_int < 40; var1_int++) {
             for (var2 = 0; var2 < 21; var2++) {
-              fl.field_c[var1_int][var2] = ia.field_m[fleas.field_E][tj.field_a].field_c[var1_int][var2];
+              IntHashTable.field_c[var1_int][var2] = ia.field_m[fleas.field_E][tj.field_a].field_c[var1_int][var2];
             }
           }
           fg.a((byte) 13);

@@ -107,7 +107,7 @@ final class fs {
           this.field_b.field_h.endMatch(true, 0);
           this.field_b.e(param0 - 15528);
         }
-        this.field_b.m(10);
+        this.field_b.clearCreatureSelection(10);
     }
 
     final void d(int param0) {
@@ -196,7 +196,7 @@ final class fs {
             var4_int = RaiseEvent.field_t.position;
             RaiseEvent.field_t.position = 0;
             this.field_b.field_h.readTurnUpdates(var4_int, true, RaiseEvent.field_t);
-            this.field_b.b((byte) 31);
+            this.field_b.collectPendingBattleEvents((byte) 31);
             this.field_b.field_cb = false;
           }
           if (param0) {

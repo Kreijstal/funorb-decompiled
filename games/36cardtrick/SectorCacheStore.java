@@ -31,7 +31,7 @@ final class SectorCacheStore {
           IntrusiveDeque.field_c[15] = bl.field_g;
           IntrusiveDeque.field_c[12] = ii.field_f;
           IntrusiveDeque.field_c[9] = field_a;
-          IntrusiveDeque.field_c[13] = dd.field_e;
+          IntrusiveDeque.field_c[13] = WhirlpoolHasher.field_e;
           IntrusiveDeque.field_c[1] = sg.field_e;
           IntrusiveDeque.field_c[14] = gg.field_c;
           IntrusiveDeque.field_c[16] = ProxySocketConnector.field_f;

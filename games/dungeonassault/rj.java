@@ -279,7 +279,7 @@ abstract class rj extends IntrusiveNode {
             try {
               sp.field_c = new BufferedSocket((java.net.Socket) (ImageProducerRasterBuffer.field_m.result), sc.field_q);
               ac.field_B.position = 0;
-              var5 = ra.field_c;
+              var5 = IntHashTable.field_c;
               var6 = var5;
               var6.position = 0;
               pd.field_A = no.field_c;

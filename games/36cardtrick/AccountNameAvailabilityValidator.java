@@ -157,7 +157,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!bi.a(var4, (byte) 28)) {
-            stackIn_3_0 = pe.field_b;
+            stackIn_3_0 = ArchiveProvider.field_b;
             return stackIn_3_0;
           }
           if (param1 >= -58) {
@@ -177,7 +177,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_17_0 = ii.field_e;
           } else {
-            stackIn_17_0 = pe.field_b;
+            stackIn_17_0 = ArchiveProvider.field_b;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

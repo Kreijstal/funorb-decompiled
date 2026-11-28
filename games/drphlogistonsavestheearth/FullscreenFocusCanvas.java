@@ -449,7 +449,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime65 = NodeHashTableIterator.a("HUMAN_SURVIVAL_BONUS_SCORE", 127);
           if (null != var2Lifetime65) {
-            kh.field_o = mj.a((byte) 85, var2Lifetime65);
+            ArchiveIndex.field_o = mj.a((byte) 85, var2Lifetime65);
           }
           var2Lifetime66 = NodeHashTableIterator.a("HUMAN_SURVIVAL_BONUS_X_OF_Y", 124);
           if (null != var2Lifetime66) {
@@ -732,7 +732,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime135 = NodeHashTableIterator.a("keycode_alternate_megacannon", 122);
           if (null != var2Lifetime135) {
-            nj.field_a = 255 & var2Lifetime135[0];
+            WhirlpoolHasher.field_a = 255 & var2Lifetime135[0];
           }
           RichTextLayout.field_l = null;
           return;

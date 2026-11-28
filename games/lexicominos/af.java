@@ -23,21 +23,21 @@ final class af {
           ff.field_b = null;
           if (null != MouseInputHandler.field_a) {
             MouseInputHandler.field_a.a((byte) -110);
-            ug.field_y.requestFocus();
+            CachedArchiveSource.field_y.requestFocus();
             return;
           }
-          ug.field_y.requestFocus();
+          CachedArchiveSource.field_y.requestFocus();
           return;
         }
         jd.a(ff.field_b, 160);
         ff.field_b.exitFullscreen(false, jh.field_a);
         ff.field_b = null;
         if (null == MouseInputHandler.field_a) {
-          ug.field_y.requestFocus();
+          CachedArchiveSource.field_y.requestFocus();
           return;
         }
         MouseInputHandler.field_a.a((byte) -110);
-        ug.field_y.requestFocus();
+        CachedArchiveSource.field_y.requestFocus();
     }
 
     static {

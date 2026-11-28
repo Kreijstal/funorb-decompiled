@@ -72,7 +72,7 @@ final class dj extends DualLinkNode {
         }
     }
 
-    final static byte[] a(byte[] param0, int param1) {
+    final static byte[] decompressArchiveContainer(byte[] param0, int param1) {
         byte[] stackIn_7_0 = null;
         byte[] stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;

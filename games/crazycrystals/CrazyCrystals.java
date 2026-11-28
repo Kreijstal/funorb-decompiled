@@ -615,9 +615,9 @@ public final class CrazyCrystals extends NetworkGameClient {
           g.clearStaticReferences((byte) 122);
           hc.clearStaticReferences(-21017);
           vj.clearStaticReferences(26988);
-          qg.clearStaticReferences((byte) 51);
+          ArchiveIndex.clearStaticReferences((byte) 51);
           GzipDecompressor.a(param0 + 13);
-          lk.clearStaticReferences((byte) -29);
+          ArchiveProvider.clearStaticReferences((byte) -29);
           pn.clearStaticReferences((byte) 119);
           if (param0 != 89) {
             CrazyCrystals.a(107, 81, 58, -104, (int[]) null, (int[]) null, -4, -89);
@@ -686,7 +686,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           NetworkArchiveRequest.releaseDeclaredStaticReferences(100);
           SectorCacheStore.clearStaticReferences((byte) 113);
           DiskArchiveRequest.releaseDeclaredStaticReferences(param0 - 20);
-          ee.clearStaticReferences(0);
+          CachedArchiveSource.clearStaticReferences(0);
           BoundedRandomAccessFile.resetStaticState((byte) -117);
           rk.clearStaticReferences((byte) 54);
           ArchiveRequest.c((byte) -89);
@@ -707,7 +707,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           vp.clearStaticReferences((byte) -14);
           GameCanvas.a((byte) -126);
           tf.clearStaticReferences(param0 - 215);
-          v.clearStaticReferences(114);
+          IntHashTable.clearStaticReferences(114);
           ByteStorage.a((byte) 100);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(param0 + 169);
@@ -746,7 +746,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           MusicPatchEnvelope.clearStaticReferences(112);
           pf.clearDeclaredStaticReferences((byte) 33);
           ig.clearStaticReferences(24);
-          ah.clearStaticReferences((byte) 40);
+          WhirlpoolHasher.clearStaticReferences((byte) 40);
           fm.clearStaticReferences(-108);
           ji.clearDeclaredStaticReferences((byte) -8);
           tn.clearStaticReferences(param0 + 10);
@@ -1455,7 +1455,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               if (16 <= var4) {
                 DialogMessagePane.field_A = ArchiveRequest.a("sprites_grave", ResultScenePhase.field_d, 10, "");
                 fl.field_i = FullscreenNoticeType.a(-1, "sprites_key", "", ResultScenePhase.field_d);
-                v.field_b = FullscreenNoticeType.a(-1, "sprites_safe", "", ResultScenePhase.field_d);
+                IntHashTable.field_b = FullscreenNoticeType.a(-1, "sprites_safe", "", ResultScenePhase.field_d);
                 RockTile.field_y = new RgbSprite[12];
                 var3_array = FullscreenNoticeType.a(-1, "sprites_safe_base", "", ResultScenePhase.field_d);
                 break;
@@ -1521,7 +1521,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             am.a(ResultScenePhase.field_d, uf.field_e, -88);
             d.field_c = FullscreenNoticeType.a(-1, "achievements", "", ResultScenePhase.field_d);
             ro.field_q = ArchiveRequest.a("unachieved", dj.field_ab, 10, "basic");
-            ah.field_b = ArchiveRequest.a("locked", dj.field_ab, 10, "basic");
+            WhirlpoolHasher.field_b = ArchiveRequest.a("locked", dj.field_ab, 10, "basic");
             var3_ref = ArchiveRequest.a("orbcoin", dj.field_ab, 10, "basic");
             KeyboardInputHandler.field_b = new RgbSprite[d.field_c.length];
             cn.field_c = new RgbSprite[d.field_c.length];
@@ -1543,7 +1543,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             ro.field_q.drawDownscaledAreaAveraged(0, 0, 32, 32);
             PauseMenu.field_k = new RgbSprite(32, 32);
             PauseMenu.field_k.bindAsRenderTarget();
-            ah.field_b.drawDownscaledAreaAveraged(0, 0, 32, 32);
+            WhirlpoolHasher.field_b.drawDownscaledAreaAveraged(0, 0, 32, 32);
             ne.field_i = new RgbSprite(20, 20);
             ne.field_i.bindAsRenderTarget();
             var3_ref.drawDownscaledAreaAveraged(0, 0, 20, 20);
@@ -1914,7 +1914,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               }
             }
             while (true) {
-              if (ee.a(ai.field_c, 64)) {
+              if (CachedArchiveSource.a(ai.field_c, 64)) {
                 this.dispatchCommonPacket(-124);
                 if (var5 == 0) {
                   continue;

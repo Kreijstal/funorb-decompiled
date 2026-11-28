@@ -241,7 +241,7 @@ public final class SolKnight extends NetworkGameClient {
           MidiPcmStream.clearDeclaredStaticReferences(103);
           CrossfadingMidiPcmStream.clearStaticReferences(false);
           IntrusiveNode.clearStaticReferences(12516);
-          qd.clearStaticReferences(4);
+          IntrusiveNodeHashTable.clearStaticReferences(4);
           MusicPatchNode.clearDeclaredStaticReferences(8192);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.clearDeclaredStaticReferences(-94);
@@ -315,7 +315,7 @@ public final class SolKnight extends NetworkGameClient {
           jh.clearStaticReferences(-86);
           DelegatingCanvas.clearStaticReferences(-127);
           og.clearStaticReferences(65);
-          qg.clearStaticReferences(false);
+          IntHashTable.clearStaticReferences(false);
           int var2_int = -89 / ((-28 - param0) / 59);
           ByteStorage.clearStaticReferences((byte) 94);
           Bzip2Decompressor.clearStaticReferences();
@@ -348,7 +348,7 @@ public final class SolKnight extends NetworkGameClient {
           ImageProducerRasterBuffer.b(768);
           uj.clearStaticReferences(1);
           MidiNoteMask.clearDeclaredStaticReferences(-120);
-          fi.clearStaticReferences(-18120);
+          WhirlpoolHasher.clearStaticReferences(-18120);
           MusicPatch.a((byte) 124);
           MusicPatchEnvelope.a(-6960);
           LabeledWidgetContainer.d((byte) -61);
@@ -642,7 +642,7 @@ public final class SolKnight extends NetworkGameClient {
           hf.field_c = SecondaryNodeDeque.a(fh.field_c, -18362, "ammo", "");
           Bzip2State.field_n = Asteroid.a("sword", "", fh.field_c, (byte) -124);
           Bzip2State.field_p = eb.a(false, Asteroid.a("shield_packed", "", fh.field_c, (byte) -127), 72);
-          qd.field_f = SecondaryNodeDeque.a(fh.field_c, -18362, "overlays", "");
+          IntrusiveNodeHashTable.field_f = SecondaryNodeDeque.a(fh.field_c, -18362, "overlays", "");
           Asteroid.a("space", "", fh.field_c, (byte) -128);
           IterableNodeHashTable.field_g = SecondaryNodeDeque.a(fh.field_c, -18362, "explosion", "");
           NameSuggestionsPanel.field_F = SecondaryNodeDeque.a(fh.field_c, -18362, "nukeexplosion", "");
@@ -689,8 +689,8 @@ public final class SolKnight extends NetworkGameClient {
           var11 = new Sprite(var9, var8);
           var11.bindAsRenderTarget();
           var7.drawScaledAveraged(0, 0, var8 * var7.field_q / var7.field_r, var8);
-          var12 = var10 * qd.field_f[0].field_r / qd.field_f[0].field_q;
-          qd.field_f[0].drawScaledAveraged(var7.field_q * var8 / var7.field_r + 8, -var12 + var8 >> 1, var10, var12);
+          var12 = var10 * IntrusiveNodeHashTable.field_f[0].field_r / IntrusiveNodeHashTable.field_f[0].field_q;
+          IntrusiveNodeHashTable.field_f[0].drawScaledAveraged(var7.field_q * var8 / var7.field_r + 8, -var12 + var8 >> 1, var10, var12);
           ah.a(var11, false);
           var13 = BufferedSocket.field_b.field_m;
           pg.field_a = new Sprite(var13, var13);

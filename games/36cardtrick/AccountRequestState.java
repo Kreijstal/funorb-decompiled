@@ -63,17 +63,17 @@ final class AccountRequestState {
             for (var5 = 0; var4 > var5; var5++) {
               wd.field_d[var5] = -1;
             }
-            dd.field_j = new int[2];
+            WhirlpoolHasher.field_j = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
               me.field_a[var5] = ij.field_a[var5];
             }
             me.field_a[-3 + var4] = "";
             me.field_a[-2 + var4] = LabeledWidgetContainer.field_I;
             wd.field_d[var4 - 2] = 0;
-            dd.field_j[0] = 4;
+            WhirlpoolHasher.field_j[0] = 4;
             me.field_a[-1 + var4] = gh.field_i;
             wd.field_d[var4 - 1] = 1;
-            dd.field_j[1] = 5;
+            WhirlpoolHasher.field_j[1] = 5;
           } else if (1 == ValidatedTextField.field_R) {
             var3_int = mh.a(false, rc.field_o, mb.field_a, BufferedRandomAccessFile.field_l, ij.field_a);
             var4 = var3_int + 2;
@@ -82,14 +82,14 @@ final class AccountRequestState {
             for (var5 = 0; var5 < var4; var5++) {
               wd.field_d[var5] = -1;
             }
-            dd.field_j = new int[1];
+            WhirlpoolHasher.field_j = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
               me.field_a[var5] = ij.field_a[var5];
             }
             me.field_a[var4 - 2] = "";
             me.field_a[var4 - 1] = gh.field_i;
             wd.field_d[-1 + var4] = 0;
-            dd.field_j[0] = 5;
+            WhirlpoolHasher.field_j[0] = 5;
           } else if (2 != ValidatedTextField.field_R) {
             if (ValidatedTextField.field_R == 3) {
               if (jk.field_a.privilegedTasksEnabled) {
@@ -103,14 +103,14 @@ final class AccountRequestState {
               for (var5 = 0; var4 > var5; var5++) {
                 wd.field_d[var5] = -1;
               }
-              dd.field_j = new int[1];
+              WhirlpoolHasher.field_j = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 me.field_a[var5] = ij.field_a[var5];
               }
               me.field_a[var4 - 2] = "";
               me.field_a[var4 - 1] = gh.field_i;
               wd.field_d[var4 - 1] = 0;
-              dd.field_j[0] = 5;
+              WhirlpoolHasher.field_j[0] = 5;
             } else if (ValidatedTextField.field_R == 4) {
               var3_int = mh.a(false, rc.field_o, mb.field_a, fe.field_d, ij.field_a);
               var4 = var3_int + 2;
@@ -119,14 +119,14 @@ final class AccountRequestState {
               for (var5 = 0; var5 < var4; var5++) {
                 wd.field_d[var5] = -1;
               }
-              dd.field_j = new int[1];
+              WhirlpoolHasher.field_j = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 me.field_a[var5] = ij.field_a[var5];
               }
               me.field_a[-2 + var4] = "";
               me.field_a[-1 + var4] = gh.field_i;
               wd.field_d[var4 - 1] = 0;
-              dd.field_j[0] = 5;
+              WhirlpoolHasher.field_j[0] = 5;
             } else {
               if (ValidatedTextField.field_R != 5) {
                 throw new IllegalArgumentException();
@@ -138,17 +138,17 @@ final class AccountRequestState {
               for (var5 = 0; var4 > var5; var5++) {
                 wd.field_d[var5] = -1;
               }
-              dd.field_j = new int[2];
+              WhirlpoolHasher.field_j = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
                 me.field_a[var5] = ij.field_a[var5];
               }
               me.field_a[-3 + var4] = "";
               me.field_a[var4 - 2] = DisplayNameSelectionPanel.field_D;
               wd.field_d[-2 + var4] = 0;
-              dd.field_j[0] = 3;
+              WhirlpoolHasher.field_j[0] = 3;
               me.field_a[var4 - 1] = gh.field_i;
               wd.field_d[var4 - 1] = 1;
-              dd.field_j[1] = 5;
+              WhirlpoolHasher.field_j[1] = 5;
             }
           } else {
             var3_int = mh.a(false, rc.field_o, mb.field_a, re.a(rf.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
@@ -203,13 +203,13 @@ final class AccountRequestState {
             }
             wd.field_d[1] = 0;
             me.field_a[1] = qd.field_b;
-            dd.field_j = new int[2];
+            WhirlpoolHasher.field_j = new int[2];
             me.field_a[0] = oa.field_c;
             me.field_a[3] = gf.field_a;
             wd.field_d[3] = 1;
-            dd.field_j[1] = 2;
+            WhirlpoolHasher.field_j[1] = 2;
             me.field_a[4] = ll.field_b;
-            dd.field_j[0] = 5;
+            WhirlpoolHasher.field_j[0] = 5;
             me.field_a[2] = AgeValidator.field_l;
             me.field_a[5] = "";
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
@@ -238,7 +238,7 @@ final class AccountRequestState {
             }
             jl.field_c = id.correctedCurrentTimeMillis(79);
           }
-          TextFieldValidator.field_e.field_i = dd.field_j.length;
+          TextFieldValidator.field_e.field_i = WhirlpoolHasher.field_j.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; me.field_a.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_90_0 = false;
@@ -335,8 +335,8 @@ final class AccountRequestState {
         if (param0 != 20) {
           field_c = (String) null;
         }
-        if (h.field_F != 0 - vb.field_b &&
-          h.field_F != -vb.field_b + 250) {
+        if (h.field_F != 0 - IntrusiveNodeHashTable.field_b &&
+          h.field_F != -IntrusiveNodeHashTable.field_b + 250) {
         }
         h.field_F = h.field_F + 1;
     }

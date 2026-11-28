@@ -373,7 +373,7 @@ final class ma extends pn {
             return stackIn_4_0;
           }
           var4 = (ma) null;
-          stackIn_6_0 = PacketBuffer.a(ah.field_f, param1, new ma(ac.field_j, new kp(-1), (ma) null), (byte) -83, gg.field_e);
+          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new ma(ac.field_j, new kp(-1), (ma) null), (byte) -83, gg.field_e);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

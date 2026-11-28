@@ -103,7 +103,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 le.field_n = h.a(param0, (byte) -117, false, param3);
               } else {
                 var11 = (String) null;
-                le.field_n = wf.a(we.field_a, (String) null, -124, param0, false);
+                le.field_n = ArchiveProvider.a(WhirlpoolHasher.field_a, (String) null, -124, param0, false);
               }
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(false, 14);
@@ -159,7 +159,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             if (GzipDecompressor.field_d == AccountNameAvailabilityValidator.field_m &&
               ValidationStatusWidget.e((byte) 125)) {
-              we.field_a = EditableTextField.field_N.readLong(0);
+              WhirlpoolHasher.field_a = EditableTextField.field_N.readLong(0);
               NetworkArchiveRequest.field_D = EditableTextField.field_N.readUnsignedByte(4);
               EditableTextField.field_N.readUnsignedByte(4);
               mk.field_k = EditableTextField.field_N.readUnsignedShort((byte) 56);
@@ -186,8 +186,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   bf.field_a[var9] = EditableTextField.field_N.readByte(102);
                 }
               }
-              wf.field_b = EditableTextField.field_N.readString((byte) 97);
-              var12 = (CharSequence) ((Object) wf.field_b);
+              ArchiveProvider.field_b = EditableTextField.field_N.readString((byte) 97);
+              var12 = (CharSequence) ((Object) ArchiveProvider.field_b);
               wb.field_b = nh.a(var12, false);
               ag.field_c = EditableTextField.field_N.readUnsignedByte(4);
               GzipDecompressor.field_d = LoginPanel.field_O;
@@ -212,7 +212,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(new Object[]{cj.a(we.field_a, (byte) -66)}, false, "zap", hf.a((byte) -62));
+                  JavaScriptBridge.callWithArguments(new Object[]{cj.a(WhirlpoolHasher.field_a, (byte) -66)}, false, "zap", hf.a((byte) -62));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -759,7 +759,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             ob.a(117, 0, 64, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b * 2 / 3, 0);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(pk.field_i);
-            wc.field_y = 231 + (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2;
+            CachedArchiveSource.field_y = 231 + (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2;
             cm.field_a = (MouseWheelInput.field_a.field_v - ModalDialog.field_F.field_v) / 2 + 434;
             af.field_l = (MouseWheelInput.field_a.field_y - ModalDialog.field_F.field_y) / 2 + 390;
             nh.field_g = null;
@@ -912,7 +912,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var2_ref_pb.drawAdditive(-1, -1, var3Lifetime4);
             }
             stackIn_54_0 = (ValidationStatusWidget.field_L.field_f == 0);
-            tk.a(stackIn_54_0, wc.field_y, RasterBuffer.field_a, -127);
+            tk.a(stackIn_54_0, CachedArchiveSource.field_y, RasterBuffer.field_a, -127);
           }
           if (null != MouseWheelInput.field_a &&
             null != ModalDialog.field_F) {

@@ -16,7 +16,7 @@ final class IsaacCipher {
     static String field_c;
     private int[] field_a;
 
-    final static int a(byte[] param0, int param1, int param2) {
+    final static int computeCrc32Prefix(byte[] param0, int param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -126,7 +126,7 @@ final class IsaacCipher {
         int var2Lifetime2;
         if (param0 != 41) {
           byte[] var12 = (byte[]) null;
-          IsaacCipher.a((byte[]) null, -20, 3);
+          IsaacCipher.computeCrc32Prefix((byte[]) null, -20, 3);
         }
         int var5 = -1640531527;
         int var9 = -1640531527;
@@ -253,7 +253,7 @@ final class IsaacCipher {
     final static PcmStreamMixer a(int param0) {
         if (param0 != -27212) {
           byte[] var2 = (byte[]) null;
-          IsaacCipher.a((byte[]) null, 98, 120);
+          IsaacCipher.computeCrc32Prefix((byte[]) null, 98, 120);
         }
         return StripedProgressWidget.field_M;
     }

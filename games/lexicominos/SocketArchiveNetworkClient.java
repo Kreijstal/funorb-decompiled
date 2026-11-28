@@ -83,8 +83,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     }
 
     final static void f(int param0) {
-        if (ug.field_A != null) {
-          ug.field_A.snapAndPruneDialogs(false);
+        if (CachedArchiveSource.field_A != null) {
+          CachedArchiveSource.field_A.snapAndPruneDialogs(false);
         }
         if (param0 != -28390) {
           SocketArchiveNetworkClient.g(-118);

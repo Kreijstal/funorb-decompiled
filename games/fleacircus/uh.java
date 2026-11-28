@@ -610,67 +610,67 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime74 = AlphaWidgetContainer.a(0, "achievement_names,0");
           if (var2Lifetime74 != null) {
-            wa.field_f[0] = ab.a(0, var2Lifetime74);
+            WhirlpoolHasher.field_f[0] = ab.a(0, var2Lifetime74);
           }
           var2Lifetime75 = AlphaWidgetContainer.a(0, "achievement_names,1");
           if (null != var2Lifetime75) {
-            wa.field_f[1] = ab.a(0, var2Lifetime75);
+            WhirlpoolHasher.field_f[1] = ab.a(0, var2Lifetime75);
           }
           var2Lifetime76 = AlphaWidgetContainer.a(0, "achievement_names,2");
           if (var2Lifetime76 != null) {
-            wa.field_f[2] = ab.a(0, var2Lifetime76);
+            WhirlpoolHasher.field_f[2] = ab.a(0, var2Lifetime76);
           }
           var2Lifetime77 = AlphaWidgetContainer.a(0, "achievement_names,3");
           if (null != var2Lifetime77) {
-            wa.field_f[3] = ab.a(0, var2Lifetime77);
+            WhirlpoolHasher.field_f[3] = ab.a(0, var2Lifetime77);
           }
           var2Lifetime78 = AlphaWidgetContainer.a(0, "achievement_names,4");
           if (null != var2Lifetime78) {
-            wa.field_f[4] = ab.a(0, var2Lifetime78);
+            WhirlpoolHasher.field_f[4] = ab.a(0, var2Lifetime78);
           }
           var2Lifetime79 = AlphaWidgetContainer.a(0, "achievement_names,5");
           if (null != var2Lifetime79) {
-            wa.field_f[5] = ab.a(0, var2Lifetime79);
+            WhirlpoolHasher.field_f[5] = ab.a(0, var2Lifetime79);
           }
           var2Lifetime80 = AlphaWidgetContainer.a(0, "achievement_names,6");
           if (var2Lifetime80 != null) {
-            wa.field_f[6] = ab.a(0, var2Lifetime80);
+            WhirlpoolHasher.field_f[6] = ab.a(0, var2Lifetime80);
           }
           var2Lifetime81 = AlphaWidgetContainer.a(0, "achievement_names,7");
           if (null != var2Lifetime81) {
-            wa.field_f[7] = ab.a(0, var2Lifetime81);
+            WhirlpoolHasher.field_f[7] = ab.a(0, var2Lifetime81);
           }
           var2Lifetime82 = AlphaWidgetContainer.a(0, "achievement_names,8");
           if (null != var2Lifetime82) {
-            wa.field_f[8] = ab.a(0, var2Lifetime82);
+            WhirlpoolHasher.field_f[8] = ab.a(0, var2Lifetime82);
           }
           var2Lifetime83 = AlphaWidgetContainer.a(0, "achievement_names,9");
           if (null != var2Lifetime83) {
-            wa.field_f[9] = ab.a(0, var2Lifetime83);
+            WhirlpoolHasher.field_f[9] = ab.a(0, var2Lifetime83);
           }
           var2Lifetime84 = AlphaWidgetContainer.a(0, "achievement_names,10");
           if (null != var2Lifetime84) {
-            wa.field_f[10] = ab.a(0, var2Lifetime84);
+            WhirlpoolHasher.field_f[10] = ab.a(0, var2Lifetime84);
           }
           var2Lifetime85 = AlphaWidgetContainer.a(0, "achievement_names,11");
           if (null != var2Lifetime85) {
-            wa.field_f[11] = ab.a(0, var2Lifetime85);
+            WhirlpoolHasher.field_f[11] = ab.a(0, var2Lifetime85);
           }
           var2Lifetime86 = AlphaWidgetContainer.a(0, "achievement_names,12");
           if (var2Lifetime86 != null) {
-            wa.field_f[12] = ab.a(0, var2Lifetime86);
+            WhirlpoolHasher.field_f[12] = ab.a(0, var2Lifetime86);
           }
           var2Lifetime87 = AlphaWidgetContainer.a(0, "achievement_names,13");
           if (var2Lifetime87 != null) {
-            wa.field_f[13] = ab.a(0, var2Lifetime87);
+            WhirlpoolHasher.field_f[13] = ab.a(0, var2Lifetime87);
           }
           var2Lifetime88 = AlphaWidgetContainer.a(0, "achievement_names,14");
           if (null != var2Lifetime88) {
-            wa.field_f[14] = ab.a(0, var2Lifetime88);
+            WhirlpoolHasher.field_f[14] = ab.a(0, var2Lifetime88);
           }
           var2Lifetime89 = AlphaWidgetContainer.a(0, "achievement_names,15");
           if (null != var2Lifetime89) {
-            wa.field_f[15] = ab.a(0, var2Lifetime89);
+            WhirlpoolHasher.field_f[15] = ab.a(0, var2Lifetime89);
           }
           var2Lifetime90 = AlphaWidgetContainer.a(0, "achievement_criteria,0");
           if (var2Lifetime90 != null) {
@@ -818,7 +818,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime126 = AlphaWidgetContainer.a(0, "ONE_TOUCH_WALL_TIP");
           if (var2Lifetime126 != null) {
-            wa.field_p = ab.a(0, var2Lifetime126);
+            WhirlpoolHasher.field_p = ab.a(0, var2Lifetime126);
           }
           var2Lifetime127 = AlphaWidgetContainer.a(0, "WEAK_PLATFORM_TIP");
           if (null != var2Lifetime127) {
@@ -958,7 +958,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime161 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_2_1");
           if (var2Lifetime161 != null) {
-            hc.field_f = ab.a(0, var2Lifetime161);
+            IntrusiveNodeHashTable.field_f = ab.a(0, var2Lifetime161);
           }
           var2Lifetime162 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_2_2");
           if (null != var2Lifetime162) {
@@ -986,11 +986,11 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime168 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_2_8");
           if (var2Lifetime168 != null) {
-            wa.field_d = ab.a(0, var2Lifetime168);
+            WhirlpoolHasher.field_d = ab.a(0, var2Lifetime168);
           }
           var2Lifetime169 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_3_1");
           if (null != var2Lifetime169) {
-            fl.field_d = ab.a(0, var2Lifetime169);
+            IntHashTable.field_d = ab.a(0, var2Lifetime169);
           }
           var2Lifetime170 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_3_2");
           if (null != var2Lifetime170) {
@@ -1014,7 +1014,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime175 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_4_1");
           if (null != var2Lifetime175) {
-            hc.field_c = ab.a(0, var2Lifetime175);
+            IntrusiveNodeHashTable.field_c = ab.a(0, var2Lifetime175);
           }
           var2Lifetime176 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_4_2");
           if (var2Lifetime176 != null) {

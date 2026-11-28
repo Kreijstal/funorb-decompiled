@@ -224,16 +224,16 @@ final class IncomingAnimation extends EventAnimation {
           this.field_C = 66;
         }
         if (bia.field_i == this.field_w) {
-          var5 = this.screen.field_s.a(this.field_C, (byte) -117, this.field_B);
+          var5 = this.screen.field_s.getTileScreenPosition(this.field_C, (byte) -117, this.field_B);
           this.field_D.drawVerticalFlip(var5.field_c, var5.field_a);
         } else {
           if (hba.field_x == this.field_w) {
-            var6 = this.screen.field_s.a(this.field_C, (byte) 80, this.field_B);
+            var6 = this.screen.field_s.getTileScreenPosition(this.field_C, (byte) 80, this.field_B);
             var2 = (-this.field_l + 75) * (-this.field_l + 75) * 400 / 5625;
             this.field_D.drawVerticalFlip(var6.field_c, var6.field_a - var2);
           } else {
             if (lw.field_g == this.field_w) {
-              var7 = this.screen.field_s.a(this.field_E.field_q, (byte) -126, this.field_E.field_t);
+              var7 = this.screen.field_s.getTileScreenPosition(this.field_E.field_q, (byte) -126, this.field_E.field_t);
               var2 = this.field_l * 400 / 30;
               this.field_D.draw(var7.field_c, var7.field_a - (var2 + this.field_D.field_o) + 60);
             }

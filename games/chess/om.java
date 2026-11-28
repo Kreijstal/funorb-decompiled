@@ -12,7 +12,7 @@ final class om extends IntrusiveNode {
           return;
         }
         int var1 = 79 / ((-32 - param0) / 61);
-        qh.a(false, false, 4);
+        IntHashTable.a(false, false, 4);
     }
 
     final static rk[] a(ResourceArchive param0, int param1, boolean param2, int param3) {

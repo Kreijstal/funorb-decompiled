@@ -126,7 +126,7 @@ final class ByteArrayPoolSupport {
         boolean decompiledFrameRemainder0 = true;
         var1 = -125 / ((-2 - param0) / 47);
         if (DiskCacheWorker.field_f >= 20 &&
-          vj.a(25424) && (!(ag.field_c > 0) ||
+          IntHashTable.a(25424) && (!(ag.field_c > 0) ||
           fa.a(-54))) {
           stackIn_7_0 = false;
           decompiledFrameRemainder0 = false;

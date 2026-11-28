@@ -105,7 +105,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (kj.a(var5, (byte) 59)) {
-            stackIn_7_0 = nj.field_e;
+            stackIn_7_0 = WhirlpoolHasher.field_e;
             return stackIn_7_0;
           }
           if (MouseWheelInput.a(8975, var5)) {
@@ -125,7 +125,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_33_0;
           }
           if (GrowableIntArray.a(var6, var5, -1)) {
-            stackIn_22_0 = nj.field_c;
+            stackIn_22_0 = WhirlpoolHasher.field_c;
             return stackIn_22_0;
           }
           if (gk.a(-1, var6, var5)) {
@@ -133,10 +133,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_26_0;
           }
           if (!pc.a((byte) -115, var6, var5)) {
-            stackIn_31_0 = nj.field_e;
+            stackIn_31_0 = WhirlpoolHasher.field_e;
             return stackIn_31_0;
           }
-          stackIn_29_0 = nj.field_c;
+          stackIn_29_0 = WhirlpoolHasher.field_c;
           return stackIn_29_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

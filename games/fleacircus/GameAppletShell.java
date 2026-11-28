@@ -299,7 +299,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           sd.field_g = true;
           RichTextLayout.field_e = true;
           ContextualRuntimeException.field_h = false;
-          cg.field_z = lj.correctedCurrentTimeMillis((byte) -127);
+          CachedArchiveSource.field_z = lj.correctedCurrentTimeMillis((byte) -127);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -414,7 +414,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     final static void a(int param0, int param1, int param2) {
         try {
           kb.field_r = param2;
-          rf.field_a = param1;
+          ArchiveIndex.field_a = param1;
           if (param0 != -25343) {
             GameAppletShell.c(true);
           }
@@ -677,7 +677,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 ea.a(8216);
                 this.c(116);
-                gi.field_b = kb.a((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
+                ArchiveProvider.field_b = kb.a((java.awt.Component) ((Object) ol.field_e), ki.field_a, gm.field_nb, 1024);
                 this.initializeClient((byte) -14);
                 l.field_b = SecondaryNodeDeque.c(0);
                 do {
@@ -821,7 +821,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !NanoFrameTimer.field_l) {
             RichTextLayout.field_e = true;
             if (tj.field_d &&
-              1000L < lj.correctedCurrentTimeMillis((byte) -109) - cg.field_z) {
+              1000L < lj.correctedCurrentTimeMillis((byte) -109) - CachedArchiveSource.field_z) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (NanoFrameTimer.field_m > var2.width) {

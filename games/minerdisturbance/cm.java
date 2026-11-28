@@ -28,7 +28,7 @@ final class cm extends IntrusiveNode {
           rf.field_c.writeInt((byte) 125, v.field_b[1]);
           rf.field_c.writeInt((byte) 119, v.field_b[2]);
           rf.field_c.writeInt((byte) 114, v.field_b[3]);
-          ij.a(true, rf.field_c);
+          CachedArchiveSource.a(true, rf.field_c);
           rf.field_c.writeShort((byte) 125, param2);
           param3.a(rf.field_c, (byte) -87);
           sn.field_c.position = 0;

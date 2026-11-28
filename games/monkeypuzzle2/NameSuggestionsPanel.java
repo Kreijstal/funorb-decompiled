@@ -215,7 +215,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ca.field_f.bindAsRenderTarget();
+          CachedArchiveSource.field_f.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           tj.b(653);
           if (param0 != 15) {

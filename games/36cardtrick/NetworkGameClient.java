@@ -1193,7 +1193,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("back", (byte) -127);
                 if (var2 != null) {
-                  uc.field_r = GzipInflater.a(var2, (byte) 125);
+                  CachedArchiveSource.field_r = GzipInflater.a(var2, (byte) 125);
                 }
                 var2 = SectorCacheStore.a("exitfullscreenmode", (byte) -127);
                 if (null != var2) {
@@ -1529,7 +1529,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("create_u13terms", (byte) -127);
                 if (null != var2) {
-                  dd.field_h = GzipInflater.a(var2, (byte) 118);
+                  WhirlpoolHasher.field_h = GzipInflater.a(var2, (byte) 118);
                 }
                 var2 = SectorCacheStore.a("login_username_email", (byte) -127);
                 if (var2 != null) {
@@ -1649,7 +1649,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("create_alert_namelength", (byte) -127);
                 if (var2 != null) {
-                  ke.field_b = GzipInflater.a(var2, (byte) 87);
+                  IntHashTable.field_b = GzipInflater.a(var2, (byte) 87);
                 }
                 var2 = SectorCacheStore.a("create_alert_namechars", (byte) -127);
                 if (null != var2) {
@@ -1705,7 +1705,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("create_alert_invalidage", (byte) -127);
                 if (var2 != null) {
-                  d.field_j = GzipInflater.a(var2, (byte) 90);
+                  ArchiveIndex.field_j = GzipInflater.a(var2, (byte) 90);
                 }
                 var2 = SectorCacheStore.a("create_alert_yearrange", (byte) -127);
                 if (var2 != null) {
@@ -2906,7 +2906,7 @@ abstract class NetworkGameClient extends GameApplet {
                 }
                 var2 = SectorCacheStore.a("mustlogin1", (byte) -127);
                 if (var2 != null) {
-                  d.field_e = GzipInflater.a(var2, (byte) 124);
+                  ArchiveIndex.field_e = GzipInflater.a(var2, (byte) 124);
                 }
                 var2 = SectorCacheStore.a("mustlogin2,1", (byte) -127);
                 if (var2 != null) {

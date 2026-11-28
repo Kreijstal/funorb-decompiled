@@ -24,7 +24,7 @@ final class af {
           if (param1 == null) {
             return null;
           }
-          var3 = new CoverageBitmapFont(param1, kh.field_i, vi.field_b, gf.field_o, RichTextWidget.field_J, MouseInput.field_a, a.field_e);
+          var3 = new CoverageBitmapFont(param1, ArchiveIndex.field_i, vi.field_b, gf.field_o, RichTextWidget.field_J, MouseInput.field_a, a.field_e);
           Bzip2State.a((byte) -21);
           stackIn_4_0 = var3;
           return stackIn_4_0;

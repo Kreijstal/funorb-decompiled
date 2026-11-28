@@ -17,7 +17,7 @@ final class cb {
           int stackIn_10_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == qg.field_a) {
-            qg.field_a = IntrusiveDeque.field_g.requestDirectSocket(di.field_d, 0, cg.field_g);
+            qg.field_a = IntrusiveDeque.field_g.requestDirectSocket(di.field_d, 0, IntrusiveNodeHashTable.field_g);
           }
           if (qg.field_a.status == 0) {
             return false;

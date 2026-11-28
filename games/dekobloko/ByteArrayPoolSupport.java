@@ -54,7 +54,7 @@ final class ByteArrayPoolSupport {
                 ClientException.sceneWidgetArrayState0001[integerLocal1].performAction1764(integerLocal5, 0, integerLocal9, integerLocal13, integerLocal2);
                 MusicTrack.sceneWidgetArrayState0007[integerLocal1].performAction1764(-integerArgument5 + integerLocal6, 0, 0, integerLocal13, integerArgument5);
                 NodeHashTable.sceneWidgetArrayState0004[integerLocal1].performAction1764(integerArgument3, 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal6);
-                MixedSupport076.sceneWidgetArrayState0002[integerLocal1].performAction1764(-integerLocal7 + (-integerArgument5 + integerLocal5), 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal7);
+                CachedArchiveSource.sceneWidgetArrayState0002[integerLocal1].performAction1764(-integerLocal7 + (-integerArgument5 + integerLocal5), 0, integerArgument4, -integerArgument4 + (integerLocal13 - integerArgument4), integerLocal7);
               }
             }
           }
@@ -93,8 +93,8 @@ final class ByteArrayPoolSupport {
           MixedSupport107.integerState0684 > 0) {
           integerLocal1 = MixedSupport107.integerState0684 - 1;
           MixedSupport107.integerState0684 = MixedSupport107.integerState0684 - 1;
-          byteArrayLocal7 = ResourceSupport003.byteArrayArrayState0006[integerLocal1];
-          ResourceSupport003.byteArrayArrayState0006[MixedSupport107.integerState0684] = null;
+          byteArrayLocal7 = ArchiveProvider.byteArrayArrayState0006[integerLocal1];
+          ArchiveProvider.byteArrayArrayState0006[MixedSupport107.integerState0684] = null;
           return byteArrayLocal7;
         }
         if (integerArgument2 == 5000 &&

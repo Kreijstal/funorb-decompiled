@@ -256,7 +256,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_D.field_h = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_D) {
-            this.field_D.field_m = wd.field_s;
+            this.field_D.field_m = ArchiveIndex.field_s;
           }
           if (this.field_z) {
             this.field_C.field_m = AwtRasterBuffer.field_c;
@@ -264,7 +264,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (!this.field_F) {
               this.field_C.field_h = (WidgetRenderer) ((Object) new lc());
             } else {
-              this.field_C.field_m = ca.field_n;
+              this.field_C.field_m = CachedArchiveSource.field_n;
               this.field_C.field_h = (WidgetRenderer) ((Object) new lc());
             }
           }
@@ -400,7 +400,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (ke.a(91) ||
           !(this.field_L.field_s.length() <= 0) &&
           !(0 >= this.field_H.field_s.length())) {
-          gi.a((byte) 87, this.field_L.field_s, this.field_H.field_s);
+          WhirlpoolHasher.a((byte) 87, this.field_L.field_s, this.field_H.field_s);
         }
     }
 

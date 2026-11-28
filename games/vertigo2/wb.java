@@ -243,7 +243,7 @@ final class wb extends TextureOperator {
         if (param0 >= -98) {
           return;
         }
-        uk.d((byte) 37);
+        CachedArchiveSource.d((byte) 37);
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -174,7 +174,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  var9 = ak.field_e + 64 + 9;
+                  var9 = ArchiveIndex.field_e + 64 + 9;
                   if (var3_int < var9) {
                     var3_int = var9;
                   }

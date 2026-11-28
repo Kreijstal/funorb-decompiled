@@ -120,7 +120,7 @@ final class nb extends ci {
         }
         var6 = var5;
         if (var6 == 0) {
-          var8 = kl.field_l;
+          var8 = IntrusiveNodeHashTable.field_l;
           SoftwareRasterizer.fillRoundedRectangleAlpha(21, param1 - 3, 198, 96, 6, 1, 170);
           var6 = 32 + (10 - (-param1 - v.field_j.field_C / 2));
           v.field_j.drawCentred(var8, 120, var6, 16777215, -1);

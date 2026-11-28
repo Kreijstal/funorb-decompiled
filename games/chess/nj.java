@@ -302,7 +302,7 @@ final class nj extends DefaultTextWidgetRenderer {
           }
           var7 = new vg(param1);
           var8 = new vg(param4);
-          stackIn_3_0 = da.a(param2, var7, param6, var8, param5, (byte) -70, param3);
+          stackIn_3_0 = CachedArchiveSource.a(param2, var7, param6, var8, param5, (byte) -70, param3);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

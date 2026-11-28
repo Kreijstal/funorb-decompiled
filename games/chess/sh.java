@@ -124,11 +124,11 @@ final class sh {
           int var1_int = 0;
           IOException var1 = null;
           PacketBuffer var2 = null;
-          if (4 <= qh.field_c.field_g) {
-            if (qh.field_c.field_c == -1) {
+          if (4 <= IntHashTable.field_c.field_g) {
+            if (IntHashTable.field_c.field_c == -1) {
               return 3;
             }
-            if (-2 == qh.field_c.field_c) {
+            if (-2 == IntHashTable.field_c.field_c) {
               return 4;
             }
             return 1;
@@ -179,7 +179,7 @@ final class sh {
               stackIn_34_0 = -1;
               return stackIn_34_0;
             }
-            qh.field_c.attachSocket((byte) 45, jj.field_a, oh.field_b);
+            IntHashTable.field_c.attachSocket((byte) 45, jj.field_a, oh.field_b);
             jj.field_a = null;
             dm.field_b = null;
             TextFieldValidator.field_k = 0;
@@ -202,7 +202,7 @@ final class sh {
         if (param0) {
           return;
         }
-        df.a(true);
+        WhirlpoolHasher.a(true);
     }
 
     static {

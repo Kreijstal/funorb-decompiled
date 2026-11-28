@@ -1054,7 +1054,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 109, "tocustomersupport");
                 if (null != var2) {
-                  da.field_c = c.a(0, var2);
+                  IntHashTable.field_c = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 109, "changedisplayname");
                 if (null != var2) {
@@ -1314,7 +1314,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 106, "creatingyouraccount");
                 if (null != var2) {
-                  ce.field_t = c.a(0, var2);
+                  CachedArchiveSource.field_t = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 100, "create_youmustaccept");
                 if (null != var2) {
@@ -1474,7 +1474,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 97, "create_u13terms");
                 if (null != var2) {
-                  pa.field_b = c.a(0, var2);
+                  WhirlpoolHasher.field_b = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 111, "login_username_email");
                 if (null != var2) {
@@ -1838,7 +1838,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 126, "loading_extradata");
                 if (null != var2) {
-                  da.field_b = c.a(0, var2);
+                  IntHashTable.field_b = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 126, "loading_languages");
                 if (var2 != null) {
@@ -2684,7 +2684,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 101, "fs_button_close");
                 if (null != var2) {
-                  uk.field_b = c.a(0, var2);
+                  IntrusiveNodeHashTable.field_b = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 91, "fs_button_members");
                 if (null != var2) {

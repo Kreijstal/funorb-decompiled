@@ -61,7 +61,7 @@ final class vla extends mv {
         BasicMoveDefinition var6_ref = (BasicMoveDefinition) (al.a(-69, this.field_k.moveId));
         BattleCreature var3 = this.field_k.creature.resolveCreature(125, this.field_l.field_h);
         CreatureActor var4 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
-        this.field_l.field_s.a((byte) -57, var3.tileY, var3.tileX);
+        this.field_l.field_s.centerBoardOnTile((byte) -57, var3.tileY, var3.tileX);
         if (var3.isDown(91)) {
           return true;
         }

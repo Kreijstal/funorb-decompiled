@@ -68,23 +68,23 @@ final class vg {
     }
 
     final static void a(int param0) {
-        ug.field_A.closeAllDialogs(0);
+        CachedArchiveSource.field_A.closeAllDialogs(0);
         if (param0 <= 100) {
           field_b = 110;
           if (StandardContentDialog.field_fb == null) {
-            StandardContentDialog.field_fb = new ProgressDialog(ug.field_A, jj.field_d);
-            ug.field_A.showDialog(-14579, StandardContentDialog.field_fb);
+            StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+            CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
             return;
           }
-          ug.field_A.showDialog(-14579, StandardContentDialog.field_fb);
+          CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
           return;
         }
         if (StandardContentDialog.field_fb != null) {
-          ug.field_A.showDialog(-14579, StandardContentDialog.field_fb);
+          CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
           return;
         }
-        StandardContentDialog.field_fb = new ProgressDialog(ug.field_A, jj.field_d);
-        ug.field_A.showDialog(-14579, StandardContentDialog.field_fb);
+        StandardContentDialog.field_fb = new ProgressDialog(CachedArchiveSource.field_A, jj.field_d);
+        CachedArchiveSource.field_A.showDialog(-14579, StandardContentDialog.field_fb);
     }
 
     static int bitwiseAnd(int param0, int param1) {

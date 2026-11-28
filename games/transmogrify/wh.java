@@ -63,7 +63,7 @@ final class wh extends InteractiveWidget {
           if (var8_int * var8_int + var9 * var9 >= this.field_A * this.field_A) {
             return true;
           }
-          var10 = Math.atan2((double)var9, (double)var8_int) - ih.field_d;
+          var10 = Math.atan2((double)var9, (double)var8_int) - ArchiveProvider.field_d;
           if (!(0.0 > var10)) {
             if (0.0 < var10) {
               var10 = var10 + 3.141592653589793 / (double)this.field_C;

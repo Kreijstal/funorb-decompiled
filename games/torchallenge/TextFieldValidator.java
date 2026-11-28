@@ -67,12 +67,12 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (45 == var5) {
               if (var4 == 0 ||
                 var4 == -1 + var2_int) {
-                stackIn_16_0 = di.field_g;
+                stackIn_16_0 = CachedArchiveSource.field_g;
                 return stackIn_16_0;
               }
             } else {
               if (bl.field_Q.indexOf(var5) == -1) {
-                stackIn_19_0 = di.field_g;
+                stackIn_19_0 = CachedArchiveSource.field_g;
                 return stackIn_19_0;
               }
             }

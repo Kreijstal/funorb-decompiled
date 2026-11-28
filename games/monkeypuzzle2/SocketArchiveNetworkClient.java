@@ -173,7 +173,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_o.readFully(var5, true, this.field_g.payload, this.field_g.position);
                 if (this.field_m != 0) {
                   for (var6 = 0; var5 > var6; var6++) {
-                    this.field_g.payload[this.field_g.position + var6] = (byte)gi.bitwiseXor((int) this.field_g.payload[this.field_g.position + var6], (int) this.field_m);
+                    this.field_g.payload[this.field_g.position + var6] = (byte)WhirlpoolHasher.bitwiseXor((int) this.field_g.payload[this.field_g.position + var6], (int) this.field_m);
                   }
                 }
                 this.field_g.position = this.field_g.position + var5;
@@ -247,7 +247,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                 this.field_o.readFully(var6, true, this.field_k.field_o.payload, this.field_k.field_o.position);
                 if (this.field_m != 0) {
                   for (var7 = 0; var7 < var6; var7++) {
-                    this.field_k.field_o.payload[this.field_k.field_o.position + var7] = (byte)gi.bitwiseXor((int) this.field_k.field_o.payload[this.field_k.field_o.position + var7], (int) this.field_m);
+                    this.field_k.field_o.payload[this.field_k.field_o.position + var7] = (byte)WhirlpoolHasher.bitwiseXor((int) this.field_k.field_o.payload[this.field_k.field_o.position + var7], (int) this.field_m);
                   }
                 }
                 this.field_k.field_p = this.field_k.field_p + var6;
@@ -436,7 +436,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (var1 != null) {
           var2 = em.field_B;
           GuestPlayConfirmationForm.a(10, BoundedRandomAccessFile.field_j, (byte) -128, NodeHashTableIterator.field_e, var2, ii.field_B);
-          ie.field_b[var3.field_h].drawQuarterSizeAveraged(25, var2 + 15);
+          IntHashTable.field_b[var3.field_h].drawQuarterSizeAveraged(25, var2 + 15);
           BoundedRandomAccessFile.field_e.drawParagraph(rb.field_hb[var3.field_h], 67, var2 + 15, BoundedRandomAccessFile.field_j - 72, ii.field_B - 30, 1, -1, 1, 1, BoundedRandomAccessFile.field_e.field_C + BoundedRandomAccessFile.field_e.field_D);
         }
         if (param0 != 1) {

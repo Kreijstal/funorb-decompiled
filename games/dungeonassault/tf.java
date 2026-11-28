@@ -28,7 +28,7 @@ final class tf {
             InteractiveWidget.h(-116);
             SocketArchiveNetworkClient.a(10, 75.0f, i.field_s);
             g.a(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
-            ra.b(9);
+            IntHashTable.b(9);
             GuestPlayConfirmationForm.field_W = null;
             nf.d(0);
             return false;

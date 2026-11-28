@@ -46,7 +46,7 @@ abstract class ArchiveNetworkClient {
             return stackStringLocal2;
           }
           if (ThemeTips.integerState0351 != 2) {
-            stackStringLocal3 = RenderingSupport012.stringState0441;
+            stackStringLocal3 = WhirlpoolHasher.stringState0441;
             return stackStringLocal3;
           }
           if (MixedSupport062.computeBoolean0736(stringArgument1, (byte) -118)) {
@@ -57,7 +57,7 @@ abstract class ArchiveNetworkClient {
             stackStringLocal5 = ContentTransitionDialog.stringState0065;
             return stackStringLocal5;
           }
-          if (RenderingSupport012.computeBoolean1345(stringArgument1, 3)) {
+          if (WhirlpoolHasher.computeBoolean1345(stringArgument1, 3)) {
             stackStringLocal6 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport087.stringState0369, new String[]{stringArgument1});
             return stackStringLocal6;
           }

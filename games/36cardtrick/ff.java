@@ -13,7 +13,7 @@ abstract class ff {
         if (param0 != -21739) {
           field_a = 28L;
         }
-        return new qa[]{ke.field_c, oj.field_e, bf.field_c};
+        return new qa[]{IntHashTable.field_c, oj.field_e, bf.field_c};
     }
 
     final static void b(int param0) {

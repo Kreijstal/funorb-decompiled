@@ -263,7 +263,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 pf.a(true);
                 this.a(false);
-                ac.field_a = ub.a((byte) -85, ub.field_b, (java.awt.Component) ((Object) ie.field_e), GuestPlayConfirmationForm.field_z);
+                ac.field_a = ub.a((byte) -85, ub.field_b, (java.awt.Component) ((Object) IntHashTable.field_e), GuestPlayConfirmationForm.field_z);
                 this.initializeClient(-17);
                 ne.field_c = il.a(-20601);
                 do {
@@ -284,7 +284,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(var3 < AccountRegistrationPanel.field_E)) {
                       this.renderAppletFrame(57);
-                      em.a(ie.field_e, (byte) -101, rc.field_k);
+                      em.a(IntHashTable.field_e, (byte) -101, rc.field_k);
                       break;
                     }
                     this.processClientTick((byte) -85);
@@ -434,10 +434,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             decompiledCaughtException = decompiledCaughtParameter0;
             exception = (Exception) (Object) decompiledCaughtException;
           }
-          if (ie.field_e != null) {
+          if (IntHashTable.field_e != null) {
             try {
-              ie.field_e.removeFocusListener((java.awt.event.FocusListener) (this));
-              ie.field_e.getParent().remove((java.awt.Component) ((Object) ie.field_e));
+              IntHashTable.field_e.removeFocusListener((java.awt.event.FocusListener) (this));
+              IntHashTable.field_e.getParent().remove((java.awt.Component) ((Object) IntHashTable.field_e));
             } catch (java.lang.Exception decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -694,17 +694,17 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (fieldTemp$1 > 50) {
             gb.field_j = true;
             SoundCache.field_d = SoundCache.field_d - 50;
-            ie.field_e.setSize(ub.field_b, GuestPlayConfirmationForm.field_z);
-            ie.field_e.setVisible(true);
+            IntHashTable.field_e.setSize(ub.field_b, GuestPlayConfirmationForm.field_z);
+            IntHashTable.field_e.setVisible(true);
             if (hk.field_e != null &&
               b.field_i == null) {
               var6 = hk.field_e.getInsets();
-              ie.field_e.setLocation(var6.left + AlphaWidgetContainer.field_D, var6.top + wi.field_c);
+              IntHashTable.field_e.setLocation(var6.left + AlphaWidgetContainer.field_D, var6.top + wi.field_c);
               if (MonkeyPuzzle2.field_F) {
-                ie.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+                IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
               }
             } else {
-              ie.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
             }
           }
           this.renderClientFrame(-25976);
@@ -1005,10 +1005,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
-          if (null != ie.field_e) {
-            ie.field_e.removeFocusListener((java.awt.event.FocusListener) (this));
-            ie.field_e.getParent().setBackground(java.awt.Color.black);
-            ie.field_e.getParent().remove((java.awt.Component) ((Object) ie.field_e));
+          if (null != IntHashTable.field_e) {
+            IntHashTable.field_e.removeFocusListener((java.awt.event.FocusListener) (this));
+            IntHashTable.field_e.getParent().setBackground(java.awt.Color.black);
+            IntHashTable.field_e.getParent().remove((java.awt.Component) ((Object) IntHashTable.field_e));
           }
           if (b.field_i == null) {
             if (hk.field_e == null) {
@@ -1036,21 +1036,21 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var2 = b.field_i;
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
-          ie.field_e = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
-          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) ie.field_e));
-          ie.field_e.setSize(ub.field_b, GuestPlayConfirmationForm.field_z);
-          ie.field_e.setVisible(true);
+          IntHashTable.field_e = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
+          ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) IntHashTable.field_e));
+          IntHashTable.field_e.setSize(ub.field_b, GuestPlayConfirmationForm.field_z);
+          IntHashTable.field_e.setVisible(true);
           if (var2 == hk.field_e) {
             var3 = hk.field_e.getInsets();
-            ie.field_e.setLocation(AlphaWidgetContainer.field_D + var3.left, wi.field_c + var3.top);
+            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D + var3.left, wi.field_c + var3.top);
             if (var4 != 0) {
-              ie.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+              IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
             }
           } else {
-            ie.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
+            IntHashTable.field_e.setLocation(AlphaWidgetContainer.field_D, wi.field_c);
           }
-          ie.field_e.addFocusListener((java.awt.event.FocusListener) (this));
-          ie.field_e.requestFocus();
+          IntHashTable.field_e.addFocusListener((java.awt.event.FocusListener) (this));
+          IntHashTable.field_e.requestFocus();
           ke.field_a = true;
           AccountNameAvailabilityValidator.field_o = true;
           gb.field_j = true;

@@ -1114,8 +1114,8 @@ final class je {
             if (var9Lifetime3 >= 480) {
               break;
             }
-            for (var10 = -(int)(field_l * 10.0 + (double)(var4Lifetime2 * 5)) - ij.field_t.field_x - var4Lifetime2 * 200; var10 < 640; var10 = var10 + ij.field_t.field_x) {
-              ij.field_t.draw(var10, var9Lifetime3);
+            for (var10 = -(int)(field_l * 10.0 + (double)(var4Lifetime2 * 5)) - CachedArchiveSource.field_t.field_x - var4Lifetime2 * 200; var10 < 640; var10 = var10 + CachedArchiveSource.field_t.field_x) {
+              CachedArchiveSource.field_t.draw(var10, var9Lifetime3);
             }
             var3 += 70;
             var4Lifetime2++;

@@ -625,7 +625,7 @@ final class fc {
                   } else {
                     if (var5 == 0 &&
                       fg.field_b) {
-                      nh.a(0, 1000000 + (this.field_d - 1) * 40000, e.field_q, true);
+                      nh.a(0, 1000000 + (this.field_d - 1) * 40000, ArchiveIndex.field_q, true);
                     }
                   }
                   fg.field_b = var5 != 0;
@@ -755,7 +755,7 @@ final class fc {
           if (fg.field_b) {
             stackIn_16_2 = 5;
           } else {
-            stackIn_16_2 = e.field_q;
+            stackIn_16_2 = ArchiveIndex.field_q;
           }
           nh.a(stackIn_15_0, stackIn_15_1, stackIn_16_2, false);
           this.field_A = false;
@@ -1191,7 +1191,7 @@ final class fc {
         if (~this.field_r == ~this.field_J) {
           BitPacketBuffer.field_o[2].setLoopCount(0);
         } else {
-          na.a(2, true);
+          IntrusiveNodeHashTable.a(2, true);
         }
         if (param0 != 2) {
           this.a(101, 119);

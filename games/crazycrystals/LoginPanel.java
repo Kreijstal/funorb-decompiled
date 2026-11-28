@@ -302,7 +302,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_B != null) {
             this.field_j = this.field_j + (5 + var7.textHeight(this.field_B, -40 + this.field_g, var7.field_o));
           }
-          var8 = ee.field_q;
+          var8 = CachedArchiveSource.field_q;
           var9 = ua.a(-11662, le.b((byte) -20));
           if (var9 != gg.field_d) {
             if (var9 == wp.field_c) {

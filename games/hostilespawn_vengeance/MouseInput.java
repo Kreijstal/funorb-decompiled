@@ -34,7 +34,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             cm.field_b = param0.getY();
-            rg.field_e = true;
+            IntHashTable.field_e = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -164,7 +164,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             if ((4 & var2_int) != 0) {
               cg.field_d = cg.field_d | 4;
             }
-            rg.field_e = true;
+            IntHashTable.field_e = true;
           }
           if (param0.isPopupTrigger()) {
             param0.consume();
@@ -195,7 +195,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             cm.field_b = param0.getY();
-            rg.field_e = true;
+            IntHashTable.field_e = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -223,7 +223,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ArchiveSourceManager.field_o = 0;
             lc.field_d = -1;
             cm.field_b = -1;
-            rg.field_e = true;
+            IntHashTable.field_e = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -320,7 +320,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             ArchiveSourceManager.field_o = 0;
             lc.field_d = param0.getX();
             cm.field_b = param0.getY();
-            rg.field_e = true;
+            IntHashTable.field_e = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -394,7 +394,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != jc.field_b) {
             ArchiveSourceManager.field_o = 0;
             AccountRegistrationPanel.field_I = 0;
-            rg.field_e = true;
+            IntHashTable.field_e = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
               cg.field_d = cg.field_d & -2;

@@ -250,16 +250,16 @@ final class NanoFrameTimer extends FrameTimer {
             }
             UiWidget.field_s = new String[var4];
             ArrayBlockSupport.copyObjectRange(cf.field_cb, 0, UiWidget.field_s, 0, var4);
-            tk.field_e = new String[-var4 + (var3_int - 1)];
-            ArrayBlockSupport.copyObjectRange(cf.field_cb, var4 + 1, tk.field_e, 0, -var4 + var3_int - 1);
+            ArchiveProvider.field_e = new String[-var4 + (var3_int - 1)];
+            ArrayBlockSupport.copyObjectRange(cf.field_cb, var4 + 1, ArchiveProvider.field_e, 0, -var4 + var3_int - 1);
             if (UiWidget.field_s.length > jc.field_d.length) {
               stackIn_58_0 = UiWidget.field_s.length;
             } else {
               stackIn_58_0 = jc.field_d.length;
             }
             var5 = stackIn_58_0;
-            if (tk.field_e.length > tf.field_d.length) {
-              stackIn_61_0 = tk.field_e.length;
+            if (ArchiveProvider.field_e.length > tf.field_d.length) {
+              stackIn_61_0 = ArchiveProvider.field_e.length;
             } else {
               stackIn_61_0 = tf.field_d.length;
             }
@@ -296,10 +296,10 @@ final class NanoFrameTimer extends FrameTimer {
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_74_0 = ByteArrayPoolSupport.field_c;
               stackIn_74_1 = var8Lifetime3 + (var5 + 7);
-              if (tk.field_e.length <= var8Lifetime3) {
+              if (ArchiveProvider.field_e.length <= var8Lifetime3) {
                 stackIn_75_2 = "";
               } else {
-                stackIn_75_2 = tk.field_e[var8Lifetime3];
+                stackIn_75_2 = ArchiveProvider.field_e[var8Lifetime3];
               }
               stackIn_74_0[stackIn_74_1] = stackIn_75_2;
             }
@@ -351,7 +351,7 @@ final class NanoFrameTimer extends FrameTimer {
             nh.field_b = stackIn_113_0 + stackIn_114_1;
           }
           uh.field_c = pe.field_q - (nh.field_b >> 1);
-          tj.field_l = new int[ByteArrayPoolSupport.field_c.length][];
+          CachedArchiveSource.field_l = new int[ByteArrayPoolSupport.field_c.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = uh.field_c;
           while (var4Lifetime3 < ByteArrayPoolSupport.field_c.length) {
@@ -362,12 +362,12 @@ final class NanoFrameTimer extends FrameTimer {
               var7Lifetime2 = PowerUpPickup.a(-3, ByteArrayPoolSupport.field_c[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + kb.field_b;
               var8Lifetime1 = StandardContentDialog.field_vb - (var7Lifetime2 >> 1);
-              tj.field_l[var4Lifetime3] = new int[4];
-              tj.field_l[var4Lifetime3][0] = var8Lifetime1 - jd.field_g;
-              tj.field_l[var4Lifetime3][1] = var5Lifetime3;
-              tj.field_l[var4Lifetime3][2] = (jd.field_g << 1) + var7Lifetime2;
+              CachedArchiveSource.field_l[var4Lifetime3] = new int[4];
+              CachedArchiveSource.field_l[var4Lifetime3][0] = var8Lifetime1 - jd.field_g;
+              CachedArchiveSource.field_l[var4Lifetime3][1] = var5Lifetime3;
+              CachedArchiveSource.field_l[var4Lifetime3][2] = (jd.field_g << 1) + var7Lifetime2;
               var5Lifetime3 = var5Lifetime3 + (af.field_Z + kb.field_b + (SocketConnector.field_d << 1));
-              tj.field_l[var4Lifetime3][3] = (SocketConnector.field_d << 1) + af.field_Z;
+              CachedArchiveSource.field_l[var4Lifetime3][3] = (SocketConnector.field_d << 1) + af.field_Z;
             }
             var4Lifetime3++;
           }

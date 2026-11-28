@@ -189,7 +189,7 @@ final class SectorCacheStore {
           BitPacketBuffer var4 = null;
           BitPacketBuffer var5 = null;
           if (null == tl.field_Gb) {
-            tl.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(am.field_d, false, qh.field_a);
+            tl.field_Gb = TextHotspotBounds.field_n.requestDirectSocket(am.field_d, false, IntHashTable.field_a);
           }
           if (0 == tl.field_Gb.status) {
             return false;

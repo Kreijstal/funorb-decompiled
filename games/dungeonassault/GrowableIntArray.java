@@ -263,6 +263,6 @@ final class GrowableIntArray {
     static {
         field_h = "Treasure: <col=DB0100><%0></col>";
         field_c = "Your raider was trapped and incapacitated.";
-        field_e = wa.b(-1);
+        field_e = IntrusiveNodeHashTable.b(-1);
     }
 }

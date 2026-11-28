@@ -197,7 +197,7 @@ final class pt implements WidgetRenderer {
                   var26Lifetime1 = param2.field_a[var23Lifetime2];
                   tw.field_a[var23Lifetime2] = (var18 * var26Lifetime1 + (var24Lifetime1 * var12 + var25Lifetime1 * var15) >> 16) + var9;
                   ScavengerSpecial.field_u[var23Lifetime2] = var10 + (var26Lifetime1 * var19 + var25Lifetime1 * var16 + var13 * var24Lifetime1 >> 16);
-                  tja.field_a[var23Lifetime2] = (var26Lifetime1 * var20 + var17 * var25Lifetime1 + var14 * var24Lifetime1 >> 16) + var11;
+                  ArchiveProvider.field_a[var23Lifetime2] = (var26Lifetime1 * var20 + var17 * var25Lifetime1 + var14 * var24Lifetime1 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
                     return;

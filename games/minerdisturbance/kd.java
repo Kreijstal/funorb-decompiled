@@ -140,11 +140,11 @@ final class kd {
             ql.field_m.drawParagraph(BufferedSocket.field_e, 9, 58, 622, 196, 16754688, -1, 1, 1, 0);
           }
         }
-        if (tg.field_g > this.field_n) {
+        if (IntrusiveNodeHashTable.field_g > this.field_n) {
           var7 = this.field_l[this.field_d];
           var2Lifetime1 = var7;
           if (var2Lifetime1 != null) {
-            var3 = this.field_n * (var7.field_j + 60) / tg.field_g;
+            var3 = this.field_n * (var7.field_j + 60) / IntrusiveNodeHashTable.field_g;
             var4 = var3 - 30;
             if (this.field_o) {
               MidiNoteMask.a(-256 * var4 / 30, (var7.field_j - var4) * 256 / 30, var7, 58, param0 - 72, 9);
@@ -158,7 +158,7 @@ final class kd {
 
     final void a(boolean param0, boolean param1) {
         this.field_t = 0;
-        this.field_n = tg.field_g;
+        this.field_n = IntrusiveNodeHashTable.field_g;
         this.field_s = 0;
         this.field_f = 0;
         this.field_c.a(0, -1, this.a(nk.field_w, 11852, NodeHashTableIterator.field_e), param0);
@@ -505,9 +505,9 @@ final class kd {
         int var4Lifetime1;
         var6 = MinerDisturbance.field_ab;
         this.field_f = this.field_f + 65536;
-        while (ce.a(4316, this.field_f, tg.field_d) >= 65536) {
+        while (ce.a(4316, this.field_f, IntrusiveNodeHashTable.field_d) >= 65536) {
           this.field_t = this.field_t + 1;
-          this.field_f = this.field_f - tg.field_d;
+          this.field_f = this.field_f - IntrusiveNodeHashTable.field_d;
         }
         var3 = -1;
         if (param1 != 1) {
@@ -518,21 +518,21 @@ final class kd {
         }
         if (var3 != -1) {
           boolean decompiledFrameRemainder0 = true;
-          if (this.field_n < tg.field_i) {
+          if (this.field_n < IntrusiveNodeHashTable.field_i) {
             this.field_n = this.field_n + 1;
-            if (tg.field_g < this.field_n && (null == this.field_l ||
+            if (IntrusiveNodeHashTable.field_g < this.field_n && (null == this.field_l ||
               this.field_l[this.field_s] == null)) {
               this.field_n = this.field_n - 1;
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (this.field_n >= tg.field_i &&
+              if (this.field_n >= IntrusiveNodeHashTable.field_i &&
                 this.field_l[(1 + this.field_s) % var3] == null) {
                 this.field_n = this.field_n - 1;
               }
             }
           }
-          if (this.field_n >= tg.field_i) {
+          if (this.field_n >= IntrusiveNodeHashTable.field_i) {
             this.field_d = this.field_s;
             if (this.field_o) {
               this.field_s = this.field_s + 1;
@@ -545,9 +545,9 @@ final class kd {
                 this.field_s = this.field_s + var3;
               }
             }
-            this.field_n = this.field_n - tg.field_i;
+            this.field_n = this.field_n - IntrusiveNodeHashTable.field_i;
           }
-          if (tg.field_g < this.field_n) {
+          if (IntrusiveNodeHashTable.field_g < this.field_n) {
             this.field_o = true;
           }
         }
@@ -560,26 +560,26 @@ final class kd {
               82 > wi.field_w) {
               var4 = 1;
               this.field_o = false;
-              this.field_n = tg.field_i;
+              this.field_n = IntrusiveNodeHashTable.field_i;
             }
             if (wi.field_w > 558 &&
               wi.field_w < 631) {
               this.field_o = true;
-              this.field_n = tg.field_i;
+              this.field_n = IntrusiveNodeHashTable.field_i;
               var4 = 1;
             }
           }
           if (var4 == 0 &&
-            tg.field_g < this.field_n &&
+            IntrusiveNodeHashTable.field_g < this.field_n &&
             GameAppletShell.field_e > 257 &&
             290 > GameAppletShell.field_e) {
             if (nk.field_w > 9 &&
               82 > nk.field_w) {
-              this.field_n = tg.field_g;
+              this.field_n = IntrusiveNodeHashTable.field_g;
             }
             if (558 < nk.field_w &&
               631 > nk.field_w) {
-              this.field_n = tg.field_g;
+              this.field_n = IntrusiveNodeHashTable.field_g;
             }
           }
         }

@@ -98,7 +98,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
           }
           if (!this.booleanState0067) {
             if (this.booleanState0068) {
-              this.interactiveComponentState0003.stringState0080 = MixedSupport069.stringState0312;
+              this.interactiveComponentState0003.stringState0080 = SectorCacheStore.stringState0312;
               this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport094());
             } else {
               this.interactiveComponentState0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport094());
@@ -410,11 +410,11 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             }
             if (RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0106.integerState0891 != 0) {
               MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0106.integerState0892, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0106.integerState0886, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0106.integerState0896, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0106.integerState0915, NetworkArchiveRequest.stringState0429, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
-              ResourceSupport003.integerState0555 = 2;
+              ArchiveProvider.integerState0555 = 2;
             }
             if (RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0891 != 0) {
               MixedSupport139.sceneWidgetPart004State0001 = new PlayerNamePrompt(RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0892, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0886, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0896, RenderingSupport003.sceneWidgetPart010State0001.sceneWidgetState0107.integerState0915, MixedSupport013.stringState0063, MixedSupport005.sceneWidgetState0002, MixedSupport125.sceneWidgetState0125, MixedSupport125.sceneWidgetState0125);
-              ResourceSupport003.integerState0555 = 3;
+              ArchiveProvider.integerState0555 = 3;
             }
           }
           if (!booleanArgument1) {

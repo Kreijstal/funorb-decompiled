@@ -399,7 +399,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_options_dontmind", -91);
                 if (null != var2) {
-                  df.field_k = ad.a(-29410, var2);
+                  WhirlpoolHasher.field_k = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_options_allow_spectate", -128);
                 if (var2 != null) {
@@ -879,7 +879,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_needrating", -101);
                 if (null != var2) {
-                  da.field_B = ad.a(-29410, var2);
+                  CachedArchiveSource.field_B = ad.a(-29410, var2);
                 }
                 var2 = cd.a("gameopt_unratedonly", -84);
                 if (var2 != null) {
@@ -1077,7 +1077,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("rule_pillar_2", -86);
                 if (var2 != null) {
-                  qh.field_d = ad.a(-29410, var2);
+                  IntHashTable.field_d = ad.a(-29410, var2);
                 }
                 var2 = cd.a("rule_2_0", -85);
                 if (var2 != null) {
@@ -1557,7 +1557,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("create_u13terms", -122);
                 if (null != var2) {
-                  kl.field_g = ad.a(-29410, var2);
+                  IntrusiveNodeHashTable.field_g = ad.a(-29410, var2);
                 }
                 var2 = cd.a("login_username_email", -99);
                 if (var2 != null) {
@@ -1781,7 +1781,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("friendlistfull", -119);
                 if (var2 != null) {
-                  df.field_c = ad.a(-29410, var2);
+                  WhirlpoolHasher.field_c = ad.a(-29410, var2);
                 }
                 var2 = cd.a("friendlistdupe", -101);
                 if (null != var2) {
@@ -2182,7 +2182,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("returntolobby", -114);
                 if (var2 != null) {
-                  kl.field_f = ad.a(-29410, var2);
+                  IntrusiveNodeHashTable.field_f = ad.a(-29410, var2);
                 }
                 var2 = cd.a("cont", -113);
                 if (var2 != null) {
@@ -2870,11 +2870,11 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("rating_mode_long_name,0", -86);
                 if (var2 != null) {
-                  da.field_C[0] = ad.a(-29410, var2);
+                  CachedArchiveSource.field_C[0] = ad.a(-29410, var2);
                 }
                 var2 = cd.a("rating_mode_long_name,1", -127);
                 if (var2 != null) {
-                  da.field_C[1] = ad.a(-29410, var2);
+                  CachedArchiveSource.field_C[1] = ad.a(-29410, var2);
                 }
                 var2 = cd.a("graphics_config_fixed_size", -88);
                 if (var2 != null) {

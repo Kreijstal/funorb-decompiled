@@ -774,7 +774,7 @@ final class GameScreen {
                         ProgressDialog.field_bb = null;
                         ValidationStatusIcon.field_L = new ActiveLevel();
                         sc.field_g = -1;
-                        oe.field_e = 0;
+                        IntHashTable.field_e = 0;
                       }
                       var3 = var3 - GrowableIntArray.field_b.levelIndex;
                       mb.field_b = mb.field_b - 26 * var3;
@@ -836,7 +836,7 @@ final class GameScreen {
         if (!param0) {
           stackIn_3_0 = th.field_l;
         } else {
-          stackIn_3_0 = oe.field_e;
+          stackIn_3_0 = IntHashTable.field_e;
         }
         var5 = stackIn_3_0;
         if (param0) {
@@ -1230,19 +1230,19 @@ final class GameScreen {
                   UiWidget.field_z[0].drawTransparent(-UiWidget.field_z[0].field_t + 640 >> 1, 1);
                   DisplayNameSelectionPanel.font.drawCentred(qg.field_b, 320, DisplayNameSelectionPanel.font.field_G + 154, 5, -1);
                   stackIn_99_0 = DisplayNameSelectionPanel.font;
-                  stackIn_100_1 = (0 != oe.field_e);
+                  stackIn_100_1 = (0 != IntHashTable.field_e);
                   stackIn_103_2 = (0 != ValidationStatusIcon.field_L.score);
                   stackIn_106_3 = (0 != ValidationStatusIcon.field_L.score);
                   ((BitmapFont) (Object) stackIn_99_0).drawCentred(vj.a(stackIn_100_1, stackIn_103_2, stackIn_106_3, 118), 320, 180 + DisplayNameSelectionPanel.font.field_G, 5, -1);
                   stackIn_108_0 = DisplayNameSelectionPanel.font;
                   stackIn_109_1 = (0 != ValidationStatusIcon.field_L.score);
-                  stackIn_112_2 = (oe.field_e != 0);
+                  stackIn_112_2 = (IntHashTable.field_e != 0);
                   stackIn_115_3 = (ValidationStatusIcon.field_L.score != 0);
                   ((BitmapFont) (Object) stackIn_108_0).drawCentred(IntrusiveNode.a(stackIn_109_1, stackIn_112_2, stackIn_115_3, 12105912), 320, DisplayNameSelectionPanel.font.field_G + 258, 5, -1);
                   stackIn_117_0 = DisplayNameSelectionPanel.font;
                   stackIn_118_1 = (ValidationStatusIcon.field_L.score != 0);
                   stackIn_120_2 = -98;
-                  stackIn_121_3 = (oe.field_e != 0);
+                  stackIn_121_3 = (IntHashTable.field_e != 0);
                   stackIn_124_4 = (ValidationStatusIcon.field_L.score != 0);
                   ((BitmapFont) (Object) stackIn_117_0).drawCentred(ProxySocketConnector.getDiscardResultsPromptSuffixWithIntGuard(stackIn_118_1, stackIn_120_2, stackIn_121_3, stackIn_124_4), 320, DisplayNameSelectionPanel.font.field_G + 310, 5, -1);
                   break scanLoop1;
@@ -1332,7 +1332,7 @@ final class GameScreen {
               ProgressDialog.field_bb = null;
               SpriteState.field_w = null;
               ValidationStatusIcon.field_L = new ActiveLevel();
-              oe.field_e = 0;
+              IntHashTable.field_e = 0;
               sc.field_g = -1;
             }
           } else {
@@ -1479,7 +1479,7 @@ final class GameScreen {
                                                               if (this.field_e.b(false)) {
                                                                 si.playIndexedSoundEffectWithIntGuard(-68, 5);
                                                                 if (ProgressMessageDialog.s(49)) {
-                                                                  if ((ValidationStatusIcon.field_L.score | oe.field_e) == 0) {
+                                                                  if ((ValidationStatusIcon.field_L.score | IntHashTable.field_e) == 0) {
                                                                     sc.field_g = 0;
                                                                   } else {
                                                                     sc.field_g = 15;
@@ -1487,7 +1487,7 @@ final class GameScreen {
                                                                   decompiledFrameRemainder0 = false;
                                                                 }
                                                                 else {
-                                                                  if (oe.field_e != 0) {
+                                                                  if (IntHashTable.field_e != 0) {
                                                                     sc.field_g = 16;
                                                                   } else {
                                                                     if (ValidationStatusIcon.field_L.score == 0) {
@@ -1597,7 +1597,7 @@ final class GameScreen {
                                                 ka.field_d.clear(param3 ^ 391);
                                                 th.field_l = 0;
                                                 ArchiveIndex.field_i = 0;
-                                                oe.field_e = 0;
+                                                IntHashTable.field_e = 0;
                                                 cd.field_h.clear(1);
                                                 sc.field_g = 0;
                                               }

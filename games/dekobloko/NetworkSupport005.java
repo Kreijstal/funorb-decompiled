@@ -45,9 +45,9 @@ final class NetworkSupport005 extends HashNode {
         }
         stackIntegerLocal2 = (1 != cipherPacketBufferLocal10.readUnsignedByte((byte) -32)) ? 0 : 1;
         integerLocal6 = stackIntegerLocal2;
-        ResourceSupport001.stringState0012 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
+        ArchiveIndex.stringState0012 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
         if (integerLocal6 == 0) {
-          MixedSupport112.stringState0489 = ResourceSupport001.stringState0012;
+          MixedSupport112.stringState0489 = ArchiveIndex.stringState0012;
         } else {
           MixedSupport112.stringState0489 = cipherPacketBufferLocal10.readNullTerminatedString((byte) -38);
         }

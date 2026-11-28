@@ -1845,7 +1845,7 @@ final class fo {
                       var2 = this.a(0, (byte) -80) - 95;
                       MusicPatchPcmStream.a(280, 490, var2, 75, param0 ^ -10, 150);
                       var2 += 40;
-                      DefaultTextWidgetRenderer.field_s.a(jl.field_f, 16777215, -1, 320, var2, 2);
+                      DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_f, 16777215, -1, 320, var2, 2);
                       var2 += 40;
                       stackIn_32_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_32_1 = true;
@@ -1928,7 +1928,7 @@ final class fo {
           var3 = 16777215;
           DefaultTextWidgetRenderer.field_s.a(var3, (byte) 123, -1, 48, ni.field_c, var2 - 10);
           DefaultTextWidgetRenderer.field_s.a(ej.field_e, var3, -1, RichTextWidget.field_K[0], var2 - 10, 2);
-          DefaultTextWidgetRenderer.field_s.a(jl.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
+          DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(oq.field_D, var3, -1, RichTextWidget.field_K[2], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(to.field_b, var3, -1, RichTextWidget.field_K[3], -10 + var2, 2);
           DefaultTextWidgetRenderer.field_s.a(sc.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);

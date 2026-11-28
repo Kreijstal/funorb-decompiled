@@ -137,8 +137,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_o = 1;
-        if (hc.field_k == null) {
-          hc.field_k = new int[param0.field_o * 100000];
+        if (IntrusiveNodeHashTable.field_k == null) {
+          IntrusiveNodeHashTable.field_k = new int[param0.field_o * 100000];
         }
         var26 = 1;
         while (true) {
@@ -309,14 +309,14 @@ final class Bzip2Decompressor {
                 param0.field_d[var4] = param0.field_d[var4] + param0.field_d[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(hc.field_k[var4] & 255);
+                var1 = (byte)(IntrusiveNodeHashTable.field_k[var4] & 255);
                 dupTemp$1 = param0.field_d[var1 & 255];
-                hc.field_k[dupTemp$1] = hc.field_k[dupTemp$1] | var4 << 8;
+                IntrusiveNodeHashTable.field_k[dupTemp$1] = IntrusiveNodeHashTable.field_k[dupTemp$1] | var4 << 8;
                 param0.field_d[var1 & 255] = param0.field_d[var1 & 255] + 1;
               }
-              param0.field_D = hc.field_k[param0.field_l] >> 8;
+              param0.field_D = IntrusiveNodeHashTable.field_k[param0.field_l] >> 8;
               param0.field_n = 0;
-              param0.field_D = hc.field_k[param0.field_D];
+              param0.field_D = IntrusiveNodeHashTable.field_k[param0.field_D];
               param0.field_I = (byte)(param0.field_D & 255);
               param0.field_D = param0.field_D >> 8;
               param0.field_n = param0.field_n + 1;
@@ -380,7 +380,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_s[var1 & 255] & 255;
               param0.field_i[dupTemp$0] = param0.field_i[dupTemp$0] + 1;
-              hc.field_k[var14] = param0.field_s[var1 & 255] & 255;
+              IntrusiveNodeHashTable.field_k[var14] = param0.field_s[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -437,7 +437,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_s[param0.field_f[param0.field_b[0]] & 255];
             param0.field_i[var1 & 255] = param0.field_i[var1 & 255] + var15;
             while (var15 > 0) {
-              hc.field_k[var14] = var1 & 255;
+              IntrusiveNodeHashTable.field_k[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -497,7 +497,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_t;
         var4 = param0.field_n;
         var5 = param0.field_I;
-        var15 = hc.field_k;
+        var15 = IntrusiveNodeHashTable.field_k;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_D;
@@ -599,7 +599,7 @@ final class Bzip2Decompressor {
         param0.field_t = var3;
         param0.field_n = var4;
         param0.field_I = var5;
-        hc.field_k = var6;
+        IntrusiveNodeHashTable.field_k = var6;
         param0.field_D = var7;
         param0.field_r = var8;
         param0.field_u = var9;

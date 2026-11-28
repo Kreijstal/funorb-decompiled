@@ -171,7 +171,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             gi.field_a = param12;
             j.field_e = param3;
             eg.field_v = param6;
-            jl.field_e = param0;
+            ArchiveProvider.field_e = param0;
             dk.field_a = param10;
             DisplayNameSelectionPanel.field_G = param9;
             ti.field_eb = param5;

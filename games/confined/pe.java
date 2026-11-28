@@ -163,7 +163,7 @@ final class pe extends IntrusiveNode {
             return false;
           }
           var2_long = ri.correctedCurrentTimeMillis(-3);
-          if (tk.field_b != 0 &&
+          if (ArchiveProvider.field_b != 0 &&
             GuestPlayConfirmationForm.field_S < 0) {
             var4_ref_hc = (hc) (qh.field_w.beginForward(-121));
             if (var4_ref_hc != null &&
@@ -208,7 +208,7 @@ final class pe extends IntrusiveNode {
             if (!jc.a(-111)) {
               return false;
             }
-            if (tk.field_b == 0) {
+            if (ArchiveProvider.field_b == 0) {
               ProxyAuthenticationRequiredException.field_c = pk.field_c;
               pk.field_c = qm.field_y;
               qm.field_y = Confined.field_F;
@@ -216,7 +216,7 @@ final class pe extends IntrusiveNode {
               GuestPlayConfirmationForm.field_S = -1;
               return true;
             }
-            var4 = tk.field_b;
+            var4 = ArchiveProvider.field_b;
             if (0.0 != PasswordValidator.field_i) {
               var4 = (int)((double)var4 + AgeValidator.field_h.nextGaussian() * PasswordValidator.field_i);
               if (var4 < 0) {

@@ -367,7 +367,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime57 = ImageProducerRasterBuffer.a(false, "supercannon");
           if (var2Lifetime57 != null) {
-            we.field_e = GuestPlayConfirmationForm.a(0, var2Lifetime57);
+            WhirlpoolHasher.field_e = GuestPlayConfirmationForm.a(0, var2Lifetime57);
           }
           var2Lifetime58 = ImageProducerRasterBuffer.a(false, "ioncannon");
           if (var2Lifetime58 != null) {
@@ -415,7 +415,7 @@ final class le extends IntrusiveNode {
           }
           var2Lifetime69 = ImageProducerRasterBuffer.a(false, "currentscore");
           if (var2Lifetime69 != null) {
-            wc.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime69);
+            CachedArchiveSource.field_l = GuestPlayConfirmationForm.a(0, var2Lifetime69);
           }
           var2Lifetime70 = ImageProducerRasterBuffer.a(false, "currentlevel");
           if (null != var2Lifetime70) {

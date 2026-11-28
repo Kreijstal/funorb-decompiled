@@ -3,7 +3,7 @@
  */
 final class ArchiveIndex {
     int[] field_e;
-    cr field_m;
+    IntHashTable field_m;
     private int field_d;
     int field_b;
     static String[] field_h;
@@ -16,7 +16,7 @@ final class ArchiveIndex {
     private int[][] field_n;
     int field_r;
     int[] field_j;
-    cr[] field_l;
+    IntHashTable[] field_l;
     static UiComponent field_q;
     int[] field_p;
     static int field_k;
@@ -29,7 +29,7 @@ final class ArchiveIndex {
         }
     }
 
-    private final void a(int param0, byte[] param1) {
+    private final void decode(int param0, byte[] param1) {
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;
         int[] array$2 = null;
@@ -76,7 +76,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = BachelorFridge.field_y;
         try {
-          var17 = new PacketBuffer(SpecialOrder.a(-97, param1));
+          var17 = new PacketBuffer(SpecialOrder.decompressArchiveContainer(-97, param1));
           var4 = var17.readUnsignedByte(16711935);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -137,7 +137,7 @@ final class ArchiveIndex {
               for (var10Lifetime1Lifetime1 = 0; this.field_d > var10Lifetime1Lifetime1; var10Lifetime1Lifetime1++) {
                 this.field_s[this.field_o[var10Lifetime1Lifetime1]] = var17.readInt(lt.bitwiseXor(param0, 27083));
               }
-              this.field_m = new cr(this.field_s);
+              this.field_m = new IntHashTable(this.field_s);
             }
             for (var10Lifetime2 = 0; var10Lifetime2 < this.field_d; var10Lifetime2++) {
               this.field_p[this.field_o[var10Lifetime2]] = var17.readInt(lt.bitwiseXor(param0, 27103));
@@ -207,7 +207,7 @@ final class ArchiveIndex {
             }
             if (var6 != 0) {
               this.field_n = new int[1 + var9][];
-              this.field_l = new cr[1 + var9];
+              this.field_l = new IntHashTable[1 + var9];
               for (var10Lifetime6 = 0; var10Lifetime6 < this.field_d; var10Lifetime6++) {
                 var11Lifetime1 = this.field_o[var10Lifetime6];
                 var12Lifetime1 = this.field_e[var11Lifetime1];
@@ -224,7 +224,7 @@ final class ArchiveIndex {
                   }
                   this.field_n[var11Lifetime1][var14Lifetime1] = var17.readInt(103);
                 }
-                this.field_l[var11Lifetime1] = new cr(this.field_n[var11Lifetime1]);
+                this.field_l[var11Lifetime1] = new IntHashTable(this.field_n[var11Lifetime1]);
               }
               return;
             }
@@ -256,7 +256,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_b = HazmatSpecial.a(param0, -31303, param0.length);
+          this.field_b = HazmatSpecial.computeCrc32Prefix(param0, -31303, param0.length);
           if (this.field_b != param1) {
             throw new RuntimeException();
           }
@@ -264,14 +264,14 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_a = TeleportAnimation.a(param0.length, param0, 0, 8);
+            this.field_a = TeleportAnimation.whirlpoolDigest(param0.length, param0, 0, 8);
             for (var4_int = 0; 64 > var4_int; var4_int++) {
               if (this.field_a[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a(27062, param0);
+          this.decode(27062, param0);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "rf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

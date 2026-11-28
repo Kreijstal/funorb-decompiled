@@ -36,7 +36,7 @@ final class ej extends BoardChange {
           var4 = param0.field_o.field_h.rosters[this.field_m];
           for (var5 = 0; var4.field_b.length > var5; var5++) {
             if (var4.field_b[var5] != null) {
-              param0.addChild(27799, new cb(param0.field_o.b(var4.field_b[var5], -23990), 5));
+              param0.addChild(27799, new cb(param0.field_o.getCreatureActor(var4.field_b[var5], -23990), 5));
             }
           }
           this.applyToBattle(false, var9.field_h);

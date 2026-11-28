@@ -18,7 +18,7 @@ final class sa {
         }
         if (!MouseInput.a(80)) {
           NameSuggestionsPanel.field_C = param0;
-          m.field_f = NetworkArchiveRequest.a(1, na.field_d, jl.field_d, (BitPacketBuffer.field_k << 2) + nf.field_l, new int[]{param0}, param1 - 23899, fc.field_e, 65534, 3);
+          m.field_f = NetworkArchiveRequest.a(1, na.field_d, jl.field_d, (BitPacketBuffer.field_k << 2) + WhirlpoolHasher.field_l, new int[]{param0}, param1 - 23899, fc.field_e, 65534, 3);
           return;
         }
         NameSuggestionsPanel.field_C = 0;

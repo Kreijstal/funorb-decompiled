@@ -172,7 +172,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var7;
           var5 = -74 % ((param0 - 43) / 46);
           if (param1 == 5) {
-            var7.addActionButton(vc.field_n, 11, -15858);
+            var7.addActionButton(WhirlpoolHasher.field_n, 11, -15858);
             var7.addActionButton(ld.field_d, 17, -15858);
           } else {
             if (param1 != 256) {
@@ -180,7 +180,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_W) {
                 stackIn_13_1 = SpriteGeometry.field_l;
               } else {
-                stackIn_13_1 = vc.field_i;
+                stackIn_13_1 = WhirlpoolHasher.field_i;
               }
               ((DialogMessagePane) (Object) stackIn_12_0).addActionButton(stackIn_13_1, -1, -15858);
             } else {

@@ -21,7 +21,7 @@ final class ri {
         try {
           Object var6 = null;
           Object var7 = null;
-          t var8 = null;
+          CachedArchiveSource var8 = null;
           ResourceArchive stackIn_11_0 = null;
           ResourceArchive stackIn_15_0 = null;
           Throwable decompiledCaughtException = null;
@@ -49,7 +49,7 @@ final class ri {
             }
             var8 = bl.field_b.getOrCreateArchiveSource(param4, -72, (SectorCacheStore) (var7), param3, (SectorCacheStore) (var6));
             if (param1) {
-              var8.a(-126);
+              var8.prefetchAllGroups(-126);
             }
             stackIn_15_0 = new ResourceArchive(var8, param5, param2);
             return stackIn_15_0;

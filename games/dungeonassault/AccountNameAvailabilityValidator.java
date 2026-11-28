@@ -124,15 +124,15 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!DraggableWidgetContainer.a(-12929, 1)) {
             return false;
           }
-          nj.field_b = ra.field_c.readUnsignedByte(true);
-          ra.field_c.position = 0;
+          nj.field_b = IntHashTable.field_c.readUnsignedByte(true);
+          IntHashTable.field_c.position = 0;
         }
         if (nj.field_b == -2) {
           if (!DraggableWidgetContainer.a(-12929, 2)) {
             return false;
           }
-          nj.field_b = ra.field_c.readUnsignedShort(0);
-          ra.field_c.position = 0;
+          nj.field_b = IntHashTable.field_c.readUnsignedShort(0);
+          IntHashTable.field_c.position = 0;
         }
         if (param0 > -59) {
           field_q = (long[]) null;

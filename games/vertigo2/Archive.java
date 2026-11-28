@@ -6,12 +6,12 @@ final class Archive {
     int field_d;
     private Object[][] field_i;
     private Object[] field_e;
-    private ab field_a;
+    private ArchiveProvider field_a;
     static int field_j;
     static long field_h;
     static int field_f;
     static int[] field_c;
-    private ff field_g;
+    private ArchiveIndex field_g;
     boolean field_b;
 
     private final synchronized void loadPackedGroup(int param0, byte param1) {
@@ -19,9 +19,9 @@ final class Archive {
           this.field_d = -46;
         }
         if (!this.field_b) {
-          this.field_e[param0] = WidgetWrapper.storeBytes(false, true, this.field_a.a(true, param0));
+          this.field_e[param0] = WidgetWrapper.storeBytes(false, true, this.field_a.takeGroupData(true, param0));
         } else {
-          this.field_e[param0] = this.field_a.a(true, param0);
+          this.field_e[param0] = this.field_a.takeGroupData(true, param0);
         }
     }
 
@@ -52,7 +52,7 @@ final class Archive {
           param1 = param1.toLowerCase();
           param0 = param0.toLowerCase();
           var6 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_k.a(GameApplet.a(var6, (byte) -116), 1);
+          var4_int = this.field_g.field_k.findIndex(GameApplet.a(var6, (byte) -116), 1);
           if (!this.validateGroupId(var4_int, (byte) -81)) {
             return false;
           }
@@ -60,7 +60,7 @@ final class Archive {
             this.tryLoadAllGroups(((byte[]) (((Object[]) (this.field_e[0]))[0]))[5]);
           }
           var7 = (CharSequence) ((Object) param0);
-          var5 = this.field_g.field_t[var4_int].a(GameApplet.a(var7, (byte) -121), 1);
+          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.a(var7, (byte) -121), 1);
           stackIn_10_0 = this.tryLoadFile(0, var4_int, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -104,7 +104,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_g.field_k.a(GameApplet.a(var4, (byte) -121), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -121), 1);
           if (this.validateGroupId(var3_int, (byte) -75)) {
             stackIn_10_0 = var3_int;
             return stackIn_10_0;
@@ -210,7 +210,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.a(GameApplet.a(var4, (byte) -119), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -119), 1);
           stackIn_5_0 = this.getGroupLoadPercent(var3_int, 100);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -301,12 +301,12 @@ final class Archive {
           param0 = param0.toLowerCase();
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_g.field_k.a(GameApplet.a(var6, (byte) -94), param2 ^ 1);
+          var4_int = this.field_g.field_k.findIndex(GameApplet.a(var6, (byte) -94), param2 ^ 1);
           if (!this.validateGroupId(var4_int, (byte) -109)) {
             return null;
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_g.field_t[var4_int].a(GameApplet.a(var7, (byte) -122), 1);
+          var5 = this.field_g.field_t[var4_int].findIndex(GameApplet.a(var7, (byte) -122), 1);
           stackIn_7_0 = this.getFile(var4_int, var5, (byte) -125);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -437,7 +437,7 @@ final class Archive {
             var9 = pc.extractBytes((byte) 6, false, this.field_e[param1]);
           }
           try {
-            var36 = hm.a(-20595, var9);
+            var36 = hm.decompressArchiveContainer(-20595, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -447,7 +447,7 @@ final class Archive {
             stackIn_36_0 = var11_ref_RuntimeException;
             stackIn_36_1 = new StringBuilder();
             stackIn_37_2 = (param3 != null);
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(w.a(var9.length, var9, -115)).append(" ").append(w.a(var9.length - 2, var9, 67)).append(" ").append(this.field_g.field_j[param1]).append(" ").append(this.field_g.field_o).toString());
+            throw wn.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -115)).append(" ").append(w.computeCrc32Prefix(var9.length - 2, var9, 67)).append(" ").append(this.field_g.field_j[param1]).append(" ").append(this.field_g.field_o).toString());
           }
           if (this.field_b) {
             this.field_e[param1] = null;
@@ -616,7 +616,7 @@ final class Archive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_g.field_t[param0].a(GameApplet.a(var5, (byte) -108), 1);
+          var4_int = this.field_g.field_t[param0].findIndex(GameApplet.a(var5, (byte) -108), 1);
           if (!this.validateFileId(param0, var4_int, -20729)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
@@ -723,7 +723,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.a(GameApplet.a(var4, (byte) -100), param1 + 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -100), param1 + 1);
           stackIn_4_0 = this.tryLoadGroup(param1 + 11321, var3_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -745,7 +745,7 @@ final class Archive {
           Archive.clearStaticReferences(82);
         }
         if (this.field_g == null) {
-          this.field_g = this.field_a.a(true);
+          this.field_g = this.field_a.loadIndex(true);
           if (null == this.field_g) {
             return false;
           }
@@ -811,7 +811,7 @@ final class Archive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_g.field_k.a(GameApplet.a(var4, (byte) -103), 1);
+          var3_int = this.field_g.field_k.findIndex(GameApplet.a(var4, (byte) -103), 1);
           if (~var3_int <= param1) {
             return true;
           }
@@ -849,7 +849,7 @@ final class Archive {
         return true;
     }
 
-    Archive(ab param0, boolean param1, int param2) {
+    Archive(ArchiveProvider param0, boolean param1, int param2) {
         this.field_g = null;
         try {
           if (param2 < 0 ||

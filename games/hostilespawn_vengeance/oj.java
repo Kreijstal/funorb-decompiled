@@ -62,7 +62,7 @@ class oj extends p {
           return lb.field_a[this.field_w][this.field_z % lb.field_a[this.field_w].length];
         }
         if (var2 == 3) {
-          return bf.field_f[this.field_w][this.field_z % bf.field_f[this.field_w].length];
+          return WhirlpoolHasher.field_f[this.field_w][this.field_z % WhirlpoolHasher.field_f[this.field_w].length];
         }
         if (4 == var2) {
           return ia.field_l[10];
@@ -1335,7 +1335,7 @@ class oj extends p {
           return lb.field_a;
         }
         if (var2 == 3) {
-          return bf.field_f;
+          return WhirlpoolHasher.field_f;
         }
         if (var2 == 8) {
           return re.field_D;

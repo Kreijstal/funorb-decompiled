@@ -20,33 +20,33 @@ final class kk extends t {
 
     final static void e(int param0) {
         if (param0 <= -4) {
-          tf.field_l[222] = 58;
-          tf.field_l[192] = 28;
-          tf.field_l[520] = 59;
-          tf.field_l[45] = 26;
-          tf.field_l[59] = 57;
-          tf.field_l[61] = 27;
-          tf.field_l[47] = 73;
-          tf.field_l[46] = 72;
-          tf.field_l[92] = 74;
-          tf.field_l[93] = 43;
-          tf.field_l[91] = 42;
-          tf.field_l[44] = 71;
+          ArchiveIndex.field_l[222] = 58;
+          ArchiveIndex.field_l[192] = 28;
+          ArchiveIndex.field_l[520] = 59;
+          ArchiveIndex.field_l[45] = 26;
+          ArchiveIndex.field_l[59] = 57;
+          ArchiveIndex.field_l[61] = 27;
+          ArchiveIndex.field_l[47] = 73;
+          ArchiveIndex.field_l[46] = 72;
+          ArchiveIndex.field_l[92] = 74;
+          ArchiveIndex.field_l[93] = 43;
+          ArchiveIndex.field_l[91] = 42;
+          ArchiveIndex.field_l[44] = 71;
           return;
         }
         kk.e(16);
-        tf.field_l[222] = 58;
-        tf.field_l[192] = 28;
-        tf.field_l[520] = 59;
-        tf.field_l[45] = 26;
-        tf.field_l[59] = 57;
-        tf.field_l[61] = 27;
-        tf.field_l[47] = 73;
-        tf.field_l[46] = 72;
-        tf.field_l[92] = 74;
-        tf.field_l[93] = 43;
-        tf.field_l[91] = 42;
-        tf.field_l[44] = 71;
+        ArchiveIndex.field_l[222] = 58;
+        ArchiveIndex.field_l[192] = 28;
+        ArchiveIndex.field_l[520] = 59;
+        ArchiveIndex.field_l[45] = 26;
+        ArchiveIndex.field_l[59] = 57;
+        ArchiveIndex.field_l[61] = 27;
+        ArchiveIndex.field_l[47] = 73;
+        ArchiveIndex.field_l[46] = 72;
+        ArchiveIndex.field_l[92] = 74;
+        ArchiveIndex.field_l[93] = 43;
+        ArchiveIndex.field_l[91] = 42;
+        ArchiveIndex.field_l[44] = 71;
     }
 
     public static void clearStaticReferences(int param0) {

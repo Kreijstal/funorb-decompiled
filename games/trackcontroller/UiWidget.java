@@ -24,7 +24,7 @@ class UiWidget extends IntrusiveNode {
     TextLayout field_k;
     static IndexedSprite[] field_j;
 
-    final static byte[] a(int param0, byte[] param1) {
+    final static byte[] decompressArchiveContainer(int param0, byte[] param1) {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -409,7 +409,7 @@ class UiWidget extends IntrusiveNode {
         try {
           if (param7 != -1) {
             var17 = (byte[]) null;
-            UiWidget.a(103, (byte[]) null);
+            UiWidget.decompressArchiveContainer(103, (byte[]) null);
           }
           while (true) {
             param1--;
@@ -470,7 +470,7 @@ class UiWidget extends IntrusiveNode {
         try {
           if (param4 != 0) {
             var9 = (byte[]) null;
-            UiWidget.a(85, (byte[]) null);
+            UiWidget.decompressArchiveContainer(85, (byte[]) null);
           }
           if (!this.containsPointer(param5, param6, param2, false, param1)) {
             return false;

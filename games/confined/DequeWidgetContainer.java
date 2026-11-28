@@ -380,7 +380,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           field_K = (RgbSprite) null;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (we.field_c >= 20 &&
+        if (ArchiveIndex.field_c >= 20 &&
           dc.f(-14) && (!(DynamicLight.field_q > 0) ||
           ArchiveSourceManager.c((byte) -77))) {
           stackIn_9_0 = false;

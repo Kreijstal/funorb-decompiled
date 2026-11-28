@@ -232,7 +232,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_19_0;
           }
           if (0 >= var6.length()) {
-            stackIn_34_0 = vc.field_b;
+            stackIn_34_0 = WhirlpoolHasher.field_b;
             return stackIn_34_0;
           }
           if (df.a(var5, (byte) 126, var6)) {

@@ -116,7 +116,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           if (integerLocal1 >= 0) {
             integerLocal7 = GameDomainSupport004.integerState0349 + 1 & 127;
-            if (integerLocal7 != MixedSupport115.integerState0746) {
+            if (integerLocal7 != ArchiveRequest.integerState0746) {
               MixedSupport099.integerArrayState0182[GameDomainSupport004.integerState0349] = integerLocal1;
               ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)0;
               GameDomainSupport004.integerState0349 = integerLocal7;
@@ -172,7 +172,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             if (integerLocal1 != 0 && 65535 != integerLocal1 &&
               LoginPanel.isSupportedCp1252KeyCharacter(-97, (char) integerLocal1)) {
               integerLocal2 = 1 + GameDomainSupport004.integerState0349 & 127;
-              if (integerLocal2 != MixedSupport115.integerState0746) {
+              if (integerLocal2 != ArchiveRequest.integerState0746) {
                 MixedSupport099.integerArrayState0182[GameDomainSupport004.integerState0349] = -1;
                 ModalDialog.characterArrayState0003[GameDomainSupport004.integerState0349] = (char)integerLocal1;
                 GameDomainSupport004.integerState0349 = integerLocal2;

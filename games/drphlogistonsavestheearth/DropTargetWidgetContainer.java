@@ -247,7 +247,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (NodeHashTableIterator.field_g != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ab.a(ol.field_h, de.field_z, DequeWidgetContainer.field_A, uj.field_i, 14074);
+              var3_int = ab.a(ol.field_h, CachedArchiveSource.field_z, DequeWidgetContainer.field_A, uj.field_i, 14074);
               var4 = var3_int + 3;
               lg.field_a = new int[var4];
               sg.field_f = new String[var4];

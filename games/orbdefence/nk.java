@@ -376,7 +376,7 @@ final class nk {
               if ((4 & l.field_c) == 0) {
                 var3_int = 16729156;
               }
-              var4 = 8 + jd.field_c.stringWidth(hd.field_j);
+              var4 = 8 + jd.field_c.stringWidth(ArchiveIndex.field_j);
               if ((var4 / 2) > wl.field_a) {
                 wl.field_a = var4 / 2;
               }
@@ -385,9 +385,9 @@ final class nk {
               }
               SoftwareRasterizer.drawRectangleOutlineAlpha(-8 + wl.field_a - var4 / 2, ProxySocketConnector.field_f - 16, 16 + var4, 24, 16777215, 192);
               SoftwareRasterizer.fillRectangleAlpha(wl.field_a - (var4 / 2 + 8), ProxySocketConnector.field_f - 16, var4 + 16, 24, 0, 192);
-              jd.field_c.drawCentred(hd.field_j, -1 + wl.field_a, ProxySocketConnector.field_f, 0, 0);
-              jd.field_c.drawCentred(hd.field_j, wl.field_a, ProxySocketConnector.field_f - 1, 0, 0);
-              jd.field_c.drawCentred(hd.field_j, wl.field_a, ProxySocketConnector.field_f, var3_int, -1);
+              jd.field_c.drawCentred(ArchiveIndex.field_j, -1 + wl.field_a, ProxySocketConnector.field_f, 0, 0);
+              jd.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f - 1, 0, 0);
+              jd.field_c.drawCentred(ArchiveIndex.field_j, wl.field_a, ProxySocketConnector.field_f, var3_int, -1);
               break;
             }
           }
@@ -429,7 +429,7 @@ final class nk {
         if (!ok.a(0, false)) {
           stackIn_141_3 = uh.field_c;
         } else {
-          stackIn_141_3 = jl.field_f;
+          stackIn_141_3 = ArchiveProvider.field_f;
         }
         stackIn_140_1[stackIn_140_2] = stackIn_141_3;
         stackIn_140_0[8] = ProxyAuthenticationRequiredException.field_b;
@@ -585,7 +585,7 @@ final class nk {
                 if (of.field_G == 1 &&
                   var8 != this.field_f) {
                   this.field_f = var8;
-                  MouseInputListener.a(mh.field_a[2], (byte) -11);
+                  MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
                 }
               }
             } else {
@@ -958,7 +958,7 @@ final class nk {
             var15_ref_String = CrossfadingMidiPcmStream.a(param0 - 415993729, new String[]{Integer.toString(var3_int)}, d.field_h);
             if (this.field_a != var14_int) {
               if (TextFieldValidator.field_m == 0) {
-                MouseInputListener.a(mh.field_a[47], (byte) -11);
+                MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
               }
               if (TextFieldValidator.field_m >= 0) {
                 TextFieldValidator.field_m = TextFieldValidator.field_m + 10;
@@ -971,7 +971,7 @@ final class nk {
                 TextFieldValidator.field_m = -150;
               }
               if (!(TextFieldValidator.field_m > -150)) {
-                MouseInputListener.a(mh.field_a[46], (byte) -11);
+                MouseInputListener.a(IntrusiveNodeHashTable.field_a[46], (byte) -11);
                 this.field_a = var14_int;
                 if (var20 != 0) {
                   if (TextFieldValidator.field_m < 0) {
@@ -993,7 +993,7 @@ final class nk {
           } else {
             var15_ref_String = nl.field_c;
             if (TextFieldValidator.field_m == 0) {
-              MouseInputListener.a(mh.field_a[47], (byte) -11);
+              MouseInputListener.a(IntrusiveNodeHashTable.field_a[47], (byte) -11);
             }
             if (TextFieldValidator.field_m >= 0) {
               TextFieldValidator.field_m = TextFieldValidator.field_m + 10;
@@ -1938,7 +1938,7 @@ final class nk {
           1 == gi.field_e)) {
           stackIn_48_0 = !(df.field_f);
           df.field_f = stackIn_48_0;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         boolean decompiledFrameRemainder3 = true;
         if (this.field_u > 0) {
@@ -2301,7 +2301,7 @@ final class nk {
             }
             break;
           }
-          MouseInputListener.a(mh.field_a[1], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
         }
         if (!this.field_s.b(-59)) {
           DirectByteStorage.field_d = true;
@@ -2473,7 +2473,7 @@ final class nk {
                   if (var23 != null) {
                   }
                   if (var23.field_p == this.field_s) {
-                    MouseInputListener.a(mh.field_a[3], (byte) -11);
+                    MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
                     var23.d(param0 ^ 28810);
                     wf.field_c.a(-1);
                   }
@@ -2504,12 +2504,12 @@ final class nk {
                           (decompiledFrameRemainder0 = !(!this.b(var4Lifetime3Lifetime1, var7_intLifetime1Lifetime1, 1)))) {
                           wl.field_a = ua.field_a;
                           if (this.field_f != 6) {
-                            hd.field_j = FrameTimer.field_a;
+                            ArchiveIndex.field_j = FrameTimer.field_a;
                             if (var19 != 0) {
-                              hd.field_j = ue.field_J;
+                              ArchiveIndex.field_j = ue.field_J;
                             }
                           } else {
-                            hd.field_j = ue.field_J;
+                            ArchiveIndex.field_j = ue.field_J;
                           }
                           ProxySocketConnector.field_f = DiskCacheWorker.field_d;
                           if (wl.field_a < 128) {
@@ -2526,7 +2526,7 @@ final class nk {
                             (decompiledFrameRemainder0 = (gi.field_e == 1))) {
                             ProxySocketConnector.field_f = DiskCacheWorker.field_d;
                             wl.field_a = ua.field_a;
-                            hd.field_j = ih.field_b;
+                            ArchiveIndex.field_j = ih.field_b;
                             if (wl.field_a < 128) {
                               wl.field_a = 128;
                             }
@@ -2685,12 +2685,12 @@ final class nk {
                               wf.field_c.field_s = wf.field_c.field_s + 1;
                             }
                             if (this.field_f != 6) {
-                              MouseInputListener.a(mh.field_a[1], (byte) -11);
+                              MouseInputListener.a(IntrusiveNodeHashTable.field_a[1], (byte) -11);
                               if (var19 != 0) {
-                                FullscreenFocusCanvas.a(param0 - 28749, mh.field_a[56], 800);
+                                FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                               }
                             } else {
-                              FullscreenFocusCanvas.a(param0 - 28749, mh.field_a[56], 800);
+                              FullscreenFocusCanvas.a(param0 - 28749, IntrusiveNodeHashTable.field_a[56], 800);
                             }
                             wf.field_c.field_o.addLast(-117, var11_ref_kb);
                             var12_ref_im = new IntrusiveDeque();
@@ -2773,7 +2773,7 @@ final class nk {
                       if (var12Lifetime1 < var11 &&
                         var5Lifetime1Lifetime1 >= var10[var12Lifetime1]) {
                         var5Lifetime1Lifetime1 = var5Lifetime1Lifetime1 - var10[var12Lifetime1];
-                        MouseInputListener.a(mh.field_a[3], (byte) -11);
+                        MouseInputListener.a(IntrusiveNodeHashTable.field_a[3], (byte) -11);
                         wf.field_c.field_o.addLast(-125, new kb(SectorCacheStore.field_a, uh.field_b, var9_ref_kb.field_C, var12Lifetime1, this.field_s, wf.field_c));
                         var9_ref_kb.field_C = -1;
                         var28 = new IntrusiveDeque();
@@ -2899,7 +2899,7 @@ final class nk {
         if (RegistrationAgreementPane.field_K == 13 &&
           this.field_o == 0) {
           var2 = 1;
-          MouseInputListener.a(mh.field_a[45], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[45], (byte) -11);
           var3 = var2;
           stackIn_5_0 = (!qb.b((byte) 123)) ? 0 : 7;
           DualLinkNode.a(stackIn_5_0, 2, false, var3);
@@ -2927,46 +2927,46 @@ final class nk {
           this.field_f != 0 &&
           jk.field_j[0] >= 0) {
           this.field_f = 0;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 17 &&
           this.field_f != 1 &&
           jk.field_j[1] >= 0) {
           this.field_f = 1;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 18 &&
           this.field_f != 2 &&
           0 <= jk.field_j[2]) {
           this.field_f = 2;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (19 == RegistrationAgreementPane.field_K &&
           this.field_b < 4 &&
           this.field_f != 3 &&
           jk.field_j[3] >= 0) {
           this.field_f = 3;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 20 &&
           this.field_b < 4 &&
           this.field_f != 4 &&
           jk.field_j[4] >= 0) {
           this.field_f = 4;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (RegistrationAgreementPane.field_K == 19 &&
           this.field_b >= 4 &&
           this.field_f != 5 &&
           jk.field_j[5] >= 0) {
           this.field_f = 5;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
         if (20 == RegistrationAgreementPane.field_K &&
           this.field_b >= 4 &&
           this.field_f != 6 && !(jk.field_j[6] < 0)) {
           this.field_f = 6;
-          MouseInputListener.a(mh.field_a[2], (byte) -11);
+          MouseInputListener.a(IntrusiveNodeHashTable.field_a[2], (byte) -11);
         }
     }
 

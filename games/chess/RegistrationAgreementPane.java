@@ -259,7 +259,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_K = param0;
           this.field_T = new InteractiveWidget(sg.field_e, (WidgetEventListener) null);
           this.field_T.field_n = (WidgetRenderer) ((Object) new sf());
-          var7 = MatchingFieldValidator.a(kl.field_g, new String[]{this.getAgreementLinkOpeningTag(29917), this.getAgreementLinkClosingTag((byte) -11)}, (byte) -114);
+          var7 = MatchingFieldValidator.a(IntrusiveNodeHashTable.field_g, new String[]{this.getAgreementLinkOpeningTag(29917), this.getAgreementLinkClosingTag((byte) -11)}, (byte) -114);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(rb.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, rb.field_b.field_C, -1, 2147483647, true);
           this.field_S = new RichTextWidget(var7, var4);

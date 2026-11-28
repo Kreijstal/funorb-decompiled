@@ -6,7 +6,7 @@ final class cha extends lw {
     static String field_l;
 
     cha() {
-        super(true, new String[]{MoveInfoPanel.field_n, fp.field_t, mu.field_b, oe.field_d}, fi.field_o);
+        super(true, new String[]{MoveInfoPanel.field_n, CachedArchiveSource.field_t, mu.field_b, oe.field_d}, fi.field_o);
         this.field_c = new int[][]{new int[]{80, 20}, new int[]{320, 380}, new int[]{330, 380}, new int[]{320, 400}};
     }
 

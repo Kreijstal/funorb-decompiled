@@ -5,11 +5,11 @@ final class q {
     static int field_a;
     static long field_b;
 
-    final static byte[] a(int param0, int param1, int param2, byte[] param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, int param2, byte[] param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
-        fi var6 = null;
+        WhirlpoolHasher var6 = null;
         byte[] var7 = null;
         int var8 = 0;
         byte[] var9 = null;
@@ -31,11 +31,11 @@ final class q {
             var4 = param3;
           }
           var5Lifetime1 = 53 / ((47 - param2) / 35);
-          var6 = new fi();
-          var6.b((byte) 127);
-          var6.a((long)(8 * param0), var4, 0);
+          var6 = new WhirlpoolHasher();
+          var6.reset((byte) 127);
+          var6.updateBits((long)(8 * param0), var4, 0);
           var7 = new byte[64];
-          var6.a(var7, 0, (byte) 124);
+          var6.finishDigest(var7, 0, (byte) 124);
           stackIn_7_0 = var7;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

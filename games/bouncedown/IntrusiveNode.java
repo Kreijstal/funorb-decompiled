@@ -71,8 +71,8 @@ class IntrusiveNode {
           try {
             var10 = MusicPatchEnvelope.field_h.getGraphics();
             var6 = -107 / ((param2 - 63) / 50);
-            if (pa.field_a == null) {
-              pa.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (WhirlpoolHasher.field_a == null) {
+              WhirlpoolHasher.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param0) {
               var10.setColor(java.awt.Color.black);
@@ -92,7 +92,7 @@ class IntrusiveNode {
               var11.setColor(java.awt.Color.black);
               var11.drawRect(1, 1, 301, 31);
               var11.fillRect(3 * param4 + 2, 2, -(param4 * 3) + 300, 30);
-              var11.setFont(pa.field_a);
+              var11.setFont(WhirlpoolHasher.field_a);
               var11.setColor(java.awt.Color.white);
               var11.drawString(param3, (-(param3.length() * 6) + 304) / 2, 22);
               var10.drawImage(nb.field_b, -152 + MidiNoteMask.field_i / 2, jc.field_i / 2 - 18, (java.awt.image.ImageObserver) null);
@@ -107,14 +107,14 @@ class IntrusiveNode {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1 + var8, var9 + 1, 301, 31);
               var10.fillRect(2 + (var8 + 3 * param4), var9 + 2, 300 - param4 * 3, 30);
-              var10.setFont(pa.field_a);
+              var10.setFont(WhirlpoolHasher.field_a);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param3, var8 + (304 - param3.length() * 6) / 2, 22 + var9);
             }
             if (RegistrationAgreementPane.field_D == null) {
               return;
             }
-            var10.setFont(pa.field_a);
+            var10.setFont(WhirlpoolHasher.field_a);
             var10.setColor(java.awt.Color.white);
             var10.drawString(RegistrationAgreementPane.field_D, MidiNoteMask.field_i / 2 - 6 * RegistrationAgreementPane.field_D.length() / 2, -26 + jc.field_i / 2);
             return;

@@ -33,7 +33,7 @@ abstract class FrameTimer {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          ak.field_f.bindAsRenderTarget();
+          ArchiveIndex.field_f.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           wf.a(-71);
         } catch (RuntimeException runtimeException) {

@@ -13,7 +13,7 @@ abstract class wh extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = nj.a(nb.a(73), 8);
+            stackIn_4_0 = WhirlpoolHasher.a(nb.a(73), 8);
             return stackIn_4_0;
           }
           return true;

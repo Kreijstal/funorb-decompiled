@@ -45,11 +45,11 @@ final class fd {
               }
               incrementValue$1 = var6;
               var6++;
-              param0 = ih.field_d[incrementValue$1];
+              param0 = IntrusiveNodeHashTable.field_d[incrementValue$1];
               dupTemp$2 = param2[param0];
               dupTemp$3 = param3[dupTemp$2];
               param3[dupTemp$2] = dupTemp$3 + 1;
-              ih.field_d[dupTemp$3] = param0;
+              IntrusiveNodeHashTable.field_d[dupTemp$3] = param0;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

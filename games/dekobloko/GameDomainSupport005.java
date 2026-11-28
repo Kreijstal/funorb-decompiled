@@ -105,21 +105,21 @@ final class GameDomainSupport005 {
         int integerLocal48;
         integerLocal22 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (MixedSupport076.resourceArchiveState0011 != null &&
-            MixedSupport076.resourceArchiveState0011.ensureIndexLoaded((byte) 121) &&
-            MixedSupport076.resourceArchiveState0011.tryLoadGroupByName("benefits", (byte) -119) &&
+          if (CachedArchiveSource.resourceArchiveState0011 != null &&
+            CachedArchiveSource.resourceArchiveState0011.ensureIndexLoaded((byte) 121) &&
+            CachedArchiveSource.resourceArchiveState0011.tryLoadGroupByName("benefits", (byte) -119) &&
             MixedSupport028.resourceArchiveState0004 != null &&
             MixedSupport028.resourceArchiveState0004.ensureIndexLoaded((byte) 121) &&
             MixedSupport028.resourceArchiveState0004.tryLoadGroupByName("benefits", (byte) 102)) {
-            DialogMessagePane.rgbSpriteState0012 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "headline", "benefits", integerArgument1 + 7802);
-            MixedSupport054.rgbSpriteState0019 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "blurbpane", "benefits", 8192);
-            RichTextLayout.rgbSpriteState0015 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "button", "benefits", 8192);
-            NetworkArchiveRequest.rgbSpriteState0043 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "signup_text", "benefits", 8192);
-            GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "menu_text", "benefits", 8192);
-            NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
-            RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.computeRgbSprite0704(MixedSupport076.resourceArchiveState0011, "arrow", "benefits", 8192);
-            NetworkSupport001.bitmapFontState0002 = (BitmapFont) ((Object) MixedSupport016.computeRenderingSupport0090204("large_font", MixedSupport028.resourceArchiveState0004, MixedSupport076.resourceArchiveState0011, (byte) 114, "benefits"));
-            MixedSupport013.bitmapFontState0007 = (BitmapFont) ((Object) MixedSupport016.computeRenderingSupport0090204("small_font", MixedSupport028.resourceArchiveState0004, MixedSupport076.resourceArchiveState0011, (byte) 112, "benefits"));
+            DialogMessagePane.rgbSpriteState0012 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "headline", "benefits", integerArgument1 + 7802);
+            MixedSupport054.rgbSpriteState0019 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "blurbpane", "benefits", 8192);
+            RichTextLayout.rgbSpriteState0015 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "button", "benefits", 8192);
+            NetworkArchiveRequest.rgbSpriteState0043 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "signup_text", "benefits", 8192);
+            GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "menu_text", "benefits", 8192);
+            NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
+            RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.computeRgbSprite0704(CachedArchiveSource.resourceArchiveState0011, "arrow", "benefits", 8192);
+            NetworkSupport001.bitmapFontState0002 = (BitmapFont) ((Object) MixedSupport016.computeRenderingSupport0090204("large_font", MixedSupport028.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 114, "benefits"));
+            MixedSupport013.bitmapFontState0007 = (BitmapFont) ((Object) MixedSupport016.computeRenderingSupport0090204("small_font", MixedSupport028.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 112, "benefits"));
             integerArrayLocal28 = SoftwareRaster.integerArrayState0063;
             integerLocal13 = SoftwareRaster.integerState0285;
             integerLocal14 = SoftwareRaster.integerState0284;
@@ -153,7 +153,7 @@ final class GameDomainSupport005 {
             SceneWidgetPart014.performAction1781(31, 0, 2 * SoftwareRaster.integerState0284 / 3, 0, 64, SoftwareRaster.integerState0285);
             SoftwareRaster.setRasterBuffer(integerArrayLocal28, integerLocal13, integerLocal14);
             SoftwareRaster.restoreClip(LoginPanel.integerArrayState0055);
-            MixedSupport076.resourceArchiveState0011 = null;
+            CachedArchiveSource.resourceArchiveState0011 = null;
             MixedSupport116.integerState0753 = 434 + (-NetworkSupport002.rgbSpriteState0008.integerState0258 + RichTextLayout.rgbSpriteState0015.integerState0258) / 2;
             MixedSupport025.integerState0151 = (RichTextLayout.rgbSpriteState0015.integerState0258 - NetworkSupport002.rgbSpriteState0008.integerState0258) / 2 + 231;
             SecondaryNodeDequeIterator.integerState0138 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
@@ -178,7 +178,7 @@ final class GameDomainSupport005 {
             if (0 > integerLocal43) {
               integerLocal20 = -integerLocal43;
               integerLocal16 = integerLocal16 + integerLocal20 * 2;
-              MixedSupport076.integerState0429 = MixedSupport076.integerState0429 - integerLocal20;
+              CachedArchiveSource.integerState0429 = CachedArchiveSource.integerState0429 - integerLocal20;
               MixedSupport101.integerState0591 = MixedSupport101.integerState0591 + integerLocal20;
               integerLocal43 = integerLocal43 + integerLocal20;
               MouseInput.rgbSpriteState0073.integerState0259 = MouseInput.rgbSpriteState0073.integerState0259 + integerLocal20;
@@ -188,7 +188,7 @@ final class GameDomainSupport005 {
             integerLocal41 += 6;
             if (MouseInput.rgbSpriteState0073.integerState0254 < integerLocal16 + integerLocal43) {
               integerLocal46 = integerLocal16 + (integerLocal43 - MouseInput.rgbSpriteState0073.integerState0254);
-              MixedSupport076.integerState0429 = MixedSupport076.integerState0429 - integerLocal46;
+              CachedArchiveSource.integerState0429 = CachedArchiveSource.integerState0429 - integerLocal46;
               integerLocal43 = integerLocal43 + integerLocal46;
               MixedSupport101.integerState0591 = MixedSupport101.integerState0591 + integerLocal46;
               integerLocal16 = integerLocal16 + 2 * integerLocal46;
@@ -222,7 +222,7 @@ final class GameDomainSupport005 {
             rgbSpriteLocal21.draw(0, 0);
             SceneWidget.rgbSpriteState0068 = new RgbSprite(640, 480);
             SceneWidget.rgbSpriteState0068.bindAsRenderTarget();
-            MouseInput.rgbSpriteState0073.drawRotated((MouseInput.rgbSpriteState0073.integerState0254 >> 1) + MixedSupport076.integerState0429, (MouseInput.rgbSpriteState0073.integerState0260 >> 1) + ValidationStatusIcon.integerState0240, ProxyAuthenticationRequiredException.integerState0125, 4096);
+            MouseInput.rgbSpriteState0073.drawRotated((MouseInput.rgbSpriteState0073.integerState0254 >> 1) + CachedArchiveSource.integerState0429, (MouseInput.rgbSpriteState0073.integerState0260 >> 1) + ValidationStatusIcon.integerState0240, ProxyAuthenticationRequiredException.integerState0125, 4096);
             MouseInput.rgbSpriteState0073 = null;
             SceneWidget.rgbSpriteState0068.trimTransparentBorders();
             SoftwareRaster.setRasterBuffer(integerArrayLocal29, integerLocal32, integerLocal37);

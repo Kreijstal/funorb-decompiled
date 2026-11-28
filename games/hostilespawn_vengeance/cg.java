@@ -151,7 +151,7 @@ final class cg {
             }
           }
           if (ClientLookupTables.field_h != null) {
-            ClientLookupTables.field_h.a(pf.field_o, rb.field_m, j.field_c, -99);
+            ClientLookupTables.field_h.a(pf.field_o, CachedArchiveSource.field_m, j.field_c, -99);
           }
           if (ri.field_o) {
             LabeledWidgetContainer.a(false, (byte) -64);

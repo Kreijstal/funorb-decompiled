@@ -240,12 +240,12 @@ final class mf {
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var3 > var2_int) {
-              stackOut_6_0 = rg.a((byte) -109, param1.charAt(var2_int));
+              stackOut_6_0 = IntHashTable.a((byte) -109, param1.charAt(var2_int));
               stackIn_14_0 = stackOut_6_0 ? 1 : 0;
               stackIn_7_0 = stackOut_6_0;
               if (var9 != 0) {
                 if (stackIn_14_0 > ~var3) {
-                  stackOut_15_0 = rg.a((byte) -109, param1.charAt(var3 - 1));
+                  stackOut_15_0 = IntHashTable.a((byte) -109, param1.charAt(var3 - 1));
                   stackIn_25_0 = stackOut_15_0 ? 1 : 0;
                   stackIn_16_0 = stackOut_15_0;
                   break scanLoop1;
@@ -265,7 +265,7 @@ final class mf {
                 if (stackIn_14_0Lifetime1 <= ~var3) {
                   break;
                 }
-                stackOut_15_0Lifetime1 = rg.a((byte) -109, param1.charAt(var3 - 1));
+                stackOut_15_0Lifetime1 = IntHashTable.a((byte) -109, param1.charAt(var3 - 1));
                 stackIn_25_0 = stackOut_15_0Lifetime1 ? 1 : 0;
                 stackIn_16_0Lifetime1 = stackOut_15_0Lifetime1;
                 if (var9 != 0) {

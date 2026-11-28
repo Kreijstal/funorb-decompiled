@@ -649,16 +649,16 @@ public final class Terraphoenix extends GameShell {
                     bh.field_e[105]) {
                     gi.field_h = gi.field_h + var4Lifetime1;
                   }
-                  if (gi.field_h > bc.field_a - EditableTextField.field_V) {
-                    gi.field_h = -EditableTextField.field_V + bc.field_a;
+                  if (gi.field_h > IntHashTable.field_a - EditableTextField.field_V) {
+                    gi.field_h = -EditableTextField.field_V + IntHashTable.field_a;
                   }
                   if (gi.field_h < 0) {
                     gi.field_h = 0;
                   }
                   if (this.field_F.f(-1)) {
-                    gi.field_h = this.field_F.a(-123, bc.field_a, EditableTextField.field_V);
+                    gi.field_h = this.field_F.a(-123, IntHashTable.field_a, EditableTextField.field_V);
                   }
-                  this.field_F.a((byte) 88, EditableTextField.field_V, gi.field_h, bc.field_a);
+                  this.field_F.a((byte) 88, EditableTextField.field_V, gi.field_h, IntHashTable.field_a);
                 }
               }
               break;
@@ -2449,7 +2449,7 @@ public final class Terraphoenix extends GameShell {
               this.field_xb = var11;
             }
             boolean decompiledFrameRemainder1 = true;
-            this.a(uj.field_a, 320, var8Lifetime6, var9, 103);
+            this.a(ArchiveProvider.field_a, 320, var8Lifetime6, var9, 103);
             var11++;
             var9 = var9 + var10;
             if (~var11 != ~this.field_xb && (!(MouseWheelInput.field_b >= -var10 + (var9 + 4)) ||
@@ -3860,7 +3860,7 @@ public final class Terraphoenix extends GameShell {
               if (var12 == var8Lifetime3) {
                 this.field_xb = var11;
               }
-              this.a(uj.field_a, 320, var8Lifetime3, var9, 107);
+              this.a(ArchiveProvider.field_a, 320, var8Lifetime3, var9, 107);
               var9 = var9 + var10;
             }
             boolean decompiledFrameRemainder1 = true;
@@ -4320,7 +4320,7 @@ public final class Terraphoenix extends GameShell {
           MapTile.b(-32);
           rl.clearStaticReferences(-19959);
           PcmPlayerPump.clearStaticReferences((byte) -120);
-          il.clearStaticReferences((byte) 113);
+          IntrusiveNodeHashTable.clearStaticReferences((byte) 113);
           MusicPatchNode.clearStaticReferences(-96);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.clearStaticReferences((byte) 41);
@@ -4346,7 +4346,7 @@ public final class Terraphoenix extends GameShell {
           fh.resetStaticState((byte) 81);
           ArchiveIndex.resetStaticState((byte) 13);
           GzipDecompressor.clearStaticReferences(126);
-          uj.clearStaticReferences((byte) -92);
+          ArchiveProvider.clearStaticReferences((byte) -92);
           pf.clearStaticReferences(6650);
           bj.a(0);
           u.clearStaticReferences(-78);
@@ -4377,14 +4377,14 @@ public final class Terraphoenix extends GameShell {
           hl.clearStaticReferences(54);
           NetworkArchiveRequest.d(30937);
           SectorCacheStore.clearStaticReferences(8);
-          tb.clearStaticReferences(-18440);
+          CachedArchiveSource.clearStaticReferences(-18440);
           mc.b((byte) 53);
           ArchiveRequest.a(true);
           IsaacCipher.a(true);
           SocketConnector.clearStaticReferences(11147);
           ProxyAuthenticationRequiredException.clearStaticReferences(-122);
-          tg.clearStaticReferences(23);
-          bc.clearStaticReferences(false);
+          WhirlpoolHasher.clearStaticReferences(23);
+          IntHashTable.clearStaticReferences(false);
           ByteStorage.clearStaticReferences(false);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences((byte) -105);
@@ -5119,11 +5119,11 @@ public final class Terraphoenix extends GameShell {
               lg.field_c = lg.field_c - 48;
             }
             if (lf.field_c == 40) {
-              tg.field_l = tg.field_l - 1;
-              if (-1 > tg.field_l) {
-                tg.field_l = -1;
+              WhirlpoolHasher.field_l = WhirlpoolHasher.field_l - 1;
+              if (-1 > WhirlpoolHasher.field_l) {
+                WhirlpoolHasher.field_l = -1;
               }
-              if (tg.field_l == -1) {
+              if (WhirlpoolHasher.field_l == -1) {
                 ll.field_c = true;
                 PacketBuffer.field_j = true;
               }
@@ -5132,9 +5132,9 @@ public final class Terraphoenix extends GameShell {
               lg.field_c = lg.field_c + 48;
             }
             if (lf.field_c == 41) {
-              tg.field_l = tg.field_l + 1;
-              if (5 < tg.field_l) {
-                tg.field_l = 5;
+              WhirlpoolHasher.field_l = WhirlpoolHasher.field_l + 1;
+              if (5 < WhirlpoolHasher.field_l) {
+                WhirlpoolHasher.field_l = 5;
               }
             }
             if (lf.field_c == 50) {
@@ -7266,12 +7266,12 @@ public final class Terraphoenix extends GameShell {
             if ((decompiledFrameCompleted0) &&
               (var7 != null)) {
               var6 = 114;
-              bc.field_a = var6;
+              IntHashTable.field_a = var6;
               SoftwareRasterizer.setClip(0, 96, 640, EditableTextField.field_V + 96);
               var10 = 0;
               do {
                 if (!(var10 < java.lang.reflect.Array.getLength(var7))) {
-                  var6 = bc.field_a;
+                  var6 = IntHashTable.field_a;
                   SoftwareRasterizer.setClip(0, 94, 640, 96);
                   break;
                 }
@@ -7282,7 +7282,7 @@ public final class Terraphoenix extends GameShell {
               var10 = 0;
               do {
                 if (!(var10 < java.lang.reflect.Array.getLength(var7))) {
-                  var6 = bc.field_a;
+                  var6 = IntHashTable.field_a;
                   SoftwareRasterizer.setClip(0, EditableTextField.field_V + 96, 640, 96 + EditableTextField.field_V + 2);
                   break;
                 }
@@ -7300,12 +7300,12 @@ public final class Terraphoenix extends GameShell {
                 var6 += 8;
                 var10++;
               } while (var15 == 0);
-              bc.field_a = var6 + (-bc.field_a - 8);
+              IntHashTable.field_a = var6 + (-IntHashTable.field_a - 8);
             }
             boolean decompiledFrameRemainder1 = true;
             if ((this.field_F != null ||
-              !(EditableTextField.field_V < bc.field_a)) &&
-              (decompiledFrameRemainder1 = !(bc.field_a > EditableTextField.field_V))) {
+              !(EditableTextField.field_V < IntHashTable.field_a)) &&
+              (decompiledFrameRemainder1 = !(IntHashTable.field_a > EditableTextField.field_V))) {
               this.field_F = null;
               decompiledFrameRemainder1 = (var15 != 0);
             }
@@ -7322,10 +7322,10 @@ public final class Terraphoenix extends GameShell {
               var13 = sl.field_b[4];
               var14 = sj.field_e[4];
               this.field_F = new ol(0L, var10_ref_g, var13, var14, var11, var12);
-              this.field_F.a(96, gi.field_h, 11, bc.field_a, -689, 420, EditableTextField.field_V, EditableTextField.field_V);
+              this.field_F.a(96, gi.field_h, 11, IntHashTable.field_a, -689, 420, EditableTextField.field_V, EditableTextField.field_V);
             }
             if (null != this.field_F) {
-              this.field_F.a((byte) -99, EditableTextField.field_V, gi.field_h, bc.field_a);
+              this.field_F.a((byte) -99, EditableTextField.field_V, gi.field_h, IntHashTable.field_a);
               this.field_F.a((byte) -36, false);
             }
             boolean decompiledFrameRemainder0 = true;
@@ -8641,9 +8641,9 @@ public final class Terraphoenix extends GameShell {
           var2 = ig.a(ab.field_a, 0, "screenshots", "member_benefits");
           if (me.field_o <= 0) {
             NanoFrameTimer.a(112, ByteStorage.field_d, TextFieldValidator.field_i);
-            wa.a(il.a("mbfg", "member_benefits", ab.field_a, -1), (byte) 27, RandomAccessCacheFile.field_c);
+            wa.a(IntrusiveNodeHashTable.a("mbfg", "member_benefits", ab.field_a, -1), (byte) 27, RandomAccessCacheFile.field_c);
             pc.a(TutorialText.field_e, 40);
-            va.a(0, 0, 16777215, il.a("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
+            va.a(0, 0, 16777215, IntrusiveNodeHashTable.a("mbpb", "member_benefits", ab.field_a, -1), FrameTimer.field_f, 135, 0, 0, false, 135, 1500);
             QuickChatMenu.a(true, var2);
             li.a(22957, dc.field_e, 0, -1, 16777215, (java.applet.Applet) (this));
           }
@@ -8652,10 +8652,10 @@ public final class Terraphoenix extends GameShell {
           var3 = new IndexedSprite[1];
           var3[0] = qb.a("sightingpic", (byte) -36, "", ab.field_a);
           AccountRequestState.field_f.setInlineSprites(var3, (int[]) null);
-          wg.field_f = il.a("options", "", ab.field_a, -1);
-          il.a("help", "", ab.field_a, -1);
-          aa.field_j = il.a("next", "", ab.field_a, param0 + 2019);
-          DiskCacheWorker.field_e = il.a("prev", "", ab.field_a, -1);
+          wg.field_f = IntrusiveNodeHashTable.a("options", "", ab.field_a, -1);
+          IntrusiveNodeHashTable.a("help", "", ab.field_a, -1);
+          aa.field_j = IntrusiveNodeHashTable.a("next", "", ab.field_a, param0 + 2019);
+          DiskCacheWorker.field_e = IntrusiveNodeHashTable.a("prev", "", ab.field_a, -1);
           jh.field_q = new IndexedSprite[22];
           var4 = 0;
           incrementValue$22 = var4;
@@ -8724,48 +8724,48 @@ public final class Terraphoenix extends GameShell {
           incrementValue$43 = var4;
           var4++;
           jh.field_q[incrementValue$43] = qb.a("act4start3", (byte) -36, "", ab.field_a);
-          bj.field_e = il.a("instructionbbar", "menu_graphics", ab.field_a, -1);
-          FrameTimer.field_e = il.a("interfacebbar", "menu_graphics", ab.field_a, param0 ^ 2019);
-          ValidationStatusWidget.field_T = il.a("interfacevbar", "menu_graphics", ab.field_a, -1);
-          SectorCacheStore.field_b = il.a("ingametop", "", ab.field_a, -1);
-          fh.field_c = il.a("unachieved", "basic", ByteStorage.field_d, param0 + 2019);
-          ByteStorage.field_b = il.a("locked", "basic", ByteStorage.field_d, param0 + 2019);
-          IsaacCipher.field_k = il.a("orbcoin", "basic", ByteStorage.field_d, param0 ^ 2019);
+          bj.field_e = IntrusiveNodeHashTable.a("instructionbbar", "menu_graphics", ab.field_a, -1);
+          FrameTimer.field_e = IntrusiveNodeHashTable.a("interfacebbar", "menu_graphics", ab.field_a, param0 ^ 2019);
+          ValidationStatusWidget.field_T = IntrusiveNodeHashTable.a("interfacevbar", "menu_graphics", ab.field_a, -1);
+          SectorCacheStore.field_b = IntrusiveNodeHashTable.a("ingametop", "", ab.field_a, -1);
+          fh.field_c = IntrusiveNodeHashTable.a("unachieved", "basic", ByteStorage.field_d, param0 + 2019);
+          ByteStorage.field_b = IntrusiveNodeHashTable.a("locked", "basic", ByteStorage.field_d, param0 + 2019);
+          IsaacCipher.field_k = IntrusiveNodeHashTable.a("orbcoin", "basic", ByteStorage.field_d, param0 ^ 2019);
           ByteStorage.field_d = null;
           this.field_ab = ig.a(ab.field_a, 0, "icon_missions", "");
           this.field_U = qb.a("icon_briefing", (byte) -36, "", ab.field_a);
           this.field_T = qb.a("icon_loss", (byte) -36, "", ab.field_a);
           this.field_sb = qb.a("icon_victory", (byte) -36, "", ab.field_a);
-          this.field_lb = il.a("icon_undo", "", ab.field_a, -1);
-          this.field_Q = il.a("icon_beginmission", "", ab.field_a, param0 ^ 2019);
+          this.field_lb = IntrusiveNodeHashTable.a("icon_undo", "", ab.field_a, -1);
+          this.field_Q = IntrusiveNodeHashTable.a("icon_beginmission", "", ab.field_a, param0 ^ 2019);
           pf.field_a = new Sprite[8];
-          pf.field_a[0] = il.a("instr0", "", ab.field_a, -1);
-          pf.field_a[1] = il.a("instr1", "", ab.field_a, sl.bitwiseXor(param0, 2019));
-          pf.field_a[2] = il.a("instr2", "", ab.field_a, param0 + 2019);
-          pf.field_a[3] = il.a("instr3", "", ab.field_a, -1);
-          pf.field_a[7] = il.a("instr7", "", ab.field_a, -1);
+          pf.field_a[0] = IntrusiveNodeHashTable.a("instr0", "", ab.field_a, -1);
+          pf.field_a[1] = IntrusiveNodeHashTable.a("instr1", "", ab.field_a, sl.bitwiseXor(param0, 2019));
+          pf.field_a[2] = IntrusiveNodeHashTable.a("instr2", "", ab.field_a, param0 + 2019);
+          pf.field_a[3] = IntrusiveNodeHashTable.a("instr3", "", ab.field_a, -1);
+          pf.field_a[7] = IntrusiveNodeHashTable.a("instr7", "", ab.field_a, -1);
           od.field_e = qb.a("map0", (byte) -36, "menu_graphics", ab.field_a);
-          s.field_b = il.a("shield", "", ab.field_a, param0 ^ 2019);
-          qh.field_b = il.a("exitgfx", "", ab.field_a, -1);
-          TutorialText.field_e = il.a("titlebig", "menu_graphics", ab.field_a, -1);
+          s.field_b = IntrusiveNodeHashTable.a("shield", "", ab.field_a, param0 ^ 2019);
+          qh.field_b = IntrusiveNodeHashTable.a("exitgfx", "", ab.field_a, -1);
+          TutorialText.field_e = IntrusiveNodeHashTable.a("titlebig", "menu_graphics", ab.field_a, -1);
           fg.field_f = qb.a("title_highscores", (byte) -36, "menu_graphics", ab.field_a);
           lm.field_g = qb.a("title_instructions", (byte) -36, "menu_graphics", ab.field_a);
           qb.field_c = qb.a("title_achievements", (byte) -36, "menu_graphics", ab.field_a);
           pc.field_e = qb.a("title_missionbrief", (byte) -36, "menu_graphics", ab.field_a);
           ValidationStatusWidget.field_ab = qb.a("title_missionselect", (byte) -36, "menu_graphics", ab.field_a);
           AgeValidator.field_p = qb.a("title_debriefing", (byte) -36, "menu_graphics", ab.field_a);
-          PcmResampler.field_g = il.a("introbase", "menu_graphics", ab.field_a, -1);
+          PcmResampler.field_g = IntrusiveNodeHashTable.a("introbase", "menu_graphics", ab.field_a, -1);
           u.field_e = ig.a(ab.field_a, param0 ^ -2020, "zmasks", "");
           nb.field_d = ig.a(ab.field_a, 0, "combatbuttons", "");
           bl.field_b = ig.a(ab.field_a, 0, "researchbuttons", "menu_graphics");
           hf.field_w = ig.a(ab.field_a, 0, "achievements", "menu_graphics");
-          vk.field_d = il.a("soldierscreen", "menu_graphics", ab.field_a, -1);
-          BattleState.field_g = il.a("equipbox", "menu_graphics", ab.field_a, param0 ^ 2019);
-          bj.field_g = il.a("researchbox", "menu_graphics", ab.field_a, -1);
-          StandardContentDialog.field_hb = il.a("equipslider", "menu_graphics", ab.field_a, -1);
+          vk.field_d = IntrusiveNodeHashTable.a("soldierscreen", "menu_graphics", ab.field_a, -1);
+          BattleState.field_g = IntrusiveNodeHashTable.a("equipbox", "menu_graphics", ab.field_a, param0 ^ 2019);
+          bj.field_g = IntrusiveNodeHashTable.a("researchbox", "menu_graphics", ab.field_a, -1);
+          StandardContentDialog.field_hb = IntrusiveNodeHashTable.a("equipslider", "menu_graphics", ab.field_a, -1);
           qc.field_f = ig.a(ab.field_a, 0, "equipbuttons", "menu_graphics");
           hb.field_p = ig.a(ab.field_a, 0, "selectors", "");
-          tg.field_e = il.a("equipbar", "menu_graphics", ab.field_a, -1);
+          WhirlpoolHasher.field_e = IntrusiveNodeHashTable.a("equipbar", "menu_graphics", ab.field_a, -1);
           SingleChildWidgetContainer.field_G = ig.a(ab.field_a, 0, "frame", "");
           sl.field_b = ig.a(ab.field_a, 0, "framedark", "");
           sj.field_e = ig.a(ab.field_a, param0 ^ -2020, "framelight", "");
@@ -8789,11 +8789,11 @@ public final class Terraphoenix extends GameShell {
           lf.field_e = lf.a(true, "", "men_deaths", ab.field_a);
           gi.field_j = lf.a(true, "", "explosion", ab.field_a);
           BattleUnit.field_M = lf.a(true, "", "alienaimdir", ab.field_a);
-          th.field_i = il.a("darktab", "", ab.field_a, -1);
-          vl.field_c = il.a("lighttab", "", ab.field_a, -1);
+          th.field_i = IntrusiveNodeHashTable.a("darktab", "", ab.field_a, -1);
+          vl.field_c = IntrusiveNodeHashTable.a("lighttab", "", ab.field_a, -1);
           cc.field_i = ig.a(ab.field_a, 0, "weapons", "");
           Bzip2State.field_a = ig.a(ab.field_a, param0 ^ -2020, "armour", "");
-          TextLineMetrics.field_c = il.a("researchscreen", "menu_graphics", ab.field_a, param0 ^ 2019);
+          TextLineMetrics.field_c = IntrusiveNodeHashTable.a("researchscreen", "menu_graphics", ab.field_a, param0 ^ 2019);
           aj.field_a = ig.a(ab.field_a, 0, "floors", "");
           dm.field_a = ig.a(ab.field_a, 0, "testwall", "");
           se.field_c = ig.a(ab.field_a, 0, "trees", "");
@@ -8810,7 +8810,7 @@ public final class Terraphoenix extends GameShell {
           SocketArchiveNetworkClient.field_r = ig.a(ab.field_a, param0 + 2020, "objects", "");
           rh.field_b = ig.a(ab.field_a, param0 + 2020, "icons", "");
           PcmPlayerPump.field_g = ig.a(ab.field_a, param0 ^ param0, "faces", "");
-          ic.field_t = il.a("combatview", "", ab.field_a, -1);
+          ic.field_t = IntrusiveNodeHashTable.a("combatview", "", ab.field_a, -1);
           ab.field_a = null;
           aj.field_b = null;
           MatchingFieldValidator.a(12, 12, SingleChildWidgetContainer.field_G, 12, 240, 88, 16777215, 12, 16711680, SingleChildWidgetContainer.field_G, 16744576, 6, FrameTimer.field_f, 320, SingleChildWidgetContainer.field_G);
@@ -8980,7 +8980,7 @@ public final class Terraphoenix extends GameShell {
                   continue;
                 }
               } else {
-                bc.a(0, 0);
+                IntHashTable.a(0, 0);
               }
               break;
             }
@@ -9411,7 +9411,7 @@ public final class Terraphoenix extends GameShell {
                     MouseWheelInput.field_b <= (50 + (var15Lifetime1 + 340))) {
                     var14Lifetime3Lifetime1 = 16777215;
                   }
-                  FrameTimer.field_f.drawParagraph(bc.field_b, 496, var15Lifetime1 + 340, 80, 50, var14Lifetime3Lifetime1, 0, 1, 1, FrameTimer.field_f.field_s);
+                  FrameTimer.field_f.drawParagraph(IntHashTable.field_b, 496, var15Lifetime1 + 340, 80, 50, var14Lifetime3Lifetime1, 0, 1, 1, FrameTimer.field_f.field_s);
                   SoftwareRasterizer.drawRectangleOutline(495, -1 + var15Lifetime1 + 340, 82, 52, 0);
                   SoftwareRasterizer.drawRectangleOutline(497, 340 + (var15Lifetime1 + 1), 78, 48, 0);
                   SoftwareRasterizer.drawRectangleOutline(496, 340 + var15Lifetime1, 80, 50, var14Lifetime3Lifetime1);

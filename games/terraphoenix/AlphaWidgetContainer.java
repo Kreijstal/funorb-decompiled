@@ -330,7 +330,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           AlphaWidgetContainer.clearStaticReferences((byte) -79);
         }
         Sprite var6 = new Sprite(this.field_F.width, this.field_F.height);
-        il.a(1, var6);
+        IntrusiveNodeHashTable.a(1, var6);
         this.field_F.drawWidget(0, -128, param2, 0);
         MessageKeys.a(false);
         var6.drawWithOpacity(param0 + this.x, param3 + this.y, this.field_J);

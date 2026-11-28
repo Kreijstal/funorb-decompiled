@@ -127,7 +127,7 @@ abstract class TunnelEntity extends DualLinkNode {
           var13[1] = (int)((double)param0 * this.field_t);
           param5.a(var27, -99);
           var14 = SoftwareRasterizer.field_h;
-          SoftwareRasterizer.field_h = fd.field_e.field_z;
+          SoftwareRasterizer.field_h = WhirlpoolHasher.field_e.field_z;
           var12.projectAndDrawWithTransforms(param6.getFixedPointViewTransform(param0, false), var27);
           SoftwareRasterizer.field_h = var14;
           var12.updateProjectedBounds();
@@ -146,8 +146,8 @@ abstract class TunnelEntity extends DualLinkNode {
             TunnelEntity.b((int)qn.field_v.attenuateBrightnessToDepth((double)param9, param3 ^ 44, this.field_D) >> 2, var23);
           }
           SoftwareRasterizer.setClip(SoftwareModelMesh.field_u, SoftwareModelMesh.field_j, SoftwareModelMesh.field_h, SoftwareModelMesh.field_G);
-          fd.field_e.drawWithOpacity(0, 0, -(param9 >> 1) + 256);
-          SoftwareRasterizer.field_h = fd.field_e.field_z;
+          WhirlpoolHasher.field_e.drawWithOpacity(0, 0, -(param9 >> 1) + 256);
+          SoftwareRasterizer.field_h = WhirlpoolHasher.field_e.field_z;
           SoftwareRasterizer.fillRectangle(0, 0, 640, 376, 0);
           SoftwareRasterizer.field_h = var14;
           SoftwareRasterizer.resetClip();
@@ -224,7 +224,7 @@ abstract class TunnelEntity extends DualLinkNode {
         }
         wb.field_b = param0;
         IntrusiveNode.field_j = param1;
-        var19 = fd.field_e.field_z;
+        var19 = WhirlpoolHasher.field_e.field_z;
         var17 = var19;
         var2 = var17;
         var22 = wm.field_gb;
@@ -537,7 +537,7 @@ abstract class TunnelEntity extends DualLinkNode {
         while (var10 < var6) {
           var11 = var3;
           while (var11 < var4) {
-            if (fd.field_e.field_z[param0] == 0) {
+            if (WhirlpoolHasher.field_e.field_z[param0] == 0) {
               var12 = wb.field_b - (int)(Math.sqrt((double)((var11 - param1) * (var11 - param1) + (var10 - param2) * (var10 - param2))) * var8);
               if (var12 > (wm.field_gb[param0] & 255)) {
                 wm.field_gb[param0] = (byte)var12;

@@ -111,7 +111,7 @@ final class MusicPatch extends IntrusiveNode {
               }
             }
             if (NanoFrameTimer.field_h == AccountRequestState.field_e &&
-              qd.b((byte) 127)) {
+              IntrusiveNodeHashTable.b((byte) 127)) {
               ValidationStatusIcon.field_P = AlphaWidgetContainer.field_N.readLong(10526);
               MusicPatchPcmStream.field_s = AlphaWidgetContainer.field_N.readUnsignedByte(255);
               AlphaWidgetContainer.field_N.readUnsignedByte(param5 + 255);
@@ -183,7 +183,7 @@ final class MusicPatch extends IntrusiveNode {
               return stackIn_74_0;
             }
             if (SecondaryNodeDeque.field_e == AccountRequestState.field_e &&
-              qd.b((byte) 125)) {
+              IntrusiveNodeHashTable.b((byte) 125)) {
               je.a(false);
               if (ob.field_h == 7 &&
                 !je.field_c) {
@@ -612,7 +612,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt((byte) 120);
             }
-            this.field_s[var23] = (short)(this.field_s[var23] + (fi.bitwiseAnd(-1 + var22, 2) << 14));
+            this.field_s[var23] = (short)(this.field_s[var23] + (WhirlpoolHasher.bitwiseAnd(-1 + var22, 2) << 14));
             var20Lifetime2--;
             this.field_k[var23] = var22;
           }

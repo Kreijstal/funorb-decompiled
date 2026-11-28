@@ -32,7 +32,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_5_0 = SocketConnector.field_d;
             return stackIn_5_0;
           }
-          if (!be.a(var4, param0 - 95, var3)) {
+          if (!CachedArchiveSource.a(var4, param0 - 95, var3)) {
             stackIn_9_0 = SocketConnector.field_d;
             return stackIn_9_0;
           }

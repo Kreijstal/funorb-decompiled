@@ -199,7 +199,7 @@ class IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var2 = Transmogrify.field_A ? 1 : 0;
         try {
-          ResourceArchive.field_f.processPointerInput(be.field_x, MidiPcmStream.field_R, true, 4);
+          ResourceArchive.field_f.processPointerInput(CachedArchiveSource.field_x, MidiPcmStream.field_R, true, 4);
           if (param0 != -1) {
             field_d = (BinaryBitmapFont) null;
           }
@@ -217,7 +217,7 @@ class IntrusiveNode {
             stackIn_13_0 = 3;
             return stackIn_13_0;
           }
-          if (db.field_a == of.field_d) {
+          if (IntHashTable.field_a == of.field_d) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }

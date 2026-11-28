@@ -118,7 +118,7 @@ final class vn extends ue {
               var11Lifetime2 = ro.field_q;
               if (mo.field_l <= 0 &&
                 (1 << var10 & 769) == 0) {
-                var11Lifetime2 = ah.field_b;
+                var11Lifetime2 = WhirlpoolHasher.field_b;
               }
               if (0 != (var6 & 1 << var10)) {
                 var11Lifetime2 = d.field_c[var10];
@@ -153,7 +153,7 @@ final class vn extends ue {
           var11Lifetime1 = ro.field_q;
           if (mo.field_l <= 0 &&
             (1 << var5 & 769) == 0) {
-            var11Lifetime1 = ah.field_b;
+            var11Lifetime1 = WhirlpoolHasher.field_b;
           }
           if (var10Lifetime1 != 0) {
             var11Lifetime1 = d.field_c[var5];

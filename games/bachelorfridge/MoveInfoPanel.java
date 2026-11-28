@@ -72,7 +72,7 @@ final class MoveInfoPanel {
               var7 = WhirlpoolDigest.field_e[var3.field_zb].kind;
               if (var5 != 0) {
                 if (var10.field_l) {
-                  var8 = this.field_m.b(var10, true);
+                  var8 = this.field_m.findQueuedCreatureOrder(var10, true);
                   this.field_m.a(var10.field_s.rosterSlot, (byte) 126);
                   if (var3.field_zb == var8.moveId) {
                     return;
@@ -80,14 +80,14 @@ final class MoveInfoPanel {
                 }
                 if (this.field_m.field_M == 1 &&
                   var7 == 2) {
-                  this.field_m.a((byte) -30, var10.field_s.findMoveSlot(var3.field_zb, (byte) -116));
+                  this.field_m.beginMoveOrder((byte) -30, var10.field_s.findMoveSlot(var3.field_zb, (byte) -116));
                   Crc32Table.a(38, (byte) 108);
                   return;
                 }
                 if (this.field_m.field_M == 2 &&
                   var7 == 1 &&
                   var10.field_s.isMoveAllowedByStatus((byte) -10, var6Lifetime1)) {
-                  this.field_m.b(var10.field_s.findMoveSlot(var3.field_zb, (byte) -122), -1);
+                  this.field_m.beginAttackOrder(var10.field_s.findMoveSlot(var3.field_zb, (byte) -122), -1);
                   return;
                 }
                 if (this.field_m.field_M == 2 &&
@@ -283,7 +283,7 @@ final class MoveInfoPanel {
             }
             var8 = (jj) (this.field_d.children.beginForward((byte) 90));
             var9 = 0;
-            var10 = this.field_m.b(var25, true);
+            var10 = this.field_m.findQueuedCreatureOrder(var25, true);
             while (var8 != null) {
               if (var9 < var25.field_s.field_m.length) {
                 var11 = var25.field_s.field_m[var9];
@@ -729,7 +729,7 @@ final class MoveInfoPanel {
         int var3 = BachelorFridge.field_y;
         if (this.field_m.field_P != null) {
           for (var2 = 0; var2 < 128; var2++) {
-            this.field_o[var2] = (128 - var2) * dda.bitwiseAnd(65793, this.field_m.c(this.field_m.field_P.field_s.ownerIndex, 2271));
+            this.field_o[var2] = (128 - var2) * dda.bitwiseAnd(65793, this.field_m.getTeamColor(this.field_m.field_P.field_s.ownerIndex, 2271));
           }
         }
         this.field_d.a(19842, param0);
@@ -846,7 +846,7 @@ final class MoveInfoPanel {
             var9 = al.a(-60, param4).field_h;
           }
         }
-        this.field_m.b(this.field_m.field_P, true);
+        this.field_m.findQueuedCreatureOrder(this.field_m.field_P, true);
         if (param2 != 4) {
           if (param2 == 3) {
             if (param5 == 0) {

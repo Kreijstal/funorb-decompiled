@@ -34,8 +34,8 @@ final class MusicPatchEnvelope {
         AwtRasterBuffer.a(kf.field_d, 0);
         kf.field_d.a(false, qa.field_a);
         kf.field_d = null;
-        if (ij.field_o != null) {
-          ij.field_o.b(-86);
+        if (CachedArchiveSource.field_o != null) {
+          CachedArchiveSource.field_o.b(-86);
         }
         ef.field_c.requestFocus();
         int var1 = 24 % ((-32 - param0) / 49);

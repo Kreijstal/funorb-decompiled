@@ -3,7 +3,7 @@
  */
 final class ArchiveSourceManager {
     static java.applet.Applet field_b;
-    private ug[] field_j;
+    private CachedArchiveSource[] field_j;
     private NetworkArchiveRequest field_g;
     private java.math.BigInteger field_a;
     private DiskCacheWorker field_c;
@@ -212,14 +212,14 @@ final class ArchiveSourceManager {
           if (var5.length != 65) {
             throw new RuntimeException();
           }
-          var18 = ArchiveRequest.a(5, var11.payload, -86, -5 + var11.position - var14.length);
+          var18 = ArchiveRequest.whirlpoolDigest(5, var11.payload, -86, -5 + var11.position - var14.length);
           for (var7 = 0; var7 < 64; var7++) {
             if (var5[1 + var7] != var18[var7]) {
               throw new RuntimeException();
             }
           }
           var8 = 102 % ((16 - param0) / 37);
-          this.field_j = new ug[var3];
+          this.field_j = new CachedArchiveSource[var3];
           this.field_e = var11;
           return true;
         }
@@ -228,14 +228,14 @@ final class ArchiveSourceManager {
           if (var5Lifetime1.length != 65) {
             throw new RuntimeException();
           }
-          var19 = ArchiveRequest.a(5, var11.payload, -86, -5 + var11.position - var14.length);
+          var19 = ArchiveRequest.whirlpoolDigest(5, var11.payload, -86, -5 + var11.position - var14.length);
           for (var7Lifetime1 = 0; var7Lifetime1 < 64; var7Lifetime1++) {
             if (var5Lifetime1[1 + var7Lifetime1] != var19[var7Lifetime1]) {
               throw new RuntimeException();
             }
           }
           var8Lifetime1 = 102 % ((16 - param0) / 37);
-          this.field_j = new ug[var3];
+          this.field_j = new CachedArchiveSource[var3];
           this.field_e = var11;
           return true;
         }
@@ -245,14 +245,14 @@ final class ArchiveSourceManager {
         if (var5Lifetime2.length != 65) {
           throw new RuntimeException();
         }
-        var20 = ArchiveRequest.a(5, var11.payload, -86, -5 + var11.position - var14.length);
+        var20 = ArchiveRequest.whirlpoolDigest(5, var11.payload, -86, -5 + var11.position - var14.length);
         for (var7Lifetime2 = 0; var7Lifetime2 < 64; var7Lifetime2++) {
           if (var5Lifetime2[1 + var7Lifetime2] != var20[var7Lifetime2]) {
             throw new RuntimeException();
           }
         }
         var8Lifetime2 = 102 % ((16 - param0) / 37);
-        this.field_j = new ug[var3];
+        this.field_j = new CachedArchiveSource[var3];
         this.field_e = var11;
         return true;
     }
@@ -272,7 +272,7 @@ final class ArchiveSourceManager {
     }
 
     final void pollArchiveSources(int param0) {
-        ug stackIn_17_0 = null;
+        CachedArchiveSource stackIn_17_0 = null;
         int var2;
         int var3;
         int var2Lifetime1;
@@ -282,35 +282,35 @@ final class ArchiveSourceManager {
         }
         for (var2 = 0; this.field_j.length > var2; var2++) {
           if (this.field_j[var2] != null) {
-            this.field_j[var2].b(param0 ^ -56);
+            this.field_j[var2].pollGroupPrefetches(param0 ^ -56);
           }
         }
         if (param0 != 72) {
           this.pollArchiveSources(-43);
           for (var2Lifetime1 = 0; this.field_j.length > var2Lifetime1; var2Lifetime1++) {
             if (null != this.field_j[var2Lifetime1]) {
-              this.field_j[var2Lifetime1].b(false);
+              this.field_j[var2Lifetime1].pollBackgroundRequests(false);
             }
           }
         } else {
           for (var2Lifetime1 = 0; this.field_j.length > var2Lifetime1; var2Lifetime1++) {
             if (null != this.field_j[var2Lifetime1]) {
               stackIn_17_0 = this.field_j[var2Lifetime1];
-              ((ug) (Object) stackIn_17_0).b(false);
+              ((CachedArchiveSource) (Object) stackIn_17_0).pollBackgroundRequests(false);
             }
           }
         }
         return;
     }
 
-    final ug getOrCreateArchiveSource(int param0, int param1, SectorCacheStore param2, SectorCacheStore param3, boolean param4) {
+    final CachedArchiveSource getOrCreateArchiveSource(int param0, int param1, SectorCacheStore param2, SectorCacheStore param3, boolean param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
-        ug var9 = null;
+        CachedArchiveSource var9 = null;
         byte[] var13 = null;
-        ug stackIn_9_0 = null;
-        ug stackIn_13_0 = null;
+        CachedArchiveSource stackIn_9_0 = null;
+        CachedArchiveSource stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -335,7 +335,7 @@ final class ArchiveSourceManager {
             }
             var13 = new byte[64];
             this.field_e.readBytes(106, 64, 0, var13);
-            var9 = new ug(param0, param2, param3, this.field_i, this.field_c, var6_int, var13, var7, param4);
+            var9 = new CachedArchiveSource(param0, param2, param3, this.field_i, this.field_c, var6_int, var13, var7, param4);
             this.field_j[param0] = var9;
             stackIn_13_0 = var9;
             return stackIn_13_0;

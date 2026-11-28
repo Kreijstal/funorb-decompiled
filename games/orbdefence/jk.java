@@ -30,7 +30,7 @@ final class jk {
         this.field_h = RichTextLayout.field_k;
         this.field_q.a((byte) 14, this.field_c, this.field_f);
         int var2 = -96 / ((-34 - param0) / 57);
-        vc.field_a = false;
+        WhirlpoolHasher.field_a = false;
         FullscreenFocusCanvas var3 = wd.a(this.field_c, (byte) 77, 0, 0, wc.field_c, this.field_f);
         if (var3 == null) {
           this.c((byte) -91);
@@ -302,7 +302,7 @@ final class jk {
                 ab.field_l = var9Lifetime1;
               } else {
                 AccountRequestState.a(true, ue.b((byte) 123));
-                ci.field_h = new Boolean(af.a(NetworkArchiveRequest.field_t, true));
+                ci.field_h = new Boolean(IntHashTable.a(NetworkArchiveRequest.field_t, true));
                 NetworkArchiveRequest.field_t.position = 0;
               }
             }

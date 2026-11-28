@@ -541,7 +541,7 @@ final class SocketJs5Transport extends Js5Transport {
                 GuestPlayConfirmationForm.field_F = param1;
                 var2 = se.a((byte) -33, "loginm3");
                 if (var2 != null) {
-                  eb.field_h = SecondaryNodeDeque.a(var2, false);
+                  IntrusiveNodeHashTable.field_h = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "loginm2");
                 if (var2 != null) {
@@ -3148,7 +3148,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "fs_accept_beforeaccept");
                 if (var2 != null) {
-                  vb.field_b = SecondaryNodeDeque.a(var2, false);
+                  IntHashTable.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "fs_button_accept");
                 if (null != var2) {

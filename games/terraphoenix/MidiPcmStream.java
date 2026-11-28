@@ -8,7 +8,7 @@ final class MidiPcmStream extends PcmStream {
     private int[] field_N;
     private MidiFileReader field_G;
     private int[] field_I;
-    private il field_z;
+    private IntrusiveNodeHashTable field_z;
     static AccountServiceResult field_Q;
     private int[] field_o;
     private int[] field_s;
@@ -38,10 +38,10 @@ final class MidiPcmStream extends PcmStream {
 
     final synchronized void releasePatchSampleIds(int param0) {
         int var3 = Terraphoenix.field_V;
-        MusicPatch var4 = (MusicPatch) (this.field_z.a((byte) 117));
+        MusicPatch var4 = (MusicPatch) (this.field_z.first((byte) 117));
         while (var4 != null) {
           var4.releaseSampleIds((byte) 39);
-          var4 = (MusicPatch) (this.field_z.a(true));
+          var4 = (MusicPatch) (this.field_z.next(true));
         }
         if (param0 != -32499) {
           this.firstChildStream();
@@ -535,7 +535,7 @@ final class MidiPcmStream extends PcmStream {
             var5 = (MusicPatchNode) (this.field_t.field_n.nextForward(-87));
           }
         }
-        var11 = (MusicPatch) (this.field_z.a((byte) 46, (long)this.field_s[param2]));
+        var11 = (MusicPatch) (this.field_z.findByKey((byte) 46, (long)this.field_s[param2]));
         var12 = var11;
         var5_ref = var12;
         if (var12 == null) {
@@ -1381,16 +1381,16 @@ final class MidiPcmStream extends PcmStream {
           if (param3 != 128) {
             this.stopTrack(true, (byte) -20);
           }
-          var8 = (MidiNoteMask) (param2.field_h.a((byte) 117));
+          var8 = (MidiNoteMask) (param2.field_h.first((byte) 117));
           while (var8 != null) {
             var9 = (int)var8.key;
-            var12 = (MusicPatch) (this.field_z.a((byte) 46, (long)var9));
+            var12 = (MusicPatch) (this.field_z.findByKey((byte) 46, (long)var9));
             if (var12 == null) {
               var13 = kf.loadMusicPatch(var9, (byte) 122, param0);
               if (var13 == null) {
                 var6_int = 0;
               } else {
-                this.field_z.a(var13, (long)var9, (byte) -81);
+                this.field_z.put(var13, (long)var9, (byte) -81);
                 if (!var13.prepareSamples(var8.field_o, (int[]) (var7), 0, param1)) {
                   var6_int = 0;
                 }
@@ -1398,11 +1398,11 @@ final class MidiPcmStream extends PcmStream {
             } else {
               if (!var12.prepareSamples(var8.field_o, (int[]) (var7), 0, param1)) {
                 var6_int = 0;
-                var8 = (MidiNoteMask) (param2.field_h.a(true));
+                var8 = (MidiNoteMask) (param2.field_h.next(true));
                 continue;
               }
             }
-            var8 = (MidiNoteMask) (param2.field_h.a(true));
+            var8 = (MidiNoteMask) (param2.field_h.next(true));
           }
           if (var6_int != 0) {
             param2.releasePatchUsage();
@@ -1521,7 +1521,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_w = new int[16];
         this.field_G = new MidiFileReader();
         this.field_t = new MusicPatchPcmStream(this);
-        this.field_z = new il(128);
+        this.field_z = new IntrusiveNodeHashTable(128);
         this.setChannelGain(-1, true, 256);
         this.resetPlaybackChannels(true, -12502);
     }

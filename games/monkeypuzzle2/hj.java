@@ -244,7 +244,7 @@ final class hj {
           if (param0 >= -36) {
             this.i(34);
           }
-          ie.a(TextLayout.field_a, 112);
+          IntHashTable.a(TextLayout.field_a, 112);
         } catch (RuntimeException runtimeException) {
           throw la.a((Throwable) ((Object) runtimeException), "hj.P(" + param0 + ')');
         }
@@ -334,7 +334,7 @@ final class hj {
               if (0 > dupTemp$1) {
                 stackIn_10_0 = this.field_gb;
                 stackIn_10_1 = var2_int;
-                stackIn_11_2 = !(var2_int >= -1 + wd.field_h.size(-81));
+                stackIn_11_2 = !(var2_int >= -1 + ArchiveIndex.field_h.size(-81));
                 stackIn_10_0[stackIn_10_1] = stackIn_11_2;
                 if (this.field_gb[var2_int] &&
                   var2_int > 0) {
@@ -881,7 +881,7 @@ final class hj {
                 if (var7 == fieldTemp$9) {
                   if (1 == this.field_u) {
                     var8 = 0;
-                    var9_ref_ki = (ki) (wd.field_h.beginBackward((byte) -117));
+                    var9_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
                     scanLoop1: while (true) {
                       if (var9_ref_ki != null) {
                         if (0 != var8) {
@@ -893,7 +893,7 @@ final class hj {
                         } else {
                           var8++;
                         }
-                        var9_ref_ki = (ki) (wd.field_h.nextBackward((byte) 63));
+                        var9_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
                         continue;
                       }
                       break;
@@ -973,7 +973,7 @@ final class hj {
                     this.field_d = 0;
                   } else {
                     if (450 < this.field_d) {
-                      ie.a(TextLayout.field_a + 1, -28);
+                      IntHashTable.a(TextLayout.field_a + 1, -28);
                     }
                     this.field_d = this.field_d + 2;
                   }
@@ -1158,7 +1158,7 @@ final class hj {
                     if (0 > LabeledWidgetContainer.field_D &&
                       this.field_u == 2) {
                       if (vj.a(IterableNodeHashTable.field_c, 1) == TextLayout.field_a) {
-                        ie.a(TextLayout.field_a, 119);
+                        IntHashTable.a(TextLayout.field_a, 119);
                         this.field_jb = 2;
                         this.field_d = 0;
                       } else {
@@ -1554,8 +1554,8 @@ final class hj {
           ll.a(24733);
           ci.a(-2865);
           DequeCursor.field_a[1].draw(20 + this.field_M, -ArchiveNetworkClient.field_f[0].field_n + (this.field_k - 13));
-          if (!wd.field_h.isEmpty(11253)) {
-            var22_ref = (ki) (wd.field_h.beginBackward((byte) -117));
+          if (!ArchiveIndex.field_h.isEmpty(11253)) {
+            var22_ref = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
             if (var22_ref != null) {
               var22_ref.field_B = (float)this.field_M;
               var22_ref.field_q = (float)(-48 + this.field_k);
@@ -1563,7 +1563,7 @@ final class hj {
                 var22_ref.a((byte) -74);
               }
               for (var3Lifetime3 = 1; var3Lifetime3 < 4; var3Lifetime3++) {
-                var23_ref = (ki) (wd.field_h.nextBackward((byte) 63));
+                var23_ref = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
                 if (var23_ref == null) {
                   break;
                 }
@@ -1674,7 +1674,7 @@ final class hj {
           GuestPlayConfirmationForm.field_E[0].draw(0, 0);
           GuestPlayConfirmationForm.field_E[1].draw(640 - GuestPlayConfirmationForm.field_E[1].field_m, 0);
           var8Lifetime4 = 0;
-          var9_ref_ki = (ki) (wd.field_h.beginBackward((byte) -117));
+          var9_ref_ki = (ki) (ArchiveIndex.field_h.beginBackward((byte) -117));
           while (var9_ref_ki != null) {
             if (var8Lifetime4 != 0) {
               var9_ref_ki.field_q = (float)((-1 + var8Lifetime4) * 59 + 148);
@@ -1703,7 +1703,7 @@ final class hj {
             } else {
               var8Lifetime4++;
             }
-            var9_ref_ki = (ki) (wd.field_h.nextBackward((byte) 63));
+            var9_ref_ki = (ki) (ArchiveIndex.field_h.nextBackward((byte) 63));
           }
           if (var8Lifetime4 == 5) {
             if (this.field_lb[-1 + var8Lifetime4] < 0) {

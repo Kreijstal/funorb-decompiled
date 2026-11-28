@@ -554,7 +554,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 <= 28) {
           field_n = (sg) null;
         }
-        vb.field_h.replaceContent(new GuestPlayConfirmationForm(), (byte) 35);
+        IntrusiveNodeHashTable.field_h.replaceContent(new GuestPlayConfirmationForm(), (byte) 35);
     }
 
     final static void a(int param0, String param1, int param2, int param3, int param4, int param5) {

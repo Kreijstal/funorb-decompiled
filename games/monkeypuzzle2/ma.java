@@ -15,22 +15,22 @@ final class ma {
         }
         if (param1 >= param2) {
           if (param6 > param1) {
-            ca.a(param7, param5, param2, param3, param0, param1, SoftwareRasterizer.field_i, -18427, param6);
+            CachedArchiveSource.a(param7, param5, param2, param3, param0, param1, SoftwareRasterizer.field_i, -18427, param6);
           } else {
             if (param2 < param6) {
-              ca.a(param7, param0, param2, param3, param5, param6, SoftwareRasterizer.field_i, param4 - 18431, param1);
+              CachedArchiveSource.a(param7, param0, param2, param3, param5, param6, SoftwareRasterizer.field_i, param4 - 18431, param1);
             } else {
-              ca.a(param7, param3, param6, param0, param5, param2, SoftwareRasterizer.field_i, param4 ^ -18431, param1);
+              CachedArchiveSource.a(param7, param3, param6, param0, param5, param2, SoftwareRasterizer.field_i, param4 ^ -18431, param1);
             }
           }
         } else {
           if (param2 < param6) {
-            ca.a(param7, param3, param1, param5, param0, param2, SoftwareRasterizer.field_i, -18427, param6);
+            CachedArchiveSource.a(param7, param3, param1, param5, param0, param2, SoftwareRasterizer.field_i, -18427, param6);
           } else {
             if (param6 > param1) {
-              ca.a(param7, param0, param1, param5, param3, param6, SoftwareRasterizer.field_i, -18427, param2);
+              CachedArchiveSource.a(param7, param0, param1, param5, param3, param6, SoftwareRasterizer.field_i, -18427, param2);
             } else {
-              ca.a(param7, param5, param6, param0, param3, param1, SoftwareRasterizer.field_i, param4 - 18431, param2);
+              CachedArchiveSource.a(param7, param5, param6, param0, param3, param1, SoftwareRasterizer.field_i, param4 - 18431, param2);
             }
           }
         }

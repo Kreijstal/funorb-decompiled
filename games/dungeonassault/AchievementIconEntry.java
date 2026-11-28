@@ -41,7 +41,7 @@ final class AchievementIconEntry extends IntrusiveNode {
               if (var4 == 17) {
                 var4 = param2 ? 1 : 0;
                 gd.a(Bzip2State.field_z, 0, 12, var4 != 0);
-                wa.field_a = true;
+                IntrusiveNodeHashTable.field_a = true;
               } else {
                 if (var4 == 5) {
                   var4 = param2 ? 1 : 0;

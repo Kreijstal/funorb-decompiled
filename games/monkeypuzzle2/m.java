@@ -142,7 +142,7 @@ final class m extends IntrusiveNode {
         java.awt.Graphics var10 = null;
         try {
           try {
-            var9 = ie.field_e.getGraphics();
+            var9 = IntHashTable.field_e.getGraphics();
             if (de.field_o == null) {
               de.field_o = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -155,7 +155,7 @@ final class m extends IntrusiveNode {
             }
             try {
               if (ei.field_b == null) {
-                ei.field_b = ie.field_e.createImage(304, 34);
+                ei.field_b = IntHashTable.field_e.createImage(304, 34);
               }
               var10 = ei.field_b.getGraphics();
               var10.setColor(param1);
@@ -194,7 +194,7 @@ final class m extends IntrusiveNode {
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            ie.field_e.repaint();
+            IntHashTable.field_e.repaint();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
@@ -244,10 +244,10 @@ final class m extends IntrusiveNode {
           var13 = MonkeyPuzzle2.field_D;
           var15 = var13;
           var2 = var15.readUnsignedByte((byte) 114);
-          var3 = (m) (gi.field_l.beginBackward((byte) -117));
+          var3 = (m) (WhirlpoolHasher.field_l.beginBackward((byte) -117));
           while (var3 != null) {
             if (~var3.field_g != ~var2) {
-              var3 = (m) (gi.field_l.nextBackward((byte) 63));
+              var3 = (m) (WhirlpoolHasher.field_l.nextBackward((byte) 63));
               continue;
             }
             break;
@@ -284,7 +284,7 @@ final class m extends IntrusiveNode {
             while (var9 < var8) {
               var11 = hl.field_f[var9];
               var6[0][var10] = SecondaryNodeDeque.field_d[var11];
-              var19[0][4 * var10] = gi.field_e[var11];
+              var19[0][4 * var10] = WhirlpoolHasher.field_e[var11];
               var19[0][1 + var10 * 4] = jc.field_a[var11];
               var19[0][2 + 4 * var10] = DebouncedFieldValidator.field_c[var11];
               var19[0][3 + var10 * 4] = rb.field_fb[var11];
@@ -302,7 +302,7 @@ final class m extends IntrusiveNode {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = hl.field_f[var9Lifetime1 + var5];
               var6[1][var14] = SecondaryNodeDeque.field_d[var11Lifetime1];
-              var19[1][var14 * 4] = gi.field_e[var11Lifetime1];
+              var19[1][var14 * 4] = WhirlpoolHasher.field_e[var11Lifetime1];
               var19[1][1 + 4 * var14] = jc.field_a[var11Lifetime1];
               var19[1][2 + var14 * 4] = DebouncedFieldValidator.field_c[var11Lifetime1];
               var19[1][4 * var14 + 3] = rb.field_fb[var11Lifetime1];

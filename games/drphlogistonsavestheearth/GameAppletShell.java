@@ -72,12 +72,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (bb.field_a != null &&
               null == AccountCreationResultPanel.field_Gb) {
               var6 = bb.field_a.getInsets();
-              DiskCacheWorker.field_g.setLocation(tg.field_b + var6.left, hg.field_pb + var6.top);
+              DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b + var6.left, hg.field_pb + var6.top);
               if (DrPhlogistonSavesTheEarth.field_D) {
-                DiskCacheWorker.field_g.setLocation(tg.field_b, hg.field_pb);
+                DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b, hg.field_pb);
               }
             } else {
-              DiskCacheWorker.field_g.setLocation(tg.field_b, hg.field_pb);
+              DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b, hg.field_pb);
             }
           }
           this.renderClientFrame(0);
@@ -701,12 +701,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DiskCacheWorker.field_g.setVisible(true);
           boolean decompiledSharedTail0 = (bb.field_a == var2);
           if (!decompiledSharedTail0) {
-            DiskCacheWorker.field_g.setLocation(tg.field_b, hg.field_pb);
+            DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b, hg.field_pb);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = bb.field_a.getInsets();
-            DiskCacheWorker.field_g.setLocation(tg.field_b + var3.left, hg.field_pb + var3.top);
+            DiskCacheWorker.field_g.setLocation(IntrusiveNodeHashTable.field_b + var3.left, hg.field_pb + var3.top);
           }
           DiskCacheWorker.field_g.addFocusListener((java.awt.event.FocusListener) (this));
           DiskCacheWorker.field_g.requestFocus();
@@ -899,7 +899,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               hg.field_pb = 0;
-              tg.field_b = 0;
+              IntrusiveNodeHashTable.field_b = 0;
               vb.field_o = param2;
               ByteStorage.field_a = param4;
               IsaacRandom.field_c = param4;

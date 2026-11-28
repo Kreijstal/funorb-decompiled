@@ -30,23 +30,23 @@ final class kf extends IntrusiveNode {
           }
           try {
             if (IterableNodeHashTable.field_c == 0) {
-              d.field_a = bi.field_b.requestDirectSocket(al.field_c, (byte) -122, LoginPanel.field_O);
+              ArchiveIndex.field_a = bi.field_b.requestDirectSocket(al.field_c, (byte) -122, LoginPanel.field_O);
               IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
             }
             if (param0 <= 58) {
               kf.clearStaticReferences((byte) 115);
             }
             if (IterableNodeHashTable.field_c == 1) {
-              if (d.field_a.status == 2) {
+              if (ArchiveIndex.field_a.status == 2) {
                 stackIn_14_0 = ma.a(2, -1);
                 return stackIn_14_0;
               }
-              if (1 == d.field_a.status) {
+              if (1 == ArchiveIndex.field_a.status) {
                 IterableNodeHashTable.field_c = IterableNodeHashTable.field_c + 1;
               }
             }
             if (2 == IterableNodeHashTable.field_c) {
-              tf.field_r = new BufferedSocket((java.net.Socket) (d.field_a.result), bi.field_b);
+              tf.field_r = new BufferedSocket((java.net.Socket) (ArchiveIndex.field_a.result), bi.field_b);
               var2 = new PacketBuffer(13);
               nf.a(var2, false, cc.field_c, eh.field_l, pf.field_h);
               var2.writeByte(-9469, 15);
@@ -74,7 +74,7 @@ final class kf extends IntrusiveNode {
               return -1;
             }
             RichTextWidget.field_H.attachSocket(tf.field_r, ii.field_d, false);
-            d.field_a = null;
+            ArchiveIndex.field_a = null;
             tf.field_r = null;
             IterableNodeHashTable.field_c = 0;
             stackIn_33_0 = 0;

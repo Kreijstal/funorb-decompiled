@@ -213,7 +213,7 @@ final class eb {
         if (param0 != -1) {
           field_h = -125;
         }
-        return ff.field_u;
+        return ArchiveIndex.field_u;
     }
 
     final static String a(boolean param0, boolean param1, int param2, boolean param3) {

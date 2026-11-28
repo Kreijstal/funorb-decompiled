@@ -192,7 +192,7 @@ abstract class ArchiveNetworkClient {
             de.field_d.a((byte) 123, nb.field_Ib);
           }
           de.field_d.a((byte) 125, RichTextWidget.field_S);
-          sc.field_d = new ci(0L, sc.field_h, kl.field_f.toUpperCase());
+          sc.field_d = new ci(0L, sc.field_h, IntrusiveNodeHashTable.field_f.toUpperCase());
           sc.field_f = new ci(0L, DequeWidgetContainer.field_G);
           ce.field_d = new ci(0L, DefaultTextWidgetRenderer.field_d);
           DisplayNameSelectionPanel.field_M = new ci(0L, wc.field_B, SocketArchiveNetworkClient.field_r.toUpperCase());
@@ -207,18 +207,18 @@ abstract class ArchiveNetworkClient {
             hm.field_c[1] = new ci(0L, r.field_Tb, tm.field_h);
             array$0 = new tl[1 + SocketConnector.field_d.length];
             RegistrationAgreementPane.field_P[1] = array$0;
-            RegistrationAgreementPane.field_P[1][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, df.field_k);
+            RegistrationAgreementPane.field_P[1][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var17_intLifetime1 = 0; var17_intLifetime1 < SocketConnector.field_d.length; var17_intLifetime1++) {
               RegistrationAgreementPane.field_P[1][var17_intLifetime1 + 1] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, Integer.toString(SocketConnector.field_d[var17_intLifetime1]));
             }
           }
           hm.field_c[2] = new ci(0L, r.field_Tb, DebouncedFieldValidator.field_d);
-          RegistrationAgreementPane.field_P[2] = new tl[]{new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, df.field_k), new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, gi.field_c[0], fd.field_l), new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, gi.field_c[1], pe.field_c)};
+          RegistrationAgreementPane.field_P[2] = new tl[]{new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k), new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, gi.field_c[0], fd.field_l), new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, gi.field_c[1], pe.field_c)};
           if (ChessMatchSession.field_q > 1) {
             hm.field_c[3] = new ci(0L, r.field_Tb, cl.field_a);
             array$1 = new tl[ChessMatchSession.field_q + 1];
             RegistrationAgreementPane.field_P[3] = array$1;
-            RegistrationAgreementPane.field_P[3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, df.field_k);
+            RegistrationAgreementPane.field_P[3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var17_intLifetime2 = 0; ChessMatchSession.field_q > var17_intLifetime2; var17_intLifetime2++) {
               RegistrationAgreementPane.field_P[3][var17_intLifetime2 + 1] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, ContentTransitionDialog.field_pb[var17_intLifetime2]);
             }
@@ -227,7 +227,7 @@ abstract class ArchiveNetworkClient {
             hm.field_c[4 + var17_intLifetime3] = new ci(0L, r.field_Tb, MidiNoteMask.field_n[var17_intLifetime3]);
             array$2 = new tl[ce.bitwiseAnd((int) RegistrationAgreementPane.field_Q[var17_intLifetime3], 255) + 1];
             RegistrationAgreementPane.field_P[var17_intLifetime3 + 4] = array$2;
-            RegistrationAgreementPane.field_P[4 + var17_intLifetime3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, df.field_k);
+            RegistrationAgreementPane.field_P[4 + var17_intLifetime3][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);
             for (var18 = 0; (255 & RegistrationAgreementPane.field_Q[var17_intLifetime3]) > var18; var18++) {
               if (GzipInflater.field_e == null) {
                 var19_ref = null;

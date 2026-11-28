@@ -13,8 +13,8 @@ final class AirstrikeEvent extends SpecialEvent {
         int var1;
         int var1Lifetime1;
         int var1Lifetime2;
-        if (null != cr.field_c) {
-          ModalDialogHost.a(true, cr.field_c);
+        if (null != IntHashTable.field_c) {
+          ModalDialogHost.a(true, IntHashTable.field_c);
           if (sla.field_a != null) {
             ModalDialogHost.a(true, sla.field_a);
           }

@@ -72,13 +72,13 @@ abstract class GameClientBase extends GameApplet {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = TorChallenge.field_F ? 1 : 0;
-        if (null != tf.field_h) {
+        if (null != ArchiveIndex.field_h) {
           if (null == gi.field_d) {
             var6 = SecondaryNodeDeque.b(4);
             var4 = var6.getSize();
-            tf.field_h.a(var4.width, 122, var4.height);
+            ArchiveIndex.field_h.a(var4.width, 122, var4.height);
           }
-          tf.field_h.a(2);
+          ArchiveIndex.field_h.a(2);
         }
         te.a(-11);
         cb.a(30210);
@@ -360,7 +360,7 @@ abstract class GameClientBase extends GameApplet {
                                 ba.b((byte) -44);
                                 return;
                               }
-                              td.a("MGS1: " + ck.a(-13299), (Throwable) null, (byte) -52);
+                              WhirlpoolHasher.a("MGS1: " + ck.a(-13299), (Throwable) null, (byte) -52);
                               ob.b(param0 - 5101);
                               return;
                             }
@@ -388,7 +388,7 @@ abstract class GameClientBase extends GameApplet {
           }
           return;
         }
-        td.a("MGS2: " + ck.a(-13299), (Throwable) null, (byte) -98);
+        WhirlpoolHasher.a("MGS2: " + ck.a(-13299), (Throwable) null, (byte) -98);
         ob.b(-111);
     }
 
@@ -606,7 +606,7 @@ abstract class GameClientBase extends GameApplet {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              td.a("S1", (Throwable) ((Object) var5), (byte) -63);
+              WhirlpoolHasher.a("S1", (Throwable) ((Object) var5), (byte) -63);
               var9 = (String) null;
               ti.a((String) null, -94);
               tc.field_o = null;
@@ -687,7 +687,7 @@ abstract class GameClientBase extends GameApplet {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            td.a((String) null, (Throwable) ((Object) var6_ref), (byte) -52);
+            WhirlpoolHasher.a((String) null, (Throwable) ((Object) var6_ref), (byte) -52);
             this.redirectToErrorPage((byte) -122, "crash");
           }
           return;

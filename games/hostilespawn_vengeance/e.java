@@ -81,7 +81,7 @@ final class e {
             this.field_j = true;
           }
         }
-        if (jm.field_b != null) {
+        if (CursorNodeHashTable.field_b != null) {
           var4 = 0;
           if (pf.field_o != 0 &&
             257 < rc.field_b &&
@@ -116,7 +116,7 @@ final class e {
         if (!param1) {
           return 0;
         }
-        this.field_u.a((byte) -127, this.a(j.field_c, rb.field_m, -1300), this.a(ec.field_a, rc.field_b, -1300));
+        this.field_u.a((byte) -127, this.a(j.field_c, CachedArchiveSource.field_m, -1300), this.a(ec.field_a, rc.field_b, -1300));
         var4Lifetime1 = 0;
         if (this.field_u.b(0)) {
           if (0 == this.field_u.field_f) {
@@ -455,7 +455,7 @@ final class e {
           java.applet.Applet var4 = (java.applet.Applet) null;
           e.a(103, (java.applet.Applet) null);
         }
-        this.field_u.a(param1, 0, this.a(j.field_c, rb.field_m, -1300), -1);
+        this.field_u.a(param1, 0, this.a(j.field_c, CachedArchiveSource.field_m, -1300), -1);
     }
 
     private final void a(int param0) {
@@ -541,7 +541,7 @@ final class e {
           cl.field_i.tryLoadGroupByName(-8088, "arialish12") &&
           cl.field_i.tryLoadGroupByName(param0 ^ 8149, "pump32")) {
           im.field_g = qm.a("members_expansion_screen", param0 + 67, "frame", jk.field_c);
-          jm.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
+          CursorNodeHashTable.field_b = MouseInput.a("members_expansion_screen", param0 + 181, "arrow", jk.field_c);
           mn.field_e = ArchiveIndex.a("arialish12", cl.field_i, 84, jk.field_c, "");
           ra.field_e = th.a(jk.field_c, 126, "", cl.field_i, "pump32");
           FullscreenFocusCanvas.field_j = fg.a("members_expansion_screen", "benefit_orbs", jk.field_c, false);
@@ -557,28 +557,28 @@ final class e {
         this.field_h.draw(376, 339);
         this.field_i.draw(9, 9);
         im.field_g.drawOpaque(0, 0);
-        if (null != jm.field_b) {
-          jm.field_b.draw(9, 257);
-          jm.field_b.drawFlippedHorizontal(558, 257);
-          if (rb.field_m > 257 &&
-            rb.field_m < 290) {
+        if (null != CursorNodeHashTable.field_b) {
+          CursorNodeHashTable.field_b.draw(9, 257);
+          CursorNodeHashTable.field_b.drawFlippedHorizontal(558, 257);
+          if (CachedArchiveSource.field_m > 257 &&
+            CachedArchiveSource.field_m < 290) {
             var2Lifetime2 = 40 + (40 * la.a(this.field_v << 4, false) >> 16);
             if (var2Lifetime2 > 0) {
               if (j.field_c > 9 &&
                 82 > j.field_c) {
-                jm.field_b.drawAdditive(8, 256, var2Lifetime2);
-                jm.field_b.drawAdditive(10, 256, var2Lifetime2);
-                jm.field_b.drawAdditive(8, 258, var2Lifetime2);
-                jm.field_b.drawAdditive(10, 258, var2Lifetime2);
+                CursorNodeHashTable.field_b.drawAdditive(8, 256, var2Lifetime2);
+                CursorNodeHashTable.field_b.drawAdditive(10, 256, var2Lifetime2);
+                CursorNodeHashTable.field_b.drawAdditive(8, 258, var2Lifetime2);
+                CursorNodeHashTable.field_b.drawAdditive(10, 258, var2Lifetime2);
               } else {
                 if (j.field_c > 558 &&
                   j.field_c < 631) {
-                  jm.field_b.flipHorizontal();
-                  jm.field_b.drawAdditive(557, 256, var2Lifetime2);
-                  jm.field_b.drawAdditive(559, 256, var2Lifetime2);
-                  jm.field_b.drawAdditive(557, 258, var2Lifetime2);
-                  jm.field_b.drawAdditive(559, 258, var2Lifetime2);
-                  jm.field_b.flipHorizontal();
+                  CursorNodeHashTable.field_b.flipHorizontal();
+                  CursorNodeHashTable.field_b.drawAdditive(557, 256, var2Lifetime2);
+                  CursorNodeHashTable.field_b.drawAdditive(559, 256, var2Lifetime2);
+                  CursorNodeHashTable.field_b.drawAdditive(557, 258, var2Lifetime2);
+                  CursorNodeHashTable.field_b.drawAdditive(559, 258, var2Lifetime2);
+                  CursorNodeHashTable.field_b.flipHorizontal();
                 }
               }
             }

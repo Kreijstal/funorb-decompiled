@@ -83,8 +83,8 @@ final class uc {
           var9Lifetime1 = ni.a(var7Lifetime1, 8191) >> 8;
           var10Lifetime1 = ClientLookupTables.cosineFixedPoint((byte) -121, var7Lifetime1) >> 8;
           if (-1 != j.field_c &&
-            rb.field_m != -1) {
-            var9Lifetime1 = -rb.field_m + 240;
+            CachedArchiveSource.field_m != -1) {
+            var9Lifetime1 = -CachedArchiveSource.field_m + 240;
             var10Lifetime1 = -128;
             var8Lifetime1 = j.field_c - 320;
           }

@@ -3,7 +3,7 @@
  */
 final class MusicTrack extends IntrusiveNode {
     byte[] field_o;
-    tg field_n;
+    IntrusiveNodeHashTable field_n;
 
     final void releasePatchUsage() {
         this.field_n = null;
@@ -46,7 +46,7 @@ final class MusicTrack extends IntrusiveNode {
         if (this.field_n != null) {
           return;
         }
-        this.field_n = new tg(16);
+        this.field_n = new IntrusiveNodeHashTable(16);
         var21 = new int[16];
         var18 = var21;
         var1 = var18;
@@ -103,11 +103,11 @@ final class MusicTrack extends IntrusiveNode {
               var12Lifetime1 = var8 >> 16 & 127;
               if (var12Lifetime1 > 0) {
                 var13 = var19[var10Lifetime2];
-                var14 = (MidiNoteMask) (this.field_n.a((long)var13, -27109));
+                var14 = (MidiNoteMask) (this.field_n.findByKey((long)var13, -27109));
                 if (var14 == null) {
                   var15 = new MidiNoteMask(new byte[128]);
                   var14 = var15;
-                  this.field_n.a(0, (long)var13, var15);
+                  this.field_n.put(0, (long)var13, var15);
                 }
                 var14.field_s[var11Lifetime2] = (byte) 1;
               }

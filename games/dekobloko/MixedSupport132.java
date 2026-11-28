@@ -12,7 +12,7 @@ final class MixedSupport132 {
         throw new IllegalStateException();
     }
 
-    final static byte[] computeByteArray1675(int integerArgument1, byte[] byteArrayArgument2, int integerArgument3, int integerArgument4) {
+    final static byte[] whirlpoolDigest(int integerArgument1, byte[] byteArrayArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         byte[] byteArrayLocal2 = null;
         int integerLocal3 = 0;
@@ -23,7 +23,7 @@ final class MixedSupport132 {
         String stackStringLocal8 = null;
         RuntimeException caughtExceptionLocal9 = null;
         RuntimeException runtimeExceptionLocal10 = null;
-        RenderingSupport012 renderingSupport012Local11 = null;
+        WhirlpoolHasher renderingSupport012Local11 = null;
         byte[] byteArrayLocal12 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -36,11 +36,11 @@ final class MixedSupport132 {
           } else {
             byteArrayLocal2 = byteArrayArgument2;
           }
-          renderingSupport012Local11 = new RenderingSupport012();
-          renderingSupport012Local11.performAction1347((byte) -44);
-          renderingSupport012Local11.performAction1343(255, byteArrayLocal2, (long)(8 * integerArgument4));
+          renderingSupport012Local11 = new WhirlpoolHasher();
+          renderingSupport012Local11.reset((byte) -44);
+          renderingSupport012Local11.updateBits(255, byteArrayLocal2, (long)(8 * integerArgument4));
           byteArrayLocal12 = new byte[64];
-          renderingSupport012Local11.performAction1342(64767752, integerArgument1, byteArrayLocal12);
+          renderingSupport012Local11.finishDigest(64767752, integerArgument1, byteArrayLocal12);
           stackByteArrayLocal5 = byteArrayLocal12;
           return stackByteArrayLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
@@ -78,7 +78,7 @@ final class MixedSupport132 {
         if (this == MixedSupport087.mixedSupport132State0007) {
           return true;
         }
-        if (this == ResourceSupport003.mixedSupport132State0008) {
+        if (this == ArchiveProvider.mixedSupport132State0008) {
           return true;
         }
         if (this != SoftwareFramebuffer.mixedSupport132State0012) {

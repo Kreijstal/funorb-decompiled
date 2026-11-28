@@ -122,7 +122,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final static void a(int[] param0, int param1, int param2, int param3) {
         try {
           StandardContentDialog.blurAndCompositeRasterRowsWithIntGuard(53, 0, 160, 0, param2, 120, SoftwareRasterizer.field_b, 0, 0, param3, 1920, param0);
-          jl.a(0, 160, param1, 0, -1, 120, 0, 0, SoftwareRasterizer.field_b, 0);
+          ArchiveProvider.a(0, 160, param1, 0, -1, 120, 0, 0, SoftwareRasterizer.field_b, 0);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "hm.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

@@ -289,10 +289,10 @@ final class MixedSupport118 {
               }
               if (frameRemainderLocal31) {
                 NetworkSupport012.integerState0759 = -1;
-                StandardContentDialog.mixedSupport132State0009 = ResourceSupport003.mixedSupport132State0008;
+                StandardContentDialog.mixedSupport132State0009 = ArchiveProvider.mixedSupport132State0008;
               }
             }
-            if (StandardContentDialog.mixedSupport132State0009 == ResourceSupport003.mixedSupport132State0008 &&
+            if (StandardContentDialog.mixedSupport132State0009 == ArchiveProvider.mixedSupport132State0008 &&
               MixedSupport039.computeBoolean0524((byte) -62)) {
               GameAssets.longState0046 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               HuffmanCodec.stringState0288 = stringArgument3;
@@ -392,7 +392,7 @@ final class MixedSupport118 {
                 if (MixedSupport117.computeLong1528(-1) <= 30000L) {
                   EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
                 } else {
-                  EditableTextField.stringState0483 = MixedSupport069.stringState0311;
+                  EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
                 }
                 SceneWidgetPart006.booleanState0083 = false;
                 stackIntegerLocal11 = 3;

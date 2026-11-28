@@ -58,7 +58,7 @@ final class MixedSupport113 extends HashNode {
             }
             sceneWidgetPart013Local3 = (LobbyRoomRow) (MixedSupport051.nodeDequeState0009.nextBackward(true));
           }
-          sceneWidgetPart012Local7 = (SceneWidgetPart012) (MixedSupport091.nodeDequeState0021.beginBackward((byte) 50));
+          sceneWidgetPart012Local7 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.beginBackward((byte) 50));
           while (sceneWidgetPart012Local7 != null) {
             if (0 < sceneWidgetPart012Local7.integerState0785) {
               sceneWidgetPart012Local7.integerState0785 = sceneWidgetPart012Local7.integerState0785 - 1;
@@ -69,7 +69,7 @@ final class MixedSupport113 extends HashNode {
                 }
               }
             }
-            sceneWidgetPart012Local7 = (SceneWidgetPart012) (MixedSupport091.nodeDequeState0021.nextBackward(true));
+            sceneWidgetPart012Local7 = (SceneWidgetPart012) (IntHashTable.nodeDequeState0021.nextBackward(true));
           }
           if (byteArgument1 == 123) {
             return;

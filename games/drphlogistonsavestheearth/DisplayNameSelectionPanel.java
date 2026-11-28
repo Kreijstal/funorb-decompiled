@@ -105,7 +105,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param0 > -89) {
             return;
           }
-          wd.field_e = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          ArchiveProvider.field_e = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = r.field_c.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -117,17 +117,17 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             var5 = var4_ref_ja.field_s + var4_ref_ja.field_I >> 1;
             var6 = var4_ref_ja.field_d + var4_ref_ja.field_N >> 1;
             var7 = var4_ref_ja.field_j + var4_ref_ja.field_C >> 1;
-            var8 = wd.field_e[9] >> 2;
-            var9 = wd.field_e[10] >> 2;
-            var10_int = wd.field_e[11] >> 2;
+            var8 = ArchiveProvider.field_e[9] >> 2;
+            var9 = ArchiveProvider.field_e[10] >> 2;
+            var10_int = ArchiveProvider.field_e[11] >> 2;
             var11 = lc.field_u[3] * var8 - (-(var9 * lc.field_u[4]) - lc.field_u[5] * var10_int) >> 14;
             var12 = lc.field_u[7] * var9 + (var8 * lc.field_u[6] + lc.field_u[8] * var10_int) >> 14;
             var13 = lc.field_u[11] * var10_int + var9 * lc.field_u[10] + lc.field_u[9] * var8 >> 14;
             var2[var3] = var13 * var7 + (var6 * var12 + var5 * var11) >> 16;
           }
-          var3Lifetime1 = wd.field_e[9] >> 8;
-          var4 = wd.field_e[10] >> 8;
-          var5Lifetime1 = wd.field_e[11] >> 8;
+          var3Lifetime1 = ArchiveProvider.field_e[9] >> 8;
+          var4 = ArchiveProvider.field_e[10] >> 8;
+          var5Lifetime1 = ArchiveProvider.field_e[11] >> 8;
           var6Lifetime1 = vb.field_n << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = SecondaryNodeDeque.a(-20870, var6Lifetime1) >> 8;
@@ -162,7 +162,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             for (var18 = 0; var18 < 3; var18++) {
               lc.field_u[var18] = lc.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }
-            s.a(true, lc.field_u, false, wd.field_e, false, var17, -45);
+            s.a(true, lc.field_u, false, ArchiveProvider.field_e, false, var17, -45);
             dd.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
           }
           return;

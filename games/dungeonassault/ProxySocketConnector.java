@@ -26,12 +26,12 @@ final class ProxySocketConnector extends SocketConnector {
         ce.field_p = -1;
         bl.field_l = null;
         pp.field_K = new IntrusiveDeque();
-        ti.field_A = ResizableModalDialog.a(SecondaryNodeDeque.field_a, 37);
-        ti.field_A.field_v = 1;
+        CachedArchiveSource.field_A = ResizableModalDialog.a(SecondaryNodeDeque.field_a, 37);
+        CachedArchiveSource.field_A.field_v = 1;
         tk.field_k = ResizableModalDialog.a(fl.field_i, 107);
         PacketBuffer.field_n = ResizableModalDialog.a(PackedBitSet.field_h, 59);
         PacketBuffer.field_n.field_v = param0;
-        pp.field_K.addFirst(ti.field_A, false);
+        pp.field_K.addFirst(CachedArchiveSource.field_A, false);
         pp.field_K.addFirst(tk.field_k, false);
         pp.field_K.addFirst(PacketBuffer.field_n, false);
         o.field_n.clearAllBits(1);

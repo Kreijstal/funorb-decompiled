@@ -127,7 +127,7 @@ final class q {
               }
               var4 = var4 + (hb.field_n + SoundCache.field_a + (vf.field_b << 1));
             } else {
-              var4 = var4 + gi.field_a;
+              var4 = var4 + WhirlpoolHasher.field_a;
             }
             var3_int++;
           }

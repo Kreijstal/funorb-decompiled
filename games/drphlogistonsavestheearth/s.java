@@ -235,7 +235,7 @@ final class s {
                 }
                 if (param2) {
                   DirectByteStorage.field_h[var23Lifetime2] = var27Lifetime1 >> b.field_m;
-                  wd.field_b[var23Lifetime2] = var28Lifetime1 >> b.field_m;
+                  ArchiveProvider.field_b[var23Lifetime2] = var28Lifetime1 >> b.field_m;
                   ClientException.field_g[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;

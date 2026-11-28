@@ -709,7 +709,7 @@ final class db extends DungeonAssaultScreen {
         var4 = var4 + (var8 + 16);
         boolean decompiledSharedTail0 = !(var20.field_B <= 0);
         if (!decompiledSharedTail0) {
-          var9 = wa.field_f;
+          var9 = IntrusiveNodeHashTable.field_f;
           decompiledSharedTail0 = (var18 != 0);
         }
         if (decompiledSharedTail0) {

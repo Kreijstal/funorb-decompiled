@@ -48,7 +48,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (0 <= lk.field_e &&
               0 <= var2_int) {
-              kl.field_h[lk.field_e] = ~var2_int;
+              IntrusiveNodeHashTable.field_h[lk.field_e] = ~var2_int;
               lk.field_e = 1 + lk.field_e & 127;
               if (sc.field_i == lk.field_e) {
                 lk.field_e = -1;
@@ -98,7 +98,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (lk.field_e >= 0 &&
               var2_int >= 0) {
-              kl.field_h[lk.field_e] = var2_int;
+              IntrusiveNodeHashTable.field_h[lk.field_e] = var2_int;
               lk.field_e = lk.field_e + 1 & 127;
               if (sc.field_i == lk.field_e) {
                 lk.field_e = -1;

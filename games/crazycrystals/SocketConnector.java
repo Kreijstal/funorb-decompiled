@@ -729,23 +729,23 @@ abstract class SocketConnector {
           }
           var2Lifetime102 = LevelProgressUpdate.loadRootArchiveFile("puzzle3p_levelnames,0", 1);
           if (var2Lifetime102 != null) {
-            qg.field_c[0] = fa.a((byte) -66, var2Lifetime102);
+            ArchiveIndex.field_c[0] = fa.a((byte) -66, var2Lifetime102);
           }
           var2Lifetime103 = LevelProgressUpdate.loadRootArchiveFile("puzzle3p_levelnames,1", 1);
           if (var2Lifetime103 != null) {
-            qg.field_c[1] = fa.a((byte) -77, var2Lifetime103);
+            ArchiveIndex.field_c[1] = fa.a((byte) -77, var2Lifetime103);
           }
           var2Lifetime104 = LevelProgressUpdate.loadRootArchiveFile("puzzle3p_levelnames,2", 1);
           if (null != var2Lifetime104) {
-            qg.field_c[2] = fa.a((byte) -117, var2Lifetime104);
+            ArchiveIndex.field_c[2] = fa.a((byte) -117, var2Lifetime104);
           }
           var2Lifetime105 = LevelProgressUpdate.loadRootArchiveFile("puzzle3p_levelnames,3", 1);
           if (var2Lifetime105 != null) {
-            qg.field_c[3] = fa.a((byte) -94, var2Lifetime105);
+            ArchiveIndex.field_c[3] = fa.a((byte) -94, var2Lifetime105);
           }
           var2Lifetime106 = LevelProgressUpdate.loadRootArchiveFile("puzzle3p_levelnames,4", 1);
           if (null != var2Lifetime106) {
-            qg.field_c[4] = fa.a((byte) -95, var2Lifetime106);
+            ArchiveIndex.field_c[4] = fa.a((byte) -95, var2Lifetime106);
           }
           var2Lifetime107 = LevelProgressUpdate.loadRootArchiveFile("arcade1p_levelnames,0", 1);
           if (null != var2Lifetime107) {
@@ -1121,7 +1121,7 @@ abstract class SocketConnector {
           }
           var2Lifetime200 = LevelProgressUpdate.loadRootArchiveFile("laserbeam_name", 1);
           if (null != var2Lifetime200) {
-            ah.field_f = fa.a((byte) -121, var2Lifetime200);
+            WhirlpoolHasher.field_f = fa.a((byte) -121, var2Lifetime200);
           }
           var2Lifetime201 = LevelProgressUpdate.loadRootArchiveFile("laserbeam_information", 1);
           if (null != var2Lifetime201) {

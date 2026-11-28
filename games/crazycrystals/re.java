@@ -70,8 +70,8 @@ final class re extends ue {
         int var6Lifetime3;
         var8 = CrazyCrystals.field_B;
         try {
-          var3 = ee.field_m;
-          var4 = 106 - ee.field_m.field_o;
+          var3 = CachedArchiveSource.field_m;
+          var4 = 106 - CachedArchiveSource.field_m.field_o;
           var3.draw(20, var4 + this.field_q);
           var5 = 56 + this.field_q;
           if (0 != ul.field_g &&

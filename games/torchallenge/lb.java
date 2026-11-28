@@ -29,7 +29,7 @@ abstract class lb extends DualLinkNode {
           var9 = var11;
           var5 = var9;
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = td.field_m[jh.bitwiseAnd((int) var10[var6], 255)];
+            var5[var6] = WhirlpoolHasher.field_m[jh.bitwiseAnd((int) var10[var6], 255)];
           }
           var1[var2] = new Sprite(ij.field_B, le.field_g, GameApplet.field_e[var2], ImageProducerRasterBuffer.field_t[var2], MusicPatchPcmStream.field_r[var2], TextLayout.field_e[var2], var11);
         }
@@ -123,7 +123,7 @@ abstract class lb extends DualLinkNode {
         RuntimeException var1 = null;
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
-          wi.field_a = new int[2048];
+          IntHashTable.field_a = new int[2048];
           var7 = 1024.0;
           if (param0 > 0) {
             lb.d(-1);
@@ -136,7 +136,7 @@ abstract class lb extends DualLinkNode {
               var5 = -var5;
             }
             var5 = 65536.0 * var5;
-            wi.field_a[var9] = (int)var5;
+            IntHashTable.field_a[var9] = (int)var5;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

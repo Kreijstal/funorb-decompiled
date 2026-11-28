@@ -95,7 +95,7 @@ final class ActorAnimation extends AnimationNode {
         int var3 = var2.field_c;
         int var4 = var2.field_a;
         int var5 = 20 % ((71 - param0) / 47);
-        this.field_n.field_s.a(var3, var4, this.field_p, (byte) -71);
+        this.field_n.field_s.setBoardOrigin(var3, var4, this.field_p, (byte) -71);
         int fieldTemp$0 = this.field_s + 1;
         this.field_s = this.field_s + 1;
         if (!((double)fieldTemp$0 > 50.0)) {

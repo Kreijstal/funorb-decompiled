@@ -523,7 +523,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, int param1) {
-        int var3 = om.a(this.position, param0, this.payload, 255);
+        int var3 = om.computeCrc32(this.position, param0, this.payload, 255);
         int var4 = 104 % ((-61 - param1) / 59);
         this.writeInt(var3, 0);
         return var3;
@@ -568,7 +568,7 @@ class PacketBuffer extends IntrusiveNode {
           this.writeByte(113, 62);
         }
         this.position = this.position - 4;
-        int var2 = om.a(this.position, 0, this.payload, 255);
+        int var2 = om.computeCrc32(this.position, 0, this.payload, 255);
         int var3 = this.readInt(true);
         if (var2 == var3) {
           return true;

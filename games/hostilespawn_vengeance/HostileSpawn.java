@@ -304,7 +304,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[210] = hj.field_r;
           ia.field_l[146] = ml.field_a;
           ia.field_l[130] = PacketBuffer.field_k;
-          ia.field_l[62] = rb.field_y;
+          ia.field_l[62] = CachedArchiveSource.field_y;
           ia.field_l[89] = tc.field_b;
           ia.field_l[105] = EditableTextField.field_R;
           ia.field_l[189] = oa.field_i;
@@ -475,7 +475,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ia.field_l[106] = ic.field_k;
           ia.field_l[142] = MatchingFieldValidator.field_y;
           ia.field_l[204] = DelayedPacket.field_m;
-          ia.field_l[214] = rg.field_a;
+          ia.field_l[214] = IntHashTable.field_a;
           ia.field_l[157] = fg.field_d;
           ia.field_l[47] = re.field_q;
           return;
@@ -1042,7 +1042,7 @@ public final class HostileSpawn extends NetworkGameClient {
           gj.a(20, wh.field_a, 70.0f);
           this.renderFrame((byte) -124);
           vg.field_h = MusicTrack.load(tk.field_a, "", "hostilespawntitle");
-          rb.field_s = MusicTrack.load(tk.field_a, "", "hostilespawninstructions");
+          CachedArchiveSource.field_s = MusicTrack.load(tk.field_a, "", "hostilespawninstructions");
           ProgressMessageDialog.field_tb = MusicTrack.load(tk.field_a, "", "hostilespawnmissioncomplete");
           ProgressDialog.field_ab = MusicTrack.load(tk.field_a, "", "hostilespawngameover");
           cl.field_o = MusicTrack.load(tk.field_a, "", "Hostilespawnloop");
@@ -1056,7 +1056,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ModalDialog.field_P = null;
           tk.field_a = null;
           ha.field_w.field_F.prepareTrackSamples(0, vg.field_h, ArchiveNetworkClient.field_h, nd.field_e, false);
-          ha.field_w.field_F.prepareTrackSamples(0, rb.field_s, ArchiveNetworkClient.field_h, nd.field_e, false);
+          ha.field_w.field_F.prepareTrackSamples(0, CachedArchiveSource.field_s, ArchiveNetworkClient.field_h, nd.field_e, false);
           ha.field_w.field_F.prepareTrackSamples(0, ProgressMessageDialog.field_tb, ArchiveNetworkClient.field_h, nd.field_e, false);
           ha.field_w.field_F.prepareTrackSamples(0, ProgressDialog.field_ab, ArchiveNetworkClient.field_h, nd.field_e, false);
           ha.field_w.field_F.prepareTrackSamples(0, cl.field_o, ArchiveNetworkClient.field_h, nd.field_e, false);
@@ -1152,7 +1152,7 @@ public final class HostileSpawn extends NetworkGameClient {
           SoundCache.clearStaticReferences(1);
           og.resetStaticState((byte) -50);
           MidiPcmStream.a(false);
-          jm.a(true);
+          CursorNodeHashTable.clearStaticReferences(true);
           MusicPatchNode.clearStaticReferences(true);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.d(-1);
@@ -1215,7 +1215,7 @@ public final class HostileSpawn extends NetworkGameClient {
           NetworkArchiveRequest.b(true);
           SectorCacheStore.clearStaticReferences(255);
           DiskArchiveRequest.clearStaticReferences(param0 ^ 26);
-          rb.clearStaticReferences(false);
+          CachedArchiveSource.clearStaticReferences(false);
           BoundedRandomAccessFile.clearStaticReferences(param0 - 28);
           fg.clearStaticReferences((byte) -98);
           ArchiveRequest.resetStaticState(true);
@@ -1244,7 +1244,7 @@ public final class HostileSpawn extends NetworkGameClient {
           cb.clearStaticReferences((byte) -122);
           GameCanvas.clearStaticReferences(119);
           mf.b(-33);
-          rg.clearStaticReferences(1);
+          IntHashTable.clearStaticReferences(1);
           ByteStorage.clearStaticReferences((byte) -93);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(-665);
@@ -1280,7 +1280,7 @@ public final class HostileSpawn extends NetworkGameClient {
           hg.clearStaticReferences(0);
           ak.clearStaticReferences(param0 - 15701);
           ea.clearStaticReferences(0);
-          bf.clearStaticReferences(2107940192);
+          WhirlpoolHasher.clearStaticReferences(2107940192);
           MidiNoteMask.a((byte) -52);
           MusicPatch.c(118);
           MusicPatchEnvelope.clearStaticReferences(true);
@@ -1427,7 +1427,7 @@ public final class HostileSpawn extends NetworkGameClient {
           Bzip2State.field_y = new RgbSprite[7][];
           lb.field_a = new RgbSprite[7][];
           pa.field_i = new RgbSprite[7][];
-          bf.field_f = new RgbSprite[7][];
+          WhirlpoolHasher.field_f = new RgbSprite[7][];
           kl.field_b = new RgbSprite[7][];
           FullscreenStatusDialog.field_eb = new RgbSprite[7][];
           pa.field_i[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 76), "", "spawn_guard_attack");
@@ -1437,11 +1437,11 @@ public final class HostileSpawn extends NetworkGameClient {
             return;
           }
           pa.field_i[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 86, "", "spawn_guard_walk");
-          bf.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 115, "", "spawn_dormant_death");
-          bf.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 124, "", "spawn_dormant_walk");
-          bf.field_f[5] = bf.field_f[1];
-          bf.field_f[0] = bf.field_f[1];
-          bf.field_f[4] = bf.field_f[1];
+          WhirlpoolHasher.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 115, "", "spawn_dormant_death");
+          WhirlpoolHasher.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 124, "", "spawn_dormant_walk");
+          WhirlpoolHasher.field_f[5] = WhirlpoolHasher.field_f[1];
+          WhirlpoolHasher.field_f[0] = WhirlpoolHasher.field_f[1];
+          WhirlpoolHasher.field_f[4] = WhirlpoolHasher.field_f[1];
           re.field_D[4] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 102, "", "spawn_queen_attack");
           re.field_D[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 87), "", "spawn_queen_death");
           re.field_D[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 91, "", "spawn_queen_idle");
@@ -1458,7 +1458,7 @@ public final class HostileSpawn extends NetworkGameClient {
           ArchiveIndex.field_f[5] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, param0 + 74, "", "spawn_praetorian_death");
           ArchiveIndex.field_f[0] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, bm.bitwiseXor(param0, 70), "", "spawn_praetorian_idle");
           ArchiveIndex.field_f[1] = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 93, "", "spawn_praetorian_walk");
-          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, pa.field_i, bf.field_f, re.field_D, kl.field_b, lb.field_a, cb.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
+          var2 = new RgbSprite[][][]{ClientLookupTables.field_c, pa.field_i, WhirlpoolHasher.field_f, re.field_D, kl.field_b, lb.field_a, cb.field_g, DequeWidgetContainer.field_y, ArchiveIndex.field_f};
           var3 = var2;
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -2437,7 +2437,7 @@ public final class HostileSpawn extends NetworkGameClient {
           PacketBuffer.field_j = fg.a("", "computer_console2_w_tga", DequeWidgetContainer.field_C, false);
           MouseInput.field_k = fg.a("", "Scenery_21", DequeWidgetContainer.field_C, false);
           lc.field_b = fg.a("", "Scenery_22", DequeWidgetContainer.field_C, false);
-          rb.field_y = fg.a("", "Scenery_23", DequeWidgetContainer.field_C, false);
+          CachedArchiveSource.field_y = fg.a("", "Scenery_23", DequeWidgetContainer.field_C, false);
           FullscreenFocusCanvas.field_h = fg.a("", "Scenery_24", DequeWidgetContainer.field_C, false);
           KeyboardInput.field_j = fg.a("", "Scenery_25", DequeWidgetContainer.field_C, false);
           ImageProducerRasterBuffer.field_o = fg.a("", "Scenery_26", DequeWidgetContainer.field_C, false);
@@ -2571,7 +2571,7 @@ public final class HostileSpawn extends NetworkGameClient {
           pj.field_l = fg.a("", "Scenery_118", DequeWidgetContainer.field_C, false);
           SpriteGeometry.field_q = fg.a("", "Scenery_119", DequeWidgetContainer.field_C, false);
           field_C = fg.a("", "Scenery_120", DequeWidgetContainer.field_C, false);
-          rg.field_a = fg.a("", "Scenery_121", DequeWidgetContainer.field_C, false);
+          IntHashTable.field_a = fg.a("", "Scenery_121", DequeWidgetContainer.field_C, false);
           la.field_h = fg.a("", "Scenery_122", DequeWidgetContainer.field_C, false);
           gf.field_d = fg.a("", "Scenery_123", DequeWidgetContainer.field_C, false);
           IntrusiveNodeHashTable.field_a = fg.a("", "Scenery_124", DequeWidgetContainer.field_C, false);

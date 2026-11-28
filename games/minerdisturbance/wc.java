@@ -73,7 +73,7 @@ final class wc implements uj {
               FullscreenStatusDialog.field_cb = false;
               var3_int = 1;
             }
-            MinerDisturbance.a(qm.field_j, (byte) 36, EmailFormatValidator.g(-22962), var3_int != 0, te.a(-105));
+            MinerDisturbance.a(WhirlpoolHasher.field_j, (byte) 36, EmailFormatValidator.g(-22962), var3_int != 0, te.a(-105));
           }
           if (param0 != 240) {
             field_d = (String) null;

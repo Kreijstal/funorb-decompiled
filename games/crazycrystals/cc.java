@@ -42,9 +42,9 @@ final class cc {
           var6 = param1.getParameter("currency");
           if (var6 != null &&
             cd.a((CharSequence) ((Object) var6), (byte) -98)) {
-            v.field_d = ti.a(100, (CharSequence) ((Object) var6));
+            IntHashTable.field_d = ti.a(100, (CharSequence) ((Object) var6));
           } else {
-            v.field_d = 2;
+            IntHashTable.field_d = 2;
           }
           pb.field_a = param3;
           UiWidget.field_n = param0;

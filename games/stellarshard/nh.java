@@ -25,7 +25,7 @@ class nh extends sk {
         PacketBuffer.field_o = dupTemp$2;
         if (am.field_c.status != 1) {
         }
-        GzipDecompressor.field_d = lh.field_n;
+        GzipDecompressor.field_d = ArchiveIndex.field_n;
         am.field_c = null;
         return true;
     }

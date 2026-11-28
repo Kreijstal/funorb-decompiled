@@ -51,7 +51,7 @@ final class cb {
               lk.field_e = sc.field_i;
             } else {
               while (sc.field_i != lk.field_e) {
-                var2 = kl.field_h[sc.field_i];
+                var2 = IntrusiveNodeHashTable.field_h[sc.field_i];
                 sc.field_i = 1 + sc.field_i & 127;
                 if (0 <= var2) {
                   ok.field_Jb[var2] = true;

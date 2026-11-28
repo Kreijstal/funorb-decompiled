@@ -90,7 +90,7 @@ final class BouncedownMenu {
             stackIn_12_0 = CipherPacketBuffer.field_l;
             return stackIn_12_0;
           }
-          if (!pa.field_i.ensureIndexLoaded(83)) {
+          if (!WhirlpoolHasher.field_i.ensureIndexLoaded(83)) {
             stackIn_15_0 = dk.field_b;
             return stackIn_15_0;
           }
@@ -98,8 +98,8 @@ final class BouncedownMenu {
             stackIn_18_0 = (String) null;
             return stackIn_18_0;
           }
-          if (!pa.field_i.tryLoadGroupByName("commonui", false)) {
-            stackIn_23_0 = fi.field_a + " - " + pa.field_i.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
+          if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
+            stackIn_23_0 = fi.field_a + " - " + WhirlpoolHasher.field_i.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
             return stackIn_23_0;
           }
           if (!kg.field_b.ensureIndexLoaded(96)) {
@@ -115,7 +115,7 @@ final class BouncedownMenu {
             return stackIn_34_0;
           }
           if (!ea.field_e.tryLoadAllGroups((byte) -100)) {
-            stackIn_39_0 = da.field_b + " - " + ea.field_e.getArchiveLoadPercent(100) + "%";
+            stackIn_39_0 = IntHashTable.field_b + " - " + ea.field_e.getArchiveLoadPercent(100) + "%";
             return stackIn_39_0;
           }
           stackIn_41_0 = gf.field_h;

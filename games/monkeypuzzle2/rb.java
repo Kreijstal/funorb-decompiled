@@ -237,7 +237,7 @@ final class rb extends ii {
           field_eb = -116;
         }
         AwtRasterBuffer.field_f.exitFullscreen((byte) -107, rc.field_k);
-        ie.field_e.requestFocus();
+        IntHashTable.field_e.requestFocus();
         AwtRasterBuffer.field_f = null;
     }
 

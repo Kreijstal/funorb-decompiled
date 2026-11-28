@@ -82,7 +82,7 @@ final class vd {
         }
         if (var2 >= 128 &&
           var2 < 160) {
-          var3 = wf.field_a[var2 - 128];
+          var3 = ArchiveProvider.field_a[var2 - 128];
           if (var3 == 0) {
             var3 = 63;
           }

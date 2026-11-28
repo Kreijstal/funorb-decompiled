@@ -15,13 +15,13 @@ final class NodeHashTableIterator implements Iterator {
         ic.field_a = true;
         if (param0 > 63) {
           ModalDialogHost.field_x = true;
-          ti.field_b.closeAllDialogs(26756);
+          ArchiveProvider.field_b.closeAllDialogs(26756);
           sc.a(false, (byte) 118, SpriteState.field_n);
           return;
         }
         NodeHashTableIterator.a(false);
         ModalDialogHost.field_x = true;
-        ti.field_b.closeAllDialogs(26756);
+        ArchiveProvider.field_b.closeAllDialogs(26756);
         sc.a(false, (byte) 118, SpriteState.field_n);
     }
 

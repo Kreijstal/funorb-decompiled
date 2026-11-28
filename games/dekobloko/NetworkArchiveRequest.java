@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkArchiveRequest extends MixedSupport115 {
+final class NetworkArchiveRequest extends ArchiveRequest {
     int integerState0582;
     static String stringState0427;
     static String stringState0428;
@@ -36,7 +36,7 @@ final class NetworkArchiveRequest extends MixedSupport115 {
         }
     }
 
-    final byte[] computeByteArray0469(byte byteArgument1) {
+    final byte[] getData(byte byteArgument1) {
         if (this.booleanState0173) {
           throw new RuntimeException();
         }

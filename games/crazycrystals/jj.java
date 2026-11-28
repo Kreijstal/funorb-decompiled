@@ -148,7 +148,7 @@ final class jj {
               }
               je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
               var11 = (CharSequence) ((Object) je.field_g);
-              lk.field_b = fe.a(60136, var11);
+              ArchiveProvider.field_b = fe.a(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               gj.field_k = LevelCompleteEntrancePhase.field_h;
               if (mk.field_c.a(0) == of.field_C) {
@@ -160,7 +160,7 @@ final class jj {
               }
               ec.field_g = false;
               if (var6 != null) {
-                ah.a(-77, var6, le.b((byte) -20));
+                WhirlpoolHasher.a(-77, var6, le.b((byte) -20));
               }
               if (mo.field_l <= 0 &&
                 !BufferedRandomAccessFile.field_j) {

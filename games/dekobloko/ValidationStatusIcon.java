@@ -41,7 +41,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
         if (integerArgument2 > -103) {
           this.getTooltipText((byte) -60);
           validationStatusLocal3 = this.callbackContract011State0001.getValidationStatus(20350);
-          if (MixedSupport076.validationStatusState0004 == validationStatusLocal3) {
+          if (CachedArchiveSource.validationStatusState0004 == validationStatusLocal3) {
             rgbSpriteLocal8 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[0];
             integerLocal4 = rgbSpriteLocal8.integerState0254 << 1;
             integerLocal5 = rgbSpriteLocal8.integerState0260 << 1;
@@ -99,7 +99,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
           return;
         }
         validationStatusLocal19 = this.callbackContract011State0001.getValidationStatus(20350);
-        if (MixedSupport076.validationStatusState0004 != validationStatusLocal19 &&
+        if (CachedArchiveSource.validationStatusState0004 != validationStatusLocal19 &&
           DiagnosticSupport002.validationStatusState0002 != validationStatusLocal19) {
           if (validationStatusLocal19 == ReturnedShapeUpdate.validationStatusState0005) {
             rgbSpriteLocal12 = ConfirmedEmailAvailabilityValidator.rgbSpriteArrayState0028[2];

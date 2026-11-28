@@ -45,14 +45,14 @@ abstract class GameShell extends GameApplet {
     }
 
     private final void enablePacketOne(int param0) {
-        tg.field_c[1] = true;
+        WhirlpoolHasher.field_c[1] = true;
         if (param0 != 10001) {
           this.field_r = false;
         }
     }
 
     private final void enablePacketFive(byte param0) {
-        tg.field_c[5] = true;
+        WhirlpoolHasher.field_c[5] = true;
         if (param0 != -113) {
           this.enablePacketTwo(45);
         }
@@ -88,25 +88,25 @@ abstract class GameShell extends GameApplet {
         }
         if (var2 == 0 ||
           1 == var2) {
-          if (tg.field_c[1]) {
+          if (WhirlpoolHasher.field_c[1]) {
             ah.a(48, 2);
           }
-          if (tg.field_c[2]) {
+          if (WhirlpoolHasher.field_c[2]) {
             o.b(3, (byte) -74);
           }
-          if (tg.field_c[3]) {
+          if (WhirlpoolHasher.field_c[3]) {
             IntrusiveNode.a(20840, 4);
           }
-          if (tg.field_c[4]) {
+          if (WhirlpoolHasher.field_c[4]) {
             jh.b(5, -31890);
           }
-          if (tg.field_c[5]) {
+          if (WhirlpoolHasher.field_c[5]) {
             NanoFrameTimer.a(false, 6);
           }
-          if (tg.field_c[6]) {
+          if (WhirlpoolHasher.field_c[6]) {
             sa.a(-336, 7);
           }
-          if (tg.field_c[8]) {
+          if (WhirlpoolHasher.field_c[8]) {
             BufferedRandomAccessFile.b(param0 ^ -105);
           }
         }
@@ -530,13 +530,13 @@ abstract class GameShell extends GameApplet {
           NameSuggestionsPanel.a((byte) -128, DisplayNameSelectionPanel.field_G);
         }
         var3Lifetime3 = -108 / ((-17 - param0) / 32);
-        if (tg.field_c[8]) {
+        if (WhirlpoolHasher.field_c[8]) {
           dg.a(81);
         }
     }
 
     private final void enablePacketTwo(int param0) {
-        tg.field_c[2] = true;
+        WhirlpoolHasher.field_c[2] = true;
         if (param0 != 8560) {
           field_y = (nd) null;
         }
@@ -578,7 +578,7 @@ abstract class GameShell extends GameApplet {
         var2 = qk.field_b;
         var3 = -35 / ((param0 + 34) / 35);
         if (var2 < 64 &&
-          tg.field_c[var2]) {
+          WhirlpoolHasher.field_c[var2]) {
           if (var2 == 0) {
             return;
           }
@@ -649,13 +649,13 @@ abstract class GameShell extends GameApplet {
         if (param0 != -119) {
           this.field_x = -3;
         }
-        tg.field_c[7] = true;
-        tg.field_c[18] = true;
-        tg.field_c[0] = true;
-        tg.field_c[3] = true;
-        tg.field_c[16] = true;
-        tg.field_c[8] = param1;
-        tg.field_c[17] = true;
+        WhirlpoolHasher.field_c[7] = true;
+        WhirlpoolHasher.field_c[18] = true;
+        WhirlpoolHasher.field_c[0] = true;
+        WhirlpoolHasher.field_c[3] = true;
+        WhirlpoolHasher.field_c[16] = true;
+        WhirlpoolHasher.field_c[8] = param1;
+        WhirlpoolHasher.field_c[17] = true;
     }
 
     private final void readAppletParameters(int param0, int param1, int param2, String param3, int param4) {
@@ -761,7 +761,7 @@ abstract class GameShell extends GameApplet {
     }
 
     private final void enablePacketFour(int param0) {
-        tg.field_c[4] = true;
+        WhirlpoolHasher.field_c[4] = true;
         if (param0 != 1) {
           this.field_o = -73;
         }

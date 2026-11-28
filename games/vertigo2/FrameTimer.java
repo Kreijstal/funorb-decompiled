@@ -32,7 +32,7 @@ abstract class FrameTimer {
           return;
         }
         try {
-          ff.field_m = true;
+          ArchiveIndex.field_m = true;
           ap.field_c = param2;
           ba.field_a = param3;
         } catch (RuntimeException runtimeException) {
@@ -62,7 +62,7 @@ abstract class FrameTimer {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = ab.field_a;
+            stackIn_4_0 = ArchiveProvider.field_a;
             return stackIn_4_0;
           }
           if (var2_int > 255) {
@@ -71,7 +71,7 @@ abstract class FrameTimer {
           }
           var3 = PcmOutputWorker.splitStringOnCharacter((byte) -9, '.', param0);
           if (var3.length < 2) {
-            stackIn_10_0 = ab.field_a;
+            stackIn_10_0 = ArchiveProvider.field_a;
             return stackIn_10_0;
           }
           var4 = var3;

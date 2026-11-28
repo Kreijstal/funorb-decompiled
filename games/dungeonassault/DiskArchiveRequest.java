@@ -17,7 +17,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         if (param0 <= 13) {
           return (String) null;
         }
-        if (ol.field_i == DelegatingCanvas.field_f) {
+        if (WhirlpoolHasher.field_i == DelegatingCanvas.field_f) {
           return AgeValidator.field_m;
         }
         if (!im.field_b.b(36)) {

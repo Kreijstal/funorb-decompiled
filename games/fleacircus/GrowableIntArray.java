@@ -46,7 +46,7 @@ final class GrowableIntArray {
               ResourceArchive.field_k = d.field_O;
               var5.position = 0;
               stackIn_13_0 = (!param1) ? -1 : -2;
-              hc.field_j = stackIn_13_0;
+              IntrusiveNodeHashTable.field_j = stackIn_13_0;
               rj.field_k = stackIn_13_0;
               vi.field_a = stackIn_13_0;
               ob.a(cj.field_b, RichTextLayout.field_g, (byte) -127, InteractiveWidget.field_E, ud.field_b);
