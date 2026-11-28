@@ -9,7 +9,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     static int field_w;
     PacketBuffer field_u;
 
-    final byte[] a(boolean param0) {
+    final byte[] getData(boolean param0) {
         if (!param0) {
           return (byte[]) null;
         }

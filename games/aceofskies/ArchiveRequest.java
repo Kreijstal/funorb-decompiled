@@ -10,7 +10,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     boolean field_q;
     static int field_s;
 
-    abstract byte[] a(boolean param0);
+    abstract byte[] getData(boolean param0);
 
     final static void writeHighscoreQuery(int opcode, int payloadLength, HighscoreQuery query) {
         try {

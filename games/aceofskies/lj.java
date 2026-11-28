@@ -18,12 +18,12 @@ final class lj implements WidgetRenderer {
     private int field_d;
     private int field_n;
 
-    final static int a(int param0, byte[] param1, int param2) {
+    final static int computeCrc32Prefix(int param0, byte[] param1, int param2) {
         String stackIn_7_2 = null;
         try {
           if (param0 > -117) {
             byte[] var4 = (byte[]) null;
-            lj.a(-124, (byte[]) null, 84);
+            lj.computeCrc32Prefix(-124, (byte[]) null, 84);
           }
           int stackIn_3_0 = cl.computeCrc32(0, param1, param2, (byte) -105);
           return stackIn_3_0;

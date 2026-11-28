@@ -69,7 +69,7 @@ final class IntKeyLookup {
         IntKeyLookup.clearStaticReferences(-14);
     }
 
-    final int a(boolean param0, int param1) {
+    final int findIndex(boolean param0, int param1) {
         if (!param0) {
           int var3 = -1 + (this.field_d.length >> 1);
           int var4 = param1 & var3;

@@ -401,7 +401,7 @@ public final class AceOfSkies extends NetworkGameClient {
         boolean var3 = (obfuscationControl);
         try {
           iq.clearStaticReferences((byte) -126);
-          IntrusiveDeque.f(obfuscationGuard - 39323);
+          IntrusiveDeque.clearStaticReferences(obfuscationGuard - 39323);
           lp.clearStaticReferences((byte) -70);
           RenderStateStack.clearStaticReferences(18598);
           GraphicsRenderer.clearStaticReferences(true);

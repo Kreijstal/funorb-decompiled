@@ -142,7 +142,7 @@ final class IterableNodeHashTable implements Iterable {
             }
             CachedArchiveProvider var8 = om.field_c.getOrCreateArchiveSource((byte) -122, (SectorCacheStore) (var6), (SectorCacheStore) (var7), param2, param5);
             if (param1) {
-              var8.c(param3 + 63);
+              var8.prefetchAllGroups(param3 + 63);
             }
             ResourceArchive stackIn_15_0 = new ResourceArchive(var8, param0, param4);
             return stackIn_15_0;

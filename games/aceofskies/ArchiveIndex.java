@@ -56,7 +56,7 @@ final class ArchiveIndex {
         qn.field_d = null;
     }
 
-    private final void a(byte[] param0, int param1) {
+    private final void decode(byte[] param0, int param1) {
         String stackIn_102_2 = null;
         int var10 = 0;
         int var11 = 0;
@@ -284,7 +284,7 @@ final class ArchiveIndex {
 
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         try {
-          this.field_t = lj.a(-124, param0, param0.length);
+          this.field_t = lj.computeCrc32Prefix(-124, param0, param0.length);
           if (param1 != this.field_t) {
             throw new RuntimeException();
           }
@@ -292,14 +292,14 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_c = DefaultTextWidgetRenderer.a(0, param0.length, param0, 0);
+            this.field_c = DefaultTextWidgetRenderer.whirlpoolDigest(0, param0.length, param0, 0);
             for (int var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_c[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();
               }
             }
           }
-          this.a(param0, 100);
+          this.decode(param0, 100);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ps.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

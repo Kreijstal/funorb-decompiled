@@ -65,7 +65,7 @@ final class ArchiveSourceManager {
         }
         for (int var2 = 0; this.field_g.length > var2; var2++) {
           if (null != this.field_g[var2]) {
-            this.field_g[var2].b(-20254);
+            this.field_g[var2].pollGroupPrefetches(-20254);
           }
         }
         if (param0 < 65) {
@@ -73,7 +73,7 @@ final class ArchiveSourceManager {
         }
         for (int var2Lifetime1 = 0; var2Lifetime1 < this.field_g.length; var2Lifetime1++) {
           if (null != this.field_g[var2Lifetime1]) {
-            this.field_g[var2Lifetime1].a((byte) 89);
+            this.field_g[var2Lifetime1].pollBackgroundRequests((byte) 89);
           }
         }
     }
@@ -142,7 +142,7 @@ final class ArchiveSourceManager {
         if (this.field_h.field_p) {
           return false;
         }
-        PacketBuffer var10 = new PacketBuffer(this.field_h.a(true));
+        PacketBuffer var10 = new PacketBuffer(this.field_h.getData(true));
         var10.position = 5;
         if (param0 <= 2) {
           this.loadMasterIndex(115);
@@ -164,7 +164,7 @@ final class ArchiveSourceManager {
         if (var5.length != 65) {
           throw new RuntimeException();
         }
-        byte[] var15 = DefaultTextWidgetRenderer.a(0, var10.position - var13.length - 5, var10.payload, 5);
+        byte[] var15 = DefaultTextWidgetRenderer.whirlpoolDigest(0, var10.position - var13.length - 5, var10.payload, 5);
         for (int var7 = 0; 64 > var7; var7++) {
           if (var15[var7] != var5[var7 + 1]) {
             throw new RuntimeException();

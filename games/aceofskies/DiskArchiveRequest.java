@@ -7,7 +7,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     int field_v;
     SectorCacheStore field_x;
 
-    final byte[] a(boolean param0) {
+    final byte[] getData(boolean param0) {
         if (!param0) {
           field_w = 67;
           if (this.field_p) {
@@ -23,7 +23,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
 
     final int getProgressPercent(int param0) {
         if (param0 != 21513) {
-          this.a(true);
+          this.getData(true);
           if (this.field_p) {
             return 0;
           }

@@ -65,9 +65,9 @@ abstract class ArchiveProvider {
         classicWaveCompositions = (int[][]) null;
     }
 
-    abstract ArchiveIndex a(boolean param0);
+    abstract ArchiveIndex loadIndex(boolean param0);
 
-    abstract byte[] a(int param0, int param1);
+    abstract byte[] takeGroupData(int param0, int param1);
 
     static {
         field_b = new int[8192];

@@ -36,7 +36,7 @@ final class SectorCacheStore {
               ul.field_r.close((byte) -108);
             }
             if (ConfirmedEmailAvailabilityValidator.field_m != null) {
-              ConfirmedEmailAvailabilityValidator.field_m.a((byte) -85);
+              ConfirmedEmailAvailabilityValidator.field_m.shutdown((byte) -85);
             }
             if (null != eq.field_e) {
               try {
@@ -72,7 +72,7 @@ final class SectorCacheStore {
         }
     }
 
-    final byte[] a(int param0, int param1) {
+    final byte[] read(int param0, int param1) {
         try {
           Object var3 = null;
           int var10 = 0;
@@ -197,22 +197,22 @@ final class SectorCacheStore {
         }
     }
 
-    final boolean a(int param0, int param1, int param2, byte[] param3) {
+    final boolean write(int param0, int param1, int param2, byte[] param3) {
         Throwable var7 = null;
         boolean stackIn_10_0 = false;
         String stackIn_16_2 = null;
         try {
           if (param1 != 255) {
             byte[] var8 = (byte[]) null;
-            this.a(75, 38, -78, (byte[]) null);
+            this.write(75, 38, -78, (byte[]) null);
           }
           Object var5 = this.field_f;
           synchronized (var5) {
             if (param0 >= 0 &&
               param0 <= this.field_e) {
-              boolean var6 = (this.a(param2, param0, true, param3, 2));
+              boolean var6 = (this.writeSectorChain(param2, param0, true, param3, 2));
               if (!var6) {
-                var6 = (this.a(param2, param0, false, param3, 2));
+                var6 = (this.writeSectorChain(param2, param0, false, param3, 2));
               }
               stackIn_10_0 = var6;
             } else {
@@ -292,7 +292,7 @@ final class SectorCacheStore {
         }
     }
 
-    private final boolean a(int param0, int param1, boolean param2, byte[] param3, int param4) {
+    private final boolean writeSectorChain(int param0, int param1, boolean param2, byte[] param3, int param4) {
         try {
           String stackIn_72_2 = null;
           boolean decompiledRegionSelector0 = false;

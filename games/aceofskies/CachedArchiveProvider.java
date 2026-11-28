@@ -106,12 +106,12 @@ final class CachedArchiveProvider extends ArchiveProvider {
         return var3.getProgressPercent(21513);
     }
 
-    final void b(int param0) {
+    final void pollGroupPrefetches(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (null == this.field_o) {
           return;
         }
-        if (null == this.a(true)) {
+        if (null == this.loadIndex(true)) {
           return;
         }
         if (param0 != -20254) {
@@ -128,10 +128,10 @@ final class CachedArchiveProvider extends ArchiveProvider {
             var2.unlink(-124);
           } else {
             if (this.field_h[var3] == 0) {
-              ArchiveRequest discarded$0 = this.a((byte) -37, 1, var3);
+              ArchiveRequest discarded$0 = this.loadGroupRequest((byte) -37, 1, var3);
             }
             if (this.field_h[var3] == -1) {
-              ArchiveRequest discarded$1 = this.a((byte) -37, 2, var3);
+              ArchiveRequest discarded$1 = this.loadGroupRequest((byte) -37, 2, var3);
             }
             if (this.field_h[var3] == 1) {
               var2.unlink(param0 ^ 20327);
@@ -141,12 +141,12 @@ final class CachedArchiveProvider extends ArchiveProvider {
         }
     }
 
-    final byte[] a(int param0, int param1) {
-        ArchiveRequest var3 = this.a((byte) -37, 0, param0);
+    final byte[] takeGroupData(int param0, int param1) {
+        ArchiveRequest var3 = this.loadGroupRequest((byte) -37, 0, param0);
         if (var3 == null) {
           return null;
         }
-        byte[] var4 = var3.a(true);
+        byte[] var4 = var3.getData(true);
         var3.unlink(param1 ^ -128);
         if (param1 != 2) {
           return (byte[]) null;
@@ -159,13 +159,13 @@ final class CachedArchiveProvider extends ArchiveProvider {
         ae.field_f = true;
     }
 
-    final void a(byte param0) {
+    final void pollBackgroundRequests(byte param0) {
         boolean decompiledFrameRemainder0 = true;
         boolean decompiledFrameRemainder1 = true;
         boolean decompiledFrameRemainder2 = true;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (this.field_o != null) {
-          if (this.a(true) == null) {
+          if (this.loadIndex(true) == null) {
             return;
           }
           if (this.field_q) {
@@ -174,7 +174,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
             while (var3 != null) {
               int var4 = (int)var3.key;
               if (this.field_h[var4] == 0) {
-                ArchiveRequest discarded$3 = this.a((byte) -37, 1, var4);
+                ArchiveRequest discarded$3 = this.loadGroupRequest((byte) -37, 1, var4);
               }
               if (this.field_h[var4] == 0) {
                 var2_int = false;
@@ -190,7 +190,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               }
               if (this.field_z.field_d < 250) {
                 if (this.field_h[this.field_d] == 0) {
-                  ArchiveRequest discarded$2 = this.a((byte) -37, 1, this.field_d);
+                  ArchiveRequest discarded$2 = this.loadGroupRequest((byte) -37, 1, this.field_d);
                 }
                 if (this.field_h[this.field_d] == 0) {
                   IntrusiveNode var6 = new IntrusiveNode();
@@ -217,7 +217,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               while (var3Lifetime1 != null) {
                 int var4Lifetime1 = (int)var3Lifetime1.key;
                 if (this.field_h[var4Lifetime1] != 1) {
-                  ArchiveRequest discarded$1 = this.a((byte) -37, 2, var4Lifetime1);
+                  ArchiveRequest discarded$1 = this.loadGroupRequest((byte) -37, 2, var4Lifetime1);
                 }
                 if (this.field_h[var4Lifetime1] != 1) {
                   var2_intLifetime1 = false;
@@ -234,7 +234,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
                       break scanLoop1;
                     }
                     if (this.field_h[this.field_d] != 1) {
-                      ArchiveRequest discarded$0 = this.a((byte) -37, 2, this.field_d);
+                      ArchiveRequest discarded$0 = this.loadGroupRequest((byte) -37, 2, this.field_d);
                     }
                     if (this.field_h[this.field_d] != 1) {
                       IntrusiveNode var7 = new IntrusiveNode();
@@ -315,7 +315,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
 
     }
 
-    final ArchiveIndex a(boolean param0) {
+    final ArchiveIndex loadIndex(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -331,7 +331,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         if (this.field_y.field_p) {
           return null;
         }
-        byte[] var7 = this.field_y.a(param0);
+        byte[] var7 = this.field_y.getData(param0);
         byte[] var6 = var7;
         byte[] var5 = var6;
         byte[] var2 = var5;
@@ -376,7 +376,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
             return null;
           }
           if (this.field_e != null) {
-            this.field_z.a(var7, this.field_e, param0, this.field_p);
+            this.field_z.requestWrite(var7, this.field_e, param0, this.field_p);
           }
         }
         this.field_y = null;
@@ -397,7 +397,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         field_A = null;
     }
 
-    private final ArchiveRequest a(byte param0, int param1, int param2) {
+    private final ArchiveRequest loadGroupRequest(byte param0, int param1, int param2) {
         Throwable decompiledCaughtException = null;
         int var6_int = 0;
         int var9 = 0;
@@ -417,7 +417,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               if (this.field_l == null) {
                 throw new RuntimeException();
               }
-              var4 = this.field_z.a((byte) 95, this.field_l, param2);
+              var4 = this.field_z.requestRead((byte) 95, this.field_l, param2);
             } else {
               if (2 != param1) {
                 throw new RuntimeException();
@@ -435,7 +435,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
             }
           } else if (this.field_l != null &&
             -1 != this.field_h[param2]) {
-            var4 = this.field_z.a(this.field_l, (byte) 96, param2);
+            var4 = this.field_z.readNow(this.field_l, (byte) 96, param2);
           } else {
             if (this.field_g.isPriorityQueueFull(false)) {
               return null;
@@ -447,7 +447,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         if (((ArchiveRequest) (var4)).field_p) {
           return null;
         }
-        byte[] var18 = ((ArchiveRequest) (var4)).a(true);
+        byte[] var18 = ((ArchiveRequest) (var4)).getData(true);
         byte[] var13 = var18;
         byte[] var5 = var13;
         if (param0 != -37) {
@@ -466,7 +466,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
               if (this.field_m.field_i != null &&
                 this.field_m.field_i[param2] != null) {
                 byte[] var30 = this.field_m.field_i[param2];
-                byte[] var29 = DefaultTextWidgetRenderer.a(0, var18.length - 2, var18, 0);
+                byte[] var29 = DefaultTextWidgetRenderer.whirlpoolDigest(0, var18.length - 2, var18, 0);
                 int var11 = 0;
                 var9 = var11;
                 while (var11 < 64) {
@@ -517,7 +517,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
             if (null != this.field_m.field_i &&
               null != this.field_m.field_i[param2]) {
               byte[] var28 = this.field_m.field_i[param2];
-              byte[] var27 = DefaultTextWidgetRenderer.a(param0 ^ -37, -2 + var18.length, var18, 0);
+              byte[] var27 = DefaultTextWidgetRenderer.whirlpoolDigest(param0 ^ -37, -2 + var18.length, var18, 0);
               for (var9 = 0; 64 > var9; var9++) {
                 if (~var27[var9] != ~var28[var9]) {
                   throw new RuntimeException();
@@ -544,7 +544,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         var5[-2 + var18.length] = (byte)(this.field_m.field_a[param2] >>> 8);
         var5[-1 + var18.length] = (byte)this.field_m.field_a[param2];
         if (null != this.field_l) {
-          this.field_z.a(var18, this.field_l, true, param2);
+          this.field_z.requestWrite(var18, this.field_l, true, param2);
           if (1 != this.field_h[param2]) {
             this.field_h[param2] = (byte) 1;
           }
@@ -641,7 +641,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         }
     }
 
-    final void c(int param0) {
+    final void prefetchAllGroups(int param0) {
         if (this.field_l == null) {
           return;
         }
@@ -682,7 +682,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           this.field_z = param4;
           this.field_w = param7;
           if (this.field_e != null) {
-            this.field_y = (ArchiveRequest) ((Object) this.field_z.a(this.field_e, (byte) 93, this.field_p));
+            this.field_y = (ArchiveRequest) ((Object) this.field_z.readNow(this.field_e, (byte) 93, this.field_p));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

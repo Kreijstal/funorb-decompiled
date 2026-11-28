@@ -139,7 +139,7 @@ final class IntrusiveDeque {
         return (IntrusiveNode) null;
     }
 
-    public static void f(int param0) {
+    public static void clearStaticReferences(int param0) {
         thousandsSeparator = null;
         field_f = null;
         if (param0 == -19854) {
@@ -231,7 +231,7 @@ final class IntrusiveDeque {
           this.traversalCursor = var2.next;
           return var2;
         }
-        IntrusiveDeque.f(-106);
+        IntrusiveDeque.clearStaticReferences(-106);
         this.traversalCursor = var2.next;
         return var2;
     }

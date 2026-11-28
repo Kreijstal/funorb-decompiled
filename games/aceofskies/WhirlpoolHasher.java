@@ -14,7 +14,7 @@ final class WhirlpoolHasher {
     private long[] field_a;
     private long[] field_k;
 
-    private final void a(byte param0) {
+    private final void processBlock(byte param0) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var2 = 0;
         int var3 = 0;
@@ -92,7 +92,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final void a(byte[] param0, byte param1, int param2) {
+    final void finishDigest(byte[] param0, byte param1, int param2) {
         String stackIn_17_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -104,7 +104,7 @@ final class WhirlpoolHasher {
               this.field_g = this.field_g + 1;
               this.field_j[fieldTemp$0] = (byte) 0;
             }
-            this.a((byte) 114);
+            this.processBlock((byte) 114);
             this.field_g = 0;
           }
           while (this.field_g < 32) {
@@ -113,7 +113,7 @@ final class WhirlpoolHasher {
             this.field_j[fieldTemp$1] = (byte) 0;
           }
           ArrayBlockSupport.copyByteRange(this.field_h, 0, this.field_j, 32, 32);
-          this.a((byte) 107);
+          this.processBlock((byte) 107);
           if (param1 != 82) {
             return;
           }
@@ -186,7 +186,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final void b(byte param0) {
+    final void reset(byte param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         for (int var2 = 0; 32 > var2; var2++) {
           this.field_h[var2] = (byte) 0;
@@ -207,7 +207,7 @@ final class WhirlpoolHasher {
         field_b = null;
     }
 
-    final void a(int param0, byte[] param1, long param2) {
+    final void updateBits(int param0, byte[] param1, long param2) {
         String stackIn_25_2 = null;
         int var8Lifetime1;
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -233,7 +233,7 @@ final class WhirlpoolHasher {
               this.field_c = this.field_c + (8 - var7);
               this.field_g = this.field_g + 1;
               if (this.field_c == 512) {
-                this.a((byte) 109);
+                this.processBlock((byte) 109);
                 this.field_c = 0;
                 this.field_g = 0;
               }
@@ -260,7 +260,7 @@ final class WhirlpoolHasher {
             param2 = param2 - (long)(8 - var7);
             this.field_c = this.field_c + (-var7 + 8);
             if (this.field_c == 512) {
-              this.a((byte) 123);
+              this.processBlock((byte) 123);
               this.field_g = 0;
               this.field_c = 0;
             }

@@ -14,7 +14,7 @@ final class DiskCacheWorker implements Runnable {
     static int[] field_g;
     private Thread field_c;
 
-    final DiskArchiveRequest a(byte[] param0, SectorCacheStore param1, boolean param2, int param3) {
+    final DiskArchiveRequest requestWrite(byte[] param0, SectorCacheStore param1, boolean param2, int param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -27,7 +27,7 @@ final class DiskCacheWorker implements Runnable {
           if (!param2) {
             DiskCacheWorker.a(-85);
           }
-          this.a((byte) -88, var5);
+          this.enqueue((byte) -88, var5);
           DiskArchiveRequest stackIn_3_0 = var5;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -50,7 +50,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final DiskArchiveRequest a(SectorCacheStore param0, byte param1, int param2) {
+    final DiskArchiveRequest readNow(SectorCacheStore param0, byte param1, int param2) {
         String stackIn_22_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -74,7 +74,7 @@ final class DiskCacheWorker implements Runnable {
               var6 = (DiskArchiveRequest) (this.field_f.nextForward(31542));
             }
           }
-          var4.field_u = param0.a(param2, 255);
+          var4.field_u = param0.read(param2, 255);
           var4.field_q = true;
           var4.field_p = false;
           DiskArchiveRequest stackIn_18_0 = var4;
@@ -144,10 +144,10 @@ final class DiskCacheWorker implements Runnable {
             try {
               boolean decompiledFrameRemainder0 = true;
               if (2 == var7.field_v) {
-                var7.field_x.a(var7.field_u.length, 255, (int)var7.secondaryKey, var7.field_u);
+                var7.field_x.write(var7.field_u.length, 255, (int)var7.secondaryKey, var7.field_u);
                 var7.field_p = false;
               } else if (var7.field_v == 3) {
-                var7.field_u = var7.field_x.a((int)var7.secondaryKey, 255);
+                var7.field_u = var7.field_x.read((int)var7.secondaryKey, 255);
                 decompiledRegionSelector1 = true;
                 decompiledFrameRemainder0 = false;
               } else {
@@ -175,7 +175,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final void a(byte param0) {
+    final void shutdown(byte param0) {
         try {
           this.field_j = true;
           synchronized (this.field_f) {
@@ -204,19 +204,19 @@ final class DiskCacheWorker implements Runnable {
         return 0 != (param0 & 34) ? true : false;
     }
 
-    final DiskArchiveRequest a(byte param0, SectorCacheStore param1, int param2) {
+    final DiskArchiveRequest requestRead(byte param0, SectorCacheStore param1, int param2) {
         String stackIn_7_2 = null;
         try {
           DiskArchiveRequest var4 = new DiskArchiveRequest();
           if (param0 != 95) {
             SectorCacheStore var5 = (SectorCacheStore) null;
-            this.a((byte) -41, (SectorCacheStore) null, 82);
+            this.requestRead((byte) -41, (SectorCacheStore) null, 82);
           }
           var4.field_v = 3;
           var4.field_q = false;
           var4.secondaryKey = (long)param2;
           var4.field_x = param1;
-          this.a((byte) -76, var4);
+          this.enqueue((byte) -76, var4);
           DiskArchiveRequest stackIn_3_0 = var4;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -251,7 +251,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    private final void a(byte param0, DiskArchiveRequest param1) {
+    private final void enqueue(byte param0, DiskArchiveRequest param1) {
         Object var3 = null;
         Throwable var4 = null;
         String stackIn_12_2 = null;

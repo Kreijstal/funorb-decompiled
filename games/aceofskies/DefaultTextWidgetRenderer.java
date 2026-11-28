@@ -475,7 +475,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static byte[] a(int param0, int param1, byte[] param2, int param3) {
+    final static byte[] whirlpoolDigest(int param0, int param1, byte[] param2, int param3) {
         byte[] var4 = null;
         String stackIn_11_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -490,10 +490,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var4 = param2;
           }
           WhirlpoolHasher var5 = new WhirlpoolHasher();
-          var5.b((byte) 0);
-          var5.a(8, var4, (long)(param1 * 8));
+          var5.reset((byte) 0);
+          var5.updateBits(8, var4, (long)(param1 * 8));
           byte[] var6 = new byte[64];
-          var5.a(var6, (byte) 82, param0);
+          var5.finishDigest(var6, (byte) 82, param0);
           byte[] stackIn_7_0 = var6;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
