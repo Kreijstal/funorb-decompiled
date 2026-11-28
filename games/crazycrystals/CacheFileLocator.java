@@ -4,31 +4,31 @@
 import java.io.*;
 import java.util.*;
 
-public class lh {
+public class CacheFileLocator {
     private static boolean field_d;
     private static String field_c;
     private static String field_e;
     private static int field_a;
     private static Hashtable field_b;
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         if (param1 <= -77) {
-          return lh.a(field_c, 6234, param0, field_a);
+          return CacheFileLocator.resolveLauncherCacheFile(field_c, 6234, param0, field_a);
         }
         String var3 = (String) null;
-        lh.a(-79, (String) null, -22);
-        return lh.a(field_c, 6234, param0, field_a);
+        CacheFileLocator.initializeCachePath(-79, (String) null, -22);
+        return CacheFileLocator.resolveLauncherCacheFile(field_c, 6234, param0, field_a);
     }
 
-    public static File a(String param0, int param1, String param2, int param3) {
+    public static File resolveLauncherCacheFile(String param0, int param1, String param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param0, param2);
     }
 
-    private lh() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static void a(int param0, String param1, int param2) {
+    public static void initializeCachePath(int param0, String param1, int param2) {
         Exception var3 = null;
         String var4 = null;
         Throwable decompiledCaughtException = null;
@@ -41,7 +41,7 @@ public class lh {
           }
           if (param0 >= -87) {
             var4 = (String) null;
-            lh.a(-52, (String) null, -39);
+            CacheFileLocator.initializeCachePath(-52, (String) null, -39);
             if (null != field_e) {
               field_d = true;
               return;

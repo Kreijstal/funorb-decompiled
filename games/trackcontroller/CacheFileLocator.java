@@ -15,7 +15,7 @@ public class CacheFileLocator {
         throw new Error();
     }
 
-    public static void a(int param0, String param1, byte param2) {
+    public static void initializeCachePath(int param0, String param1, byte param2) {
         Throwable decompiledCaughtException = null;
         Exception var3 = null;
         String var4 = null;
@@ -30,7 +30,7 @@ public class CacheFileLocator {
                 return;
               }
               var4 = (String) null;
-              CacheFileLocator.a((byte) 98, (String) null);
+              CacheFileLocator.resolveCacheFile((byte) 98, (String) null);
               return;
             }
             field_e = "~/";
@@ -38,7 +38,7 @@ public class CacheFileLocator {
               return;
             }
             var4 = (String) null;
-            CacheFileLocator.a((byte) 98, (String) null);
+            CacheFileLocator.resolveCacheFile((byte) 98, (String) null);
             return;
           }
           field_e = field_e + "/";
@@ -51,7 +51,7 @@ public class CacheFileLocator {
               return;
             }
             var4 = (String) null;
-            CacheFileLocator.a((byte) 98, (String) null);
+            CacheFileLocator.resolveCacheFile((byte) 98, (String) null);
             return;
           }
           field_e = "~/";
@@ -59,7 +59,7 @@ public class CacheFileLocator {
             return;
           }
           var4 = (String) null;
-          CacheFileLocator.a((byte) 98, (String) null);
+          CacheFileLocator.resolveCacheFile((byte) 98, (String) null);
           return;
         }
         field_c = true;
@@ -70,19 +70,19 @@ public class CacheFileLocator {
           return;
         }
         var4 = (String) null;
-        CacheFileLocator.a((byte) 98, (String) null);
+        CacheFileLocator.resolveCacheFile((byte) 98, (String) null);
     }
 
-    public static File a(byte param0, String param1) {
+    public static File resolveCacheFile(byte param0, String param1) {
         if (param0 == -61) {
-          return CacheFileLocator.a(field_b, (byte) 83, field_a, param1);
+          return CacheFileLocator.resolveLauncherCacheFile(field_b, (byte) 83, field_a, param1);
         }
         String var3 = (String) null;
-        CacheFileLocator.a((byte) 5, (String) null);
-        return CacheFileLocator.a(field_b, (byte) 83, field_a, param1);
+        CacheFileLocator.resolveCacheFile((byte) 5, (String) null);
+        return CacheFileLocator.resolveLauncherCacheFile(field_b, (byte) 83, field_a, param1);
     }
 
-    public static File a(int param0, byte param1, String param2, String param3) {
+    public static File resolveLauncherCacheFile(int param0, byte param1, String param2, String param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param2, param3);
     }
 

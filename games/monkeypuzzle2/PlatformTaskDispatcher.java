@@ -573,14 +573,14 @@ final class PlatformTaskDispatcher implements Runnable {
             exception = (Exception) (Object) decompiledCaughtException;
           }
         }
-        nk.a(field_a, 0, field_j);
+        CacheFileLocator.initializeCachePath(field_a, 0, field_j);
         if (this.privilegedTasksEnabled) {
-          this.field_x = new BoundedRandomAccessFile(nk.a(-1, "random.dat", (String) null, field_a), "rw", 25L);
-          this.field_t = new BoundedRandomAccessFile(nk.a("main_file_cache.dat2", -2), "rw", 314572800L);
-          this.field_i = new BoundedRandomAccessFile(nk.a("main_file_cache.idx255", -2), "rw", 1048576L);
+          this.field_x = new BoundedRandomAccessFile(CacheFileLocator.resolveLauncherCacheFile(-1, "random.dat", (String) null, field_a), "rw", 25L);
+          this.field_t = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile("main_file_cache.dat2", -2), "rw", 314572800L);
+          this.field_i = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile("main_file_cache.idx255", -2), "rw", 1048576L);
           this.field_e = new BoundedRandomAccessFile[param2];
           for (var5_int = 0; var5_int < param2; var5_int++) {
-            this.field_e[var5_int] = new BoundedRandomAccessFile(nk.a("main_file_cache.idx" + var5_int, -2), "rw", 1048576L);
+            this.field_e[var5_int] = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile("main_file_cache.idx" + var5_int, -2), "rw", 1048576L);
           }
           if (this.microsoftJvm) {
             try {

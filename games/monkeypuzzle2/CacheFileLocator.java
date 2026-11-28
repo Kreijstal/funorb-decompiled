@@ -4,29 +4,29 @@
 import java.io.*;
 import java.util.*;
 
-public class nk {
+public class CacheFileLocator {
     private static boolean field_b;
     private static Hashtable field_a;
     private static String field_e;
     private static int field_c;
     private static String field_d;
 
-    public static File a(int param0, String param1, String param2, int param3) {
+    public static File resolveLauncherCacheFile(int param0, String param1, String param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param2, param1);
     }
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         if (param1 != -2) {
           return (File) null;
         }
-        return nk.a(-1, param0, field_d, field_c);
+        return CacheFileLocator.resolveLauncherCacheFile(-1, param0, field_d, field_c);
     }
 
-    private nk() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static void a(int param0, int param1, String param2) {
+    public static void initializeCachePath(int param0, int param1, String param2) {
         Exception var3 = null;
         String var4 = null;
         Throwable decompiledCaughtException = null;
@@ -34,7 +34,7 @@ public class nk {
         field_c = param0;
         if (param1 != 0) {
           var4 = (String) null;
-          nk.a(25, (String) null, (String) null, -32);
+          CacheFileLocator.resolveLauncherCacheFile(25, (String) null, (String) null, -32);
         }
         try {
           field_e = System.getProperty("user.home");

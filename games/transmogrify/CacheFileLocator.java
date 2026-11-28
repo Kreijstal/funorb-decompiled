@@ -11,14 +11,14 @@ public class CacheFileLocator {
     private static String field_c;
     private static int field_b;
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         if (param1 != 32718) {
           return (File) null;
         }
-        return CacheFileLocator.a(51, field_b, param0, field_c);
+        return CacheFileLocator.resolveLauncherCacheFile(51, field_b, param0, field_c);
     }
 
-    public static void a(byte param0, String param1, int param2) {
+    public static void initializeCachePath(byte param0, String param1, int param2) {
         Exception var3 = null;
         Throwable decompiledCaughtException = null;
         field_b = param2;
@@ -55,7 +55,7 @@ public class CacheFileLocator {
         throw new Error();
     }
 
-    public static File a(int param0, int param1, String param2, String param3) {
+    public static File resolveLauncherCacheFile(int param0, int param1, String param2, String param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param3, param2);
     }
 

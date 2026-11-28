@@ -576,14 +576,14 @@ final class PlatformService implements Runnable {
             exception = (Exception) (Object) caughtExceptionLocal5;
           }
         }
-        PlatformSupport004.performAction1150(integerState0223, stringState0173, 7154);
+        CacheFileLocator.initializeCachePath(integerState0223, stringState0173, 7154);
         if (this.booleanState0043) {
-          this.boundedRandomAccessFileState0002 = new BoundedRandomAccessFile(PlatformSupport004.computeFile1151((String) null, 30869, "random.dat", integerState0223), "rw", 25L);
-          this.boundedRandomAccessFileState0001 = new BoundedRandomAccessFile(PlatformSupport004.computeFile1149(0, "main_file_cache.dat2"), "rw", 314572800L);
-          this.boundedRandomAccessFileState0003 = new BoundedRandomAccessFile(PlatformSupport004.computeFile1149(0, "main_file_cache.idx255"), "rw", 1048576L);
+          this.boundedRandomAccessFileState0002 = new BoundedRandomAccessFile(CacheFileLocator.resolveLauncherCacheFile((String) null, 30869, "random.dat", integerState0223), "rw", 25L);
+          this.boundedRandomAccessFileState0001 = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(0, "main_file_cache.dat2"), "rw", 314572800L);
+          this.boundedRandomAccessFileState0003 = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(0, "main_file_cache.idx255"), "rw", 1048576L);
           this.boundedRandomAccessFileArrayState0001 = new BoundedRandomAccessFile[integerArgument3];
           for (integerLocal1 = 0; integerArgument3 > integerLocal1; integerLocal1++) {
-            this.boundedRandomAccessFileArrayState0001[integerLocal1] = new BoundedRandomAccessFile(PlatformSupport004.computeFile1149(0, "main_file_cache.idx" + integerLocal1), "rw", 1048576L);
+            this.boundedRandomAccessFileArrayState0001[integerLocal1] = new BoundedRandomAccessFile(CacheFileLocator.resolveCacheFile(0, "main_file_cache.idx" + integerLocal1), "rw", 1048576L);
           }
           if (this.booleanState0044) {
             try {

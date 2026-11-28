@@ -11,7 +11,7 @@ public class CacheFileLocator {
     private static boolean field_c;
     private static Hashtable field_e;
 
-    public static void a(byte param0, int param1, String param2) {
+    public static void initializeCachePath(byte param0, int param1, String param2) {
         Exception exception = null;
         int var3 = 0;
         Throwable decompiledCaughtException = null;
@@ -34,16 +34,16 @@ public class CacheFileLocator {
         field_b = "~/";
     }
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         int var2 = 124 / ((param1 - 66) / 59);
-        return CacheFileLocator.a(param0, field_a, false, field_d);
+        return CacheFileLocator.resolveLauncherCacheFile(param0, field_a, false, field_d);
     }
 
     private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static File a(String param0, String param1, boolean param2, int param3) {
+    public static File resolveLauncherCacheFile(String param0, String param1, boolean param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param1, param0);
     }
 

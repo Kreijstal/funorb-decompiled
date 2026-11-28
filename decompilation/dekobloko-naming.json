@@ -2158,10 +2158,10 @@
     {
       "symbol": "C:od",
       "originalName": "od",
-      "to": "PlatformSupport004",
-      "evidence": "Structural category: Platform and asynchronous I/O (high); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:PlatformSupport004"
+      "to": "CacheFileLocator",
+      "evidence": "Stores cache initialization state and locates cache files in the applet cache namespace.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:CacheFileLocator"
     },
     {
       "symbol": "C:oe",
@@ -18361,7 +18361,7 @@
       "to": "stringState0380",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PlatformSupport004.stringState0380:Ljava/lang/String;"
+      "renamedSymbol": "F:CacheFileLocator.stringState0380:Ljava/lang/String;"
     },
     {
       "symbol": "F:od.field_b:Ljava/util/Hashtable;",
@@ -18369,7 +18369,7 @@
       "to": "hashtableState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PlatformSupport004.hashtableState0001:Ljava/util/Hashtable;"
+      "renamedSymbol": "F:CacheFileLocator.hashtableState0001:Ljava/util/Hashtable;"
     },
     {
       "symbol": "F:od.field_c:Ljava/lang/String;",
@@ -18377,7 +18377,7 @@
       "to": "stringState0379",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PlatformSupport004.stringState0379:Ljava/lang/String;"
+      "renamedSymbol": "F:CacheFileLocator.stringState0379:Ljava/lang/String;"
     },
     {
       "symbol": "F:od.field_d:I",
@@ -18385,7 +18385,7 @@
       "to": "integerState0550",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PlatformSupport004.integerState0550:I"
+      "renamedSymbol": "F:CacheFileLocator.integerState0550:I"
     },
     {
       "symbol": "F:od.field_e:Z",
@@ -18393,7 +18393,7 @@
       "to": "booleanState0125",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PlatformSupport004.booleanState0125:Z"
+      "renamedSymbol": "F:CacheFileLocator.booleanState0125:Z"
     },
     {
       "symbol": "F:oe.field_G:I",
@@ -100641,7 +100641,7 @@
       "to": "exceptionLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#0"
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#0"
     },
     {
       "symbol": "L:od.a(ILjava/lang/String;I)V#1",
@@ -100649,7 +100649,7 @@
       "to": "caughtExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#1"
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#1"
     },
     {
       "symbol": "L:od.a(ILjava/lang/String;I)V#2",
@@ -100657,7 +100657,7 @@
       "to": "caughtParameterLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#2"
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#2"
     },
     {
       "symbol": "L:oe.a(BLjava/lang/String;)Ljc;#0",
@@ -159102,26 +159102,26 @@
     {
       "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
       "originalName": "a",
-      "to": "computeFile1149",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;"
+      "to": "resolveCacheFile",
+      "evidence": "Source-purpose review: Resolves the cache filename using the currently initialized cache namespace and cache ID.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;"
     },
     {
       "symbol": "M:od.a(ILjava/lang/String;I)V",
       "originalName": "a",
-      "to": "performAction1150",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:PlatformSupport004.performAction1150(ILjava/lang/String;I)V"
+      "to": "initializeCachePath",
+      "evidence": "Source-purpose review: Stores the cache namespace and ID, then initializes the user home path and cache state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V"
     },
     {
       "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
       "originalName": "a",
-      "to": "computeFile1151",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;"
+      "to": "resolveLauncherCacheFile",
+      "evidence": "Source-purpose review: Resolves the supplied cache namespace and filename through the existing launcher redirect hook.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;"
     },
     {
       "symbol": "M:oe.a(BLjava/lang/String;)Ljc;",
@@ -202785,7 +202785,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;#0"
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;#0"
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;)Ljava/io/File;#1",
@@ -202793,7 +202793,7 @@
       "to": "stringArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;#1"
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;#1"
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#0",
@@ -202801,7 +202801,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#0"
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#0"
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#1",
@@ -202809,7 +202809,7 @@
       "to": "stringArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#1"
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#1"
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#2",
@@ -202817,7 +202817,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#2"
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#2"
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0",
@@ -202825,7 +202825,7 @@
       "to": "stringArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0"
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0"
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1",
@@ -202833,7 +202833,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1"
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1"
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2",
@@ -202841,7 +202841,7 @@
       "to": "stringArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2"
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2"
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3",
@@ -202849,7 +202849,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3"
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3"
     },
     {
       "symbol": "P:oe.<init>(IIIILgl;)V#0",
@@ -225550,9 +225550,9 @@
     },
     {
       "symbol": "C:od",
-      "renamedSymbol": "C:PlatformSupport004",
+      "renamedSymbol": "C:CacheFileLocator",
       "originalName": "od",
-      "renamedName": "PlatformSupport004",
+      "renamedName": "CacheFileLocator",
       "declaration": {
         "file": "od.java",
         "start": 90,
@@ -247825,7 +247825,7 @@
     },
     {
       "symbol": "F:od.field_a:Ljava/lang/String;",
-      "renamedSymbol": "F:PlatformSupport004.stringState0380:Ljava/lang/String;",
+      "renamedSymbol": "F:CacheFileLocator.stringState0380:Ljava/lang/String;",
       "originalName": "field_a",
       "renamedName": "stringState0380",
       "declaration": {
@@ -247836,7 +247836,7 @@
     },
     {
       "symbol": "F:od.field_b:Ljava/util/Hashtable;",
-      "renamedSymbol": "F:PlatformSupport004.hashtableState0001:Ljava/util/Hashtable;",
+      "renamedSymbol": "F:CacheFileLocator.hashtableState0001:Ljava/util/Hashtable;",
       "originalName": "field_b",
       "renamedName": "hashtableState0001",
       "declaration": {
@@ -247847,7 +247847,7 @@
     },
     {
       "symbol": "F:od.field_c:Ljava/lang/String;",
-      "renamedSymbol": "F:PlatformSupport004.stringState0379:Ljava/lang/String;",
+      "renamedSymbol": "F:CacheFileLocator.stringState0379:Ljava/lang/String;",
       "originalName": "field_c",
       "renamedName": "stringState0379",
       "declaration": {
@@ -247858,7 +247858,7 @@
     },
     {
       "symbol": "F:od.field_d:I",
-      "renamedSymbol": "F:PlatformSupport004.integerState0550:I",
+      "renamedSymbol": "F:CacheFileLocator.integerState0550:I",
       "originalName": "field_d",
       "renamedName": "integerState0550",
       "declaration": {
@@ -247869,7 +247869,7 @@
     },
     {
       "symbol": "F:od.field_e:Z",
-      "renamedSymbol": "F:PlatformSupport004.booleanState0125:Z",
+      "renamedSymbol": "F:CacheFileLocator.booleanState0125:Z",
       "originalName": "field_e",
       "renamedName": "booleanState0125",
       "declaration": {
@@ -364095,7 +364095,7 @@
     },
     {
       "symbol": "L:od.a(ILjava/lang/String;I)V#0",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#0",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#0",
       "originalName": "var3",
       "renamedName": "exceptionLocal1",
       "declaration": {
@@ -364106,7 +364106,7 @@
     },
     {
       "symbol": "L:od.a(ILjava/lang/String;I)V#1",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#1",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal2",
       "declaration": {
@@ -364117,7 +364117,7 @@
     },
     {
       "symbol": "L:od.a(ILjava/lang/String;I)V#2",
-      "renamedSymbol": "L:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#2",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#2",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal3",
       "declaration": {
@@ -448487,9 +448487,9 @@
     },
     {
       "symbol": "M:od.<init>()V",
-      "renamedSymbol": "M:PlatformSupport004.<init>()V",
+      "renamedSymbol": "M:CacheFileLocator.<init>()V",
       "originalName": "od",
-      "renamedName": "PlatformSupport004",
+      "renamedName": "CacheFileLocator",
       "declaration": {
         "file": "od.java",
         "start": 284,
@@ -448498,9 +448498,9 @@
     },
     {
       "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
-      "renamedSymbol": "M:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "computeFile1149",
+      "renamedName": "resolveCacheFile",
       "declaration": {
         "file": "od.java",
         "start": 365,
@@ -448509,9 +448509,9 @@
     },
     {
       "symbol": "M:od.a(ILjava/lang/String;I)V",
-      "renamedSymbol": "M:PlatformSupport004.performAction1150(ILjava/lang/String;I)V",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V",
       "originalName": "a",
-      "renamedName": "performAction1150",
+      "renamedName": "initializeCachePath",
       "declaration": {
         "file": "od.java",
         "start": 769,
@@ -448520,9 +448520,9 @@
     },
     {
       "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
-      "renamedSymbol": "M:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "computeFile1151",
+      "renamedName": "resolveLauncherCacheFile",
       "declaration": {
         "file": "od.java",
         "start": 608,
@@ -510010,7 +510010,7 @@
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;)Ljava/io/File;#0",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -510021,7 +510021,7 @@
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;)Ljava/io/File;#1",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1149(ILjava/lang/String;)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(ILjava/lang/String;)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "stringArgument2",
       "declaration": {
@@ -510032,7 +510032,7 @@
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#0",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#0",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -510043,7 +510043,7 @@
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#1",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#1",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#1",
       "originalName": "param1",
       "renamedName": "stringArgument2",
       "declaration": {
@@ -510054,7 +510054,7 @@
     },
     {
       "symbol": "P:od.a(ILjava/lang/String;I)V#2",
-      "renamedSymbol": "P:PlatformSupport004.performAction1150(ILjava/lang/String;I)V#2",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(ILjava/lang/String;I)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -510065,7 +510065,7 @@
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "stringArgument1",
       "declaration": {
@@ -510076,7 +510076,7 @@
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -510087,7 +510087,7 @@
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#2",
       "originalName": "param2",
       "renamedName": "stringArgument3",
       "declaration": {
@@ -510098,7 +510098,7 @@
     },
     {
       "symbol": "P:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3",
-      "renamedSymbol": "P:PlatformSupport004.computeFile1151(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -860693,7 +860693,7 @@
       "original": "fd.java",
       "renamed": "PlatformService.java",
       "inputSha256": "d2c6cb7a094ab8958c1175566a61a75b2f12976ddc39cee426326a51eac7d8c5",
-      "outputSha256": "42a409f64d211d529bc21de754701e490d8e83b52325246d861a59197ed81cc6",
+      "outputSha256": "36d97844b88263e4cdaea0c1afabec51bd2c0244476868b8cd0a88de6122ed14",
       "edits": [
         {
           "start": 69,
@@ -865655,14 +865655,14 @@
           "end": 24221,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 24222,
           "end": 24223,
           "symbol": "M:od.a(ILjava/lang/String;I)V",
           "original": "a",
-          "renamed": "performAction1150"
+          "renamed": "initializeCachePath"
         },
         {
           "start": 24224,
@@ -865704,14 +865704,14 @@
           "end": 24311,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 24312,
           "end": 24313,
           "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1151"
+          "renamed": "resolveLauncherCacheFile"
         },
         {
           "start": 24350,
@@ -865739,14 +865739,14 @@
           "end": 24406,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 24407,
           "end": 24408,
           "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1149"
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24471,
@@ -865767,14 +865767,14 @@
           "end": 24490,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 24491,
           "end": 24492,
           "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1149"
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24555,
@@ -865851,14 +865851,14 @@
           "end": 24689,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 24690,
           "end": 24691,
           "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1149"
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24719,
@@ -1322002,16 +1322002,16 @@
     },
     {
       "original": "od.java",
-      "renamed": "PlatformSupport004.java",
+      "renamed": "CacheFileLocator.java",
       "inputSha256": "a3588fd85a32a5406b5153a09ac1b434cf1d0c29c72be58155b05b883c021ede",
-      "outputSha256": "0405fc3337eb0de85c4351029a3ad4d25b941c3e2ee1000e6b4d1292c19b38bc",
+      "outputSha256": "e6b1742fd92ff30f5219c64bef208806b6e2ad1db28191f98bdf92fabc45f63b",
       "edits": [
         {
           "start": 90,
           "end": 92,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 118,
@@ -1322053,14 +1322053,14 @@
           "end": 286,
           "symbol": "M:od.<init>()V",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 365,
           "end": 366,
           "symbol": "M:od.a(ILjava/lang/String;)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1149"
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 371,
@@ -1322095,14 +1322095,14 @@
           "end": 477,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 478,
           "end": 479,
           "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1151"
+          "renamed": "resolveLauncherCacheFile"
         },
         {
           "start": 480,
@@ -1322130,14 +1322130,14 @@
           "end": 541,
           "symbol": "C:od",
           "original": "od",
-          "renamed": "PlatformSupport004"
+          "renamed": "CacheFileLocator"
         },
         {
           "start": 542,
           "end": 543,
           "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1151"
+          "renamed": "resolveLauncherCacheFile"
         },
         {
           "start": 544,
@@ -1322165,7 +1322165,7 @@
           "end": 609,
           "symbol": "M:od.a(Ljava/lang/String;ILjava/lang/String;I)Ljava/io/File;",
           "original": "a",
-          "renamed": "computeFile1151"
+          "renamed": "resolveLauncherCacheFile"
         },
         {
           "start": 617,
@@ -1322214,7 +1322214,7 @@
           "end": 770,
           "symbol": "M:od.a(ILjava/lang/String;I)V",
           "original": "a",
-          "renamed": "performAction1150"
+          "renamed": "initializeCachePath"
         },
         {
           "start": 775,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "e11339ba71e47b7b88996bc6b874e95feedd3a22be7a8484af699af1c573a3f9",
+    "rulesSha256": "f0e07cdbf3012c36208b148fd467b86cb71bbff1997179e449237bba6d67fdd4",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "ae5bac99b682e3e40170e58d51e6df38436fcbfb1f40e6daa0a48af956dcb738",
+    "outputTreeSha256": "b417d1e855f2eaca15f4ca562617e9ea3ccd79c426228ac0489d928a4116a9b9",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

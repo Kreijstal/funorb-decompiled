@@ -4,19 +4,19 @@
 import java.io.*;
 import java.util.*;
 
-public class ub {
+public class CacheFileLocator {
     private static Hashtable field_c;
     private static String field_e;
     private static boolean field_b;
     private static int field_a;
     private static String field_d;
 
-    public static File a(String param0, byte param1) {
+    public static File resolveCacheFile(String param0, byte param1) {
         int var2 = 127 / ((param1 - 6) / 62);
-        return ub.a(field_d, -3, field_a, param0);
+        return CacheFileLocator.resolveLauncherCacheFile(field_d, -3, field_a, param0);
     }
 
-    public static void a(String param0, int param1, int param2) {
+    public static void initializeCachePath(String param0, int param1, int param2) {
         Exception var3 = null;
         String var4 = null;
         Throwable decompiledCaughtException = null;
@@ -29,7 +29,7 @@ public class ub {
           }
           if (param2 != -26761) {
             var4 = (String) null;
-            ub.a((String) null, (byte) 19);
+            CacheFileLocator.resolveCacheFile((String) null, (byte) 19);
             field_b = true;
             if (null == field_e) {
               field_e = "~/";
@@ -46,11 +46,11 @@ public class ub {
         }
     }
 
-    public static File a(String param0, int param1, int param2, String param3) {
+    public static File resolveLauncherCacheFile(String param0, int param1, int param2, String param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param0, param3);
     }
 
-    private ub() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 

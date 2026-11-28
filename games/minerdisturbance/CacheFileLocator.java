@@ -4,31 +4,31 @@
 import java.io.*;
 import java.util.*;
 
-public class fk {
+public class CacheFileLocator {
     private static String field_d;
     private static boolean field_a;
     private static Hashtable field_c;
     private static int field_b;
     private static String field_e;
 
-    private fk() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static File a(int param0, String param1) {
+    public static File resolveCacheFile(int param0, String param1) {
         if (param0 == 0) {
-          return fk.a(field_e, param1, false, field_b);
+          return CacheFileLocator.resolveLauncherCacheFile(field_e, param1, false, field_b);
         }
         String var3 = (String) null;
-        fk.a(-100, (String) null);
-        return fk.a(field_e, param1, false, field_b);
+        CacheFileLocator.resolveCacheFile(-100, (String) null);
+        return CacheFileLocator.resolveLauncherCacheFile(field_e, param1, false, field_b);
     }
 
-    public static File a(String param0, String param1, boolean param2, int param3) {
+    public static File resolveLauncherCacheFile(String param0, String param1, boolean param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param0, param1);
     }
 
-    public static void a(boolean param0, String param1, int param2) {
+    public static void initializeCachePath(boolean param0, String param1, int param2) {
         Exception var3 = null;
         Throwable decompiledCaughtException = null;
         field_b = param2;

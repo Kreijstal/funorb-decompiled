@@ -4,25 +4,25 @@
 import java.io.*;
 import java.util.*;
 
-public class f {
+public class CacheFileLocator {
     private static boolean field_b;
     private static String field_d;
     private static String field_e;
     private static Hashtable field_c;
     private static int field_a;
 
-    public static File a(int param0, String param1, String param2, int param3) {
+    public static File resolveLauncherCacheFile(int param0, String param1, String param2, int param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param2, param1);
     }
 
-    public static File a(int param0, String param1) {
+    public static File resolveCacheFile(int param0, String param1) {
         if (param0 != -3455) {
           return (File) null;
         }
-        return f.a(-31192, param1, field_d, field_a);
+        return CacheFileLocator.resolveLauncherCacheFile(-31192, param1, field_d, field_a);
     }
 
-    public static void a(byte param0, String param1, int param2) {
+    public static void initializeCachePath(byte param0, String param1, int param2) {
         Exception var3 = null;
         String var4 = null;
         Throwable decompiledCaughtException = null;
@@ -31,7 +31,7 @@ public class f {
         try {
           if (param0 != 32) {
             var4 = (String) null;
-            f.a((byte) -102, (String) null, 46);
+            CacheFileLocator.initializeCachePath((byte) -102, (String) null, 46);
           }
           field_e = System.getProperty("user.home");
           if (null != field_e) {
@@ -52,7 +52,7 @@ public class f {
         field_b = true;
     }
 
-    private f() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 

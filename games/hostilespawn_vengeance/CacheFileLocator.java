@@ -4,20 +4,20 @@
 import java.io.*;
 import java.util.*;
 
-public class qd {
+public class CacheFileLocator {
     private static int field_a;
     private static boolean field_b;
     private static String field_d;
     private static Hashtable field_c;
     private static String field_e;
 
-    public static void a(int param0, int param1, String param2) {
+    public static void initializeCachePath(int param0, int param1, String param2) {
         Exception exception = null;
         String var4 = null;
         Throwable decompiledCaughtException = null;
         if (param0 != -1) {
           var4 = (String) null;
-          qd.a(107, 107, (String) null);
+          CacheFileLocator.initializeCachePath(107, 107, (String) null);
         }
         field_e = param2;
         field_a = param1;
@@ -37,21 +37,21 @@ public class qd {
         field_d = "~/";
     }
 
-    public static File a(int param0, String param1, String param2, boolean param3) {
+    public static File resolveLauncherCacheFile(int param0, String param1, String param2, boolean param3) {
         return net.alterorb.launcher.Hook.cacheRedirect(param1, param2);
     }
 
-    private qd() throws Throwable {
+    private CacheFileLocator() throws Throwable {
         throw new Error();
     }
 
-    public static File a(String param0, int param1) {
+    public static File resolveCacheFile(String param0, int param1) {
         if (param1 == -19005) {
-          return qd.a(field_a, field_e, param0, true);
+          return CacheFileLocator.resolveLauncherCacheFile(field_a, field_e, param0, true);
         }
         String var3 = (String) null;
-        qd.a(107, -10, (String) null);
-        return qd.a(field_a, field_e, param0, true);
+        CacheFileLocator.initializeCachePath(107, -10, (String) null);
+        return CacheFileLocator.resolveLauncherCacheFile(field_a, field_e, param0, true);
     }
 
     static {

@@ -4316,6 +4316,30 @@
       "renamedSymbol": "M:SocketConnector.clearStaticReferences(I)V"
     },
     {
+      "symbol": "M:ed.a(BLjava/lang/String;I)V",
+      "originalName": "a",
+      "to": "initializeCachePath",
+      "evidence": "Source-purpose review: Stores the cache namespace and ID, then initializes the user home path and cache state.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V"
+    },
+    {
+      "symbol": "M:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
+      "originalName": "a",
+      "to": "resolveLauncherCacheFile",
+      "evidence": "Source-purpose review: Resolves the supplied cache namespace and filename through the existing launcher redirect hook.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;"
+    },
+    {
+      "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
+      "originalName": "a",
+      "to": "resolveCacheFile",
+      "evidence": "Source-purpose review: Resolves the cache filename using the currently initialized cache namespace and cache ID.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(Ljava/lang/String;I)Ljava/io/File;"
+    },
+    {
       "symbol": "M:ee.a(IIIB)V",
       "originalName": "a",
       "to": "drawWidget",
@@ -60398,7 +60422,7 @@
     },
     {
       "symbol": "L:ed.a(BLjava/lang/String;I)V#0",
-      "renamedSymbol": "L:CacheFileLocator.a(BLjava/lang/String;I)V#0",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -60409,7 +60433,7 @@
     },
     {
       "symbol": "L:ed.a(BLjava/lang/String;I)V#1",
-      "renamedSymbol": "L:CacheFileLocator.a(BLjava/lang/String;I)V#1",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -60420,7 +60444,7 @@
     },
     {
       "symbol": "L:ed.a(BLjava/lang/String;I)V#2",
-      "renamedSymbol": "L:CacheFileLocator.a(BLjava/lang/String;I)V#2",
+      "renamedSymbol": "L:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#2",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -160762,9 +160786,9 @@
     },
     {
       "symbol": "M:ed.a(BLjava/lang/String;I)V",
-      "renamedSymbol": "M:CacheFileLocator.a(BLjava/lang/String;I)V",
+      "renamedSymbol": "M:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "initializeCachePath",
       "declaration": {
         "file": "ed.java",
         "start": 478,
@@ -160773,9 +160797,9 @@
     },
     {
       "symbol": "M:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
-      "renamedSymbol": "M:CacheFileLocator.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resolveLauncherCacheFile",
       "declaration": {
         "file": "ed.java",
         "start": 1509,
@@ -160784,9 +160808,9 @@
     },
     {
       "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
-      "renamedSymbol": "M:CacheFileLocator.a(Ljava/lang/String;I)Ljava/io/File;",
+      "renamedSymbol": "M:CacheFileLocator.resolveCacheFile(Ljava/lang/String;I)Ljava/io/File;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "resolveCacheFile",
       "declaration": {
         "file": "ed.java",
         "start": 295,
@@ -191144,7 +191168,7 @@
     },
     {
       "symbol": "P:ed.a(BLjava/lang/String;I)V#0",
-      "renamedSymbol": "P:CacheFileLocator.a(BLjava/lang/String;I)V#0",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -191155,7 +191179,7 @@
     },
     {
       "symbol": "P:ed.a(BLjava/lang/String;I)V#1",
-      "renamedSymbol": "P:CacheFileLocator.a(BLjava/lang/String;I)V#1",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -191166,7 +191190,7 @@
     },
     {
       "symbol": "P:ed.a(BLjava/lang/String;I)V#2",
-      "renamedSymbol": "P:CacheFileLocator.a(BLjava/lang/String;I)V#2",
+      "renamedSymbol": "P:CacheFileLocator.initializeCachePath(BLjava/lang/String;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -191177,7 +191201,7 @@
     },
     {
       "symbol": "P:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#0",
-      "renamedSymbol": "P:CacheFileLocator.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -191188,7 +191212,7 @@
     },
     {
       "symbol": "P:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#1",
-      "renamedSymbol": "P:CacheFileLocator.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -191199,7 +191223,7 @@
     },
     {
       "symbol": "P:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#2",
-      "renamedSymbol": "P:CacheFileLocator.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#2",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -191210,7 +191234,7 @@
     },
     {
       "symbol": "P:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#3",
-      "renamedSymbol": "P:CacheFileLocator.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#3",
+      "renamedSymbol": "P:CacheFileLocator.resolveLauncherCacheFile(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -191221,7 +191245,7 @@
     },
     {
       "symbol": "P:ed.a(Ljava/lang/String;I)Ljava/io/File;#0",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;I)Ljava/io/File;#0",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(Ljava/lang/String;I)Ljava/io/File;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -191232,7 +191256,7 @@
     },
     {
       "symbol": "P:ed.a(Ljava/lang/String;I)Ljava/io/File;#1",
-      "renamedSymbol": "P:CacheFileLocator.a(Ljava/lang/String;I)Ljava/io/File;#1",
+      "renamedSymbol": "P:CacheFileLocator.resolveCacheFile(Ljava/lang/String;I)Ljava/io/File;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259914,7 +259938,7 @@
       "original": "ed.java",
       "renamed": "CacheFileLocator.java",
       "inputSha256": "868635fb942237c6078c527b60d832a7de806bad9d6baeeb88eed2902b13910d",
-      "outputSha256": "404b3c33fc053b9a3741c12db4d809eb4204ff53f419bdbb3bace58e40471a4b",
+      "outputSha256": "852c84c7abe78dd7b27cbe2e8c5125087e8bef14e180abdf044b28f000f3abde",
       "edits": [
         {
           "start": 90,
@@ -259924,6 +259948,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 295,
+          "end": 296,
+          "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 412,
           "end": 414,
           "symbol": "C:ed",
@@ -259931,11 +259962,32 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 415,
+          "end": 416,
+          "symbol": "M:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
+        },
+        {
+          "start": 478,
+          "end": 479,
+          "symbol": "M:ed.a(BLjava/lang/String;I)V",
+          "original": "a",
+          "renamed": "initializeCachePath"
+        },
+        {
           "start": 1428,
           "end": 1430,
           "symbol": "M:ed.<init>()V",
           "original": "ed",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 1509,
+          "end": 1510,
+          "symbol": "M:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
         }
       ]
     },
@@ -264816,7 +264868,7 @@
       "original": "fe.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "bd375cdb275353f63de6cb9342dd4f3c1803d6f5811525cd6aaf0a3f2aa9311e",
-      "outputSha256": "b2fc3be7d3b2e7c941609cb3b0a9bd42dafb5885bbea5841fd6fd155f34e30f3",
+      "outputSha256": "b256e9e04f58ea7190246c12d8872f2386b8188a4fdda075f249a6a05c997451",
       "edits": [
         {
           "start": 69,
@@ -266246,6 +266298,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24280,
+          "end": 24281,
+          "symbol": "M:ed.a(BLjava/lang/String;I)V",
+          "original": "a",
+          "renamed": "initializeCachePath"
+        },
+        {
           "start": 24329,
           "end": 24336,
           "symbol": "F:fe.field_e:Z",
@@ -266267,6 +266326,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24375,
+          "end": 24376,
+          "symbol": "M:ed.a(IILjava/lang/String;Ljava/lang/String;)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveLauncherCacheFile"
+        },
+        {
           "start": 24461,
           "end": 24463,
           "symbol": "C:di",
@@ -266281,6 +266347,13 @@
           "renamed": "CacheFileLocator"
         },
         {
+          "start": 24467,
+          "end": 24468,
+          "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
+        },
+        {
           "start": 24549,
           "end": 24551,
           "symbol": "C:di",
@@ -266293,6 +266366,13 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 24555,
+          "end": 24556,
+          "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24637,
@@ -266314,6 +266394,13 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "CacheFileLocator"
+        },
+        {
+          "start": 24758,
+          "end": 24759,
+          "symbol": "M:ed.a(Ljava/lang/String;I)Ljava/io/File;",
+          "original": "a",
+          "renamed": "resolveCacheFile"
         },
         {
           "start": 24850,
@@ -348505,10 +348592,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/transmogrify"
     },
-    "rulesSha256": "8c99a606d33e9568dd9857035383ccf640d470768381bd5f355ce8a28863cb77",
+    "rulesSha256": "ea450d4e26be93b90d2214fc86b56c5c7b76c7fd8e135c011344a29eaeaed0b8",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "faa6d117084c568bd9d39988182d22f1769d14a933f457095f67da827eb4807d",
-    "outputTreeSha256": "16dd923a1112f9d495bfe8b3c80b70c4687ec4df35aea6c98225ec90bd423835",
+    "outputTreeSha256": "808849891de4c23d0175c985a5972d33035c0c9c78bf44e664a554123326a36a",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {
