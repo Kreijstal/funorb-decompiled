@@ -90,7 +90,7 @@ abstract class GameClient extends AppletShell {
                     AchievementStatusRequest.readAccountServiceResponse((byte) 120);
                   }
                 } else {
-                  ConfirmedEmailAvailabilityValidator.b(false);
+                  ConfirmedEmailAvailabilityValidator.handleQueuedServerDataPacket(false);
                 }
               } else {
                 LabeledWidgetContainer.handleGameServiceResponsePacket(1790);
@@ -177,7 +177,7 @@ abstract class GameClient extends AppletShell {
             this.field_o = false;
             kc.closeGameConnection((byte) 18);
             va.returnToLobby(2);
-            ConfirmedEmailAvailabilityValidator.a(PcmResampler.field_a, true, 2);
+            ConfirmedEmailAvailabilityValidator.showLoginFailure(PcmResampler.field_a, true, 2);
             Slime.evaluateDivisionGuard(-20);
             LoginRetryState.field_b = true;
             EmailFormatValidator.field_n = ClientClock.correctedCurrentTimeMillis(126) + 15000L;
@@ -223,20 +223,20 @@ abstract class GameClient extends AppletShell {
             if (10 <= ContentTransitionDialog.field_U) {
               va.returnToLobby(2);
               if (cf.field_e == 3) {
-                ConfirmedEmailAvailabilityValidator.a(StartupLogoResources.field_c, true, 256);
+                ConfirmedEmailAvailabilityValidator.showLoginFailure(StartupLogoResources.field_c, true, 256);
               } else {
                 if (cf.field_e != 4) {
                   if (2 != cf.field_e) {
                     if (cf.field_e != 5) {
-                      ConfirmedEmailAvailabilityValidator.a(ProgressDialog.field_O, true, 256);
+                      ConfirmedEmailAvailabilityValidator.showLoginFailure(ProgressDialog.field_O, true, 256);
                     } else {
-                      ConfirmedEmailAvailabilityValidator.a(TextHotspotBounds.field_k, true, 5);
+                      ConfirmedEmailAvailabilityValidator.showLoginFailure(TextHotspotBounds.field_k, true, 5);
                     }
                   } else {
-                    ConfirmedEmailAvailabilityValidator.a(LoginCredentialsFactory.field_e, true, 256);
+                    ConfirmedEmailAvailabilityValidator.showLoginFailure(LoginCredentialsFactory.field_e, true, 256);
                   }
                 } else {
-                  ConfirmedEmailAvailabilityValidator.a(StartupLogoResources.field_d, true, 256);
+                  ConfirmedEmailAvailabilityValidator.showLoginFailure(StartupLogoResources.field_d, true, 256);
                 }
               }
               LoginRetryState.field_b = true;
@@ -397,7 +397,7 @@ abstract class GameClient extends AppletShell {
           this.showErrorPage((byte) 93, "reconnect");
         }
         va.returnToLobby(2);
-        ConfirmedEmailAvailabilityValidator.a(ImageProducerRasterBuffer.field_o, true, var2);
+        ConfirmedEmailAvailabilityValidator.showLoginFailure(ImageProducerRasterBuffer.field_o, true, var2);
         LoginRetryState.field_b = true;
         EmailFormatValidator.field_n = 15000L + ClientClock.correctedCurrentTimeMillis(-61);
         if (param0 != 1) {
@@ -435,7 +435,7 @@ abstract class GameClient extends AppletShell {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         Slime.field_a = this.field_y;
-        pd.a(true, Slime.field_a);
+        LoginScreenController.setLocalizedLoadingMessages(true, Slime.field_a);
         WhirlpoolHasher.initializeGameConnectionState(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
         rk.initializeArchiveNetwork(param3, this.field_q, this.field_r, 0, this.field_v, Slime.field_a, DebouncedFieldValidator.field_e, this.field_u, this.field_x);
         PacketBuffer.initializeKeyCodeMappings(param5 - 8717);
@@ -508,7 +508,7 @@ abstract class GameClient extends AppletShell {
             }
             var11 = ClientClock.consumeLoginResponseFlag(1);
             if (var11 != null) {
-              FullscreenNoticeType.a(param1, var11.booleanValue());
+              FullscreenNoticeType.completePendingNameCheck(param1, var11.booleanValue());
             }
           }
           if (var4 == 2) {
@@ -533,7 +533,7 @@ abstract class GameClient extends AppletShell {
                 if (var5_intLifetime2 != 0) {
                   stackIn_29_0 = ImageProducerRasterBuffer.field_o;
                   stackIn_30_1 = (param1) ? false : true;
-                  ConfirmedEmailAvailabilityValidator.a(stackIn_29_0, stackIn_30_1, var5_intLifetime2);
+                  ConfirmedEmailAvailabilityValidator.showLoginFailure(stackIn_29_0, stackIn_30_1, var5_intLifetime2);
                   ImageProducerRasterBuffer.field_o = null;
                 } else {
                   TextFieldValidator.field_h = l.field_b;
@@ -572,7 +572,7 @@ abstract class GameClient extends AppletShell {
             ReflectionCheck.field_p.writeCipheredByte(true, 17);
           }
           if (11 == var4) {
-            FullscreenNoticeType.a(0, DiskCacheWorker.b(0));
+            FullscreenNoticeType.reloadAppletPage(0, DiskCacheWorker.b(0));
           }
           if (var4 == 12) {
             qc.openAppletRelativePage(DiskCacheWorker.b(0), 24, hd.getPendingBrowserPage(-124));
@@ -715,7 +715,7 @@ abstract class GameClient extends AppletShell {
     }
 
     private final void readSessionCookieUpdate(byte param0) {
-        String var2 = ByteArrayPoolSupport.a((byte) -54);
+        String var2 = ByteArrayPoolSupport.readInboundPacketString((byte) -54);
         LoginMethodPreference.updateSessionCookie(var2, DiskCacheWorker.b(0), (byte) 51);
         if (param0 <= 99) {
           this.pollAccountUiActions(-59, true);

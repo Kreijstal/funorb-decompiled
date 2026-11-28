@@ -98,10 +98,10 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               return;
             }
             AccountServiceResponseHandler.printClientError(param1 ^ 0, var3);
-            var7 = SingleChildWidgetContainer.a(param1 - 57, ":", "%3a", var3);
-            var8 = SingleChildWidgetContainer.a(15, "@", "%40", var7);
-            var9 = SingleChildWidgetContainer.a(88, "&", "%26", var8);
-            var10 = SingleChildWidgetContainer.a(param1 ^ 48, "#", "%23", var9);
+            var7 = SingleChildWidgetContainer.replaceAllLiteralText(param1 - 57, ":", "%3a", var3);
+            var8 = SingleChildWidgetContainer.replaceAllLiteralText(15, "@", "%40", var7);
+            var9 = SingleChildWidgetContainer.replaceAllLiteralText(88, "&", "%26", var8);
+            var10 = SingleChildWidgetContainer.replaceAllLiteralText(param1 ^ 48, "#", "%23", var9);
             if (ResourceArchive.field_j == null) {
               return;
             }

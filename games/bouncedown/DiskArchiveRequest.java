@@ -11,7 +11,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static String field_v;
     static PlatformTask field_q;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetterOrDigit(int param0, char param1) {
         boolean stackIn_25_0 = false;
         int var2;
         var2 = 92 % ((param0 - 32) / 39);

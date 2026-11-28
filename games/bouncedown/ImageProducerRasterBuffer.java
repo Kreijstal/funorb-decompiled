@@ -48,7 +48,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static LoginMethodPreference a(java.applet.Applet param0, byte param1) {
+    final static LoginMethodPreference getSavedLoginMethod(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         LoginMethodPreference[] var3 = null;
@@ -64,7 +64,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException decompiledCaughtException = null;
         var6 = Bounce.field_N;
         try {
-          var2 = ByteStorage.a(-3058, param0, "jagex-last-login-method");
+          var2 = ByteStorage.getCookieValue(-3058, param0, "jagex-last-login-method");
           if (var2 == null) {
             stackIn_4_0 = DualLinkNode.field_k;
             return stackIn_4_0;

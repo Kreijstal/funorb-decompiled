@@ -87,17 +87,17 @@ final class Slime {
           var8 = (int)((double)param2 + this.field_u) - 50;
           var9 = -50 + (int)(this.field_j - this.field_e / 2.0);
           var6.bindAsRenderTarget();
-          Platform.field_a[param0].b(50, 0, -741572379, (int)this.field_o, 50);
-          wj.field_d[param0].b((int)(-(1.3 * this.field_c) + (50.0 + this.field_e / 20.0)), 0, -741572379, (int)this.field_o, (int)(50.0 + this.field_e / 4.0 - 0.5 * this.field_q));
+          Platform.field_a[param0].drawRotatedSprite(50, 0, -741572379, (int)this.field_o, 50);
+          wj.field_d[param0].drawRotatedSprite((int)(-(1.3 * this.field_c) + (50.0 + this.field_e / 20.0)), 0, -741572379, (int)this.field_o, (int)(50.0 + this.field_e / 4.0 - 0.5 * this.field_q));
           if (this.field_d > 0.0) {
-            DropTargetWidgetContainer.field_A.b((int)(0.8 * this.field_c + 50.0), 0, -741572379, (int)this.field_o + 10, (int)(-(1.0 * this.field_e / 4.0) + 50.0 + this.field_q * 0.6));
+            DropTargetWidgetContainer.field_A.drawRotatedSprite((int)(0.8 * this.field_c + 50.0), 0, -741572379, (int)this.field_o + 10, (int)(-(1.0 * this.field_e / 4.0) + 50.0 + this.field_q * 0.6));
           }
           if (2 == param0) {
             var16 = new RgbSprite(100, 100);
             var16.bindAsRenderTarget();
-            ClientTypeLists.field_b.b((int)(50.0 - this.field_e / 6.0 + 0.8 * this.field_c), 0, -741572379, 96, (int)(this.field_q * 0.6 + (50.0 - 1.0 * this.field_e / 4.0)));
-            ClientTypeLists.field_b.b((int)(50.0 + 0.8 * this.field_c), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q * 0.6));
-            ClientTypeLists.field_b.b((int)(this.field_c * 0.8 + (this.field_e / 5.0 + 50.0)), 0, -741572379, 85, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.drawRotatedSprite((int)(50.0 - this.field_e / 6.0 + 0.8 * this.field_c), 0, -741572379, 96, (int)(this.field_q * 0.6 + (50.0 - 1.0 * this.field_e / 4.0)));
+            ClientTypeLists.field_b.drawRotatedSprite((int)(50.0 + 0.8 * this.field_c), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.drawRotatedSprite((int)(this.field_c * 0.8 + (this.field_e / 5.0 + 50.0)), 0, -741572379, 85, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
             var6.bindAsRenderTarget();
             var16.drawWithIntensity(-1, 0, 0);
             var16.drawWithIntensity(1, 0, 0);
@@ -107,9 +107,9 @@ final class Slime {
             var12 = new RgbSprite(100, 100);
             var17 = var12;
             var12.bindAsRenderTarget();
-            hd.field_a[param0].b((int)(50.0 - this.field_e / 6.0 + this.field_c * 1.2), 0, -741572379, 96, (int)(this.field_q + (50.0 - this.field_e * 1.0 / 4.0)));
-            hd.field_a[param0].b((int)(1.2 * this.field_c + 50.0), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q));
-            hd.field_a[param0].b((int)(this.field_c * 1.2 + (50.0 + this.field_e / 5.0)), 0, -741572379, 85, (int)(this.field_q + (50.0 - 1.0 * this.field_e / 4.0)));
+            hd.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 6.0 + this.field_c * 1.2), 0, -741572379, 96, (int)(this.field_q + (50.0 - this.field_e * 1.0 / 4.0)));
+            hd.field_a[param0].drawRotatedSprite((int)(1.2 * this.field_c + 50.0), 0, -741572379, 128, (int)(50.0 - 1.0 * this.field_e / 4.0 + this.field_q));
+            hd.field_a[param0].drawRotatedSprite((int)(this.field_c * 1.2 + (50.0 + this.field_e / 5.0)), 0, -741572379, 85, (int)(this.field_q + (50.0 - 1.0 * this.field_e / 4.0)));
             var6.bindAsRenderTarget();
             var17.drawWithIntensity(-1, 0, 0);
             var17.drawWithIntensity(1, 0, 0);
@@ -119,8 +119,8 @@ final class Slime {
           } else {
             var14 = new RgbSprite(100, 100);
             var14.bindAsRenderTarget();
-            ClientTypeLists.field_b.b((int)(-(this.field_e / 10.0) + 50.0 + this.field_c * 0.8), 0, -741572379, 128, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
-            ClientTypeLists.field_b.b((int)(0.8 * this.field_c + (this.field_e / 10.0 + 50.0)), 0, -741572379, 128, (int)(this.field_q * 0.6 + (50.0 - this.field_e * 1.0 / 4.0)));
+            ClientTypeLists.field_b.drawRotatedSprite((int)(-(this.field_e / 10.0) + 50.0 + this.field_c * 0.8), 0, -741572379, 128, (int)(50.0 - this.field_e * 1.0 / 4.0 + this.field_q * 0.6));
+            ClientTypeLists.field_b.drawRotatedSprite((int)(0.8 * this.field_c + (this.field_e / 10.0 + 50.0)), 0, -741572379, 128, (int)(this.field_q * 0.6 + (50.0 - this.field_e * 1.0 / 4.0)));
             var6.bindAsRenderTarget();
             var14.drawWithIntensity(-1, 0, 0);
             var14.drawWithIntensity(1, 0, 0);
@@ -130,8 +130,8 @@ final class Slime {
             var13 = new RgbSprite(100, 100);
             var15 = var13;
             var15.bindAsRenderTarget();
-            hd.field_a[param0].b((int)(50.0 - this.field_e / 10.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(this.field_q + (-(1.0 * this.field_e / 4.0) + 50.0)));
-            hd.field_a[param0].b((int)(this.field_e / 10.0 + 50.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(-(this.field_e * 1.0 / 4.0) + 50.0 + this.field_q));
+            hd.field_a[param0].drawRotatedSprite((int)(50.0 - this.field_e / 10.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(this.field_q + (-(1.0 * this.field_e / 4.0) + 50.0)));
+            hd.field_a[param0].drawRotatedSprite((int)(this.field_e / 10.0 + 50.0 + this.field_c * 1.2), 0, -741572379, 128, (int)(-(this.field_e * 1.0 / 4.0) + 50.0 + this.field_q));
             var6.bindAsRenderTarget();
             var15.drawWithIntensity(-1, 0, 0);
             var15.drawWithIntensity(1, 0, 0);
@@ -161,7 +161,7 @@ final class Slime {
           if (this.field_p == 1) {
             var6_int = 8 * param0 + (-(8 * this.field_f) + 400) / 50 % 8;
             if ((param0 + 1) * 8 > var6_int) {
-              LeaderboardPlayerRecord.field_c[var6_int].b((int)((double)param2 + this.field_u), 0, -741572379, (int)this.field_o, (int)(-34.0 + (480.0 - this.field_e)));
+              LeaderboardPlayerRecord.field_c[var6_int].drawRotatedSprite((int)((double)param2 + this.field_u), 0, -741572379, (int)this.field_o, (int)(-34.0 + (480.0 - this.field_e)));
             }
             if (PcmResampler.field_g ||
               null != MusicPatchPcmStream.field_o &&
@@ -180,25 +180,25 @@ final class Slime {
               var6_intLifetime1Lifetime1 = 3 * param0 + (100 - this.field_f) * 3 / 50;
             }
             if (var6_intLifetime1Lifetime1 < 3 * param0 + 3) {
-              FlatCheckboxStyle.field_m[var6_intLifetime1Lifetime1].b((int)(this.field_u + (double)param2), 0, -741572379, (int)this.field_o, (int)(-(this.field_e / 2.0) + this.field_j));
+              FlatCheckboxStyle.field_m[var6_intLifetime1Lifetime1].drawRotatedSprite((int)(this.field_u + (double)param2), 0, -741572379, (int)this.field_o, (int)(-(this.field_e / 2.0) + this.field_j));
             }
             if (PcmResampler.field_g ||
               MusicPatchPcmStream.field_o != null &&
               MusicPatchPcmStream.field_o.field_d) {
               var5 += 18;
               SoftwareRasterizer.resetClip();
-              FlatCheckboxStyle.field_m[2 + param0 * 3].b(var4, 0, -741572379, (int)this.field_o, var5);
+              FlatCheckboxStyle.field_m[2 + param0 * 3].drawRotatedSprite(var4, 0, -741572379, (int)this.field_o, var5);
               SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);
             }
           }
           if (this.field_p == 3) {
-            LoginPanel.field_G[param0].b((int)((double)param2 + this.field_u), 0, -741572379, 100 + ((int)this.field_o - 4 * this.field_f), (int)(this.field_j - this.field_e / 2.0));
+            LoginPanel.field_G[param0].drawRotatedSprite((int)((double)param2 + this.field_u), 0, -741572379, 100 + ((int)this.field_o - 4 * this.field_f), (int)(this.field_j - this.field_e / 2.0));
             if (PcmResampler.field_g ||
               MusicPatchPcmStream.field_o != null &&
               MusicPatchPcmStream.field_o.field_d) {
               SoftwareRasterizer.resetClip();
               var5 += 18;
-              LoginPanel.field_G[param0].b(var4, 0, -741572379, (int)this.field_o, var5);
+              LoginPanel.field_G[param0].drawRotatedSprite(var4, 0, -741572379, (int)this.field_o, var5);
               SoftwareRasterizer.setClip(param2, 0, 512 + param2, 446);
             }
           }
@@ -332,7 +332,7 @@ final class Slime {
                   null == MusicPatchPcmStream.field_o) {
                   if (nb.field_e < 6) {
                     nb.field_e = nb.field_e + 1;
-                    qf.field_c = qf.field_c + 10000;
+                    DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c + 10000;
                   }
                   if (nb.field_e == 5) {
                     CredentialPacketEncoder.unlockAchievement(false, 3, 252);
@@ -341,7 +341,7 @@ final class Slime {
               }
               if (-1 < this.field_t &&
                 param0[this.field_t].field_d != 1) {
-                qf.field_c = qf.field_c - nb.field_e * 10000;
+                DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c - nb.field_e * 10000;
                 nb.field_e = 0;
               }
               if (this.field_t > -1 &&
@@ -356,7 +356,7 @@ final class Slime {
                   MusicPatchPcmStream.field_o == null) {
                   if (GuestPlayConfirmationForm.field_C < 6) {
                     GuestPlayConfirmationForm.field_C = GuestPlayConfirmationForm.field_C + 1;
-                    qf.field_c = qf.field_c + 100000;
+                    DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c + 100000;
                   }
                   if (5 == GuestPlayConfirmationForm.field_C) {
                     CredentialPacketEncoder.unlockAchievement(false, 4, 251);
@@ -365,7 +365,7 @@ final class Slime {
               }
               if (this.field_t > -1 &&
                 param0[this.field_t].field_d != 2) {
-                qf.field_c = qf.field_c - 100000 * GuestPlayConfirmationForm.field_C;
+                DisplayNameSelectionFlow.field_c = DisplayNameSelectionFlow.field_c - 100000 * GuestPlayConfirmationForm.field_C;
                 GuestPlayConfirmationForm.field_C = 0;
               }
               if (this.field_t > -1 &&

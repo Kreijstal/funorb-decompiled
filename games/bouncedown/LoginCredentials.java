@@ -108,7 +108,7 @@ abstract class LoginCredentials {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (DiskArchiveRequest.a(106, param1)) {
+          if (DiskArchiveRequest.isAsciiLetterOrDigit(106, param1)) {
             return true;
           }
           var6 = MeshMaterial.field_b;

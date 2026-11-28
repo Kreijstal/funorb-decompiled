@@ -52,14 +52,14 @@ final class GameLoginHandshake {
               ReflectionCheck.field_p.position = 0;
               ReflectionCheck.field_p.writeByte(14, (byte) 121);
               ReflectionCheck.field_p.writeByte(DraggableWidgetContainer.field_E.getType((byte) -101).field_a, (byte) 64);
-              ByteArrayPoolSupport.a(-1, true);
+              ByteArrayPoolSupport.flushGamePackets(-1, true);
               CheckboxStyle.field_a = IsaacRandom.field_h;
             }
             if (IsaacRandom.field_h == CheckboxStyle.field_a &&
               IsaacRandom.pollIncomingPacketBytes(1, 3)) {
               var6_int = jc.field_g.readUnsignedByte((byte) -103);
               if (var6_int == 0) {
-                CheckboxStyle.field_a = qf.field_a;
+                CheckboxStyle.field_a = DisplayNameSelectionFlow.field_a;
               } else {
                 LeaderboardQueries.field_d = -1;
                 RasterStateStack.field_d = var6_int;
@@ -67,9 +67,9 @@ final class GameLoginHandshake {
               }
               jc.field_g.position = 0;
             }
-            if (CheckboxStyle.field_a == qf.field_a &&
+            if (CheckboxStyle.field_a == DisplayNameSelectionFlow.field_a &&
               IsaacRandom.pollIncomingPacketBytes(8, 3)) {
-              qa.field_i = jc.field_g.readLong((byte) -121);
+              AccountNameFormatter.field_i = jc.field_g.readLong((byte) -121);
               jc.field_g.position = 0;
               LoginPacketWriter.writeLoginPacket(param1, DraggableWidgetContainer.field_E, param5, param4, -93);
               CheckboxStyle.field_a = HuffmanDecoder.field_g;

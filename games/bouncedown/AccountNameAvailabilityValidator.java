@@ -35,7 +35,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = pd.pollAccountNameCheck(1059, param0);
+            var3 = LoginScreenController.pollAccountNameCheck(1059, param0);
             if (var3 != null &&
               var3.message == null) {
               this.nameAvailable = var3.success;
@@ -168,13 +168,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          var3 = ProgressDialog.a(var5, 8351);
+          var3 = ProgressDialog.getDisplayNameValidationError(var5, 8351);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var4 = pd.pollAccountNameCheck(1059, param0);
+            var4 = LoginScreenController.pollAccountNameCheck(1059, param0);
             if (var4 == null) {
               return null;
             }

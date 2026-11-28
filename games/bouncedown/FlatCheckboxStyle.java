@@ -135,7 +135,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
               ReflectionCheck.field_p.backpatchShortLength(-124, ReflectionCheck.field_p.position - var10);
             }
-            ByteArrayPoolSupport.a(-1, true);
+            ByteArrayPoolSupport.flushGamePackets(-1, true);
             CheckboxStyle.field_a = MusicPatch.field_q;
           }
           if (CheckboxStyle.field_a == MusicPatch.field_q &&

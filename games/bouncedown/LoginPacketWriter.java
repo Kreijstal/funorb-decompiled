@@ -66,8 +66,8 @@ final class LoginPacketWriter {
         try {
           TextFieldStyle.field_r[0] = ValidationStatusIcon.field_C.nextInt();
           TextFieldStyle.field_r[1] = ValidationStatusIcon.field_C.nextInt();
-          TextFieldStyle.field_r[3] = (int)qa.field_i;
-          TextFieldStyle.field_r[2] = (int)(qa.field_i >> 32);
+          TextFieldStyle.field_r[3] = (int)AccountNameFormatter.field_i;
+          TextFieldStyle.field_r[2] = (int)(AccountNameFormatter.field_i >> 32);
           lb.field_g.position = 0;
           lb.field_g.writeInt(TextFieldStyle.field_r[0], (byte) 48);
           lb.field_g.writeInt(TextFieldStyle.field_r[1], (byte) -105);
@@ -113,7 +113,7 @@ final class LoginPacketWriter {
           }
           f.writeEncryptedCredentialPayload(NodeHashTableIterator.field_b, false, ReflectionCheck.field_p, lb.field_g, ja.field_a);
           ReflectionCheck.field_p.backpatchShortLength(-100, -var5_int + ReflectionCheck.field_p.position);
-          ByteArrayPoolSupport.a(-1, true);
+          ByteArrayPoolSupport.flushGamePackets(-1, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

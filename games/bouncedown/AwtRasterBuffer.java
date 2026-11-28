@@ -13,7 +13,7 @@ abstract class AwtRasterBuffer {
     int[] field_g;
 
     final static void a(byte param0) {
-        qa var1 = (qa) (DiskArchiveRequest.field_t.beginForward((byte) -71));
+        AccountNameFormatter var1 = (AccountNameFormatter) (DiskArchiveRequest.field_t.beginForward((byte) -71));
         if (var1 == null) {
           kc.closeGameConnection((byte) 18);
           return;

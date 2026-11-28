@@ -110,12 +110,12 @@ final class NanoFrameTimer extends FrameTimer {
         this.field_j = System.nanoTime();
     }
 
-    final static void a(byte param0, String param1) {
+    final static void submitSelectedDisplayName(byte param0, String param1) {
         try {
           ReflectionCheck.setLoginDisplayName(0, param1);
           if (param0 != -95) {
             String var3 = (String) null;
-            NanoFrameTimer.a((byte) -31, (String) null);
+            NanoFrameTimer.submitSelectedDisplayName((byte) -31, (String) null);
           }
           AppletShell.showLoginProgressDialog(false, ProgressMessageDialog.field_jb, -1);
         } catch (RuntimeException runtimeException) {

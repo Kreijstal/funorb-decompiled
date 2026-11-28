@@ -90,7 +90,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return null != this.getFocusedChild(0) ? true : false;
     }
 
-    final static String a(int param0, String param1, String param2, String param3) {
+    final static String replaceAllLiteralText(int param0, String param1, String param2, String param3) {
         int var5 = Bounce.field_N;
         if (param0 <= 12) {
           return (String) null;

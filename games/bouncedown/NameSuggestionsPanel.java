@@ -177,7 +177,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param1.length;
             this.field_D = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_D[var4_int] = qa.a((CharSequence) ((Object) param1[var4_int]), true).replace(' ', ' ');
+              this.field_D[var4_int] = AccountNameFormatter.formatAccountDisplayName((CharSequence) ((Object) param1[var4_int]), true).replace(' ', ' ');
             }
             var4 = new LinkTextStyle(FrameTimer.field_a, 0, 1);
             this.field_z = new InteractiveWidget[1 + var3_int];
@@ -234,7 +234,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", -31185));
-              var4 = SecondaryNodeDequeIterator.a(-112, ';', var3);
+              var4 = SecondaryNodeDequeIterator.splitOnCharacter(-112, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&

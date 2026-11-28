@@ -86,7 +86,7 @@ final class BoundedRandomAccessFile {
           var2 = param0.getParameter("username");
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (SpriteGeometry.a((byte) -22, var3) != 0L) {
+            if (SpriteGeometry.encodeBase37AccountName((byte) -22, var3) != 0L) {
               if (param1 >= -37) {
                 BoundedRandomAccessFile.createBeveledPanelSprites(62, 7, 10, -75, 30);
               }
@@ -199,7 +199,7 @@ final class BoundedRandomAccessFile {
               CheckboxStyle.field_a = ClientException.field_c;
               var5.position = 0;
               AppletShell.writeConnectionHandshake(GraphicsLoadingStatus.field_b, 6, cf.field_a, ReflectionCheck.field_p, MenuOverlay.field_c);
-              ByteArrayPoolSupport.a(-1, true);
+              ByteArrayPoolSupport.flushGamePackets(-1, true);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

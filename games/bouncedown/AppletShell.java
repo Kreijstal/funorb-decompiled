@@ -705,7 +705,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 this.recreateAppletCanvas(12955);
                 SlimeCollisionSupport.field_d = LeaderboardPlayerRecord.createAwtRasterBuffer(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
                 this.initializeClient((byte) -6);
-                ToggleButton.field_D = ByteArrayPoolSupport.a(10000);
+                ToggleButton.field_D = ByteArrayPoolSupport.createFrameTimer(10000);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (PlayfieldPlatforms.field_d != 0L) {

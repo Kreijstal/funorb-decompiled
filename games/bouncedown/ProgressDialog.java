@@ -75,7 +75,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String getDisplayNameValidationError(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -102,12 +102,12 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    public static void n(int param0) {
+    public static void clearProgressDialogResources(int param0) {
         field_T = null;
         field_O = null;
         if (param0 != 260) {
           CharSequence var2 = (CharSequence) null;
-          ProgressDialog.a((CharSequence) null, -82);
+          ProgressDialog.getDisplayNameValidationError((CharSequence) null, -82);
         }
     }
 

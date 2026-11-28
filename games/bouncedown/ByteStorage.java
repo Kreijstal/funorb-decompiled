@@ -4,7 +4,7 @@
 abstract class ByteStorage {
     abstract void setBytes(byte param0, byte[] param1);
 
-    final static String a(int param0, java.applet.Applet param1, String param2) {
+    final static String getCookieValue(int param0, java.applet.Applet param1, String param2) {
         try {
           int var5 = 0;
           String var3 = null;
@@ -30,7 +30,7 @@ abstract class ByteStorage {
             }
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", -31185));
-              var4 = SecondaryNodeDequeIterator.a(-122, ';', var3);
+              var4 = SecondaryNodeDequeIterator.splitOnCharacter(-122, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -72,7 +72,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean containsNameOrReverse(String param0, String param1, byte param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -87,7 +87,7 @@ abstract class ByteStorage {
           if (param2 != 8) {
             return true;
           }
-          var3 = IntrusiveDeque.a(param1, param2 - 111);
+          var3 = IntrusiveDeque.reverseString(param1, param2 - 111);
           stackIn_8_0 = (param0.indexOf(param1) != -1) || (param0.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

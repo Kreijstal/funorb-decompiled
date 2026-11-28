@@ -170,9 +170,9 @@ final class CredentialPacketEncoder {
         LoginPanel.field_F.addLast(1, new AchievementPopup(param1));
         if (!PasswordValidator.field_k) {
           if (SpriteButtonStyle.isOfflineMode(767564065)) {
-            IterableNodeHashTable.field_c.addLast(1, new AchievementSubmission(param1, param2, qf.field_c, MarkerSliderRenderer.field_j, nb.field_a, LoginNameValue.field_a));
+            IterableNodeHashTable.field_c.addLast(1, new AchievementSubmission(param1, param2, DisplayNameSelectionFlow.field_c, MarkerSliderRenderer.field_j, nb.field_a, LoginNameValue.field_a));
           } else {
-            DualLinkNodeHashTable.queueAchievementSubmission(param1, MarkerSliderRenderer.field_j, param2, qf.field_c, 4, (byte) -127, LoginNameValue.field_a, nb.field_a);
+            DualLinkNodeHashTable.queueAchievementSubmission(param1, MarkerSliderRenderer.field_j, param2, DisplayNameSelectionFlow.field_c, 4, (byte) -127, LoginNameValue.field_a, nb.field_a);
           }
         }
     }

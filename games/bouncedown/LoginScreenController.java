@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd {
+final class LoginScreenController {
     static BufferedRandomAccessFile[] field_a;
     static String field_b;
 
-    final static void a(int param0) {
+    final static void reopenLoginFormAfterDisconnect(int param0) {
         String var1 = null;
         if (!WidgetTheme.field_g) {
           throw new IllegalStateException();
@@ -23,7 +23,7 @@ final class pd {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setLocalizedLoadingMessages(boolean param0, int param1) {
         NameCheckRequest.field_e = GrowableIntArray.field_e[param1];
         if (param0) {
           BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];

@@ -282,7 +282,7 @@ final class IsaacRandom {
           if (ee.containsNameOrVariant(-1, param2, param1)) {
             return false;
           }
-          if (!ByteStorage.a(param1, param2, (byte) 8)) {
+          if (!ByteStorage.containsNameOrReverse(param1, param2, (byte) 8)) {
             return true;
           }
           return false;

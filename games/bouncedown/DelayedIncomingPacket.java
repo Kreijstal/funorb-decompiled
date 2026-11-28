@@ -28,14 +28,14 @@ final class DelayedIncomingPacket extends IntrusiveNode {
               var6 = new SectorCacheStore(255, AlphaWidgetContainer.field_C, new BufferedRandomAccessFile(RichTextWidget.field_G.field_m, 12000, 0), 2097152);
             }
             if (null != AlphaWidgetContainer.field_C) {
-              if (pd.field_a == null) {
-                pd.field_a = new BufferedRandomAccessFile[RichTextWidget.field_G.field_u.length];
+              if (LoginScreenController.field_a == null) {
+                LoginScreenController.field_a = new BufferedRandomAccessFile[RichTextWidget.field_G.field_u.length];
               }
-              if (pd.field_a[param3] == null) {
-                pd.field_a[param3] = new BufferedRandomAccessFile(RichTextWidget.field_G.field_u[param3], 12000, 0);
+              if (LoginScreenController.field_a[param3] == null) {
+                LoginScreenController.field_a[param3] = new BufferedRandomAccessFile(RichTextWidget.field_G.field_u[param3], 12000, 0);
                 RichTextWidget.field_G.field_u[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, AlphaWidgetContainer.field_C, pd.field_a[param3], 2097152);
+              var7 = new SectorCacheStore(param3, AlphaWidgetContainer.field_C, LoginScreenController.field_a[param3], 2097152);
             }
             var8 = ih.field_Q.getOrCreateArchiveSource(param2, (SectorCacheStore) (var7), (SectorCacheStore) (var6), param3, -18023);
             if (param0) {

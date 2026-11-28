@@ -199,7 +199,7 @@ final class BouncedownMenuEntry {
                     if (param2) {
                       break regionExit2;
                     }
-                    qf.field_b = 0;
+                    DisplayNameSelectionFlow.field_b = 0;
                     break regionExit2;
                   case 8:
                     if (param0 != 0) {
@@ -273,10 +273,10 @@ final class BouncedownMenuEntry {
                     if (this.field_i == 13) {
                       if (param0 >= 0) {
                         if (param0 > 0) {
-                          qa.field_j = 235;
+                          AccountNameFormatter.field_j = 235;
                         }
                       } else {
-                        qa.field_j = 0;
+                        AccountNameFormatter.field_j = 0;
                       }
                     }
                     if (param0 != 0) {
@@ -309,7 +309,7 @@ final class BouncedownMenuEntry {
               GuestPlayConfirmationForm.field_C = 0;
               PasswordValidator.field_k = false;
               EmailLoginCredentials.field_f = 0;
-              qf.field_c = 0;
+              DisplayNameSelectionFlow.field_c = 0;
               LoginNameValue.field_a = 0;
             }
             if (param0 != 0) {
@@ -509,13 +509,13 @@ final class BouncedownMenuEntry {
         if (this.field_i == 13) {
           if (!this.field_k.field_d) {
             RichTextLayout.field_j = 0;
-            qa.field_j = 0;
+            AccountNameFormatter.field_j = 0;
           }
           if (250 < RichTextLayout.field_j) {
-            qa.field_j = -qa.field_j + 235;
+            AccountNameFormatter.field_j = -AccountNameFormatter.field_j + 235;
             RichTextLayout.field_j = RichTextLayout.field_j - 250;
           }
-          AppletShell.field_b = (9 * AppletShell.field_b + qa.field_j) / 10;
+          AppletShell.field_b = (9 * AppletShell.field_b + AccountNameFormatter.field_j) / 10;
           var4 = 80;
           var5 = 240;
           if (3 == Slime.field_a) {
@@ -659,7 +659,7 @@ final class BouncedownMenuEntry {
           var7_ref_String = var20;
           var8Lifetime2 = WeightedObjectCache.field_f.stringWidth(var20);
           var9Lifetime1 = var4Lifetime1;
-          if (0 == qa.field_j) {
+          if (0 == AccountNameFormatter.field_j) {
             var7_ref_String = FrameTimer.field_b;
             var9Lifetime1 += 150;
           } else {
@@ -677,7 +677,7 @@ final class BouncedownMenuEntry {
             this.field_k.field_o &&
             var3 != 0) {
             if (RasterStateSnapshot.field_m != 0) {
-              qa.field_j = -qa.field_j + 235;
+              AccountNameFormatter.field_j = -AccountNameFormatter.field_j + 235;
             }
             var14 = 16777215;
           }
@@ -742,7 +742,7 @@ final class BouncedownMenuEntry {
                   if (0 <= this.field_i) {
                     this.drawOutlinedCenteredText(this.field_g, var5Lifetime1, var6Lifetime1, var4Lifetime1, 21641);
                   } else {
-                    var17 = SecondaryNodeDequeIterator.a(-108, ',', var6Lifetime1);
+                    var17 = SecondaryNodeDequeIterator.splitOnCharacter(-108, ',', var6Lifetime1);
                     var25 = var17;
                     if (var17.length <= 2) {
                       discarded$0 = this.drawOutlinedHeadingParagraph(140, var5Lifetime1, 480, 1, var6Lifetime1, this.field_g - 75, 0, 360, 20066, 20);
@@ -925,9 +925,9 @@ final class BouncedownMenuEntry {
             var11 = -228 + this.field_g;
             var11 = var11 + WeightedObjectCache.field_f.field_s;
             if (Slime.field_a == 0) {
-              this.drawOutlinedCenteredText(var11, 16741888, pd.field_b, 320, param1 ^ 16720521);
+              this.drawOutlinedCenteredText(var11, 16741888, LoginScreenController.field_b, 320, param1 ^ 16720521);
             } else {
-              WeightedObjectCache.field_f.drawParagraph(pd.field_b, 128, var11, 384, 256, 16741888, -1, 1, 0, 20);
+              WeightedObjectCache.field_f.drawParagraph(LoginScreenController.field_b, 128, var11, 384, 256, 16741888, -1, 1, 0, 20);
             }
             if (SpriteButtonStyle.isOfflineMode(767564065)) {
               var11 += 40;

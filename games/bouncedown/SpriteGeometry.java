@@ -12,11 +12,11 @@ abstract class SpriteGeometry extends DualLinkNode {
     static WidgetTheme field_m;
     static String field_n;
 
-    final void b(int param0, int param1, int param2, int param3, int param4) {
-        this.a(param1 << 8, true, param0, param4, param3 << 5);
+    final void drawRotatedSprite(int param0, int param1, int param2, int param3, int param4) {
+        this.drawRotatedSpriteAboutCenter(param1 << 8, true, param0, param4, param3 << 5);
         if (param2 != -741572379) {
           CharSequence var7 = (CharSequence) null;
-          SpriteGeometry.a((byte) 48, (CharSequence) null);
+          SpriteGeometry.encodeBase37AccountName((byte) 48, (CharSequence) null);
         }
     }
 
@@ -31,7 +31,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     abstract void drawRotatedAboutNearest(int param0, int param1, int param2, int param3, int param4, int param5);
 
-    private final void a(int param0, boolean param1, int param2, int param3, int param4) {
+    private final void drawRotatedSpriteAboutCenter(int param0, boolean param1, int param2, int param3, int param4) {
         int var6 = this.field_t << 3;
         if (!param1) {
           this.drawRotatedAboutNearest(-84, -19, 80, 103, -64, 69);
@@ -45,7 +45,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     SpriteGeometry() {
     }
 
-    final static long a(byte param0, CharSequence param1) {
+    final static long encodeBase37AccountName(byte param0, CharSequence param1) {
         long stackIn_21_0 = 0L;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;

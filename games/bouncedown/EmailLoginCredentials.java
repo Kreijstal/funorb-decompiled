@@ -108,7 +108,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             stackIn_6_0 = UiWidget.field_t;
             return stackIn_6_0;
           }
-          var3 = SecondaryNodeDequeIterator.a(-108, '.', param1);
+          var3 = SecondaryNodeDequeIterator.splitOnCharacter(-108, '.', param1);
           if (var3.length < 2) {
             stackIn_9_0 = DialogMessagePane.field_E;
             return stackIn_9_0;

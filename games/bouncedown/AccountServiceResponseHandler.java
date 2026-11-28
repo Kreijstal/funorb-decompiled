@@ -9,7 +9,7 @@ final class AccountServiceResponseHandler {
     static String field_e;
 
     final static void printClientError(int param0, String param1) {
-        System.out.println("Error: " + SingleChildWidgetContainer.a(param0 ^ 123, "%0a", "\n", param1));
+        System.out.println("Error: " + SingleChildWidgetContainer.replaceAllLiteralText(param0 ^ 123, "%0a", "\n", param1));
         if (param0 != 100) {
           field_d = -84;
         }

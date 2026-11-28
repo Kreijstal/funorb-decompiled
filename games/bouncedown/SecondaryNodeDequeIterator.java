@@ -20,7 +20,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, NineSliceSprite param3) {
+    final static void setOverlayLayoutContext(int param0, int param1, int param2, NineSliceSprite param3) {
         cf.field_g = param3;
         AccountRegistrationPanel.field_H = param0;
         if (param1 != 0) {
@@ -60,7 +60,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;

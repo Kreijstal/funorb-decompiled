@@ -705,7 +705,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.field_c[param1][param2] != null) {
-            var7 = qf.extractBytes(0, false, this.field_c[param1][param2]);
+            var7 = DisplayNameSelectionFlow.extractBytes(0, false, this.field_c[param1][param2]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -851,7 +851,7 @@ final class ResourceArchive {
             param2[1] != 0 ||
             param2[2] != 0 ||
             param2[3] != 0)) {
-            var35 = qf.extractBytes(0, true, this.field_o[param0]);
+            var35 = DisplayNameSelectionFlow.extractBytes(0, true, this.field_o[param0]);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -859,7 +859,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = qf.extractBytes(0, false, this.field_o[param0]);
+            var9 = DisplayNameSelectionFlow.extractBytes(0, false, this.field_o[param0]);
           }
           try {
             var36 = ta.decompressArchiveContainer(21125, var9);

@@ -257,7 +257,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_i = this.field_i + (5 + var7.textHeight(this.field_E, this.field_k - 40, var7.field_s));
           }
           var8 = wj.field_b;
-          var9 = ImageProducerRasterBuffer.a(DiskCacheWorker.b(0), (byte) -90);
+          var9 = ImageProducerRasterBuffer.getSavedLoginMethod(DiskCacheWorker.b(0), (byte) -90);
           if (EmailFormatValidator.field_k != var9) {
             if (LeaderboardPlayerRecord.field_g == var9) {
               var8 = LoginRetryState.field_a;

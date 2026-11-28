@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qf {
+final class DisplayNameSelectionFlow {
     static LoginHandshakeStage field_a;
     static int field_c;
     static int field_b;
@@ -57,14 +57,14 @@ final class qf {
 
     public static void clearStaticReferences(int param0) {
         if (param0 >= -94) {
-          qf.clearStaticReferences(88);
+          DisplayNameSelectionFlow.clearStaticReferences(88);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void showDisplayNameSelectionPanel(int param0) {
         if (BouncedownMenuEntry.field_a != null) {
           BouncedownMenuEntry.field_a.closeDialog(true);
           il.field_b = new DisplayNameSelectionPanel();

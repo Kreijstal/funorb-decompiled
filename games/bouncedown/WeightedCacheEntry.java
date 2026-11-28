@@ -10,7 +10,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
 
     abstract Object getValue(int param0);
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, int param2, ResourceArchive param3, String param4) {
+    final static CoverageBitmapFont loadNamedBitmapFont(ResourceArchive param0, String param1, int param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

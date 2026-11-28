@@ -173,7 +173,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final void submitDisplayName(byte param0) {
         if (this.canSubmitDisplayName(7714)) {
           int var2 = 75 / ((param0 + 14) / 47);
-          NanoFrameTimer.a((byte) -95, this.field_E.field_h);
+          NanoFrameTimer.submitSelectedDisplayName((byte) -95, this.field_E.field_h);
           return;
         }
     }
@@ -184,7 +184,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(GzipDecompressor.field_d, 0, 0, 0, 0, 16777215, -1, 3, 0, FrameTimer.field_a.field_s, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(SectorCacheStore.field_d, var1, (WidgetEventListener) null);
         this.field_z = new InteractiveWidget(ClientException.field_b, (WidgetEventListener) null);
-        this.field_D = new InteractiveWidget(qa.field_g, (WidgetEventListener) null);
+        this.field_D = new InteractiveWidget(AccountNameFormatter.field_g, (WidgetEventListener) null);
         this.field_E.field_q = AccountServiceResponseHandler.field_e;
         this.field_E.setFieldValidator(new AccountNameAvailabilityValidator(this.field_E), true);
         this.field_z.field_y = false;

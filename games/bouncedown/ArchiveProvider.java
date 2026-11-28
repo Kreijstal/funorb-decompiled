@@ -45,7 +45,7 @@ abstract class ArchiveProvider {
           return;
         }
         ReflectionCheck.field_p.writeCipheredByte(true, 1);
-        ByteArrayPoolSupport.a(0, true);
+        ByteArrayPoolSupport.flushGamePackets(0, true);
         kc.closeGameConnection(param0);
     }
 

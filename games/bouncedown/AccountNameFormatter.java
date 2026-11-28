@@ -1,25 +1,25 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa extends IntrusiveNode {
+final class AccountNameFormatter extends IntrusiveNode {
     static String field_g;
     static int field_h;
     static int field_j;
     static long field_i;
 
-    private qa() throws Throwable {
+    private AccountNameFormatter() throws Throwable {
         throw new Error();
     }
 
-    public static void a(int param0) {
+    public static void clearCancelLabel(int param0) {
         field_g = null;
         if (param0 != 19108) {
           CharSequence var2 = (CharSequence) null;
-          qa.a((CharSequence) null, true);
+          AccountNameFormatter.formatAccountDisplayName((CharSequence) null, true);
         }
     }
 
-    final static String a(CharSequence param0, boolean param1) {
+    final static String formatAccountDisplayName(CharSequence param0, boolean param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_5_0 = null;
@@ -28,7 +28,7 @@ final class qa extends IntrusiveNode {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = WhirlpoolHasher.decodeBase37DisplayName(SpriteGeometry.a((byte) 120, param0), 7);
+          var2 = WhirlpoolHasher.decodeBase37DisplayName(SpriteGeometry.encodeBase37AccountName((byte) 120, param0), 7);
           if (!param1) {
             field_g = (String) null;
           }

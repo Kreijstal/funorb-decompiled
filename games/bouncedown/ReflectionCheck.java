@@ -53,11 +53,11 @@ final class ReflectionCheck extends IntrusiveNode {
                 var1 = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (pd.field_a != null) {
-              for (var1_int = 0; pd.field_a.length > var1_int; var1_int++) {
-                if (null != pd.field_a[var1_int]) {
+            if (LoginScreenController.field_a != null) {
+              for (var1_int = 0; LoginScreenController.field_a.length > var1_int; var1_int++) {
+                if (null != LoginScreenController.field_a[var1_int]) {
                   try {
-                    pd.field_a[var1_int].close(-747969087);
+                    LoginScreenController.field_a[var1_int].close(-747969087);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var2 = (IOException) (Object) decompiledCaughtException;

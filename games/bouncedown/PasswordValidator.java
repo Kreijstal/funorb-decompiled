@@ -124,7 +124,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_28_0 = GameClient.field_t;
             return stackIn_28_0;
           }
-          if (!ByteStorage.a(var5, var6, (byte) 8)) {
+          if (!ByteStorage.containsNameOrReverse(var5, var6, (byte) 8)) {
             stackIn_33_0 = LoginNameValue.field_b;
             return stackIn_33_0;
           }

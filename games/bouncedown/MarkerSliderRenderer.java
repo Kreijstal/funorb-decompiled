@@ -65,7 +65,7 @@ final class MarkerSliderRenderer implements WidgetRenderer {
           }
         }
         if (!param0) {
-          AlphaWidgetContainer.field_D = AccountRequestState.a(80, -2808, var8);
+          AlphaWidgetContainer.field_D = AccountRequestState.readHuffmanCompressedString(80, -2808, var8);
           LoginHandshakeStage.field_c = null;
           return new ChatMessage(param0);
         }

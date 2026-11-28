@@ -105,7 +105,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_D = false;
         if (this.field_eb) {
-          pd.a(11173);
+          LoginScreenController.reopenLoginFormAfterDisconnect(11173);
         } else {
           if (this.field_P) {
             WeightedObjectCache.a((byte) 24);

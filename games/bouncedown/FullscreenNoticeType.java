@@ -16,7 +16,7 @@ final class FullscreenNoticeType {
         field_b = null;
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void completePendingNameCheck(boolean param0, boolean param1) {
         if (param0) {
           field_a = 117;
           ViewportSizingController.field_k.complete(param1, (byte) -112);
@@ -25,7 +25,7 @@ final class FullscreenNoticeType {
         ViewportSizingController.field_k.complete(param1, (byte) -112);
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void reloadAppletPage(int param0, java.applet.Applet param1) {
         try {
           String var2 = null;
           Exception var2_ref = null;

@@ -15,7 +15,7 @@ final class ByteArrayPoolSupport {
         field_a = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void flushGamePackets(int param0, boolean param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -49,7 +49,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createFrameTimer(int param0) {
         if (param0 != 10000) {
           field_a = (PlatformTaskDispatcher) null;
           return (FrameTimer) ((Object) new NanoFrameTimer());
@@ -350,9 +350,9 @@ final class ByteArrayPoolSupport {
         return new byte[param1];
     }
 
-    final static String a(byte param0) {
+    final static String readInboundPacketString(byte param0) {
         if (param0 != -54) {
-          ByteArrayPoolSupport.a((byte) -57);
+          ByteArrayPoolSupport.readInboundPacketString((byte) -57);
           return jc.field_g.readString(true);
         }
         return jc.field_g.readString(true);

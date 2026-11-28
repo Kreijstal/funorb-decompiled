@@ -1012,7 +1012,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 119, "cancel");
                 if (var2 != null) {
-                  qa.field_g = c.decodeCp1252Bytes(param0 + 99, var2);
+                  AccountNameFormatter.field_g = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 105, "pleaselogintoplay");
                 if (null != var2) {
@@ -2264,7 +2264,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 101, "mouseoveranicon");
                 if (var2 != null) {
-                  pd.field_b = c.decodeCp1252Bytes(0, var2);
+                  LoginScreenController.field_b = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 94, "notyetachieved");
                 if (var2 != null) {

@@ -55,13 +55,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(String param0, boolean param1, int param2) {
+    final static void showLoginFailure(String param0, boolean param1, int param2) {
         int var3_int = 0;
         try {
           ee.field_c = false;
           if (!param1) {
             String var4 = (String) null;
-            ConfirmedEmailAvailabilityValidator.a((String) null, false, -26);
+            ConfirmedEmailAvailabilityValidator.showLoginFailure((String) null, false, -26);
           }
           LoginCredentials.field_b = false;
           if (null != BouncedownMenuEntry.field_a &&
@@ -77,7 +77,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               LoginFormResources.field_c.setAccountAndClearPassword(190, ArchiveLoadProgress.field_b);
             }
             if (param2 == 10) {
-              qf.a(0);
+              DisplayNameSelectionFlow.showDisplayNameSelectionPanel(0);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -158,7 +158,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void handleQueuedServerDataPacket(boolean param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

@@ -61,7 +61,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (param0 != 128) {
             field_A = (int[]) null;
           }
-          var3 = IntrusiveDeque.a(param2, -123);
+          var3 = IntrusiveDeque.reverseString(param2, -123);
           if (-1 != param1.indexOf(param2)) {
             return true;
           }

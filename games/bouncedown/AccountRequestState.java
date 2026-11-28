@@ -17,12 +17,12 @@ final class AccountRequestState {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        AccountRequestState.a(-20, 44, (PacketBuffer) null);
+        AccountRequestState.readHuffmanCompressedString(-20, 44, (PacketBuffer) null);
         field_d = null;
         field_b = null;
     }
 
-    final static String a(int param0, int param1, PacketBuffer param2) {
+    final static String readHuffmanCompressedString(int param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         Exception var3 = null;
         RuntimeException var3_ref = null;
@@ -65,7 +65,7 @@ final class AccountRequestState {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivide(int param0, int param1, int param2) {
         if (param0 != 0) {
           return 12;
         }
