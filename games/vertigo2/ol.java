@@ -300,7 +300,7 @@ final class ol extends TextureOperator {
         int var5 = 59 / ((param0 - 51) / 44);
         var4.field_o = new int[param3];
         var4.field_r = param2;
-        mb.field_v.addFirst(var4, false);
+        AnimationSkeleton.field_v.addFirst(var4, false);
         ec.a(param1, (byte) 126, var4);
         return var4;
     }

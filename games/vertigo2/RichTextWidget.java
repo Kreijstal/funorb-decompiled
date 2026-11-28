@@ -265,8 +265,8 @@ class RichTextWidget extends InteractiveWidget {
         field_H = null;
         field_K = null;
         if (param0 != -53) {
-          ei var2 = (ei) null;
-          RichTextWidget.a((byte) 22, (ei) null);
+          AnimationFrameSet var2 = (AnimationFrameSet) null;
+          RichTextWidget.a((byte) 22, (AnimationFrameSet) null);
         }
         field_Q = null;
         field_N = null;
@@ -312,7 +312,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, ei param1) {
+    final static void a(byte param0, AnimationFrameSet param1) {
         try {
           if (param0 <= 51) {
             field_H = (String) null;

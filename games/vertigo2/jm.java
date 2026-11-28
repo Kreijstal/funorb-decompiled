@@ -9,7 +9,7 @@ final class jm extends TextureOperator {
     static PlayerState[] field_E;
     static String field_D;
     static String field_C;
-    static ei field_B;
+    static AnimationFrameSet field_B;
     static int field_G;
 
     final static void d(int param0, int param1) {
@@ -34,7 +34,7 @@ final class jm extends TextureOperator {
         int[][] var3 = var11;
         if (!this.field_v.field_c) {
           if (param0 != -3780) {
-            field_B = (ei) null;
+            field_B = (AnimationFrameSet) null;
             return var11;
           }
           return var11;
@@ -59,7 +59,7 @@ final class jm extends TextureOperator {
         if (param0 == -3780) {
           return var11;
         }
-        field_B = (ei) null;
+        field_B = (AnimationFrameSet) null;
         return var11;
     }
 

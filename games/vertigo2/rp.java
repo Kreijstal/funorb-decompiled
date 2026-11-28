@@ -140,7 +140,7 @@ final class rp implements TextureProvider {
           var6 = TriangleRasterizer.field_o;
           TriangleRasterizer.setTextureProvider((TextureProvider) (this));
           try {
-            this.field_g.drawTransformed(param0, mb.field_w);
+            this.field_g.drawTransformed(param0, AnimationSkeleton.field_w);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var7 = decompiledCaughtException;

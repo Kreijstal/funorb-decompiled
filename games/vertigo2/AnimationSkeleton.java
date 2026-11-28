@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb extends IntrusiveNode {
+final class AnimationSkeleton extends IntrusiveNode {
     int[][] field_p;
     private boolean[] field_n;
     int field_o;
@@ -15,7 +15,7 @@ final class mb extends IntrusiveNode {
     static String[] field_q;
     static int field_s;
 
-    final static ri a(int param0, int param1, byte param2, int param3) {
+    final static ri requestHighScoreTable(int param0, int param1, byte param2, int param3) {
         int var5 = Vertigo2.field_L ? 1 : 0;
         ri var4 = (ri) (LoginPanel.field_M.beginBackward((byte) 100));
         while (var4 != null) {
@@ -29,7 +29,7 @@ final class mb extends IntrusiveNode {
         var4.field_w = param0;
         LoginPanel.field_M.addFirst(var4, false);
         if (param2 > -70) {
-          mb.b((byte) 6);
+          AnimationSkeleton.initializeClientOverlay((byte) 6);
         }
         DelegatingCanvas.a(param3, var4, 0);
         return var4;
@@ -46,21 +46,21 @@ final class mb extends IntrusiveNode {
         field_v = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isPlayerListEditDialogOpen(byte param0) {
         if (param0 >= -88) {
-          mb.a(-100);
+          AnimationSkeleton.getSuggestedLoginName(-100);
         }
         return null != rc.field_d ? true : false;
     }
 
-    final static void b(byte param0) {
+    final static void initializeClientOverlay(byte param0) {
         if (param0 != -110) {
-          mb.b((byte) 10);
+          AnimationSkeleton.initializeClientOverlay((byte) 10);
         }
         MatchSession.openChatPanel((byte) -116);
     }
 
-    final static String a(int param0) {
+    final static String getSuggestedLoginName(int param0) {
         String var1 = "";
         if (eb.field_d != null) {
           var1 = eb.field_d.getAccountIdentifier(param0 ^ 5607);
@@ -77,7 +77,7 @@ final class mb extends IntrusiveNode {
         return var1;
     }
 
-    mb(int param0, byte[] param1) {
+    AnimationSkeleton(int param0, byte[] param1) {
         int[] array$0 = null;
         int var5 = 0;
         boolean[] stackIn_8_0 = null;

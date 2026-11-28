@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class Model extends sb {
+final class Model extends ModelBase {
     int[] field_q;
     int[] field_e;
     byte[] field_J;
@@ -354,7 +354,7 @@ final class Model extends sb {
         this.field_K = param0.field_K;
     }
 
-    final void applyAnimationFrame(ei param0, int param1) {
+    final void applyAnimationFrame(AnimationFrameSet param0, int param1) {
         int var5 = 0;
         int var6 = 0;
         this.buildVertexGroups();
@@ -364,8 +364,8 @@ final class Model extends sb {
         if (param1 == -1) {
           return;
         }
-        ul var3 = param0.field_t[param1];
-        mb var4 = var3.field_a;
+        AnimationFrame var3 = param0.field_t[param1];
+        AnimationSkeleton var4 = var3.field_a;
         field_v = 0;
         field_u = 0;
         field_l = 0;

@@ -1918,7 +1918,7 @@ final class fo {
           return;
         }
         if (wh.field_D == null) {
-          wh.field_D = mb.a(0, 10, (byte) -89, 7);
+          wh.field_D = AnimationSkeleton.requestHighScoreTable(0, 10, (byte) -89, 7);
         }
         var2 = 120 + DefaultTextWidgetRenderer.field_s.field_j;
         if (!param0) {

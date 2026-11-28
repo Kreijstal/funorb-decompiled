@@ -67,14 +67,14 @@ final class SoftwareModelMesh extends ModelMesh {
     private static int field_kb;
     private static int[] field_z;
 
-    final int f() {
+    final int getHorizontalRadius() {
         if (!this.field_K) {
-          this.e();
+          this.calculateBounds();
         }
         return this.field_lb;
     }
 
-    private final static int b(int param0) {
+    private final static int clampLightness(int param0) {
         if (param0 < 2) {
           param0 = 2;
         } else {
@@ -561,21 +561,21 @@ final class SoftwareModelMesh extends ModelMesh {
             if (this.field_bb[var4] != -1) {
               if (this.field_bb[var4] != -2) {
                 var2 = this.field_i[var4] & -131072;
-                this.field_i[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
+                this.field_i[var4] = var2 | SoftwareModelMesh.scalePackedColorLightness(var1, var2 >> 17);
                 var2 = this.field_X[var4] & -131072;
-                this.field_X[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
+                this.field_X[var4] = var2 | SoftwareModelMesh.scalePackedColorLightness(var1, var2 >> 17);
                 var2 = this.field_bb[var4] & -131072;
-                this.field_bb[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
+                this.field_bb[var4] = var2 | SoftwareModelMesh.scalePackedColorLightness(var1, var2 >> 17);
               }
             } else {
               var2 = this.field_i[var4] & -131072;
-              this.field_i[var4] = var2 | SoftwareModelMesh.a(var1, var2 >> 17);
+              this.field_i[var4] = var2 | SoftwareModelMesh.scalePackedColorLightness(var1, var2 >> 17);
             }
           }
         }
     }
 
-    private final void a(int param0) {
+    private final void drawNearClippedFace(int param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -810,7 +810,7 @@ final class SoftwareModelMesh extends ModelMesh {
         }
     }
 
-    private final ModelMesh a(boolean param0, boolean param1, SoftwareModelMesh param2, byte[] param3, short[] param4, int[] param5, int[] param6, int[] param7) {
+    private final ModelMesh copyMeshInto(boolean param0, boolean param1, SoftwareModelMesh param2, byte[] param3, short[] param4, int[] param5, int[] param6, int[] param7) {
         int var9;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -878,7 +878,7 @@ final class SoftwareModelMesh extends ModelMesh {
         return (ModelMesh) ((Object) param2);
     }
 
-    final ModelMesh a(boolean param0, boolean param1, boolean param2) {
+    final ModelMesh copyForAnimation(boolean param0, boolean param1, boolean param2) {
         if (!param0 &&
           field_h.length < this.field_w) {
           field_h = new byte[this.field_w + 100];
@@ -890,7 +890,7 @@ final class SoftwareModelMesh extends ModelMesh {
           field_s = new int[this.field_w + 100];
           field_m = new short[this.field_w + 100];
         }
-        return this.a(param0, param1, field_ab, field_h, field_m, field_hb, field_f, field_s);
+        return this.copyMeshInto(param0, param1, field_ab, field_h, field_m, field_hb, field_f, field_s);
     }
 
     final void drawTransformed(int[] param0, int[] param1) {
@@ -935,7 +935,7 @@ final class SoftwareModelMesh extends ModelMesh {
         int var22Lifetime1Lifetime1;
         int var23Lifetime1Lifetime1;
         if (!this.field_K) {
-          this.e();
+          this.calculateBounds();
         }
         var15 = param0[3] >> 2;
         var16 = param0[4] >> 2;
@@ -1018,7 +1018,7 @@ final class SoftwareModelMesh extends ModelMesh {
           var27++;
         }
         try {
-          this.a((var20 & var16) != 0, false, 0L, (int) this.field_db, this.field_db << 1);
+          this.drawSortedFaces((var20 & var16) != 0, false, 0L, (int) this.field_db, this.field_db << 1);
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var21 = (Exception) (Object) decompiledCaughtException;
@@ -1035,7 +1035,7 @@ final class SoftwareModelMesh extends ModelMesh {
         int var7;
         int var8;
         if (field_p[param0]) {
-          this.a(param0);
+          this.drawNearClippedFace(param0);
           return;
         }
         var2 = this.field_o[param0];
@@ -1105,7 +1105,7 @@ final class SoftwareModelMesh extends ModelMesh {
         field_J = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, long param7) {
+    final void drawPerspective(int param0, int param1, int param2, int param3, int param4, int param5, int param6, long param7) {
         int var10_int = 0;
         int var11 = 0;
         int var12 = 0;
@@ -1128,7 +1128,7 @@ final class SoftwareModelMesh extends ModelMesh {
         int var25Lifetime3;
         try {
           if (!this.field_K) {
-            this.e();
+            this.calculateBounds();
           }
           var10_int = TriangleRasterizer.field_l;
           var11 = TriangleRasterizer.field_e;
@@ -1175,12 +1175,12 @@ final class SoftwareModelMesh extends ModelMesh {
               field_q[var21] = var24;
             }
           }
-          this.a(false, param7 >= 0L ? true : false, param7, (int) this.field_db, this.field_db << 1);
+          this.drawSortedFaces(false, param7 >= 0L ? true : false, param7, (int) this.field_db, this.field_db << 1);
         } catch (RuntimeException runtimeException) {
         }
     }
 
-    private final void a(boolean param0, boolean param1, long param2, int param3, int param4) {
+    private final void drawSortedFaces(boolean param0, boolean param1, long param2, int param3, int param4) {
         int incrementValue$12 = 0;
         int dupTemp$10 = 0;
         int[] arrayValue$11 = null;
@@ -1830,7 +1830,7 @@ final class SoftwareModelMesh extends ModelMesh {
         }
     }
 
-    final void b() {
+    final void finishAnimationTransforms() {
         if (this.field_I) {
           this.refreshFaceLighting();
           this.field_I = false;
@@ -1838,7 +1838,7 @@ final class SoftwareModelMesh extends ModelMesh {
         this.field_K = false;
     }
 
-    final void a(SoftwareModelMesh param0) {
+    final void appendMesh(SoftwareModelMesh param0) {
         int var2;
         int var2Lifetime1;
         int var2Lifetime2;
@@ -1900,7 +1900,7 @@ final class SoftwareModelMesh extends ModelMesh {
         this.field_W = this.field_T;
     }
 
-    final boolean a() {
+    final boolean prepareGroupTransforms() {
         if (this.field_b == null) {
           return false;
         }
@@ -1934,7 +1934,7 @@ final class SoftwareModelMesh extends ModelMesh {
         return true;
     }
 
-    private final void e() {
+    private final void calculateBounds() {
         int var9 = 0;
         int var1;
         int var2;
@@ -1992,7 +1992,7 @@ final class SoftwareModelMesh extends ModelMesh {
         this.field_K = true;
     }
 
-    private final static int a(int param0, int param1) {
+    private final static int scalePackedColorLightness(int param0, int param1) {
         param1 = param1 * (param0 & 127) >> 7;
         if (param1 < 2) {
           param1 = 2;
@@ -2163,7 +2163,7 @@ final class SoftwareModelMesh extends ModelMesh {
               } else {
                 var19 = param0.field_j[var16];
                 var14 = param1 + (param3 * var19.field_a + param4 * var19.field_c + param5 * var19.field_d) / (var8 + var8 / 2);
-                this.field_i[var16] = SoftwareModelMesh.b(var14);
+                this.field_i[var16] = SoftwareModelMesh.clampLightness(var14);
                 this.field_bb[var16] = -1;
               }
             } else {
@@ -2174,7 +2174,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_o[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_i[var16] = SoftwareModelMesh.b(var14);
+              this.field_i[var16] = SoftwareModelMesh.clampLightness(var14);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_a[var16]] != null) {
                 var13 = param0.field_Q[this.field_a[var16]];
@@ -2182,7 +2182,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_a[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_X[var16] = SoftwareModelMesh.b(var14);
+              this.field_X[var16] = SoftwareModelMesh.clampLightness(var14);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_u[var16]] != null) {
                 var13 = param0.field_Q[this.field_u[var16]];
@@ -2190,7 +2190,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_u[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g);
-              this.field_bb[var16] = SoftwareModelMesh.b(var14);
+              this.field_bb[var16] = SoftwareModelMesh.clampLightness(var14);
             }
           } else {
             if (var10Lifetime2 != 0) {
@@ -2204,7 +2204,7 @@ final class SoftwareModelMesh extends ModelMesh {
               } else {
                 var18 = param0.field_j[var16];
                 var14 = param1 + (param3 * var18.field_a + param4 * var18.field_c + param5 * var18.field_d) / (var8 + var8 / 2) << 17;
-                this.field_i[var16] = var14 | SoftwareModelMesh.a(param0.field_c[var16] & 65535, var14 >> 17);
+                this.field_i[var16] = var14 | SoftwareModelMesh.scalePackedColorLightness(param0.field_c[var16] & 65535, var14 >> 17);
                 this.field_bb[var16] = -1;
               }
             } else {
@@ -2216,7 +2216,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_o[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_i[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
+              this.field_i[var16] = var14 | SoftwareModelMesh.scalePackedColorLightness(var15, var14 >> 17);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_a[var16]] != null) {
                 var13 = param0.field_Q[this.field_a[var16]];
@@ -2224,7 +2224,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_a[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_X[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
+              this.field_X[var16] = var14 | SoftwareModelMesh.scalePackedColorLightness(var15, var14 >> 17);
               if (param0.field_Q != null &&
                 param0.field_Q[this.field_u[var16]] != null) {
                 var13 = param0.field_Q[this.field_u[var16]];
@@ -2232,7 +2232,7 @@ final class SoftwareModelMesh extends ModelMesh {
                 var13 = param0.field_B[this.field_u[var16]];
               }
               var14 = param1 + (param3 * var13.field_b + param4 * var13.field_h + param5 * var13.field_f) / (var8 * var13.field_g) << 17;
-              this.field_bb[var16] = var14 | SoftwareModelMesh.a(var15, var14 >> 17);
+              this.field_bb[var16] = var14 | SoftwareModelMesh.scalePackedColorLightness(var15, var14 >> 17);
             }
           }
           var16++;

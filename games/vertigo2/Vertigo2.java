@@ -429,7 +429,7 @@ public final class Vertigo2 extends GameShell {
               ln.field_d = var12;
               jc.b(10);
               mq.b(true);
-              mb.b((byte) -110);
+              AnimationSkeleton.initializeClientOverlay((byte) -110);
             } else {
               AccountCreationResultPanel.field_pb = var12;
               PacketBuffer.field_q = true;
@@ -720,9 +720,9 @@ public final class Vertigo2 extends GameShell {
           IsaacCipher.field_f.drawDownscaledAreaAveraged(0, 0, var3, var3);
           IsaacCipher.field_f = null;
           TextLayout.field_g.setAsRasterTarget(param0 + 77);
-          for (var4_int = 0; var4_int < mb.field_q.length; var4_int++) {
-            if (null != mb.field_q[var4_int]) {
-              th.field_f[var4_int] = an.b(118, mb.field_q[var4_int]);
+          for (var4_int = 0; var4_int < AnimationSkeleton.field_q.length; var4_int++) {
+            if (null != AnimationSkeleton.field_q[var4_int]) {
+              th.field_f[var4_int] = an.b(118, AnimationSkeleton.field_q[var4_int]);
             }
           }
           for (var4_intLifetime1 = 0; var4_intLifetime1 < td.field_l.length; var4_intLifetime1++) {
@@ -1033,11 +1033,11 @@ public final class Vertigo2 extends GameShell {
           cl.clearStaticReferences((byte) 124);
           fm.a((byte) 72);
           oi.clearStaticReferences((byte) 88);
-          mb.clearStaticReferences(-26523);
+          AnimationSkeleton.clearStaticReferences(-26523);
           g.clearStaticReferences(false);
           sg.a((byte) -49);
           sj.clearStaticReferences(110);
-          ul.clearStaticReferences();
+          AnimationFrame.clearStaticReferences();
           WhirlpoolHasher.clearStaticReferences(4);
           ao.clearStaticReferences(0);
           jf.clearStaticReferences(false);
@@ -1418,7 +1418,7 @@ public final class Vertigo2 extends GameShell {
     private final void k(byte param0) {
         try {
           int var2_int = -22 / ((48 - param0) / 60);
-          ei.a(pp.field_s, (byte) -81);
+          AnimationFrameSet.loadGameplayModels(pp.field_s, (byte) -81);
           pp.field_s = null;
           this.renderClientFrame(-17);
         } catch (RuntimeException runtimeException) {

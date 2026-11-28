@@ -260,7 +260,7 @@ final class PlayerState {
             var13_ref_String = Integer.toString(param5);
             var11 = Vertigo2.a(new String[]{var18, var13_ref_String}, kb.field_f, 3);
             if (this.field_R) {
-              wi.field_j[30][0].a(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
+              wi.field_j[30][0].drawPerspective(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
             }
           }
           if (param1 != param0) {

@@ -59,8 +59,8 @@ final class wg {
           stackIn_2_1 = param0;
           stackIn_2_2 = param2;
           stackIn_3_3 = !(param1);
-          var5 = ((ModelMesh) (Object) stackIn_2_0).a(stackIn_2_1, stackIn_2_2, stackIn_3_3);
-          var5.a(jm.field_B, this.field_e, (ei) null, -1, 0, 0, param1);
+          var5 = ((ModelMesh) (Object) stackIn_2_0).copyForAnimation(stackIn_2_1, stackIn_2_2, stackIn_3_3);
+          var5.applyAnimationFrames(jm.field_B, this.field_e, (AnimationFrameSet) null, -1, 0, 0, param1);
           stackIn_4_0 = var5;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

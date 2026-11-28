@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ei extends DualLinkNode {
+final class AnimationFrameSet extends DualLinkNode {
     private byte[][] field_u;
     private int field_v;
-    ul[] field_t;
+    AnimationFrame[] field_t;
 
-    final boolean a(byte param0) {
+    final boolean loadAnimationFrames(byte param0) {
         int var2;
         int var3_int;
         IntrusiveDeque var3;
@@ -15,7 +15,7 @@ final class ei extends DualLinkNode {
         PacketBuffer var8;
         int var9;
         Object var10;
-        mb var11;
+        AnimationSkeleton var11;
         int var12;
         Archive var13;
         int var14;
@@ -53,14 +53,14 @@ final class ei extends DualLinkNode {
         }
         if (param0 < 68) {
           var13 = (Archive) null;
-          ei.a((Archive) null, (byte) -11);
+          AnimationFrameSet.loadGameplayModels((Archive) null, (byte) -11);
         }
         if (var2 == 0) {
           return false;
         }
         var3 = new IntrusiveDeque();
         var4 = oc.field_r.getFileCapacity(this.field_v, (byte) -47);
-        this.field_t = new ul[var4];
+        this.field_t = new AnimationFrame[var4];
         var30 = oc.field_r.getFileIds(0, this.field_v);
         for (var6Lifetime1 = 0; var30.length > var6Lifetime1; var6Lifetime1++) {
           var31 = this.field_u[var6Lifetime1];
@@ -68,26 +68,26 @@ final class ei extends DualLinkNode {
           var8.position = 1;
           var9 = var8.readUnsignedShort((byte) -11);
           var10 = null;
-          var11 = (mb) (var3.beginBackward((byte) 100));
+          var11 = (AnimationSkeleton) (var3.beginBackward((byte) 100));
           while (var11 != null) {
             if (var11.field_x != var9) {
-              var11 = (mb) (var3.nextBackward(68));
+              var11 = (AnimationSkeleton) (var3.nextBackward(68));
               continue;
             }
             var10 = var11;
             break;
           }
           if (var10 == null) {
-            var10 = new mb(var9, hd.field_b.getFlatFile(true, var9));
+            var10 = new AnimationSkeleton(var9, hd.field_b.getFlatFile(true, var9));
             var3.addFirst((IntrusiveNode) (var10), false);
           }
-          this.field_t[var30[var6Lifetime1]] = new ul(var31, (mb) (var10));
+          this.field_t[var30[var6Lifetime1]] = new AnimationFrame(var31, (AnimationSkeleton) (var10));
         }
         this.field_u = (byte[][]) null;
         return true;
     }
 
-    final static void a(Archive param0, byte param1) {
+    final static void loadGameplayModels(Archive param0, byte param1) {
         Model[] dupTemp$0 = null;
         Model dupTemp$1 = null;
         Model[] arrayValue$2 = null;
@@ -398,7 +398,7 @@ final class ei extends DualLinkNode {
           wi.field_j[23][0] = new SoftwareModelMesh(var23, 110, 1560, 10, -10, -5);
           if (param1 >= -25) {
             Archive var8 = (Archive) null;
-            ei.a((Archive) null, (byte) 72);
+            AnimationFrameSet.loadGameplayModels((Archive) null, (byte) 72);
           }
           var24 = Model.load(param0, "", "character/ice_block_cracked_lp");
           wi.field_j[23][1] = new SoftwareModelMesh(var24, 110, 1560, 10, -10, -5);
@@ -459,7 +459,7 @@ final class ei extends DualLinkNode {
         }
     }
 
-    ei(int param0) {
+    AnimationFrameSet(int param0) {
         this.field_v = param0;
     }
 

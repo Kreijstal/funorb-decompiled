@@ -104,7 +104,7 @@ final class lp extends TextureOperator {
                   return stackIn_54_0;
                 }
                 var5Lifetime1 = 7 * var3Lifetime1 + var4;
-                mb.field_s = mb.field_s ^ 1 << var5Lifetime1;
+                AnimationSkeleton.field_s = AnimationSkeleton.field_s ^ 1 << var5Lifetime1;
                 if (SpriteState.field_w[0].length > var5Lifetime1) {
                   SpriteState.field_w[0][var5Lifetime1] = true;
                 }

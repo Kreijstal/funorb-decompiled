@@ -973,7 +973,7 @@ final class GameplayScreen {
             }
             if (jq.field_e != 0 ||
               uh.field_Xb != null ||
-              mb.field_y != null ||
+              AnimationSkeleton.field_y != null ||
               null != j.field_n) {
               var3_intLifetime1 = param1 ? 1 : 0;
               gj.a((byte) 100, var3_intLifetime1 != 0, LevelRenderer.field_n, 10);

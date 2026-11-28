@@ -372,7 +372,7 @@ class LevelTile extends LevelRenderable {
             var5 = new SoftwareModelMesh(param0, 110, 1560, 10, -10, -5);
             var6 = param1 - this.field_l;
             var7 = param2 - this.field_g;
-            var8 = var5.f();
+            var8 = var5.getHorizontalRadius();
             var9 = en.field_a;
             var10 = en.field_a;
             en.field_a.field_L = 0;
@@ -390,25 +390,25 @@ class LevelTile extends LevelRenderable {
             var14.field_w = 0;
             if (var8 + var6 > 128) {
               NetworkArchiveRequest.a(en.field_a, (byte) -25, var5, 0, 0, 128 - var6 - (var8 - var8), 0, -1, 0, on.field_a);
-              AccountServiceResult.field_c.a(en.field_a);
+              AccountServiceResult.field_c.appendMesh(en.field_a);
               if (var16 != 0) {
                 if (var6 - var8 < 0) {
                   NetworkArchiveRequest.a(en.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, on.field_a);
-                  AccountServiceResult.field_c.a(en.field_a);
-                  AccountServiceResult.field_c.a(var5);
+                  AccountServiceResult.field_c.appendMesh(en.field_a);
+                  AccountServiceResult.field_c.appendMesh(var5);
                 } else {
-                  AccountServiceResult.field_c.a(var5);
+                  AccountServiceResult.field_c.appendMesh(var5);
                 }
               }
             } else {
               if (var6 - var8 < 0) {
                 NetworkArchiveRequest.a(en.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, on.field_a);
-                AccountServiceResult.field_c.a(en.field_a);
+                AccountServiceResult.field_c.appendMesh(en.field_a);
                 if (var16 != 0) {
-                  AccountServiceResult.field_c.a(var5);
+                  AccountServiceResult.field_c.appendMesh(var5);
                 }
               } else {
-                AccountServiceResult.field_c.a(var5);
+                AccountServiceResult.field_c.appendMesh(var5);
               }
             }
             if (var8 + var7 <= 128) {

@@ -33,7 +33,7 @@ final class tf extends wm {
         if (un.field_Lb != null) {
           return true;
         }
-        if (mb.a((byte) -120)) {
+        if (AnimationSkeleton.isPlayerListEditDialogOpen((byte) -120)) {
           return true;
         }
         if (up.field_z != null) {

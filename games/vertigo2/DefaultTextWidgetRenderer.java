@@ -92,7 +92,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
               if (decompiledFrameRemainder0) {
                 var7 = IntrusiveNodeHashTable.field_a[var12];
                 var8 = 39168;
-                if ((1 << var12 & mb.field_s) != 0) {
+                if ((1 << var12 & AnimationSkeleton.field_s) != 0) {
                   var11 = 1;
                 }
               }

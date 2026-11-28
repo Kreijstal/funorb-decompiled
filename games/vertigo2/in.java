@@ -99,10 +99,10 @@ final class in {
             var5 = (ub) (LoginPanel.field_Q.nextBackward(113));
           }
           var3 = 52 % ((-5 - param0) / 37);
-          var6 = (be) (mb.field_v.beginBackward((byte) 100));
+          var6 = (be) (AnimationSkeleton.field_v.beginBackward((byte) 100));
           while (var6 != null) {
             ec.a(param1, (byte) 122, var6);
-            var6 = (be) (mb.field_v.nextBackward(45));
+            var6 = (be) (AnimationSkeleton.field_v.nextBackward(45));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

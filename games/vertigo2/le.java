@@ -58,7 +58,7 @@ final class le {
           var2 = var9.readUnsignedByte(-11);
           var3 = var9.readUnsignedByte(-11);
           if (var2 == 0) {
-            var4 = (be) (mb.field_v.beginBackward((byte) 100));
+            var4 = (be) (AnimationSkeleton.field_v.beginBackward((byte) 100));
             if (var4 == null) {
               rm.b((byte) -79);
               return;

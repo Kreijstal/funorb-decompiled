@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul {
+final class AnimationFrame {
     int field_l;
     private static short[] field_c;
-    mb field_a;
+    AnimationSkeleton field_a;
     private static short[] field_i;
     short[] field_k;
     short[] field_e;
@@ -26,7 +26,7 @@ final class ul {
         field_b = null;
     }
 
-    ul(byte[] param0, mb param1) {
+    AnimationFrame(byte[] param0, AnimationSkeleton param1) {
         Throwable decompiledCaughtException = null;
         Exception var3 = null;
         PacketBuffer var4 = null;

@@ -158,7 +158,7 @@ final class w extends TextureOperator {
         int var5 = 0;
         int var6 = 0;
         byte[] var7 = null;
-        ei var8 = null;
+        AnimationFrameSet var8 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -172,8 +172,8 @@ final class w extends TextureOperator {
         try {
           tj.field_c = false;
           CachedArchiveSource.a(param2, param1, 121);
-          var8 = new ei(0);
-          while (!var8.a((byte) 70)) {
+          var8 = new AnimationFrameSet(0);
+          while (!var8.loadAnimationFrames((byte) 70)) {
           }
           RichTextWidget.a((byte) 71, var8);
           ap.field_b[2] = new go(param0, "character", "vertigo_death");

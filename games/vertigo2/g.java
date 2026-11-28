@@ -175,7 +175,7 @@ final class g {
           }
           if (SectorCacheStore.field_f) {
             j.field_n = null;
-            mb.field_y = null;
+            AnimationSkeleton.field_y = null;
             uh.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
             ml.field_z = 0;
@@ -221,7 +221,7 @@ final class g {
               }
               if (SectorCacheStore.field_f) {
                 j.field_n = null;
-                mb.field_y = null;
+                AnimationSkeleton.field_y = null;
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
@@ -248,7 +248,7 @@ final class g {
               g.a((byte) 107);
               if (SectorCacheStore.field_f) {
                 j.field_n = null;
-                mb.field_y = null;
+                AnimationSkeleton.field_y = null;
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
@@ -269,7 +269,7 @@ final class g {
                 return;
               }
               j.field_n = null;
-              mb.field_y = null;
+              AnimationSkeleton.field_y = null;
               uh.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
               ml.field_z = 0;
@@ -310,7 +310,7 @@ final class g {
               }
               if (SectorCacheStore.field_f) {
                 j.field_n = null;
-                mb.field_y = null;
+                AnimationSkeleton.field_y = null;
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
@@ -340,7 +340,7 @@ final class g {
             }
             if (SectorCacheStore.field_f) {
               j.field_n = null;
-              mb.field_y = null;
+              AnimationSkeleton.field_y = null;
               uh.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
               ml.field_z = 0;
@@ -358,7 +358,7 @@ final class g {
             if (param0 == 7) {
               if (SectorCacheStore.field_f) {
                 j.field_n = null;
-                mb.field_y = null;
+                AnimationSkeleton.field_y = null;
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
@@ -388,7 +388,7 @@ final class g {
               return;
             }
             j.field_n = null;
-            mb.field_y = null;
+            AnimationSkeleton.field_y = null;
             uh.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
             ml.field_z = 0;

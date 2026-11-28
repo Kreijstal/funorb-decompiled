@@ -330,17 +330,17 @@ final class ClientException extends RuntimeException {
               if (var13.field_Sb.field_pb &&
                 var23 != 0) {
                 NumericDateInputWidget.field_S = var13.field_Wb;
-                if (((mb.field_t != null)) &&
-                  ((mb.field_t[var13.field_Ib] != null))) {
-                  NumericDateInputWidget.field_S = NumericDateInputWidget.field_S + " - " + mb.field_t[var13.field_Ib];
+                if (((AnimationSkeleton.field_t != null)) &&
+                  ((AnimationSkeleton.field_t[var13.field_Ib] != null))) {
+                  NumericDateInputWidget.field_S = NumericDateInputWidget.field_S + " - " + AnimationSkeleton.field_t[var13.field_Ib];
                 }
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (var13.field_Sb.field_pb &&
-                  null != mb.field_t &&
-                  mb.field_t[var13.field_Ib] != null) {
-                  NumericDateInputWidget.field_S = mb.field_t[var13.field_Ib];
+                  null != AnimationSkeleton.field_t &&
+                  AnimationSkeleton.field_t[var13.field_Ib] != null) {
+                  NumericDateInputWidget.field_S = AnimationSkeleton.field_t[var13.field_Ib];
                 }
               }
             }

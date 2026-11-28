@@ -119,7 +119,7 @@ final class mf {
         if (param0 != 126) {
           return false;
         }
-        return (param1 & mb.field_s) != 0 ? true : false;
+        return (param1 & AnimationSkeleton.field_s) != 0 ? true : false;
     }
 
     static {

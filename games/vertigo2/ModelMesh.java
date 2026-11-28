@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ModelMesh extends sb {
-    private final void a(mb param0, ul param1, ul param2, int param3, int param4, boolean[] param5, boolean param6, boolean param7, int param8, int[] param9) {
+abstract class ModelMesh extends ModelBase {
+    private final void applyInterpolatedFrame(AnimationSkeleton param0, AnimationFrame param1, AnimationFrame param2, int param3, int param4, boolean[] param5, boolean param6, boolean param7, int param8, int[] param9) {
         int var11;
         int var12;
         int var13;
@@ -191,36 +191,36 @@ abstract class ModelMesh extends sb {
         }
     }
 
-    abstract ModelMesh a(boolean param0, boolean param1, boolean param2);
+    abstract ModelMesh copyForAnimation(boolean param0, boolean param1, boolean param2);
 
-    abstract boolean a();
+    abstract boolean prepareGroupTransforms();
 
     ModelMesh() {
     }
 
-    final void a(ei param0, int param1, ei param2, int param3, int param4, int param5, boolean param6) {
+    final void applyAnimationFrames(AnimationFrameSet param0, int param1, AnimationFrameSet param2, int param3, int param4, int param5, boolean param6) {
         if (param1 == -1) {
           return;
         }
-        if (!this.a()) {
+        if (!this.prepareGroupTransforms()) {
           return;
         }
-        ul var8 = param0.field_t[param1];
-        mb var9 = var8.field_a;
+        AnimationFrame var8 = param0.field_t[param1];
+        AnimationSkeleton var9 = var8.field_a;
         Object var10 = null;
         if (param2 != null) {
           var10 = param2.field_t[param3];
-          if (((ul) (var10)).field_a != var9) {
+          if (((AnimationFrame) (var10)).field_a != var9) {
             var10 = null;
           }
         }
-        this.a(var9, var8, (ul) (var10), param4, param5, (boolean[]) null, false, param6, 65535, (int[]) null);
-        this.b();
+        this.applyInterpolatedFrame(var9, var8, (AnimationFrame) (var10), param4, param5, (boolean[]) null, false, param6, 65535, (int[]) null);
+        this.finishAnimationTransforms();
     }
 
     abstract void applyMaskedGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5, int param6, int[] param7);
 
     abstract void applyGroupTransform(int param0, int[] param1, int param2, int param3, int param4, boolean param5);
 
-    abstract void b();
+    abstract void finishAnimationTransforms();
 }
