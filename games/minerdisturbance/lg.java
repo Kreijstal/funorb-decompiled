@@ -1857,7 +1857,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times1000");
                 if (var2 != null) {
-                  nn.field_a = FullscreenStatusDialog.a(var2, -127);
+                  MenuSelectionInput.field_a = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "times2500");
                 if (null != var2) {

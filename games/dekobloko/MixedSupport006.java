@@ -18,15 +18,15 @@ final class MixedSupport006 {
         }
         if (MixedSupport025.integerState0151 <= integerArgument1 &&
           NetworkSupport002.rgbSpriteState0008.integerState0258 + MixedSupport025.integerState0151 > integerArgument1 &&
-          MixedSupport116.integerState0751 <= integerArgument2 &&
-          integerArgument2 < MixedSupport116.integerState0751 + NetworkSupport002.rgbSpriteState0008.integerState0255) {
+          MenuSelectionInput.integerState0751 <= integerArgument2 &&
+          integerArgument2 < MenuSelectionInput.integerState0751 + NetworkSupport002.rgbSpriteState0008.integerState0255) {
           return 0;
         }
         if (byteArgument3 != 7) {
           MixedSupport006.performAction0067(32, 49, false, -4);
         }
-        if (MixedSupport116.integerState0753 <= integerArgument1 &&
-          NetworkSupport002.rgbSpriteState0008.integerState0258 + MixedSupport116.integerState0753 > integerArgument1 &&
+        if (MenuSelectionInput.integerState0753 <= integerArgument1 &&
+          NetworkSupport002.rgbSpriteState0008.integerState0258 + MenuSelectionInput.integerState0753 > integerArgument1 &&
           integerArgument2 >= SecondaryNodeDequeIterator.integerState0138 &&
           NetworkSupport002.rgbSpriteState0008.integerState0255 + SecondaryNodeDequeIterator.integerState0138 > integerArgument2) {
           return 1;

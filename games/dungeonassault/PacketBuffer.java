@@ -1643,7 +1643,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("dwarf_renegade", false);
                 if (null != var2) {
-                  ae.field_c = dj.a(var2, false);
+                  MenuSelectionInput.field_c = dj.a(var2, false);
                 }
                 var2 = gm.a("thief", false);
             }
@@ -3215,7 +3215,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_heal", false);
                 if (var2 != null) {
-                  ae.field_e = dj.a(var2, false);
+                  MenuSelectionInput.field_e = dj.a(var2, false);
                 }
                 var2 = gm.a("text_raid_fatal", false);
                 if (null != var2) {

@@ -265,9 +265,9 @@ final class MixedSupport032 {
           if (byteArgument3 != 90) {
             MixedSupport032.computeIntegerArray0474(107, 61, (byte) -72);
           }
-          integerLocal1 = MixedSupport116.computeInteger1514(integerArgument2, -104);
+          integerLocal1 = MenuSelectionInput.computeInteger1514(integerArgument2, -104);
           integerLocal3 = MixedSupport128.computeInteger1634(integerArgument2, 92);
-          integerLocal4 = MixedSupport116.computeInteger1514(integerArgument1, -122);
+          integerLocal4 = MenuSelectionInput.computeInteger1514(integerArgument1, -122);
           integerLocal5 = MixedSupport128.computeInteger1634(integerArgument1, -63);
           integerLocal6 = (int)((long)integerLocal4 * (long)integerLocal1 >> 16);
           integerLocal7 = (int)((long)integerLocal5 * (long)integerLocal1 >> 16);

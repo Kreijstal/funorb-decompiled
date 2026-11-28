@@ -84,7 +84,7 @@ class DualLinkNode extends IntrusiveNode {
               ej.field_a[4].c(75);
               ea.a(var4, (byte) 77, var1_intLifetime1, 1, 1, var2Lifetime1);
               for (var2Lifetime1Lifetime1 = 19; var2Lifetime1Lifetime1 < 33; var2Lifetime1Lifetime1++) {
-                pl.a(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
+                MenuSelectionInput.a(var1_intLifetime1, -67, var2Lifetime1Lifetime1);
               }
               for (var2Lifetime1Lifetime2 = 17; var2Lifetime1Lifetime2 > 0; var2Lifetime1Lifetime2--) {
                 nl.a(var1_intLifetime1, -4, var2Lifetime1Lifetime2);
@@ -93,7 +93,7 @@ class DualLinkNode extends IntrusiveNode {
               var2Lifetime1Lifetime3 = 19;
               ea.a(var4, (byte) -91, var1_intLifetime1Lifetime1, 1, 1, var2Lifetime1Lifetime3);
               for (var2Lifetime1Lifetime4 = 20; 39 > var2Lifetime1Lifetime4; var2Lifetime1Lifetime4++) {
-                pl.a(var1_intLifetime1Lifetime1, -67, var2Lifetime1Lifetime4);
+                MenuSelectionInput.a(var1_intLifetime1Lifetime1, -67, var2Lifetime1Lifetime4);
               }
             }
             if (tj.field_a == 5) {

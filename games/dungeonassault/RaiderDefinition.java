@@ -13,7 +13,7 @@ final class RaiderDefinition {
     int field_z;
     int field_c;
     int field_s;
-    static ae field_h;
+    static MenuSelectionInput field_h;
     static RgbSprite field_E;
     String field_F;
     int[] field_A;
@@ -229,6 +229,6 @@ final class RaiderDefinition {
         field_y = new String[]{"Moving", "To move through the dungeon, simply <col=FF0000>left-click on an unexplored room</col>. Rooms are connected by doors. Rooms that are accessible from the party's current location are <%highlight>outlined with an orange glow</col>.<br><br><%command>Enter a new room now.</col>"};
         field_i = "Monster wins!";
         field_n = "Trolls are found throughout the swamps, making their homes in dank caves. Slow and lumbering, they are nevertheless devastating in combat and nearly impossible to kill.";
-        field_h = new ae(1);
+        field_h = new MenuSelectionInput(1);
     }
 }

@@ -389,10 +389,10 @@ abstract class FunOrbClient extends GameApplet {
             if (0 != AgeValidator.integerState0360) {
               NodeDeque.resourceArchiveState0025 = MixedSupport138.computeResourceArchive1719(MixedSupport139.integerState0856, 34);
             }
-            MixedSupport116.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, RenderingSupport002.integerState0112);
+            MenuSelectionInput.resourceArchiveState0021 = AccountRegistrationPanel.computeResourceArchive1587(1, integerArgument2 + 131, false, true, RenderingSupport002.integerState0112);
             PcmPlayerService.resourceArchiveState0020 = AccountRegistrationPanel.computeResourceArchive1587(1, 127, false, true, DefaultTextWidgetRenderer.integerState0014);
             StandardContentDialog.resourceArchiveState0016 = AccountRegistrationPanel.computeResourceArchive1587(1, 113, false, true, ReturnedShape.integerState0697);
-            MixedSupport005.resourceArchiveState0002 = MixedSupport116.resourceArchiveState0021;
+            MixedSupport005.resourceArchiveState0002 = MenuSelectionInput.resourceArchiveState0021;
             ContentTransitionDialog.integerState0091 = 2;
             GameSession.resourceArchiveState0019 = PcmPlayerService.resourceArchiveState0020;
           }
@@ -414,13 +414,13 @@ abstract class FunOrbClient extends GameApplet {
             }
           }
           if (3 == ContentTransitionDialog.integerState0091 &&
-            MixedSupport119.computeBoolean1564(MixedSupport116.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
+            MixedSupport119.computeBoolean1564(MenuSelectionInput.resourceArchiveState0021, PcmPlayerService.resourceArchiveState0020, -21, StandardContentDialog.resourceArchiveState0016) &&
             DebouncedFieldValidator.computeBoolean0087(StandardContentDialog.resourceArchiveState0016, -2147483648)) {
             MixedSupport027.performAction0389(-8621);
             SceneWidgetPart008.performAction1132((byte) 112);
             RichTextWidget.booleanState0152 = false;
             LoginPanel.stringState0227 = SoftwareFramebuffer.stringState0616;
-            DraggableWidgetContainer.performAction1483(MixedSupport116.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
+            DraggableWidgetContainer.performAction1483(MenuSelectionInput.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
             if (RenderingSupport003.booleanState0054 ||
               null != MixedSupport136.stringState0584) {
               stackIntegerLocal2 = (RenderingSupport003.booleanState0054) ? 0 : 1;
@@ -444,7 +444,7 @@ abstract class FunOrbClient extends GameApplet {
               RichTextLayout.integerState0161 = MixedSupport057.computeInteger0683(1);
             }
             MixedSupport029.performAction0409(StandardContentDialog.resourceArchiveState0016, RichTextLayout.integerState0161, MouseWheelInput.pcmStreamMixerState0002, 20350);
-            MixedSupport116.resourceArchiveState0021 = null;
+            MenuSelectionInput.resourceArchiveState0021 = null;
             PcmPlayerService.resourceArchiveState0020 = null;
             StandardContentDialog.resourceArchiveState0016 = null;
             MixedSupport108.performAction1417((java.applet.Applet) (this), false);

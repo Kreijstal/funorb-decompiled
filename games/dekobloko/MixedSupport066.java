@@ -4,7 +4,7 @@
 final class MixedSupport066 {
     static String stringState0293;
     static SceneWidget sceneWidgetState0068;
-    static MixedSupport116 mixedSupport116State0001;
+    static MenuSelectionInput mixedSupport116State0001;
     static String stringState0294;
     static String stringState0295;
     static int[] integerArrayState0119;
@@ -74,7 +74,7 @@ final class MixedSupport066 {
     static {
         stringState0294 = "Accept rematch";
         stringState0293 = "Security";
-        mixedSupport116State0001 = new MixedSupport116(1);
+        mixedSupport116State0001 = new MenuSelectionInput(1);
         stringState0295 = null;
     }
 }

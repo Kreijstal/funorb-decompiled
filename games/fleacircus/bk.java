@@ -5,7 +5,7 @@ final class bk {
     static IntrusiveDeque field_d;
     static boolean field_e;
     static String field_c;
-    static pl field_a;
+    static MenuSelectionInput field_a;
     static int field_b;
 
     final static PalettedBitmapFont a(int param0, byte[] param1) {
@@ -386,6 +386,6 @@ final class bk {
     static {
         field_c = "Quit";
         field_d = new IntrusiveDeque();
-        field_a = new pl(1);
+        field_a = new MenuSelectionInput(1);
     }
 }

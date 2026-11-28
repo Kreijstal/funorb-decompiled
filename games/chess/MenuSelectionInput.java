@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of {
+final class MenuSelectionInput {
     int field_f;
     static String field_b;
     private int field_d;
@@ -102,7 +102,7 @@ final class of {
         return stackIn_7_0;
     }
 
-    final boolean b(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 != 97) {
           this.field_e = false;
         }
@@ -243,7 +243,7 @@ final class of {
             try {
               if (param1 <= 61) {
                 var8 = (String) null;
-                of.a((String) null, 68, (String) null, 35);
+                MenuSelectionInput.a((String) null, 68, (String) null, 35);
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(true, "getcookies", param0));
@@ -280,7 +280,7 @@ final class of {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isHomePressed(byte param0) {
         if (param0 != 94) {
           return false;
         }
@@ -310,7 +310,7 @@ final class of {
         boolean stackIn_8_0 = false;
         if (param0 <= 31) {
           var3 = (java.applet.Applet) null;
-          of.a((java.applet.Applet) null, (byte) -89);
+          MenuSelectionInput.a((java.applet.Applet) null, (byte) -89);
         }
         stackIn_8_0 = (0 != this.field_a) || (this.field_j == 84) || (83 == this.field_j);
         return stackIn_8_0;
@@ -329,7 +329,7 @@ final class of {
         cf.a(83, true, param0);
     }
 
-    final boolean a(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 != -97) {
           this.field_e = false;
         }
@@ -369,7 +369,7 @@ final class of {
           }
           if (param1 != -26564) {
             var4 = (java.applet.Applet) null;
-            of.a((java.applet.Applet) null, (byte) 31);
+            MenuSelectionInput.a((java.applet.Applet) null, (byte) 31);
           }
           if (param0 == 4) {
             stackIn_14_0 = MatchingFieldValidator.a(IterableNodeHashTable.field_b, new String[]{param2}, (byte) -79);
@@ -418,14 +418,14 @@ final class of {
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean isEndPressed(boolean param0) {
         if (!param0) {
           return false;
         }
         return 103 == this.field_j ? true : false;
     }
 
-    of(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_h = 0;
         this.field_e = false;
         this.field_f = param0;

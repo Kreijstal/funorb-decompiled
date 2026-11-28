@@ -98,7 +98,7 @@ final class cb extends pn implements Cloneable {
             var4 = (LaserTraceCursor) null;
             this.a(true, (PuzzleTile[][]) null, (LaserTraceCursor) null);
           }
-          stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new cb(new kp(-1), 0, 0), (byte) -83, jh.field_d);
+          stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new cb(new kp(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

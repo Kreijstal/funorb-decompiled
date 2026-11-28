@@ -156,7 +156,7 @@ public final class Torquing extends NetworkGameClient {
           AudioService.clearStaticReferences(true);
           VolumeScaledPcmStream.clearStaticReferences(160);
           oi.a(0);
-          db.d(-98);
+          MenuSelectionInput.d(-98);
           to.a(param0 ^ 29826);
           fn.a(false);
           ag.clearStaticReferences(18945);
@@ -630,7 +630,7 @@ public final class Torquing extends NetworkGameClient {
               if (rp.field_d.ensureIndexLoaded(-12749) &&
                 rp.field_d.tryLoadGroupByName(true, "basic")) {
                 if (!rp.field_d.tryLoadGroupByName(true, "benefits")) {
-                  IsaacPacketBuffer.a(1.0f, -93, c.a(param1 ^ -117, ArchiveSourceManager.field_i, "basic", db.field_d, rp.field_d));
+                  IsaacPacketBuffer.a(1.0f, -93, c.a(param1 ^ -117, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, rp.field_d));
                   return false;
                 }
                 if (!rp.field_d.tryLoadGroupByName(true, "kartika13")) {
@@ -693,7 +693,7 @@ public final class Torquing extends NetworkGameClient {
                       IsaacPacketBuffer.a(19.0f, 28, c.a(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
                       return false;
                     }
-                    IsaacPacketBuffer.a(10.0f, -99, c.a(17, ArchiveSourceManager.field_i, "", db.field_d, rg.field_v));
+                    IsaacPacketBuffer.a(10.0f, -99, c.a(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, rg.field_v));
                     return false;
                   }
                   IsaacPacketBuffer.a(3.0f, -102, c.a(17, vf.field_g, "", kb.field_c, rl.field_a));
@@ -702,7 +702,7 @@ public final class Torquing extends NetworkGameClient {
                 IsaacPacketBuffer.a(2.0f, -80, c.a(17, ol.field_e, "kartika13", l.field_c, rp.field_d));
                 return false;
               }
-              IsaacPacketBuffer.a(1.0f, 84, c.a(17, ArchiveSourceManager.field_i, "basic", db.field_d, rp.field_d));
+              IsaacPacketBuffer.a(1.0f, 84, c.a(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, rp.field_d));
               return false;
             }
             if (MouseWheelInput.field_c == null) {

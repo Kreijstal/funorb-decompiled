@@ -8,7 +8,7 @@ final class RenderingSupport007 {
     private int integerState0364;
     static String stringState0306;
     boolean booleanState0093;
-    MixedSupport116 mixedSupport116State0002;
+    MenuSelectionInput mixedSupport116State0002;
     int integerState0365;
     int integerState0366;
     boolean booleanState0094;
@@ -2149,20 +2149,20 @@ final class RenderingSupport007 {
               MixedSupport062.performAction0737(93);
             }
           }
-          if (this.mixedSupport116State0002.computeBoolean1523(114)) {
+          if (this.mixedSupport116State0002.isHomePressed(114)) {
             GameDomainSupport005.integerState0578 = 0;
             MixedSupport062.performAction0737(64);
           }
-          if (this.mixedSupport116State0002.computeBoolean1510((byte) -51)) {
+          if (this.mixedSupport116State0002.isEndPressed((byte) -51)) {
             GameDomainSupport005.integerState0578 = 128;
             MixedSupport062.performAction0737(111);
           }
-          if (this.mixedSupport116State0002.computeBoolean1522(true) &&
+          if (this.mixedSupport116State0002.isLeftPressed(true) &&
             GameDomainSupport005.integerState0578 > 0) {
             GameDomainSupport005.integerState0578 = -16 & -1 + GameDomainSupport005.integerState0578;
             MixedSupport062.performAction0737(98);
           }
-          if (this.mixedSupport116State0002.computeBoolean1521(-20) &&
+          if (this.mixedSupport116State0002.isRightPressed(-20) &&
             GameDomainSupport005.integerState0578 < 128) {
             GameDomainSupport005.integerState0578 = 16 + GameDomainSupport005.integerState0578 & -16;
             MixedSupport062.performAction0737(120);
@@ -2189,22 +2189,22 @@ final class RenderingSupport007 {
               DefaultTextWidgetRenderer.integerState0011 = 0;
             }
           }
-          if (this.mixedSupport116State0002.computeBoolean1523(122)) {
+          if (this.mixedSupport116State0002.isHomePressed(122)) {
             DefaultTextWidgetRenderer.integerState0011 = 0;
             MixedSupport112.booleanState0166 = true;
           }
-          if (this.mixedSupport116State0002.computeBoolean1510((byte) -51)) {
+          if (this.mixedSupport116State0002.isEndPressed((byte) -51)) {
             MixedSupport112.booleanState0166 = true;
             DefaultTextWidgetRenderer.integerState0011 = 128;
           }
-          if (this.mixedSupport116State0002.computeBoolean1522(true)) {
+          if (this.mixedSupport116State0002.isLeftPressed(true)) {
             DefaultTextWidgetRenderer.integerState0011 = DefaultTextWidgetRenderer.integerState0011 - 1 & -16;
             if (DefaultTextWidgetRenderer.integerState0011 < 0) {
               DefaultTextWidgetRenderer.integerState0011 = 0;
             }
             MixedSupport112.booleanState0166 = true;
           }
-          if (this.mixedSupport116State0002.computeBoolean1521(101)) {
+          if (this.mixedSupport116State0002.isRightPressed(101)) {
             DefaultTextWidgetRenderer.integerState0011 = -16 & 16 + DefaultTextWidgetRenderer.integerState0011;
             if (DefaultTextWidgetRenderer.integerState0011 > 128) {
               DefaultTextWidgetRenderer.integerState0011 = 128;
@@ -2376,7 +2376,7 @@ final class RenderingSupport007 {
     RenderingSupport007(int integerArgument1) {
         this.integerState0364 = -1;
         this.gameDomainSupport002ArrayState0001 = new GameDomainSupport002[integerArgument1];
-        this.mixedSupport116State0002 = new MixedSupport116();
+        this.mixedSupport116State0002 = new MenuSelectionInput();
     }
 
     static {

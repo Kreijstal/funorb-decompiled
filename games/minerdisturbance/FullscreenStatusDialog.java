@@ -242,7 +242,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == nn.field_r) {
+          if (param1 == MenuSelectionInput.field_r) {
             var3 = pn.field_d;
           } else {
             if (ConfirmedEmailAvailabilityValidator.field_k != param1) {

@@ -154,10 +154,10 @@ final class GameDomainSupport005 {
             SoftwareRaster.setRasterBuffer(integerArrayLocal28, integerLocal13, integerLocal14);
             SoftwareRaster.restoreClip(LoginPanel.integerArrayState0055);
             CachedArchiveSource.resourceArchiveState0011 = null;
-            MixedSupport116.integerState0753 = 434 + (-NetworkSupport002.rgbSpriteState0008.integerState0258 + RichTextLayout.rgbSpriteState0015.integerState0258) / 2;
+            MenuSelectionInput.integerState0753 = 434 + (-NetworkSupport002.rgbSpriteState0008.integerState0258 + RichTextLayout.rgbSpriteState0015.integerState0258) / 2;
             MixedSupport025.integerState0151 = (RichTextLayout.rgbSpriteState0015.integerState0258 - NetworkSupport002.rgbSpriteState0008.integerState0258) / 2 + 231;
             SecondaryNodeDequeIterator.integerState0138 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
-            MixedSupport116.integerState0751 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
+            MenuSelectionInput.integerState0751 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
           }
           if (PlayerBoardUpdateQueue.rgbSpriteState0030 == null) {
             return;
@@ -306,7 +306,7 @@ final class GameDomainSupport005 {
               rgbSpriteLocal10.drawAdditive(-1, -1, integerLocal35);
             }
             stackIntegerLocal3 = MixedSupport025.integerState0151;
-            stackIntegerLocal4 = MixedSupport116.integerState0751;
+            stackIntegerLocal4 = MenuSelectionInput.integerState0751;
             stackBooleanLocal5 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 0);
             MixedSupport006.performAction0067(stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 40);
           }
@@ -317,7 +317,7 @@ final class GameDomainSupport005 {
             if (MixedSupport109.mixedSupport116State0003.integerState0754 == 1) {
               SceneWidgetPart014.performAction1781(31, 436, 7 * RichTextLayout.rgbSpriteState0015.integerState0255 / 12, 392, 64, -4 + RichTextLayout.rgbSpriteState0015.integerState0258);
             }
-            stackIntegerLocal6 = MixedSupport116.integerState0753;
+            stackIntegerLocal6 = MenuSelectionInput.integerState0753;
             stackIntegerLocal7 = SecondaryNodeDequeIterator.integerState0138;
             stackBooleanLocal8 = (MixedSupport109.mixedSupport116State0003.integerState0754 == 1);
             MixedSupport006.performAction0067(stackIntegerLocal6, stackIntegerLocal7, stackBooleanLocal8, 40);

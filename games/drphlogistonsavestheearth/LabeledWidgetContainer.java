@@ -129,7 +129,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(ProxyAuthenticationRequiredException.bitwiseXor(param0, -2));
             }
-            var15 = (f) (ql.field_i.beginForward(param0 - 11148));
+            var15 = (f) (MenuSelectionInput.field_i.beginForward(param0 - 11148));
             if (var15 == null) {
               eg.a((byte) 126);
               return;
@@ -149,7 +149,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             var11.unlink(-16175);
           } else {
             if (var2 == 2) {
-              var13 = (f) (ql.field_i.beginForward(-11151));
+              var13 = (f) (MenuSelectionInput.field_i.beginForward(-11151));
               if (var13 == null) {
                 eg.a((byte) 126);
                 return;

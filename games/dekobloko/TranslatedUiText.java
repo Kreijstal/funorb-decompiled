@@ -166,7 +166,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("mu_chat_private", -15192);
                 if (byteArrayState0015 != null) {
-                  MixedSupport116.stringState0512 = MixedSupport105.computeString1370(byteArrayState0015, 2);
+                  MenuSelectionInput.stringState0512 = MixedSupport105.computeString1370(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = NetworkSupport008.computeByteArray1172("mu_x_entered_game", -15192);
                 if (null != byteArrayState0015) {

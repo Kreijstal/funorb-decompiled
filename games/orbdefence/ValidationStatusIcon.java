@@ -33,7 +33,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var5 = param3 - (-this.field_s - (this.field_m >> 1));
         var6 = (this.field_r >> 1) + (this.field_n + param0);
         var8 = this.field_I.getValidationStatus(param2 ^ -1040730);
-        if (ml.field_a != var8 &&
+        if (MenuSelectionInput.field_a != var8 &&
           var8 != uj.field_b) {
           if (vh.field_h == var8) {
             var13 = wd.field_C[2];

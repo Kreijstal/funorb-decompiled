@@ -136,7 +136,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           ResourceArchive var2 = (ResourceArchive) null;
           DefaultTextWidgetRenderer.a((ResourceArchive) null, (ResourceArchive) null, 93, (byte) -9, 95);
         }
-        ae.a(false, 4, -1);
+        MenuSelectionInput.a(false, 4, -1);
     }
 
     private final int getUnalignedTextOriginY(int param0, UiWidget param1, int param2, int param3) {

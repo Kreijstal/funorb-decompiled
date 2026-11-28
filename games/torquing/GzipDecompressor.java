@@ -22,7 +22,7 @@ final class GzipDecompressor {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = db.a(param2, 31108);
+          var3 = MenuSelectionInput.a(param2, 31108);
           if (!param0) {
             var4 = (Sprite) null;
             GzipDecompressor.a((byte) 108, (Sprite) null);

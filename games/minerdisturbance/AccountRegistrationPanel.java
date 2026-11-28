@@ -336,7 +336,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == fg.field_d) {
             return false;
           }
-          if (var4 == nn.field_f) {
+          if (var4 == MenuSelectionInput.field_f) {
             return false;
           }
           if (var4 != ValidatedTextField.field_W) {

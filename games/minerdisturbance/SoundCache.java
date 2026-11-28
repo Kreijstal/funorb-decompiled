@@ -23,7 +23,7 @@ final class SoundCache {
           if (param0 >= -101) {
             return;
           }
-          nn.field_q = true;
+          MenuSelectionInput.field_q = true;
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;

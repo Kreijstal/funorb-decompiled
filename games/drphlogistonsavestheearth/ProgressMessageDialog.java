@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class ProgressMessageDialog extends ContentTransitionDialog implements WidgetActivationListener {
-    static ql field_tb;
+    static MenuSelectionInput field_tb;
     private boolean field_xb;
     private BitmapFont field_zb;
     static byte[] field_yb;
@@ -207,7 +207,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     static {
         field_yb = new byte[520];
-        field_tb = new ql(1);
+        field_tb = new MenuSelectionInput(1);
         field_vb = 20000000L;
     }
 }

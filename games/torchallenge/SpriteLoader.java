@@ -59,7 +59,7 @@ final class SpriteLoader {
           }
           var4_int = param3.getGroupIdByName(param2, 115);
           var5 = param3.getFileIdByName(var4_int, param1, (byte) 82);
-          stackIn_3_0 = rl.a(var5, var4_int, param3, (byte) 17);
+          stackIn_3_0 = MenuSelectionInput.a(var5, var4_int, param3, (byte) 17);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

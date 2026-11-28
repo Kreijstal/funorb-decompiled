@@ -113,8 +113,8 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         if (param0) {
           return;
         }
-        n.field_l = new DisplayNameSelectionPanel();
-        CachedArchiveSource.field_h.replaceContent(20317, n.field_l);
+        MenuSelectionInput.field_l = new DisplayNameSelectionPanel();
+        CachedArchiveSource.field_h.replaceContent(20317, MenuSelectionInput.field_l);
     }
 
     public final void paint(java.awt.Graphics param0) {

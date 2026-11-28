@@ -4,7 +4,7 @@
 abstract class ArchiveRequest extends DualLinkNode {
     static int field_m;
     static DiskCacheWorker field_o;
-    static ml field_k;
+    static MenuSelectionInput field_k;
     boolean field_p;
     boolean field_n;
     volatile boolean field_l;
@@ -39,7 +39,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     final static void b(byte param0) {
         if (param0 < 112) {
-          field_k = (ml) null;
+          field_k = (MenuSelectionInput) null;
           if (!vj.a(97)) {
             TextHotspotBounds.field_f.a(true);
             return;
@@ -64,7 +64,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         String var4 = (String) null;
         GuestPlayConfirmationForm.showLoginDialogWithIntGuard((String) null, 33, param2, param1);
         if (param0 > -65) {
-          field_k = (ml) null;
+          field_k = (MenuSelectionInput) null;
         }
     }
 

@@ -3,7 +3,7 @@
  */
 final class ld {
     private int field_a;
-    ql field_e;
+    MenuSelectionInput field_e;
     private int field_c;
     static long field_b;
     static IndexedSprite[] field_f;
@@ -1488,11 +1488,11 @@ final class ld {
                                                     if (var7 != 24) {
                                                       if (var7 == 10) {
                                                         var6 = 0;
-                                                        if (this.field_e.a(false)) {
+                                                        if (this.field_e.isHomePressed(false)) {
                                                           lc.a(0, (byte) 24);
                                                           var6 = 1;
                                                         }
-                                                        if (this.field_e.i(-113)) {
+                                                        if (this.field_e.isEndPressed(-113)) {
                                                           lc.a(80, (byte) 24);
                                                           var6 = 1;
                                                         }
@@ -1509,13 +1509,13 @@ final class ld {
                                                           }
                                                           var6 = 1;
                                                         }
-                                                        if (this.field_e.h(-62)) {
+                                                        if (this.field_e.isLeftPressed(-62)) {
                                                           var7 = SecondaryNodeDeque.field_e;
                                                           rd.h(param1 + 220);
                                                           stackIn_212_0 = (!this.b(var7, -90)) ? 0 : 1;
                                                           var6 = stackIn_212_0;
                                                         }
-                                                        if (this.field_e.b(param1 ^ 43)) {
+                                                        if (this.field_e.isRightPressed(param1 ^ 43)) {
                                                           var7 = SecondaryNodeDeque.field_e;
                                                           SecondaryNodeDeque.a((byte) 34);
                                                           stackIn_217_0 = (!this.b(var7, -59)) ? 0 : 1;
@@ -1623,10 +1623,10 @@ final class ld {
                                                               break;
                                                           }
                                                         } else {
-                                                          if (this.field_e.a(false)) {
+                                                          if (this.field_e.isHomePressed(false)) {
                                                             wk.a(80, 0);
                                                           }
-                                                          if (this.field_e.i(param1 + 33)) {
+                                                          if (this.field_e.isEndPressed(param1 + 33)) {
                                                             wk.a(80, 80);
                                                           }
                                                           if (this.field_e.a(param1 ^ -14084)) {
@@ -1641,10 +1641,10 @@ final class ld {
                                                               }
                                                             }
                                                           }
-                                                          if (this.field_e.h(76)) {
+                                                          if (this.field_e.isLeftPressed(76)) {
                                                             NameSuggestionsPanel.g((byte) -104);
                                                           }
-                                                          if (this.field_e.b(93)) {
+                                                          if (this.field_e.isRightPressed(93)) {
                                                             AccountNameAvailabilityValidator.e(60);
                                                           }
                                                         }
@@ -1739,11 +1739,11 @@ final class ld {
                                 ob.field_g != DropTargetWidgetContainer.field_J) {
                                 DequeWidgetContainer.field_H = true;
                               }
-                              if (this.field_e.h(116)) {
+                              if (this.field_e.isLeftPressed(116)) {
                                 DequeWidgetContainer.field_H = false;
                                 pa.field_d = pa.field_d - 1;
                               }
-                              if (this.field_e.b(param1 + 15)) {
+                              if (this.field_e.isRightPressed(param1 + 15)) {
                                 pa.field_d = pa.field_d + 1;
                                 DequeWidgetContainer.field_H = false;
                               }
@@ -2007,7 +2007,7 @@ final class ld {
         this.field_a = mh.field_f;
         this.field_g = 2;
         this.field_c = param0;
-        this.field_e = new ql(ul.field_j[param0].length);
+        this.field_e = new MenuSelectionInput(ul.field_j[param0].length);
         if (eg.field_a == null) {
           eg.field_a = PcmSampleStream.createForSampleStepWithScaledVolume(nl.field_r[0], 256, 256);
           eg.field_a.setSamplePosition(-1);

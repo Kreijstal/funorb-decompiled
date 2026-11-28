@@ -358,7 +358,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param0 != 32359) {
           return false;
         }
-        return of.a(ArrayWidgetContainer.i(81), (byte) 95);
+        return MenuSelectionInput.a(ArrayWidgetContainer.i(81), (byte) 95);
     }
 
     public static void clearStaticReferences(byte param0) {

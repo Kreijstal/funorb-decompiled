@@ -415,7 +415,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[18].field_G = var4Lifetime17;
             hp.field_b[18].field_F = var3_ref_StringLifetime17;
           }
-          var3_ref_StringLifetime18 = ae.field_c;
+          var3_ref_StringLifetime18 = MenuSelectionInput.field_c;
           var4Lifetime18 = ta.field_h;
           if (null != hp.field_b[19]) {
             hp.field_b[19].field_F = var3_ref_StringLifetime18;

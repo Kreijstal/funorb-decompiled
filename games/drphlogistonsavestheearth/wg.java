@@ -23,7 +23,7 @@ final class wg {
     private int field_i;
     private int field_v;
     static String[] field_h;
-    static ql field_k;
+    static MenuSelectionInput field_k;
 
     final void a(int param0, int param1, int param2) {
         this.field_i = param1;
@@ -313,6 +313,6 @@ final class wg {
     static {
         field_r = new String[]{"[BACKSPACE]", "[HOME]", "[F9]", "[F10]", "[F11]", "[ESC]"};
         field_u = new AccountRequestState();
-        field_k = new ql(1);
+        field_k = new MenuSelectionInput(1);
     }
 }

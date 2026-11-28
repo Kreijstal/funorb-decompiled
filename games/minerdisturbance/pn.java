@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pn implements uj {
-    static nn field_a;
+    static MenuSelectionInput field_a;
     static ln field_c;
     static String field_f;
     static int field_b;
@@ -363,7 +363,7 @@ final class pn implements uj {
 
     static {
         field_f = "Connection restored.";
-        field_a = new nn(1);
+        field_a = new MenuSelectionInput(1);
         field_d = "Unfortunately your configuration doesn't support fullscreen mode. You could try restarting your browser and using the signed applet.";
     }
 }

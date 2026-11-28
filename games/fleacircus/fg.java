@@ -32,7 +32,7 @@ final class fg extends IntrusiveNode {
         int var8 = 0;
         var8 = fleas.field_A ? 1 : 0;
         try {
-          pl.field_f = 0;
+          MenuSelectionInput.field_f = 0;
           var1_int = 61 % ((param0 + 43) / 47);
           DiskArchiveRequest.field_z = 0;
           qi.field_f = 0;
@@ -41,7 +41,7 @@ final class fg extends IntrusiveNode {
           PasswordValidator.field_q = 0;
           jc.field_f = 0;
           md.field_L = 1;
-          pl.field_g = 0;
+          MenuSelectionInput.field_g = 0;
           ModalDialog.field_H = 0;
           ue.field_d = 4;
           we.field_c = 0;

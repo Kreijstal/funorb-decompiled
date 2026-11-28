@@ -29,7 +29,7 @@ final class j {
           return b.field_e;
         }
         if (!bf.field_y.ensureIndexLoaded((byte) 110)) {
-          return n.field_f;
+          return MenuSelectionInput.field_f;
         }
         if (!bf.field_y.tryLoadGroupByName("commonui", -9883)) {
           return FullscreenNoticeType.field_a + " - " + bf.field_y.getGroupLoadPercentByName("commonui", (byte) 98) + "%";

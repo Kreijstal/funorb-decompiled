@@ -12,7 +12,7 @@ final class GameScreen {
     private int field_b;
     static int[] field_f;
     static String field_d;
-    private rl field_k;
+    private MenuSelectionInput field_k;
 
     final void a(int param0, boolean param1) {
         RuntimeException runtimeException = null;
@@ -584,10 +584,10 @@ final class GameScreen {
               }
             }
             if (RichTextLayout.field_j == 0 &&
-              rl.field_c != qb.field_h &&
+              MenuSelectionInput.field_c != qb.field_h &&
               qb.field_h >= 0 &&
               qb.field_h < 6) {
-              rl.field_c = qb.field_h;
+              MenuSelectionInput.field_c = qb.field_h;
               ByteStorage.field_e = 50;
               RichTextLayout.field_j = -25;
               GameApplet.field_p = true;
@@ -3136,7 +3136,7 @@ final class GameScreen {
           }
           var10 = 65025 - var4 * 255 >>> 8;
           if (!param1) {
-            this.field_k = (rl) null;
+            this.field_k = (MenuSelectionInput) null;
           }
           var11 = 0;
           while (var11 < qf.field_e.length) {
@@ -3766,11 +3766,11 @@ final class GameScreen {
                                               (decompiledFrameRemainder9) &&
                                               (decompiledFrameRemainder8)) {
                                               var6Lifetime1 = 0;
-                                              if (this.field_k.f(param2 ^ 8540)) {
+                                              if (this.field_k.isHomePressed(param2 ^ 8540)) {
                                                 var6Lifetime1 = 1;
                                                 vk.a(0, (byte) 126);
                                               }
-                                              if (this.field_k.d(-120)) {
+                                              if (this.field_k.isEndPressed(-120)) {
                                                 vk.a(var8, (byte) 78);
                                                 var6Lifetime1 = 1;
                                               }
@@ -3800,11 +3800,11 @@ final class GameScreen {
                                                 }
                                                 var6Lifetime1 = 1;
                                               }
-                                              if (this.field_k.a(false)) {
+                                              if (this.field_k.isLeftPressed(false)) {
                                                 bf.a(var8, 0, (byte) 15);
                                                 var6Lifetime1 = 1;
                                               }
-                                              if (this.field_k.g(-110)) {
+                                              if (this.field_k.isRightPressed(-110)) {
                                                 ve.a(106, 0, var8);
                                                 var6Lifetime1 = 1;
                                               }
@@ -3827,11 +3827,11 @@ final class GameScreen {
                                               (decompiledFrameRemainder10) &&
                                               (decompiledFrameRemainder9)) {
                                               var6Lifetime1Lifetime1 = 0;
-                                              if (this.field_k.f(8543)) {
+                                              if (this.field_k.isHomePressed(8543)) {
                                                 nb.b(0, -1);
                                                 var6Lifetime1Lifetime1 = 1;
                                               }
-                                              if (this.field_k.d(-85)) {
+                                              if (this.field_k.isEndPressed(-85)) {
                                                 nb.b(var7, -1);
                                                 var6Lifetime1Lifetime1 = 1;
                                               }
@@ -3857,11 +3857,11 @@ final class GameScreen {
                                                   nb.b(0, -1);
                                                 }
                                               }
-                                              if (this.field_k.a(false)) {
+                                              if (this.field_k.isLeftPressed(false)) {
                                                 bf.a(var7, 1, (byte) -78);
                                                 var6Lifetime1Lifetime1 = 1;
                                               }
-                                              if (this.field_k.g(param2 - 114)) {
+                                              if (this.field_k.isRightPressed(param2 - 114)) {
                                                 ve.a(param2 ^ 100, 1, var7);
                                                 var6Lifetime1Lifetime1 = 1;
                                               }
@@ -5179,9 +5179,9 @@ final class GameScreen {
           if (this.screenId == 10) {
             if (GameApplet.field_p) {
               GameApplet.field_p = false;
-              if (rl.field_c >= 0 &&
-                6 > rl.field_c) {
-                var13 = rl.field_c;
+              if (MenuSelectionInput.field_c >= 0 &&
+                6 > MenuSelectionInput.field_c) {
+                var13 = MenuSelectionInput.field_c;
               }
               if (var13 < 0 ||
                 var13 >= 6) {
@@ -6645,7 +6645,7 @@ final class GameScreen {
         this.field_b = -1;
         try {
           this.screenId = param0;
-          this.field_k = new rl(TextHotspotBounds.field_p[param0].length);
+          this.field_k = new MenuSelectionInput(TextHotspotBounds.field_p[param0].length);
           be.field_e = param1;
           if (param0 == 8) {
             ok.field_b = 0;

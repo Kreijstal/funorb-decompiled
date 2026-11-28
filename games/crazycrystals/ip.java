@@ -78,7 +78,7 @@ final class ip implements WidgetRenderer {
         mb.field_f = ByteArrayPoolSupport.field_b;
         ue.field_a = 0;
         wn.field_b = 0;
-        AwtRasterBuffer.field_f = new jh(2);
+        AwtRasterBuffer.field_f = new MenuSelectionInput(2);
         AwtRasterBuffer.field_f.a((byte) 41, param1, DequeWidgetContainer.a(param0, IsaacRandom.field_h, qh.field_i), -1);
     }
 

@@ -30,7 +30,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         SoftwareRasterizer.setRasterBuffer(var1.field_o, var1.field_p, var1.field_f);
         SoftwareRasterizer.setClip(var1.field_m, var1.field_l, var1.field_t, var1.field_g);
         var1.field_o = null;
-        ml.field_f.addLast(-128, var1);
+        MenuSelectionInput.field_f.addLast(-128, var1);
     }
 
     final static int a(int param0, int param1, vg param2, gj param3) {

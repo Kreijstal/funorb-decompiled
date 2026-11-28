@@ -174,7 +174,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var33 = null;
         var13 = MinerDisturbance.field_ab;
         var6 = this.field_V.getValidationStatus(24595);
-        if (nn.field_f == var6) {
+        if (MenuSelectionInput.field_f == var6) {
           var17 = in.field_c;
           if (!var17.equals(this.field_s)) {
             this.field_s = var17;
@@ -185,7 +185,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var18_ref = (TextWidgetRenderer) ((Object) this.field_A);
           var9 = this.field_u + param1;
           var10 = var18_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var18_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
-          if (var6 != nn.field_f &&
+          if (var6 != MenuSelectionInput.field_f &&
             var6 != RichTextLayout.field_o) {
             if (fg.field_d == var6) {
               var19 = AccountServiceResult.field_g[2];
@@ -235,7 +235,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var23_ref = (TextWidgetRenderer) ((Object) this.field_A);
           var9Lifetime1 = this.field_u + param1;
           var10Lifetime1 = var23_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var23_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
-          if (var6 != nn.field_f &&
+          if (var6 != MenuSelectionInput.field_f &&
             var6 != RichTextLayout.field_o) {
             if (fg.field_d == var6) {
               var24 = AccountServiceResult.field_g[2];
@@ -285,7 +285,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var28_ref = (TextWidgetRenderer) ((Object) this.field_A);
           var9Lifetime2 = this.field_u + param1;
           var10Lifetime2 = var28_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var28_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
-          if (var6Lifetime1 != nn.field_f &&
+          if (var6Lifetime1 != MenuSelectionInput.field_f &&
             var6Lifetime1 != RichTextLayout.field_o) {
             if (fg.field_d == var6Lifetime1) {
               var29 = AccountServiceResult.field_g[2];
@@ -334,7 +334,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var33_ref = (TextWidgetRenderer) ((Object) this.field_A);
         var9Lifetime3 = this.field_u + param1;
         var10Lifetime3 = var33_ref.getTextOriginY(100, (UiWidget) (this), param2) + (var33_ref.getTextLayout(param0 ^ 4, (UiWidget) (this)).getLayoutHeight(117) >> 1);
-        if (var6Lifetime2 != nn.field_f &&
+        if (var6Lifetime2 != MenuSelectionInput.field_f &&
           var6Lifetime2 != RichTextLayout.field_o) {
           if (fg.field_d == var6Lifetime2) {
             var34 = AccountServiceResult.field_g[2];

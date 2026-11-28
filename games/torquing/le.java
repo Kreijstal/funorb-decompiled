@@ -25,10 +25,10 @@ final class le {
           var3 = var11.readUnsignedByte((byte) -101);
           var11.j((byte) -100);
           FrameTimer.field_d = LoginPanel.a((byte) -59, var11);
-          db.field_a = new VertexMesh[var3];
+          MenuSelectionInput.field_a = new VertexMesh[var3];
           eo.field_d = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            db.field_a[var4] = MenuScreen.a(255, var9);
+            MenuSelectionInput.field_a[var4] = MenuScreen.a(255, var9);
           }
           var11.j(-128);
           if (param0 != 6) {
@@ -38,7 +38,7 @@ final class le {
           var10 = 0;
           var4Lifetime1 = var10;
           while (var10 < var3) {
-            var5 = db.field_a[var10];
+            var5 = MenuSelectionInput.field_a[var10];
             var5.a(1, 6, 6, 6, (byte) -123);
             var5.computeBounds(32767);
             var6 = new int[]{var5.field_g + var5.field_A >> 1, var5.field_H + var5.field_x >> 1, var5.field_p + var5.field_e >> 1};

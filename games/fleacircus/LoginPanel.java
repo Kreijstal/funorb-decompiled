@@ -12,7 +12,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private EditableTextField field_H;
     private InteractiveWidget field_L;
     private EditableTextField field_J;
-    static pl field_G;
+    static MenuSelectionInput field_G;
 
     final String getAccountIdentifier(int param0) {
         if (this.field_H.field_i == null) {

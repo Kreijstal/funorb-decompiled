@@ -25,7 +25,7 @@ final class ie {
             }
             try {
               var4 = param0.getCodeBase();
-              var3 = nn.a(99, param0, var4).getFile();
+              var3 = MenuSelectionInput.a(99, param0, var4).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", param0, 16715, new Object[]{"home", var3 + "home.ws"});
               JavaScriptBridge.callWithArguments("updatelinks", param0, 16715, new Object[]{"gamelist", var3 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments("updatelinks", param0, 16715, new Object[]{"serverlist", var3 + "toserverlist.ws"});

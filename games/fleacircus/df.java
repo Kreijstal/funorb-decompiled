@@ -65,7 +65,7 @@ final class df {
           }
           if (!ok.field_w &&
             ContentTransitionDialog.field_db > EditableTextField.field_S &&
-            pl.field_c) {
+            MenuSelectionInput.field_c) {
             aa.field_t = kb.field_r;
             DebouncedFieldValidator.field_f = ArchiveIndex.field_a;
             EditableTextField.field_S = 0;

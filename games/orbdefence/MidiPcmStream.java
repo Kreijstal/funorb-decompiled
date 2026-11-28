@@ -991,8 +991,8 @@ final class MidiPcmStream extends PcmStream {
               }
             }
           }
-          if (ml.field_c != null &&
-            !ml.field_c.isMidiReady(-114)) {
+          if (MenuSelectionInput.field_c != null &&
+            !MenuSelectionInput.field_c.isMidiReady(-114)) {
             ByteStorage.field_a = null;
           }
           if (param0) {

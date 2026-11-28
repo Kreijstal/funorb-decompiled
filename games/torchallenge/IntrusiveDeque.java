@@ -197,13 +197,13 @@ final class IntrusiveDeque {
               var7Lifetime1 = var7Lifetime1 + var9_int;
               var5 = var5 + var9_int * 2;
               ModalDialogHost.field_J = ModalDialogHost.field_J + var9_int;
-              rl.field_f = rl.field_f - var9_int;
+              MenuSelectionInput.field_f = MenuSelectionInput.field_f - var9_int;
             }
             var8 -= 3;
             var6Lifetime1 += 6;
             if (vk.field_d.fullWidth < var5 + var7Lifetime1) {
               var9_intLifetime1 = -vk.field_d.fullWidth + (var5 + var7Lifetime1);
-              rl.field_f = rl.field_f - var9_intLifetime1;
+              MenuSelectionInput.field_f = MenuSelectionInput.field_f - var9_intLifetime1;
               vk.field_d.fullWidth = vk.field_d.fullWidth + 2 * var9_intLifetime1;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
               ModalDialogHost.field_J = ModalDialogHost.field_J + var9_intLifetime1;
@@ -237,7 +237,7 @@ final class IntrusiveDeque {
             var9.drawTransparent(0, 0);
             cf.field_c = new Sprite(640, 480);
             cf.field_c.bindAsRenderTarget();
-            vk.field_d.drawRotated(rl.field_f + (vk.field_d.fullWidth >> 1), (vk.field_d.fullHeight >> 1) + PasswordValidator.field_t, ImageProducerRasterBuffer.field_u, 4096);
+            vk.field_d.drawRotated(MenuSelectionInput.field_f + (vk.field_d.fullWidth >> 1), (vk.field_d.fullHeight >> 1) + PasswordValidator.field_t, ImageProducerRasterBuffer.field_u, 4096);
             vk.field_d = null;
             cf.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var29, var2Lifetime1, var3Lifetime1);

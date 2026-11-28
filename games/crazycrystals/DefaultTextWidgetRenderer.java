@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
-    static jh field_l;
+    static MenuSelectionInput field_l;
     int field_b;
     int field_c;
     int field_n;
@@ -374,7 +374,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12 = 0;
         try {
           if (param1 != 27310) {
-            field_l = (jh) null;
+            field_l = (MenuSelectionInput) null;
           }
           if (param2.isFocused(-124)) {
             var13 = this.getTextLayout(param2, param1 ^ 27311);
@@ -699,6 +699,6 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     static {
-        field_l = new jh(1);
+        field_l = new MenuSelectionInput(1);
     }
 }

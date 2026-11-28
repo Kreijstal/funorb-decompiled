@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql {
+final class MenuSelectionInput {
     private int field_c;
     int field_e;
     boolean field_g;
@@ -247,12 +247,12 @@ final class ql {
         return true;
     }
 
-    final boolean h(int param0) {
+    final boolean isLeftPressed(int param0) {
         int var2 = 50 % ((0 - param0) / 55);
         return 96 == this.field_h ? true : false;
     }
 
-    final boolean i(int param0) {
+    final boolean isEndPressed(int param0) {
         int var2 = -15 / ((57 - param0) / 54);
         return this.field_h == 103 ? true : false;
     }
@@ -291,7 +291,7 @@ final class ql {
 
     final boolean e(int param0) {
         if (param0 != -748) {
-          this.b(-81);
+          this.isRightPressed(-81);
           if (this.field_j != 0) {
             return true;
           }
@@ -524,11 +524,11 @@ final class ql {
         return 0 != this.field_a ? true : false;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isHomePressed(boolean param0) {
         if (!param0) {
           return this.field_h == 102 ? true : false;
         }
-        ql.clearStaticReferences((byte) 15);
+        MenuSelectionInput.clearStaticReferences((byte) 15);
         return this.field_h == 102 ? true : false;
     }
 
@@ -550,7 +550,7 @@ final class ql {
         field_b = null;
     }
 
-    final boolean b(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 < 84) {
           return false;
         }
@@ -581,7 +581,7 @@ final class ql {
         this.field_f = param0;
     }
 
-    ql(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_f = 0;
         this.field_g = false;
         this.field_e = param0;

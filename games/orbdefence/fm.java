@@ -122,7 +122,7 @@ final class fm {
             var2Lifetime1 = SoftwareRasterizer.field_f;
             var3Lifetime1 = SoftwareRasterizer.field_l;
             SoftwareRasterizer.saveClip(rh.field_e);
-            var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{li.field_b[ml.field_j]}, BitPacketBuffer.field_n);
+            var14 = CrossfadingMidiPcmStream.a(-415993727, new String[]{li.field_b[MenuSelectionInput.field_j]}, BitPacketBuffer.field_n);
             var5 = MidiPcmStream.field_m.maxLineWidth(var14, vg.field_l);
             var6Lifetime1 = MidiPcmStream.field_m.textHeight(var14, vg.field_l, MidiPcmStream.field_m.field_H + MidiPcmStream.field_m.field_B);
             var7Lifetime1 = (vg.field_l - var5) / 2 + ok.field_f;

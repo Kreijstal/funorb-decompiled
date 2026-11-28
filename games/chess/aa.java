@@ -9,7 +9,7 @@ final class aa {
     private int field_c;
     static String field_a;
     private int field_b;
-    private of field_e;
+    private MenuSelectionInput field_e;
     static int field_f;
 
     private final int d(int param0, int param1) {
@@ -19,7 +19,7 @@ final class aa {
         }
         if (this.field_c != 5) {
           if (param0 != -3) {
-            this.field_e = (of) null;
+            this.field_e = (MenuSelectionInput) null;
           }
           return ak.field_r[this.field_c];
         }
@@ -1283,10 +1283,10 @@ final class aa {
                   (decompiledFrameRemainder6) &&
                   (decompiledFrameRemainder1)) {
                   var5 = AlphaWidgetContainer.field_S;
-                  if (this.field_e.a((byte) 94)) {
+                  if (this.field_e.isHomePressed((byte) 94)) {
                     an.a(0, (byte) 81);
                   }
-                  if (this.field_e.a(true)) {
+                  if (this.field_e.isEndPressed(true)) {
                     an.a(80, (byte) 84);
                   }
                   if (this.field_e.b(false)) {
@@ -1308,10 +1308,10 @@ final class aa {
                       an.a(MusicPatchPcmStream.field_q.field_x, (byte) 95);
                     }
                   }
-                  if (this.field_e.a(-97)) {
+                  if (this.field_e.isLeftPressed(-97)) {
                     dm.a(false);
                   }
-                  if (this.field_e.b(97)) {
+                  if (this.field_e.isRightPressed(97)) {
                     TextFieldValidator.g(1);
                   }
                   if (AlphaWidgetContainer.field_S == var5) {
@@ -1338,10 +1338,10 @@ final class aa {
                   (decompiledFrameRemainder7) &&
                   (decompiledFrameRemainder1)) {
                   var5Lifetime1 = bc.field_b;
-                  if (this.field_e.a((byte) 94)) {
+                  if (this.field_e.isHomePressed((byte) 94)) {
                     rf.b(80, 0);
                   }
-                  if (this.field_e.a(true)) {
+                  if (this.field_e.isEndPressed(true)) {
                     rf.b(80, 80);
                   }
                   if (this.field_e.b(false)) {
@@ -1367,10 +1367,10 @@ final class aa {
                       }
                     }
                   }
-                  if (this.field_e.a(param1 ^ -99)) {
+                  if (this.field_e.isLeftPressed(param1 ^ -99)) {
                     cm.d((byte) -104);
                   }
-                  if (this.field_e.b(97)) {
+                  if (this.field_e.isRightPressed(97)) {
                     cl.a((byte) 27);
                   }
                   if (var5Lifetime1 != bc.field_b) {
@@ -1655,14 +1655,14 @@ final class aa {
                 }
               }
               var8 = 0;
-              if (this.field_e.b(97)) {
+              if (this.field_e.isRightPressed(97)) {
                 nb.field_Fb.field_x = nb.field_Fb.field_x + 1;
                 if (nb.field_Fb.field_y < nb.field_Fb.field_x) {
                   nb.field_Fb.field_x = nb.field_Fb.field_y;
                 }
                 var8 = 1;
               }
-              if (this.field_e.a(param1 - 99)) {
+              if (this.field_e.isLeftPressed(param1 - 99)) {
                 nb.field_Fb.field_x = nb.field_Fb.field_x - 1;
                 if (0 > nb.field_Fb.field_x) {
                   nb.field_Fb.field_x = 0;
@@ -1786,7 +1786,7 @@ final class aa {
         this.field_h = 19;
         this.field_d = th.field_d;
         this.field_c = param0;
-        this.field_e = new of(ak.field_q[this.field_c].length);
+        this.field_e = new MenuSelectionInput(ak.field_q[this.field_c].length);
     }
 
     private final void a(int param0, boolean param1, int param2) {

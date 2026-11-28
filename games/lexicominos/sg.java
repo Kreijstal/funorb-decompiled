@@ -13,7 +13,7 @@ final class sg {
     static dg field_l;
     private int field_e;
     private Lexicominos field_k;
-    private fi field_c;
+    private MenuSelectionInput field_c;
     fc field_m;
     int field_g;
     private int field_n;
@@ -459,10 +459,10 @@ final class sg {
                                       } else {
                                         if (var4_int != 10) {
                                           if (var4_int == 4) {
-                                            if (this.field_c.e((byte) -60)) {
+                                            if (this.field_c.isHomePressed((byte) -60)) {
                                               MatchingFieldValidator.a(0, 118);
                                             }
-                                            if (this.field_c.a(-104)) {
+                                            if (this.field_c.isEndPressed(-104)) {
                                               MatchingFieldValidator.a(256, 92);
                                             }
                                             if (this.field_c.c(-1)) {
@@ -471,14 +471,14 @@ final class sg {
                                                 MatchingFieldValidator.a(var4_int, 107);
                                               }
                                             }
-                                            if (this.field_c.f(98)) {
+                                            if (this.field_c.isLeftPressed(98)) {
                                               if (FullscreenNoticeType.field_e <= 32) {
                                                 MatchingFieldValidator.a(0, 112);
                                               } else {
                                                 MatchingFieldValidator.a(-32 + FullscreenNoticeType.field_e, 80);
                                               }
                                             }
-                                            if (this.field_c.d((byte) 85)) {
+                                            if (this.field_c.isRightPressed((byte) 85)) {
                                               if (FullscreenNoticeType.field_e >= 224) {
                                                 MatchingFieldValidator.a(256, 115);
                                               } else {
@@ -503,7 +503,7 @@ final class sg {
                                                       LabeledWidgetContainer.field_I = var4_int;
                                                     }
                                                   }
-                                                  if (this.field_c.f(-126) &&
+                                                  if (this.field_c.isLeftPressed(-126) &&
                                                     !param1) {
                                                     fieldTemp$0 = LabeledWidgetContainer.field_I - 1;
                                                     LabeledWidgetContainer.field_I = LabeledWidgetContainer.field_I - 1;
@@ -511,7 +511,7 @@ final class sg {
                                                       LabeledWidgetContainer.field_I = fl.field_a.length - 1;
                                                     }
                                                   }
-                                                  if (this.field_c.d((byte) 88) &&
+                                                  if (this.field_c.isRightPressed((byte) 88) &&
                                                     !param1) {
                                                     fieldTemp$1 = LabeledWidgetContainer.field_I + 1;
                                                     LabeledWidgetContainer.field_I = LabeledWidgetContainer.field_I + 1;
@@ -549,10 +549,10 @@ final class sg {
                                                 }
                                               }
                                             } else {
-                                              if (this.field_c.e((byte) -60)) {
+                                              if (this.field_c.isHomePressed((byte) -60)) {
                                                 CrossfadingMidiPcmStream.field_n.setVolume(0, 0);
                                               }
-                                              if (this.field_c.a(-104)) {
+                                              if (this.field_c.isEndPressed(-104)) {
                                                 CrossfadingMidiPcmStream.field_n.setVolume(0, 256);
                                               }
                                               if (this.field_c.c(-1)) {
@@ -561,14 +561,14 @@ final class sg {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, var4_int);
                                                 }
                                               }
-                                              if (this.field_c.f(-50)) {
+                                              if (this.field_c.isLeftPressed(-50)) {
                                                 if (CrossfadingMidiPcmStream.field_n.field_u > 32) {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, CrossfadingMidiPcmStream.field_n.field_u - 32);
                                                 } else {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, 0);
                                                 }
                                               }
-                                              if (this.field_c.d((byte) 126)) {
+                                              if (this.field_c.isRightPressed((byte) 126)) {
                                                 if (CrossfadingMidiPcmStream.field_n.field_u < 224) {
                                                   CrossfadingMidiPcmStream.field_n.setVolume(0, CrossfadingMidiPcmStream.field_n.field_u + 32);
                                                 } else {
@@ -2055,7 +2055,7 @@ final class sg {
           this.field_k = param0;
           this.field_d = param1;
           ProgressDialog.field_U[param1] = gg.field_a[0].field_x;
-          this.field_c = new fi(qc.field_a[param1].length);
+          this.field_c = new MenuSelectionInput(qc.field_a[param1].length);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

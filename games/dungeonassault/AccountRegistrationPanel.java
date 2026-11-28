@@ -467,7 +467,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         ic dupTemp$1 = new ic(10000536);
         this.field_L.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_K.field_o = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = StandardContentDialog.a(new String[]{this.getLinkOpenMarkup((byte) -47), this.getLinkCloseMarkup((byte) -115)}, ae.field_h, 30496);
+        String var2 = StandardContentDialog.a(new String[]{this.getLinkOpenMarkup((byte) -47), this.getLinkCloseMarkup((byte) -115)}, MenuSelectionInput.field_h, 30496);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(3, mp.field_b, this.field_O, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, hp.field_a, "", 170, this.field_U, 20) + 5);

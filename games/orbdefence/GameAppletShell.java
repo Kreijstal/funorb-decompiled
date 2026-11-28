@@ -220,7 +220,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                ml.a(117);
+                MenuSelectionInput.a(117);
                 this.e(53);
                 BufferedSocket.field_a = ProxyAuthenticationRequiredException.a(RichTextLayout.field_k, (java.awt.Component) ((Object) field_f), th.field_e, false);
                 this.initializeClient((byte) -69);

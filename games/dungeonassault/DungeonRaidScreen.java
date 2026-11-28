@@ -1532,7 +1532,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         try {
           this.field_Y.field_u = param1;
           this.b(2, param1);
-          ae.field_a = jn.a(this.field_Y.field_u.field_n.field_F.toUpperCase(), np.field_I, -73, la.field_b);
+          MenuSelectionInput.field_a = jn.a(this.field_Y.field_u.field_n.field_F.toUpperCase(), np.field_I, -73, la.field_b);
           if (this.field_Y.field_u.field_n.field_s != -1) {
             var5 = this.field_Y.field_u.field_n.field_d;
             var3 = var5;
@@ -1929,7 +1929,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (null != this.field_Y.field_u) {
           DungeonRaidScreen.drawRaiderPreview(10, 57, this.field_Y.field_u);
           var2 = 85;
-          var14 = ae.field_a;
+          var14 = MenuSelectionInput.field_a;
           var3 = var14;
           for (var4 = 0; var4 < var14.length; var4++) {
             var5_ref_String = var14[var4];

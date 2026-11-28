@@ -51,7 +51,7 @@ final class MixedSupport040 {
     final static void performAction0531(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         DelegatingCanvas.rgbSpriteState0013.drawWithIntensity(integerArgument1, integerArgument4, integerArgument2);
         GameDomainSupport004.rgbSpriteState0024.drawWithIntensity(integerArgument1 + 35, integerArgument4, integerArgument2);
-        MixedSupport116.rgbSpriteState0056.drawWithIntensity(integerArgument1 + 605, integerArgument4, integerArgument2);
+        MenuSelectionInput.rgbSpriteState0056.drawWithIntensity(integerArgument1 + 605, integerArgument4, integerArgument2);
         MixedSupport042.rgbSpriteState0016.drawWithIntensity(integerArgument1, integerArgument4 + 35, integerArgument2);
         TextFieldValidator.rgbSpriteState0076.drawWithIntensity(integerArgument1 + 605, integerArgument4 + 35, integerArgument2);
         if (integerArgument3 <= -7) {

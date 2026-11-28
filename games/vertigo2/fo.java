@@ -626,7 +626,7 @@ final class fo {
           this.field_a.a(1, true);
           if (this.field_a.selectedIndex > -1 &&
             !this.b(this.field_a.selectedIndex, (byte) 58)) {
-            if (this.field_a.d(-98)) {
+            if (this.field_a.isRightPressed(-98)) {
               this.field_a.selectedIndex = this.field_a.selectedIndex + 1;
             } else {
               this.field_a.selectedIndex = this.field_a.selectedIndex - 2;
@@ -1420,12 +1420,12 @@ final class fo {
                       }
                       if (var8 == 20) {
                         var7 = 0;
-                        if (this.field_a.a((byte) 45) &&
+                        if (this.field_a.isHomePressed((byte) 45) &&
                           0 < DelegatingCanvas.field_e) {
                           var7 = 1;
                           TextHotspotBounds.b(106, 0);
                         }
-                        if (this.field_a.c(0) &&
+                        if (this.field_a.isEndPressed(0) &&
                           DelegatingCanvas.field_e < 256) {
                           var7 = 1;
                           TextHotspotBounds.b(31, 256);
@@ -1445,12 +1445,12 @@ final class fo {
                             TextHotspotBounds.b(103, 0);
                           }
                         }
-                        if (this.field_a.b(-101) &&
+                        if (this.field_a.isLeftPressed(-101) &&
                           0 < DelegatingCanvas.field_e) {
                           var7 = 1;
                           EmailFormatValidator.d((byte) -94);
                         }
-                        if (this.field_a.d(-98) &&
+                        if (this.field_a.isRightPressed(-98) &&
                           DelegatingCanvas.field_e < 256) {
                           var7 = 1;
                           ti.b(10);
@@ -1466,10 +1466,10 @@ final class fo {
                         break regionExit1;
                       }
                       if (var8 == 21) {
-                        if (this.field_a.a((byte) 45)) {
+                        if (this.field_a.isHomePressed((byte) 45)) {
                           hj.a(0, (byte) 126);
                         }
-                        if (this.field_a.c(0)) {
+                        if (this.field_a.isEndPressed(0)) {
                           hj.a(128, (byte) 124);
                         }
                         if (this.field_a.b((byte) 85)) {
@@ -1486,10 +1486,10 @@ final class fo {
                             }
                           }
                         }
-                        if (this.field_a.b(-90)) {
+                        if (this.field_a.isLeftPressed(-90)) {
                           hj.a(nd.field_k - 16, (byte) 125);
                         }
-                        if (this.field_a.d(-98)) {
+                        if (this.field_a.isRightPressed(-98)) {
                           hj.a(nd.field_k + 16, (byte) 122);
                         }
                         if (nd.field_k >= 128) {

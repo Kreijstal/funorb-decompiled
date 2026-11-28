@@ -649,7 +649,7 @@ final class dh {
         if (param1 != 7) {
           return false;
         }
-        var8 = of.a(this.field_f, param2, this.field_i, -1);
+        var8 = MenuSelectionInput.a(this.field_f, param2, this.field_i, -1);
         if (var8 != null) {
           var5Lifetime3 = (String) null;
           BufferedRandomAccessFile.a(this.field_i, (String) null, 2, 0, var8, false);

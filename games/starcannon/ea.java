@@ -4,7 +4,7 @@
 final class ea {
     static char[] field_c;
     static Sprite[] field_b;
-    static n field_a;
+    static MenuSelectionInput field_a;
     static AudioOutput field_d;
 
     public static void clearStaticReferences(byte param0) {

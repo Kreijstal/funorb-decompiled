@@ -7,7 +7,7 @@ final class o extends IntrusiveNode {
     static PackedBitSet field_n;
     int field_p;
     fa field_k;
-    static ae field_i;
+    static MenuSelectionInput field_i;
     static String field_q;
     static int field_m;
     static FrameTimer field_o;
@@ -94,7 +94,7 @@ final class o extends IntrusiveNode {
           return 439;
         }
         if (param1 < 93) {
-          field_i = (ae) null;
+          field_i = (MenuSelectionInput) null;
         }
         return param2 * TextLineMetrics.field_d[param0] + TextLineMetrics.field_h[param0];
     }

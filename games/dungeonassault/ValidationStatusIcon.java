@@ -1529,7 +1529,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_agreeterms", param0 ^ -27135);
                 if (var2 != null) {
-                  ae.field_h = dj.a(var2, false);
+                  MenuSelectionInput.field_h = dj.a(var2, false);
                 }
                 var2 = rp.a("create_u13terms", 94);
                 if (var2 != null) {

@@ -68,15 +68,15 @@ final class re extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        if (null == n.field_a) {
+        if (null == MenuSelectionInput.field_a) {
           return;
         }
-        wf.a(n.field_a, false);
+        wf.a(MenuSelectionInput.field_a, false);
         if (param0 != 0) {
           return;
         }
-        n.field_a.exitFullscreen(nb.field_e, (byte) -63);
-        n.field_a = null;
+        MenuSelectionInput.field_a.exitFullscreen(nb.field_e, (byte) -63);
+        MenuSelectionInput.field_a = null;
         if (NameSuggestionsPanel.field_B == null) {
           DialogMessagePane.field_E.requestFocus();
           return;

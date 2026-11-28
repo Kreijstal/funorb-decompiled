@@ -5,7 +5,7 @@ final class PauseMenu extends MenuOverlay {
     static nd field_i;
     static RgbSprite field_f;
     private int field_g;
-    private jh field_e;
+    private MenuSelectionInput field_e;
     static RgbSprite field_k;
     static String field_h;
     static int field_j;
@@ -142,7 +142,7 @@ final class PauseMenu extends MenuOverlay {
             return true;
           }
           if (this.field_e.field_c == 2) {
-            if (this.field_e.d(96) &&
+            if (this.field_e.isLeftPressed(96) &&
               gi.field_m > 0) {
               gi.field_m = gi.field_m - 8;
               if (gi.field_m < 0) {
@@ -150,7 +150,7 @@ final class PauseMenu extends MenuOverlay {
               }
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
             }
-            if (this.field_e.b(125) &&
+            if (this.field_e.isRightPressed(125) &&
               gi.field_m < 64) {
               gi.field_m = gi.field_m + 8;
               if (64 < gi.field_m) {
@@ -158,12 +158,12 @@ final class PauseMenu extends MenuOverlay {
               }
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
             }
-            if (this.field_e.b(true) &&
+            if (this.field_e.isHomePressed(true) &&
               gi.field_m > 0) {
               gi.field_m = 0;
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
             }
-            if (this.field_e.e(-19741) &&
+            if (this.field_e.isEndPressed(-19741) &&
               gi.field_m < 64) {
               gi.field_m = 64;
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
@@ -189,19 +189,19 @@ final class PauseMenu extends MenuOverlay {
             }
           }
           if (3 == this.field_e.field_c) {
-            if (this.field_e.d(96) &&
+            if (this.field_e.isLeftPressed(96) &&
               qd.field_r > 0) {
               ia.a(-658435066, -8 + qd.field_r);
             }
-            if (this.field_e.b(107) &&
+            if (this.field_e.isRightPressed(107) &&
               qd.field_r < 64) {
               ia.a(-658435066, 8 + qd.field_r);
             }
-            if (this.field_e.b(true) &&
+            if (this.field_e.isHomePressed(true) &&
               0 < qd.field_r) {
               ia.a(-658435066, 0);
             }
-            if (this.field_e.e(-19741) &&
+            if (this.field_e.isEndPressed(-19741) &&
               qd.field_r < 64) {
               ia.a(-658435066, 64);
             }
@@ -292,7 +292,7 @@ final class PauseMenu extends MenuOverlay {
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
           sj.field_c = fieldTemp$7;
           gj.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
-          this.field_e = new jh(PasswordValidator.field_p);
+          this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
           this.field_e.a(-1, param0, this.field_e.a((byte) -24, 26, qh.field_i, 325, gj.field_n, 157, IsaacRandom.field_h));
           var2_int = go.field_l.stringWidth(fa.field_m);
           var3 = go.field_l.stringWidth(cc.field_b);

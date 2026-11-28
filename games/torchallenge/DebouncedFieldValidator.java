@@ -5,7 +5,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static String field_e;
     static Sprite[] field_i;
     static boolean field_b;
-    static rl field_c;
+    static MenuSelectionInput field_c;
     private long field_a;
     static String[] field_h;
     static int[] field_f;
@@ -163,7 +163,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static {
         field_e = "Loading music";
         field_h = new String[]{"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
-        field_c = new rl(1);
+        field_c = new MenuSelectionInput(1);
         field_f = new int[4];
         field_g = "Instructions";
         field_d = "Skip";

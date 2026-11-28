@@ -22,30 +22,30 @@ final class wh {
         LabeledWidgetContainer.field_K = param0 >> 2 & 3;
         if (IntrusiveNode.field_a > 2) {
           IntrusiveNode.field_a = 2;
-          fi.field_b = 3 & param0;
+          MenuSelectionInput.field_b = 3 & param0;
           if (!(LabeledWidgetContainer.field_K <= 2)) {
             LabeledWidgetContainer.field_K = 2;
           }
-          if (fi.field_b <= 2) {
+          if (MenuSelectionInput.field_b <= 2) {
             if (param1 == 63) {
               return;
             }
             wh.clearStaticReferences(44);
             return;
           }
-          fi.field_b = 2;
+          MenuSelectionInput.field_b = 2;
           if (param1 != 63) {
             wh.clearStaticReferences(44);
             return;
           }
           return;
         }
-        fi.field_b = 3 & param0;
+        MenuSelectionInput.field_b = 3 & param0;
         if (!(LabeledWidgetContainer.field_K <= 2)) {
           LabeledWidgetContainer.field_K = 2;
         }
-        if (fi.field_b > 2) {
-          fi.field_b = 2;
+        if (MenuSelectionInput.field_b > 2) {
+          MenuSelectionInput.field_b = 2;
           if (param1 == 63) {
             return;
           }

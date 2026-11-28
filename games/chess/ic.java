@@ -14,8 +14,8 @@ final class ic {
         TextFieldValidator.field_k = 0;
         jj.field_a = null;
         dm.field_b = null;
-        int var2 = of.field_g;
-        of.field_g = lg.field_f;
+        int var2 = MenuSelectionInput.field_g;
+        MenuSelectionInput.field_g = lg.field_f;
         int var3 = 30 / ((73 - param0) / 38);
         if (param1 == 51) {
           IntHashTable.field_c.field_c = 2;

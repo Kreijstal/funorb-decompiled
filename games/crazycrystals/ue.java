@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ue {
-    jh field_b;
+    MenuSelectionInput field_b;
     ik[] field_d;
     static int field_a;
     static boolean field_c;
@@ -32,7 +32,7 @@ abstract class ue {
     }
 
     ue(int param0) {
-        this.field_b = new jh(param0);
+        this.field_b = new MenuSelectionInput(param0);
     }
 
     final static void a(int param0, int param1) {

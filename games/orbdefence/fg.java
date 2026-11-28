@@ -81,12 +81,12 @@ class fg extends DefaultTextWidgetRenderer {
           vb.field_f = new PcmStreamMixer();
           LabeledWidgetContainer.field_H = param1 * 1000 / param2;
           wf.field_b.setRootStream(vb.field_f);
-          ml.field_c = param6;
-          ml.field_c.b(ImageProducerRasterBuffer.field_g, 106);
+          MenuSelectionInput.field_c = param6;
+          MenuSelectionInput.field_c.b(ImageProducerRasterBuffer.field_g, 106);
           if (!param5) {
             field_u = -24;
           }
-          NetworkArchiveRequest.field_w.setRootStream(ml.field_c);
+          NetworkArchiveRequest.field_w.setRootStream(MenuSelectionInput.field_c);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "fg.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }

@@ -59,7 +59,7 @@ final class ti {
         MusicPatch.field_k = param1;
         la.field_b = rd.field_F;
         ModalDialogHost.field_L = 0;
-        ArchiveRequest.field_w = new ql(2);
+        ArchiveRequest.field_w = new MenuSelectionInput(2);
         ArchiveRequest.field_w.a(-1, DelegatingCanvas.a(ob.field_g, -13412, ck.field_c), param0, -76);
     }
 

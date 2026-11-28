@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ja {
-    private ml field_f;
+    private MenuSelectionInput field_f;
     private int field_c;
     private int field_g;
     static String field_d;
@@ -925,19 +925,19 @@ final class ja {
             (decompiledFrameRemainder15) &&
             (decompiledFrameRemainder14) &&
             (decompiledFrameRemainder3)) {
-            if (this.field_f.c(-119)) {
+            if (this.field_f.isHomePressed(-119)) {
               ce.a(0, (byte) -127);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
-            if (this.field_f.b(false)) {
+            if (this.field_f.isEndPressed(false)) {
               ce.a(256, (byte) -119);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
-            if (this.field_f.e(106)) {
+            if (this.field_f.isLeftPressed(106)) {
               id.a(74);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
-            if (this.field_f.b((byte) 127)) {
+            if (this.field_f.isRightPressed((byte) 127)) {
               NetworkGameClient.b(!param1);
               MouseInputListener.a(IntrusiveNodeHashTable.field_a[0], (byte) -11);
             }
@@ -984,16 +984,16 @@ final class ja {
             (decompiledFrameRemainder16) &&
             (decompiledFrameRemainder15) &&
             (decompiledFrameRemainder3)) {
-            if (this.field_f.c(-121)) {
+            if (this.field_f.isHomePressed(-121)) {
               ia.b(0, -23235);
             }
-            if (this.field_f.b(param1)) {
+            if (this.field_f.isEndPressed(param1)) {
               ia.b(256, -23235);
             }
-            if (this.field_f.e(100)) {
+            if (this.field_f.isLeftPressed(100)) {
               SingleChildWidgetContainer.i(117);
             }
-            if (this.field_f.b((byte) 125)) {
+            if (this.field_f.isRightPressed((byte) 125)) {
               MouseInputListener.b(2);
             }
             if (!this.field_f.c((byte) -21)) {
@@ -1205,7 +1205,7 @@ final class ja {
     final void a(boolean param0, byte param1) {
         int var3 = 0;
         if (param1 <= 8) {
-          this.field_f = (ml) null;
+          this.field_f = (MenuSelectionInput) null;
         }
         if (7 == this.field_a) {
           var3 = -1;
@@ -2884,7 +2884,7 @@ final class ja {
         this.field_i = -1;
         this.field_h = -1;
         this.field_a = param0;
-        this.field_f = new ml(vh.field_q[param0].length);
+        this.field_f = new MenuSelectionInput(vh.field_q[param0].length);
         fe.a(true);
     }
 

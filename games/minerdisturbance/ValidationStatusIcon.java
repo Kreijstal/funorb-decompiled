@@ -92,7 +92,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var5 = (this.field_v >> 1) + this.field_u + param1;
         int var6 = (this.field_q >> 1) + (this.field_t + param2);
         ag var8 = this.field_I.getValidationStatus(24595);
-        if (nn.field_f == var8) {
+        if (MenuSelectionInput.field_f == var8) {
           var15 = AccountServiceResult.field_g[0];
           var9 = var15.field_x << 1;
           var10 = var15.field_A << 1;

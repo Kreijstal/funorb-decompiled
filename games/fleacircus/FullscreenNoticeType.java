@@ -214,7 +214,7 @@ final class FullscreenNoticeType {
               }
             }
           }
-          for (var9Lifetime1 = 0; pl.field_g > var9Lifetime1; var9Lifetime1++) {
+          for (var9Lifetime1 = 0; MenuSelectionInput.field_g > var9Lifetime1; var9Lifetime1++) {
             var5 = ModalDialogHost.field_F[var9Lifetime1];
             var6 = ek.field_b[var9Lifetime1];
             aj.field_t[15].draw(16 * var5 - 4, -4 + (-2 + var6) * 16 + hl.field_C[var9Lifetime1]);
@@ -355,7 +355,7 @@ final class FullscreenNoticeType {
           var11Lifetime2 = 100 % ((param0 - 66) / 60);
           var10 = ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var1_int]}, true);
           var12 = ModalDialog.a(fb.field_f, new String[]{Integer.toString(DiskArchiveRequest.field_z), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_f)}, true);
-          var13 = ModalDialog.a(va.field_s, new String[]{Integer.toString(pl.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
+          var13 = ModalDialog.a(va.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var1_int].field_e)}, true);
           var14 = ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true);
           var15 = ModalDialog.a(pd.field_i, new String[]{Integer.toString(RichTextLayout.field_f ^ wi.field_p.field_b)}, true);
           var16 = ve.field_d;

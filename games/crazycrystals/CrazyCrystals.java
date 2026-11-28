@@ -606,7 +606,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           BitmapFont.clearStaticReferences();
           DualLinkNode.clearDeclaredStaticReferences(1);
           wi.clearStaticReferences(0);
-          jh.clearStaticReferences(18744);
+          MenuSelectionInput.clearStaticReferences(18744);
           re.d((byte) -97);
           ge.clearStaticReferences(-113);
           hj.a(0);

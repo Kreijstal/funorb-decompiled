@@ -157,7 +157,7 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           var4_int = param3.getGroupIdByName(param1, (byte) -89);
           var5 = param3.getFileIdByName(param0, -27964, var4_int);
-          stackIn_4_0 = fi.a(param3, var5, (byte) 62, var4_int);
+          stackIn_4_0 = MenuSelectionInput.a(param3, var5, (byte) 62, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

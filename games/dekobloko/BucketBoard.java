@@ -1423,7 +1423,7 @@ final class BucketBoard {
             }
             if (0 < integerLocal18) {
               integerLocal50 = AgeValidator.integerArrayArrayState0015[0][this.integerState0453];
-              rawPcmStreamArrayLocal25 = MixedSupport116.rawPcmStreamArrayArrayState0001[0];
+              rawPcmStreamArrayLocal25 = MenuSelectionInput.rawPcmStreamArrayArrayState0001[0];
               integerLocal41 = (1 + (int)((double)this.integerState0446 * Math.sqrt((double)integerLocal18))) / 2;
               if (integerLocal41 > this.integerState0446) {
                 integerLocal41 = this.integerState0446;
@@ -1444,7 +1444,7 @@ final class BucketBoard {
             }
             if (0 < integerLocal46) {
               integerLocal51 = AgeValidator.integerArrayArrayState0015[1][this.integerState0453];
-              rawPcmStreamArrayLocal33 = MixedSupport116.rawPcmStreamArrayArrayState0001[1];
+              rawPcmStreamArrayLocal33 = MenuSelectionInput.rawPcmStreamArrayArrayState0001[1];
               integerLocal42 = (1 + (int)((double)this.integerState0446 * Math.sqrt((double)integerLocal46))) / 2;
               if (this.integerState0446 < integerLocal42) {
                 integerLocal42 = this.integerState0446;

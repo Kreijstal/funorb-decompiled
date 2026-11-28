@@ -155,8 +155,8 @@ final class cg {
             }
           }
           bd.field_d = nj.field_u.field_f * (UiWidget.field_z + fh.field_e << 1);
-          vh.field_g = -(var7Lifetime1 >> 1) + of.field_k;
-          tf.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + of.field_k;
+          vh.field_g = -(var7Lifetime1 >> 1) + MenuSelectionInput.field_k;
+          tf.field_o = -(var7Lifetime1 >> 1) + var7Lifetime1 + MenuSelectionInput.field_k;
           if (param0 != -25) {
             field_b = (byte[][]) null;
           }

@@ -63,7 +63,7 @@ final class ArchiveIndex {
               if (param1 <= 34) {
                 field_k = 6;
               }
-              param0.getAppletContext().showDocument(nn.a(121, param0, var2), "_top");
+              param0.getAppletContext().showDocument(MenuSelectionInput.a(121, param0, var2), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

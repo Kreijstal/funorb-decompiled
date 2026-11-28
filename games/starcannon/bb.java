@@ -133,7 +133,7 @@ final class bb {
 
     final void b(byte param0) {
         int fieldTemp$0 = 0;
-        if (n.field_a != null) {
+        if (MenuSelectionInput.field_a != null) {
           return;
         }
         if (param0 != 44) {

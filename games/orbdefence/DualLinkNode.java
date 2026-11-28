@@ -94,12 +94,12 @@ class DualLinkNode extends IntrusiveNode {
           }
           var6 = param2.getParameter("currency");
           if (var6 == null) {
-            ml.field_j = 2;
+            MenuSelectionInput.field_j = 2;
           } else {
             if (!SpriteGeometry.a(10, (CharSequence) ((Object) var6))) {
-              ml.field_j = 2;
+              MenuSelectionInput.field_j = 2;
             } else {
-              ml.field_j = th.a(103, (CharSequence) ((Object) var6));
+              MenuSelectionInput.field_j = th.a(103, (CharSequence) ((Object) var6));
             }
           }
           ArchiveIndex.field_t = param0;

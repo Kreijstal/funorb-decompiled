@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport116 {
+final class MenuSelectionInput {
     static SceneWidget sceneWidgetState0111;
     static String stringState0511;
     private int integerState0749;
@@ -33,12 +33,12 @@ final class MixedSupport116 {
 
     final boolean computeBoolean1517(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          MixedSupport116.clearStaticReferences(-70);
+          MenuSelectionInput.clearStaticReferences(-70);
         }
         return this.integerState0755 != 0 ? true : false;
     }
 
-    final boolean computeBoolean1523(int integerArgument1) {
+    final boolean isHomePressed(int integerArgument1) {
         if (integerArgument1 <= 111) {
           rgbSpriteState0056 = (RgbSprite) null;
         }
@@ -54,14 +54,14 @@ final class MixedSupport116 {
         int integerLocal1 = -68 / ((54 - integerArgument2) / 44);
     }
 
-    final boolean computeBoolean1510(byte byteArgument1) {
+    final boolean isEndPressed(byte byteArgument1) {
         if (byteArgument1 != -51) {
           return false;
         }
         return this.integerState0752 == 103 ? true : false;
     }
 
-    final boolean computeBoolean1522(boolean booleanArgument1) {
+    final boolean isLeftPressed(boolean booleanArgument1) {
         if (!booleanArgument1) {
           return true;
         }
@@ -106,7 +106,7 @@ final class MixedSupport116 {
         }
     }
 
-    final boolean computeBoolean1521(int integerArgument1) {
+    final boolean isRightPressed(int integerArgument1) {
         int integerLocal1 = 90 % ((31 - integerArgument1) / 42);
         return this.integerState0752 == 97 ? true : false;
     }
@@ -258,7 +258,7 @@ final class MixedSupport116 {
         resourceArchiveState0021 = null;
         rgbSpriteState0056 = null;
         if (integerArgument1 != -28610) {
-          MixedSupport116.clearStaticReferences(69);
+          MenuSelectionInput.clearStaticReferences(69);
         }
         rawPcmStreamArrayArrayState0001 = (RawPcmStream[][]) null;
         stringState0513 = null;
@@ -320,12 +320,12 @@ final class MixedSupport116 {
         return stackBooleanLocal1;
     }
 
-    public MixedSupport116() {
+    public MenuSelectionInput() {
         this.booleanState0178 = false;
         this.integerState0754 = 0;
     }
 
-    MixedSupport116(int integerArgument1) {
+    MenuSelectionInput(int integerArgument1) {
         this.booleanState0178 = false;
         this.integerState0754 = 0;
         this.integerState0756 = integerArgument1;

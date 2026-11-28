@@ -67,8 +67,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           this.field_X = param0;
           if (ok.field_b != this.field_Q) {
-            if (this.field_Q != jh.field_f) {
-              this.field_Q = jh.field_f;
+            if (this.field_Q != MenuSelectionInput.field_f) {
+              this.field_Q = MenuSelectionInput.field_f;
               this.field_Y = 0;
             }
           } else {
@@ -95,7 +95,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (this.field_Q == jh.field_f) {
+        if (this.field_Q == MenuSelectionInput.field_f) {
           return;
         }
         this.field_Y = 0;
@@ -165,7 +165,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (this.field_Q == null) {
           return super.advanceDialogAnimation((byte) 8);
         }
-        if (this.field_Q != jh.field_f) {
+        if (this.field_Q != MenuSelectionInput.field_f) {
           if (mi.field_D != this.field_Q) {
             return super.advanceDialogAnimation((byte) 8);
           }

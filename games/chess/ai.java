@@ -69,7 +69,7 @@ final class ai {
             var5 = FullscreenFocusCanvas.a(param2, var4, (byte) 64);
           }
           if (3 == pk.field_b) {
-            var5 = of.a(var4, param2, var4, -1);
+            var5 = MenuSelectionInput.a(var4, param2, var4, -1);
           }
           if (var5 != null) {
             String var6 = (String) null;

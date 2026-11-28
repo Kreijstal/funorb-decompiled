@@ -31,7 +31,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             }
             ByteStorage.field_a = param0;
             if (ByteStorage.field_a != null) {
-              ml.field_c.a(param2, ByteStorage.field_a, param5, param4, param3, -107);
+              MenuSelectionInput.field_c.a(param2, ByteStorage.field_a, param5, param4, param3, -107);
             }
           }
           return;

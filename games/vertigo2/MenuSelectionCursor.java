@@ -694,7 +694,7 @@ final class MenuSelectionCursor {
         field_e = null;
     }
 
-    final boolean c(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 == 0) {
           return this.field_i == 103 ? true : false;
         }
@@ -702,11 +702,11 @@ final class MenuSelectionCursor {
         return this.field_i == 103 ? true : false;
     }
 
-    final boolean d(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 == -98) {
           return this.field_i == 97 ? true : false;
         }
-        this.c(-119);
+        this.isEndPressed(-119);
         return this.field_i == 97 ? true : false;
     }
 
@@ -894,7 +894,7 @@ final class MenuSelectionCursor {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 <= -58) {
           return this.field_i == 96 ? true : false;
         }
@@ -902,7 +902,7 @@ final class MenuSelectionCursor {
         return this.field_i == 96 ? true : false;
     }
 
-    final boolean a(byte param0) {
+    final boolean isHomePressed(byte param0) {
         if (param0 != 45) {
           return false;
         }

@@ -698,7 +698,7 @@ public final class DungeonAssault extends NetworkGameClient {
           MusicPatchPcmStream.resetStaticState(26609);
           AudioOutput.clearStaticReferences();
           cb.clearStaticReferences(27525);
-          ae.clearStaticReferences((byte) -4);
+          MenuSelectionInput.clearStaticReferences((byte) -4);
           ko.clearDeclaredStaticReferences(-125);
           qk.clearStaticReferences((byte) 127);
           uf.clearStaticReferences(0);

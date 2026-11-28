@@ -15,7 +15,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     static String field_L;
 
     final static void k(int param0) {
-        vh var1 = (vh) (ml.field_f.removeLast((byte) 42));
+        vh var1 = (vh) (MenuSelectionInput.field_f.removeLast((byte) 42));
         if (var1 == null) {
           var1 = new vh();
         }

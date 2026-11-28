@@ -18,7 +18,7 @@ final class kd {
     private String[] field_j;
     private Sprite field_g;
     private Sprite field_a;
-    private nn field_c;
+    private MenuSelectionInput field_c;
     private boolean field_o;
     static String[] field_k;
     private int field_t;
@@ -200,7 +200,7 @@ final class kd {
             this.field_m = 2;
           }
           this.field_h = param1;
-          this.field_c = new nn(2);
+          this.field_c = new MenuSelectionInput(2);
           if (!param3) {
             return;
           }

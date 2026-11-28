@@ -43,7 +43,7 @@ abstract class ByteStorage {
         }
         ia.a(-74);
         if (150 <= vg.field_z) {
-          pl.field_e.drawWithOpacity(var3 + 15, 10 + var4, var5);
+          MenuSelectionInput.field_e.drawWithOpacity(var3 + 15, 10 + var4, var5);
         } else {
           nj.field_b.drawHalfSize(var3, var4);
         }

@@ -30,7 +30,7 @@ final class GzipDecompressor {
         if (mn.field_x > 200) {
           var5 = (-mn.field_x + 250 << 8) / 50;
         }
-        ArchiveProvider.a(nn.field_c, 127);
+        ArchiveProvider.a(MenuSelectionInput.field_c, 127);
         dj.a();
         SoftwareRasterizer.clearRaster();
         AlphaWidgetContainer.o(-1236579128);
@@ -41,7 +41,7 @@ final class GzipDecompressor {
         if (mn.field_x >= 150) {
           bl.field_x.drawWithOpacity(15 + var3, 10 + var4, var5);
         } else {
-          nn.field_c.drawHalfSize(var3, var4);
+          MenuSelectionInput.field_c.drawHalfSize(var3, var4);
         }
         var6 = mn.field_x - 125;
         if (var6 > 0 &&

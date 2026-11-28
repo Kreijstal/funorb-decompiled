@@ -103,7 +103,7 @@ public final class TorChallenge extends GameClientBase {
               wf.field_b = qk.a("", "interface_seals", SingleChildWidgetContainer.field_C, 0);
               MusicPatchNode.field_j = qk.a("", "interface_sealscollected", SingleChildWidgetContainer.field_C, param0 ^ 1);
               mb.field_d = SpriteLoader.a(-128, "interface_health_icon", "", SingleChildWidgetContainer.field_C);
-              rl.field_h = SpriteLoader.a(param0 - 129, "boss_heads", "", SingleChildWidgetContainer.field_C);
+              MenuSelectionInput.field_h = SpriteLoader.a(param0 - 129, "boss_heads", "", SingleChildWidgetContainer.field_C);
               SectorCacheStore.field_f.bindAsTarget(-63);
               ie.field_f = new Sprite[3][2];
               ie.field_f[0][0] = rc.field_p[0];
@@ -1688,7 +1688,7 @@ public final class TorChallenge extends GameClientBase {
             ij.c((byte) -94);
           }
           var2_int = -126 / ((11 - param0) / 36);
-          rl.c(-94);
+          MenuSelectionInput.c(-94);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1900,7 +1900,7 @@ public final class TorChallenge extends GameClientBase {
           AudioOutput.clearStaticReferences();
           CrossfadingMidiPcmStream.b(false);
           a.clearStaticReferences((byte) 106);
-          rl.clearStaticReferences((byte) -82);
+          MenuSelectionInput.clearStaticReferences((byte) -82);
           rc.b(true);
           h.clearStaticReferences(38);
           ec.clearStaticReferences(-1);

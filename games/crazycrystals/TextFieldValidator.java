@@ -35,7 +35,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     final static int a(int param0, byte param1) {
         int var3 = CrazyCrystals.field_B;
         AgeValidator.field_k = null;
-        jh.field_e = 0;
+        MenuSelectionInput.field_e = 0;
         so.field_c = null;
         int var2 = cb.field_m;
         if (param1 > -99) {

@@ -490,7 +490,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 }
               }
             }
-            var23 = of.a(var12.field_Mb, -26564, var20);
+            var23 = MenuSelectionInput.a(var12.field_Mb, -26564, var20);
             if (var23 != null) {
               var24_intLifetime1 = var12.field_Xb.field_xb.lineCount(var23, var12.field_M - BirthDateValidator.field_g - BirthDateValidator.field_g);
               var12.field_Xb.field_eb = var12.field_Sb * 256 / ig.field_g;
@@ -563,7 +563,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
                 } else {
                   if (var12.field_Jb >= var7) {
                     if (var12.field_Pb < var6) {
-                      var24 = MatchingFieldValidator.a(of.field_b, new String[]{null, Integer.toString(var6)}, (byte) -124);
+                      var24 = MatchingFieldValidator.a(MenuSelectionInput.field_b, new String[]{null, Integer.toString(var6)}, (byte) -124);
                     } else {
                       if ((~var12.field_Wb & var8) != 0) {
                         var25_int = ie.a(var8 & ~var12.field_Wb, (byte) -59);

@@ -185,11 +185,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 13) {
             try {
-              if (null == ml.field_e) {
-                ml.field_e = new uj(wc.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (null == MenuSelectionInput.field_e) {
+                MenuSelectionInput.field_e = new uj(wc.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ml.field_e.b(param1 - 3)) {
-                var12 = ml.field_e.a(5);
+              if (MenuSelectionInput.field_e.b(param1 - 3)) {
+                var12 = MenuSelectionInput.field_e.a(5);
                 if (var12 == null) {
                   var9 = (String) null;
                   li.a(-1, (String) null);
@@ -197,14 +197,14 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var7 = GrowableIntArray.decodeCp1252String(var12.position, 0, 0, var12.payload);
                   li.a(param1 + 0, var7);
                 }
-                ml.field_e = null;
+                MenuSelectionInput.field_e = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
               MouseWheelInput.a((byte) -13, (Throwable) ((Object) var5), "S1");
               li.a(param1 + 0, (String) null);
-              ml.field_e = null;
+              MenuSelectionInput.field_e = null;
             }
           }
           if (var4 == 15) {

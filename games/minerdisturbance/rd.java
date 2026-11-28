@@ -31,7 +31,7 @@ final class rd {
               var8 = (java.applet.Applet) null;
               rd.a((byte) -104, (java.applet.Applet) null);
             }
-            if (nn.field_q) {
+            if (MenuSelectionInput.field_q) {
               return true;
             }
             try {

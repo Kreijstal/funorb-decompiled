@@ -283,7 +283,7 @@ final class vk extends am {
           if (param1 != 4096) {
             vk.b(37);
           }
-          var3 = db.a(param0, 31108);
+          var3 = MenuSelectionInput.a(param0, 31108);
           stackIn_7_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

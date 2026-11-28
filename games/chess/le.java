@@ -261,7 +261,7 @@ final class le {
         var10 = Chess.field_G;
         try {
           var1_int = -vh.field_g + tf.field_o;
-          vh.field_g = -(var1_int >> 1) + of.field_k;
+          vh.field_g = -(var1_int >> 1) + MenuSelectionInput.field_k;
           tf.field_o = var1_int + vh.field_g;
           id.field_c = -(bd.field_d >> 1) + pd.field_Fb;
           var2 = id.field_c;
@@ -286,7 +286,7 @@ final class le {
               stackIn_16_1 = 26;
               stackIn_17_2 = !(0 > var4);
               var7 = in.a(stackIn_16_0, stackIn_16_1, stackIn_17_2);
-              var8 = of.field_k - (var7 >> 1);
+              var8 = MenuSelectionInput.field_k - (var7 >> 1);
               if (var4 >= 0) {
                 if (~nj.field_u.field_h == ~var4) {
                   stackIn_24_0 = ig.field_b;

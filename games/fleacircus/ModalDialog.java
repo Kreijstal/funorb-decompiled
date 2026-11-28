@@ -144,7 +144,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
                 continue;
               }
               var5++;
-              var8 = pl.a((CharSequence) ((Object) var7_ref_String), -9816);
+              var8 = MenuSelectionInput.a((CharSequence) ((Object) var7_ref_String), -9816);
               var4 = var4 + (param1[var8].length() + (var6_int - var5));
               continue;
             }
@@ -180,7 +180,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               continue;
             }
             var5Lifetime1++;
-            var10 = pl.a((CharSequence) ((Object) var9), -9816);
+            var10 = MenuSelectionInput.a((CharSequence) ((Object) var9), -9816);
             discarded$1 = var6.append(param0.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$2 = var6.append(param1[var10]);

@@ -424,7 +424,7 @@ public final class OrbDefence extends NetworkGameClient {
         AudioOutput.clearStaticReferences();
         CrossfadingMidiPcmStream.clearStaticReferences(true);
         am.a((byte) 29);
-        ml.clearStaticReferences(true);
+        MenuSelectionInput.clearStaticReferences(true);
         pf.clearStaticReferences(param0);
         lm.b(5);
         aj.clearStaticReferences((byte) -94);
@@ -917,12 +917,12 @@ public final class OrbDefence extends NetworkGameClient {
         if (ContentTransitionDialog.field_N != null) {
           for (var3 = 0; 15 > var3; var3++) {
             if (null != ee.field_b[var3] &&
-              !ml.field_c.prepareTrackSamples(ContentTransitionDialog.field_N, cj.field_b, (byte) 31, ee.field_b[var3], 176400)) {
+              !MenuSelectionInput.field_c.prepareTrackSamples(ContentTransitionDialog.field_N, cj.field_b, (byte) 31, ee.field_b[var3], 176400)) {
               SoundCache.resetFrameTiming(param1 ^ 0);
               return false;
             }
           }
-          ml.field_c.releasePatchSampleIds((byte) 27);
+          MenuSelectionInput.field_c.releasePatchSampleIds((byte) 27);
           ContentTransitionDialog.field_N = null;
           cj.field_b = null;
           SoundCache.resetFrameTiming(64);

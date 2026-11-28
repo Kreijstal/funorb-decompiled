@@ -5,7 +5,7 @@ import java.util.*;
 
 final class t {
     static String field_c;
-    private pl field_b;
+    private MenuSelectionInput field_b;
     private int field_f;
     private int field_e;
     private int field_g;
@@ -53,7 +53,7 @@ final class t {
         }
         MatchingFieldValidator.field_p.drawParagraph(ModalDialog.a(DraggableWidgetContainer.field_G, new String[]{FrameTimer.field_c[fleas.field_E][var5]}, true), 170, var2 - 27, 300, 320, var3, var4, 1, 0, MatchingFieldValidator.field_p.field_H);
         var2 += 90;
-        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(va.field_s, new String[]{Integer.toString(pl.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
+        MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(va.field_s, new String[]{Integer.toString(MenuSelectionInput.field_f), Integer.toString((int) ia.field_m[fleas.field_E][var5].field_f)}, true), 320, var2, var3, var4);
         var2 += 40;
         MatchingFieldValidator.field_p.drawCentred(ModalDialog.a(SocketConnector.field_h, new String[]{Integer.toString(wi.field_b)}, true), 320, var2, var3, var4);
         int var7 = -113 % ((param0 - 12) / 34);
@@ -217,7 +217,7 @@ final class t {
           return ia.field_t[this.field_i] + param1 * 160;
         }
         if (param0 != -13) {
-          this.field_b = (pl) null;
+          this.field_b = (MenuSelectionInput) null;
         }
         return ia.field_t[this.field_i];
     }
@@ -481,10 +481,10 @@ final class t {
           -2 != var4 &&
           1 != var4) {
           if (var4 == 10) {
-            if (pl.field_l[fleas.field_E] / 3 > tj.field_a) {
+            if (MenuSelectionInput.field_l[fleas.field_E] / 3 > tj.field_a) {
               var3 = ModalDialogHost.field_E;
             } else {
-              if (tj.field_a < pl.field_l[fleas.field_E] * 2 / 3) {
+              if (tj.field_a < MenuSelectionInput.field_l[fleas.field_E] * 2 / 3) {
                 var3 = me.field_g;
               } else {
                 var3 = MusicPatchNode.field_s;
@@ -867,16 +867,16 @@ final class t {
                         if (var6 != 12) {
                           if (var6 == 13) {
                             var4 = CrossfadingMidiPcmStream.field_D;
-                            if (this.field_b.g(-115)) {
+                            if (this.field_b.isHomePressed(-115)) {
                               lg.a(-104, 0);
                             }
-                            if (this.field_b.a((byte) -29)) {
+                            if (this.field_b.isEndPressed((byte) -29)) {
                               lg.a(-99, 256);
                             }
-                            if (this.field_b.e(96)) {
+                            if (this.field_b.isLeftPressed(96)) {
                               nc.a((byte) -102);
                             }
-                            if (this.field_b.a(-23670)) {
+                            if (this.field_b.isRightPressed(-23670)) {
                               DualLinkNode.a((byte) 93);
                             }
                             if (this.field_b.a(false)) {
@@ -1080,16 +1080,16 @@ final class t {
                           }
                         } else {
                           var4 = ByteArrayPoolSupport.field_d;
-                          if (this.field_b.g(-63)) {
+                          if (this.field_b.isHomePressed(-63)) {
                             ia.a(true, 0);
                           }
-                          if (this.field_b.a((byte) -29)) {
+                          if (this.field_b.isEndPressed((byte) -29)) {
                             ia.a(true, 256);
                           }
-                          if (this.field_b.e(96)) {
+                          if (this.field_b.isLeftPressed(96)) {
                             nj.a(-9340);
                           }
-                          if (this.field_b.a(-23670)) {
+                          if (this.field_b.isRightPressed(-23670)) {
                             ContextualRuntimeException.a(-32);
                           }
                           if (this.field_b.a(false)) {
@@ -1500,7 +1500,7 @@ final class t {
         this.field_g = -1;
         this.field_f = -1;
         this.field_i = param0;
-        this.field_b = new pl(ia.field_p[param0].length);
+        this.field_b = new MenuSelectionInput(ia.field_p[param0].length);
     }
 
     static {

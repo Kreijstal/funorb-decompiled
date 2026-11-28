@@ -359,16 +359,16 @@ final class ed {
           var3 = var2.field_w;
           var4 = var2.field_t;
           we.a(-66);
-          pl.field_e = new RgbSprite(var3, 3 * var4 / 4);
-          pl.field_e.bindAsRenderTarget();
+          MenuSelectionInput.field_e = new RgbSprite(var3, 3 * var4 / 4);
+          MenuSelectionInput.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ge.field_f = new RgbSprite(var3, -pl.field_e.field_t + var4);
+          ge.field_f = new RgbSprite(var3, -MenuSelectionInput.field_e.field_t + var4);
           ge.field_f.bindAsRenderTarget();
-          var2.drawOpaque(0, -pl.field_e.field_t);
+          var2.drawOpaque(0, -MenuSelectionInput.field_e.field_t);
           if (param1 >= -27) {
             field_b = false;
           }
-          ge.field_f.field_v = pl.field_e.field_t;
+          ge.field_f.field_v = MenuSelectionInput.field_e.field_t;
           ia.a(-100);
         } catch (RuntimeException runtimeException) {
           throw pf.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

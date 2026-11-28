@@ -13668,12 +13668,44 @@
       "renamedSymbol": "M:uh.clearStaticReferences(B)V"
     },
     {
+      "symbol": "M:uj.a(B)Z",
+      "originalName": "a",
+      "to": "isHomePressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Home. The original Java key table maps it to 102.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isHomePressed(B)Z"
+    },
+    {
       "symbol": "M:uj.a(Z)V",
       "originalName": "a",
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
       "renamedSymbol": "M:MenuSelectionCursor.clearStaticReferences(Z)V"
+    },
+    {
+      "symbol": "M:uj.b(I)Z",
+      "originalName": "b",
+      "to": "isLeftPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Left. The original Java key table maps it to 96.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isLeftPressed(I)Z"
+    },
+    {
+      "symbol": "M:uj.c(I)Z",
+      "originalName": "c",
+      "to": "isEndPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:uj.d(I)Z",
+      "originalName": "d",
+      "to": "isRightPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Right. The original Java key table maps it to 97.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionCursor.isRightPressed(I)Z"
     },
     {
       "symbol": "M:uk.a(B)V",
@@ -294962,9 +294994,9 @@
     },
     {
       "symbol": "M:uj.a(B)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.a(B)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isHomePressed(B)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isHomePressed",
       "declaration": {
         "file": "uj.java",
         "start": 26050,
@@ -295061,9 +295093,9 @@
     },
     {
       "symbol": "M:uj.b(I)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.b(I)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isLeftPressed(I)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "isLeftPressed",
       "declaration": {
         "file": "uj.java",
         "start": 25833,
@@ -295083,9 +295115,9 @@
     },
     {
       "symbol": "M:uj.c(I)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.c(I)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isEndPressed(I)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "isEndPressed",
       "declaration": {
         "file": "uj.java",
         "start": 19108,
@@ -295105,9 +295137,9 @@
     },
     {
       "symbol": "M:uj.d(I)Z",
-      "renamedSymbol": "M:MenuSelectionCursor.d(I)Z",
+      "renamedSymbol": "M:MenuSelectionCursor.isRightPressed(I)Z",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "isRightPressed",
       "declaration": {
         "file": "uj.java",
         "start": 19316,
@@ -379420,7 +379452,7 @@
     },
     {
       "symbol": "P:uj.a(B)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.a(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isHomePressed(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379673,7 +379705,7 @@
     },
     {
       "symbol": "P:uj.b(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.b(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isLeftPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379695,7 +379727,7 @@
     },
     {
       "symbol": "P:uj.c(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.c(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isEndPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -379717,7 +379749,7 @@
     },
     {
       "symbol": "P:uj.d(I)Z#0",
-      "renamedSymbol": "P:MenuSelectionCursor.d(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionCursor.isRightPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -448058,7 +448090,7 @@
       "original": "fo.java",
       "renamed": "fo.java",
       "inputSha256": "5f50aaf74f0b07432c4601cf64b9a7fa0aa45dee4a84376ce0004a07d180ae0e",
-      "outputSha256": "014625cfd82417d2668c7219cf08582590ccf8df54a557f2845ed7027646caeb",
+      "outputSha256": "535740b04190c566bc4dd49772d9288f6227850da3ca4415944beb7985b38788",
       "edits": [
         {
           "start": 66,
@@ -450031,6 +450063,13 @@
           "renamed": "selectedIndex"
         },
         {
+          "start": 23778,
+          "end": 23779,
+          "symbol": "M:uj.d(I)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
+        },
+        {
           "start": 23815,
           "end": 23822,
           "symbol": "F:uj.field_c:I",
@@ -451487,6 +451526,13 @@
           "kind": "label"
         },
         {
+          "start": 49835,
+          "end": 49836,
+          "symbol": "M:uj.a(B)Z",
+          "original": "a",
+          "renamed": "isHomePressed"
+        },
+        {
           "start": 49881,
           "end": 49883,
           "symbol": "C:tg",
@@ -451499,6 +451545,13 @@
           "symbol": "C:pk",
           "original": "pk",
           "renamed": "TextHotspotBounds"
+        },
+        {
+          "start": 50038,
+          "end": 50039,
+          "symbol": "M:uj.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
         },
         {
           "start": 50072,
@@ -451550,6 +451603,13 @@
           "renamed": "TextHotspotBounds"
         },
         {
+          "start": 50972,
+          "end": 50973,
+          "symbol": "M:uj.b(I)Z",
+          "original": "b",
+          "renamed": "isLeftPressed"
+        },
+        {
           "start": 51013,
           "end": 51015,
           "symbol": "C:tg",
@@ -451562,6 +451622,13 @@
           "symbol": "C:dk",
           "original": "dk",
           "renamed": "EmailFormatValidator"
+        },
+        {
+          "start": 51174,
+          "end": 51175,
+          "symbol": "M:uj.d(I)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
         },
         {
           "start": 51210,
@@ -451601,6 +451668,20 @@
           "kind": "label"
         },
         {
+          "start": 51829,
+          "end": 51830,
+          "symbol": "M:uj.a(B)Z",
+          "original": "a",
+          "renamed": "isHomePressed"
+        },
+        {
+          "start": 51959,
+          "end": 51960,
+          "symbol": "M:uj.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
+        },
+        {
           "start": 52184,
           "end": 52186,
           "symbol": "C:kd",
@@ -451613,6 +451694,20 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 52841,
+          "end": 52842,
+          "symbol": "M:uj.b(I)Z",
+          "original": "b",
+          "renamed": "isLeftPressed"
+        },
+        {
+          "start": 52979,
+          "end": 52980,
+          "symbol": "M:uj.d(I)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
         },
         {
           "start": 53352,
@@ -547869,7 +547964,7 @@
       "original": "uj.java",
       "renamed": "MenuSelectionCursor.java",
       "inputSha256": "b47e0bbb7aeef1db330b1641c999e8e5b3924e74095d8b4437315e4d33986a1c",
-      "outputSha256": "ee9fb5b26989736432177a3ae5f80bac365aaa095a51cce59de1f184e59b934a",
+      "outputSha256": "e914126669212534b597eb9a5a87410c97ad5b6bb43367521855a8f5fe2390a1",
       "edits": [
         {
           "start": 50,
@@ -549223,11 +549318,32 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 19108,
+          "end": 19109,
+          "symbol": "M:uj.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
+        },
+        {
           "start": 19222,
           "end": 19224,
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "MenuSelectionCursor"
+        },
+        {
+          "start": 19316,
+          "end": 19317,
+          "symbol": "M:uj.d(I)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
+        },
+        {
+          "start": 19436,
+          "end": 19437,
+          "symbol": "M:uj.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
         },
         {
           "start": 22581,
@@ -549242,6 +549358,20 @@
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 25833,
+          "end": 25834,
+          "symbol": "M:uj.b(I)Z",
+          "original": "b",
+          "renamed": "isLeftPressed"
+        },
+        {
+          "start": 26050,
+          "end": 26051,
+          "symbol": "M:uj.a(B)Z",
+          "original": "a",
+          "renamed": "isHomePressed"
         },
         {
           "start": 26328,
@@ -572739,10 +572869,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/vertigo2"
     },
-    "rulesSha256": "73a0a73a3de3c44866d2e67ff38374e8d1c80c8efc5a019864096741f7cce374",
+    "rulesSha256": "748c1bd8965c9bd26eca1402cea28de1a53b016d75682c02e153d8f650078524",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
-    "outputTreeSha256": "881487aef90435676062eb993f2508560d74897f178f9d4c582b570c2d2001b8",
+    "outputTreeSha256": "bbde198fbf674af9065f55b3f9df271eef7cf01f0aa5962d9c408c010fde82d3",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -57,12 +57,12 @@ final class BufferedSocket implements Runnable {
         }
         else {
           if (ia.field_m[fleas.field_E].length <= tj.field_a) {
-            if (hj.field_a[1] == -1 + pl.field_l[1] &&
-              hj.field_a[0] == -1 + pl.field_l[0]) {
+            if (hj.field_a[1] == -1 + MenuSelectionInput.field_l[1] &&
+              hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) {
               hg.a(-25389, 3, 252, tj.field_a);
             }
-            if ((pl.field_l[1] - 1 == hj.field_a[1] ||
-              hj.field_a[0] == -1 + pl.field_l[0]) &&
+            if ((MenuSelectionInput.field_l[1] - 1 == hj.field_a[1] ||
+              hj.field_a[0] == -1 + MenuSelectionInput.field_l[0]) &&
               tg.field_g) {
               hg.a(-25389, 15, 240, tj.field_a);
             }

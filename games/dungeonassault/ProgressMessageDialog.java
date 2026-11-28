@@ -5,7 +5,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     private StripedProgressWidget field_Bb;
     static String field_Lb;
     private boolean field_Mb;
-    static ae field_Jb;
+    static MenuSelectionInput field_Jb;
     static g field_Ib;
     private boolean field_Db;
     private boolean field_Gb;
@@ -309,6 +309,6 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         field_Lb = "Exit without saving";
         field_Hb = false;
         field_Fb = new int[]{18, 10, 19, 24, 25, 26, 27};
-        field_Jb = new ae(field_Fb.length);
+        field_Jb = new MenuSelectionInput(field_Fb.length);
     }
 }

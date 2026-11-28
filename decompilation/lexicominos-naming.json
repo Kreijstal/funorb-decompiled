@@ -556,6 +556,14 @@
       "renamedSymbol": "C:PcmOutputWorker"
     },
     {
+      "symbol": "C:fi",
+      "originalName": "fi",
+      "to": "MenuSelectionInput",
+      "evidence": "Tracks menu selection and input mode, captures a shared stored key, and processes vertical and horizontal navigation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MenuSelectionInput"
+    },
+    {
       "symbol": "C:fj",
       "originalName": "fj",
       "to": "DiskArchiveRequest",
@@ -4146,6 +4154,38 @@
       "evidence": "Complete cleanup statement proof reviewed: 9 null writes to 5 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish each target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 c7c063d14be3e27ce2f6c5b3916afd4aa4a32b6a18676376b13ae9f31dd56b34.",
       "confidence": "reviewed",
       "renamedSymbol": "M:fg.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:fi.a(I)Z",
+      "originalName": "a",
+      "to": "isEndPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:fi.d(B)Z",
+      "originalName": "d",
+      "to": "isRightPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Right. The original Java key table maps it to 97.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(B)Z"
+    },
+    {
+      "symbol": "M:fi.e(B)Z",
+      "originalName": "e",
+      "to": "isHomePressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Home. The original Java key table maps it to 102.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(B)Z"
+    },
+    {
+      "symbol": "M:fi.f(I)Z",
+      "originalName": "f",
+      "to": "isLeftPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Left. The original Java key table maps it to 96.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(I)Z"
     },
     {
       "symbol": "M:fj.c(B)I",
@@ -12085,9 +12125,9 @@
     },
     {
       "symbol": "C:fi",
-      "renamedSymbol": "C:fi",
+      "renamedSymbol": "C:MenuSelectionInput",
       "originalName": "fi",
-      "renamedName": "fi",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "fi.java",
         "start": 50,
@@ -15979,7 +16019,7 @@
     },
     {
       "symbol": "F:bc.field_H:Lfi;",
-      "renamedSymbol": "F:RichTextWidget.field_H:Lfi;",
+      "renamedSymbol": "F:RichTextWidget.field_H:LMenuSelectionInput;",
       "originalName": "field_H",
       "renamedName": "field_H",
       "declaration": {
@@ -20302,7 +20342,7 @@
     },
     {
       "symbol": "F:fi.field_a:I",
-      "renamedSymbol": "F:fi.field_a:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -20313,7 +20353,7 @@
     },
     {
       "symbol": "F:fi.field_b:I",
-      "renamedSymbol": "F:fi.field_b:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -20324,7 +20364,7 @@
     },
     {
       "symbol": "F:fi.field_c:I",
-      "renamedSymbol": "F:fi.field_c:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -20335,7 +20375,7 @@
     },
     {
       "symbol": "F:fi.field_d:I",
-      "renamedSymbol": "F:fi.field_d:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -20346,7 +20386,7 @@
     },
     {
       "symbol": "F:fi.field_e:I",
-      "renamedSymbol": "F:fi.field_e:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -20357,7 +20397,7 @@
     },
     {
       "symbol": "F:fi.field_f:I",
-      "renamedSymbol": "F:fi.field_f:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -20368,7 +20408,7 @@
     },
     {
       "symbol": "F:fi.field_g:I",
-      "renamedSymbol": "F:fi.field_g:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -20379,7 +20419,7 @@
     },
     {
       "symbol": "F:fi.field_h:I",
-      "renamedSymbol": "F:fi.field_h:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_h:I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -20390,7 +20430,7 @@
     },
     {
       "symbol": "F:fi.field_i:Z",
-      "renamedSymbol": "F:fi.field_i:Z",
+      "renamedSymbol": "F:MenuSelectionInput.field_i:Z",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -20401,7 +20441,7 @@
     },
     {
       "symbol": "F:fi.field_j:I",
-      "renamedSymbol": "F:fi.field_j:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_j:I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -31929,7 +31969,7 @@
     },
     {
       "symbol": "F:sg.field_c:Lfi;",
-      "renamedSymbol": "F:sg.field_c:Lfi;",
+      "renamedSymbol": "F:sg.field_c:LMenuSelectionInput;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -71925,7 +71965,7 @@
     },
     {
       "symbol": "L:fi.a(B)V#0",
-      "renamedSymbol": "L:fi.a(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -71936,7 +71976,7 @@
     },
     {
       "symbol": "L:fi.a(III)V#0",
-      "renamedSymbol": "L:fi.a(III)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(III)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -71947,7 +71987,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#0",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -71958,7 +71998,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#1",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#1",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -71969,7 +72009,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#2",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#2",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -71980,7 +72020,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#3",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#3",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -71991,7 +72031,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#4",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#4",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -72002,7 +72042,7 @@
     },
     {
       "symbol": "L:fi.a(Lsh;IBI)[Ldb;#5",
-      "renamedSymbol": "L:fi.a(LResourceArchive;IBI)[LRgbSprite;#5",
+      "renamedSymbol": "L:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#5",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -72013,7 +72053,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#0",
-      "renamedSymbol": "L:fi.a(Z)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#0",
       "originalName": "var1_int",
       "renamedName": "var1_int",
       "declaration": {
@@ -72024,7 +72064,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#1",
-      "renamedSymbol": "L:fi.a(Z)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#1",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -72035,7 +72075,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#10",
-      "renamedSymbol": "L:fi.a(Z)V#10",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#10",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -72046,7 +72086,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#11",
-      "renamedSymbol": "L:fi.a(Z)V#11",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#11",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -72057,7 +72097,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#12",
-      "renamedSymbol": "L:fi.a(Z)V#12",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#12",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -72068,7 +72108,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#13",
-      "renamedSymbol": "L:fi.a(Z)V#13",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#13",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -72079,7 +72119,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#14",
-      "renamedSymbol": "L:fi.a(Z)V#14",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#14",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -72090,7 +72130,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#15",
-      "renamedSymbol": "L:fi.a(Z)V#15",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#15",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -72101,7 +72141,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#16",
-      "renamedSymbol": "L:fi.a(Z)V#16",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#16",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -72112,7 +72152,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#17",
-      "renamedSymbol": "L:fi.a(Z)V#17",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#17",
       "originalName": "var15",
       "renamedName": "var15",
       "declaration": {
@@ -72123,7 +72163,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#18",
-      "renamedSymbol": "L:fi.a(Z)V#18",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#18",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -72134,7 +72174,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#19",
-      "renamedSymbol": "L:fi.a(Z)V#19",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#19",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -72145,7 +72185,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#2",
-      "renamedSymbol": "L:fi.a(Z)V#2",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#2",
       "originalName": "var27",
       "renamedName": "var27",
       "declaration": {
@@ -72156,7 +72196,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#20",
-      "renamedSymbol": "L:fi.a(Z)V#20",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#20",
       "originalName": "var18",
       "renamedName": "var18",
       "declaration": {
@@ -72167,7 +72207,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#21",
-      "renamedSymbol": "L:fi.a(Z)V#21",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#21",
       "originalName": "var19",
       "renamedName": "var19",
       "declaration": {
@@ -72178,7 +72218,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#22",
-      "renamedSymbol": "L:fi.a(Z)V#22",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#22",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -72189,7 +72229,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#23",
-      "renamedSymbol": "L:fi.a(Z)V#23",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#23",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -72200,7 +72240,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#24",
-      "renamedSymbol": "L:fi.a(Z)V#24",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#24",
       "originalName": "var22",
       "renamedName": "var22",
       "declaration": {
@@ -72211,7 +72251,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#25",
-      "renamedSymbol": "L:fi.a(Z)V#25",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#25",
       "originalName": "var23",
       "renamedName": "var23",
       "declaration": {
@@ -72222,7 +72262,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#26",
-      "renamedSymbol": "L:fi.a(Z)V#26",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#26",
       "originalName": "var24",
       "renamedName": "var24",
       "declaration": {
@@ -72233,7 +72273,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#27",
-      "renamedSymbol": "L:fi.a(Z)V#27",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#27",
       "originalName": "var25",
       "renamedName": "var25",
       "declaration": {
@@ -72244,7 +72284,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#28",
-      "renamedSymbol": "L:fi.a(Z)V#28",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#28",
       "originalName": "var26",
       "renamedName": "var26",
       "declaration": {
@@ -72255,7 +72295,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#29",
-      "renamedSymbol": "L:fi.a(Z)V#29",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#29",
       "originalName": "var28",
       "renamedName": "var28",
       "declaration": {
@@ -72266,7 +72306,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#3",
-      "renamedSymbol": "L:fi.a(Z)V#3",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#3",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -72277,7 +72317,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#30",
-      "renamedSymbol": "L:fi.a(Z)V#30",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#30",
       "originalName": "var29",
       "renamedName": "var29",
       "declaration": {
@@ -72288,7 +72328,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#31",
-      "renamedSymbol": "L:fi.a(Z)V#31",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#31",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -72299,7 +72339,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#4",
-      "renamedSymbol": "L:fi.a(Z)V#4",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#4",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -72310,7 +72350,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#5",
-      "renamedSymbol": "L:fi.a(Z)V#5",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#5",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -72321,7 +72361,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#6",
-      "renamedSymbol": "L:fi.a(Z)V#6",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#6",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -72332,7 +72372,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#7",
-      "renamedSymbol": "L:fi.a(Z)V#7",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#7",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -72343,7 +72383,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#8",
-      "renamedSymbol": "L:fi.a(Z)V#8",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#8",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -72354,7 +72394,7 @@
     },
     {
       "symbol": "L:fi.a(Z)V#9",
-      "renamedSymbol": "L:fi.a(Z)V#9",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#9",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -72365,7 +72405,7 @@
     },
     {
       "symbol": "L:fi.b(B)V#0",
-      "renamedSymbol": "L:fi.b(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -72376,7 +72416,7 @@
     },
     {
       "symbol": "L:fi.b(I)Z#0",
-      "renamedSymbol": "L:fi.b(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.b(I)Z#0",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -72387,7 +72427,7 @@
     },
     {
       "symbol": "L:fi.b(Z)Z#0",
-      "renamedSymbol": "L:fi.b(Z)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.b(Z)Z#0",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -72398,7 +72438,7 @@
     },
     {
       "symbol": "L:fi.c(B)V#0",
-      "renamedSymbol": "L:fi.c(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.c(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -72409,7 +72449,7 @@
     },
     {
       "symbol": "L:fi.d(I)Z#0",
-      "renamedSymbol": "L:fi.d(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.d(I)Z#0",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -72420,7 +72460,7 @@
     },
     {
       "symbol": "L:fi.e(I)Z#0",
-      "renamedSymbol": "L:fi.e(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.e(I)Z#0",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -72431,7 +72471,7 @@
     },
     {
       "symbol": "L:fi.f(I)Z#0",
-      "renamedSymbol": "L:fi.f(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isLeftPressed(I)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -164512,9 +164552,9 @@
     },
     {
       "symbol": "M:fi.<init>(I)V",
-      "renamedSymbol": "M:fi.<init>(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.<init>(I)V",
       "originalName": "fi",
-      "renamedName": "fi",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "fi.java",
         "start": 10646,
@@ -164523,7 +164563,7 @@
     },
     {
       "symbol": "M:fi.a(B)V",
-      "renamedSymbol": "M:fi.a(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(B)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164534,9 +164574,9 @@
     },
     {
       "symbol": "M:fi.a(I)Z",
-      "renamedSymbol": "M:fi.a(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isEndPressed",
       "declaration": {
         "file": "fi.java",
         "start": 1019,
@@ -164545,7 +164585,7 @@
     },
     {
       "symbol": "M:fi.a(II)V",
-      "renamedSymbol": "M:fi.a(II)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(II)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164556,7 +164596,7 @@
     },
     {
       "symbol": "M:fi.a(III)V",
-      "renamedSymbol": "M:fi.a(III)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(III)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164567,7 +164607,7 @@
     },
     {
       "symbol": "M:fi.a(IZII)V",
-      "renamedSymbol": "M:fi.a(IZII)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(IZII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164578,7 +164618,7 @@
     },
     {
       "symbol": "M:fi.a(Lsh;IBI)[Ldb;",
-      "renamedSymbol": "M:fi.a(LResourceArchive;IBI)[LRgbSprite;",
+      "renamedSymbol": "M:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164589,7 +164629,7 @@
     },
     {
       "symbol": "M:fi.a(Z)V",
-      "renamedSymbol": "M:fi.a(Z)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(Z)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -164600,7 +164640,7 @@
     },
     {
       "symbol": "M:fi.b(B)V",
-      "renamedSymbol": "M:fi.b(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.b(B)V",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -164611,7 +164651,7 @@
     },
     {
       "symbol": "M:fi.b(I)Z",
-      "renamedSymbol": "M:fi.b(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.b(I)Z",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -164622,7 +164662,7 @@
     },
     {
       "symbol": "M:fi.b(Z)Z",
-      "renamedSymbol": "M:fi.b(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.b(Z)Z",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -164633,7 +164673,7 @@
     },
     {
       "symbol": "M:fi.c(B)V",
-      "renamedSymbol": "M:fi.c(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.c(B)V",
       "originalName": "c",
       "renamedName": "c",
       "declaration": {
@@ -164644,7 +164684,7 @@
     },
     {
       "symbol": "M:fi.c(I)Z",
-      "renamedSymbol": "M:fi.c(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.c(I)Z",
       "originalName": "c",
       "renamedName": "c",
       "declaration": {
@@ -164655,9 +164695,9 @@
     },
     {
       "symbol": "M:fi.d(B)Z",
-      "renamedSymbol": "M:fi.d(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(B)Z",
       "originalName": "d",
-      "renamedName": "d",
+      "renamedName": "isRightPressed",
       "declaration": {
         "file": "fi.java",
         "start": 6679,
@@ -164666,7 +164706,7 @@
     },
     {
       "symbol": "M:fi.d(I)Z",
-      "renamedSymbol": "M:fi.d(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.d(I)Z",
       "originalName": "d",
       "renamedName": "d",
       "declaration": {
@@ -164677,9 +164717,9 @@
     },
     {
       "symbol": "M:fi.e(B)Z",
-      "renamedSymbol": "M:fi.e(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(B)Z",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "isHomePressed",
       "declaration": {
         "file": "fi.java",
         "start": 10505,
@@ -164688,7 +164728,7 @@
     },
     {
       "symbol": "M:fi.e(I)Z",
-      "renamedSymbol": "M:fi.e(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.e(I)Z",
       "originalName": "e",
       "renamedName": "e",
       "declaration": {
@@ -164699,9 +164739,9 @@
     },
     {
       "symbol": "M:fi.f(I)Z",
-      "renamedSymbol": "M:fi.f(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(I)Z",
       "originalName": "f",
-      "renamedName": "f",
+      "renamedName": "isLeftPressed",
       "declaration": {
         "file": "fi.java",
         "start": 8702,
@@ -197061,7 +197101,7 @@
     },
     {
       "symbol": "P:fi.<init>(I)V#0",
-      "renamedSymbol": "P:fi.<init>(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.<init>(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197072,7 +197112,7 @@
     },
     {
       "symbol": "P:fi.a(B)V#0",
-      "renamedSymbol": "P:fi.a(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197083,7 +197123,7 @@
     },
     {
       "symbol": "P:fi.a(I)Z#0",
-      "renamedSymbol": "P:fi.a(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isEndPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197094,7 +197134,7 @@
     },
     {
       "symbol": "P:fi.a(II)V#0",
-      "renamedSymbol": "P:fi.a(II)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197105,7 +197145,7 @@
     },
     {
       "symbol": "P:fi.a(II)V#1",
-      "renamedSymbol": "P:fi.a(II)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -197116,7 +197156,7 @@
     },
     {
       "symbol": "P:fi.a(III)V#0",
-      "renamedSymbol": "P:fi.a(III)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197127,7 +197167,7 @@
     },
     {
       "symbol": "P:fi.a(III)V#1",
-      "renamedSymbol": "P:fi.a(III)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -197138,7 +197178,7 @@
     },
     {
       "symbol": "P:fi.a(III)V#2",
-      "renamedSymbol": "P:fi.a(III)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -197149,7 +197189,7 @@
     },
     {
       "symbol": "P:fi.a(IZII)V#0",
-      "renamedSymbol": "P:fi.a(IZII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(IZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197160,7 +197200,7 @@
     },
     {
       "symbol": "P:fi.a(IZII)V#1",
-      "renamedSymbol": "P:fi.a(IZII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(IZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -197171,7 +197211,7 @@
     },
     {
       "symbol": "P:fi.a(IZII)V#2",
-      "renamedSymbol": "P:fi.a(IZII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(IZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -197182,7 +197222,7 @@
     },
     {
       "symbol": "P:fi.a(IZII)V#3",
-      "renamedSymbol": "P:fi.a(IZII)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.a(IZII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -197193,7 +197233,7 @@
     },
     {
       "symbol": "P:fi.a(Lsh;IBI)[Ldb;#0",
-      "renamedSymbol": "P:fi.a(LResourceArchive;IBI)[LRgbSprite;#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197204,7 +197244,7 @@
     },
     {
       "symbol": "P:fi.a(Lsh;IBI)[Ldb;#1",
-      "renamedSymbol": "P:fi.a(LResourceArchive;IBI)[LRgbSprite;#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -197215,7 +197255,7 @@
     },
     {
       "symbol": "P:fi.a(Lsh;IBI)[Ldb;#2",
-      "renamedSymbol": "P:fi.a(LResourceArchive;IBI)[LRgbSprite;#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -197226,7 +197266,7 @@
     },
     {
       "symbol": "P:fi.a(Lsh;IBI)[Ldb;#3",
-      "renamedSymbol": "P:fi.a(LResourceArchive;IBI)[LRgbSprite;#3",
+      "renamedSymbol": "P:MenuSelectionInput.a(LResourceArchive;IBI)[LRgbSprite;#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -197237,7 +197277,7 @@
     },
     {
       "symbol": "P:fi.a(Z)V#0",
-      "renamedSymbol": "P:fi.a(Z)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197248,7 +197288,7 @@
     },
     {
       "symbol": "P:fi.b(B)V#0",
-      "renamedSymbol": "P:fi.b(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.b(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197259,7 +197299,7 @@
     },
     {
       "symbol": "P:fi.b(I)Z#0",
-      "renamedSymbol": "P:fi.b(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.b(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197270,7 +197310,7 @@
     },
     {
       "symbol": "P:fi.b(Z)Z#0",
-      "renamedSymbol": "P:fi.b(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.b(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197281,7 +197321,7 @@
     },
     {
       "symbol": "P:fi.c(B)V#0",
-      "renamedSymbol": "P:fi.c(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.c(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197292,7 +197332,7 @@
     },
     {
       "symbol": "P:fi.c(I)Z#0",
-      "renamedSymbol": "P:fi.c(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.c(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197303,7 +197343,7 @@
     },
     {
       "symbol": "P:fi.d(B)Z#0",
-      "renamedSymbol": "P:fi.d(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isRightPressed(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197314,7 +197354,7 @@
     },
     {
       "symbol": "P:fi.d(I)Z#0",
-      "renamedSymbol": "P:fi.d(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.d(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197325,7 +197365,7 @@
     },
     {
       "symbol": "P:fi.e(B)Z#0",
-      "renamedSymbol": "P:fi.e(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isHomePressed(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197336,7 +197376,7 @@
     },
     {
       "symbol": "P:fi.e(I)Z#0",
-      "renamedSymbol": "P:fi.e(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.e(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -197347,7 +197387,7 @@
     },
     {
       "symbol": "P:fi.f(I)Z#0",
-      "renamedSymbol": "P:fi.f(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isLeftPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -237611,7 +237651,7 @@
       "original": "Lexicominos.java",
       "renamed": "Lexicominos.java",
       "inputSha256": "7d448cf7c5bc7e7de4fe96e210bd251f08f1e28a4d4692a6ccdf160b4f64b4ff",
-      "outputSha256": "58f6835342a3f9486cf87d0130e95708e705578bb6eefe6b97ca098813cb1155",
+      "outputSha256": "781b33794e8308a5ba8219a381c2117f4ffb811521d49ee22052925bc2c47a7c",
       "edits": [
         {
           "start": 126,
@@ -242424,6 +242464,13 @@
           "symbol": "M:Lexicominos.b(Z)V",
           "original": "b",
           "renamed": "initializeClient"
+        },
+        {
+          "start": 45694,
+          "end": 45696,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 45925,
@@ -250940,7 +250987,7 @@
       "original": "bc.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "e35d97434c6d99126cedf24def57e6b726127c74e7c02d88c7b43cc814551c7b",
-      "outputSha256": "8ff0ef2a11b2bd644b39c050a631bdbeb8b141e96958c2112447d20ef6a2d559",
+      "outputSha256": "ca22696dbc7f9bf06d142f6677033026809c90f35b1055db7089b49c0afa6ed8",
       "edits": [
         {
           "start": 44,
@@ -250969,6 +251016,13 @@
           "symbol": "C:ng",
           "original": "ng",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 205,
+          "end": 207,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 285,
@@ -251585,6 +251639,13 @@
           "symbol": "M:bc.f(Z)V",
           "original": "f",
           "renamed": "rebuildHotspotBounds"
+        },
+        {
+          "start": 10031,
+          "end": 10033,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         }
       ]
     },
@@ -270282,10 +270343,17 @@
     },
     {
       "original": "fi.java",
-      "renamed": "fi.java",
+      "renamed": "MenuSelectionInput.java",
       "inputSha256": "06d358d4c99dece89175004e61a5e9427ec6e4944cdd738c1b3221b4a0913f8f",
-      "outputSha256": "63c98279c55983b9d9ec966348b4bb6998eed52e98adadf66c13bc07e553fd54",
+      "outputSha256": "79bf9e38c86b2d6538452502b548143f2388db4b33b29e05b26b2181c9abb375",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
         {
           "start": 485,
           "end": 487,
@@ -270306,6 +270374,13 @@
           "symbol": "C:da",
           "original": "da",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 1019,
+          "end": 1020,
+          "symbol": "M:fi.a(I)Z",
+          "original": "a",
+          "renamed": "isEndPressed"
         },
         {
           "start": 2027,
@@ -270434,6 +270509,13 @@
           "renamed": "NetworkGameClient"
         },
         {
+          "start": 6679,
+          "end": 6680,
+          "symbol": "M:fi.d(B)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
+        },
+        {
           "start": 7290,
           "end": 7292,
           "symbol": "C:db",
@@ -270469,6 +270551,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 8702,
+          "end": 8703,
+          "symbol": "M:fi.f(I)Z",
+          "original": "f",
+          "renamed": "isLeftPressed"
+        },
+        {
           "start": 9294,
           "end": 9296,
           "symbol": "C:da",
@@ -270495,6 +270584,20 @@
           "symbol": "C:da",
           "original": "da",
           "renamed": "MouseInputHandler"
+        },
+        {
+          "start": 10505,
+          "end": 10506,
+          "symbol": "M:fi.e(B)Z",
+          "original": "e",
+          "renamed": "isHomePressed"
+        },
+        {
+          "start": 10646,
+          "end": 10648,
+          "symbol": "M:fi.<init>(I)V",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         }
       ]
     },
@@ -319081,7 +319184,7 @@
       "original": "qb.java",
       "renamed": "GameAppletShell.java",
       "inputSha256": "ba15cff955f6034f3b6c358f6420bd9ec4b2340193104dee7c7a92178c262212",
-      "outputSha256": "49d928df7242eadc951c1b6b30261a9edf9fb2561bdb51c3f754dc2feb41377a",
+      "outputSha256": "c08458e32d4ed64fcea25968bd0200b3a6e01055c7f394762197f6cc676ee6cb",
       "edits": [
         {
           "start": 60,
@@ -319201,6 +319304,13 @@
           "symbol": "C:u",
           "original": "u",
           "renamed": "AccountCreationResultPanel"
+        },
+        {
+          "start": 3155,
+          "end": 3157,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 3190,
@@ -319530,6 +319640,13 @@
           "symbol": "M:rf.c(I)J",
           "original": "c",
           "renamed": "correctedCurrentTimeMillis"
+        },
+        {
+          "start": 12273,
+          "end": 12275,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 12378,
@@ -328486,8 +328603,15 @@
       "original": "sg.java",
       "renamed": "sg.java",
       "inputSha256": "ec9a1917d45a6a061462313a1ed8ff5cb0cbd4b572d09b20e04eef8540bcfcb8",
-      "outputSha256": "0a8aa7ab71dfcbfbe042b6466b47436aa1c4f42cf0439f60c49dc65a14eee568",
+      "outputSha256": "c8800394831cb1fdc2a61a7c6c3d11209e5aec54ede64650d369912aab7f7557",
       "edits": [
+        {
+          "start": 310,
+          "end": 312,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
         {
           "start": 391,
           "end": 393,
@@ -329126,11 +329250,25 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 17742,
+          "end": 17743,
+          "symbol": "M:fi.e(B)Z",
+          "original": "e",
+          "renamed": "isHomePressed"
+        },
+        {
           "start": 17805,
           "end": 17806,
           "symbol": "C:g",
           "original": "g",
           "renamed": "MatchingFieldValidator"
+        },
+        {
+          "start": 17925,
+          "end": 17926,
+          "symbol": "M:fi.a(I)Z",
+          "original": "a",
+          "renamed": "isEndPressed"
         },
         {
           "start": 17982,
@@ -329152,6 +329290,13 @@
           "symbol": "C:g",
           "original": "g",
           "renamed": "MatchingFieldValidator"
+        },
+        {
+          "start": 18502,
+          "end": 18503,
+          "symbol": "M:fi.f(I)Z",
+          "original": "f",
+          "renamed": "isLeftPressed"
         },
         {
           "start": 18561,
@@ -329180,6 +329325,13 @@
           "symbol": "C:oc",
           "original": "oc",
           "renamed": "FullscreenNoticeType"
+        },
+        {
+          "start": 18927,
+          "end": 18928,
+          "symbol": "M:fi.d(B)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
         },
         {
           "start": 18993,
@@ -329224,6 +329376,13 @@
           "renamed": "LabeledWidgetContainer"
         },
         {
+          "start": 20610,
+          "end": 20611,
+          "symbol": "M:fi.f(I)Z",
+          "original": "f",
+          "renamed": "isLeftPressed"
+        },
+        {
           "start": 20750,
           "end": 20752,
           "symbol": "C:jf",
@@ -329250,6 +329409,13 @@
           "symbol": "C:jf",
           "original": "jf",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 21185,
+          "end": 21186,
+          "symbol": "M:fi.d(B)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
         },
         {
           "start": 21330,
@@ -329280,6 +329446,13 @@
           "renamed": "LabeledWidgetContainer"
         },
         {
+          "start": 23780,
+          "end": 23781,
+          "symbol": "M:fi.e(B)Z",
+          "original": "e",
+          "renamed": "isHomePressed"
+        },
+        {
           "start": 23845,
           "end": 23847,
           "symbol": "C:uh",
@@ -329292,6 +329465,13 @@
           "symbol": "M:uh.a(II)V",
           "original": "a",
           "renamed": "setVolume"
+        },
+        {
+          "start": 23976,
+          "end": 23977,
+          "symbol": "M:fi.a(I)Z",
+          "original": "a",
+          "renamed": "isEndPressed"
         },
         {
           "start": 24035,
@@ -329327,6 +329507,13 @@
           "symbol": "M:uh.a(II)V",
           "original": "a",
           "renamed": "setVolume"
+        },
+        {
+          "start": 24586,
+          "end": 24587,
+          "symbol": "M:fi.f(I)Z",
+          "original": "f",
+          "renamed": "isLeftPressed"
         },
         {
           "start": 24648,
@@ -329369,6 +329556,13 @@
           "symbol": "M:uh.a(II)V",
           "original": "a",
           "renamed": "setVolume"
+        },
+        {
+          "start": 25055,
+          "end": 25056,
+          "symbol": "M:fi.d(B)Z",
+          "original": "d",
+          "renamed": "isRightPressed"
         },
         {
           "start": 25124,
@@ -331434,6 +331628,13 @@
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "ProgressDialog"
+        },
+        {
+          "start": 83156,
+          "end": 83158,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 83657,
@@ -340933,7 +341134,7 @@
       "original": "uk.java",
       "renamed": "ProgressDialog.java",
       "inputSha256": "0579c27d5a718ad5d23d0ae3663f37c1fb1fd0f9e3d52423964e6e25ee8877a1",
-      "outputSha256": "b7c4965ad6c96a7a1a8cab8a0225053379ba61965e4e3dc44d01c21eaad57bf4",
+      "outputSha256": "6b0c169a5ac054f86ccd17324b60c4bd6c0ae3584d2c69855994d539d1e783d4",
       "edits": [
         {
           "start": 50,
@@ -341291,6 +341492,13 @@
           "symbol": "M:sh.a(Ljava/lang/String;II)I",
           "original": "a",
           "renamed": "getFileIdByName"
+        },
+        {
+          "start": 6334,
+          "end": 6336,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 7319,
@@ -351162,7 +351370,7 @@
       "original": "wh.java",
       "renamed": "wh.java",
       "inputSha256": "8782b1acb2c02d70d70d9203727ab6372d8546c85e4cc5f63e35b37257d9256a",
-      "outputSha256": "b1244f4ba23bfd458966fdbdda9b381145016ae6924a5366c8f577b1a97a4a94",
+      "outputSha256": "221b279845f85ec1de9d28ebb0a7fa39f2598b464fb03c0c71a52bbc1c066c93",
       "edits": [
         {
           "start": 91,
@@ -351207,6 +351415,13 @@
           "renamed": "IntrusiveNode"
         },
         {
+          "start": 598,
+          "end": 600,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 639,
           "end": 641,
           "symbol": "C:jf",
@@ -351221,6 +351436,13 @@
           "renamed": "LabeledWidgetContainer"
         },
         {
+          "start": 713,
+          "end": 715,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 815,
           "end": 816,
           "symbol": "M:wh.a(I)V",
@@ -351228,11 +351450,25 @@
           "renamed": "clearStaticReferences"
         },
         {
+          "start": 864,
+          "end": 866,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 925,
           "end": 926,
           "symbol": "M:wh.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 1000,
+          "end": 1002,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1039,
@@ -351247,6 +351483,20 @@
           "symbol": "C:jf",
           "original": "jf",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 1107,
+          "end": 1109,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 1135,
+          "end": 1137,
+          "symbol": "C:fi",
+          "original": "fi",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1226,
@@ -352285,10 +352535,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/lexicominos"
     },
-    "rulesSha256": "4e4ce524b312234c3627e00348db812796964aa4c9be566e735a72807085bb28",
+    "rulesSha256": "0dabfb894fb6c3077663c90deb4e4b453ed5545710c2a40cff67b23ba471c3f4",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "22949af4d35aeb01947ba88fae8abd75fe844e3600f8cbc9d8c2d882e5f86ef0",
-    "outputTreeSha256": "bd34cb1bbfff43d2bc2a614ac5e5e5814f10ec4da626f6f7dae1830a0278b846",
+    "outputTreeSha256": "29bc985fcddcc12d80862bc6ed1aa9a2ada681d5bdb28a3373e37a821008a062",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

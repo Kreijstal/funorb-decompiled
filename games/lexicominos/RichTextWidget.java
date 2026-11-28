@@ -7,7 +7,7 @@ class RichTextWidget extends InteractiveWidget {
     static String field_J;
     static String[] field_E;
     private IntrusiveDeque field_K;
-    static fi field_H;
+    static MenuSelectionInput field_H;
     static String[] field_L;
     static dg field_F;
 
@@ -301,7 +301,7 @@ class RichTextWidget extends InteractiveWidget {
     static {
         field_J = "More suggestions";
         field_E = new String[]{"Loading text", "Lade Text", "Chargement du texte", "Carregando textos", "Tekst laden", "Cargando texto"};
-        field_H = new fi(1);
+        field_H = new MenuSelectionInput(1);
         field_L = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
         field_F = new dg();
     }

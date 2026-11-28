@@ -6,7 +6,7 @@ abstract class AwtRasterBuffer {
     int field_e;
     java.awt.Image field_b;
     static am field_a;
-    static jh field_f;
+    static MenuSelectionInput field_f;
     int field_d;
 
     final static void a(int param0, int param1, int param2) {
@@ -37,7 +37,7 @@ abstract class AwtRasterBuffer {
         int var7Lifetime9;
         var8 = CrazyCrystals.field_B;
         if (param1 < 116) {
-          field_f = (jh) null;
+          field_f = (MenuSelectionInput) null;
           if (sn.field_c < 0) {
             return;
           }
@@ -219,7 +219,7 @@ abstract class AwtRasterBuffer {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -26389) {
-          field_f = (jh) null;
+          field_f = (MenuSelectionInput) null;
           field_a = null;
           field_f = null;
           return;

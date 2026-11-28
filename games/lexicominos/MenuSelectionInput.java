@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fi {
+final class MenuSelectionInput {
     private int field_e;
     boolean field_i;
     private int field_a;
@@ -39,7 +39,7 @@ final class fi {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 != -104) {
           return false;
         }
@@ -216,7 +216,7 @@ final class fi {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isRightPressed(byte param0) {
         if (param0 < 83) {
           this.field_d = 93;
         }
@@ -279,7 +279,7 @@ final class fi {
         return stackIn_8_0;
     }
 
-    final boolean f(int param0) {
+    final boolean isLeftPressed(int param0) {
         int var2 = -30 % ((31 - param0) / 62);
         return this.field_a == 96 ? true : false;
     }
@@ -346,14 +346,14 @@ final class fi {
         return stackIn_9_0;
     }
 
-    final boolean e(byte param0) {
+    final boolean isHomePressed(byte param0) {
         if (param0 != -60) {
           return true;
         }
         return 102 == this.field_a ? true : false;
     }
 
-    fi(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_i = false;
         this.field_d = 0;
         this.field_h = param0;

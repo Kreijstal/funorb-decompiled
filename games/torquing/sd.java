@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sd extends am {
-    static db field_s;
+    static MenuSelectionInput field_s;
     private int field_t;
     private int field_u;
     private int field_v;
@@ -29,7 +29,7 @@ final class sd extends am {
         int[] var14;
         var11 = Torquing.field_u;
         if (param0 <= 86) {
-          field_s = (db) null;
+          field_s = (MenuSelectionInput) null;
         }
         var14 = this.field_l.a(param1, 25657);
         var13 = var14;
@@ -92,7 +92,7 @@ final class sd extends am {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 0) {
-            field_s = (db) null;
+            field_s = (MenuSelectionInput) null;
           }
           if (param0.field_u == null) {
             param0.field_u = new short[param1];

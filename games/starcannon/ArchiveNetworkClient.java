@@ -1864,7 +1864,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("waitingfor_graphics", param0 ^ -65);
                 if (null != var2) {
-                  n.field_f = DualLinkNode.a(param0 ^ 66, var2);
+                  MenuSelectionInput.field_f = DualLinkNode.a(param0 ^ 66, var2);
                 }
                 var2 = rd.a("waitingfor_models", 87);
                 if (var2 != null) {
@@ -2930,7 +2930,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("createtouse", -107);
                 if (var2 != null) {
-                  n.field_g = DualLinkNode.a(param0 + 63, var2);
+                  MenuSelectionInput.field_g = DualLinkNode.a(param0 + 63, var2);
                 }
                 var2 = rd.a("achievementsoffline", -114);
                 if (null != var2) {

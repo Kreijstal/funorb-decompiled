@@ -544,7 +544,7 @@ public final class DrPhlogistonSavesTheEarth extends GameClientShell {
           ml.clearStaticReferences(!param0);
           AudioOutput.clearStaticReferences();
           eb.a(5);
-          ql.clearStaticReferences((byte) -114);
+          MenuSelectionInput.clearStaticReferences((byte) -114);
           of.clearDeclaredStaticReferences(1024);
           gk.a(false);
           d.clearStaticReferences((byte) 39);

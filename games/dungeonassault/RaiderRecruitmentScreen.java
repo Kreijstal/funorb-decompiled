@@ -820,7 +820,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               NetworkGameClient.field_y.field_w = false;
               return;
             }
-            mi.a(NetworkGameClient.field_y, ae.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+            mi.a(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
             NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.a(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           } else {

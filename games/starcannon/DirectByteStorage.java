@@ -10,7 +10,7 @@ final class DirectByteStorage extends ByteStorage {
         NetworkGameClient.field_o = 0;
         PcmOutputWorker.field_f = 0;
         Bzip2State.field_a = param0;
-        ea.field_a = new n(2);
+        ea.field_a = new MenuSelectionInput(2);
         ea.field_a.a(false, param1, -1, BufferedRandomAccessFile.a(pe.field_d, la.field_c, true));
     }
 

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ByteStorage {
-    static rl field_c;
+    static MenuSelectionInput field_c;
     static Sprite field_b;
     static boolean[][][] field_a;
     static int field_d;
@@ -366,12 +366,12 @@ abstract class ByteStorage {
             var20Lifetime4 = 8;
             var10Lifetime3 = ArchiveSourceManager.field_a[0] + 7;
             if (null != cj.field_f) {
-              rl.field_h[fh.field_e].drawTransparent(var10Lifetime3, var11Lifetime3);
+              MenuSelectionInput.field_h[fh.field_e].drawTransparent(var10Lifetime3, var11Lifetime3);
             }
             var11Lifetime3Lifetime1 = ArchiveSourceManager.field_a[1] + (ArchiveSourceManager.field_a[3] - mb.field_d[1].fullHeight >> 1);
-            var10Lifetime3Lifetime1 = ArchiveSourceManager.field_a[0] - (-10 - rl.field_h[fh.field_e].fullWidth);
+            var10Lifetime3Lifetime1 = ArchiveSourceManager.field_a[0] - (-10 - MenuSelectionInput.field_h[fh.field_e].fullWidth);
             var13Lifetime1 = ArchiveSourceManager.field_a[3];
-            var12Lifetime3 = -rl.field_h[fh.field_e].fullWidth + (ArchiveSourceManager.field_a[2] - 20 - var20Lifetime4 + 1);
+            var12Lifetime3 = -MenuSelectionInput.field_h[fh.field_e].fullWidth + (ArchiveSourceManager.field_a[2] - 20 - var20Lifetime4 + 1);
             var21Lifetime1 = var12Lifetime3 / var20Lifetime4;
             var22Lifetime1 = (-(var21Lifetime1 * var20Lifetime4) + var12Lifetime3) / 2 + var10Lifetime3Lifetime1;
             var12Lifetime3Lifetime1 = var21Lifetime1 * var20Lifetime4;

@@ -1018,7 +1018,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime176 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_4_2");
           if (var2Lifetime176 != null) {
-            pl.field_i = ab.a(0, var2Lifetime176);
+            MenuSelectionInput.field_i = ab.a(0, var2Lifetime176);
           }
           var2Lifetime177 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_4_3");
           if (var2Lifetime177 != null) {

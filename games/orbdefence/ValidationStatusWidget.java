@@ -113,7 +113,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           regionExit2: {
             var13 = OrbDefence.field_D ? 1 : 0;
             var6 = this.field_T.getValidationStatus(-7847);
-            if (ml.field_a != var6 &&
+            if (MenuSelectionInput.field_a != var6 &&
               var6 != uj.field_b) {
               var5 = this.field_T.getValidationMessage(param2 ^ 1048451);
               if (var5 == null) {
@@ -141,7 +141,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var8 = (TextWidgetRenderer) ((Object) this.field_j);
         var9 = param3 + this.field_s;
         var10 = var8.getTextOriginY((UiWidget) (this), 9534, param0) + (var8.getTextLayout((UiWidget) (this), true).getLayoutHeight(122) >> 1);
-        if (var6Lifetime1 != ml.field_a &&
+        if (var6Lifetime1 != MenuSelectionInput.field_a &&
           uj.field_b != var6Lifetime1) {
           if (vh.field_h == var6Lifetime1) {
             var14 = wd.field_C[2];

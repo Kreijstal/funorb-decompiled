@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nn {
+final class MenuSelectionInput {
     int field_e;
     private int field_j;
     boolean field_d;
@@ -21,7 +21,7 @@ final class nn {
     static Sprite[] field_h;
     static String field_a;
 
-    final boolean b(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 <= -16) {
           return 102 == this.field_g ? true : false;
         }
@@ -84,7 +84,7 @@ final class nn {
         if (param2 == 140) {
           return;
         }
-        this.e((byte) -78);
+        this.isRightPressed((byte) -78);
     }
 
     public static void a(boolean param0) {
@@ -98,16 +98,16 @@ final class nn {
           return;
         }
         java.net.URL var2 = (java.net.URL) null;
-        nn.a(-84, (java.applet.Applet) null, (java.net.URL) null);
+        MenuSelectionInput.a(-84, (java.applet.Applet) null, (java.net.URL) null);
         field_r = null;
     }
 
-    final boolean e(byte param0) {
+    final boolean isRightPressed(byte param0) {
         if (param0 >= 124) {
           return this.field_g == 97 ? true : false;
         }
         java.net.URL var3 = (java.net.URL) null;
-        nn.a(-85, (java.applet.Applet) null, (java.net.URL) null);
+        MenuSelectionInput.a(-85, (java.applet.Applet) null, (java.net.URL) null);
         return this.field_g == 97 ? true : false;
     }
 
@@ -161,7 +161,7 @@ final class nn {
 
     final boolean b(boolean param0) {
         if (!param0) {
-          this.b(12);
+          this.isHomePressed(12);
           if (this.field_o != 0) {
             return true;
           }
@@ -208,15 +208,15 @@ final class nn {
         if (param0 == -4664) {
           return;
         }
-        this.b(90);
+        this.isHomePressed(90);
     }
 
-    final boolean c(int param0) {
+    final boolean isEndPressed(int param0) {
         int var2 = 117 / ((param0 - 42) / 55);
         return this.field_g == 103 ? true : false;
     }
 
-    final boolean a(int param0) {
+    final boolean isLeftPressed(int param0) {
         int var2 = 43 / ((4 - param0) / 55);
         return this.field_g == 96 ? true : false;
     }
@@ -342,7 +342,7 @@ final class nn {
         return 0 != this.field_p ? true : false;
     }
 
-    nn(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_e = 0;
         this.field_d = false;
         this.field_i = param0;

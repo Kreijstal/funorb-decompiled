@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh {
+final class MenuSelectionInput {
     static String field_d;
     int field_c;
     private int field_h;
@@ -199,7 +199,7 @@ final class jh {
         }
     }
 
-    final boolean b(boolean param0) {
+    final boolean isHomePressed(boolean param0) {
         if (param0) {
           return 102 == this.field_j ? true : false;
         }
@@ -207,11 +207,11 @@ final class jh {
         return 102 == this.field_j ? true : false;
     }
 
-    final boolean d(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 == 96) {
           return 96 == this.field_j ? true : false;
         }
-        this.d(114);
+        this.isLeftPressed(114);
         return 96 == this.field_j ? true : false;
     }
 
@@ -252,7 +252,7 @@ final class jh {
         if (param3 == 76) {
           return;
         }
-        this.b(true);
+        this.isHomePressed(true);
     }
 
     final void a(int param0, int param1, int param2) {
@@ -473,7 +473,7 @@ final class jh {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 > 65) {
           return this.field_j == 97 ? true : false;
         }
@@ -510,7 +510,7 @@ final class jh {
         this.field_c = 0;
     }
 
-    final boolean e(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 != -19741) {
           return true;
         }
@@ -531,7 +531,7 @@ final class jh {
         field_f = null;
         field_d = null;
         if (param0 != 18744) {
-          jh.clearStaticReferences(-47);
+          MenuSelectionInput.clearStaticReferences(-47);
         }
     }
 
@@ -551,7 +551,7 @@ final class jh {
         return true;
     }
 
-    jh(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_c = 0;
         this.field_i = false;
         this.field_b = param0;

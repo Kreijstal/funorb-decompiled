@@ -8,7 +8,7 @@ final class ml {
     static int field_d;
     private int field_k;
     private int[] field_r;
-    private nn field_o;
+    private MenuSelectionInput field_o;
     private int field_e;
     private int field_h;
     private int field_q;
@@ -167,10 +167,10 @@ final class ml {
                                         }
                                       } else {
                                         if (var5 == 6) {
-                                          if (this.field_o.b(-96)) {
+                                          if (this.field_o.isHomePressed(-96)) {
                                             fc.a(0, (byte) 97);
                                           }
-                                          if (this.field_o.c(98)) {
+                                          if (this.field_o.isEndPressed(98)) {
                                             fc.a(256, (byte) 89);
                                           }
                                           if (this.field_o.d((byte) 77)) {
@@ -189,10 +189,10 @@ final class ml {
                                               fc.a(0, (byte) 54);
                                             }
                                           }
-                                          if (this.field_o.a(-95)) {
+                                          if (this.field_o.isLeftPressed(-95)) {
                                             LoginPanel.p(param0 - 403);
                                           }
-                                          if (this.field_o.e((byte) 126)) {
+                                          if (this.field_o.isRightPressed((byte) 126)) {
                                             ol.a((byte) -94);
                                           }
                                         } else {
@@ -226,10 +226,10 @@ final class ml {
                                                         }
                                                       } else {
                                                         if ((var5 == 5)) {
-                                                          if (this.field_o.b(-94)) {
+                                                          if (this.field_o.isHomePressed(-94)) {
                                                             DraggableWidgetContainer.a(-124, 0);
                                                           }
-                                                          if (this.field_o.c(-64)) {
+                                                          if (this.field_o.isEndPressed(-64)) {
                                                             DraggableWidgetContainer.a(-107, 256);
                                                           }
                                                           if (this.field_o.d((byte) 77)) {
@@ -248,10 +248,10 @@ final class ml {
                                                               }
                                                             }
                                                           }
-                                                          if (this.field_o.a(112)) {
+                                                          if (this.field_o.isLeftPressed(112)) {
                                                             fc.a(false);
                                                           }
-                                                          if (!(!this.field_o.e((byte) 127))) {
+                                                          if (!(!this.field_o.isRightPressed((byte) 127))) {
                                                             pn.b(60);
                                                           }
                                                         }
@@ -1636,7 +1636,7 @@ final class ml {
     }
 
     final void c(int param0, int param1) {
-        nn stackIn_11_0 = null;
+        MenuSelectionInput stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
         if (4 != this.field_n && (0 != this.field_n ||
           param1 == -1)) {
@@ -1651,7 +1651,7 @@ final class ml {
         }
         stackIn_11_0 = this.field_o;
         stackIn_12_1 = (u.b(-4440) >= mk.b(117)) ? false : true;
-        ((nn) (Object) stackIn_11_0).a(stackIn_12_1, param0, 116);
+        ((MenuSelectionInput) (Object) stackIn_11_0).a(stackIn_12_1, param0, 116);
     }
 
     private final int a(int param0, int param1, int param2) {
@@ -2164,7 +2164,7 @@ final class ml {
           stackIn_4_1 = (param7);
           this.field_b = stackIn_4_1;
           this.field_h = param4;
-          this.field_o = new nn(this.field_r.length);
+          this.field_o = new MenuSelectionInput(this.field_r.length);
           if (this.field_n == 1) {
             for (var10_int = 0; var10_int < 11; var10_int++) {
               if (var10_int < 8) {

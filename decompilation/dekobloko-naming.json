@@ -2694,10 +2694,10 @@
     {
       "symbol": "C:sk",
       "originalName": "sk",
-      "to": "MixedSupport116",
-      "evidence": "Structural category: Utility or mixed responsibility (low); numbered category label, finer purpose unresolved.",
-      "confidence": "category",
-      "renamedSymbol": "C:MixedSupport116"
+      "to": "MenuSelectionInput",
+      "evidence": "Tracks menu selection and input mode, captures a shared stored key, and processes vertical and horizontal navigation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MenuSelectionInput"
     },
     {
       "symbol": "C:sl",
@@ -13753,7 +13753,7 @@
       "to": "mixedSupport116State0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport066.mixedSupport116State0001:LMixedSupport116;"
+      "renamedSymbol": "F:MixedSupport066.mixedSupport116State0001:LMenuSelectionInput;"
     },
     {
       "symbol": "F:k.field_g:[I",
@@ -14017,7 +14017,7 @@
       "to": "mixedSupport116State0002",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:RenderingSupport007.mixedSupport116State0002:LMixedSupport116;"
+      "renamedSymbol": "F:RenderingSupport007.mixedSupport116State0002:LMenuSelectionInput;"
     },
     {
       "symbol": "F:ke.field_c:I",
@@ -22097,7 +22097,7 @@
       "to": "mixedSupport116State0003",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport109.mixedSupport116State0003:LMixedSupport116;"
+      "renamedSymbol": "F:MixedSupport109.mixedSupport116State0003:LMenuSelectionInput;"
     },
     {
       "symbol": "F:rg.field_b:Ljava/lang/String;",
@@ -23385,7 +23385,7 @@
       "to": "rawPcmStreamArrayArrayState0001",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.rawPcmStreamArrayArrayState0001:[[LRawPcmStream;"
+      "renamedSymbol": "F:MenuSelectionInput.rawPcmStreamArrayArrayState0001:[[LRawPcmStream;"
     },
     {
       "symbol": "F:sk.field_b:Ljava/lang/String;",
@@ -23393,7 +23393,7 @@
       "to": "stringState0513",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.stringState0513:Ljava/lang/String;"
+      "renamedSymbol": "F:MenuSelectionInput.stringState0513:Ljava/lang/String;"
     },
     {
       "symbol": "F:sk.field_c:Lw;",
@@ -23401,7 +23401,7 @@
       "to": "sceneWidgetState0111",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.sceneWidgetState0111:LSceneWidget;"
+      "renamedSymbol": "F:MenuSelectionInput.sceneWidgetState0111:LSceneWidget;"
     },
     {
       "symbol": "F:sk.field_d:I",
@@ -23409,7 +23409,7 @@
       "to": "integerState0752",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0752:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0752:I"
     },
     {
       "symbol": "F:sk.field_e:I",
@@ -23417,7 +23417,7 @@
       "to": "integerState0753",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0753:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0753:I"
     },
     {
       "symbol": "F:sk.field_f:Lji;",
@@ -23425,7 +23425,7 @@
       "to": "resourceArchiveState0021",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.resourceArchiveState0021:LResourceArchive;"
+      "renamedSymbol": "F:MenuSelectionInput.resourceArchiveState0021:LResourceArchive;"
     },
     {
       "symbol": "F:sk.field_g:Lck;",
@@ -23433,7 +23433,7 @@
       "to": "rgbSpriteState0056",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.rgbSpriteState0056:LRgbSprite;"
+      "renamedSymbol": "F:MenuSelectionInput.rgbSpriteState0056:LRgbSprite;"
     },
     {
       "symbol": "F:sk.field_h:I",
@@ -23441,7 +23441,7 @@
       "to": "integerState0754",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0754:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0754:I"
     },
     {
       "symbol": "F:sk.field_i:Ljava/lang/String;",
@@ -23449,7 +23449,7 @@
       "to": "stringState0511",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.stringState0511:Ljava/lang/String;"
+      "renamedSymbol": "F:MenuSelectionInput.stringState0511:Ljava/lang/String;"
     },
     {
       "symbol": "F:sk.field_j:I",
@@ -23457,7 +23457,7 @@
       "to": "integerState0750",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0750:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0750:I"
     },
     {
       "symbol": "F:sk.field_k:I",
@@ -23465,7 +23465,7 @@
       "to": "integerState0751",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0751:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0751:I"
     },
     {
       "symbol": "F:sk.field_l:I",
@@ -23473,7 +23473,7 @@
       "to": "integerState0756",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0756:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0756:I"
     },
     {
       "symbol": "F:sk.field_m:Ljava/lang/String;",
@@ -23481,7 +23481,7 @@
       "to": "stringState0512",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.stringState0512:Ljava/lang/String;"
+      "renamedSymbol": "F:MenuSelectionInput.stringState0512:Ljava/lang/String;"
     },
     {
       "symbol": "F:sk.field_n:Z",
@@ -23489,7 +23489,7 @@
       "to": "booleanState0178",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.booleanState0178:Z"
+      "renamedSymbol": "F:MenuSelectionInput.booleanState0178:Z"
     },
     {
       "symbol": "F:sk.field_o:Z",
@@ -23497,7 +23497,7 @@
       "to": "booleanState0177",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.booleanState0177:Z"
+      "renamedSymbol": "F:MenuSelectionInput.booleanState0177:Z"
     },
     {
       "symbol": "F:sk.field_p:I",
@@ -23505,7 +23505,7 @@
       "to": "integerState0749",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0749:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0749:I"
     },
     {
       "symbol": "F:sk.field_q:I",
@@ -23513,7 +23513,7 @@
       "to": "integerState0755",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:MixedSupport116.integerState0755:I"
+      "renamedSymbol": "F:MenuSelectionInput.integerState0755:I"
     },
     {
       "symbol": "F:sl.field_a:Ljava/lang/String;",
@@ -28505,7 +28505,7 @@
       "to": "mixedSupport116State0004",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:AccountCreationResultPanel.mixedSupport116State0004:LMixedSupport116;"
+      "renamedSymbol": "F:AccountCreationResultPanel.mixedSupport116State0004:LMenuSelectionInput;"
     },
     {
       "symbol": "F:wj.field_Kb:Ljava/lang/String;",
@@ -129953,7 +129953,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.performAction1518(ZII)V#0"
+      "renamedSymbol": "L:MenuSelectionInput.performAction1518(ZII)V#0"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#0",
@@ -129961,7 +129961,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#1",
@@ -129969,7 +129969,7 @@
       "to": "stackIntegerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#10",
@@ -129977,7 +129977,7 @@
       "to": "integerLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#10"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#10"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#11",
@@ -129985,7 +129985,7 @@
       "to": "integerLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#11"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#11"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#12",
@@ -129993,7 +129993,7 @@
       "to": "integerLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#12"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#12"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#13",
@@ -130001,7 +130001,7 @@
       "to": "integerLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#13"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#13"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#14",
@@ -130009,7 +130009,7 @@
       "to": "frameRemainderLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#14"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#14"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#15",
@@ -130017,7 +130017,7 @@
       "to": "caughtParameterLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#15"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#15"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#2",
@@ -130025,7 +130025,7 @@
       "to": "stackRuntimeExceptionLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#3",
@@ -130033,7 +130033,7 @@
       "to": "stackStringBuilderLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#4",
@@ -130041,7 +130041,7 @@
       "to": "stackStringLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#4"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#4"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#5",
@@ -130049,7 +130049,7 @@
       "to": "caughtExceptionLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#5"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#5"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#6",
@@ -130057,7 +130057,7 @@
       "to": "integerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#6"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#6"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#7",
@@ -130065,7 +130065,7 @@
       "to": "runtimeExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#7"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#7"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#8",
@@ -130073,7 +130073,7 @@
       "to": "integerLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#8"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#8"
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#9",
@@ -130081,7 +130081,7 @@
       "to": "integerLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#9"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#9"
     },
     {
       "symbol": "L:sk.b(B)Z#0",
@@ -130089,7 +130089,7 @@
       "to": "stackBooleanLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1520(B)Z#0"
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1520(B)Z#0"
     },
     {
       "symbol": "L:sk.b(I)Z#0",
@@ -130097,7 +130097,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1521(I)Z#0"
+      "renamedSymbol": "L:MenuSelectionInput.isRightPressed(I)Z#0"
     },
     {
       "symbol": "L:sl.a(IIII)V#0",
@@ -162942,10 +162942,10 @@
     {
       "symbol": "M:sk.a(B)Z",
       "originalName": "a",
-      "to": "computeBoolean1510",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1510(B)Z"
+      "to": "isEndPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(B)Z"
     },
     {
       "symbol": "M:sk.a(BI)V",
@@ -162953,7 +162953,7 @@
       "to": "performAction1511",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1511(BI)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1511(BI)V"
     },
     {
       "symbol": "M:sk.a(I)V",
@@ -162961,7 +162961,7 @@
       "to": "performAction1512",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1512(I)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1512(I)V"
     },
     {
       "symbol": "M:sk.a(IB)V",
@@ -162969,7 +162969,7 @@
       "to": "performAction1513",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1513(IB)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1513(IB)V"
     },
     {
       "symbol": "M:sk.a(II)I",
@@ -162977,7 +162977,7 @@
       "to": "computeInteger1514",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeInteger1514(II)I"
+      "renamedSymbol": "M:MenuSelectionInput.computeInteger1514(II)I"
     },
     {
       "symbol": "M:sk.a(III)V",
@@ -162985,7 +162985,7 @@
       "to": "performAction1515",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1515(III)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1515(III)V"
     },
     {
       "symbol": "M:sk.a(IIIZ)V",
@@ -162993,7 +162993,7 @@
       "to": "performAction1516",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1516(IIIZ)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1516(IIIZ)V"
     },
     {
       "symbol": "M:sk.a(Z)Z",
@@ -163001,7 +163001,7 @@
       "to": "computeBoolean1517",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1517(Z)Z"
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1517(Z)Z"
     },
     {
       "symbol": "M:sk.a(ZII)V",
@@ -163009,7 +163009,7 @@
       "to": "performAction1518",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1518(ZII)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1518(ZII)V"
     },
     {
       "symbol": "M:sk.a(ZLjava/lang/CharSequence;ZI)Z",
@@ -163017,7 +163017,7 @@
       "to": "computeBoolean1519",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z"
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z"
     },
     {
       "symbol": "M:sk.b(B)Z",
@@ -163025,31 +163025,31 @@
       "to": "computeBoolean1520",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1520(B)Z"
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1520(B)Z"
     },
     {
       "symbol": "M:sk.b(I)Z",
       "originalName": "b",
-      "to": "computeBoolean1521",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1521(I)Z"
+      "to": "isRightPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Right. The original Java key table maps it to 97.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(I)Z"
     },
     {
       "symbol": "M:sk.b(Z)Z",
       "originalName": "b",
-      "to": "computeBoolean1522",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1522(Z)Z"
+      "to": "isLeftPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Left. The original Java key table maps it to 96.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(Z)Z"
     },
     {
       "symbol": "M:sk.c(I)Z",
       "originalName": "c",
-      "to": "computeBoolean1523",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1523(I)Z"
+      "to": "isHomePressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Home. The original Java key table maps it to 102.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(I)Z"
     },
     {
       "symbol": "M:sk.d(I)V",
@@ -163057,7 +163057,7 @@
       "to": "performAction1524",
       "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "M:MixedSupport116.performAction1524(I)V"
+      "renamedSymbol": "M:MenuSelectionInput.performAction1524(I)V"
     },
     {
       "symbol": "M:sk.e(I)V",
@@ -163065,7 +163065,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-purpose review: Clears 7 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (1 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:MixedSupport116.clearStaticReferences(I)V"
+      "renamedSymbol": "M:MenuSelectionInput.clearStaticReferences(I)V"
     },
     {
       "symbol": "M:sl.$cfr$intArgs$a$2862dfd4c01c(Ljava/lang/String;[IILnm;Lw;Ljava/lang/String;JII)V",
@@ -214241,7 +214241,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.<init>(I)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.<init>(I)V#0"
     },
     {
       "symbol": "P:sk.a(B)Z#0",
@@ -214249,7 +214249,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1510(B)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.isEndPressed(B)Z#0"
     },
     {
       "symbol": "P:sk.a(BI)V#0",
@@ -214257,7 +214257,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1511(BI)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1511(BI)V#0"
     },
     {
       "symbol": "P:sk.a(BI)V#1",
@@ -214265,7 +214265,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1511(BI)V#1"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1511(BI)V#1"
     },
     {
       "symbol": "P:sk.a(I)V#0",
@@ -214273,7 +214273,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1512(I)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1512(I)V#0"
     },
     {
       "symbol": "P:sk.a(IB)V#0",
@@ -214281,7 +214281,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1513(IB)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1513(IB)V#0"
     },
     {
       "symbol": "P:sk.a(IB)V#1",
@@ -214289,7 +214289,7 @@
       "to": "byteArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1513(IB)V#1"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1513(IB)V#1"
     },
     {
       "symbol": "P:sk.a(II)I#0",
@@ -214297,7 +214297,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeInteger1514(II)I#0"
+      "renamedSymbol": "P:MenuSelectionInput.computeInteger1514(II)I#0"
     },
     {
       "symbol": "P:sk.a(II)I#1",
@@ -214305,7 +214305,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeInteger1514(II)I#1"
+      "renamedSymbol": "P:MenuSelectionInput.computeInteger1514(II)I#1"
     },
     {
       "symbol": "P:sk.a(III)V#0",
@@ -214313,7 +214313,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#0"
     },
     {
       "symbol": "P:sk.a(III)V#1",
@@ -214321,7 +214321,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#1"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#1"
     },
     {
       "symbol": "P:sk.a(III)V#2",
@@ -214329,7 +214329,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#2"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#2"
     },
     {
       "symbol": "P:sk.a(IIIZ)V#0",
@@ -214337,7 +214337,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#0"
     },
     {
       "symbol": "P:sk.a(IIIZ)V#1",
@@ -214345,7 +214345,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#1"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#1"
     },
     {
       "symbol": "P:sk.a(IIIZ)V#2",
@@ -214353,7 +214353,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#2"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#2"
     },
     {
       "symbol": "P:sk.a(IIIZ)V#3",
@@ -214361,7 +214361,7 @@
       "to": "booleanArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#3"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#3"
     },
     {
       "symbol": "P:sk.a(Z)Z#0",
@@ -214369,7 +214369,7 @@
       "to": "booleanArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1517(Z)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1517(Z)Z#0"
     },
     {
       "symbol": "P:sk.a(ZII)V#0",
@@ -214377,7 +214377,7 @@
       "to": "booleanArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#0"
     },
     {
       "symbol": "P:sk.a(ZII)V#1",
@@ -214385,7 +214385,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#1"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#1"
     },
     {
       "symbol": "P:sk.a(ZII)V#2",
@@ -214393,7 +214393,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#2"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#2"
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#0",
@@ -214401,7 +214401,7 @@
       "to": "booleanArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0"
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#1",
@@ -214409,7 +214409,7 @@
       "to": "charSequenceArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1"
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#2",
@@ -214417,7 +214417,7 @@
       "to": "booleanArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2"
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#3",
@@ -214425,7 +214425,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3"
     },
     {
       "symbol": "P:sk.b(B)Z#0",
@@ -214433,7 +214433,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1520(B)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1520(B)Z#0"
     },
     {
       "symbol": "P:sk.b(I)Z#0",
@@ -214441,7 +214441,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1521(I)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.isRightPressed(I)Z#0"
     },
     {
       "symbol": "P:sk.b(Z)Z#0",
@@ -214449,7 +214449,7 @@
       "to": "booleanArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1522(Z)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.isLeftPressed(Z)Z#0"
     },
     {
       "symbol": "P:sk.c(I)Z#0",
@@ -214457,7 +214457,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1523(I)Z#0"
+      "renamedSymbol": "P:MenuSelectionInput.isHomePressed(I)Z#0"
     },
     {
       "symbol": "P:sk.d(I)V#0",
@@ -214465,7 +214465,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.performAction1524(I)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.performAction1524(I)V#0"
     },
     {
       "symbol": "P:sk.e(I)V#0",
@@ -214473,7 +214473,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MixedSupport116.clearStaticReferences(I)V#0"
+      "renamedSymbol": "P:MenuSelectionInput.clearStaticReferences(I)V#0"
     },
     {
       "symbol": "P:sl.$cfr$intArgs$a$2862dfd4c01c(Ljava/lang/String;[IILnm;Lw;Ljava/lang/String;JII)V#0",
@@ -226287,9 +226287,9 @@
     },
     {
       "symbol": "C:sk",
-      "renamedSymbol": "C:MixedSupport116",
+      "renamedSymbol": "C:MenuSelectionInput",
       "originalName": "sk",
-      "renamedName": "MixedSupport116",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "sk.java",
         "start": 50,
@@ -241489,7 +241489,7 @@
     },
     {
       "symbol": "F:k.field_f:Lsk;",
-      "renamedSymbol": "F:MixedSupport066.mixedSupport116State0001:LMixedSupport116;",
+      "renamedSymbol": "F:MixedSupport066.mixedSupport116State0001:LMenuSelectionInput;",
       "originalName": "field_f",
       "renamedName": "mixedSupport116State0001",
       "declaration": {
@@ -241852,7 +241852,7 @@
     },
     {
       "symbol": "F:ke.field_b:Lsk;",
-      "renamedSymbol": "F:RenderingSupport007.mixedSupport116State0002:LMixedSupport116;",
+      "renamedSymbol": "F:RenderingSupport007.mixedSupport116State0002:LMenuSelectionInput;",
       "originalName": "field_b",
       "renamedName": "mixedSupport116State0002",
       "declaration": {
@@ -252962,7 +252962,7 @@
     },
     {
       "symbol": "F:rg.field_a:Lsk;",
-      "renamedSymbol": "F:MixedSupport109.mixedSupport116State0003:LMixedSupport116;",
+      "renamedSymbol": "F:MixedSupport109.mixedSupport116State0003:LMenuSelectionInput;",
       "originalName": "field_a",
       "renamedName": "mixedSupport116State0003",
       "declaration": {
@@ -254733,7 +254733,7 @@
     },
     {
       "symbol": "F:sk.field_a:[[Lei;",
-      "renamedSymbol": "F:MixedSupport116.rawPcmStreamArrayArrayState0001:[[LRawPcmStream;",
+      "renamedSymbol": "F:MenuSelectionInput.rawPcmStreamArrayArrayState0001:[[LRawPcmStream;",
       "originalName": "field_a",
       "renamedName": "rawPcmStreamArrayArrayState0001",
       "declaration": {
@@ -254744,7 +254744,7 @@
     },
     {
       "symbol": "F:sk.field_b:Ljava/lang/String;",
-      "renamedSymbol": "F:MixedSupport116.stringState0513:Ljava/lang/String;",
+      "renamedSymbol": "F:MenuSelectionInput.stringState0513:Ljava/lang/String;",
       "originalName": "field_b",
       "renamedName": "stringState0513",
       "declaration": {
@@ -254755,7 +254755,7 @@
     },
     {
       "symbol": "F:sk.field_c:Lw;",
-      "renamedSymbol": "F:MixedSupport116.sceneWidgetState0111:LSceneWidget;",
+      "renamedSymbol": "F:MenuSelectionInput.sceneWidgetState0111:LSceneWidget;",
       "originalName": "field_c",
       "renamedName": "sceneWidgetState0111",
       "declaration": {
@@ -254766,7 +254766,7 @@
     },
     {
       "symbol": "F:sk.field_d:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0752:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0752:I",
       "originalName": "field_d",
       "renamedName": "integerState0752",
       "declaration": {
@@ -254777,7 +254777,7 @@
     },
     {
       "symbol": "F:sk.field_e:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0753:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0753:I",
       "originalName": "field_e",
       "renamedName": "integerState0753",
       "declaration": {
@@ -254788,7 +254788,7 @@
     },
     {
       "symbol": "F:sk.field_f:Lji;",
-      "renamedSymbol": "F:MixedSupport116.resourceArchiveState0021:LResourceArchive;",
+      "renamedSymbol": "F:MenuSelectionInput.resourceArchiveState0021:LResourceArchive;",
       "originalName": "field_f",
       "renamedName": "resourceArchiveState0021",
       "declaration": {
@@ -254799,7 +254799,7 @@
     },
     {
       "symbol": "F:sk.field_g:Lck;",
-      "renamedSymbol": "F:MixedSupport116.rgbSpriteState0056:LRgbSprite;",
+      "renamedSymbol": "F:MenuSelectionInput.rgbSpriteState0056:LRgbSprite;",
       "originalName": "field_g",
       "renamedName": "rgbSpriteState0056",
       "declaration": {
@@ -254810,7 +254810,7 @@
     },
     {
       "symbol": "F:sk.field_h:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0754:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0754:I",
       "originalName": "field_h",
       "renamedName": "integerState0754",
       "declaration": {
@@ -254821,7 +254821,7 @@
     },
     {
       "symbol": "F:sk.field_i:Ljava/lang/String;",
-      "renamedSymbol": "F:MixedSupport116.stringState0511:Ljava/lang/String;",
+      "renamedSymbol": "F:MenuSelectionInput.stringState0511:Ljava/lang/String;",
       "originalName": "field_i",
       "renamedName": "stringState0511",
       "declaration": {
@@ -254832,7 +254832,7 @@
     },
     {
       "symbol": "F:sk.field_j:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0750:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0750:I",
       "originalName": "field_j",
       "renamedName": "integerState0750",
       "declaration": {
@@ -254843,7 +254843,7 @@
     },
     {
       "symbol": "F:sk.field_k:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0751:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0751:I",
       "originalName": "field_k",
       "renamedName": "integerState0751",
       "declaration": {
@@ -254854,7 +254854,7 @@
     },
     {
       "symbol": "F:sk.field_l:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0756:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0756:I",
       "originalName": "field_l",
       "renamedName": "integerState0756",
       "declaration": {
@@ -254865,7 +254865,7 @@
     },
     {
       "symbol": "F:sk.field_m:Ljava/lang/String;",
-      "renamedSymbol": "F:MixedSupport116.stringState0512:Ljava/lang/String;",
+      "renamedSymbol": "F:MenuSelectionInput.stringState0512:Ljava/lang/String;",
       "originalName": "field_m",
       "renamedName": "stringState0512",
       "declaration": {
@@ -254876,7 +254876,7 @@
     },
     {
       "symbol": "F:sk.field_n:Z",
-      "renamedSymbol": "F:MixedSupport116.booleanState0178:Z",
+      "renamedSymbol": "F:MenuSelectionInput.booleanState0178:Z",
       "originalName": "field_n",
       "renamedName": "booleanState0178",
       "declaration": {
@@ -254887,7 +254887,7 @@
     },
     {
       "symbol": "F:sk.field_o:Z",
-      "renamedSymbol": "F:MixedSupport116.booleanState0177:Z",
+      "renamedSymbol": "F:MenuSelectionInput.booleanState0177:Z",
       "originalName": "field_o",
       "renamedName": "booleanState0177",
       "declaration": {
@@ -254898,7 +254898,7 @@
     },
     {
       "symbol": "F:sk.field_p:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0749:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0749:I",
       "originalName": "field_p",
       "renamedName": "integerState0749",
       "declaration": {
@@ -254909,7 +254909,7 @@
     },
     {
       "symbol": "F:sk.field_q:I",
-      "renamedSymbol": "F:MixedSupport116.integerState0755:I",
+      "renamedSymbol": "F:MenuSelectionInput.integerState0755:I",
       "originalName": "field_q",
       "renamedName": "integerState0755",
       "declaration": {
@@ -261773,7 +261773,7 @@
     },
     {
       "symbol": "F:wj.field_Jb:Lsk;",
-      "renamedSymbol": "F:AccountCreationResultPanel.mixedSupport116State0004:LMixedSupport116;",
+      "renamedSymbol": "F:AccountCreationResultPanel.mixedSupport116State0004:LMenuSelectionInput;",
       "originalName": "field_Jb",
       "renamedName": "mixedSupport116State0004",
       "declaration": {
@@ -405455,7 +405455,7 @@
     },
     {
       "symbol": "L:sk.a(ZII)V#0",
-      "renamedSymbol": "L:MixedSupport116.performAction1518(ZII)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.performAction1518(ZII)V#0",
       "originalName": "var4",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -405466,7 +405466,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#0",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0",
       "originalName": "var8",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -405477,7 +405477,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#1",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1",
       "originalName": "stackIn_40_0",
       "renamedName": "stackIntegerLocal2",
       "declaration": {
@@ -405488,7 +405488,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#10",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#10",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#10",
       "originalName": "var7",
       "renamedName": "integerLocal11",
       "declaration": {
@@ -405499,7 +405499,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#11",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#11",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#11",
       "originalName": "var9",
       "renamedName": "integerLocal12",
       "declaration": {
@@ -405510,7 +405510,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#12",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#12",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#12",
       "originalName": "var10",
       "renamedName": "integerLocal13",
       "declaration": {
@@ -405521,7 +405521,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#13",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#13",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#13",
       "originalName": "var11",
       "renamedName": "integerLocal14",
       "declaration": {
@@ -405532,7 +405532,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#14",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#14",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#14",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "frameRemainderLocal15",
       "declaration": {
@@ -405543,7 +405543,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#15",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#15",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#15",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal16",
       "declaration": {
@@ -405554,7 +405554,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#2",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2",
       "originalName": "stackIn_43_0",
       "renamedName": "stackRuntimeExceptionLocal3",
       "declaration": {
@@ -405565,7 +405565,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#3",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3",
       "originalName": "stackIn_43_1",
       "renamedName": "stackStringBuilderLocal4",
       "declaration": {
@@ -405576,7 +405576,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#4",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#4",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#4",
       "originalName": "stackIn_44_2",
       "renamedName": "stackStringLocal5",
       "declaration": {
@@ -405587,7 +405587,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#5",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#5",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal6",
       "declaration": {
@@ -405598,7 +405598,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#6",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#6",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#6",
       "originalName": "var4_int",
       "renamedName": "integerLocal7",
       "declaration": {
@@ -405609,7 +405609,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#7",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#7",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#7",
       "originalName": "var4",
       "renamedName": "runtimeExceptionLocal8",
       "declaration": {
@@ -405620,7 +405620,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#8",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#8",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#8",
       "originalName": "var5",
       "renamedName": "integerLocal9",
       "declaration": {
@@ -405631,7 +405631,7 @@
     },
     {
       "symbol": "L:sk.a(ZLjava/lang/CharSequence;ZI)Z#9",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#9",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#9",
       "originalName": "var6",
       "renamedName": "integerLocal10",
       "declaration": {
@@ -405642,7 +405642,7 @@
     },
     {
       "symbol": "L:sk.b(B)Z#0",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1520(B)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.computeBoolean1520(B)Z#0",
       "originalName": "stackIn_8_0",
       "renamedName": "stackBooleanLocal1",
       "declaration": {
@@ -405653,7 +405653,7 @@
     },
     {
       "symbol": "L:sk.b(I)Z#0",
-      "renamedSymbol": "L:MixedSupport116.computeBoolean1521(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isRightPressed(I)Z#0",
       "originalName": "var2",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -454449,9 +454449,9 @@
     },
     {
       "symbol": "M:sk.<init>()V",
-      "renamedSymbol": "M:MixedSupport116.<init>()V",
+      "renamedSymbol": "M:MenuSelectionInput.<init>()V",
       "originalName": "sk",
-      "renamedName": "MixedSupport116",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "sk.java",
         "start": 9102,
@@ -454460,9 +454460,9 @@
     },
     {
       "symbol": "M:sk.<init>(I)V",
-      "renamedSymbol": "M:MixedSupport116.<init>(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.<init>(I)V",
       "originalName": "sk",
-      "renamedName": "MixedSupport116",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "sk.java",
         "start": 9176,
@@ -454471,9 +454471,9 @@
     },
     {
       "symbol": "M:sk.a(B)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1510(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(B)Z",
       "originalName": "a",
-      "renamedName": "computeBoolean1510",
+      "renamedName": "isEndPressed",
       "declaration": {
         "file": "sk.java",
         "start": 1312,
@@ -454482,7 +454482,7 @@
     },
     {
       "symbol": "M:sk.a(BI)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1511(BI)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1511(BI)V",
       "originalName": "a",
       "renamedName": "performAction1511",
       "declaration": {
@@ -454493,7 +454493,7 @@
     },
     {
       "symbol": "M:sk.a(I)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1512(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1512(I)V",
       "originalName": "a",
       "renamedName": "performAction1512",
       "declaration": {
@@ -454504,7 +454504,7 @@
     },
     {
       "symbol": "M:sk.a(IB)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1513(IB)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1513(IB)V",
       "originalName": "a",
       "renamedName": "performAction1513",
       "declaration": {
@@ -454515,7 +454515,7 @@
     },
     {
       "symbol": "M:sk.a(II)I",
-      "renamedSymbol": "M:MixedSupport116.computeInteger1514(II)I",
+      "renamedSymbol": "M:MenuSelectionInput.computeInteger1514(II)I",
       "originalName": "a",
       "renamedName": "computeInteger1514",
       "declaration": {
@@ -454526,7 +454526,7 @@
     },
     {
       "symbol": "M:sk.a(III)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1515(III)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1515(III)V",
       "originalName": "a",
       "renamedName": "performAction1515",
       "declaration": {
@@ -454537,7 +454537,7 @@
     },
     {
       "symbol": "M:sk.a(IIIZ)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1516(IIIZ)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1516(IIIZ)V",
       "originalName": "a",
       "renamedName": "performAction1516",
       "declaration": {
@@ -454548,7 +454548,7 @@
     },
     {
       "symbol": "M:sk.a(Z)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1517(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1517(Z)Z",
       "originalName": "a",
       "renamedName": "computeBoolean1517",
       "declaration": {
@@ -454559,7 +454559,7 @@
     },
     {
       "symbol": "M:sk.a(ZII)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1518(ZII)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1518(ZII)V",
       "originalName": "a",
       "renamedName": "performAction1518",
       "declaration": {
@@ -454570,7 +454570,7 @@
     },
     {
       "symbol": "M:sk.a(ZLjava/lang/CharSequence;ZI)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z",
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z",
       "originalName": "a",
       "renamedName": "computeBoolean1519",
       "declaration": {
@@ -454581,7 +454581,7 @@
     },
     {
       "symbol": "M:sk.b(B)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1520(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.computeBoolean1520(B)Z",
       "originalName": "b",
       "renamedName": "computeBoolean1520",
       "declaration": {
@@ -454592,9 +454592,9 @@
     },
     {
       "symbol": "M:sk.b(I)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1521(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(I)Z",
       "originalName": "b",
-      "renamedName": "computeBoolean1521",
+      "renamedName": "isRightPressed",
       "declaration": {
         "file": "sk.java",
         "start": 2673,
@@ -454603,9 +454603,9 @@
     },
     {
       "symbol": "M:sk.b(Z)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1522(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(Z)Z",
       "originalName": "b",
-      "renamedName": "computeBoolean1522",
+      "renamedName": "isLeftPressed",
       "declaration": {
         "file": "sk.java",
         "start": 1468,
@@ -454614,9 +454614,9 @@
     },
     {
       "symbol": "M:sk.c(I)Z",
-      "renamedSymbol": "M:MixedSupport116.computeBoolean1523(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(I)Z",
       "originalName": "c",
-      "renamedName": "computeBoolean1523",
+      "renamedName": "isHomePressed",
       "declaration": {
         "file": "sk.java",
         "start": 894,
@@ -454625,7 +454625,7 @@
     },
     {
       "symbol": "M:sk.d(I)V",
-      "renamedSymbol": "M:MixedSupport116.performAction1524(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.performAction1524(I)V",
       "originalName": "d",
       "renamedName": "performAction1524",
       "declaration": {
@@ -454636,7 +454636,7 @@
     },
     {
       "symbol": "M:sk.e(I)V",
-      "renamedSymbol": "M:MixedSupport116.clearStaticReferences(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.clearStaticReferences(I)V",
       "originalName": "e",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -525795,7 +525795,7 @@
     },
     {
       "symbol": "P:sk.<init>(I)V#0",
-      "renamedSymbol": "P:MixedSupport116.<init>(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.<init>(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525806,7 +525806,7 @@
     },
     {
       "symbol": "P:sk.a(B)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1510(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isEndPressed(B)Z#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -525817,7 +525817,7 @@
     },
     {
       "symbol": "P:sk.a(BI)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1511(BI)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1511(BI)V#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -525828,7 +525828,7 @@
     },
     {
       "symbol": "P:sk.a(BI)V#1",
-      "renamedSymbol": "P:MixedSupport116.performAction1511(BI)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1511(BI)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525839,7 +525839,7 @@
     },
     {
       "symbol": "P:sk.a(I)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1512(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1512(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525850,7 +525850,7 @@
     },
     {
       "symbol": "P:sk.a(IB)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1513(IB)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1513(IB)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525861,7 +525861,7 @@
     },
     {
       "symbol": "P:sk.a(IB)V#1",
-      "renamedSymbol": "P:MixedSupport116.performAction1513(IB)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1513(IB)V#1",
       "originalName": "param1",
       "renamedName": "byteArgument2",
       "declaration": {
@@ -525872,7 +525872,7 @@
     },
     {
       "symbol": "P:sk.a(II)I#0",
-      "renamedSymbol": "P:MixedSupport116.computeInteger1514(II)I#0",
+      "renamedSymbol": "P:MenuSelectionInput.computeInteger1514(II)I#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525883,7 +525883,7 @@
     },
     {
       "symbol": "P:sk.a(II)I#1",
-      "renamedSymbol": "P:MixedSupport116.computeInteger1514(II)I#1",
+      "renamedSymbol": "P:MenuSelectionInput.computeInteger1514(II)I#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525894,7 +525894,7 @@
     },
     {
       "symbol": "P:sk.a(III)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525905,7 +525905,7 @@
     },
     {
       "symbol": "P:sk.a(III)V#1",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525916,7 +525916,7 @@
     },
     {
       "symbol": "P:sk.a(III)V#2",
-      "renamedSymbol": "P:MixedSupport116.performAction1515(III)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1515(III)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -525927,7 +525927,7 @@
     },
     {
       "symbol": "P:sk.a(IIIZ)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525938,7 +525938,7 @@
     },
     {
       "symbol": "P:sk.a(IIIZ)V#1",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525949,7 +525949,7 @@
     },
     {
       "symbol": "P:sk.a(IIIZ)V#2",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -525960,7 +525960,7 @@
     },
     {
       "symbol": "P:sk.a(IIIZ)V#3",
-      "renamedSymbol": "P:MixedSupport116.performAction1516(IIIZ)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1516(IIIZ)V#3",
       "originalName": "param3",
       "renamedName": "booleanArgument4",
       "declaration": {
@@ -525971,7 +525971,7 @@
     },
     {
       "symbol": "P:sk.a(Z)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1517(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1517(Z)Z#0",
       "originalName": "param0",
       "renamedName": "booleanArgument1",
       "declaration": {
@@ -525982,7 +525982,7 @@
     },
     {
       "symbol": "P:sk.a(ZII)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#0",
       "originalName": "param0",
       "renamedName": "booleanArgument1",
       "declaration": {
@@ -525993,7 +525993,7 @@
     },
     {
       "symbol": "P:sk.a(ZII)V#1",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -526004,7 +526004,7 @@
     },
     {
       "symbol": "P:sk.a(ZII)V#2",
-      "renamedSymbol": "P:MixedSupport116.performAction1518(ZII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1518(ZII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -526015,7 +526015,7 @@
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#0",
       "originalName": "param0",
       "renamedName": "booleanArgument1",
       "declaration": {
@@ -526026,7 +526026,7 @@
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#1",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#1",
       "originalName": "param1",
       "renamedName": "charSequenceArgument2",
       "declaration": {
@@ -526037,7 +526037,7 @@
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#2",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#2",
       "originalName": "param2",
       "renamedName": "booleanArgument3",
       "declaration": {
@@ -526048,7 +526048,7 @@
     },
     {
       "symbol": "P:sk.a(ZLjava/lang/CharSequence;ZI)Z#3",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1519(ZLjava/lang/CharSequence;ZI)Z#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -526059,7 +526059,7 @@
     },
     {
       "symbol": "P:sk.b(B)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1520(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.computeBoolean1520(B)Z#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -526070,7 +526070,7 @@
     },
     {
       "symbol": "P:sk.b(I)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1521(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isRightPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -526081,7 +526081,7 @@
     },
     {
       "symbol": "P:sk.b(Z)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1522(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isLeftPressed(Z)Z#0",
       "originalName": "param0",
       "renamedName": "booleanArgument1",
       "declaration": {
@@ -526092,7 +526092,7 @@
     },
     {
       "symbol": "P:sk.c(I)Z#0",
-      "renamedSymbol": "P:MixedSupport116.computeBoolean1523(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isHomePressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -526103,7 +526103,7 @@
     },
     {
       "symbol": "P:sk.d(I)V#0",
-      "renamedSymbol": "P:MixedSupport116.performAction1524(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.performAction1524(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -526114,7 +526114,7 @@
     },
     {
       "symbol": "P:sk.e(I)V#0",
-      "renamedSymbol": "P:MixedSupport116.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -563594,7 +563594,7 @@
       "original": "ak.java",
       "renamed": "MixedSupport006.java",
       "inputSha256": "061e302701b16c3ff89c49c3d47407b43acf343ddefd381fa851c17bd70caec5",
-      "outputSha256": "2fa27744430b1f80d823675f8911679ff0ee0976900b96e757bbda9258e1976d",
+      "outputSha256": "a060129fd1aa8afe896389714e02dcad9b900bed7ab5a41828ef51192bb0f11a",
       "edits": [
         {
           "start": 50,
@@ -563790,7 +563790,7 @@
           "end": 508,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 509,
@@ -563818,7 +563818,7 @@
           "end": 551,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 552,
@@ -563874,7 +563874,7 @@
           "end": 699,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 700,
@@ -563916,7 +563916,7 @@
           "end": 753,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 754,
@@ -592274,7 +592274,7 @@
       "original": "bd.java",
       "renamed": "FunOrbClient.java",
       "inputSha256": "358bafbd0819303ebe572e323a1f53f866e3668a85faa63c2e4a806f5f391336",
-      "outputSha256": "2729850f9527903bafa1e6484a72622d0c26d2ac1b74066c5be0ae99f6e7706c",
+      "outputSha256": "377bf837584147fbb3348849d96d179e65fcbae2639cecd6673f71cc50548cee",
       "edits": [
         {
           "start": 53,
@@ -596299,7 +596299,7 @@
           "end": 12988,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 12989,
@@ -596446,7 +596446,7 @@
           "end": 13202,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 13203,
@@ -596726,7 +596726,7 @@
           "end": 13878,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 13879,
@@ -596880,7 +596880,7 @@
           "end": 14110,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 14111,
@@ -597279,7 +597279,7 @@
           "end": 15050,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15051,
@@ -602733,7 +602733,7 @@
       "original": "be.java",
       "renamed": "DualNode.java",
       "inputSha256": "d4eec4ca23e32754ebc2f6ddcb2ea414c20b4be325b583044b1611a99772efaf",
-      "outputSha256": "c4753fe472f52bd1723fa23af4e6f631301c4b0af0e05d80d137c67e0e09cf09",
+      "outputSha256": "b4e43cba73b88f6ba6afef4ec65b1a669bf15b9cd29c836187b7a2394f628460",
       "edits": [
         {
           "start": 44,
@@ -603013,7 +603013,7 @@
           "end": 953,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 954,
@@ -652467,7 +652467,7 @@
       "original": "cf.java",
       "renamed": "TextLayout.java",
       "inputSha256": "139f2a4cea4bcc406002679f50f461a2b2119344f1c8beb7f89f72c221436d8e",
-      "outputSha256": "0dd9f073185a85bbc3071d2eb12c01619f4c083a68ae0a2acc392c5576da2d70",
+      "outputSha256": "a9a199bb78cc4b7371d79d77e3ddd38dfae5da77ff0860876caeb288f7e8fb6a",
       "edits": [
         {
           "start": 53,
@@ -653818,7 +653818,7 @@
           "end": 4734,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 4735,
@@ -653853,7 +653853,7 @@
           "end": 4814,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 4815,
@@ -653888,7 +653888,7 @@
           "end": 4892,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 4893,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "b6216094d45880f4e9130162aebd37cc83dbcb96a20f4f1cd0b63633a9345058",
+      "outputSha256": "d6aad529641d78447a0d675c814182cae018208bfa3d30b5b39775a938f814fb",
       "edits": [
         {
           "start": 57,
@@ -726620,7 +726620,7 @@
           "end": 52562,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 52563,
@@ -732486,7 +732486,7 @@
           "end": 65093,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65094,
@@ -732542,7 +732542,7 @@
           "end": 65221,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65222,
@@ -732584,7 +732584,7 @@
           "end": 65281,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65282,
@@ -732605,7 +732605,7 @@
           "end": 65352,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65353,
@@ -732668,7 +732668,7 @@
           "end": 65469,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65470,
@@ -732724,7 +732724,7 @@
           "end": 65607,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65608,
@@ -732766,7 +732766,7 @@
           "end": 65667,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65668,
@@ -732787,7 +732787,7 @@
           "end": 65738,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 65739,
@@ -754271,7 +754271,7 @@
           "end": 118332,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 118333,
@@ -764951,7 +764951,7 @@
       "original": "cn.java",
       "renamed": "DisplayNameSelectionPanel.java",
       "inputSha256": "880d0777d24dad51980a5da0a33c635683d03321b50514183291c44cf4ba51fa",
-      "outputSha256": "be9edafb28610d9769e4c3571fd36cb116560cca02188ade8cbc0ceb0304594a",
+      "outputSha256": "51561264c939b0c86d8b91a606f686f29757a44164cb9f13eb4ae61363c97ef0",
       "edits": [
         {
           "start": 50,
@@ -766386,7 +766386,7 @@
           "end": 5073,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 5074,
@@ -766407,7 +766407,7 @@
           "end": 5151,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 5152,
@@ -766526,7 +766526,7 @@
           "end": 5616,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 5617,
@@ -766547,7 +766547,7 @@
           "end": 5700,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 5701,
@@ -766757,7 +766757,7 @@
           "end": 6528,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6529,
@@ -766778,7 +766778,7 @@
           "end": 6612,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6613,
@@ -844550,7 +844550,7 @@
       "original": "em.java",
       "renamed": "MixedSupport032.java",
       "inputSha256": "b80ba9ad5f27351207c926c4dc5c0ec7ba2c074cf867a163c7b6107b04d7d4fb",
-      "outputSha256": "ec0169b50748d53fcda8c1df93937cf0c22438b15bc0ea6889be526efe53f68e",
+      "outputSha256": "98792d87dd52e9b4feab1680f0820413b79a725f86db4e8e0d63b2e2bb0654f8",
       "edits": [
         {
           "start": 50,
@@ -847406,7 +847406,7 @@
           "end": 9644,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 9645,
@@ -847462,7 +847462,7 @@
           "end": 9716,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 9717,
@@ -869185,7 +869185,7 @@
       "original": "fj.java",
       "renamed": "MixedSupport040.java",
       "inputSha256": "fe39a12a09c5f8f3c06aa63b19ffad4bb0247a89ac7fbfd9716057a325cb8c4b",
-      "outputSha256": "2c2b9dbdb76a18cac666cc288a0056313e17da36520d3cbbcb175aaf67b7f4bf",
+      "outputSha256": "b4e3bc6b7aa545e3b4463f145f41634d7426eda198000572a25a19e812a14f87",
       "edits": [
         {
           "start": 50,
@@ -869682,7 +869682,7 @@
           "end": 1451,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1452,
@@ -1044519,7 +1044519,7 @@
       "original": "k.java",
       "renamed": "MixedSupport066.java",
       "inputSha256": "406b78b019db616e8e98fca4f602423b858ff6667226eb9a97794eeae09fdc09",
-      "outputSha256": "8e8ce03ea742c4203c1e4136e04668d68d4e3077f38198c1705cbc185d9d0bfe",
+      "outputSha256": "397b711ccf0e6401ea670aad049822bb6fa006fad3087da4cdeaeaf36609a702",
       "edits": [
         {
           "start": 50,
@@ -1044554,7 +1044554,7 @@
           "end": 116,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 117,
@@ -1045128,7 +1045128,7 @@
           "end": 2221,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 2234,
@@ -1052560,7 +1052560,7 @@
       "original": "ke.java",
       "renamed": "RenderingSupport007.java",
       "inputSha256": "dde8853d6c4caa6caff6315ff0096737e2873d4912ff8b5ec37c4b2f16944397",
-      "outputSha256": "3851ab07f6e7605506571281d72ff9eb58f1425c57f82469b18270ce89d334d5",
+      "outputSha256": "2a60ef9467ff4e37b7243c1aea07f194e8b373e3d11cb945252c2cfe7ab7e21b",
       "edits": [
         {
           "start": 50,
@@ -1052616,7 +1052616,7 @@
           "end": 196,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 197,
@@ -1081848,7 +1081848,7 @@
           "end": 74965,
           "symbol": "M:sk.c(I)Z",
           "original": "c",
-          "renamed": "computeBoolean1523"
+          "renamed": "isHomePressed"
         },
         {
           "start": 74986,
@@ -1081890,7 +1081890,7 @@
           "end": 75064,
           "symbol": "M:sk.a(B)Z",
           "original": "a",
-          "renamed": "computeBoolean1510"
+          "renamed": "isEndPressed"
         },
         {
           "start": 75092,
@@ -1081932,7 +1081932,7 @@
           "end": 75173,
           "symbol": "M:sk.b(Z)Z",
           "original": "b",
-          "renamed": "computeBoolean1522"
+          "renamed": "isLeftPressed"
         },
         {
           "start": 75195,
@@ -1082002,7 +1082002,7 @@
           "end": 75323,
           "symbol": "M:sk.b(I)Z",
           "original": "b",
-          "renamed": "computeBoolean1521"
+          "renamed": "isRightPressed"
         },
         {
           "start": 75344,
@@ -1082394,7 +1082394,7 @@
           "end": 76327,
           "symbol": "M:sk.c(I)Z",
           "original": "c",
-          "renamed": "computeBoolean1523"
+          "renamed": "isHomePressed"
         },
         {
           "start": 76348,
@@ -1082436,7 +1082436,7 @@
           "end": 76434,
           "symbol": "M:sk.a(B)Z",
           "original": "a",
-          "renamed": "computeBoolean1510"
+          "renamed": "isEndPressed"
         },
         {
           "start": 76462,
@@ -1082478,7 +1082478,7 @@
           "end": 76550,
           "symbol": "M:sk.b(Z)Z",
           "original": "b",
-          "renamed": "computeBoolean1522"
+          "renamed": "isLeftPressed"
         },
         {
           "start": 76572,
@@ -1082562,7 +1082562,7 @@
           "end": 76752,
           "symbol": "M:sk.b(I)Z",
           "original": "b",
-          "renamed": "computeBoolean1521"
+          "renamed": "isRightPressed"
         },
         {
           "start": 76773,
@@ -1084326,7 +1084326,7 @@
           "end": 81290,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 81322,
@@ -1139017,7 +1139017,7 @@
       "original": "lk.java",
       "renamed": "BucketBoard.java",
       "inputSha256": "ed0d8f07e4545d4d7e69e57bcd155869c08f7c159d3e86c7da39066bea79d35b",
-      "outputSha256": "b73748eff0ae1ffb7ecb08a998ec493d43fb12d57789e653cdee736e1c8f29a1",
+      "outputSha256": "bcb0589ca237a5fe32f5944ea71443ca58e3210d682054fcca051ff0f977aa00",
       "edits": [
         {
           "start": 71,
@@ -1154462,7 +1154462,7 @@
           "end": 49855,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 49856,
@@ -1154833,7 +1154833,7 @@
           "end": 50878,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 50879,
@@ -1225494,7 +1225494,7 @@
       "original": "ml.java",
       "renamed": "TranslatedUiText.java",
       "inputSha256": "a7ca5fb816ee398e28630d1801b6e2c83764f87ecc6107ebae287cac9a090756",
-      "outputSha256": "12d85bf7ac47f68c26a41b1d2e649014ff15ef84ee40fdd9fa196fa67bea296e",
+      "outputSha256": "2a63c1c73c3ee645e01be4f47ce7403829f61d7ec93a634a2472285694c55386",
       "edits": [
         {
           "start": 50,
@@ -1227608,7 +1227608,7 @@
           "end": 6225,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6226,
@@ -1365996,7 +1365996,7 @@
       "original": "pb.java",
       "renamed": "GameDomainSupport005.java",
       "inputSha256": "a5e26abff406a5733c7306731273da0cb24a1e3225bf7f5ae731a99401fb9707",
-      "outputSha256": "91a5caba389b278fe35ce17f674d1b1fafea2738f15dabbca230caabb228767a",
+      "outputSha256": "a93d717ce20030666e968eb640d151b39345ad614d01844fc75ffebbace1eeac",
       "edits": [
         {
           "start": 50,
@@ -1368929,7 +1368929,7 @@
           "end": 6072,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6073,
@@ -1369097,7 +1369097,7 @@
           "end": 6305,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6306,
@@ -1373094,7 +1373094,7 @@
           "end": 13317,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 13318,
@@ -1373325,7 +1373325,7 @@
           "end": 13772,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 13773,
@@ -1401092,7 +1401092,7 @@
       "original": "pn.java",
       "renamed": "BirthDateTextFields.java",
       "inputSha256": "c98df07bfe5403e757c377c8f2c312f0b28f5f4a2b1b6827950ed870b3e6d210",
-      "outputSha256": "ad685cb4f9e78a5a66535a550a8c97d0ba509a3fa900cf70a68a3500f97333d0",
+      "outputSha256": "636f336994b898387f5be57e917ce422300553d131730424485d7ae1e284babb",
       "edits": [
         {
           "start": 50,
@@ -1401764,7 +1401764,7 @@
           "end": 1862,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1863,
@@ -1405446,7 +1405446,7 @@
           "end": 13995,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 13996,
@@ -1415712,7 +1415712,7 @@
       "original": "qc.java",
       "renamed": "GameSession.java",
       "inputSha256": "7a5446e9a9f769263f0e6ae2c0a4efa579defbcdd10bccd04e1a0259a23203ab",
-      "outputSha256": "645c820ce85e6d1ada4cc865176e334cd06b7196ed8ed95747de62002c1ca44c",
+      "outputSha256": "c3d7ca02797330b045144b07689bfdd481a29cedfd49eb79dc8b1cb9b14db4fe",
       "edits": [
         {
           "start": 71,
@@ -1434881,7 +1434881,7 @@
           "end": 60387,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 60388,
@@ -1533440,7 +1533440,7 @@
       "original": "re.java",
       "renamed": "MatchingFieldValidator.java",
       "inputSha256": "d8ca069c82637bcf68ed481d28a547e5ded881bf7ce2f475f283319310fd862b",
-      "outputSha256": "ea074e450e61da11790e2d8a3bb724460c73b008d2603fa216d89c9b5c0c2b86",
+      "outputSha256": "9792b2a285ecc056c60e000ef76a33e4e43144cab29baa5f27eee89a30dee7b1",
       "edits": [
         {
           "start": 50,
@@ -1537955,7 +1537955,7 @@
           "end": 15388,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15389,
@@ -1537997,7 +1537997,7 @@
           "end": 15440,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15441,
@@ -1538074,7 +1538074,7 @@
           "end": 15558,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15559,
@@ -1538109,7 +1538109,7 @@
           "end": 15603,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15604,
@@ -1538186,7 +1538186,7 @@
           "end": 15715,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15716,
@@ -1538501,7 +1538501,7 @@
           "end": 16631,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 16632,
@@ -1542178,7 +1542178,7 @@
       "original": "rg.java",
       "renamed": "MixedSupport109.java",
       "inputSha256": "d633e48b35f2495291f83087632bb185339991e093f9590303d4ca1edfd41fcd",
-      "outputSha256": "08f6fe5dadb2d0fd359bb30dc55bec93a978fac88f4818f0a7b55acb79cb97a4",
+      "outputSha256": "c0af387fcaa9c9fa3abd11cefa9edba2b032cff585bd4ef4798d50e6e9469f1c",
       "edits": [
         {
           "start": 50,
@@ -1542241,7 +1542241,7 @@
           "end": 227,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 228,
@@ -1574569,7 +1574569,7 @@
       "original": "sh.java",
       "renamed": "GameAssets.java",
       "inputSha256": "9006fc71290fe64ad4c69e8d73b4aa664b8f8518a8ec3fa5f39e96eeb6df35ef",
-      "outputSha256": "541ddcaec9f5e8560a8b0b22af024e4f29af0416fb89b638582862208a5c37ce",
+      "outputSha256": "6d4f1c4270f6c0acdbbe1514105d08aab26132d50642ce37efc6fddcc5e8f343",
       "edits": [
         {
           "start": 50,
@@ -1580466,7 +1580466,7 @@
           "end": 19791,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 19792,
@@ -1593871,7 +1593871,7 @@
           "end": 56073,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 56074,
@@ -1598492,16 +1598492,16 @@
     },
     {
       "original": "sk.java",
-      "renamed": "MixedSupport116.java",
+      "renamed": "MenuSelectionInput.java",
       "inputSha256": "9813ce8a3b9d0d06386f16ca5395ec9c9aaebecdd22170cbc949b0087fc5ef84",
-      "outputSha256": "d5ed534842212efbce821f943460ea051140422631e2594ca8ed5a5a3e8719fd",
+      "outputSha256": "93068bb32ce13854662490f484762f43dad09005898b083fdb27c5a7ff2a6962",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 66,
@@ -1598746,7 +1598746,7 @@
           "end": 801,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 802,
@@ -1598767,7 +1598767,7 @@
           "end": 895,
           "symbol": "M:sk.c(I)Z",
           "original": "c",
-          "renamed": "computeBoolean1523"
+          "renamed": "isHomePressed"
         },
         {
           "start": 900,
@@ -1598893,7 +1598893,7 @@
           "end": 1313,
           "symbol": "M:sk.a(B)Z",
           "original": "a",
-          "renamed": "computeBoolean1510"
+          "renamed": "isEndPressed"
         },
         {
           "start": 1319,
@@ -1598921,7 +1598921,7 @@
           "end": 1469,
           "symbol": "M:sk.b(Z)Z",
           "original": "b",
-          "renamed": "computeBoolean1522"
+          "renamed": "isLeftPressed"
         },
         {
           "start": 1478,
@@ -1599243,7 +1599243,7 @@
           "end": 2674,
           "symbol": "M:sk.b(I)Z",
           "original": "b",
-          "renamed": "computeBoolean1521"
+          "renamed": "isRightPressed"
         },
         {
           "start": 2679,
@@ -1600524,7 +1600524,7 @@
           "end": 7448,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 7449,
@@ -1600993,7 +1600993,7 @@
           "end": 9104,
           "symbol": "M:sk.<init>()V",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 9122,
@@ -1601014,7 +1601014,7 @@
           "end": 9178,
           "symbol": "M:sk.<init>(I)V",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 9183,
@@ -1640883,7 +1640883,7 @@
       "original": "tj.java",
       "renamed": "SceneWidgetPart012.java",
       "inputSha256": "bf0785fd2d666de98c938efaa681505405775a157fe42d6251ccc35a16c68d47",
-      "outputSha256": "da71265ff028dca4a53d01bd9423d24a34a60d71bb492c1ec70cae244b80be45",
+      "outputSha256": "211e01b3ae62e8070ec30ad152faca1cbdb0df2bb6fe30689a789e10fe771481",
       "edits": [
         {
           "start": 50,
@@ -1641891,7 +1641891,7 @@
           "end": 3693,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 3708,
@@ -1642052,7 +1642052,7 @@
           "end": 3932,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 3945,
@@ -1666552,7 +1666552,7 @@
       "original": "uj.java",
       "renamed": "ByteArrayPoolSupport.java",
       "inputSha256": "a5d06b93b8779c17738b3dc55f62a3bd0cf8dee411a07b056bb686dee89811ac",
-      "outputSha256": "4c7ffc0e556f498004a1aa6bd490f084daa833a487b66ab07aee753bb70d1ad0",
+      "outputSha256": "06e2431c0cc25913a0302b943f16e1baff02a1541512044ccf40fc009fdaf588",
       "edits": [
         {
           "start": 50,
@@ -1666895,7 +1666895,7 @@
           "end": 980,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 981,
@@ -1666972,7 +1666972,7 @@
           "end": 1077,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1078,
@@ -1711947,7 +1711947,7 @@
       "original": "vk.java",
       "renamed": "GameplayControls.java",
       "inputSha256": "108d2629fa50ea4af8831644829b9efd46e431d4e5b29067a782acbd4a14ae52",
-      "outputSha256": "151875bf99172dd549d06b1c7fbaeb447459b805d65a412083fe1124f0e2a139",
+      "outputSha256": "7c6f576cf5723c2c9838cba8f0a3db472e685c49d70831efe05944e38a090c4b",
       "edits": [
         {
           "start": 50,
@@ -1716217,7 +1716217,7 @@
           "end": 10312,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 10313,
@@ -1749369,7 +1749369,7 @@
       "original": "wj.java",
       "renamed": "AccountCreationResultPanel.java",
       "inputSha256": "9d3c21a838e9c052c0784fa71cdfe80d192d0c4da1adfa0eeced3d827d9dbb12",
-      "outputSha256": "b9e2e1dba2f8828c51f2286cc4fa5dd1636d9db86c034951e8a90c3830e0bd02",
+      "outputSha256": "6711c2df6e20913f63288e6a960f8b055d68f80f7d5e65c848170fe35bcecc18",
       "edits": [
         {
           "start": 69,
@@ -1749474,7 +1749474,7 @@
           "end": 296,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 297,
@@ -1749838,7 +1749838,7 @@
           "end": 1237,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1327,
@@ -1754304,7 +1754304,7 @@
           "end": 13759,
           "symbol": "C:sk",
           "original": "sk",
-          "renamed": "MixedSupport116"
+          "renamed": "MenuSelectionInput"
         }
       ]
     },
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "3a91396fbda580943b8ad0f259d95c73942e523401fbe306214054bf416554c7",
+    "rulesSha256": "1983566b8095ad9abb2fd267dea7fafec50a21cd84a2baf807831dca138f349d",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "d6b79516ea9b8ff3120d82d04293d402cb5414ce7c94ae38378aafd6ee270335",
+    "outputTreeSha256": "509b740514e20f256310266f5ef9fa7667a7019af881b8b7af4105e74d4fb677",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

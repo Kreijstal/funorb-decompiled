@@ -137,8 +137,8 @@ final class IntHashTable {
           if (BufferedSocket.field_g != null) {
             BufferedSocket.field_g.field_H.setNameSuggestions(param0 ^ -1897, param1);
           }
-          if (n.field_l != null) {
-            n.field_l.field_z.setNameSuggestions(1891, param1);
+          if (MenuSelectionInput.field_l != null) {
+            MenuSelectionInput.field_l.field_z.setNameSuggestions(1891, param1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

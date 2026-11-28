@@ -11,7 +11,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     private AccountRegistrationPanel uiComponentPart031State0002;
     static String stringState0623;
     private boolean booleanState0226;
-    static MixedSupport116 mixedSupport116State0004;
+    static MenuSelectionInput mixedSupport116State0004;
     static int integerState0934;
 
     final boolean advanceDialogAnimation(byte byteArgument1) {
@@ -47,7 +47,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           RenderingSupport006.performAction0749((byte) -51);
           this.closeDialog(-128);
           if (byteArgument1 != 67) {
-            mixedSupport116State0004 = (MixedSupport116) null;
+            mixedSupport116State0004 = (MenuSelectionInput) null;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "wj.H(" + byteArgument1 + ',' + integerArgument2 + ',' + (interactiveComponentArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
@@ -389,6 +389,6 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     static {
         stringState0623 = "Accept unrated rematch";
-        mixedSupport116State0004 = new MixedSupport116(1);
+        mixedSupport116State0004 = new MenuSelectionInput(1);
     }
 }

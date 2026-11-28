@@ -435,12 +435,12 @@ final class RichTextLayout extends TextLayout {
           return;
         }
         if (null == NameSuggestionsPanel.field_B) {
-          n.field_a = re.createFullscreenCanvas(0, nb.field_e, 0, true, 640, 480);
+          MenuSelectionInput.field_a = re.createFullscreenCanvas(0, nb.field_e, 0, true, 640, 480);
         } else {
-          n.field_a = NameSuggestionsPanel.field_B.a(2);
+          MenuSelectionInput.field_a = NameSuggestionsPanel.field_B.a(2);
           FullscreenNoticeType.a(2, (byte) 31);
         }
-        if (n.field_a == null) {
+        if (MenuSelectionInput.field_a == null) {
           var2Lifetime1 = 3;
           if (param1 == 480) {
             if (NameSuggestionsPanel.field_B == null &&
@@ -453,7 +453,7 @@ final class RichTextLayout extends TextLayout {
           field_t = (String) null;
         } else {
           var2Lifetime1 = 2;
-          mf.a(true, n.field_a);
+          mf.a(true, MenuSelectionInput.field_a);
           if (param1 != 480) {
             field_t = (String) null;
           }

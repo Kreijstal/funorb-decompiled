@@ -20,7 +20,7 @@ final class ic extends mc {
             var2 = 0;
             if (il.field_c == null &&
               wo.field_c) {
-              ae.a(param0, var2, -1);
+              MenuSelectionInput.a(param0, var2, -1);
               return;
             }
             return;
@@ -32,7 +32,7 @@ final class ic extends mc {
           if (!wo.field_c) {
             return;
           }
-          ae.a(param0, var2Lifetime2, -1);
+          MenuSelectionInput.a(param0, var2Lifetime2, -1);
           return;
         }
         if (null == il.field_c) {
@@ -55,7 +55,7 @@ final class ic extends mc {
         }
         if (il.field_c == null &&
           wo.field_c) {
-          ae.a(param0, var2Lifetime1, -1);
+          MenuSelectionInput.a(param0, var2Lifetime1, -1);
           return;
         }
     }

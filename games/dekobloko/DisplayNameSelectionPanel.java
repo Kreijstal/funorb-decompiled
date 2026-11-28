@@ -135,10 +135,10 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
           return 0;
         }
         if (AgeValidator.integerState0360 == 0) {
-          if (!MixedSupport116.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
+          if (!MenuSelectionInput.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
             return 20;
           }
-          if (!MixedSupport116.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -33)) {
+          if (!MenuSelectionInput.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -33)) {
             return 40;
           }
           if (!PcmPlayerService.resourceArchiveState0020.ensureIndexLoaded((byte) 121)) {
@@ -155,10 +155,10 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
           }
         } else {
           if (null == NodeDeque.resourceArchiveState0025) {
-            if (!MixedSupport116.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
+            if (!MenuSelectionInput.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
               return 43;
             }
-            if (!MixedSupport116.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -114)) {
+            if (!MenuSelectionInput.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -114)) {
               return 57;
             }
             if (!PcmPlayerService.resourceArchiveState0020.ensureIndexLoaded((byte) 121)) {
@@ -185,10 +185,10 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
             if (!NodeDeque.resourceArchiveState0025.tryLoadGroupByName("", (byte) 63)) {
               return 29;
             }
-            if (!MixedSupport116.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
+            if (!MenuSelectionInput.resourceArchiveState0021.ensureIndexLoaded((byte) 121)) {
               return 43;
             }
-            if (!MixedSupport116.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -114)) {
+            if (!MenuSelectionInput.resourceArchiveState0021.tryLoadGroupByName("commonui", (byte) -114)) {
               return 57;
             }
             if (!PcmPlayerService.resourceArchiveState0020.ensureIndexLoaded((byte) 121)) {

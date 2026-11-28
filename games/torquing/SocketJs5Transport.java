@@ -2306,7 +2306,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = se.a((byte) -33, "loading_graphics");
                 if (null != var2) {
-                  db.field_d = SecondaryNodeDeque.a(var2, false);
+                  MenuSelectionInput.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = se.a((byte) -33, "loading_models");
                 if (null != var2) {

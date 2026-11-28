@@ -85,37 +85,37 @@ final class StripedProgressWidget extends UiWidget {
             return 1;
           }
           try {
-            if (jh.field_e == 0) {
+            if (MenuSelectionInput.field_e == 0) {
               AgeValidator.field_k = cc.field_a.requestDirectSocket(cb.field_m, false, em.field_g);
-              jh.field_e = jh.field_e + 1;
+              MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
             }
-            if (jh.field_e == 1) {
+            if (MenuSelectionInput.field_e == 1) {
               if (AgeValidator.field_k.status == 2) {
                 stackIn_16_0 = TextFieldValidator.a(-1, (byte) -114);
                 return stackIn_16_0;
               }
               if (AgeValidator.field_k.status == 1) {
-                jh.field_e = jh.field_e + 1;
+                MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               }
             }
-            if (2 == jh.field_e) {
+            if (2 == MenuSelectionInput.field_e) {
               so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), cc.field_a);
               var2 = new PacketBuffer(13);
               EmailFormatValidator.a(kn.field_q, WallTile.field_x, 12, var2, fk.field_v);
               var2.writeByte(true, 15);
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
               so.field_c.queueWrite(0, 114, var2.payload, 13);
-              jh.field_e = jh.field_e + 1;
+              MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               TextFieldValidator.field_f = lo.correctedCurrentTimeMillis((byte) 114) + 30000L;
             }
-            if (jh.field_e == 3) {
+            if (MenuSelectionInput.field_e == 3) {
               if (so.field_c.availableBytes(0) > 0) {
                 var1_int = so.field_c.readSingleByte(param0 + 4);
                 if (var1_int != 0) {
                   stackIn_30_0 = TextFieldValidator.a(var1_int, (byte) -105);
                   return stackIn_30_0;
                 }
-                jh.field_e = jh.field_e + 1;
+                MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               } else {
                 if (lo.correctedCurrentTimeMillis((byte) -49) > TextFieldValidator.field_f) {
                   stackIn_26_0 = TextFieldValidator.a(-2, (byte) -103);
@@ -123,11 +123,11 @@ final class StripedProgressWidget extends UiWidget {
                 }
               }
             }
-            if (jh.field_e != 4) {
+            if (MenuSelectionInput.field_e != 4) {
               return -1;
             }
             oi.field_d.attachSocket(MidiNoteMask.field_h, so.field_c, false);
-            jh.field_e = 0;
+            MenuSelectionInput.field_e = 0;
             so.field_c = null;
             AgeValidator.field_k = null;
             stackIn_35_0 = 0;

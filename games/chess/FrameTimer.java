@@ -911,7 +911,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("gameopt_youneedrating", -90);
                 if (null != var2) {
-                  of.field_b = ad.a(-29410, var2);
+                  MenuSelectionInput.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("gameopt_playerneedsratedgames", -116);
                 if (var2 != null) {

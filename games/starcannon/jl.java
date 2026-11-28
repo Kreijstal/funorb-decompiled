@@ -12,7 +12,7 @@ final class jl {
     static String field_c;
     private int field_f;
     private int field_g;
-    private n field_e;
+    private MenuSelectionInput field_e;
     static int field_j;
 
     final void a(int param0, int param1) {
@@ -225,7 +225,7 @@ final class jl {
             var6 = 115;
           }
           if (MouseInput.a(108)) {
-            var8Lifetime1 = DropTargetWidgetContainer.field_y.stringWidth(n.field_g);
+            var8Lifetime1 = DropTargetWidgetContainer.field_y.stringWidth(MenuSelectionInput.field_g);
             if (-5 - (var8Lifetime1 >> 1) + 320 < var4Lifetime1) {
               var4Lifetime1 = -(var8Lifetime1 >> 1) + 320 - 5;
             }
@@ -717,10 +717,10 @@ final class jl {
                         }
                         if (var5 == 12) {
                           var5 = nb.field_g;
-                          if (this.field_e.a((byte) 82)) {
+                          if (this.field_e.isHomePressed((byte) 82)) {
                             nb.field_g = 0;
                           }
-                          if (this.field_e.e(-104)) {
+                          if (this.field_e.isEndPressed(-104)) {
                             nb.field_g = 64;
                           }
                           if (this.field_e.c(0)) {
@@ -737,13 +737,13 @@ final class jl {
                               nb.field_g = 0;
                             }
                           }
-                          if (this.field_e.e((byte) -59)) {
+                          if (this.field_e.isLeftPressed((byte) -59)) {
                             nb.field_g = nb.field_g - 8;
                             if (nb.field_g < 0) {
                               nb.field_g = 0;
                             }
                           }
-                          if (this.field_e.d((byte) 5)) {
+                          if (this.field_e.isRightPressed((byte) 5)) {
                             nb.field_g = nb.field_g + 8;
                             if (nb.field_g > 64) {
                               nb.field_g = 64;
@@ -755,10 +755,10 @@ final class jl {
                         } else {
                           if (13 == var5) {
                             var5 = ByteArrayPoolSupport.field_b;
-                            if (this.field_e.a((byte) -92)) {
+                            if (this.field_e.isHomePressed((byte) -92)) {
                               ByteArrayPoolSupport.field_b = 0;
                             }
-                            if (this.field_e.e(-104)) {
+                            if (this.field_e.isEndPressed(-104)) {
                               ByteArrayPoolSupport.field_b = 128;
                             }
                             if (this.field_e.c(0)) {
@@ -775,13 +775,13 @@ final class jl {
                                 }
                               }
                             }
-                            if (this.field_e.e((byte) -84)) {
+                            if (this.field_e.isLeftPressed((byte) -84)) {
                               ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b - 16;
                               if (ByteArrayPoolSupport.field_b < 0) {
                                 ByteArrayPoolSupport.field_b = 0;
                               }
                             }
-                            if (this.field_e.d((byte) 62)) {
+                            if (this.field_e.isRightPressed((byte) 62)) {
                               ByteArrayPoolSupport.field_b = ByteArrayPoolSupport.field_b + 16;
                               if (ByteArrayPoolSupport.field_b > 128) {
                                 ByteArrayPoolSupport.field_b = 128;
@@ -794,7 +794,7 @@ final class jl {
                           }
                           if (var5 == 4) {
                             if (this.field_e.h(-84)) {
-                              if (n.field_a == null) {
+                              if (MenuSelectionInput.field_a == null) {
                                 var5 = param1 ? 1 : 0;
                                 NanoFrameTimer.a(240, 12, 22, jk.field_f, 18, 320, jk.field_f, 12, a.field_b, -11, 12, var5 != 0);
                               } else {
@@ -858,7 +858,7 @@ final class jl {
                                 if (!this.field_e.h(-84)) {
                                   break;
                                 }
-                                if (n.field_a != null) {
+                                if (MenuSelectionInput.field_a != null) {
                                   re.a(0);
                                 }
                                 TextLineMetrics.a(ll.b(113), 337033697);
@@ -868,7 +868,7 @@ final class jl {
                                 break;
                               case 21:
                                 if (this.field_e.h(-84)) {
-                                  if (n.field_a != null) {
+                                  if (MenuSelectionInput.field_a != null) {
                                     re.a(0);
                                   }
                                   bl.openSubscriptionPage(false, ll.b(94));
@@ -1159,7 +1159,7 @@ final class jl {
           DropTargetWidgetContainer.field_y.drawCentred(jk.field_a, 320, 247 + DropTargetWidgetContainer.field_y.field_p * 5, 65535, -1);
         } else {
           DropTargetWidgetContainer.field_y.drawCentred(jk.field_a, 320, DropTargetWidgetContainer.field_y.field_p * 4 + 247, 65535, -1);
-          DropTargetWidgetContainer.field_y.drawCentred(n.field_g, 320, 247 + 7 * DropTargetWidgetContainer.field_y.field_p, 65535, -1);
+          DropTargetWidgetContainer.field_y.drawCentred(MenuSelectionInput.field_g, 320, 247 + 7 * DropTargetWidgetContainer.field_y.field_p, 65535, -1);
         }
         return;
     }
@@ -1335,7 +1335,7 @@ final class jl {
         this.field_i = -1;
         this.field_g = -1;
         this.field_f = param0;
-        this.field_e = new n(jh.field_c[param0].length);
+        this.field_e = new MenuSelectionInput(jh.field_c[param0].length);
     }
 
     private final void c(int param0) {
@@ -1437,7 +1437,7 @@ final class jl {
         var4 = 120 - (-var16.field_p - 100);
         var16.drawCentred(var3, 330, var4, 33023, -1);
         if (MouseInput.a(89)) {
-          var16.drawCentred(n.field_g, 320, 140 + var16.field_p + 120, 33023, -1);
+          var16.drawCentred(MenuSelectionInput.field_g, 320, 140 + var16.field_p + 120, 33023, -1);
         } else {
           var16.drawParagraph(va.field_u, this.a(true, 0), qi.field_a[this.field_f] + b.field_c[this.field_f], -bj.field_c[this.field_f] + (620 - bi.field_c[this.field_f]), 1000, 16777215, -1, 1, 0, var16.field_p + var16.field_q);
         }

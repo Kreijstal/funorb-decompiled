@@ -106,9 +106,9 @@ final class nd {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_c[0][var0] = ml.bitwiseOr(ml.bitwiseOr(var4 << 8, ml.bitwiseOr(var8 << 16, ml.bitwiseOr(ml.bitwiseOr(var2 << 32, ml.bitwiseOr(var6 << 40, ml.bitwiseOr(var2 << 48, var2 << 56))), var10 << 24))), var12);
+            field_c[0][var0] = MenuSelectionInput.bitwiseOr(MenuSelectionInput.bitwiseOr(var4 << 8, MenuSelectionInput.bitwiseOr(var8 << 16, MenuSelectionInput.bitwiseOr(MenuSelectionInput.bitwiseOr(var2 << 32, MenuSelectionInput.bitwiseOr(var6 << 40, MenuSelectionInput.bitwiseOr(var2 << 48, var2 << 56))), var10 << 24))), var12);
             for (var14 = 1; var14 < 8; var14++) {
-                field_c[var14][var0] = ml.bitwiseOr(field_c[var14 - 1][var0] >>> 8, field_c[-1 + var14][var0] << 56);
+                field_c[var14][var0] = MenuSelectionInput.bitwiseOr(field_c[var14 - 1][var0] >>> 8, field_c[-1 + var14][var0] << 56);
             }
             var0++;
         }

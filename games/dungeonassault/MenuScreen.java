@@ -10,7 +10,7 @@ final class MenuScreen extends DungeonAssaultScreen {
     private int field_B;
     static int field_w;
     private RgbSprite[] field_A;
-    private ae field_x;
+    private MenuSelectionInput field_x;
     static int field_y;
     private tf[] field_u;
 
@@ -215,12 +215,12 @@ final class MenuScreen extends DungeonAssaultScreen {
         var6 = var4;
         if (var6 == 13) {
           var5 = 0;
-          if (this.field_x.b(-1) &&
+          if (this.field_x.isHomePressed(-1) &&
             oo.field_d > 0) {
             var5 = 1;
             this.c(0, -2);
           }
-          if (this.field_x.a(false) &&
+          if (this.field_x.isEndPressed(false) &&
             256 > oo.field_d) {
             var5 = 1;
             this.c(256, -2);
@@ -240,12 +240,12 @@ final class MenuScreen extends DungeonAssaultScreen {
             }
             var5 = 1;
           }
-          if (this.field_x.a(0) &&
+          if (this.field_x.isLeftPressed(0) &&
             oo.field_d > 0) {
             ig.c(-89);
             var5 = 1;
           }
-          if (this.field_x.c((byte) 109) &&
+          if (this.field_x.isRightPressed((byte) 109) &&
             256 > oo.field_d) {
             DebouncedFieldValidator.b((byte) 64);
             var5 = 1;
@@ -260,10 +260,10 @@ final class MenuScreen extends DungeonAssaultScreen {
           }
         } else {
           if (var6 == 14) {
-            if (this.field_x.b(-1)) {
+            if (this.field_x.isHomePressed(-1)) {
               SocketConnector.a(0, false);
             }
-            if (this.field_x.a(false)) {
+            if (this.field_x.isEndPressed(false)) {
               SocketConnector.a(256, false);
             }
             if (this.field_x.b((byte) -87)) {
@@ -280,10 +280,10 @@ final class MenuScreen extends DungeonAssaultScreen {
                 SocketConnector.a(0, false);
               }
             }
-            if (this.field_x.a(0)) {
+            if (this.field_x.isLeftPressed(0)) {
               jd.b(true);
             }
-            if (this.field_x.c((byte) 66)) {
+            if (this.field_x.isRightPressed((byte) 66)) {
               mi.b(210041889);
             }
           }
@@ -703,7 +703,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var5 = ui.a(var4, 19435);
         var6 = IntrusiveNode.field_c.stringWidth(var5);
         if (param1 != -31) {
-          this.field_x = (ae) null;
+          this.field_x = (MenuSelectionInput) null;
         }
         var7 = RichTextWidget.b(param0, this.field_B, false);
         var8 = qd.a(param0, 380, this.field_B);
@@ -1025,7 +1025,7 @@ final class MenuScreen extends DungeonAssaultScreen {
 
     MenuScreen(int param0) {
         this.field_B = param0;
-        this.field_x = new ae(TextLineMetrics.field_f[this.field_B].length);
+        this.field_x = new MenuSelectionInput(TextLineMetrics.field_f[this.field_B].length);
     }
 
     static {

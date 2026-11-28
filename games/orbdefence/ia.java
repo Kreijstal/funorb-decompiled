@@ -32,8 +32,8 @@ abstract class ia {
 
     final static void b(int param0, int param1) {
         ImageProducerRasterBuffer.field_g = param0;
-        if (ml.field_c != null) {
-          ml.field_c.b(param0, 111);
+        if (MenuSelectionInput.field_c != null) {
+          MenuSelectionInput.field_c.b(param0, 111);
         }
         if (gi.field_f != null) {
           gi.field_f.setVolume(0, param0);

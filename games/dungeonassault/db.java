@@ -4,7 +4,7 @@
 final class db extends DungeonAssaultScreen {
     private rh field_r;
     static String field_u;
-    private ae field_w;
+    private MenuSelectionInput field_w;
     private tf[] field_s;
     private rh field_t;
     static BinaryBitmapFont field_v;
@@ -624,7 +624,7 @@ final class db extends DungeonAssaultScreen {
         }
         this.field_w.a(-7734, this.a(AchievementIconEntry.field_k, SoundCache.field_c, (byte) -117), this.a(eh.field_h, hj.field_S, (byte) -117));
         if (param0 != -50) {
-          this.field_w = (ae) null;
+          this.field_w = (MenuSelectionInput) null;
         }
         if (this.field_w.field_b != -1) {
           this.a(this.field_w.field_b, -1, true);
@@ -816,7 +816,7 @@ final class db extends DungeonAssaultScreen {
         var4 = DungeonAssault.field_K;
         super.initializeScreen(param0);
         TextLineMetrics.field_f[3] = nb.field_e;
-        this.field_w = new ae(TextLineMetrics.field_f[3].length);
+        this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
         fk.a((byte) 121, lf.field_w);
         jh.a(this.field_e);
         bf.a(false, -128);

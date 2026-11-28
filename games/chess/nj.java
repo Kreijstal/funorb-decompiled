@@ -7,7 +7,7 @@ final class nj extends DefaultTextWidgetRenderer {
     static int field_t;
     private ai[] field_y;
     static StandardContentDialog field_w;
-    static of field_u;
+    static MenuSelectionInput field_u;
     static String field_z;
     static ci field_x;
 
@@ -277,7 +277,7 @@ final class nj extends DefaultTextWidgetRenderer {
           la.field_c.a((-320 + var2_int) / 2, 320, -2147483648, -(var5 * 2) + var3 - 120, var5);
           la.field_c.field_Ab = wh.a(-82, la.field_c.field_pb, 3, 11579568, 8421504, 2105376);
           AgeValidator.field_o.a(24, -24 + la.field_c.field_M - 24, -2147483648, -20 + la.field_c.field_pb - 24, 16);
-          of.field_i.a(120, 80, -2147483648, 24, la.field_c.field_pb - 44);
+          MenuSelectionInput.field_i.a(120, 80, -2147483648, 24, la.field_c.field_pb - 44);
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "nj.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -411,7 +411,7 @@ final class nj extends DefaultTextWidgetRenderer {
           this.field_y[param1] = dupTemp$0;
           return dupTemp$0;
         }
-        field_u = (of) null;
+        field_u = (MenuSelectionInput) null;
         ai dupTemp$1 = new ai();
         this.field_y[param1] = dupTemp$1;
         return dupTemp$1;
@@ -434,7 +434,7 @@ final class nj extends DefaultTextWidgetRenderer {
 
     static {
         field_v = new hg(13, 0, 1, 0);
-        field_u = new of(1);
+        field_u = new MenuSelectionInput(1);
         field_z = "Unfortunately you are not eligible to create an account.";
     }
 }

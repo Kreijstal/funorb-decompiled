@@ -123,7 +123,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return fm.field_a;
         }
         if ((350L + this.field_a) > ji.correctedCurrentTimeMillis(-84)) {
-          return ml.field_a;
+          return MenuSelectionInput.field_a;
         }
         if (param0 == -7847) {
           return this.evaluateValidationStatus((byte) 75);

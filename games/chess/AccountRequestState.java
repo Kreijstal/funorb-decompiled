@@ -11,7 +11,7 @@ final class AccountRequestState {
           AccountRequestState.a(22, 55, (byte) 8);
         }
         pd.field_Fb = param0;
-        of.field_k = param1;
+        MenuSelectionInput.field_k = param1;
     }
 
     public final String toString() {

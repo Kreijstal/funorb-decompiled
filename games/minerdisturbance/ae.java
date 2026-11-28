@@ -23,7 +23,7 @@ final class ae {
     final boolean a(int param0) {
         if (param0 != 18544) {
           this.toString();
-          if (this == nn.field_m) {
+          if (this == MenuSelectionInput.field_m) {
             return true;
           }
           if (wi.field_s != this) {
@@ -31,7 +31,7 @@ final class ae {
           }
           return true;
         }
-        if (this == nn.field_m) {
+        if (this == MenuSelectionInput.field_m) {
           return true;
         }
         if (wi.field_s == this) {

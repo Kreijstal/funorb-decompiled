@@ -1606,7 +1606,7 @@ final class GameSession {
           } else {
             if (!this.mixedSupport028State0001.booleanState0031 &&
               (1 << integerArgument7 & this.mixedSupport028State0001.integerState0170) != 0) {
-              objectLocal9 = MixedSupport116.stringState0513;
+              objectLocal9 = MenuSelectionInput.stringState0513;
               if (this.integerState0612 >= 0) {
                 if ((1 << this.integerState0612 & this.mixedSupport028State0001.integerState0170) == 0) {
                   if (null != this.mixedSupport028State0001.bucketBoardArrayState0001[this.integerState0612]) {

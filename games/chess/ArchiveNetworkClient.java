@@ -171,10 +171,10 @@ abstract class ArchiveNetworkClient {
           AgeValidator.field_o = new ci(0L, EditableTextField.field_P);
           AgeValidator.field_o.field_cb = 0;
           AgeValidator.field_o.field_fb = 1;
-          of.field_i = new ci(0L, PacketBuffer.field_k, hg.field_a.toUpperCase());
+          MenuSelectionInput.field_i = new ci(0L, PacketBuffer.field_k, hg.field_a.toUpperCase());
           la.field_c = new ci(0L, ki.field_P);
           la.field_c.a((byte) 127, AgeValidator.field_o);
-          la.field_c.a((byte) 123, of.field_i);
+          la.field_c.a((byte) 123, MenuSelectionInput.field_i);
           ao.field_b = new ci(0L, FrameTimer.field_b);
           ao.field_b.a(EditableTextField.field_P, -2147483648);
           var16 = ao.field_b;

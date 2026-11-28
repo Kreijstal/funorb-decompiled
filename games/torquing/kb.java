@@ -5,7 +5,7 @@ final class kb implements WidgetRenderer {
     static h field_f;
     static boolean field_h;
     static int field_b;
-    static db field_g;
+    static MenuSelectionInput field_g;
     static ResourceArchive field_a;
     static String field_c;
     static PcmStreamMixer field_d;
@@ -78,6 +78,6 @@ final class kb implements WidgetRenderer {
         field_h = true;
         field_f = null;
         field_c = "Loading models";
-        field_g = new db(1);
+        field_g = new MenuSelectionInput(1);
     }
 }

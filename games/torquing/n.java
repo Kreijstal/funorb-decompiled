@@ -38,8 +38,8 @@ final class n extends DualLinkNode {
           jg.field_t.field_t + we.field_h > param2) {
           return 0;
         }
-        if (param0 >= db.field_j &&
-          param0 < db.field_j + jg.field_t.field_s &&
+        if (param0 >= MenuSelectionInput.field_j &&
+          param0 < MenuSelectionInput.field_j + jg.field_t.field_s &&
           param2 >= nc.field_a &&
           nc.field_a + jg.field_t.field_t > param2) {
           return 1;

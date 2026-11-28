@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ml {
+final class MenuSelectionInput {
     private int field_b;
     private boolean field_g;
     static MidiPcmStream field_c;
@@ -55,7 +55,7 @@ final class ml {
         }
     }
 
-    final boolean b(boolean param0) {
+    final boolean isEndPressed(boolean param0) {
         if (!param0) {
           return 103 == this.field_k ? true : false;
         }
@@ -172,7 +172,7 @@ final class ml {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean isRightPressed(byte param0) {
         int var2 = -37 / ((75 - param0) / 42);
         return this.field_k == 97 ? true : false;
     }
@@ -315,7 +315,7 @@ final class ml {
         this.field_h = param0;
     }
 
-    final boolean e(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 >= 99) {
           return 96 == this.field_k ? true : false;
         }
@@ -512,7 +512,7 @@ final class ml {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 < -89) {
           return this.field_k == 102 ? true : false;
         }
@@ -520,7 +520,7 @@ final class ml {
         return this.field_k == 102 ? true : false;
     }
 
-    ml(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_g = false;
         this.field_h = 0;
         this.field_i = param0;

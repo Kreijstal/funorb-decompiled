@@ -156,7 +156,7 @@ final class mf {
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              ae.a(true, 5, -1);
+              MenuSelectionInput.a(true, 5, -1);
             }
           }
           stackIn_29_0 = var3;

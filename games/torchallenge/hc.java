@@ -102,7 +102,7 @@ final class hc extends InteractiveWidget {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite param8) {
         ImageProducerRasterBuffer.field_u = param5;
         vk.field_d = param8;
-        rl.field_f = param3;
+        MenuSelectionInput.field_f = param3;
         pi.field_b = param6;
         if (param1 < 86) {
           return;

@@ -39,10 +39,10 @@ final class i {
             hl.a(var4, 122, param0);
             var4 = (je) (aa.field_e.nextForward(param1 ^ 0));
           }
-          var2 = ql.field_i.beginForward(-11151);
+          var2 = MenuSelectionInput.field_i.beginForward(-11151);
           while (var2 != null) {
             bj.a(param1 ^ 2591, param0);
-            var2 = ql.field_i.nextForward(0);
+            var2 = MenuSelectionInput.field_i.nextForward(0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1535,12 +1535,12 @@ public final class StarCannon extends NetworkGameClient {
         var4 = field_A;
         nb.field_f.serviceOutput();
         ea.field_d.serviceOutput();
-        if (null != n.field_a &&
-          n.field_a.focusLost) {
+        if (null != MenuSelectionInput.field_a &&
+          MenuSelectionInput.field_a.focusLost) {
           re.a(0);
           ProxyAuthenticationRequiredException.b(-36);
         }
-        stackIn_6_1 = (n.field_a != null);
+        stackIn_6_1 = (MenuSelectionInput.field_a != null);
         this.serviceFramework(stackIn_6_1, -1);
         if (param0 != 320) {
           this.disposeClient(-100);
@@ -1578,13 +1578,13 @@ public final class StarCannon extends NetworkGameClient {
           } else {
             if (!gh.f(-23093)) {
               if (BoundedRandomAccessFile.a(false)) {
-                stackIn_39_1 = (null != n.field_a);
+                stackIn_39_1 = (null != MenuSelectionInput.field_a);
                 var2 = u.a((NetworkGameClient) (this), stackIn_39_1, (byte) 112);
                 if (var2 == 1) {
                   re.a(0);
                 }
                 if (var2 == 2) {
-                  if (null != n.field_a) {
+                  if (null != MenuSelectionInput.field_a) {
                     re.a(0);
                   }
                   TextLineMetrics.a(ll.b(72), 337033697);
@@ -1761,13 +1761,13 @@ public final class StarCannon extends NetworkGameClient {
                       ModalDialogHost.j(param1 ^ -1412);
                       return;
                     }
-                    ma.a(SecondaryNodeDeque.a(n.field_f, FrameTimer.field_f, (byte) -38, FullscreenNoticeType.field_a, "basic"), -13923, 60.0f);
+                    ma.a(SecondaryNodeDeque.a(MenuSelectionInput.field_f, FrameTimer.field_f, (byte) -38, FullscreenNoticeType.field_a, "basic"), -13923, 60.0f);
                     return;
                   }
                   ma.a(SecondaryNodeDeque.a(s.field_g, BoundedRandomAccessFile.field_c, (byte) -38, sj.field_D, ""), -13923, 50.0f);
                   return;
                 }
-                ma.a(SecondaryNodeDeque.a(n.field_f, ValidationStatusIcon.field_F, (byte) -38, FullscreenNoticeType.field_a, ""), param1 - 12479, 40.0f);
+                ma.a(SecondaryNodeDeque.a(MenuSelectionInput.field_f, ValidationStatusIcon.field_F, (byte) -38, FullscreenNoticeType.field_a, ""), param1 - 12479, 40.0f);
                 return;
               }
               ma.a(SecondaryNodeDeque.a(ResizableModalDialog.field_U, RichTextLayout.field_l, (byte) -38, BitPacketBuffer.field_l, ""), -13923, 30.0f);
@@ -3238,7 +3238,7 @@ public final class StarCannon extends NetworkGameClient {
         DualLinkNode.clearStaticReferences((byte) -115);
         md.clearStaticReferences(-27240);
         int var2 = 82 / ((param0 + 63) / 62);
-        n.clearStaticReferences(0);
+        MenuSelectionInput.clearStaticReferences(0);
         gi.b(640);
         wc.clearStaticReferences(-1);
         bi.b(0);
@@ -3432,8 +3432,8 @@ public final class StarCannon extends NetworkGameClient {
         int var4Lifetime1;
         int var3_intLifetime1Lifetime1;
         var6 = field_A;
-        if (n.field_a != null) {
-          stackIn_3_0 = n.field_a;
+        if (MenuSelectionInput.field_a != null) {
+          stackIn_3_0 = MenuSelectionInput.field_a;
         } else {
           stackIn_3_0 = DialogMessagePane.field_E;
         }
@@ -3441,7 +3441,7 @@ public final class StarCannon extends NetworkGameClient {
         if (ProxyAuthenticationRequiredException.c(4)) {
           stackIn_7_0 = 320;
           stackIn_7_1 = var2;
-          if (n.field_a != null) {
+          if (MenuSelectionInput.field_a != null) {
             stackIn_8_2 = true;
           } else {
             stackIn_8_2 = IntHashTable.field_d;
@@ -3577,7 +3577,7 @@ public final class StarCannon extends NetworkGameClient {
         }
         if (BoundedRandomAccessFile.a(false) &&
           !gh.f(param0 ^ -23075)) {
-          stackIn_88_0 = (n.field_a != null);
+          stackIn_88_0 = (MenuSelectionInput.field_a != null);
           jf.a(stackIn_88_0, param0 ^ 106);
         }
         dd.a((java.awt.Canvas) (var2), 0, 0, -23466);
@@ -3621,7 +3621,7 @@ public final class StarCannon extends NetworkGameClient {
     }
 
     final void disposeClient(int param0) {
-        if (n.field_a != null) {
+        if (MenuSelectionInput.field_a != null) {
           re.a(param0 ^ -25109);
         }
         if (null != nb.field_f) {

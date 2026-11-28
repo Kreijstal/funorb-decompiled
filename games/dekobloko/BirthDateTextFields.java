@@ -52,7 +52,7 @@ final class BirthDateTextFields extends BirthDateInput {
           if (integerArgument6 < 126) {
             BirthDateTextFields.performAction1277(false, true, false);
           }
-          if (0 != MixedSupport116.sceneWidgetState0111.integerState0891 &&
+          if (0 != MenuSelectionInput.sceneWidgetState0111.integerState0891 &&
             !MixedSupport144.booleanState0221) {
             if (PacketBuffer.booleanState0228) {
               NetworkSupport001.performAction0061(-1045);
@@ -371,7 +371,7 @@ final class BirthDateTextFields extends BirthDateInput {
           MixedSupport048.mixedSupport072State0001 = null;
           ComponentContainer.gameSessionState0002 = new GameSession(false, 0, false, 0, 0, 3, 0, (String[]) null, 0, false, booleanArgument2, booleanArgument1);
           if (!booleanArgument2) {
-            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(MixedSupport116.stringState0511, 10, false), 2777);
+            ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(MenuSelectionInput.stringState0511, 10, false), 2777);
           } else {
             ComponentContainer.gameSessionState0002.nodeDequeState0024.addFirst(new RenderingSupport006(ModalDialogHost.stringState0296, 10, false), 2777);
           }

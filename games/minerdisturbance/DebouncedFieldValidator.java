@@ -21,7 +21,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             return ValidatedTextField.field_W;
           }
           if (!(sf.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
-            return nn.field_f;
+            return MenuSelectionInput.field_f;
           }
           return this.evaluateValidationStatus(false);
         }
@@ -29,7 +29,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return ValidatedTextField.field_W;
         }
         if (!(sf.correctedCurrentTimeMillis((byte) 105) >= 350L + this.field_c)) {
-          return nn.field_f;
+          return MenuSelectionInput.field_f;
         }
         return this.evaluateValidationStatus(false);
     }

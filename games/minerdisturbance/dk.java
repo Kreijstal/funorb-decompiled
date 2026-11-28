@@ -24,7 +24,7 @@ final class dk {
             try {
               var3 = 18 % ((37 - param1) / 58);
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(nn.a(110, param0, var2), "_top");
+              param0.getAppletContext().showDocument(MenuSelectionInput.a(110, param0, var2), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

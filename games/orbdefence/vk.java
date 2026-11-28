@@ -15,7 +15,7 @@ final class vk extends DefaultTextWidgetRenderer {
         SpriteGeometry.field_n = 0;
         LabeledWidgetContainer.field_A = og.field_b;
         GzipDecompressor.field_c = param0;
-        ArchiveRequest.field_k = new ml(2);
+        ArchiveRequest.field_k = new MenuSelectionInput(2);
         ArchiveRequest.field_k.a(-1, ka.a(24316, ua.field_a, DiskCacheWorker.field_d), 0, param1);
     }
 

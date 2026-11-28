@@ -135,7 +135,7 @@ final class re extends ue {
             return true;
           }
           if (var2_int == 5 &&
-            this.field_b.d(96) &&
+            this.field_b.isLeftPressed(96) &&
             gi.field_m > 0) {
             gi.field_m = gi.field_m - 8;
             if (gi.field_m < 0) {
@@ -144,7 +144,7 @@ final class re extends ue {
             TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
           }
           if (var2_int == 5 &&
-            this.field_b.b(108) &&
+            this.field_b.isRightPressed(108) &&
             64 > gi.field_m) {
             gi.field_m = gi.field_m + 8;
             if (64 < gi.field_m) {
@@ -153,12 +153,12 @@ final class re extends ue {
             TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
           }
           if (var2_int == 5 &&
-            this.field_b.b(true) &&
+            this.field_b.isHomePressed(true) &&
             gi.field_m > 0) {
             gi.field_m = 0;
           }
           if (var2_int == 5 &&
-            this.field_b.e(-19741) &&
+            this.field_b.isEndPressed(-19741) &&
             64 > gi.field_m) {
             gi.field_m = 64;
             TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
@@ -193,22 +193,22 @@ final class re extends ue {
             }
           }
           if (var2_int == 6 &&
-            this.field_b.d(96) &&
+            this.field_b.isLeftPressed(96) &&
             0 < qd.field_r) {
             ia.a(-658435066, -8 + qd.field_r);
           }
           if (var2_int == 6 &&
-            this.field_b.b(77) &&
+            this.field_b.isRightPressed(77) &&
             qd.field_r < 64) {
             ia.a(-658435066, 8 + qd.field_r);
           }
           if (var2_int == 6 &&
-            this.field_b.b(true) &&
+            this.field_b.isHomePressed(true) &&
             qd.field_r > 0) {
             ia.a(-658435066, 0);
           }
           if (var2_int == 6 &&
-            this.field_b.e(-19741) &&
+            this.field_b.isEndPressed(-19741) &&
             qd.field_r < 64) {
             ia.a(-658435066, 64);
           }

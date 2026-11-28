@@ -19,8 +19,8 @@ final class ce {
         var2 = StarCannon.field_A;
         try {
           if (!ProxySocketConnector.d(897584976)) {
-            if (n.field_a != null &&
-              n.field_a.focusLost) {
+            if (MenuSelectionInput.field_a != null &&
+              MenuSelectionInput.field_a.focusLost) {
               re.a(0);
               DelayedPcmStream.field_q.showDialog((byte) 85, (UiWidget) (new FullscreenStatusDialog(DelayedPcmStream.field_q, BoundedRandomAccessFile.field_d)));
             }

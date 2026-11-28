@@ -9,7 +9,7 @@ final class ab implements WidgetRenderer {
     private int field_c;
     private int field_a;
     private int field_i;
-    static ml field_j;
+    static MenuSelectionInput field_j;
     private int field_e;
     static IntrusiveDeque field_h;
     static RgbSprite[] field_g;
@@ -127,7 +127,7 @@ final class ab implements WidgetRenderer {
     }
 
     static {
-        field_j = new ml(1);
+        field_j = new MenuSelectionInput(1);
         field_h = new IntrusiveDeque();
         field_l = -1;
     }

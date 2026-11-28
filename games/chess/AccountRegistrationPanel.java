@@ -5,7 +5,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_Z;
     private ki field_P;
     private ValidatedTextField field_T;
-    static of field_R;
+    static MenuSelectionInput field_R;
     private InteractiveWidget field_M;
     static int[] field_S;
     private InteractiveWidget field_V;
@@ -609,7 +609,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     final static void a(String param0, int param1) {
         System.out.println("Error: " + DraggableWidgetContainer.a(param0, 0, "\n", "%0a"));
         if (param1 != 26613) {
-          field_R = (of) null;
+          field_R = (MenuSelectionInput) null;
         }
     }
 
@@ -619,7 +619,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           param0.removeFocusListener(lg.field_d);
           lk.field_e = -1;
           if (param1 != 20) {
-            field_R = (of) null;
+            field_R = (MenuSelectionInput) null;
           }
         } catch (RuntimeException runtimeException) {
           throw SpriteGeometry.wrapClientException((Throwable) ((Object) runtimeException), "ol.IA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -628,7 +628,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     static {
         field_S = new int[4];
-        field_R = new of(1);
+        field_R = new MenuSelectionInput(1);
         field_X = "Loading sound effects";
     }
 }

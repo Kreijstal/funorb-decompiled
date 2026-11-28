@@ -350,7 +350,7 @@ final class IntrusiveNodeHashTable {
             }
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "toserverlist.ws");
-              param1.getAppletContext().showDocument(nn.a(118, param1, var2), "_top");
+              param1.getAppletContext().showDocument(MenuSelectionInput.a(118, param1, var2), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

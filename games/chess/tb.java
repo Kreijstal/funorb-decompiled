@@ -96,7 +96,7 @@ final class tb {
             }
             cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
           }
-          if (of.field_i.field_L != 0) {
+          if (MenuSelectionInput.field_i.field_L != 0) {
             ModalDialogHost.field_V = false;
           }
           return;
@@ -134,14 +134,14 @@ final class tb {
             mk.field_c != SocketConnector.field_d[0]) {
             mk.field_c = SocketConnector.field_d[0];
             cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
-            if (of.field_i.field_L != 0) {
+            if (MenuSelectionInput.field_i.field_L != 0) {
               ModalDialogHost.field_V = false;
             }
             return;
           }
           cd.a(0, mc.field_a, true, param0, mk.field_c, 121);
         }
-        if (of.field_i.field_L == 0) {
+        if (MenuSelectionInput.field_i.field_L == 0) {
           return;
         }
         ModalDialogHost.field_V = false;

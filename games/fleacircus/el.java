@@ -74,7 +74,7 @@ final class el extends wi {
             di.field_d = 2;
           } else {
             if (ii.a(12969, (CharSequence) ((Object) var6))) {
-              di.field_d = pl.a((CharSequence) ((Object) var6), -9816);
+              di.field_d = MenuSelectionInput.a((CharSequence) ((Object) var6), -9816);
             } else {
               di.field_d = 2;
             }

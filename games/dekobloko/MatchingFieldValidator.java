@@ -408,15 +408,15 @@ final class MatchingFieldValidator extends TextFieldValidator {
           sceneWidgetLocal32.nodeDequeState0034 = new NodeDeque();
           NanoFrameTimer.sceneWidgetPart008State0001 = new SceneWidgetPart008(0L, sceneWidgetLocal32, sceneWidgetArgument5, sceneWidgetPart006Argument12);
           sceneWidgetState0105.performAction1768(NanoFrameTimer.sceneWidgetPart008State0001, -16834);
-          MixedSupport116.sceneWidgetState0111 = new SceneWidget(0L, sceneWidgetArgument1);
-          sceneWidgetState0105.performAction1768(MixedSupport116.sceneWidgetState0111, -16834);
+          MenuSelectionInput.sceneWidgetState0111 = new SceneWidget(0L, sceneWidgetArgument1);
+          sceneWidgetState0105.performAction1768(MenuSelectionInput.sceneWidgetState0111, -16834);
           AccountCreationResultPanel.sceneWidgetState0150 = new SceneWidget(0L, sceneWidgetArgument3);
           AccountCreationResultPanel.sceneWidgetState0150.bitmapFontState0020 = MixedSupport038.bitmapFontState0013;
-          MixedSupport116.sceneWidgetState0111.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
-          MixedSupport116.sceneWidgetState0111.performAction1774(-25);
+          MenuSelectionInput.sceneWidgetState0111.performAction1768(AccountCreationResultPanel.sceneWidgetState0150, -16834);
+          MenuSelectionInput.sceneWidgetState0111.performAction1774(-25);
           DiagnosticSupport002.sceneWidgetState0057 = new SceneWidget(0L, (SceneWidget) null);
           DiagnosticSupport002.sceneWidgetState0057.rgbSpriteArrayState0033 = rgbSpriteArrayLocal31;
-          MixedSupport116.sceneWidgetState0111.performAction1768(DiagnosticSupport002.sceneWidgetState0057, -16834);
+          MenuSelectionInput.sceneWidgetState0111.performAction1768(DiagnosticSupport002.sceneWidgetState0057, -16834);
           ClientException.sceneWidgetArrayState0001 = new SceneWidget[5];
           MusicTrack.sceneWidgetArrayState0007 = new SceneWidget[5];
           NodeHashTable.sceneWidgetArrayState0004 = new SceneWidget[5];
@@ -439,7 +439,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                 !EmailFormatValidator.booleanState0077) {
                 frameRemainderLocal37 = (2 == integerLocal33);
                 if (frameRemainderLocal37) {
-                  stringLocal34 = MixedSupport116.stringState0512;
+                  stringLocal34 = MenuSelectionInput.stringState0512;
                 }
               } else {
                 stringLocal34 = MixedSupport031.stringState0152;

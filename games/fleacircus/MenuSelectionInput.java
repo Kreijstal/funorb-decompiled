@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pl {
+final class MenuSelectionInput {
     private int field_h;
     static int[] field_l;
     int field_k;
@@ -466,7 +466,7 @@ final class pl {
         field_e = null;
         field_i = null;
         if (param0 != 0) {
-          pl.clearStaticReferences(-80);
+          MenuSelectionInput.clearStaticReferences(-80);
         }
     }
 
@@ -511,7 +511,7 @@ final class pl {
         return true;
     }
 
-    final boolean g(int param0) {
+    final boolean isHomePressed(int param0) {
         int var2 = 27 / ((17 - param0) / 62);
         return this.field_j == 102 ? true : false;
     }
@@ -536,7 +536,7 @@ final class pl {
               return false;
             }
             if (!param3) {
-              pl.f(-93);
+              MenuSelectionInput.f(-93);
             }
             if (param2.ensureIndexLoaded((byte) -125) &&
               param2.tryLoadGroupByName("button.gif", -101)) {
@@ -608,7 +608,7 @@ final class pl {
         return this.field_a != 0 ? true : false;
     }
 
-    final boolean a(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 == -23670) {
           return this.field_j == 97 ? true : false;
         }
@@ -625,7 +625,7 @@ final class pl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -9816) {
-            pl.a(83, 14, 100);
+            MenuSelectionInput.a(83, 14, 100);
           }
           stackIn_3_0 = jc.a(10, 110, true, param0);
           return stackIn_3_0;
@@ -643,7 +643,7 @@ final class pl {
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean isEndPressed(byte param0) {
         if (param0 != -29) {
           return true;
         }
@@ -656,7 +656,7 @@ final class pl {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isLeftPressed(int param0) {
         if (param0 == 96) {
           return this.field_j == 96 ? true : false;
         }
@@ -675,7 +675,7 @@ final class pl {
         if (param1 <= -63) {
           return;
         }
-        pl.f(47);
+        MenuSelectionInput.f(47);
     }
 
     final void i(int param0) {
@@ -712,7 +712,7 @@ final class pl {
         }
     }
 
-    pl(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_k = 0;
         this.field_d = false;
         this.field_m = param0;

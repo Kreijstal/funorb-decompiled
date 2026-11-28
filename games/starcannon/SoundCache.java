@@ -8,7 +8,7 @@ final class SoundCache {
     private ResourceArchive field_b;
     static String field_g;
     private IntrusiveNodeHashTable field_f;
-    static n field_c;
+    static MenuSelectionInput field_c;
     private IntrusiveNodeHashTable field_a;
 
     final static int findMenuActionAt(int param0, int param1, int param2) {
@@ -209,6 +209,6 @@ final class SoundCache {
 
     static {
         field_g = "Orb coins: <%0>";
-        field_c = new n(1);
+        field_c = new MenuSelectionInput(1);
     }
 }

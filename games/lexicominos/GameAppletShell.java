@@ -90,7 +90,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               c.field_j = this;
               ef.field_e = 0;
               AccountCreationResultPanel.field_sb = param2;
-              fi.field_j = param2;
+              MenuSelectionInput.field_j = param2;
               AccountRequestState.field_f = param0;
               tg.field_i = RichTextLayout.c(-14047);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param1, true);
@@ -314,7 +314,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               -mk.field_j + rf.correctedCurrentTimeMillis(0) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
-                if (fi.field_j > var2.width) {
+                if (MenuSelectionInput.field_j > var2.width) {
                   return;
                 }
                 if (var2.height < TextHotspotBounds.field_m) {

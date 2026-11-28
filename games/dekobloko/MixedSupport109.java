@@ -8,7 +8,7 @@ final class MixedSupport109 {
     static String stringState0478;
     static MixedSupport106 mixedSupport106State0010;
     static boolean booleanState0162;
-    static MixedSupport116 mixedSupport116State0003;
+    static MenuSelectionInput mixedSupport116State0003;
 
     final static boolean computeBoolean1436(java.applet.Applet appletArgument1, byte byteArgument2) {
         try {

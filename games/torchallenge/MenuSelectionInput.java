@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rl {
+final class MenuSelectionInput {
     private int field_g;
     static Sprite[] field_h;
     static int field_c;
@@ -123,7 +123,7 @@ final class rl {
         this.field_j = 0;
     }
 
-    final boolean d(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 > -84) {
           return false;
         }
@@ -252,7 +252,7 @@ final class rl {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 >= -109) {
           return true;
         }
@@ -273,7 +273,7 @@ final class rl {
         var5Lifetime1 = -113 / ((-43 - param0) / 35);
     }
 
-    final boolean f(int param0) {
+    final boolean isHomePressed(int param0) {
         if (param0 == 8543) {
           return this.field_a == 102 ? true : false;
         }
@@ -281,7 +281,7 @@ final class rl {
         return this.field_a == 102 ? true : false;
     }
 
-    final boolean a(boolean param0) {
+    final boolean isLeftPressed(boolean param0) {
         if (param0) {
           return true;
         }
@@ -491,7 +491,7 @@ final class rl {
         this.field_j = param1;
     }
 
-    rl(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_j = 0;
         this.field_e = false;
         this.field_b = param0;

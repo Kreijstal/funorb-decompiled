@@ -288,7 +288,7 @@ abstract class NetworkGameClient extends GameApplet {
         int var3Lifetime2;
         var5 = StarCannon.field_A;
         if (null != NameSuggestionsPanel.field_B) {
-          if (null == n.field_a) {
+          if (null == MenuSelectionInput.field_a) {
             var6 = wi.a((byte) 120);
             var4 = var6.getSize();
             NameSuggestionsPanel.field_B.a(118, var4.width, var4.height);
@@ -700,7 +700,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (ai.a((byte) -21)) {
           stackIn_9_1 = 11;
           stackIn_9_2 = false;
-          if (n.field_a == null) {
+          if (MenuSelectionInput.field_a == null) {
             stackIn_10_0 = this;
             stackIn_10_3 = false;
           } else {

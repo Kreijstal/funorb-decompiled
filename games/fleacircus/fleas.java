@@ -168,10 +168,10 @@ public final class fleas extends NetworkGameClient {
           if (7 == IntHashTable.field_c[param3][param0] &&
             2 == param4 &&
             0 == ModalDialog.field_H) {
-            var7Lifetime1 = pl.field_g;
+            var7Lifetime1 = MenuSelectionInput.field_g;
             var6_intLifetime1 = 0;
             while (true) {
-              if (pl.field_g > var6_intLifetime1) {
+              if (MenuSelectionInput.field_g > var6_intLifetime1) {
                 stackIn_74_0 = param3;
                 stackIn_74_1 = ModalDialogHost.field_F[var6_intLifetime1];
                 if (var12 == 0) {
@@ -184,14 +184,14 @@ public final class fleas extends NetworkGameClient {
                 }
               } else {
                 stackIn_74_0 = ~var7Lifetime1;
-                stackIn_74_1 = ~pl.field_g;
+                stackIn_74_1 = ~MenuSelectionInput.field_g;
               }
               if (stackIn_74_0 == stackIn_74_1 ||
                 ArchiveSourceManager.field_b[var7Lifetime1] != 4) {
                 ArchiveSourceManager.field_b[var7Lifetime1] = 4;
                 fh.startPcmSamplePlaybackWithIntGuard(-91, hi.field_p, 100, 63);
               }
-              if (~pl.field_g != ~var7Lifetime1) {
+              if (~MenuSelectionInput.field_g != ~var7Lifetime1) {
                 break;
               }
               ModalDialogHost.field_F[var7Lifetime1] = param3;
@@ -199,7 +199,7 @@ public final class fleas extends NetworkGameClient {
               hl.field_C[var7Lifetime1] = 0;
               IntHashTable.field_c[param3][param0 - 2] = '\036';
               this.a((byte) -89, param0 - 2, param3);
-              pl.field_g = pl.field_g + 1;
+              MenuSelectionInput.field_g = MenuSelectionInput.field_g + 1;
               break;
             }
           }
@@ -243,7 +243,7 @@ public final class fleas extends NetworkGameClient {
           if (17 == IntHashTable.field_c[param3][param0] ||
             IntHashTable.field_c[param3][param0] == 31) {
             cl.field_d[param2] = 1;
-            pl.field_f = pl.field_f + 1;
+            MenuSelectionInput.field_f = MenuSelectionInput.field_f + 1;
             wi.field_p.a(-121, 100);
             fh.startPcmSamplePlaybackWithIntGuard(102, nb.field_f, 100, 63);
           }
@@ -645,9 +645,9 @@ public final class fleas extends NetworkGameClient {
                 if (var11 >= 3) {
                   ArchiveProvider.field_b.setAsRasterTarget((byte) 111);
                   nl.field_c = new RgbSprite[2][];
-                  array$3 = new RgbSprite[pl.field_l[0]];
+                  array$3 = new RgbSprite[MenuSelectionInput.field_l[0]];
                   nl.field_c[0] = array$3;
-                  array$4 = new RgbSprite[pl.field_l[1]];
+                  array$4 = new RgbSprite[MenuSelectionInput.field_l[1]];
                   nl.field_c[1] = array$4;
                   break;
                 }
@@ -1009,7 +1009,7 @@ public final class fleas extends NetworkGameClient {
           AudioOutput.clearStaticReferences();
           CrossfadingMidiPcmStream.resetStaticState(false);
           tj.clearStaticReferences(false);
-          pl.f(param0 + 1);
+          MenuSelectionInput.f(param0 + 1);
           sa.clearStaticReferences((byte) 33);
           ue.resetStaticState(param0 - 6617886);
           pb.clearStaticReferences((byte) -120);
@@ -1413,7 +1413,7 @@ public final class fleas extends NetworkGameClient {
           }
           ResizableModalDialog.a(98.0f, vi.field_c, true);
           this.renderClientFrame(true);
-          var5 = pl.field_l[0];
+          var5 = MenuSelectionInput.field_l[0];
           array$0 = new kh[var5];
           ia.field_m[0] = array$0;
           var6 = 0;
@@ -1446,7 +1446,7 @@ public final class fleas extends NetworkGameClient {
               }
             }
             if (decompiledFrameCompleted1) {
-              var5 = pl.field_l[1];
+              var5 = MenuSelectionInput.field_l[1];
               array$1 = new kh[var5];
               ia.field_m[1] = array$1;
               var6 = 0;
@@ -2305,7 +2305,7 @@ public final class fleas extends NetworkGameClient {
             break;
           }
           if (decompiledNaturalLoopExit1) {
-            MouseWheelInput.field_e = MouseWheelInput.field_e - pl.field_f;
+            MouseWheelInput.field_e = MouseWheelInput.field_e - MenuSelectionInput.field_f;
             stackIn_61_0 = ~DiskArchiveRequest.field_z;
           }
           if (stackIn_61_0 != -1) {
@@ -2333,7 +2333,7 @@ public final class fleas extends NetworkGameClient {
           boolean decompiledFrameRemainder0 = true;
           var16 = ia.field_m[field_E][var2_int];
           if (ProxySocketConnector.field_l != 10 &&
-            pl.field_f < var16.field_e && (!(DirectByteStorage.field_k >= 2) ||
+            MenuSelectionInput.field_f < var16.field_e && (!(DirectByteStorage.field_k >= 2) ||
             ji.field_a != 2)) {
             stackIn_100_0 = 0;
             decompiledFrameRemainder0 = false;
@@ -2371,7 +2371,7 @@ public final class fleas extends NetworkGameClient {
                 hg.a(-25389, 14, 241, tj.field_a);
               }
             }
-            if (~pl.field_f == ~LabeledWidgetContainer.field_O) {
+            if (~MenuSelectionInput.field_f == ~LabeledWidgetContainer.field_O) {
               if (0 == tj.field_a &&
                 field_E == 1) {
                 hg.a(-25389, 5, 250, tj.field_a);
@@ -2773,7 +2773,7 @@ public final class fleas extends NetworkGameClient {
             if (decompiledFrameRemainder1) {
               var3Lifetime4 = 0;
               while (true) {
-                stackIn_496_0Lifetime1 = pl.field_g;
+                stackIn_496_0Lifetime1 = MenuSelectionInput.field_g;
                 stackIn_496_1Lifetime1 = var3Lifetime4;
                 if (stackIn_496_0Lifetime1 <= stackIn_496_1Lifetime1) {
                   break;
@@ -2813,14 +2813,14 @@ public final class fleas extends NetworkGameClient {
                   IntHashTable.field_c[var5Lifetime1Lifetime1][-2 + var6Lifetime1Lifetime1] = '\017';
                   this.a((byte) -86, var6Lifetime1Lifetime1 - 2, var5Lifetime1Lifetime1);
                   var4Lifetime2Lifetime1 = var3Lifetime4;
-                  while (var4Lifetime2Lifetime1 < pl.field_g) {
+                  while (var4Lifetime2Lifetime1 < MenuSelectionInput.field_g) {
                     ModalDialogHost.field_F[var4Lifetime2Lifetime1] = ModalDialogHost.field_F[1 + var4Lifetime2Lifetime1];
                     ek.field_b[var4Lifetime2Lifetime1] = ek.field_b[1 + var4Lifetime2Lifetime1];
                     hl.field_C[var4Lifetime2Lifetime1] = hl.field_C[1 + var4Lifetime2Lifetime1];
                     ArchiveSourceManager.field_b[var4Lifetime2Lifetime1] = ArchiveSourceManager.field_b[var4Lifetime2Lifetime1 + 1];
                     var4Lifetime2Lifetime1++;
                   }
-                  pl.field_g = pl.field_g - 1;
+                  MenuSelectionInput.field_g = MenuSelectionInput.field_g - 1;
                 }
                 var3Lifetime4++;
               }

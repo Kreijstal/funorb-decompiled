@@ -67,7 +67,7 @@ abstract class FrameTimer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != null &&
-            param1.length() >= nn.field_k &&
+            param1.length() >= MenuSelectionInput.field_k &&
             param1.length() <= ah.field_h) {
             if (param0 < -56) {
               return false;

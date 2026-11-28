@@ -1237,7 +1237,7 @@ abstract class SocketConnector {
           }
           var2Lifetime229 = LevelProgressUpdate.loadRootArchiveFile("teleport_information", 1);
           if (null != var2Lifetime229) {
-            jh.field_d = fa.a((byte) -128, var2Lifetime229);
+            MenuSelectionInput.field_d = fa.a((byte) -128, var2Lifetime229);
           }
           var2Lifetime230 = LevelProgressUpdate.loadRootArchiveFile("gametileinfo_showall", 1);
           if (null != var2Lifetime230) {

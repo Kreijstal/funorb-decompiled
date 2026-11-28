@@ -177,10 +177,10 @@ final class re implements uj {
               MusicPatchPcmStream.field_s = kj.field_a.readLong(81);
               kj.field_a.position = 0;
               cm.a((byte) 6, param4, param0, tb.field_d, param2);
-              GuestPlayConfirmationForm.field_Q = nn.field_m;
+              GuestPlayConfirmationForm.field_Q = MenuSelectionInput.field_m;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (GuestPlayConfirmationForm.field_Q == nn.field_m &&
+            if (GuestPlayConfirmationForm.field_Q == MenuSelectionInput.field_m &&
               IntrusiveDeque.a(0, 1)) {
               var6_intLifetime1 = kj.field_a.readUnsignedByte((byte) -54);
               ag.field_d = null;

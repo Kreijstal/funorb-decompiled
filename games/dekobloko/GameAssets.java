@@ -557,7 +557,7 @@ final class GameAssets {
           }
           byteArrayLocal35 = MixedSupport067.computeByteArray0840(-95, "draw_request");
           if (byteArrayLocal35 != null) {
-            MixedSupport116.stringState0513 = MixedSupport105.computeString1370(byteArrayLocal35, 2);
+            MenuSelectionInput.stringState0513 = MixedSupport105.computeString1370(byteArrayLocal35, 2);
           }
           byteArrayLocal36 = MixedSupport067.computeByteArray0840(-21, "ready");
           if (null != byteArrayLocal36) {
@@ -1412,7 +1412,7 @@ final class GameAssets {
           }
           byteArrayLocal248 = MixedSupport067.computeByteArray0840(-95, "start");
           if (null != byteArrayLocal248) {
-            MixedSupport116.stringState0511 = MixedSupport105.computeString1370(byteArrayLocal248, 2);
+            MenuSelectionInput.stringState0511 = MixedSupport105.computeString1370(byteArrayLocal248, 2);
           }
           byteArrayLocal249 = MixedSupport067.computeByteArray0840(-72, "challenge");
           if (null != byteArrayLocal249) {

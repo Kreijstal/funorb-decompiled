@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class MenuSelectionInput {
     private int field_j;
     static DisplayNameSelectionPanel field_l;
     int field_k;
@@ -128,7 +128,7 @@ final class n {
         }
     }
 
-    final boolean e(byte param0) {
+    final boolean isLeftPressed(byte param0) {
         int var2 = 96 / ((param0 - 4) / 44);
         return this.field_j == 96 ? true : false;
     }
@@ -144,7 +144,7 @@ final class n {
           }
           return;
         }
-        this.e(-61);
+        this.isEndPressed(-61);
         this.field_e = 0;
         if (!this.field_i) {
           this.field_k = param2;
@@ -464,7 +464,7 @@ final class n {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isRightPressed(byte param0) {
         int var2 = 14 % ((param0 + 50) / 44);
         return this.field_j == 97 ? true : false;
     }
@@ -473,7 +473,7 @@ final class n {
         field_f = null;
         field_g = null;
         if (param0 != 0) {
-          n.clearStaticReferences(14);
+          MenuSelectionInput.clearStaticReferences(14);
           field_a = null;
           field_l = null;
           return;
@@ -521,7 +521,7 @@ final class n {
         this.field_i = false;
     }
 
-    final boolean e(int param0) {
+    final boolean isEndPressed(int param0) {
         if (param0 == -104) {
           return this.field_j == 103 ? true : false;
         }
@@ -552,14 +552,14 @@ final class n {
         return true;
     }
 
-    final boolean a(byte param0) {
+    final boolean isHomePressed(byte param0) {
         int var2 = -106 % ((param0 - 26) / 50);
         return this.field_j == 102 ? true : false;
     }
 
     final boolean d(int param0) {
         if (param0 != -1) {
-          this.d((byte) -84);
+          this.isRightPressed((byte) -84);
           if (this.field_c == 1) {
             return true;
           }
@@ -665,7 +665,7 @@ final class n {
         return 0 != this.field_e ? true : false;
     }
 
-    n(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_k = 0;
         this.field_i = false;
         this.field_b = param0;

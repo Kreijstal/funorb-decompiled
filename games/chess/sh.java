@@ -49,11 +49,11 @@ final class sh {
           jh.field_e.snapAndPruneDialogs(10907);
         }
         if (null == mk.field_e) {
-          of.d(-103);
+          MenuSelectionInput.d(-103);
           return;
         }
         mk.field_e.freezeNormalProgressAnimation(-30336);
-        of.d(-103);
+        MenuSelectionInput.d(-103);
     }
 
     final static BinaryBitmapFont a(int param0, byte[] param1) {
@@ -135,7 +135,7 @@ final class sh {
           }
           try {
             if (TextFieldValidator.field_k == 0) {
-              dm.field_b = AccountRegistrationPanel.field_N.requestDirectSocket(GrowableIntArray.field_h, false, of.field_g);
+              dm.field_b = AccountRegistrationPanel.field_N.requestDirectSocket(GrowableIntArray.field_h, false, MenuSelectionInput.field_g);
               TextFieldValidator.field_k = TextFieldValidator.field_k + 1;
             }
             if (TextFieldValidator.field_k == 1) {

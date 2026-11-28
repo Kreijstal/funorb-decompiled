@@ -710,7 +710,7 @@ public final class Chess extends NetworkGameClient {
           } else {
             stackIn_26_0 = wc.field_x;
           }
-          of.a(stackIn_26_0, -122);
+          MenuSelectionInput.a(stackIn_26_0, -122);
         } else {
           if (ug.a(param0) &&
             !ga.a(true)) {
@@ -1617,7 +1617,7 @@ public final class Chess extends NetworkGameClient {
         MidiFileReader.clearStaticReferences();
         MusicPatchPcmStream.c((byte) 124);
         sh.c(-119);
-        of.clearStaticReferences(false);
+        MenuSelectionInput.clearStaticReferences(false);
         le.a(-485);
         bo.clearStaticReferences(-39);
         tb.clearStaticReferences((byte) -99);

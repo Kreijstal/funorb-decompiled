@@ -7,7 +7,7 @@ final class d {
     static IndexedSprite[] field_c;
     static ResourceArchive field_d;
     static String field_a;
-    static ae field_g;
+    static MenuSelectionInput field_g;
     static boolean field_f;
 
     final static int a(int param0, int param1, int param2) {
@@ -114,7 +114,7 @@ final class d {
           field_c = null;
           return;
         }
-        field_g = (ae) null;
+        field_g = (MenuSelectionInput) null;
         field_d = null;
         field_a = null;
         field_b = null;
@@ -125,6 +125,6 @@ final class d {
         field_b = "Invalid password.";
         field_a = "Goblin Runt";
         field_f = false;
-        field_g = new ae(1);
+        field_g = new MenuSelectionInput(1);
     }
 }

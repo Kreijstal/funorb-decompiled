@@ -201,7 +201,7 @@ final class wb extends am {
             SoftwareRasterizer.restoreClip(mo.field_w);
             qm.field_a = null;
             LabeledWidgetContainer.field_E = 231 + (vk.field_s.field_s - jg.field_t.field_s) / 2;
-            db.field_j = (-jg.field_t.field_s + vk.field_s.field_s) / 2 + 434;
+            MenuSelectionInput.field_j = (-jg.field_t.field_s + vk.field_s.field_s) / 2 + 434;
             we.field_h = 390 + (-jg.field_t.field_t + vk.field_s.field_t) / 2;
             nc.field_a = 390 + (vk.field_s.field_t - jg.field_t.field_t) / 2;
           }
@@ -366,7 +366,7 @@ final class wb extends am {
               TextLineMetrics.a(-4 + vk.field_s.field_s, vk.field_s.field_t * 7 / 12, 436, (byte) 16, 64, 392);
             }
             stackIn_66_0 = nc.field_a;
-            stackIn_66_1 = db.field_j;
+            stackIn_66_1 = MenuSelectionInput.field_j;
             stackIn_66_2 = 0;
             stackIn_67_3 = (1 == sd.field_s.field_g);
             eh.a(stackIn_66_0, stackIn_66_1, stackIn_66_2, stackIn_67_3);

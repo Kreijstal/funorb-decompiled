@@ -1203,7 +1203,7 @@ final class bf {
           }
           if (this.h(-76) &&
             !this.field_s) {
-            var3Lifetime1 = (double)this.field_H / (double)ql.field_b[this.field_Q];
+            var3Lifetime1 = (double)this.field_H / (double)MenuSelectionInput.field_b[this.field_Q];
             stackIn_143_0 = (this.field_Q == 18) ? 30 : 10;
             var5Lifetime2 = stackIn_143_0;
             if (2 != sd.field_e) {
@@ -2344,7 +2344,7 @@ final class bf {
           this.field_W = param4;
           this.field_Q = param0;
           this.field_Q = param0;
-          this.field_H = ql.field_b[this.field_Q];
+          this.field_H = MenuSelectionInput.field_b[this.field_Q];
           this.field_w = RichTextLayout.field_k[this.field_Q];
           if (this.field_Q == 12 &&
             0.333 > Math.random()) {

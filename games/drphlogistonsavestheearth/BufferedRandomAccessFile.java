@@ -475,7 +475,7 @@ final class BufferedRandomAccessFile {
 
     final static f a(int param0, byte param1) {
         f var2 = new f();
-        ql.field_i.addLast(var2, 255);
+        MenuSelectionInput.field_i.addLast(var2, 255);
         if (param1 >= -74) {
           BufferedRandomAccessFile.a(103, (byte) 124);
         }

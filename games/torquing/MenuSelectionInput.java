@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db {
+final class MenuSelectionInput {
     static VertexMesh[] field_a;
     private int field_c;
     private int field_h;
@@ -16,7 +16,7 @@ final class db {
 
     final boolean f(byte param0) {
         if (param0 != -60) {
-          this.d((byte) 26);
+          this.isEndPressed((byte) 26);
           if (this.field_e != 0) {
             return true;
           }
@@ -144,7 +144,7 @@ final class db {
               this.field_k = false;
             }
             if (param0 <= 44) {
-              this.d((byte) -58);
+              this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
               if (e.field_f != 98 &&
@@ -161,7 +161,7 @@ final class db {
           if (0 == this.field_b) {
             if (e.field_f != 97) {
               if (param0 <= 44) {
-                this.d((byte) -58);
+                this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
                 if (e.field_f != 98 &&
@@ -180,7 +180,7 @@ final class db {
               this.field_g = 0;
               this.field_k = false;
               if (param0 <= 44) {
-                this.d((byte) -58);
+                this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
                 if (e.field_f != 98 &&
@@ -197,7 +197,7 @@ final class db {
             this.field_k = false;
           }
           if (param0 <= 44) {
-            this.d((byte) -58);
+            this.isEndPressed((byte) -58);
             if (this.field_b == 0) {
               if (e.field_f != 98 &&
                 99 != e.field_f) {
@@ -241,7 +241,7 @@ final class db {
           this.field_h = e.field_f;
           if (0 != this.field_b) {
             if (param0 <= 44) {
-              this.d((byte) -58);
+              this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
               if (e.field_f != 98 &&
@@ -260,7 +260,7 @@ final class db {
             if (this.field_g < this.field_i) {
               this.field_k = false;
               if (param0 <= 44) {
-                this.d((byte) -58);
+                this.isEndPressed((byte) -58);
               }
               if (this.field_b == 0) {
                 if (e.field_f != 98 &&
@@ -290,7 +290,7 @@ final class db {
             }
             return;
           }
-          this.d((byte) -58);
+          this.isEndPressed((byte) -58);
           if (this.field_b == 0) {
             if (e.field_f != 98 &&
               99 != e.field_f) {
@@ -307,7 +307,7 @@ final class db {
         if (0 == this.field_b) {
           if (e.field_f != 97) {
             if (param0 <= 44) {
-              this.d((byte) -58);
+              this.isEndPressed((byte) -58);
             }
             if (this.field_b == 0) {
               if (e.field_f != 98 &&
@@ -326,7 +326,7 @@ final class db {
             this.field_g = 0;
             this.field_k = false;
             if (param0 <= 44) {
-              this.d((byte) -58);
+              this.isEndPressed((byte) -58);
               if (this.field_b == 0) {
                 if (e.field_f != 98 &&
                   99 != e.field_f) {
@@ -347,7 +347,7 @@ final class db {
         }
         if ((decompiledFrameRemainder0) &&
           (param0 <= 44)) {
-          this.d((byte) -58);
+          this.isEndPressed((byte) -58);
         }
         if (this.field_b != 0) {
           return;
@@ -363,7 +363,7 @@ final class db {
         this.field_g = param1;
     }
 
-    final boolean e(byte param0) {
+    final boolean isHomePressed(byte param0) {
         int var2 = -109 % ((-67 - param0) / 33);
         return this.field_h == 102 ? true : false;
     }
@@ -423,12 +423,12 @@ final class db {
         return true;
     }
 
-    final boolean e(int param0) {
+    final boolean isRightPressed(int param0) {
         if (param0 == 7632) {
           return this.field_h == 97 ? true : false;
         }
         String var3 = (String) null;
-        db.a((String) null, -6);
+        MenuSelectionInput.a((String) null, -6);
         return this.field_h == 97 ? true : false;
     }
 
@@ -437,11 +437,11 @@ final class db {
         field_a = null;
         if (param0 != -98) {
           String var2 = (String) null;
-          db.a((String) null, 63);
+          MenuSelectionInput.a((String) null, 63);
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isEndPressed(byte param0) {
         if (param0 == 106) {
           return this.field_h == 103 ? true : false;
         }
@@ -755,7 +755,7 @@ final class db {
         this.field_g = param0;
     }
 
-    final boolean c(byte param0) {
+    final boolean isLeftPressed(byte param0) {
         if (param0 > 31) {
           return this.field_h == 96 ? true : false;
         }
@@ -763,7 +763,7 @@ final class db {
         return this.field_h == 96 ? true : false;
     }
 
-    db(int param0) {
+    MenuSelectionInput(int param0) {
         this.field_k = false;
         this.field_g = 0;
         this.field_i = param0;

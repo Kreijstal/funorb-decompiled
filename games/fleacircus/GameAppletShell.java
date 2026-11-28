@@ -619,7 +619,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ii.a(12969, (CharSequence) ((Object) var4)) &&
-                        !(pl.a((CharSequence) ((Object) var4), -9816) >= 10)) {
+                        !(MenuSelectionInput.a((CharSequence) ((Object) var4), -9816) >= 10)) {
                         this.showErrorPage(-6469, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }

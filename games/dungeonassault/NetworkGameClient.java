@@ -155,7 +155,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         hc.field_d = this.field_x;
-        ae.a(hc.field_d, -5);
+        MenuSelectionInput.a(hc.field_d, -5);
         dj.a(param1, 5000, this.field_A, this.field_z, this.field_p, this.field_w, hc.field_d, this.field_F, this.field_r, this.field_s, param6, param0, (byte) -27, i.field_A);
         an.a(this.field_r, this.field_F, -69, this.field_z, this.field_p, hc.field_d, this.field_w, param1, i.field_A);
         uf.a(param6 ^ 5031);

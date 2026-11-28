@@ -1156,6 +1156,14 @@
       "renamedSymbol": "C:DiskCacheWorker"
     },
     {
+      "symbol": "C:nn",
+      "originalName": "nn",
+      "to": "MenuSelectionInput",
+      "evidence": "Tracks menu selection and input mode, captures a shared stored key, and processes vertical and horizontal navigation.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:MenuSelectionInput"
+    },
+    {
       "symbol": "C:ob",
       "originalName": "ob",
       "to": "NetworkGameClient",
@@ -7940,6 +7948,38 @@
       "renamedSymbol": "M:DiskCacheWorker.enqueue(LDiskArchiveRequest;I)V"
     },
     {
+      "symbol": "M:nn.a(I)Z",
+      "originalName": "a",
+      "to": "isLeftPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Left. The original Java key table maps it to 96.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(I)Z"
+    },
+    {
+      "symbol": "M:nn.b(I)Z",
+      "originalName": "b",
+      "to": "isHomePressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Home. The original Java key table maps it to 102.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(I)Z"
+    },
+    {
+      "symbol": "M:nn.c(I)Z",
+      "originalName": "c",
+      "to": "isEndPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is End. The original Java key table maps it to 103.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z"
+    },
+    {
+      "symbol": "M:nn.e(B)Z",
+      "originalName": "e",
+      "to": "isRightPressed",
+      "evidence": "Source-purpose review: Reports whether the saved menu key is Right. The original Java key table maps it to 97.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(B)Z"
+    },
+    {
       "symbol": "M:o.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -14640,9 +14680,9 @@
     },
     {
       "symbol": "C:nn",
-      "renamedSymbol": "C:nn",
+      "renamedSymbol": "C:MenuSelectionInput",
       "originalName": "nn",
-      "renamedName": "nn",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "nn.java",
         "start": 50,
@@ -29072,7 +29112,7 @@
     },
     {
       "symbol": "F:kd.field_c:Lnn;",
-      "renamedSymbol": "F:kd.field_c:Lnn;",
+      "renamedSymbol": "F:kd.field_c:LMenuSelectionInput;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -32306,7 +32346,7 @@
     },
     {
       "symbol": "F:ml.field_o:Lnn;",
-      "renamedSymbol": "F:ml.field_o:Lnn;",
+      "renamedSymbol": "F:ml.field_o:LMenuSelectionInput;",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -33472,7 +33512,7 @@
     },
     {
       "symbol": "F:nn.field_a:Ljava/lang/String;",
-      "renamedSymbol": "F:nn.field_a:Ljava/lang/String;",
+      "renamedSymbol": "F:MenuSelectionInput.field_a:Ljava/lang/String;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -33483,7 +33523,7 @@
     },
     {
       "symbol": "F:nn.field_b:I",
-      "renamedSymbol": "F:nn.field_b:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -33494,7 +33534,7 @@
     },
     {
       "symbol": "F:nn.field_c:Lea;",
-      "renamedSymbol": "F:nn.field_c:LSprite;",
+      "renamedSymbol": "F:MenuSelectionInput.field_c:LSprite;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -33505,7 +33545,7 @@
     },
     {
       "symbol": "F:nn.field_d:Z",
-      "renamedSymbol": "F:nn.field_d:Z",
+      "renamedSymbol": "F:MenuSelectionInput.field_d:Z",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -33516,7 +33556,7 @@
     },
     {
       "symbol": "F:nn.field_e:I",
-      "renamedSymbol": "F:nn.field_e:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -33527,7 +33567,7 @@
     },
     {
       "symbol": "F:nn.field_f:Lag;",
-      "renamedSymbol": "F:nn.field_f:Lag;",
+      "renamedSymbol": "F:MenuSelectionInput.field_f:Lag;",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -33538,7 +33578,7 @@
     },
     {
       "symbol": "F:nn.field_g:I",
-      "renamedSymbol": "F:nn.field_g:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -33549,7 +33589,7 @@
     },
     {
       "symbol": "F:nn.field_h:[Lea;",
-      "renamedSymbol": "F:nn.field_h:[LSprite;",
+      "renamedSymbol": "F:MenuSelectionInput.field_h:[LSprite;",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -33560,7 +33600,7 @@
     },
     {
       "symbol": "F:nn.field_i:I",
-      "renamedSymbol": "F:nn.field_i:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_i:I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -33571,7 +33611,7 @@
     },
     {
       "symbol": "F:nn.field_j:I",
-      "renamedSymbol": "F:nn.field_j:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_j:I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -33582,7 +33622,7 @@
     },
     {
       "symbol": "F:nn.field_k:I",
-      "renamedSymbol": "F:nn.field_k:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_k:I",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -33593,7 +33633,7 @@
     },
     {
       "symbol": "F:nn.field_l:C",
-      "renamedSymbol": "F:nn.field_l:C",
+      "renamedSymbol": "F:MenuSelectionInput.field_l:C",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -33604,7 +33644,7 @@
     },
     {
       "symbol": "F:nn.field_m:Lae;",
-      "renamedSymbol": "F:nn.field_m:Lae;",
+      "renamedSymbol": "F:MenuSelectionInput.field_m:Lae;",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -33615,7 +33655,7 @@
     },
     {
       "symbol": "F:nn.field_n:Z",
-      "renamedSymbol": "F:nn.field_n:Z",
+      "renamedSymbol": "F:MenuSelectionInput.field_n:Z",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -33626,7 +33666,7 @@
     },
     {
       "symbol": "F:nn.field_o:I",
-      "renamedSymbol": "F:nn.field_o:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_o:I",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -33637,7 +33677,7 @@
     },
     {
       "symbol": "F:nn.field_p:I",
-      "renamedSymbol": "F:nn.field_p:I",
+      "renamedSymbol": "F:MenuSelectionInput.field_p:I",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -33648,7 +33688,7 @@
     },
     {
       "symbol": "F:nn.field_q:Z",
-      "renamedSymbol": "F:nn.field_q:Z",
+      "renamedSymbol": "F:MenuSelectionInput.field_q:Z",
       "originalName": "field_q",
       "renamedName": "field_q",
       "declaration": {
@@ -33659,7 +33699,7 @@
     },
     {
       "symbol": "F:nn.field_r:Lr;",
-      "renamedSymbol": "F:nn.field_r:LFullscreenNoticeType;",
+      "renamedSymbol": "F:MenuSelectionInput.field_r:LFullscreenNoticeType;",
       "originalName": "field_r",
       "renamedName": "field_r",
       "declaration": {
@@ -36299,7 +36339,7 @@
     },
     {
       "symbol": "F:pn.field_a:Lnn;",
-      "renamedSymbol": "F:pn.field_a:Lnn;",
+      "renamedSymbol": "F:pn.field_a:LMenuSelectionInput;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -131196,7 +131236,7 @@
     },
     {
       "symbol": "L:nn.a(B)Z#0",
-      "renamedSymbol": "L:nn.a(B)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(B)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -131207,7 +131247,7 @@
     },
     {
       "symbol": "L:nn.a(I)Z#0",
-      "renamedSymbol": "L:nn.a(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isLeftPressed(I)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -131218,7 +131258,7 @@
     },
     {
       "symbol": "L:nn.a(III)V#0",
-      "renamedSymbol": "L:nn.a(III)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(III)V#0",
       "originalName": "decompiledFrameRemainder0",
       "renamedName": "decompiledFrameRemainder0",
       "declaration": {
@@ -131229,7 +131269,7 @@
     },
     {
       "symbol": "L:nn.a(IIIII)V#0",
-      "renamedSymbol": "L:nn.a(IIIII)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(IIIII)V#0",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -131240,7 +131280,7 @@
     },
     {
       "symbol": "L:nn.a(IIIII)V#1",
-      "renamedSymbol": "L:nn.a(IIIII)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.a(IIIII)V#1",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -131251,7 +131291,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -131262,7 +131302,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -131273,7 +131313,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -131284,7 +131324,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#3",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#3",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#3",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -131295,7 +131335,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#4",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#4",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#4",
       "originalName": "stackIn_12_1",
       "renamedName": "stackIn_12_1",
       "declaration": {
@@ -131306,7 +131346,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#5",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#5",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#5",
       "originalName": "stackIn_13_2",
       "renamedName": "stackIn_13_2",
       "declaration": {
@@ -131317,7 +131357,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#6",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#6",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#6",
       "originalName": "stackIn_15_1",
       "renamedName": "stackIn_15_1",
       "declaration": {
@@ -131328,7 +131368,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#7",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#7",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#7",
       "originalName": "stackIn_16_2",
       "renamedName": "stackIn_16_2",
       "declaration": {
@@ -131339,7 +131379,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#8",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#8",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -131350,7 +131390,7 @@
     },
     {
       "symbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#9",
-      "renamedSymbol": "L:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#9",
+      "renamedSymbol": "L:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -131361,7 +131401,7 @@
     },
     {
       "symbol": "L:nn.a(Z)V#0",
-      "renamedSymbol": "L:nn.a(Z)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.a(Z)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -131372,7 +131412,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#0",
-      "renamedSymbol": "L:nn.b(B)V#0",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -131383,7 +131423,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#1",
-      "renamedSymbol": "L:nn.b(B)V#1",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#1",
       "originalName": "var2Lifetime1",
       "renamedName": "var2Lifetime1",
       "declaration": {
@@ -131394,7 +131434,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#2",
-      "renamedSymbol": "L:nn.b(B)V#2",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#2",
       "originalName": "var2Lifetime2",
       "renamedName": "var2Lifetime2",
       "declaration": {
@@ -131405,7 +131445,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#3",
-      "renamedSymbol": "L:nn.b(B)V#3",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#3",
       "originalName": "var2Lifetime3",
       "renamedName": "var2Lifetime3",
       "declaration": {
@@ -131416,7 +131456,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#4",
-      "renamedSymbol": "L:nn.b(B)V#4",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#4",
       "originalName": "var2Lifetime4",
       "renamedName": "var2Lifetime4",
       "declaration": {
@@ -131427,7 +131467,7 @@
     },
     {
       "symbol": "L:nn.b(B)V#5",
-      "renamedSymbol": "L:nn.b(B)V#5",
+      "renamedSymbol": "L:MenuSelectionInput.b(B)V#5",
       "originalName": "var2Lifetime2Lifetime1",
       "renamedName": "var2Lifetime2Lifetime1",
       "declaration": {
@@ -131438,7 +131478,7 @@
     },
     {
       "symbol": "L:nn.c(I)Z#0",
-      "renamedSymbol": "L:nn.c(I)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isEndPressed(I)Z#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -131449,7 +131489,7 @@
     },
     {
       "symbol": "L:nn.e(B)Z#0",
-      "renamedSymbol": "L:nn.e(B)Z#0",
+      "renamedSymbol": "L:MenuSelectionInput.isRightPressed(B)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -199803,9 +199843,9 @@
     },
     {
       "symbol": "M:nn.<init>(I)V",
-      "renamedSymbol": "M:nn.<init>(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.<init>(I)V",
       "originalName": "nn",
-      "renamedName": "nn",
+      "renamedName": "MenuSelectionInput",
       "declaration": {
         "file": "nn.java",
         "start": 9646,
@@ -199814,7 +199854,7 @@
     },
     {
       "symbol": "M:nn.a(B)Z",
-      "renamedSymbol": "M:nn.a(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.a(B)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199825,9 +199865,9 @@
     },
     {
       "symbol": "M:nn.a(I)Z",
-      "renamedSymbol": "M:nn.a(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isLeftPressed(I)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "isLeftPressed",
       "declaration": {
         "file": "nn.java",
         "start": 6173,
@@ -199836,7 +199876,7 @@
     },
     {
       "symbol": "M:nn.a(II)V",
-      "renamedSymbol": "M:nn.a(II)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(II)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199847,7 +199887,7 @@
     },
     {
       "symbol": "M:nn.a(III)V",
-      "renamedSymbol": "M:nn.a(III)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(III)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199858,7 +199898,7 @@
     },
     {
       "symbol": "M:nn.a(IIIII)V",
-      "renamedSymbol": "M:nn.a(IIIII)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(IIIII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199869,7 +199909,7 @@
     },
     {
       "symbol": "M:nn.a(IIIIIII)I",
-      "renamedSymbol": "M:nn.a(IIIIIII)I",
+      "renamedSymbol": "M:MenuSelectionInput.a(IIIIIII)I",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199880,7 +199920,7 @@
     },
     {
       "symbol": "M:nn.a(IIIZ)V",
-      "renamedSymbol": "M:nn.a(IIIZ)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(IIIZ)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199891,7 +199931,7 @@
     },
     {
       "symbol": "M:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;",
-      "renamedSymbol": "M:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;",
+      "renamedSymbol": "M:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199902,7 +199942,7 @@
     },
     {
       "symbol": "M:nn.a(Z)V",
-      "renamedSymbol": "M:nn.a(Z)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(Z)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199913,7 +199953,7 @@
     },
     {
       "symbol": "M:nn.a(ZII)V",
-      "renamedSymbol": "M:nn.a(ZII)V",
+      "renamedSymbol": "M:MenuSelectionInput.a(ZII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -199924,7 +199964,7 @@
     },
     {
       "symbol": "M:nn.b(B)V",
-      "renamedSymbol": "M:nn.b(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.b(B)V",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -199935,9 +199975,9 @@
     },
     {
       "symbol": "M:nn.b(I)Z",
-      "renamedSymbol": "M:nn.b(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isHomePressed(I)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "isHomePressed",
       "declaration": {
         "file": "nn.java",
         "start": 502,
@@ -199946,7 +199986,7 @@
     },
     {
       "symbol": "M:nn.b(Z)Z",
-      "renamedSymbol": "M:nn.b(Z)Z",
+      "renamedSymbol": "M:MenuSelectionInput.b(Z)Z",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -199957,7 +199997,7 @@
     },
     {
       "symbol": "M:nn.c(B)V",
-      "renamedSymbol": "M:nn.c(B)V",
+      "renamedSymbol": "M:MenuSelectionInput.c(B)V",
       "originalName": "c",
       "renamedName": "c",
       "declaration": {
@@ -199968,9 +200008,9 @@
     },
     {
       "symbol": "M:nn.c(I)Z",
-      "renamedSymbol": "M:nn.c(I)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isEndPressed(I)Z",
       "originalName": "c",
-      "renamedName": "c",
+      "renamedName": "isEndPressed",
       "declaration": {
         "file": "nn.java",
         "start": 6034,
@@ -199979,7 +200019,7 @@
     },
     {
       "symbol": "M:nn.d(B)Z",
-      "renamedSymbol": "M:nn.d(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.d(B)Z",
       "originalName": "d",
       "renamedName": "d",
       "declaration": {
@@ -199990,7 +200030,7 @@
     },
     {
       "symbol": "M:nn.d(I)V",
-      "renamedSymbol": "M:nn.d(I)V",
+      "renamedSymbol": "M:MenuSelectionInput.d(I)V",
       "originalName": "d",
       "renamedName": "d",
       "declaration": {
@@ -200001,9 +200041,9 @@
     },
     {
       "symbol": "M:nn.e(B)Z",
-      "renamedSymbol": "M:nn.e(B)Z",
+      "renamedSymbol": "M:MenuSelectionInput.isRightPressed(B)Z",
       "originalName": "e",
-      "renamedName": "e",
+      "renamedName": "isRightPressed",
       "declaration": {
         "file": "nn.java",
         "start": 3316,
@@ -247301,7 +247341,7 @@
     },
     {
       "symbol": "P:nn.<init>(I)V#0",
-      "renamedSymbol": "P:nn.<init>(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.<init>(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247312,7 +247352,7 @@
     },
     {
       "symbol": "P:nn.a(B)Z#0",
-      "renamedSymbol": "P:nn.a(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247323,7 +247363,7 @@
     },
     {
       "symbol": "P:nn.a(I)Z#0",
-      "renamedSymbol": "P:nn.a(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isLeftPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247334,7 +247374,7 @@
     },
     {
       "symbol": "P:nn.a(II)V#0",
-      "renamedSymbol": "P:nn.a(II)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(II)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247345,7 +247385,7 @@
     },
     {
       "symbol": "P:nn.a(II)V#1",
-      "renamedSymbol": "P:nn.a(II)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(II)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247356,7 +247396,7 @@
     },
     {
       "symbol": "P:nn.a(III)V#0",
-      "renamedSymbol": "P:nn.a(III)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247367,7 +247407,7 @@
     },
     {
       "symbol": "P:nn.a(III)V#1",
-      "renamedSymbol": "P:nn.a(III)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247378,7 +247418,7 @@
     },
     {
       "symbol": "P:nn.a(III)V#2",
-      "renamedSymbol": "P:nn.a(III)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247389,7 +247429,7 @@
     },
     {
       "symbol": "P:nn.a(IIIII)V#0",
-      "renamedSymbol": "P:nn.a(IIIII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247400,7 +247440,7 @@
     },
     {
       "symbol": "P:nn.a(IIIII)V#1",
-      "renamedSymbol": "P:nn.a(IIIII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247411,7 +247451,7 @@
     },
     {
       "symbol": "P:nn.a(IIIII)V#2",
-      "renamedSymbol": "P:nn.a(IIIII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247422,7 +247462,7 @@
     },
     {
       "symbol": "P:nn.a(IIIII)V#3",
-      "renamedSymbol": "P:nn.a(IIIII)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -247433,7 +247473,7 @@
     },
     {
       "symbol": "P:nn.a(IIIII)V#4",
-      "renamedSymbol": "P:nn.a(IIIII)V#4",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -247444,7 +247484,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#0",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247455,7 +247495,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#1",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247466,7 +247506,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#2",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247477,7 +247517,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#3",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#3",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -247488,7 +247528,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#4",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#4",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -247499,7 +247539,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#5",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#5",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -247510,7 +247550,7 @@
     },
     {
       "symbol": "P:nn.a(IIIIIII)I#6",
-      "renamedSymbol": "P:nn.a(IIIIIII)I#6",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIIIII)I#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -247521,7 +247561,7 @@
     },
     {
       "symbol": "P:nn.a(IIIZ)V#0",
-      "renamedSymbol": "P:nn.a(IIIZ)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIZ)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247532,7 +247572,7 @@
     },
     {
       "symbol": "P:nn.a(IIIZ)V#1",
-      "renamedSymbol": "P:nn.a(IIIZ)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIZ)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247543,7 +247583,7 @@
     },
     {
       "symbol": "P:nn.a(IIIZ)V#2",
-      "renamedSymbol": "P:nn.a(IIIZ)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIZ)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247554,7 +247594,7 @@
     },
     {
       "symbol": "P:nn.a(IIIZ)V#3",
-      "renamedSymbol": "P:nn.a(IIIZ)V#3",
+      "renamedSymbol": "P:MenuSelectionInput.a(IIIZ)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -247565,7 +247605,7 @@
     },
     {
       "symbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
-      "renamedSymbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247576,7 +247616,7 @@
     },
     {
       "symbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
-      "renamedSymbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247587,7 +247627,7 @@
     },
     {
       "symbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
-      "renamedSymbol": "P:nn.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(ILjava/applet/Applet;Ljava/net/URL;)Ljava/net/URL;#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247598,7 +247638,7 @@
     },
     {
       "symbol": "P:nn.a(Z)V#0",
-      "renamedSymbol": "P:nn.a(Z)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(Z)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247609,7 +247649,7 @@
     },
     {
       "symbol": "P:nn.a(ZII)V#0",
-      "renamedSymbol": "P:nn.a(ZII)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.a(ZII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247620,7 +247660,7 @@
     },
     {
       "symbol": "P:nn.a(ZII)V#1",
-      "renamedSymbol": "P:nn.a(ZII)V#1",
+      "renamedSymbol": "P:MenuSelectionInput.a(ZII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -247631,7 +247671,7 @@
     },
     {
       "symbol": "P:nn.a(ZII)V#2",
-      "renamedSymbol": "P:nn.a(ZII)V#2",
+      "renamedSymbol": "P:MenuSelectionInput.a(ZII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -247642,7 +247682,7 @@
     },
     {
       "symbol": "P:nn.b(B)V#0",
-      "renamedSymbol": "P:nn.b(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.b(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247653,7 +247693,7 @@
     },
     {
       "symbol": "P:nn.b(I)Z#0",
-      "renamedSymbol": "P:nn.b(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isHomePressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247664,7 +247704,7 @@
     },
     {
       "symbol": "P:nn.b(Z)Z#0",
-      "renamedSymbol": "P:nn.b(Z)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.b(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247675,7 +247715,7 @@
     },
     {
       "symbol": "P:nn.c(B)V#0",
-      "renamedSymbol": "P:nn.c(B)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.c(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247686,7 +247726,7 @@
     },
     {
       "symbol": "P:nn.c(I)Z#0",
-      "renamedSymbol": "P:nn.c(I)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isEndPressed(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247697,7 +247737,7 @@
     },
     {
       "symbol": "P:nn.d(B)Z#0",
-      "renamedSymbol": "P:nn.d(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.d(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247708,7 +247748,7 @@
     },
     {
       "symbol": "P:nn.d(I)V#0",
-      "renamedSymbol": "P:nn.d(I)V#0",
+      "renamedSymbol": "P:MenuSelectionInput.d(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -247719,7 +247759,7 @@
     },
     {
       "symbol": "P:nn.e(B)Z#0",
-      "renamedSymbol": "P:nn.e(B)Z#0",
+      "renamedSymbol": "P:MenuSelectionInput.isRightPressed(B)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -272352,7 +272392,7 @@
       "original": "MinerDisturbance.java",
       "renamed": "MinerDisturbance.java",
       "inputSha256": "4658ac9113fe2f4fb9901c9545f1c453e90e3e918a8266a9803dfa7b5853d04f",
-      "outputSha256": "baefaac1077947b4c6131a89fc962d46c95949b5539f6ebeb916905cd3da8568",
+      "outputSha256": "69d0c66783b29dbc15135d8a83166ce486563d3bc6bd1bcca0fb5ff8e05c8ab9",
       "edits": [
         {
           "start": 82,
@@ -272444,6 +272484,13 @@
           "symbol": "C:vm",
           "original": "vm",
           "renamed": "BinaryBitmapFont"
+        },
+        {
+          "start": 7155,
+          "end": 7157,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 7181,
@@ -272787,6 +272834,13 @@
           "symbol": "C:qf",
           "original": "qf",
           "renamed": "MidiNoteMask"
+        },
+        {
+          "start": 15130,
+          "end": 15132,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 15311,
@@ -282276,6 +282330,13 @@
           "renamed": "BufferedSocket"
         },
         {
+          "start": 185847,
+          "end": 185849,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 185890,
           "end": 185892,
           "symbol": "C:hm",
@@ -284558,6 +284619,13 @@
           "renamed": "setClip"
         },
         {
+          "start": 198833,
+          "end": 198835,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 198856,
           "end": 198857,
           "symbol": "M:ea.f(II)V",
@@ -284734,6 +284802,13 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 208634,
+          "end": 208636,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 208683,
           "end": 208685,
           "symbol": "C:sb",
@@ -284895,6 +284970,13 @@
           "renamed": "drawString"
         },
         {
+          "start": 210837,
+          "end": 210839,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 210879,
           "end": 210881,
           "symbol": "C:nm",
@@ -284935,6 +285017,13 @@
           "symbol": "C:nm",
           "original": "nm",
           "renamed": "DiskCacheWorker"
+        },
+        {
+          "start": 211367,
+          "end": 211369,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 211527,
@@ -285224,6 +285313,13 @@
           "renamed": "drawString"
         },
         {
+          "start": 214788,
+          "end": 214790,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 214830,
           "end": 214832,
           "symbol": "C:nm",
@@ -285313,6 +285409,13 @@
           "symbol": "M:we.b(Ljava/lang/String;IIII)V",
           "original": "b",
           "renamed": "drawCentred"
+        },
+        {
+          "start": 216749,
+          "end": 216751,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 216916,
@@ -286090,6 +286193,13 @@
           "symbol": "C:qd",
           "original": "qd",
           "renamed": "GuestPlayConfirmationForm"
+        },
+        {
+          "start": 228894,
+          "end": 228896,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 229061,
@@ -286883,6 +286993,13 @@
           "renamed": "GuestPlayConfirmationForm"
         },
         {
+          "start": 245103,
+          "end": 245105,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 245150,
           "end": 245152,
           "symbol": "C:wf",
@@ -287268,6 +287385,13 @@
           "renamed": "MusicPatchEnvelope"
         },
         {
+          "start": 252351,
+          "end": 252353,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 252782,
           "end": 252784,
           "symbol": "C:sb",
@@ -287450,6 +287574,13 @@
           "symbol": "M:ob.k(I)V",
           "original": "k",
           "renamed": "updateLoginFlow"
+        },
+        {
+          "start": 258481,
+          "end": 258483,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 258768,
@@ -289879,7 +290010,7 @@
       "original": "ae.java",
       "renamed": "ae.java",
       "inputSha256": "6c367167d0a558518f314de712ba20488c14a0fd1190d2a57077aeac5a9295e4",
-      "outputSha256": "c8655c73c88bc9bd7bff3cc15ff068d933569bb20ef50993e033d770887166f2",
+      "outputSha256": "87ba36b4202be39d0d8c9430b33fd0dde22c3c31e9cf4822d45b6ee31510b26d",
       "edits": [
         {
           "start": 287,
@@ -289887,6 +290018,20 @@
           "symbol": "M:ae.a(B)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 554,
+          "end": 556,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 760,
+          "end": 762,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         }
       ]
     },
@@ -289894,7 +290039,7 @@
       "original": "af.java",
       "renamed": "af.java",
       "inputSha256": "12f51059ade2424424915310e9a39d68316b21ae38374db04286a6e078bb5882",
-      "outputSha256": "560e05a7ee47f3190aa2f1b7de236acf94038a15c447acea6cf8231b1f4ec732",
+      "outputSha256": "faec21fef2d594b77f9496e22c7341a5c2ea3a81aba521de5ccffacc620a033c",
       "edits": [
         {
           "start": 61,
@@ -289946,6 +290091,13 @@
           "renamed": "readUnsignedByte"
         },
         {
+          "start": 1538,
+          "end": 1540,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 1620,
           "end": 1622,
           "symbol": "C:uf",
@@ -289979,6 +290131,13 @@
           "symbol": "C:uf",
           "original": "uf",
           "renamed": "SocketArchiveNetworkClient"
+        },
+        {
+          "start": 2208,
+          "end": 2210,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 2395,
@@ -295268,7 +295427,7 @@
       "original": "bh.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "ea5a071c11a44d38ed2c9a0d622e6822e24f99b08dd49af4b249f5f7ed184ef4",
-      "outputSha256": "b8b220b1cece4f91e1f0785ae69d3e6de2d684afe303b8c52db71be16d7f1cae",
+      "outputSha256": "0016252db95ba3badbbe2a88f9f9f8667a6831fba64c09d8b1fd4356b0562d29",
       "edits": [
         {
           "start": 50,
@@ -295633,6 +295792,13 @@
           "symbol": "C:fe",
           "original": "fe",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 8746,
+          "end": 8748,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 8826,
@@ -305048,7 +305214,7 @@
       "original": "dk.java",
       "renamed": "dk.java",
       "inputSha256": "d3ce917efd5396c7cde6252eafceb92640bff4345e7b37c2255304ad0d054595",
-      "outputSha256": "e9b35274bab17b31f27f82b5c6d9d2090484f93b7f3f13368c359b492e5c8572",
+      "outputSha256": "6e0d73ed0085ccc2b870d631584e35e8a9f71729052a35504de35557940d1f30",
       "edits": [
         {
           "start": 110,
@@ -305056,6 +305222,13 @@
           "symbol": "C:ia",
           "original": "ia",
           "renamed": "PlatformTask"
+        },
+        {
+          "start": 821,
+          "end": 823,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1655,
@@ -312092,7 +312265,7 @@
       "original": "ek.java",
       "renamed": "FrameTimer.java",
       "inputSha256": "d5ae34cfb5a5987313fcd98a2ad3b1d55e86785622e73f17963f22e380367f06",
-      "outputSha256": "4574452c8679823177cab9e22057865b5058f6ed1dc0c8c2a6c5d0442052f3db",
+      "outputSha256": "47e783a96c04d99825a589b47e46c74143c8ae70200c79c5fcc5d08c37cea0cf",
       "edits": [
         {
           "start": 53,
@@ -312212,6 +312385,13 @@
           "symbol": "C:bj",
           "original": "bj",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 2209,
+          "end": 2211,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 2362,
@@ -317217,7 +317397,7 @@
       "original": "g.java",
       "renamed": "ArchiveIndex.java",
       "inputSha256": "e6db1ca78d87be66e0452e2b4cbe0985ee9be41c1de87905c89774045ac7d035",
-      "outputSha256": "aac5bfa886d3130d6296e2ecbdb5dde3a3bba68231a94c120f0faf8c8e6244b5",
+      "outputSha256": "458eb75319e46e10d1ad53e060ed2b7f523ad9229e978eac77ed021b5637c516",
       "edits": [
         {
           "start": 50,
@@ -317295,6 +317475,13 @@
           "symbol": "M:g.a(Ljava/applet/Applet;I)V",
           "original": "a",
           "renamed": "openSubscriptionPage"
+        },
+        {
+          "start": 1762,
+          "end": 1764,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 2571,
@@ -325809,7 +325996,7 @@
       "original": "ie.java",
       "renamed": "ie.java",
       "inputSha256": "ea993b6364a20b9734e40c787e6885b01567d6a73294b75ff76cda7bf7494545",
-      "outputSha256": "cb91d21d66e49640b12774a8b2ac37b0a734d19f8d3648a081234a63c7e04125",
+      "outputSha256": "39fe2ed3b0e3b367ffa8f364c7f823e2f8931979bed52df5f3c67fb2f1b90f48",
       "edits": [
         {
           "start": 88,
@@ -325817,6 +326004,13 @@
           "symbol": "C:ta",
           "original": "ta",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 750,
+          "end": 752,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 798,
@@ -327921,7 +328115,7 @@
       "original": "ik.java",
       "renamed": "AccountRegistrationPanel.java",
       "inputSha256": "0c59cc677e7fc0143dea16458492f7808f3196c3ad54757ded3db61ac2566a6b",
-      "outputSha256": "e8747bbe4c995567692fe4284dc6c7b823686b7730c47796da5eee27c536b318",
+      "outputSha256": "5d7c72782ad907c491a3c579cdf29eb5887a9503449c8319f9757cbf04ecfc67",
       "edits": [
         {
           "start": 50,
@@ -328580,6 +328774,13 @@
           "symbol": "M:jm.b(I)Lag;",
           "original": "b",
           "renamed": "getValidationStatus"
+        },
+        {
+          "start": 12776,
+          "end": 12778,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 12850,
@@ -336461,7 +336662,7 @@
       "original": "jk.java",
       "renamed": "ContentTransitionDialog.java",
       "inputSha256": "03dfb35e20330b559a1970a6286fa4c8a4b9406e850d5887216957a512745b75",
-      "outputSha256": "82823e75b83c18c7a74af5d7ae51359093fed13a8a9541d1445653dde356e0d9",
+      "outputSha256": "e3a629fdcabf30bbd9cb338ada79f811c61019cfd950c2bc9244faaa80d6a301",
       "edits": [
         {
           "start": 53,
@@ -336490,6 +336691,13 @@
           "symbol": "C:oj",
           "original": "oj",
           "renamed": "AlphaWidgetContainer"
+        },
+        {
+          "start": 1111,
+          "end": 1113,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1150,
@@ -337806,7 +338014,7 @@
       "original": "kd.java",
       "renamed": "kd.java",
       "inputSha256": "a669ea547d662632669a1e19b9e018028e8ea3c14c7da4b0c5fd3ab57814bb07",
-      "outputSha256": "1e7a4b6f3cb7d1d97504e7f5ee5593a468f8378223f28ccd740f951f82083828",
+      "outputSha256": "988a08e655da8a592fadf4128cc62301cb9e9fce3f2b6afa0c4dcecc4238379e",
       "edits": [
         {
           "start": 116,
@@ -337842,6 +338050,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "Sprite"
+        },
+        {
+          "start": 480,
+          "end": 482,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 598,
@@ -338143,6 +338358,13 @@
           "symbol": "C:oi",
           "original": "oi",
           "renamed": "StripedProgressWidget"
+        },
+        {
+          "start": 6663,
+          "end": 6665,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6883,
@@ -343123,7 +343345,7 @@
       "original": "lg.java",
       "renamed": "lg.java",
       "inputSha256": "f6c2b85cd71e26795560cd1769b4a4da8418b589b3c1fb4e82399cfa2ca8f52a",
-      "outputSha256": "2aa38dfacb6d1ce3cd7aafdf4168fb163d8c397726d5e330c6c19a827596f842",
+      "outputSha256": "96f5a5a008779812534be532bf0d3840f1596f0e8ae428973639c5b1c8424f87",
       "edits": [
         {
           "start": 343,
@@ -350257,6 +350479,13 @@
           "symbol": "C:lh",
           "original": "lh",
           "renamed": "ByteArrayPoolSupport"
+        },
+        {
+          "start": 74058,
+          "end": 74060,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 74071,
@@ -368045,8 +368274,15 @@
       "original": "ml.java",
       "renamed": "ml.java",
       "inputSha256": "b9386468a4ccc243362fb60765715a6ba85c263bdb9982e541a50d4db07e35ed",
-      "outputSha256": "f494f3612a95c27731d94d36025cb494fb4b2e12eee852c4938ddfc3acb850ee",
+      "outputSha256": "7c3114df3aa0e7a067d72cd3fc993c540934e4195a5d9c1aefe474fae859ca58",
       "edits": [
+        {
+          "start": 218,
+          "end": 220,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
         {
           "start": 1148,
           "end": 1150,
@@ -368272,11 +368508,39 @@
           "renamed": "AlphaWidgetContainer"
         },
         {
+          "start": 6440,
+          "end": 6441,
+          "symbol": "M:nn.b(I)Z",
+          "original": "b",
+          "renamed": "isHomePressed"
+        },
+        {
+          "start": 6617,
+          "end": 6618,
+          "symbol": "M:nn.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
+        },
+        {
+          "start": 7762,
+          "end": 7763,
+          "symbol": "M:nn.a(I)Z",
+          "original": "a",
+          "renamed": "isLeftPressed"
+        },
+        {
           "start": 7816,
           "end": 7818,
           "symbol": "C:cl",
           "original": "cl",
           "renamed": "LoginPanel"
+        },
+        {
+          "start": 7939,
+          "end": 7940,
+          "symbol": "M:nn.e(B)Z",
+          "original": "e",
+          "renamed": "isRightPressed"
         },
         {
           "start": 9011,
@@ -368300,6 +368564,13 @@
           "renamed": "RichTextLayout"
         },
         {
+          "start": 10388,
+          "end": 10389,
+          "symbol": "M:nn.b(I)Z",
+          "original": "b",
+          "renamed": "isHomePressed"
+        },
+        {
           "start": 10458,
           "end": 10460,
           "symbol": "C:ma",
@@ -368307,11 +368578,32 @@
           "renamed": "DraggableWidgetContainer"
         },
         {
+          "start": 10608,
+          "end": 10609,
+          "symbol": "M:nn.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
+        },
+        {
           "start": 10678,
           "end": 10680,
           "symbol": "C:ma",
           "original": "ma",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 12043,
+          "end": 12044,
+          "symbol": "M:nn.a(I)Z",
+          "original": "a",
+          "renamed": "isLeftPressed"
+        },
+        {
+          "start": 12264,
+          "end": 12265,
+          "symbol": "M:nn.e(B)Z",
+          "original": "e",
+          "renamed": "isRightPressed"
         },
         {
           "start": 13040,
@@ -369342,6 +369634,20 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 67042,
+          "end": 67044,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 67539,
+          "end": 67541,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 69344,
           "end": 69345,
           "symbol": "M:we.c(Ljava/lang/String;I)I",
@@ -369781,6 +370087,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 86190,
+          "end": 86192,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 87032,
@@ -370488,7 +370801,7 @@
       "original": "ne.java",
       "renamed": "ne.java",
       "inputSha256": "71adb3caed602d9bbeaa299c6a29758adf2e194870db3902b23859f10575b05f",
-      "outputSha256": "25b0df3f91510285dc9beae7d290951f448747dce11ff94ecb22541b65e456df",
+      "outputSha256": "c8fdf4ceb076a9fe5bbebd4b9e153e0b2f1bd6b49f96bb50b6677e190b70f73b",
       "edits": [
         {
           "start": 61,
@@ -370517,6 +370830,13 @@
           "symbol": "C:bj",
           "original": "bj",
           "renamed": "ResourceArchive"
+        },
+        {
+          "start": 1676,
+          "end": 1678,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 2526,
@@ -372745,10 +373065,17 @@
     },
     {
       "original": "nn.java",
-      "renamed": "nn.java",
+      "renamed": "MenuSelectionInput.java",
       "inputSha256": "39d621ea8892130355fb0981e0bb75adfe1c8684ad592a89d14004a3066ce684",
-      "outputSha256": "217aaaa0e9255fcedac1c22164ee8591cb1645264602b96058837db3d2bed1f1",
+      "outputSha256": "14f4ad6582a7ba7e2fdd7df39682af9c73f28576bcd905a78f652488d529d5c8",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
         {
           "start": 293,
           "end": 295,
@@ -372769,6 +373096,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "Sprite"
+        },
+        {
+          "start": 502,
+          "end": 503,
+          "symbol": "M:nn.b(I)Z",
+          "original": "b",
+          "renamed": "isHomePressed"
         },
         {
           "start": 1479,
@@ -372811,6 +373145,69 @@
           "symbol": "C:m",
           "original": "m",
           "renamed": "GameAppletShell"
+        },
+        {
+          "start": 2890,
+          "end": 2891,
+          "symbol": "M:nn.e(B)Z",
+          "original": "e",
+          "renamed": "isRightPressed"
+        },
+        {
+          "start": 3208,
+          "end": 3210,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 3316,
+          "end": 3317,
+          "symbol": "M:nn.e(B)Z",
+          "original": "e",
+          "renamed": "isRightPressed"
+        },
+        {
+          "start": 3481,
+          "end": 3483,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
+          "start": 4826,
+          "end": 4827,
+          "symbol": "M:nn.b(I)Z",
+          "original": "b",
+          "renamed": "isHomePressed"
+        },
+        {
+          "start": 6002,
+          "end": 6003,
+          "symbol": "M:nn.b(I)Z",
+          "original": "b",
+          "renamed": "isHomePressed"
+        },
+        {
+          "start": 6034,
+          "end": 6035,
+          "symbol": "M:nn.c(I)Z",
+          "original": "c",
+          "renamed": "isEndPressed"
+        },
+        {
+          "start": 6173,
+          "end": 6174,
+          "symbol": "M:nn.a(I)Z",
+          "original": "a",
+          "renamed": "isLeftPressed"
+        },
+        {
+          "start": 9646,
+          "end": 9648,
+          "symbol": "M:nn.<init>(I)V",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 10941,
@@ -378381,7 +378778,7 @@
       "original": "ok.java",
       "renamed": "DebouncedFieldValidator.java",
       "inputSha256": "22adce8bbab2dfa12d84c3fb3a4c99a903fd22507f7d91f30a6e551d85e7b788",
-      "outputSha256": "df2e6b4bb33b10f938b135242eee87168845f539c1d99d12281aabf8f964a5ca",
+      "outputSha256": "28f7bc6b62aad6420038585ef583fae9c603d11ca05973a9329b8a96f97164d9",
       "edits": [
         {
           "start": 53,
@@ -378447,6 +378844,13 @@
           "renamed": "correctedCurrentTimeMillis"
         },
         {
+          "start": 573,
+          "end": 575,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 619,
           "end": 620,
           "symbol": "M:ok.b(Z)Lag;",
@@ -378473,6 +378877,13 @@
           "symbol": "M:sf.a(B)J",
           "original": "a",
           "renamed": "correctedCurrentTimeMillis"
+        },
+        {
+          "start": 782,
+          "end": 784,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 824,
@@ -379754,7 +380165,7 @@
       "original": "pd.java",
       "renamed": "GzipDecompressor.java",
       "inputSha256": "567be2c8444058e07705575dc0eab3e2a717d41368ee899e8a18ff081cc05db3",
-      "outputSha256": "1e8f43988fb3cac79f23a65cd91fa225651e221d0f9f30e309a878006a3629fb",
+      "outputSha256": "f088a640c219085f28d3ee5f3ac07a647bdafbe8b3348174858bfb8ea3f3dd3a",
       "edits": [
         {
           "start": 71,
@@ -379776,6 +380187,13 @@
           "symbol": "C:vb",
           "original": "vb",
           "renamed": "ArchiveProvider"
+        },
+        {
+          "start": 768,
+          "end": 770,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 810,
@@ -379832,6 +380250,13 @@
           "symbol": "M:ea.f(III)V",
           "original": "f",
           "renamed": "drawWithOpacity"
+        },
+        {
+          "start": 1074,
+          "end": 1076,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1085,
@@ -381899,8 +382324,15 @@
       "original": "pn.java",
       "renamed": "pn.java",
       "inputSha256": "b7f2dc57a46c54fdbda8ef3aced3b60aaa7f3ce366e728c71afcdefa7e883237",
-      "outputSha256": "342a41e75c5356ce0c23f75404621a28b38d4a1706eaf7ee8632fe0b73a2f630",
+      "outputSha256": "914e28eff59f88c76c62904de838add38059ca97c5e1eabba8aeeb9e02f55e71",
       "edits": [
+        {
+          "start": 80,
+          "end": 82,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
         {
           "start": 557,
           "end": 559,
@@ -382943,6 +383375,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "SecondaryNodeDequeIterator"
+        },
+        {
+          "start": 13106,
+          "end": 13108,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         }
       ]
     },
@@ -386701,7 +387140,7 @@
       "original": "qn.java",
       "renamed": "ValidationStatusIcon.java",
       "inputSha256": "a485906d2c81b19cd275735578a0c0ccc11702f2bdb842de6e002073d3812214",
-      "outputSha256": "17c7a8e5c3dfcdffb6d573f8f6a680e31545139a82c27734967961a61eb19841",
+      "outputSha256": "f987999cf3ac193940aebc7a307ac19915107115a7f91299f8e975bae373e633",
       "edits": [
         {
           "start": 50,
@@ -386877,6 +387316,13 @@
           "symbol": "M:jm.b(I)Lag;",
           "original": "b",
           "renamed": "getValidationStatus"
+        },
+        {
+          "start": 3189,
+          "end": 3191,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 3229,
@@ -389429,7 +389875,7 @@
       "original": "rd.java",
       "renamed": "rd.java",
       "inputSha256": "4c2cc5c83c76f9787ef534edbc1ee2c6845672a5df907c6cee29de8459c90390",
-      "outputSha256": "d91e9f03c4b821dfedea05f2cd50fdf3986d2fcac0dea033444826bb0a674beb",
+      "outputSha256": "8a96954d836a2448fb2a8705fa11cefd966ccbc1eeb11f0c083cee2821099e3d",
       "edits": [
         {
           "start": 66,
@@ -389437,6 +389883,13 @@
           "symbol": "C:ea",
           "original": "ea",
           "renamed": "Sprite"
+        },
+        {
+          "start": 1040,
+          "end": 1042,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1179,
@@ -389528,7 +389981,7 @@
       "original": "re.java",
       "renamed": "re.java",
       "inputSha256": "cce3c8a795987b42aa23b1df4e42e3c07fd9497df1d6a258c9e845c33b8505de",
-      "outputSha256": "f3e128f22568ee528994ab8374311374562e02cea0d5a65a4d98aa2e95af4407",
+      "outputSha256": "bcd191ce7ccee8b513ec88edc9e7be674cf660ebfe129bc92a136e885150f59f",
       "edits": [
         {
           "start": 106,
@@ -389741,11 +390194,25 @@
           "renamed": "GuestPlayConfirmationForm"
         },
         {
+          "start": 6526,
+          "end": 6528,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 6622,
           "end": 6624,
           "symbol": "C:qd",
           "original": "qd",
           "renamed": "GuestPlayConfirmationForm"
+        },
+        {
+          "start": 6636,
+          "end": 6638,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 6664,
@@ -391009,7 +391476,7 @@
       "original": "ri.java",
       "renamed": "SoundCache.java",
       "inputSha256": "02dae7bd5903cf7d9785704d7e3c8118432e2d45cfb6ffaad93706da8b288d37",
-      "outputSha256": "729621a38bc83440bb864c92be8195f0aadef742a6cb1a9e1ab6f5b505df3782",
+      "outputSha256": "d172d1bb659393bd7a6dabbbc56c90e7063663f173bc876f9ac6306cd877f252",
       "edits": [
         {
           "start": 50,
@@ -391045,6 +391512,13 @@
           "symbol": "C:tg",
           "original": "tg",
           "renamed": "IntrusiveNodeHashTable"
+        },
+        {
+          "start": 698,
+          "end": 700,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 808,
@@ -398366,7 +398840,7 @@
       "original": "tg.java",
       "renamed": "IntrusiveNodeHashTable.java",
       "inputSha256": "2956017e3936eaa61b4124c459228979c27b7c6a6855d26d515baff4ef7dde5a",
-      "outputSha256": "ec869e121dff4b4c06a9defbff38e9383d6c4e092e796c05ca20e822bda35bf4",
+      "outputSha256": "8c2c880b8b528bfb5e3d3537f052e678b0e242c6634fbf0cc1bbadae07f4c8e3",
       "edits": [
         {
           "start": 50,
@@ -398773,6 +399247,13 @@
           "symbol": "M:lj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldb;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 10614,
+          "end": 10616,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 11451,
@@ -401127,7 +401608,7 @@
       "original": "uf.java",
       "renamed": "SocketArchiveNetworkClient.java",
       "inputSha256": "d0922b61c5c2861f27594296d59c8cce928c99e8415f0968b5743d5fbeadde20",
-      "outputSha256": "a95a517377809d72f04e0d9169530e0d4fc1118e688352c85efc09d194e303c6",
+      "outputSha256": "f2be7e00eea813103d93b2297d00ce55cf95755ff3c51f135b9454a3f2ca8d67",
       "edits": [
         {
           "start": 69,
@@ -401170,6 +401651,13 @@
           "symbol": "M:ll.b(I)V",
           "original": "b",
           "renamed": "close"
+        },
+        {
+          "start": 1086,
+          "end": 1088,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 1923,
@@ -410654,7 +411142,7 @@
       "original": "w.java",
       "renamed": "ValidationStatusWidget.java",
       "inputSha256": "0383c304bf3c68ce0db73c4ac950179092a5c7794977f32df4648e5d9f4d6aa7",
-      "outputSha256": "9c098ef5b5ae5f8af3070e9095dd88817bdd781a50e55ef37972871c75f6428a",
+      "outputSha256": "d57ee4c464e399eeaefb15423dd36212c518250a03a47dcd191d7430d86be6b9",
       "edits": [
         {
           "start": 69,
@@ -410846,6 +411334,13 @@
           "renamed": "getValidationStatus"
         },
         {
+          "start": 5399,
+          "end": 5401,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 5547,
           "end": 5548,
           "symbol": "M:tn.a(B)V",
@@ -410907,6 +411402,13 @@
           "symbol": "M:nf.b(I)I",
           "original": "b",
           "renamed": "getLayoutHeight"
+        },
+        {
+          "start": 5890,
+          "end": 5892,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 5924,
@@ -411098,6 +411600,13 @@
           "renamed": "getLayoutHeight"
         },
         {
+          "start": 7751,
+          "end": 7753,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 7785,
           "end": 7787,
           "symbol": "C:bm",
@@ -411287,6 +411796,13 @@
           "renamed": "getLayoutHeight"
         },
         {
+          "start": 9786,
+          "end": 9788,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
+        },
+        {
           "start": 9829,
           "end": 9831,
           "symbol": "C:bm",
@@ -411467,6 +411983,13 @@
           "symbol": "M:nf.b(I)I",
           "original": "b",
           "renamed": "getLayoutHeight"
+        },
+        {
+          "start": 11783,
+          "end": 11785,
+          "symbol": "C:nn",
+          "original": "nn",
+          "renamed": "MenuSelectionInput"
         },
         {
           "start": 11824,
@@ -414816,10 +415339,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/minerdisturbance"
     },
-    "rulesSha256": "9cfbc0f61e47540e1c5db1b9ac24cacf57777f6726df906734ed6732db57c12f",
+    "rulesSha256": "de525ac11818771dd7d39c4ed35aab654cc3bf9075c789f5dbcd7533f36d1742",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "ff6d9362791f2ad19a9e37d017e10388ebbd0b667d416d672c04c59a0a462cbf",
-    "outputTreeSha256": "504c7c6b97056186f0a23bdcad2e2c891fbadcfb7174e189d7898c994e07f429",
+    "outputTreeSha256": "ab0d986dfb858da1f14a6d3d8c0090e9024c3d2332688e8d679ac7eab4a2b2a2",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

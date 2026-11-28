@@ -284,7 +284,7 @@ final class GameplayControls {
           integerLocal28 = SceneWidgetPart002.integerArrayState0049[11] >> 8;
           integerLocal29 = MixedSupport046.integerState0250 << 4;
           integerLocal30 = 0;
-          integerLocal31 = MixedSupport116.computeInteger1514(integerLocal29, -58) >> 8;
+          integerLocal31 = MenuSelectionInput.computeInteger1514(integerLocal29, -58) >> 8;
           integerLocal32 = MixedSupport128.computeInteger1634(integerLocal29, 112) >> 8;
           if (-1 != HashNode.integerState0069 &&
             MixedSupport101.integerState0590 != -1) {

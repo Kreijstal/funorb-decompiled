@@ -53,7 +53,7 @@ final class af extends IntrusiveNode {
           while (true) {
             if (param0.payload.length > param0.position) {
               var5 = param0.readUnsignedByte((byte) -54);
-              if ((~nn.field_l != ~var5 ||
+              if ((~MenuSelectionInput.field_l != ~var5 ||
                 var4 != 0) &&
                 (!ne.a(var5, SocketArchiveNetworkClient.field_q, param0, (byte) -99) ||
                 var4 != 0)) {
@@ -68,7 +68,7 @@ final class af extends IntrusiveNode {
                   }
                   var6 = param0.readByte(4);
                   if (!ne.a(var6, SocketArchiveNetworkClient.field_q, param0, (byte) -81) &&
-                    nn.field_l != var6) {
+                    MenuSelectionInput.field_l != var6) {
                     if (var6 == el.field_d) {
                       discarded$1 = var8.append((char)var6);
                     } else {

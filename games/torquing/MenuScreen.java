@@ -3,7 +3,7 @@
  */
 final class MenuScreen {
     private int field_b;
-    db field_a;
+    MenuSelectionInput field_a;
     private int field_h;
     static IndexedSprite[] field_d;
     static int[] field_k;
@@ -1947,7 +1947,7 @@ final class MenuScreen {
                     (decompiledFrameRemainder3) &&
                     (decompiledFrameRemainder2) &&
                     (decompiledFrameRemainder1)) {
-                    if (this.field_a.e(7632)) {
+                    if (this.field_a.isRightPressed(7632)) {
                       var7_int = wi.field_a[rn.field_j];
                       if (wi.field_a.length == nh.field_k) {
                         stackIn_114_0 = wi.field_a[nh.field_k - 1];
@@ -1959,7 +1959,7 @@ final class MenuScreen {
                         rn.field_j = mk.field_c[var7_int + 1];
                       }
                     }
-                    if (!this.field_a.c((byte) 76)) {
+                    if (!this.field_a.isLeftPressed((byte) 76)) {
                       break regionExit2;
                     }
                     var7_int = wi.field_a[rn.field_j];
@@ -1983,7 +1983,7 @@ final class MenuScreen {
                   (decompiledFrameRemainder3) &&
                   (decompiledFrameRemainder2) &&
                   (decompiledFrameRemainder1)) {
-                  if (this.field_a.e(7632)) {
+                  if (this.field_a.isRightPressed(7632)) {
                     var7_int = wi.field_a[rn.field_j];
                     if (wi.field_a.length == nh.field_k) {
                       stackIn_125_0 = wi.field_a[-1 + nh.field_k];
@@ -2003,7 +2003,7 @@ final class MenuScreen {
                       rn.field_j = rn.field_j + 1;
                     }
                   }
-                  if (!this.field_a.c((byte) 68)) {
+                  if (!this.field_a.isLeftPressed((byte) 68)) {
                     break regionExit1;
                   }
                   var7_int = hg.field_d[rn.field_j];
@@ -2257,10 +2257,10 @@ final class MenuScreen {
               if ((decompiledFrameRemainder12) &&
                 (decompiledFrameRemainder1)) {
                 var6 = on.field_c;
-                if (this.field_a.e((byte) 110)) {
+                if (this.field_a.isHomePressed((byte) 110)) {
                   bd.a(false, 0);
                 }
-                if (this.field_a.d((byte) 106)) {
+                if (this.field_a.isEndPressed((byte) 106)) {
                   bd.a(false, 160);
                 }
                 if (this.field_a.a((byte) -116)) {
@@ -2282,10 +2282,10 @@ final class MenuScreen {
                     bd.a(false, 0);
                   }
                 }
-                if (this.field_a.c((byte) 123)) {
+                if (this.field_a.isLeftPressed((byte) 123)) {
                   b.b(69);
                 }
-                if (this.field_a.e(7632)) {
+                if (this.field_a.isRightPressed(7632)) {
                   wj.a(123);
                 }
                 if (var6 == on.field_c) {
@@ -2304,10 +2304,10 @@ final class MenuScreen {
                 }
               }
               if (decompiledFrameRemainder1) {
-                if (this.field_a.e((byte) -116)) {
+                if (this.field_a.isHomePressed((byte) -116)) {
                   ea.b(-47, 0);
                 }
-                if (this.field_a.d((byte) 106)) {
+                if (this.field_a.isEndPressed((byte) 106)) {
                   ea.b(-82, 160);
                 }
                 if (this.field_a.a((byte) -116)) {
@@ -2329,10 +2329,10 @@ final class MenuScreen {
                     ea.b(-116, 0);
                   }
                 }
-                if (this.field_a.c((byte) 41)) {
+                if (this.field_a.isLeftPressed((byte) 41)) {
                   bd.b(115);
                 }
-                if (!this.field_a.e(7632)) {
+                if (!this.field_a.isRightPressed(7632)) {
                   break regionExit2;
                 }
                 FramedPanelLayer.d(117);
@@ -2340,7 +2340,7 @@ final class MenuScreen {
                   break regionExit2;
                 }
               }
-              if (this.field_a.e(7632)) {
+              if (this.field_a.isRightPressed(7632)) {
                 fieldTemp$0 = ld.field_k + 1;
                 ld.field_k = ld.field_k + 1;
                 if (fieldTemp$0 == 3) {
@@ -2348,7 +2348,7 @@ final class MenuScreen {
                 }
                 DisplayNameSelectionPanel.a(100, DisplayNameSelectionPanel.field_F[23]);
               }
-              if (this.field_a.c((byte) 67)) {
+              if (this.field_a.isLeftPressed((byte) 67)) {
                 fieldTemp$1 = ld.field_k - 1;
                 ld.field_k = ld.field_k - 1;
                 if (0 > fieldTemp$1) {
@@ -3071,7 +3071,7 @@ final class MenuScreen {
         try {
           this.field_c = param0;
           this.field_h = param1;
-          this.field_a = new db(rf.field_q[param1].length);
+          this.field_a = new MenuSelectionInput(rf.field_q[param1].length);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "mh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

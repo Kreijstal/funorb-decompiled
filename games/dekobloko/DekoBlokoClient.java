@@ -1399,7 +1399,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         SceneWidgetPart007.discardDeclaredStaticReferences(256);
         MixedSupport006.performAction0063((byte) -112);
         GameDomainSupport002.clearStaticReferences((byte) 102);
-        MixedSupport116.clearStaticReferences(-28610);
+        MenuSelectionInput.clearStaticReferences(-28610);
         GameplayControls.performAction1747((byte) -93);
         MixedSupport058.clearStaticReferences(-18551);
         MixedSupport137.resetStaticState(27067);
@@ -1832,22 +1832,22 @@ public final class DekoBlokoClient extends FunOrbClient {
               MixedSupport062.rawPcmStreamArrayState0002[integerLocal2].fadeOutAndUnlink(PcmPlayer.integerState0209 / 50);
               MixedSupport062.rawPcmStreamArrayState0002[integerLocal2] = null;
             }
-            if (MixedSupport116.rawPcmStreamArrayArrayState0001[0][integerLocal2] != null) {
+            if (MenuSelectionInput.rawPcmStreamArrayArrayState0001[0][integerLocal2] != null) {
               integerLocal4 = AgeValidator.integerArrayArrayState0015[0][integerLocal2];
               if (0 == integerLocal4) {
-                MixedSupport116.rawPcmStreamArrayArrayState0001[0][integerLocal2].fadeOutAndUnlink(PcmPlayer.integerState0209 / 50);
-                MixedSupport116.rawPcmStreamArrayArrayState0001[0][integerLocal2] = null;
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[0][integerLocal2].fadeOutAndUnlink(PcmPlayer.integerState0209 / 50);
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[0][integerLocal2] = null;
               } else {
-                MixedSupport116.rawPcmStreamArrayArrayState0001[0][integerLocal2].rampVolume(PcmPlayer.integerState0209 / 50, GameDomainSupport005.integerState0578 * integerLocal4);
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[0][integerLocal2].rampVolume(PcmPlayer.integerState0209 / 50, GameDomainSupport005.integerState0578 * integerLocal4);
               }
             }
-            if (null != MixedSupport116.rawPcmStreamArrayArrayState0001[1][integerLocal2]) {
+            if (null != MenuSelectionInput.rawPcmStreamArrayArrayState0001[1][integerLocal2]) {
               integerLocal6 = AgeValidator.integerArrayArrayState0015[1][integerLocal2];
               if (0 == integerLocal6) {
-                MixedSupport116.rawPcmStreamArrayArrayState0001[1][integerLocal2].fadeOutAndUnlink(PcmPlayer.integerState0209 / 50);
-                MixedSupport116.rawPcmStreamArrayArrayState0001[1][integerLocal2] = null;
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[1][integerLocal2].fadeOutAndUnlink(PcmPlayer.integerState0209 / 50);
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[1][integerLocal2] = null;
               } else {
-                MixedSupport116.rawPcmStreamArrayArrayState0001[1][integerLocal2].rampVolume(PcmPlayer.integerState0209 / 50, integerLocal6 * GameDomainSupport005.integerState0578);
+                MenuSelectionInput.rawPcmStreamArrayArrayState0001[1][integerLocal2].rampVolume(PcmPlayer.integerState0209 / 50, integerLocal6 * GameDomainSupport005.integerState0578);
               }
             }
             integerLocal2++;
@@ -2987,7 +2987,7 @@ public final class DekoBlokoClient extends FunOrbClient {
                     MixedSupport100.rgbSpriteState0042 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_clouds", "", 8192);
                     DelegatingCanvas.rgbSpriteState0013 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_tl", "", 8192);
                     GameDomainSupport004.rgbSpriteState0024 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_t", "", 8192);
-                    MixedSupport116.rgbSpriteState0056 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_tr", "", 8192);
+                    MenuSelectionInput.rgbSpriteState0056 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_tr", "", 8192);
                     MixedSupport042.rgbSpriteState0016 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_l", "", integerArgument1 ^ 8192);
                     TextFieldValidator.rgbSpriteState0076 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_r", "", 8192);
                     MixedSupport138.rgbSpriteState0064 = DropTargetWidgetContainer.computeRgbSprite0704(EmailFormatValidator.resourceArchiveState0008, "ui_border_bl", "", 8192);
