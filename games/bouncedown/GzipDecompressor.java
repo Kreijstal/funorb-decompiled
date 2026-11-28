@@ -79,10 +79,10 @@ final class GzipDecompressor {
         }
     }
 
-    final static fe a(byte param0) {
+    final static WidgetTheme a(byte param0) {
         if (null == SlimeCollisionSupport.field_b) {
-          SlimeCollisionSupport.field_b = new fe();
-          SlimeCollisionSupport.field_b.a(32, FrameTimer.field_a);
+          SlimeCollisionSupport.field_b = new WidgetTheme();
+          SlimeCollisionSupport.field_b.installDefaultPainters(32, FrameTimer.field_a);
           SlimeCollisionSupport.field_b.field_m = 2763306;
           SlimeCollisionSupport.field_b.field_f = 5;
           SlimeCollisionSupport.field_b.field_n = 14;

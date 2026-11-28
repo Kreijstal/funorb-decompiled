@@ -79,7 +79,7 @@ final class BouncedownMenu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (2 > sa.field_k) {
-            stackIn_2_0 = qh.field_e;
+            stackIn_2_0 = NameCheckRequest.field_e;
             return stackIn_2_0;
           }
           if (FullscreenFocusCanvas.field_a != null) {
@@ -102,12 +102,12 @@ final class BouncedownMenu {
             stackIn_23_0 = fi.field_a + " - " + WhirlpoolHasher.field_i.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
             return stackIn_23_0;
           }
-          if (!kg.field_b.ensureIndexLoaded(96)) {
+          if (!LayeredWidgetStyle.field_b.ensureIndexLoaded(96)) {
             stackIn_26_0 = AccountNameAvailabilityValidator.field_k;
             return stackIn_26_0;
           }
-          if (!kg.field_b.tryLoadGroupByName("commonui", false)) {
-            stackIn_29_0 = RichTextWidget.field_B + " - " + kg.field_b.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
+          if (!LayeredWidgetStyle.field_b.tryLoadGroupByName("commonui", false)) {
+            stackIn_29_0 = RichTextWidget.field_B + " - " + LayeredWidgetStyle.field_b.getGroupLoadPercentByName("commonui", (byte) -100) + "%";
             return stackIn_29_0;
           }
           if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(-111)) {
@@ -409,7 +409,7 @@ final class BouncedownMenu {
           }
           boolean decompiledFrameRemainder0 = true;
           if (jh.b(767564065)) {
-            this.field_c[6].field_f = kg.field_d;
+            this.field_c[6].field_f = LayeredWidgetStyle.field_d;
             decompiledFrameRemainder0 = (var13 != 0);
           }
           if (decompiledFrameRemainder0) {

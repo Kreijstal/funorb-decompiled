@@ -220,7 +220,7 @@ public final class Bounce extends GameClient {
           ByteArrayPoolSupport.clearStaticReferences(true);
           dl.clearStaticReferences((byte) 94);
           vb.clearStaticReferences(119);
-          qi.clearStaticReferences(0);
+          LayeredButtonRenderer.clearStaticReferences(0);
           sj.clearStaticReferences((byte) 42);
           vg.a(8);
           TextLayout.resetStaticState(19599);
@@ -291,7 +291,7 @@ public final class Bounce extends GameClient {
           ke.a(-196);
           AccountRequestState.releaseStatics((byte) -114);
           AccountServiceResult.a((byte) -75);
-          qh.clearStaticReferences((byte) -101);
+          NameCheckRequest.clearStaticReferences((byte) -101);
           uf.a(32578);
           j.clearStaticReferences((byte) -87);
           DialogMessagePane.clearStaticReferences((byte) 28);
@@ -303,7 +303,7 @@ public final class Bounce extends GameClient {
           gf.clearStaticReferences(false);
           id.clearStaticReferences((byte) -72);
           jc.resetStaticState(true);
-          kg.clearStaticReferences((byte) -64);
+          LayeredWidgetStyle.clearStaticReferences((byte) -64);
           TextLineMetrics.clearStaticReferences((byte) 120);
           AccountNameAvailabilityValidator.clearStaticReferences(0);
           PasswordValidator.clearStaticReferences(0);
@@ -490,8 +490,8 @@ public final class Bounce extends GameClient {
                   dk.a(false, 9, 246);
                 }
                 if (LeaderboardSubmission.field_n[0].field_o < 95.0 &&
-                  kg.field_f < 1000) {
-                  kg.field_f = kg.field_f + 1;
+                  LayeredWidgetStyle.field_f < 1000) {
+                  LayeredWidgetStyle.field_f = LayeredWidgetStyle.field_f + 1;
                   vg.field_j = vg.field_j + 1;
                 }
                 if (LeaderboardSubmission.field_n[0].field_o > 97.0 &&
@@ -504,8 +504,8 @@ public final class Bounce extends GameClient {
                   qe.field_f = qe.field_f + 1;
                   ve.field_a = ve.field_a + 1;
                 }
-                if (kg.field_f == 1000) {
-                  kg.field_f = 1001;
+                if (LayeredWidgetStyle.field_f == 1000) {
+                  LayeredWidgetStyle.field_f = 1001;
                   dk.a(false, 6, 249);
                 }
                 if (AgeValidator.field_l == 1000) {
@@ -516,10 +516,10 @@ public final class Bounce extends GameClient {
                   qe.field_f = 1001;
                   dk.a(false, 7, 248);
                 }
-                if (kg.field_f == 1001 &&
+                if (LayeredWidgetStyle.field_f == 1001 &&
                   AgeValidator.field_l == 1001 &&
                   qe.field_f == 1001) {
-                  kg.field_f = 1002;
+                  LayeredWidgetStyle.field_f = 1002;
                   dk.a(false, 8, 247);
                 }
               }
@@ -1905,7 +1905,7 @@ public final class Bounce extends GameClient {
             stackIn_363_1 = (null != sj.field_f);
             ha.a(stackIn_362_0, stackIn_363_1);
           }
-          qi.a((java.awt.Canvas) (var2), 0, 0, -25971);
+          LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -25971);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

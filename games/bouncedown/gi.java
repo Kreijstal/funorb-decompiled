@@ -104,7 +104,7 @@ final class gi {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           var2_int = -90 % ((param1 + 48) / 34);
-          var3 = new CoverageBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, ae.field_c, ih.field_V, qh.field_i, LeaderboardSubmission.field_k, ph.field_c);
+          var3 = new CoverageBitmapFont(param0, ConfirmedEmailAvailabilityValidator.field_n, ae.field_c, ih.field_V, NameCheckRequest.field_i, LeaderboardSubmission.field_k, ph.field_c);
           vb.a((byte) 122);
           stackIn_4_0 = var3;
           return stackIn_4_0;
@@ -129,22 +129,22 @@ final class gi {
         var8 = 115 % ((param0 + 65) / 38);
         if (param2 > param1) {
           if (param4 > param2) {
-            kg.a(param7, param2, param1, param4, param3, SoftwareRasterizer.field_d, param5, 92, param6);
+            LayeredWidgetStyle.rasterizeClippedTriangle(param7, param2, param1, param4, param3, SoftwareRasterizer.field_d, param5, 92, param6);
           } else {
             if (param4 <= param1) {
-              kg.a(param6, param1, param4, param2, param7, SoftwareRasterizer.field_d, param5, 118, param3);
+              LayeredWidgetStyle.rasterizeClippedTriangle(param6, param1, param4, param2, param7, SoftwareRasterizer.field_d, param5, 118, param3);
             } else {
-              kg.a(param3, param4, param1, param2, param7, SoftwareRasterizer.field_d, param5, 111, param6);
+              LayeredWidgetStyle.rasterizeClippedTriangle(param3, param4, param1, param2, param7, SoftwareRasterizer.field_d, param5, 111, param6);
             }
           }
         } else {
           if (param4 > param1) {
-            kg.a(param6, param1, param2, param4, param3, SoftwareRasterizer.field_d, param5, 97, param7);
+            LayeredWidgetStyle.rasterizeClippedTriangle(param6, param1, param2, param4, param3, SoftwareRasterizer.field_d, param5, 97, param7);
           } else {
             if (param4 <= param2) {
-              kg.a(param7, param2, param4, param1, param6, SoftwareRasterizer.field_d, param5, 126, param3);
+              LayeredWidgetStyle.rasterizeClippedTriangle(param7, param2, param4, param1, param6, SoftwareRasterizer.field_d, param5, 126, param3);
             } else {
-              kg.a(param3, param4, param2, param1, param6, SoftwareRasterizer.field_d, param5, 105, param7);
+              LayeredWidgetStyle.rasterizeClippedTriangle(param3, param4, param2, param1, param6, SoftwareRasterizer.field_d, param5, 105, param7);
             }
           }
         }

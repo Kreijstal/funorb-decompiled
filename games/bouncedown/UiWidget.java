@@ -459,14 +459,14 @@ class UiWidget extends IntrusiveNode {
             if (param2 <= -28) {
               var11 = ag.b(-1);
               if (var11 != null) {
-                SpriteGeometry.field_m.a(ha.field_b, var11, ContentTransitionDialog.field_Z, true);
+                SpriteGeometry.field_m.drawTooltip(ha.field_b, var11, ContentTransitionDialog.field_Z, true);
               }
               return;
             }
             this.appendDebugProperties(88, (StringBuilder) null, (Hashtable) null, -53);
             var10 = ag.b(-1);
             if (var10 != null) {
-              SpriteGeometry.field_m.a(ha.field_b, var10, ContentTransitionDialog.field_Z, true);
+              SpriteGeometry.field_m.drawTooltip(ha.field_b, var10, ContentTransitionDialog.field_Z, true);
             }
             return;
           }
@@ -475,7 +475,7 @@ class UiWidget extends IntrusiveNode {
           if (var6 != 0) {
             var7 = ag.b(-1);
             if (var7 != null) {
-              SpriteGeometry.field_m.a(ha.field_b, var7, ContentTransitionDialog.field_Z, true);
+              SpriteGeometry.field_m.drawTooltip(ha.field_b, var7, ContentTransitionDialog.field_Z, true);
             }
             return;
           }

@@ -93,7 +93,7 @@ final class DualLinkNodeHashTable {
         if (param5 <= -125) {
           var8 = new ke(param0, param2, param3, param1, param7, param6);
           IntrusiveNodeHashTable.field_d.addLast(1, var8);
-          qh.a(var8, param4, -22762);
+          NameCheckRequest.a(var8, param4, -22762);
           return var8;
         }
         return (ke) null;

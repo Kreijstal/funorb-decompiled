@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fe {
+final class WidgetTheme {
     WidgetRenderer field_l;
     int field_m;
     WidgetRenderer field_e;
@@ -20,7 +20,7 @@ final class fe {
     int field_f;
     BitmapFont field_d;
 
-    private final void a(String param0, int param1, int param2, boolean param3) {
+    private final void drawWrappedTooltip(String param0, int param1, int param2, boolean param3) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -84,7 +84,7 @@ final class fe {
           }
           if (!param3) {
             var16 = (String) null;
-            this.a((byte) 90, (String) null, -77, 113);
+            this.drawSingleLineTooltip((byte) 90, (String) null, -77, 113);
           }
           SoftwareRasterizer.drawRectangleOutline(var12, var13Lifetime1, var5_int + var9, var10 + var6, this.field_q);
           SoftwareRasterizer.fillRectangle(var12 + 1, 1 + var13Lifetime1, -2 + var5_int + var9, -2 + (var10 + var6), this.field_m);
@@ -104,14 +104,14 @@ final class fe {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
+    final void drawLine(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param0, param1, param4, param5, param2);
         if (param3) {
           this.field_e = (WidgetRenderer) null;
         }
     }
 
-    final void a(int param0, String param1, int param2, boolean param3) {
+    final void drawTooltip(int param0, String param1, int param2, boolean param3) {
         RuntimeException var5 = null;
         BitmapFont var6 = null;
         RuntimeException stackIn_8_0 = null;
@@ -120,15 +120,15 @@ final class fe {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_j) {
-            this.a((byte) 121, param1, param2, param0);
+            this.drawSingleLineTooltip((byte) 121, param1, param2, param0);
           } else {
-            this.a(param1, param0, param2, param3);
+            this.drawWrappedTooltip(param1, param0, param2, param3);
           }
           if (param3) {
             return;
           }
           var6 = (BitmapFont) null;
-          this.a(87, (BitmapFont) null);
+          this.installDefaultPainters(87, (BitmapFont) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -144,7 +144,7 @@ final class fe {
         }
     }
 
-    private final void a(byte param0, String param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(byte param0, String param1, int param2, int param3) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -185,34 +185,34 @@ final class fe {
         }
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void installDefaultPainters(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var17 = null;
-        qi var4 = null;
+        LayeredButtonRenderer var4 = null;
         RgbSprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        qi var6 = null;
-        qi var7 = null;
+        LayeredButtonRenderer var6 = null;
+        LayeredButtonRenderer var7 = null;
         sj discarded$0 = null;
         vg discarded$1 = null;
-        qi var8 = null;
+        LayeredButtonRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite dupTemp$2 = null;
-        qi var11 = null;
-        qi var12 = null;
+        LayeredButtonRenderer var11 = null;
+        LayeredButtonRenderer var12 = null;
         RgbSprite var13 = null;
-        qi var14 = null;
-        qi var19 = null;
+        LayeredButtonRenderer var14 = null;
+        LayeredButtonRenderer var19 = null;
         int var15 = Bounce.field_N;
-        qi var14Lifetime1;
-        qi var14Lifetime2;
+        LayeredButtonRenderer var14Lifetime1;
+        LayeredButtonRenderer var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param1, 2, 2, 2236962, 1, 1, 1, param1.field_s + (param1.field_x + 2));
           this.field_c = (WidgetRenderer) ((Object) var17);
           var17.field_h = 16777215;
-          var4 = new qi();
+          var4 = new LayeredButtonRenderer();
           var17.copyStyleTo(var4, (byte) -122);
           this.field_d = param1;
           this.field_h = 3;
@@ -225,9 +225,9 @@ final class fe {
           this.field_k = 3;
           var4.field_i = 11711154;
           this.field_f = 3;
-          var4.b(-1, 0).a(15658734, -2).a(TextLayout.a(8947848, 7829367, 78, 10066329), -1);
-          var4.b(-1, 1).a(TextLayout.a(11184810, 13421772, 73, 10066329), -1);
-          var4.b(param0 - 33, 3).a(TextLayout.a(8947848, 10066329, param0 ^ 78, 7829367), param0 - 33).a((byte) 74, 1).b(1, (byte) -54);
+          var4.createStateStyle(-1, 0).setTextColor(15658734, -2).setFrameSprites(TextLayout.a(8947848, 7829367, 78, 10066329), -1);
+          var4.createStateStyle(-1, 1).setFrameSprites(TextLayout.a(11184810, 13421772, 73, 10066329), -1);
+          var4.createStateStyle(param0 - 33, 3).setFrameSprites(TextLayout.a(8947848, 10066329, param0 ^ 78, 7829367), param0 - 33).setOffsetX((byte) 74, 1).setOffsetY(1, (byte) -54);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, param0);
           var18 = var16;
@@ -235,22 +235,22 @@ final class fe {
             var16.field_v[var7_int] = 1077952576;
           }
           var5[4] = (RgbSprite) ((Object) var18);
-          var4.b(-1, 4).a(true, (byte) -118).a(var5, -1);
-          var4.b(-1, 5).a(BoundedRandomAccessFile.createBeveledPanelSprites(param0 ^ 18906, 0, 0, 0, 65793), -1).a(true, (byte) -46).a(-1, param0 - 34);
+          var4.createStateStyle(-1, 4).setResetBeforeApplying(true, (byte) -118).setFrameSprites(var5, -1);
+          var4.createStateStyle(-1, 5).setFrameSprites(BoundedRandomAccessFile.createBeveledPanelSprites(param0 ^ 18906, 0, 0, 0, 65793), -1).setResetBeforeApplying(true, (byte) -46).setTextColor(-1, param0 - 34);
           this.field_b = (WidgetRenderer) ((Object) var4);
-          var6 = new qi(var4, true);
+          var6 = new LayeredButtonRenderer(var4, true);
           var6.field_d = 0;
-          var7 = new qi(var4, true);
+          var7 = new LayeredButtonRenderer(var4, true);
           var7.field_d = 0;
-          var7.a(param0 - 25, wj.a((byte) -67, 8947848));
-          var7.b(-1, 1).a(wj.a((byte) -63, 11184810), param0 ^ -33).a(2236962, param0 ^ -34);
+          var7.setFrameSprites(param0 - 25, wj.a((byte) -67, 8947848));
+          var7.createStateStyle(-1, 1).setFrameSprites(wj.a((byte) -63, 11184810), param0 ^ -33).setTextColor(2236962, param0 ^ -34);
           this.field_a = (WidgetRenderer) ((Object) new vb(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new sj(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new vg(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new qi();
+          var8 = new LayeredButtonRenderer();
           var17.copyStyleTo(var8, (byte) -122);
-          var8.b(-1, 0).a(TextLayout.a(15658734, 10066329, 67, 7829367), -1).a(1118481, param0 ^ -34).a(-1, (byte) -49);
-          var8.b(param0 ^ -33, 4).a(true, (byte) -61).a(var5, -1);
+          var8.createStateStyle(-1, 0).setFrameSprites(TextLayout.a(15658734, 10066329, 67, 7829367), -1).setTextColor(1118481, param0 ^ -34).setTextShadowColor(-1, (byte) -49);
+          var8.createStateStyle(param0 ^ -33, 4).setResetBeforeApplying(true, (byte) -61).setFrameSprites(var5, -1);
           this.field_e = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
           var9[4] = new RgbSprite(2, 1);
@@ -259,41 +259,41 @@ final class fe {
           dupTemp$2 = var9[4];
           dupTemp$2.field_v = new int[]{6710886, 7829367};
           var10[4].field_v = new int[]{6710886, 7829367};
-          var11 = new qi();
-          var12 = new qi();
-          var11.a(param0 - 25058, 0, var9);
-          var12.a(-25026, 0, var10);
+          var11 = new LayeredButtonRenderer();
+          var12 = new LayeredButtonRenderer();
+          var11.setStateFrameSprites(param0 - 25058, 0, var9);
+          var12.setStateFrameSprites(-25026, 0, var10);
           var13 = new RgbSprite(7, 4);
           var13.field_v = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new qi(var4, true);
-          var14.a(true, var13.copy());
+          var14 = new LayeredButtonRenderer(var4, true);
+          var14.setIcon(true, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new qi(var4, true);
-          var14Lifetime1.a(true, var13.copy());
+          var14Lifetime1 = new LayeredButtonRenderer(var4, true);
+          var14Lifetime1.setIcon(true, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new qi(var4, true);
-          var14Lifetime2.a(true, var13.copy());
+          var14Lifetime2 = new LayeredButtonRenderer(var4, true);
+          var14Lifetime2.setIcon(true, var13.copy());
           var13.rotateClockwise();
-          var19 = new qi(var4, true);
-          var19.a(true, var13);
+          var19 = new LayeredButtonRenderer(var4, true);
+          var19.setIcon(true, var13);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "fe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param5, param6, param4, param1, param2, param3);
         if (param0 != -1) {
           String var9 = (String) null;
-          fe.a((String) null, (byte) 2);
+          WidgetTheme.hasKnownPlayerName((String) null, (byte) 2);
         }
     }
 
-    public fe() {
+    public WidgetTheme() {
         this.field_j = true;
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasKnownPlayerName(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

@@ -306,7 +306,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (vd.field_b != null) {
               return;
             }
-            if (!kg.field_i) {
+            if (!LayeredWidgetStyle.field_i) {
               return;
             }
             EmailFormatValidator.a(param1, -25698, var2);
@@ -330,7 +330,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (vd.field_b != null) {
           return;
         }
-        if (!kg.field_i) {
+        if (!LayeredWidgetStyle.field_i) {
           return;
         }
         EmailFormatValidator.a(param1, -25698, var2);

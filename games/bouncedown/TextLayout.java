@@ -37,7 +37,7 @@ abstract class TextLayout {
         if (param2 <= 60) {
           TextLayout.resetStaticState(7);
         }
-        return kg.a(param1, 1, param3, -2147483648, param0);
+        return LayeredWidgetStyle.createBeveledFrameSprites(param1, 1, param3, -2147483648, param0);
     }
 
     final int getLineIndexForTextOffset(int param0, int param1) {

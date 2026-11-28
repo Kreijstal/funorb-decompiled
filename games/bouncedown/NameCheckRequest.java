@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh {
+final class NameCheckRequest {
     private boolean field_f;
     private String field_a;
     private boolean field_h;
@@ -12,27 +12,27 @@ final class qh {
     static String field_d;
     static int[] field_g;
 
-    final boolean b(int param0) {
+    final boolean getResult(int param0) {
         if (param0 < 37) {
           return false;
         }
         return this.field_f;
     }
 
-    final void a(boolean param0, byte param1) {
+    final void complete(boolean param0, byte param1) {
         this.field_h = true;
         this.field_f = param0 ? true : false;
         int var3 = -101 / ((2 - param1) / 36);
     }
 
-    final String a(byte param0) {
+    final String getName(byte param0) {
         if (param0 > -30) {
           return (String) null;
         }
         return this.field_a;
     }
 
-    final boolean a(int param0) {
+    final boolean isComplete(int param0) {
         if (param0 != 1000) {
           return false;
         }
@@ -51,7 +51,7 @@ final class qh {
           var5.writeByte(param0.field_g, (byte) 54);
           var5.writeByte(param0.field_i, (byte) 48);
           if (param2 != -22762) {
-            qh.clearStaticReferences((byte) 16);
+            NameCheckRequest.clearStaticReferences((byte) 16);
           }
           var5.writeInt(param0.field_h, (byte) 101);
           var5.writeInt(param0.field_k, (byte) 97);
@@ -74,14 +74,14 @@ final class qh {
           field_c = null;
           return;
         }
-        qh.clearStaticReferences((byte) 75);
+        NameCheckRequest.clearStaticReferences((byte) 75);
         field_b = (byte[][]) null;
         field_d = null;
         field_e = null;
         field_c = null;
     }
 
-    qh(String param0) {
+    NameCheckRequest(String param0) {
         this.field_f = false;
         this.field_h = false;
         try {

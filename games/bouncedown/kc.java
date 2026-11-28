@@ -75,7 +75,7 @@ final class kc {
         var8 = Bounce.field_N;
         var1 = new RgbSprite[EmailFormatValidator.field_p];
         for (var2 = 0; EmailFormatValidator.field_p > var2; var2++) {
-          var3 = ih.field_V[var2] * qh.field_i[var2];
+          var3 = ih.field_V[var2] * NameCheckRequest.field_i[var2];
           var21 = ph.field_c[var2];
           if (!FullscreenNoticeType.field_c[var2]) {
             var10 = new int[var3];
@@ -83,7 +83,7 @@ final class kc {
             for (var6 = 0; var3 > var6; var6++) {
               var10[var6] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd(255, (int) var21[var6])];
             }
-            var1[var2] = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], qh.field_i[var2], var22);
+            var1[var2] = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], NameCheckRequest.field_i[var2], var22);
           } else {
             var16 = ResourceArchive.field_g[var2];
             var12 = var16;
@@ -95,7 +95,7 @@ final class kc {
             for (var7 = 0; var3 > var7; var7++) {
               var6_ref_int__[var7] = ge.bitwiseOr(LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd((int) var21[var7], 255)], IntHashTable.bitwiseAnd(var16[var7] << 24, -16777216));
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], qh.field_i[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], NameCheckRequest.field_i[var2], var17));
           }
         }
         if (!param0) {

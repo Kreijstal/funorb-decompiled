@@ -5,7 +5,7 @@ final class SlimeCollisionSupport {
     static int[] field_a;
     static ResourceArchive field_e;
     static int[] field_c;
-    static fe field_b;
+    static WidgetTheme field_b;
     static AwtRasterBuffer field_d;
 
     final static void resolveSlimeCollisions(boolean param0) {

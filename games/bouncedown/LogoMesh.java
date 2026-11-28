@@ -144,10 +144,10 @@ final class LogoMesh {
           if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
             return 40;
           }
-          if (!kg.field_b.ensureIndexLoaded(108)) {
+          if (!LayeredWidgetStyle.field_b.ensureIndexLoaded(108)) {
             return 50;
           }
-          if (!kg.field_b.tryLoadGroupByName("commonui", false)) {
+          if (!LayeredWidgetStyle.field_b.tryLoadGroupByName("commonui", false)) {
             return 60;
           }
           if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(38)) {
@@ -174,10 +174,10 @@ final class LogoMesh {
           if (!WhirlpoolHasher.field_i.tryLoadGroupByName("commonui", false)) {
             return 57;
           }
-          if (!kg.field_b.ensureIndexLoaded(98)) {
+          if (!LayeredWidgetStyle.field_b.ensureIndexLoaded(98)) {
             return 71;
           }
-          if (!kg.field_b.tryLoadGroupByName("commonui", false)) {
+          if (!LayeredWidgetStyle.field_b.tryLoadGroupByName("commonui", false)) {
             return 80;
           }
           if (!IntrusiveDequeCursor.field_e.ensureIndexLoaded(-104)) {

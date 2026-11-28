@@ -153,8 +153,8 @@ final class ByteArrayPoolSupport {
           if (dk.field_a > 0) {
             fieldTemp$19 = dk.field_a - 1;
             dk.field_a = dk.field_a - 1;
-            var2_ref_byte__Lifetime5 = qh.field_b[fieldTemp$19];
-            qh.field_b[dk.field_a] = null;
+            var2_ref_byte__Lifetime5 = NameCheckRequest.field_b[fieldTemp$19];
+            NameCheckRequest.field_b[dk.field_a] = null;
             return var2_ref_byte__Lifetime5;
           }
           if (param1 != 5000) {
@@ -273,8 +273,8 @@ final class ByteArrayPoolSupport {
         if (dk.field_a > 0) {
           fieldTemp$18 = dk.field_a - 1;
           dk.field_a = dk.field_a - 1;
-          var2_ref_byte__Lifetime2 = qh.field_b[fieldTemp$18];
-          qh.field_b[dk.field_a] = null;
+          var2_ref_byte__Lifetime2 = NameCheckRequest.field_b[fieldTemp$18];
+          NameCheckRequest.field_b[dk.field_a] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (param1 == 5000) {

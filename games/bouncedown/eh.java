@@ -157,11 +157,11 @@ final class eh {
             }
             var21 = stackIn_39_0;
             var22 = SlimeCollisionSupport.field_c[var15Lifetime1];
-            var23 = kg.field_g[var15Lifetime1];
+            var23 = LayeredWidgetStyle.field_g[var15Lifetime1];
             var24 = SlimeCollisionSupport.field_c[var16];
-            var25 = kg.field_g[var16];
+            var25 = LayeredWidgetStyle.field_g[var16];
             var26 = SlimeCollisionSupport.field_c[var17];
-            var27 = kg.field_g[var17];
+            var27 = LayeredWidgetStyle.field_g[var17];
             if (var19 == var18 &&
               var20 == var19) {
               var28 = var56[var18];
@@ -260,7 +260,7 @@ final class eh {
           if (param1 != 21) {
             field_d = (long[]) null;
           }
-          kg.field_j = param0;
+          LayeredWidgetStyle.field_j = param0;
           oh.a(-92, 12);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "eh.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

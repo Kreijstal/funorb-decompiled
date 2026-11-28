@@ -1538,7 +1538,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 124, "create_password_hint");
                 if (var2 != null) {
-                  qh.field_d = c.a(0, var2);
+                  NameCheckRequest.field_d = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 99, "create_password_confirm_tooltip");
                 if (var2 != null) {
@@ -2835,7 +2835,7 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 95, "createtouse");
                 if (var2 != null) {
-                  kg.field_d = c.a(0, var2);
+                  LayeredWidgetStyle.field_d = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 125, "achievementsoffline");
                 if (null != var2) {
@@ -2947,33 +2947,33 @@ final class cg {
                 }
                 var2 = AgeValidator.a((byte) 85, "mustlogin_alternate,1");
                 if (null != var2) {
-                  qi.field_s[1] = c.a(0, var2);
+                  LayeredButtonRenderer.field_s[1] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 118, "mustlogin_alternate,2");
                 if (var2 != null) {
-                  qi.field_s[2] = c.a(0, var2);
+                  LayeredButtonRenderer.field_s[2] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 106, "mustlogin_alternate,3");
                 if (var2 != null) {
-                  qi.field_s[3] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  LayeredButtonRenderer.field_s[3] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 98, "mustlogin_alternate,4");
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  qi.field_s[4] = c.a(0, var2);
+                  LayeredButtonRenderer.field_s[4] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 117, "mustlogin_alternate,5");
                 if (var2 != null) {
-                  qi.field_s[5] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  LayeredButtonRenderer.field_s[5] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 120, "mustlogin_alternate,6");
                 if (null != var2) {
-                  qi.field_s[6] = c.a(Slime.xorIntegers((int) param0, -99), var2);
+                  LayeredButtonRenderer.field_s[6] = c.a(Slime.xorIntegers((int) param0, -99), var2);
                 }
                 var2 = AgeValidator.a((byte) 123, "mustlogin_alternate,7");
                 if (var2 != null) {
-                  qi.field_s[7] = c.a(0, var2);
+                  LayeredButtonRenderer.field_s[7] = c.a(0, var2);
                 }
                 var2 = AgeValidator.a((byte) 125, "subscription_cost_monthly,0");
                 if (null != var2) {

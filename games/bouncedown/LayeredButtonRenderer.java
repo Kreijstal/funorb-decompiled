@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi extends DefaultTextWidgetRenderer {
+final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
     static int[] field_r;
-    private kg field_t;
-    private kg[] field_q;
+    private LayeredWidgetStyle field_t;
+    private LayeredWidgetStyle[] field_q;
     static String[] field_s;
 
-    private final void a(boolean param0, int param1, qi param2) {
+    private final void copyTo(boolean param0, int param1, LayeredButtonRenderer param2) {
         int var4_int = 0;
-        kg dupTemp$0 = null;
-        kg stackIn_9_0 = null;
-        kg stackIn_10_1 = null;
+        LayeredWidgetStyle dupTemp$0 = null;
+        LayeredWidgetStyle stackIn_9_0 = null;
+        LayeredWidgetStyle stackIn_10_1 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        kg var5 = null;
-        kg var6 = null;
+        LayeredWidgetStyle var5 = null;
+        LayeredWidgetStyle var6 = null;
         int var7 = 0;
         RgbSprite[] var8 = null;
         var7 = Bounce.field_N;
@@ -26,7 +26,7 @@ final class qi extends DefaultTextWidgetRenderer {
           super.copyStyleTo(param2, (byte) -122);
           if (param1 != -19463) {
             var8 = (RgbSprite[]) null;
-            this.a(10, 115, (RgbSprite[]) null);
+            this.setStateFrameSprites(10, 115, (RgbSprite[]) null);
           }
           if (param0) {
             for (var4_int = 0; var4_int < 6; var4_int++) {
@@ -37,13 +37,13 @@ final class qi extends DefaultTextWidgetRenderer {
                 var6 = param2.field_q[var4_int];
                 stackIn_9_0 = var5;
                 if (var6 == null) {
-                  dupTemp$0 = new kg();
+                  dupTemp$0 = new LayeredWidgetStyle();
                   param2.field_q[var4_int] = dupTemp$0;
                   stackIn_10_1 = dupTemp$0;
                 } else {
                   stackIn_10_1 = var6;
                 }
-                ((kg) (Object) stackIn_9_0).a(stackIn_10_1, (byte) 55);
+                ((LayeredWidgetStyle) (Object) stackIn_9_0).copyTo(stackIn_10_1, (byte) 55);
               }
             }
             return;
@@ -67,24 +67,24 @@ final class qi extends DefaultTextWidgetRenderer {
     public static void clearStaticReferences(int param0) {
         field_s = null;
         if (param0 != 0) {
-          qi.clearStaticReferences(66);
+          LayeredButtonRenderer.clearStaticReferences(66);
         }
         field_r = null;
     }
 
-    public qi() {
-        this.field_q = new kg[6];
-        this.field_t = new kg();
-        kg dupTemp$0 = new kg();
+    public LayeredButtonRenderer() {
+        this.field_q = new LayeredWidgetStyle[6];
+        this.field_t = new LayeredWidgetStyle();
+        LayeredWidgetStyle dupTemp$0 = new LayeredWidgetStyle();
         this.field_q[0] = dupTemp$0;
-        kg var1 = dupTemp$0;
-        var1.a(-29776);
+        LayeredWidgetStyle var1 = dupTemp$0;
+        var1.resetStyle(-29776);
     }
 
-    final void a(int param0, int param1, RgbSprite[] param2) {
+    final void setStateFrameSprites(int param0, int param1, RgbSprite[] param2) {
         int var4_int = param1;
         if (this.field_q[var4_int] == null) {
-          this.field_q[var4_int] = new kg();
+          this.field_q[var4_int] = new LayeredWidgetStyle();
         }
         if (param0 != -25026) {
           return;
@@ -103,14 +103,14 @@ final class qi extends DefaultTextWidgetRenderer {
         String stackIn_34_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        kg var7 = null;
+        LayeredWidgetStyle var7 = null;
         int var8 = 0;
-        kg var9 = null;
+        LayeredWidgetStyle var9 = null;
         InteractiveWidget var10 = null;
-        kg var11 = null;
-        kg var12 = null;
-        kg var13 = null;
-        kg var14 = null;
+        LayeredWidgetStyle var11 = null;
+        LayeredWidgetStyle var12 = null;
+        LayeredWidgetStyle var13 = null;
+        LayeredWidgetStyle var14 = null;
         try {
           if (param1 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiWidget) (param1);
@@ -123,24 +123,24 @@ final class qi extends DefaultTextWidgetRenderer {
             param3 = param3 & var10.field_y;
           }
           var7 = this.field_q[0];
-          this.field_t.a(-29776);
-          var7.a(this.field_t, param4, param0, this, false, param1);
+          this.field_t.resetStyle(-29776);
+          var7.applyTo(this.field_t, param4, param0, this, false, param1);
           if (var10 != null) {
             if (var10.field_z) {
               var11 = this.field_q[1];
               if (var11 != null) {
-                var11.a(this.field_t, param4, param0, this, false, param1);
+                var11.applyTo(this.field_t, param4, param0, this, false, param1);
               }
             }
             if (var10.field_g) {
               var12 = this.field_q[3];
               if (var10.field_u != 0 &&
                 var12 != null) {
-                var12.a(this.field_t, param4, param0, this, false, param1);
+                var12.applyTo(this.field_t, param4, param0, this, false, param1);
               } else {
                 var9 = this.field_q[2];
                 if (var9 != null) {
-                  var9.a(this.field_t, param4, param0, this, false, param1);
+                  var9.applyTo(this.field_t, param4, param0, this, false, param1);
                 }
               }
             }
@@ -148,16 +148,16 @@ final class qi extends DefaultTextWidgetRenderer {
           if (param1.isFocused(1)) {
             var13 = this.field_q[5];
             if (var13 != null) {
-              var13.a(this.field_t, param4, param0, this, false, param1);
+              var13.applyTo(this.field_t, param4, param0, this, false, param1);
             }
           }
           if (!param3) {
             var14 = this.field_q[4];
             if (var14 != null) {
-              var14.a(this.field_t, param4, param0, this, false, param1);
+              var14.applyTo(this.field_t, param4, param0, this, false, param1);
             }
           }
-          this.field_t.a(param0, this, param1, param4, -103);
+          this.field_t.paint(param0, this, param1, param4, -103);
           ve.a(-128);
           var8 = 80 % ((param2 + 60) / 56);
           return;
@@ -175,26 +175,26 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    qi(qi param0, boolean param1) {
+    LayeredButtonRenderer(LayeredButtonRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(param1, -19463, this);
+          param0.copyTo(param1, -19463, this);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "qi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final kg b(int param0, int param1) {
+    final LayeredWidgetStyle createStateStyle(int param0, int param1) {
         if (param0 != -1) {
           ResourceArchive var4 = (ResourceArchive) null;
-          qi.a((ResourceArchive) null, (ResourceArchive) null, (byte) -12, (ResourceArchive) null);
+          LayeredButtonRenderer.areButtonAssetsReady((ResourceArchive) null, (ResourceArchive) null, (byte) -12, (ResourceArchive) null);
         }
-        kg dupTemp$0 = new kg();
+        LayeredWidgetStyle dupTemp$0 = new LayeredWidgetStyle();
         this.field_q[param1] = dupTemp$0;
         return dupTemp$0;
     }
 
-    final static void a(java.awt.Canvas param0, int param1, int param2, int param3) {
+    final static void paintRasterToCanvas(java.awt.Canvas param0, int param1, int param2, int param3) {
         java.awt.Graphics var4 = null;
         java.awt.Canvas var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -208,7 +208,7 @@ final class qi extends DefaultTextWidgetRenderer {
             var4 = param0.getGraphics();
             if (param3 != -25971) {
               var5 = (java.awt.Canvas) null;
-              qi.a((java.awt.Canvas) null, 12, -85, -86);
+              LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) null, 12, -85, -86);
             }
             SlimeCollisionSupport.field_d.drawImage(param2, param1, var4, -104);
             var4.dispose();
@@ -232,7 +232,7 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
+    final static boolean areButtonAssetsReady(ResourceArchive param0, ResourceArchive param1, byte param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;
@@ -286,13 +286,13 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(int param0, RgbSprite[] param1) {
+    final void setFrameSprites(int param0, RgbSprite[] param1) {
         int var4 = 0;
-        kg[] var3 = null;
-        kg var5 = null;
+        LayeredWidgetStyle[] var3 = null;
+        LayeredWidgetStyle var5 = null;
         int var6 = 0;
         UiWidget var7 = null;
-        kg[] var8 = null;
+        LayeredWidgetStyle[] var8 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -327,7 +327,7 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isDecimalInteger(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         java.awt.Canvas var3 = null;
         boolean stackIn_3_0 = false;
@@ -338,7 +338,7 @@ final class qi extends DefaultTextWidgetRenderer {
         try {
           if (param1 != 10) {
             var3 = (java.awt.Canvas) null;
-            qi.a((java.awt.Canvas) null, -82, -45, 126);
+            LayeredButtonRenderer.paintRasterToCanvas((java.awt.Canvas) null, -82, -45, 126);
           }
           stackIn_3_0 = BufferedSocket.a(8272, true, param0, 10);
           return stackIn_3_0;
@@ -356,12 +356,12 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(boolean param0, RgbSprite param1) {
+    final void setIcon(boolean param0, RgbSprite param1) {
         int var4 = 0;
-        kg[] var3 = null;
-        kg var5 = null;
+        LayeredWidgetStyle[] var3 = null;
+        LayeredWidgetStyle var5 = null;
         int var6 = 0;
-        kg[] var7 = null;
+        LayeredWidgetStyle[] var7 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -372,7 +372,7 @@ final class qi extends DefaultTextWidgetRenderer {
           var7 = this.field_q;
           var3 = var7;
           if (!param0) {
-            this.field_q = (kg[]) null;
+            this.field_q = (LayeredWidgetStyle[]) null;
           }
           for (var4 = 0; var4 < var7.length; var4++) {
             var5 = var7[var4];
@@ -395,7 +395,7 @@ final class qi extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_33_0 = 0;
@@ -445,7 +445,7 @@ final class qi extends DefaultTextWidgetRenderer {
           ResourceArchive.field_g = new byte[EmailFormatValidator.field_p][];
           ae.field_c = new int[EmailFormatValidator.field_p];
           ph.field_c = new byte[EmailFormatValidator.field_p][];
-          qh.field_i = new int[EmailFormatValidator.field_p];
+          NameCheckRequest.field_i = new int[EmailFormatValidator.field_p];
           ih.field_V = new int[EmailFormatValidator.field_p];
           var17.position = param0.length + (-7 - 8 * EmailFormatValidator.field_p);
           DropTargetWidgetContainer.field_C = var17.readUnsignedShort(-1640531527);
@@ -461,7 +461,7 @@ final class qi extends DefaultTextWidgetRenderer {
             ih.field_V[var4Lifetime2] = var17.readUnsignedShort(-1640531527);
           }
           for (var4Lifetime3 = 0; EmailFormatValidator.field_p > var4Lifetime3; var4Lifetime3++) {
-            qh.field_i[var4Lifetime3] = var17.readUnsignedShort(param1 - 1640543433);
+            NameCheckRequest.field_i[var4Lifetime3] = var17.readUnsignedShort(param1 - 1640543433);
           }
           var17.position = -(EmailFormatValidator.field_p * 8) + (param0.length - (7 + (-1 + var3) * 3));
           LeaderboardSubmission.field_k = new int[var3];
@@ -474,7 +474,7 @@ final class qi extends DefaultTextWidgetRenderer {
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < EmailFormatValidator.field_p; var4Lifetime5++) {
             var5 = ih.field_V[var4Lifetime5];
-            var6 = qh.field_i[var4Lifetime5];
+            var6 = NameCheckRequest.field_i[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;

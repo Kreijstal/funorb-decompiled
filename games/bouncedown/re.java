@@ -39,7 +39,7 @@ final class re {
             field_a = (RgbSprite) null;
           }
           IntrusiveNodeHashTable.field_d.addLast(1, param1);
-          qh.a(param1, param2, -22762);
+          NameCheckRequest.a(param1, param2, -22762);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "re.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

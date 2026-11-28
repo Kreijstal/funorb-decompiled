@@ -69,7 +69,7 @@ final class ta {
           var3 = (java.applet.Applet) null;
           ta.a((byte) -73, (java.applet.Applet) null);
         }
-        if (fe.field_g) {
+        if (WidgetTheme.field_g) {
           BouncedownMenuEntry.field_a.showConnectionFailure(1);
         } else {
           var1 = nb.field_d;

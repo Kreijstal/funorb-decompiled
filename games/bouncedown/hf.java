@@ -193,7 +193,7 @@ final class hf {
             stackIn_18_0 = 1;
             return stackIn_18_0;
           }
-          if (!pb.field_k.a(1000)) {
+          if (!pb.field_k.isComplete(1000)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

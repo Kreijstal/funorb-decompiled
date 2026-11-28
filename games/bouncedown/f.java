@@ -59,22 +59,22 @@ final class f {
         }
     }
 
-    final static qh a(String param0, int param1) {
+    final static NameCheckRequest a(String param0, int param1) {
         RuntimeException var2 = null;
-        qh stackIn_2_0 = null;
-        qh stackIn_7_0 = null;
+        NameCheckRequest stackIn_2_0 = null;
+        NameCheckRequest stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -96) {
-            stackIn_2_0 = (qh) null;
+            stackIn_2_0 = (NameCheckRequest) null;
             return stackIn_2_0;
           }
-          if (pb.field_k.a(1000) &&
-            !param0.equals(pb.field_k.a((byte) -101))) {
-            pb.field_k = kg.a(2, param0);
+          if (pb.field_k.isComplete(1000) &&
+            !param0.equals(pb.field_k.getName((byte) -101))) {
+            pb.field_k = LayeredWidgetStyle.createNameCheckRequest(2, param0);
           }
           stackIn_7_0 = pb.field_k;
           return stackIn_7_0;

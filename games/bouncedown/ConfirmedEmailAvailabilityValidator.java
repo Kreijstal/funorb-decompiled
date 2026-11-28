@@ -12,7 +12,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private boolean field_k;
 
     final vf getValidationStatus(String param0, byte param1) {
-        qh var3 = null;
+        NameCheckRequest var3 = null;
         RuntimeException var3_ref = null;
         vf stackIn_3_0 = null;
         vf stackIn_7_0 = null;
@@ -28,12 +28,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_j)) {
             var3 = f.a(param0, param1 - 150);
-            if (!var3.a(param1 ^ 990)) {
+            if (!var3.isComplete(param1 ^ 990)) {
               stackIn_7_0 = mi.field_c;
               return stackIn_7_0;
             }
             this.field_j = param0;
-            this.field_k = var3.b(123);
+            this.field_k = var3.getResult(123);
           }
           if (this.field_k) {
             stackIn_12_0 = mc.field_a;
@@ -68,7 +68,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             BouncedownMenuEntry.field_a.field_D) {
             var3_int = 1;
             if (8 == param2) {
-              if (fe.field_g) {
+              if (WidgetTheme.field_g) {
                 param0 = DisplayNameSelectionPanel.field_J;
               } else {
                 param0 = mc.field_c;
@@ -91,7 +91,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             }
             if (param2 != 256 &&
               10 != param2) {
-              if (fe.field_g) {
+              if (WidgetTheme.field_g) {
                 return;
               }
               vk.field_c.clearCredentials((byte) -100);

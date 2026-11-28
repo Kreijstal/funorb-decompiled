@@ -304,7 +304,7 @@ final class BouncedownMenuEntry {
               pe.field_f = null;
               AgeValidator.field_l = 0;
               nb.field_e = 0;
-              kg.field_f = 0;
+              LayeredWidgetStyle.field_f = 0;
               vg.field_j = 0;
               GuestPlayConfirmationForm.field_C = 0;
               PasswordValidator.field_k = false;

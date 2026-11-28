@@ -35,7 +35,7 @@ final class bl {
           if (ProgressDialog.field_V != 2) {
             return 0;
           }
-          if (fe.a(this.field_c, (byte) 126)) {
+          if (WidgetTheme.hasKnownPlayerName(this.field_c, (byte) 126)) {
             return 1;
           }
           return 0;

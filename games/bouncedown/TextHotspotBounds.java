@@ -118,7 +118,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               if (var31 == 0) {
                 if (stackIn_62_0 >= stackIn_62_1) {
                   SlimeCollisionSupport.field_c[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
-                  kg.field_g[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
+                  LayeredWidgetStyle.field_g[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   r.field_c[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;

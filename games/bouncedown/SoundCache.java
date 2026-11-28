@@ -59,7 +59,7 @@ final class SoundCache {
             lj.clearStaticReferences((byte) -50);
           }
           NodeHashTableIterator.a(ProxyAuthenticationRequiredException.field_a, IntrusiveDequeCursor.field_c, DisplayNameSelectionPanel.field_I, -608757616);
-          qi.a(param0, 0, param1, param1 - 25971);
+          LayeredButtonRenderer.paintRasterToCanvas(param0, 0, param1, param1 - 25971);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "i.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

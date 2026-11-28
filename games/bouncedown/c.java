@@ -33,7 +33,7 @@ final class c {
           if (var5 == null) {
             return false;
           }
-          qi.a(var5, 11906);
+          LayeredButtonRenderer.decodeIndexedSpriteSheet(var5, 11906);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

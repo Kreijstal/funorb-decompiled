@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kg {
+final class LayeredWidgetStyle {
     private int field_h;
     static String field_j;
     static int field_f;
@@ -18,7 +18,7 @@ final class kg {
     private int field_m;
     private int field_e;
 
-    final kg a(byte param0, int param1) {
+    final LayeredWidgetStyle setOffsetX(byte param0, int param1) {
         this.field_a = param1;
         if (param0 <= 6) {
           this.field_m = -22;
@@ -26,21 +26,21 @@ final class kg {
         return this;
     }
 
-    final kg a(boolean param0, byte param1) {
+    final LayeredWidgetStyle setResetBeforeApplying(boolean param0, byte param1) {
         int var3 = -74 / ((param1 - 63) / 40);
         this.field_c = param0 ? true : false;
         return this;
     }
 
-    final kg a(int param0, byte param1) {
+    final LayeredWidgetStyle setTextShadowColor(int param0, byte param1) {
         if (param1 > -47) {
-          return (kg) null;
+          return (LayeredWidgetStyle) null;
         }
         this.field_h = param0;
         return this;
     }
 
-    final void a(kg param0, byte param1) {
+    final void copyTo(LayeredWidgetStyle param0, byte param1) {
         try {
           param0.field_o = this.field_o;
           param0.field_h = this.field_h;
@@ -58,7 +58,7 @@ final class kg {
         }
     }
 
-    final void a(int param0) {
+    final void resetStyle(int param0) {
         this.field_e = 256;
         this.field_o = null;
         this.field_a = 0;
@@ -71,7 +71,7 @@ final class kg {
         this.field_l = 0;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createBeveledFrameSprites(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite[] var6 = null;
         RgbSprite[] var5 = null;
         RgbSprite dupTemp$0 = null;
@@ -97,7 +97,7 @@ final class kg {
         return (RgbSprite[]) null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
+    final static void rasterizeClippedTriangle(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
         RuntimeException stackIn_82_0 = null;
         StringBuilder stackIn_82_1 = null;
         String stackIn_83_2 = null;
@@ -241,7 +241,7 @@ final class kg {
             }
             if (param7 < 74) {
               var20 = (String) null;
-              kg.a(-100, (String) null);
+              LayeredWidgetStyle.createNameCheckRequest(-100, (String) null);
             }
             if (param2 < 0) {
               param2 = -param2;
@@ -295,10 +295,10 @@ final class kg {
         }
     }
 
-    final static qh a(int param0, String param1) {
+    final static NameCheckRequest createNameCheckRequest(int param0, String param1) {
         RuntimeException var2 = null;
         int[] var3 = null;
-        qh stackIn_3_0 = null;
+        NameCheckRequest stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -306,9 +306,9 @@ final class kg {
         try {
           if (param0 != 2) {
             var3 = (int[]) null;
-            kg.a(-22, -118, -32, 113, 57, (int[]) null, 57, 112, 26);
+            LayeredWidgetStyle.rasterizeClippedTriangle(-22, -118, -32, 113, 57, (int[]) null, 57, 112, 26);
           }
-          stackIn_3_0 = new qh(param1);
+          stackIn_3_0 = new NameCheckRequest(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -324,7 +324,7 @@ final class kg {
         }
     }
 
-    final void a(int param0, qi param1, UiWidget param2, int param3, int param4) {
+    final void paint(int param0, LayeredButtonRenderer param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_17_0 = null;
         String stackIn_17_1 = null;
         int stackIn_18_2 = 0;
@@ -417,9 +417,9 @@ final class kg {
         }
     }
 
-    final kg a(RgbSprite[] param0, int param1) {
+    final LayeredWidgetStyle setFrameSprites(RgbSprite[] param0, int param1) {
         RuntimeException var3 = null;
-        kg stackIn_2_0 = null;
+        LayeredWidgetStyle stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -429,7 +429,7 @@ final class kg {
           if (param1 == -1) {
             return this;
           }
-          stackIn_2_0 = (kg) null;
+          stackIn_2_0 = (LayeredWidgetStyle) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -445,17 +445,17 @@ final class kg {
         }
     }
 
-    final kg b(int param0, byte param1) {
+    final LayeredWidgetStyle setOffsetY(int param0, byte param1) {
         if (param1 >= -30) {
-          return (kg) null;
+          return (LayeredWidgetStyle) null;
         }
         this.field_m = param0;
         return this;
     }
 
-    final kg a(int param0, int param1) {
+    final LayeredWidgetStyle setTextColor(int param0, int param1) {
         if (param1 != -2) {
-          this.a(true, (byte) -16);
+          this.setResetBeforeApplying(true, (byte) -16);
         }
         this.field_l = param0;
         return this;
@@ -472,7 +472,7 @@ final class kg {
         field_b = null;
     }
 
-    final void a(kg param0, int param1, int param2, qi param3, boolean param4, UiWidget param5) {
+    final void applyTo(LayeredWidgetStyle param0, int param1, int param2, LayeredButtonRenderer param3, boolean param4, UiWidget param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -484,8 +484,8 @@ final class kg {
         RuntimeException var7 = null;
         try {
           if (this.field_c) {
-            param0.a(param2, param3, param5, param1, -89);
-            param0.a(-29776);
+            param0.paint(param2, param3, param5, param1, -89);
+            param0.resetStyle(-29776);
           }
           if (this.field_a != -2147483648) {
             param0.field_a = this.field_a;
@@ -509,7 +509,7 @@ final class kg {
             param0.field_e = this.field_e;
           }
           if (param4) {
-            this.a(-108, 126);
+            this.setTextColor(-108, 126);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -538,7 +538,7 @@ final class kg {
         }
     }
 
-    kg() {
+    LayeredWidgetStyle() {
         this.field_h = -2;
         this.field_a = -2147483648;
         this.field_o = null;

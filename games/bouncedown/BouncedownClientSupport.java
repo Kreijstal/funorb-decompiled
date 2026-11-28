@@ -383,8 +383,8 @@ final class BouncedownClientSupport {
           if (param0 >= -66) {
             return;
           }
-          if (~SocketConnector.field_a != ~(0 - fe.field_i) &&
-            SocketConnector.field_a != 250 - fe.field_i) {
+          if (~SocketConnector.field_a != ~(0 - WidgetTheme.field_i) &&
+            SocketConnector.field_a != 250 - WidgetTheme.field_i) {
           }
           SocketConnector.field_a = SocketConnector.field_a + 1;
           return;

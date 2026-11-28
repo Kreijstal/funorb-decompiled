@@ -17,7 +17,7 @@ final class ig {
     }
 
     final static void a(int param0) {
-        fe.field_g = false;
+        WidgetTheme.field_g = false;
         ng.field_b = false;
         oh.a(115, -1);
         int var1 = -119 % ((-17 - param0) / 32);

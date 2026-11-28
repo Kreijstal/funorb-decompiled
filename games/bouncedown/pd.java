@@ -7,7 +7,7 @@ final class pd {
 
     final static void a(int param0) {
         String var1 = null;
-        if (!fe.field_g) {
+        if (!WidgetTheme.field_g) {
           throw new IllegalStateException();
         }
         if (null != BouncedownMenuEntry.field_a) {
@@ -24,7 +24,7 @@ final class pd {
     }
 
     final static void a(boolean param0, int param1) {
-        qh.field_e = GrowableIntArray.field_e[param1];
+        NameCheckRequest.field_e = GrowableIntArray.field_e[param1];
         if (param0) {
           BufferedSocket.field_p = DualLinkNodeHashTable.field_d[param1];
           CipherPacketBuffer.field_l = nl.field_b[param1];

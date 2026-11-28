@@ -9,7 +9,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     int field_o;
     static String field_u;
     int field_r;
-    static fe field_m;
+    static WidgetTheme field_m;
     static String field_n;
 
     final void b(int param0, int param1, int param2, int param3, int param4) {

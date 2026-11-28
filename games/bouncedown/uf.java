@@ -32,7 +32,7 @@ final class uf {
           if (qg.field_g == RichTextWidget.field_F) {
             return StrongCacheEntry.field_t;
           }
-          if (!pb.field_k.a(1000)) {
+          if (!pb.field_k.isComplete(1000)) {
             return StrongCacheEntry.field_t;
           }
           return gi.field_b;
@@ -40,7 +40,7 @@ final class uf {
         if (qg.field_g == RichTextWidget.field_F) {
           return StrongCacheEntry.field_t;
         }
-        if (!pb.field_k.a(1000)) {
+        if (!pb.field_k.isComplete(1000)) {
           return StrongCacheEntry.field_t;
         }
         return gi.field_b;

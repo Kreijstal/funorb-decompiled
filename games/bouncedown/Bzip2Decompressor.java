@@ -99,8 +99,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_w = 1;
-        if (qi.field_r == null) {
-          qi.field_r = new int[param0.field_w * 100000];
+        if (LayeredButtonRenderer.field_r == null) {
+          LayeredButtonRenderer.field_r = new int[param0.field_w * 100000];
         }
         var26 = 1;
         while (true) {
@@ -271,14 +271,14 @@ final class Bzip2Decompressor {
                 param0.field_H[var4] = param0.field_H[var4] + param0.field_H[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(qi.field_r[var4] & 255);
+                var1 = (byte)(LayeredButtonRenderer.field_r[var4] & 255);
                 dupTemp$1 = param0.field_H[var1 & 255];
-                qi.field_r[dupTemp$1] = qi.field_r[dupTemp$1] | var4 << 8;
+                LayeredButtonRenderer.field_r[dupTemp$1] = LayeredButtonRenderer.field_r[dupTemp$1] | var4 << 8;
                 param0.field_H[var1 & 255] = param0.field_H[var1 & 255] + 1;
               }
-              param0.field_E = qi.field_r[param0.field_u] >> 8;
+              param0.field_E = LayeredButtonRenderer.field_r[param0.field_u] >> 8;
               param0.field_f = 0;
-              param0.field_E = qi.field_r[param0.field_E];
+              param0.field_E = LayeredButtonRenderer.field_r[param0.field_E];
               param0.field_x = (byte)(param0.field_E & 255);
               param0.field_E = param0.field_E >> 8;
               param0.field_f = param0.field_f + 1;
@@ -342,7 +342,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_a[var1 & 255] & 255;
               param0.field_A[dupTemp$0] = param0.field_A[dupTemp$0] + 1;
-              qi.field_r[var14] = param0.field_a[var1 & 255] & 255;
+              LayeredButtonRenderer.field_r[var14] = param0.field_a[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -399,7 +399,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_a[param0.field_G[param0.field_k[0]] & 255];
             param0.field_A[var1 & 255] = param0.field_A[var1 & 255] + var15;
             while (var15 > 0) {
-              qi.field_r[var14] = var1 & 255;
+              LayeredButtonRenderer.field_r[var14] = var1 & 255;
               var14++;
               var15--;
             }
@@ -505,7 +505,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_l;
         var4 = param0.field_f;
         var5 = param0.field_x;
-        var15 = qi.field_r;
+        var15 = LayeredButtonRenderer.field_r;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_E;
@@ -607,7 +607,7 @@ final class Bzip2Decompressor {
         param0.field_l = var3;
         param0.field_f = var4;
         param0.field_x = var5;
-        qi.field_r = var6;
+        LayeredButtonRenderer.field_r = var6;
         param0.field_E = var7;
         param0.field_q = var8;
         param0.field_C = var9;

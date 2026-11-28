@@ -132,7 +132,7 @@ final class BufferedRandomAccessFile {
                 break;
               }
               var7_ref_String = param0.substring(var6_int + 2, var5);
-              if (!qi.a((CharSequence) ((Object) var7_ref_String), 10)) {
+              if (!LayeredButtonRenderer.isDecimalInteger((CharSequence) ((Object) var7_ref_String), 10)) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -168,7 +168,7 @@ final class BufferedRandomAccessFile {
               break;
             }
             var9 = param0.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!qi.a((CharSequence) ((Object) var9), 10)) {
+            if (!LayeredButtonRenderer.isDecimalInteger((CharSequence) ((Object) var9), 10)) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -639,7 +639,7 @@ final class BufferedRandomAccessFile {
         int var13Lifetime1;
         var19 = Bounce.field_N;
         try {
-          qh.field_g = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, param0, 0, 65536};
+          NameCheckRequest.field_g = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, param0, 0, 65536};
           var1_int = DisplayNameSelectionPanel.field_G.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -651,17 +651,17 @@ final class BufferedRandomAccessFile {
             var5 = var4_ref_jk.field_e + var4_ref_jk.field_n >> 1;
             var6 = var4_ref_jk.field_N + var4_ref_jk.field_H >> 1;
             var7 = var4_ref_jk.field_D + var4_ref_jk.field_R >> 1;
-            var8 = qh.field_g[9] >> 2;
-            var9 = qh.field_g[10] >> 2;
-            var10_int = qh.field_g[11] >> 2;
+            var8 = NameCheckRequest.field_g[9] >> 2;
+            var9 = NameCheckRequest.field_g[10] >> 2;
+            var10_int = NameCheckRequest.field_g[11] >> 2;
             var11 = var10_int * il.field_e[5] + (var8 * il.field_e[3] + il.field_e[4] * var9) >> 14;
             var12 = il.field_e[6] * var8 + (var9 * il.field_e[7] + il.field_e[8] * var10_int) >> 14;
             var13 = var10_int * il.field_e[11] + (var9 * il.field_e[10] + il.field_e[9] * var8) >> 14;
             var2[var3] = var13 * var7 + var12 * var6 + var5 * var11 >> 16;
           }
-          var3Lifetime1 = qh.field_g[9] >> 8;
-          var4 = qh.field_g[10] >> 8;
-          var5Lifetime1 = qh.field_g[11] >> 8;
+          var3Lifetime1 = NameCheckRequest.field_g[9] >> 8;
+          var4 = NameCheckRequest.field_g[10] >> 8;
+          var5Lifetime1 = NameCheckRequest.field_g[11] >> 8;
           var6Lifetime1 = SocketConnector.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = AlphaWidgetContainer.a(var6Lifetime1, true) >> 8;
@@ -696,7 +696,7 @@ final class BufferedRandomAccessFile {
             for (var18 = 0; var18 < 3; var18++) {
               il.field_e[var18] = il.field_e[var18] + li.field_e[var15][var18];
             }
-            TextHotspotBounds.a(-99, false, false, qh.field_g, il.field_e, true, var17);
+            TextHotspotBounds.a(-99, false, false, NameCheckRequest.field_g, il.field_e, true, var17);
             eh.a(var17, var12Lifetime1, var13Lifetime1, var7Lifetime1, var9Lifetime1, var14, var8Lifetime1, -111);
           }
           return;

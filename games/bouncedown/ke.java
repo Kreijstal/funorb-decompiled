@@ -38,7 +38,7 @@ final class ke extends IntrusiveNode {
           if (!ProxyAuthenticationRequiredException.c(250)) {
             SoftwareRasterizer.clearRaster();
             BufferedSocket.a(240, (byte) -66, 320);
-            qi.a(param0, 0, 0, -25971);
+            LayeredButtonRenderer.paintRasterToCanvas(param0, 0, 0, -25971);
             return;
           }
           if (ContentTransitionDialog.field_U != 0) {
@@ -46,7 +46,7 @@ final class ke extends IntrusiveNode {
             return;
           }
           of.a(false, param1, (byte) -48);
-          qi.a(param0, 0, 0, -25971);
+          LayeredButtonRenderer.paintRasterToCanvas(param0, 0, 0, -25971);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

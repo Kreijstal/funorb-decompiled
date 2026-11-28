@@ -14,13 +14,13 @@ abstract class ng {
         int var7 = Bounce.field_N;
         RgbSprite[] var1 = new RgbSprite[EmailFormatValidator.field_p];
         for (var2 = 0; var2 < EmailFormatValidator.field_p; var2++) {
-          var3 = qh.field_i[var2] * ih.field_V[var2];
+          var3 = NameCheckRequest.field_i[var2] * ih.field_V[var2];
           var4 = ph.field_c[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = LeaderboardSubmission.field_k[IntHashTable.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], qh.field_i[var2], var5);
+          var1[var2] = new RgbSprite(DropTargetWidgetContainer.field_C, fk.field_e, ConfirmedEmailAvailabilityValidator.field_n[var2], ae.field_c[var2], ih.field_V[var2], NameCheckRequest.field_i[var2], var5);
         }
         if (param0 > -47) {
           return (RgbSprite[]) null;

@@ -12,11 +12,11 @@ final class bb {
         if (qg.field_g == fh.field_B) {
           return RegistrationAgreementPane.field_z;
         }
-        if (!pb.field_k.a(1000)) {
-          return pb.field_k.a((byte) -53);
+        if (!pb.field_k.isComplete(1000)) {
+          return pb.field_k.getName((byte) -53);
         }
         if (RichTextWidget.field_F == qg.field_g) {
-          return pb.field_k.a((byte) -116);
+          return pb.field_k.getName((byte) -116);
         }
         return gi.field_b;
     }

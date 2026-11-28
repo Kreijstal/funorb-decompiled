@@ -108,7 +108,7 @@ final class j extends IntrusiveNode {
 
     final static void c(byte param0) {
         ig.a(-102);
-        fe.field_g = true;
+        WidgetTheme.field_g = true;
         int var1 = -119 % ((param0 + 35) / 46);
         ee.field_c = true;
         DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);

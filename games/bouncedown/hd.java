@@ -18,7 +18,7 @@ final class hd {
 
     final static String a(int param0) {
         int var1 = -38 / ((-40 - param0) / 62);
-        return kg.field_j;
+        return LayeredWidgetStyle.field_j;
     }
 
     public static void clearStaticReferences(int param0) {

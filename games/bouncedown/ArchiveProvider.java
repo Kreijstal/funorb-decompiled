@@ -12,8 +12,8 @@ abstract class ArchiveProvider {
           if (param0 != 1) {
             field_b = 63;
           }
-          pb.field_k = kg.a(2, "");
-          pb.field_k.a(false, (byte) -48);
+          pb.field_k = LayeredWidgetStyle.createNameCheckRequest(2, "");
+          pb.field_k.complete(false, (byte) -48);
           DialogMessagePane.a(param2, 118, param3, param1);
           ProxyAuthenticationRequiredException.a(param0 ^ 127);
           RichTextWidget.field_F = wj.field_a;
@@ -27,7 +27,7 @@ abstract class ArchiveProvider {
         if (param0 != 1) {
           return true;
         }
-        return fe.field_g;
+        return WidgetTheme.field_g;
     }
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);

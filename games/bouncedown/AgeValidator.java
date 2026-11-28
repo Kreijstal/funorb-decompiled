@@ -33,7 +33,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!qi.a(var4, 10)) {
+          if (!LayeredButtonRenderer.isDecimalInteger(var4, 10)) {
             stackIn_2_0 = a.field_e;
             return stackIn_2_0;
           }

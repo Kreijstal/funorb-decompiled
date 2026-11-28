@@ -267,7 +267,7 @@ abstract class GameClient extends AppletShell {
             FullscreenFocusCanvas.field_a = fa.a((byte) -76, DefaultTextWidgetRenderer.field_g);
           }
           WhirlpoolHasher.field_i = jc.a(ne.field_n, false, 1, 0, true);
-          kg.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
+          LayeredWidgetStyle.field_b = jc.a(ContentTransitionDialog.field_Y, false, 1, 0, true);
           IntrusiveDequeCursor.field_e = jc.a(b.field_a, false, 1, 0, true);
           j.field_j = WhirlpoolHasher.field_i;
           sa.field_k = 2;
@@ -290,13 +290,13 @@ abstract class GameClient extends AppletShell {
           }
         }
         if (sa.field_k == 3 &&
-          qi.a(IntrusiveDequeCursor.field_e, kg.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
+          LayeredButtonRenderer.areButtonAssetsReady(IntrusiveDequeCursor.field_e, LayeredWidgetStyle.field_b, (byte) -125, WhirlpoolHasher.field_i) &&
           ee.a(IntrusiveDequeCursor.field_e, (byte) 106)) {
           qe.c(443111233);
           pb.clearStaticReferences(16);
           WhirlpoolHasher.field_e = false;
           IntrusiveDequeCursor.field_c = NodeHashTableIterator.field_d;
-          ArchiveProvider.a(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, kg.field_b, EditableTextField.field_B);
+          ArchiveProvider.a(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, LayeredWidgetStyle.field_b, EditableTextField.field_B);
           if (qd.field_a ||
             BouncedownMenu.field_k != null) {
             stackIn_98_0 = 4;
@@ -308,14 +308,14 @@ abstract class GameClient extends AppletShell {
           if (id.field_g) {
             PcmResampler.a((byte) -10);
           }
-          if (kg.field_k == null) {
-            kg.field_k = DequeWidgetContainer.h(-126);
+          if (LayeredWidgetStyle.field_k == null) {
+            LayeredWidgetStyle.field_k = DequeWidgetContainer.h(-126);
             qc.field_c = pb.c(0);
           }
-          pj.a(IntrusiveDequeCursor.field_e, qc.field_c, false, kg.field_k);
+          pj.a(IntrusiveDequeCursor.field_e, qc.field_c, false, LayeredWidgetStyle.field_k);
           WhirlpoolHasher.field_i = null;
           IntrusiveDequeCursor.field_e = null;
-          kg.field_b = null;
+          LayeredWidgetStyle.field_b = null;
           BoundedRandomAccessFile.a((java.applet.Applet) (this), -122);
           RichTextWidget.e((byte) -44);
           sa.field_k = 10;

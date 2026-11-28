@@ -68,11 +68,11 @@ final class hj {
             if (var19 == 0) {
               if (stackIn_14_0) {
                 var12 = SlimeCollisionSupport.field_c[var9];
-                var13 = kg.field_g[var9];
+                var13 = LayeredWidgetStyle.field_g[var9];
                 var14 = SlimeCollisionSupport.field_c[var10] - var12;
                 var15 = -var12 + SlimeCollisionSupport.field_c[var11];
-                var16 = kg.field_g[var10] - var13;
-                var17 = -var13 + kg.field_g[var11];
+                var16 = LayeredWidgetStyle.field_g[var10] - var13;
+                var17 = -var13 + LayeredWidgetStyle.field_g[var11];
               }
               if (!stackIn_14_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {
@@ -243,11 +243,11 @@ final class hj {
             if (var19 == 0) {
               if (stackIn_14_0) {
                 var12 = SlimeCollisionSupport.field_c[var9];
-                var13 = kg.field_g[var9];
+                var13 = LayeredWidgetStyle.field_g[var9];
                 var14 = SlimeCollisionSupport.field_c[var10] - var12;
                 var15 = -var12 + SlimeCollisionSupport.field_c[var11];
-                var16 = kg.field_g[var10] - var13;
-                var17 = -var13 + kg.field_g[var11];
+                var16 = LayeredWidgetStyle.field_g[var10] - var13;
+                var17 = -var13 + LayeredWidgetStyle.field_g[var11];
               }
               if (!stackIn_14_0 ||
                 !(0 <= -(var16 * var15) + var14 * var17)) {

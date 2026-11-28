@@ -72,7 +72,7 @@ class ih extends fd {
         try {
           var4 = (ke) (IntrusiveNodeHashTable.field_d.beginForward((byte) -107));
           while (var4 != null) {
-            qh.a(var4, param0, -22762);
+            NameCheckRequest.a(var4, param0, -22762);
             var4 = (ke) (IntrusiveNodeHashTable.field_d.nextForward((byte) -127));
           }
           if (param1 != -1) {

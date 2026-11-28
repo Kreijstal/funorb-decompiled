@@ -8,7 +8,7 @@ final class pj implements WidgetRenderer {
 
     final static void a(ResourceArchive param0, int param1, boolean param2, PcmStreamMixer param3) {
         try {
-          fe.field_i = param1 * AccountNameAvailabilityValidator.f(66) / 1000;
+          WidgetTheme.field_i = param1 * AccountNameAvailabilityValidator.f(66) / 1000;
           fd.a(param0, -1);
           LoginPanel.a((byte) -116, param0);
           ub.a((byte) -32, param0);
@@ -17,7 +17,7 @@ final class pj implements WidgetRenderer {
           }
           MusicPatch.a(255);
           ta.c(0);
-          SocketConnector.field_a = -fe.field_i + 0;
+          SocketConnector.field_a = -WidgetTheme.field_i + 0;
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "pj.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -18,7 +18,7 @@ final class pb {
     private float field_r;
     private int field_l;
     private int field_a;
-    static qh field_k;
+    static NameCheckRequest field_k;
     private boolean field_p;
     static String field_g;
     private int field_h;
@@ -189,7 +189,7 @@ final class pb {
 
     final static void clearStaticReferences(int param0) {
         if (param0 != 16) {
-          field_k = (qh) null;
+          field_k = (NameCheckRequest) null;
         }
     }
 

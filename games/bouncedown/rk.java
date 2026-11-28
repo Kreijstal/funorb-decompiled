@@ -40,7 +40,7 @@ final class rk {
           if (param0 != 4) {
             field_a = 22;
           }
-          vk.field_c = new LoginPanel(gi.field_b, (String) null, fe.field_g, param3, param2);
+          vk.field_c = new LoginPanel(gi.field_b, (String) null, WidgetTheme.field_g, param3, param2);
           TextLayout.field_c = new StandardContentDialog(DisplayNameSelectionPanel.field_N, vk.field_c);
           DisplayNameSelectionPanel.field_N.showDialog(TextLayout.field_c, false);
         } catch (RuntimeException runtimeException) {

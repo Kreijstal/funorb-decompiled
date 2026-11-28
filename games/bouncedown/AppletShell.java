@@ -488,7 +488,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         try {
           va.field_f = param0;
           ng.field_b = true;
-          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, ne.field_v, param1, fe.field_g, va.field_f);
+          BouncedownMenuEntry.field_a = new ProgressMessageDialog(DisplayNameSelectionPanel.field_N, ne.field_v, param1, WidgetTheme.field_g, va.field_f);
           if (param2 != -1) {
             return;
           }
@@ -644,7 +644,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (qi.a((CharSequence) ((Object) var4), 10) &&
+                      if (LayeredButtonRenderer.isDecimalInteger((CharSequence) ((Object) var4), 10) &&
                         !(gf.a(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) 96, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
