@@ -65,7 +65,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           bd.a((byte) -54);
           NetworkGameClient.clearStaticReferences((byte) -35);
           ClientException.clearStaticReferences((byte) -123);
-          qa.a((byte) 115);
+          AsyncUrlDownload.a((byte) 115);
           KeyboardInputHandler.clearStaticReferences(119);
           MouseInputHandler.clearStaticReferences(8);
           MouseWheelInput.clearStaticReferences(256);
@@ -220,7 +220,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
           NanoFrameTimer.clearStaticReferences((byte) -107);
           ImageProducerRasterBuffer.b((byte) 74);
           tj.a(89);
-          eg.clearStaticReferences((byte) -108);
+          DisplayMode.clearStaticReferences((byte) -108);
           oh.a((byte) 4);
           dj.clearStaticReferences(16384);
           ei.a(-22787);
@@ -400,7 +400,7 @@ public final class MonkeyPuzzle2 extends NetworkGameClient {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_h, SoftwareRasterizer.field_g, 0, var3);
             }
           }
-          oh.a(0, (byte) 16, 0, (java.awt.Canvas) (var5));
+          oh.drawRasterToCanvas(0, (byte) 16, 0, (java.awt.Canvas) (var5));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

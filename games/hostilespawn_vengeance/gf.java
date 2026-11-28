@@ -30,7 +30,7 @@ final class gf {
           for (var2 = 0; var2 < jd.field_q; var2++) {
             var7 = var1 + ' ';
             var1 = var7;
-            var3 = 255 & sc.field_g.field_n[var2];
+            var3 = 255 & AsyncUrlDownload.field_g.field_n[var2];
             var4 = var3 >> 4;
             if (var4 >= 10) {
               var4 += 55;

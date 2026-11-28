@@ -767,7 +767,7 @@ final class ek {
           this.field_h = param2 ? true : false;
           this.field_b = param3;
           this.field_j = new DynamicLight(param0);
-          this.field_i = new gk(param0, !param1 ? fh.field_b : tl.field_b);
+          this.field_i = new gk(param0, !param1 ? fh.field_b : DisplayMode.field_b);
           this.field_i.field_w = param0.field_C;
           this.field_i.field_m = 0;
           this.field_g = new gk(param0, hc.field_p);

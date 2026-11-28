@@ -24,7 +24,7 @@ final class i {
               AccountCreationResultPanel.field_rb = KeyboardInputHandler.field_b;
             } else {
               while (AccountCreationResultPanel.field_rb != KeyboardInputHandler.field_b) {
-                var2 = oc.field_h[KeyboardInputHandler.field_b];
+                var2 = WidgetStyleDefinition.field_h[KeyboardInputHandler.field_b];
                 KeyboardInputHandler.field_b = 127 & KeyboardInputHandler.field_b + 1;
                 if (0 <= var2) {
                   GzipInflater.field_c[var2] = true;

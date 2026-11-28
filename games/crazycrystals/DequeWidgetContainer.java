@@ -188,7 +188,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (fl.field_a == null) {
           return -1;
         }
-        if (pa.field_F <= param2 && pa.field_F + fl.field_a.field_l > param2 && kb.field_a <= param1 &&
+        if (RadialSelectorWidget.field_F <= param2 && RadialSelectorWidget.field_F + fl.field_a.field_l > param2 && kb.field_a <= param1 &&
           !(fl.field_a.field_u + kb.field_a <= param1)) {
           return 0;
         }

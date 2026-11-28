@@ -1879,7 +1879,7 @@ abstract class kb {
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_languages");
                 if (null != var2) {
-                  we.field_j = ni.a((byte) -55, var2);
+                  DisplayMode.field_j = ni.a((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_animations");
                 if (var2 != null) {

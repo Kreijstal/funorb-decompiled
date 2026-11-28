@@ -40,7 +40,7 @@ final class a {
     }
 
     final static void a(int param0) {
-        if (!tl.field_g) {
+        if (!DisplayMode.field_g) {
           if (TextFieldValidator.field_f == null) {
             TextFieldValidator.field_f = ij.a(param0 ^ -108, 4);
           }
@@ -48,10 +48,10 @@ final class a {
             oj.field_B = oj.field_B & ~TextFieldValidator.field_f.field_s;
             NetworkGameClient.field_o = NetworkGameClient.field_o | TextFieldValidator.field_f.field_s;
             TextFieldValidator.field_f = null;
-            tl.field_g = true;
+            DisplayMode.field_g = true;
           }
         }
-        if (tl.field_g) {
+        if (DisplayMode.field_g) {
           GuestPlayConfirmationForm.a((byte) -124);
         }
         if (param0 == 0) {

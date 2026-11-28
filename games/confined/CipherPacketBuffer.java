@@ -85,7 +85,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           if (-1 == RichTextLayout.field_t &&
             -1 == AcceleratingProjectile.field_Q) {
             RichTextLayout.field_t = IndexedSpriteState.field_l;
-            AcceleratingProjectile.field_Q = jh.field_R;
+            AcceleratingProjectile.field_Q = RadialSelectorWidget.field_R;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {

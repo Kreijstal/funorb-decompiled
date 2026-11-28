@@ -946,7 +946,7 @@ final class t {
                                   if (ResourceArchive.field_p != null) {
                                     IntrusiveNode.a(false);
                                   }
-                                  hf.a(BoundedRandomAccessFile.getApplet((byte) -51), -80);
+                                  DisplayMode.a(BoundedRandomAccessFile.getApplet((byte) -51), -80);
                                   break regionExit1;
                                 case 19:
                                   if (this.field_b.isActivationRequested(106)) {

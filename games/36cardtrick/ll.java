@@ -10,7 +10,7 @@ final class ll {
     static int field_c;
     static int field_d;
 
-    final static void a(int param0, byte param1, java.awt.Canvas param2, int param3) {
+    final static void drawRasterToCanvas(int param0, byte param1, java.awt.Canvas param2, int param3) {
         java.awt.Graphics var4 = null;
         Exception var4_ref = null;
         RuntimeException var4_ref2 = null;
@@ -25,7 +25,7 @@ final class ll {
             gf.field_e.drawImage(var4, param3, param0, (byte) 123);
             if (param1 != 115) {
               var5 = (java.awt.Canvas) null;
-              ll.a(95, (byte) 7, (java.awt.Canvas) null, 48);
+              ll.drawRasterToCanvas(95, (byte) 7, (java.awt.Canvas) null, 48);
             }
             var4.dispose();
             return;

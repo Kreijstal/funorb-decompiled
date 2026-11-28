@@ -99,7 +99,7 @@ final class r extends ci {
             var1 = new h();
           }
           var1.a(SoftwareRasterizer.field_h, SoftwareRasterizer.field_c, 0, SoftwareRasterizer.field_d, SoftwareRasterizer.field_j, SoftwareRasterizer.field_i, SoftwareRasterizer.field_b, SoftwareRasterizer.field_a);
-          tm.field_a.addFirst((IntrusiveNode) (var1), (byte) -39);
+          DisplayMode.field_a.addFirst((IntrusiveNode) (var1), (byte) -39);
           return;
         }
     }

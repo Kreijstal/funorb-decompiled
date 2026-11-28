@@ -506,7 +506,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                   !pk.field_g) {
                   var22 = null;
                   if (d.field_Gb) {
-                    var22 = "</col>" + tm.field_h + "<col=A00000>";
+                    var22 = "</col>" + DisplayMode.field_h + "<col=A00000>";
                     var25Lifetime1 = var22;
                     var22 = var25Lifetime1;
                     var25Lifetime1Lifetime1 = var22;

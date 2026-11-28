@@ -44,7 +44,7 @@ final class jq extends k {
           if (param1 > -122) {
             field_k = (int[]) null;
           }
-          IncomingEvent.a(0, -77, param0, 0);
+          IncomingEvent.drawRasterToCanvas(0, -77, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw pe.wrapException((Throwable) ((Object) runtimeException), "jq.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

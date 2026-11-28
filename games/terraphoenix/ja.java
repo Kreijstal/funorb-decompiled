@@ -370,7 +370,7 @@ final class ja extends IntrusiveNode {
           if (pe.field_e == 2) {
             ai.field_i.a(-1, param1, -1, -85);
           } else {
-            ai.field_i.a(0, param1, bb.a(-93, MouseWheelInput.field_b, ef.field_j), -85);
+            ai.field_i.a(0, param1, bb.a(-93, MouseWheelInput.field_b, DisplayMode.field_j), -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

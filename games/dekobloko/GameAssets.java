@@ -485,7 +485,7 @@ final class GameAssets {
           }
           byteArrayLocal17 = MixedSupport067.computeByteArray0840(-112, "keycode_rotateleft");
           if (null != byteArrayLocal17) {
-            NetworkSupport008.integerState0558 = byteArrayLocal17[0] & 255;
+            AsyncUrlDownload.integerState0558 = byteArrayLocal17[0] & 255;
           }
           byteArrayLocal18 = MixedSupport067.computeByteArray0840(-90, "keycode_rotateright");
           if (null != byteArrayLocal18) {

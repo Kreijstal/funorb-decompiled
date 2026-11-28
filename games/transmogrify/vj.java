@@ -4,7 +4,7 @@
 final class vj {
     static String field_a;
 
-    final static boolean a(int param0, String param1) {
+    final static boolean isPasswordLengthInvalid(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -43,7 +43,7 @@ final class vj {
         field_a = null;
     }
 
-    final static void a(int[] param0, byte[] param1, byte param2, int param3, int param4) {
+    final static void reorderIndexesByByteBucket(int[] param0, byte[] param1, byte param2, int param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wk {
-    static am field_f;
+    static EmailValidationError field_f;
     static int[] field_e;
     static int field_a;
     static String field_d;
@@ -133,7 +133,7 @@ final class wk {
     }
 
     static {
-        field_f = new am();
+        field_f = new EmailValidationError();
         field_e = new int[8192];
         field_a = -1;
         field_c = "Orb points: <%0>";

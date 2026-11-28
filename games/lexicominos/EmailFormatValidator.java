@@ -140,7 +140,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               var2 = new PacketBuffer(13);
               la.a((byte) -48, ni.field_e, var2, fc.field_q, qd.field_b);
               var2.writeByte(15, ~param0);
-              var2.writeInt(wg.field_e, -32287);
+              var2.writeInt(AsyncUrlDownload.field_e, -32287);
               ContentTransitionDialog.field_X.queueWrite(var2.payload, 13, 111, 0);
               gj.field_t = gj.field_t + 1;
               ta.field_f = rf.correctedCurrentTimeMillis(0) + 30000L;

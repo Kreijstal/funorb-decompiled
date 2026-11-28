@@ -14,7 +14,7 @@ final class StageDirector {
     private double field_r;
     private int field_v;
     int field_n;
-    static va field_k;
+    static EmailValidationError field_k;
     int field_q;
     double field_b;
     int field_e;
@@ -339,7 +339,7 @@ final class StageDirector {
         this.field_r = 500.0;
         stackIn_83_0 = this.field_a;
         stackIn_83_1 = 2;
-        if (va.bitwiseAnd(this.field_q, 4) != 0) {
+        if (EmailValidationError.bitwiseAnd(this.field_q, 4) != 0) {
           stackIn_84_2 = var3 >> 3;
         } else {
           stackIn_84_2 = 0;
@@ -347,7 +347,7 @@ final class StageDirector {
         stackIn_83_0[stackIn_83_1] = stackIn_84_2;
         stackIn_86_0 = this.field_a;
         stackIn_86_1 = 1;
-        if (va.bitwiseAnd(this.field_q, 2) != 0) {
+        if (EmailValidationError.bitwiseAnd(this.field_q, 2) != 0) {
           stackIn_87_2 = var3;
         } else {
           stackIn_87_2 = 0;
@@ -355,7 +355,7 @@ final class StageDirector {
         stackIn_86_0[stackIn_86_1] = stackIn_87_2;
         stackIn_89_0 = this.field_a;
         stackIn_89_1 = 0;
-        if (0 != va.bitwiseAnd(1, this.field_q)) {
+        if (0 != EmailValidationError.bitwiseAnd(1, this.field_q)) {
           stackIn_90_2 = var3;
         } else {
           stackIn_90_2 = 0;
@@ -363,7 +363,7 @@ final class StageDirector {
         stackIn_89_0[stackIn_89_1] = stackIn_90_2;
         stackIn_92_0 = this.field_a;
         stackIn_92_1 = 3;
-        if (va.bitwiseAnd(this.field_q, 8) == 0) {
+        if (EmailValidationError.bitwiseAnd(this.field_q, 8) == 0) {
           stackIn_93_2 = 0;
         } else {
           stackIn_93_2 = var3 << 1;
@@ -892,7 +892,7 @@ final class StageDirector {
     }
 
     static {
-        field_k = new va();
+        field_k = new EmailValidationError();
         field_u = 64;
         field_A = "Fullscreen mode was cancelled after a delay of 10 seconds. If you were unable to accept fullscreen mode during this time, there may be a problem with your configuration. You could try restarting your browser and trying again.";
     }

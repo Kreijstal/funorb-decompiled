@@ -60,7 +60,7 @@ final class uh extends UiPanel {
         int var7 = AlphaWidgetContainer.field_K.get(11);
         int var8 = AlphaWidgetContainer.field_K.get(12);
         int var9 = AlphaWidgetContainer.field_K.get(13);
-        return ao.field_Q[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + nh.field_l[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return RadialSelectorWidget.field_Q[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + nh.field_l[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     uh(int param0) {

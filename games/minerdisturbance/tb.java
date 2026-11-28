@@ -73,7 +73,7 @@ final class tb implements uj {
         }
         var5 = var8.readUnsignedShort(param1 ^ 50);
         try {
-          var9 = lf.field_b.a(param1 ^ -25461, var5);
+          var9 = AsyncUrlDownload.field_b.a(param1 ^ -25461, var5);
           bf.field_c = var9.f(1);
           if (CrossfadingMidiPcmStream.field_x.equals(ti.field_J)) {
             stackIn_22_0 = null;

@@ -548,7 +548,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               if (var4 != pn.field_a.field_e) {
                 stackIn_45_0 = IsaacRandom.field_j;
               } else {
-                stackIn_45_0 = s.field_O;
+                stackIn_45_0 = RadialSelectorWidget.field_O;
               }
               var9 = stackIn_45_0;
               if (var9 != null) {

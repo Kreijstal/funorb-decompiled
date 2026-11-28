@@ -26,12 +26,12 @@ final class pf {
         StringBuilder stackIn_44_1 = null;
         String stackIn_45_2 = null;
         RuntimeException decompiledCaughtException = null;
-        hf[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        hf[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = fleas.field_A ? 1 : 0;
         try {
@@ -39,7 +39,7 @@ final class pf {
             return null;
           }
           if (param5 == 0) {
-            var10 = ProgressDialog.a(true, param3);
+            var10 = ProgressDialog.enumerateDisplayModes(true, param3);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;
@@ -167,7 +167,7 @@ final class pf {
               fb.field_d[var5] = sc.field_d[var5];
             }
             fb.field_d[var4 - 3] = "";
-            fb.field_d[-2 + var4] = md.field_M;
+            fb.field_d[-2 + var4] = RadialSelectorWidget.field_M;
             m.field_c[var4 - 2] = 0;
             ProxyAuthenticationRequiredException.field_e[0] = 4;
             fb.field_d[-1 + var4] = RichTextWidget.field_O;

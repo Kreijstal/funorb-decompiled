@@ -29,7 +29,7 @@ final class ta {
         var4 = SolKnight.field_L ? 1 : 0;
         try {
           var2_int = -28 % ((57 - param0) / 48);
-          ri.a(be.field_I, param1, true, GzipDecompressor.field_c, (byte) -81, LoginPanel.field_G, 0);
+          ri.a(RadialSelectorWidget.field_I, param1, true, GzipDecompressor.field_c, (byte) -81, LoginPanel.field_G, 0);
           for (var3 = 0; GzipDecompressor.field_c > var3; var3++) {
             RasterBuffer.field_e[param1 + var3] = var3;
           }

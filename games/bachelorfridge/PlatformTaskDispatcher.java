@@ -256,7 +256,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         var8.result = var14;
                         var14.setResizable(false);
                         if (this.microsoftJvm) {
-                          this.field_d.a((byte) -122, var8.intArgument & 65535, var8.secondaryIntArgument >> 16, var8.intArgument >>> 16, var14, 65535 & var8.secondaryIntArgument);
+                          this.field_d.enterExclusiveFullscreen((byte) -122, var8.intArgument & 65535, var8.secondaryIntArgument >> 16, var8.intArgument >>> 16, var14, 65535 & var8.secondaryIntArgument);
                         } else {
                           Class.forName("AwtDisplayController").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_f, new Object[]{var14, new Integer(var8.intArgument >>> 16), new Integer(65535 & var8.intArgument), new Integer(var8.secondaryIntArgument >> 16), new Integer(var8.secondaryIntArgument & 65535)});
                         }
@@ -331,14 +331,14 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (!this.microsoftJvm) {
                           Class.forName("AwtDisplayController").getMethod("exit", new Class[]{}).invoke(this.field_f, new Object[]{});
                         } else {
-                          this.field_d.a(-31, (java.awt.Frame) (var8.objectArgument));
+                          this.field_d.restoreWindowedDisplayMode(-31, (java.awt.Frame) (var8.objectArgument));
                         }
                         break;
                       case 5:
                         if (!this.microsoftJvm) {
                           var8.result = Class.forName("AwtDisplayController").getMethod("listmodes", new Class[]{}).invoke(this.field_f, new Object[]{});
                         } else {
-                          var8.result = this.field_d.a(101);
+                          var8.result = this.field_d.listDisplayModes(101);
                         }
                         break;
                       case 21:

@@ -96,7 +96,7 @@ final class oe extends IntrusiveNode {
             }
             try {
               var3 = new java.net.URL(param1.getCodeBase(), param0);
-              var3 = j.a((byte) 95, var3, param1);
+              var3 = RadialSelectorWidget.a((byte) 95, var3, param1);
               oe.a((byte) 126, true, param1, var3.toString());
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

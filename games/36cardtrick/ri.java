@@ -27,7 +27,7 @@ final class ri {
           dl.a(-78, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
-          h.field_F = 0;
+          MarkerSliderWidget.field_F = 0;
           de.b(30);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {

@@ -109,7 +109,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             }
             if (param0.statusCode != 3) {
               if (param0.statusCode == 6) {
-                var5.addActionButton(9, gj.field_b, param1 ^ -115);
+                var5.addActionButton(9, EmailValidationError.field_b, param1 ^ -115);
               }
             } else {
               var5.addActionButton(7, wb.field_q, -77);

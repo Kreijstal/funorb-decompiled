@@ -4,7 +4,7 @@
 final class DiskArchiveRequest extends ArchiveRequest {
     byte[] field_p;
     SectorCacheStore field_t;
-    static am field_s;
+    static EmailValidationError field_s;
     static int[] field_u;
     int field_q;
     static int[] field_v;
@@ -37,7 +37,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         var2 = var8;
         var3 = var8.readUnsignedByte((byte) 114);
         stackIn_3_0 = ((128 & var3) != 0);
-        eg.field_j = stackIn_3_0;
+        DisplayMode.field_j = stackIn_3_0;
         lf.field_c = var3 & 127;
         if (param1 != 0) {
           DiskArchiveRequest.f(78);
@@ -137,7 +137,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static {
         field_u = new int[4];
         field_v = new int[5];
-        field_s = new am();
+        field_s = new EmailValidationError();
         field_r = 0;
     }
 }

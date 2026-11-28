@@ -19,7 +19,7 @@ final class DelayedPcmStream extends PcmStream {
           var2 = new Sprite(param1.getFileByName(-116, "", "final_frame.jpg"), (java.awt.Component) ((Object) k.field_d));
           var3 = var2.field_s;
           var4 = var2.field_t;
-          bp.a((byte) -56);
+          EmailValidationError.a((byte) -56);
           cl.field_a = new Sprite(var3, var4 * 3 / 4);
           cl.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);

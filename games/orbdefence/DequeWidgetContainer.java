@@ -266,7 +266,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           wi.c();
           SoftwareRasterizer.clearRaster();
           ji.field_b = 0;
-          bj.j(92);
+          RadialSelectorWidget.j(92);
           var2 = var1.copy();
           for (var3 = param0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

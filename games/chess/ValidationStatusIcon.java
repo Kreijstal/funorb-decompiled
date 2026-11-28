@@ -151,7 +151,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             return;
           }
           if (var8 != MouseWheelInput.field_d) {
-            if (qk.field_b == var8) {
+            if (AsyncUrlDownload.field_b == var8) {
               var18 = AccountNameAvailabilityValidator.field_p[2];
               var18.drawAdditive(var5 - (var18.field_w >> 1), -(var18.field_t >> 1) + var6, 256);
               return;
@@ -215,7 +215,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8Lifetime1 != MouseWheelInput.field_d) {
-          if (qk.field_b == var8Lifetime1) {
+          if (AsyncUrlDownload.field_b == var8Lifetime1) {
             var22 = AccountNameAvailabilityValidator.field_p[2];
             var22.drawAdditive(var5Lifetime1 - (var22.field_w >> 1), -(var22.field_t >> 1) + var6Lifetime1, 256);
             return;

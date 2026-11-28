@@ -114,7 +114,7 @@ class ph extends dm {
           if (!mk.b((byte) 109)) {
             SoftwareRasterizer.clearRaster();
             IntrusiveDeque.a(240, (byte) -117, 320);
-            MusicPatch.a(0, (byte) 98, param0, 0);
+            MusicPatch.drawRasterToCanvas(0, (byte) 98, param0, 0);
             return;
           }
           if (StripedProgressWidget.field_Q != 0) {
@@ -122,7 +122,7 @@ class ph extends dm {
             return;
           }
           cf.a(84, false, param2);
-          MusicPatch.a(0, (byte) 98, param0, 0);
+          MusicPatch.drawRasterToCanvas(0, (byte) 98, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -181,7 +181,7 @@ class ph extends dm {
         if (param0 != -7125) {
           String var3 = (String) null;
           ph.a((byte) -38, (String) null);
-          if (qk.field_h == 0) {
+          if (AsyncUrlDownload.field_h == 0) {
             TriangleRasterizer.field_m = true;
             return;
           }
@@ -192,7 +192,7 @@ class ph extends dm {
           TriangleRasterizer.field_m = true;
           return;
         }
-        if (qk.field_h == 0) {
+        if (AsyncUrlDownload.field_h == 0) {
           TriangleRasterizer.field_m = true;
           return;
         }

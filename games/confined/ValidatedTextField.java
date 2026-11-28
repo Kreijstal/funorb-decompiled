@@ -56,7 +56,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_C == null) {
           return null;
         }
-        fb.a(jh.field_R, -25, IndexedSpriteState.field_l + (-this.field_bb + this.field_F));
+        fb.a(RadialSelectorWidget.field_R, -25, IndexedSpriteState.field_l + (-this.field_bb + this.field_F));
         if (param0 < -82) {
           return this.field_C;
         }

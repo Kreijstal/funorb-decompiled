@@ -95,7 +95,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             this.field_F.closeDialog((byte) 103);
             return;
           }
-          g.a((byte) -125, this.field_M[var7]);
+          RadialSelectorWidget.a((byte) -125, this.field_M[var7]);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

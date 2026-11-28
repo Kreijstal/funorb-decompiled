@@ -114,7 +114,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 return;
               }
               if (var3_int == ob.field_Ub) {
-                this.setRaidMessage(eb.field_P, -8963);
+                this.setRaidMessage(MarkerSliderWidget.field_P, -8963);
                 this.field_b = (kl) ((Object) new hn(param1.field_n.field_F.toUpperCase(), param1.field_e + param1.field_g, param1.field_n.field_m, param1.field_e));
                 return;
               }
@@ -2073,7 +2073,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.field_b.b(-61);
         }
         if (ByteArrayPoolSupport.field_g) {
-          ab.a(0);
+          EmailValidationError.a(0);
         }
         if (hj.field_S != -1) {
           if (!this.f(true)) {
@@ -2439,7 +2439,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         int var7 = TextLayout.field_a.get(11);
         int var9 = TextLayout.field_a.get(12);
         int var10 = TextLayout.field_a.get(13);
-        return tl.field_e[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + pp.field_F[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var9 / 10 + var9 % 10 + ":" + var10 / 10 + var10 % 10 + " GMT";
+        return AsyncUrlDownload.field_e[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + pp.field_F[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var9 / 10 + var9 % 10 + ":" + var10 / 10 + var10 % 10 + " GMT";
     }
 
     private final void refreshRaidControlTooltips(int param0) {
@@ -2484,7 +2484,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
         }
         this.field_r.field_n = (en) ((Object) new qf(lh.field_b, mo.field_f, fp.field_e));
-        this.field_t.field_n = (en) ((Object) new qf(ArchiveProvider.field_d, eb.field_I, jc.field_b));
+        this.field_t.field_n = (en) ((Object) new qf(ArchiveProvider.field_d, MarkerSliderWidget.field_I, jc.field_b));
         var3 = 14 / ((9 - param0) / 56);
         if (32 == this.field_Y.field_k) {
           this.field_N.field_n = (en) ((Object) new e(pb.field_H));

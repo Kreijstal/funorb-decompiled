@@ -36,7 +36,7 @@ final class vh {
           if (param2 > -15) {
             vh.a(-113);
           }
-          if (fl.a(param3, param0, param1, (byte) -98)) {
+          if (DisplayMode.a(param3, param0, param1, (byte) -98)) {
             return StripedProgressWidget.c(true);
           }
           return null;

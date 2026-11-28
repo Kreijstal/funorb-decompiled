@@ -455,7 +455,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                be.recordMaximumHeapMegabytes(4);
+                RadialSelectorWidget.recordMaximumHeapMegabytes(4);
                 this.a(true);
                 Bzip2State.field_e = IntrusiveDeque.a(DualLinkNode.field_h, cf.field_d, (byte) -35, (java.awt.Component) ((Object) EmailFormatValidator.field_q));
                 this.initializeClient(-31680);

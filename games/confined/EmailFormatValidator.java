@@ -84,7 +84,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != nl.a(0, param1)) ? 0 : 1;
+          stackIn_3_0 = (null != nl.validateEmailAddress(0, param1)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 > -44) {
             stackIn_5_0 = (fi) null;

@@ -420,7 +420,7 @@ final class MusicPatchPcmStream extends PcmStream {
           ResourceArchive.field_f.showDialog((UiWidget) (var7), (byte) -71);
           if (!PacketBuffer.f((byte) 105)) {
             ArchiveRequest.field_v = of.field_d;
-            q.field_h = null;
+            EmailValidationError.field_h = null;
             c.field_d = param3;
             WidgetStateStyle.field_j = param6;
             DirectByteStorage.field_g = param1;
@@ -509,7 +509,7 @@ final class MusicPatchPcmStream extends PcmStream {
           var7 = -10 + var5_int;
           if (param2.field_w > 0 &&
             null != param2.field_y) {
-            BoundedRandomAccessFile.c(-11517);
+            BoundedRandomAccessFile.clearSortBucketOffsets(-11517);
           }
           IsaacRandom.field_h = 0;
           if (param1 > -122) {
@@ -756,7 +756,7 @@ final class MusicPatchPcmStream extends PcmStream {
           var7 = -10 + var5_int;
           if (param2.field_w > 0 &&
             null != param2.field_y) {
-            BoundedRandomAccessFile.c(-11517);
+            BoundedRandomAccessFile.clearSortBucketOffsets(-11517);
           }
           IsaacRandom.field_h = 0;
           if (param1 > -122) {

@@ -26,7 +26,7 @@ final class wf {
           if (!hl.a((byte) 27)) {
             SoftwareRasterizer.clearRaster();
             ArchiveNetworkClient.a(256, 320, 240);
-            ll.a(0, 0, param1, -96);
+            ll.drawRasterToCanvas(0, 0, param1, -96);
             return;
           }
           if (IntrusiveNode.field_e != 0) {
@@ -34,7 +34,7 @@ final class wf {
             return;
           }
           ByteArrayPoolSupport.a(param2, true, false);
-          ll.a(0, 0, param1, -115);
+          ll.drawRasterToCanvas(0, 0, param1, -115);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

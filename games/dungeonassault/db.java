@@ -68,10 +68,10 @@ final class db extends DungeonAssaultScreen {
                       if (1 != var8_intLifetime1) {
                         var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, wf.field_y, 30496);
                         if (var10 != 0) {
-                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, tl.field_c, 30496);
+                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, AsyncUrlDownload.field_c, 30496);
                         }
                       } else {
-                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, tl.field_c, 30496);
+                        var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var4}, AsyncUrlDownload.field_c, 30496);
                       }
                     }
                     if (var10 == 0) {
@@ -101,7 +101,7 @@ final class db extends DungeonAssaultScreen {
                       }
                       var7 = -cp.field_R + var6;
                       if (var7 < SecondaryNodeDequeIterator.field_j.length) {
-                        var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
+                        var8 = ib.a((byte) 115, 16760960, EmailValidationError.field_d[var7]);
                         var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
                         var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                       }
@@ -117,7 +117,7 @@ final class db extends DungeonAssaultScreen {
                   if (var10 != 0) {
                     var7 = -cp.field_R + var6;
                     if (var7 < SecondaryNodeDequeIterator.field_j.length) {
-                      var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
+                      var8 = ib.a((byte) 115, 16760960, EmailValidationError.field_d[var7]);
                       var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
                       var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                     }
@@ -126,7 +126,7 @@ final class db extends DungeonAssaultScreen {
               } else {
                 var7 = -cp.field_R + var6;
                 if (var7 < SecondaryNodeDequeIterator.field_j.length) {
-                  var8 = ib.a((byte) 115, 16760960, ab.field_d[var7]);
+                  var8 = ib.a((byte) 115, 16760960, EmailValidationError.field_d[var7]);
                   var9 = ib.a((byte) 115, 16760960, ka.field_b[var7]);
                   var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                 }

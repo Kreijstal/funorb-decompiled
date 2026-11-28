@@ -758,7 +758,7 @@ final class GameplayScreen {
             j.field_p = ol.field_D;
             if (!eo.field_o) {
               if (1 < wg.field_g) {
-                j.field_p = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(wg.field_g)}, ao.field_P, -127);
+                j.field_p = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(wg.field_g)}, RadialSelectorWidget.field_P, -127);
                 if (var12 != 0) {
                   if (wg.field_g == 1) {
                     j.field_p = ci.field_c;

@@ -82,8 +82,8 @@ final class GzipDecompressor {
         if (param1 < 48) {
           GzipDecompressor.getAssetLoadingProgress(true);
         }
-        if (null != fi.field_h &&
-          param0 <= fi.field_h.length) {
+        if (null != AsyncUrlDownload.field_h &&
+          param0 <= AsyncUrlDownload.field_h.length) {
           if (kk.field_a == null) {
             kk.field_a = new int[param0 * 2];
             if (null == qj.field_d ||
@@ -164,7 +164,7 @@ final class GzipDecompressor {
           MusicPatchNode.field_B = 2147483647;
           return;
         }
-        fi.field_h = new int[param0 * 2];
+        AsyncUrlDownload.field_h = new int[param0 * 2];
         if (kk.field_a == null) {
           kk.field_a = new int[param0 * 2];
           if (null == qj.field_d ||

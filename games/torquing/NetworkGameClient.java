@@ -102,7 +102,7 @@ abstract class NetworkGameClient extends GameApplet {
         }
         NetworkGameClient.m(param0 ^ -104);
         ProxySocketConnector.c(24417);
-        if (!sf.a(param0 ^ -24) &&
+        if (!DisplayMode.a(param0 ^ -24) &&
           11 != op.field_i) {
           ra.a((byte) 75);
         }
@@ -761,8 +761,8 @@ abstract class NetworkGameClient extends GameApplet {
               if (null == ValidationStatusIcon.field_G) {
                 ValidationStatusIcon.field_G = new UrlRequest(ArchiveRequest.field_u, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ValidationStatusIcon.field_G.a(3)) {
-                var12 = ValidationStatusIcon.field_G.a(true);
+              if (ValidationStatusIcon.field_G.pollDownloadCompletion(3)) {
+                var12 = ValidationStatusIcon.field_G.getDownloadedResponse(true);
                 if (var12 == null) {
                   var9 = (String) null;
                   WidgetContainer.a((String) null, (byte) -126);

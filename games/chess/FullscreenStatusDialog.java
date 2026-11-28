@@ -171,7 +171,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           var4_refLifetime1.field_q = param2;
           nd.field_h.addFirst((IntrusiveNode) (var4_refLifetime1), (byte) 102);
-          tm.a(false, var4_refLifetime1, param1);
+          DisplayMode.a(false, var4_refLifetime1, param1);
           stackIn_13_0 = var4_refLifetime1;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

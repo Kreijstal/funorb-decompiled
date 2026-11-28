@@ -74,8 +74,8 @@ final class ClientException extends RuntimeException {
           }
           var3 = var9.readUnsignedByte(-124);
           var4 = var9.readInt((byte) 126);
-          if (0 <= var4 && (0 == rl.field_u ||
-            !(rl.field_u < var4))) {
+          if (0 <= var4 && (0 == UiFontTextWidgetRenderer.field_u ||
+            !(UiFontTextWidgetRenderer.field_u < var4))) {
             if (var3 == 0) {
               var13 = new byte[var4];
               var11 = var13;
@@ -85,8 +85,8 @@ final class ClientException extends RuntimeException {
               return stackIn_23_0;
             }
             var5_int = var9.readInt((byte) 126);
-            if (var5_int >= 0 && (rl.field_u == 0 ||
-              !(rl.field_u < var5_int))) {
+            if (var5_int >= 0 && (UiFontTextWidgetRenderer.field_u == 0 ||
+              !(UiFontTextWidgetRenderer.field_u < var5_int))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;

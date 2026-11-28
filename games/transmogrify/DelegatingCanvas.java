@@ -6,14 +6,14 @@ final class DelegatingCanvas extends java.awt.Canvas {
     private java.awt.Component field_c;
     static float field_a;
 
-    public static void a(int param0) {
+    public static void clearSeedFileReference(int param0) {
         field_b = null;
         if (param0 != -23431) {
-          DelegatingCanvas.b(53);
+          DelegatingCanvas.getActiveFrameOrAppletContainer(53);
         }
     }
 
-    final static void a(int param0, int param1, byte param2, java.awt.Canvas param3) {
+    final static void drawRasterToCanvas(int param0, int param1, byte param2, java.awt.Canvas param3) {
         java.awt.Graphics var4 = null;
         Exception var4_ref = null;
         RuntimeException var4_ref2 = null;
@@ -58,7 +58,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static java.awt.Container b(int param0) {
+    final static java.awt.Container getActiveFrameOrAppletContainer(int param0) {
         if (DequeWidgetContainer.field_t != null) {
           return (java.awt.Container) ((Object) DequeWidgetContainer.field_t);
         }

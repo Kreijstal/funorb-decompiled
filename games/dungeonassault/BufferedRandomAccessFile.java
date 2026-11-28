@@ -216,7 +216,7 @@ final class BufferedRandomAccessFile {
           if (var2 == 0) {
             var4_ref_kj = (kj) (DiskCacheWorker.field_i.beginBackward(-24172));
             if (var4_ref_kj == null) {
-              tl.a(-21);
+              AsyncUrlDownload.a(-21);
               return;
             }
             var5_int = nj.field_b - var9.position;
@@ -244,14 +244,14 @@ final class BufferedRandomAccessFile {
               break;
             }
             if (var5 == null) {
-              tl.a(-23);
+              AsyncUrlDownload.a(-23);
               return;
             }
             var5.unlink(false);
             return;
           }
           sm.a((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
-          tl.a(-51);
+          AsyncUrlDownload.a(-51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

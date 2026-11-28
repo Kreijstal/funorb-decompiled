@@ -5,7 +5,7 @@ abstract class RasterBuffer {
     static String[] field_e;
     int field_d;
     static ResourceArchive field_c;
-    static q field_b;
+    static EmailValidationError field_b;
     int[] field_a;
     java.awt.Image field_f;
     int field_g;
@@ -71,6 +71,6 @@ abstract class RasterBuffer {
 
     static {
         field_e = new String[]{"Connection lost - attempting to reconnect", "Connection lost - attempting to reconnect.", "Connection lost - attempting to reconnect..", "Connection lost - attempting to reconnect..."};
-        field_b = new q();
+        field_b = new EmailValidationError();
     }
 }

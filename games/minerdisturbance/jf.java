@@ -16,7 +16,7 @@ final class jf {
         int var13 = MinerDisturbance.field_ab;
         int var8Lifetime1;
         int var9Lifetime1;
-        vk.field_e = td.a("frame_top", param0, "commonui", (byte) 126);
+        DisplayMode.field_e = td.a("frame_top", param0, "commonui", (byte) 126);
         v.field_d = td.a("frame_bottom", param0, "commonui", (byte) 118);
         fh.field_a = jn.a("jagex_logo_grey", param2 - 29571, "commonui", param0);
         FullscreenNoticeType.field_a = td.a("button", param0, "commonui", (byte) 109);

@@ -641,7 +641,7 @@ final class SoftwareModelMesh extends m {
                 this.isPointInTriangleBounds(ll.field_d + TriangleRasterizer.field_m, cc.field_a + TriangleRasterizer.field_g, field_k[var9], field_k[var10], field_k[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = ra.field_c;
                 ra.field_c = ra.field_c + 1;
-                se.field_J[fieldTemp$13] = param2;
+                RadialSelectorWidget.field_J[fieldTemp$13] = param2;
                 param1 = false;
               }
               if ((var12 - var13) * (field_k[var11] - field_k[var10]) - (field_k[var9] - field_k[var10]) * (var14_int - var13) > 0) {

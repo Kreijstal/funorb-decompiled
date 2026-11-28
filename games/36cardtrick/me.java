@@ -7,7 +7,7 @@ final class me {
     static String[] field_d;
     static BitmapFont field_c;
 
-    final static void a(boolean param0, boolean param1, int[] param2, boolean param3, mg param4, int[] param5, boolean param6) {
+    final static void a(boolean param0, boolean param1, int[] param2, boolean param3, SoftwareMeshGeometry param4, int[] param5, boolean param6) {
         int stackIn_67_0 = 0;
         int stackIn_67_1 = 0;
         RuntimeException stackIn_72_0 = null;
@@ -101,7 +101,7 @@ final class me {
               stackIn_67_1 = -51;
               if (var30 == 0) {
                 if (stackIn_67_0 <= stackIn_67_1) {
-                  se.field_F[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
+                  RadialSelectorWidget.field_F[var23Lifetime2] = var27Lifetime1 / var29Lifetime1 + var21Lifetime2;
                   AgeValidator.field_j[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;

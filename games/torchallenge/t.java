@@ -46,34 +46,34 @@ abstract class t {
     }
 
     final static void a(int param0) {
-        we.field_c = new String[37][];
-        we.field_c[5] = new String[]{ImageProducerRasterBuffer.field_o};
-        we.field_c[13] = new String[]{sd.field_f};
-        we.field_c[14] = new String[]{ac.field_b};
-        we.field_c[7] = new String[]{cl.field_w};
-        we.field_c[15] = new String[]{AccountServiceResult.field_f};
+        AsyncUrlDownload.field_c = new String[37][];
+        AsyncUrlDownload.field_c[5] = new String[]{ImageProducerRasterBuffer.field_o};
+        AsyncUrlDownload.field_c[13] = new String[]{sd.field_f};
+        AsyncUrlDownload.field_c[14] = new String[]{ac.field_b};
+        AsyncUrlDownload.field_c[7] = new String[]{cl.field_w};
+        AsyncUrlDownload.field_c[15] = new String[]{AccountServiceResult.field_f};
         int var1 = 106 / ((31 - param0) / 53);
-        we.field_c[16] = new String[]{aa.field_b};
-        we.field_c[4] = new String[]{MouseWheelInput.field_b};
-        we.field_c[2] = new String[]{a.field_e};
-        we.field_c[6] = new String[]{ImageProducerRasterBuffer.field_o};
-        we.field_c[0] = new String[]{ModalDialogHost.field_M};
-        we.field_c[12] = new String[]{DequeWidgetContainer.field_H};
-        we.field_c[3] = new String[]{DebouncedFieldValidator.field_g};
-        we.field_c[1] = new String[]{eb.field_i};
-        we.field_c[11] = new String[]{ResourceArchive.field_d};
-        we.field_c[17] = new String[]{ik.field_e};
-        we.field_c[20] = new String[]{wf.field_f, rc.field_q};
-        we.field_c[31] = new String[]{gh.field_i, o.field_n};
-        we.field_c[18] = new String[]{hl.field_a};
-        we.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
-        we.field_c[36] = new String[]{be.field_a};
-        we.field_c[29] = new String[]{me.field_a[1]};
-        we.field_c[30] = new String[]{me.field_a[2]};
-        we.field_c[28] = new String[]{me.field_a[0]};
-        we.field_c[10] = new String[]{MidiNoteMask.field_j[2]};
-        we.field_c[9] = new String[]{MidiNoteMask.field_j[1]};
-        we.field_c[8] = new String[]{MidiNoteMask.field_j[0]};
+        AsyncUrlDownload.field_c[16] = new String[]{aa.field_b};
+        AsyncUrlDownload.field_c[4] = new String[]{MouseWheelInput.field_b};
+        AsyncUrlDownload.field_c[2] = new String[]{a.field_e};
+        AsyncUrlDownload.field_c[6] = new String[]{ImageProducerRasterBuffer.field_o};
+        AsyncUrlDownload.field_c[0] = new String[]{ModalDialogHost.field_M};
+        AsyncUrlDownload.field_c[12] = new String[]{DequeWidgetContainer.field_H};
+        AsyncUrlDownload.field_c[3] = new String[]{DebouncedFieldValidator.field_g};
+        AsyncUrlDownload.field_c[1] = new String[]{eb.field_i};
+        AsyncUrlDownload.field_c[11] = new String[]{ResourceArchive.field_d};
+        AsyncUrlDownload.field_c[17] = new String[]{ik.field_e};
+        AsyncUrlDownload.field_c[20] = new String[]{wf.field_f, rc.field_q};
+        AsyncUrlDownload.field_c[31] = new String[]{gh.field_i, o.field_n};
+        AsyncUrlDownload.field_c[18] = new String[]{hl.field_a};
+        AsyncUrlDownload.field_c[19] = new String[]{DebouncedFieldValidator.field_d};
+        AsyncUrlDownload.field_c[36] = new String[]{be.field_a};
+        AsyncUrlDownload.field_c[29] = new String[]{me.field_a[1]};
+        AsyncUrlDownload.field_c[30] = new String[]{me.field_a[2]};
+        AsyncUrlDownload.field_c[28] = new String[]{me.field_a[0]};
+        AsyncUrlDownload.field_c[10] = new String[]{MidiNoteMask.field_j[2]};
+        AsyncUrlDownload.field_c[9] = new String[]{MidiNoteMask.field_j[1]};
+        AsyncUrlDownload.field_c[8] = new String[]{MidiNoteMask.field_j[0]};
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

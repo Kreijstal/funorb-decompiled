@@ -272,7 +272,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         GameLoadRequest.field_h.field_k = 0;
     }
 
-    final static void a(java.awt.Component param0, int param1, int param2, MidiPcmStream param3, boolean param4, int param5, PlatformTaskDispatcher param6, int param7) {
+    final static void initializeAudioOutputs(java.awt.Component param0, int param1, int param2, MidiPcmStream param3, boolean param4, int param5, PlatformTaskDispatcher param6, int param7) {
         try {
           AudioOutput.configureAudio(param5, param4, 10);
           Bzip2State.field_h = AudioOutput.createOutput(param6, param0, 0, param1);
@@ -285,7 +285,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           Bzip2State.field_h.setRootStream(GuestPlayConfirmationForm.field_D);
           if (param2 != 22290) {
             ResourceArchive var9 = (ResourceArchive) null;
-            DequeWidgetContainer.a((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, -25);
+            DequeWidgetContainer.loadCommonInterfaceAssets((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, -25);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "aj.JB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
@@ -299,7 +299,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var5;
         var5 = Transmogrify.field_A ? 1 : 0;
         if (param0 != 4) {
-          DequeWidgetContainer.a(false, true, true, true);
+          DequeWidgetContainer.getSaveResultsLoginPrompt(false, true, true, true);
         }
         var2 = new IntrusiveDequeIterator(this.field_u);
         var3 = (UiWidget) (var2.beginBackward(-95));
@@ -313,7 +313,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         return null;
     }
 
-    public static void h(int param0) {
+    public static void clearWidgetContainerStaticReferences(int param0) {
         field_v = null;
         field_t = null;
         if (param0 != 32) {
@@ -321,7 +321,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
+    final static void loadCommonInterfaceAssets(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3) {
         Sprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -394,7 +394,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getSaveResultsLoginPrompt(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param1) {
           var4 += 4;

@@ -26,7 +26,7 @@ final class ln {
         if (param0 != 132199140) {
           return true;
         }
-        return !cl.field_c.a((byte) -105) ? true : false;
+        return !DisplayMode.field_c.a((byte) -105) ? true : false;
     }
 
     final static void b(int param0) {

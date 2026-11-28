@@ -464,7 +464,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param3) {
             return;
           }
-          sk.b((byte) -80);
+          AsyncUrlDownload.b((byte) -80);
           var7 = -10 + var5_int;
           if (param2.field_h > 0 &&
             param2.field_J != null) {

@@ -14,7 +14,7 @@ final class tg {
         }
     }
 
-    final static String a(int param0, boolean param1, CharSequence param2) {
+    final static String getDisplayNameValidationError(int param0, boolean param1, CharSequence param2) {
         int var5 = 0;
         String var3 = null;
         int var4 = 0;
@@ -55,13 +55,13 @@ final class tg {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, byte param3, int param4, int param5, int param6) {
+    final static void defineMenuPageLayout(int param0, int param1, int[] param2, byte param3, int param4, int param5, int param6) {
         try {
-          fd.field_h[param0] = param2;
-          fd.field_e[param0] = param5;
-          fd.field_c[param0] = param4;
-          fd.field_a[param0] = param6;
-          fd.field_b[param0] = param1;
+          MenuPageLayouts.field_h[param0] = param2;
+          MenuPageLayouts.field_e[param0] = param5;
+          MenuPageLayouts.field_c[param0] = param4;
+          MenuPageLayouts.field_a[param0] = param6;
+          MenuPageLayouts.field_b[param0] = param1;
           if (param3 <= 37) {
             field_d = 117;
           }

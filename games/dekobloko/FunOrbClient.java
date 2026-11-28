@@ -141,10 +141,10 @@ abstract class FunOrbClient extends GameApplet {
             if (13 == integerLocal7) {
               try {
                 if (MixedSupport138.networkSupport008State0001 == null) {
-                  MixedSupport138.networkSupport008State0001 = new NetworkSupport008(GzipDecompressor.platformServiceState0003, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                  MixedSupport138.networkSupport008State0001 = new AsyncUrlDownload(GzipDecompressor.platformServiceState0003, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
                 }
-                if (MixedSupport138.networkSupport008State0001.computeBoolean1171(-125)) {
-                  packetBufferLocal15 = MixedSupport138.networkSupport008State0001.computePacketBuffer1174(false);
+                if (MixedSupport138.networkSupport008State0001.pollDownloadCompletion(-125)) {
+                  packetBufferLocal15 = MixedSupport138.networkSupport008State0001.getDownloadedResponse(false);
                   if (packetBufferLocal15 != null) {
                     stringLocal10 = MixedSupport133.decodeCp1252(packetBufferLocal15.payload, 0, 0, packetBufferLocal15.position);
                     DiagnosticSupport002.performAction0766(stringLocal10, (byte) 45);
@@ -747,7 +747,7 @@ abstract class FunOrbClient extends GameApplet {
           RenderingSupport002.integerState0112 = integerArgument5;
           ReturnedShape.integerState0697 = integerArgument6;
           this.initializePacketLengths(true);
-          NetworkSupport008.performAction1170((byte) 13);
+          AsyncUrlDownload.performAction1170((byte) 13);
         } catch (RuntimeException runtimeException) {
           throw ClientException.computeDiagnosticSupport0020365((Throwable) ((Object) runtimeException), "bd.TA(" + integerArgument1 + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ',' + integerArgument5 + ',' + integerArgument6 + ',' + integerArgument7 + ',' + booleanArgument8 + ')');
         }

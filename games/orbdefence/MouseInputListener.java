@@ -13,7 +13,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         RuntimeException var2 = null;
         try {
           if (null != nk.field_q) {
-            db.field_f = 0;
+            DisplayMode.field_f = 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -257,10 +257,10 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
             ji.correctedCurrentTimeMillis(108);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               SectorCacheStore.field_c = 1;
-              db.field_f = 1;
+              DisplayMode.field_f = 1;
             } else {
               SectorCacheStore.field_c = 2;
-              db.field_f = 2;
+              DisplayMode.field_f = 2;
             }
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
@@ -302,7 +302,7 @@ final class MouseInputListener implements java.awt.event.MouseListener, java.awt
         try {
           if (nk.field_q != null) {
             nl.field_d = 0;
-            db.field_f = 0;
+            DisplayMode.field_f = 0;
             GameAppletShell.field_m = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {

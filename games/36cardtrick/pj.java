@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class pj {
-    static aj field_a;
+    static TooltipStyle field_a;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {

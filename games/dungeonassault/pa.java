@@ -21,7 +21,7 @@ final class pa {
               if (param0 <= 64) {
                 return;
               }
-              param1.getAppletContext().showDocument(j.a((byte) 115, var2, param1), "_top");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 115, var2, param1), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

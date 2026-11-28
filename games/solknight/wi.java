@@ -5,7 +5,7 @@ final class wi extends IntrusiveNode {
     static String field_k;
     static int field_l;
     static Sprite[] field_i;
-    static na field_j;
+    static AsyncUrlDownload field_j;
     static String field_h;
 
     private wi() throws Throwable {

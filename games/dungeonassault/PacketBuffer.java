@@ -1479,11 +1479,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_modifiers,0", param1);
                 if (var2 != null) {
-                  tl.field_m[0] = dj.a(var2, false);
+                  AsyncUrlDownload.field_m[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_modifiers,1", param1);
                 if (var2 != null) {
-                  tl.field_m[1] = dj.a(var2, false);
+                  AsyncUrlDownload.field_m[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_raid_complete,0", false);
                 if (null != var2) {
@@ -1961,7 +1961,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_shapeshifter", param1);
                 if (var2 != null) {
-                  eb.field_M = dj.a(var2, false);
+                  MarkerSliderWidget.field_M = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_black_knight", false);
                 if (var2 != null) {
@@ -2201,7 +2201,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tip_banshee", param1);
                 if (var2 != null) {
-                  eb.field_L = dj.a(var2, param1);
+                  MarkerSliderWidget.field_L = dj.a(var2, param1);
                 }
                 var2 = gm.a("tip_vampire_lord", false);
                 if (var2 != null) {
@@ -2401,11 +2401,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_redistribute,0", false);
                 if (var2 != null) {
-                  j.field_S[0] = dj.a(var2, false);
+                  RadialSelectorWidget.field_S[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_redistribute,1", param1);
                 if (var2 != null) {
-                  j.field_S[1] = dj.a(var2, param1);
+                  RadialSelectorWidget.field_S[1] = dj.a(var2, param1);
                 }
                 var2 = gm.a("ability_pitimmunity_brief,0", param1);
                 if (null != var2) {
@@ -2703,35 +2703,35 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("titles_mastery_male,0", param1);
                 if (null != var2) {
-                  j.field_O[0] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,1", false);
                 if (var2 != null) {
-                  j.field_O[1] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,2", param1);
                 if (null != var2) {
-                  j.field_O[2] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,3", false);
                 if (var2 != null) {
-                  j.field_O[3] = dj.a(var2, param1);
+                  RadialSelectorWidget.field_O[3] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_mastery_male,4", param1);
                 if (var2 != null) {
-                  j.field_O[4] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[4] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,5", false);
                 if (var2 != null) {
-                  j.field_O[5] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,6", false);
                 if (null != var2) {
-                  j.field_O[6] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[6] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,7", false);
                 if (var2 != null) {
-                  j.field_O[7] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[7] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,0", false);
                 if (null != var2) {
@@ -2803,39 +2803,39 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("titles_aggression_female,0", false);
                 if (var2 != null) {
-                  ki.field_h[0] = dj.a(var2, param1);
+                  DisplayMode.field_h[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_female,1", false);
                 if (null != var2) {
-                  ki.field_h[1] = dj.a(var2, false);
+                  DisplayMode.field_h[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,2", false);
                 if (var2 != null) {
-                  ki.field_h[2] = dj.a(var2, false);
+                  DisplayMode.field_h[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,3", false);
                 if (var2 != null) {
-                  ki.field_h[3] = dj.a(var2, false);
+                  DisplayMode.field_h[3] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,4", param1);
                 if (var2 != null) {
-                  ki.field_h[4] = dj.a(var2, param1);
+                  DisplayMode.field_h[4] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_female,5", false);
                 if (var2 != null) {
-                  ki.field_h[5] = dj.a(var2, false);
+                  DisplayMode.field_h[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,6", false);
                 if (null != var2) {
-                  ki.field_h[6] = dj.a(var2, false);
+                  DisplayMode.field_h[6] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,7", param1);
                 if (var2 != null) {
-                  ki.field_h[7] = dj.a(var2, false);
+                  DisplayMode.field_h[7] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,8", false);
                 if (null != var2) {
-                  ki.field_h[8] = dj.a(var2, false);
+                  DisplayMode.field_h[8] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,0", false);
                 if (null != var2) {
@@ -2959,43 +2959,43 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("titles_external_game,0", false);
                 if (var2 != null) {
-                  ab.field_d[0] = dj.a(var2, param1);
+                  EmailValidationError.field_d[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_external_game,1", false);
                 if (null != var2) {
-                  ab.field_d[1] = dj.a(var2, false);
+                  EmailValidationError.field_d[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,2", param1);
                 if (null != var2) {
-                  ab.field_d[2] = dj.a(var2, false);
+                  EmailValidationError.field_d[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,3", false);
                 if (var2 != null) {
-                  ab.field_d[3] = dj.a(var2, false);
+                  EmailValidationError.field_d[3] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,4", false);
                 if (null != var2) {
-                  ab.field_d[4] = dj.a(var2, false);
+                  EmailValidationError.field_d[4] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,5", false);
                 if (var2 != null) {
-                  ab.field_d[5] = dj.a(var2, false);
+                  EmailValidationError.field_d[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,6", false);
                 if (var2 != null) {
-                  ab.field_d[6] = dj.a(var2, false);
+                  EmailValidationError.field_d[6] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,7", param1);
                 if (var2 != null) {
-                  ab.field_d[7] = dj.a(var2, param1);
+                  EmailValidationError.field_d[7] = dj.a(var2, param1);
                 }
                 var2 = gm.a("titles_external_game,8", false);
                 if (var2 != null) {
-                  ab.field_d[8] = dj.a(var2, false);
+                  EmailValidationError.field_d[8] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_game,9", false);
                 if (null != var2) {
-                  ab.field_d[9] = dj.a(var2, false);
+                  EmailValidationError.field_d[9] = dj.a(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,0", false);
                 if (null != var2) {
@@ -3299,7 +3299,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_steal_gold", false);
                 if (var2 != null) {
-                  ab.field_b = dj.a(var2, param1);
+                  EmailValidationError.field_b = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_claim_bounty", param1);
                 if (null != var2) {
@@ -3419,7 +3419,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_flee_tooltip", false);
                 if (var2 != null) {
-                  eb.field_I = dj.a(var2, false);
+                  MarkerSliderWidget.field_I = dj.a(var2, false);
                 }
                 var2 = gm.a("text_advance_tooltip", false);
                 if (var2 != null) {
@@ -3705,7 +3705,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_guardian", false);
                 if (var2 != null) {
-                  ki.field_e = dj.a(var2, false);
+                  DisplayMode.field_e = dj.a(var2, false);
                 }
                 var2 = gm.a("text_raiders", false);
                 if (null != var2) {
@@ -3841,7 +3841,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_title_requirements_mastery_one", false);
                 if (null != var2) {
-                  tl.field_c = dj.a(var2, false);
+                  AsyncUrlDownload.field_c = dj.a(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_aggression", false);
                 if (var2 != null) {
@@ -3869,7 +3869,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_hint_redistribute", false);
                 if (null != var2) {
-                  eb.field_P = dj.a(var2, false);
+                  MarkerSliderWidget.field_P = dj.a(var2, false);
                 }
                 var2 = gm.a("text_hint_spy", false);
                 if (var2 != null) {

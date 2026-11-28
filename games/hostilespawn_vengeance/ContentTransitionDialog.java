@@ -103,7 +103,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             try {
               UiWidget.field_t = new BufferedSocket((java.net.Socket) (oa.field_l.result), uj.field_k);
               s.field_b.field_i = 0;
-              var2 = sc.field_g;
+              var2 = AsyncUrlDownload.field_g;
               stackIn_11_0 = (param0) ? -2 : -1;
               DebouncedFieldValidator.field_f = stackIn_11_0;
               ArchiveRequest.field_u = stackIn_11_0;

@@ -159,7 +159,7 @@ final class vf extends InteractiveWidget {
                     }
                   }
                 }
-                ak.field_b[var16].drawOpaque(var8, var9);
+                DisplayMode.field_b[var16].drawOpaque(var8, var9);
               }
             }
           }

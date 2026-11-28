@@ -14,14 +14,14 @@ abstract class MouseWheelInput {
     static String field_f;
     static FrameTimer field_h;
 
-    final static jp a(String param0, boolean param1) {
-        jp stackIn_3_0 = null;
-        jp stackIn_7_0 = null;
-        jp stackIn_11_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, boolean param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         int stackIn_20_0 = 0;
-        jp stackIn_25_0 = null;
-        jp stackIn_41_0 = null;
-        jp stackIn_45_0 = null;
+        EmailValidationError stackIn_25_0 = null;
+        EmailValidationError stackIn_41_0 = null;
+        EmailValidationError stackIn_45_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;

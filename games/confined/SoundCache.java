@@ -3,7 +3,7 @@
  */
 final class SoundCache {
     private CursorNodeHashTable field_f;
-    static va field_g;
+    static EmailValidationError field_g;
     static RgbSprite[] field_i;
     static int field_a;
     static int field_l;
@@ -179,7 +179,7 @@ final class SoundCache {
     static {
         field_a = 0;
         field_l = 0;
-        field_g = new va();
+        field_g = new EmailValidationError();
         field_h = "If we could get#our hands on their#technology#we could become#supreme rulers#of the galaxy.";
         field_k = new java.awt.Color(10040319);
         field_d = new PrimaryNodeDeque();

@@ -45,7 +45,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           var8 = 64;
           var9 = param2[var7_int - 1] + param2[0] >> 1;
           for (var10 = 0; var10 < 3; var10++) {
-            we.field_e[var10][param3].bindAsRenderTarget();
+            AsyncUrlDownload.field_e[var10][param3].bindAsRenderTarget();
             SoftwareRasterizer.saveClip(ae.field_y);
             if (var7_int > 0) {
               SoftwareRasterizer.intersectClip(0, 0, var7_int, var8);

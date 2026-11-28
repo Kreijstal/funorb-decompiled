@@ -15,15 +15,15 @@ final class we {
         }
     }
 
-    final static nc a(String param0, int param1) {
-        nc stackIn_3_0 = null;
-        nc stackIn_7_0 = null;
-        nc stackIn_13_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, int param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        nc stackIn_26_0 = null;
-        nc stackIn_32_0 = null;
-        nc stackIn_43_0 = null;
-        nc stackIn_48_0 = null;
+        EmailValidationError stackIn_26_0 = null;
+        EmailValidationError stackIn_32_0 = null;
+        EmailValidationError stackIn_43_0 = null;
+        EmailValidationError stackIn_48_0 = null;
         RuntimeException stackIn_55_0 = null;
         StringBuilder stackIn_55_1 = null;
         String stackIn_56_2 = null;
@@ -72,7 +72,7 @@ final class we {
           }
           var3Lifetime1 = 0;
           if (param1 != 34) {
-            stackIn_32_0 = (nc) null;
+            stackIn_32_0 = (EmailValidationError) null;
             return stackIn_32_0;
           }
           for (var4Lifetime1 = 0; var2_int > var4Lifetime1; var4Lifetime1++) {
@@ -142,7 +142,7 @@ final class we {
           return;
         }
         String var2 = (String) null;
-        we.a((String) null, 15);
+        we.validateEmailLocalPart((String) null, 15);
         GuestPlayConfirmationForm.field_K = true;
         gh.a((byte) 59, false);
         cd.field_e = 0;

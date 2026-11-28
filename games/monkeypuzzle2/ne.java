@@ -6,20 +6,20 @@ final class ne {
     static FrameTimer field_c;
     static int field_b;
 
-    final static am a(String param0, byte param1) {
+    final static EmailValidationError a(String param0, byte param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        am var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        am stackIn_4_0 = null;
-        am stackIn_8_0 = null;
-        am stackIn_11_0 = null;
-        am stackIn_19_0 = null;
-        am stackIn_22_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_19_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -46,7 +46,7 @@ final class ne {
           var4 = var3;
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = dh.a(var6, (byte) 55);
+            var7 = dh.validateEmailDomainLabel(var6, (byte) 55);
             if (var7 != null) {
               stackIn_19_0 = var7;
               return stackIn_19_0;

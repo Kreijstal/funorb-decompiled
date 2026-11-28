@@ -20,7 +20,7 @@ final class fg {
         PacketBuffer var3;
         if (param0 != -1975005818) {
           var3 = (PacketBuffer) null;
-          fg.a((byte) -41, (PacketBuffer) null);
+          fg.readPackedScoreRow((byte) -41, (PacketBuffer) null);
           if (param1 < 48) {
             if (param1 >= 65 &&
               90 >= param1) {
@@ -151,7 +151,7 @@ final class fg {
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;

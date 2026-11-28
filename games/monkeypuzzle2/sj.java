@@ -127,13 +127,13 @@ final class sj {
             ne.field_a[var6_int].encodeTransparentRuns();
           }
           tj.field_a = ma.a(param3, "aztec_background", param4 + 16711680, "");
-          eg.field_d = new IndexedSprite[4];
-          eg.field_d[0] = PasswordValidator.a("", param3, (byte) 118, "river_borders");
-          eg.field_d[1] = PasswordValidator.a("", param3, (byte) 118, "jungle_borders");
-          eg.field_d[2] = PasswordValidator.a("", param3, (byte) 118, "waterfall_borders");
-          eg.field_d[3] = PasswordValidator.a("", param3, (byte) 118, "aztec_borders");
-          for (var6_intLifetime1 = 0; var6_intLifetime1 < eg.field_d.length; var6_intLifetime1++) {
-            eg.field_d[var6_intLifetime1].encodeTransparentRuns();
+          DisplayMode.field_d = new IndexedSprite[4];
+          DisplayMode.field_d[0] = PasswordValidator.a("", param3, (byte) 118, "river_borders");
+          DisplayMode.field_d[1] = PasswordValidator.a("", param3, (byte) 118, "jungle_borders");
+          DisplayMode.field_d[2] = PasswordValidator.a("", param3, (byte) 118, "waterfall_borders");
+          DisplayMode.field_d[3] = PasswordValidator.a("", param3, (byte) 118, "aztec_borders");
+          for (var6_intLifetime1 = 0; var6_intLifetime1 < DisplayMode.field_d.length; var6_intLifetime1++) {
+            DisplayMode.field_d[var6_intLifetime1].encodeTransparentRuns();
           }
           ByteStorage.field_b = ma.a(param1, "unachieved", 16711680, "basic");
           aj.field_e = ma.a(param1, "orbcoin", 16711680, "basic");
@@ -176,7 +176,7 @@ final class sj {
           ac.field_a.setAsRasterTarget((byte) 119);
           ArchiveNetworkClient.field_f = GuestPlayConfirmationForm.a(false, "", param3, "catapult");
           DebouncedFieldValidator.field_d = ma.a(param3, "sun", 16711680, "");
-          qa.field_i = ma.a(param3, "moon", param4 ^ 16711680, "");
+          AsyncUrlDownload.field_i = ma.a(param3, "moon", param4 ^ 16711680, "");
           Bzip2State.field_D = new Sprite[5];
           Bzip2State.field_D[0] = ma.a(param3, "world_one_complete", 16711680, "");
           Bzip2State.field_D[1] = ma.a(param3, "world_two_complete", 16711680, "");

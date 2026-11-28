@@ -26,7 +26,7 @@ final class de {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        mg var4_ref_mg = null;
+        SoftwareMeshGeometry var4_ref_mg = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -45,7 +45,7 @@ final class de {
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        mg var17 = null;
+        SoftwareMeshGeometry var17 = null;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -80,7 +80,7 @@ final class de {
           var3Lifetime1 = rh.field_h[9] >> 8;
           var4 = rh.field_h[10] >> 8;
           var5Lifetime1 = rh.field_h[11] >> 8;
-          var6Lifetime1 = h.field_F << 4;
+          var6Lifetime1 = MarkerSliderWidget.field_F << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = ph.sampleFixedPointSine(-35, var6Lifetime1) >> 8;
           var9Lifetime1 = AwtRasterBuffer.a(95, var6Lifetime1) >> 8;

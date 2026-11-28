@@ -142,11 +142,11 @@ abstract class SocketConnector {
             var3 = (String) null;
             SocketConnector.a((String) null, true);
           }
-          if (cl.field_c.a((byte) -82) &&
-            !param0.equals(cl.field_c.d((byte) 105))) {
-            cl.field_c = qc.a(0, param0);
+          if (DisplayMode.field_c.a((byte) -82) &&
+            !param0.equals(DisplayMode.field_c.d((byte) 105))) {
+            DisplayMode.field_c = qc.a(0, param0);
           }
-          stackIn_6_0 = cl.field_c;
+          stackIn_6_0 = DisplayMode.field_c;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -60,7 +60,7 @@ final class pi {
             }
             MouseWheelInput.a(var5, var4, (byte) 127);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              nj.a((byte) 20, var15);
+              nj.readPackedScoreRow((byte) 20, var15);
               if (var6_intLifetime1 != 0) {
                 AlphaWidgetContainer.a(DebouncedFieldValidator.field_b, (byte) 117, DualLinkNode.field_o, var6_intLifetime1, FrameTimer.field_c, sl.field_e);
               } else {

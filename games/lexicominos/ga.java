@@ -54,12 +54,12 @@ final class ga {
                 uj.a(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);
-                lj.a(0, param2, 0, (byte) -128);
+                lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               FullscreenFocusCanvas.a(320, 150, 240);
-              lj.a(0, param2, 0, (byte) -128);
+              lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
             var3_int = 0;
@@ -126,12 +126,12 @@ final class ga {
                 uj.a(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);
-                lj.a(0, param2, 0, (byte) -128);
+                lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               FullscreenFocusCanvas.a(320, 150, 240);
-              lj.a(0, param2, 0, (byte) -128);
+              lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
             }
           } else {
             var3_int = 0;

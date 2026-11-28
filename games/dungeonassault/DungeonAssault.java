@@ -84,7 +84,7 @@ public final class DungeonAssault extends NetworkGameClient {
             if (fm.field_a == LabeledWidgetContainer.field_H) {
               pk.field_t = pk.field_t + 1;
               if (pk.field_t == 16) {
-                if (tl.field_d) {
+                if (AsyncUrlDownload.field_d) {
                   LoginPanel.b(false);
                 } else {
                   DropTargetWidgetContainer.i(81);
@@ -105,8 +105,8 @@ public final class DungeonAssault extends NetworkGameClient {
                   stackIn_16_0 = DualLinkNode.field_k;
                   stackIn_17_1 = !(ResourceArchive.field_k < 2);
                   DualLinkNode.field_k = stackIn_16_0 | stackIn_17_1;
-                  if (tl.field_d) {
-                    tl.field_d = false;
+                  if (AsyncUrlDownload.field_d) {
+                    AsyncUrlDownload.field_d = false;
                     a.a(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, false, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
                     if (RegistrationAgreementPane.field_R != null) {
                       i.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 51, false);
@@ -343,14 +343,14 @@ public final class DungeonAssault extends NetworkGameClient {
                     ib.a(930);
                   } else {
                     if (var2_int == 3) {
-                      tl.field_d = false;
+                      AsyncUrlDownload.field_d = false;
                       a.a(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, true, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
                       if (RegistrationAgreementPane.field_R != null) {
                         i.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 86, false);
                       }
                     } else {
                       if (4 == var2_int) {
-                        tl.field_d = true;
+                        AsyncUrlDownload.field_d = true;
                         ik.a(ve.field_c, 86, 0);
                       }
                     }
@@ -574,7 +574,7 @@ public final class DungeonAssault extends NetworkGameClient {
           il.field_a = 255;
           om.field_a = 16777215;
           sm.field_c = 16776960;
-          j.f((byte) -4);
+          RadialSelectorWidget.f((byte) -4);
           kd.b(0);
           this.enableDefaultPacketHandlers(true, (byte) -67);
           uo.field_c[70] = 0;
@@ -637,7 +637,7 @@ public final class DungeonAssault extends NetworkGameClient {
           NetworkGameClient.clearStaticReferences(-1);
           ClientException.b(-30719);
           GameAppletShell.a(false);
-          tl.clearStaticReferences((byte) 50);
+          AsyncUrlDownload.clearStaticReferences((byte) 50);
           MouseInput.clearStaticReferences(16);
           MouseWheelInput.clearStaticReferences((byte) -109);
           SoftwareRasterizer.clearStaticReferences();
@@ -817,7 +817,7 @@ public final class DungeonAssault extends NetworkGameClient {
           NanoFrameTimer.clearStaticReferences(-102);
           ImageProducerRasterBuffer.clearStaticReferences(false);
           ag.clearStaticReferences(16760896);
-          ki.clearStaticReferences((byte) -35);
+          DisplayMode.clearStaticReferences((byte) -35);
           sf.c((byte) 114);
           lj.d(77);
           ro.f((byte) -88);
@@ -854,8 +854,8 @@ public final class DungeonAssault extends NetworkGameClient {
           ah.clearStaticReferences(-37);
           np.clearStaticReferences((byte) -74);
           fk.clearStaticReferences(67);
-          j.clearDeclaredStaticReferences((byte) -7);
-          eb.clearDeclaredStaticReferences((byte) 86);
+          RadialSelectorWidget.clearDeclaredStaticReferences((byte) -7);
+          MarkerSliderWidget.clearDeclaredStaticReferences((byte) 86);
           WhirlpoolHasher.clearStaticReferences((byte) -96);
           RichTextLayout.clearStaticReferences((byte) -34);
           DirectByteStorage.clearStaticReferences(124);
@@ -947,7 +947,7 @@ public final class DungeonAssault extends NetworkGameClient {
           TextHotspotBounds.resetStaticState(116);
           od.clearStaticReferences((byte) 106);
           DebouncedFieldValidator.clearStaticReferences(-1);
-          ab.resetStaticState(1781937827);
+          EmailValidationError.resetStaticState(1781937827);
           this.field_p = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1194,7 +1194,7 @@ public final class DungeonAssault extends NetworkGameClient {
             var5.drawAdditive(hj.field_S, eh.field_h, var6);
             var4.draw(hj.field_S, eh.field_h);
           }
-          ob.a(0, param0 - 161, var11, 0);
+          ob.drawRasterToCanvas(0, param0 - 161, var11, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

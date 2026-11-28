@@ -258,7 +258,7 @@ final class BufferedSocket implements Runnable {
         this.close(0);
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

@@ -16,7 +16,7 @@ final class ad {
           if (param1) {
             field_c = (String) null;
           }
-          DualLinkDeque.a(0, param0, (byte) 90, 0);
+          DualLinkDeque.drawRasterToCanvas(0, param0, (byte) 90, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountCreationResultPanel.wrapClientException((Throwable) ((Object) runtimeException), "ad.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

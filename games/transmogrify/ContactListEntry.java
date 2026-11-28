@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactListEntry extends bj {
+final class ContactListEntry extends WidgetStyleDefinition {
     int field_hb;
     static boolean field_gb;
     String field_eb;
@@ -204,7 +204,7 @@ final class ContactListEntry extends bj {
     }
 
     ContactListEntry() {
-        super(0L, (bj) null);
+        super(0L, (WidgetStyleDefinition) null);
     }
 
     static {

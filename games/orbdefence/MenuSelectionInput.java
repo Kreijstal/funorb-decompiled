@@ -12,7 +12,7 @@ final class MenuSelectionInput {
     private int field_k;
     private int field_l;
     static IntrusiveDeque field_f;
-    static uj field_e;
+    static AsyncUrlDownload field_e;
     static int field_j;
 
     final static void detectMaximumHeapMiB(int param0) {
@@ -71,7 +71,7 @@ final class MenuSelectionInput {
           field_a = null;
           return;
         }
-        field_e = (uj) null;
+        field_e = (AsyncUrlDownload) null;
         field_e = null;
         field_f = null;
         field_c = null;

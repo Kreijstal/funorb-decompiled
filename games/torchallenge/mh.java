@@ -165,7 +165,7 @@ final class mh {
           if (DefaultTextWidgetRenderer.a((byte) -128, param2, param0)) {
             return false;
           }
-          if (!ja.a(param2, 119, param0)) {
+          if (!DisplayMode.a(param2, 119, param0)) {
             return true;
           }
           return false;

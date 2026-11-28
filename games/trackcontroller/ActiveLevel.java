@@ -1123,7 +1123,7 @@ final class ActiveLevel extends LevelGrid {
           var4 == 0) {
           if (!this.field_z) {
             if (!param0) {
-              var3Lifetime1 = ej.field_b;
+              var3Lifetime1 = AsyncUrlDownload.field_b;
             }
           } else if (this.tileFlags[9][9] == 0) {
             if (param0 &&

@@ -19,27 +19,27 @@ final class NineSliceSpriteRenderer {
             if (QueuedPayloadRequest.field_m != null) {
               QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
             }
-            FullscreenFocusCanvas.c(-1);
+            FullscreenFocusCanvas.resetOverlayState(-1);
             return;
           }
           if (QueuedPayloadRequest.field_m != null) {
             QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
           }
-          FullscreenFocusCanvas.c(-1);
+          FullscreenFocusCanvas.resetOverlayState(-1);
           return;
         }
         if (null == ResourceArchive.field_f) {
           if (QueuedPayloadRequest.field_m != null) {
             QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
           }
-          FullscreenFocusCanvas.c(-1);
+          FullscreenFocusCanvas.resetOverlayState(-1);
           return;
         }
         ResourceArchive.field_f.snapAndPruneDialogs(param0 + 127);
         if (QueuedPayloadRequest.field_m != null) {
           QueuedPayloadRequest.field_m.freezeNormalProgressAnimation(-96);
         }
-        FullscreenFocusCanvas.c(-1);
+        FullscreenFocusCanvas.resetOverlayState(-1);
     }
 
     final static void sleepMillis(long param0, int param1) {

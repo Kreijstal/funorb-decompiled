@@ -89,7 +89,7 @@ final class hf {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param1 == 1022407519) {

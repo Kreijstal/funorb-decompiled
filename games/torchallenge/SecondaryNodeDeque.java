@@ -38,7 +38,7 @@ final class SecondaryNodeDeque implements Iterable {
         RuntimeException var1 = null;
         var2 = TorChallenge.field_F ? 1 : 0;
         try {
-          if (we.b(false)) {
+          if (AsyncUrlDownload.b(false)) {
             TorChallenge.field_H.processPointerInput(e.field_m, param0, qa.field_b, true);
             TorChallenge.field_H.advanceDialogs(-86);
             while (DequeWidgetContainer.e((byte) -124)) {

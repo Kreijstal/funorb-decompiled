@@ -1582,7 +1582,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("create_email_confirm", false);
                 if (null != var2) {
-                  bh.field_h = ll.a(0, var2);
+                  AsyncUrlDownload.field_h = ll.a(0, var2);
                 }
                 var2 = IntHashTable.a("create_age", false);
                 if (null != var2) {

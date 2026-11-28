@@ -1867,7 +1867,7 @@ final class ml {
               var8_ref_String__ = param3.field_p[param5];
               var9 = ce.field_d;
               if (var8_ref_String__ != null) {
-                stackIn_8_0 = (vk.field_a != param1) ? 0 : 1;
+                stackIn_8_0 = (DisplayMode.field_a != param1) ? 0 : 1;
                 var10_int = stackIn_8_0;
                 var22 = param3.field_n[param5];
                 var12 = 100 - (-var9.field_I - 25);

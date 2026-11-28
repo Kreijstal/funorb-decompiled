@@ -395,7 +395,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("mu_options_players", -88);
                 if (var2 != null) {
-                  tm.field_h = ad.a(-29410, var2);
+                  DisplayMode.field_h = ad.a(-29410, var2);
                 }
                 var2 = cd.a("mu_options_dontmind", -91);
                 if (null != var2) {
@@ -751,7 +751,7 @@ abstract class FrameTimer {
                 }
                 var2 = cd.a("show_players_in_xs_game", -76);
                 if (null != var2) {
-                  tm.field_b = ad.a(-29410, var2);
+                  DisplayMode.field_b = ad.a(-29410, var2);
                 }
                 var2 = cd.a("connecting_to_friend_server_twoline", -90);
                 if (null != var2) {

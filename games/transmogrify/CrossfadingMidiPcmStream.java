@@ -11,7 +11,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private int field_o;
     private MusicTrack field_w;
     private int field_x;
-    static tf field_m;
+    static DynamicTextParameterType field_m;
     private int[] field_q;
     private boolean field_t;
     private int field_z;
@@ -310,12 +310,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
         if (ArchiveRequest.field_v == AchievementNotice.field_l) {
           ArchiveRequest.field_v = RichTextLayout.field_n;
-          return q.field_h;
+          return EmailValidationError.field_h;
         }
         if (param0 == 32) {
           return null;
         }
-        field_m = (tf) null;
+        field_m = (DynamicTextParameterType) null;
         return null;
     }
 
@@ -415,7 +415,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     }
 
     static {
-        field_m = new tf(11, 0, 1, 2);
+        field_m = new DynamicTextParameterType(11, 0, 1, 2);
         field_u = new IntrusiveDeque();
     }
 }

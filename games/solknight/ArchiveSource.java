@@ -82,16 +82,16 @@ abstract class ArchiveSource {
         }
     }
 
-    final static pc a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         String var4 = null;
         String var5 = null;
-        pc var6 = null;
-        pc stackIn_4_0 = null;
-        pc stackIn_7_0 = null;
-        pc stackIn_11_0 = null;
+        EmailValidationError var6 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -107,7 +107,7 @@ abstract class ArchiveSource {
             }
             var4 = param0.substring(0, var2_int);
             var5 = param0.substring(1 + var2_int);
-            var6 = BufferedSocket.b((byte) -126, var4);
+            var6 = BufferedSocket.validateEmailLocalPart((byte) -126, var4);
             if (var6 == null) {
               return ArchiveSourceManager.a(var5, 62);
             }

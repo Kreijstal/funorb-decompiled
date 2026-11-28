@@ -27,25 +27,25 @@ abstract class NetworkGameClient extends GameApplet {
         }
         if (var2 == 0 ||
           var2 == 1) {
-          if (el.field_D[1]) {
+          if (RadialSelectorWidget.field_D[1]) {
             ArchiveProvider.a(57, 2);
           }
-          if (el.field_D[2]) {
+          if (RadialSelectorWidget.field_D[2]) {
             ce.a(3, param0 - 106);
           }
-          if (el.field_D[3]) {
+          if (RadialSelectorWidget.field_D[3]) {
             gh.a((byte) -89, 4);
           }
-          if (el.field_D[4]) {
+          if (RadialSelectorWidget.field_D[4]) {
             fh.a(5, 8100);
           }
-          if (el.field_D[5]) {
+          if (RadialSelectorWidget.field_D[5]) {
             AccountNameAvailabilityValidator.b(6, (byte) -66);
           }
-          if (el.field_D[6]) {
+          if (RadialSelectorWidget.field_D[6]) {
             AccountRegistrationPanel.a(param0 ^ -1101, 7);
           }
-          if (el.field_D[8]) {
+          if (RadialSelectorWidget.field_D[8]) {
             sd.a((byte) 38);
           }
         }
@@ -202,7 +202,7 @@ abstract class NetworkGameClient extends GameApplet {
         var4 = StarCannon.field_A;
         var2 = SocketArchiveNetworkClient.field_t;
         if (64 > var2 &&
-          el.field_D[var2]) {
+          RadialSelectorWidget.field_D[var2]) {
           if (!param0) {
             return;
           }
@@ -495,7 +495,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.e(-128);
           mf.a(true, DialogMessagePane.field_E);
         }
-        if (el.field_D[8]) {
+        if (RadialSelectorWidget.field_D[8]) {
           fb.a((byte) 10);
         }
     }
@@ -508,7 +508,7 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void e(byte param0) {
-        el.field_D[1] = true;
+        RadialSelectorWidget.field_D[1] = true;
         if (param0 != -6) {
           this.updateLoginFlow((byte) 11);
         }
@@ -537,7 +537,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void j(int param0) {
         int discarded$0 = 0;
-        el.field_D[2] = true;
+        RadialSelectorWidget.field_D[2] = true;
         if (param0 != -1) {
           discarded$0 = this.attemptReconnect(-8);
         }
@@ -638,10 +638,10 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 13) {
             try {
               if (null == qa.field_b) {
-                qa.field_b = new gg(nb.field_e, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                qa.field_b = new AsyncUrlDownload(nb.field_e, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (qa.field_b.c((byte) -127)) {
-                var10 = qa.field_b.a((byte) 60);
+              if (qa.field_b.pollDownloadCompletion((byte) -127)) {
+                var10 = qa.field_b.getDownloadedResponse((byte) 60);
                 if (var10 != null) {
                   var7 = va.decodeCp1252String(0, 107, var10.payload, var10.position);
                   ci.a(var7, param0 - 11);
@@ -685,7 +685,7 @@ abstract class NetworkGameClient extends GameApplet {
 
     private final void i(int param0) {
         int var2 = 28 % ((param0 + 8) / 35);
-        el.field_D[4] = true;
+        RadialSelectorWidget.field_D[4] = true;
     }
 
     final void updateLoginFlow(byte param0) {
@@ -727,13 +727,13 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void a(boolean param0, int param1) {
-        el.field_D[16] = true;
-        el.field_D[7] = true;
-        el.field_D[18] = true;
-        el.field_D[8] = param0;
-        el.field_D[17] = true;
-        el.field_D[3] = true;
-        el.field_D[param1] = true;
+        RadialSelectorWidget.field_D[16] = true;
+        RadialSelectorWidget.field_D[7] = true;
+        RadialSelectorWidget.field_D[18] = true;
+        RadialSelectorWidget.field_D[8] = param0;
+        RadialSelectorWidget.field_D[17] = true;
+        RadialSelectorWidget.field_D[3] = true;
+        RadialSelectorWidget.field_D[param1] = true;
     }
 
     final void a(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
@@ -886,7 +886,7 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void l(int param0) {
-        el.field_D[5] = true;
+        RadialSelectorWidget.field_D[5] = true;
         if (param0 <= 97) {
           this.field_q = -96;
         }

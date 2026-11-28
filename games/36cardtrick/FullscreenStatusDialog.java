@@ -195,8 +195,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         byte[] var21;
         int[] var22;
         var8 = Main.field_T;
-        var1 = new RgbSprite[cf.field_c];
-        for (var2 = 0; var2 < cf.field_c; var2++) {
+        var1 = new RgbSprite[SpriteTextureProvider.field_c];
+        for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
           var3 = NetworkArchiveRequest.field_q[var2] * hb.field_a[var2];
           var21 = EmailFormatValidator.field_k[var2];
           if (!InteractiveWidget.field_y[var2]) {

@@ -51,7 +51,7 @@ final class h extends IntrusiveNode {
           }
           var4 = (pg) (nd.field_h.beginBackward(-18110));
           while (var4 != null) {
-            tm.a(false, var4, param0);
+            DisplayMode.a(false, var4, param0);
             var4 = (pg) (nd.field_h.nextBackward((byte) -122));
           }
           return;

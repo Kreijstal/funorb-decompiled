@@ -332,7 +332,7 @@ final class mi extends ea implements Cloneable {
           aa.field_a.a(128, param4 * 12, param1 * 12, 0, (byte) -111);
           if (0 >= param3) {
             if (param3 < 0) {
-              this.field_y = al.field_h;
+              this.field_y = DisplayMode.field_h;
             } else {
               if (0 < param5) {
                 this.field_y = ag.field_c;
@@ -390,7 +390,7 @@ final class mi extends ea implements Cloneable {
         }
         if (0 != this.field_m) {
           if (this.field_B) {
-            stackIn_6_0 = pa.field_H;
+            stackIn_6_0 = RadialSelectorWidget.field_H;
           } else {
             stackIn_6_0 = this.field_y[(this.field_E + this.field_m) % 12];
           }
@@ -410,7 +410,7 @@ final class mi extends ea implements Cloneable {
               vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
             }
             if (this.field_B) {
-              stackIn_31_0 = pa.field_H;
+              stackIn_31_0 = RadialSelectorWidget.field_H;
             } else {
               stackIn_31_0 = this.field_y[(this.field_E + this.field_m) % 12];
             }
@@ -425,7 +425,7 @@ final class mi extends ea implements Cloneable {
           }
           if (null == this.field_C) {
             if (this.field_B) {
-              stackIn_40_0 = pa.field_H;
+              stackIn_40_0 = RadialSelectorWidget.field_H;
             } else {
               stackIn_40_0 = this.field_y[(this.field_E + this.field_m) % 12];
             }
@@ -440,7 +440,7 @@ final class mi extends ea implements Cloneable {
           }
           vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           if (this.field_B) {
-            stackIn_48_0 = pa.field_H;
+            stackIn_48_0 = RadialSelectorWidget.field_H;
           } else {
             stackIn_48_0 = this.field_y[(this.field_E + this.field_m) % 12];
           }
@@ -461,7 +461,7 @@ final class mi extends ea implements Cloneable {
             vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           }
           if (this.field_B) {
-            stackIn_20_0 = pa.field_H;
+            stackIn_20_0 = RadialSelectorWidget.field_H;
           } else {
             stackIn_20_0 = this.field_y[(this.field_E + this.field_m) % 12];
           }
@@ -480,7 +480,7 @@ final class mi extends ea implements Cloneable {
             vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           }
           if (this.field_B) {
-            stackIn_60_0 = pa.field_H;
+            stackIn_60_0 = RadialSelectorWidget.field_H;
           } else {
             stackIn_60_0 = this.field_y[(this.field_E + this.field_m) % 12];
           }
@@ -488,7 +488,7 @@ final class mi extends ea implements Cloneable {
         } else {
           if (null == this.field_C) {
             if (this.field_B) {
-              stackIn_69_0 = pa.field_H;
+              stackIn_69_0 = RadialSelectorWidget.field_H;
             } else {
               stackIn_69_0 = this.field_y[(this.field_E + this.field_m) % 12];
             }
@@ -496,7 +496,7 @@ final class mi extends ea implements Cloneable {
           } else {
             vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
             if (this.field_B) {
-              stackIn_77_0 = pa.field_H;
+              stackIn_77_0 = RadialSelectorWidget.field_H;
             } else {
               stackIn_77_0 = this.field_y[(this.field_E + this.field_m) % 12];
             }
@@ -542,7 +542,7 @@ final class mi extends ea implements Cloneable {
     mi(PuzzleTile param0, boolean param1) {
         super(param0);
         this.field_w = false;
-        this.field_y = al.field_h;
+        this.field_y = DisplayMode.field_h;
         this.field_B = false;
         this.field_z = null;
         this.field_C = null;

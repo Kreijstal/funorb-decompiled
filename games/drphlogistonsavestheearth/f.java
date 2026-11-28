@@ -56,7 +56,7 @@ final class f extends IntrusiveNode {
               return stackIn_4_0;
             }
             var6_int = -105 % ((param1 - 4) / 34);
-            if (hh.field_b == tl.field_O) {
+            if (hh.field_b == MarkerSliderWidget.field_O) {
               if (param2) {
                 var11 = (String) null;
                 AlphaWidgetContainer.field_H = IterableNodeHashTable.a(ld.field_b, param3, (String) null, 0, false);
@@ -67,29 +67,29 @@ final class f extends IntrusiveNode {
               WhirlpoolHasher.field_p.writeByte(14, (byte) -107);
               WhirlpoolHasher.field_p.writeByte(AlphaWidgetContainer.field_H.b((byte) -98).field_c, (byte) -115);
               qj.a(-1, 14656);
-              tl.field_O = i.field_b;
+              MarkerSliderWidget.field_O = i.field_b;
             }
-            if (i.field_b == tl.field_O &&
+            if (i.field_b == MarkerSliderWidget.field_O &&
               NameSuggestionsPanel.a(1, 5929)) {
               var7 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               if (var7 == 0) {
-                tl.field_O = ModalDialog.field_T;
+                MarkerSliderWidget.field_O = ModalDialog.field_T;
               } else {
                 t.field_b = var7;
                 gf.field_C = -1;
-                tl.field_O = ProgressDialog.field_qb;
+                MarkerSliderWidget.field_O = ProgressDialog.field_qb;
               }
               LabeledWidgetContainer.field_N.position = 0;
             }
-            if (tl.field_O == ModalDialog.field_T &&
+            if (MarkerSliderWidget.field_O == ModalDialog.field_T &&
               NameSuggestionsPanel.a(8, 5929)) {
               s.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
               le.a(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
-              tl.field_O = uf.field_c;
+              MarkerSliderWidget.field_O = uf.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (tl.field_O == uf.field_c &&
+            if (MarkerSliderWidget.field_O == uf.field_c &&
               NameSuggestionsPanel.a(1, 5929)) {
               var7Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
               LabeledWidgetContainer.field_N.position = 0;
@@ -98,7 +98,7 @@ final class f extends IntrusiveNode {
               if (0 != var7Lifetime1 &&
                 var7Lifetime1 != 1) {
                 if (var7Lifetime1 != 8) {
-                  tl.field_O = ProgressDialog.field_qb;
+                  MarkerSliderWidget.field_O = ProgressDialog.field_qb;
                   gf.field_C = -1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -110,11 +110,11 @@ final class f extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                tl.field_O = sg.field_d;
+                MarkerSliderWidget.field_O = sg.field_d;
                 gf.field_C = -1;
               }
             }
-            if (sg.field_d == tl.field_O &&
+            if (sg.field_d == MarkerSliderWidget.field_O &&
               GameAppletShell.d(-29427)) {
               ld.field_b = LabeledWidgetContainer.field_N.readLong((byte) -53);
               WhirlpoolHasher.field_j = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
@@ -127,10 +127,10 @@ final class f extends IntrusiveNode {
               }
               if (!param2) {
                 stackIn_43_0 = (0 != (8 & var8));
-                fl.field_i = stackIn_43_0;
+                DisplayMode.field_i = stackIn_43_0;
                 stackIn_46_0 = (0 != (var8 & 4));
                 ProxySocketConnector.field_r = stackIn_46_0;
-                if (!fl.field_i) {
+                if (!DisplayMode.field_i) {
                 }
               }
               if (ViewportSizingController.field_d) {
@@ -147,7 +147,7 @@ final class f extends IntrusiveNode {
               var12 = (CharSequence) ((Object) SecondaryNodeDequeIterator.field_d);
               ProgressDialog.field_pb = rh.a(117, var12);
               rh.field_a = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
-              tl.field_O = SectorCacheStore.field_d;
+              MarkerSliderWidget.field_O = SectorCacheStore.field_d;
               if (AlphaWidgetContainer.field_H.b((byte) -98) == ll.field_p) {
                 p.field_d.rememberLoginMethod(nb.a(108), (byte) -50);
               } else {
@@ -186,7 +186,7 @@ final class f extends IntrusiveNode {
               stackIn_75_0 = t.field_b;
               return stackIn_75_0;
             }
-            if (tl.field_O == ProgressDialog.field_qb &&
+            if (MarkerSliderWidget.field_O == ProgressDialog.field_qb &&
               GameAppletShell.d(-29427)) {
               eg.a((byte) 126);
               if (t.field_b == 7 &&

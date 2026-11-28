@@ -203,7 +203,7 @@ final class cp extends gd {
           en.field_b = new RgbSprite[param4.length];
           var7 = 0;
           if (param2 != -36) {
-            cp.f(104, 12, -116);
+            cp.floorDivideByPositiveDivisor(104, 12, -116);
           }
           while (var7 < param4.length) {
             en.field_b[var7] = new RgbSprite(317, 34);
@@ -231,7 +231,7 @@ final class cp extends gd {
         }
     }
 
-    final static int f(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = 49 % ((56 - param0) / 49);
         int var4 = param2 >>> 31;
         return (var4 + param2) / param1 - var4;

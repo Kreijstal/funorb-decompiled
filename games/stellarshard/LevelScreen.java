@@ -434,7 +434,7 @@ final class LevelScreen extends ib {
                   return;
                 }
                 n.field_L = 255;
-                if (v.field_e) {
+                if (AsyncUrlDownload.field_e) {
                   this.field_l = -1;
                   if (var4 != 0) {
                     this.field_l = 7;
@@ -448,7 +448,7 @@ final class LevelScreen extends ib {
                 }
                 ProxyAuthenticationRequiredException.field_c = 8;
                 AlphaWidgetContainer.field_D = true;
-                ta.a(v.field_e, 713);
+                ta.a(AsyncUrlDownload.field_e, 713);
                 if (var4 == 0) {
                   return;
                 }
@@ -456,7 +456,7 @@ final class LevelScreen extends ib {
               ProxyAuthenticationRequiredException.field_c = 2;
               oc.field_d = false;
               n.field_L = 255;
-              if (!v.field_e) {
+              if (!AsyncUrlDownload.field_e) {
                 this.field_l = 9;
                 if (var4 == 0) {
                   return;
@@ -480,7 +480,7 @@ final class LevelScreen extends ib {
                   return;
                 }
                 n.field_L = 255;
-                if (!v.field_e) {
+                if (!AsyncUrlDownload.field_e) {
                   this.field_l = 6;
                   if (var4 != 0) {
                     this.field_l = -1;
@@ -494,7 +494,7 @@ final class LevelScreen extends ib {
                 }
                 AlphaWidgetContainer.field_D = true;
                 ProxyAuthenticationRequiredException.field_c = 8;
-                ta.a(v.field_e, 713);
+                ta.a(AsyncUrlDownload.field_e, 713);
                 if (var4 == 0) {
                   return;
                 }
@@ -513,7 +513,7 @@ final class LevelScreen extends ib {
                 if (param1 != 8) {
                   return;
                 }
-                if (!v.field_e) {
+                if (!AsyncUrlDownload.field_e) {
                   this.field_l = 9;
                   if (var4 != 0) {
                     this.field_l = -1;
@@ -563,14 +563,14 @@ final class LevelScreen extends ib {
                 ArchiveNetworkClient.field_n != 0 &&
                 gh.field_c != 1) {
                 if (param1 == 0 &&
-                  a.entities[0] != null &&
-                  a.entities[0].kind == -1) {
+                  DisplayMode.entities[0] != null &&
+                  DisplayMode.entities[0].kind == -1) {
                   IsaacRandom.field_j = null;
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  if ((param1 == 0 && (null == a.entities[0] ||
-                    a.entities[0].kind != -1)) &&
+                  if ((param1 == 0 && (null == DisplayMode.entities[0] ||
+                    DisplayMode.entities[0].kind != -1)) &&
                     (decompiledFrameRemainder0 = !(DropTargetWidgetContainer.field_A <= 1))) {
                     MatchingFieldValidator.e((byte) 97);
                     vc.field_h.m((byte) 127);
@@ -618,7 +618,7 @@ final class LevelScreen extends ib {
                               n.field_L = 255;
                             }
                             ProxyAuthenticationRequiredException.field_c = 1;
-                            if (!v.field_e) {
+                            if (!AsyncUrlDownload.field_e) {
                               this.field_l = 9;
                               decompiledFrameRemainder0 = (var4 != 0);
                             }
@@ -633,7 +633,7 @@ final class LevelScreen extends ib {
                                 if (ProxyAuthenticationRequiredException.field_c != 3) {
                                   n.field_L = 255;
                                 }
-                                if (v.field_e) {
+                                if (AsyncUrlDownload.field_e) {
                                   this.field_l = -1;
                                   if (var4 != 0) {
                                     this.field_l = 9;
@@ -670,7 +670,7 @@ final class LevelScreen extends ib {
                                   n.field_L = 255;
                                 }
                                 ProxyAuthenticationRequiredException.field_c = 2;
-                                if (v.field_e) {
+                                if (AsyncUrlDownload.field_e) {
                                   this.field_l = -1;
                                   decompiledFrameRemainder0 = (var4 != 0);
                                 }
@@ -686,8 +686,8 @@ final class LevelScreen extends ib {
                     if ((decompiledFrameRemainder0) &&
                       (1 == param1 ||
                       var4 != 0)) {
-                      if (a.entities[0] == null ||
-                        a.entities[0].kind != -1) {
+                      if (DisplayMode.entities[0] == null ||
+                        DisplayMode.entities[0].kind != -1) {
                         if (!(DropTargetWidgetContainer.field_A > 1)) {
                           MatchingFieldValidator.e((byte) 93);
                           vc.field_h.m((byte) 127);
@@ -704,7 +704,7 @@ final class LevelScreen extends ib {
                           IsaacRandom.field_j = null;
                           if (var4 != 0) {
                             StripedProgressWidget.field_H = 0;
-                            a.entities[0].field_g = -150;
+                            DisplayMode.entities[0].field_g = -150;
                             IsaacRandom.field_j = null;
                             if (DualLinkDequeIterator.field_e != null) {
                               nd.a(-26621, DualLinkDequeIterator.field_e);
@@ -717,7 +717,7 @@ final class LevelScreen extends ib {
                         }
                       } else {
                         StripedProgressWidget.field_H = 0;
-                        a.entities[0].field_g = -150;
+                        DisplayMode.entities[0].field_g = -150;
                         IsaacRandom.field_j = null;
                         if (var4 != 0) {
                           if (DualLinkDequeIterator.field_e != null) {
@@ -748,7 +748,7 @@ final class LevelScreen extends ib {
             if (param1 == 9) {
               n.field_L = 255;
               ProxyAuthenticationRequiredException.field_c = 0;
-              if (v.field_e) {
+              if (AsyncUrlDownload.field_e) {
                 this.field_l = -1;
                 if (var4 == 0) {
                   return;
@@ -764,7 +764,7 @@ final class LevelScreen extends ib {
             }
           } else {
             if (param1 == 0) {
-              boolean decompiledSharedTail0 = !(v.field_e);
+              boolean decompiledSharedTail0 = !(AsyncUrlDownload.field_e);
               if (!decompiledSharedTail0) {
                 this.field_l = -1;
                 decompiledSharedTail0 = (var4 != 0);
@@ -863,8 +863,8 @@ final class LevelScreen extends ib {
           if (ProxyAuthenticationRequiredException.field_c == 0) {
             var5_int = 5883647;
             if (param2 == 0) {
-              if (a.entities[0] != null &&
-                a.entities[0].kind == -1) {
+              if (DisplayMode.entities[0] != null &&
+                DisplayMode.entities[0].kind == -1) {
                 DebouncedFieldValidator.a(dj.field_c, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
@@ -879,8 +879,8 @@ final class LevelScreen extends ib {
               }
             }
             if (1 == param2) {
-              if (null != a.entities[0] &&
-                -1 == a.entities[0].kind) {
+              if (null != DisplayMode.entities[0] &&
+                -1 == DisplayMode.entities[0].kind) {
                 DebouncedFieldValidator.a(AgeValidator.field_n, param2, -1, false, 320, var5_int, param3);
                 if (var6 == 0) {
                   return;
@@ -1297,7 +1297,7 @@ final class LevelScreen extends ib {
             (ProxyAuthenticationRequiredException.field_c == 7)) {
             if (DualLinkNode.a(-1)) {
               n.field_L = 255;
-              ProxyAuthenticationRequiredException.field_c = fg.field_O;
+              ProxyAuthenticationRequiredException.field_c = RadialSelectorWidget.field_O;
               decompiledFrameRemainder3 = (var14 != 0);
             }
             if (decompiledFrameRemainder3) {
@@ -1419,7 +1419,7 @@ final class LevelScreen extends ib {
             var3 = var2.field_N + 200;
             var4 = 4 + (var2.field_x + var2.field_r);
             SoftwareRasterizer.fillRectangleAlpha(112, 190, 416, 20 + 5 * var4 + 60, 0, 192);
-            ed.a(-6313, 103, 183, fg.field_P, 434, 80 + var4 * 5 + 14);
+            ed.a(-6313, 103, 183, RadialSelectorWidget.field_P, 434, 80 + var4 * 5 + 14);
             var2.drawCentred(qj.field_b, 320, var3, 10742263, -1);
             stackIn_104_0 = var2;
             stackIn_105_1 = !(tf.field_a.isEmpty(0));
@@ -1429,7 +1429,7 @@ final class LevelScreen extends ib {
             stackIn_116_1 = 320;
             stackIn_116_2 = -4;
             stackIn_117_3 = (ld.field_F == 0);
-            if (this.a(stackIn_116_1, stackIn_116_2, stackIn_117_3, var4 * 3 + var3, v.field_e, ContentTransitionDialog.field_T, 5883647) &&
+            if (this.a(stackIn_116_1, stackIn_116_2, stackIn_117_3, var4 * 3 + var3, AsyncUrlDownload.field_e, ContentTransitionDialog.field_T, 5883647) &&
               n.field_L <= 0) {
               am.a(5, 4, -122);
             }
@@ -1442,7 +1442,7 @@ final class LevelScreen extends ib {
             stackIn_138_1 = 320;
             stackIn_138_2 = param0 ^ -87;
             stackIn_139_3 = (ld.field_F == 1);
-            if (this.a(stackIn_138_1, stackIn_138_2, stackIn_139_3, 30 + var4 / 2 + (var3 + 4 * var4), v.field_e, sg.field_b, 5883647)) {
+            if (this.a(stackIn_138_1, stackIn_138_2, stackIn_139_3, 30 + var4 / 2 + (var3 + 4 * var4), AsyncUrlDownload.field_e, sg.field_b, 5883647)) {
               oc.field_d = false;
               ProxyAuthenticationRequiredException.field_a = 0;
               ue.field_a = 0;
@@ -1473,7 +1473,7 @@ final class LevelScreen extends ib {
           if (ProxyAuthenticationRequiredException.field_c == 1) {
             hk.field_l[1].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(12, 96, 616, 336, 0, 192);
-            ed.a(-6313, 3, 89, fg.field_P, 634, 343);
+            ed.a(-6313, 3, 89, RadialSelectorWidget.field_P, 634, 343);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
             var2_intLifetime1 = 84;
             var3Lifetime1 = 104;
@@ -1559,7 +1559,7 @@ final class LevelScreen extends ib {
             boolean decompiledFrameRemainder1 = true;
             hk.field_l[0].draw(0, 0);
             SoftwareRasterizer.fillRectangleAlpha(128, 105, 384, 295, 0, 192);
-            ed.a(-6313, 119, 98, fg.field_P, 402, 302);
+            ed.a(-6313, 119, 98, RadialSelectorWidget.field_P, 402, 302);
             DebouncedFieldValidator.a(li.field_b, 9, -1, false, 320, 5883647, 439);
             if (DualLinkNode.a(-1)) {
               qj.field_a.drawCentred(RichTextLayout.field_p, 320, 159, 0, -1);
@@ -1719,7 +1719,7 @@ final class LevelScreen extends ib {
           if (ProxyAuthenticationRequiredException.field_c == 3) {
             this.field_r = -1;
             SoftwareRasterizer.fillRectangleAlpha(108, 112, 424, 296, 0, 192);
-            ed.a(-6313, 99, 105, fg.field_P, 442, 303);
+            ed.a(-6313, 99, 105, RadialSelectorWidget.field_P, 442, 303);
             SoftwareRasterizer.drawRoundedRectangleOutline(175, 129, 282, 82, 4, 2387345);
             boolean decompiledSharedTail0 = (3 == bb.field_d);
             if (!decompiledSharedTail0) {

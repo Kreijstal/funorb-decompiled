@@ -53,20 +53,20 @@ final class wd {
             !(param2 <= db.field_l.length)) {
             db.field_l = new int[2 * param2];
           }
-          if (re.field_c == null) {
-            re.field_c = new int[(param2 + param1) * 2];
+          if (GameMenuScreen.field_c == null) {
+            GameMenuScreen.field_c = new int[(param2 + param1) * 2];
             if (null == ma.field_a ||
               !(param2 <= ma.field_a.length)) {
               ma.field_a = new boolean[2 * param2];
             }
           } else {
-            if (re.field_c.length >= param2 + param1) {
+            if (GameMenuScreen.field_c.length >= param2 + param1) {
               if (null == ma.field_a ||
                 !(param2 <= ma.field_a.length)) {
                 ma.field_a = new boolean[2 * param2];
               }
             } else {
-              re.field_c = new int[(param2 + param1) * 2];
+              GameMenuScreen.field_c = new int[(param2 + param1) * 2];
               if (null == ma.field_a ||
                 !(param2 <= ma.field_a.length)) {
                 ma.field_a = new boolean[2 * param2];
@@ -86,9 +86,9 @@ final class wd {
                 !(param2 <= db.field_l.length)) {
                 db.field_l = new int[2 * param2];
               }
-              if (re.field_c == null ||
-                !(re.field_c.length >= param2 + param1)) {
-                re.field_c = new int[(param2 + param1) * 2];
+              if (GameMenuScreen.field_c == null ||
+                !(GameMenuScreen.field_c.length >= param2 + param1)) {
+                GameMenuScreen.field_c = new int[(param2 + param1) * 2];
               }
               if (null == ma.field_a ||
                 !(param2 <= ma.field_a.length)) {
@@ -104,9 +104,9 @@ final class wd {
                   !(param2 <= db.field_l.length)) {
                   db.field_l = new int[2 * param2];
                 }
-                if (re.field_c == null ||
-                  !(re.field_c.length >= param2 + param1)) {
-                  re.field_c = new int[(param2 + param1) * 2];
+                if (GameMenuScreen.field_c == null ||
+                  !(GameMenuScreen.field_c.length >= param2 + param1)) {
+                  GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                 }
                 if (null == ma.field_a ||
                   !(param2 <= ma.field_a.length)) {
@@ -122,9 +122,9 @@ final class wd {
                   !(param2 <= db.field_l.length)) {
                   db.field_l = new int[2 * param2];
                 }
-                if (re.field_c == null ||
-                  !(re.field_c.length >= param2 + param1)) {
-                  re.field_c = new int[(param2 + param1) * 2];
+                if (GameMenuScreen.field_c == null ||
+                  !(GameMenuScreen.field_c.length >= param2 + param1)) {
+                  GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                 }
                 if (null == ma.field_a ||
                   !(param2 <= ma.field_a.length)) {
@@ -143,20 +143,20 @@ final class wd {
                 !(param2 <= db.field_l.length)) {
                 db.field_l = new int[2 * param2];
               }
-              if (re.field_c == null) {
-                re.field_c = new int[(param2 + param1) * 2];
+              if (GameMenuScreen.field_c == null) {
+                GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                 if (null == ma.field_a ||
                   !(param2 <= ma.field_a.length)) {
                   ma.field_a = new boolean[2 * param2];
                 }
               } else {
-                if (re.field_c.length >= param2 + param1) {
+                if (GameMenuScreen.field_c.length >= param2 + param1) {
                   if (null == ma.field_a ||
                     !(param2 <= ma.field_a.length)) {
                     ma.field_a = new boolean[2 * param2];
                   }
                 } else {
-                  re.field_c = new int[(param2 + param1) * 2];
+                  GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                   if (null == ma.field_a ||
                     !(param2 <= ma.field_a.length)) {
                     ma.field_a = new boolean[2 * param2];
@@ -173,20 +173,20 @@ final class wd {
                   !(param2 <= db.field_l.length)) {
                   db.field_l = new int[2 * param2];
                 }
-                if (re.field_c == null) {
-                  re.field_c = new int[(param2 + param1) * 2];
+                if (GameMenuScreen.field_c == null) {
+                  GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                   if (null == ma.field_a ||
                     !(param2 <= ma.field_a.length)) {
                     ma.field_a = new boolean[2 * param2];
                   }
                 } else {
-                  if (re.field_c.length >= param2 + param1) {
+                  if (GameMenuScreen.field_c.length >= param2 + param1) {
                     if (null == ma.field_a ||
                       !(param2 <= ma.field_a.length)) {
                       ma.field_a = new boolean[2 * param2];
                     }
                   } else {
-                    re.field_c = new int[(param2 + param1) * 2];
+                    GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                     if (null == ma.field_a ||
                       !(param2 <= ma.field_a.length)) {
                       ma.field_a = new boolean[2 * param2];
@@ -203,20 +203,20 @@ final class wd {
                   !(param2 <= db.field_l.length)) {
                   db.field_l = new int[2 * param2];
                 }
-                if (re.field_c == null) {
-                  re.field_c = new int[(param2 + param1) * 2];
+                if (GameMenuScreen.field_c == null) {
+                  GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                   if (null == ma.field_a ||
                     !(param2 <= ma.field_a.length)) {
                     ma.field_a = new boolean[2 * param2];
                   }
                 } else {
-                  if (re.field_c.length >= param2 + param1) {
+                  if (GameMenuScreen.field_c.length >= param2 + param1) {
                     if (null == ma.field_a ||
                       !(param2 <= ma.field_a.length)) {
                       ma.field_a = new boolean[2 * param2];
                     }
                   } else {
-                    re.field_c = new int[(param2 + param1) * 2];
+                    GameMenuScreen.field_c = new int[(param2 + param1) * 2];
                     if (null == ma.field_a ||
                       !(param2 <= ma.field_a.length)) {
                       ma.field_a = new boolean[2 * param2];

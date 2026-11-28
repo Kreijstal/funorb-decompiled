@@ -350,7 +350,7 @@ abstract class SocketConnector {
           }
           var2Lifetime8 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2right", 1);
           if (var2Lifetime8 != null) {
-            pa.field_E = 255 & var2Lifetime8[0];
+            RadialSelectorWidget.field_E = 255 & var2Lifetime8[0];
           }
           var2Lifetime9 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2up", 1);
           if (var2Lifetime9 != null) {
@@ -1357,7 +1357,7 @@ abstract class SocketConnector {
           }
           var2Lifetime259 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_13", 1);
           if (var2Lifetime259 != null) {
-            jp.field_b = fa.a((byte) -93, var2Lifetime259);
+            EmailValidationError.field_b = fa.a((byte) -93, var2Lifetime259);
           }
           var2Lifetime260 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_19", 1);
           if (var2Lifetime260 != null) {

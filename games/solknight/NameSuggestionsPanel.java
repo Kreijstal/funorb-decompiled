@@ -159,7 +159,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           qf.field_d = new int[nb.field_c];
           rg.field_e = new boolean[nb.field_c];
           IndexedSpriteState.field_h = new int[nb.field_c];
-          uj.field_b = new int[nb.field_c];
+          DisplayMode.field_b = new int[nb.field_c];
           sa.field_l = new int[nb.field_c];
           jc.field_c = new byte[nb.field_c][];
           uf.field_s = new byte[nb.field_c][];
@@ -177,7 +177,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             sa.field_l[var4Lifetime2] = var17.readUnsignedShort(11);
           }
           for (var4Lifetime3 = 0; nb.field_c > var4Lifetime3; var4Lifetime3++) {
-            uj.field_b[var4Lifetime3] = var17.readUnsignedShort(param0 + 40);
+            DisplayMode.field_b[var4Lifetime3] = var17.readUnsignedShort(param0 + 40);
           }
           var17.position = param1.length + (-7 - 8 * nb.field_c + 3 - 3 * var3);
           GuestPlayConfirmationForm.field_H = new int[var3];
@@ -190,7 +190,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           var17.position = 0;
           for (var4Lifetime5 = param0; var4Lifetime5 < nb.field_c; var4Lifetime5++) {
             var5 = sa.field_l[var4Lifetime5];
-            var6 = uj.field_b[var4Lifetime5];
+            var6 = DisplayMode.field_b[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;
@@ -275,7 +275,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           if (!param0) {
             field_H = -117;
           }
-          var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, qf.field_d, sa.field_l, uj.field_b, GuestPlayConfirmationForm.field_H, jc.field_c);
+          var2 = new CoverageBitmapFont(param1, IndexedSpriteState.field_h, qf.field_d, sa.field_l, DisplayMode.field_b, GuestPlayConfirmationForm.field_H, jc.field_c);
           og.a((byte) -97);
           stackIn_6_0 = var2;
           return stackIn_6_0;

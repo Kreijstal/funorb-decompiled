@@ -124,7 +124,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 113, "normalwall");
                 if (var2 != null) {
-                  gh.field_O = ll.a(0, var2);
+                  RadialSelectorWidget.field_O = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 124, "lowwalls");
                 if (var2 != null) {
@@ -148,7 +148,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 127, "ndlev");
                 if (var2 != null) {
-                  gh.field_L = ll.a(param0 ^ 96, var2);
+                  RadialSelectorWidget.field_L = ll.a(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 101, "groundlevel");
                 if (null != var2) {
@@ -384,7 +384,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 71, "clicktoselect");
                 if (var2 != null) {
-                  ef.field_a = ll.a(0, var2);
+                  DisplayMode.field_a = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 94, "clicktofire");
                 if (null != var2) {
@@ -548,7 +548,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 121, "outofstock");
                 if (var2 != null) {
-                  bh.field_j = ll.a(0, var2);
+                  AsyncUrlDownload.field_j = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 117, "armourcolon");
                 if (null != var2) {
@@ -600,7 +600,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 123, "snapaccur");
                 if (null != var2) {
-                  ef.field_c = ll.a(0, var2);
+                  DisplayMode.field_c = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 112, "rateoffires,0");
                 if (var2 != null) {
@@ -2240,11 +2240,11 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 119, "act2");
                 if (null != var2) {
-                  bh.field_b = ll.a(param0 ^ 96, var2);
+                  AsyncUrlDownload.field_b = ll.a(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 81, "act1");
                 if (null != var2) {
-                  ef.field_b = ll.a(0, var2);
+                  DisplayMode.field_b = ll.a(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 120, "missionspace");
                 if (null != var2) {
@@ -2870,7 +2870,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 80, "keycode_C");
                 if (null != var2) {
-                  ef.field_h = var2[0] & 255;
+                  DisplayMode.field_h = var2[0] & 255;
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 104, "keycode_COMMA");
                 if (null != var2) {

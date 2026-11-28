@@ -33,7 +33,7 @@ abstract class FrameTimer {
 
     final static void a(int param0, boolean param1, String param2, boolean param3) {
         try {
-          he.resetAccountDialogState((byte) -87);
+          PendingServiceAcknowledgement.resetAccountDialogState((byte) -87);
           ResourceArchive.field_f.closeAllDialogs(31410);
           ok.field_a = new LoginPanel(ValidationStatusWidget.field_F, (String) null, lb.field_d, param3, param1);
           LogoPoseCalculator.field_d = new StandardContentDialog(ResourceArchive.field_f, ok.field_a);

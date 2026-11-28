@@ -633,7 +633,7 @@ final class GameSession {
                       if (MixedSupport011.booleanArrayState0002[97]) {
                         integerLocal31 += 2;
                       }
-                      if (MixedSupport011.booleanArrayState0002[NetworkSupport008.integerState0558]) {
+                      if (MixedSupport011.booleanArrayState0002[AsyncUrlDownload.integerState0558]) {
                         integerLocal31 += 4;
                       }
                       if (MixedSupport011.booleanArrayState0002[MixedSupport132.integerState0821] ||
@@ -1914,8 +1914,8 @@ final class GameSession {
             integerLocal15 = animatedTileRegionArgument11.integerState0818 + animatedTileRegionArgument11.integerState0815;
           }
         }
-        integerLocal16 = Bzip2State.computeInteger1754(23841, integerArgument7 * integerArgument7 + integerArgument9 * integerArgument9, -(integerArgument4 * integerArgument7 + integerArgument6 * integerArgument9) * bucketBoardArgument2.boardWidth);
-        integerLocal17 = Bzip2State.computeInteger1754(23841, integerArgument8, -integerArgument5 * bucketBoardArgument2.boardHeight);
+        integerLocal16 = Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument7 * integerArgument7 + integerArgument9 * integerArgument9, -(integerArgument4 * integerArgument7 + integerArgument6 * integerArgument9) * bucketBoardArgument2.boardWidth);
+        integerLocal17 = Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument8, -integerArgument5 * bucketBoardArgument2.boardHeight);
         integerLocal18 = integerLocal16;
         if (integerLocal16 >= integerLocal8) {
           if (integerLocal16 > integerLocal9) {
@@ -3731,13 +3731,13 @@ final class GameSession {
                             if (this.integerState0628 >= 93) {
                               SoftwareRaster.fillRoundedRectangleAlpha(281, integerLocal176 + 54 - 2, 78, 40, 4, 65280, 100);
                             } else {
-                              integerLocal59 = Bzip2State.computeInteger1754(23841, 80, LobbyRoomRow.integerArrayState0239[this.integerState0628 - 80 + 1] * 18 + 40);
+                              integerLocal59 = Bzip2State.floorDivideByPositiveDivisor(23841, 80, LobbyRoomRow.integerArrayState0239[this.integerState0628 - 80 + 1] * 18 + 40);
                             }
                           } else {
-                            integerLocal57 = integerLocal57 + Bzip2State.computeInteger1754(23841, 80, this.integerState0636 * 18 + 40);
+                            integerLocal57 = integerLocal57 + Bzip2State.floorDivideByPositiveDivisor(23841, 80, this.integerState0636 * 18 + 40);
                           }
                         } else {
-                          integerLocal57 = integerLocal57 + Bzip2State.computeInteger1754(23841, 80, this.integerState0632 * 18 + 40);
+                          integerLocal57 = integerLocal57 + Bzip2State.floorDivideByPositiveDivisor(23841, 80, this.integerState0632 * 18 + 40);
                         }
                         for (integerLocal10 = 0; integerLocal10 < 3; integerLocal10++) {
                           MixedSupport035.rgbSpriteArrayArrayState0006[1][0].drawScaled(302 + integerLocal10 * 18, integerLocal176 + 72, 18, 18);
@@ -4791,10 +4791,10 @@ final class GameSession {
           integerLocal25 = ((-integerLocal22 + integerLocal24) * 176 + 702) / 1404;
           integerLocal26 = integerArgument3 - integerLocal25;
           integerLocal27 = integerLocal25 + integerArgument3;
-          integerLocal28 = 320 + Bzip2State.computeInteger1754(23841, integerArgument2, integerLocal26 * 1000 + integerArgument2 / 2);
-          integerLocal29 = Bzip2State.computeInteger1754(23841, integerArgument2, 1000 * integerLocal27 + integerArgument2 / 2) + 320;
-          integerLocal30 = integerArgument7 + Bzip2State.computeInteger1754(23841, integerArgument2, 1000 * integerLocal22 + integerArgument2 / 2);
-          integerLocal31 = integerArgument7 + Bzip2State.computeInteger1754(23841, integerArgument2, 1000 * integerLocal24 + integerArgument2 / 2);
+          integerLocal28 = 320 + Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument2, integerLocal26 * 1000 + integerArgument2 / 2);
+          integerLocal29 = Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument2, 1000 * integerLocal27 + integerArgument2 / 2) + 320;
+          integerLocal30 = integerArgument7 + Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument2, 1000 * integerLocal22 + integerArgument2 / 2);
+          integerLocal31 = integerArgument7 + Bzip2State.floorDivideByPositiveDivisor(23841, integerArgument2, 1000 * integerLocal24 + integerArgument2 / 2);
           if (bucketBoardArgument1.booleanState0106) {
             stackIntegerLocal2 = (0 < bucketBoardArgument1.livesRemaining) ? 1 : 0;
           } else {

@@ -37,7 +37,7 @@ final class kg extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, java.awt.Canvas param3) {
+    final static void drawRasterToCanvas(int param0, byte param1, int param2, java.awt.Canvas param3) {
         java.awt.Graphics var4 = null;
         Exception var4_ref = null;
         RuntimeException var4_ref2 = null;
@@ -93,7 +93,7 @@ final class kg extends IntrusiveNode {
           var8 = new ee(param4);
           if (param5 != 200) {
             var9 = (java.awt.Canvas) null;
-            kg.a(-118, (byte) 38, -74, (java.awt.Canvas) null);
+            kg.drawRasterToCanvas(-118, (byte) 38, -74, (java.awt.Canvas) null);
           }
           stackIn_3_0 = ViewportSizingController.pollLoginOrRegistration(param3, param2, var8, param1, var7, param6, -23739);
           return stackIn_3_0;

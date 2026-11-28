@@ -104,7 +104,7 @@ final class ga {
         java.applet.Applet var2 = null;
         java.applet.Applet var2Lifetime1;
         java.applet.Applet var2Lifetime2;
-        if (MusicPatch.field_l == 0 - tf.field_a) {
+        if (MusicPatch.field_l == 0 - DynamicTextParameterType.field_a) {
           if (param0 == 94) {
             MusicPatch.field_l = MusicPatch.field_l + 1;
             return;
@@ -114,7 +114,7 @@ final class ga {
           MusicPatch.field_l = MusicPatch.field_l + 1;
           return;
         }
-        if (MusicPatch.field_l == 250 - tf.field_a) {
+        if (MusicPatch.field_l == 250 - DynamicTextParameterType.field_a) {
           if (param0 == 94) {
             MusicPatch.field_l = MusicPatch.field_l + 1;
             return;

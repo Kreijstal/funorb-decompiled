@@ -54,7 +54,7 @@ final class hk {
                     SpriteState.field_r[var5] = RawPcmStream.createForPlaybackRate(var3, 100, var1_int);
                     SpriteState.field_r[var5].setLoopCount(-1);
                     SpriteState.field_r[var5].setLoopBounds(0, var3.field_k.length);
-                    IntrusiveNode.field_g[var5] = we.a(SpriteState.field_r[var5], 6222);
+                    IntrusiveNode.field_g[var5] = AsyncUrlDownload.a(SpriteState.field_r[var5], 6222);
                     wh.field_d[var5] = true;
                     fk.field_u[var5] = 25;
                   }
@@ -62,7 +62,7 @@ final class hk {
                 if (decompiledFrameRemainder0) {
                   if (!wh.field_d[var5]) {
                     SpriteState.field_r[var5].setScaledVolume(var1_int);
-                    IntrusiveNode.field_g[var5] = we.a(SpriteState.field_r[var5], 6222);
+                    IntrusiveNode.field_g[var5] = AsyncUrlDownload.a(SpriteState.field_r[var5], 6222);
                     wh.field_d[var5] = true;
                     fk.field_u[var5] = 25;
                   }

@@ -70,10 +70,10 @@ final class mma {
               IconButtonMenuScreen.field_j = ig.field_m.readLong(-121);
               ig.field_m.position = 0;
               TileEffectAnimation.a(param5, 0, uaa.field_f, param0, param3);
-              eia.field_a = lba.field_c;
+              eia.field_a = DisplayMode.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (eia.field_a == lba.field_c &&
+            if (eia.field_a == DisplayMode.field_c &&
               CreatureEvent.b(1, 0)) {
               var6_intLifetime1 = ig.field_m.readUnsignedByte(16711935);
               ij.field_m = null;

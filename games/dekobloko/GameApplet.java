@@ -666,7 +666,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (stackIntegerLocal2 < stackIntegerLocal3) {
                     break;
                   }
-                  NetworkSupport008.booleanState0129 = true;
+                  AsyncUrlDownload.booleanState0129 = true;
                   break;
                 }
               }
@@ -796,7 +796,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (MixedSupport119.gameAppletState0001 == this &&
             !MixedSupport031.booleanState0032) {
             MixedSupport016.booleanState0016 = true;
-            if (NetworkSupport008.booleanState0129 &&
+            if (AsyncUrlDownload.booleanState0129 &&
               -NetworkSupport004.longState0018 + MixedSupport062.correctedCurrentTimeMillis(4) > 1000L) {
               rectangleLocal5 = graphicsArgument1.getClipBounds();
               if (null != rectangleLocal5) {

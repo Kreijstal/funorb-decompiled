@@ -38,17 +38,17 @@ final class rl {
           for (var9 = 0; 4 > var9; var9++) {
             var8[var9] = wb.field_a.nextInt();
           }
-          if (null == a.field_b ||
-            !(a.field_b.payload.length >= var7_int)) {
-            a.field_b = new PacketBuffer(var7_int);
+          if (null == DisplayMode.field_b ||
+            !(DisplayMode.field_b.payload.length >= var7_int)) {
+            DisplayMode.field_b = new PacketBuffer(var7_int);
           }
-          a.field_b.position = 0;
-          a.field_b.writeBytes(param5, param6, (byte) -13, param4);
+          DisplayMode.field_b.position = 0;
+          DisplayMode.field_b.writeBytes(param5, param6, (byte) -13, param4);
           if (param0 != -13791) {
             return;
           }
-          a.field_b.padZerosTo(var7_int, -18920);
-          a.field_b.encryptXtea((byte) 12, var13);
+          DisplayMode.field_b.padZerosTo(var7_int, -18920);
+          DisplayMode.field_b.encryptXtea((byte) 12, var13);
           if (null == kl.field_r ||
             !(kl.field_r.payload.length >= 100)) {
             kl.field_r = new PacketBuffer(100);
@@ -64,7 +64,7 @@ final class rl {
           kl.field_r.writeShort(param5, param0 + 13664);
           kl.field_r.applyRsa(false, param2, param3);
           param1.writeBytes(kl.field_r.position, 0, (byte) -13, kl.field_r.payload);
-          param1.writeBytes(a.field_b.position, 0, (byte) -13, a.field_b.payload);
+          param1.writeBytes(DisplayMode.field_b.position, 0, (byte) -13, DisplayMode.field_b.payload);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -119,14 +119,14 @@ final class rl {
             if (gh.b((byte) 105)) {
               if (eg.field_d == 0) {
                 vc.a((byte) -121, param2, false);
-                RichTextLayout.a(param0, 0, 0, (byte) -24);
+                RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -24);
               } else {
                 ByteStorage.a(param0, param1 - 101);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               n.a(240, (byte) -41, 320);
-              RichTextLayout.a(param0, 0, 0, (byte) -80);
+              RichTextLayout.drawRasterToCanvas(param0, 0, 0, (byte) -80);
             }
           }
           return;

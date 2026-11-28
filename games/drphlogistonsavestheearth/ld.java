@@ -1909,10 +1909,10 @@ final class ld {
                 if (hb.field_g <= 0) {
                   BufferedRandomAccessFile.field_d.b(var9, var10);
                 } else {
-                  tl.field_P.b(var9, var10);
+                  MarkerSliderWidget.field_P.b(var9, var10);
                 }
               } else {
-                tl.field_P.b(var9, var10);
+                MarkerSliderWidget.field_P.b(var9, var10);
               }
             }
             if (ck.field_c >= var9 &&
@@ -1968,7 +1968,7 @@ final class ld {
               hb.field_g <= 0) {
               stackIn_67_0 = BufferedRandomAccessFile.field_d;
             } else {
-              stackIn_67_0 = tl.field_P;
+              stackIn_67_0 = MarkerSliderWidget.field_P;
             }
             var17_ref_he = stackIn_67_0;
             var17_ref_he.draw(166, 163 + var4 + var25.field_E);

@@ -6,7 +6,7 @@ final class mc {
     static Sprite[] field_b;
     static String[] countdownLabels;
 
-    final static long b(boolean param0) {
+    final static long getMillisSinceLastPacketRead(boolean param0) {
         if (!param0) {
           mc.clearStaticReferences(true);
         }
@@ -22,7 +22,7 @@ final class mc {
         field_b = null;
     }
 
-    final static String a(byte param0) {
+    final static String getPendingLoginSecret(byte param0) {
         if (param0 != 102) {
           field_c = (IntrusiveDeque) null;
         }

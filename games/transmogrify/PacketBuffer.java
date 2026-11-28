@@ -4,7 +4,7 @@
 class PacketBuffer extends IntrusiveNode {
     static String field_i;
     int position;
-    static tf field_l;
+    static DynamicTextParameterType field_l;
     static int field_j;
     byte[] payload;
     static IntrusiveDeque field_k;
@@ -602,7 +602,7 @@ class PacketBuffer extends IntrusiveNode {
         this.position = this.position + 1;
         this.payload[fieldTemp$0] = (byte)(param0 >> 8);
         if (param1 != -159688920) {
-          field_l = (tf) null;
+          field_l = (DynamicTextParameterType) null;
         }
         int fieldTemp$1 = this.position;
         this.position = this.position + 1;
@@ -799,6 +799,6 @@ class PacketBuffer extends IntrusiveNode {
     static {
         field_i = "Account created successfully!";
         field_j = 0;
-        field_l = new tf(2, 4, 4, 0);
+        field_l = new DynamicTextParameterType(2, 4, 4, 0);
     }
 }

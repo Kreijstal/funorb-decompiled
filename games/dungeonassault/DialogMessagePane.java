@@ -101,19 +101,19 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static ki[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var5 = 0;
-        ki[] stackIn_3_0 = null;
-        ki[] stackIn_9_0 = null;
-        ki[] stackIn_16_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_9_0 = null;
+        DisplayMode[] stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        ki[] var4 = null;
-        ki var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTaskDispatcher var8 = null;
         PlatformTask var9 = null;
@@ -122,7 +122,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         var7 = DungeonAssault.field_K;
         try {
           if (!param0.isFullscreenAvailable(param1 + 61)) {
-            stackIn_3_0 = new ki[]{};
+            stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           var9 = param0.requestDisplayModes(false);
@@ -130,15 +130,15 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             CombatState.sleepMillis(0, 10L);
           }
           if (var9.status == 2) {
-            stackIn_9_0 = new ki[]{};
+            stackIn_9_0 = new DisplayMode[]{};
             return stackIn_9_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new ki[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new ki();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_g = var3[var5 << 2];
             var6.field_d = var3[(var5 << 2) + 1];
@@ -147,7 +147,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           }
           if (param1 != 10) {
             var8 = (PlatformTaskDispatcher) null;
-            DialogMessagePane.a((PlatformTaskDispatcher) null, 35);
+            DialogMessagePane.enumerateDisplayModes((PlatformTaskDispatcher) null, 35);
           }
           stackIn_16_0 = var4;
           return stackIn_16_0;
@@ -183,16 +183,16 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         this.field_T = var3;
     }
 
-    final static ab a(String param0, boolean param1) {
+    final static EmailValidationError validateEmailAddress(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        ab var5 = null;
-        ab stackIn_4_0 = null;
-        ab stackIn_8_0 = null;
-        ab stackIn_11_0 = null;
-        ab stackIn_13_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -207,7 +207,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = mo.a(var3, param1);
+            var5 = mo.validateEmailLocalPart(var3, param1);
             if (var5 == null) {
               stackIn_13_0 = ed.a(-97, var4);
               return stackIn_13_0;

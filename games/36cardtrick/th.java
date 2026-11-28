@@ -8,7 +8,7 @@ final class th {
     final static void a(int param0, int param1) {
         ResizableModalDialog.field_O.field_l[od.field_a] = (short)(param1 >> 1);
         ResizableModalDialog.field_O.field_l[ModalDialog.field_F] = (short)(param1 >> 1);
-        byte dupTemp$0 = bc.bitwiseAnd(param1, 1) != 0 ? AccountRequestState.field_a : cf.field_d;
+        byte dupTemp$0 = bc.bitwiseAnd(param1, 1) != 0 ? AccountRequestState.field_a : SpriteTextureProvider.field_d;
         ResizableModalDialog.field_O.field_O[od.field_a] = dupTemp$0;
         ResizableModalDialog.field_O.field_O[ModalDialog.field_F] = dupTemp$0;
         if (param0 > 82) {
@@ -61,7 +61,7 @@ final class th {
           uh.a(BufferedRandomAccessFile.field_a, (byte) 119, 4, param0, FullscreenStatusDialog.field_W, param2, jl.field_h, bc.field_a);
           return true;
         }
-        ij.field_h.addLast(new dh(param2, param0, BufferedRandomAccessFile.field_a, jl.field_h, FullscreenStatusDialog.field_W, bc.field_a), 27362);
+        ij.field_h.addLast(new AchievementSubmission(param2, param0, BufferedRandomAccessFile.field_a, jl.field_h, FullscreenStatusDialog.field_W, bc.field_a), 27362);
         return true;
     }
 

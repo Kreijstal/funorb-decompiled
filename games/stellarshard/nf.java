@@ -67,10 +67,10 @@ final class nf extends IntrusiveNode {
             return;
           }
           var3 = var9.readInt(false);
-          var4 = (le) (fg.field_G.beginForward(-90));
+          var4 = (le) (RadialSelectorWidget.field_G.beginForward(-90));
           while (var4 != null) {
             if (var4.field_o != var3) {
-              var4 = (le) (fg.field_G.nextForward((byte) 81));
+              var4 = (le) (RadialSelectorWidget.field_G.nextForward((byte) 81));
               continue;
             }
             break;

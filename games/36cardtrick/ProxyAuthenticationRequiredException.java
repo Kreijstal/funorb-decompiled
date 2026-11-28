@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
-    static uf field_a;
+    static TrackerMusicPlayer field_a;
     static PacketBuffer field_b;
 
     final static IndexedSprite b(int param0) {

@@ -13,7 +13,7 @@ final class hd {
             String var4 = (String) null;
             hd.replaceCharacter('>', (byte) -124, (String) null, (String) null);
           }
-          fd.showAccountPromptWithMessages(86, false, param0, param1);
+          MenuPageLayouts.showAccountPromptWithMessages(86, false, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "hd.F(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -147,7 +147,7 @@ final class hd {
         try {
           var1_int = ActionButtonRenderer.field_u;
           var2 = 0;
-          if (2 == q.field_a) {
+          if (2 == EmailValidationError.field_a) {
             var3_long = -c.field_c + lk.correctedCurrentTimeMillis(param0 - 8);
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
@@ -169,7 +169,7 @@ final class hd {
               }
             }
             var6 = AsyncUrlDownload.field_f[var3];
-            if (q.field_a == 2 &&
+            if (EmailValidationError.field_a == 2 &&
               var2 == 1) {
               if (LoadingCanvasPresenter.field_i.length > AlternateUsernameLoginCredentials.field_p.length) {
                 stackIn_20_0 = LoadingCanvasPresenter.field_i.length;

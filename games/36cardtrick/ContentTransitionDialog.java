@@ -76,7 +76,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             fieldTemp$7 = this.field_ab + 1;
             this.field_ab = this.field_ab + 1;
             if (fieldTemp$7 == this.field_bb) {
-              this.field_Y = aj.field_q;
+              this.field_Y = TooltipStyle.field_q;
               this.resizeDialog((byte) -36, 12 + this.field_db.field_h, this.field_cb + 12 + this.field_db.field_q, this.field_gb);
               this.field_ab = 0;
               this.field_W.field_A = 0;
@@ -220,7 +220,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return;
           }
           this.field_db = param0;
-          if (this.field_Y != aj.field_q) {
+          if (this.field_Y != TooltipStyle.field_q) {
             if (rb.field_h != this.field_Y) {
               this.field_Y = rb.field_h;
               this.field_ab = 0;

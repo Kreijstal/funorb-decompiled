@@ -6,7 +6,7 @@ final class ij {
     static String[] field_a;
     static String field_d;
     static boolean field_g;
-    static nc field_i;
+    static EmailValidationError field_i;
     static int field_e;
     static int[] field_c;
     static String field_b;
@@ -145,6 +145,6 @@ final class ij {
         field_e = 0;
         field_g = false;
         field_b = "Fullscreen mode was cancelled after a delay of 10 seconds. If you were unable to accept fullscreen mode during this time, there may be a problem with your configuration. You could try restarting your browser and trying again.";
-        field_i = new nc();
+        field_i = new EmailValidationError();
     }
 }

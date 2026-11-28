@@ -569,7 +569,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var26Lifetime1Lifetime1 = param5.field_p[var23Lifetime2];
                   pl.field_c[var23Lifetime2] = (var24Lifetime1Lifetime1 * var12 + var25Lifetime1Lifetime1 * var15 + var18 * var26Lifetime1Lifetime1 >> 16) + var9;
                   bd.field_k[var23Lifetime2] = var10 + (var24Lifetime1Lifetime1 * var13 + var25Lifetime1Lifetime1 * var16 + var19 * var26Lifetime1Lifetime1 >> 16);
-                  wg.field_j[var23Lifetime2] = (var17 * var25Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
+                  AsyncUrlDownload.field_j[var23Lifetime2] = (var17 * var25Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param5.field_o[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_l[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_u[var23Lifetime2];

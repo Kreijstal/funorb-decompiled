@@ -28,8 +28,8 @@ final class qa {
         byte[] var21;
         int[] var22;
         var8 = HostileSpawn.field_I ? 1 : 0;
-        var1 = new RgbSprite[sc.field_c];
-        for (var2 = 0; var2 < sc.field_c; var2++) {
+        var1 = new RgbSprite[AsyncUrlDownload.field_c];
+        for (var2 = 0; var2 < AsyncUrlDownload.field_c; var2++) {
           var3 = ConfirmedEmailAvailabilityValidator.field_r[var2] * TextInputField.field_X[var2];
           var21 = ja.field_e[var2];
           if (!qj.field_k[var2]) {
@@ -214,7 +214,7 @@ final class qa {
               }
               regionExit1: {
                 if (var19 >= 0 &&
-                  ak.field_b[var19].field_a > 0) {
+                  DisplayMode.field_b[var19].field_a > 0) {
                   if (r.field_a != 0) {
                     break regionExit1;
                   }

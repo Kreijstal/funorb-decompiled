@@ -24,7 +24,7 @@ final class lb {
         ri var15 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var14 = sc.field_g;
+          var14 = AsyncUrlDownload.field_g;
           if (param0 != -20785) {
             lb.clearStaticReferences(107);
           }
@@ -202,8 +202,8 @@ final class lb {
           }
           if (re.field_r == rc.field_a &&
             re.c((byte) 33, 1)) {
-            var9Lifetime1 = sc.field_g.readUnsignedByte(32270);
-            sc.field_g.field_i = 0;
+            var9Lifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+            AsyncUrlDownload.field_g.field_i = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
               ea.field_a = new String[var9Lifetime1 - 100];
@@ -219,8 +219,8 @@ final class lb {
               }
               if (99 == var9Lifetime1) {
                 re.c((byte) 33, ob.c((byte) -79));
-                ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, sc.field_g));
-                sc.field_g.field_i = 0;
+                ii.field_h = new Boolean(ViewportSizingController.readAccountResponseFlag(0, AsyncUrlDownload.field_g));
+                AsyncUrlDownload.field_g.field_i = 0;
               } else {
                 rc.field_a = sj.field_c;
                 ImageProducerRasterBuffer.field_k = var9Lifetime1;
@@ -231,12 +231,12 @@ final class lb {
           if (rc.field_a == gj.field_b) {
             var9Lifetime2 = 2;
             if (re.c((byte) 33, var9Lifetime2)) {
-              var10Lifetime1 = sc.field_g.readUnsignedShort(8);
-              sc.field_g.field_i = 0;
+              var10Lifetime1 = AsyncUrlDownload.field_g.readUnsignedShort(8);
+              AsyncUrlDownload.field_g.field_i = 0;
               if (re.c((byte) 33, var10Lifetime1)) {
                 var11 = ea.field_a.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  ea.field_a[var12] = sc.field_g.readCircumfixedString(-31298);
+                  ea.field_a[var12] = AsyncUrlDownload.field_g.readCircumfixedString(-31298);
                 }
                 le.c((byte) 98);
                 AlphaWidgetContainer.field_C = false;
@@ -248,12 +248,12 @@ final class lb {
           if (rc.field_a == sj.field_c &&
             eb.a(13372)) {
             if (255 == ImageProducerRasterBuffer.field_k) {
-              var9_ref_String = sc.field_g.readNullableString((byte) 28);
+              var9_ref_String = AsyncUrlDownload.field_g.readNullableString((byte) 28);
               if (var9_ref_String != null) {
                 ResourceArchive.writeSettingsCookie((byte) 98, BufferedRandomAccessFile.c(-1), var9_ref_String);
               }
             } else {
-              km.field_x = sc.field_g.readString(32);
+              km.field_x = AsyncUrlDownload.field_g.readString(32);
             }
             le.c((byte) 84);
             AlphaWidgetContainer.field_C = false;

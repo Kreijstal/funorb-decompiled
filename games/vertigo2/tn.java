@@ -84,7 +84,7 @@ final class tn {
         var2 = 31 / ((-37 - param0) / 43);
         if (!this.field_n && (this.field_s != 2 ||
           this.field_h <= 0)) {
-          if (this.field_b == ao.field_N) {
+          if (this.field_b == RadialSelectorWidget.field_N) {
             return 1;
           }
           if (ba.field_d == 2 &&

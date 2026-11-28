@@ -133,35 +133,35 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var17 = new PacketBuffer(param1);
           var18 = var17;
           var18.field_i = param1.length - 2;
-          sc.field_c = var18.readUnsignedShort(8);
-          vh.field_a = new byte[sc.field_c][];
-          ja.field_e = new byte[sc.field_c][];
-          th.field_Jb = new int[sc.field_c];
-          ConfirmedEmailAvailabilityValidator.field_r = new int[sc.field_c];
-          TextInputField.field_X = new int[sc.field_c];
+          AsyncUrlDownload.field_c = var18.readUnsignedShort(8);
+          vh.field_a = new byte[AsyncUrlDownload.field_c][];
+          ja.field_e = new byte[AsyncUrlDownload.field_c][];
+          th.field_Jb = new int[AsyncUrlDownload.field_c];
+          ConfirmedEmailAvailabilityValidator.field_r = new int[AsyncUrlDownload.field_c];
+          TextInputField.field_X = new int[AsyncUrlDownload.field_c];
           if (param0 != -26869) {
             var16 = (ResourceArchive) null;
             FullscreenStatusDialog.a(-126, (ResourceArchive) null);
           }
-          LabeledWidgetContainer.field_O = new int[sc.field_c];
-          qj.field_k = new boolean[sc.field_c];
-          var18.field_i = -(sc.field_c * 8) + (-7 + param1.length);
+          LabeledWidgetContainer.field_O = new int[AsyncUrlDownload.field_c];
+          qj.field_k = new boolean[AsyncUrlDownload.field_c];
+          var18.field_i = -(AsyncUrlDownload.field_c * 8) + (-7 + param1.length);
           ra.field_a = var18.readUnsignedShort(param0 + 26877);
           GameCanvas.field_e = var18.readUnsignedShort(8);
           var3 = 1 + (255 & var18.readUnsignedByte(32270));
-          for (var4 = 0; sc.field_c > var4; var4++) {
+          for (var4 = 0; AsyncUrlDownload.field_c > var4; var4++) {
             th.field_Jb[var4] = var17.readUnsignedShort(bm.bitwiseXor(param0, -26877));
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < sc.field_c; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < AsyncUrlDownload.field_c; var4Lifetime1++) {
             LabeledWidgetContainer.field_O[var4Lifetime1] = var18.readUnsignedShort(8);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < sc.field_c; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < AsyncUrlDownload.field_c; var4Lifetime2++) {
             TextInputField.field_X[var4Lifetime2] = var18.readUnsignedShort(bm.bitwiseXor(param0, -26877));
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < sc.field_c; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < AsyncUrlDownload.field_c; var4Lifetime3++) {
             ConfirmedEmailAvailabilityValidator.field_r[var4Lifetime3] = var18.readUnsignedShort(8);
           }
-          var18.field_i = 3 - var3 * 3 + param1.length - (7 + 8 * sc.field_c);
+          var18.field_i = 3 - var3 * 3 + param1.length - (7 + 8 * AsyncUrlDownload.field_c);
           WhirlpoolHasher.field_d = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             WhirlpoolHasher.field_d[var4Lifetime4] = var18.readUnsignedMedium(92);
@@ -170,7 +170,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           }
           var18.field_i = 0;
-          for (var4Lifetime5 = 0; var4Lifetime5 < sc.field_c; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; var4Lifetime5 < AsyncUrlDownload.field_c; var4Lifetime5++) {
             var5 = TextInputField.field_X[var4Lifetime5];
             var6 = ConfirmedEmailAvailabilityValidator.field_r[var4Lifetime5];
             var7 = var5 * var6;
@@ -350,7 +350,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = he.field_z;
           } else {
             if (ByteArrayPoolSupport.field_g != param1) {
-              if (param1 == g.field_M) {
+              if (param1 == RadialSelectorWidget.field_M) {
                 var3 = InteractiveWidget.field_y;
                 this.field_x = this.field_x + 30;
               }

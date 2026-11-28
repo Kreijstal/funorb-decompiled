@@ -90,8 +90,8 @@ final class MixedSupport083 {
             sceneWidgetLocal28.integerState0896 = 0;
             if (SceneWidgetPart005.computeBoolean0716(true)) {
               MixedSupport042.sceneWidgetState0033.stringState0598 = MixedSupport065.stringState0278.toUpperCase();
-              integerLocal30 = (2 + NetworkSupport008.sceneWidgetState0093.integerState0896) / 2;
-              MixedSupport039.sceneWidgetState0030.performAction1764(-2 + integerLocal30, 0, NetworkSupport008.sceneWidgetState0093.integerState0915 - 40, 40, 0);
+              integerLocal30 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
+              MixedSupport039.sceneWidgetState0030.performAction1764(-2 + integerLocal30, 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
               if (MixedSupport016.sceneWidgetPart013State0001.integerState0840 > MixedSupport016.sceneWidgetPart013State0001.integerState0843) {
                 MixedSupport039.sceneWidgetState0030.stringState0598 = RichTextLayout.stringState0133.toUpperCase();
                 MixedSupport039.sceneWidgetState0030.booleanState0212 = true;
@@ -119,7 +119,7 @@ final class MixedSupport083 {
                   MixedSupport039.sceneWidgetState0030.rgbSpriteArrayState0033 = MixedSupport021.sceneWidgetState0015.rgbSpriteArrayState0035;
                 }
               }
-              MixedSupport087.sceneWidgetState0091.performAction1764(-integerLocal30 + NetworkSupport008.sceneWidgetState0093.integerState0896, 0, -40 + NetworkSupport008.sceneWidgetState0093.integerState0915, 40, integerLocal30);
+              MixedSupport087.sceneWidgetState0091.performAction1764(-integerLocal30 + AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal30);
               MixedSupport087.sceneWidgetState0091.stringState0598 = MixedSupport081.stringState0342.toUpperCase();
               stackSceneWidgetLocal1 = MixedSupport087.sceneWidgetState0091;
               stackBooleanLocal2 = (booleanArgument2) && (SceneWidgetNode.longState0023 == 0L);
@@ -404,14 +404,14 @@ final class MixedSupport083 {
               if (integerLocal49 != 0) {
                 stringLocal31 = MixedSupport016.sceneWidgetPart013State0001.stringState0585;
                 MixedSupport042.sceneWidgetState0033.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(101, BoundedRandomAccessFile.stringState0232, new String[]{stringLocal31}).toUpperCase();
-                MixedSupport121.sceneWidgetState0117.performAction1764(NetworkSupport008.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, NetworkSupport008.sceneWidgetState0093.integerState0915 - 40, 40, 0);
+                MixedSupport121.sceneWidgetState0117.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
                 MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport051.stringState0210, new String[]{stringLocal31});
                 sceneWidgetLocal29 = MixedSupport121.sceneWidgetState0117;
               }
             } else {
               stringLocal31 = MixedSupport016.sceneWidgetPart013State0001.stringState0585;
               MixedSupport042.sceneWidgetState0033.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(101, BoundedRandomAccessFile.stringState0232, new String[]{stringLocal31}).toUpperCase();
-              MixedSupport121.sceneWidgetState0117.performAction1764(NetworkSupport008.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, NetworkSupport008.sceneWidgetState0093.integerState0915 - 40, 40, 0);
+              MixedSupport121.sceneWidgetState0117.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, integerArgument1 ^ 0, AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 40, 40, 0);
               MixedSupport121.sceneWidgetState0117.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport051.stringState0210, new String[]{stringLocal31});
               sceneWidgetLocal29 = MixedSupport121.sceneWidgetState0117;
             }
@@ -429,7 +429,7 @@ final class MixedSupport083 {
           stackBooleanLocal15 = false;
           stackBooleanLocal16 = (booleanArgument3) && (!booleanArgument4) && (!NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal14).performAction1772(stackBooleanLocal15, stackBooleanLocal16);
-          stackSceneWidgetLocal17 = NetworkSupport008.sceneWidgetState0093;
+          stackSceneWidgetLocal17 = AsyncUrlDownload.sceneWidgetState0093;
           stackBooleanLocal18 = false;
           stackBooleanLocal19 = (booleanArgument3) && (!booleanArgument4) && (!NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal17).performAction1772(stackBooleanLocal18, stackBooleanLocal19);

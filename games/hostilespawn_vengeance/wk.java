@@ -24,7 +24,7 @@ final class wk {
         CipherPacketBuffer var8 = null;
         hj var9 = null;
         var7 = HostileSpawn.field_I ? 1 : 0;
-        var8 = sc.field_g;
+        var8 = AsyncUrlDownload.field_g;
         var3 = var8.readUnsignedByte(32270);
         stackIn_3_0 = (0 != (var3 & 128));
         pk.field_k = stackIn_3_0;

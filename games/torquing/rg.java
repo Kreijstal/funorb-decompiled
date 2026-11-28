@@ -109,8 +109,8 @@ final class rg extends am {
           var20 = var48;
           var21 = new Random((long)this.field_B);
           while (true) {
-            var23 = va.a(-var14 + var15, (byte) 126, var21) + var14;
-            var24 = va.a(-var16 + var17, (byte) 125, var21) + var16;
+            var23 = RadialSelectorWidget.a(-var14 + var15, (byte) 126, var21) + var14;
+            var24 = RadialSelectorWidget.a(-var16 + var17, (byte) 125, var21) + var16;
             var25 = var8 + var23;
             if (var25 > ci.field_c) {
               var23 = ci.field_c - var8;
@@ -218,7 +218,7 @@ final class rg extends am {
             var12 = var13;
             var13 = 0;
             var7 = var6;
-            var6 = va.a(ci.field_c, (byte) 125, var21);
+            var6 = RadialSelectorWidget.a(ci.field_c, (byte) 125, var21);
             var8 = 0;
             var5 = var6 - var7;
             var28Lifetime1 = var5;
@@ -296,7 +296,7 @@ final class rg extends am {
         var23 = Torquing.field_u;
         try {
           if (this.field_u > 0) {
-            stackIn_4_0 = -va.a(this.field_u, (byte) 125, param0) + 4096;
+            stackIn_4_0 = -RadialSelectorWidget.a(this.field_u, (byte) 125, param0) + 4096;
           } else {
             stackIn_4_0 = 4096;
           }
@@ -304,7 +304,7 @@ final class rg extends am {
           var9 = this.field_s * this.field_z >> 12;
           stackIn_6_0 = this.field_s;
           if (0 < var9) {
-            stackIn_7_1 = va.a(var9, (byte) 125, param0);
+            stackIn_7_1 = RadialSelectorWidget.a(var9, (byte) 125, param0);
           } else {
             stackIn_7_1 = 0;
           }

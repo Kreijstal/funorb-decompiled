@@ -317,7 +317,7 @@ final class StartupResourceLoader {
 
     final static void b(int param0) {
         try {
-          FullscreenFocusCanvas.b(-81);
+          FullscreenFocusCanvas.showPostLoginMessageDialog(-81);
           ReflectionCheckRequest.a(119, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "gg.D(" + param0 + ')');

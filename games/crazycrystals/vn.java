@@ -589,7 +589,7 @@ final class vn extends ue {
         if (kf.field_e[param0] == -1) {
           return true;
         }
-        if (!ai.a(100, kf.field_e[param0])) {
+        if (!AsyncUrlDownload.a(100, kf.field_e[param0])) {
           return false;
         }
         return true;

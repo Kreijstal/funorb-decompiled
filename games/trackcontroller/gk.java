@@ -117,7 +117,7 @@ final class gk {
             }
             AsyncRequest.a(var4, -14032, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              mf.a(14, var15);
+              mf.readPackedScoreRow(14, var15);
               if (var6_intLifetime1 == 0) {
                 sg.a(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, nh.field_a, -733);
               } else {

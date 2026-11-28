@@ -23,7 +23,7 @@ final class ai extends DualLinkNode {
         if (param2 > BoundedRandomAccessFile.field_f) {
           mh.field_b = param2;
         }
-        fi.field_h[gg.field_b] = param0;
+        AsyncUrlDownload.field_h[gg.field_b] = param0;
         kk.field_a[gg.field_b] = param4;
         qj.field_d[gg.field_b] = param5;
         int var6 = param4 + param0 + param5;

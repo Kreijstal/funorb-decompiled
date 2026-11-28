@@ -221,12 +221,12 @@ final class rd extends am {
             if (this.field_B <= 0) {
               stackIn_8_0 = this.field_y;
             } else {
-              stackIn_8_0 = this.field_y - (-va.a(this.field_B, (byte) 121, var6) + var4);
+              stackIn_8_0 = this.field_y - (-RadialSelectorWidget.a(this.field_B, (byte) 121, var6) + var4);
             }
             var8 = stackIn_8_0;
             var8 = (4087 & var8) >> 4;
-            var9 = va.a(ci.field_c, (byte) 123, var6);
-            var10 = va.a(MatchingFieldValidator.field_o, (byte) 127, var6);
+            var9 = RadialSelectorWidget.a(ci.field_c, (byte) 123, var6);
+            var10 = RadialSelectorWidget.a(MatchingFieldValidator.field_o, (byte) 127, var6);
             var11 = (this.field_u * de.field_d[var8] >> 12) + var9;
             var12 = var10 + (this.field_u * SingleChildWidgetContainer.field_x[var8] >> 12);
             var13 = var12 - var10;
@@ -262,7 +262,7 @@ final class rd extends am {
               var18 = -var10 + var12;
               var19 = -var17Lifetime2 / 2;
               var20 = 2048 / var17Lifetime2;
-              var21 = 1024 - (va.a(4096, (byte) 124, var6) >> 2);
+              var21 = 1024 - (RadialSelectorWidget.a(4096, (byte) 124, var6) >> 2);
               if (var18 < 0) {
                 var18 = -var18;
               }

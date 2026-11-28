@@ -182,7 +182,7 @@ final class GameScenarioDefinition extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        tf var7 = null;
+        DynamicTextParameterType var7 = null;
         int var9 = 0;
         PacketBuffer var10 = null;
         var9 = Transmogrify.field_A ? 1 : 0;

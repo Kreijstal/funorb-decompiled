@@ -141,7 +141,7 @@ class uf extends DefaultTextWidgetRenderer {
         field_r = null;
     }
 
-    final static void a(byte param0, int param1, int param2, java.awt.Canvas param3) {
+    final static void drawRasterToCanvas(byte param0, int param1, int param2, java.awt.Canvas param3) {
         java.awt.Graphics var4 = null;
         RuntimeException var4_ref = null;
         RuntimeException stackIn_8_0 = null;

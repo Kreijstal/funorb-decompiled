@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class rh {
-    static bp field_c;
+    static EmailValidationError field_c;
     static String field_a;
     static int field_d;
     static PlatformTask field_b;
@@ -291,7 +291,7 @@ final class rh {
     }
 
     static {
-        field_c = new bp();
+        field_c = new EmailValidationError();
         field_a = null;
     }
 }

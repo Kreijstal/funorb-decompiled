@@ -21,7 +21,7 @@ final class ii {
         field_e = null;
     }
 
-    final static void a(dh param0, int param1, int param2) {
+    final static void a(AchievementSubmission param0, int param1, int param2) {
         if (param2 != 8192) {
           return;
         }

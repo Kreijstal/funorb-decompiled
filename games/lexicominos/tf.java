@@ -10,9 +10,9 @@ final class tf {
     final static boolean a(byte param0) {
         if (param0 != -101) {
           field_d = (df[]) null;
-          return we.field_d;
+          return DisplayMode.field_d;
         }
-        return we.field_d;
+        return DisplayMode.field_d;
     }
 
     public final String toString() {

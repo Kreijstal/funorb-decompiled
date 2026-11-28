@@ -156,7 +156,7 @@ class g extends wa {
         if (oh.field_f == 0) {
           this.field_N = 0;
         }
-        stackIn_35_1 = (!gi.field_w) && (ef.field_j >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_f > ef.field_j) && (MouseWheelInput.field_b >= SoftwareRasterizer.field_d) && (SoftwareRasterizer.field_c > MouseWheelInput.field_b);
+        stackIn_35_1 = (!gi.field_w) && (DisplayMode.field_j >= SoftwareRasterizer.field_b) && (SoftwareRasterizer.field_f > DisplayMode.field_j) && (MouseWheelInput.field_b >= SoftwareRasterizer.field_d) && (SoftwareRasterizer.field_c > MouseWheelInput.field_b);
         this.field_D = stackIn_35_1;
         stackIn_40_1 = (this.field_D) && (this.field_N == oh.field_f) && (param4);
         this.field_Z = stackIn_40_1;
@@ -177,7 +177,7 @@ class g extends wa {
         if (this.field_N != 0 &&
           this.field_kb) {
           this.field_ib = MouseWheelInput.field_b - (this.field_Y + param0);
-          this.field_R = -this.field_Q + (ef.field_j - param5);
+          this.field_R = -this.field_Q + (DisplayMode.field_j - param5);
           if (this.field_R < 0) {
             this.field_R = 0;
           }

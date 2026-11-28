@@ -143,7 +143,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = param3 - (-this.field_m - (this.field_k >> 1));
         var8 = this.field_I.getValidationStatus(param2 - 12296);
         if (var8 != ai.field_A &&
-          var8 != nd.field_P) {
+          var8 != RadialSelectorWidget.field_P) {
           if (u.field_b == var8) {
             var14 = ja.field_n[2];
             var14.drawAdditive(var5 - (var14.field_y >> 1), -(var14.field_w >> 1) + var6, 256);

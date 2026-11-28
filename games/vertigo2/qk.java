@@ -20,7 +20,7 @@ final class qk extends wh {
         if (!param1) {
           return;
         }
-        cl.field_c.a(0, param0);
+        DisplayMode.field_c.a(0, param0);
     }
 
     final int[][] b(int param0, int param1) {

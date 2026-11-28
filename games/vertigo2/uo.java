@@ -206,7 +206,7 @@ final class uo {
                 var12.field_pc.b(var12.field_wc, param6 ^ 126);
               }
               var12.field_Kb = new UiPanel(0L, (UiPanel) null);
-              if (0 != (var14 & 1 << ao.field_K)) {
+              if (0 != (var14 & 1 << RadialSelectorWidget.field_K)) {
                 var12.field_pc.b(var12.field_Kb, 127);
               }
               var45 = var12.field_jc;
@@ -418,7 +418,7 @@ final class uo {
                 var12.field_wc.a(78, var52_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (var52_ref.field_x + Archive.field_j);
               }
-              if ((var14Lifetime1 & 1 << ao.field_K) != 0) {
+              if ((var14Lifetime1 & 1 << RadialSelectorWidget.field_K) != 0) {
                 stackIn_87_0 = DisplayNameSelectionPanel.field_I;
                 if (!var12.field_Tb) {
                   stackIn_88_1 = 0;

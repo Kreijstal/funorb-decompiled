@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ResourceArchive {
-    static gj field_h;
+    static EmailValidationError field_h;
     private ArchiveProvider field_g;
     private int field_j;
     private ArchiveIndex field_f;
@@ -96,7 +96,7 @@ final class ResourceArchive {
 
     final static int pollAccountScreen(int param0, int param1, boolean param2, int param3) {
         int var4 = -107 / ((6 - param3) / 48);
-        return s.a(-27911);
+        return RadialSelectorWidget.a(-27911);
     }
 
     final synchronized byte[] getFlatFile(int param0, int param1) {
@@ -875,6 +875,6 @@ final class ResourceArchive {
     }
 
     static {
-        field_h = new gj();
+        field_h = new EmailValidationError();
     }
 }

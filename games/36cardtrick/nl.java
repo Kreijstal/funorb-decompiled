@@ -15,7 +15,7 @@ final class nl {
           }
           int var2_int = -107 % ((param1 + 26) / 62);
           ti.a(DualLinkNode.field_g, (byte) 54, LabeledWidgetContainer.field_G, sg.field_b);
-          ll.a(0, (byte) 115, param0, 0);
+          ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "nl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -54,7 +54,7 @@ final class nl {
             }
             var2 = 1;
           }
-          TextFieldValidator.field_e.a(ProgressMessageDialog.a(ij.field_e, true, eg.field_b), (byte) 123, ProgressMessageDialog.a(ResizableModalDialog.field_N, param0, MouseInputHandler.field_a));
+          TextFieldValidator.field_e.updatePointerSelection(ProgressMessageDialog.a(ij.field_e, true, eg.field_b), (byte) 123, ProgressMessageDialog.a(ResizableModalDialog.field_N, param0, MouseInputHandler.field_a));
           if (TextFieldValidator.field_e.f(-85)) {
             var1_int = 1;
           }
@@ -63,14 +63,14 @@ final class nl {
             TextFieldValidator.field_e.field_k >= 0) {
             var3 = WhirlpoolHasher.field_j[TextFieldValidator.field_e.field_k];
             if (var3 == 2) {
-              re.c(3);
+              GameMenuScreen.c(3);
             } else if (var3 == 5) {
-              re.c(3);
+              GameMenuScreen.c(3);
             }
           } else {
             if (var2 != 0 &&
               ValidatedTextField.field_R != 2) {
-              re.c(3);
+              GameMenuScreen.c(3);
             }
           }
           if (var3 == 0 &&

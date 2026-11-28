@@ -125,20 +125,20 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         field_m = null;
     }
 
-    final static ef[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var5 = 0;
-        ef[] stackIn_3_0 = null;
-        ef[] stackIn_9_0 = null;
-        ef[] stackIn_12_0 = null;
-        ef[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_9_0 = null;
+        DisplayMode[] stackIn_12_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        ef[] var4 = null;
-        ef var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         AsyncRequest var8 = null;
         int[] var9 = null;
@@ -146,7 +146,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         var7 = Terraphoenix.field_V;
         try {
           if (!param0.isFullscreenAvailable(2)) {
-            stackIn_3_0 = new ef[]{};
+            stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           var8 = param0.requestDisplayModes(-84);
@@ -154,19 +154,19 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             gi.sleepMillis((byte) -64, 10L);
           }
           if (var8.status == 2) {
-            stackIn_9_0 = new ef[]{};
+            stackIn_9_0 = new DisplayMode[]{};
             return stackIn_9_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new ef[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           if (param1 != 5) {
-            stackIn_12_0 = (ef[]) null;
+            stackIn_12_0 = (DisplayMode[]) null;
             return stackIn_12_0;
           }
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new ef();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_d = var3[var5 << 2];
             var6.field_e = var3[1 + (var5 << 2)];

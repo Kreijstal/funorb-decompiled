@@ -33,8 +33,8 @@ final class PcmResampler {
         int[] var5 = null;
         int var6 = 0;
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
-        Sprite[] var1 = new Sprite[eg.field_c];
-        for (var2 = 0; var2 < eg.field_c; var2++) {
+        Sprite[] var1 = new Sprite[DisplayMode.field_c];
+        for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
           var3 = StandardContentDialog.field_ab[var2] * da.field_c[var2];
           var4 = cb.field_b[var2];
           var5 = new int[var3];
@@ -155,19 +155,19 @@ final class PcmResampler {
 
     final static de a(int param0, int param1, int param2, int param3, int param4) {
         int var7 = MonkeyPuzzle2.field_F ? 1 : 0;
-        de var5 = (de) (qa.field_d.beginBackward((byte) -117));
+        de var5 = (de) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
         int var6 = -26 / ((11 - param4) / 54);
         while (var5 != null) {
           if (~param0 == ~var5.field_k) {
             return var5;
           }
-          var5 = (de) (qa.field_d.nextBackward((byte) 63));
+          var5 = (de) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
         }
         var5 = new de();
         var5.field_e = param3;
         var5.field_h = param1;
         var5.field_k = param0;
-        qa.field_d.addFirst(-8212, var5);
+        AsyncUrlDownload.field_d.addFirst(-8212, var5);
         w.a(-95, param2, var5);
         return var5;
     }

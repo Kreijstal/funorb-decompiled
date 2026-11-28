@@ -50,10 +50,10 @@ final class vl {
           this.a(88, 65, true);
         }
         for (var2 = 0; var2 < 1000; var2++) {
-          if (a.entities[var2] != null &&
-            this.a(-48, a.entities[var2], false) && (a.entities[var2].kind != -1 ||
+          if (DisplayMode.entities[var2] != null &&
+            this.a(-48, DisplayMode.entities[var2], false) && (DisplayMode.entities[var2].kind != -1 ||
             StripedProgressWidget.field_H != 2)) {
-            var3 = a.entities[var2];
+            var3 = DisplayMode.entities[var2];
             if (var3 != this.field_g &&
               !var3.a((byte) -47)) {
               var4 = -var3.x + this.field_c;
@@ -88,7 +88,7 @@ final class vl {
                   var3.velocityY = (var28Lifetime1 / var10 * var12 - var16) / (var12 * var12 / var10 + var10);
                   this.field_j = (-(this.field_a * var12) + var26Lifetime1) / var10;
                   var3.velocityX = (var28Lifetime1 - var12 * var3.velocityY) / var10;
-                  if (a.entities[var2].kind == -1) {
+                  if (DisplayMode.entities[var2].kind == -1) {
                     if (DiskArchiveRequest.field_I <= 0) {
                       DiskArchiveRequest.field_I = 50;
                       this.field_p = this.field_p - 1;
@@ -101,9 +101,9 @@ final class vl {
                     var3.field_g = var3.field_g - 1;
                   }
                   if (MouseWheelInput.field_e &&
-                    a.entities[0] != null) {
-                    var31 = -a.entities[0].x + this.field_c;
-                    var33 = this.field_k - a.entities[0].y;
+                    DisplayMode.entities[0] != null) {
+                    var31 = -DisplayMode.entities[0].x + this.field_c;
+                    var33 = this.field_k - DisplayMode.entities[0].y;
                     var35 = 128;
                     if (var31 != 0.0 ||
                       var33 != 0.0) {

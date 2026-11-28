@@ -77,12 +77,12 @@ class DequeWidgetContainer extends UiComponent implements WidgetContainerMarker 
         Throwable decompiledCaughtException = null;
         var1 = hl.field_d;
         synchronized (var1) {
-          if (ConfirmedEmailAvailabilityValidator.field_n == ja.field_f) {
+          if (ConfirmedEmailAvailabilityValidator.field_n == DisplayMode.field_f) {
             return false;
           }
-          ModalDialog.field_J = CrossfadingMidiPcmStream.field_C[ja.field_f];
-          CachedArchiveSource.field_m = ql.field_k[ja.field_f];
-          ja.field_f = ja.field_f + 1 & 127;
+          ModalDialog.field_J = CrossfadingMidiPcmStream.field_C[DisplayMode.field_f];
+          CachedArchiveSource.field_m = ql.field_k[DisplayMode.field_f];
+          DisplayMode.field_f = DisplayMode.field_f + 1 & 127;
           var2 = 93 % ((param0 - 48) / 46);
           stackIn_6_0 = true;
         }

@@ -319,13 +319,13 @@ final class ArchiveIndex {
           if (param0 != 255) {
             if (param0 >= 100 &&
               param0 <= 105) {
-              q.field_h = ValidationStatusIcon.createAccountSuggestionsResult(param3, (byte) -113);
+              EmailValidationError.field_h = ValidationStatusIcon.createAccountSuggestionsResult(param3, (byte) -113);
               return;
             }
-            q.field_h = ModalDialog.createAccountErrorResult(242763393, param2, param0);
+            EmailValidationError.field_h = ModalDialog.createAccountErrorResult(242763393, param2, param0);
           } else {
             stackIn_7_0 = !(WidgetStateStyle.field_j >= 13);
-            q.field_h = de.createAccountSuccessResult(stackIn_7_0, (byte) -116);
+            EmailValidationError.field_h = de.createAccountSuccessResult(stackIn_7_0, (byte) -116);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

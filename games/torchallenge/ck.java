@@ -27,7 +27,7 @@ final class ck {
         String var8;
         String var1Lifetime1;
         var5 = TorChallenge.field_F ? 1 : 0;
-        var6 = "(" + ul.field_j + " " + uc.field_X + " " + NodeHashTableIterator.field_i + ") " + cb.field_g;
+        var6 = "(" + ul.field_j + " " + RadialSelectorWidget.field_X + " " + NodeHashTableIterator.field_i + ") " + cb.field_g;
         var1 = var6;
         if (PcmOutputWorker.field_i <= 0) {
           if (param0 != -13299) {

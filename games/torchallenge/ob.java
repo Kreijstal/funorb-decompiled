@@ -89,7 +89,7 @@ final class ob {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(int param0, PacketBuffer param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -104,11 +104,11 @@ final class ob {
           ti.field_e = ti.field_e + (param1.readUnsignedShort(false) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(-86);
           ti.field_e = ti.field_e + (var2_intLifetime1 >> 6);
-          uc.field_U = var2_intLifetime1 << 15 & 2064384;
-          uc.field_U = uc.field_U + (param1.readUnsignedByte(-126) << 7);
+          RadialSelectorWidget.field_U = var2_intLifetime1 << 15 & 2064384;
+          RadialSelectorWidget.field_U = RadialSelectorWidget.field_U + (param1.readUnsignedByte(-126) << 7);
           var2_intLifetime2 = param1.readUnsignedByte(-123);
           StandardContentDialog.field_sb = var2_intLifetime2 << 16 & 65536;
-          uc.field_U = uc.field_U + (var2_intLifetime2 >> 1);
+          RadialSelectorWidget.field_U = RadialSelectorWidget.field_U + (var2_intLifetime2 >> 1);
           StandardContentDialog.field_sb = StandardContentDialog.field_sb + param1.readUnsignedShort(false);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "ob.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

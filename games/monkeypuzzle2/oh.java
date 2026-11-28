@@ -10,7 +10,7 @@ final class oh {
         field_a = null;
         if (param0 != 4) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          oh.a(-36, (byte) -57, -3, (java.awt.Canvas) null);
+          oh.drawRasterToCanvas(-36, (byte) -57, -3, (java.awt.Canvas) null);
         }
     }
 
@@ -25,7 +25,7 @@ final class oh {
         GrowableIntArray.field_f = param0;
     }
 
-    final static void a(int param0, byte param1, int param2, java.awt.Canvas param3) {
+    final static void drawRasterToCanvas(int param0, byte param1, int param2, java.awt.Canvas param3) {
         java.awt.Graphics var4 = null;
         Exception var4_ref = null;
         RuntimeException var4_ref2 = null;

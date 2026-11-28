@@ -16,12 +16,12 @@ final class oe {
         StringBuilder stackIn_37_1 = null;
         String stackIn_38_2 = null;
         RuntimeException decompiledCaughtException = null;
-        a[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        a[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = stellarshard.field_B;
         try {
@@ -29,7 +29,7 @@ final class oe {
             return null;
           }
           if (param5 == ~param3) {
-            var10 = DraggableWidgetContainer.a(param0, false);
+            var10 = DraggableWidgetContainer.enumerateDisplayModes(param0, false);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

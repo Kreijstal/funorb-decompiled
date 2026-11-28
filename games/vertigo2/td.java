@@ -22,7 +22,7 @@ final class td implements WidgetListener {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        ao var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -33,12 +33,12 @@ final class td implements WidgetListener {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param3 instanceof ao) {
+          if (param3 instanceof RadialSelectorWidget) {
             stackIn_3_0 = (UiWidget) (param3);
           } else {
             stackIn_3_0 = null;
           }
-          var14 = (ao) (stackIn_3_0);
+          var14 = (RadialSelectorWidget) (stackIn_3_0);
           if (var14 != null) {
           }
           SoftwareRasterizer.fillRectangle(param1 + param3.x, param4 + param3.y, param3.width, param3.height, this.field_h);

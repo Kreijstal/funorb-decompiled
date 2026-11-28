@@ -16,7 +16,7 @@ final class UrlRequest implements Runnable {
     private java.net.URL url;
     static boolean field_h;
 
-    final PacketBuffer a(boolean param0) {
+    final PacketBuffer getDownloadedResponse(boolean param0) {
         if (this.state == 3) {
           return this.buffer;
         }
@@ -77,7 +77,7 @@ final class UrlRequest implements Runnable {
         kj.field_d.readUnsignedByte((byte) -101);
     }
 
-    final synchronized boolean a(int param0) {
+    final synchronized boolean pollDownloadCompletion(int param0) {
         Throwable decompiledCaughtException = null;
         IOException var2 = null;
         OutputStream var3 = null;

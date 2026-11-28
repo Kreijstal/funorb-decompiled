@@ -161,11 +161,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_o == Confined.field_I) {
               return;
             }
-            if (this.containsPointer(IndexedSpriteState.field_l, (byte) 124, param2, jh.field_R, param3) &&
+            if (this.containsPointer(IndexedSpriteState.field_l, (byte) 124, param2, RadialSelectorWidget.field_R, param3) &&
               Confined.field_I == 0) {
-              this.activateFromInput(25124, jh.field_R - param3, IndexedSpriteState.field_l - param2, this.field_o);
+              this.activateFromInput(25124, RadialSelectorWidget.field_R - param3, IndexedSpriteState.field_l - param2, this.field_o);
             }
-            this.pointerReleased(-38, param3, IndexedSpriteState.field_l, param0, jh.field_R, param2);
+            this.pointerReleased(-38, param3, IndexedSpriteState.field_l, param0, RadialSelectorWidget.field_R, param2);
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rg.V(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

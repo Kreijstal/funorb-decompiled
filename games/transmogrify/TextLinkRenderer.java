@@ -93,8 +93,8 @@ final class TextLinkRenderer implements WidgetRenderer {
         if (param0 < 88) {
           return;
         }
-        fd.field_a[5] = var2 + (IntrusiveNode.field_d.field_t + 130 + IntrusiveNode.field_d.field_y) + 4;
-        fd.field_b[5] = 2 * var2 + GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true);
+        MenuPageLayouts.field_a[5] = var2 + (IntrusiveNode.field_d.field_t + 130 + IntrusiveNode.field_d.field_y) + 4;
+        MenuPageLayouts.field_b[5] = 2 * var2 + GuestPlayConfirmationForm.field_x.getBaseSpriteHeight(true);
     }
 
     final static String joinTextRange(int param0, CharSequence[] param1, int param2, int param3) {

@@ -16,7 +16,7 @@ final class ld implements WidgetRenderer {
     static String field_b;
 
     public final void paintWidget(int param0, int param1, int param2, boolean param3, UiWidget param4) {
-        va var6 = null;
+        RadialSelectorWidget var6 = null;
         int var7 = 0;
         int var8 = 0;
         double var9 = 0.0;
@@ -36,12 +36,12 @@ final class ld implements WidgetRenderer {
           if (param0 < 89) {
             this.field_a = -98;
           }
-          if (param4 instanceof va) {
+          if (param4 instanceof RadialSelectorWidget) {
             stackIn_7_0 = (UiWidget) (param4);
           } else {
             stackIn_7_0 = null;
           }
-          var6 = (va) (stackIn_7_0);
+          var6 = (RadialSelectorWidget) (stackIn_7_0);
           if (var6 == null) {
           }
           SoftwareRasterizer.fillRectangle(param4.x + param2, param4.y + param1, param4.width, param4.height, this.field_h);
@@ -237,7 +237,7 @@ final class ld implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          bp.a((byte) -49);
+          EmailValidationError.a((byte) -49);
           if (param4 > -90) {
             ld.b((byte) -123);
           }

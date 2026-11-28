@@ -173,13 +173,13 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.nextNode != this.deque.sentinel;
     }
 
-    final static ab a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        ab stackIn_12_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

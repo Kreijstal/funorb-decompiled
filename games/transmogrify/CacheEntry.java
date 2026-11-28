@@ -270,7 +270,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime39 = GzipDecompressor.readLocalizedResource(10, "confirm_zero_score");
           if (var2Lifetime39 != null) {
-            he.skipRoundPrompt = GameSubmissionSupport.decodeCp1252Bytes(98, var2Lifetime39);
+            PendingServiceAcknowledgement.skipRoundPrompt = GameSubmissionSupport.decodeCp1252Bytes(98, var2Lifetime39);
           }
           var2Lifetime40 = GzipDecompressor.readLocalizedResource(10, "ok");
           if (var2Lifetime40 != null) {
@@ -298,7 +298,7 @@ abstract class CacheEntry extends DualLinkNode {
           }
           var2Lifetime46 = GzipDecompressor.readLocalizedResource(10, "waitingHalloween");
           if (var2Lifetime46 != null) {
-            q.field_e = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime46);
+            EmailValidationError.field_e = GameSubmissionSupport.decodeCp1252Bytes(83, var2Lifetime46);
           }
           var2Lifetime47 = GzipDecompressor.readLocalizedResource(10, "halloweenAchievemnts,0");
           if (null != var2Lifetime47) {

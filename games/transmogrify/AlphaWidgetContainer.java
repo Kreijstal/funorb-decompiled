@@ -25,16 +25,16 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    public static void i(int param0) {
+    public static void clearAlphaContainerStaticReferences(int param0) {
         field_C = null;
         field_z = null;
         field_B = null;
         if (param0 != 2483) {
-          AlphaWidgetContainer.j(-39);
+          AlphaWidgetContainer.disposeAudioOutputs(-39);
         }
     }
 
-    final static void a(byte param0, java.math.BigInteger param1, java.math.BigInteger param2, byte[] param3, PacketBuffer param4, int param5, int param6) {
+    final static void writeEncryptedCredentialBlock(byte param0, java.math.BigInteger param1, java.math.BigInteger param2, byte[] param3, PacketBuffer param4, int param5, int param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -148,7 +148,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         var7.drawWithOpacity(this.field_p + param0, this.field_n + param1, this.field_A);
     }
 
-    final static void j(int param0) {
+    final static void disposeAudioOutputs(int param0) {
         if (param0 != 31107) {
           field_B = (NineSliceSpriteRenderer) null;
         }

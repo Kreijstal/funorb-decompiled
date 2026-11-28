@@ -97,11 +97,11 @@ final class sf extends IntrusiveNode {
           ArchiveIndex.field_k = 0;
           ol.field_a = null;
           var2 = fa.field_P;
-          fa.field_P = tl.field_f;
+          fa.field_P = DisplayMode.field_f;
           if (param0 != 51) {
             if (50 != param0) {
               om.field_s.field_e = 1;
-              tl.field_f = var2;
+              DisplayMode.field_f = var2;
               om.field_s.field_a = om.field_s.field_a + 1;
               if (2 > om.field_s.field_a) {
                 if (2 > om.field_s.field_a) {
@@ -131,7 +131,7 @@ final class sf extends IntrusiveNode {
               return 2;
             }
             om.field_s.field_e = 5;
-            tl.field_f = var2;
+            DisplayMode.field_f = var2;
             om.field_s.field_a = om.field_s.field_a + 1;
             if (2 > om.field_s.field_a) {
               if (2 <= om.field_s.field_a &&
@@ -156,7 +156,7 @@ final class sf extends IntrusiveNode {
             return 2;
           }
           om.field_s.field_e = 2;
-          tl.field_f = var2;
+          DisplayMode.field_f = var2;
           om.field_s.field_a = om.field_s.field_a + 1;
           if (2 > om.field_s.field_a) {
             if (2 <= om.field_s.field_a &&
@@ -184,11 +184,11 @@ final class sf extends IntrusiveNode {
         ArchiveIndex.field_k = 0;
         ol.field_a = null;
         var2Lifetime1 = fa.field_P;
-        fa.field_P = tl.field_f;
+        fa.field_P = DisplayMode.field_f;
         if (param0 != 51) {
           if (50 != param0) {
             om.field_s.field_e = 1;
-            tl.field_f = var2Lifetime1;
+            DisplayMode.field_f = var2Lifetime1;
             om.field_s.field_a = om.field_s.field_a + 1;
             if (2 <= om.field_s.field_a &&
               param0 == 51) {
@@ -204,7 +204,7 @@ final class sf extends IntrusiveNode {
             return -1;
           }
           om.field_s.field_e = 5;
-          tl.field_f = var2Lifetime1;
+          DisplayMode.field_f = var2Lifetime1;
           om.field_s.field_a = om.field_s.field_a + 1;
           if (2 <= om.field_s.field_a &&
             param0 == 51) {
@@ -220,7 +220,7 @@ final class sf extends IntrusiveNode {
           return -1;
         }
         om.field_s.field_e = 2;
-        tl.field_f = var2Lifetime1;
+        DisplayMode.field_f = var2Lifetime1;
         om.field_s.field_a = om.field_s.field_a + 1;
         if (2 <= om.field_s.field_a &&
           param0 == 51) {

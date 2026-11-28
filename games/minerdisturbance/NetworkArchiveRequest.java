@@ -78,18 +78,18 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           ProxySocketConnector.field_l = kd.field_p;
           if (param3 == 255) {
             stackIn_7_0 = !(BufferedRandomAccessFile.field_j >= 13);
-            vk.field_g = hn.createAccountSuccessResult(stackIn_7_0, (byte) 105);
+            DisplayMode.field_g = hn.createAccountSuccessResult(stackIn_7_0, (byte) 105);
             return;
           }
           if (100 > param3) {
-            vk.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
+            DisplayMode.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
             return;
           }
           if (param3 <= 105) {
-            vk.field_g = StandardContentDialog.createAccountSuggestionsResult(124, param1);
+            DisplayMode.field_g = StandardContentDialog.createAccountSuggestionsResult(124, param1);
             return;
           }
-          vk.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
+          DisplayMode.field_g = CachedArchiveSource.createAccountErrorResult(param3, param0, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

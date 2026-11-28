@@ -11,7 +11,7 @@ final class SectorCacheStore {
     static String field_a;
     private BufferedRandomAccessFile field_d;
     private int field_c;
-    static nc field_b;
+    static EmailValidationError field_b;
     static String field_e;
 
     final static void a(boolean param0) {
@@ -40,7 +40,7 @@ final class SectorCacheStore {
           if (!param0) {
             return;
           }
-          IntrusiveDeque.field_c[2] = rf.field_e;
+          IntrusiveDeque.field_c[2] = AsyncUrlDownload.field_e;
           IntrusiveDeque.field_c[4] = lf.field_d;
           IntrusiveDeque.field_c[11] = Main.field_y;
           IntrusiveDeque.field_c[8] = pg.field_b;
@@ -107,8 +107,8 @@ final class SectorCacheStore {
     final static IndexedSprite[] a(int param0) {
         int var2 = 0;
         int var3 = Main.field_T;
-        IndexedSprite[] var1 = new IndexedSprite[cf.field_c];
-        for (var2 = 0; var2 < cf.field_c; var2++) {
+        IndexedSprite[] var1 = new IndexedSprite[SpriteTextureProvider.field_c];
+        for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
           var1[var2] = new IndexedSprite(ConfirmedEmailAvailabilityValidator.field_l, FrameTimer.field_a, kb.field_c[var2], FullscreenNoticeType.field_b[var2], NetworkArchiveRequest.field_q[var2], hb.field_a[var2], EmailFormatValidator.field_k[var2], ImageProducerRasterBuffer.field_i);
         }
         rh.d(param0 ^ -3343315);
@@ -495,7 +495,7 @@ final class SectorCacheStore {
         field_a = "Achievements";
         field_f = -1;
         field_h = new fe(2);
-        field_b = new nc();
+        field_b = new EmailValidationError();
         field_e = "Instructions";
     }
 }

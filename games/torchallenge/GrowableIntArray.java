@@ -133,7 +133,7 @@ final class GrowableIntArray {
             var7Lifetime1 = ki.measureSelectedFontTextWidthWithIntGuard(stackIn_38_0, stackIn_39_1, var6);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + AccountRegistrationPanel.field_ab;
             if (var4 >= 0) {
-              var1_int = var1_int + uc.field_Y;
+              var1_int = var1_int + RadialSelectorWidget.field_Y;
               if (var4 != DebouncedFieldValidator.field_c.field_j) {
                 stackIn_44_0 = ArchiveIndex.field_f;
               } else {
@@ -147,7 +147,7 @@ final class GrowableIntArray {
             }
             if (var4 >= 0) {
               ec.field_c.drawString(var6, var8Lifetime1, re.field_A + var1_int, var5, -1);
-              var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + uc.field_Y));
+              var1_int = var1_int + (IntrusiveDeque.field_f + (ai.field_a + RadialSelectorWidget.field_Y));
             } else {
               pf.field_c.drawString(var6, var8Lifetime1, var1_int + hb.field_d, var5, -1);
               var1_int = var1_int + ok.field_e;
@@ -197,11 +197,11 @@ final class GrowableIntArray {
             }
             IntrusiveNode.a(var1[1], var1[2], var1[8] + var1[6], param0 ^ -26, var1[3], var3, var9);
           }
-          UiComponent.field_s = ArchiveIndex.field_x.stringWidth(we.field_c[12][0]);
+          UiComponent.field_s = ArchiveIndex.field_x.stringWidth(AsyncUrlDownload.field_c[12][0]);
           if (param0 != -98) {
             field_j = (DisplayNameSelectionPanel) null;
           }
-          var3Lifetime1 = ArchiveIndex.field_x.stringWidth(we.field_c[13][0]);
+          var3Lifetime1 = ArchiveIndex.field_x.stringWidth(AsyncUrlDownload.field_c[13][0]);
           if (UiComponent.field_s < var3Lifetime1) {
             UiComponent.field_s = var3Lifetime1;
           }

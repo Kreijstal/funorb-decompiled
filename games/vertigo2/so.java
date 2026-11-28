@@ -29,7 +29,7 @@ final class so extends TextureOperator {
         try {
           FullscreenStatusDialog.field_Z = param1;
           ArchiveSourceManager.field_c = param5;
-          ao.field_N = -1L;
+          RadialSelectorWidget.field_N = -1L;
           ol.field_A = param5.length;
           gd.field_j = null;
           qc.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];

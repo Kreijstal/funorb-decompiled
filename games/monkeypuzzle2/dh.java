@@ -7,15 +7,15 @@ final class dh {
     static int field_c;
     static String field_a;
 
-    final static am a(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        am stackIn_5_0 = null;
-        am stackIn_9_0 = null;
-        am stackIn_19_0 = null;
-        am stackIn_23_0 = null;
+        EmailValidationError stackIn_5_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_19_0 = null;
+        EmailValidationError stackIn_23_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;

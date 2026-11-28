@@ -317,14 +317,14 @@ final class ResourceArchive {
             if (ArchiveProvider.a(27301)) {
               if (fa.field_c == 0) {
                 cf.a(false, param2, (byte) 28);
-                DualLinkDeque.a(0, param1, (byte) -78, 0);
+                DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -78, 0);
               } else {
                 ad.a(param1, param0);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               dc.a((byte) 11, 240, 320);
-              DualLinkDeque.a(0, param1, (byte) -29, 0);
+              DualLinkDeque.drawRasterToCanvas(0, param1, (byte) -29, 0);
             }
           }
           if (param0) {

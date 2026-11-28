@@ -6,7 +6,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     volatile boolean field_m;
     static IntrusiveDeque field_r;
     boolean field_o;
-    private static tf field_u;
+    private static DynamicTextParameterType field_u;
     boolean field_p;
     static AccountRequestState field_v;
     static Sprite[] field_l;
@@ -19,11 +19,11 @@ abstract class ArchiveRequest extends DualLinkNode {
         return param1 + "/" + IntHashTable.field_b.length;
     }
 
-    final static tf[] d(int param0) {
+    final static DynamicTextParameterType[] d(int param0) {
         if (param0 == -26481) {
-          return new tf[]{WordLanguage.field_m, og.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, gk.field_b, StandardContentDialog.field_db, gk.field_d, QueuedPayloadRequest.field_g, CrossfadingMidiPcmStream.field_m, u.field_c, kb.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
+          return new DynamicTextParameterType[]{WordLanguage.field_m, og.field_d, PacketBuffer.field_l, field_u, PcmOutputWorker.field_e, gk.field_b, StandardContentDialog.field_db, gk.field_d, QueuedPayloadRequest.field_g, CrossfadingMidiPcmStream.field_m, u.field_c, kb.field_q, ProgressMessageDialog.field_cb, TextHotspotBounds.field_g};
         }
-        return (tf[]) null;
+        return (DynamicTextParameterType[]) null;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -52,6 +52,6 @@ abstract class ArchiveRequest extends DualLinkNode {
     static {
         field_t = null;
         field_r = new IntrusiveDeque();
-        field_u = new tf(4, 1, 1, 1);
+        field_u = new DynamicTextParameterType(4, 1, 1, 1);
     }
 }

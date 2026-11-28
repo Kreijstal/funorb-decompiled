@@ -167,11 +167,11 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void j(int param0) {
-        int var2 = sc.field_g.readUnsignedByte(32270);
+        int var2 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
         int var3 = param0 != (1 & var2) ? 1 : 0;
         int var4 = -1 + jd.field_q;
         byte[] var5 = new byte[var4];
-        sc.field_g.readCipheredBytes(0, var4, var5, (byte) 82);
+        AsyncUrlDownload.field_g.readCipheredBytes(0, var4, var5, (byte) 82);
         ArchiveIndex.a(BufferedRandomAccessFile.c(-1), PcmResampler.a(125, var5), (byte) -97, var3 != 0);
     }
 
@@ -365,10 +365,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 13) {
             try {
               if (eb.field_c == null) {
-                eb.field_c = new sc(gf.field_b, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                eb.field_c = new AsyncUrlDownload(gf.field_b, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (eb.field_c.b(24)) {
-                var11 = eb.field_c.b((byte) 124);
+              if (eb.field_c.pollDownloadCompletion(24)) {
+                var11 = eb.field_c.getDownloadedResponse((byte) 124);
                 if (var11 == null) {
                   ValidationStatusIcon.b((String) null, param1 ^ 10602);
                 } else {
@@ -488,7 +488,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             TextLayout.a(var4, true);
                           }
                         } else {
-                          i.a(29821, sc.field_g, gf.field_b, jd.field_q);
+                          i.a(29821, AsyncUrlDownload.field_g, gf.field_b, jd.field_q);
                         }
                       }
                     }

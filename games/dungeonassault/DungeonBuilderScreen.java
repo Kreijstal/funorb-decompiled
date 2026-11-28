@@ -534,7 +534,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           }
         }
         if (ByteArrayPoolSupport.field_g) {
-          ab.a(0);
+          EmailValidationError.a(0);
         }
         oh.a((byte) 54);
         return;

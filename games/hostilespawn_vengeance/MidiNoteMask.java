@@ -177,14 +177,14 @@ final class MidiNoteMask extends IntrusiveNode {
         if (rl.field_c == 0 &&
           bm.field_c == 0) {
           if (vg.field_e.length > 0 &&
-            sc.field_h == vg.field_e[0].field_k) {
+            AsyncUrlDownload.field_h == vg.field_e[0].field_k) {
             return;
           }
           vg.field_e = new v[12];
           var1 = 0;
           incrementValue$0 = var1;
           var1++;
-          vg.field_e[incrementValue$0] = new v(sc.field_h, 1048, 1202, 320, 0);
+          vg.field_e[incrementValue$0] = new v(AsyncUrlDownload.field_h, 1048, 1202, 320, 0);
           incrementValue$1 = var1;
           var1++;
           vg.field_e[incrementValue$1] = new v(IntrusiveNode.field_b, 989, 1151, 256, 1);

@@ -98,7 +98,7 @@ final class qi {
     }
 
     final static IndexedSprite a(int param0) {
-        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[0], ModalDialog.field_H[0], gg.field_d[0], gh.field_C[0], og.field_c[0], of.field_g);
+        IndexedSprite var1 = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[0], ModalDialog.field_H[0], AsyncUrlDownload.field_d[0], gh.field_C[0], og.field_c[0], of.field_g);
         rc.b((byte) 64);
         if (param0 == 14609) {
           return var1;

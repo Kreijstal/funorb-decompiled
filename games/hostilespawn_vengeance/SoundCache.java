@@ -422,7 +422,7 @@ final class SoundCache {
                   bm.field_c != 0 ||
                   rl.field_c != 2 ||
                   ha.field_t == 14) && (-1 == var39[var7] ||
-                  !(0 >= ak.field_b[var22].field_a)) && (!pa.field_d ||
+                  !(0 >= DisplayMode.field_b[var22].field_a)) && (!pa.field_d ||
                   var16[var7] ||
                   !var17[var7]) && pk.field_d[var40[var7]] != null) {
                   var8 = -var3 + 24 * var21;
@@ -605,11 +605,11 @@ final class SoundCache {
           if (null != q.field_b) {
             try {
               q.field_b.seek(0L, (byte) 109);
-              q.field_b.write(24, sc.field_g.field_i, sc.field_g.field_n, (byte) 60);
+              q.field_b.write(24, AsyncUrlDownload.field_g.field_i, AsyncUrlDownload.field_g.field_n, (byte) 60);
             } catch (Exception exception) {
             }
           }
-          sc.field_g.field_i = sc.field_g.field_i + 24;
+          AsyncUrlDownload.field_g.field_i = AsyncUrlDownload.field_g.field_i + 24;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

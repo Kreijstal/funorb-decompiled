@@ -61,7 +61,7 @@ final class ad {
             }
             tl.a(var4, 12105912, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              uj.a((byte) -85, var15);
+              AsyncUrlDownload.a((byte) -85, var15);
               if (var6_intLifetime1 != 0) {
                 SocketArchiveNetworkClient.a(var6_intLifetime1, TextHotspotBounds.field_l, 9664, LabeledWidgetContainer.field_E, oh.field_b, fd.field_f);
               } else {

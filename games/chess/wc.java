@@ -74,7 +74,7 @@ class wc extends DefaultTextWidgetRenderer {
             }
             if (param1) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, tm.field_c, em.field_O);
+              var9.fillRect(0, 0, DisplayMode.field_c, em.field_O);
             }
             if (param0 == null) {
               param0 = new java.awt.Color(140, 17, 17);
@@ -96,11 +96,11 @@ class wc extends DefaultTextWidgetRenderer {
               var10.setFont(li.field_f);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param2, (304 - 6 * param2.length()) / 2, 22);
-              var9.drawImage(ga.field_a, -152 + tm.field_c / 2, -18 + em.field_O / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ga.field_a, -152 + DisplayMode.field_c / 2, -18 + em.field_O / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = tm.field_c / 2 - 152;
+              var7 = DisplayMode.field_c / 2 - 152;
               var8 = -18 + em.field_O / 2;
               var9.setColor(param0);
               var9.drawRect(var7, var8, 303, 33);
@@ -115,7 +115,7 @@ class wc extends DefaultTextWidgetRenderer {
             if (gi.field_f != null) {
               var9.setFont(li.field_f);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(gi.field_f, tm.field_c / 2 - 6 * gi.field_f.length() / 2, -26 + em.field_O / 2);
+              var9.drawString(gi.field_f, DisplayMode.field_c / 2 - 6 * gi.field_f.length() / 2, -26 + em.field_O / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -298,7 +298,7 @@ class wc extends DefaultTextWidgetRenderer {
               }
             }
             if (decompiledFrameRemainder0) {
-              fg.a((Throwable) null, (byte) -77, "HS1: " + tm.b((byte) -123));
+              fg.a((Throwable) null, (byte) -77, "HS1: " + DisplayMode.b((byte) -123));
               ImageProducerRasterBuffer.d(param0 + 65325);
             }
           }

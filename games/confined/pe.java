@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pe extends IntrusiveNode {
-    static va field_p;
+    static EmailValidationError field_p;
     static volatile int field_n;
     static PcmSample field_o;
     static int field_q;
@@ -174,8 +174,8 @@ final class pe extends IntrusiveNode {
               for (var5_int = 0; var5_int < ai.field_i; var5_int++) {
                 e.field_c.payload[var5_int] = var4_ref_hc.field_q[var5_int];
               }
-              ProxyAuthenticationRequiredException.field_c = pk.field_c;
-              pk.field_c = qm.field_y;
+              ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
+              AsyncUrlDownload.field_c = qm.field_y;
               qm.field_y = Confined.field_F;
               Confined.field_F = var4_ref_hc.field_o;
               return true;
@@ -209,8 +209,8 @@ final class pe extends IntrusiveNode {
               return false;
             }
             if (ArchiveProvider.field_b == 0) {
-              ProxyAuthenticationRequiredException.field_c = pk.field_c;
-              pk.field_c = qm.field_y;
+              ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
+              AsyncUrlDownload.field_c = qm.field_y;
               qm.field_y = Confined.field_F;
               Confined.field_F = GuestPlayConfirmationForm.field_S;
               GuestPlayConfirmationForm.field_S = -1;
@@ -247,6 +247,6 @@ final class pe extends IntrusiveNode {
 
     static {
         field_n = 0;
-        field_p = new va();
+        field_p = new EmailValidationError();
     }
 }

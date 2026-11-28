@@ -1661,7 +1661,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_emailvalid", 0);
                 if (null != var2) {
-                  fl.field_e = mj.a((byte) -121, var2);
+                  DisplayMode.field_e = mj.a((byte) -121, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("create_account_success", 0);
                 if (var2 != null) {
@@ -2819,7 +2819,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("pleasewait_dotdotdot", 0);
                 if (var2 != null) {
-                  tl.field_J = mj.a((byte) -3, var2);
+                  MarkerSliderWidget.field_J = mj.a((byte) -3, var2);
                 }
                 var2 = ViewportSizingController.loadClientTextBytes("serviceunavailable", 0);
                 if (null != var2) {

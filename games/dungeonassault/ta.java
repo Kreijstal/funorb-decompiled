@@ -4,7 +4,7 @@
 final class ta {
     static PacketBuffer field_c;
     static RgbSprite field_b;
-    static ab field_d;
+    static EmailValidationError field_d;
     static String field_h;
     static String field_g;
     static BitmapFont field_e;
@@ -112,7 +112,7 @@ final class ta {
         field_c = new PacketBuffer(256);
         field_h = "After a string of unfortunate accidents led to his exile from the mountain home of the dwarves, the dwarven renegade seeks somewhere else to indulge his passion for explosives.";
         field_g = "Select an orc or goblin to sacrifice";
-        field_d = new ab();
+        field_d = new EmailValidationError();
         field_f = new IntrusiveDeque();
     }
 }

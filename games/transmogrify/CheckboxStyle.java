@@ -290,21 +290,21 @@ final class CheckboxStyle implements WidgetRenderer {
           hk.field_a.drawRightAligned(Integer.toString(eh.totalScore), 627, 197 + param1, 16711680, -1);
           if (WordDictionary.field_e) {
             ArchiveSourceManager.a(136, ModalDialog.field_B, -28018, 180, param1 + 88, 280);
-            IntrusiveNode.field_d.drawParagraph(he.skipRoundPrompt, 190, param1 + 93, 260, 80, 0, -1, 1, 0, IntrusiveNode.field_d.field_y + 3);
+            IntrusiveNode.field_d.drawParagraph(PendingServiceAcknowledgement.skipRoundPrompt, 190, param1 + 93, 260, 80, 0, -1, 1, 0, IntrusiveNode.field_d.field_y + 3);
             stackIn_103_0 = 65280;
             stackIn_103_1 = 80;
             stackIn_103_2 = 16776867;
             stackIn_103_3 = 16710412;
             stackIn_103_4 = param1 + 183;
             stackIn_104_5 = (0 == ContentTransitionDialog.field_S.field_d);
-            GuestPlayConfirmationForm.a(stackIn_103_0, stackIn_103_1, stackIn_103_2, stackIn_103_3, stackIn_103_4, stackIn_104_5, il.field_a, 224, 65280, (byte) -50);
+            GuestPlayConfirmationForm.drawTintedButtonWithLabel(stackIn_103_0, stackIn_103_1, stackIn_103_2, stackIn_103_3, stackIn_103_4, stackIn_104_5, il.field_a, 224, 65280, (byte) -50);
             stackIn_106_0 = 16711680;
             stackIn_106_1 = 80;
             stackIn_106_2 = 16776867;
             stackIn_106_3 = 16710412;
             stackIn_106_4 = param1 + 183;
             stackIn_107_5 = (1 == ContentTransitionDialog.field_S.field_d);
-            GuestPlayConfirmationForm.a(stackIn_106_0, stackIn_106_1, stackIn_106_2, stackIn_106_3, stackIn_106_4, stackIn_107_5, MusicPatchEnvelope.field_h, 336, 16711680, (byte) 111);
+            GuestPlayConfirmationForm.drawTintedButtonWithLabel(stackIn_106_0, stackIn_106_1, stackIn_106_2, stackIn_106_3, stackIn_106_4, stackIn_107_5, MusicPatchEnvelope.field_h, 336, 16711680, (byte) 111);
           }
           if (FullscreenStatusDialog.field_S) {
             IntrusiveNode.field_d.drawRightAligned("FPS: " + StartupLogoCompositor.field_a, 630, 30, 65535, -1);

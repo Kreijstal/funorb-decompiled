@@ -29,7 +29,7 @@ final class dd {
         field_b = null;
     }
 
-    final static void a(java.awt.Canvas param0, int param1, int param2, int param3) {
+    final static void drawRasterToCanvas(java.awt.Canvas param0, int param1, int param2, int param3) {
         java.awt.Graphics var4 = null;
         Exception var4_ref = null;
         RuntimeException var4_ref2 = null;

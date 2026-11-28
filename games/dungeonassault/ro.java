@@ -623,7 +623,7 @@ final class ro extends kl {
                   }
                   return;
                 }
-                ArchiveSourceManager.a(0, eb.field_O);
+                ArchiveSourceManager.a(0, MarkerSliderWidget.field_O);
               }
               if (this.field_x != -1 &&
                 this.field_A >= this.field_x) {
@@ -710,7 +710,7 @@ final class ro extends kl {
             this.field_A = this.field_A + 1;
             if (18 <= this.field_A &&
               0 == (7 & -18 + this.field_A)) {
-              ArchiveSourceManager.a(0, eb.field_O);
+              ArchiveSourceManager.a(0, MarkerSliderWidget.field_O);
             }
             if (this.field_x != -1 &&
               this.field_A >= this.field_x) {
@@ -835,7 +835,7 @@ final class ro extends kl {
           } else {
             var7 = (3 * param2 >> 2) + param0;
             var8 = param1;
-            db.field_v.drawRightAligned(ab.field_b, var7, var8, this.field_r, -1);
+            db.field_v.drawRightAligned(EmailValidationError.field_b, var7, var8, this.field_r, -1);
             db.field_v.drawString(Integer.toString(this.field_D), var7, var8, this.field_r, -1);
             var8 = var8 + (2 + db.field_v.field_H);
             db.field_v.drawRightAligned(li.field_e, var7, var8, this.field_r, -1);

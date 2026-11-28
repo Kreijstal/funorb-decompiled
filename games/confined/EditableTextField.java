@@ -364,7 +364,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_n instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_n)).findTextOffsetAtScreenPosition((byte) 108, param3, jh.field_R, param0, IndexedSpriteState.field_l, (UiWidget) (this));
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_n)).findTextOffsetAtScreenPosition((byte) 108, param3, RadialSelectorWidget.field_R, param0, IndexedSpriteState.field_l, (UiWidget) (this));
           stackIn_5_1 = -12521;
           if (var8_int != -1) {
             stackIn_6_2 = var8_int;
@@ -454,7 +454,7 @@ class EditableTextField extends InteractiveWidget {
           if (1 == this.field_o) {
             if (this.field_n instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_n);
-              var6 = var5.findTextOffsetAtScreenPosition((byte) 77, param3, jh.field_R, param2, IndexedSpriteState.field_l, (UiWidget) (this));
+              var6 = var5.findTextOffsetAtScreenPosition((byte) 77, param3, RadialSelectorWidget.field_R, param2, IndexedSpriteState.field_l, (UiWidget) (this));
               if (-1 != var6) {
                 if (this.field_Z &&
                   this.field_V > var6 &&

@@ -13,7 +13,7 @@ final class WordLanguage {
     int[] field_p;
     static java.awt.Frame field_e;
     Sprite field_a;
-    static tf field_m;
+    static DynamicTextParameterType field_m;
     static String field_i;
     String field_j;
     String field_n;
@@ -331,7 +331,7 @@ final class WordLanguage {
 
     static {
         field_q = "Player";
-        field_m = new tf(0, 2, 2, 1);
+        field_m = new DynamicTextParameterType(0, 2, 2, 1);
         field_k = -1;
     }
 }

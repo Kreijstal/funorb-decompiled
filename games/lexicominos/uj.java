@@ -32,7 +32,7 @@ final class uj implements WidgetRenderer {
             MouseWheelInput.b(95);
           }
           de.a(fh.field_i, tl.field_g, pb.field_j, true);
-          lj.a(0, param1, 0, (byte) -128);
+          lj.drawRasterToCanvas(0, param1, 0, (byte) -128);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uj.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

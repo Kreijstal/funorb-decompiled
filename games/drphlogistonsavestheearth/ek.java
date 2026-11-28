@@ -59,7 +59,7 @@ final class ek extends IntrusiveNode {
           ck.field_e = dupTemp$0;
           StandardContentDialog.field_rb = dupTemp$0;
           if (CachedArchiveSource.field_q.status != 1) {
-            tl.field_O = sg.field_b;
+            MarkerSliderWidget.field_O = sg.field_b;
           } else {
             try {
               uj.field_j = new BufferedSocket((java.net.Socket) (CachedArchiveSource.field_q.result), DraggableWidgetContainer.field_I);
@@ -71,13 +71,13 @@ final class ek extends IntrusiveNode {
               gg.field_l = stackIn_10_0;
               field_h = stackIn_10_0;
               var5.position = 0;
-              tl.field_O = hh.field_b;
+              MarkerSliderWidget.field_O = hh.field_b;
               FullscreenFocusCanvas.a(ValidationStatusWidget.field_W, ArchiveRequest.field_v, 26800, DebouncedFieldValidator.field_e, WhirlpoolHasher.field_p);
               qj.a(-1, 14656);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              tl.field_O = sg.field_b;
+              MarkerSliderWidget.field_O = sg.field_b;
               if (!param0) {
                 return false;
               }

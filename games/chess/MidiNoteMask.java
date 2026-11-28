@@ -17,7 +17,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (param3 != 200) {
             MidiNoteMask.resetStaticState(40);
           }
-          tm.field_d = param2;
+          DisplayMode.field_d = param2;
           tn.field_m = param1;
           IterableNodeHashTable.field_d = param0;
         } catch (RuntimeException runtimeException) {

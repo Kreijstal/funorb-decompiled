@@ -55,7 +55,7 @@ final class SecondaryNodeDeque implements Iterable {
             BattleUnit.field_V = ModalDialogHost.field_M;
             if (0 > dj.field_e) {
               for (var2 = 0; var2 < 112; var2++) {
-                bh.field_e[var2] = false;
+                AsyncUrlDownload.field_e[var2] = false;
               }
               dj.field_e = vl.field_h;
             } else {
@@ -63,10 +63,10 @@ final class SecondaryNodeDeque implements Iterable {
                 var2 = sj.field_g[vl.field_h];
                 vl.field_h = vl.field_h + 1 & 127;
                 if (var2 >= 0) {
-                  bh.field_e[var2] = true;
+                  AsyncUrlDownload.field_e[var2] = true;
                   continue;
                 }
-                bh.field_e[~var2] = false;
+                AsyncUrlDownload.field_e[~var2] = false;
               }
             }
             ModalDialogHost.field_M = u.field_g;

@@ -127,7 +127,7 @@ final class DialRenderer implements WidgetRenderer {
             stackIn_10_0 = 0;
           }
           var10 = stackIn_10_0;
-          GuestPlayConfirmationForm.a(param2, param4, param3, param5, param0, var10 != 0, param1, param6, param8, (byte) 88);
+          GuestPlayConfirmationForm.drawTintedButtonWithLabel(param2, param4, param3, param5, param0, var10 != 0, param1, param6, param8, (byte) 88);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

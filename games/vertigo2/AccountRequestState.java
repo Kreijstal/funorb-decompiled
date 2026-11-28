@@ -255,7 +255,7 @@ final class AccountRequestState {
             field_d = (String) null;
           }
           param0.removeFocusListener(as.field_b);
-          cl.field_f = 0;
+          DisplayMode.field_f = 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ee.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -252,7 +252,7 @@ abstract class TextLayout {
               field_a = 89;
             }
             if (var2_int >= 0 &&
-              mc.b(true) <= 30000L) {
+              mc.getMillisSinceLastPacketRead(true) <= 30000L) {
               return false;
             }
             NamedSpriteLoader.closeGameConnection(1);

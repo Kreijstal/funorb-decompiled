@@ -41,7 +41,7 @@ final class ag {
         try {
           var4 = (wc) (so.field_t.beginBackward(0));
           while (var4 != null) {
-            bp.a(var4, 1, param1);
+            EmailValidationError.a(var4, 1, param1);
             var4 = (wc) (so.field_t.nextBackward(-24059));
           }
           var5 = (bm) (CachedArchiveSource.field_d.beginBackward(0));

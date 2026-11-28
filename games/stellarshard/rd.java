@@ -8,7 +8,7 @@ final class rd {
     final static void a(byte param0, float param1, String param2) {
         try {
           am.field_i = param2;
-          fg.field_K = param1;
+          RadialSelectorWidget.field_K = param1;
           if (param0 >= -37) {
             String var4 = (String) null;
             rd.a(false, (String) null, (String) null);

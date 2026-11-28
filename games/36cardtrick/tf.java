@@ -63,7 +63,7 @@ final class tf extends pd {
         }
     }
 
-    final static void a(boolean param0, int param1, mg param2, byte param3, int param4) {
+    final static void a(boolean param0, int param1, SoftwareMeshGeometry param2, byte param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_33_0 = 0;
@@ -109,7 +109,7 @@ final class tf extends pd {
           sa.a(param3 ^ -123);
           if (param2.field_E > 0 &&
             null != param2.field_D) {
-            se.clearModelFaceGroupCounts((byte) 124);
+            RadialSelectorWidget.clearModelFaceGroupCounts((byte) 124);
           }
           FullscreenStatusDialog.field_X = 0;
           var8 = 0;
@@ -123,10 +123,10 @@ final class tf extends pd {
             stackIn_13_0 = stackOut_12_0;
             if (var19 == 0) {
               if (stackIn_13_0) {
-                var12 = se.field_F[var9];
+                var12 = RadialSelectorWidget.field_F[var9];
                 var13 = AgeValidator.field_j[var9];
-                var14 = se.field_F[var10] - var12;
-                var15 = se.field_F[var11] - var12;
+                var14 = RadialSelectorWidget.field_F[var10] - var12;
+                var15 = RadialSelectorWidget.field_F[var11] - var12;
                 var16 = -var13 + AgeValidator.field_j[var10];
                 var17 = AgeValidator.field_j[var11] - var13;
               }

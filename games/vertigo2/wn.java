@@ -561,8 +561,8 @@ final class wn {
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
-            var9Lifetime3 = cl.field_d;
-            cl.field_d = DisplayNameSelectionPanel.field_P;
+            var9Lifetime3 = DisplayMode.field_d;
+            DisplayMode.field_d = DisplayNameSelectionPanel.field_P;
             gn.field_d = true;
             DisplayNameSelectionPanel.field_P = var9Lifetime3;
           }

@@ -289,12 +289,12 @@ final class WhirlpoolHasher {
         StringBuilder stackIn_42_1 = null;
         String stackIn_43_2 = null;
         RuntimeException decompiledCaughtException = null;
-        fl[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        fl[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
@@ -302,7 +302,7 @@ final class WhirlpoolHasher {
             return null;
           }
           if (param1 == 0) {
-            var10 = eb.a(param2, true);
+            var10 = eb.enumerateDisplayModes(param2, true);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

@@ -148,8 +148,8 @@ final class GameDomainSupport005 {
               MatchingFieldValidator.performAction1425(3, 1, 0, 2, MixedSupport140.rgbSpriteArrayState0031[integerLocal18], 0, MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0258, MixedSupport140.rgbSpriteArrayState0031[integerLocal18].integerState0255);
             }
             UiComponentPart009.stringArrayState0008 = null;
-            NetworkSupport008.rgbSpriteState0037 = NetworkArchiveRequest.rgbSpriteState0043.copy();
-            NetworkSupport008.rgbSpriteState0037.bindAsRenderTarget();
+            AsyncUrlDownload.rgbSpriteState0037 = NetworkArchiveRequest.rgbSpriteState0043.copy();
+            AsyncUrlDownload.rgbSpriteState0037.bindAsRenderTarget();
             SceneWidgetPart014.performAction1781(31, 0, 2 * SoftwareRaster.integerState0284 / 3, 0, 64, SoftwareRaster.integerState0285);
             SoftwareRaster.setRasterBuffer(integerArrayLocal28, integerLocal13, integerLocal14);
             SoftwareRaster.restoreClip(LoginPanel.integerArrayState0055);
@@ -285,7 +285,7 @@ final class GameDomainSupport005 {
             RichTextLayout.rgbSpriteState0015.draw(231, 390);
             rgbSpriteLocal10 = NetworkArchiveRequest.rgbSpriteState0043;
             if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
-              rgbSpriteLocal10 = NetworkSupport008.rgbSpriteState0037;
+              rgbSpriteLocal10 = AsyncUrlDownload.rgbSpriteState0037;
             }
             rgbSpriteLocal10.draw(0, 0);
             stackIntegerLocal1 = MixedSupport107.integerState0682;

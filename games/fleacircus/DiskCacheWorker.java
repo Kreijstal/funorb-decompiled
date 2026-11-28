@@ -63,12 +63,12 @@ final class DiskCacheWorker implements Runnable {
                 bg.a((byte) -66, param0);
               } else {
                 pd.a(param1, false, 0);
-                be.a(0, param0, (byte) -61, 0);
+                be.drawRasterToCanvas(0, param0, (byte) -61, 0);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               ByteStorage.a(320, 240, -27794);
-              be.a(0, param0, (byte) -29, 0);
+              be.drawRasterToCanvas(0, param0, (byte) -29, 0);
             }
           } else {
             var3_int = 0;

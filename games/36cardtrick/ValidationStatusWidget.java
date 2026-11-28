@@ -108,7 +108,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var14 = param1.a(0);
           var8 = param2.a(0);
           if (null == cb.field_j &&
-            !md.a(100, false)) {
+            !DisplayMode.a(100, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -371,7 +371,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         int[] var12 = null;
         rc var13 = null;
         rc var14 = null;
-        dh var15 = null;
+        AchievementSubmission var15 = null;
         int[] var16 = null;
         var8 = Main.field_T;
         try {
@@ -401,7 +401,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (var2 == 1) {
-            var15 = (dh) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
+            var15 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
             if (var15 == null) {
               mc.a((byte) -128);
               return;
@@ -409,7 +409,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var15.unlink(param0 ^ 121);
           } else {
             if (var2 != 2) {
-              DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + aj.a((byte) 92));
+              DebouncedFieldValidator.a((Throwable) null, (byte) 70, "A1: " + TooltipStyle.a((byte) 92));
               mc.a((byte) -128);
             } else {
               var14 = (rc) (ue.field_b.beginForward((byte) 74));

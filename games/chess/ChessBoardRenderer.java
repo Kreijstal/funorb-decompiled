@@ -62,12 +62,12 @@ final class ChessBoardRenderer extends ChessBoardState {
         var5 = BufferedSocket.field_k;
         var6 = rf.field_b;
         this.field_j = -1;
-        if (qk.field_k == null) {
-          qk.field_k = new RgbSprite(0, 0);
+        if (AsyncUrlDownload.field_k == null) {
+          AsyncUrlDownload.field_k = new RgbSprite(0, 0);
         }
-        qk.field_k.field_x = SoftwareRasterizer.field_d;
-        qk.field_k.field_w = SoftwareRasterizer.field_h;
-        qk.field_k.field_t = SoftwareRasterizer.field_c;
+        AsyncUrlDownload.field_k.field_x = SoftwareRasterizer.field_d;
+        AsyncUrlDownload.field_k.field_w = SoftwareRasterizer.field_h;
+        AsyncUrlDownload.field_k.field_t = SoftwareRasterizer.field_c;
         if (IndexedSpriteState.field_f != null) {
           IndexedSpriteState.field_f.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
@@ -81,7 +81,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           this.field_A.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
         }
-        SoftwareRasterizer.setRasterBuffer(qk.field_k.field_x, qk.field_k.field_w, qk.field_k.field_t);
+        SoftwareRasterizer.setRasterBuffer(AsyncUrlDownload.field_k.field_x, AsyncUrlDownload.field_k.field_w, AsyncUrlDownload.field_k.field_t);
         if (NameSuggestionsPanel.field_Q) {
           for (var7 = 0; var7 < this.field_z.length; var7++) {
             var8_ref_km__ = this.field_z;
@@ -186,7 +186,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           }
           var7Lifetime1++;
         }
-        SoftwareRasterizer.setRasterBuffer(qk.field_k.field_x, qk.field_k.field_w, qk.field_k.field_t);
+        SoftwareRasterizer.setRasterBuffer(AsyncUrlDownload.field_k.field_x, AsyncUrlDownload.field_k.field_w, AsyncUrlDownload.field_k.field_t);
         SoftwareRasterizer.resetClip();
         this.g(-1, var8);
         NameSuggestionsPanel.field_Q = false;
@@ -609,10 +609,10 @@ final class ChessBoardRenderer extends ChessBoardState {
         SoftwareModelMesh var14Lifetime2;
         var12 = Chess.field_G;
         try {
-          qk.field_k.field_t = SoftwareRasterizer.field_c;
-          qk.field_k.field_w = SoftwareRasterizer.field_h;
+          AsyncUrlDownload.field_k.field_t = SoftwareRasterizer.field_c;
+          AsyncUrlDownload.field_k.field_w = SoftwareRasterizer.field_h;
           vk.field_e = false;
-          qk.field_k.field_x = SoftwareRasterizer.field_d;
+          AsyncUrlDownload.field_k.field_x = SoftwareRasterizer.field_d;
           this.field_F.bindAsRenderTarget();
           var5_int = 170 + ((int)(500.0 * this.field_t) + ec.c((byte) -63) / 2);
           SoftwareRasterizer.clearRaster();
@@ -672,7 +672,7 @@ final class ChessBoardRenderer extends ChessBoardState {
           if (rn.field_b != 0) {
             sl.field_g.projectAndDrawWithTransforms(param0, var6);
           }
-          qk.field_k.bindAsRenderTarget();
+          AsyncUrlDownload.field_k.bindAsRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -804,9 +804,9 @@ final class ChessBoardRenderer extends ChessBoardState {
         int var11Lifetime2Lifetime1;
         int var12Lifetime2Lifetime1;
         var24 = Chess.field_G;
-        qk.field_k.field_w = SoftwareRasterizer.field_h;
-        qk.field_k.field_x = SoftwareRasterizer.field_d;
-        qk.field_k.field_t = SoftwareRasterizer.field_c;
+        AsyncUrlDownload.field_k.field_w = SoftwareRasterizer.field_h;
+        AsyncUrlDownload.field_k.field_x = SoftwareRasterizer.field_d;
+        AsyncUrlDownload.field_k.field_t = SoftwareRasterizer.field_c;
         IndexedSpriteState.field_f.bindAsRenderTarget();
         if (!param5) {
           SoftwareRasterizer.clearRaster();
@@ -938,7 +938,7 @@ final class ChessBoardRenderer extends ChessBoardState {
         var30 = (int[]) ((Object) this.field_H.clone());
         RichTextWidget.a(var20Lifetime1, var30, 45, (byte) 44, var19Lifetime1, var21Lifetime1, var18Lifetime1);
         PolygonScanlineRasterizer.fillPolygonAlpha(var30, 16711680, var22Lifetime1);
-        qk.field_k.bindAsRenderTarget();
+        AsyncUrlDownload.field_k.bindAsRenderTarget();
         if (param5) {
           if (IntrusiveDeque.field_f == -1) {
             IndexedSpriteState.field_f.drawWithOpacity(0, 0, 64);

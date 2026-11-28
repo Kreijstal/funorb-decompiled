@@ -50,7 +50,7 @@ abstract class TextLayout {
           return LoginPanel.field_L;
         }
         if (!aa.field_db.tryLoadGroupByName(4, "commonui")) {
-          return nc.field_b + " - " + aa.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
+          return EmailValidationError.field_b + " - " + aa.field_db.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!sg.field_a.ensureIndexLoaded(4)) {
           return tb.field_e;

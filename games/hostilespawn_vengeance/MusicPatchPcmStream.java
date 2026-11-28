@@ -1334,7 +1334,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("quittowebsite", 24);
                 if (null != var2) {
-                  sc.field_k = PcmResampler.a(123, var2);
+                  AsyncUrlDownload.field_k = PcmResampler.a(123, var2);
                 }
                 var2 = vj.a("connectionrestored", 24);
                 if (null != var2) {
@@ -1798,7 +1798,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("create_alert_passchars", 24);
                 if (null != var2) {
-                  g.field_R = PcmResampler.a(124, var2);
+                  RadialSelectorWidget.field_R = PcmResampler.a(124, var2);
                 }
                 var2 = vj.a("create_alert_passrepeated", 24);
                 if (var2 != null) {
@@ -1854,7 +1854,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("create_emailvalid", 24);
                 if (var2 != null) {
-                  ak.field_g = PcmResampler.a(127, var2);
+                  DisplayMode.field_g = PcmResampler.a(127, var2);
                 }
                 var2 = vj.a("create_account_success", 24);
                 if (null != var2) {
@@ -2238,7 +2238,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("next", 24);
                 if (var2 != null) {
-                  sc.field_p = PcmResampler.a(124, var2);
+                  AsyncUrlDownload.field_p = PcmResampler.a(124, var2);
                 }
                 var2 = vj.a("graphics_colon", 24);
                 if (var2 != null) {
@@ -2460,7 +2460,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("achieved", 24);
                 if (null != var2) {
-                  g.field_N = PcmResampler.a(124, var2);
+                  RadialSelectorWidget.field_N = PcmResampler.a(124, var2);
                 }
                 var2 = vj.a("orbpoints", 24);
                 if (null != var2) {
@@ -2852,7 +2852,7 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 var2 = vj.a("fs_button_cancel", 24);
                 if (null != var2) {
-                  sc.field_i = PcmResampler.a(125, var2);
+                  AsyncUrlDownload.field_i = PcmResampler.a(125, var2);
                 }
                 var2 = vj.a("fs_accept_aftercancel", 24);
                 if (var2 != null) {

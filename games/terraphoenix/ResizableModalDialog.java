@@ -132,12 +132,12 @@ abstract class ResizableModalDialog extends ModalDialog {
               ByteStorage.field_c < vi.field_p &&
               MouseWheelInput.field_b > var3 &&
               ig.field_a.field_t + var3 > MouseWheelInput.field_b) {
-              if (ef.field_j > 269 - ig.field_a.field_r &&
-                269 > ef.field_j) {
+              if (DisplayMode.field_j > 269 - ig.field_a.field_r &&
+                269 > DisplayMode.field_j) {
                 vi.field_p = ByteStorage.field_c;
               }
-              if (586 < ef.field_j &&
-                ef.field_j < ig.field_a.field_r + 586) {
+              if (586 < DisplayMode.field_j &&
+                DisplayMode.field_j < ig.field_a.field_r + 586) {
                 vi.field_p = ByteStorage.field_c;
               }
             }
@@ -145,7 +145,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.a(kk.a(10472, ef.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.a(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
           if (ProgressMessageDialog.field_ob.c((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;
@@ -570,12 +570,12 @@ abstract class ResizableModalDialog extends ModalDialog {
               ByteStorage.field_c < vi.field_p &&
               MouseWheelInput.field_b > var3 &&
               ig.field_a.field_t + var3 > MouseWheelInput.field_b) {
-              if (ef.field_j > 269 - ig.field_a.field_r &&
-                269 > ef.field_j) {
+              if (DisplayMode.field_j > 269 - ig.field_a.field_r &&
+                269 > DisplayMode.field_j) {
                 vi.field_p = ByteStorage.field_c;
               }
-              if (586 < ef.field_j &&
-                ef.field_j < ig.field_a.field_r + 586) {
+              if (586 < DisplayMode.field_j &&
+                DisplayMode.field_j < ig.field_a.field_r + 586) {
                 vi.field_p = ByteStorage.field_c;
               }
             }
@@ -583,7 +583,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (!param1) {
             return 0;
           }
-          ProgressMessageDialog.field_ob.a(kk.a(10472, ef.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
+          ProgressMessageDialog.field_ob.a(kk.a(10472, DisplayMode.field_j, MouseWheelInput.field_b), 127, kk.a(10472, mm.field_c, lm.field_c));
           if (ProgressMessageDialog.field_ob.c((byte) -121)) {
             if (0 == ProgressMessageDialog.field_ob.field_h) {
               stackIn_61_0 = 3;

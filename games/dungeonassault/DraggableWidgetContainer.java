@@ -283,9 +283,9 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               ClientException.a(124) <= 30000L) {
               return false;
             }
-            tl.a(-77);
+            AsyncUrlDownload.a(-77);
           } catch (IOException iOException) {
-            tl.a(param0 + 13056);
+            AsyncUrlDownload.a(param0 + 13056);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

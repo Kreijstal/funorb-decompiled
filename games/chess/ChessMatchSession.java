@@ -513,10 +513,10 @@ final class ChessMatchSession {
         if (!this.field_b) {
           if (0 != vk.field_b) {
             var3 = param1 ? 1 : 0;
-            ChessBoardState.a(qk.field_h, var3 != 0, 28333, 6);
+            ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, 6);
           } else {
             var3 = param1 ? 1 : 0;
-            ChessBoardState.a(qk.field_h, var3 != 0, 28333, 0);
+            ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, 0);
           }
         }
     }
@@ -563,7 +563,7 @@ final class ChessMatchSession {
                   if (!this.field_t.a(8)) {
                     this.a(this.field_t.field_j, 27);
                   } else {
-                    qk.field_h = 9;
+                    AsyncUrlDownload.field_h = 9;
                     this.field_u = this.field_t.field_j;
                   }
                 }
@@ -624,24 +624,24 @@ final class ChessMatchSession {
         if (this.field_b) {
           if (!this.field_B.field_d) {
             if (!DefaultTextWidgetRenderer.field_h) {
-              qk.field_h = 2;
+              AsyncUrlDownload.field_h = 2;
             } else {
-              qk.field_h = 11;
+              AsyncUrlDownload.field_h = 11;
             }
           } else {
-            qk.field_h = 3;
+            AsyncUrlDownload.field_h = 3;
           }
         } else {
           if (this.field_B.field_d) {
-            qk.field_h = 10;
+            AsyncUrlDownload.field_h = 10;
           } else {
-            qk.field_h = 1;
+            AsyncUrlDownload.field_h = 1;
           }
         }
         if (this.field_a >= 0) {
           return true;
         }
-        qk.field_h = 11;
+        AsyncUrlDownload.field_h = 11;
         return true;
     }
 
@@ -660,12 +660,12 @@ final class ChessMatchSession {
         int var3 = 16 % ((-38 - param0) / 55);
         ChessMatchSession var2 = AccountNameAvailabilityValidator.i(23156);
         if (var2 == null) {
-          qk.field_h = 10;
+          AsyncUrlDownload.field_h = 10;
         } else {
           if (!var2.field_b) {
-            qk.field_h = 10;
+            AsyncUrlDownload.field_h = 10;
           } else {
-            qk.field_h = 3;
+            AsyncUrlDownload.field_h = 3;
           }
         }
     }
@@ -1129,9 +1129,9 @@ final class ChessMatchSession {
           !this.c(25)) {
           if (!this.field_B.field_d) {
             if (!this.field_b) {
-              qk.field_h = 10;
+              AsyncUrlDownload.field_h = 10;
             } else {
-              qk.field_h = 3;
+              AsyncUrlDownload.field_h = 3;
             }
           }
           this.field_B.markMatchFinished((byte) 93, this.field_B.field_f);
@@ -1143,7 +1143,7 @@ final class ChessMatchSession {
         if (this.field_b &&
           !DefaultTextWidgetRenderer.field_h &&
           qb.field_a >= 400 && (-1 == IntrusiveDeque.field_f ||
-          -1 == qk.field_h)) {
+          -1 == AsyncUrlDownload.field_h)) {
           ec.field_d.field_C = true;
           if (!(!ec.field_d.field_d)) {
             this.h(57);

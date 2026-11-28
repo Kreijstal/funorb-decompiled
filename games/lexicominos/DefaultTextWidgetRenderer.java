@@ -32,16 +32,16 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           if (!eh.field_d.ensureIndexLoaded(81)) {
             return oh.field_a;
           }
-          return we.field_c;
+          return DisplayMode.field_c;
         }
-        if (!we.field_h.ensureIndexLoaded(83)) {
+        if (!DisplayMode.field_h.ensureIndexLoaded(83)) {
           return SocketArchiveNetworkClient.field_s;
         }
         if (param0 < 63) {
           DefaultTextWidgetRenderer.b((byte) -17);
         }
-        if (!we.field_h.tryLoadGroupByName("commonui", 10762)) {
-          return IsaacRandom.field_e + " - " + we.field_h.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
+        if (!DisplayMode.field_h.tryLoadGroupByName("commonui", 10762)) {
+          return IsaacRandom.field_e + " - " + DisplayMode.field_h.getGroupLoadPercentByName("commonui", (byte) 118) + "%";
         }
         if (!GzipDecompressor.field_a.ensureIndexLoaded(-75)) {
           return ValidationStatusWidget.field_P;

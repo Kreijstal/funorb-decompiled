@@ -238,12 +238,12 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (af.field_u == 1) {
           if (kb.field_c != 0) {
-            PacketBuffer.field_r = TextHotspotBounds.a(1, s.field_Q);
+            PacketBuffer.field_r = TextHotspotBounds.a(1, RadialSelectorWidget.field_Q);
           }
           hj.field_i = eb.a(true, fn.field_p, false, 1, true);
           pb.field_r = eb.a(true, DropTargetWidgetContainer.field_N, false, 1, true);
           oh.field_C = eb.a(true, IntHashTable.field_c, false, 1, true);
-          s.field_P = pb.field_r;
+          RadialSelectorWidget.field_P = pb.field_r;
           af.field_u = 2;
           field_q = hj.field_i;
         }
@@ -291,7 +291,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           pb.field_r = null;
           hj.field_i = null;
           oh.field_C = null;
-          vk.a(true, (java.applet.Applet) (this));
+          DisplayMode.a(true, (java.applet.Applet) (this));
           ResizableModalDialog.p(param1 ^ 22550);
           af.field_u = 10;
         }
@@ -554,7 +554,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         IntHashTable.field_c = param7;
         fn.field_p = param4;
         TextLineMetrics.field_f = param6;
-        s.field_Q = param3;
+        RadialSelectorWidget.field_Q = param3;
         this.initializePacketLengths(false);
         MouseWheelInput.a(true);
     }
@@ -663,10 +663,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (13 == var4) {
             try {
               if (null == hf.field_u) {
-                hf.field_u = new lf(qa.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                hf.field_u = new AsyncUrlDownload(qa.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (hf.field_u.a((byte) 105)) {
-                var11 = hf.field_u.a(0);
+              if (hf.field_u.pollDownloadCompletion((byte) 105)) {
+                var11 = hf.field_u.getDownloadedResponse(0);
                 if (var11 != null) {
                   var7 = ph.decodeCp1252String((byte) 31, var11.position, var11.payload, 0);
                   stackIn_63_0 = var7;

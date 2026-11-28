@@ -255,9 +255,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               return stackIn_65_0;
             }
             var9Lifetime3 = ea.field_t;
-            ea.field_t = sf.field_a;
+            ea.field_t = DisplayMode.field_a;
             lh.field_J = true;
-            sf.field_a = var9Lifetime3;
+            DisplayMode.field_a = var9Lifetime3;
           }
           stackIn_67_0 = -1;
           return stackIn_67_0;

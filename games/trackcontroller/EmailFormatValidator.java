@@ -172,7 +172,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             java.awt.Canvas var3 = (java.awt.Canvas) null;
             EmailFormatValidator.a((byte) 125, (java.awt.Canvas) null);
           }
-          qd.a(param1, 0, 0, 2901);
+          qd.drawRasterToCanvas(param1, 0, 0, 2901);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "l.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -3,7 +3,7 @@
  */
 final class eb {
     static RgbSprite field_b;
-    static sc field_c;
+    static AsyncUrlDownload field_c;
     static String field_d;
     static int field_a;
     static AudioOutput field_e;
@@ -83,20 +83,20 @@ final class eb {
 
     final static boolean a(int param0) {
         if (param0 != 13372) {
-          field_c = (sc) null;
+          field_c = (AsyncUrlDownload) null;
           if (-1 == jd.field_q) {
             if (!re.c((byte) 33, 1)) {
               return false;
             }
-            jd.field_q = sc.field_g.readUnsignedByte(32270);
-            sc.field_g.field_i = 0;
+            jd.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+            AsyncUrlDownload.field_g.field_i = 0;
           }
           if (-2 == jd.field_q) {
             if (!re.c((byte) 33, 2)) {
               return false;
             }
-            jd.field_q = sc.field_g.readUnsignedShort(8);
-            sc.field_g.field_i = 0;
+            jd.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
+            AsyncUrlDownload.field_g.field_i = 0;
           }
           return re.c((byte) 33, jd.field_q);
         }
@@ -104,15 +104,15 @@ final class eb {
           if (!re.c((byte) 33, 1)) {
             return false;
           }
-          jd.field_q = sc.field_g.readUnsignedByte(32270);
-          sc.field_g.field_i = 0;
+          jd.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+          AsyncUrlDownload.field_g.field_i = 0;
         }
         if (-2 == jd.field_q) {
           if (!re.c((byte) 33, 2)) {
             return false;
           }
-          jd.field_q = sc.field_g.readUnsignedShort(8);
-          sc.field_g.field_i = 0;
+          jd.field_q = AsyncUrlDownload.field_g.readUnsignedShort(8);
+          AsyncUrlDownload.field_g.field_i = 0;
         }
         return re.c((byte) 33, jd.field_q);
     }

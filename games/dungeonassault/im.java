@@ -28,15 +28,15 @@ final class im implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        eb var12 = null;
+        MarkerSliderWidget var12 = null;
         var11 = DungeonAssault.field_K;
         try {
-          if (param1 instanceof eb) {
+          if (param1 instanceof MarkerSliderWidget) {
             stackIn_4_0 = (UiWidget) (param1);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (eb) (stackIn_4_0);
+          var12 = (MarkerSliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param1.field_q + param2, param3 + param1.field_v, param1.field_x, param1.field_s, this.field_k);
           if (var12 != null) {
           }
@@ -47,8 +47,8 @@ final class im implements WidgetRenderer {
           var8 = var12.field_J + (param2 + param1.field_q);
           var9 = var12.field_N + param1.field_v + param3;
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_h);
-          for (var10 = -1 + var12.i(97); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var7 * var12.a(-1, var10) / var12.a(-116), var9, this.field_f, this.field_i);
+          for (var10 = -1 + var12.getMarkerCount(97); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var7 * var12.getMarkerValue(-1, var10) / var12.getMaximumValue(-116), var9, this.field_f, this.field_i);
           }
           if (this.field_j == null) {
             return;

@@ -210,7 +210,7 @@ final class hh {
             ByteArrayPoolSupport.field_d[4] = an.field_f;
             FullscreenNoticeType.field_b[3] = 1;
             ByteArrayPoolSupport.field_d[5] = "";
-            ByteArrayPoolSupport.field_d[3] = sc.field_i;
+            ByteArrayPoolSupport.field_d[3] = AsyncUrlDownload.field_i;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_75_0 = ByteArrayPoolSupport.field_d;
               stackIn_75_1 = 6 + var8Lifetime2;

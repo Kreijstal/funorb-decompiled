@@ -83,7 +83,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_10_0 = ad.field_c;
             return stackIn_10_0;
           }
-          if (j.a(var5, (byte) -124)) {
+          if (RadialSelectorWidget.a(var5, (byte) -124)) {
             stackIn_14_0 = di.field_k;
             return stackIn_14_0;
           }

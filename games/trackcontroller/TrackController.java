@@ -200,7 +200,7 @@ public final class TrackController extends GameShell {
           } else {
             stackIn_7_1 = true;
           }
-          ji.drawClientCanvasWithIntGuard(stackIn_6_0, stackIn_7_1, (java.awt.Canvas) (var7));
+          DisplayMode.drawClientCanvasWithIntGuard(stackIn_6_0, stackIn_7_1, (java.awt.Canvas) (var7));
           return;
         }
         if (param0 != 160) {
@@ -284,7 +284,7 @@ public final class TrackController extends GameShell {
           if (IsaacRandom.field_f) {
             DisplayNameSelectionPanel.font.drawString(Integer.toString(dh.field_p), 10, 40, 0, -1);
           }
-          qd.a((java.awt.Canvas) (var7), 0, 0, param0 + 2741);
+          qd.drawRasterToCanvas((java.awt.Canvas) (var7), 0, 0, param0 + 2741);
           return;
         }
         ud.a(128, 100.0f, LevelView.field_w);
@@ -308,7 +308,7 @@ public final class TrackController extends GameShell {
         GameShell.n(-8511);
         ClientException.clearStaticReferences((byte) -96);
         GameApplet.b((byte) -91);
-        ej.clearStaticReferences(17);
+        AsyncUrlDownload.clearStaticReferences(17);
         MouseWheelInput.clearStaticReferences(-31279);
         SoftwareRasterizer.clearStaticReferences();
         BitmapFont.clearStaticReferences();
@@ -450,7 +450,7 @@ public final class TrackController extends GameShell {
         ProxyAuthenticationRequiredException.clearStaticReferences(-60);
         ImageProducerRasterBuffer.clearStaticReferences((byte) 12);
         ca.clearStaticReferences(118);
-        ji.clearStaticReferences((byte) -64);
+        DisplayMode.clearStaticReferences((byte) -64);
         wl.clearStaticReferences(-99);
         oc.clearStaticReferences((byte) -63);
         WhirlpoolDigest.clearStaticReferences((byte) -125);
@@ -924,7 +924,7 @@ public final class TrackController extends GameShell {
               return false;
             }
             if (sk.field_j != null) {
-              ud.a(128, 80.0f, ji.field_e);
+              ud.a(128, 80.0f, DisplayMode.field_e);
               this.drawFrame(160);
               Model.field_P[0] = MidiFile.load(sk.field_j, "", "track controller titlescreen");
               Model.field_P[1] = MidiFile.load(sk.field_j, "", "track controller new");

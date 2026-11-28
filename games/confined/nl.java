@@ -8,16 +8,16 @@ final class nl {
     static String field_a;
     static int field_b;
 
-    final static va a(int param0, String param1) {
+    final static EmailValidationError validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        va var5 = null;
-        va stackIn_4_0 = null;
-        va stackIn_8_0 = null;
-        va stackIn_11_0 = null;
-        va stackIn_13_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -32,9 +32,9 @@ final class nl {
             }
             var3 = param1.substring(param0, var2_int);
             var4 = param1.substring(var2_int + 1);
-            var5 = ll.a(var3, true);
+            var5 = ll.validateEmailLocalPart(var3, true);
             if (var5 == null) {
-              stackIn_13_0 = ll.a((byte) 57, var4);
+              stackIn_13_0 = ll.validateEmailDomain((byte) 57, var4);
               return stackIn_13_0;
             }
             stackIn_11_0 = var5;

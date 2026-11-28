@@ -420,7 +420,7 @@ final class qg extends am {
         this.field_B = new short[512];
         if (this.field_s > 0) {
           for (var3 = 0; var3 < 512; var3++) {
-            this.field_B[var3] = (short)va.a(this.field_s, (byte) 120, var5);
+            this.field_B[var3] = (short)RadialSelectorWidget.a(this.field_s, (byte) 120, var5);
           }
         }
     }

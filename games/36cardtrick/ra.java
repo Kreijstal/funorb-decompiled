@@ -10,7 +10,7 @@ final class ra {
 
     final static void a(int param0, vg param1, byte param2, int param3) {
         try {
-          dh.field_k = param0;
+          AchievementSubmission.field_k = param0;
           if (param2 != -106) {
             field_b = (cc) null;
           }

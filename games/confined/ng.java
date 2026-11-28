@@ -10,7 +10,7 @@ final class ng {
           ViewportSizingController.field_c = param4;
           ek.field_p = param6;
           Bzip2State.field_n = param7;
-          tl.field_f = param3;
+          DisplayMode.field_f = param3;
           fa.field_P = param0;
           hc.field_n = param8;
           RegistrationAgreementPane.field_L = param5;

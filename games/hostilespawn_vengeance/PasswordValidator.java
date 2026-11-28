@@ -42,7 +42,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (MusicPatch.a(var6, -29205)) {
-            stackIn_9_0 = g.field_R;
+            stackIn_9_0 = RadialSelectorWidget.field_R;
             return stackIn_9_0;
           }
           if (pb.a(17032, var6)) {

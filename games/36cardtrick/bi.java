@@ -71,7 +71,7 @@ final class bi {
         }
     }
 
-    final static boolean a(CharSequence param0, byte param1) {
+    final static boolean isValidDisplayName(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -82,7 +82,7 @@ final class bi {
           if (param1 < 16) {
             field_a = 92;
           }
-          stackIn_3_0 = nc.a(false, param0, (byte) 112);
+          stackIn_3_0 = EmailValidationError.a(false, param0, (byte) 112);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

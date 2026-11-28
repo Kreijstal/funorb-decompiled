@@ -13,11 +13,11 @@ final class nh {
           ka.field_L = ka.field_L + 1;
           Confined.field_I = pe.field_n;
           IndexedSpriteState.field_l = r.field_a;
-          jh.field_R = rd.field_Nb;
+          RadialSelectorWidget.field_R = rd.field_Nb;
           GameSession.field_D = th.field_cb;
           th.field_cb = param0;
           ValidationStatusWidget.field_X = ModalDialogHost.field_K;
-          wm.field_hb = va.field_a;
+          wm.field_hb = EmailValidationError.field_a;
           SoundCache.field_a = ByteStorage.field_f;
           ModalDialogHost.field_K = 0;
           b.field_f = mg.field_e;

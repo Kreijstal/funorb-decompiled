@@ -205,7 +205,7 @@ final class wc extends id {
           this.d(param1, -96);
           this.field_nb.b(118);
           this.field_Zb = param3;
-          this.a(va.field_c[3 * param3], va.field_c[2 + 3 * param3], false, va.field_c[1 + 3 * param3]);
+          this.a(EmailValidationError.field_c[3 * param3], EmailValidationError.field_c[2 + 3 * param3], false, EmailValidationError.field_c[1 + 3 * param3]);
           var7_int = vl.field_c[param3].length / 3;
           this.field_bc = new double[3 * var7_int];
           this.field_ic = new ProjectileRay[var7_int];

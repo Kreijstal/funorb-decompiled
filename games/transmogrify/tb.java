@@ -21,8 +21,8 @@ final class tb {
         try {
           mf.field_c[0] = d.field_c.nextInt();
           mf.field_c[1] = d.field_c.nextInt();
-          mf.field_c[3] = (int)fd.field_g;
-          mf.field_c[2] = (int)(fd.field_g >> 32);
+          mf.field_c[3] = (int)MenuPageLayouts.field_g;
+          mf.field_c[2] = (int)(MenuPageLayouts.field_g >> 32);
           d.field_d.position = 0;
           d.field_d.writeInt(-96, mf.field_c[0]);
           d.field_d.writeInt(-124, mf.field_c[1]);
@@ -67,7 +67,7 @@ final class tb {
           if (SoftwareMesh.field_I != null) {
             LoginPanel.field_D.writePrefixedString(SoftwareMesh.field_I, 127);
           }
-          bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -116, d.field_d);
+          WidgetStyleDefinition.writeEncryptedLoginPayload(kb.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -116, d.field_d);
           LoginPanel.field_D.backpatchShortLength(-120, LoginPanel.field_D.position - var5_int);
           rb.flushGamePacketBuffer(-1, -377);
           return;

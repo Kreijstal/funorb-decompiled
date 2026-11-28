@@ -235,13 +235,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_q)).getFieldValidator(-89);
             if (var3 != null &&
               var3.getValidationStatus(21314) != ProxyAuthenticationRequiredException.field_a) {
-              stackIn_5_0 = qk.field_b;
+              stackIn_5_0 = AsyncUrlDownload.field_b;
               return stackIn_5_0;
             }
           }
           var3_int = 125 % ((param0 + 49) / 62);
           if (!param1.equals(this.field_q.field_v)) {
-            stackIn_9_0 = qk.field_b;
+            stackIn_9_0 = AsyncUrlDownload.field_b;
           } else {
             stackIn_9_0 = ProxyAuthenticationRequiredException.field_a;
           }

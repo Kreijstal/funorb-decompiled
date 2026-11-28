@@ -28,7 +28,7 @@ final class f extends TextureOperator {
             SoundCache.field_f = new BitPacketBuffer(param12);
             uh.field_Wb = new BitPacketBuffer(param2);
             ArchiveSourceManager.field_g = param3;
-            cl.field_d = param6;
+            DisplayMode.field_d = param6;
             pl.field_i = param8;
             lm.field_G = param10;
             if (param13 != 6) {

@@ -349,7 +349,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_d[var2] = ji.bitwiseXor(rl.bitwiseAnd(255L, (long)this.field_k[var3 + 7]), ji.bitwiseXor(rl.bitwiseAnd((long)this.field_k[6 + var3], 255L) << 8, ji.bitwiseXor(ji.bitwiseXor(rl.bitwiseAnd(4278190080L, (long)this.field_k[var3 + 4] << 24), ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor((long)this.field_k[var3] << 56, rl.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48)), rl.bitwiseAnd(255L, (long)this.field_k[var3 + 2]) << 40), rl.bitwiseAnd(255L, (long)this.field_k[3 + var3]) << 32)), rl.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))));
+          this.field_d[var2] = ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 7]), ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[6 + var3], 255L) << 8, ji.bitwiseXor(ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(4278190080L, (long)this.field_k[var3 + 4] << 24), ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor((long)this.field_k[var3] << 56, UiFontTextWidgetRenderer.bitwiseAnd(71776119061217280L, (long)this.field_k[var3 + 1] << 48)), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[var3 + 2]) << 40), UiFontTextWidgetRenderer.bitwiseAnd(255L, (long)this.field_k[3 + var3]) << 32)), UiFontTextWidgetRenderer.bitwiseAnd((long)this.field_k[var3 + 5] << 16, 16711680L))));
           var2++;
           var3 += 8;
         }

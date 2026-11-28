@@ -806,15 +806,15 @@ final class DelayedPacket extends IntrusiveNode {
               }
             }
           }
-          ak.field_f = ak.field_f + 1;
+          DisplayMode.field_f = DisplayMode.field_f + 1;
           if (param13 < 12) {
             return;
           }
           if (param8) {
-            ak.field_f = ak.field_f + 50;
+            DisplayMode.field_f = DisplayMode.field_f + 50;
           }
           if (param9.field_w == 4) {
-            ak.field_f = ak.field_f + 450;
+            DisplayMode.field_f = DisplayMode.field_f + 450;
           }
           if (param9.field_i == 27) {
             if (4 != param9.field_w) {

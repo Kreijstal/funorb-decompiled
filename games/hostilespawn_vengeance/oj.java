@@ -1057,7 +1057,7 @@ class oj extends p {
           }
           if (this.field_i == 128) {
             this.field_H = im.field_a;
-            this.field_u = ak.field_a;
+            this.field_u = DisplayMode.field_a;
           } else {
             if (129 == this.field_i) {
               this.field_H = im.field_a;

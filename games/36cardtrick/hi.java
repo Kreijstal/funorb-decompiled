@@ -396,8 +396,8 @@ final class hi {
         try {
           for (var2_int = param1; var2_int < param0.length(); var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!cf.a((byte) 112, (char) var3) &&
-              !Main.a(param1 ^ -49, (char) var3)) {
+            if (!SpriteTextureProvider.isAsciiLetter((byte) 112, (char) var3) &&
+              !Main.isAsciiDigit(param1 ^ -49, (char) var3)) {
               return true;
             }
           }

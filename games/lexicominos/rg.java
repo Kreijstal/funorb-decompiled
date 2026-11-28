@@ -82,29 +82,29 @@ final class rg {
         int var13Lifetime1;
         var19 = Lexicominos.field_L ? 1 : 0;
         try {
-          ae.field_M = new int[]{param0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = ae.field_J.length;
+          RadialSelectorWidget.field_M = new int[]{param0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          var1_int = RadialSelectorWidget.field_J.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
-            var4_ref_pk = ae.field_J[var3];
+            var4_ref_pk = RadialSelectorWidget.field_J[var3];
             var4_ref_pk.a((byte) -50);
             AccountCreationResultPanel.b(var3, -119);
             var5 = var4_ref_pk.field_v + var4_ref_pk.field_m >> 1;
             var6 = var4_ref_pk.field_G + var4_ref_pk.field_M >> 1;
             var7 = var4_ref_pk.field_O + var4_ref_pk.field_F >> 1;
-            var8 = ae.field_M[9] >> 2;
-            var9 = ae.field_M[10] >> 2;
-            var10_int = ae.field_M[11] >> 2;
+            var8 = RadialSelectorWidget.field_M[9] >> 2;
+            var9 = RadialSelectorWidget.field_M[10] >> 2;
+            var10_int = RadialSelectorWidget.field_M[11] >> 2;
             var11 = var10_int * oj.field_l[5] + var8 * oj.field_l[3] + var9 * oj.field_l[4] >> 14;
             var12 = var8 * oj.field_l[6] + oj.field_l[7] * var9 + oj.field_l[8] * var10_int >> 14;
             var13 = var8 * oj.field_l[9] + (oj.field_l[10] * var9 + var10_int * oj.field_l[11]) >> 14;
             var2[var3] = var7 * var13 + var12 * var6 + var5 * var11 >> 16;
           }
-          var3Lifetime1 = ae.field_M[9] >> 8;
-          var4 = ae.field_M[10] >> 8;
-          var5Lifetime1 = ae.field_M[11] >> 8;
+          var3Lifetime1 = RadialSelectorWidget.field_M[9] >> 8;
+          var4 = RadialSelectorWidget.field_M[10] >> 8;
+          var5Lifetime1 = RadialSelectorWidget.field_M[11] >> 8;
           var6Lifetime1 = mc.field_k << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = m.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
@@ -126,20 +126,20 @@ final class rg {
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
           var14 = (int)((double)var14 * var10Lifetime1);
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
-          for (var15 = 0; ae.field_J.length > var15; var15++) {
+          for (var15 = 0; RadialSelectorWidget.field_J.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; var17_int < ae.field_J.length; var17_int++) {
+            for (var17_int = 1; var17_int < RadialSelectorWidget.field_J.length; var17_int++) {
               if (var21[var16] < var21[var17_int]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = ae.field_J[var16];
+            var17 = RadialSelectorWidget.field_J[var16];
             AccountCreationResultPanel.b(var16, -114);
             for (var18 = 0; var18 < 3; var18++) {
               oj.field_l[var18] = oj.field_l[var18] + uj.field_f[var15][var18];
             }
-            MouseInputHandler.a(oj.field_l, true, ae.field_M, false, false, var17, (byte) -58);
+            MouseInputHandler.a(oj.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
             ff.a(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);
           }
           return;

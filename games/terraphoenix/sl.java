@@ -30,13 +30,13 @@ final class sl {
             if (!sl.a((byte) -40)) {
               SoftwareRasterizer.clearRaster();
               ch.a((byte) -79, 240, 320);
-              AccountNameAvailabilityValidator.a(0, param0, 0, (byte) 113);
+              AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 113);
             } else {
               if (q.field_Jb != 0) {
                 EditableTextField.a(-12966, param0);
               } else {
                 TutorialController.a(param1, 0, false);
-                AccountNameAvailabilityValidator.a(0, param0, 0, (byte) 126);
+                AccountNameAvailabilityValidator.drawRasterToCanvas(0, param0, 0, (byte) 126);
               }
             }
           }

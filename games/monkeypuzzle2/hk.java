@@ -461,11 +461,11 @@ final class hk extends IntrusiveNode {
     final static IndexedSprite[] a(byte param0) {
         int var2 = 0;
         int var3 = MonkeyPuzzle2.field_F ? 1 : 0;
-        IndexedSprite[] var1 = new IndexedSprite[eg.field_c];
+        IndexedSprite[] var1 = new IndexedSprite[DisplayMode.field_c];
         if (param0 != 1) {
           return (IndexedSprite[]) null;
         }
-        for (var2 = 0; eg.field_c > var2; var2++) {
+        for (var2 = 0; DisplayMode.field_c > var2; var2++) {
           var1[var2] = new IndexedSprite(ByteArrayPoolSupport.field_d, qk.field_a, ValidatedTextField.field_P[var2], mb.field_b[var2], da.field_c[var2], StandardContentDialog.field_ab[var2], cb.field_b[var2], fk.field_d);
         }
         gb.a(-119);

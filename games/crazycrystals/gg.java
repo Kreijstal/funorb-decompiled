@@ -119,7 +119,7 @@ final class gg {
           }
           var7 = new rh(param5);
           var8 = new rh(param3);
-          stackIn_4_0 = ai.a(var7, param0, param6, param2, var8, (byte) 92, param4);
+          stackIn_4_0 = AsyncUrlDownload.a(var7, param0, param6, param2, var8, (byte) 92, param4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

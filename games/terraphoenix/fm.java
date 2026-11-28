@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fm {
-    static bh field_b;
+    static AsyncUrlDownload field_b;
     static String field_a;
 
     final static BinaryBitmapFont a(byte[] param0, int param1) {

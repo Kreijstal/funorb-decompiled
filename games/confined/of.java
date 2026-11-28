@@ -38,7 +38,7 @@ final class of {
             }
             var2 = 1;
           }
-          ij.field_q.updatePointerSelection(true, ab.a(0, wm.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, IndexedSpriteState.field_l, jh.field_R));
+          ij.field_q.updatePointerSelection(true, ab.a(0, wm.field_hb, SoundCache.field_a), ab.a(param0 ^ param0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
           if (ij.field_q.isActivationRequested((byte) 55)) {
             var1_int = 1;
           }
@@ -147,10 +147,10 @@ final class of {
           var8Lifetime1 = CursorNodeHashTable.sampleFixedPointSine(21872, var6Lifetime1) >> 8;
           var9Lifetime1 = si.a(var6Lifetime1, -125) >> 8;
           if (IndexedSpriteState.field_l != -1 &&
-            -1 != jh.field_R) {
+            -1 != RadialSelectorWidget.field_R) {
             var7Lifetime1 = IndexedSpriteState.field_l - 320;
             var9Lifetime1 = -128;
-            var8Lifetime1 = 240 - jh.field_R;
+            var8Lifetime1 = 240 - RadialSelectorWidget.field_R;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);

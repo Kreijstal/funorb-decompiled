@@ -21,7 +21,7 @@ abstract class ff {
           field_b = -43;
         }
         String var2 = (String) null;
-        IndexedSpriteState.a(lh.field_c, -23804, (String) null);
+        IndexedSpriteState.a(MenuSelectionState.field_c, -23804, (String) null);
     }
 
     final static String a(byte param0, CharSequence param1) {
@@ -73,7 +73,7 @@ abstract class ff {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param1.charAt(var6);
-            if (rf.a((char) var7, 0)) {
+            if (AsyncUrlDownload.isAllowedPlayerNameCharacter((char) var7, 0)) {
               var8 = r.normalizeAccountNameCharacter(-219, (char) var7);
               if (var8 != 0) {
                 discarded$0 = var5.append((char) var8);

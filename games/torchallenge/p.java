@@ -121,8 +121,8 @@ final class p {
               for (var5_int = 0; var5_int < PcmOutputWorker.field_i; var5_int++) {
                 id.field_b.payload[var5_int] = var4_ref_lc.field_q[var5_int];
               }
-              ul.field_j = uc.field_X;
-              uc.field_X = NodeHashTableIterator.field_i;
+              ul.field_j = RadialSelectorWidget.field_X;
+              RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
               NodeHashTableIterator.field_i = cb.field_g;
               cb.field_g = var4_ref_lc.field_i;
               return true;
@@ -142,8 +142,8 @@ final class p {
               return false;
             }
             if (IntrusiveDeque.field_b == 0) {
-              ul.field_j = uc.field_X;
-              uc.field_X = NodeHashTableIterator.field_i;
+              ul.field_j = RadialSelectorWidget.field_X;
+              RadialSelectorWidget.field_X = NodeHashTableIterator.field_i;
               NodeHashTableIterator.field_i = cb.field_g;
               cb.field_g = StandardContentDialog.field_tb;
               StandardContentDialog.field_tb = -1;

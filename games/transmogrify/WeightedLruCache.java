@@ -72,7 +72,7 @@ final class WeightedLruCache {
           RichTextLayout.a(false);
           lk.b(false);
           eh.closeUpdateServiceAndCacheFiles((byte) 99);
-          if (ua.a((byte) 69)) {
+          if (ua.canSendGameServiceRequests((byte) 69)) {
             LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
             rb.flushGamePacketBuffer(0, -377);
           }
@@ -86,7 +86,7 @@ final class WeightedLruCache {
         RichTextLayout.a(false);
         lk.b(false);
         eh.closeUpdateServiceAndCacheFiles((byte) 99);
-        if (ua.a((byte) 69)) {
+        if (ua.canSendGameServiceRequests((byte) 69)) {
           LoginPanel.field_D.writeCipheredByte(!param0 ? true : false, 1);
           rb.flushGamePacketBuffer(0, -377);
         }

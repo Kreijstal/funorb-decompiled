@@ -80,8 +80,8 @@ final class fb {
           if (null != u.field_b) {
             u.field_b.snapAndPruneDialogs(true);
           }
-          if (null != pc.field_b) {
-            pc.field_b.freezeNormalProgressAnimation((byte) -85);
+          if (null != EmailValidationError.field_b) {
+            EmailValidationError.field_b.freezeNormalProgressAnimation((byte) -85);
           }
           AccountNameAvailabilityValidator.h(-1);
           return;
@@ -90,8 +90,8 @@ final class fb {
         if (null != u.field_b) {
           u.field_b.snapAndPruneDialogs(true);
         }
-        if (null != pc.field_b) {
-          pc.field_b.freezeNormalProgressAnimation((byte) -85);
+        if (null != EmailValidationError.field_b) {
+          EmailValidationError.field_b.freezeNormalProgressAnimation((byte) -85);
         }
         AccountNameAvailabilityValidator.h(-1);
     }

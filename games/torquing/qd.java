@@ -68,7 +68,7 @@ final class qd {
               }
               var4 = var4 + (TextLineMetrics.field_d + (ModalDialogHost.field_D << 1) + WidgetContainer.field_z);
             } else {
-              var4 = var4 + bp.field_e;
+              var4 = var4 + EmailValidationError.field_e;
             }
             var3_int++;
           }

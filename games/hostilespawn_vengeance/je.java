@@ -16,24 +16,24 @@ final class je {
           return;
         }
         PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-        je.a((PlatformTaskDispatcher) null, 44);
+        je.enumerateDisplayModes((PlatformTaskDispatcher) null, 44);
         field_a = null;
         field_b = null;
     }
 
-    final static ak[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var5 = 0;
         RuntimeException var2 = null;
         int[] var3 = null;
-        ak[] var4 = null;
-        ak var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
         int[] var10 = null;
-        ak[] stackIn_4_0 = null;
-        ak[] stackIn_11_0 = null;
-        ak[] stackIn_16_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_11_0 = null;
+        DisplayMode[] stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -41,7 +41,7 @@ final class je {
         var7 = HostileSpawn.field_I ? 1 : 0;
         try {
           if (!param0.isFullscreenAvailable(true)) {
-            stackIn_4_0 = new ak[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var8 = param0.requestDisplayModes(param1 ^ -83);
@@ -49,15 +49,15 @@ final class je {
             vj.sleepMillis(10L, (byte) -49);
           }
           if (param1 == var8.status) {
-            stackIn_11_0 = new ak[]{};
+            stackIn_11_0 = new DisplayMode[]{};
             return stackIn_11_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new ak[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new ak();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_d = var3[var5 << 2];
             var6.field_k = var3[1 + (var5 << 2)];

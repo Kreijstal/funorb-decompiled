@@ -254,7 +254,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         IndexedSprite[] var1 = new IndexedSprite[bj.field_b];
         int var2Lifetime1;
         for (var2 = 0; var2 < bj.field_b; var2++) {
-          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], gg.field_d[var2], gh.field_C[var2], og.field_c[var2], of.field_g);
+          var1[var2] = new IndexedSprite(BufferedRandomAccessFile.field_m, gb.field_w, fc.field_d[var2], ModalDialog.field_H[var2], AsyncUrlDownload.field_d[var2], gh.field_C[var2], og.field_c[var2], of.field_g);
         }
         var2Lifetime1 = -67 / ((-49 - param0) / 58);
         rc.b((byte) 123);

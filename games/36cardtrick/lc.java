@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class lc {
-    static uf[] field_a;
+    static TrackerMusicPlayer[] field_a;
     static long field_b;
 
     public static void b(int param0) {
@@ -21,10 +21,10 @@ final class lc {
 
     final static boolean a(byte param0) {
         if (param0 <= -73) {
-          return h.field_F > 250 ? true : false;
+          return MarkerSliderWidget.field_F > 250 ? true : false;
         }
         lc.b(-42);
-        return h.field_F > 250 ? true : false;
+        return MarkerSliderWidget.field_F > 250 ? true : false;
     }
 
     final static boolean a(byte param0, String param1) {
@@ -78,6 +78,6 @@ final class lc {
     }
 
     static {
-        field_a = new uf[3];
+        field_a = new TrackerMusicPlayer[3];
     }
 }

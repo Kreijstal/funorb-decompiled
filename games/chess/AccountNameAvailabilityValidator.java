@@ -149,7 +149,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           var3_int = -38 / ((-49 - param0) / 62);
           var5 = (CharSequence) ((Object) param1);
           if (!eb.a(var5, -1)) {
-            stackIn_3_0 = qk.field_b;
+            stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }
           if (!param1.equals(this.checkedName)) {
@@ -166,7 +166,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_15_0 = ProxyAuthenticationRequiredException.field_a;
           } else {
-            stackIn_15_0 = qk.field_b;
+            stackIn_15_0 = AsyncUrlDownload.field_b;
           }
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -41,19 +41,19 @@ final class gn {
         return lc.a(param2, 1, param1, param0, (byte) 127);
     }
 
-    final static vk[] a(int param0, PlatformTaskDispatcher param1) {
+    final static DisplayMode[] enumerateDisplayModes(int param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        vk[] stackIn_4_0 = null;
-        vk[] stackIn_12_0 = null;
-        vk[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_12_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        vk[] var4 = null;
-        vk var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -61,7 +61,7 @@ final class gn {
         var7 = MinerDisturbance.field_ab;
         try {
           if (!param1.isFullscreenAvailable((byte) 104)) {
-            stackIn_4_0 = new vk[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var8 = param1.requestDisplayModes((byte) -114);
@@ -72,15 +72,15 @@ final class gn {
             gf.sleepMillis(10L, param0 - 9718);
           }
           if (var8.status == 2) {
-            stackIn_12_0 = new vk[]{};
+            stackIn_12_0 = new DisplayMode[]{};
             return stackIn_12_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new vk[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new vk();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_f = var3[var5 << 2];
             var6.field_c = var3[(var5 << 2) + 1];

@@ -235,8 +235,8 @@ final class IsaacRandom {
           }
           t.b(true);
           hk.a(126);
-          if (we.field_f > 0) {
-            we.field_f = we.field_f - 1;
+          if (AsyncUrlDownload.field_f > 0) {
+            AsyncUrlDownload.field_f = AsyncUrlDownload.field_f - 1;
           }
           if (ii.field_i > 0) {
             ii.field_i = ii.field_i - 1;
@@ -244,13 +244,13 @@ final class IsaacRandom {
               be.field_d = 0;
             }
           }
-          if (we.field_f < 0) {
-            we.field_f = 0;
+          if (AsyncUrlDownload.field_f < 0) {
+            AsyncUrlDownload.field_f = 0;
           }
           if (ql.field_n > 25) {
             ql.field_n = 25;
           }
-          if (we.field_f == 0) {
+          if (AsyncUrlDownload.field_f == 0) {
             ec.field_e = false;
           }
           if (ql.field_n > 0) {

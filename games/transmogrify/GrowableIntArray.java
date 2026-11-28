@@ -13,7 +13,7 @@ final class GrowableIntArray {
     final static void a(AchievementNotice param0, byte param1, int param2) {
         try {
           ArchiveRequest.field_r.addLast(param0, -101);
-          ne.a((byte) 7, param0, param2);
+          ne.writeAchievementSubmission((byte) 7, param0, param2);
           if (param1 != -10) {
             GrowableIntArray.clearStaticReferences((byte) 61);
           }
@@ -90,7 +90,7 @@ final class GrowableIntArray {
             var8 = param0[1].field_r;
             param0[0].drawTintedGray(param5, param2, param1);
             param0[2].drawTintedGray(-var7 + param5 + param3, param2, param1);
-            SoftwareRasterizer.saveClip(q.field_i);
+            SoftwareRasterizer.saveClip(EmailValidationError.field_i);
             if (param4 < 13) {
               GrowableIntArray.clearStaticReferences((byte) 8);
             }
@@ -100,7 +100,7 @@ final class GrowableIntArray {
             for (param5 = var9; var10 > param5; param5 = param5 + var8) {
               param0[1].drawTintedGray(param5, param2, param1);
             }
-            SoftwareRasterizer.restoreClip(q.field_i);
+            SoftwareRasterizer.restoreClip(EmailValidationError.field_i);
             return;
           }
           return;

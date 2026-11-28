@@ -54,7 +54,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             StandardContentDialog.a(-320, "tochangedisplayname.ws", BufferedRandomAccessFile.c(-1));
             return;
           }
-          g.a((byte) 62, 3);
+          RadialSelectorWidget.a((byte) 62, 3);
           this.closeDialog((byte) -122);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -174,7 +174,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(param1 + 22753, 11, im.field_b);
-            var6.addActionButton(22770, 17, sc.field_k);
+            var6.addActionButton(22770, 17, AsyncUrlDownload.field_k);
           }
           if (param0 != 3) {
             if (param0 != 4) {

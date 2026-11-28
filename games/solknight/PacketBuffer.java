@@ -5,14 +5,14 @@ class PacketBuffer extends IntrusiveNode {
     static Sprite[] field_k;
     static AccountRequestState field_i;
     int position;
-    static pc field_h;
+    static EmailValidationError field_h;
     static int field_j;
     byte[] payload;
 
     final long readLong(int obfuscationGuard) {
         long var2 = (long)this.readInt(true) & 4294967295L;
         if (obfuscationGuard != 10526) {
-          field_h = (pc) null;
+          field_h = (EmailValidationError) null;
         }
         long var4 = 4294967295L & (long)this.readInt(true);
         return var4 + (var2 << 32);
@@ -235,7 +235,7 @@ class PacketBuffer extends IntrusiveNode {
         }
         this.writeByte(param0 + 97, 127 & param1);
         if (param0 != -25) {
-          field_h = (pc) null;
+          field_h = (EmailValidationError) null;
         }
     }
 
@@ -274,7 +274,7 @@ class PacketBuffer extends IntrusiveNode {
         var6 = SolKnight.field_L ? 1 : 0;
         try {
           if (param0 != 8) {
-            field_h = (pc) null;
+            field_h = (EmailValidationError) null;
           }
           for (var5_int = param3; var5_int < param3 + param1; var5_int++) {
             fieldTemp$0 = this.position;
@@ -418,7 +418,7 @@ class PacketBuffer extends IntrusiveNode {
           while (true) {
             if (var4 >= var3_int) {
               if (param0 <= 21) {
-                field_h = (pc) null;
+                field_h = (EmailValidationError) null;
               }
               return;
             }
@@ -461,7 +461,7 @@ class PacketBuffer extends IntrusiveNode {
         NameSuggestionsPanel.field_H = 0;
         ri.field_f = param1;
         if (param2 >= -126) {
-          field_h = (pc) null;
+          field_h = (EmailValidationError) null;
         }
         if (ri.field_f >= 0) {
           vd.screens[ri.field_f].b(param0, 3367);
@@ -806,7 +806,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     static {
-        field_h = new pc();
+        field_h = new EmailValidationError();
         field_j = 0;
     }
 }

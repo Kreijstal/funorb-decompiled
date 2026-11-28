@@ -66,7 +66,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_F instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_F)).field_A) &&
             this.field_j == 1) {
-            var5_int = -param2 + (ef.field_j - this.field_A);
+            var5_int = -param2 + (DisplayMode.field_j - this.field_A);
             var6 = -param1 + (MouseWheelInput.field_b - this.field_K);
             if (var5_int != this.x ||
               this.y != var6) {

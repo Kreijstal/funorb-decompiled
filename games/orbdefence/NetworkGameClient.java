@@ -29,7 +29,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = fb.c(-128);
-        lh.writeAppletSessionCookie(uj.b((byte) -120), var2, false);
+        lh.writeAppletSessionCookie(AsyncUrlDownload.b((byte) -120), var2, false);
         int var3 = -120 / ((54 - param0) / 43);
     }
 
@@ -74,7 +74,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = GameAppletShell.field_c - 1;
         byte[] var5 = new byte[var4];
         NetworkArchiveRequest.field_t.readCipheredBytes(-29, 0, var5, var4);
-        ke.a(ProxyAuthenticationRequiredException.a(var5, -12465), var3 != 0, (byte) -94, uj.b((byte) -120));
+        ke.a(ProxyAuthenticationRequiredException.a(var5, -12465), var3 != 0, (byte) -94, AsyncUrlDownload.b((byte) -120));
     }
 
     final void startWithDefaultSize(int param0, String param1, byte param2) {
@@ -152,44 +152,44 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 4) {
             if (DefaultTextWidgetRenderer.field_b) {
-              ad.a(0, uj.b((byte) -120));
+              ad.a(0, AsyncUrlDownload.b((byte) -120));
             } else {
               TextFieldValidator.field_k = 10;
               d.field_k = true;
             }
           }
           if (var4 == 5) {
-            ja.a(param1 ^ 104, uj.b((byte) -120));
+            ja.a(param1 ^ 104, AsyncUrlDownload.b((byte) -120));
           }
           if (6 == var4 &&
             pa.field_b) {
             TextFieldValidator.field_k = 10;
           }
           if (var4 == 7) {
-            GameAppletShell.a(uj.b((byte) -120), -6407);
+            GameAppletShell.a(AsyncUrlDownload.b((byte) -120), -6407);
           }
           if (var4 == 8) {
-            ad.a(~param1, uj.b((byte) -120));
+            ad.a(~param1, AsyncUrlDownload.b((byte) -120));
           }
           if (var4 == 9) {
-            ka.openSupportPage(uj.b((byte) -120), 1);
+            ka.openSupportPage(AsyncUrlDownload.b((byte) -120), 1);
           }
           if (var4 == 10) {
             uk.field_b.writeCipheredByte(17, 89);
           }
           if (var4 == 11) {
-            bm.reloadAppletPage(param1 + 12980, uj.b((byte) -120));
+            bm.reloadAppletPage(param1 + 12980, AsyncUrlDownload.b((byte) -120));
           }
           if (var4 == 12) {
-            AlphaWidgetContainer.a(Bzip2State.a(-103), (byte) 53, uj.b((byte) -120));
+            AlphaWidgetContainer.a(Bzip2State.a(-103), (byte) 53, AsyncUrlDownload.b((byte) -120));
           }
           if (var4 == 13) {
             try {
               if (null == MenuSelectionInput.field_e) {
-                MenuSelectionInput.field_e = new uj(wc.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                MenuSelectionInput.field_e = new AsyncUrlDownload(wc.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (MenuSelectionInput.field_e.b(param1 - 3)) {
-                var12 = MenuSelectionInput.field_e.a(5);
+              if (MenuSelectionInput.field_e.pollDownloadCompletion(param1 - 3)) {
+                var12 = MenuSelectionInput.field_e.getDownloadedResponse(5);
                 if (var12 == null) {
                   var9 = (String) null;
                   li.a(-1, (String) null);

@@ -398,16 +398,16 @@ final class WordDictionary {
 
     final static void initializeStartupLogo(PcmStreamMixer param0, int param1, int param2, ResourceArchive param3) {
         try {
-          tf.field_a = CheckboxRenderer.getTargetFramesPerSecond(-125) * param1 / 1000;
+          DynamicTextParameterType.field_a = CheckboxRenderer.getTargetFramesPerSecond(-125) * param1 / 1000;
           NanoFrameTimer.loadStartupLogoAudio(param3, (byte) -80);
           ProgressDialog.a(param3, true);
-          v.a((byte) 118, param3);
+          v.loadStartupLogoFinalFrame((byte) 118, param3);
           if (param2 != 22313) {
             field_f = (String) null;
           }
           StartupMenuSupport.initializeLogoRasterization(true);
           ra.buildStartupLogoSprite(0);
-          MusicPatch.field_l = -tf.field_a + 0;
+          MusicPatch.field_l = -DynamicTextParameterType.field_a + 0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "ad.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -28,18 +28,18 @@ final class fm implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        tl var12 = null;
+        MarkerSliderWidget var12 = null;
         var11 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param1 <= 94) {
             field_c = (String) null;
           }
-          if (param2 instanceof tl) {
+          if (param2 instanceof MarkerSliderWidget) {
             stackIn_6_0 = (UiWidget) (param2);
           } else {
             stackIn_6_0 = null;
           }
-          var12 = (tl) (stackIn_6_0);
+          var12 = (MarkerSliderWidget) (stackIn_6_0);
           if (var12 == null) {
           }
           SoftwareRasterizer.fillRectangle(param2.field_o + param4, param2.field_m + param3, param2.field_w, param2.field_k, this.field_m);
@@ -47,8 +47,8 @@ final class fm implements WidgetRenderer {
           var8 = var12.field_L + (param4 + param2.field_o);
           var9 = var12.field_K + (param2.field_m + param3);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_f);
-          for (var10 = var12.h(-26) - 1; var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var7 * var12.a(var10, (byte) 4) / var12.i(-110) + var8, var9, this.field_h, this.field_d);
+          for (var10 = var12.getMarkerCount(-26) - 1; var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var7 * var12.getMarkerValue(var10, (byte) 4) / var12.getMaximumValue(-110) + var8, var9, this.field_h, this.field_d);
           }
           if (this.field_k != null) {
             this.field_k.drawCentred(var12.field_p, var8 + var7 / 2, var12.field_K + this.field_k.field_E + var9, this.field_a, this.field_g);
@@ -132,11 +132,11 @@ final class fm implements WidgetRenderer {
               var11 = bj.field_a[var9];
               var6[0][var10] = gd.field_d[var11];
               var18[0][4 * var10] = rc.field_i[var11];
-              var18[0][var10 * 4 + 1] = fi.field_h[var11];
+              var18[0][var10 * 4 + 1] = AsyncUrlDownload.field_h[var11];
               var18[0][4 * var10 + 2] = kk.field_a[var11];
               var18[0][var10 * 4 + 3] = qj.field_d[var11];
               if (IsaacRandom.a(6, gd.field_d[var11]) &&
-                0 == qj.field_d[var11] + (kk.field_a[var11] + fi.field_h[var11])) {
+                0 == qj.field_d[var11] + (kk.field_a[var11] + AsyncUrlDownload.field_h[var11])) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -150,11 +150,11 @@ final class fm implements WidgetRenderer {
               var11Lifetime1 = bj.field_a[var9Lifetime1 + var5];
               var6[1][var13] = gd.field_d[var11Lifetime1];
               var18[1][4 * var13] = rc.field_i[var11Lifetime1];
-              var18[1][1 + var13 * 4] = fi.field_h[var11Lifetime1];
+              var18[1][1 + var13 * 4] = AsyncUrlDownload.field_h[var11Lifetime1];
               var18[1][var13 * 4 + 2] = kk.field_a[var11Lifetime1];
               var18[1][3 + var13 * 4] = qj.field_d[var11Lifetime1];
               if (IsaacRandom.a(6, gd.field_d[var11Lifetime1]) &&
-                0 == qj.field_d[var11Lifetime1] + kk.field_a[var11Lifetime1] + fi.field_h[var11Lifetime1]) {
+                0 == qj.field_d[var11Lifetime1] + kk.field_a[var11Lifetime1] + AsyncUrlDownload.field_h[var11Lifetime1]) {
                 var6[1][var13] = null;
                 var13--;
               }

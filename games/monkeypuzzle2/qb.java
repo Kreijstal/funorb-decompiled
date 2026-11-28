@@ -4,7 +4,7 @@
 final class qb {
     static PcmStreamMixer field_c;
     static String field_d;
-    static am field_a;
+    static EmailValidationError field_a;
     static boolean field_b;
 
     public static void clearStaticReferences(int param0) {
@@ -34,7 +34,7 @@ final class qb {
             var2 = (hk) (bd.field_c.nextBackward((byte) 63));
           }
           if (param0 != 256) {
-            field_a = (am) null;
+            field_a = (EmailValidationError) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -332,7 +332,7 @@ final class qb {
     static {
         field_d = "Click";
         IntrusiveDeque discarded$0 = new IntrusiveDeque();
-        field_a = new am();
+        field_a = new EmailValidationError();
         field_b = false;
     }
 }

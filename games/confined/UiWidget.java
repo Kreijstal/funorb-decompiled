@@ -84,7 +84,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(IndexedSpriteState.field_l, (byte) 125, param2, jh.field_R, param3) ? 1 : 0;
+          var5_int = this.containsPointer(IndexedSpriteState.field_l, (byte) 125, param2, RadialSelectorWidget.field_R, param3) ? 1 : 0;
           stackIn_3_0 = (var5_int != 0) ? 0 : 1;
           if (this.field_w) {
             stackIn_6_1 = 0;
@@ -315,7 +315,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 194, 17, 76);
             lb.a(259, 100, 128, 96, 0.2, ri.field_c);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, pk.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(rd.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(di.field_b, 152, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
@@ -567,7 +567,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (ExpandingPulseProjectile.field_cb != 0 &&
             var5 != 0) {
-            this.handleWheel(IndexedSpriteState.field_l, param3, (byte) 36, this, param2, ExpandingPulseProjectile.field_cb, jh.field_R);
+            this.handleWheel(IndexedSpriteState.field_l, param3, (byte) 36, this, param2, ExpandingPulseProjectile.field_cb, RadialSelectorWidget.field_R);
           }
           if (ValidationStatusWidget.field_X != 0) {
             if (!this.pointerPressed(param3, wm.field_hb, (byte) 91, param2, this, SoundCache.field_a, ValidationStatusWidget.field_X)) {
@@ -583,7 +583,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (Confined.field_I == 0 &&
             NetworkGameClient.field_w != 0) {
-            this.pointerReleased(-102, param2, IndexedSpriteState.field_l, this, jh.field_R, param3);
+            this.pointerReleased(-102, param2, IndexedSpriteState.field_l, this, RadialSelectorWidget.field_R, param3);
             var6 = IntrusiveNode.field_k;
             if (var6 != null) {
               if (var6.field_t instanceof WidgetDropListener) {

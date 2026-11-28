@@ -27,12 +27,12 @@ final class DisableSpecial extends SpecialOrder {
         StringBuilder stackIn_40_1 = null;
         String stackIn_41_2 = null;
         RuntimeException decompiledCaughtException = null;
-        lba[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        lba[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = BachelorFridge.field_y;
         try {
@@ -40,7 +40,7 @@ final class DisableSpecial extends SpecialOrder {
             return null;
           }
           if (0 == param5) {
-            var10 = we.a((byte) -57, param1);
+            var10 = we.enumerateDisplayModes((byte) -57, param1);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

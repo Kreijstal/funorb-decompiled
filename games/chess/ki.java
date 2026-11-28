@@ -3,7 +3,7 @@
  */
 final class ki extends InteractiveWidget {
     static String field_O;
-    static qk field_M;
+    static AsyncUrlDownload field_M;
     static ci field_P;
     static String field_N;
     static String field_Q;

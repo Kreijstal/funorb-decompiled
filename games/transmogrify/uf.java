@@ -14,14 +14,14 @@ final class uf {
         return stackIn_9_0;
     }
 
-    final static q a(boolean param0, String param1) {
+    final static EmailValidationError a(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_7_0 = null;
-        q stackIn_12_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -49,7 +49,7 @@ final class uf {
             break;
           }
           stackIn_7_0 = null;
-          return (q) (stackIn_7_0);
+          return (EmailValidationError) (stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

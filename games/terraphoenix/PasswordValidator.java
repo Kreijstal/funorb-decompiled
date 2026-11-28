@@ -228,12 +228,12 @@ final class PasswordValidator extends TextFieldValidator {
         StringBuilder stackIn_42_1 = null;
         String stackIn_43_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ef[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        ef[] var10 = null;
+        DisplayMode[] var10 = null;
         AsyncRequest var11 = null;
         var9 = Terraphoenix.field_V;
         try {
@@ -241,7 +241,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           if (0 == param5) {
-            var10 = ImageProducerRasterBuffer.a(param0, param4 - 5);
+            var10 = ImageProducerRasterBuffer.enumerateDisplayModes(param0, param4 - 5);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -385,7 +385,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_9_0 = a.field_a;
             return stackIn_9_0;
           }
-          if (ef.a((byte) -102, var5)) {
+          if (DisplayMode.a((byte) -102, var5)) {
             stackIn_13_0 = BufferedRandomAccessFile.field_j;
             return stackIn_13_0;
           }

@@ -31,7 +31,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param1 > -80) {
             this.field_G = (InteractiveWidget) null;
           }
-          var8 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, false, 120, 3, ai.field_h, 16777215, param2);
+          var8 = new LabeledWidgetContainer(20, param3, param0 + 120, 25, param4, false, 120, 3, AsyncUrlDownload.field_h, 16777215, param2);
           this.addChild(var8, -117);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(-121));
           this.addChild(var7, 47);
@@ -106,7 +106,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_g, 25, this.field_F, true, -120 + this.field_g, 5, ba.field_i, 11579568, Bzip2State.field_j);
         this.addChild(var4, -123);
         var3 = var3 + var4.field_f;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(ai.field_h, 0, 0, 0, 0, 16777215, -1, 0, 0, ai.field_h.field_o, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(AsyncUrlDownload.field_h, 0, 0, 0, 0, 16777215, -1, 0, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
         this.field_H = new RichTextWidget(var2, var5);
         this.field_H.field_t = "";
         this.field_H.setHotspotTooltip(47, hp.field_r, 0);
@@ -295,7 +295,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             stackIn_2_0 = -62;
             return stackIn_2_0;
           }
-          var10 = new LabeledWidgetContainer(20, param2, 120 + param0, 25, param6, false, 120, 3, ai.field_h, 16777215, param4);
+          var10 = new LabeledWidgetContainer(20, param2, 120 + param0, 25, param6, false, 120, 3, AsyncUrlDownload.field_h, 16777215, param4);
           this.addChild(var10, param3 ^ -124);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param6)).getFieldValidator(param3 - 95), param5, 126, param2 + var10.field_f, 50 + param0, param1);
           var9.field_l = (WidgetEventListener) (this);
@@ -565,7 +565,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param4 != 25406) {
             field_C = (String) null;
           }
-          var6 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param3, false, 120, 3, ai.field_h, 16777215, param2);
+          var6 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param3, false, 120, 3, AsyncUrlDownload.field_h, 16777215, param2);
           this.addChild(var6, 112);
           stackIn_3_0 = var6.field_f;
           return stackIn_3_0;

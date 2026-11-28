@@ -11,7 +11,7 @@ final class mr {
         var1 = as.field_b;
         synchronized (var1) {
           SecondaryNodeDequeIterator.field_a = SecondaryNodeDequeIterator.field_a + 1;
-          q.field_v = cl.field_f;
+          q.field_v = DisplayMode.field_f;
           PacketBuffer.field_n = ja.field_h;
           gb.field_d = ca.field_c;
           PlayerState.field_s = ej.field_f;

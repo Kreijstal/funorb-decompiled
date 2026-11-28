@@ -12,7 +12,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {
     }
 
-    final static String a(String param0, ResourceArchive param1, int param2, String param3, int param4) {
+    final static String formatArchiveLoadingProgress(String param0, ResourceArchive param1, int param2, String param3, int param4) {
         RuntimeException var5 = null;
         int[] var6 = null;
         String stackIn_4_0 = null;
@@ -595,7 +595,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendQueuedAchievementRequests(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         AchievementNotice var4 = null;
@@ -608,7 +608,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           var4 = (AchievementNotice) (ArchiveRequest.field_r.beginForward((byte) -95));
           while (var4 != null) {
-            ne.a((byte) 7, var4, param1);
+            ne.writeAchievementSubmission((byte) 7, var4, param1);
             var4 = (AchievementNotice) (ArchiveRequest.field_r.nextForward(true));
           }
           var2 = LabeledWidgetContainer.field_G.beginForward((byte) -95);

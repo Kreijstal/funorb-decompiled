@@ -4,7 +4,7 @@
 final class q {
     static int field_a;
     static Sprite field_b;
-    static v field_d;
+    static AsyncUrlDownload field_d;
     static int field_c;
 
     public static void a(byte param0) {

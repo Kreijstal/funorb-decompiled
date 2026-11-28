@@ -278,7 +278,7 @@ abstract class TextLayout {
           if (param1 != -79) {
             field_e = (int[]) null;
           }
-          uc.a(param2, param1 - 3481, param0, 256);
+          RadialSelectorWidget.a(param2, param1 - 3481, param0, 256);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "lg.I(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -81,7 +81,7 @@ final class PackedBitSet {
           if (dj.a(param2 + 6706, param1)) {
             return false;
           }
-          if (j.a(param1, (byte) -124)) {
+          if (RadialSelectorWidget.a(param1, (byte) -124)) {
             return false;
           }
           if (sm.a(1, param1)) {

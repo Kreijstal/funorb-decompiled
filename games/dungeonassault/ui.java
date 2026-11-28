@@ -87,7 +87,7 @@ final class ui {
               break;
             }
             if (var4_ref == null) {
-              tl.a(-68);
+              AsyncUrlDownload.a(-68);
               return;
             }
             var5 = var27.readUnsignedByte(true);
@@ -186,11 +186,11 @@ final class ui {
               var4.unlink(false);
               return;
             }
-            tl.a(-96);
+            AsyncUrlDownload.a(-96);
             return;
           }
           sm.a((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
-          tl.a(-33);
+          AsyncUrlDownload.a(-33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

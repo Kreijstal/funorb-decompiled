@@ -372,7 +372,7 @@ final class NanoFrameTimer extends FrameTimer {
             var4Lifetime3++;
           }
           if (2 != ea.field_a) {
-            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, IndexedSpriteState.field_l, jh.field_R));
+            ij.field_q.initializeSelection(param1, 0, 0, ab.a(0, IndexedSpriteState.field_l, RadialSelectorWidget.field_R));
           } else {
             ij.field_q.initializeSelection(param1, 0, -1, -1);
           }

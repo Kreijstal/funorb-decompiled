@@ -5,20 +5,20 @@ class kb extends DualLinkNode {
     static java.math.BigInteger field_p;
     static volatile boolean field_l;
     static String field_o;
-    static tf field_q;
+    static DynamicTextParameterType field_q;
     static int[] field_m;
     static GameLoadRequest field_n;
 
-    final static tf findParameterTypeById(int param0, boolean param1) {
+    final static DynamicTextParameterType findParameterTypeById(int param0, boolean param1) {
         int var3 = 0;
-        tf[] var2;
+        DynamicTextParameterType[] var2;
         int var4;
-        tf[] var5;
+        DynamicTextParameterType[] var5;
         var4 = Transmogrify.field_A ? 1 : 0;
         var5 = ArchiveRequest.d(-26481);
         var2 = var5;
         if (!param1) {
-          return (tf) null;
+          return (DynamicTextParameterType) null;
         }
         for (var3 = 0; var5.length > var3; var3++) {
           if (var5[var3].field_c == param0) {
@@ -73,7 +73,7 @@ class kb extends DualLinkNode {
         field_l = true;
         field_p = new java.math.BigInteger("65537");
         field_m = new int[]{0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535, 131071, 262143, 524287, 1048575, 2097151, 4194303, 8388607, 16777215, 33554431, 67108863, 134217727, 268435455, 536870911, 1073741823, 2147483647, -1};
-        field_q = new tf(13, 0, 1, 0);
+        field_q = new DynamicTextParameterType(13, 0, 1, 0);
         field_n = null;
     }
 }

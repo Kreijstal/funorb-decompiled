@@ -5,19 +5,19 @@ final class we {
     static long field_b;
     static String field_a;
 
-    final static lba[] a(byte param0, PlatformTaskDispatcher param1) {
-        lba[] stackIn_4_0 = null;
-        lba[] stackIn_10_0 = null;
-        lba[] stackIn_16_0 = null;
+    final static DisplayMode[] enumerateDisplayModes(byte param0, PlatformTaskDispatcher param1) {
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_10_0 = null;
+        DisplayMode[] stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        lba[] var4 = null;
+        DisplayMode[] var4 = null;
         int var5 = 0;
-        lba var6 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -25,7 +25,7 @@ final class we {
         var7 = BachelorFridge.field_y;
         try {
           if (!param1.isFullscreenAvailable(34)) {
-            stackIn_4_0 = new lba[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var8 = param1.requestDisplayModes(-1);
@@ -33,19 +33,19 @@ final class we {
             DisplayNameSelectionPanel.sleepMillis(false, 10L);
           }
           if (2 == var8.status) {
-            stackIn_10_0 = new lba[]{};
+            stackIn_10_0 = new DisplayMode[]{};
             return stackIn_10_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new lba[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           var5 = 0;
           if (param0 >= -31) {
             field_a = (String) null;
           }
           while (var4.length > var5) {
-            var6 = new lba();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_d = var3[var5 << 2];
             var6.field_e = var3[1 + (var5 << 2)];

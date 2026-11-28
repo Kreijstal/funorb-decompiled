@@ -111,7 +111,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final static SoundPlaybackNode a(int param0, PcmSample param1, byte param2, int param3) {
+    final static SoundPlaybackNode playSoundEffect(int param0, PcmSample param1, byte param2, int param3) {
         RuntimeException var4 = null;
         SoundPlaybackNode stackIn_4_0 = null;
         RuntimeException stackIn_8_0 = null;
@@ -120,7 +120,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 <= 124) {
-            GameApplet.a(-14, (PcmSample) null, (byte) -35, 21);
+            GameApplet.playSoundEffect(-14, (PcmSample) null, (byte) -35, 21);
           }
           stackIn_4_0 = ql.a(123, param3, 96, param1, param0);
           return stackIn_4_0;
@@ -168,7 +168,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void a(boolean param0) {
+    final synchronized void recreateGameCanvas(boolean param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -629,7 +629,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 SecondaryLinkHashTable.recordMaximumHeapMegabytes((byte) -124);
-                this.a(false);
+                this.recreateGameCanvas(false);
                 DualLinkNode.field_k = GameScenarioRepository.createComponentRasterBuffer(4, (java.awt.Component) ((Object) AchievementNotice.field_k), ModalDialog.field_x, SliderWidget.field_E);
                 this.initializeGame(-9);
                 th.field_c = LabeledWidgetContainer.j(0);

@@ -182,7 +182,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1, int param2, byte param3) {
+    final static void drawRasterToCanvas(java.awt.Canvas param0, int param1, int param2, byte param3) {
         java.awt.Graphics var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;

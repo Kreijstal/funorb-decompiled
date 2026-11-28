@@ -388,8 +388,8 @@ final class pa extends ql {
         int[] var5 = null;
         int var6 = 0;
         int var7 = HostileSpawn.field_I ? 1 : 0;
-        RgbSprite[] var1 = new RgbSprite[sc.field_c];
-        for (var2 = 0; var2 < sc.field_c; var2++) {
+        RgbSprite[] var1 = new RgbSprite[AsyncUrlDownload.field_c];
+        for (var2 = 0; var2 < AsyncUrlDownload.field_c; var2++) {
           var3 = TextInputField.field_X[var2] * ConfirmedEmailAvailabilityValidator.field_r[var2];
           var4 = ja.field_e[var2];
           var5 = new int[var3];

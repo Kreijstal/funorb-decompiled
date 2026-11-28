@@ -32,7 +32,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 > 70) {
-          MusicPatchNode.a((byte) -122, MouseWheelInput.field_b, -this.field_Z + this.width + ef.field_j);
+          MusicPatchNode.a((byte) -122, MouseWheelInput.field_b, -this.field_Z + this.width + DisplayMode.field_j);
           return this.field_x;
         }
         return (String) null;
@@ -59,7 +59,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             this.getTooltipText(-56);
           }
           super.updatePointer(param0, param1, param2, 77);
-          this.field_Z = -param2 - this.x + ef.field_j;
+          this.field_Z = -param2 - this.x + DisplayMode.field_j;
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "ib.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

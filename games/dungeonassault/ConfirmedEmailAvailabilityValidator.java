@@ -117,12 +117,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         StringBuilder stackIn_39_1 = null;
         String stackIn_40_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ki[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        ki[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = DungeonAssault.field_K;
         try {
@@ -131,7 +131,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param2 == 0) {
-            var10 = DialogMessagePane.a(param0, 10);
+            var10 = DialogMessagePane.enumerateDisplayModes(param0, 10);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

@@ -155,12 +155,12 @@ final class IterableNodeHashTable implements Iterable {
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
         RuntimeException decompiledCaughtException = null;
-        uj[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        uj[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = SolKnight.field_L ? 1 : 0;
         try {
@@ -172,7 +172,7 @@ final class IterableNodeHashTable implements Iterable {
             return null;
           }
           if (param4 == 0) {
-            var10 = EmailFormatValidator.a((byte) 124, param2);
+            var10 = EmailFormatValidator.enumerateDisplayModes((byte) 124, param2);
             var6 = var10;
             if (var6 == null) {
               return null;

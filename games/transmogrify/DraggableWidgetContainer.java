@@ -38,7 +38,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
               var3 = -62 / ((param0 - 47) / 43);
-              param1.getAppletContext().showDocument(NameSuggestionsPanel.a(param1, (byte) 59, var2), "_top");
+              param1.getAppletContext().showDocument(NameSuggestionsPanel.applyAppletSessionSettingsToUrl(param1, (byte) 59, var2), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

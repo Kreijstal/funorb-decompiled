@@ -49,7 +49,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var5 = (ResourceArchive) null;
             TextHotspotBounds.a(-100, (ResourceArchive) null, -21, -59);
           }
-          if (!fl.a(param2, param1, param0, (byte) -98)) {
+          if (!DisplayMode.a(param2, param1, param0, (byte) -98)) {
             return null;
           }
           stackIn_6_0 = IsaacRandom.a(param3 ^ 16732209);

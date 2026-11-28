@@ -252,7 +252,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           }
           if (var5 != 0 && (!this.field_x.isPointerHeld((byte) 127) ||
             !(mo.field_a <= GuestPlayConfirmationForm.field_X))) {
-            var6_ref_cf__ = eb.field_O;
+            var6_ref_cf__ = MarkerSliderWidget.field_O;
             var7 = DraggableWidgetContainer.b(0, var6_ref_cf__.length);
             var8_ref_cf = var6_ref_cf__[var7];
             cf.a(100, var8_ref_cf.field_e, var8_ref_cf.field_a << 2);
@@ -994,7 +994,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             stackIn_44_0 = (!ve.a(false)) ? 0 : 12;
             gd.a(stackIn_44_0, 0, -3, false);
           } else {
-            tl.field_d = false;
+            AsyncUrlDownload.field_d = false;
             ik.a(ve.field_c, 89, -3);
           }
         }

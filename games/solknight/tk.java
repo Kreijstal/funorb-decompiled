@@ -49,7 +49,7 @@ final class tk extends pe {
           }
           var3 = (byte[]) (param2);
           if (param1) {
-            stackIn_11_0 = na.copyBytes(-12, var3);
+            stackIn_11_0 = AsyncUrlDownload.copyBytes(-12, var3);
             return stackIn_11_0;
           }
           stackIn_9_0 = var3;

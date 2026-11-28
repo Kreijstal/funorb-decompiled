@@ -42,7 +42,7 @@ final class PcmOutputWorker implements Runnable {
           wa.field_k = param5;
           bk.field_c = DualLinkNode.field_i;
           ValidationStatusWidget.field_T = null;
-          we.field_d = param6;
+          DisplayMode.field_d = param6;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -5,7 +5,7 @@ final class ed {
     static int[] field_a;
 
     final static void a(byte param0) {
-        l.a((byte) 98, td.field_l * be.field_K >> 8);
+        l.a((byte) 98, td.field_l * RadialSelectorWidget.field_K >> 8);
         if (param0 >= -114) {
           ed.a((byte) 111);
         }

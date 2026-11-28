@@ -240,7 +240,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           return;
         }
         EmailFormatValidator.field_o = -2147483648;
-        be.field_I = -2147483648;
+        RadialSelectorWidget.field_I = -2147483648;
         GzipDecompressor.field_c = 0;
         SectorCacheStore.field_e = 2147483647;
     }

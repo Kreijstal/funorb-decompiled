@@ -66,14 +66,14 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(boolean param0, uf param1, boolean param2) {
+    final static void a(boolean param0, TrackerMusicPlayer param1, boolean param2) {
         if (param1 == null ||
           ProxyAuthenticationRequiredException.field_a == param1) {
           return;
         }
-        param1.a(fe.field_a * 64 / 80);
+        param1.setMusicVolume(fe.field_a * 64 / 80);
         if (param0) {
-          param1.c();
+          param1.resetWhileDetached();
         }
         if (null != ProxyAuthenticationRequiredException.field_a) {
           sh.field_e.removeOwnedListener(ProxyAuthenticationRequiredException.field_a);

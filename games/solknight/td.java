@@ -69,7 +69,7 @@ final class td implements WidgetRenderer {
             }
             ResizableModalDialog.c(var5, var4, 42);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              eh.a((byte) 68, var16);
+              eh.readPackedScoreRow((byte) 68, var16);
               if (var6_intLifetime1 != 0) {
                 sf.a(fh.field_a, false, var6_intLifetime1, EditableTextField.field_P, FullscreenStatusDialog.field_S, NanoFrameTimer.field_i);
               } else {

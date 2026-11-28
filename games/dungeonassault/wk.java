@@ -172,8 +172,8 @@ final class wk {
             stackIn_6_0 = 11;
             return stackIn_6_0;
           }
-          if (ki.field_f != -1) {
-            var1_int = ki.field_f;
+          if (DisplayMode.field_f != -1) {
+            var1_int = DisplayMode.field_f;
             sn.a(16, -1);
             stackIn_10_0 = var1_int;
             return stackIn_10_0;

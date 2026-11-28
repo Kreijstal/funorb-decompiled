@@ -5,7 +5,7 @@ final class cg {
     static volatile int field_d;
     static int field_f;
     static String field_b;
-    static pk field_e;
+    static AsyncUrlDownload field_e;
     static int field_a;
     static String field_c;
     private static String field_z;

@@ -197,7 +197,7 @@ final class rc implements WidgetRenderer {
                         stackIn_46_0Lifetime1 = var17;
                         stackIn_46_1Lifetime1 = var16 << 4;
                         var18 = stackIn_46_0Lifetime1 + stackIn_46_1Lifetime1;
-                        tl.field_i[var18] = var8;
+                        DisplayMode.field_i[var18] = var8;
                         DequeCursor.field_e[var16] = var17 + 1;
                         if (param4.field_A > 0 &&
                           param4.field_P != null) {
@@ -381,7 +381,7 @@ final class rc implements WidgetRenderer {
                         stackIn_46_0Lifetime1 = var17;
                         stackIn_46_1Lifetime1 = var16 << 4;
                         var18 = stackIn_46_0Lifetime1 + stackIn_46_1Lifetime1;
-                        tl.field_i[var18] = var8;
+                        DisplayMode.field_i[var18] = var8;
                         DequeCursor.field_e[var16] = var17 + 1;
                         if (param4.field_A > 0 &&
                           param4.field_P != null) {

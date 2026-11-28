@@ -272,7 +272,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int var2 = -53 % ((55 - param0) / 49);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = param1 >>> 31;
         if (param0 == -1) {
           return (param1 + var3) / param2 - var3;

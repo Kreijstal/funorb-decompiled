@@ -350,14 +350,14 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static pc b(byte param0, String param1) {
-        pc stackIn_4_0 = null;
-        pc stackIn_7_0 = null;
-        pc stackIn_11_0 = null;
+    final static EmailValidationError validateEmailLocalPart(byte param0, String param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         int stackIn_19_0 = 0;
-        pc stackIn_24_0 = null;
-        pc stackIn_37_0 = null;
-        pc stackIn_42_0 = null;
+        EmailValidationError stackIn_24_0 = null;
+        EmailValidationError stackIn_37_0 = null;
+        EmailValidationError stackIn_42_0 = null;
         Object stackIn_46_0 = null;
         RuntimeException stackIn_49_0 = null;
         StringBuilder stackIn_49_1 = null;
@@ -432,7 +432,7 @@ final class BufferedSocket implements Runnable {
           }
           var4Lifetime2 = 107 % ((param0 + 79) / 45);
           stackIn_46_0 = null;
-          return (pc) (stackIn_46_0);
+          return (EmailValidationError) (stackIn_46_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

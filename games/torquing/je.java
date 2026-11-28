@@ -143,7 +143,7 @@ final class je implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (lc.field_z < 1024) {
-            var2 = (ii) (bp.field_a.removeLast((byte) 98));
+            var2 = (ii) (EmailValidationError.field_a.removeLast((byte) 98));
             if (var2 == null) {
               var2 = new ii();
             }

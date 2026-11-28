@@ -422,7 +422,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (ValidationStatusIcon.a(1, param0)) {
             return false;
           }
-          if (vj.a(-23424, param0)) {
+          if (vj.isPasswordLengthInvalid(-23424, param0)) {
             return false;
           }
           if (param2.length() == param1) {
@@ -434,7 +434,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (SliderWidget.a(param2, (byte) 34, param0)) {
             return false;
           }
-          if (!TextFieldValidator.a(param2, (byte) 117, param0)) {
+          if (!TextFieldValidator.containsNameOrReverse(param2, (byte) 117, param0)) {
             return true;
           }
           return false;

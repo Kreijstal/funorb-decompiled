@@ -10,15 +10,15 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract od getValidationStatus(String param0, int param1);
 
-    final static ab a(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        ab stackIn_3_0 = null;
-        ab stackIn_6_0 = null;
-        ab stackIn_16_0 = null;
-        ab stackIn_20_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -72,7 +72,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         field_k = null;
         if (param0 != 19) {
           String var2 = (String) null;
-          TextFieldValidator.a(-122, (String) null);
+          TextFieldValidator.validateEmailDomainLabel(-122, (String) null);
         }
     }
 

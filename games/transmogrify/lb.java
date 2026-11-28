@@ -103,14 +103,14 @@ final class lb {
         return var1;
     }
 
-    final static q validateEmailLocalPart(String param0, int param1) {
-        q stackIn_4_0 = null;
-        q stackIn_10_0 = null;
-        q stackIn_14_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, int param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         int stackIn_23_0 = 0;
-        q stackIn_28_0 = null;
-        q stackIn_41_0 = null;
-        q stackIn_46_0 = null;
+        EmailValidationError stackIn_28_0 = null;
+        EmailValidationError stackIn_41_0 = null;
+        EmailValidationError stackIn_46_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -177,7 +177,7 @@ final class lb {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (-1 == nb.field_c.indexOf(var5Lifetime1)) {
+              if (-1 == DisplayMode.field_c.indexOf(var5Lifetime1)) {
                 stackIn_46_0 = ValidatedTextField.field_N;
                 return stackIn_46_0;
               }

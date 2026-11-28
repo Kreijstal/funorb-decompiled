@@ -6,7 +6,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static LoginCredentialType field_G;
     static int field_O;
     private int field_P;
-    static q field_N;
+    static EmailValidationError field_N;
 
     public static void clearStaticReferences(int param0) {
         if (param0 < 78) {
@@ -88,6 +88,6 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
 
     static {
         field_G = new LoginCredentialType(2);
-        field_N = new q();
+        field_N = new EmailValidationError();
     }
 }

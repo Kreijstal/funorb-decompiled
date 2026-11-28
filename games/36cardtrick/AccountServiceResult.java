@@ -83,7 +83,7 @@ final class AccountServiceResult {
             Crc32Table.field_a.field_E) {
             if (param0 == 8) {
               if (DirectByteArrayStore.field_e) {
-                param2 = rl.field_t;
+                param2 = UiFontTextWidgetRenderer.field_t;
               } else {
                 param2 = jh.field_d;
               }
@@ -97,7 +97,7 @@ final class AccountServiceResult {
             }
             if (var3_int != 0) {
               if (TextFieldValidator.field_f) {
-                param2 = re.substituteIndexedPlaceholders(UiWidget.field_p, new String[]{param2}, (byte) -50);
+                param2 = GameMenuScreen.substituteIndexedPlaceholders(UiWidget.field_p, new String[]{param2}, (byte) -50);
               }
               if (ij.field_g) {
                 param2 = ph.field_a;

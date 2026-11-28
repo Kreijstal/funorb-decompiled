@@ -45,7 +45,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (null != ArchiveSource.a(param0, -112)) ? 0 : 1;
+          stackIn_3_0 = (null != ArchiveSource.validateEmailAddress(param0, -112)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param1 > -109) {
             field_m = (String) null;
@@ -73,19 +73,19 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static uj[] a(byte param0, PlatformTaskDispatcher param1) {
-        uj[] stackIn_4_0 = null;
-        uj[] stackIn_11_0 = null;
-        uj[] stackIn_16_0 = null;
+    final static DisplayMode[] enumerateDisplayModes(byte param0, PlatformTaskDispatcher param1) {
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_11_0 = null;
+        DisplayMode[] stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        uj[] var4 = null;
+        DisplayMode[] var4 = null;
         int var5 = 0;
-        uj var6 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -94,7 +94,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         var7 = SolKnight.field_L ? 1 : 0;
         try {
           if (!param1.isFullscreenAvailable((byte) 31)) {
-            stackIn_4_0 = new uj[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var8 = param1.requestDisplayModes(7721);
@@ -102,15 +102,15 @@ final class EmailFormatValidator extends TextFieldValidator {
             ModalDialogHost.sleepMillis((byte) 82, 10L);
           }
           if (var8.status == 2) {
-            stackIn_11_0 = new uj[]{};
+            stackIn_11_0 = new DisplayMode[]{};
             return stackIn_11_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new uj[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new uj();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_c = var3[var5 << 2];
             var6.field_d = var3[(var5 << 2) + 1];
@@ -160,7 +160,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           if (param1) {
             var4 = (PlatformTaskDispatcher) null;
-            EmailFormatValidator.a((byte) -32, (PlatformTaskDispatcher) null);
+            EmailFormatValidator.enumerateDisplayModes((byte) -32, (PlatformTaskDispatcher) null);
           }
           if (this.getValidationStatus(param0, (byte) -112) != rg.field_f) {
             stackIn_6_0 = (String) (field_l);

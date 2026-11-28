@@ -13,15 +13,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static int field_sb;
     private boolean field_nb;
 
-    final static gj a(String param0, boolean param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        gj stackIn_4_0 = null;
-        gj stackIn_7_0 = null;
-        gj stackIn_17_0 = null;
-        gj stackIn_20_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         Object stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
@@ -59,7 +59,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           field_sb = 18;
           stackIn_25_0 = null;
-          return (gj) (stackIn_25_0);
+          return (EmailValidationError) (stackIn_25_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -188,7 +188,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   var6.addListenerButton(RichTextLayout.field_k, 66, (WidgetEventListener) (this));
                 }
               } else {
-                var6.addActionButton(9, gj.field_b, -98);
+                var6.addActionButton(9, EmailValidationError.field_b, -98);
               }
             }
           }

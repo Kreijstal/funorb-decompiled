@@ -126,7 +126,7 @@ final class RichTextLayout extends TextLayout {
           if (null != lj.field_c) {
             d.field_b.writePrefixedString(false, lj.field_c);
           }
-          fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, gg.field_e, 0);
+          fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
           d.field_b.backpatchShortLength((byte) 88, -var5_int + d.field_b.position);
           WhirlpoolHasher.a(-1, (byte) 95);
           return;

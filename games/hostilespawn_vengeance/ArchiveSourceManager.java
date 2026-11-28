@@ -337,7 +337,7 @@ final class ArchiveSourceManager {
                               }
                             }
                           } else {
-                            sc.a(var3, var19, var29, 1);
+                            AsyncUrlDownload.a(var3, var19, var29, 1);
                           }
                           break regionExit1;
                         }

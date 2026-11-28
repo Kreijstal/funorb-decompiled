@@ -215,7 +215,7 @@ final class sj {
               NetworkGameClient.field_u.drawString(var6, var8Lifetime1, var1_int + field_c, var5, -1);
               var1_int = var1_int + (SocketArchiveNetworkClient.field_o - (-e.field_i - SocketConnector.field_b));
             } else {
-              mb.field_a.drawString(var6, var8Lifetime1, mg.field_q + var1_int, var5, -1);
+              mb.field_a.drawString(var6, var8Lifetime1, SoftwareMeshGeometry.field_q + var1_int, var5, -1);
               var1_int = var1_int + sa.field_d;
             }
           }
@@ -236,17 +236,17 @@ final class sj {
         field_d = null;
     }
 
-    final static nc a(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
         byte[] var6 = null;
-        nc stackIn_3_0 = null;
-        nc stackIn_7_0 = null;
-        nc stackIn_17_0 = null;
-        nc stackIn_21_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         Object stackIn_26_0 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
@@ -284,7 +284,7 @@ final class sj {
           var6 = (byte[]) null;
           sj.storeBytes(true, 21, (byte[]) null);
           stackIn_26_0 = null;
-          return (nc) (stackIn_26_0);
+          return (EmailValidationError) (stackIn_26_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -322,7 +322,7 @@ final class sj {
               mh.field_a = pf.createAccountSuggestionsResult(-109, param2);
               return;
             }
-            mh.field_a = nc.createAccountErrorResult(param3, 0, param1);
+            mh.field_a = EmailValidationError.createAccountErrorResult(param3, 0, param1);
           } else {
             stackIn_6_0 = -1;
             stackIn_7_1 = !(13 <= ok.field_c);

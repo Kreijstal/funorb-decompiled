@@ -61,7 +61,7 @@ final class MenuSelectionInput {
           return;
         }
         PacketBuffer.field_r = SoundCache.field_k[param0];
-        ki.field_c = qh.field_R[param0];
+        DisplayMode.field_c = qh.field_R[param0];
     }
 
     final void handleArrowNavigation(int param0, byte param1) {
@@ -444,7 +444,7 @@ final class MenuSelectionInput {
           if (AccountNameAvailabilityValidator.field_t == 2) {
             d.field_g.initializeSelection(false, param0, -1, -1);
           } else {
-            d.field_g.initializeSelection(false, param0, 0, ab.a(-776726687, hj.field_S, eh.field_h));
+            d.field_g.initializeSelection(false, param0, 0, EmailValidationError.a(-776726687, hj.field_S, eh.field_h));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

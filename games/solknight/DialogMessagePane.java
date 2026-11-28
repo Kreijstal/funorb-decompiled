@@ -1273,7 +1273,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("connectionrestored", 4);
                 if (var2 != null) {
-                  pc.field_a = Archive.decodeCp1252(true, var2);
+                  EmailValidationError.field_a = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("warning_ifyouquit", 4);
                 if (null != var2) {
@@ -1712,7 +1712,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("create_username_unavailable", param0 - 26704);
                 if (null != var2) {
-                  pc.field_d = Archive.decodeCp1252(true, var2);
+                  EmailValidationError.field_d = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("create_username_available", 4);
                 if (var2 != null) {
@@ -2814,7 +2814,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
                 }
                 var2 = vd.a("fs_button_members", 4);
                 if (var2 != null) {
-                  be.field_J = Archive.decodeCp1252(true, var2);
+                  RadialSelectorWidget.field_J = Archive.decodeCp1252(true, var2);
                 }
                 var2 = vd.a("fs_unavailable", 4);
                 if (null != var2) {

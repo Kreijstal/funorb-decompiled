@@ -5,7 +5,7 @@ final class eh {
     static Sprite[] field_b;
     static int[] field_a;
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         NanoFrameTimer.field_i = param1.readUnsignedShort(31) << 5;
         int var2_int = param1.readUnsignedByte(255);
         NanoFrameTimer.field_i = NanoFrameTimer.field_i + (var2_int >> 3);

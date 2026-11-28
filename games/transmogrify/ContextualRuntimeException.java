@@ -1279,7 +1279,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.readSharedTextResource("checking", (byte) 120);
                 if (null != var2) {
-                  bj.field_X = GameSubmissionSupport.decodeCp1252Bytes(86, var2);
+                  WidgetStyleDefinition.field_X = GameSubmissionSupport.decodeCp1252Bytes(86, var2);
                 }
                 var2 = kb.readSharedTextResource("create_namealreadytaken", (byte) 113);
                 if (null != var2) {
@@ -1554,7 +1554,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.readSharedTextResource("login_no_displayname", (byte) 114);
                 if (null != var2) {
-                  bj.field_P = GameSubmissionSupport.decodeCp1252Bytes(113, var2);
+                  WidgetStyleDefinition.field_P = GameSubmissionSupport.decodeCp1252Bytes(113, var2);
                 }
                 var2 = kb.readSharedTextResource("create_username_tooltip", (byte) 127);
                 if (null != var2) {
@@ -1702,7 +1702,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.readSharedTextResource("create_passwordvalid", (byte) 113);
                 if (null != var2) {
-                  q.field_g = GameSubmissionSupport.decodeCp1252Bytes(116, var2);
+                  EmailValidationError.field_g = GameSubmissionSupport.decodeCp1252Bytes(116, var2);
                 }
                 var2 = kb.readSharedTextResource("create_emailvalid", (byte) 115);
                 if (null != var2) {
@@ -1902,7 +1902,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.readSharedTextResource("unpacking_soundeffects", (byte) 113);
                 if (null != var2) {
-                  q.field_c = GameSubmissionSupport.decodeCp1252Bytes(param0 + 116, var2);
+                  EmailValidationError.field_c = GameSubmissionSupport.decodeCp1252Bytes(param0 + 116, var2);
                 }
                 var2 = kb.readSharedTextResource("unpacking_music", (byte) 106);
                 if (null != var2) {
@@ -2064,7 +2064,7 @@ final class ContextualRuntimeException extends RuntimeException {
                 }
                 var2 = kb.readSharedTextResource("endgame", (byte) 120);
                 if (var2 != null) {
-                  he.endGameLabel = GameSubmissionSupport.decodeCp1252Bytes(param0 + 101, var2);
+                  PendingServiceAcknowledgement.endGameLabel = GameSubmissionSupport.decodeCp1252Bytes(param0 + 101, var2);
                 }
                 var2 = kb.readSharedTextResource("endtutorial", (byte) 108);
                 if (null != var2) {
@@ -3123,7 +3123,7 @@ final class ContextualRuntimeException extends RuntimeException {
         StringBuilder stackIn_54_1 = null;
         String stackIn_55_2 = null;
         RuntimeException decompiledCaughtException = null;
-        nb[] var6 = null;
+        DisplayMode[] var6 = null;
         PlatformTask var6_ref = null;
         RuntimeException var6_ref2 = null;
         int var7_int = 0;

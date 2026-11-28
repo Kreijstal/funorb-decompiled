@@ -217,12 +217,12 @@ abstract class GameClientShell extends GameAppletShell {
             decompiledFrameRemainder0 = false;
           }
           else {
-            nd.field_Q = true;
+            RadialSelectorWidget.field_Q = true;
             SocketConnector.field_f = 12;
           }
         }
         if (12 == SocketConnector.field_f &&
-          !nd.field_Q) {
+          !RadialSelectorWidget.field_Q) {
           SocketConnector.field_f = 13;
         }
         if (SocketConnector.field_f == 13) {
@@ -297,7 +297,7 @@ abstract class GameClientShell extends GameAppletShell {
         if (dd.field_j) {
           return -1;
         }
-        var2 = f.a(this.field_u, -50, true, fl.a(false), IntrusiveDeque.f(-61), this.field_y);
+        var2 = f.a(this.field_u, -50, true, DisplayMode.a(false), IntrusiveDeque.f(-61), this.field_y);
         if (var2 == -1) {
           return -1;
         }
@@ -670,7 +670,7 @@ abstract class GameClientShell extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = hb.a(-60, fl.a(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.f(109), IntrusiveDeque.f(-51), ImageProducerRasterBuffer.a(true));
+            var5_intLifetime1 = hb.a(-60, DisplayMode.a(false), this.field_u, MatchingFieldValidator.e((byte) 127), MidiPcmStream.f(109), IntrusiveDeque.f(-51), ImageProducerRasterBuffer.a(true));
             if (var5_intLifetime1 != -1) {
               wh.a(var5_intLifetime1, MusicPatchNode.field_p, (byte) 117, td.field_m);
               MusicPatchNode.field_p = null;
@@ -686,7 +686,7 @@ abstract class GameClientShell extends GameAppletShell {
             if (param1) {
               dd.field_j = false;
             } else {
-              var5_intLifetime2 = f.a(this.field_u, -73, false, fl.a(false), IntrusiveDeque.f(89), this.field_y);
+              var5_intLifetime2 = f.a(this.field_u, -73, false, DisplayMode.a(false), IntrusiveDeque.f(89), this.field_y);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   AlphaWidgetContainer.a(MusicPatchNode.field_p, var5_intLifetime2, 79);
@@ -736,10 +736,10 @@ abstract class GameClientShell extends GameAppletShell {
           if (13 == var4) {
             try {
               if (al.field_e == null) {
-                al.field_e = new fi(sb.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                al.field_e = new AsyncUrlDownload(sb.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (al.field_e.b(1)) {
-                var12 = al.field_e.a((byte) 127);
+              if (al.field_e.pollDownloadCompletion(1)) {
+                var12 = al.field_e.getDownloadedResponse((byte) 127);
                 if (var12 == null) {
                   var9 = (String) null;
                   cb.a((String) null, true);

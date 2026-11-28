@@ -70,11 +70,11 @@ class InteractiveWidget extends UiWidget {
           }
           if (this.field_j != 0 &&
             this.field_j != oh.field_f) {
-            if (this.containsPointer(param2, param1, false, MouseWheelInput.field_b, ef.field_j) &&
+            if (this.containsPointer(param2, param1, false, MouseWheelInput.field_b, DisplayMode.field_j) &&
               oh.field_f == 0) {
-              this.activateFromInput(MouseWheelInput.field_b - param1, this.field_j, (byte) -2, ef.field_j - param2);
+              this.activateFromInput(MouseWheelInput.field_b - param1, this.field_j, (byte) -2, DisplayMode.field_j - param2);
             }
-            this.pointerReleased(110, ef.field_j, param1, param2, MouseWheelInput.field_b, param0);
+            this.pointerReleased(110, DisplayMode.field_j, param1, param2, MouseWheelInput.field_b, param0);
           }
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "eb.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

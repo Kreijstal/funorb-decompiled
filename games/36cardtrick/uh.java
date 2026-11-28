@@ -16,8 +16,8 @@ final class uh extends IntrusiveNode {
     int field_k;
     static Random field_l;
 
-    final static dh a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
-        dh var8 = new dh(param5, param3, param0, param6, param4, param7);
+    final static AchievementSubmission a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+        AchievementSubmission var8 = new AchievementSubmission(param5, param3, param0, param6, param4, param7);
         IntrusiveNodeHashTable.field_c.addLast(var8, 27362);
         if (param1 > 49) {
           IntHashTable.a(var8, param2, 21719);
@@ -185,7 +185,7 @@ final class uh extends IntrusiveNode {
                 return;
               }
               if (0L <= param0) {
-                var7Lifetime4 = var9 + "; Expires=" + h.formatCookieExpiryDate(-60, id.correctedCurrentTimeMillis(106) + param0 * 1000L) + "; Max-Age=" + param0;
+                var7Lifetime4 = var9 + "; Expires=" + MarkerSliderWidget.formatCookieExpiryDate(-60, id.correctedCurrentTimeMillis(106) + param0 * 1000L) + "; Max-Age=" + param0;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }

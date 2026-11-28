@@ -79,7 +79,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_16_0;
           }
           if (0 >= var7.length()) {
-            stackIn_19_0 = gj.field_c;
+            stackIn_19_0 = EmailValidationError.field_c;
             return stackIn_19_0;
           }
           if (im.a(var5, 0, var7)) {

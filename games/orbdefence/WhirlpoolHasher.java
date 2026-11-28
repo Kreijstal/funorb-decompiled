@@ -589,23 +589,23 @@ final class WhirlpoolHasher {
               }
               if (InteractiveWidget.field_A.a(10277) != ci.field_b) {
                 if (InteractiveWidget.field_A.a(10277) == oj.field_j) {
-                  vh.field_s.rememberLoginMethod(12423, uj.b((byte) -120));
+                  vh.field_s.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
                   if (var9 != 0) {
-                    mj.field_l.rememberLoginMethod(12423, uj.b((byte) -120));
+                    mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
                   }
                 }
               } else {
-                mj.field_l.rememberLoginMethod(12423, uj.b((byte) -120));
+                mj.field_l.rememberLoginMethod(12423, AsyncUrlDownload.b((byte) -120));
               }
               FullscreenFocusCanvas.field_a = false;
               if (null != var6) {
-                kb.writeAppletSettingsCookie(uj.b((byte) -120), false, var6);
+                kb.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var6);
               }
               regionExit1: {
                 if (0 >= tc.field_b &&
                   !jd.field_b) {
                   try {
-                    JavaScriptBridge.callWithoutArguments(-31183, "unzap", uj.b((byte) -120));
+                    JavaScriptBridge.callWithoutArguments(-31183, "unzap", AsyncUrlDownload.b((byte) -120));
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;
@@ -621,7 +621,7 @@ final class WhirlpoolHasher {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, p.field_c)}, uj.b((byte) -120));
+                  JavaScriptBridge.callWithArguments(true, "zap", new Object[]{AlphaWidgetContainer.decodeBase37DisplayName(14461, p.field_c)}, AsyncUrlDownload.b((byte) -120));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

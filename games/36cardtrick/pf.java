@@ -48,9 +48,9 @@ final class pf extends IntrusiveNode {
         int[] var6 = null;
         int var7 = 0;
         int var8 = Main.field_T;
-        RgbSprite[] var1 = new RgbSprite[cf.field_c];
+        RgbSprite[] var1 = new RgbSprite[SpriteTextureProvider.field_c];
         int var3 = -56 / ((param0 - 69) / 40);
-        for (var2 = 0; var2 < cf.field_c; var2++) {
+        for (var2 = 0; var2 < SpriteTextureProvider.field_c; var2++) {
           var4 = NetworkArchiveRequest.field_q[var2] * hb.field_a[var2];
           var5 = EmailFormatValidator.field_k[var2];
           var6 = new int[var4];

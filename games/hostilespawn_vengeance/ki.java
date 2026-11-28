@@ -10,7 +10,7 @@ final class ki {
     static String field_d;
 
     final static void a(int param0) {
-        g.a((byte) 2, 17);
+        RadialSelectorWidget.a((byte) 2, 17);
         if (param0 != -1) {
           field_c = (RgbSprite) null;
         }

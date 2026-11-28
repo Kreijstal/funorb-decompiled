@@ -82,7 +82,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         int var8 = SocketConnector.field_l[param5][param2][1][1];
         SoftwareRasterizer.saveClip(ae.field_y);
         SoftwareRasterizer.intersectClip(var7, param6, var8, param4);
-        we.field_e[param1][param2].drawOpaque(var7, param6);
+        AsyncUrlDownload.field_e[param1][param2].drawOpaque(var7, param6);
         if (param0 < 105) {
           ModalDialog.clearDeclaredStaticReferences(-8);
         } else {

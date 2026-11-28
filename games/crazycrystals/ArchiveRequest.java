@@ -97,7 +97,7 @@ abstract class ArchiveRequest extends DualLinkNode {
                   var20 = param1.field_N[var18];
                   var21 = param1.field_u[var18];
                   cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
-                  jp.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
+                  EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
                   vm.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
                   var18++;
                   break scanLoop1;
@@ -190,7 +190,7 @@ abstract class ArchiveRequest extends DualLinkNode {
               var20 = param1.field_N[var18];
               var21 = param1.field_u[var18];
               cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
-              jp.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
+              EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
               vm.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
               var18++;
             } while (var30 == 0);

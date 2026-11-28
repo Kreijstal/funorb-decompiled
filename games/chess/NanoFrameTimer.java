@@ -334,7 +334,7 @@ final class NanoFrameTimer extends FrameTimer {
                     NetworkGameClient.field_t = ((PacketBuffer) ((Object) var1)).readLong((byte) 116);
                     return;
                   }
-                  fg.a((Throwable) null, (byte) -77, "L1: " + tm.b((byte) -123));
+                  fg.a((Throwable) null, (byte) -77, "L1: " + DisplayMode.b((byte) -123));
                   ImageProducerRasterBuffer.d(param0 ^ 65297);
                   return;
                 }

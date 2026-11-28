@@ -49,17 +49,17 @@ final class mh {
           return;
         }
         int var3 = 1 << param1;
-        if ((var3 & ef.field_i) != 0) {
+        if ((var3 & DisplayMode.field_i) != 0) {
           return;
         }
-        ef.field_i = ef.field_i | var3;
+        DisplayMode.field_i = DisplayMode.field_i | var3;
         TutorialText.field_a = TutorialText.field_a | var3;
         ga.field_k.addFirst(new hd(param1), -16611);
         if (!SocketArchiveNetworkClient.field_q) {
           if (!bk.c(-25704)) {
-            RegistrationAgreementPane.a(4, -ge.field_e + oe.field_c, oh.field_e, param1, ArchiveIndex.field_e, bh.field_a, param2, (byte) 43);
+            RegistrationAgreementPane.a(4, -ge.field_e + oe.field_c, oh.field_e, param1, ArchiveIndex.field_e, AsyncUrlDownload.field_a, param2, (byte) 43);
           } else {
-            u.field_c.addFirst(new eg(param1, param2, -ge.field_e + oe.field_c, ArchiveIndex.field_e, oh.field_e, bh.field_a), -16611);
+            u.field_c.addFirst(new eg(param1, param2, -ge.field_e + oe.field_c, ArchiveIndex.field_e, oh.field_e, AsyncUrlDownload.field_a), -16611);
           }
         }
     }

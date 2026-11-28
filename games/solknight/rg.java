@@ -9,15 +9,15 @@ final class rg {
     static int field_c;
     static String field_a;
 
-    final static pc a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        pc stackIn_3_0 = null;
-        pc stackIn_6_0 = null;
-        pc stackIn_16_0 = null;
-        pc stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         Object stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
@@ -57,7 +57,7 @@ final class rg {
           var6 = (String) null;
           rg.a((String) null, -120, -30);
           stackIn_24_0 = null;
-          return (pc) (stackIn_24_0);
+          return (EmailValidationError) (stackIn_24_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

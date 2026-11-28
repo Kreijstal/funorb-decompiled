@@ -92,7 +92,7 @@ final class e {
           ValidationStatusIcon.field_B = FullscreenNoticeType.a(-1, "button", "commonui", param2);
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
           ba.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
-          ai.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
+          AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
           mo.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.a(param2, "commonui", (byte) -92, "dropdown");

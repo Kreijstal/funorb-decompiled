@@ -33,8 +33,8 @@ final class WhirlpoolHasher {
     }
 
     final static void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
-        uj.a(param4, param5, param2, h.field_d, param6, 2);
-        uj.a(param3, param0, (param4 - param3 >> 1) + param2, GrowableIntArray.field_b, param6 - (param0 - 18 >> 1), 2);
+        DisplayMode.a(param4, param5, param2, h.field_d, param6, 2);
+        DisplayMode.a(param3, param0, (param4 - param3 >> 1) + param2, GrowableIntArray.field_b, param6 - (param0 - 18 >> 1), 2);
         DropTargetWidgetContainer.field_H.draw((param4 - param3 >> 1) + param2 - 20, -10 + param6);
         PasswordValidator.field_k.draw(-18 + param3 + ((-param3 + param4 >> 1) + param2), param6 - 10);
         if (!param1) {
@@ -249,13 +249,13 @@ final class WhirlpoolHasher {
         }
         Sprite[] var1 = new Sprite[nb.field_c];
         for (var2 = 0; nb.field_c > var2; var2++) {
-          var3 = uj.field_b[var2] * sa.field_l[var2];
+          var3 = DisplayMode.field_b[var2] * sa.field_l[var2];
           var4 = jc.field_c[var2];
           var5 = new int[var3];
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var4[var6], 255)];
           }
-          var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var5);
+          var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], DisplayMode.field_b[var2], var5);
         }
         og.a((byte) -97);
         return var1;

@@ -21,8 +21,8 @@ final class tc {
         try {
           ij.field_f = new vg(param1);
           eg.field_d = param3;
-          dh.field_k = param2;
-          rl.a(false);
+          AchievementSubmission.field_k = param2;
+          UiFontTextWidgetRenderer.updateOverlayFrameBounds(false);
           if (param0 != -17185) {
             tc.a((byte) 82);
           }

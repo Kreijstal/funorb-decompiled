@@ -97,7 +97,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         lc.field_r = false;
         me.field_g = 0;
         ii.field_k = null;
-        we.field_j = 0;
+        AsyncUrlDownload.field_j = 0;
         ResourceArchive.field_b = 0;
         ec.field_b = -1;
         IsaacRandom.field_c = 0;

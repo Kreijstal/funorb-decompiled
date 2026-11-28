@@ -313,7 +313,7 @@ class UiWidget extends IntrusiveNode {
                 this.blur(-23);
                 if (oh.field_f == 0 &&
                   0 != ab.field_k) {
-                  this.pointerReleased(79, ef.field_j, param2, param1, MouseWheelInput.field_b, this);
+                  this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
                   var8 = SpriteState.field_w;
                   if (var8 != null) {
                     if (!(var8.field_r instanceof WidgetDropListener)) {
@@ -344,7 +344,7 @@ class UiWidget extends IntrusiveNode {
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
-          this.pointerReleased(79, ef.field_j, param2, param1, MouseWheelInput.field_b, this);
+          this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
           var9 = SpriteState.field_w;
           if (var9 != null) {
             if (var9.field_r instanceof WidgetDropListener) {
@@ -362,7 +362,7 @@ class UiWidget extends IntrusiveNode {
           return param0;
         }
         if (var5 != 0) {
-          this.handleWheel(this, param1, RichTextWidget.field_P, ef.field_j, param2, MouseWheelInput.field_b, (byte) 37);
+          this.handleWheel(this, param1, RichTextWidget.field_P, DisplayMode.field_j, param2, MouseWheelInput.field_b, (byte) 37);
           if (DiskArchiveRequest.field_I != 0) {
             if (this.pointerPressed(false, mm.field_c, param2, param1, DiskArchiveRequest.field_I, this, lm.field_c)) {
               param0 = false;
@@ -383,7 +383,7 @@ class UiWidget extends IntrusiveNode {
             RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
             return param0;
           }
-          this.pointerReleased(79, ef.field_j, param2, param1, MouseWheelInput.field_b, this);
+          this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
           var12 = SpriteState.field_w;
           if (var12 != null) {
             if (var12.field_r instanceof WidgetDropListener) {
@@ -415,7 +415,7 @@ class UiWidget extends IntrusiveNode {
           RandomAccessCacheFile.a((byte) 16, this.getTooltipText(105));
           return param0;
         }
-        this.pointerReleased(79, ef.field_j, param2, param1, MouseWheelInput.field_b, this);
+        this.pointerReleased(79, DisplayMode.field_j, param2, param1, MouseWheelInput.field_b, this);
         var11 = SpriteState.field_w;
         if (var11 != null) {
           if (var11.field_r instanceof WidgetDropListener) {
@@ -457,7 +457,7 @@ class UiWidget extends IntrusiveNode {
           if (param3 < 25) {
             return;
           }
-          var5_int = this.containsPointer(param2, param1, false, MouseWheelInput.field_b, ef.field_j) ? 1 : 0;
+          var5_int = this.containsPointer(param2, param1, false, MouseWheelInput.field_b, DisplayMode.field_j) ? 1 : 0;
           stackIn_4_0 = var5_int;
           if (this.field_s) {
             stackIn_5_1 = 0;

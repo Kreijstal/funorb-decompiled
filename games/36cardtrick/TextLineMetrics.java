@@ -3,7 +3,7 @@
  */
 final class TextLineMetrics {
     int field_c;
-    static rf field_d;
+    static AsyncUrlDownload field_d;
     int[] field_a;
     int field_b;
 
@@ -36,7 +36,7 @@ final class TextLineMetrics {
           var5 = param1.readBits(3, -1);
           var6 = (byte)param1.readBits(8, -1);
           if (param2 != 17259) {
-            field_d = (rf) null;
+            field_d = (AsyncUrlDownload) null;
           }
           if (var5 <= 0) {
             for (var7 = 0; var4_int > var7; var7++) {
@@ -150,7 +150,7 @@ final class TextLineMetrics {
           var13 = param5 * SoftwareRasterizer.field_l + param2;
           ProxySocketConnector.a(SoftwareRasterizer.field_j, (byte) 122, param3, var13, var6_intLifetime1, var10, var8, var7, param0.field_i, var9, var11Lifetime2, var12, param1);
           if (param4 != 13449) {
-            field_d = (rf) null;
+            field_d = (AsyncUrlDownload) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -179,15 +179,15 @@ final class TextLineMetrics {
         }
     }
 
-    final static nc a(String param0, int param1) {
+    final static EmailValidationError a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        nc var5 = null;
-        nc stackIn_4_0 = null;
-        nc stackIn_8_0 = null;
-        nc stackIn_12_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -202,9 +202,9 @@ final class TextLineMetrics {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = we.a(var3, 34);
+            var5 = we.validateEmailLocalPart(var3, 34);
             if (var5 == null) {
-              return AlphaWidgetContainer.b(var4, (byte) -117);
+              return AlphaWidgetContainer.validateEmailDomain(var4, (byte) -117);
             }
             stackIn_12_0 = var5;
             return stackIn_12_0;

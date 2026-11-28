@@ -244,7 +244,7 @@ public final class Lexicominos extends NetworkGameClient {
               return true;
             }
             boolean decompiledFrameCompleted0 = true;
-            ModalDialog.a(16, we.field_j, 99.0f);
+            ModalDialog.a(16, DisplayMode.field_j, 99.0f);
             this.renderClientFrame(param0 ^ -18330);
             if (id.field_w == null) {
               var3 = SpriteGeometry.a(ci.field_a, true);
@@ -927,7 +927,7 @@ public final class Lexicominos extends NetworkGameClient {
           NetworkGameClient.clearStaticReferences((byte) 89);
           de.clearStaticReferences(param0 ^ 73);
           GameAppletShell.e(439);
-          wg.resetStaticState(param0 + 37);
+          AsyncUrlDownload.resetStaticState(param0 + 37);
           MouseInputHandler.a((byte) 123);
           MouseWheelInput.clearStaticReferences(param0 + 35);
           SoftwareRasterizer.clearStaticReferences();
@@ -1066,7 +1066,7 @@ public final class Lexicominos extends NetworkGameClient {
           NanoFrameTimer.clearStaticReferences(true);
           ImageProducerRasterBuffer.clearStaticReferences((byte) -126);
           jd.resetStaticState((byte) -118);
-          we.clearStaticReferences((byte) -128);
+          DisplayMode.clearStaticReferences((byte) -128);
           vf.a((byte) -53);
           ac.a(param0 - 75);
           WhirlpoolHasher.clearStaticReferences(0);
@@ -1085,7 +1085,7 @@ public final class Lexicominos extends NetworkGameClient {
           TextFieldValidator.clearStaticReferences(0);
           pl.clearStaticReferences(0);
           RegistrationAgreementPane.clearStaticReferences(300);
-          ae.clearDeclaredStaticReferences(-126);
+          RadialSelectorWidget.clearDeclaredStaticReferences(-126);
           AudioFilter.clearStaticReferences();
           hd.a(-115);
           RichTextLayout.resetStaticState(param0 - 159);
@@ -1463,7 +1463,7 @@ public final class Lexicominos extends NetworkGameClient {
           if (param0 != 18380) {
             return;
           }
-          lj.a(0, (java.awt.Canvas) (var2), 0, (byte) -128);
+          lj.drawRasterToCanvas(0, (java.awt.Canvas) (var2), 0, (byte) -128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1610,7 +1610,7 @@ public final class Lexicominos extends NetworkGameClient {
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (ae.i(0)) {
+                if (RadialSelectorWidget.i(0)) {
                   stackIn_94_1 = (ff.field_b != null);
                   var3 = ImageProducerRasterBuffer.a((NetworkGameClient) (this), stackIn_94_1, -96);
                   boolean decompiledSharedTail0 = (var3 != 2364824);
@@ -2350,7 +2350,7 @@ public final class Lexicominos extends NetworkGameClient {
             field_G = -57;
           }
           var5_int = og.field_f[param0][0];
-          var6 = we.field_b[param0][0];
+          var6 = DisplayMode.field_b[param0][0];
           var7 = SecondaryNodeDeque.field_f[param0][0];
           var8 = 0;
           var9 = 1;
@@ -2359,7 +2359,7 @@ public final class Lexicominos extends NetworkGameClient {
             stackIn_6_1 = ~var9;
             if (stackIn_6_0 < stackIn_6_1) {
               var10 = og.field_f[param0][var9];
-              var11 = we.field_b[param0][var9];
+              var11 = DisplayMode.field_b[param0][var9];
               var12 = SecondaryNodeDeque.field_f[param0][var9];
               var13 = ce.field_c[var9 - 1];
               var14 = 1 + (var10 - var5_int);

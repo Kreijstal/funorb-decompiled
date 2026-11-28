@@ -58,7 +58,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           PcmResampler.field_d = param0;
           ProxySocketConnector.field_l = AwtRasterBuffer.field_e;
           ArchiveIndex.field_o = param3;
-          vk.field_g = null;
+          DisplayMode.field_g = null;
           BufferedRandomAccessFile.field_j = param1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

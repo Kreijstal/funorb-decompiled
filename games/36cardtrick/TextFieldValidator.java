@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class TextFieldValidator extends DebouncedFieldValidator implements TextFieldListener {
-    static lh field_e;
+    static MenuSelectionState field_e;
     static int field_h;
     static RgbSprite field_i;
     private EditableTextField field_g;
@@ -27,7 +27,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             return true;
           }
           if (0 != param1) {
-            var6 = se.field_K;
+            var6 = RadialSelectorWidget.field_K;
             var2 = var6;
             var3 = 0;
             while (var6.length > var3) {
@@ -85,23 +85,23 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract sg getValidationStatus(String param0, int param1);
 
-    final static aj b(boolean param0) {
-        if (aj.field_a == null) {
-          aj.field_a = new aj();
-          aj.field_a.a(-1, ModalDialogHost.field_C);
-          aj.field_a.field_d = 2763306;
-          aj.field_a.field_e = 0;
-          aj.field_a.field_l = 6;
-          aj.field_a.field_o = me.field_c;
-          aj.field_a.field_g = 7697781;
-          aj.field_a.field_f = 4;
-          aj.field_a.field_j = 5;
-          aj.field_a.field_c = 14;
+    final static TooltipStyle b(boolean param0) {
+        if (TooltipStyle.field_a == null) {
+          TooltipStyle.field_a = new TooltipStyle();
+          TooltipStyle.field_a.a(-1, ModalDialogHost.field_C);
+          TooltipStyle.field_a.field_d = 2763306;
+          TooltipStyle.field_a.field_e = 0;
+          TooltipStyle.field_a.field_l = 6;
+          TooltipStyle.field_a.field_o = me.field_c;
+          TooltipStyle.field_a.field_g = 7697781;
+          TooltipStyle.field_a.field_f = 4;
+          TooltipStyle.field_a.field_j = 5;
+          TooltipStyle.field_a.field_c = 14;
         }
         if (param0) {
-          return aj.field_a;
+          return TooltipStyle.field_a;
         }
-        return (aj) null;
+        return (TooltipStyle) null;
     }
 
     public final void onTextChanged(EditableTextField param0, int param1) {
@@ -143,6 +143,6 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     }
 
     static {
-        field_e = new lh(1);
+        field_e = new MenuSelectionState(1);
     }
 }

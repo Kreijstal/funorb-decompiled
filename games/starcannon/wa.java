@@ -115,7 +115,7 @@ final class wa implements WidgetRenderer {
               fc.field_c = 2;
             }
           }
-          jk.field_l = param3;
+          DisplayMode.field_l = param3;
           ByteArrayPoolSupport.field_c = param2;
           TextLineMetrics.field_i = param0;
           ValidationStatusWidget.field_I = new Sprite[param4.length];

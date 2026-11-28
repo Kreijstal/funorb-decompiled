@@ -72,7 +72,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("error_js5io", false);
                 if (var2 != null) {
-                  uc.field_R = re.a(param0 ^ -17660, var2);
+                  RadialSelectorWidget.field_R = re.a(param0 ^ -17660, var2);
                 }
                 var2 = MusicPatchNode.a("error_js5connect_full", false);
                 if (var2 != null) {
@@ -2707,7 +2707,7 @@ final class oj {
                 }
                 var2 = MusicPatchNode.a("fs_focus", false);
                 if (null != var2) {
-                  uc.field_T = re.a(18990, var2);
+                  RadialSelectorWidget.field_T = re.a(18990, var2);
                 }
                 var2 = MusicPatchNode.a("fs_focus_or_resolution", false);
                 if (null != var2) {

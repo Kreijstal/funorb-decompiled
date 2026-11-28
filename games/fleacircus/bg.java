@@ -62,7 +62,7 @@ final class bg {
             MenuSelectionInput.clearStaticReferences(64);
           }
           se.a(DropTargetWidgetContainer.field_I, (byte) 121, rj.field_m, WhirlpoolHasher.field_l);
-          be.a(0, param1, (byte) -68, 0);
+          be.drawRasterToCanvas(0, param1, (byte) -68, 0);
           if (param0 >= -12) {
             var3 = (hi) null;
             bg.a((hi) null, 112, 66);

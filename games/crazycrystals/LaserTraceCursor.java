@@ -83,7 +83,7 @@ final class LaserTraceCursor {
             this.field_e = var4;
             return var5Lifetime4;
           }
-          var5Lifetime5 = ai.field_b;
+          var5Lifetime5 = AsyncUrlDownload.field_b;
           this.field_g = var3;
           this.field_e = var4;
           return var5Lifetime5;
@@ -106,7 +106,7 @@ final class LaserTraceCursor {
           this.field_e = var4;
           return var5Lifetime2;
         }
-        var5Lifetime3 = ai.field_b;
+        var5Lifetime3 = AsyncUrlDownload.field_b;
         this.field_g = var3;
         this.field_e = var4;
         return var5Lifetime3;

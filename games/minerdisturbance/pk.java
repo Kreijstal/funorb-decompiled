@@ -122,13 +122,13 @@ final class pk {
         StringBuilder stackIn_39_1 = null;
         String stackIn_40_2 = null;
         RuntimeException decompiledCaughtException = null;
-        vk[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var8 = 0;
         int var9 = 0;
-        vk[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         int var8Lifetime1;
         var9 = MinerDisturbance.field_ab;
@@ -137,7 +137,7 @@ final class pk {
             return null;
           }
           if (param1 == 0) {
-            var10 = gn.a(-591, param4);
+            var10 = gn.enumerateDisplayModes(-591, param4);
             var6 = var10;
             if (var6 == null) {
               return null;

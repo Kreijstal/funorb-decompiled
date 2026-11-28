@@ -268,7 +268,7 @@ final class ViewportSizingController {
               uk.field_b.writeByte(18, -126);
               uk.field_b.position = uk.field_b.position + 2;
               var10 = uk.field_b.position;
-              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, uj.b((byte) -120));
+              var11_ref_StringLifetime4 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -289,7 +289,7 @@ final class ViewportSizingController {
               ProgressMessageDialog.field_bb = fd.field_h;
             } else {
               if (var9Lifetime1 == 248) {
-                wl.setAppletStartupMarker(uj.b((byte) -120), (byte) 54);
+                wl.setAppletStartupMarker(AsyncUrlDownload.b((byte) -120), (byte) 54);
                 ValidationStatusWidget.field_Y = RegistrationAgreementPane.field_C;
                 th.a(param6 + 23856);
                 FullscreenFocusCanvas.field_a = false;
@@ -329,7 +329,7 @@ final class ViewportSizingController {
             if (ab.field_l == 255) {
               var9_ref_String = NetworkArchiveRequest.field_t.readNullableString(-1);
               if (var9_ref_String != null) {
-                kb.writeAppletSettingsCookie(uj.b((byte) -120), false, var9_ref_String);
+                kb.writeAppletSettingsCookie(AsyncUrlDownload.b((byte) -120), false, var9_ref_String);
               }
             } else {
               ValidationStatusWidget.field_Y = NetworkArchiveRequest.field_t.readString(2);

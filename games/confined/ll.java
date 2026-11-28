@@ -7,21 +7,21 @@ final class ll {
     static int field_d;
     static int field_a;
 
-    final static va a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomain(byte param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        va var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
         java.awt.Canvas var9 = null;
-        va stackIn_5_0 = null;
-        va stackIn_9_0 = null;
-        va stackIn_12_0 = null;
-        va stackIn_18_0 = null;
-        va stackIn_21_0 = null;
+        EmailValidationError stackIn_5_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_12_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -30,7 +30,7 @@ final class ll {
         try {
           if (param0 != 57) {
             var9 = (java.awt.Canvas) null;
-            ll.a(-57, -32, (java.awt.Canvas) null, 90);
+            ll.drawRasterToCanvas(-57, -32, (java.awt.Canvas) null, 90);
           }
           var2_int = param1.length();
           if (var2_int == 0) {
@@ -49,7 +49,7 @@ final class ll {
           var4 = var3;
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
-            var7 = ik.a((byte) -126, var6);
+            var7 = ik.validateEmailDomainLabel((byte) -126, var6);
             if (var7 != null) {
               stackIn_18_0 = var7;
               return stackIn_18_0;
@@ -71,7 +71,7 @@ final class ll {
         }
     }
 
-    final static void a(int param0, int param1, java.awt.Canvas param2, int param3) {
+    final static void drawRasterToCanvas(int param0, int param1, java.awt.Canvas param2, int param3) {
         java.awt.Graphics var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -123,14 +123,14 @@ final class ll {
         field_c = null;
     }
 
-    final static va a(String param0, boolean param1) {
-        va stackIn_6_0 = null;
-        va stackIn_10_0 = null;
-        va stackIn_15_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, boolean param1) {
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         int stackIn_24_0 = 0;
-        va stackIn_29_0 = null;
-        va stackIn_43_0 = null;
-        va stackIn_47_0 = null;
+        EmailValidationError stackIn_29_0 = null;
+        EmailValidationError stackIn_43_0 = null;
+        EmailValidationError stackIn_47_0 = null;
         RuntimeException stackIn_53_0 = null;
         StringBuilder stackIn_53_1 = null;
         String stackIn_54_2 = null;

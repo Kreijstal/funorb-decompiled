@@ -27,15 +27,15 @@ final class tb implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        h var12 = null;
+        MarkerSliderWidget var12 = null;
         var11 = Main.field_T;
         try {
-          if (param1 instanceof h) {
+          if (param1 instanceof MarkerSliderWidget) {
             stackIn_4_0 = (UiWidget) (param1);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (h) (stackIn_4_0);
+          var12 = (MarkerSliderWidget) (stackIn_4_0);
           if (var12 != null) {
           }
           if (param2 != 11447) {
@@ -46,8 +46,8 @@ final class tb implements WidgetRenderer {
           var8 = param1.field_o + (param0 + var12.field_K);
           var9 = var12.field_J + param3 + param1.field_i;
           SoftwareRasterizer.drawLine(var8, var9, var8 + var7, var9, this.field_l);
-          for (var10 = var12.a(true) - 1; 0 <= var10; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.a((byte) -63, var10) * var7 / var12.f((byte) -40), var9, this.field_j, this.field_a);
+          for (var10 = var12.getMarkerCount(true) - 1; 0 <= var10; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getMarkerValue((byte) -63, var10) * var7 / var12.getMaximumMarkerValue((byte) -40), var9, this.field_j, this.field_a);
           }
           if (this.field_g == null) {
             return;
@@ -72,15 +72,15 @@ final class tb implements WidgetRenderer {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
-        dh var5 = null;
+        AchievementSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var4 = Main.field_T;
         try {
-          var5 = (dh) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
+          var5 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.beginForward((byte) 74));
           while (var5 != null) {
             IntHashTable.a(var5, param0, 21719);
-            var5 = (dh) (IntrusiveNodeHashTable.field_c.nextForward((byte) -104));
+            var5 = (AchievementSubmission) (IntrusiveNodeHashTable.field_c.nextForward((byte) -104));
           }
           var2 = ue.field_b.beginForward((byte) 74);
           var3 = -54 / ((param1 + 65) / 51);

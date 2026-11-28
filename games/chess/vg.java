@@ -151,7 +151,7 @@ final class vg {
                 if (aa.field_g.field_Db) {
                   var9 = null;
                   if (d.field_Gb) {
-                    var9 = "<col=A00000>" + tm.field_h + "</col>";
+                    var9 = "<col=A00000>" + DisplayMode.field_h + "</col>";
                     var11 = var9;
                     var9 = var11;
                     var11Lifetime1 = var9;

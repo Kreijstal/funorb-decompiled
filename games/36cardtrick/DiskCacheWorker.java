@@ -49,7 +49,7 @@ final class DiskCacheWorker implements Runnable {
             return;
           }
           if (var2 != 1) {
-            DebouncedFieldValidator.a((Throwable) null, (byte) 41, "A1: " + aj.a((byte) 92));
+            DebouncedFieldValidator.a((Throwable) null, (byte) 41, "A1: " + TooltipStyle.a((byte) 92));
             mc.a((byte) -126);
             return;
           }

@@ -12,18 +12,18 @@ final class ia {
     final static boolean a(byte param0) {
         if (param0 != -79) {
           ia.bitLength(-122, 113);
-          if (s.field_d == null) {
+          if (TextJustification.field_d == null) {
             return false;
           }
-          if (null != s.field_d.getTopOpenDialog((byte) 94)) {
+          if (null != TextJustification.field_d.getTopOpenDialog((byte) 94)) {
             return true;
           }
           return false;
         }
-        if (s.field_d == null) {
+        if (TextJustification.field_d == null) {
           return false;
         }
-        if (null != s.field_d.getTopOpenDialog((byte) 94)) {
+        if (null != TextJustification.field_d.getTopOpenDialog((byte) 94)) {
           return true;
         }
         return false;

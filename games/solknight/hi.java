@@ -154,7 +154,7 @@ final class hi {
         if (param0) {
           return;
         }
-        uj.a(param1, param3, param4, this.field_a, param2, 2);
+        DisplayMode.a(param1, param3, param4, this.field_a, param2, 2);
     }
 
     hi(Sprite[] param0) {

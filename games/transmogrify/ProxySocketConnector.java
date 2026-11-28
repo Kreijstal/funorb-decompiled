@@ -28,7 +28,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
           var7 = new LoginFieldValue(param6);
           var8 = new LoginFieldValue(param1);
-          stackIn_4_0 = ProxyAuthenticationRequiredException.a(param4, var8, (byte) -9, param2, param0, param5, var7);
+          stackIn_4_0 = ProxyAuthenticationRequiredException.advanceAccountLoginExchange(param4, var8, (byte) -9, param2, param0, param5, var7);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -25,7 +25,7 @@ final class li implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        jh var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -35,12 +35,12 @@ final class li implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (!(param3 instanceof jh)) {
+          if (!(param3 instanceof RadialSelectorWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param3);
           }
-          var14 = (jh) (stackIn_3_0);
+          var14 = (RadialSelectorWidget) (stackIn_3_0);
           SoftwareRasterizer.fillRectangle(param3.field_q + param1, param4 + param3.field_m, param3.field_F, param3.field_z, this.field_d);
           if (var14 == null) {
           }
@@ -112,7 +112,7 @@ final class li implements WidgetRenderer {
             try {
               var3 = new java.net.URL(param0.getCodeBase(), param2);
               var3 = pn.a(var3, (byte) -33, param0);
-              pk.a(true, var3.toString(), param0, (byte) -116);
+              AsyncUrlDownload.a(true, var3.toString(), param0, (byte) -116);
               var4 = 116 / ((param1 - 61) / 43);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {

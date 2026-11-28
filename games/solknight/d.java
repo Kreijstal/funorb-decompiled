@@ -75,7 +75,7 @@ final class d {
           if (var3Lifetime1 > var2_int) {
             var2_int = var3Lifetime1;
           }
-          uj.a(var2_int + 15, 47, 0, GameApplet.field_f, 433, 2);
+          DisplayMode.a(var2_int + 15, 47, 0, GameApplet.field_f, 433, 2);
           SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(DelegatingCanvas.field_a, new String[]{Integer.toString(ud.field_k * 100 / GameKeyHandler.field_a[7])}, -63), 30, 467, 16777215, -1);
           if (-ud.field_k + (GameKeyHandler.field_a[kb.field_b] - lk.field_f) > 0) {
             SocketConnector.field_g.drawString(LoginPanel.substituteIndexedPlaceholders(nb.field_b, new String[]{Integer.toString(-ud.field_k + (GameKeyHandler.field_a[kb.field_b] - lk.field_f))}, -63), 30, 455, 16777215, -1);
@@ -96,7 +96,7 @@ final class d {
             var8 = (Archive) null;
             d.a((Archive) null, true, (byte) -71, (Archive) null, (Archive) null);
           }
-          uj.a(var2_intLifetime1 + 15, 47, -15 + (640 - var2_intLifetime1), TextLineMetrics.field_d, 433, 2);
+          DisplayMode.a(var2_intLifetime1 + 15, 47, -15 + (640 - var2_intLifetime1), TextLineMetrics.field_d, 433, 2);
           if (0 < uf.field_p) {
             if (lk.field_b < 50 &&
               lk.field_e == 0) {

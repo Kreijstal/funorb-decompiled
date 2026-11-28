@@ -261,7 +261,7 @@ final class DiskCacheWorker implements Runnable {
         if (param0 != 64) {
           DiskCacheWorker.createFullscreenCanvas(31, (PlatformTaskDispatcher) null, -33, -104, -11, -95);
         }
-        stackIn_6_0 = (null != uj.field_j) && (tl.field_O == SectorCacheStore.field_d);
+        stackIn_6_0 = (null != uj.field_j) && (MarkerSliderWidget.field_O == SectorCacheStore.field_d);
         return stackIn_6_0;
     }
 

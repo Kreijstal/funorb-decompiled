@@ -451,7 +451,7 @@ final class ul extends IntrusiveNode {
         int var9Lifetime1;
         try {
           LoginPanel.field_I = td.a("commonui", "frame_top", param0, 22306);
-          we.field_i = td.a("commonui", "frame_bottom", param0, 22306);
+          DisplayMode.field_i = td.a("commonui", "frame_bottom", param0, 22306);
           Lexicominos.field_I = df.a("commonui", "jagex_logo_grey", param0, (byte) -123);
           ProgressMessageDialog.field_hb = td.a("commonui", "button", param0, 22306);
           BufferedRandomAccessFile.field_b = ProgressDialog.a("validation", "commonui", -909811167, param0);

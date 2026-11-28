@@ -22,20 +22,20 @@ final class mh {
         }
     }
 
-    final static q a(String param0, int param1) {
+    final static EmailValidationError a(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        q var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        q stackIn_3_0 = null;
-        q stackIn_7_0 = null;
-        q stackIn_10_0 = null;
-        q stackIn_15_0 = null;
-        q stackIn_18_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_15_0 = null;
+        EmailValidationError stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -108,7 +108,7 @@ final class mh {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             TextLineMetrics.field_d[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; q.field_b > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; EmailValidationError.field_b > var2_intLifetime1; var2_intLifetime1++) {
             if (~GameSubmissionSupport.field_a[var2_intLifetime1].field_i == ~param1.field_i) {
               dupTemp$3 = GameSubmissionSupport.field_a[var2_intLifetime1].getSessionRetentionCategory(true);
               TextLineMetrics.field_d[dupTemp$3] = TextLineMetrics.field_d[dupTemp$3] + 1;
@@ -120,7 +120,7 @@ final class mh {
           dupTemp$0 = param1.getSessionRetentionCategory(true);
           TextLineMetrics.field_d[dupTemp$0] = TextLineMetrics.field_d[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; q.field_b > var3; var3++) {
+          for (var3 = 0; EmailValidationError.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (GameSubmissionSupport.field_a[var3].field_i == param1.field_i) {
               var4 = GameSubmissionSupport.field_a[var3].getSessionRetentionCategory(true);
@@ -135,9 +135,9 @@ final class mh {
               GameSubmissionSupport.field_a[incrementValue$2] = GameSubmissionSupport.field_a[var3];
             }
           }
-          q.field_b = var2_intLifetime2;
-          fieldTemp$1 = q.field_b;
-          q.field_b = q.field_b + 1;
+          EmailValidationError.field_b = var2_intLifetime2;
+          fieldTemp$1 = EmailValidationError.field_b;
+          EmailValidationError.field_b = EmailValidationError.field_b + 1;
           GameSubmissionSupport.field_a[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

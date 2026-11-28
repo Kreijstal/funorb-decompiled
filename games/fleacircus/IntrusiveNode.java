@@ -5,7 +5,7 @@ class IntrusiveNode {
     static BitmapFont field_b;
     IntrusiveNode field_a;
     static String field_d;
-    static sk field_g;
+    static AsyncUrlDownload field_g;
     long field_c;
     static int[][] field_e;
     static int field_f;
@@ -128,7 +128,7 @@ class IntrusiveNode {
           if (hj.a(param0, param1, 0)) {
             return false;
           }
-          if (hf.a((byte) 98, param0, param1)) {
+          if (DisplayMode.a((byte) 98, param0, param1)) {
             return false;
           }
           if (!MusicPatchPcmStream.a(param1, -1, param0)) {

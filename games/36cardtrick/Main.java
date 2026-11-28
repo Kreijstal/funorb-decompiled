@@ -16,7 +16,7 @@ public final class Main extends NetworkGameClient {
     private int field_B;
     private int field_ab;
     private int field_db;
-    re[] field_E;
+    GameMenuScreen[] field_E;
     private String field_Z;
     private int field_J;
     private int field_eb;
@@ -64,7 +64,7 @@ public final class Main extends NetworkGameClient {
         int var18 = 0;
         var18 = field_T;
         try {
-          var2_double = (double)(dh.field_m - this.field_z) / (double)this.field_ab;
+          var2_double = (double)(AchievementSubmission.field_m - this.field_z) / (double)this.field_ab;
           var4 = this.q(param0 - 16777142) * 69 + 36;
           var5 = this.m(124) * 69 + 201;
           var6 = this.field_H[this.s(param0 ^ -16751697)];
@@ -209,11 +209,11 @@ public final class Main extends NetworkGameClient {
             ue.field_a = null;
             AccountNameAvailabilityValidator.b((byte) -20);
           }
-          mh.field_c = aj.a(1, 1);
-          id.field_a = aj.a(1, 5);
-          sh.field_g = aj.a(param0 ^ 6, 2);
-          fb.field_a = aj.a(1, 3);
-          ll.field_e = aj.a(param0 - 6, 4);
+          mh.field_c = TooltipStyle.a(1, 1);
+          id.field_a = TooltipStyle.a(1, 5);
+          sh.field_g = TooltipStyle.a(param0 ^ 6, 2);
+          fb.field_a = TooltipStyle.a(1, 3);
+          ll.field_e = TooltipStyle.a(param0 - 6, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -222,7 +222,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    private final void d(int param0, int param1) {
+    private final void setCountdownText(int param0, int param1) {
         int var3_int = 0;
         try {
           var3_int = param0 / 60;
@@ -464,7 +464,7 @@ public final class Main extends NetworkGameClient {
           }
           ph.c(1);
           if (param0 >= -36) {
-            this.d(53, -62);
+            this.setCountdownText(53, -62);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -581,13 +581,13 @@ public final class Main extends NetworkGameClient {
         boolean stackIn_24_0 = false;
         boolean stackIn_89_1 = false;
         RuntimeException decompiledCaughtException = null;
-        dh var2 = null;
+        AchievementSubmission var2 = null;
         int var2_int = 0;
         RuntimeException var2_ref = null;
         int var3 = 0;
         var3 = field_T;
         try {
-          h.e((byte) -84);
+          MarkerSliderWidget.serviceAudioOutputs((byte) -84);
           if (null != DiskCacheWorker.field_a &&
             DiskCacheWorker.field_a.focusLost) {
             PcmOutputWorker.exitFullscreenAndRestoreFocus(!param0);
@@ -618,17 +618,17 @@ public final class Main extends NetworkGameClient {
                 nb.field_e = nb.field_e & ~SecondaryNodeDequeIterator.field_e;
                 ue.field_d = ue.field_d & ~SecondaryNodeDequeIterator.field_e;
                 db.field_m = db.field_m | SecondaryNodeDequeIterator.field_e;
-                var2 = (dh) (ij.field_h.beginForward((byte) 74));
+                var2 = (AchievementSubmission) (ij.field_h.beginForward((byte) 74));
                 while (true) {
                   if (var2 != null) {
                     ii.a(var2, 4, 8192);
-                    var2 = (dh) (ij.field_h.nextForward((byte) -98));
+                    var2 = (AchievementSubmission) (ij.field_h.nextForward((byte) -98));
                     if (var3 == 0) {
                       continue;
                     }
                   } else {
                     ra.field_d = null;
-                    cf.a(this, (byte) 45);
+                    SpriteTextureProvider.initializePostLoginMenuEntries(this, (byte) 45);
                   }
                   break;
                 }
@@ -641,7 +641,7 @@ public final class Main extends NetworkGameClient {
               if (decompiledFrameRemainder0) {
                 if (!eh.d(19314)) {
                   if (!MouseInputHandler.b(-109)) {
-                    dh.field_m = dh.field_m + 20L;
+                    AchievementSubmission.field_m = AchievementSubmission.field_m + 20L;
                     if (ff.field_b == -1) {
                       if (dj.field_a != -1) {
                         this.field_E[dj.field_a].a((byte) -114);
@@ -928,7 +928,7 @@ public final class Main extends NetworkGameClient {
             }
             this.field_db = 0;
           }
-          this.d((this.field_db + 999) / 1000, 10);
+          this.setCountdownText((this.field_db + 999) / 1000, 10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -952,27 +952,27 @@ public final class Main extends NetworkGameClient {
           var10 = 106 % ((-71 - param0) / 36);
           var9_int = 32 + (param1 - 320);
           var11 = -240 + (param3 + 32);
-          var12 = (int)(dh.field_m - param5);
+          var12 = (int)(AchievementSubmission.field_m - param5);
           if (var12 < 300) {
             sa.a(0, var11, 512, var9_int, 0, (var12 << 10) / 300, 0, 0);
             if (var14 == 0) {
               return;
             }
           }
-          if (dh.field_m >= param4) {
+          if (AchievementSubmission.field_m >= param4) {
             this.field_I[0].drawOpaque(param1, param3);
             if (var14 == 0) {
               return;
             }
           }
-          if (param4 - 300L >= dh.field_m) {
+          if (param4 - 300L >= AchievementSubmission.field_m) {
             this.field_I[param2].drawOpaque(param1, param3);
             if (var14 == 0) {
               return;
             }
           }
           th.a(107, 0);
-          var12Lifetime1 = 300 + (int)(-param4 + dh.field_m);
+          var12Lifetime1 = 300 + (int)(-param4 + AchievementSubmission.field_m);
           if (this.field_H[this.field_A] == this.field_H[this.field_N]) {
             var13 = 512 + var12Lifetime1 * 1536 / 300;
             sa.a(0, var11 * var13 >> 9, var13, var13 * var9_int >> 9, 0, 0, 0, 2047 & (var12Lifetime1 << 10) / 300);
@@ -989,7 +989,7 @@ public final class Main extends NetworkGameClient {
         }
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         RuntimeException var2 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -1335,7 +1335,7 @@ public final class Main extends NetworkGameClient {
           }
           boolean decompiledSharedTail0 = (this.field_U != 4);
           if (!decompiledSharedTail0) {
-            this.d(this.field_K, param1 ^ 8);
+            this.setCountdownText(this.field_K, param1 ^ 8);
             decompiledSharedTail0 = (var14 != 0);
           }
           if ((decompiledSharedTail0) && (this.field_U != 0 &&
@@ -1350,7 +1350,7 @@ public final class Main extends NetworkGameClient {
           var5Lifetime1 = -1;
           var6Lifetime1 = -1;
           if (this.field_U == 3) {
-            if ((-this.field_z + dh.field_m) > (long)this.field_ab) {
+            if ((-this.field_z + AchievementSubmission.field_m) > (long)this.field_ab) {
               this.field_z = this.field_z + (long)this.field_ab;
               this.k(param1 ^ 17);
               this.field_F = this.field_F - 2;
@@ -1461,11 +1461,11 @@ public final class Main extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          h.setTargetFrameRate(param0 ^ -17429, 50);
+          MarkerSliderWidget.setTargetFrameRate(param0 ^ -17429, 50);
           if (param0 != 256) {
             this.field_Z = (String) null;
           }
-          mg.a(50, true);
+          SoftwareMeshGeometry.a(50, true);
           AccountRequestState.a((byte) 42, lc.field_a[0]);
           if (!dl.d(0)) {
             ra.field_d = sk.a(4, (byte) 125);
@@ -1610,9 +1610,9 @@ public final class Main extends NetworkGameClient {
                         ve.field_c.setLoopCount(-1);
                         var4_ref_ib = new PcmSample(BufferedSocket.field_c[15].field_l, BufferedSocket.field_c[15].field_h.length + 1000);
                         ArrayBlockSupport.copyByteRange(BufferedSocket.field_c[15].field_h, 0, var4_ref_ib.field_h, 0, BufferedSocket.field_c[15].field_h.length);
-                        lh.field_d = RawPcmStream.createForPlaybackRate(var4_ref_ib, 100, 96);
-                        lh.field_d.setLoopBounds(0, var4_ref_ib.field_h.length);
-                        lh.field_d.setLoopCount(0);
+                        MenuSelectionState.field_d = RawPcmStream.createForPlaybackRate(var4_ref_ib, 100, 96);
+                        MenuSelectionState.field_d.setLoopBounds(0, var4_ref_ib.field_h.length);
+                        MenuSelectionState.field_d.setLoopCount(0);
                         var5 = 0;
                         while (var5 < 16) {
                           var6 = BufferedSocket.field_c[var5];
@@ -1640,7 +1640,7 @@ public final class Main extends NetworkGameClient {
                       stackIn_47_0 = 0;
                       return stackIn_47_0;
                     }
-                    ug.a(50.0f, 82, tg.a((byte) 87, "", ah.field_a, ll.field_e, dh.field_o));
+                    ug.a(50.0f, 82, tg.a((byte) 87, "", ah.field_a, ll.field_e, AchievementSubmission.field_o));
                     stackIn_39_0 = 0;
                     return stackIn_39_0;
                   }
@@ -1666,13 +1666,13 @@ public final class Main extends NetworkGameClient {
             var3_ref3 = new SoundCache(sh.field_g, fb.field_a);
             sh.field_g = null;
             fb.field_a = null;
-            lc.field_a[0] = new uf(gg.a("music/36 Card Trick - Title Screen Music", var3_ref3, ll.field_e, -16351, ""));
-            lc.field_a[1] = new uf(gg.a("music/36 Card Trick - In-game Music", var3_ref3, ll.field_e, -16351, ""));
-            lc.field_a[2] = new uf(gg.a("music/36 Card Trick - Pause Screen", var3_ref3, ll.field_e, -16351, ""));
+            lc.field_a[0] = new TrackerMusicPlayer(gg.a("music/36 Card Trick - Title Screen Music", var3_ref3, ll.field_e, -16351, ""));
+            lc.field_a[1] = new TrackerMusicPlayer(gg.a("music/36 Card Trick - In-game Music", var3_ref3, ll.field_e, -16351, ""));
+            lc.field_a[2] = new TrackerMusicPlayer(gg.a("music/36 Card Trick - Pause Screen", var3_ref3, ll.field_e, -16351, ""));
             ll.field_e = null;
             var4 = 0;
             while (lc.field_a.length > var4) {
-              lc.field_a[var4].a(48);
+              lc.field_a[var4].setMusicVolume(48);
               var4++;
               if (var46 == 0) {
                 continue;
@@ -1691,8 +1691,8 @@ public final class Main extends NetworkGameClient {
           }
           if (null == mh.field_c) {
             ji.a((byte) -119, this.field_I);
-            mg.c((byte) 96);
-            this.field_E = new re[11];
+            SoftwareMeshGeometry.c((byte) 96);
+            this.field_E = new GameMenuScreen[11];
             var3_int = 0;
             do {
               if (var3_int >= 11) {
@@ -1700,7 +1700,7 @@ public final class Main extends NetworkGameClient {
                 dj.field_a = 2;
                 break;
               }
-              this.field_E[var3_int] = new re(this, var3_int);
+              this.field_E[var3_int] = new GameMenuScreen(this, var3_int);
               var3_int++;
             } while (var46 == 0);
             var3_ref = ia.field_c[15];
@@ -1725,7 +1725,7 @@ public final class Main extends NetworkGameClient {
           DraggableWidgetContainer.field_D = null;
           gf.field_e.setAsRasterTarget(200);
           this.field_I = ValidationStatusIcon.a("tiles", mh.field_c, "", -13244);
-          var6_ref = lh.a("canyonmask2", mh.field_c, "", 120);
+          var6_ref = MenuSelectionState.a("canyonmask2", mh.field_c, "", 120);
           var7 = var6_ref.field_c;
           var6_ref.field_c = 0;
           var6_ref.field_f = var6_ref.field_b;
@@ -1735,28 +1735,28 @@ public final class Main extends NetworkGameClient {
           var6_ref.field_j[1] = 8024722;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 8090514, 11373689);
-          lh.a("hs", mh.field_c, "", -89).draw(0, 0);
+          MenuSelectionState.a("hs", mh.field_c, "", -89).draw(0, 0);
           td.field_c[3] = new RgbSprite(415, 415);
           td.field_c[3].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 10932727);
           var6_ref.field_j[1] = 9675196;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 9675196, 11645356);
-          lh.a("atl", mh.field_c, "", -108).draw(0, 0);
+          MenuSelectionState.a("atl", mh.field_c, "", -108).draw(0, 0);
           td.field_c[5] = new RgbSprite(415, 415);
           td.field_c[5].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 13869944);
           var6_ref.field_j[1] = 11698531;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 11698531, 13734228);
-          lh.a("atg", mh.field_c, "", -21).draw(0, 0);
+          MenuSelectionState.a("atg", mh.field_c, "", -21).draw(0, 0);
           td.field_c[4] = new RgbSprite(415, 415);
           td.field_c[4].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 415, 415, 10211583);
           var6_ref.field_j[1] = 5081598;
           var6_ref.draw(0, var7);
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 261, 415, 154, 5081598, 11974562);
-          lh.a("ld", mh.field_c, "", -96).draw(0, 0);
+          MenuSelectionState.a("ld", mh.field_c, "", -96).draw(0, 0);
           td.field_c[2] = DelegatingCanvas.a(-127, "lc", "", mh.field_c);
           td.field_c[1] = DelegatingCanvas.a(-127, "go", "", mh.field_c);
           db.field_o = DelegatingCanvas.a(-126, "gunsight", "", mh.field_c);
@@ -1766,23 +1766,23 @@ public final class Main extends NetworkGameClient {
           do {
             if (var8.length <= var9_int) {
               ij.a(IntrusiveNodeHashTable.field_k, (byte) 124);
-              mg.field_j = new RgbSprite[9];
+              SoftwareMeshGeometry.field_j = new RgbSprite[9];
               dupTemp$0 = new RgbSprite(4, 4);
-              mg.field_j[8] = dupTemp$0;
-              mg.field_j[6] = dupTemp$0;
-              mg.field_j[2] = dupTemp$0;
-              mg.field_j[0] = dupTemp$0;
-              mg.field_j[0].bindAsRenderTarget();
+              SoftwareMeshGeometry.field_j[8] = dupTemp$0;
+              SoftwareMeshGeometry.field_j[6] = dupTemp$0;
+              SoftwareMeshGeometry.field_j[2] = dupTemp$0;
+              SoftwareMeshGeometry.field_j[0] = dupTemp$0;
+              SoftwareMeshGeometry.field_j[0].bindAsRenderTarget();
               SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 6962948);
               dupTemp$1 = new RgbSprite(256, 4);
-              mg.field_j[7] = dupTemp$1;
-              mg.field_j[1] = dupTemp$1;
-              mg.field_j[1].bindAsRenderTarget();
+              SoftwareMeshGeometry.field_j[7] = dupTemp$1;
+              SoftwareMeshGeometry.field_j[1] = dupTemp$1;
+              SoftwareMeshGeometry.field_j[1].bindAsRenderTarget();
               SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 6962948);
               dupTemp$2 = new RgbSprite(4, 256);
-              mg.field_j[5] = dupTemp$2;
-              mg.field_j[3] = dupTemp$2;
-              mg.field_j[3].bindAsRenderTarget();
+              SoftwareMeshGeometry.field_j[5] = dupTemp$2;
+              SoftwareMeshGeometry.field_j[3] = dupTemp$2;
+              SoftwareMeshGeometry.field_j[3].bindAsRenderTarget();
               SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_g, 6962948);
               break;
             }
@@ -1792,8 +1792,8 @@ public final class Main extends NetworkGameClient {
           } while (var46 == 0);
           var8_array = DelegatingCanvas.a(-126, "woodpal", "", mh.field_c).field_r;
           var9 = new IsaacRandom(new int[]{1523066134, 1523066134, 416118573, -1554371402, -117777497, 383414059, -751582233, -486225926});
-          mg.field_j[4] = new RgbSprite(640, 480);
-          mg.field_j[4].bindAsRenderTarget();
+          SoftwareMeshGeometry.field_j[4] = new RgbSprite(640, 480);
+          SoftwareMeshGeometry.field_j[4].bindAsRenderTarget();
           var10 = var8_array.length >> 2;
           var11_int = -1 + SoftwareRasterizer.field_j.length;
           while (var11_int >= 0) {
@@ -1818,7 +1818,7 @@ public final class Main extends NetworkGameClient {
                 SoftwareRasterizer.clearRaster();
                 SoftwareRasterizer.fillRectangleVerticalGradient(0, 20 - var15_int, 1, var15_int, var16_int, var17_int);
                 SoftwareRasterizer.fillRectangleVerticalGradient(0, 20, 1, var15_int, var17_int, var16_int);
-                mg.field_j[4].bindAsRenderTarget();
+                SoftwareMeshGeometry.field_j[4].bindAsRenderTarget();
                 var11.drawWithOpacity(var12_int, var14 - 20, AccountCreationResultPanel.a(56, -2147483648, var9) + 200);
                 var13_int++;
                 if (var46 == 0) {
@@ -1837,7 +1837,7 @@ public final class Main extends NetworkGameClient {
           var12 = new RgbSprite(640, 480);
           var12.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangleVerticalGradient(0, 0, 640, 300, 21670, 39641);
-          var13 = lh.a("canyonmask", mh.field_c, "", 127);
+          var13 = MenuSelectionState.a("canyonmask", mh.field_c, "", 127);
           var14Lifetime1 = var13.field_c;
           var13.field_f = var13.field_b;
           var13.field_c = 0;
@@ -1855,10 +1855,10 @@ public final class Main extends NetworkGameClient {
           TextFieldValidator.field_i = DelegatingCanvas.a(-128, "screw", "", mh.field_c);
           ArchiveIndex.field_u[0] = var12.copy();
           ArchiveIndex.field_u[0].bindAsRenderTarget();
-          re.a(16777215, 0, 0, (byte) 111, var16);
-          re.a(16777215, 0, 0, (byte) 118, var17);
-          re.a(16777215, 0, 0, (byte) 60, var18);
-          re.a(16777215, 0, 0, (byte) 102, var19);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 111, var16);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 118, var17);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 60, var18);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 102, var19);
           var22.draw(0, 0);
           var23.draw(0, 0);
           DelegatingCanvas.a(-128, "maintitle", "", mh.field_c).draw(0, 0);
@@ -1866,9 +1866,9 @@ public final class Main extends NetworkGameClient {
           DelegatingCanvas.a(-128, "mmextra2", "", mh.field_c).draw(0, 0);
           ArchiveIndex.field_u[1] = var12.copy();
           ArchiveIndex.field_u[1].bindAsRenderTarget();
-          re.a(16777215, 0, 0, (byte) 71, var16);
-          re.a(16777215, 0, 0, (byte) 94, var17);
-          re.a(16777215, 0, 0, (byte) 118, var20);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 71, var16);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 94, var17);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 118, var20);
           var22.draw(0, 0);
           var23.draw(0, 0);
           DelegatingCanvas.a(-128, "pausetitle", "", mh.field_c).draw(0, 0);
@@ -1878,7 +1878,7 @@ public final class Main extends NetworkGameClient {
           ArchiveIndex.field_u[3] = var12.copy();
           ArchiveIndex.field_u[3].bindAsRenderTarget();
           SoftwareRasterizer.setClip(153, 105, 491, 397);
-          mg.field_j[4].drawOpaque(0, 0);
+          SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.resetClip();
           SoftwareRasterizer.fillRectangle(169, 121, 308, 261, 16777215);
           DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 103, 8475405, 296, 151, 342);
@@ -1894,7 +1894,7 @@ public final class Main extends NetworkGameClient {
           Crc32Table.field_d = new RgbSprite[9];
           var24 = new RgbSprite(640, 480);
           var24.bindAsRenderTarget();
-          mg.field_j[4].drawOpaque(0, 0);
+          SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.fillRectangle(18, 18, 604, 444, 16777215);
           DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 0, 8475405, 480, 0, 640);
           TextFieldValidator.field_i.draw(23, 25);
@@ -1924,18 +1924,18 @@ public final class Main extends NetworkGameClient {
           var24_ref = null;
           ArchiveIndex.field_u[4] = var12.copy();
           ArchiveIndex.field_u[4].bindAsRenderTarget();
-          re.a(16777215, 0, 0, (byte) 83, var15);
-          re.a(16777215, 0, 0, (byte) 111, var16);
-          re.a(16777215, 0, 0, (byte) 118, var17);
-          re.a(16777215, 0, 0, (byte) 52, var18);
-          re.a(16777215, 0, 0, (byte) 78, var19);
-          re.a(16777215, 0, 0, (byte) 74, var20);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 83, var15);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 111, var16);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 118, var17);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 52, var18);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 78, var19);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 74, var20);
           DelegatingCanvas.a(-128, "achtitle", "", mh.field_c).draw(0, 0);
           var27 = DelegatingCanvas.a(-127, "achextra2", "", mh.field_c);
           var27.draw(0, 0);
           var23.draw(0, -38);
           SoftwareRasterizer.setClip(225, 93, 589, 407);
-          mg.field_j[4].drawOpaque(0, 0);
+          SoftwareMeshGeometry.field_j[4].drawOpaque(0, 0);
           SoftwareRasterizer.resetClip();
           SoftwareRasterizer.fillRectangle(236, 103, 343, 291, 16777215);
           DefaultTextWidgetRenderer.a((byte) 92, 11173684, 2955525, 5122825, 91, 8475405, 318, 223, 368);
@@ -1946,12 +1946,12 @@ public final class Main extends NetworkGameClient {
           NameSuggestionsPanel.field_H = var12.copy();
           NameSuggestionsPanel.field_H.bindAsRenderTarget();
           var23.draw(0, 0);
-          re.a(16777215, 0, 0, (byte) 71, var15);
-          re.a(16777215, 0, 0, (byte) 94, var16);
-          re.a(16777215, 0, 0, (byte) 59, var17);
-          re.a(16777215, 0, 0, (byte) 65, var18);
-          re.a(16777215, 0, 0, (byte) 103, var20);
-          re.a(16777215, 0, 0, (byte) 100, var21);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 71, var15);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 94, var16);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 59, var17);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 65, var18);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 103, var20);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 100, var21);
           DelegatingCanvas.a(-128, "ropeout", "", mh.field_c).draw(0, 0);
           DelegatingCanvas.a(-128, "ropein", "", mh.field_c).drawWithOpacity(0, 0, 116);
           SoftwareRasterizer.fillRectangle(198, 33, 415, 415, 1);
@@ -1962,11 +1962,11 @@ public final class Main extends NetworkGameClient {
           SocketArchiveNetworkClient.a(16777215, CachedArchiveSource.field_o, -1, 36, 6697779, 313);
           f.field_a = var12.copy();
           f.field_a.bindAsRenderTarget();
-          re.a(16777215, 0, 0, (byte) 100, var15);
-          re.a(16777215, 0, 0, (byte) 90, var16);
-          re.a(16777215, 0, 0, (byte) 106, var17);
-          re.a(16777215, 0, 0, (byte) 57, var18);
-          re.a(16777215, 0, 0, (byte) 116, var20);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 100, var15);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 90, var16);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 106, var17);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 57, var18);
+          GameMenuScreen.a(16777215, 0, 0, (byte) 116, var20);
           var23.draw(0, -38);
           var27.draw(-5, 0);
           SoftwareRasterizer.fillRectangle(198, 33, 415, 415, 1);
@@ -2074,7 +2074,7 @@ public final class Main extends NetworkGameClient {
           NetworkGameClient.g((byte) 108);
           ClientException.clearStaticReferences((byte) -118);
           GameApplet.a((byte) -67);
-          rf.clearStaticReferences(param0 ^ -19749);
+          AsyncUrlDownload.clearStaticReferences(param0 ^ -19749);
           MouseInputHandler.a((byte) 98);
           MouseWheelInput.a(87);
           SoftwareRasterizer.clearStaticReferences();
@@ -2101,8 +2101,8 @@ public final class Main extends NetworkGameClient {
           FullscreenFocusCanvas.clearStaticReferences((byte) 127);
           ViewportSizingController.clearStaticReferences(-113);
           ah.clearStaticReferences(param0 ^ -38);
-          uf.clearStaticReferences();
-          re.clearStaticReferences(-4);
+          TrackerMusicPlayer.clearStaticReferences();
+          GameMenuScreen.clearStaticReferences(-4);
           DiskCacheWorker.clearStaticReferences((byte) 14);
           ArchiveSourceManager.clearStaticReferences(true);
           BufferedRandomAccessFile.resetStaticState(~param0);
@@ -2110,7 +2110,7 @@ public final class Main extends NetworkGameClient {
           gi.clearStaticReferences(1159353185);
           AudioOutput.clearStaticReferences();
           oj.resetStaticState((byte) -105);
-          lh.clearStaticReferences(7865);
+          MenuSelectionState.clearStaticReferences(7865);
           cj.clearStaticReferences((byte) 110);
           vg.clearStaticReferences((byte) -72);
           sb.a(false);
@@ -2128,7 +2128,7 @@ public final class Main extends NetworkGameClient {
           LoginPanel.clearDeclaredStaticReferences(false);
           DisplayNameSelectionPanel.clearDeclaredStaticReferences(200);
           jk.clearStaticReferences((byte) -63);
-          aj.clearStaticReferences(83);
+          TooltipStyle.clearStaticReferences(83);
           th.resetStaticState(true);
           SynthesizerVoice.clearStaticReferences();
           VorbisSample.clearStaticReferences();
@@ -2141,7 +2141,7 @@ public final class Main extends NetworkGameClient {
           IndexedSpriteState.a((byte) 96);
           SpriteGeometry.clearStaticReferences(-11);
           sj.clearStaticReferences(0);
-          cf.clearStaticReferences((byte) 72);
+          SpriteTextureProvider.clearStaticReferences((byte) 72);
           SoftwareModelMesh.clearStaticReferences();
           oa.clearStaticReferences((byte) 109);
           nl.a(10000);
@@ -2169,7 +2169,7 @@ public final class Main extends NetworkGameClient {
           TriangleRasterizer.clearStaticReferences();
           ok.clearStaticReferences(93);
           ha.clearStaticReferences(-124);
-          mg.clearStaticReferences(40);
+          SoftwareMeshGeometry.clearStaticReferences(40);
           sl.clearStaticReferences(-3);
           wg.clearStaticReferences((byte) 126);
           jh.clearStaticReferences((byte) 51);
@@ -2218,10 +2218,10 @@ public final class Main extends NetworkGameClient {
           ValidationStatusWidget.clearStaticReferences((byte) -78);
           ua.clearDeclaredStaticReferences(72);
           TextFieldValidator.clearStaticReferences(1);
-          s.clearStaticReferences(30235);
+          TextJustification.clearStaticReferences(30235);
           RegistrationAgreementPane.clearStaticReferences((byte) 73);
-          se.clearDeclaredStaticReferences(param0 ^ 87);
-          h.clearDeclaredStaticReferences(-26526);
+          RadialSelectorWidget.clearDeclaredStaticReferences(param0 ^ 87);
+          MarkerSliderWidget.clearDeclaredStaticReferences(-26526);
           SoundFilter.clearStaticReferences();
           pj.clearStaticReferences(param0 ^ -18178);
           e.resetStaticState(-560430640);
@@ -2242,7 +2242,7 @@ public final class Main extends NetworkGameClient {
           cb.clearStaticReferences(-1962269296);
           nb.clearStaticReferences(-98);
           r.b(19017);
-          rl.c((byte) -98);
+          UiFontTextWidgetRenderer.clearRendererStaticText((byte) -98);
           AlphaWidgetContainer.clearStaticReferences((byte) -89);
           uh.clearStaticReferences(param0 ^ -12908);
           ad.clearStaticReferences(95);
@@ -2250,7 +2250,7 @@ public final class Main extends NetworkGameClient {
           aa.d((byte) -49);
           t.clearStaticReferences(0);
           rc.resetStaticState((byte) 112);
-          dh.resetStaticState((byte) -36);
+          AchievementSubmission.resetStaticState((byte) -36);
           AccountRequestState.clearStaticReferences(178313985);
           AccountServiceResult.clearStaticReferences(2);
           lb.clearStaticReferences(640);
@@ -2266,7 +2266,7 @@ public final class Main extends NetworkGameClient {
           rh.b((byte) -109);
           dl.a(param0 + 8996);
           gh.clearStaticReferences(256);
-          oc.clearStaticReferences(-41);
+          WidgetStyleDefinition.clearStaticReferences(-41);
           TextLineMetrics.a(-1);
           AccountNameAvailabilityValidator.resetStaticState(param0 ^ 0);
           PasswordValidator.clearStaticReferences((byte) 110);
@@ -2277,7 +2277,7 @@ public final class Main extends NetworkGameClient {
           td.clearStaticReferences((byte) 53);
           TextHotspotBounds.clearStaticReferences(-30530);
           sg.clearStaticReferences(511);
-          nc.a(param0);
+          EmailValidationError.a(param0);
           this.field_H = null;
           this.field_P = null;
           this.field_I = null;
@@ -2396,7 +2396,7 @@ public final class Main extends NetworkGameClient {
             }
           }
           kg.b((byte) 93);
-          ll.a(0, (byte) 115, (java.awt.Canvas) (var2), 0);
+          ll.drawRasterToCanvas(0, (byte) 115, (java.awt.Canvas) (var2), 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2865,7 +2865,7 @@ public final class Main extends NetworkGameClient {
                 jl.field_h = jl.field_h + bc.field_a;
                 if (this.field_N == -1) {
                   this.field_N = var2_int;
-                  this.field_R = dh.field_m;
+                  this.field_R = AchievementSubmission.field_m;
                   if (0 == this.field_C) {
                     rc.a((byte) 111, 1);
                   } else {
@@ -2879,9 +2879,9 @@ public final class Main extends NetworkGameClient {
                 } else {
                   this.field_A = var2_int;
                   this.c(-1, 2);
-                  this.field_S = dh.field_m;
+                  this.field_S = AchievementSubmission.field_m;
                   if (this.field_C == 0) {
-                    this.field_R = dh.field_m;
+                    this.field_R = AchievementSubmission.field_m;
                   }
                   rc.a((byte) 111, 0);
                   if (this.field_H[this.field_A] != this.field_H[this.field_N]) {
@@ -2946,7 +2946,7 @@ public final class Main extends NetworkGameClient {
             }
           }
           if (decompiledFrameRemainder2) {
-            if (dh.field_m - this.field_S < 1000L) {
+            if (AchievementSubmission.field_m - this.field_S < 1000L) {
               return;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -2999,7 +2999,7 @@ public final class Main extends NetworkGameClient {
               if (1 != this.field_Q &&
                 2 <= this.field_F) {
                 this.d(true);
-                this.field_z = dh.field_m;
+                this.field_z = AchievementSubmission.field_m;
                 this.c(param0 - 15, 3);
                 if (var5 != 0) {
                   this.c(-119, 1);
@@ -3012,7 +3012,7 @@ public final class Main extends NetworkGameClient {
           if (param0 == 1) {
             return;
           }
-          this.d(-109, 70);
+          this.setCountdownText(-109, 70);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -3032,10 +3032,10 @@ public final class Main extends NetworkGameClient {
         this.field_C = 1;
         this.field_U = 0;
         this.field_Z = new String("0:00");
-        this.field_R = -1000L + dh.field_m;
+        this.field_R = -1000L + AchievementSubmission.field_m;
         this.field_N = -1;
         this.field_A = -1;
-        this.field_S = -1000L + dh.field_m;
+        this.field_S = -1000L + AchievementSubmission.field_m;
         this.field_H = new byte[36];
     }
 

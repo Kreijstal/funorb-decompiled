@@ -205,7 +205,7 @@ final class ob extends ok {
         }
     }
 
-    final static void a(int param0, int param1, java.awt.Canvas param2, int param3) {
+    final static void drawRasterToCanvas(int param0, int param1, java.awt.Canvas param2, int param3) {
         java.awt.Graphics var4 = null;
         RgbSprite var5 = null;
         RuntimeException stackIn_8_0 = null;

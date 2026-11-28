@@ -61,7 +61,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     final void releaseScreenResources() {
         this.field_A = null;
         this.field_u = null;
-        j.field_Q = null;
+        RadialSelectorWidget.field_Q = null;
         ld.field_e = null;
         this.field_z = null;
         this.field_I = null;
@@ -180,7 +180,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           this.field_b.b(108);
         }
         if (ByteArrayPoolSupport.field_g) {
-          ab.a(0);
+          EmailValidationError.a(0);
         }
         if (null != op.field_d.field_l) {
           var5 = ((u) (op.field_d.field_l)).field_Q;
@@ -297,12 +297,12 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           null != SocketConnector.field_i[this.field_t]) {
           var15 = SocketConnector.field_i[this.field_t];
           if (ld.field_e != var15) {
-            j.field_Q = (en) ((Object) new fc((CombatState) null, var15));
+            RadialSelectorWidget.field_Q = (en) ((Object) new fc((CombatState) null, var15));
             ld.field_e = var15;
           }
           var16 = var15.field_i;
           var3 = var16;
-          var4 = j.field_Q;
+          var4 = RadialSelectorWidget.field_Q;
           if (var3 != null) {
             var5 = this.field_t / 4;
             var6 = 3 & this.field_t;

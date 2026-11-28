@@ -221,8 +221,8 @@ final class eb {
             SoundCache.field_e = null;
           }
           SoftwareRasterizer.saveClip(wc.field_b);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, jk.field_l, TextLineMetrics.field_i);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, jk.field_l, TextLineMetrics.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, DisplayMode.field_l, TextLineMetrics.field_i);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, DisplayMode.field_l, TextLineMetrics.field_i);
           var1_int = -21 % ((param0 - 30) / 35);
           if (DelayedPcmStream.field_k != null) {
             DelayedPcmStream.field_k.draw(0, 0);

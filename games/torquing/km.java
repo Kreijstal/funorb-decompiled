@@ -37,7 +37,7 @@ final class km {
           var3 = -31 % ((-90 - param0) / 35);
           var6 = (h) (to.field_s.beginBackward(0));
           while (var6 != null) {
-            va.a(var6, (byte) 125, param1);
+            RadialSelectorWidget.a(var6, (byte) 125, param1);
             var6 = (h) (to.field_s.nextBackward(-24059));
           }
           return;

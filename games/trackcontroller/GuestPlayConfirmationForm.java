@@ -2013,7 +2013,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "unpacking_music");
                 if (var2 != null) {
-                  ji.field_e = ta.a(32200, var2);
+                  DisplayMode.field_e = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "unpacking_levels");
                 if (null != var2) {
@@ -2808,7 +2808,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.a(0, "fs_accept_afteraccept");
                 if (null != var2) {
-                  ji.field_d = ta.a(32200, var2);
+                  DisplayMode.field_d = ta.a(32200, var2);
                 }
                 var2 = TextLineMetrics.a(0, "fs_button_cancel");
                 if (null != var2) {

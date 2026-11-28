@@ -19,15 +19,15 @@ final class dg {
         DirectByteStorage.a(false, ArchiveProvider.field_a, param0 ^ 117);
     }
 
-    final static gj a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        gj var5 = null;
-        gj stackIn_4_0 = null;
-        gj stackIn_8_0 = null;
-        gj stackIn_14_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -45,9 +45,9 @@ final class dg {
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
-            var5 = ha.a(92, var3);
+            var5 = ha.validateEmailLocalPart(92, var3);
             if (var5 == null) {
-              return ModalDialogHost.a(var4, true);
+              return ModalDialogHost.validateEmailDomain(var4, true);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;

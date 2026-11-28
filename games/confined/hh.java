@@ -163,19 +163,19 @@ final class hh {
         }
     }
 
-    final static tl[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var5 = 0;
-        tl[] stackIn_4_0 = null;
-        tl[] stackIn_13_0 = null;
-        tl[] stackIn_18_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_13_0 = null;
+        DisplayMode[] stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        tl[] var4 = null;
-        tl var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -183,7 +183,7 @@ final class hh {
         var7 = Confined.field_J ? 1 : 0;
         try {
           if (!param0.isFullscreenAvailable(-123)) {
-            stackIn_4_0 = new tl[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           if (param1 <= 65) {
@@ -194,15 +194,15 @@ final class hh {
             jd.sleepMillis(1, 10L);
           }
           if (var8.status == 2) {
-            stackIn_13_0 = new tl[]{};
+            stackIn_13_0 = new DisplayMode[]{};
             return stackIn_13_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new tl[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new tl();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_j = var3[var5 << 2];
             var6.field_c = var3[1 + (var5 << 2)];

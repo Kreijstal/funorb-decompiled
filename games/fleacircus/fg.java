@@ -40,7 +40,7 @@ final class fg extends IntrusiveNode {
           DualLinkNode.field_o = 0;
           PasswordValidator.field_q = 0;
           jc.field_f = 0;
-          md.field_L = 1;
+          RadialSelectorWidget.field_L = 1;
           MenuSelectionInput.field_g = 0;
           ModalDialog.field_H = 0;
           ue.field_d = 4;
@@ -79,7 +79,7 @@ final class fg extends IntrusiveNode {
               if (16 == var4 ||
                 var4 == 29) {
                 if (jc.field_f != 0) {
-                  hf.field_b = var3;
+                  DisplayMode.field_b = var3;
                   tg.field_d = var2;
                   jc.field_f = 2;
                 } else {

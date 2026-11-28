@@ -133,7 +133,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_kb.setColours((byte) -128, 4210752, 2121792);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_nb, pc.field_a);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_nb, EmailValidationError.field_a);
         if (param0 <= 118) {
           this.field_nb = (BitmapFont) null;
         }

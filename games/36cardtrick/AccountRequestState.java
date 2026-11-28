@@ -151,7 +151,7 @@ final class AccountRequestState {
               WhirlpoolHasher.field_j[1] = 5;
             }
           } else {
-            var3_int = mh.a(false, rc.field_o, mb.field_a, re.substituteIndexedPlaceholders(rf.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.a(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(AsyncUrlDownload.field_g, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {
@@ -167,7 +167,7 @@ final class AccountRequestState {
             ArrayBlockSupport.copyObjectRange(ij.field_a, 0, ia.field_d, 0, var4);
             SoundCache.field_c = new String[-1 + (var3_int - var4)];
             ArrayBlockSupport.copyObjectRange(ij.field_a, 1 + var4, SoundCache.field_c, 0, -1 + (var3_int - var4));
-            var3_int = mh.a(false, rc.field_o, mb.field_a, re.substituteIndexedPlaceholders(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
+            var3_int = mh.a(false, rc.field_o, mb.field_a, GameMenuScreen.substituteIndexedPlaceholders(bf.field_b, new String[]{"<br><%0><br>"}, (byte) -50), ij.field_a);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ij.field_a[var5])) {
@@ -279,7 +279,7 @@ final class AccountRequestState {
             }
             cc.field_e = stackIn_115_0 + stackIn_116_1;
           }
-          RegistrationAgreementPane.field_E = s.field_c - (cc.field_e >> 1);
+          RegistrationAgreementPane.field_E = TextJustification.field_c - (cc.field_e >> 1);
           ud.field_a = new int[me.field_a.length][];
           var4Lifetime3 = 0;
           var6Lifetime1 = 90 / ((61 - param1) / 54);
@@ -322,7 +322,7 @@ final class AccountRequestState {
         field_b = null;
     }
 
-    final static void a(byte param0, uf param1) {
+    final static void a(byte param0, TrackerMusicPlayer param1) {
         try {
           ProgressDialog.a(true, param1, false);
           int var2_int = 57 % ((param0 + 15) / 39);
@@ -335,10 +335,10 @@ final class AccountRequestState {
         if (param0 != 20) {
           field_c = (String) null;
         }
-        if (h.field_F != 0 - IntrusiveNodeHashTable.field_b &&
-          h.field_F != -IntrusiveNodeHashTable.field_b + 250) {
+        if (MarkerSliderWidget.field_F != 0 - IntrusiveNodeHashTable.field_b &&
+          MarkerSliderWidget.field_F != -IntrusiveNodeHashTable.field_b + 250) {
         }
-        h.field_F = h.field_F + 1;
+        MarkerSliderWidget.field_F = MarkerSliderWidget.field_F + 1;
     }
 
     public final String toString() {

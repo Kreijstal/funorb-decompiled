@@ -125,7 +125,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (this.getValidationStatus(param0, (byte) -122) == rk.field_c) {
-            stackIn_6_0 = ai.field_l;
+            stackIn_6_0 = AsyncUrlDownload.field_l;
             return stackIn_6_0;
           }
           var3_int = -117 / ((41 - param1) / 49);

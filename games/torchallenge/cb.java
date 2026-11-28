@@ -97,7 +97,7 @@ final class cb {
             var11 = var9;
             if (var11 != null &&
               var11.type == 4) {
-              uc.a(var11.field_y, var11.x, var11.y, param1, 1, var11.variant, param3, AccountRegistrationPanel.field_T[var9.type], true, param0);
+              RadialSelectorWidget.a(var11.field_y, var11.x, var11.y, param1, 1, var11.variant, param3, AccountRegistrationPanel.field_T[var9.type], true, param0);
               return;
             }
             sd.a(122);

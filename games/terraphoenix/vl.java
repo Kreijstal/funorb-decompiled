@@ -160,8 +160,8 @@ final class vl {
           SoftwareRasterizer.resetClip();
           qh.field_b.draw(624 - qh.field_b.field_r, -qh.field_b.field_t + 464 - this.field_f);
           if (param1.field_wb == null) {
-            if (ef.field_j >= 624 - qh.field_b.field_r &&
-              ef.field_j <= 624 &&
+            if (DisplayMode.field_j >= 624 - qh.field_b.field_r &&
+              DisplayMode.field_j <= 624 &&
               -this.field_f + (464 - qh.field_b.field_t) <= MouseWheelInput.field_b &&
               464 - this.field_f >= MouseWheelInput.field_b) {
               SoftwareRasterizer.fillRectangleAlpha(624 - qh.field_b.field_r, 464 - this.field_f - qh.field_b.field_t, qh.field_b.field_r, qh.field_b.field_t, 16777215, 128);
@@ -198,8 +198,8 @@ final class vl {
             if (var6 == param1.field_hb) {
               qc.field_f[0].draw(5 + this.field_f, var4);
             }
-            if (ef.field_j >= this.field_f + 5 &&
-              5 + (-this.field_f + qc.field_f[0].field_r) > ef.field_j &&
+            if (DisplayMode.field_j >= this.field_f + 5 &&
+              5 + (-this.field_f + qc.field_f[0].field_r) > DisplayMode.field_j &&
               var4 <= MouseWheelInput.field_b &&
               MouseWheelInput.field_b < var4 + qc.field_f[0].field_t) {
               param1.field_Eb = new String[1];
@@ -328,8 +328,8 @@ final class vl {
                 if (0 < param1.field_I.field_a[var6]) {
                   if (MouseWheelInput.field_b > 84 &&
                     364 > MouseWheelInput.field_b &&
-                    ef.field_j >= 57 + this.field_f &&
-                    ef.field_j < BattleState.field_g.field_r + (57 + this.field_f) &&
+                    DisplayMode.field_j >= 57 + this.field_f &&
+                    DisplayMode.field_j < BattleState.field_g.field_r + (57 + this.field_f) &&
                     MouseWheelInput.field_b >= var4 &&
                     MouseWheelInput.field_b < var4 + BattleState.field_g.field_t) {
                     BattleState.field_g.drawTransparentWithIntensity(57 + this.field_f, var4, 384);
@@ -418,8 +418,8 @@ final class vl {
                     AccountRequestState.field_f.drawCentred(var8_ref_String, this.field_f + 89, 7 + (var4 + 32), 0, -1);
                     AccountRequestState.field_f.drawCentred(var8_ref_String, this.field_f + 89, 8 + var4 + 32, 16777215, -1);
                   }
-                  if (ef.field_j >= 59 + this.field_f &&
-                    ef.field_j < 103 + this.field_f &&
+                  if (DisplayMode.field_j >= 59 + this.field_f &&
+                    DisplayMode.field_j < 103 + this.field_f &&
                     var4 + 2 <= MouseWheelInput.field_b &&
                     MouseWheelInput.field_b < 2 + (var4 + 44)) {
                     param1.field_yb = true;
@@ -431,7 +431,7 @@ final class vl {
                 if (param1.field_I.field_a[var6] <= 0) {
                   var7 = 16711680;
                   AccountRequestState.field_f.drawString(od.field_c[var6].field_j, this.field_f + 65, 82 + var4, var7, -1);
-                  AccountRequestState.field_f.drawRightAligned(bh.field_j, this.field_f + 313, 82 + var4, var7, -1);
+                  AccountRequestState.field_f.drawRightAligned(AsyncUrlDownload.field_j, this.field_f + 313, 82 + var4, var7, -1);
                 } else {
                   AccountRequestState.field_f.drawString(od.field_c[var6].field_j, 65 + this.field_f, 82 + var4, var7, -1);
                   if (param1.field_I.field_a[var6] < 50) {
@@ -508,8 +508,8 @@ final class vl {
               if (param1.field_I.field_d[var6] > 0) {
                 if (MouseWheelInput.field_b > 84 &&
                   MouseWheelInput.field_b < 364 &&
-                  57 + this.field_f <= ef.field_j &&
-                  ef.field_j < this.field_f + (57 + BattleState.field_g.field_r) &&
+                  57 + this.field_f <= DisplayMode.field_j &&
+                  DisplayMode.field_j < this.field_f + (57 + BattleState.field_g.field_r) &&
                   MouseWheelInput.field_b >= var4 &&
                   BattleState.field_g.field_t + var4 > MouseWheelInput.field_b) {
                   BattleState.field_g.drawTransparentWithIntensity(57 + this.field_f, var4, 384);
@@ -562,8 +562,8 @@ final class vl {
                   AccountRequestState.field_f.drawCentred(var8_ref_String, 89 + this.field_f, 7 + var4 + 32, 0, -1);
                   AccountRequestState.field_f.drawCentred(var8_ref_String, 89 + this.field_f, 8 + var4 + 32, 16777215, -1);
                 }
-                if (59 + this.field_f <= ef.field_j &&
-                  ef.field_j < 103 + this.field_f &&
+                if (59 + this.field_f <= DisplayMode.field_j &&
+                  DisplayMode.field_j < 103 + this.field_f &&
                   2 + var4 <= MouseWheelInput.field_b &&
                   MouseWheelInput.field_b < 44 + var4 + 2) {
                   param1.field_gb = -var6 - 1;
@@ -573,7 +573,7 @@ final class vl {
               }
               if (0 >= param1.field_I.field_d[var6]) {
                 AccountRequestState.field_f.drawString(sj.field_a[var6].field_m, 65 + this.field_f, var4 + 82, 16711680, -1);
-                AccountRequestState.field_f.drawRightAligned(bh.field_j, this.field_f + 313, 82 + var4, 16711680, -1);
+                AccountRequestState.field_f.drawRightAligned(AsyncUrlDownload.field_j, this.field_f + 313, 82 + var4, 16711680, -1);
                 AccountRequestState.field_f.drawRightAligned(ImageProducerRasterBuffer.field_n + (sj.field_a[var6].field_g + sj.field_a[var6].field_d), this.field_f + 319, var4 + 16, 16711680, -1);
               } else {
                 AccountRequestState.field_f.drawString(sj.field_a[var6].field_m, 65 + this.field_f, 82 + var4, 65280, -1);
@@ -597,8 +597,8 @@ final class vl {
             var7 = param1.field_G * (-var6 + 279) / (var4 - 280);
             StandardContentDialog.field_hb.drawScaled(this.field_f + 337, var7 + 73, StandardContentDialog.field_hb.field_r, var6);
             if ((!param1.field_J) &&
-              (decompiledFrameRemainder1 = !(337 + this.field_f > ef.field_j))) {
-              decompiledFrameRemainder1 = !(this.field_f + (337 + StandardContentDialog.field_hb.field_r) <= ef.field_j);
+              (decompiledFrameRemainder1 = !(337 + this.field_f > DisplayMode.field_j))) {
+              decompiledFrameRemainder1 = !(this.field_f + (337 + StandardContentDialog.field_hb.field_r) <= DisplayMode.field_j);
             }
             if ((decompiledFrameRemainder1) && (62 <= MouseWheelInput.field_b &&
               363 > MouseWheelInput.field_b &&

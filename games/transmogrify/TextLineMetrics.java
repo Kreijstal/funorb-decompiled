@@ -125,7 +125,7 @@ final class TextLineMetrics {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4);
-              param0.getAppletContext().showDocument(NameSuggestionsPanel.a(param0, (byte) 117, var5), "_self");
+              param0.getAppletContext().showDocument(NameSuggestionsPanel.applyAppletSessionSettingsToUrl(param0, (byte) 117, var5), "_self");
               if (param1 == 30194) {
                 return;
               }

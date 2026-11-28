@@ -203,7 +203,7 @@ final class th {
         int var7 = 0;
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          if (tl.field_O != SectorCacheStore.field_d) {
+          if (MarkerSliderWidget.field_O != SectorCacheStore.field_d) {
             return false;
           }
           var2_long = la.correctedCurrentTimeMillis(param0);

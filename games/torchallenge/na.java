@@ -75,7 +75,7 @@ class na extends t {
         if (!param0) {
           return (am) null;
         }
-        return ja.field_g;
+        return DisplayMode.field_g;
     }
 
     na(long param0, String param1) {

@@ -33,7 +33,7 @@ final class ShockwaveBlast extends ka {
               var5 = var4;
               CursorNodeHashTable.field_a.position = 0;
               ProxyAuthenticationRequiredException.field_c = !param0 ? -1 : -2;
-              pk.field_c = !param0 ? -1 : -2;
+              AsyncUrlDownload.field_c = !param0 ? -1 : -2;
               qm.field_y = !param0 ? -1 : -2;
               lk.field_d = si.field_g;
               var5.position = 0;

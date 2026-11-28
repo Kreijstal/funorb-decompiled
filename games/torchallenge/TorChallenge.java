@@ -168,12 +168,12 @@ public final class TorChallenge extends GameClientBase {
           if (decompiledNaturalLoopExit0) {
             AccountServiceResult.field_h[3][0] = ProgressMessageDialog.field_xb.toRgbSprite();
             ProgressMessageDialog.field_xb = null;
-            we.field_m = new Sprite[4];
-            we.field_m[0] = null;
+            AsyncUrlDownload.field_m = new Sprite[4];
+            AsyncUrlDownload.field_m[0] = null;
             qc.field_c = DiskCacheWorker.a(SingleChildWidgetContainer.field_C, "", (byte) -116, "game_start_bg");
-            we.field_m[1] = qk.a("", "game_start_henhui", SingleChildWidgetContainer.field_C, 0);
-            we.field_m[2] = qk.a("", "game_start_ziren", SingleChildWidgetContainer.field_C, 0);
-            we.field_m[3] = qk.a("", "game_start_damen", SingleChildWidgetContainer.field_C, 0);
+            AsyncUrlDownload.field_m[1] = qk.a("", "game_start_henhui", SingleChildWidgetContainer.field_C, 0);
+            AsyncUrlDownload.field_m[2] = qk.a("", "game_start_ziren", SingleChildWidgetContainer.field_C, 0);
+            AsyncUrlDownload.field_m[3] = qk.a("", "game_start_damen", SingleChildWidgetContainer.field_C, 0);
             eb.field_p = new Sprite[2];
             eb.field_p[0] = qk.a("", "level_start_heads", SingleChildWidgetContainer.field_C, param0 - 1);
             eb.field_p[1] = qk.a("", "level_start_tower_1", SingleChildWidgetContainer.field_C, 0);
@@ -443,7 +443,7 @@ public final class TorChallenge extends GameClientBase {
                       }
                       var7_int = stackIn_194_0;
                       while (var7_int < 2) {
-                        we.field_e[var6_int][var7_int] = new Sprite(SingleChildWidgetContainer.field_D[0].storedWidth, SingleChildWidgetContainer.field_D[0].storedHeight);
+                        AsyncUrlDownload.field_e[var6_int][var7_int] = new Sprite(SingleChildWidgetContainer.field_D[0].storedWidth, SingleChildWidgetContainer.field_D[0].storedHeight);
                         var7_int++;
                       }
                       var6_int++;
@@ -716,7 +716,7 @@ public final class TorChallenge extends GameClientBase {
             }
             qk.a(stackIn_82_0, 0);
           }
-          nj.a(0, 0, var2, 0);
+          nj.drawRasterToCanvas(0, 0, var2, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -752,7 +752,7 @@ public final class TorChallenge extends GameClientBase {
               return;
             }
           }
-          ja.a((byte) 124);
+          DisplayMode.a((byte) 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1852,7 +1852,7 @@ public final class TorChallenge extends GameClientBase {
           GameClientBase.h(127);
           ClientException.clearStaticReferences(640);
           GameApplet.a((byte) -57);
-          we.a(25910);
+          AsyncUrlDownload.a(25910);
           GameKeyHandler.clearStaticReferences((byte) -36);
           MouseInputHandler.clearStaticReferences((byte) -79);
           MouseWheelInput.a(-117);
@@ -2009,7 +2009,7 @@ public final class TorChallenge extends GameClientBase {
           ProxyAuthenticationRequiredException.clearStaticReferences(-38);
           NanoFrameTimer.clearStaticReferences((byte) 126);
           ImageProducerRasterBuffer.d(15752);
-          ja.clearStaticReferences(75);
+          DisplayMode.clearStaticReferences(75);
           MidiNoteMask.clearStaticReferences(2);
           ua.clearStaticReferences(102);
           ul.resetStaticState(-31397);
@@ -2028,7 +2028,7 @@ public final class TorChallenge extends GameClientBase {
           hc.clearDeclaredStaticReferences(-110);
           wf.clearStaticReferences((byte) -116);
           RegistrationAgreementPane.clearDeclaredStaticReferences((byte) -36);
-          uc.clearDeclaredStaticReferences(-15087);
+          RadialSelectorWidget.clearDeclaredStaticReferences(-15087);
           bl.e(false);
           SoundFilter.clearStaticReferences();
           be.clearStaticReferences(3366);

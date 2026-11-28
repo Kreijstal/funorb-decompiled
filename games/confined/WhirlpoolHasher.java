@@ -59,7 +59,7 @@ final class WhirlpoolHasher {
                 this.field_h = 0;
                 this.field_i = 0;
               }
-              this.field_f[this.field_i] = (byte)va.bitwiseAnd(var8 << 8 - var7, 255);
+              this.field_f[this.field_i] = (byte)EmailValidationError.bitwiseAnd(var8 << 8 - var7, 255);
               var5_int++;
               this.field_h = this.field_h + var7;
               param0 = param0 - 8L;
@@ -86,7 +86,7 @@ final class WhirlpoolHasher {
               this.field_i = 0;
               this.field_h = 0;
             }
-            this.field_f[this.field_i] = (byte)va.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_f[this.field_i] = (byte)EmailValidationError.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
             this.field_h = this.field_h + (int)param0;
           }
           return;
@@ -133,7 +133,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = Confined.field_J ? 1 : 0;
         try {
-          this.field_f[this.field_i] = (byte)nl.bitwiseOr((int) this.field_f[this.field_i], 128 >>> va.bitwiseAnd(this.field_h, 7));
+          this.field_f[this.field_i] = (byte)nl.bitwiseOr((int) this.field_f[this.field_i], 128 >>> EmailValidationError.bitwiseAnd(this.field_h, 7));
           this.field_i = this.field_i + 1;
           if (32 < this.field_i) {
             while (this.field_i < 64) {
@@ -227,7 +227,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_a[var3Lifetime1] = pa.bitwiseXor(this.field_a[var3Lifetime1], StripedProgressWidget.field_T[var4][va.bitwiseAnd(255, (int)(this.field_l[va.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
+              this.field_a[var3Lifetime1] = pa.bitwiseXor(this.field_a[var3Lifetime1], StripedProgressWidget.field_T[var4][EmailValidationError.bitwiseAnd(255, (int)(this.field_l[EmailValidationError.bitwiseAnd(-var4 + var3Lifetime1, 7)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -242,7 +242,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (8 > var8) {
-              this.field_a[var3Lifetime1Lifetime2] = pa.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], StripedProgressWidget.field_T[var8][va.bitwiseAnd((int)(this.field_b[va.bitwiseAnd(-var8 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
+              this.field_a[var3Lifetime1Lifetime2] = pa.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], StripedProgressWidget.field_T[var8][EmailValidationError.bitwiseAnd((int)(this.field_b[EmailValidationError.bitwiseAnd(-var8 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1), 255)]);
               var8++;
               var5Lifetime1 -= 8;
             }

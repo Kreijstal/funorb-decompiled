@@ -17,7 +17,7 @@ final class MixedSupport138 {
     static RgbSprite rgbSpriteState0064;
     static String stringState0591;
     short[] shortArrayState0005;
-    static NetworkSupport008 networkSupport008State0001;
+    static AsyncUrlDownload networkSupport008State0001;
     short[] shortArrayState0006;
     short shortState0001;
     int[] integerArrayState0245;
@@ -180,9 +180,9 @@ final class MixedSupport138 {
             MixedSupport121.sceneWidgetState0117.integerState0915 = 0;
             sceneWidgetLocal20.integerState0896 = 0;
             MixedSupport042.sceneWidgetState0033.stringState0598 = MixedSupport020.stringState0094.toUpperCase();
-            integerLocal21 = (2 + NetworkSupport008.sceneWidgetState0093.integerState0896) / 2;
-            MixedSupport121.sceneWidgetState0117.performAction1764(-2 + integerLocal21, integerArgument4 ^ 48, -40 + NetworkSupport008.sceneWidgetState0093.integerState0915, 40, 0);
-            MixedSupport087.sceneWidgetState0091.performAction1764(NetworkSupport008.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + NetworkSupport008.sceneWidgetState0093.integerState0915, 40, integerLocal21);
+            integerLocal21 = (2 + AsyncUrlDownload.sceneWidgetState0093.integerState0896) / 2;
+            MixedSupport121.sceneWidgetState0117.performAction1764(-2 + integerLocal21, integerArgument4 ^ 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, 0);
+            MixedSupport087.sceneWidgetState0091.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896 - integerLocal21, integerArgument4 - 48, -40 + AsyncUrlDownload.sceneWidgetState0093.integerState0915, 40, integerLocal21);
             if (UiComponentPart002.integerArrayState0014.length == 1 &&
               UiComponentPart002.integerArrayState0014[0] == 2) {
               integerLocal22 = 0;
@@ -309,7 +309,7 @@ final class MixedSupport138 {
           stackBooleanLocal9 = false;
           stackBooleanLocal10 = (booleanArgument2) && (!booleanArgument3) && (!NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal8).performAction1772(stackBooleanLocal9, stackBooleanLocal10);
-          stackSceneWidgetLocal11 = NetworkSupport008.sceneWidgetState0093;
+          stackSceneWidgetLocal11 = AsyncUrlDownload.sceneWidgetState0093;
           stackBooleanLocal12 = false;
           stackBooleanLocal13 = (booleanArgument2) && (!booleanArgument3) && (!NanoFrameTimer.booleanState0028);
           ((SceneWidget) (Object) stackSceneWidgetLocal11).performAction1772(stackBooleanLocal12, stackBooleanLocal13);

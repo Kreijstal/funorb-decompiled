@@ -121,7 +121,7 @@ final class PasswordValidator extends TextFieldValidator {
             ProxySocketConnector.c(32);
           }
           ih.a(tl.field_e, 0, ByteArrayPoolSupport.field_b, mf.field_d);
-          kg.a(0, (byte) -83, param0, param1);
+          kg.drawRasterToCanvas(0, (byte) -83, param0, param1);
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "em.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

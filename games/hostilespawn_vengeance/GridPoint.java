@@ -94,7 +94,7 @@ final class GridPoint {
         String var4_ref_StringLifetime1;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var1 = sc.field_g;
+          var1 = AsyncUrlDownload.field_g;
           if (param0 <= 25) {
             field_h = (byte[][][]) null;
           }

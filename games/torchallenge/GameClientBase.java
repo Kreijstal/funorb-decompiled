@@ -144,7 +144,7 @@ abstract class GameClientBase extends GameApplet {
               ConfirmedEmailAvailabilityValidator.f(10);
               if (ah.field_b != 3) {
                 if (ah.field_b == 4) {
-                  te.a(-1, 256, uc.field_R);
+                  te.a(-1, 256, RadialSelectorWidget.field_R);
                 } else {
                   if (2 == ah.field_b) {
                     te.a(-1, 256, vi.field_b);
@@ -230,9 +230,9 @@ abstract class GameClientBase extends GameApplet {
           }
           if (null == o.field_k) {
             o.field_k = IntrusiveDeque.b(-944);
-            ja.field_a = gb.b(38);
+            DisplayMode.field_a = gb.b(38);
           }
-          ResizableModalDialog.a((byte) 127, o.field_k, ja.field_a, FrameTimer.field_b);
+          ResizableModalDialog.a((byte) 127, o.field_k, DisplayMode.field_a, FrameTimer.field_b);
           FrameTimer.field_b = null;
           MatchingFieldValidator.field_p = null;
           IntrusiveDeque.field_a = null;
@@ -430,7 +430,7 @@ abstract class GameClientBase extends GameApplet {
         a.field_a = param6;
         RegistrationAgreementPane.field_P = param2;
         this.initializePacketLengths(256);
-        ja.a((byte) 123);
+        DisplayMode.a((byte) 123);
     }
 
     final void startWithDefaultSize(byte param0, int param1, String param2) {
@@ -591,10 +591,10 @@ abstract class GameClientBase extends GameApplet {
           if (var4 == 13) {
             try {
               if (tc.field_o == null) {
-                tc.field_o = new we(ArchiveRequest.field_u, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                tc.field_o = new AsyncUrlDownload(ArchiveRequest.field_u, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (tc.field_o.a(true)) {
-                var11 = tc.field_o.b(120);
+              if (tc.field_o.pollDownloadCompletion(true)) {
+                var11 = tc.field_o.getDownloadedResponse(120);
                 if (var11 == null) {
                   ti.a((String) null, param1 - 84);
                 } else {

@@ -190,7 +190,7 @@ final class re {
             }
           }
           var9Lifetime1 = var17.field_t;
-          bp.a((byte) -95);
+          EmailValidationError.a((byte) -95);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_j, SoftwareRasterizer.field_d);
           var15 = new Sprite(var9Lifetime1, var9Lifetime1);

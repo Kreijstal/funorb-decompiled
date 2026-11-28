@@ -55,7 +55,7 @@ final class dj {
             LoginPanel.field_Q = param2;
             if (param12 != -27) {
               var16 = (PacketBuffer) null;
-              dj.a((PacketBuffer) null, (byte) 79);
+              dj.readPackedScoreRow((PacketBuffer) null, (byte) 79);
             }
             TextLayout.field_b = param7;
             DequeWidgetContainer.field_D = param4;
@@ -304,7 +304,7 @@ final class dj {
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1) {
+    final static void readPackedScoreRow(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;

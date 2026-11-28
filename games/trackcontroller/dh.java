@@ -261,7 +261,7 @@ final class dh extends IntrusiveNode {
                 break;
               }
               var7_ref_String = param2.substring(2 + var6_int, var5);
-              if (!ej.a(false, (CharSequence) ((Object) var7_ref_String))) {
+              if (!AsyncUrlDownload.a(false, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -297,7 +297,7 @@ final class dh extends IntrusiveNode {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!ej.a(false, (CharSequence) ((Object) var9))) {
+            if (!AsyncUrlDownload.a(false, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {

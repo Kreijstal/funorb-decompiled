@@ -100,7 +100,7 @@ final class tg {
           var8 = var41;
           var65 = new int[param6.field_D];
           var63 = cf.field_b;
-          var62 = jp.field_a;
+          var62 = EmailValidationError.field_a;
           var64 = vm.field_d;
           for (var13 = 0; var13 < param6.field_D; var13++) {
             var14 = param5 * var62[var13] + (var63[var13] * param1 + var64[var13] * param0) >> 8;

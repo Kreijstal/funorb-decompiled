@@ -22,7 +22,7 @@ final class ib implements WidgetRenderer {
         double var9 = 0.0;
         int var11 = 0;
         int var12 = 0;
-        ae var14 = !(param3 instanceof ae) ? null : (ae) (param3);
+        RadialSelectorWidget var14 = !(param3 instanceof RadialSelectorWidget) ? null : (RadialSelectorWidget) (param3);
         double var9Lifetime1;
         int var11Lifetime1;
         int var12Lifetime1;

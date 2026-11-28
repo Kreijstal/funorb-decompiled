@@ -30,7 +30,7 @@ final class ca {
           DiskArchiveRequest.a(param0, 0);
           pf.d(260);
           ri.a((byte) -124);
-          h.field_F = param3 - IntrusiveNodeHashTable.field_b;
+          MarkerSliderWidget.field_F = param3 - IntrusiveNodeHashTable.field_b;
         } catch (RuntimeException runtimeException) {
           throw ma.wrapException((Throwable) ((Object) runtimeException), "ca.D(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -55,7 +55,7 @@ final class ca {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          se.field_G = ValidationStatusIcon.a("frame_top", param1, "commonui", -13244);
+          RadialSelectorWidget.field_G = ValidationStatusIcon.a("frame_top", param1, "commonui", -13244);
           rc.field_k = ValidationStatusIcon.a("frame_bottom", param1, "commonui", param3 + 11944);
           PacketBuffer.field_k = DelegatingCanvas.a(param3 ^ 25118, "jagex_logo_grey", "commonui", param1);
           eg.field_c = ValidationStatusIcon.a("button", param1, "commonui", -13244);
@@ -64,7 +64,7 @@ final class ca {
           ModalDialogHost.field_C = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14", param1));
           vd.field_p = (BitmapFont) ((Object) NanoFrameTimer.a("commonui", param2, false, "arezzo14bold", param1));
           var17 = new RgbSprite(param0.getFileByName((byte) 7, "", "button.gif"), (java.awt.Component) ((Object) tb.field_c));
-          lh.a("dropdown", param1, "commonui", 105);
+          MenuSelectionState.a("dropdown", param1, "commonui", 105);
           var5 = UiWidget.a("screen_options", "commonui", (byte) 98, param1);
           ri.field_d = new IndexedSprite[4];
           fb.field_b = new IndexedSprite[4];

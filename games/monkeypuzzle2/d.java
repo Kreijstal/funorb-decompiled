@@ -61,8 +61,8 @@ final class d extends IntrusiveNode {
           this.field_m = param0;
           this.field_i = param3;
           this.field_f = param6;
-          fieldTemp$0 = qa.field_a;
-          qa.field_a = qa.field_a + 1;
+          fieldTemp$0 = AsyncUrlDownload.field_a;
+          AsyncUrlDownload.field_a = AsyncUrlDownload.field_a + 1;
           this.field_n = fieldTemp$0 & 65535;
         } catch (RuntimeException runtimeException) {
           throw la.a((Throwable) ((Object) runtimeException), "d.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');

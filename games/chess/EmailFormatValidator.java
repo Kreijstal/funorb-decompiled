@@ -77,7 +77,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param1 != -9316) {
             field_o = 22;
           }
-          if (this.getValidationStatus((byte) -121, param0) != qk.field_b) {
+          if (this.getValidationStatus((byte) -121, param0) != AsyncUrlDownload.field_b) {
             stackIn_6_0 = ie.field_c;
             return stackIn_6_0;
           }
@@ -262,7 +262,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return ProxyAuthenticationRequiredException.field_a;
           }
-          stackIn_6_0 = qk.field_b;
+          stackIn_6_0 = AsyncUrlDownload.field_b;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

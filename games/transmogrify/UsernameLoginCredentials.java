@@ -13,12 +13,12 @@ class UsernameLoginCredentials extends LoginCredentials {
 
     final static void b(int param0) {
         if (param0 == 480) {
-          fd.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
+          MenuPageLayouts.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
           hd.field_b = true;
           return;
         }
         UsernameLoginCredentials.b(122);
-        fd.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
+        MenuPageLayouts.showAccountPromptWithMessages(param0 ^ 410, true, LeaderboardPlayerEntry.field_h, DirectByteStorage.field_g);
         hd.field_b = true;
     }
 

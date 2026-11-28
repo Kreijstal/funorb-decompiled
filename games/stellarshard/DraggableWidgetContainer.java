@@ -160,20 +160,20 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static a[] a(PlatformTaskDispatcher param0, boolean param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, boolean param1) {
         int var5 = 0;
-        a[] stackIn_4_0 = null;
-        a[] stackIn_11_0 = null;
-        a[] stackIn_14_0 = null;
-        a[] stackIn_19_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_11_0 = null;
+        DisplayMode[] stackIn_14_0 = null;
+        DisplayMode[] stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        a[] var4 = null;
-        a var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -181,7 +181,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         var7 = stellarshard.field_B;
         try {
           if (!param0.isFullscreenAvailable(-102)) {
-            stackIn_4_0 = new a[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var8 = param0.requestDisplayModes(103);
@@ -189,19 +189,19 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             jj.sleepMillis((byte) -113, 10L);
           }
           if (var8.status == 2) {
-            stackIn_11_0 = new a[]{};
+            stackIn_11_0 = new DisplayMode[]{};
             return stackIn_11_0;
           }
           if (param1) {
-            stackIn_14_0 = (a[]) null;
+            stackIn_14_0 = (DisplayMode[]) null;
             return stackIn_14_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new a[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new a();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_f = var3[var5 << 2];
             var6.field_c = var3[1 + (var5 << 2)];

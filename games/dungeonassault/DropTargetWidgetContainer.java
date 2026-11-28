@@ -69,7 +69,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     }
 
     final static void i(int param0) {
-        if (!tl.field_l) {
+        if (!AsyncUrlDownload.field_l) {
           throw new IllegalStateException();
         }
         oj.field_b = true;

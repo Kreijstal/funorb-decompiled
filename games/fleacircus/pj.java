@@ -67,7 +67,7 @@ final class pj extends cb {
             }
             kh.a(var5, var4, 26721);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              BufferedSocket.a((byte) -107, var15);
+              BufferedSocket.readPackedScoreRow((byte) -107, var15);
               if (var6_intLifetime1 == 0) {
                 lg.a(ArchiveIndex.field_l, var6_intLifetime1, ArchiveNetworkClient.field_a, wd.field_c, -103, SingleChildWidgetContainer.field_B);
               } else {

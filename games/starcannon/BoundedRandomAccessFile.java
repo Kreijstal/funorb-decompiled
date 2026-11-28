@@ -178,7 +178,7 @@ final class BoundedRandomAccessFile {
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
-              var11 = jk.field_c[var9];
+              var11 = DisplayMode.field_c[var9];
               var6[0][var10] = DiskCacheWorker.field_f[var11];
               var19[0][var10 * 4] = AwtRasterBuffer.field_f[var11];
               var19[0][1 + var10 * 4] = WhirlpoolHasher.field_b[var11];
@@ -197,7 +197,7 @@ final class BoundedRandomAccessFile {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var8 > var13) {
-              var11Lifetime1 = jk.field_c[var13 + var5];
+              var11Lifetime1 = DisplayMode.field_c[var13 + var5];
               var6[1][var14] = DiskCacheWorker.field_f[var11Lifetime1];
               var19[1][4 * var14] = AwtRasterBuffer.field_f[var11Lifetime1];
               var19[1][1 + 4 * var14] = WhirlpoolHasher.field_b[var11Lifetime1];

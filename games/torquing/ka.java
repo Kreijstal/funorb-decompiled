@@ -275,7 +275,7 @@ final class ka extends IntrusiveNode {
             if (0 <= ProgressMessageDialog.field_Z[var4Lifetime2]) {
               stackIn_117_1 = TextLineMetrics.field_d;
             } else {
-              stackIn_117_1 = bp.field_e;
+              stackIn_117_1 = EmailValidationError.field_e;
             }
             ii.field_k = stackIn_116_0 + stackIn_117_1;
           }
@@ -286,7 +286,7 @@ final class ka extends IntrusiveNode {
           while (wh.field_z.length > var4Lifetime3) {
             var6Lifetime1 = ProgressMessageDialog.field_Z[var4Lifetime3];
             if (var6Lifetime1 < 0) {
-              var5Lifetime3 = var5Lifetime3 + bp.field_e;
+              var5Lifetime3 = var5Lifetime3 + EmailValidationError.field_e;
             } else {
               var7Lifetime2 = MenuScreen.measureMenuText(true, -119, wh.field_z[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + WidgetContainer.field_z;
@@ -388,14 +388,14 @@ final class ka extends IntrusiveNode {
         return (byte) -87;
     }
 
-    final static bp a(String param0, byte param1) {
-        bp stackIn_6_0 = null;
-        bp stackIn_10_0 = null;
-        bp stackIn_14_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, byte param1) {
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         int stackIn_23_0 = 0;
-        bp stackIn_28_0 = null;
-        bp stackIn_42_0 = null;
-        bp stackIn_46_0 = null;
+        EmailValidationError stackIn_28_0 = null;
+        EmailValidationError stackIn_42_0 = null;
+        EmailValidationError stackIn_46_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -425,7 +425,7 @@ final class ka extends IntrusiveNode {
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(-1 + var2_int) != 34) {
-              stackIn_14_0 = va.field_H;
+              stackIn_14_0 = RadialSelectorWidget.field_H;
               return stackIn_14_0;
             }
             var3 = 0;
@@ -437,7 +437,7 @@ final class ka extends IntrusiveNode {
               } else {
                 if (34 == var5 &&
                   var3 == 0) {
-                  stackIn_28_0 = va.field_H;
+                  stackIn_28_0 = RadialSelectorWidget.field_H;
                   return stackIn_28_0;
                 }
                 var3 = 0;
@@ -457,13 +457,13 @@ final class ka extends IntrusiveNode {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_42_0 = va.field_H;
+                stackIn_42_0 = RadialSelectorWidget.field_H;
                 return stackIn_42_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (SectorCacheStore.field_g.indexOf(var5Lifetime1) == -1) {
-                stackIn_46_0 = va.field_H;
+                stackIn_46_0 = RadialSelectorWidget.field_H;
                 return stackIn_46_0;
               }
               var3Lifetime1 = 0;
@@ -536,7 +536,7 @@ final class ka extends IntrusiveNode {
     final static void a(byte param0) {
         if (param0 > -101) {
           String var2 = (String) null;
-          ka.a((String) null, (byte) 100);
+          ka.validateEmailLocalPart((String) null, (byte) 100);
         }
         od.b(128, 4);
     }

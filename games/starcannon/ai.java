@@ -207,9 +207,9 @@ final class ai {
             if (param1) {
               field_g = (Sprite) null;
             }
-            if (null == jk.field_c ||
-              !(jk.field_c.length >= param0 + param2)) {
-              jk.field_c = new int[2 * (param2 + param0)];
+            if (null == DisplayMode.field_c ||
+              !(DisplayMode.field_c.length >= param0 + param2)) {
+              DisplayMode.field_c = new int[2 * (param2 + param0)];
             }
             if (ProxyAuthenticationRequiredException.field_d == null ||
               !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
@@ -225,9 +225,9 @@ final class ai {
               if (param1) {
                 field_g = (Sprite) null;
               }
-              if (null == jk.field_c ||
-                !(jk.field_c.length >= param0 + param2)) {
-                jk.field_c = new int[2 * (param2 + param0)];
+              if (null == DisplayMode.field_c ||
+                !(DisplayMode.field_c.length >= param0 + param2)) {
+                DisplayMode.field_c = new int[2 * (param2 + param0)];
               }
               if (ProxyAuthenticationRequiredException.field_d == null ||
                 !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
@@ -240,24 +240,24 @@ final class ai {
               }
               if (param1) {
                 field_g = (Sprite) null;
-                if (null == jk.field_c ||
-                  !(jk.field_c.length >= param0 + param2)) {
-                  jk.field_c = new int[2 * (param2 + param0)];
+                if (null == DisplayMode.field_c ||
+                  !(DisplayMode.field_c.length >= param0 + param2)) {
+                  DisplayMode.field_c = new int[2 * (param2 + param0)];
                 }
                 if (ProxyAuthenticationRequiredException.field_d == null ||
                   !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                   ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                 }
               } else {
-                if (null == jk.field_c) {
-                  jk.field_c = new int[2 * (param2 + param0)];
+                if (null == DisplayMode.field_c) {
+                  DisplayMode.field_c = new int[2 * (param2 + param0)];
                   if (ProxyAuthenticationRequiredException.field_d == null ||
                     !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                     ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                   }
                 } else {
-                  if (jk.field_c.length < param0 + param2) {
-                    jk.field_c = new int[2 * (param2 + param0)];
+                  if (DisplayMode.field_c.length < param0 + param2) {
+                    DisplayMode.field_c = new int[2 * (param2 + param0)];
                     if (ProxyAuthenticationRequiredException.field_d == null ||
                       !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                       ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
@@ -298,9 +298,9 @@ final class ai {
               if (param1) {
                 field_g = (Sprite) null;
               }
-              if (null == jk.field_c ||
-                !(jk.field_c.length >= param0 + param2)) {
-                jk.field_c = new int[2 * (param2 + param0)];
+              if (null == DisplayMode.field_c ||
+                !(DisplayMode.field_c.length >= param0 + param2)) {
+                DisplayMode.field_c = new int[2 * (param2 + param0)];
               }
               if (ProxyAuthenticationRequiredException.field_d == null ||
                 !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
@@ -316,9 +316,9 @@ final class ai {
                 if (param1) {
                   field_g = (Sprite) null;
                 }
-                if (null == jk.field_c ||
-                  !(jk.field_c.length >= param0 + param2)) {
-                  jk.field_c = new int[2 * (param2 + param0)];
+                if (null == DisplayMode.field_c ||
+                  !(DisplayMode.field_c.length >= param0 + param2)) {
+                  DisplayMode.field_c = new int[2 * (param2 + param0)];
                 }
                 if (ProxyAuthenticationRequiredException.field_d == null ||
                   !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
@@ -331,24 +331,24 @@ final class ai {
                 }
                 if (param1) {
                   field_g = (Sprite) null;
-                  if (null == jk.field_c ||
-                    !(jk.field_c.length >= param0 + param2)) {
-                    jk.field_c = new int[2 * (param2 + param0)];
+                  if (null == DisplayMode.field_c ||
+                    !(DisplayMode.field_c.length >= param0 + param2)) {
+                    DisplayMode.field_c = new int[2 * (param2 + param0)];
                   }
                   if (ProxyAuthenticationRequiredException.field_d == null ||
                     !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                     ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                   }
                 } else {
-                  if (null == jk.field_c) {
-                    jk.field_c = new int[2 * (param2 + param0)];
+                  if (null == DisplayMode.field_c) {
+                    DisplayMode.field_c = new int[2 * (param2 + param0)];
                     if (ProxyAuthenticationRequiredException.field_d == null ||
                       !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                       ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                     }
                   } else {
-                    if (jk.field_c.length < param0 + param2) {
-                      jk.field_c = new int[2 * (param2 + param0)];
+                    if (DisplayMode.field_c.length < param0 + param2) {
+                      DisplayMode.field_c = new int[2 * (param2 + param0)];
                       if (ProxyAuthenticationRequiredException.field_d == null ||
                         !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                         ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
@@ -389,9 +389,9 @@ final class ai {
               if (param1) {
                 field_g = (Sprite) null;
               }
-              if (null == jk.field_c ||
-                !(jk.field_c.length >= param0 + param2)) {
-                jk.field_c = new int[2 * (param2 + param0)];
+              if (null == DisplayMode.field_c ||
+                !(DisplayMode.field_c.length >= param0 + param2)) {
+                DisplayMode.field_c = new int[2 * (param2 + param0)];
               }
               if (ProxyAuthenticationRequiredException.field_d == null) {
                 ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
@@ -410,9 +410,9 @@ final class ai {
                 if (param1) {
                   field_g = (Sprite) null;
                 }
-                if (null == jk.field_c ||
-                  !(jk.field_c.length >= param0 + param2)) {
-                  jk.field_c = new int[2 * (param2 + param0)];
+                if (null == DisplayMode.field_c ||
+                  !(DisplayMode.field_c.length >= param0 + param2)) {
+                  DisplayMode.field_c = new int[2 * (param2 + param0)];
                 }
                 if (ProxyAuthenticationRequiredException.field_d == null ||
                   !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
@@ -425,15 +425,15 @@ final class ai {
                 }
                 if (param1) {
                   field_g = (Sprite) null;
-                  if (null == jk.field_c) {
-                    jk.field_c = new int[2 * (param2 + param0)];
+                  if (null == DisplayMode.field_c) {
+                    DisplayMode.field_c = new int[2 * (param2 + param0)];
                     if (ProxyAuthenticationRequiredException.field_d == null ||
                       !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                       ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
                     }
                   } else {
-                    if (jk.field_c.length < param0 + param2) {
-                      jk.field_c = new int[2 * (param2 + param0)];
+                    if (DisplayMode.field_c.length < param0 + param2) {
+                      DisplayMode.field_c = new int[2 * (param2 + param0)];
                       if (ProxyAuthenticationRequiredException.field_d == null ||
                         !(ProxyAuthenticationRequiredException.field_d.length >= param2)) {
                         ProxyAuthenticationRequiredException.field_d = new boolean[2 * param2];
@@ -449,11 +449,11 @@ final class ai {
                     }
                   }
                 } else {
-                  if (null == jk.field_c) {
-                    jk.field_c = new int[2 * (param2 + param0)];
+                  if (null == DisplayMode.field_c) {
+                    DisplayMode.field_c = new int[2 * (param2 + param0)];
                   } else {
-                    if (jk.field_c.length < param0 + param2) {
-                      jk.field_c = new int[2 * (param2 + param0)];
+                    if (DisplayMode.field_c.length < param0 + param2) {
+                      DisplayMode.field_c = new int[2 * (param2 + param0)];
                     }
                   }
                   if (ProxyAuthenticationRequiredException.field_d == null) {

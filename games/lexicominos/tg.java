@@ -105,7 +105,7 @@ final class tg extends IntrusiveNode {
         } else {
           SoftwareRasterizer.clearRaster();
         }
-        we.a((byte) -65, param1);
+        DisplayMode.a((byte) -65, param1);
         int var3 = -78 % ((param2 + 61) / 51);
     }
 
@@ -119,7 +119,7 @@ final class tg extends IntrusiveNode {
     final static void a(wh param0, int param1, wh param2, int param3, int param4, int param5) {
         try {
           oh.field_b = param5;
-          we.field_l = param3;
+          DisplayMode.field_l = param3;
           fg.field_c = param2;
           if (param4 >= -99) {
             field_j = -2;

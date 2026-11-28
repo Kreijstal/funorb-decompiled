@@ -93,7 +93,7 @@ final class hc {
               vc.field_d[var5] = w.field_c[var5];
             }
             vc.field_d[-3 + var4] = "";
-            vc.field_d[-2 + var4] = be.field_J;
+            vc.field_d[-2 + var4] = RadialSelectorWidget.field_J;
             ImageProducerRasterBuffer.field_l[-2 + var4] = 0;
             ByteArrayPoolSupport.field_b[0] = 4;
             vc.field_d[var4 - 1] = TextLineMetrics.field_a;
@@ -351,7 +351,7 @@ final class hc {
         int var7 = RasterBuffer.field_f.get(11);
         int var8 = RasterBuffer.field_f.get(12);
         int var9 = RasterBuffer.field_f.get(13);
-        return na.field_j[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + TextHotspotBounds.field_h[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return AsyncUrlDownload.field_j[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + TextHotspotBounds.field_h[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     static {

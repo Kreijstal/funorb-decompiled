@@ -191,7 +191,7 @@ final class lf extends kl {
             }
             if (4 != var2) {
               sm.a((Throwable) null, 1, "F1: " + ResizableModalDialog.l(param0 + 69));
-              tl.a(param0 ^ -61);
+              AsyncUrlDownload.a(param0 ^ -61);
               return;
             }
             ke.field_d = 1;

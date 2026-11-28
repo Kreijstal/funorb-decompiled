@@ -3382,7 +3382,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(cm.field_e, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var9);
-            AccountRequestState.field_f.drawString(gh.field_L, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(RadialSelectorWidget.field_L, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, var7 - 11, 12, 12, var10);
             AccountRequestState.field_f.drawString(ab.field_c, var6, var7, 16777215, -1);
@@ -3403,7 +3403,7 @@ final class LevelMap {
             AccountRequestState.field_f.drawString(DualLinkNode.field_h, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, -11 + var7, 12, 12, var14);
-            AccountRequestState.field_f.drawString(gh.field_O, var6, var7, 16777215, -1);
+            AccountRequestState.field_f.drawString(RadialSelectorWidget.field_O, var6, var7, 16777215, -1);
             var7 = var7 + var16_int;
             SoftwareRasterizer.fillRectangle(var6, -11 + var7, 12, 12, 16777215);
             AccountRequestState.field_f.drawString(rj.field_b, var6, var7, 16777215, -1);

@@ -45,14 +45,14 @@ abstract class NetworkGameClient extends GameApplet {
         field_s = null;
     }
 
-    final static am a(String param0, int param1) {
+    final static EmailValidationError a(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        am stackIn_3_0 = null;
-        am stackIn_13_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -60,7 +60,7 @@ abstract class NetworkGameClient extends GameApplet {
         var5 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
           if (param1 != 5000) {
-            stackIn_3_0 = (am) null;
+            stackIn_3_0 = (EmailValidationError) null;
             return stackIn_3_0;
           }
           var2_int = param0.length();
@@ -94,25 +94,25 @@ abstract class NetworkGameClient extends GameApplet {
         var2 = this.attemptReconnect(param0 ^ 8214);
         if (var2 == 0 ||
           1 == var2) {
-          if (eg.field_k[1]) {
+          if (DisplayMode.field_k[1]) {
             wi.a(2, param0 ^ 1198);
           }
-          if (eg.field_k[2]) {
+          if (DisplayMode.field_k[2]) {
             db.a(3, 126);
           }
-          if (eg.field_k[3]) {
+          if (DisplayMode.field_k[3]) {
             d.a(4, param0 + 2);
           }
-          if (eg.field_k[4]) {
+          if (DisplayMode.field_k[4]) {
             LoginPanel.a(false, 5);
           }
-          if (eg.field_k[5]) {
+          if (DisplayMode.field_k[5]) {
             ArchiveIndex.a(6, true);
           }
-          if (eg.field_k[6]) {
+          if (DisplayMode.field_k[6]) {
             ImageProducerRasterBuffer.a(7, (byte) 63);
           }
-          if (eg.field_k[8]) {
+          if (DisplayMode.field_k[8]) {
             PasswordValidator.f((byte) -98);
           }
         }
@@ -130,14 +130,14 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void enablePacketFour(boolean param0) {
-        eg.field_k[4] = true;
+        DisplayMode.field_k[4] = true;
         if (param0) {
           field_s = (char[]) null;
         }
     }
 
     private final void enablePacketTwo(byte param0) {
-        eg.field_k[2] = true;
+        DisplayMode.field_k[2] = true;
         if (param0 > -79) {
           this.field_u = (String) null;
         }
@@ -211,16 +211,16 @@ abstract class NetworkGameClient extends GameApplet {
     }
 
     private final void enableDefaultPacketHandlers(int param0, boolean param1) {
-        eg.field_k[18] = true;
-        eg.field_k[7] = true;
-        eg.field_k[8] = param1;
-        eg.field_k[16] = true;
+        DisplayMode.field_k[18] = true;
+        DisplayMode.field_k[7] = true;
+        DisplayMode.field_k[8] = param1;
+        DisplayMode.field_k[16] = true;
         if (param0 != -2) {
           return;
         }
-        eg.field_k[3] = true;
-        eg.field_k[17] = true;
-        eg.field_k[0] = true;
+        DisplayMode.field_k[3] = true;
+        DisplayMode.field_k[17] = true;
+        DisplayMode.field_k[0] = true;
     }
 
     final void configureOptionalPacketHandlers(boolean param0, int param1, boolean param2, boolean param3, boolean param4) {
@@ -378,7 +378,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (cb.a(false)) {
           var3 = 1200 * gg.c(0);
           if (this.field_q ||
-            !(var3 >= qa.b(125)) &&
+            !(var3 >= AsyncUrlDownload.b(125)) &&
             !(var3 >= ModalDialog.a(1))) {
             this.field_q = false;
             PacketBuffer.a(-1);
@@ -565,7 +565,7 @@ abstract class NetworkGameClient extends GameApplet {
           this.a(false);
           af.a(20, IntHashTable.field_e);
         }
-        if (eg.field_k[8]) {
+        if (DisplayMode.field_k[8]) {
           ei.b(param0 - 91);
         }
     }
@@ -585,7 +585,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 9) {
           return;
         }
-        eg.field_k[5] = true;
+        DisplayMode.field_k[5] = true;
     }
 
     final static boolean a(byte param0, PacketBuffer param1) {
@@ -652,7 +652,7 @@ abstract class NetworkGameClient extends GameApplet {
         var4 = MonkeyPuzzle2.field_F ? 1 : 0;
         var2 = wk.field_a;
         if (var2 < 64 &&
-          eg.field_k[var2]) {
+          DisplayMode.field_k[var2]) {
           if (param0 != -28710) {
             this.initializePacketLengths(-13);
           }
@@ -874,10 +874,10 @@ abstract class NetworkGameClient extends GameApplet {
           if (13 == var4) {
             try {
               if (null == ec.field_e) {
-                ec.field_e = new qa(rc.field_k, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                ec.field_e = new AsyncUrlDownload(rc.field_k, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ec.field_e.c(90)) {
-                var12 = ec.field_e.a(18);
+              if (ec.field_e.pollDownloadCompletion(90)) {
+                var12 = ec.field_e.getDownloadedResponse(18);
                 if (var12 != null) {
                   var7 = sc.decodeCp1252String(var12.payload, var12.position, 78, 0);
                   ki.a(-125, var7);
@@ -917,7 +917,7 @@ abstract class NetworkGameClient extends GameApplet {
         if (param0 != 19887) {
           this.readSessionCookieUpdate((byte) 17);
         }
-        eg.field_k[1] = true;
+        DisplayMode.field_k[1] = true;
     }
 
     protected NetworkGameClient() {

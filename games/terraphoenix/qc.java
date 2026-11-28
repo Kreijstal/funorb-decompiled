@@ -87,7 +87,7 @@ final class qc {
           if (NameSuggestionsPanel.a(param1, true)) {
             return false;
           }
-          if (ef.a((byte) -77, param1)) {
+          if (DisplayMode.a((byte) -77, param1)) {
             return false;
           }
           if (f.a(param1, -113)) {

@@ -3,7 +3,7 @@
  */
 final class al {
     static IndexedSprite[] field_d;
-    static fi field_e;
+    static AsyncUrlDownload field_e;
     static RgbSprite field_b;
     static IndexedSprite field_c;
     static IndexedSprite[] field_a;
@@ -69,7 +69,7 @@ final class al {
     public static void clearStaticReferences(boolean param0) {
         field_d = null;
         if (param0) {
-          field_e = (fi) null;
+          field_e = (AsyncUrlDownload) null;
         }
         field_a = null;
         field_g = null;

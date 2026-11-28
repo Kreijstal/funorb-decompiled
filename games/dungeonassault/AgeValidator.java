@@ -265,7 +265,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_gc] = ModalDialog.field_N;
           var1[ob.field_bc] = BoundedRandomAccessFile.field_f;
           var1[ob.field_ec] = pm.field_k;
-          var1[ob.field_Ub] = j.field_S;
+          var1[ob.field_Ub] = RadialSelectorWidget.field_S;
           var2 = new String[ob.field_ac][];
           var2[ob.field_fc] = ProxySocketConnector.field_l;
           var2[ob.field_hc] = IntrusiveNode.field_f;
@@ -458,7 +458,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[25].field_F = var3_ref_StringLifetime24;
           }
           var3_ref_StringLifetime25 = mp.field_g;
-          var4Lifetime25 = eb.field_M;
+          var4Lifetime25 = MarkerSliderWidget.field_M;
           if (hp.field_b[26] != null) {
             hp.field_b[26].field_F = var3_ref_StringLifetime25;
             hp.field_b[26].field_G = var4Lifetime25;
@@ -740,7 +740,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime62 = DiskCacheWorker.field_a;
           var4Lifetime62 = mj.field_c;
-          var5Lifetime28 = eb.field_L;
+          var5Lifetime28 = MarkerSliderWidget.field_L;
           if (gh.field_i[28] != null) {
             gh.field_i[28].field_t = var4Lifetime62;
             gh.field_i[28].field_z = var3_ref_StringLifetime62;
@@ -832,12 +832,12 @@ final class AgeValidator extends TextFieldValidator {
             DiskCacheWorker.field_e[var3 + (rj.field_l + PackedBitSet.field_a)] = FullscreenFocusCanvas.field_h[var3];
           }
           for (var3Lifetime1 = 0; Raider.field_m.length > var3Lifetime1; var3Lifetime1++) {
-            DiskCacheWorker.field_e[var3Lifetime1 + uf.field_a] = j.field_O[var3Lifetime1];
+            DiskCacheWorker.field_e[var3Lifetime1 + uf.field_a] = RadialSelectorWidget.field_O[var3Lifetime1];
             DiskCacheWorker.field_e[rj.field_l + uf.field_a + var3Lifetime1] = IsaacRandom.field_f[var3Lifetime1];
           }
           for (var3Lifetime2 = 0; var3Lifetime2 < TextHotspotBounds.field_s.length; var3Lifetime2++) {
             DiskCacheWorker.field_e[gn.field_d + var3Lifetime2] = BufferedRandomAccessFile.field_m[var3Lifetime2];
-            DiskCacheWorker.field_e[var3Lifetime2 + (gn.field_d + rj.field_l)] = ki.field_h[var3Lifetime2];
+            DiskCacheWorker.field_e[var3Lifetime2 + (gn.field_d + rj.field_l)] = DisplayMode.field_h[var3Lifetime2];
           }
           for (var3Lifetime3 = 0; var3Lifetime3 < bl.field_n.length; var3Lifetime3++) {
             DiskCacheWorker.field_e[var3Lifetime3 + ok.field_z] = nj.field_c[var3Lifetime3];
@@ -863,7 +863,7 @@ final class AgeValidator extends TextFieldValidator {
           InteractiveWidget.field_H.a(ClientException.a(gg.field_e, -1), param0 ^ 23494, "raider");
           InteractiveWidget.field_H.a(ClientException.a(AccountRequestState.field_a, param0 ^ 23486), -107, "monster");
           InteractiveWidget.field_H.a(ClientException.a(DungeonAssault.field_H, -1), 74, "trap");
-          InteractiveWidget.field_H.a(ClientException.a(ki.field_e, -1), -106, "guardian");
+          InteractiveWidget.field_H.a(ClientException.a(DisplayMode.field_e, -1), -106, "guardian");
           InteractiveWidget.field_H.a(ClientException.a(ak.field_m, -1), param0 + 23560, "raiders");
           InteractiveWidget.field_H.a(ClientException.a(wo.field_f, -1), 102, "monsters");
           InteractiveWidget.field_H.a(ClientException.a(SecondaryNodeDeque.field_e, -1), param0 ^ -23517, "traps");
@@ -1038,7 +1038,7 @@ final class AgeValidator extends TextFieldValidator {
             ContentTransitionDialog.field_pb.tryLoadGroupByName(false, "benefits")) {
             GuestPlayConfirmationForm.field_Q = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
             gn.field_c = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
-            tl.field_i = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
+            AsyncUrlDownload.field_i = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
             DirectByteStorage.field_g = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
             lg.field_u = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
             MouseWheelInput.field_g = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
@@ -1079,10 +1079,10 @@ final class AgeValidator extends TextFieldValidator {
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(rp.field_e);
             AccountCreationResultPanel.field_Qb = null;
-            mi.field_f = 390 + (tl.field_i.field_v - MouseWheelInput.field_g.field_v) / 2;
-            EditableTextField.field_T = 434 + (tl.field_i.field_y - MouseWheelInput.field_g.field_y) / 2;
-            fo.field_b = (tl.field_i.field_v - MouseWheelInput.field_g.field_v) / 2 + 390;
-            wk.field_h = (tl.field_i.field_y - MouseWheelInput.field_g.field_y) / 2 + 231;
+            mi.field_f = 390 + (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2;
+            EditableTextField.field_T = 434 + (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2;
+            fo.field_b = (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2 + 390;
+            wk.field_h = (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2 + 231;
           }
           if (ModalDialog.field_Q == null) {
             return;
@@ -1203,9 +1203,9 @@ final class AgeValidator extends TextFieldValidator {
           if (IntroSequenceScreen.field_r != null) {
             IntroSequenceScreen.field_r.draw(0, 0);
           }
-          if (tl.field_i != null &&
+          if (AsyncUrlDownload.field_i != null &&
             MouseWheelInput.field_g != null) {
-            tl.field_i.draw(231, 390);
+            AsyncUrlDownload.field_i.draw(231, 390);
             var2_ref_cn = DirectByteStorage.field_g;
             if (o.field_i.field_b == 0) {
               var2_ref_cn = IntrusiveNode.field_d;
@@ -1219,10 +1219,10 @@ final class AgeValidator extends TextFieldValidator {
             }
             var3Lifetime4 = (la.a(stackIn_50_0 << stackIn_51_1, (byte) 86) * 40 >> 16) + 40;
             if (var3Lifetime4 > 0) {
-              tl.field_i.drawAdditive(230, 389, var3Lifetime4);
-              tl.field_i.drawAdditive(232, 389, var3Lifetime4);
-              tl.field_i.drawAdditive(232, 391, var3Lifetime4);
-              tl.field_i.drawAdditive(230, 391, var3Lifetime4);
+              AsyncUrlDownload.field_i.drawAdditive(230, 389, var3Lifetime4);
+              AsyncUrlDownload.field_i.drawAdditive(232, 389, var3Lifetime4);
+              AsyncUrlDownload.field_i.drawAdditive(232, 391, var3Lifetime4);
+              AsyncUrlDownload.field_i.drawAdditive(230, 391, var3Lifetime4);
               var2_ref_cn.drawAdditive(1, 1, var3Lifetime4);
               var2_ref_cn.drawAdditive(-1, 1, var3Lifetime4);
               var2_ref_cn.drawAdditive(1, -1, var3Lifetime4);
@@ -1231,12 +1231,12 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_57_0 = (o.field_i.field_b == 0);
             cf.a(stackIn_57_0, wk.field_h, 127, fo.field_b);
           }
-          if (tl.field_i != null &&
+          if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
-            tl.field_i.draw(434, 390);
+            AsyncUrlDownload.field_i.draw(434, 390);
             lg.field_u.draw(0, 0);
             if (1 == o.field_i.field_b) {
-              jj.a(64, -971598481, 436, 392, 7 * tl.field_i.field_v / 12, -4 + tl.field_i.field_y);
+              jj.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }
             stackIn_67_0 = (1 == o.field_i.field_b);
             cf.a(stackIn_67_0, EditableTextField.field_T, 126, mi.field_f);

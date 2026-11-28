@@ -41,15 +41,15 @@ final class de extends RuntimeException {
           var10.beginBitAccess(10);
           ResourceArchive.field_d = ValidatedTextField.a(var10, -121);
           uj.field_f = new int[var3][];
-          ae.field_J = new TriangleMesh[var3];
+          RadialSelectorWidget.field_J = new TriangleMesh[var3];
           for (var4 = 0; var4 < var3; var4++) {
-            ae.field_J[var4] = FrameTimer.a(var8, dg.bitwiseXor(param0, -114));
+            RadialSelectorWidget.field_J[var4] = FrameTimer.a(var8, dg.bitwiseXor(param0, -114));
           }
           var10.endBitAccess(8);
           var9 = param0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = ae.field_J[var9];
+            var5 = RadialSelectorWidget.field_J[var9];
             var5.a(6, 6, (byte) 52, 1, 6);
             var5.a((byte) -50);
             var6 = new int[]{var5.field_v + var5.field_m >> 1, var5.field_M + var5.field_G >> 1, var5.field_F + var5.field_O >> 1};
@@ -80,7 +80,7 @@ final class de extends RuntimeException {
           }
           StandardContentDialog.field_fb.setProgress(param0, param2, 125, param1);
           SoftwareRasterizer.clearRaster();
-          we.a((byte) -65, param3);
+          DisplayMode.a((byte) -65, param3);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "de.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

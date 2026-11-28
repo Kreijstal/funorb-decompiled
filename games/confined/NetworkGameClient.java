@@ -556,7 +556,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         hc.field_m = this.field_z;
         WhirlpoolHasher.a(30177, hc.field_m);
-        tl.a(this.field_C, this.field_y, 5000, hc.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
+        DisplayMode.a(this.field_C, this.field_y, 5000, hc.field_m, param0 + 9718, this.field_x, ki.field_d, this.field_n, param4, this.field_s, this.field_A, this.field_B, param1, 5000);
         ng.a(this.field_A, this.field_n, 24774, this.field_B, hc.field_m, this.field_C, ki.field_d, this.field_y, param1);
         ProjectileRay.h(-66);
         jc.field_c = ValidationStatusIcon.createMouseWheelInput((byte) 110);
@@ -763,7 +763,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (2 == var4) {
-            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), va.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
+            var5_intLifetime1 = rd.a(mc.a(16), this.field_t, 28406, qj.a(1), EmailValidationError.b(8), ViewportSizingController.getActiveLoginName(22), hk.a(-1));
             if (var5_intLifetime1 != -1) {
               ud.a(false, var5_intLifetime1, PasswordValidator.field_k, TextLayout.field_g);
               PasswordValidator.field_k = null;
@@ -832,9 +832,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 13) {
             try {
               if (cg.field_e == null) {
-                cg.field_e = new pk(ki.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                cg.field_e = new AsyncUrlDownload(ki.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (cg.field_e.b(1)) {
+              if (cg.field_e.pollDownloadCompletion(1)) {
                 var12 = cg.field_e.a(-4);
                 if (var12 == null) {
                   var9 = (String) null;
@@ -877,7 +877,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = ai.field_i - 1;
         byte[] var5 = new byte[var4];
         e.field_c.readCipheredBytes(var5, 0, var4, 0);
-        pk.a(var3 != 0, va.a(0, var5), ii.b(param0), (byte) 73);
+        AsyncUrlDownload.a(var3 != 0, EmailValidationError.a(0, var5), ii.b(param0), (byte) 73);
     }
 
     private final void enableDefaultPacketHandlers(boolean param0, boolean param1) {

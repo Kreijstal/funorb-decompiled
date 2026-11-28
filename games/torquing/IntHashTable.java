@@ -112,7 +112,7 @@ final class IntHashTable {
             if (p.field_t == ef.field_a &&
               ah.a(2)) {
               qd.field_e = kj.field_d.readLong(param2 + 44);
-              ri.field_E = kj.field_d.readUnsignedByte((byte) -101);
+              MarkerSliderWidget.field_E = kj.field_d.readUnsignedByte((byte) -101);
               kj.field_d.readUnsignedByte((byte) -101);
               wp.field_w = kj.field_d.readUnsignedShort(7088);
               var6 = kj.field_d.readNullableString(param2 - 8);
@@ -228,9 +228,9 @@ final class IntHashTable {
             if (null == vk.field_E) {
               if (!lh.field_J) {
                 var6_intLifetime3 = ea.field_t;
-                ea.field_t = sf.field_a;
+                ea.field_t = DisplayMode.field_a;
                 lh.field_J = true;
-                sf.field_a = var6_intLifetime3;
+                DisplayMode.field_a = var6_intLifetime3;
                 decompiledFrameRemainder0 = (var9 != 0);
               }
               if (decompiledFrameRemainder0) {
@@ -274,7 +274,7 @@ final class IntHashTable {
         }
     }
 
-    final static bp a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -283,7 +283,7 @@ final class IntHashTable {
         Object stackIn_11_0 = null;
         int stackIn_14_0 = 0;
         int stackIn_14_1 = 0;
-        bp stackIn_18_0 = null;
+        EmailValidationError stackIn_18_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -306,7 +306,7 @@ final class IntHashTable {
                 continue;
               } else {
                 stackIn_11_0 = null;
-                return (bp) (stackIn_11_0);
+                return (EmailValidationError) (stackIn_11_0);
               }
             }
             stackIn_14_0 = param0;
@@ -316,7 +316,7 @@ final class IntHashTable {
           if (stackIn_14_0 != stackIn_14_1) {
             field_d = (java.awt.Font) null;
           }
-          stackIn_18_0 = va.field_H;
+          stackIn_18_0 = RadialSelectorWidget.field_H;
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

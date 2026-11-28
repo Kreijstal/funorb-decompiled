@@ -2662,7 +2662,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mp_showchat_unread2", false);
                 if (null != var2) {
-                  ao.field_P = in.a(0, var2);
+                  RadialSelectorWidget.field_P = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("click_to_quickchat", false);
                 if (null != var2) {

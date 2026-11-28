@@ -202,7 +202,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addActionButton((byte) 108, 9, NanoFrameTimer.field_k);
               } else {
                 if (param2 == 9) {
-                  var6.addListenerButton(0, (WidgetEventListener) (this), qa.field_b);
+                  var6.addListenerButton(0, (WidgetEventListener) (this), AsyncUrlDownload.field_b);
                 }
               }
             } else {

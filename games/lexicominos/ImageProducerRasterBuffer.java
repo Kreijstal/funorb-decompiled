@@ -203,10 +203,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               return 29;
             }
           }
-          if (!we.field_h.ensureIndexLoaded(-52)) {
+          if (!DisplayMode.field_h.ensureIndexLoaded(-52)) {
             return 43;
           }
-          if (!we.field_h.tryLoadGroupByName("commonui", 10762)) {
+          if (!DisplayMode.field_h.tryLoadGroupByName("commonui", 10762)) {
             return 57;
           }
           if (!GzipDecompressor.field_a.ensureIndexLoaded(-91)) {
@@ -222,10 +222,10 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return 86;
           }
         } else {
-          if (!we.field_h.ensureIndexLoaded(94)) {
+          if (!DisplayMode.field_h.ensureIndexLoaded(94)) {
             return 20;
           }
-          if (!we.field_h.tryLoadGroupByName("commonui", 10762)) {
+          if (!DisplayMode.field_h.tryLoadGroupByName("commonui", 10762)) {
             return 40;
           }
           if (!GzipDecompressor.field_a.ensureIndexLoaded(76)) {

@@ -21,7 +21,7 @@ final class je {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void refreshLoginScreenState(int param0) {
         if (~AlphaWidgetContainer.field_y == param0) {
           SecondaryLinkDeque.openAccountPromptFromMenu(-19317);
           AlphaWidgetContainer.field_y = 11;

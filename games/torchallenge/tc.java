@@ -5,7 +5,7 @@ final class tc extends IntrusiveNode {
     static int[][] field_m;
     int field_j;
     int[] field_n;
-    static we field_o;
+    static AsyncUrlDownload field_o;
     static int field_l;
     boolean field_i;
     static boolean field_k;
@@ -18,7 +18,7 @@ final class tc extends IntrusiveNode {
           }
           ai.field_a = param3;
           ArchiveIndex.field_f = param0;
-          uc.field_Y = param5;
+          RadialSelectorWidget.field_Y = param5;
           ni.field_i = param4;
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "tc.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');

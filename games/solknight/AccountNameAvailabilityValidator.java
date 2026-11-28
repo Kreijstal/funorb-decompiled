@@ -55,7 +55,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             stackIn_17_0 = Bzip2State.field_o;
             return stackIn_17_0;
           }
-          stackIn_15_0 = pc.field_d;
+          stackIn_15_0 = EmailValidationError.field_d;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

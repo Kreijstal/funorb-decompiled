@@ -370,19 +370,19 @@ final class an {
         }
     }
 
-    final static cl[] a(int param0, PlatformTaskDispatcher param1) {
+    final static DisplayMode[] enumerateDisplayModes(int param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        cl[] stackIn_4_0 = null;
-        cl[] stackIn_13_0 = null;
-        cl[] stackIn_18_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_13_0 = null;
+        DisplayMode[] stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        cl[] var4 = null;
-        cl var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         Archive var8 = null;
         AsyncRequest var9 = null;
@@ -391,7 +391,7 @@ final class an {
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
           if (!param1.isFullscreenAvailable(param0 ^ -8193)) {
-            stackIn_4_0 = new cl[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           if (param0 != 8315) {
@@ -403,15 +403,15 @@ final class an {
             ArrayWidgetContainer.sleepMillis(true, 10L);
           }
           if (2 == var9.status) {
-            stackIn_13_0 = new cl[]{};
+            stackIn_13_0 = new DisplayMode[]{};
             return stackIn_13_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new cl[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new cl();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_b = var3[var5 << 2];
             var6.field_a = var3[(var5 << 2) + 1];
@@ -456,7 +456,7 @@ final class an {
             pc.clearStaticReferences((byte) -111);
           }
           LabeledWidgetContainer.a(param0 + 1244, DiskArchiveRequest.field_E, InteractiveWidget.field_C, IntrusiveNode.field_h);
-          ByteStorage.a(0, (byte) -99, param1, 0);
+          ByteStorage.drawRasterToCanvas(0, (byte) -99, param1, 0);
           if (param0 != -1243) {
             var3 = (String) null;
             an.a(75, (String) null);

@@ -106,7 +106,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_q.getValidationStatus((byte) -114, param0) == qk.field_b) {
+          if (this.field_q.getValidationStatus((byte) -114, param0) == AsyncUrlDownload.field_b) {
             stackIn_2_0 = this.field_q.getValidationMessage(param0, -9316);
             return stackIn_2_0;
           }
@@ -114,7 +114,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_5_0 = (String) null;
             return stackIn_5_0;
           }
-          if (this.getValidationStatus((byte) -117, param0) != qk.field_b) {
+          if (this.getValidationStatus((byte) -117, param0) != AsyncUrlDownload.field_b) {
             stackIn_10_0 = ie.field_c;
             return stackIn_10_0;
           }
@@ -147,8 +147,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 28 / ((-49 - param0) / 62);
-          if (this.field_q.getValidationStatus((byte) -116, param1) == qk.field_b) {
-            stackIn_3_0 = qk.field_b;
+          if (this.field_q.getValidationStatus((byte) -116, param1) == AsyncUrlDownload.field_b) {
+            stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_l)) {
@@ -161,7 +161,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_o = var4.c(-79);
           }
           if (!this.field_o) {
-            stackIn_13_0 = qk.field_b;
+            stackIn_13_0 = AsyncUrlDownload.field_b;
           } else {
             stackIn_13_0 = ProxyAuthenticationRequiredException.field_a;
           }

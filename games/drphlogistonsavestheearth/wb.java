@@ -26,9 +26,9 @@ final class wb {
           if (null == DebouncedFieldValidator.field_f) {
             DebouncedFieldValidator.field_f = "0";
           }
-          fl.field_d = param0.getParameter("overxachievements");
-          if (null == fl.field_d) {
-            fl.field_d = "0";
+          DisplayMode.field_d = param0.getParameter("overxachievements");
+          if (null == DisplayMode.field_d) {
+            DisplayMode.field_d = "0";
           }
           var6 = param0.getParameter("currency");
           if (var6 != null &&

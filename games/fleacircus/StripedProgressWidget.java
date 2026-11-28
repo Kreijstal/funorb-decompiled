@@ -203,12 +203,12 @@ final class StripedProgressWidget extends UiComponent {
             var3 = ProxyAuthenticationRequiredException.field_e[bk.field_a.field_k];
             if (var3 == 2 ||
               var3 == 5) {
-              md.i(124);
+              RadialSelectorWidget.i(124);
             }
           } else {
             if (var2 != 0 &&
               IntrusiveDeque.field_a != 2) {
-              md.i(-109);
+              RadialSelectorWidget.i(-109);
             }
           }
           if (var3 == 0 &&

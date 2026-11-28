@@ -587,7 +587,7 @@ class EditableTextField extends InteractiveWidget {
           if (var2 == 0) {
             var8 = (ub) (bg.field_s.beginBackward(-24172));
             if (var8 == null) {
-              tl.a(-86);
+              AsyncUrlDownload.a(-86);
               return;
             }
             var4 = var9.readUnsignedByte(true);
@@ -599,7 +599,7 @@ class EditableTextField extends InteractiveWidget {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(true)) {
-              tl.a(param0 ^ -5667);
+              AsyncUrlDownload.a(param0 ^ -5667);
               return;
             }
             var8.unlink(false);
@@ -618,11 +618,11 @@ class EditableTextField extends InteractiveWidget {
                 var4_ref_ue.unlink(false);
                 return;
               }
-              tl.a(126);
+              AsyncUrlDownload.a(126);
               return;
             }
             sm.a((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
-            tl.a(-85);
+            AsyncUrlDownload.a(-85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

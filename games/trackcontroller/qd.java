@@ -30,7 +30,7 @@ final class qd {
         qd.copyBytes((byte[]) null, (byte) 113);
     }
 
-    final static void a(java.awt.Canvas param0, int param1, int param2, int param3) {
+    final static void drawRasterToCanvas(java.awt.Canvas param0, int param1, int param2, int param3) {
         java.awt.Graphics var4 = null;
         RuntimeException var4_ref = null;
         RuntimeException stackIn_8_0 = null;

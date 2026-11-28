@@ -38,7 +38,7 @@ final class w {
             stackIn_13_0 = (byte[]) (param0);
             return stackIn_13_0;
           }
-          stackIn_11_0 = na.copyBytes(123, param0);
+          stackIn_11_0 = AsyncUrlDownload.copyBytes(123, param0);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

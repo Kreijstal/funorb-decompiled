@@ -140,21 +140,21 @@ final class SoundCache {
         }
     }
 
-    final static bp a(byte param0, String param1) {
+    final static EmailValidationError a(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        bp var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
         IntrusiveNode var9 = null;
-        bp stackIn_3_0 = null;
-        bp stackIn_6_0 = null;
-        bp stackIn_9_0 = null;
-        bp stackIn_16_0 = null;
-        bp stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -187,7 +187,7 @@ final class SoundCache {
               return stackIn_19_0;
             }
             var6 = var4[var5];
-            var7 = lc.a(false, var6);
+            var7 = lc.validateEmailDomainLabel(false, var6);
             if (var7 == null) {
               var5++;
               continue;

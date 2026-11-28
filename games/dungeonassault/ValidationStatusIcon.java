@@ -2843,11 +2843,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("rating_mode_long_name,0", 61);
                 if (null != var2) {
-                  j.field_L[0] = dj.a(var2, false);
+                  RadialSelectorWidget.field_L[0] = dj.a(var2, false);
                 }
                 var2 = rp.a("rating_mode_long_name,1", 100);
                 if (var2 != null) {
-                  j.field_L[1] = dj.a(var2, false);
+                  RadialSelectorWidget.field_L[1] = dj.a(var2, false);
                 }
                 var2 = rp.a("graphics_config_fixed_size", 91);
                 if (null != var2) {

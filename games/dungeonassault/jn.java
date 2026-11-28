@@ -22,7 +22,7 @@ final class jn implements WidgetRenderer {
         double var9 = 0.0;
         int var11 = 0;
         int var12 = 0;
-        j var14 = param1 instanceof j ? (j) (param1) : null;
+        RadialSelectorWidget var14 = param1 instanceof RadialSelectorWidget ? (RadialSelectorWidget) (param1) : null;
         double var9Lifetime1;
         int var11Lifetime1;
         int var12Lifetime1;

@@ -194,7 +194,7 @@ final class ok implements WidgetRenderer {
 
     public ok() {
         try {
-          this.field_h = ai.field_h;
+          this.field_h = AsyncUrlDownload.field_h;
           this.field_f = 1;
           this.field_d = 1;
         } catch (RuntimeException runtimeException) {

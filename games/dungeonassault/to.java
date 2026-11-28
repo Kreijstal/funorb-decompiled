@@ -4,7 +4,7 @@
 final class to {
     static String[] field_b;
     static String field_a;
-    static ab field_e;
+    static EmailValidationError field_e;
     static String field_f;
     static byte[][] field_d;
     static String field_g;
@@ -149,7 +149,7 @@ final class to {
         field_b = new String[]{"Fragility", "Dies when incapacitated."};
         field_a = "<col=FF0000><%0> charging</col>";
         field_f = "A ring of mystic runes glow faintly around the perimeter of this room. The first unwise raider to cross this room might be teleported out of the dungeon.<br><br>This trap will only trigger once per raid.";
-        field_e = new ab();
+        field_e = new EmailValidationError();
         field_d = new byte[1000][];
     }
 }

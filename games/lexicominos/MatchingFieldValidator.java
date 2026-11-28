@@ -4,7 +4,7 @@
 final class MatchingFieldValidator extends TextFieldValidator {
     private EditableTextField field_l;
     static int field_n;
-    static wg field_m;
+    static AsyncUrlDownload field_m;
     static int field_o;
 
     final sc getValidationStatus(int param0, String param1) {
@@ -59,7 +59,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static boolean f(int param0) {
         if (param0 != 256) {
-          field_m = (wg) null;
+          field_m = (AsyncUrlDownload) null;
         }
         return ViewportSizingController.hasStartupMarkerCookie(0, RichTextLayout.c(param0 ^ -14303));
     }
@@ -136,7 +136,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param1 <= 49) {
-            field_m = (wg) null;
+            field_m = (AsyncUrlDownload) null;
           }
           var2_refLifetime1 = BitPacketBuffer.field_o[9];
           if (!var2_refLifetime1.isLinked(false)) {
@@ -161,7 +161,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         try {
           var5 = (nc) (Bzip2State.field_b.beginForward(true));
           if (param1 >= -38) {
-            field_m = (wg) null;
+            field_m = (AsyncUrlDownload) null;
           }
           while (var5 != null) {
             ga.a(var5, param0, 74);

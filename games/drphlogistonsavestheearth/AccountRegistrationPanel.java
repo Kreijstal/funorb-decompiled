@@ -359,17 +359,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             this.field_V = (NameSuggestionsPanel) null;
           }
           if (0 == param0) {
-            nd.a(-1, "terms.ws");
+            RadialSelectorWidget.a(-1, "terms.ws");
             return;
           }
           if (param0 == 1) {
-            nd.a(-1, "privacy.ws");
+            RadialSelectorWidget.a(-1, "privacy.ws");
             return;
           }
           if (param0 != 2) {
             return;
           }
-          nd.a(-1, "conduct.ws");
+          RadialSelectorWidget.a(-1, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

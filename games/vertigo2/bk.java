@@ -59,7 +59,7 @@ final class bk {
             stackIn_12_0 = 127;
             stackIn_12_1 = var6;
             stackIn_13_2 = !(0 > var4);
-            var7 = ao.a(stackIn_12_0, stackIn_12_1, stackIn_13_2);
+            var7 = RadialSelectorWidget.a(stackIn_12_0, stackIn_12_1, stackIn_13_2);
             var8 = -(var7 >> 1) + ni.field_a;
             if (0 <= var4) {
               var2 = var2 + vo.field_y;

@@ -3,7 +3,7 @@
  */
 class ProgressMessageDialog extends ContentTransitionDialog implements WidgetActivationListener {
     private boolean field_db;
-    static tf field_cb;
+    static DynamicTextParameterType field_cb;
     private BitmapFont field_hb;
     private boolean field_jb;
     private boolean field_gb;
@@ -24,7 +24,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         var6 = "(" + AlternateUsernameLoginCredentials.field_t + " " + WordLanguage.field_k + " " + FullscreenFocusCanvas.field_a + ") " + DebouncedFieldValidator.field_e;
         var1 = var6;
         if (param0 != 48) {
-          field_cb = (tf) null;
+          field_cb = (DynamicTextParameterType) null;
         }
         if (tg.field_a > 0) {
           var1 = var6 + ":";
@@ -209,7 +209,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -15) {
-            field_cb = (tf) null;
+            field_cb = (DynamicTextParameterType) null;
           }
           var4_int = param1.getGroupIdByName(81, param0);
           var5 = param1.getFileIdByName(-1, param3, var4_int);
@@ -273,7 +273,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     static {
-        field_cb = new tf(14, 0, 4, 1);
+        field_cb = new DynamicTextParameterType(14, 0, 4, 1);
         field_ib = new long[32];
     }
 }

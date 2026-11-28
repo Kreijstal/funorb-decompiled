@@ -250,7 +250,7 @@ final class de {
     }
 
     final static void a(int param0) {
-        if (qk.field_h == IntrusiveDeque.field_f) {
+        if (AsyncUrlDownload.field_h == IntrusiveDeque.field_f) {
           return;
         }
         if (0 <= IntrusiveDeque.field_f) {
@@ -259,7 +259,7 @@ final class de {
         if (param0 != -31645) {
           return;
         }
-        IntrusiveDeque.field_f = qk.field_h;
+        IntrusiveDeque.field_f = AsyncUrlDownload.field_h;
         if (BufferedRandomAccessFile.field_q) {
           MatchingFieldValidator.field_p = null;
           BufferedRandomAccessFile.field_q = false;

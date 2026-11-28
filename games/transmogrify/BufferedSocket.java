@@ -260,15 +260,15 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static q validateEmailDomainLabel(int param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        q stackIn_4_0 = null;
-        q stackIn_7_0 = null;
-        q stackIn_17_0 = null;
-        q stackIn_20_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;

@@ -160,11 +160,11 @@ final class aj {
             }
             hh.a(param0 ^ 5425, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              ob.a(-33, var15);
+              ob.readPackedScoreRow(-33, var15);
               if (var6_intLifetime1 == 0) {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, uc.field_U, ti.field_e);
+                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, 27715, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, ti.field_e);
               } else {
-                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, uc.field_U, ti.field_e);
+                ImageProducerRasterBuffer.a(TextHotspotBounds.field_j, var6_intLifetime1, param0 ^ 31088, StandardContentDialog.field_sb, RadialSelectorWidget.field_U, ti.field_e);
               }
             }
             hl.a((byte) -44, var5);

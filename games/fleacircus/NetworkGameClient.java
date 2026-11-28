@@ -80,7 +80,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = fleas.field_A ? 1 : 0;
         if (null != aa.field_r) {
           if (ResourceArchive.field_p == null) {
-            var6 = sk.a((byte) 60);
+            var6 = AsyncUrlDownload.a((byte) 60);
             var4 = var6.getSize();
             aa.field_r.setRequestedSize(var4.width, 0, var4.height);
           }
@@ -724,7 +724,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            hf.a(BoundedRandomAccessFile.getApplet((byte) -99), -60);
+            DisplayMode.a(BoundedRandomAccessFile.getApplet((byte) -99), -60);
           }
           if (param1 != 0) {
             NetworkGameClient.i(-102);
@@ -754,10 +754,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 13) {
             try {
               if (IntrusiveNode.field_g == null) {
-                IntrusiveNode.field_g = new sk(fg.field_q, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                IntrusiveNode.field_g = new AsyncUrlDownload(fg.field_q, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (IntrusiveNode.field_g.c((byte) 79)) {
-                var12 = IntrusiveNode.field_g.a(param1 + 86);
+              if (IntrusiveNode.field_g.pollDownloadCompletion((byte) 79)) {
+                var12 = IntrusiveNode.field_g.getDownloadedResponse(param1 + 86);
                 if (var12 != null) {
                   var7 = pg.decodeCp1252String(var12.position, 0, var12.payload, 0);
                   ArchiveNetworkClient.a(61, var7);

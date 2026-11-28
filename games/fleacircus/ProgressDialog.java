@@ -17,19 +17,19 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static hf[] a(boolean param0, PlatformTaskDispatcher param1) {
+    final static DisplayMode[] enumerateDisplayModes(boolean param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        hf[] stackIn_3_0 = null;
-        hf[] stackIn_12_0 = null;
-        hf[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_12_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        hf[] var4 = null;
-        hf var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTaskDispatcher var8 = null;
         PlatformTask var9 = null;
@@ -38,27 +38,27 @@ final class ProgressDialog extends ResizableModalDialog {
         var7 = fleas.field_A ? 1 : 0;
         try {
           if (!param1.isFullscreenAvailable(125)) {
-            stackIn_3_0 = new hf[]{};
+            stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           if (!param0) {
             var8 = (PlatformTaskDispatcher) null;
-            ProgressDialog.a(false, (PlatformTaskDispatcher) null);
+            ProgressDialog.enumerateDisplayModes(false, (PlatformTaskDispatcher) null);
           }
           var9 = param1.requestDisplayModes((byte) 122);
           while (0 == var9.status) {
             vh.sleepMillis(10L, 38);
           }
           if (2 == var9.status) {
-            stackIn_12_0 = new hf[]{};
+            stackIn_12_0 = new DisplayMode[]{};
             return stackIn_12_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new hf[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new hf();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_c = var3[var5 << 2];
             var6.field_a = var3[(var5 << 2) + 1];

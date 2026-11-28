@@ -196,12 +196,12 @@ final class pd {
         StringBuilder stackIn_42_1 = null;
         String stackIn_43_2 = null;
         RuntimeException decompiledCaughtException = null;
-        eg[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        eg[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = MonkeyPuzzle2.field_F ? 1 : 0;
         try {
@@ -209,7 +209,7 @@ final class pd {
             return null;
           }
           if (param4 == param0) {
-            var10 = eg.a(param2, true);
+            var10 = DisplayMode.enumerateDisplayModes(param2, true);
             var6 = var10;
             if (var6 == null) {
               return null;

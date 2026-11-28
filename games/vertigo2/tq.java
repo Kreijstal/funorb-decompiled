@@ -337,7 +337,7 @@ final class tq {
                     return;
                   }
                   if (var2 == 23) {
-                    ao.field_N = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 31078);
+                    RadialSelectorWidget.field_N = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 31078);
                     return;
                   }
                   HuffmanCodec.a((Throwable) null, "L1: " + or.a(param0 + 181), 0);

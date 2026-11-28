@@ -164,7 +164,7 @@ final class hi {
                 stackIn_43_0 = fg.field_c;
               }
               var9 = stackIn_43_0;
-              var1_int = var1_int + we.field_l;
+              var1_int = var1_int + DisplayMode.field_l;
               if (var9 != null) {
                 var9.a(var1_int, (oh.field_b << 1) + fb.field_g, var7Lifetime1 + (jh.field_e << 1), var8Lifetime1 - jh.field_e, -1160208572);
               }
@@ -175,7 +175,7 @@ final class hi {
               var1_int = var1_int + hc.field_fb;
             } else {
               fb.field_m.drawString(var6, var8Lifetime1, var1_int + RichTextLayout.field_o, var5, -1);
-              var1_int = var1_int + (oh.field_b + we.field_l + fb.field_g);
+              var1_int = var1_int + (oh.field_b + DisplayMode.field_l + fb.field_g);
             }
           }
           return;

@@ -118,7 +118,7 @@ final class GameSessionSummary {
         this.field_g = ContentTransitionDialog.field_bb;
         this.field_i = CheckboxStyle.field_a;
         this.field_l = u.field_d;
-        this.field_m = fd.field_i;
+        this.field_m = MenuPageLayouts.field_i;
         if (param0) {
           this.field_j = ContentTransitionDialog.field_T;
         } else {

@@ -27,7 +27,7 @@ final class fb {
         if (param0 != 18457) {
           return (RgbSprite[]) null;
         }
-        return h.b(1, param2, param0 - 2695, param1, param3);
+        return MarkerSliderWidget.buildNineSliceFrameSprites(1, param2, param0 - 2695, param1, param3);
     }
 
     static {

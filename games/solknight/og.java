@@ -19,7 +19,7 @@ final class og {
           return;
         }
         IndexedSpriteState.field_h = null;
-        uj.field_b = null;
+        DisplayMode.field_b = null;
         GuestPlayConfirmationForm.field_H = null;
         sa.field_l = null;
         jc.field_c = (byte[][]) null;

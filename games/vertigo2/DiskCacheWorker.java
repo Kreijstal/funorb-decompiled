@@ -190,7 +190,7 @@ final class DiskCacheWorker implements Runnable {
           sq.field_e = param2 * IterableNodeHashTable.b(true) / 1000;
           BlastDebrisModel.preloadLogoVorbisAudio(param3, 56);
           IntrusiveNodeHashTable.a(param3, (byte) -85);
-          ao.a(param1 - 1513236, param3);
+          RadialSelectorWidget.a(param1 - 1513236, param3);
           uc.a((byte) 73);
           bs.a((byte) -12);
           if (param1 != 1513239) {

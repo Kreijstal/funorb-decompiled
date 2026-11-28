@@ -136,7 +136,7 @@ final class via implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        km var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_5_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -149,12 +149,12 @@ final class via implements WidgetRenderer {
           if (param2 != 32679) {
             return;
           }
-          if (param1 instanceof km) {
+          if (param1 instanceof RadialSelectorWidget) {
             stackIn_5_0 = (UiWidget) (param1);
           } else {
             stackIn_5_0 = null;
           }
-          var14 = (km) (stackIn_5_0);
+          var14 = (RadialSelectorWidget) (stackIn_5_0);
           if (var14 != null) {
           }
           SoftwareRasterizer.fillRectangle(param0 + param1.x, param3 + param1.y, param1.width, param1.height, this.field_e);

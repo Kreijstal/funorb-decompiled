@@ -30,8 +30,8 @@ final class ByteArrayPoolSupport {
           0 < fd.field_h) {
           fieldTemp$1 = fd.field_h - 1;
           fd.field_h = fd.field_h - 1;
-          var3_ref_byte__Lifetime1 = cf.field_b[fieldTemp$1];
-          cf.field_b[fd.field_h] = null;
+          var3_ref_byte__Lifetime1 = SpriteTextureProvider.field_b[fieldTemp$1];
+          SpriteTextureProvider.field_b[fd.field_h] = null;
           return var3_ref_byte__Lifetime1;
         }
         if (30000 == param1 &&

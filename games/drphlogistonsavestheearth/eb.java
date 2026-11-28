@@ -90,20 +90,20 @@ final class eb {
         }
     }
 
-    final static fl[] a(PlatformTaskDispatcher param0, boolean param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, boolean param1) {
         int var5 = 0;
-        fl[] stackIn_3_0 = null;
-        fl[] stackIn_7_0 = null;
-        fl[] stackIn_14_0 = null;
-        fl[] stackIn_19_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_7_0 = null;
+        DisplayMode[] stackIn_14_0 = null;
+        DisplayMode[] stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        fl[] var4 = null;
-        fl var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -111,11 +111,11 @@ final class eb {
         var7 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (!param1) {
-            stackIn_3_0 = (fl[]) null;
+            stackIn_3_0 = (DisplayMode[]) null;
             return stackIn_3_0;
           }
           if (!param0.isFullscreenAvailable(-20)) {
-            stackIn_7_0 = new fl[]{};
+            stackIn_7_0 = new DisplayMode[]{};
             return stackIn_7_0;
           }
           var8 = param0.requestDisplayModes((byte) -107);
@@ -123,15 +123,15 @@ final class eb {
             kk.sleepMillis(10L, true);
           }
           if (var8.status == 2) {
-            stackIn_14_0 = new fl[]{};
+            stackIn_14_0 = new DisplayMode[]{};
             return stackIn_14_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new fl[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new fl();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_g = var3[var5 << 2];
             var6.field_h = var3[(var5 << 2) + 1];

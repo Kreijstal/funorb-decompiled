@@ -116,7 +116,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               stackIn_9_0 = -1;
               return stackIn_9_0;
             }
-            if (null != a.entities[var1_int]) {
+            if (null != DisplayMode.entities[var1_int]) {
               var1_int++;
               continue;
             }

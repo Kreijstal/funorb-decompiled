@@ -52,7 +52,7 @@ final class ClientException extends RuntimeException {
             param4.field_y != null) {
             uf.c(28);
           }
-          ab.field_c = 0;
+          EmailValidationError.field_c = 0;
           var8 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(param4.field_h > var8)))) {
@@ -109,7 +109,7 @@ final class ClientException extends RuntimeException {
                           dupTemp$0 = param4.field_y[var8];
                           hk.field_b[dupTemp$0] = hk.field_b[dupTemp$0] + 1;
                         }
-                        ab.field_c = ab.field_c + 1;
+                        EmailValidationError.field_c = EmailValidationError.field_c + 1;
                         break;
                       }
                     }

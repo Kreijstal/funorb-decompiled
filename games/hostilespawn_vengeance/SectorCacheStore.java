@@ -212,7 +212,7 @@ final class SectorCacheStore {
         Throwable decompiledCaughtException = null;
         try {
           if (param0 != -24) {
-            SectorCacheStore.a(-93, -47, -15);
+            SectorCacheStore.floorDivideByPositiveDivisor(-93, -47, -15);
           }
           var5 = this.field_c;
           synchronized (var5) {
@@ -253,7 +253,7 @@ final class SectorCacheStore {
         return "" + this.field_a;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         if (param2 != 10179) {
           field_e = 24;
         }

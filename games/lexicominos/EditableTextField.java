@@ -14,7 +14,7 @@ class EditableTextField extends InteractiveWidget {
     static rb field_H;
     static volatile boolean field_O;
 
-    final static int b(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = param1 >>> 31;
         if (param2 != 25668) {
           field_H = (rb) null;

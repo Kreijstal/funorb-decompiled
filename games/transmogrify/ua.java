@@ -16,7 +16,7 @@ final class ua {
         field_f = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean canSendGameServiceRequests(byte param0) {
         String var2;
         boolean stackIn_6_0 = false;
         if (param0 <= 29) {
@@ -162,7 +162,7 @@ final class ua {
           var5 = (QueuedPayloadRequest) (mf.field_b.beginForward((byte) -95));
           var3 = -73 / ((param0 - 80) / 36);
           while (var5 != null) {
-            nb.writeQueuedPayloadPacket(param1, var5, 0);
+            DisplayMode.writeQueuedPayloadPacket(param1, var5, 0);
             var5 = (QueuedPayloadRequest) (mf.field_b.nextForward(true));
           }
           var2 = NetworkArchiveRequest.field_A.beginForward((byte) -95);

@@ -298,7 +298,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_28_0 = k.field_k;
             return stackIn_28_0;
           }
-          if (!ja.a(var5, 94, var6)) {
+          if (!DisplayMode.a(var5, 94, var6)) {
             stackIn_33_0 = oh.field_c;
             return stackIn_33_0;
           }

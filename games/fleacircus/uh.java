@@ -950,7 +950,7 @@ final class uh extends IntrusiveNode {
           }
           var2Lifetime159 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_1_2");
           if (null != var2Lifetime159) {
-            hf.field_f = ab.a(0, var2Lifetime159);
+            DisplayMode.field_f = ab.a(0, var2Lifetime159);
           }
           var2Lifetime160 = AlphaWidgetContainer.a(0, "INSTRUCTIONS_BODIES_1_3");
           if (null != var2Lifetime160) {

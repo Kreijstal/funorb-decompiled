@@ -38,7 +38,7 @@ final class rc {
         int var5 = 110 + DefaultTextWidgetRenderer.field_s.field_j;
         if (0 == jq.field_b) {
           DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 60, -1, 40, TextureOperator.field_w, var5);
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 84, -1, 410, ao.field_R, var5);
+          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 84, -1, 410, RadialSelectorWidget.field_R, var5);
           var13.drawParagraph(ModalDialogHost.field_K, 40, var4 * 1 + (var3 + 130), 350, 225, 16777215, -1, 0, 0, var13.field_M + var13.field_z);
           mp.field_a.draw(60, 290);
           SoftwareRasterizer.drawVerticalLineAlpha(390, var3 + 130 + 4, 324 - (-var3 + 80), 16777215, 100);
@@ -119,7 +119,7 @@ final class rc {
           return;
         }
         DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 60, -1, 40, TextureOperator.field_w, var5);
-        DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 84, -1, 410, ao.field_R, var5);
+        DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 84, -1, 410, RadialSelectorWidget.field_R, var5);
         var13.drawParagraph(ModalDialogHost.field_K, 40, var4 * 1 + (var3 + 130), 350, 225, 16777215, -1, 0, 0, var13.field_M + var13.field_z);
         mp.field_a.draw(60, 290);
         SoftwareRasterizer.drawVerticalLineAlpha(390, var3 + 130 + 4, 324 - (-var3 + 80), 16777215, 100);

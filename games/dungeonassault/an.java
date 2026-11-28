@@ -128,7 +128,7 @@ final class an extends DefaultTextWidgetRenderer {
             field_w = -6;
           }
           bf.field_k = param1;
-          j.field_J = param5;
+          RadialSelectorWidget.field_J = param5;
           CombatState.field_a = param7;
           Raider.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           na.field_y = new DiskCacheWorker(param8);

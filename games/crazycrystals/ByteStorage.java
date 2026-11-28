@@ -1505,7 +1505,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("invaliduserorpass", 5236);
                 if (null != var2) {
-                  al.field_d = fa.a((byte) -126, var2);
+                  DisplayMode.field_d = fa.a((byte) -126, var2);
                 }
                 var2 = WhirlpoolHasher.a("pleasetryagain", 5236);
                 if (var2 != null) {
@@ -2117,7 +2117,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_alert_email_unavailable", 5236);
                 if (var2 != null) {
-                  ai.field_l = fa.a((byte) -116, var2);
+                  AsyncUrlDownload.field_l = fa.a((byte) -116, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_alert_invaliddate", 5236);
                 if (var2 != null) {
@@ -2365,7 +2365,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("tutorial", 5236);
                 if (null != var2) {
-                  ai.field_n = fa.a((byte) -88, var2);
+                  AsyncUrlDownload.field_n = fa.a((byte) -88, var2);
                 }
                 var2 = WhirlpoolHasher.a("playtutorial", 5236);
                 if (null != var2) {

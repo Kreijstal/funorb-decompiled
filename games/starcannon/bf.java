@@ -431,7 +431,7 @@ final class bf extends IntrusiveNode {
                 }
                 case 1: {
                     try {
-                        var16 = jk.field_k;
+                        var16 = DisplayMode.field_k;
                         if (param2 > 60) {
                             statePc = 3;
                         } else {
@@ -1446,7 +1446,7 @@ final class bf extends IntrusiveNode {
                 var11_ref_String = "";
               }
               d.field_b.writeString(false, var11_ref_String);
-              fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, gg.field_e, 0);
+              fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
               d.field_b.backpatchShortLength((byte) 88, -var10 + d.field_b.position);
             } else {
               PcmOutputWorker.field_g.position = 0;
@@ -1471,7 +1471,7 @@ final class bf extends IntrusiveNode {
               d.field_b.writeByte(16, param3 ^ -64);
               d.field_b.position = d.field_b.position + 1;
               var9 = d.field_b.position;
-              fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, gg.field_e, 0);
+              fc.a(PcmOutputWorker.field_g, d.field_b, DelayedPcmStream.field_j, AsyncUrlDownload.field_e, 0);
               d.field_b.backpatchByteLength(d.field_b.position - var9, 31700);
             }
             WhirlpoolHasher.a(-1, (byte) 95);
@@ -2240,18 +2240,18 @@ final class bf extends IntrusiveNode {
             if (0 != var9) {
               if (1 == var9) {
                 if (rj.field_h == 1) {
-                  gg.field_f[5 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, 256);
+                  AsyncUrlDownload.field_f[5 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, 256);
                 } else {
-                  gg.field_f[this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
+                  AsyncUrlDownload.field_f[this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
                 }
               } else {
                 if (var9 != 2) {
                   if (3 != var9) {
                     if (var9 == 4) {
-                      gg.field_f[this.field_v + 25].drawWithIntensity(var4 - 16, -16 + this.field_u, var3);
+                      AsyncUrlDownload.field_f[this.field_v + 25].drawWithIntensity(var4 - 16, -16 + this.field_u, var3);
                     } else {
                       if (var9 == 5) {
-                        gg.field_f[this.field_v + 20].drawWithIntensity(var4 - 16, this.field_u - 16, var3);
+                        AsyncUrlDownload.field_f[this.field_v + 20].drawWithIntensity(var4 - 16, this.field_u - 16, var3);
                       } else {
                         if (var9 != 6 &&
                           var9 != 14) {
@@ -2324,18 +2324,18 @@ final class bf extends IntrusiveNode {
                                   v.field_d[this.field_v].drawWithIntensity(var4 - 128, -128 + this.field_u, 256);
                                   break regionExit1;
                                 case 17:
-                                  el.field_H[this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
+                                  RadialSelectorWidget.field_H[this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
                                   break regionExit1;
                                 case 18:
                                   var7 = (int)(16.0 * Math.sin(0.1 * (double)this.field_u));
                                   var8 = (int)(Math.cos(0.1 * (double)this.field_u) * 16.0);
-                                  gg.field_f[25 + this.field_v].drawWithIntensity(-var7 + (-16 + var4), -16 + (this.field_u - var8), var3);
-                                  gg.field_f[25 + this.field_v].drawWithIntensity(var7 + (var4 - 16), var8 - 16 + this.field_u, var3);
-                                  gg.field_f[25 + this.field_v].drawWithIntensity(-16 + (var4 - var8), -16 + this.field_u + var7, var3);
-                                  gg.field_f[this.field_v + 25].drawWithIntensity(var8 + (-16 + var4), this.field_u - 16 - var7, var3);
+                                  AsyncUrlDownload.field_f[25 + this.field_v].drawWithIntensity(-var7 + (-16 + var4), -16 + (this.field_u - var8), var3);
+                                  AsyncUrlDownload.field_f[25 + this.field_v].drawWithIntensity(var7 + (var4 - 16), var8 - 16 + this.field_u, var3);
+                                  AsyncUrlDownload.field_f[25 + this.field_v].drawWithIntensity(-16 + (var4 - var8), -16 + this.field_u + var7, var3);
+                                  AsyncUrlDownload.field_f[this.field_v + 25].drawWithIntensity(var8 + (-16 + var4), this.field_u - 16 - var7, var3);
                                   break regionExit1;
                                 case 19:
-                                  gg.field_f[this.field_v + 25].drawWithIntensity(-16 + var4, -16 + this.field_u, var3);
+                                  AsyncUrlDownload.field_f[this.field_v + 25].drawWithIntensity(-16 + var4, -16 + this.field_u, var3);
                                   break regionExit1;
                                 default:
                                   break regionExit1;
@@ -2360,9 +2360,9 @@ final class bf extends IntrusiveNode {
                   }
                 } else {
                   if (1 != rj.field_h) {
-                    gg.field_f[10 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
+                    AsyncUrlDownload.field_f[10 + this.field_v].drawWithIntensity(-16 + var4, this.field_u - 16, var3);
                   } else {
-                    gg.field_f[this.field_v + 15].drawWithIntensity(var4 - 16, this.field_u - 16, 256);
+                    AsyncUrlDownload.field_f[this.field_v + 15].drawWithIntensity(var4 - 16, this.field_u - 16, 256);
                   }
                 }
               }

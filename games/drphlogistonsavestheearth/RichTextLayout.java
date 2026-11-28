@@ -36,13 +36,13 @@ final class RichTextLayout extends TextLayout {
             if (!s.a((byte) -81)) {
               SoftwareRasterizer.clearRaster();
               SectorCacheStore.a(param1 + 11435, 320, 240);
-              DrPhlogistonSavesTheEarth.a(0, param1 - 423, param2, 0);
+              DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, param1 - 423, param2, 0);
             } else {
               if (af.field_b != 0) {
                 LabeledWidgetContainer.a(107, param2);
               } else {
                 kf.a(param0, false, (byte) -125);
-                DrPhlogistonSavesTheEarth.a(0, -120, param2, 0);
+                DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -120, param2, 0);
               }
             }
           }

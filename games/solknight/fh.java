@@ -62,14 +62,14 @@ final class fh {
         field_d = null;
     }
 
-    final static pc a(String param0, byte param1) {
+    final static EmailValidationError a(String param0, byte param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
         String var6 = null;
-        pc stackIn_13_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

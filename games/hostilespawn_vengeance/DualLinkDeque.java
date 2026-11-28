@@ -60,7 +60,7 @@ final class DualLinkDeque implements Iterable {
           var11 = param2.field_l.field_f + (double)param2.field_j.field_e;
           if (param6) {
             var29 = (java.awt.Canvas) null;
-            DualLinkDeque.a(-37, (java.awt.Canvas) null, (byte) -30, 35);
+            DualLinkDeque.drawRasterToCanvas(-37, (java.awt.Canvas) null, (byte) -30, 35);
           }
           var13 = (double)param2.field_j.field_g + param2.field_l.field_a;
           while (param2.field_e < 5 &&
@@ -209,7 +209,7 @@ final class DualLinkDeque implements Iterable {
         field_b = null;
         if (param0 != -1667734544) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          DualLinkDeque.a(-40, (java.awt.Canvas) null, (byte) -69, -92);
+          DualLinkDeque.drawRasterToCanvas(-40, (java.awt.Canvas) null, (byte) -69, -92);
         }
         field_c = null;
         field_h = null;
@@ -370,7 +370,7 @@ final class DualLinkDeque implements Iterable {
         return var2;
     }
 
-    final static void a(int param0, java.awt.Canvas param1, byte param2, int param3) {
+    final static void drawRasterToCanvas(int param0, java.awt.Canvas param1, byte param2, int param3) {
         java.awt.Graphics var4 = null;
         int var5 = 0;
         RuntimeException stackIn_6_0 = null;

@@ -5,7 +5,7 @@ final class ma extends pn {
     static ResourceArchive field_p;
     static String field_o;
     static int[] field_n;
-    static jp field_m;
+    static EmailValidationError field_m;
     private RgbSprite field_q;
 
     final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
@@ -293,7 +293,7 @@ final class ma extends pn {
                     }
                   }
                   if (var21 != null &&
-                    ai.a((byte) 82, var21)) {
+                    AsyncUrlDownload.a((byte) 82, var21)) {
                     var8[1][var13] = je.field_g;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -545,6 +545,6 @@ final class ma extends pn {
 
     static {
         field_o = "What else do you think rocks roll off?";
-        field_m = new jp();
+        field_m = new EmailValidationError();
     }
 }

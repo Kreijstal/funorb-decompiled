@@ -180,7 +180,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
               si.field_d = ne.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.a(false) != NameSuggestionsPanel.field_M) {
-                if (AccountNameAvailabilityValidator.field_o.a(false) == ji.field_a) {
+                if (AccountNameAvailabilityValidator.field_o.a(false) == DisplayMode.field_a) {
                   qi.field_f.rememberLoginMethod(CachedArchiveSource.b((byte) 77), -4);
                 }
               } else {

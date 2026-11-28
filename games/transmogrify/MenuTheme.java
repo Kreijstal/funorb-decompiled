@@ -87,7 +87,7 @@ final class MenuTheme {
           if (var44.field_y != null &&
             var44.field_w > 1) {
             var60 = var44.field_y;
-            vj.a(DebouncedFieldValidator.field_c, var60, (byte) -69, 0, 0);
+            vj.reorderIndexesByByteBucket(DebouncedFieldValidator.field_c, var60, (byte) -69, 0, 0);
           } else {
             ActionButtonRenderer.packFaceBuckets(1702);
           }
@@ -423,7 +423,7 @@ final class MenuTheme {
                     }
                   }
                   if (var21 != null &&
-                    UiWidget.a(var21, (byte) 78)) {
+                    UiWidget.isLocalPlayerName(var21, (byte) 78)) {
                     var8[1][var13] = NodeHashTableIterator.field_a;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;

@@ -15,15 +15,15 @@ final class lc extends ro {
     public lc() {
     }
 
-    final static bp a(boolean param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(boolean param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        bp stackIn_4_0 = null;
-        bp stackIn_8_0 = null;
-        bp stackIn_19_0 = null;
-        bp stackIn_22_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_19_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -48,12 +48,12 @@ final class lc extends ro {
             if (var4 == 45) {
               if (var3 == 0 ||
                 var2_int - 1 == var3) {
-                stackIn_19_0 = va.field_H;
+                stackIn_19_0 = RadialSelectorWidget.field_H;
                 return stackIn_19_0;
               }
             } else {
               if (DelayedPcmStream.field_t.indexOf(var4) == -1) {
-                stackIn_22_0 = va.field_H;
+                stackIn_22_0 = RadialSelectorWidget.field_H;
                 return stackIn_22_0;
               }
             }

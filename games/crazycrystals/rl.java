@@ -60,7 +60,7 @@ abstract class rl extends oh {
     final static nd c(int param0) {
         if (null == PauseMenu.field_i) {
           PauseMenu.field_i = new nd();
-          PauseMenu.field_i.a(ai.field_h, false);
+          PauseMenu.field_i.a(AsyncUrlDownload.field_h, false);
           PauseMenu.field_i.field_l = 6;
           PauseMenu.field_i.field_g = 5;
           PauseMenu.field_i.field_c = 7697781;

@@ -49,7 +49,7 @@ final class MusicPatchNode extends IntrusiveNode {
             stackIn_2_0 = (IndexedSprite) null;
             return stackIn_2_0;
           }
-          if (fl.a(param3, param2, param0, (byte) -98)) {
+          if (DisplayMode.a(param3, param2, param0, (byte) -98)) {
             return DualLinkNode.e(7786);
           }
           return null;

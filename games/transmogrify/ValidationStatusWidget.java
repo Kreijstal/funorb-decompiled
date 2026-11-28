@@ -58,7 +58,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 }
                 break regionExit1;
               }
-              var5 = bj.field_X;
+              var5 = WidgetStyleDefinition.field_X;
             }
             if (var5.equals(this.field_k)) {
               break regionExit1;

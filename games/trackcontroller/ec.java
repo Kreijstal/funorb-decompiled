@@ -43,7 +43,7 @@ class ec extends kd {
         if (param0) {
           return (nh) null;
         }
-        return ji.field_a;
+        return DisplayMode.field_a;
     }
 
     ec(long param0, String param1) {

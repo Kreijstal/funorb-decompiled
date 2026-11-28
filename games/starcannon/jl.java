@@ -796,7 +796,7 @@ final class jl {
                             if (this.field_e.isActivationRequested(-84)) {
                               if (MenuSelectionInput.field_a == null) {
                                 var5 = param1 ? 1 : 0;
-                                NanoFrameTimer.a(240, 12, 22, jk.field_f, 18, 320, jk.field_f, 12, a.field_b, -11, 12, var5 != 0);
+                                NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, a.field_b, -11, 12, var5 != 0);
                               } else {
                                 re.a(0);
                               }
@@ -817,7 +817,7 @@ final class jl {
                                     ah.field_a = null;
                                   }
                                   if (AccountCreationResultPanel.field_tb != null) {
-                                    jk.field_k.removeChildStream(AccountCreationResultPanel.field_tb);
+                                    DisplayMode.field_k.removeChildStream(AccountCreationResultPanel.field_tb);
                                     AccountCreationResultPanel.field_tb = null;
                                   }
                                   mj.a(dg.field_l, 12, 0, 12, 50);
@@ -948,12 +948,12 @@ final class jl {
                 a.field_a = false;
                 fc.field_e = fc.field_e - 1;
               }
-              jk.field_j = 0;
+              DisplayMode.field_j = 0;
               gi.field_g = true;
               m.field_f = null;
               ValidationStatusIcon.field_H = 0;
               if (WhirlpoolHasher.field_l == 2) {
-                jk.field_j = 1;
+                DisplayMode.field_j = 1;
               }
               fc.field_e = fc.field_e - (BitPacketBuffer.field_k << 1);
               MatchingFieldValidator.field_m = 1;
@@ -1048,7 +1048,7 @@ final class jl {
         int stackIn_40_0Lifetime1;
         int stackIn_40_1Lifetime1;
         var12 = StarCannon.field_A;
-        ba.a(95, jk.field_f, (byte) 44, 136, 368, 122);
+        ba.a(95, DisplayMode.field_f, (byte) 44, 136, 368, 122);
         var3 = 164;
         var4 = 134;
         if (param0) {
@@ -1119,7 +1119,7 @@ final class jl {
         if (stackIn_40_0Lifetime1 >= stackIn_40_1Lifetime1) {
           var6 = this.field_g;
         }
-        ba.a(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), jk.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
+        ba.a(128 + ((DropTargetWidgetContainer.field_y.field_r + DropTargetWidgetContainer.field_y.field_q << 1) + DropTargetWidgetContainer.field_y.field_p), DisplayMode.field_f, (byte) 14, 118, 408, 241 - DropTargetWidgetContainer.field_y.field_p);
         if (var6 != -1) {
           var7Lifetime1 = DropTargetWidgetContainer.field_y.field_q + DropTargetWidgetContainer.field_y.field_r;
           DropTargetWidgetContainer.field_y.drawCentred(AgeValidator.field_j[var6], 320, 247, 16777215, -1);
@@ -1150,15 +1150,15 @@ final class jl {
           DropTargetWidgetContainer.field_y.drawString(SoundCache.field_g, var3Lifetime1, var10, 65535, -1);
           var3Lifetime1 = var3Lifetime1 + DropTargetWidgetContainer.field_y.stringWidth(SoundCache.field_g);
           for (var11 = 0; var11 < s.field_b[var6]; var11++) {
-            el.field_J.draw(var3Lifetime1, -DropTargetWidgetContainer.field_y.field_p + var10);
-            var3Lifetime1 = var3Lifetime1 + el.field_J.field_u / 3;
+            RadialSelectorWidget.field_J.draw(var3Lifetime1, -DropTargetWidgetContainer.field_y.field_p + var10);
+            var3Lifetime1 = var3Lifetime1 + RadialSelectorWidget.field_J.field_u / 3;
           }
           return;
         }
         if (!MouseInput.a(33)) {
-          DropTargetWidgetContainer.field_y.drawCentred(jk.field_a, 320, 247 + DropTargetWidgetContainer.field_y.field_p * 5, 65535, -1);
+          DropTargetWidgetContainer.field_y.drawCentred(DisplayMode.field_a, 320, 247 + DropTargetWidgetContainer.field_y.field_p * 5, 65535, -1);
         } else {
-          DropTargetWidgetContainer.field_y.drawCentred(jk.field_a, 320, DropTargetWidgetContainer.field_y.field_p * 4 + 247, 65535, -1);
+          DropTargetWidgetContainer.field_y.drawCentred(DisplayMode.field_a, 320, DropTargetWidgetContainer.field_y.field_p * 4 + 247, 65535, -1);
           DropTargetWidgetContainer.field_y.drawCentred(MenuSelectionInput.field_g, 320, 247 + 7 * DropTargetWidgetContainer.field_y.field_p, 65535, -1);
         }
         return;

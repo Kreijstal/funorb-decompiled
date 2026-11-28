@@ -4,13 +4,13 @@
 import java.io.*;
 
 final class gk {
-    static tf field_d;
+    static DynamicTextParameterType field_d;
     static int field_f;
     static int field_e;
     static String field_a;
     static Sprite[] field_c;
     static String field_g;
-    static tf field_b;
+    static DynamicTextParameterType field_b;
 
     final static boolean a(boolean param0, int param1) {
         try {
@@ -124,9 +124,9 @@ final class gk {
     }
 
     static {
-        field_d = new tf(9, 0, 4, 1);
+        field_d = new DynamicTextParameterType(9, 0, 4, 1);
         field_a = "Waiting for extra data";
         field_g = "By clicking Create, you agree to the <%0><hotspot=0>Terms of Use</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
-        field_b = new tf(7, 0, 1, 1);
+        field_b = new DynamicTextParameterType(7, 0, 1, 1);
     }
 }

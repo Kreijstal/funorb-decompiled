@@ -15,12 +15,12 @@ final class oh {
         StringBuilder stackIn_41_1 = null;
         String stackIn_42_2 = null;
         RuntimeException decompiledCaughtException = null;
-        we[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;
         java.awt.Frame var8 = null;
         int var9 = 0;
-        we[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         int var7Lifetime1;
         var9 = Lexicominos.field_L ? 1 : 0;
@@ -29,7 +29,7 @@ final class oh {
             return null;
           }
           if (param4 == 0) {
-            var10 = gb.a((byte) -127, param5);
+            var10 = gb.enumerateDisplayModes((byte) -127, param5);
             var6 = var10;
             if (var6 == null) {
               return null;

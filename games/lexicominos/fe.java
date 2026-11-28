@@ -60,7 +60,7 @@ final class fe implements WidgetRenderer {
         try {
           var6_int = param1 + param3.field_t;
           var7 = param3.field_o + param0;
-          ae.a(true, param3.field_j, var7, param3.field_v, var6_int);
+          RadialSelectorWidget.a(true, param3.field_j, var7, param3.field_v, var6_int);
           var8 = BufferedRandomAccessFile.field_b[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_C) {

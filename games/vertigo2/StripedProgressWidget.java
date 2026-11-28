@@ -128,7 +128,7 @@ final class StripedProgressWidget extends UiWidget {
           while (var3_int < MusicPatch.field_y.length) {
             var5 = ClientException.field_f[var3_int];
             if (var5 >= 0) {
-              var6 = ao.a(120, MusicPatch.field_y[var3_int], true);
+              var6 = RadialSelectorWidget.a(120, MusicPatch.field_y[var3_int], true);
               var7 = -(var6 >> 1) + ni.field_a;
               var4 = var4 + vo.field_y;
               if (MusicPatchNode.a(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -hc.field_a + var7, (hc.field_a << 1) + var6)) {
@@ -151,8 +151,8 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void a(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
-        cl.field_c = qc.a(param2 + 7, "");
-        cl.field_c.a(0, false);
+        DisplayMode.field_c = qc.a(param2 + 7, "");
+        DisplayMode.field_c.a(0, false);
         if (param2 != -7) {
           return;
         }

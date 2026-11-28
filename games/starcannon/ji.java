@@ -179,7 +179,7 @@ final class ji {
             var10 = 100 / ((-53 - param3) / 63);
             var11 = param6;
             for (var12 = param1; var12 < param2; var12++) {
-              var13 = jk.field_c[var12];
+              var13 = DisplayMode.field_c[var12];
               if (!param4) {
                 stackIn_23_0 = fg.field_b[var13];
               } else {
@@ -187,13 +187,13 @@ final class ji {
               }
               var14 = stackIn_23_0;
               if (var7_int < var14) {
-                jk.field_c[var12] = jk.field_c[var8];
+                DisplayMode.field_c[var12] = DisplayMode.field_c[var8];
                 if (var9 > var14) {
                   var9 = var14;
                 }
                 incrementValue$0 = var8;
                 var8++;
-                jk.field_c[incrementValue$0] = var13;
+                DisplayMode.field_c[incrementValue$0] = var13;
               } else {
                 if (var11 < var14) {
                   var11 = var14;
@@ -206,11 +206,11 @@ final class ji {
           }
           for (var7_intLifetime1 = -1 + param2; param1 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param1; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = jk.field_c[var8Lifetime1];
-              var10Lifetime1 = jk.field_c[1 + var8Lifetime1];
+              var9Lifetime1 = DisplayMode.field_c[var8Lifetime1];
+              var10Lifetime1 = DisplayMode.field_c[1 + var8Lifetime1];
               if (mj.a(var9Lifetime1, param4, -24153, var10Lifetime1)) {
-                jk.field_c[var8Lifetime1] = var10Lifetime1;
-                jk.field_c[var8Lifetime1 + 1] = var9Lifetime1;
+                DisplayMode.field_c[var8Lifetime1] = var10Lifetime1;
+                DisplayMode.field_c[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }

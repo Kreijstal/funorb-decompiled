@@ -61,7 +61,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           bj.field_b = var17.readUnsignedShort(-1174051992);
           hc.field_a = new boolean[bj.field_b];
           gh.field_C = new int[bj.field_b];
-          gg.field_d = new int[bj.field_b];
+          AsyncUrlDownload.field_d = new int[bj.field_b];
           ac.field_d = new byte[bj.field_b][];
           og.field_c = new byte[bj.field_b][];
           ModalDialog.field_H = new int[bj.field_b];
@@ -77,7 +77,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             ModalDialog.field_H[var4Lifetime1] = var17.readUnsignedShort(-1174051992);
           }
           for (var4Lifetime2 = 0; bj.field_b > var4Lifetime2; var4Lifetime2++) {
-            gg.field_d[var4Lifetime2] = var17.readUnsignedShort(-1174051992);
+            AsyncUrlDownload.field_d[var4Lifetime2] = var17.readUnsignedShort(-1174051992);
           }
           for (var4Lifetime3 = 0; bj.field_b > var4Lifetime3; var4Lifetime3++) {
             gh.field_C[var4Lifetime3] = var17.readUnsignedShort(-1174051992);
@@ -92,7 +92,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           }
           var17.position = 0;
           for (var4Lifetime5 = param1; var4Lifetime5 < bj.field_b; var4Lifetime5++) {
-            var5 = gg.field_d[var4Lifetime5];
+            var5 = AsyncUrlDownload.field_d[var4Lifetime5];
             var6 = gh.field_C[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];

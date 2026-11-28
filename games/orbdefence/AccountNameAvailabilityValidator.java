@@ -34,7 +34,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param0;
             } else {
-              stackIn_9_0 = uj.field_b;
+              stackIn_9_0 = AsyncUrlDownload.field_b;
               return stackIn_9_0;
             }
           }

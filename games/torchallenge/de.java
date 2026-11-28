@@ -148,7 +148,7 @@ final class de {
             return;
           }
           var3 = FullscreenStatusDialog.field_hb[TextFieldValidator.field_j];
-          var4 = we.field_l[TextFieldValidator.field_j];
+          var4 = AsyncUrlDownload.field_l[TextFieldValidator.field_j];
           var5 = 200;
           var6 = var4 * var5;
           if (param0 != -131073) {

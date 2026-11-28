@@ -306,7 +306,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             stackIn_6_0 = -1;
             return stackIn_6_0;
           }
-          if (hh.field_b == tl.field_O) {
+          if (hh.field_b == MarkerSliderWidget.field_O) {
             oe.field_a = null;
             WhirlpoolHasher.field_p.position = 0;
             if (param0 != null) {
@@ -361,16 +361,16 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               WhirlpoolHasher.field_p.backpatchByteLength(WhirlpoolHasher.field_p.position - var9, (byte) 87);
             }
             qj.a(-1, param4 + 14656);
-            tl.field_O = eg.field_h;
+            MarkerSliderWidget.field_O = eg.field_h;
           }
-          if (tl.field_O == eg.field_h &&
+          if (MarkerSliderWidget.field_O == eg.field_h &&
             NameSuggestionsPanel.a(1, param4 ^ 5929)) {
             var9Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedByte(31760);
             LabeledWidgetContainer.field_N.position = 0;
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               td.field_m = new String[-100 + var9Lifetime1];
-              tl.field_O = kc.field_n;
+              MarkerSliderWidget.field_O = kc.field_n;
             } else {
               if (248 == var9Lifetime1) {
                 dd.setAppletStartupMarker((byte) 64, nb.a(param4 - 77));
@@ -385,13 +385,13 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
                 oe.field_a = new Boolean(eb.a(LabeledWidgetContainer.field_N, param4 + 126));
                 LabeledWidgetContainer.field_N.position = 0;
               } else {
-                tl.field_O = AlphaWidgetContainer.field_L;
+                MarkerSliderWidget.field_O = AlphaWidgetContainer.field_L;
                 t.field_b = var9Lifetime1;
                 gf.field_C = -1;
               }
             }
           }
-          if (tl.field_O == kc.field_n) {
+          if (MarkerSliderWidget.field_O == kc.field_n) {
             var9Lifetime2 = 2;
             if (NameSuggestionsPanel.a(var9Lifetime2, 5929)) {
               var10Lifetime1 = LabeledWidgetContainer.field_N.readUnsignedShort(-788751192);
@@ -408,7 +408,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
           }
-          if (AlphaWidgetContainer.field_L == tl.field_O &&
+          if (AlphaWidgetContainer.field_L == MarkerSliderWidget.field_O &&
             GameAppletShell.d(-29427)) {
             if (t.field_b != 255) {
               MusicPatchNode.field_p = LabeledWidgetContainer.field_N.readString((byte) -63);

@@ -309,7 +309,7 @@ final class MenuScreen {
                           }
                         }
                         if (this.field_f.c(0)) {
-                          pc.a(121);
+                          EmailValidationError.a(121);
                         }
                         if (this.field_f.e((byte) -57)) {
                           ProxyAuthenticationRequiredException.b((byte) -39);
@@ -507,7 +507,7 @@ final class MenuScreen {
           var8 = 16776960;
         }
         if (!IntrusiveNode.field_f[this.field_d]) {
-          uj.a(var10, var11, var5, w.field_b, var4, 2);
+          DisplayMode.a(var10, var11, var5, w.field_b, var4, 2);
         }
         var12 = BufferedSocket.field_b;
         var13 = -w.field_b[0].field_r + var11 + (-w.field_b[6].field_r + (-var12.field_F - var12.field_s));
@@ -839,7 +839,7 @@ final class MenuScreen {
           var3Lifetime2 = LoginPanel.field_P[this.field_d];
           var2Lifetime2 = jb.field_a[this.field_d];
           var6Lifetime1 = -var2Lifetime2 + var3Lifetime2 >> 1;
-          uj.a((var6Lifetime1 << 1) + 40, var7 + 50, -20 + var2Lifetime2, h.field_d, var4 - 20, 2);
+          DisplayMode.a((var6Lifetime1 << 1) + 40, var7 + 50, -20 + var2Lifetime2, h.field_d, var4 - 20, 2);
         }
         if (this.field_d == 0) {
           SocketConnector.field_g.drawCentred(uc.field_h[kb.field_b], 480, 95, 16776960, 1);
@@ -978,7 +978,7 @@ final class MenuScreen {
         int var4 = (4 + var3) * var2 + 60;
         int var5 = -var4 + 574 >> 1;
         ah.field_i[this.field_d] = -30 + var5 + var4;
-        uj.a(638, var4, 1, h.field_d, var5 - 30, 2);
+        DisplayMode.a(638, var4, 1, h.field_d, var5 - 30, 2);
         if (param0 <= 39) {
           field_c = (long[][]) null;
         }
@@ -1014,7 +1014,7 @@ final class MenuScreen {
         }
         regionExit1: {
           var3 = SocketConnector.field_g;
-          uj.a(638, 313, 1, h.field_d, 86, 2);
+          DisplayMode.a(638, 313, 1, h.field_d, 86, 2);
           if (!il.b(507)) {
             if (kh.field_c == null) {
               kh.field_c = mb.a(15, 1, (byte) 123, 10, 3);

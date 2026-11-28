@@ -786,7 +786,7 @@ final class GameScreen {
           var8Lifetime2 = ue.field_j[3];
           var6Lifetime2 = ue.field_j[1];
           var7Lifetime2 = ue.field_j[2];
-          var28 = we.field_m[ok.field_b + 1];
+          var28 = AsyncUrlDownload.field_m[ok.field_b + 1];
           SoftwareRasterizer.saveClip(pf.field_g);
           SoftwareRasterizer.setClip(var24 + var5_intLifetime1, var24 + var6Lifetime2, -var24 + (var7Lifetime2 + var5_intLifetime1), -var24 + var8Lifetime2 + var6Lifetime2);
           var5_intLifetime1 = var5_intLifetime1 + (var7Lifetime2 - var28.fullWidth >> 1);
@@ -1493,7 +1493,7 @@ final class GameScreen {
               var7 = ValidationStatusWidget.field_cb[1];
             }
             GzipDecoder.drawNineSlice(var7, var5, var4, (byte) 106, var3, var2_int);
-            var6 = we.field_m[var9 + 1];
+            var6 = AsyncUrlDownload.field_m[var9 + 1];
             SoftwareRasterizer.saveClip(pf.field_g);
             var2_int = var2_int + var8;
             var3 = var8 + var3;
@@ -1545,7 +1545,7 @@ final class GameScreen {
           var4 = 320 + (320 - var3.fullWidth) / 2;
           var5 = TextLayout.field_d[1][param0];
           var3.drawAdditiveWithIntensity(var4 - 8, -8 + var5, 256);
-          var3Lifetime1 = we.field_m[ok.field_b + 1];
+          var3Lifetime1 = AsyncUrlDownload.field_m[ok.field_b + 1];
           var3Lifetime1.drawTransparent(var4, var5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2606,7 +2606,7 @@ final class GameScreen {
           var17Lifetime1 = SoundCache.field_c;
           var12Lifetime1 = ArchiveRequest.field_q;
           var10Lifetime1 = 100;
-          var6Lifetime1 = we.field_m[ok.field_b + 1];
+          var6Lifetime1 = AsyncUrlDownload.field_m[ok.field_b + 1];
           var5Lifetime1 = 15245826;
           var15Lifetime1 = 2;
           var3Lifetime1 = qc.field_c;
@@ -4615,7 +4615,7 @@ final class GameScreen {
             SoftwareRasterizer.saveClip(DebouncedFieldValidator.field_f);
           }
           this.c(false);
-          var8_int = ja.a((byte) 109, ResourceArchive.field_n[param4].field_L) ? 1 : 0;
+          var8_int = DisplayMode.a((byte) 109, ResourceArchive.field_n[param4].field_L) ? 1 : 0;
           stackIn_8_0 = (ResourceArchive.field_n[param4].field_L != 17) ? 0 : 1;
           var9 = stackIn_8_0;
           var10 = 0;
@@ -4796,7 +4796,7 @@ final class GameScreen {
               var15 = ue.field_j[2];
               var13 = var13 + var8;
               var15 = -(var8 * 2) + var15;
-              var11 = we.field_m[1 + ok.field_b];
+              var11 = AsyncUrlDownload.field_m[1 + ok.field_b];
               var14 = var8 + var14;
               var16_int = ue.field_j[3];
               var16_int = var16_int - var8 * 2;
@@ -4838,7 +4838,7 @@ final class GameScreen {
             var26 = var18;
             var27 = var19;
             var28 = var20;
-            var11 = we.field_m[ok.field_b + 1];
+            var11 = AsyncUrlDownload.field_m[ok.field_b + 1];
             var14 = 32 + (var14 + ((var16_int >> 1) - (var11.fullHeight >> 1) >> 1));
             var13 = (-(var11.fullWidth >> 1) + var15 >> 1) + var13;
             var16_int = var11.fullHeight >> 1;
@@ -4892,7 +4892,7 @@ final class GameScreen {
               var5 = LabeledWidgetContainer.field_I[var13][3];
               var9 = var3 + var5;
               var12 = ValidationStatusWidget.field_cb[0];
-              var11 = we.field_m[var13 + 1];
+              var11 = AsyncUrlDownload.field_m[var13 + 1];
               var10 = (-var3 + var9) * ViewportSizingController.field_b / (aa.field_f >> 2);
               var3 = var3 + var10;
               var7 = 255 * (-ViewportSizingController.field_b + (aa.field_f >> 2)) / (aa.field_f >> 2);
@@ -4934,22 +4934,22 @@ final class GameScreen {
                 || var17 == 2
                 ) ? var17 : -1) {
                 case 0:
-                  var16 = we.field_c[28][0];
+                  var16 = AsyncUrlDownload.field_c[28][0];
                   {
                     break;
                   }
                 case 1:
-                  var16 = we.field_c[29][0];
+                  var16 = AsyncUrlDownload.field_c[29][0];
                   {
                     break;
                   }
                 case 2:
-                  var16 = we.field_c[30][0];
+                  var16 = AsyncUrlDownload.field_c[30][0];
                   {
                     break;
                   }
                 default:
-                  var16 = we.field_c[28][0];
+                  var16 = AsyncUrlDownload.field_c[28][0];
               }
               var17 = 24;
               ArchiveIndex.field_x.drawCentred(var16, (var14 >> 1) + var2_int, 18 + (var3 + (-var17 + var5 >> 1)), 0, -1);
@@ -4985,7 +4985,7 @@ final class GameScreen {
               var6 = ViewportSizingController.field_b * 255 / (aa.field_f >> 2);
               var9 = var3 + var5;
               var12 = ValidationStatusWidget.field_cb[0];
-              var11 = we.field_m[var13 + 1];
+              var11 = AsyncUrlDownload.field_m[var13 + 1];
               if (oj.field_d == null) {
                 oj.field_d = new Sprite(640, 480);
               }
@@ -5006,22 +5006,22 @@ final class GameScreen {
               var17 = var13;
               switch (var17) {
                 case 0:
-                  var16 = we.field_c[28][0];
+                  var16 = AsyncUrlDownload.field_c[28][0];
                   {
                     break;
                   }
                 case 1:
-                  var16 = we.field_c[29][0];
+                  var16 = AsyncUrlDownload.field_c[29][0];
                   {
                     break;
                   }
                 case 2:
-                  var16 = we.field_c[30][0];
+                  var16 = AsyncUrlDownload.field_c[30][0];
                   {
                     break;
                   }
                 default:
-                  var16 = we.field_c[28][0];
+                  var16 = AsyncUrlDownload.field_c[28][0];
               }
               var17 = 24;
               ArchiveIndex.field_x.drawCentred(var16, var2_int + (var14 >> 1), var3 + ((var5 - var17 >> 1) + 18), 0, -1);
@@ -5939,9 +5939,9 @@ final class GameScreen {
             var9 = wj.field_c;
           }
           var10 = TextHotspotBounds.field_p[this.screenId][param1];
-          var11 = we.field_c[var10][0];
+          var11 = AsyncUrlDownload.field_c[var10][0];
           if (var10 == 31) {
-            stackIn_19_0 = we.field_c[var10];
+            stackIn_19_0 = AsyncUrlDownload.field_c[var10];
             if (!bl.field_U) {
               stackIn_20_1 = 1;
             } else {
@@ -5950,7 +5950,7 @@ final class GameScreen {
             var11 = stackIn_19_0[stackIn_20_1];
           }
           if (20 == var10) {
-            stackIn_27_0 = we.field_c[var10];
+            stackIn_27_0 = AsyncUrlDownload.field_c[var10];
             if (this.screenId != 0) {
               stackIn_28_1 = 1;
             } else {
@@ -5960,7 +5960,7 @@ final class GameScreen {
           }
           if (var10 == 5 &&
             this.screenId == 9) {
-            var11 = we.field_c[20][1];
+            var11 = AsyncUrlDownload.field_c[20][1];
           }
           if (var11 == null) {
             var11 = oh.field_a;
@@ -6405,7 +6405,7 @@ final class GameScreen {
           }
           this.c(false);
           var9_int = AccountServiceResult.field_k % param0;
-          var10 = ja.a((byte) 107, param3) ? 1 : 0;
+          var10 = DisplayMode.a((byte) 107, param3) ? 1 : 0;
           stackIn_7_0 = (ResourceArchive.field_n[param7].field_L != 17) ? 0 : 1;
           var11 = stackIn_7_0;
           var12 = NanoFrameTimer.field_l ? 1 : 0;

@@ -67,12 +67,12 @@ final class DiskCacheWorker implements Runnable {
     final static void a(byte param0) {
         if (param0 == -6) {
           DelayedPacket.field_t = false;
-          sc.field_g.readUnsignedByte(32270);
+          AsyncUrlDownload.field_g.readUnsignedByte(32270);
           return;
         }
         field_c = -21L;
         DelayedPacket.field_t = false;
-        sc.field_g.readUnsignedByte(32270);
+        AsyncUrlDownload.field_g.readUnsignedByte(32270);
     }
 
     public static void clearStaticReferences(int param0) {

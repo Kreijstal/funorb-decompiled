@@ -455,11 +455,11 @@ abstract class ResizableModalDialog extends ModalDialog {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
-        ja[] var7 = null;
+        DisplayMode[] var7 = null;
         int var8_int = 0;
         java.awt.Frame var8 = null;
         int var10 = 0;
-        ja[] var11 = null;
+        DisplayMode[] var11 = null;
         PlatformTask var12 = null;
         var10 = TorChallenge.field_F ? 1 : 0;
         try {
@@ -468,7 +468,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             return null;
           }
           if (param2 == 0) {
-            var11 = uc.a(-76, param4);
+            var11 = RadialSelectorWidget.enumerateDisplayModes(-76, param4);
             var7 = var11;
             if (var7 == null) {
               stackIn_7_0 = null;

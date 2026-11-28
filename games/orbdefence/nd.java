@@ -49,14 +49,14 @@ final class nd {
             if (AccountRegistrationPanel.l(-28)) {
               if (TextFieldValidator.field_k == 0) {
                 CrossfadingMidiPcmStream.a(param2, true, false);
-                kg.a(0, (byte) -83, 0, param1);
+                kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
               } else {
                 PasswordValidator.a(0, param1);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               NetworkArchiveRequest.a(320, false, 240);
-              kg.a(0, (byte) -83, 0, param1);
+              kg.drawRasterToCanvas(0, (byte) -83, 0, param1);
             }
           }
           if (param0 > -43) {

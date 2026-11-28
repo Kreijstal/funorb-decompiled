@@ -42,7 +42,7 @@ final class dj {
         if (!ii.field_m.tryLoadAllGroups(0)) {
           return db.field_b + " - " + ii.field_m.getArchiveLoadPercent(true) + "%";
         }
-        return eg.field_h;
+        return DisplayMode.field_h;
     }
 
     public static void clearStaticReferences(int param0) {

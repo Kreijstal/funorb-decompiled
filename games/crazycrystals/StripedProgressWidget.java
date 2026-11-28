@@ -309,7 +309,7 @@ final class StripedProgressWidget extends UiWidget {
               if (uo.field_o == 3) {
                 WhirlpoolHasher.a(lp.field_c, var4, 5, (byte) 102, 5);
                 WhirlpoolHasher.a(cl.field_i, var4, 10, (byte) -67, 10);
-                WhirlpoolHasher.a(jp.field_b, var4, 13, (byte) 101, 13);
+                WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
                 WhirlpoolHasher.a(hm.field_a, var4, 19, (byte) -57, 19);
               } else {
                 WhirlpoolHasher.a(g.field_a, var4, 3, (byte) 119, 3);

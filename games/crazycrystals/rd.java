@@ -12,24 +12,24 @@ abstract class rd extends oh {
           return q.field_a[ma.field_n[param1]].field_d;
         }
         String var4 = (String) null;
-        rd.a(false, (String) null);
+        rd.validateEmailDomain(false, (String) null);
         return q.field_a[ma.field_n[param1]].field_d;
     }
 
-    final static jp a(boolean param0, String param1) {
+    final static EmailValidationError validateEmailDomain(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        jp var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        jp stackIn_3_0 = null;
-        jp stackIn_8_0 = null;
-        jp stackIn_12_0 = null;
-        jp stackIn_17_0 = null;
-        jp stackIn_20_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_12_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -61,7 +61,7 @@ abstract class rd extends oh {
               return stackIn_20_0;
             }
             var6 = var4[var5];
-            var7 = w.a((byte) -44, var6);
+            var7 = w.validateEmailDomainLabel((byte) -44, var6);
             if (var7 == null) {
               var5++;
               continue;

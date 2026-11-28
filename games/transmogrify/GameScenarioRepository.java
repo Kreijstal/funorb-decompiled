@@ -88,7 +88,7 @@ final class GameScenarioRepository {
             }
             if (InteractiveWidget.field_z == lb.field_e &&
               TextLayout.a(8, 0)) {
-              fd.field_g = WordLanguage.field_l.readLong((byte) -115);
+              MenuPageLayouts.field_g = WordLanguage.field_l.readLong((byte) -115);
               WordLanguage.field_l.position = 0;
               tb.a(FullscreenStatusDialog.field_V, param0, param3, param4, 122);
               InteractiveWidget.field_z = DisplayNameSelectionPanel.field_I;
@@ -211,7 +211,7 @@ final class GameScenarioRepository {
             }
             if (null == LoginCredentialType.field_b) {
               if (MusicPatchPcmStream.field_k) {
-                if (mc.b(true) <= 30000L) {
+                if (mc.getMillisSinceLastPacketRead(true) <= 30000L) {
                   Transmogrify.field_B = AlternateUsernameLoginCredentials.field_s;
                 } else {
                   Transmogrify.field_B = LoadingCanvasPresenter.field_h;
@@ -389,9 +389,9 @@ final class GameScenarioRepository {
             for (var7_int = 1; var4 > var7_int; var7_int++) {
               NanoFrameTimer.field_k[var7_int] = var14.readString(12248);
             }
-            he.prepareLeaderboardWorkingArrays(var6, var4, 24070);
+            PendingServiceAcknowledgement.prepareLeaderboardWorkingArrays(var6, var4, 24070);
             for (var7_intLifetime1 = 0; var7_intLifetime1 < var4; var7_intLifetime1++) {
-              th.a(101, var16);
+              th.readPackedScoreRow(101, var16);
               if (0 != var7_intLifetime1) {
                 EmailFormatValidator.a(BoundedRandomAccessFile.field_e, IsaacRandom.field_b, DiskArchiveRequest.field_x, RasterStateSnapshot.field_j, var7_intLifetime1, false);
               } else {
@@ -411,7 +411,7 @@ final class GameScenarioRepository {
               var20[0][1 + var11 * 4] = bh.field_a[var12];
               var20[0][2 + 4 * var11] = AccountRequestState.field_a[var12];
               var20[0][var11 * 4 + 3] = PasswordValidator.field_j[var12];
-              if (UiWidget.a(NanoFrameTimer.field_k[var12], (byte) -128) &&
+              if (UiWidget.isLocalPlayerName(NanoFrameTimer.field_k[var12], (byte) -128) &&
                 AccountRequestState.field_a[var12] + bh.field_a[var12] + PasswordValidator.field_j[var12] == 0) {
                 var7[0][var11] = null;
                 var11--;
@@ -429,7 +429,7 @@ final class GameScenarioRepository {
               var20[1][var15 * 4 + 1] = bh.field_a[var12Lifetime1];
               var20[1][2 + var15 * 4] = AccountRequestState.field_a[var12Lifetime1];
               var20[1][3 + var15 * 4] = PasswordValidator.field_j[var12Lifetime1];
-              if (UiWidget.a(NanoFrameTimer.field_k[var12Lifetime1], (byte) -111) &&
+              if (UiWidget.isLocalPlayerName(NanoFrameTimer.field_k[var12Lifetime1], (byte) -111) &&
                 PasswordValidator.field_j[var12Lifetime1] + (bh.field_a[var12Lifetime1] + AccountRequestState.field_a[var12Lifetime1]) == 0) {
                 var7[1][var15] = null;
                 var15--;

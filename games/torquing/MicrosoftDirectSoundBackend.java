@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MicrosoftDirectSoundBackend implements iq {
+final class MicrosoftDirectSoundBackend implements AudioBackendMarker {
     private com.ms.directX.DSBufferDesc[] field_b;
     private com.ms.directX.DSCursors[] field_a;
 

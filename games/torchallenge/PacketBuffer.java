@@ -305,7 +305,7 @@ class PacketBuffer extends IntrusiveNode {
               if (TextLineMetrics.field_c.a(true) == AccountCreationResultPanel.field_Db) {
                 sd.field_e.rememberLoginMethod(gi.b(12476), param5);
               } else {
-                if (TextLineMetrics.field_c.a(true) == ja.field_g) {
+                if (TextLineMetrics.field_c.a(true) == DisplayMode.field_g) {
                   UiComponent.field_x.rememberLoginMethod(gi.b(12476), false);
                 }
               }

@@ -42,7 +42,7 @@ final class rd extends wh {
             stackIn_2_0 = (IndexedSprite[]) null;
             return stackIn_2_0;
           }
-          if (fl.a(param0, param3, param2, (byte) -98)) {
+          if (DisplayMode.a(param0, param3, param2, (byte) -98)) {
             return RegistrationAgreementPane.k(24782);
           }
           return null;

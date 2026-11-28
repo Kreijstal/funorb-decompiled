@@ -56,7 +56,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         if (null != this.field_B) {
-          ai.field_h.drawParagraph(this.field_B, 20 + (param2 + this.field_r), 15 + param0 + this.field_j, -40 + this.field_g, this.field_f, 16777215, -1, 1, 0, ai.field_h.field_o);
+          AsyncUrlDownload.field_h.drawParagraph(this.field_B, 20 + (param2 + this.field_r), 15 + param0 + this.field_j, -40 + this.field_g, this.field_f, 16777215, -1, 1, 0, AsyncUrlDownload.field_h.field_o);
         }
         if (null != this.field_H) {
           SoftwareRasterizer.drawHorizontalLine(10 + param2, 134 + param0, this.field_g - 20, 4210752);
@@ -298,7 +298,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_G.field_t = sl.field_n;
           }
           this.field_j = 15;
-          var7 = ai.field_h;
+          var7 = AsyncUrlDownload.field_h;
           if (this.field_B != null) {
             this.field_j = this.field_j + (5 + var7.textHeight(this.field_B, -40 + this.field_g, var7.field_o));
           }

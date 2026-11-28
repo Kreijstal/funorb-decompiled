@@ -142,7 +142,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         try {
           var40 = new GridPoint();
           mg.field_c = 0;
-          ak.field_f = 0;
+          DisplayMode.field_f = 0;
           FullscreenStatusDialog.field_db = 0;
           lj.field_q = 0;
           nl.field_b = 0;
@@ -629,16 +629,16 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (eh.field_g > 0 &&
             hg.field_e == 1) {
             var14Lifetime1 = 0;
-            if (50 <= ak.field_f) {
+            if (50 <= DisplayMode.field_f) {
               var14Lifetime1++;
             }
-            if (150 <= ak.field_f) {
+            if (150 <= DisplayMode.field_f) {
               var14Lifetime1++;
             }
-            if (ak.field_f >= 400) {
+            if (DisplayMode.field_f >= 400) {
               var14Lifetime1++;
             }
-            if (ak.field_f >= 700) {
+            if (DisplayMode.field_f >= 700) {
               var14Lifetime1++;
             }
             if (32 > eh.field_g) {
@@ -824,7 +824,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           var3_int = -8 / ((-24 - param0) / 35);
           if (this.getValidationStatus(param1, (byte) -54) != bi.field_d) {
-            return ak.field_g;
+            return DisplayMode.field_g;
           }
           stackIn_7_0 = AgeValidator.field_r;
           return stackIn_7_0;

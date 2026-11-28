@@ -102,17 +102,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_A = null;
     }
 
-    final static jp a(String param0, byte param1) {
+    final static EmailValidationError validateEmailAddress(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        jp var5 = null;
+        EmailValidationError var5 = null;
         String var6 = null;
-        jp stackIn_4_0 = null;
-        jp stackIn_8_0 = null;
-        jp stackIn_13_0 = null;
-        jp stackIn_15_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -131,9 +131,9 @@ abstract class ModalDialog extends DequeWidgetContainer {
               ModalDialog.a((java.applet.Applet) null, -12L, (String) null, -98, (String) null);
             }
             var4 = param0.substring(var2_int + 1);
-            var5 = MouseWheelInput.a(var3, true);
+            var5 = MouseWheelInput.validateEmailLocalPart(var3, true);
             if (var5 == null) {
-              stackIn_15_0 = rd.a(true, var4);
+              stackIn_15_0 = rd.validateEmailDomain(true, var4);
               return stackIn_15_0;
             }
             stackIn_13_0 = var5;

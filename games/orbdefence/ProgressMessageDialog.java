@@ -237,7 +237,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     public void onWidgetActivated(byte param0, int param1, int param2, InteractiveWidget param3, int param4) {
         try {
           if (!this.field_eb) {
-            AlphaWidgetContainer.a("tochangedisplayname.ws", (byte) -93, uj.b((byte) -120));
+            AlphaWidgetContainer.a("tochangedisplayname.ws", (byte) -93, AsyncUrlDownload.b((byte) -120));
           } else {
             il.a(3, 0);
             this.closeDialog(4210752);

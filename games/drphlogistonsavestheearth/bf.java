@@ -2392,7 +2392,7 @@ final class bf {
             }
             if (decompiledFrameRemainder1) {
               this.field_F = ByteStorage.field_b;
-              this.field_n = tl.field_I;
+              this.field_n = MarkerSliderWidget.field_I;
               decompiledFrameRemainder1 = (var11 != 0);
             }
           }

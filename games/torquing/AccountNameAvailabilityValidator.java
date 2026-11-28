@@ -331,7 +331,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!va.a(-21369, var4)) {
+          if (!RadialSelectorWidget.a(-21369, var4)) {
             stackIn_3_0 = so.field_u;
             return stackIn_3_0;
           }

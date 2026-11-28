@@ -79,13 +79,13 @@ final class GameCanvas extends java.awt.Canvas {
         StringBuilder stackIn_41_1 = null;
         String stackIn_42_2 = null;
         RuntimeException decompiledCaughtException = null;
-        al[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var8 = 0;
         int var9 = 0;
-        al[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         int var8Lifetime1;
         var9 = CrazyCrystals.field_B;
@@ -95,7 +95,7 @@ final class GameCanvas extends java.awt.Canvas {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param5 == 0) {
-            var10 = ri.a(param4, (byte) 27);
+            var10 = ri.enumerateDisplayModes(param4, (byte) 27);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

@@ -14,7 +14,7 @@ final class rf {
         field_e = null;
         if (param0 != 0) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          rf.a((PlatformTaskDispatcher) null, false);
+          rf.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
         }
     }
 
@@ -69,19 +69,19 @@ final class rf {
         ModalDialogHost.field_H = 0;
     }
 
-    final static ji[] a(PlatformTaskDispatcher param0, boolean param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, boolean param1) {
         int var5 = 0;
-        ji[] stackIn_4_0 = null;
-        ji[] stackIn_10_0 = null;
-        ji[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_10_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        ji[] var4 = null;
-        ji var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTaskDispatcher var8 = null;
         PlatformTask var9 = null;
@@ -90,7 +90,7 @@ final class rf {
         var7 = TrackController.field_F ? 1 : 0;
         try {
           if (!param0.isFullscreenAvailable(-4)) {
-            stackIn_4_0 = new ji[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var9 = param0.requestDisplayModes(75);
@@ -98,19 +98,19 @@ final class rf {
             wl.sleepMillis(10L, false);
           }
           if (var9.status == 2) {
-            stackIn_10_0 = new ji[]{};
+            stackIn_10_0 = new DisplayMode[]{};
             return stackIn_10_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new ji[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           if (param1) {
             var8 = (PlatformTaskDispatcher) null;
-            rf.a((PlatformTaskDispatcher) null, false);
+            rf.enumerateDisplayModes((PlatformTaskDispatcher) null, false);
           }
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new ji();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_f = var3[var5 << 2];
             var6.field_c = var3[(var5 << 2) + 1];

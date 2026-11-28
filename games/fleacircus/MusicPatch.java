@@ -559,7 +559,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[1 + var29Lifetime3Lifetime1];
               var32 = (-var27Lifetime6Lifetime1 + var30) * var28 + (var30 - var27Lifetime6Lifetime1) / 2;
               for (var33 = var27Lifetime6Lifetime1; var30 > var33; var33++) {
-                var34 = re.a(var32, -var27Lifetime6Lifetime1 + var30, false);
+                var34 = re.floorDivideByPositiveDivisor(var32, -var27Lifetime6Lifetime1 + var30, false);
                 this.field_o[var33] = (byte)(var34 * this.field_o[var33] + 32 >> 6);
                 var32 = var32 + (-var28 + var31);
               }
@@ -598,7 +598,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime7Lifetime1;
               var33Lifetime1 = var37;
               while (var37 < var30Lifetime1Lifetime1) {
-                var34Lifetime1 = re.a(var32Lifetime1, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1, false);
+                var34Lifetime1 = re.floorDivideByPositiveDivisor(var32Lifetime1, -var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1, false);
                 var35 = var34Lifetime1 + (this.field_r[var37] & 255);
                 if (var35 < 0) {
                   var35 = 0;

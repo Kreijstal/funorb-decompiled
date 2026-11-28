@@ -221,7 +221,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         break;
                       case 5:
                         if (this.microsoftJvm) {
-                          var8.result = this.field_q.a((byte) 106);
+                          var8.result = this.field_q.listDisplayModes((byte) 106);
                         } else {
                           var8.result = Class.forName("AwtFullscreenBridge").getMethod("listmodes", new Class[]{}).invoke(this.field_d, new Object[]{});
                         }
@@ -294,7 +294,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         break;
                       case 7:
                         if (this.microsoftJvm) {
-                          this.field_q.a(-16986, (java.awt.Frame) (var8.objectArgument));
+                          this.field_q.restoreWindowedDisplayMode(-16986, (java.awt.Frame) (var8.objectArgument));
                         } else {
                           Class.forName("AwtFullscreenBridge").getMethod("exit", new Class[]{}).invoke(this.field_d, new Object[]{});
                         }
@@ -304,7 +304,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         var8.result = var13;
                         var13.setResizable(false);
                         if (this.microsoftJvm) {
-                          this.field_q.a(70, var8.secondaryIntArgument >> 16, var8.secondaryIntArgument & 65535, var13, 65535 & var8.intArgument, var8.intArgument >>> 16);
+                          this.field_q.enterExclusiveFullscreen(70, var8.secondaryIntArgument >> 16, var8.secondaryIntArgument & 65535, var13, 65535 & var8.intArgument, var8.intArgument >>> 16);
                         } else {
                           Class.forName("AwtFullscreenBridge").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_d, new Object[]{var13, new Integer(var8.intArgument >>> 16), new Integer(var8.intArgument & 65535), new Integer(var8.secondaryIntArgument >> 16), new Integer(65535 & var8.secondaryIntArgument)});
                         }

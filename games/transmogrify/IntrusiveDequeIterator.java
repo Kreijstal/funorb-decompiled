@@ -89,7 +89,7 @@ final class IntrusiveDequeIterator {
               var6 = uc.measureOverlayText(AsyncUrlDownload.field_f[var3_int], false, true);
               var7 = -(var6 >> 1) + MidiNoteMask.field_j;
               var4 = var4 + DialogMessagePane.field_D;
-              if (q.containsPoint(param2, (byte) 12, var4, (PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
+              if (EmailValidationError.containsPoint(param2, (byte) 12, var4, (PendingAchievementSubmission.field_o << 1) + ClientConnectionState.field_c, param1, var7 - EmailFormatValidator.field_m, var6 + (EmailFormatValidator.field_m << 1))) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
               }
@@ -143,7 +143,7 @@ final class IntrusiveDequeIterator {
           this.field_b = var3.next;
           if (param1 != 95) {
             var4 = (String) null;
-            IntrusiveDequeIterator.a((String) null, 56);
+            IntrusiveDequeIterator.validateEmailAddress((String) null, 56);
           }
           stackIn_10_0 = var3;
           return stackIn_10_0;
@@ -206,16 +206,16 @@ final class IntrusiveDequeIterator {
         return var6.toString();
     }
 
-    final static q a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        q var5 = null;
-        q stackIn_4_0 = null;
-        q stackIn_8_0 = null;
-        q stackIn_11_0 = null;
-        q stackIn_15_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -232,7 +232,7 @@ final class IntrusiveDequeIterator {
             var4 = param0.substring(var2_int + 1);
             var5 = lb.validateEmailLocalPart(var3, 5507);
             if (param1 != 2993) {
-              stackIn_11_0 = (q) null;
+              stackIn_11_0 = (EmailValidationError) null;
               return stackIn_11_0;
             }
             if (var5 == null) {

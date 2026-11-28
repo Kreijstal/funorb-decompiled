@@ -128,7 +128,7 @@ class UiWidget extends IntrusiveNode {
         AlphaWidgetContainer.field_y = 0;
     }
 
-    final static int d(int param0) {
+    final static int getLoginWaitTicks(int param0) {
         if (param0 != -20493) {
           return 104;
         }
@@ -361,7 +361,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean isLocalPlayerName(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CharSequence var3 = null;

@@ -29,7 +29,7 @@ final class DisplayModeEnumerator implements com.ms.directX.IEnumModesCallback {
         }
     }
 
-    final void a(java.awt.Frame param0, int param1) {
+    final void restoreWindowedDisplayMode(java.awt.Frame param0, int param1) {
         this.field_b.restoreDisplayMode();
         if (param1 != 0) {
           return;
@@ -37,7 +37,7 @@ final class DisplayModeEnumerator implements com.ms.directX.IEnumModesCallback {
         this.field_b.setCooperativeLevel((java.awt.Component) ((Object) param0), 8);
     }
 
-    final void a(int param0, int param1, byte param2, int param3, int param4, java.awt.Frame param5) {
+    final void enterExclusiveFullscreen(int param0, int param1, byte param2, int param3, int param4, java.awt.Frame param5) {
         com.ms.awt.WComponentPeer var7 = null;
         int var8 = 0;
         com.ms.awt.WComponentPeer var7Lifetime1;
@@ -67,7 +67,7 @@ final class DisplayModeEnumerator implements com.ms.directX.IEnumModesCallback {
         param5.requestFocus();
     }
 
-    final int[] a(byte param0) {
+    final int[] listDisplayModes(byte param0) {
         int[] var3 = null;
         this.field_b.enumDisplayModes(0, (com.ms.directX.DDSurfaceDesc) null, (com.ms.com.IUnknown) null, (com.ms.directX.IEnumModesCallback) (this));
         field_a = new int[field_c];

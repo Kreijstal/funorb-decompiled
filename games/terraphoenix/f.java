@@ -25,7 +25,7 @@ final class f implements WidgetActionListener {
     }
 
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {
-        gh var14 = null;
+        RadialSelectorWidget var14 = null;
         int var7 = 0;
         int var8 = 0;
         int var13 = 0;
@@ -36,7 +36,7 @@ final class f implements WidgetActionListener {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          var14 = !(param1 instanceof gh) ? null : (gh) (param1);
+          var14 = !(param1 instanceof RadialSelectorWidget) ? null : (RadialSelectorWidget) (param1);
           SoftwareRasterizer.fillRectangle(param2 + param1.x, param1.y + param0, param1.width, param1.height, this.field_d);
           if (param3 != -24381) {
             this.field_b = 13;

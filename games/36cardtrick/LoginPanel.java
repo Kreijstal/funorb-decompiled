@@ -127,7 +127,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             this.field_H = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_D) {
-              this.field_M = new InteractiveWidget(mg.field_K, (WidgetEventListener) (this));
+              this.field_M = new InteractiveWidget(SoftwareMeshGeometry.field_K, (WidgetEventListener) (this));
             }
           } else {
             this.field_I = new InteractiveWidget(tc.field_c, (WidgetEventListener) null);
@@ -135,7 +135,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_J.field_B = false;
           }
           this.field_J.field_v = (WidgetRenderer) ((Object) new r(10000536));
-          this.field_K.field_v = (WidgetRenderer) ((Object) new rl(10000536));
+          this.field_K.field_v = (WidgetRenderer) ((Object) new UiFontTextWidgetRenderer(10000536));
           var6 = new ki();
           this.field_I.field_v = (WidgetRenderer) ((Object) var6);
           if (null != this.field_H) {

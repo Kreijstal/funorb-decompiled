@@ -592,7 +592,7 @@ final class BufferedCacheFile {
               SingleChildWidgetContainer.field_E = (var3Lifetime1 / 2 + 9 * SingleChildWidgetContainer.field_E) / 10;
               ArchiveSource.field_c = (9 * ArchiveSource.field_c + (var2Lifetime3 - 320)) / 10;
             }
-            be.c(false);
+            RadialSelectorWidget.c(false);
           }
           if (kd.currentScreenIndex == -1) {
             while (DelegatingCanvas.a((byte) -56)) {

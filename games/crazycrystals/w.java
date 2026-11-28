@@ -73,16 +73,16 @@ final class w extends IntrusiveNode {
         }
     }
 
-    final static jp a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        jp stackIn_4_0 = null;
-        jp stackIn_8_0 = null;
-        jp stackIn_18_0 = null;
-        jp stackIn_21_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         Object stackIn_26_0 = null;
         RuntimeException stackIn_29_0 = null;
         StringBuilder stackIn_29_1 = null;
@@ -119,7 +119,7 @@ final class w extends IntrusiveNode {
           }
           field_g = 54;
           stackIn_26_0 = null;
-          return (jp) (stackIn_26_0);
+          return (EmailValidationError) (stackIn_26_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

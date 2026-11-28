@@ -4,7 +4,7 @@
 final class h {
     static String field_f;
     static Sprite[] field_d;
-    static pc field_a;
+    static EmailValidationError field_a;
     static Sprite field_b;
     static String field_e;
     static String field_c;
@@ -70,7 +70,7 @@ final class h {
 
     static {
         field_f = "Menu";
-        field_a = new pc();
+        field_a = new EmailValidationError();
         field_c = "Fire: Left mouse button";
         field_e = "Please send me news and updates (I can unsubscribe at any time)";
     }

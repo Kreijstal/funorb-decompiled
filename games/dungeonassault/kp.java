@@ -19,7 +19,7 @@ final class kp {
             ac.field_B.writeCipheredByte((byte) -87, 1);
             op.a(0, 0);
           }
-          tl.a(param0 - 72);
+          AsyncUrlDownload.a(param0 - 72);
           if (param0 != 1) {
             field_b = (ef) null;
             return;
@@ -33,7 +33,7 @@ final class kp {
           ac.field_B.writeCipheredByte((byte) -87, 1);
           op.a(0, 0);
         }
-        tl.a(param0 - 72);
+        AsyncUrlDownload.a(param0 - 72);
         if (param0 == 1) {
           return;
         }

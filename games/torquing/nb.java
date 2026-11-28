@@ -143,9 +143,9 @@ final class nb extends am {
         if (param1 >= -87) {
           return;
         }
-        bp.field_f = param2;
+        EmailValidationError.field_f = param2;
         TextLineMetrics.field_d = param4;
-        bp.field_e = param3;
+        EmailValidationError.field_e = param3;
     }
 
     final static void b(int param0) {

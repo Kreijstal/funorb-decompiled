@@ -112,7 +112,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9 = param0 + this.field_o;
           var10 = var38.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var38.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (ai.field_A != var6 &&
-            var6 != nd.field_P) {
+            var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
               var20 = ja.field_n[2];
               var20.drawAdditive(var9, var10 - (var20.field_w >> 1), 256);
@@ -150,7 +150,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_Z.drawAdditive(-(var21.field_z >> 1) + var9, -var21.field_C + var10, 256);
           return;
         }
-        if (nd.field_P == var6) {
+        if (RadialSelectorWidget.field_P == var6) {
           var22 = MidiPcmStream.field_T;
           if (!var22.equals(this.field_p)) {
             this.field_p = var22;
@@ -162,7 +162,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime1 = param0 + this.field_o;
           var10Lifetime1 = var39.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var39.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (ai.field_A != var6 &&
-            var6 != nd.field_P) {
+            var6 != RadialSelectorWidget.field_P) {
             if (var6 == u.field_b) {
               var25 = ja.field_n[2];
               var25.drawAdditive(var9Lifetime1, var10Lifetime1 - (var25.field_w >> 1), 256);
@@ -213,7 +213,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime2 = param0 + this.field_o;
           var10Lifetime2 = var41.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var41.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
           if (ai.field_A != var6Lifetime1 &&
-            var6Lifetime1 != nd.field_P) {
+            var6Lifetime1 != RadialSelectorWidget.field_P) {
             if (var6Lifetime1 == u.field_b) {
               var35 = ja.field_n[2];
               var35.drawAdditive(var9Lifetime2, var10Lifetime2 - (var35.field_w >> 1), 256);
@@ -258,7 +258,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime3 = param0 + this.field_o;
         var10Lifetime3 = var40.getTextOriginY((UiWidget) (this), param3, (byte) -121) + (var40.getTextLayout((UiWidget) (this), true).getLayoutHeight(20111) >> 1);
         if (ai.field_A != var6Lifetime2 &&
-          var6Lifetime2 != nd.field_P) {
+          var6Lifetime2 != RadialSelectorWidget.field_P) {
           if (var6Lifetime2 == u.field_b) {
             var30 = ja.field_n[2];
             var30.drawAdditive(var9Lifetime3, var10Lifetime3 - (var30.field_w >> 1), 256);

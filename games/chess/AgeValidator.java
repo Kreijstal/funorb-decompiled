@@ -28,7 +28,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param1);
           if (!lg.a((byte) 108, var5)) {
-            stackIn_3_0 = qk.field_b;
+            stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }
           var3_int = 28 % ((param0 + 49) / 62);
@@ -39,7 +39,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_10_0 = ProxyAuthenticationRequiredException.field_a;
             return stackIn_10_0;
           }
-          stackIn_8_0 = qk.field_b;
+          stackIn_8_0 = AsyncUrlDownload.field_b;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          if (this.getValidationStatus((byte) -126, param0) != qk.field_b) {
+          if (this.getValidationStatus((byte) -126, param0) != AsyncUrlDownload.field_b) {
             return null;
           }
           stackIn_6_0 = StripedProgressWidget.field_D;

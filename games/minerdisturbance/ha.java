@@ -10,14 +10,14 @@ final class ha {
     static Sprite field_d;
     static int field_g;
 
-    final static gj a(int param0, String param1) {
-        gj stackIn_4_0 = null;
-        gj stackIn_8_0 = null;
-        gj stackIn_14_0 = null;
+    final static EmailValidationError validateEmailLocalPart(int param0, String param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         int stackIn_23_0 = 0;
-        gj stackIn_28_0 = null;
-        gj stackIn_41_0 = null;
-        gj stackIn_46_0 = null;
+        EmailValidationError stackIn_28_0 = null;
+        EmailValidationError stackIn_41_0 = null;
+        EmailValidationError stackIn_46_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -45,7 +45,7 @@ final class ha {
           }
           if (param0 != 92) {
             var7 = (String) null;
-            ha.a(2, (String) null);
+            ha.validateEmailLocalPart(2, (String) null);
           }
           if (34 == param1.charAt(0)) {
             if (param1.charAt(-1 + var2_int) != 34) {
@@ -204,7 +204,7 @@ final class ha {
         field_f = null;
         if (param0 != 28) {
           String var2 = (String) null;
-          ha.a(-127, (String) null);
+          ha.validateEmailLocalPart(-127, (String) null);
         }
     }
 
@@ -219,7 +219,7 @@ final class ha {
         try {
           if (param2 != 92) {
             var4 = (String) null;
-            ha.a(91, (String) null);
+            ha.validateEmailLocalPart(91, (String) null);
           }
           stackIn_3_0 = GzipDecompressor.parseInteger(param0, true, true, param1);
           return stackIn_3_0;

@@ -115,7 +115,7 @@ final class la {
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
             kb.field_a = (ad.field_h.field_u - fl.field_a.field_u) / 2 + 390;
-            pa.field_F = 231 + (ad.field_h.field_l - fl.field_a.field_l) / 2;
+            RadialSelectorWidget.field_F = 231 + (ad.field_h.field_l - fl.field_a.field_l) / 2;
             CipherPacketBuffer.field_q = 434 + (-fl.field_a.field_l + ad.field_h.field_l) / 2;
             gf.field_a = (-fl.field_a.field_u + ad.field_h.field_u) / 2 + 390;
           }
@@ -271,7 +271,7 @@ final class la {
             stackIn_56_0 = kb.field_a;
             stackIn_56_1 = -1;
             stackIn_57_2 = (AwtRasterBuffer.field_f.field_c == 0);
-            qf.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, pa.field_F);
+            qf.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
           }
           if (null != ad.field_h &&
             null != fl.field_a) {

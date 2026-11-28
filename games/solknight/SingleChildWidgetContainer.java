@@ -5,7 +5,7 @@ import java.util.*;
 
 abstract class SingleChildWidgetContainer extends UiWidget implements WidgetContainerMarker {
     UiWidget field_G;
-    static pc field_C;
+    static EmailValidationError field_C;
     static int field_E;
     static String field_D;
     static int field_B;
@@ -278,7 +278,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -1463) {
-            field_C = (pc) null;
+            field_C = (EmailValidationError) null;
           }
           stackIn_6_0 = (this.field_G != null) && (this.field_G.takeFocus(-1463, param1));
           return stackIn_6_0;
@@ -533,7 +533,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     static {
-        field_C = new pc();
+        field_C = new EmailValidationError();
         field_D = "Click";
         field_F = new int[10];
         field_B = 0;

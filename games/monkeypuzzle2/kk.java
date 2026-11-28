@@ -503,10 +503,10 @@ final class kk {
               break;
             }
             if (var14 != 0) {
-              var6 = eg.field_h;
+              var6 = DisplayMode.field_h;
             }
           } else {
-            var6 = eg.field_h;
+            var6 = DisplayMode.field_h;
           }
         }
         BoundedRandomAccessFile.field_e.drawParagraph(nc.field_c, 30, var3 - 37, -60 + var2, 40, 1, -1, 1, 0, 12);
@@ -693,10 +693,10 @@ final class kk {
               var3 = var3 + param0;
             }
             ke.a(var3, (byte) 80);
-            var7 = eg.a("%3a", 4, ":", var3);
-            var8 = eg.a("%40", 4, "@", var7);
-            var9 = eg.a("%26", 4, "&", var8);
-            var10 = eg.a("%23", 4, "#", var9);
+            var7 = DisplayMode.a("%3a", 4, ":", var3);
+            var8 = DisplayMode.a("%40", 4, "@", var7);
+            var9 = DisplayMode.a("%26", 4, "&", var8);
+            var10 = DisplayMode.a("%23", 4, "#", var9);
             if (SecondaryNodeDeque.field_e == null) {
               return;
             }

@@ -18,7 +18,7 @@ final class kf {
         if (param1.field_k != 0 ||
           param1.field_m != 0) {
           for (var2_int = 0; vd.field_f > var2_int; var2_int++) {
-            var3 = we.field_i[var2_int];
+            var3 = AsyncUrlDownload.field_i[var2_int];
             if (var3.field_b == 2 &&
               param1.field_k == var3.field_k &&
               var3.field_m == param1.field_m) {

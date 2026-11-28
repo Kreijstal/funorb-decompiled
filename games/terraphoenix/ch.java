@@ -25,8 +25,8 @@ final class ch {
         int var7_intLifetime1;
         var9 = Terraphoenix.field_V;
         try {
-          if (57 + this.field_i <= ef.field_j &&
-            ef.field_j < 57 + this.field_i + 266 &&
+          if (57 + this.field_i <= DisplayMode.field_j &&
+            DisplayMode.field_j < 57 + this.field_i + 266 &&
             MouseWheelInput.field_b >= param5 &&
             param5 + 92 > MouseWheelInput.field_b) {
             param3.field_gb = param0 + 1;
@@ -234,8 +234,8 @@ final class ch {
           if (param1.field_jb > 0) {
             SoftwareRasterizer.fillRectangleAlpha(624 - qh.field_b.field_r, -qh.field_b.field_t + (464 - this.field_i), qh.field_b.field_r, qh.field_b.field_t, 16777215, 0);
           }
-          if (ef.field_j >= -qh.field_b.field_r + 624 &&
-            ef.field_j <= 624 &&
+          if (DisplayMode.field_j >= -qh.field_b.field_r + 624 &&
+            DisplayMode.field_j <= 624 &&
             -qh.field_b.field_t + (464 - this.field_i) <= MouseWheelInput.field_b &&
             MouseWheelInput.field_b <= -this.field_i + 464 &&
             0 >= param1.field_jb) {
@@ -262,8 +262,8 @@ final class ch {
             if (var5 == param1.field_hb) {
               qc.field_f[0].draw(this.field_i + 5, var3_int);
             }
-            if (ef.field_j >= this.field_i + 5 &&
-              ef.field_j < qc.field_f[0].field_r + 5 + this.field_i &&
+            if (DisplayMode.field_j >= this.field_i + 5 &&
+              DisplayMode.field_j < qc.field_f[0].field_r + 5 + this.field_i &&
               var3_int <= MouseWheelInput.field_b &&
               qc.field_f[0].field_t + var3_int > MouseWheelInput.field_b) {
               SoftwareRasterizer.drawRectangleOutline(this.field_i + 5, var3_int, qc.field_f[0].field_r, qc.field_f[0].field_t, 16777215);
@@ -574,8 +574,8 @@ final class ch {
             var7 = param1.field_G * (329 - var6_int) / (var3_int - 353);
             StandardContentDialog.field_hb.drawScaledTinted(this.field_i + 337, var7 + 74, StandardContentDialog.field_hb.field_r, var6_int, 7381200);
             if (1 == oh.field_f && (param1.field_J ||
-              !(337 + this.field_i > ef.field_j) &&
-              !(StandardContentDialog.field_hb.field_r + 337 + this.field_i <= ef.field_j)) && (MouseWheelInput.field_b >= 64 &&
+              !(337 + this.field_i > DisplayMode.field_j) &&
+              !(StandardContentDialog.field_hb.field_r + 337 + this.field_i <= DisplayMode.field_j)) && (MouseWheelInput.field_b >= 64 &&
               414 > MouseWheelInput.field_b)) {
               var8 = var6_int / 2 + 74;
               var9 = -(var6_int / 2) + 403;
@@ -633,8 +633,8 @@ final class ch {
               if (!od.field_c[var6_int].field_t) {
                 if (param1.field_jb > 0) {
                   bl.field_b[0].draw(-this.field_i + 357, 386);
-                  if (ef.field_j >= -this.field_i + 357 &&
-                    ef.field_j <= -this.field_i + 631 &&
+                  if (DisplayMode.field_j >= -this.field_i + 357 &&
+                    DisplayMode.field_j <= -this.field_i + 631 &&
                     MouseWheelInput.field_b >= 386 &&
                     420 >= MouseWheelInput.field_b) {
                     SoftwareRasterizer.drawRectangleOutline(-this.field_i + 357, 386, 274, 34, 16777215);
@@ -712,7 +712,7 @@ final class ch {
                     if (od.field_c[var6_int].field_b[2] <= 0) {
                       AccountRequestState.field_f.drawString(ModalDialog.field_K + od.field_c[var6_int].field_b[1] + "%", -this.field_i + 512, 347, 0, -1);
                     }
-                    AccountRequestState.field_f.drawString(ef.field_c + od.field_c[var6_int].field_g[1] + "%", 362 - this.field_i, 362, 0, -1);
+                    AccountRequestState.field_f.drawString(DisplayMode.field_c + od.field_c[var6_int].field_g[1] + "%", 362 - this.field_i, 362, 0, -1);
                     if (0 < od.field_c[var6_int].field_b[2]) {
                       AccountRequestState.field_f.drawString(ModalDialog.field_K + od.field_c[var6_int].field_b[2] + "%", 512 - this.field_i, 362, 0, -1);
                     }
@@ -758,8 +758,8 @@ final class ch {
               } else {
                 if (0 < param1.field_jb) {
                   bl.field_b[0].draw(-this.field_i + 357, 386);
-                  if (-this.field_i + 357 <= ef.field_j &&
-                    -this.field_i + 357 + 274 >= ef.field_j &&
+                  if (-this.field_i + 357 <= DisplayMode.field_j &&
+                    -this.field_i + 357 + 274 >= DisplayMode.field_j &&
                     386 <= MouseWheelInput.field_b &&
                     MouseWheelInput.field_b <= 420) {
                     SoftwareRasterizer.drawRectangleOutline(-this.field_i + 357, 386, 274, 34, 16777215);
@@ -915,8 +915,8 @@ final class ch {
         int var7_int = 0;
         RuntimeException var7 = null;
         try {
-          if (ef.field_j >= this.field_i + 57 &&
-            ef.field_j < this.field_i + 323 &&
+          if (DisplayMode.field_j >= this.field_i + 57 &&
+            DisplayMode.field_j < this.field_i + 323 &&
             MouseWheelInput.field_b >= param3 &&
             92 + param3 > MouseWheelInput.field_b) {
             param4.field_gb = -param2 - 1;

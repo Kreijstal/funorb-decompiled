@@ -39,7 +39,7 @@ public final class HostileSpawn extends NetworkGameClient {
           this.loadScenerySprites(13119);
           wk.field_b[0] = ia.field_e;
           wk.field_b[3] = qm.field_P;
-          wk.field_b[2] = sc.field_a;
+          wk.field_b[2] = AsyncUrlDownload.field_a;
           wk.field_b[1] = FullscreenFocusCanvas.field_f;
           wk.field_b[4] = fg.a("", "key", DequeWidgetContainer.field_C, false);
           wk.field_b[11] = KeyboardInput.field_f;
@@ -85,25 +85,25 @@ public final class HostileSpawn extends NetworkGameClient {
           var5_int = 0;
           do {
             if (var5_int >= var4_array.length) {
-              ak.field_b = new IndexedSprite[2048];
+              DisplayMode.field_b = new IndexedSprite[2048];
               break;
             }
             var4_array[var5_int] = var3;
             var5_int++;
           } while (var7 == 0);
           var2_array = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "wall_hammerhead");
-          ArrayBlockSupport.copyObjectRange(var2_array, 0, ak.field_b, 0, 256);
-          ArrayBlockSupport.copyObjectRange(var4_array, 0, ak.field_b, 256, 256);
+          ArrayBlockSupport.copyObjectRange(var2_array, 0, DisplayMode.field_b, 0, 256);
+          ArrayBlockSupport.copyObjectRange(var4_array, 0, DisplayMode.field_b, 256, 256);
           var2_arrayLifetime1 = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "wall_normal_kerrus");
-          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime1, 0, ak.field_b, 512, 256);
+          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime1, 0, DisplayMode.field_b, 512, 256);
           var2_arrayLifetime2 = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "wall_station");
-          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime2, 0, ak.field_b, 768, 256);
+          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime2, 0, DisplayMode.field_b, 768, 256);
           var2_arrayLifetime3 = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "wall_hive");
-          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime3, 0, ak.field_b, 1024, 256);
-          ArrayBlockSupport.copyObjectRange(var4_array, 0, ak.field_b, 1280, 256);
-          ArrayBlockSupport.copyObjectRange(var4_array, 0, ak.field_b, 1536, 256);
+          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime3, 0, DisplayMode.field_b, 1024, 256);
+          ArrayBlockSupport.copyObjectRange(var4_array, 0, DisplayMode.field_b, 1280, 256);
+          ArrayBlockSupport.copyObjectRange(var4_array, 0, DisplayMode.field_b, 1536, 256);
           var2_arrayLifetime4 = ArchiveSourceManager.a(true, "", DequeWidgetContainer.field_C, "wall_office");
-          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime4, 0, ak.field_b, 1792, 256);
+          ArrayBlockSupport.copyObjectRange(var2_arrayLifetime4, 0, DisplayMode.field_b, 1792, 256);
           var4_array = null;
           ValidationStatusWidget.field_Z = th.a(DequeWidgetContainer.field_C, -124, "digitalserial_10", RegistrationAgreementPane.field_J, "");
           wh.field_d = th.a(DequeWidgetContainer.field_C, param0 + 201, "digitalserial_16", RegistrationAgreementPane.field_J, "");
@@ -239,7 +239,7 @@ public final class HostileSpawn extends NetworkGameClient {
           }
           om.field_d = fg.a("", "bullet_pistol", DequeWidgetContainer.field_C, false);
           RegistrationAgreementPane.field_G = DelayedPacket.loadNamedRgbSprites(DequeWidgetContainer.field_C, 109, "", "grenade_roll");
-          sc.field_l = fg.a("", "acid_drop", DequeWidgetContainer.field_C, false);
+          AsyncUrlDownload.field_l = fg.a("", "acid_drop", DequeWidgetContainer.field_C, false);
           v.field_j = fg.a("", "battle_damaged_cragturret", DequeWidgetContainer.field_C, false);
           rl.field_d = fg.a("", "battle_damaged_gunturret", DequeWidgetContainer.field_C, false);
           this.populateScenerySpriteTable((byte) 114);
@@ -539,7 +539,7 @@ public final class HostileSpawn extends NetworkGameClient {
                   }
                   var10 = ln.field_a.field_o[var5];
                   if (0 <= var10) {
-                    ak.field_b[var10].drawScaled(var3_int, var4, param1, param1);
+                    DisplayMode.field_b[var10].drawScaled(var3_int, var4, param1, param1);
                     if (r.field_a == 0) {
                       SoftwareRasterizer.fillRectangleAlpha(var3_int, var4, param1, param1, 0, 128);
                     }
@@ -1099,7 +1099,7 @@ public final class HostileSpawn extends NetworkGameClient {
           NetworkGameClient.clearStaticReferences((byte) -106);
           kc.clearStaticReferences(-82);
           GameAppletShell.c((byte) 88);
-          sc.clearStaticReferences(-87);
+          AsyncUrlDownload.clearStaticReferences(-87);
           KeyboardInput.clearStaticReferences(-69);
           MouseInput.b(-31);
           MouseWheelInput.clearStaticReferences((byte) -63);
@@ -1278,7 +1278,7 @@ public final class HostileSpawn extends NetworkGameClient {
           NanoFrameTimer.resetStaticState((byte) -121);
           ImageProducerRasterBuffer.resetStaticState((byte) 107);
           hg.clearStaticReferences(0);
-          ak.clearStaticReferences(param0 - 15701);
+          DisplayMode.clearStaticReferences(param0 - 15701);
           ea.clearStaticReferences(0);
           WhirlpoolHasher.clearStaticReferences(2107940192);
           MidiNoteMask.a((byte) -52);
@@ -1297,7 +1297,7 @@ public final class HostileSpawn extends NetworkGameClient {
           TextFieldValidator.e(param0 - 4);
           ClientLookupTables.clearStaticReferences(true);
           RegistrationAgreementPane.j(0);
-          g.clearDeclaredStaticReferences(-123);
+          RadialSelectorWidget.clearDeclaredStaticReferences(-123);
           tb.clearDeclaredStaticReferences((byte) 83);
           SoundFilter.clearStaticReferences();
           tf.clearStaticReferences(16976);
@@ -1653,7 +1653,7 @@ public final class HostileSpawn extends NetworkGameClient {
                 if (null == var2) {
                   break;
                 }
-                g.a(var2, 6, -7347);
+                RadialSelectorWidget.a(var2, 6, -7347);
                 if (var4 != 0) {
                   decompiledFrameCompleted1 = false;
                   break;
@@ -1751,7 +1751,7 @@ public final class HostileSpawn extends NetworkGameClient {
         int var2_intLifetime2;
         var3 = field_I ? 1 : 0;
         try {
-          sc.a((byte) 118);
+          AsyncUrlDownload.a((byte) 118);
           try {
             ml.a((byte) 112, ll.field_c);
           } catch (java.lang.NullPointerException decompiledCaughtParameter0) {
@@ -2384,7 +2384,7 @@ public final class HostileSpawn extends NetworkGameClient {
           if (param1 != 67) {
             this.field_D = 109;
           }
-          DualLinkDeque.a(0, param0, (byte) 97, 0);
+          DualLinkDeque.drawRasterToCanvas(0, param0, (byte) 97, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2505,7 +2505,7 @@ public final class HostileSpawn extends NetworkGameClient {
           bm.field_f = fg.a("", "reactor_tga", DequeWidgetContainer.field_C, false);
           ca.field_b = fg.a("", "reactor_damaged_tga", DequeWidgetContainer.field_C, false);
           PacketBuffer.field_k = fg.a("", "shuttle_tga", DequeWidgetContainer.field_C, false);
-          sc.field_a = MouseInput.a("", param0 ^ 13124, "shield_module", DequeWidgetContainer.field_C);
+          AsyncUrlDownload.field_a = MouseInput.a("", param0 ^ 13124, "shield_module", DequeWidgetContainer.field_C);
           qm.field_P = fg.a("", "explosive_charge", DequeWidgetContainer.field_C, false);
           MouseInput.a("", -21, "cloak_module", DequeWidgetContainer.field_C);
           e.field_r = MouseInput.a("", -78, "invulnerability_module", DequeWidgetContainer.field_C);
@@ -2519,7 +2519,7 @@ public final class HostileSpawn extends NetworkGameClient {
           aa.field_b = MouseInput.a("", -48, "powered_boots", DequeWidgetContainer.field_C);
           KeyboardInput.field_f = fg.a("", "security_pass", DequeWidgetContainer.field_C, false);
           im.field_a = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "doors_hammerhead");
-          ak.field_a = MouseInput.a("", -116, "door_twiddles_hammerhead_h", DequeWidgetContainer.field_C);
+          DisplayMode.field_a = MouseInput.a("", -116, "door_twiddles_hammerhead_h", DequeWidgetContainer.field_C);
           an.field_d = MouseInput.a("", 125, "door_twiddles_hammerhead_v", DequeWidgetContainer.field_C);
           jd.field_o = jd.a((byte) 33, "", DequeWidgetContainer.field_C, "doors_planet");
           TextLayout.field_a = MouseInput.a("", 118, "door_twiddles_planet_h", DequeWidgetContainer.field_C);

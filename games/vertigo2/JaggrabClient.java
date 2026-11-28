@@ -87,7 +87,7 @@ final class JaggrabClient implements Runnable {
         return this.field_j;
     }
 
-    final synchronized boolean b(int param0) {
+    final synchronized boolean pollDownloadCompletion(int param0) {
         int decompiledRegionSelector0 = 0;
         Throwable decompiledCaughtException = null;
         IOException var2 = null;

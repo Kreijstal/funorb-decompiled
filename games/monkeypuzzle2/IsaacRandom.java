@@ -203,34 +203,34 @@ final class IsaacRandom {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = -2 + param0.length;
-          eg.field_c = var17.readUnsignedShort(17277);
-          StandardContentDialog.field_ab = new int[eg.field_c];
-          j.field_d = new boolean[eg.field_c];
-          cb.field_b = new byte[eg.field_c][];
-          ValidatedTextField.field_P = new int[eg.field_c];
-          da.field_c = new int[eg.field_c];
-          mb.field_b = new int[eg.field_c];
-          RichTextWidget.field_E = new byte[eg.field_c][];
-          var17.position = -7 + param0.length - 8 * eg.field_c;
+          DisplayMode.field_c = var17.readUnsignedShort(17277);
+          StandardContentDialog.field_ab = new int[DisplayMode.field_c];
+          j.field_d = new boolean[DisplayMode.field_c];
+          cb.field_b = new byte[DisplayMode.field_c][];
+          ValidatedTextField.field_P = new int[DisplayMode.field_c];
+          da.field_c = new int[DisplayMode.field_c];
+          mb.field_b = new int[DisplayMode.field_c];
+          RichTextWidget.field_E = new byte[DisplayMode.field_c][];
+          var17.position = -7 + param0.length - 8 * DisplayMode.field_c;
           ByteArrayPoolSupport.field_d = var17.readUnsignedShort(17277);
           qk.field_a = var17.readUnsignedShort(17277);
           var3 = (255 & var17.readUnsignedByte((byte) 114)) + 1;
-          for (var4 = 0; var4 < eg.field_c; var4++) {
+          for (var4 = 0; var4 < DisplayMode.field_c; var4++) {
             ValidatedTextField.field_P[var4] = var16.readUnsignedShort(17277);
           }
           if (param1 > -53) {
             field_e = 83;
           }
-          for (var4Lifetime1 = 0; var4Lifetime1 < eg.field_c; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; var4Lifetime1 < DisplayMode.field_c; var4Lifetime1++) {
             mb.field_b[var4Lifetime1] = var17.readUnsignedShort(17277);
           }
-          for (var4Lifetime2 = 0; var4Lifetime2 < eg.field_c; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; var4Lifetime2 < DisplayMode.field_c; var4Lifetime2++) {
             da.field_c[var4Lifetime2] = var17.readUnsignedShort(17277);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < eg.field_c; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < DisplayMode.field_c; var4Lifetime3++) {
             StandardContentDialog.field_ab[var4Lifetime3] = var17.readUnsignedShort(17277);
           }
-          var17.position = -(3 * (var3 - 1)) - 8 * eg.field_c + (-7 + param0.length);
+          var17.position = -(3 * (var3 - 1)) - 8 * DisplayMode.field_c + (-7 + param0.length);
           fk.field_d = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             fk.field_d[var4Lifetime4] = var17.readUnsignedMedium((byte) -121);
@@ -239,7 +239,7 @@ final class IsaacRandom {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; var4Lifetime5 < eg.field_c; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; var4Lifetime5 < DisplayMode.field_c; var4Lifetime5++) {
             var5 = da.field_c[var4Lifetime5];
             var6 = StandardContentDialog.field_ab[var4Lifetime5];
             var7 = var6 * var5;

@@ -54,7 +54,7 @@ class cf extends DualLinkNode {
           he.field_t = qm.b(1, 12);
           RegistrationAgreementPane.field_J = qm.b(1, 8);
           if (nl.field_c == 0) {
-            sc.a((byte) 118);
+            AsyncUrlDownload.a((byte) 118);
           }
           if (ResizableModalDialog.field_S <= 0) {
             ArchiveRequest.a(wd.field_a, 110, ResourceArchive.field_a);
@@ -75,7 +75,7 @@ class cf extends DualLinkNode {
         he.field_t = qm.b(1, 12);
         RegistrationAgreementPane.field_J = qm.b(1, 8);
         if (nl.field_c == 0) {
-          sc.a((byte) 118);
+          AsyncUrlDownload.a((byte) 118);
         }
         if (ResizableModalDialog.field_S <= 0) {
           ArchiveRequest.a(wd.field_a, 110, ResourceArchive.field_a);

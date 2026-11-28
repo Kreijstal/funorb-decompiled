@@ -100,28 +100,28 @@ final class m extends ue {
           }
           if (!rc.a(-93)) {
             if (WallTile.field_q == 96) {
-              al.field_c = (al.field_c + 3 - 1) % 3;
-              this.field_b.field_c = al.field_c;
+              DisplayMode.field_c = (DisplayMode.field_c + 3 - 1) % 3;
+              this.field_b.field_c = DisplayMode.field_c;
               this.field_b.field_i = false;
             }
             if (97 == WallTile.field_q) {
-              al.field_c = (al.field_c + 1) % 3;
+              DisplayMode.field_c = (DisplayMode.field_c + 1) % 3;
               this.field_b.field_i = false;
-              this.field_b.field_c = al.field_c;
+              this.field_b.field_c = DisplayMode.field_c;
             }
             if (WallTile.field_q == 98) {
               if (4 != this.field_b.field_c) {
                 this.field_b.field_c = 4;
               } else {
-                this.field_b.field_c = al.field_c;
+                this.field_b.field_c = DisplayMode.field_c;
               }
               this.field_b.field_i = false;
             }
             if (WallTile.field_q == 99) {
-              if (al.field_c == this.field_b.field_c) {
+              if (DisplayMode.field_c == this.field_b.field_c) {
                 this.field_b.field_c = 4;
               } else {
-                this.field_b.field_c = al.field_c;
+                this.field_b.field_c = DisplayMode.field_c;
               }
               this.field_b.field_i = false;
             }
@@ -181,7 +181,7 @@ final class m extends ue {
         if (this.field_b.field_c >= 0 &&
           this.field_b.field_c <= 2 &&
           this.field_b.isClickOrConfirmRequested(true)) {
-          al.field_c = this.field_b.field_c;
+          DisplayMode.field_c = this.field_b.field_c;
           return false;
         }
         if (this.field_b.field_c == 3 &&
@@ -267,7 +267,7 @@ final class m extends ue {
         var14 = CrazyCrystals.field_B;
         if (this.field_k == null &&
           !rc.a(-56)) {
-          this.field_k = jp.a(this.field_i, 125, 3, 10, 1);
+          this.field_k = EmailValidationError.a(this.field_i, 125, 3, 10, 1);
         }
         this.field_g.e(75);
         var2 = gh.field_B * (580 * gh.field_B) / 400 + 30;
@@ -292,7 +292,7 @@ final class m extends ue {
           go.field_l.drawCentred(this.field_j, 320, 106, 16777215, -1);
         }
         var4 = CrazyCrystals.field_C;
-        var5 = DisplayNameSelectionPanel.a(al.field_c, param0 ^ 119, this.field_k, lo.field_b);
+        var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, lo.field_b);
         go.field_l.drawString(GuestPlayConfirmationForm.field_G, 100, 136, 16760896, -1);
         go.field_l.drawRightAligned(vn.field_m, 340, 136, 16760896, -1);
         go.field_l.drawRightAligned(tg.field_a, 440, 136, 16760896, -1);
@@ -307,8 +307,8 @@ final class m extends ue {
         if (null != this.field_k) {
           if (this.field_k.field_n) {
             if (this.field_k.field_i != null) {
-              var6_ref_String__ = this.field_k.field_i[al.field_c];
-              var19 = this.field_k.field_l[al.field_c];
+              var6_ref_String__ = this.field_k.field_i[DisplayMode.field_c];
+              var19 = this.field_k.field_l[DisplayMode.field_c];
               for (var8 = 0; var8 < 10; var8++) {
                 if (null != var6_ref_String__[var8]) {
                   var4 = null;
@@ -372,7 +372,7 @@ final class m extends ue {
             stackIn_61_0 = stackIn_57_0;
             stackIn_61_1 = stackIn_58_1;
             if (var15 != this.field_b.field_c) {
-              if (al.field_c == var15) {
+              if (DisplayMode.field_c == var15) {
                 stackIn_64_2 = 16760896;
               } else {
                 stackIn_64_2 = 12640511;

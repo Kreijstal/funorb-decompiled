@@ -56,7 +56,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (MusicPatchEnvelope.field_f == this &&
             !ArchiveSourceManager.field_f) {
             IntrusiveNodeHashTable.field_e = true;
-            if (bh.field_f &&
+            if (AsyncUrlDownload.field_f &&
               ll.correctedCurrentTimeMillis(1000) - SpriteState.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -285,7 +285,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (stackIn_84_0 > stackIn_84_1) {
                     break;
                   }
-                  bh.field_f = true;
+                  AsyncUrlDownload.field_f = true;
                   break;
                 }
               }

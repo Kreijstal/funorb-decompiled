@@ -358,7 +358,7 @@ final class MenuScreen {
           field_f = (String[]) null;
         }
         if (rf.field_x[this.field_h]) {
-          return bp.field_b[this.field_h];
+          return EmailValidationError.field_b[this.field_h];
         }
         return ok.field_C[this.field_h] + de.field_c[this.field_h] * param1;
     }
@@ -403,7 +403,7 @@ final class MenuScreen {
         boolean decompiledFrameCompleted1 = true;
         boolean decompiledFrameCompleted0 = true;
         boolean decompiledFrameRemainder0 = true;
-        var4 = bp.field_b[this.field_h];
+        var4 = EmailValidationError.field_b[this.field_h];
         var5 = up.field_e[this.field_h];
         var6 = ok.field_C[this.field_h];
         var7 = de.field_c[this.field_h];
@@ -693,7 +693,7 @@ final class MenuScreen {
         if (rf.field_x[this.field_h]) {
           return ok.field_C[this.field_h] + de.field_c[this.field_h] * param0;
         }
-        return bp.field_b[this.field_h];
+        return EmailValidationError.field_b[this.field_h];
     }
 
     final void initializeMenuScreen(byte param0, boolean param1) {
@@ -2264,7 +2264,7 @@ final class MenuScreen {
                   bd.a(false, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
-                  var7_intLifetime2 = n.field_t + (-152 - bp.field_b[this.field_h]);
+                  var7_intLifetime2 = n.field_t + (-152 - EmailValidationError.field_b[this.field_h]);
                   if (var7_intLifetime2 > 0) {
                     if (var7_intLifetime2 >= 160) {
                       bd.a(false, 160);
@@ -2311,7 +2311,7 @@ final class MenuScreen {
                   ea.b(-82, 160);
                 }
                 if (this.field_a.isPointerHeld((byte) -116)) {
-                  var7_intLifetime1 = n.field_t - 152 - bp.field_b[this.field_h];
+                  var7_intLifetime1 = n.field_t - 152 - EmailValidationError.field_b[this.field_h];
                   if (0 < var7_intLifetime1) {
                     if (var7_intLifetime1 >= 160) {
                       ea.b(-94, 160);
@@ -2750,7 +2750,7 @@ final class MenuScreen {
         try {
           boolean decompiledFrameRemainder2 = true;
           boolean decompiledFrameRemainder1 = true;
-          if (ri.field_E >= 2 && (9 == this.field_h ||
+          if (MarkerSliderWidget.field_E >= 2 && (9 == this.field_h ||
             0 == this.field_h) && (48 == e.field_f &&
             FullscreenStatusDialog.field_P[82])) {
             nh.field_k = wi.field_a.length;

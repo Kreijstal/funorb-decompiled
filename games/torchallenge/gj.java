@@ -195,7 +195,7 @@ final class gj {
               MusicPatchNode.field_s[-1 + var4] = 0;
               ProgressDialog.field_db[0] = 5;
             } else if (RandomAccessCacheFile.field_c == 4) {
-              var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, uc.field_T);
+              var3_int = ga.a(~param0, pf.field_c, wf.field_e, aj.field_b, RadialSelectorWidget.field_T);
               var4 = 2 + var3_int;
               MatchingFieldValidator.field_s = new String[var4];
               MusicPatchNode.field_s = new int[var4];
@@ -351,7 +351,7 @@ final class gj {
             }
           }
           LevelEntity.field_R = AccountRegistrationPanel.field_ab - (var3_intLifetime1 >> 1);
-          fh.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + uc.field_Y << 1);
+          fh.field_c = DebouncedFieldValidator.field_c.field_b * (ai.field_a + RadialSelectorWidget.field_Y << 1);
           sd.field_a = -(var3_intLifetime1 >> 1) + (var3_intLifetime1 + AccountRegistrationPanel.field_ab);
           for (var4Lifetime2 = 0; MatchingFieldValidator.field_s.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_112_0 = fh.field_c;
@@ -372,13 +372,13 @@ final class gj {
               var5Lifetime3 = var5Lifetime3 + ok.field_e;
             } else {
               var7Lifetime2 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var4Lifetime3]);
-              var5Lifetime3 = var5Lifetime3 + uc.field_Y;
+              var5Lifetime3 = var5Lifetime3 + RadialSelectorWidget.field_Y;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + AccountRegistrationPanel.field_ab;
               r.field_h[var4Lifetime3] = new int[4];
               r.field_h[var4Lifetime3][0] = var8Lifetime1 - ni.field_i;
               r.field_h[var4Lifetime3][1] = var5Lifetime3;
               r.field_h[var4Lifetime3][2] = (ni.field_i << 1) + var7Lifetime2;
-              var5Lifetime3 = var5Lifetime3 + (uc.field_Y + (ai.field_a << 1) + IntrusiveDeque.field_f);
+              var5Lifetime3 = var5Lifetime3 + (RadialSelectorWidget.field_Y + (ai.field_a << 1) + IntrusiveDeque.field_f);
               r.field_h[var4Lifetime3][3] = IntrusiveDeque.field_f + (ai.field_a << 1);
             }
             var4Lifetime3++;

@@ -114,7 +114,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != tf.field_a) {
             ka.field_L = 0;
-            va.field_a = param0.getX();
+            EmailValidationError.field_a = param0.getX();
             ByteStorage.field_f = param0.getY();
             ri.correctedCurrentTimeMillis(-3);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {

@@ -109,7 +109,7 @@ abstract class TextLayout {
         int var7 = ki.field_e.get(11);
         int var8 = ki.field_e.get(12);
         int var9 = ki.field_e.get(13);
-        return fg.field_b[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + ej.field_f[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
+        return fg.field_b[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + AsyncUrlDownload.field_f[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
     final int computeJustificationStep(int param0, String param1, int param2, int param3) {

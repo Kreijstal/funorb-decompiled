@@ -102,7 +102,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static IndexedSprite e(byte param0) {
         int var1 = -72 / ((param0 - 13) / 63);
-        IndexedSprite var2 = new IndexedSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[0], qf.field_d[0], sa.field_l[0], uj.field_b[0], jc.field_c[0], GuestPlayConfirmationForm.field_H);
+        IndexedSprite var2 = new IndexedSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[0], qf.field_d[0], sa.field_l[0], DisplayMode.field_b[0], jc.field_c[0], GuestPlayConfirmationForm.field_H);
         og.a((byte) -97);
         return var2;
     }

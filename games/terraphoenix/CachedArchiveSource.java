@@ -222,7 +222,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             } else {
               if (var9Lifetime1 == 248) {
                 ByteStorage.setAppletStartupMarker(dg.a(false), (byte) 95);
-                bh.field_d = kj.field_e;
+                AsyncUrlDownload.field_d = kj.field_e;
                 WidgetContainer.g(-17464);
                 RichTextWidget.field_Q = false;
                 stackIn_36_0 = var9Lifetime1;
@@ -259,7 +259,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (BufferedSocket.field_d == mh.field_a &&
             cm.b((byte) -98)) {
             if (qk.field_b != 255) {
-              bh.field_d = LevelEditor.field_j.readString(-1);
+              AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
             } else {
               var9_ref_String = LevelEditor.field_j.readNullableString(-1915115064);
               if (var9_ref_String != null) {
@@ -274,9 +274,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (ig.field_e == null) {
             if (RichTextWidget.field_Q) {
               if (30000L < IterableNodeHashTable.b(1)) {
-                bh.field_d = qk.field_f;
+                AsyncUrlDownload.field_d = qk.field_f;
               } else {
-                bh.field_d = RegistrationAgreementPane.field_I;
+                AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;
               }
               RichTextWidget.field_Q = false;
               stackIn_68_0 = 249;

@@ -141,7 +141,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(DialogMessagePane.field_F, var1, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(bl.field_g, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(cj.field_m, (WidgetEventListener) null);
-        this.field_E.field_n = re.field_h;
+        this.field_E.field_n = GameMenuScreen.field_h;
         this.field_E.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_E));
         this.field_F.field_B = false;
         this.field_F.field_v = (WidgetRenderer) ((Object) new ki());

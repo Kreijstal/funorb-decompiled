@@ -257,12 +257,12 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (DebouncedFieldValidator.field_e != 0) {
             eh.field_d = oj.a(false, BitPacketBuffer.field_m);
           }
-          we.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
+          DisplayMode.field_h = ValidatedTextField.a(true, (byte) -98, false, ViewportSizingController.field_e, 1);
           GzipDecompressor.field_a = ValidatedTextField.a(true, (byte) -15, false, ij.field_l, 1);
           ej.field_d = ValidatedTextField.a(true, (byte) -37, false, ll.field_f, 1);
           PacketBuffer.field_i = 2;
           gg.field_d = GzipDecompressor.field_a;
-          BitPacketBuffer.field_p = we.field_h;
+          BitPacketBuffer.field_p = DisplayMode.field_h;
         }
         if (PacketBuffer.field_i == 2) {
           if (eh.field_d != null &&
@@ -282,13 +282,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (PacketBuffer.field_i == 3 &&
-          ValidatedTextField.areStartupUiAssetsReady(ej.field_d, we.field_h, GzipDecompressor.field_a, (byte) 127) &&
+          ValidatedTextField.areStartupUiAssetsReady(ej.field_d, DisplayMode.field_h, GzipDecompressor.field_a, (byte) 127) &&
           oh.a(ej.field_d, -109)) {
           qa.b(0);
           SingleChildWidgetContainer.e(0);
           AccountCreationResultPanel.field_tb = false;
           pb.field_j = qk.field_a;
-          fk.a(MidiPcmStream.field_F, we.field_h, (byte) 40, ej.field_d, GzipDecompressor.field_a);
+          fk.a(MidiPcmStream.field_F, DisplayMode.field_h, (byte) 40, ej.field_d, GzipDecompressor.field_a);
           if (AccountRequestState.field_e ||
             null != sc.field_c) {
             stackIn_102_0 = sc.field_c;
@@ -305,7 +305,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           NodeHashTableIterator.a(ej.field_d, param1 ^ 0, de.field_b, jh.field_c);
           GzipDecompressor.field_a = null;
-          we.field_h = null;
+          DisplayMode.field_h = null;
           ej.field_d = null;
           mc.a(-116, (java.applet.Applet) (this));
           SectorCacheStore.b(5);
@@ -321,7 +321,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (11 == PacketBuffer.field_i) {
           if (null != ModalDialogHost.field_C && (!ModalDialogHost.field_C.ensureIndexLoaded(param1 - 104) ||
             !ModalDialogHost.field_C.tryLoadAllGroups((byte) 60))) {
-            ModalDialog.a(16, MouseWheelInput.a((byte) 126, oh.field_a, we.field_c, ModalDialogHost.field_C), 0.0f);
+            ModalDialog.a(16, MouseWheelInput.a((byte) 126, oh.field_a, DisplayMode.field_c, ModalDialogHost.field_C), 0.0f);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -622,10 +622,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (13 == var4) {
             try {
               if (MatchingFieldValidator.field_m == null) {
-                MatchingFieldValidator.field_m = new wg(jh.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                MatchingFieldValidator.field_m = new AsyncUrlDownload(jh.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (MatchingFieldValidator.field_m.a(74)) {
-                var12 = MatchingFieldValidator.field_m.a((byte) -65);
+              if (MatchingFieldValidator.field_m.pollDownloadCompletion(74)) {
+                var12 = MatchingFieldValidator.field_m.getDownloadedResponse((byte) -65);
                 if (var12 != null) {
                   var7 = NetworkArchiveRequest.decodeCp1252String(var12.position, var12.payload, (byte) 16, 0);
                   ArchiveProvider.a(var7, (byte) 110);

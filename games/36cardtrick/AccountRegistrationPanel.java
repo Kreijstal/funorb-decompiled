@@ -173,7 +173,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_I.field_r);
         } catch (NumberFormatException numberFormatException) {
         }
-        return oc.a(this.field_M.field_r, this, this.field_D.field_r, this.field_G.field_r, this.field_N.field_D, param0 ^ 20, var2);
+        return WidgetStyleDefinition.a(this.field_M.field_r, this, this.field_D.field_r, this.field_G.field_r, this.field_N.field_D, param0 ^ 20, var2);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -503,13 +503,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_N = new ua("", (WidgetEventListener) null, var1 != 0);
         this.field_O = new InteractiveWidget(ResourceArchive.field_h, (WidgetEventListener) null);
         this.field_F = new InteractiveWidget(dl.field_j, (WidgetEventListener) null);
-        this.field_D.field_n = re.field_h;
+        this.field_D.field_n = GameMenuScreen.field_h;
         this.field_M.field_n = pf.field_g;
         this.field_J.field_n = MouseWheelInput.field_b;
         this.field_G.field_n = db.field_f;
         this.field_K.field_n = ja.field_c;
         this.field_I.field_n = cc.field_b;
-        this.field_N.field_n = nc.field_c;
+        this.field_N.field_n = EmailValidationError.field_c;
         this.field_D.setFieldValidator((byte) 68, new AccountNameAvailabilityValidator(this.field_D));
         this.field_M.setFieldValidator((byte) 68, new EmailFormatValidator(this.field_M));
         this.field_J.setFieldValidator((byte) 68, new ConfirmedEmailAvailabilityValidator(this.field_J, this.field_M));
@@ -525,12 +525,12 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.field_v = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_I.field_v = (WidgetRenderer) ((Object) new r(10000536));
         this.field_N.field_v = (WidgetRenderer) ((Object) new tg());
-        rl dupTemp$1 = new rl(10000536);
+        UiFontTextWidgetRenderer dupTemp$1 = new UiFontTextWidgetRenderer(10000536);
         this.field_K.field_v = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.field_v = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = re.substituteIndexedPlaceholders(UiWidget.field_t, new String[]{this.getLinkOpenMarkup(2716), this.getLinkCloseMarkup((byte) 62)}, (byte) -50);
+        String var2 = GameMenuScreen.substituteIndexedPlaceholders(UiWidget.field_t, new String[]{this.getLinkOpenMarkup(2716), this.getLinkCloseMarkup((byte) 62)}, (byte) -50);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(cf.field_a, 170, this.field_M, -74, var3);
+        var3 = var3 + this.addLabeledField(SpriteTextureProvider.field_a, 170, this.field_M, -74, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_J, 170, "", mb.field_b, var3, 25, 20));
         var3 = var3 + this.addLabeledField(GrowableIntArray.field_b, 170, this.field_G, -96, var3);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(this.field_K, true, var3, hk.field_c, mc.field_a, 170) + 5);

@@ -86,7 +86,7 @@ final class ViewportSizingController {
                 }
               }
             }
-            if (tm.field_c != var2) {
+            if (DisplayMode.field_c != var2) {
               this.field_f.resizeViewport(var3, var2, (byte) 91);
             } else {
               if (var3 != em.field_O) {
@@ -109,7 +109,7 @@ final class ViewportSizingController {
                   }
                 }
               }
-              if (tm.field_c != var2) {
+              if (DisplayMode.field_c != var2) {
                 this.field_f.resizeViewport(var3, var2, (byte) 91);
               } else {
                 if (var3 != em.field_O) {
@@ -128,7 +128,7 @@ final class ViewportSizingController {
                 } else {
                   if (var4 < var2) {
                     var2 = var4;
-                    if (tm.field_c != var2) {
+                    if (DisplayMode.field_c != var2) {
                       this.field_f.resizeViewport(var3, var2, (byte) 91);
                     } else {
                       if (var3 != em.field_O) {
@@ -140,12 +140,12 @@ final class ViewportSizingController {
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (tm.field_c == var2 &&
+                if (DisplayMode.field_c == var2 &&
                   var3 == em.field_O) {
                   if (0 >= this.field_p) {
                     return;
                   }
-                  ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+                  ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
                   return;
                 }
                 this.field_f.resizeViewport(var3, var2, (byte) 91);
@@ -153,7 +153,7 @@ final class ViewportSizingController {
             }
           }
           if (0 < this.field_p) {
-            ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+            ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
           }
           return;
         }
@@ -181,7 +181,7 @@ final class ViewportSizingController {
               }
             }
           }
-          if (tm.field_c != var2) {
+          if (DisplayMode.field_c != var2) {
             this.field_f.resizeViewport(var3, var2, (byte) 91);
           } else {
             if (var3 != em.field_O) {
@@ -189,7 +189,7 @@ final class ViewportSizingController {
             }
           }
           if (0 < this.field_p) {
-            ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+            ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
           }
           return;
         }
@@ -219,10 +219,10 @@ final class ViewportSizingController {
             } else {
               if (var4Lifetime2 < var2) {
                 var2 = var4Lifetime2;
-                if (tm.field_c != var2) {
+                if (DisplayMode.field_c != var2) {
                   this.field_f.resizeViewport(var3, var2, (byte) 91);
                   if (0 < this.field_p) {
-                    ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+                    ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
                   }
                   return;
                 }
@@ -232,13 +232,13 @@ final class ViewportSizingController {
                 if (0 >= this.field_p) {
                   return;
                 }
-                ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+                ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
                 return;
               }
             }
           }
         }
-        if (tm.field_c != var2) {
+        if (DisplayMode.field_c != var2) {
           this.field_f.resizeViewport(var3, var2, (byte) 91);
         } else {
           if (var3 != em.field_O) {
@@ -248,7 +248,7 @@ final class ViewportSizingController {
         if (0 >= this.field_p) {
           return;
         }
-        ConfirmedEmailAvailabilityValidator.field_p = (-tm.field_c + this.field_p) / 2;
+        ConfirmedEmailAvailabilityValidator.field_p = (-DisplayMode.field_c + this.field_p) / 2;
     }
 
     final void setRequestedSize(int param0, int param1, int param2) {
@@ -279,14 +279,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (tm.field_c < this.field_p) {
-          ConfirmedEmailAvailabilityValidator.field_p = (this.field_p - tm.field_c) / 2;
+        if (DisplayMode.field_c < this.field_p) {
+          ConfirmedEmailAvailabilityValidator.field_p = (this.field_p - DisplayMode.field_c) / 2;
         } else {
           if (0 < this.field_p) {
             ConfirmedEmailAvailabilityValidator.field_p = 0;
           }
         }
-        if (tm.field_c == this.field_r &&
+        if (DisplayMode.field_c == this.field_r &&
           this.field_s == em.field_O) {
           return;
         }
@@ -301,7 +301,7 @@ final class ViewportSizingController {
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         FullscreenFocusCanvas var2 = null;
         this.field_A = em.field_O;
-        this.field_t = tm.field_c;
+        this.field_t = DisplayMode.field_c;
         this.field_f.resizeViewport(this.field_x, this.field_w, (byte) -101);
         if (param0 == 101) {
           hf.field_a = false;
@@ -370,7 +370,7 @@ final class ViewportSizingController {
               var4_ref_om.unlink(-2193);
               return;
             }
-            fg.a((Throwable) null, (byte) -77, "A1: " + tm.b((byte) -124));
+            fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.b((byte) -124));
             ImageProducerRasterBuffer.d(65280);
           }
           return;

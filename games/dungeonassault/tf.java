@@ -44,7 +44,7 @@ final class tf {
             SocketArchiveNetworkClient.a(10, 80.0f, ik.field_a);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
             mi.a(-114);
-            tl.field_k = null;
+            AsyncUrlDownload.field_k = null;
             bl.field_t = null;
             nf.d(0);
             return false;

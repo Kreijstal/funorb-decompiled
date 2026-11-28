@@ -338,7 +338,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var3 = RichTextWidget.field_P;
         synchronized (var3) {
           FullscreenFocusCanvas.a(StripedProgressWidget.field_M[param1], param0 + 182, param2);
-          be.field_K = qc.field_o[param1];
+          RadialSelectorWidget.field_K = qc.field_o[param1];
           ed.a((byte) -122);
         }
         if (param0 == -96) {

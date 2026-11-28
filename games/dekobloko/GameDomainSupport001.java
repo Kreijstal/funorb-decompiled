@@ -242,7 +242,7 @@ final class GameDomainSupport001 {
           MixedSupport078.sceneWidgetState0076 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           ProgressMessageDialog.sceneWidgetState0042 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           MixedSupport053.sceneWidgetState0047 = new SceneWidget(0L, MixedSupport021.sceneWidgetState0015);
-          NetworkSupport008.sceneWidgetState0094 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
+          AsyncUrlDownload.sceneWidgetState0094 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           MixedSupport108.sceneWidgetState0104 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           MixedSupport073.sceneWidgetState0073 = new SceneWidget(0L, ComponentDecorator.sceneWidgetState0077);
           ComponentDecorator.sceneWidgetState0077.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 116, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "smallbutton"));
@@ -274,11 +274,11 @@ final class GameDomainSupport001 {
           MixedSupport073.sceneWidgetState0073.rgbSpriteArrayState0032 = cachedRgbSpriteArrayLocal2;
           MixedSupport073.sceneWidgetState0073.rgbSpriteArrayState0036 = cachedRgbSpriteArrayLocal2;
           MixedSupport073.sceneWidgetState0073.rgbSpriteArrayState0034 = RenderingSupport002.computeRgbSpriteArray0239((byte) 114, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "gameoptionbutton_disabled"));
-          NetworkSupport008.sceneWidgetState0094.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 124, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatbutton"));
-          NetworkSupport008.sceneWidgetState0094.rgbSpriteArrayState0035 = RenderingSupport002.computeRgbSpriteArray0239((byte) 114, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatbutton_mouseover"));
+          AsyncUrlDownload.sceneWidgetState0094.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 124, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatbutton"));
+          AsyncUrlDownload.sceneWidgetState0094.rgbSpriteArrayState0035 = RenderingSupport002.computeRgbSpriteArray0239((byte) 114, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatbutton_mouseover"));
           cachedRgbSpriteArrayLocal3 = RenderingSupport002.computeRgbSpriteArray0239((byte) 125, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatbutton_active"));
-          NetworkSupport008.sceneWidgetState0094.rgbSpriteArrayState0032 = cachedRgbSpriteArrayLocal3;
-          NetworkSupport008.sceneWidgetState0094.rgbSpriteArrayState0036 = cachedRgbSpriteArrayLocal3;
+          AsyncUrlDownload.sceneWidgetState0094.rgbSpriteArrayState0032 = cachedRgbSpriteArrayLocal3;
+          AsyncUrlDownload.sceneWidgetState0094.rgbSpriteArrayState0036 = cachedRgbSpriteArrayLocal3;
           MixedSupport108.sceneWidgetState0104.rgbSpriteArrayState0033 = RenderingSupport002.computeRgbSpriteArray0239((byte) 124, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatfilterbutton"));
           MixedSupport108.sceneWidgetState0104.rgbSpriteArrayState0035 = RenderingSupport002.computeRgbSpriteArray0239((byte) 125, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatfilterbutton_mouseover"));
           cachedRgbSpriteArrayLocal4 = RenderingSupport002.computeRgbSpriteArray0239((byte) 126, MixedSupport011.computeRgbSpriteArray0154(112, resourceArchiveArgument2, "lobby", "chatfilterbutton_active"));

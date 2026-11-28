@@ -63,7 +63,7 @@ final class BoundedRandomAccessFile {
           this.field_f.close();
           this.field_f = null;
           if (param0) {
-            BoundedRandomAccessFile.c(86);
+            BoundedRandomAccessFile.clearSortBucketOffsets(86);
             return;
           }
           return;
@@ -71,7 +71,7 @@ final class BoundedRandomAccessFile {
         if (!param0) {
           return;
         }
-        BoundedRandomAccessFile.c(86);
+        BoundedRandomAccessFile.clearSortBucketOffsets(86);
     }
 
     final int read(byte[] param0, boolean param1, int param2, int param3) throws IOException {
@@ -123,7 +123,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void d(int param0) {
+    final static void showPostLoginMessage(int param0) {
         int var1;
         int var2;
         var2 = Transmogrify.field_A ? 1 : 0;
@@ -147,7 +147,7 @@ final class BoundedRandomAccessFile {
           tg.field_c = wk.joinText(73, new CharSequence[]{(CharSequence) ((Object) tg.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) IterableNodeHashTable.field_b)});
         }
         SecondaryNodeDequeIterator.field_d.closeDialog(77);
-        FullscreenFocusCanvas.b(-86);
+        FullscreenFocusCanvas.showPostLoginMessageDialog(-86);
         if (param0 == -4690) {
           return;
         }
@@ -197,7 +197,7 @@ final class BoundedRandomAccessFile {
         return this.field_f.length();
     }
 
-    final static void c(int param0) {
+    final static void clearSortBucketOffsets(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -211,7 +211,7 @@ final class BoundedRandomAccessFile {
           var1 = var5;
           var2 = 0;
           if (param0 != -11517) {
-            BoundedRandomAccessFile.d(-51);
+            BoundedRandomAccessFile.showPostLoginMessage(-51);
           }
           var3 = var5.length;
           while (var3 > var2) {

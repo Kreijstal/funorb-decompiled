@@ -3,7 +3,7 @@
  */
 final class lh {
     static String field_a;
-    static am field_c;
+    static EmailValidationError field_c;
     static int field_b;
     static boolean field_e;
     static String[] field_d;
@@ -122,7 +122,7 @@ final class lh {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          field_c = (am) null;
+          field_c = (EmailValidationError) null;
         }
         field_c = null;
         field_a = null;
@@ -131,7 +131,7 @@ final class lh {
 
     static {
         field_a = "Discard";
-        field_c = new am();
+        field_c = new EmailValidationError();
         field_d = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
     }
 }

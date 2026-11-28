@@ -73,7 +73,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(param0 - 1, this.field_h.field_k);
     }
 
-    final static boolean a(String param0, byte param1, String param2) {
+    final static boolean containsNameOrReverse(String param0, byte param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -147,8 +147,8 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           ArchiveSourceManager.field_h = param5;
           ArchiveNetworkClient.field_f = param7;
           GameLoadRequest.field_h = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          fd.field_d = new DiskCacheWorker(param8);
-          BufferedRandomAccessFile.field_j = new ArchiveSourceManager(GameLoadRequest.field_h, fd.field_d);
+          MenuPageLayouts.field_d = new DiskCacheWorker(param8);
+          BufferedRandomAccessFile.field_j = new ArchiveSourceManager(GameLoadRequest.field_h, MenuPageLayouts.field_d);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionFactory.wrapClientException((Throwable) ((Object) runtimeException), "me.U(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

@@ -346,7 +346,7 @@ final class LevelRun {
               this.field_i = tp.field_a;
               this.field_q = var2_int + 1;
             }
-            if (!(ri.field_E >= 2) ||
+            if (!(MarkerSliderWidget.field_E >= 2) ||
               !ResourceArchive.field_k[this.field_q].isLinked(17)) {
               ResourceArchive.field_k[this.field_q].g();
             }
@@ -741,7 +741,7 @@ final class LevelRun {
           this.field_c = 0;
           this.a((byte) -68, tp.field_a, 1365, 80);
           this.field_j = this.field_j + this.field_U;
-          if (ri.field_E < 2) {
+          if (MarkerSliderWidget.field_E < 2) {
             var2_int = this.field_G & 63;
             this.field_S = this.field_S + (this.field_L - var2_int) * this.field_N;
             this.field_G = this.field_G + (this.field_L - var2_int);
@@ -765,7 +765,7 @@ final class LevelRun {
         var3 = Torquing.field_u;
         try {
           boolean decompiledFrameRemainder0 = true;
-          if (ri.field_E >= 2 &&
+          if (MarkerSliderWidget.field_E >= 2 &&
             this.field_t) {
             this.field_M = 779830527;
             this.field_j = -this.field_U + 318907172;
@@ -785,7 +785,7 @@ final class LevelRun {
                   var4.field_n[1][9] > this.field_U) {
                   IsaacCipher.field_l = new wc(11, 65524, this.field_M, this.field_o, this.field_l, this.field_j, new int[]{this.field_U});
                 } else {
-                  IsaacCipher.field_l = va.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
+                  IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
                   IterableNodeHashTable.field_c = null;
                 }
                 decompiledFrameRemainder0 = false;
@@ -1127,7 +1127,7 @@ final class LevelRun {
           this.field_S = this.field_S + this.field_M;
           this.field_l = this.field_l + 1;
           this.field_s = this.field_U;
-          if (ri.field_E >= 2 &&
+          if (MarkerSliderWidget.field_E >= 2 &&
             ce.field_b) {
             ProxyAuthenticationRequiredException.field_b = false;
           }
@@ -1223,7 +1223,7 @@ final class LevelRun {
                 }
                 break;
             }
-            if (2 > ri.field_E) {
+            if (2 > MarkerSliderWidget.field_E) {
               continue;
             }
             var7_int = po.field_z;
@@ -1270,7 +1270,7 @@ final class LevelRun {
             this.completeLevelRun(62);
             IterableNodeHashTable.field_c = null;
             if (!je.a((byte) 117)) {
-              IsaacCipher.field_l = va.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
+              IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
             }
             this.field_l = this.field_l - this.field_U;
             this.field_U = 0;
@@ -1313,7 +1313,7 @@ final class LevelRun {
             this.field_A.transitionGameScreen(true, 1, 2, false);
             return;
           }
-          if (ri.field_E >= 2 &&
+          if (MarkerSliderWidget.field_E >= 2 &&
             ce.field_b &&
             !ProxyAuthenticationRequiredException.field_b) {
             return;

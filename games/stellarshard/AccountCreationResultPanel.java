@@ -102,7 +102,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addActionButton(-31805, 7, gh.field_a);
             } else {
               if (6 == param0.statusCode) {
-                var5.addActionButton(-31805, 9, a.field_d);
+                var5.addActionButton(-31805, 9, DisplayMode.field_d);
               }
             }
           } else {

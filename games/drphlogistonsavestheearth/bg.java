@@ -103,8 +103,8 @@ final class bg extends IntrusiveNode {
             var12.bindAsRenderTarget();
             md.field_a.drawCentred(a.substituteIndexedPlaceholders(5044, ja.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(5044, ek.field_p, new String[]{DebouncedFieldValidator.field_f}), var6, 60, 16777215, -1);
-            md.field_a.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, gk.field_a, new String[]{fl.field_d}), var6, 110, 16777215, -1);
-            ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, IsaacRandom.field_g, new String[]{fl.field_d}), var6, 130, 16777215, -1);
+            md.field_a.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, gk.field_a, new String[]{DisplayMode.field_d}), var6, 110, 16777215, -1);
+            ByteArrayPoolSupport.field_f.drawCentred(a.substituteIndexedPlaceholders(param0 ^ -14537, IsaacRandom.field_g, new String[]{DisplayMode.field_d}), var6, 130, 16777215, -1);
             md.field_a.drawCentred(lc.field_k, var6, 180, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(nb.field_c, var6, 200, 16777215, -1);
             p.a(var12.field_y, 3, 0, var12.field_w, 1, 0, 0, var12);

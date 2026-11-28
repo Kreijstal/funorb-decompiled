@@ -138,7 +138,7 @@ final class BufferedSocket implements Runnable {
             while (var8 > var9) {
               var11 = ff.field_a[var9];
               var6[0][var10] = ByteArrayPoolSupport.field_a[var11];
-              var19[0][4 * var10] = we.field_g[var11];
+              var19[0][4 * var10] = DisplayMode.field_g[var11];
               var19[0][1 + 4 * var10] = DropTargetWidgetContainer.field_D[var11];
               var19[0][2 + var10 * 4] = FullscreenNoticeType.field_a[var11];
               var19[0][var10 * 4 + 3] = MidiPcmStream.field_N[var11];
@@ -156,7 +156,7 @@ final class BufferedSocket implements Runnable {
             while (var8 > var9Lifetime1) {
               var11Lifetime1 = ff.field_a[var5 + var9Lifetime1];
               var6[1][var14] = ByteArrayPoolSupport.field_a[var11Lifetime1];
-              var19[1][var14 * 4] = we.field_g[var11Lifetime1];
+              var19[1][var14 * 4] = DisplayMode.field_g[var11Lifetime1];
               var19[1][1 + 4 * var14] = DropTargetWidgetContainer.field_D[var11Lifetime1];
               var19[1][2 + 4 * var14] = FullscreenNoticeType.field_a[var11Lifetime1];
               var19[1][var14 * 4 + 3] = MidiPcmStream.field_N[var11Lifetime1];

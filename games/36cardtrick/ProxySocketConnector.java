@@ -44,7 +44,7 @@ final class ProxySocketConnector extends SocketConnector {
               tf.field_s = pf.createAccountSuggestionsResult(param2 ^ 28, args);
               return;
             }
-            tf.field_s = nc.createAccountErrorResult(param1, 0, param3);
+            tf.field_s = EmailValidationError.createAccountErrorResult(param1, 0, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

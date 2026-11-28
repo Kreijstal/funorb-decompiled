@@ -87,7 +87,7 @@ final class cd {
           if (GuestPlayConfirmationForm.a((byte) -111, param0)) {
             return false;
           }
-          if (va.b(param0, 25326)) {
+          if (RadialSelectorWidget.b(param0, 25326)) {
             return false;
           }
           if (param2.length() == 0) {

@@ -258,10 +258,10 @@ final class BufferedSocket implements Runnable {
 
     final static boolean a(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
         int var6 = 72 / ((-25 - param1) / 34);
-        if (param3 > ef.field_j) {
+        if (param3 > DisplayMode.field_j) {
           return false;
         }
-        if (param3 + param0 <= ef.field_j) {
+        if (param3 + param0 <= DisplayMode.field_j) {
           return false;
         }
         if (MouseWheelInput.field_b < param2) {

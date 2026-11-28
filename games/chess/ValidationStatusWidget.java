@@ -103,7 +103,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = var43.getTextOriginY(0, param0, (UiWidget) (this)) + (var43.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
           if (in.field_g != var6 &&
             var6 != MouseWheelInput.field_d) {
-            if (var6 == qk.field_b) {
+            if (var6 == AsyncUrlDownload.field_b) {
               var19 = AccountNameAvailabilityValidator.field_p[2];
               var19.drawAdditive(var9, -(var19.field_t >> 1) + var10, 256);
               return;
@@ -153,7 +153,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime1 = var44.getTextOriginY(0, param0, (UiWidget) (this)) + (var44.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
           if (in.field_g != var6 &&
             var6 != MouseWheelInput.field_d) {
-            if (var6 == qk.field_b) {
+            if (var6 == AsyncUrlDownload.field_b) {
               var24 = AccountNameAvailabilityValidator.field_p[2];
               var24.drawAdditive(var9Lifetime1, -(var24.field_t >> 1) + var10Lifetime1, 256);
               return;
@@ -203,7 +203,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10Lifetime2 = var46.getTextOriginY(0, param0, (UiWidget) (this)) + (var46.getTextLayout((UiWidget) (this), -23159).getLayoutHeight((byte) 34) >> 1);
           if (in.field_g != var6Lifetime1 &&
             var6Lifetime1 != MouseWheelInput.field_d) {
-            if (var6Lifetime1 == qk.field_b) {
+            if (var6Lifetime1 == AsyncUrlDownload.field_b) {
               var40 = AccountNameAvailabilityValidator.field_p[2];
               var40.drawAdditive(var9Lifetime2, -(var40.field_t >> 1) + var10Lifetime2, 256);
               return;
@@ -275,7 +275,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (var6Lifetime2 != MouseWheelInput.field_d) {
-          if (var6Lifetime2 == qk.field_b) {
+          if (var6Lifetime2 == AsyncUrlDownload.field_b) {
             var37 = AccountNameAvailabilityValidator.field_p[2];
             var37.drawAdditive(var9Lifetime3, -(var37.field_t >> 1) + var10Lifetime3, 256);
             return;

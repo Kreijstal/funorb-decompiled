@@ -150,7 +150,7 @@ abstract class MouseWheelInput {
         var7 = SolKnight.field_L ? 1 : 0;
         try {
           var2_int = -56 % ((param0 - 51) / 35);
-          var3 = na.getCookieValue("jagex-last-login-method", param1, -32574);
+          var3 = AsyncUrlDownload.getCookieValue("jagex-last-login-method", param1, -32574);
           if (var3 == null) {
             stackIn_4_0 = SolKnight.field_D;
             return stackIn_4_0;

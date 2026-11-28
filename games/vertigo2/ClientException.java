@@ -300,7 +300,7 @@ final class ClientException extends RuntimeException {
               var26_int = 0;
               if (gd.field_j != null &&
                 LevelCamera.isLocalPlayerLobbyHost(false) &&
-                ao.field_N != var13.field_Pb) {
+                RadialSelectorWidget.field_N != var13.field_Pb) {
                 if (var13.field_Tb.field_S != null) {
                   var27 = var13.field_Tb.j(-21391) + NetworkArchiveRequest.field_G * 2;
                   var13.field_Tb.a(113, var27, Archive.field_f, var20, var26_int);
@@ -381,7 +381,7 @@ final class ClientException extends RuntimeException {
                 continue;
               }
               var25Lifetime2 = null;
-              if (var13.field_Pb != ao.field_N) {
+              if (var13.field_Pb != RadialSelectorWidget.field_N) {
                 if (var5_int != 0 &&
                   !var13.field_Zb) {
                   var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, rp.field_b, 49);

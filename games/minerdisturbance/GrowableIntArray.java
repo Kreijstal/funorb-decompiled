@@ -17,7 +17,7 @@ final class GrowableIntArray {
 
     final static void a(int param0, ac param1, int param2, int param3, ac param4, int param5) {
         try {
-          s.field_O = param1;
+          RadialSelectorWidget.field_O = param1;
           sn.field_d = param5;
           IsaacRandom.field_j = param4;
           if (param2 != -1) {

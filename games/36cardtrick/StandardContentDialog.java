@@ -89,12 +89,12 @@ final class StandardContentDialog extends ContentTransitionDialog {
         StringBuilder stackIn_46_1 = null;
         String stackIn_47_2 = null;
         RuntimeException decompiledCaughtException = null;
-        md[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        md[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = Main.field_T;
         try {
@@ -102,7 +102,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return null;
           }
           if (0 == param4) {
-            var10 = gf.a(-2, param2);
+            var10 = gf.enumerateDisplayModes(-2, param2);
             var6 = var10;
             if (var6 == null) {
               return null;
@@ -132,7 +132,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             return null;
           }
           if (var11.status == 2) {
-            rl.exitFullscreenFrame(false, param2, var7);
+            UiFontTextWidgetRenderer.exitFullscreenFrame(false, param2, var7);
             stackIn_39_0 = null;
             return (java.awt.Frame) (stackIn_39_0);
           }

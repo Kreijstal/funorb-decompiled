@@ -63,11 +63,11 @@ final class ByteArrayPoolSupport {
           return var3_ref_byte__;
         }
         if (param0 == 30000 &&
-          0 < fd.field_f) {
-          fieldTemp$7 = fd.field_f - 1;
-          fd.field_f = fd.field_f - 1;
+          0 < MenuPageLayouts.field_f) {
+          fieldTemp$7 = MenuPageLayouts.field_f - 1;
+          MenuPageLayouts.field_f = MenuPageLayouts.field_f - 1;
           var3_ref_byte__Lifetime1 = CacheEntry.field_p[fieldTemp$7];
-          CacheEntry.field_p[fd.field_f] = null;
+          CacheEntry.field_p[MenuPageLayouts.field_f] = null;
           return var3_ref_byte__Lifetime1;
         }
         if (null != lb.field_c) {

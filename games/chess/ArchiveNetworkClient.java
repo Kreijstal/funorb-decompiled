@@ -204,7 +204,7 @@ abstract class ArchiveNetworkClient {
             RegistrationAgreementPane.field_P[0][1 + var17_int] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, sh.field_b[var17_int], gf.field_a[var17_int]);
           }
           if (2 <= SocketConnector.field_d.length) {
-            hm.field_c[1] = new ci(0L, r.field_Tb, tm.field_h);
+            hm.field_c[1] = new ci(0L, r.field_Tb, DisplayMode.field_h);
             array$0 = new tl[1 + SocketConnector.field_d.length];
             RegistrationAgreementPane.field_P[1] = array$0;
             RegistrationAgreementPane.field_P[1][0] = new tl(0L, BufferedRandomAccessFile.field_f, (ci) null, sj.field_k, (RgbSprite) null, WhirlpoolHasher.field_k);

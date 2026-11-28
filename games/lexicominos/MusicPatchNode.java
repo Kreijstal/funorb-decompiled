@@ -93,17 +93,17 @@ final class MusicPatchNode extends IntrusiveNode {
           if (oj.field_j[param3] > oj.field_j[param2]) {
             return false;
           }
-          if (we.field_g[param3] < we.field_g[param2]) {
+          if (DisplayMode.field_g[param3] < DisplayMode.field_g[param2]) {
             return true;
           }
-          if (we.field_g[param2] < we.field_g[param3]) {
+          if (DisplayMode.field_g[param2] < DisplayMode.field_g[param3]) {
             return false;
           }
         } else {
-          if (we.field_g[param2] > we.field_g[param3]) {
+          if (DisplayMode.field_g[param2] > DisplayMode.field_g[param3]) {
             return true;
           }
-          if (we.field_g[param3] > we.field_g[param2]) {
+          if (DisplayMode.field_g[param3] > DisplayMode.field_g[param2]) {
             return false;
           }
           if (oj.field_j[param2] > oj.field_j[param3]) {

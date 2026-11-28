@@ -142,7 +142,7 @@ abstract class GameShell extends GameApplet {
         if (param0 != 78) {
           this.field_B = -50;
         }
-        k.a(var2, bh.field_d, false);
+        k.a(var2, AsyncUrlDownload.field_d, false);
         q.field_Gb = true;
         ah.field_z = 15000L + ll.correctedCurrentTimeMillis(1000);
         return var2;
@@ -192,9 +192,9 @@ abstract class GameShell extends GameApplet {
           if (var4 == 1) {
             var5 = fg.a(fm.a(-32218), 41, qh.a(true));
             if (var5 != -1) {
-              fl.a(bh.field_d, false, RasterBuffer.field_a, var5);
+              fl.a(AsyncUrlDownload.field_d, false, RasterBuffer.field_a, var5);
               RasterBuffer.field_a = null;
-              bh.field_d = null;
+              AsyncUrlDownload.field_d = null;
             }
             var12 = RichTextLayout.b((byte) 92);
             if (var12 != null) {
@@ -204,9 +204,9 @@ abstract class GameShell extends GameApplet {
           if (var4 == 2) {
             var5Lifetime1 = gi.a(this.field_o, AgeValidator.a(false), cm.a(-125), 3, ab.b(-27737), vl.b(3), pb.a((byte) -47));
             if (var5Lifetime1 != -1) {
-              bi.a(var5Lifetime1, bh.field_d, RasterBuffer.field_a, -14);
+              bi.a(var5Lifetime1, AsyncUrlDownload.field_d, RasterBuffer.field_a, -14);
               RasterBuffer.field_a = null;
-              bh.field_d = null;
+              AsyncUrlDownload.field_d = null;
             }
           }
           if (3 == var4) {
@@ -226,8 +226,8 @@ abstract class GameShell extends GameApplet {
                   ResizableModalDialog.field_R = false;
                   q.field_Jb = 10;
                 } else {
-                  k.a(var5Lifetime2, bh.field_d, false);
-                  bh.field_d = null;
+                  k.a(var5Lifetime2, AsyncUrlDownload.field_d, false);
+                  AsyncUrlDownload.field_d = null;
                 }
               }
             }
@@ -269,10 +269,10 @@ abstract class GameShell extends GameApplet {
           if (var4 == 13) {
             try {
               if (fm.field_b == null) {
-                fm.field_b = new bh(DirectByteStorage.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                fm.field_b = new AsyncUrlDownload(DirectByteStorage.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (fm.field_b.a((byte) 116)) {
-                var7 = fm.field_b.a(-76);
+              if (fm.field_b.pollDownloadCompletion((byte) 116)) {
+                var7 = fm.field_b.getDownloadedResponse(-76);
                 if (var7 == null) {
                   var10 = (String) null;
                   ProgressMessageDialog.a((String) null, 3);
@@ -608,7 +608,7 @@ abstract class GameShell extends GameApplet {
                                 return;
                               }
                               if (18 == var2) {
-                                bh.b(-80);
+                                AsyncUrlDownload.b(-80);
                                 return;
                               }
                               bd.reportClientError((Throwable) null, "MGS1: " + BattleUnit.i(-15465), -87);

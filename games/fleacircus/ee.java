@@ -22,7 +22,7 @@ final class ee implements ComponentLayout {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        md var14 = null;
+        RadialSelectorWidget var14 = null;
         UiComponent stackIn_5_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -35,12 +35,12 @@ final class ee implements ComponentLayout {
           if (param0 > -36) {
             return;
           }
-          if (!(param3 instanceof md)) {
+          if (!(param3 instanceof RadialSelectorWidget)) {
             stackIn_5_0 = null;
           } else {
             stackIn_5_0 = (UiComponent) (param3);
           }
-          var14 = (md) (stackIn_5_0);
+          var14 = (RadialSelectorWidget) (stackIn_5_0);
           SoftwareRasterizer.fillRectangle(param1 + param3.field_y, param3.field_z + param4, param3.field_u, param3.field_j, this.field_j);
           if (var14 != null) {
           }

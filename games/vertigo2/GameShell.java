@@ -377,7 +377,7 @@ abstract class GameShell extends GameApplet {
               if (null == ja.field_d) {
                 ja.field_d = new JaggrabClient(gi.field_s, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ja.field_d.b(-1)) {
+              if (ja.field_d.pollDownloadCompletion(-1)) {
                 var7 = ja.field_d.a(-4);
                 if (var7 != null) {
                   var8 = mj.decodeCp1252String(32, var7.payload, 0, var7.position);

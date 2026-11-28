@@ -67,7 +67,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_K = param0;
           this.field_F = new InteractiveWidget(ViewportSizingController.field_b, (WidgetEventListener) null);
           this.field_F.field_v = (WidgetRenderer) ((Object) new ki());
-          var7 = re.substituteIndexedPlaceholders(WhirlpoolHasher.field_h, new String[]{this.getAgreementLinkOpeningTag(1), this.getAgreementLinkClosingTag((byte) -110)}, (byte) -50);
+          var7 = GameMenuScreen.substituteIndexedPlaceholders(WhirlpoolHasher.field_h, new String[]{this.getAgreementLinkOpeningTag(1), this.getAgreementLinkClosingTag((byte) -110)}, (byte) -50);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(ModalDialogHost.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, ModalDialogHost.field_C.field_s, -1, 2147483647, true);
           this.field_D = new RichTextWidget(var7, var4);

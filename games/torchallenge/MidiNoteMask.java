@@ -93,7 +93,7 @@ final class MidiNoteMask extends IntrusiveNode {
               var5.position = 0;
               stackIn_11_0 = (param1) ? -2 : -1;
               ul.field_j = stackIn_11_0;
-              uc.field_X = stackIn_11_0;
+              RadialSelectorWidget.field_X = stackIn_11_0;
               NodeHashTableIterator.field_i = stackIn_11_0;
               hl.a(dk.field_s, 12, ph.field_e, NetworkArchiveRequest.field_y, mh.field_a);
               nb.a(-1, -1);

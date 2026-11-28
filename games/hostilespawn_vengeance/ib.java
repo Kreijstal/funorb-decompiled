@@ -219,7 +219,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("misdat9", (byte) -120);
                 if (var2 != null) {
-                  g.field_O = PcmResampler.a(127, var2);
+                  RadialSelectorWidget.field_O = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("misdat8", (byte) -119);
                 if (null != var2) {
@@ -1424,7 +1424,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("doorsopen", (byte) -121);
                 if (var2 != null) {
-                  g.field_K = PcmResampler.a(127, var2);
+                  RadialSelectorWidget.field_K = PcmResampler.a(127, var2);
                 }
                 var2 = AccountRegistrationPanel.b("ammoisgoodforyou", (byte) -122);
                 if (null != var2) {
@@ -1500,7 +1500,7 @@ final class ib {
                 }
                 var2 = AccountRegistrationPanel.b("tutorialfirst", (byte) -125);
                 if (var2 != null) {
-                  sc.field_h = PcmResampler.a(123, var2);
+                  AsyncUrlDownload.field_h = PcmResampler.a(123, var2);
                 }
                 var2 = AccountRegistrationPanel.b("gamename", (byte) -126);
                 if (var2 != null) {

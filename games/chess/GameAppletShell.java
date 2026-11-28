@@ -509,7 +509,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 bb.recordMaximumHeapMegabytes(75);
                 this.d((byte) 125);
-                ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, em.field_O, tm.field_c);
+                ph.field_j = ad.a((java.awt.Component) ((Object) DirectByteStorage.field_h), (byte) -80, em.field_O, DisplayMode.field_c);
                 this.initializeGame(2);
                 v.field_e = dj.h(-13154);
                 do {
@@ -727,7 +727,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                 return;
               }
-              tm.field_c = param5;
+              DisplayMode.field_c = param5;
               sl.field_c = param5;
               BitPacketBuffer.field_w = this;
               ka.field_c = 0;
@@ -828,20 +828,20 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           var2_long = ud.correctedCurrentTimeMillis(2);
-          var4 = AwtRasterBuffer.field_f[qk.field_e];
-          AwtRasterBuffer.field_f[qk.field_e] = var2_long;
+          var4 = AwtRasterBuffer.field_f[AsyncUrlDownload.field_e];
+          AwtRasterBuffer.field_f[AsyncUrlDownload.field_e] = var2_long;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(-var4 + var2_long);
             ie.field_a = ((var6_int >> 1) + 32000) / var6_int;
           }
-          qk.field_e = qk.field_e + 1 & 31;
+          AsyncUrlDownload.field_e = AsyncUrlDownload.field_e + 1 & 31;
           fieldTemp$1 = MidiNoteMask.field_p;
           MidiNoteMask.field_p = MidiNoteMask.field_p + 1;
           if (50 < fieldTemp$1) {
             MidiNoteMask.field_p = MidiNoteMask.field_p - 50;
             od.field_W = true;
-            DirectByteStorage.field_h.setSize(tm.field_c, em.field_O);
+            DirectByteStorage.field_h.setSize(DisplayMode.field_c, em.field_O);
             DirectByteStorage.field_h.setVisible(true);
             boolean decompiledSharedTail0 = (null != lk.field_a &&
               null == ec.field_e);
@@ -927,7 +927,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DirectByteStorage.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DirectByteStorage.field_h));
-          DirectByteStorage.field_h.setSize(tm.field_c, em.field_O);
+          DirectByteStorage.field_h.setSize(DisplayMode.field_c, em.field_O);
           DirectByteStorage.field_h.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == lk.field_a);
           if (!decompiledSharedTail0) {

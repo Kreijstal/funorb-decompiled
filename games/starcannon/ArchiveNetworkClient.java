@@ -2362,7 +2362,7 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mouseoveranicon", 73);
                 if (var2 != null) {
-                  jk.field_a = DualLinkNode.a(123, var2);
+                  DisplayMode.field_a = DualLinkNode.a(123, var2);
                 }
                 var2 = rd.a("notyetachieved", -111);
                 if (null != var2) {
@@ -2950,31 +2950,31 @@ abstract class ArchiveNetworkClient {
                 }
                 var2 = rd.a("mustlogin2,1", -79);
                 if (null != var2) {
-                  el.field_A[1] = DualLinkNode.a(117, var2);
+                  RadialSelectorWidget.field_A[1] = DualLinkNode.a(117, var2);
                 }
                 var2 = rd.a("mustlogin2,2", -124);
                 if (var2 != null) {
-                  el.field_A[2] = DualLinkNode.a(124, var2);
+                  RadialSelectorWidget.field_A[2] = DualLinkNode.a(124, var2);
                 }
                 var2 = rd.a("mustlogin2,3", -91);
                 if (var2 != null) {
-                  el.field_A[3] = DualLinkNode.a(127, var2);
+                  RadialSelectorWidget.field_A[3] = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.a("mustlogin2,4", -82);
                 if (var2 != null) {
-                  el.field_A[4] = DualLinkNode.a(127, var2);
+                  RadialSelectorWidget.field_A[4] = DualLinkNode.a(127, var2);
                 }
                 var2 = rd.a("mustlogin2,5", 97);
                 if (var2 != null) {
-                  el.field_A[5] = DualLinkNode.a(112, var2);
+                  RadialSelectorWidget.field_A[5] = DualLinkNode.a(112, var2);
                 }
                 var2 = rd.a("mustlogin2,6", -100);
                 if (null != var2) {
-                  el.field_A[6] = DualLinkNode.a(124, var2);
+                  RadialSelectorWidget.field_A[6] = DualLinkNode.a(124, var2);
                 }
                 var2 = rd.a("mustlogin2,7", -68);
                 if (null != var2) {
-                  el.field_A[7] = DualLinkNode.a(114, var2);
+                  RadialSelectorWidget.field_A[7] = DualLinkNode.a(114, var2);
                 }
                 var2 = rd.a("mustlogin3,1", -40);
                 if (var2 != null) {

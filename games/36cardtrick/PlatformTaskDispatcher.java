@@ -447,7 +447,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = nc.a((String) (var8.objectArgument), (byte) 40, var8.intArgument).openSocket(-26042);
+                      var8.result = EmailValidationError.a((String) (var8.objectArgument), (byte) 40, var8.intArgument).openSocket(-26042);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref_vc = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

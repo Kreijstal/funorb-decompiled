@@ -57,7 +57,7 @@ final class hc extends ui {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
-          if (AgeValidator.field_m == ae.field_E) {
+          if (AgeValidator.field_m == RadialSelectorWidget.field_E) {
             SpriteGeometry.field_q.position = 0;
             wh.field_d = null;
             if (param5 != null) {
@@ -139,7 +139,7 @@ final class hc extends ui {
                 ArchiveSourceManager.field_d = var9Lifetime1;
                 AgeValidator.field_m = RichTextWidget.field_F;
               } else {
-                a.b(wg.b(param3 ^ -19296), 10343);
+                a.b(AsyncUrlDownload.b(param3 ^ -19296), 10343);
                 wh.field_d = new Boolean(f.a(ig.field_a, 25444));
                 ig.field_a.position = 0;
               }

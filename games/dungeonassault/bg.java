@@ -68,7 +68,7 @@ final class bg extends DungeonAssaultScreen {
           this.field_b.b(111);
         }
         if (ByteArrayPoolSupport.field_g) {
-          ab.a(0);
+          EmailValidationError.a(0);
         }
         oh.a((byte) 125);
     }

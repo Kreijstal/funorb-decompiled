@@ -200,7 +200,7 @@ final class BlastDebrisModel extends LevelRenderable {
 
     final static UiPanel getIgnoreListContent(int param0) {
         int var1 = -25 / ((param0 + 54) / 34);
-        return ao.field_O.field_Mb;
+        return RadialSelectorWidget.field_O.field_Mb;
     }
 
     public static void resetStaticState(byte param0) {

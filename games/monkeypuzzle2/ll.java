@@ -1058,7 +1058,7 @@ final class ll {
                 }
                 var2 = te.a("changedisplayname", -80);
                 if (var2 != null) {
-                  qa.field_b = TextLineMetrics.a(var2, (byte) 113);
+                  AsyncUrlDownload.field_b = TextLineMetrics.a(var2, (byte) 113);
                 }
                 var2 = te.a("returntohomepage", -100);
                 if (var2 != null) {
@@ -1118,7 +1118,7 @@ final class ll {
                 }
                 var2 = te.a("connectionlost_reconnecting", param0 ^ -21);
                 if (var2 != null) {
-                  eg.field_f = TextLineMetrics.a(var2, (byte) 90);
+                  DisplayMode.field_f = TextLineMetrics.a(var2, (byte) 90);
                 }
                 var2 = te.a("connectionlost_withreason", -20);
                 if (var2 != null) {
@@ -2824,7 +2824,7 @@ final class ll {
                 }
                 var2 = te.a("pleasewait_dotdotdot", -53);
                 if (null != var2) {
-                  eg.field_h = TextLineMetrics.a(var2, (byte) -82);
+                  DisplayMode.field_h = TextLineMetrics.a(var2, (byte) -82);
                 }
                 var2 = te.a("serviceunavailable", -25);
                 if (null != var2) {

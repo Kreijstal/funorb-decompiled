@@ -37,7 +37,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_h = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(-31183, "loggedout", uj.b((byte) -120));
+              JavaScriptBridge.callWithoutArguments(-31183, "loggedout", AsyncUrlDownload.b((byte) -120));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = decompiledCaughtException;
@@ -586,7 +586,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               PasswordValidator.field_r = 0;
               th.field_e = param4;
               NetworkGameClient.field_u = param4;
-              cg.field_f = uj.b((byte) -120);
+              cg.field_f = AsyncUrlDownload.b((byte) -120);
               dupTemp$0 = new PlatformTaskDispatcher(param6, param5, param2, true);
               wc.field_c = dupTemp$0;
               df.field_e = dupTemp$0;

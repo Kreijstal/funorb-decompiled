@@ -39,7 +39,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             field_A = (String) null;
           }
           FullscreenNoticeType.a(TextLineMetrics.field_d, lh.field_e, IntrusiveDeque.field_h, -9089);
-          oh.a(0, (byte) 63, 0, param0);
+          oh.drawRasterToCanvas(0, (byte) 63, 0, param0);
         } catch (RuntimeException runtimeException) {
           throw la.a((Throwable) ((Object) runtimeException), "qi.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

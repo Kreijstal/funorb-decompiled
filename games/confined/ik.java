@@ -43,15 +43,15 @@ final class ik extends AcceleratingProjectile {
         }
     }
 
-    final static va a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomainLabel(byte param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        va stackIn_5_0 = null;
-        va stackIn_8_0 = null;
-        va stackIn_17_0 = null;
-        va stackIn_21_0 = null;
+        EmailValidationError stackIn_5_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;

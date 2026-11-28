@@ -5,7 +5,7 @@ class wc extends DefaultTextWidgetRenderer {
     static PcmSample field_q;
 
     wc(int param0) {
-        this(ai.field_h, param0);
+        this(AsyncUrlDownload.field_h, param0);
     }
 
     public static void clearStaticReferences(byte param0) {

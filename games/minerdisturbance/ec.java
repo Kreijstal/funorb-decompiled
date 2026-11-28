@@ -6,7 +6,7 @@ final class ec {
     static int[] field_b;
     static String[][] field_g;
     static String field_f;
-    static gj field_d;
+    static EmailValidationError field_d;
     static int field_e;
     static IntrusiveDeque field_c;
 
@@ -63,7 +63,7 @@ final class ec {
         field_g = new String[][]{new String[]{"Oh dear, the seismograph had a little spike there. Too many of those and this volcano might just blow. Of course, that won't matter if you can get out in time! Keep an eye on your seismograph: it will give you a good idea of how stable the volcano is."}};
         field_f = "Loading extra data";
         field_e = 64;
-        field_d = new gj();
+        field_d = new EmailValidationError();
         field_c = new IntrusiveDeque();
     }
 }

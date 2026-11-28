@@ -34,7 +34,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = (this.field_r >> 1) + (this.field_n + param0);
         var8 = this.field_I.getValidationStatus(param2 ^ -1040730);
         if (MenuSelectionInput.field_a != var8 &&
-          var8 != uj.field_b) {
+          var8 != AsyncUrlDownload.field_b) {
           if (vh.field_h == var8) {
             var13 = wd.field_C[2];
             var13.drawAdditive(-(var13.field_o >> 1) + var5, var6 - (var13.field_k >> 1), 256);

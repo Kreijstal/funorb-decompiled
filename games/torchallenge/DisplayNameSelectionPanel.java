@@ -29,13 +29,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             if (!eh.a(param1 ^ 43)) {
               SoftwareRasterizer.clearRaster();
               ResizableModalDialog.e(240, 320, 101);
-              nj.a(0, 0, param0, 0);
+              nj.drawRasterToCanvas(0, 0, param0, 0);
             } else {
               if (gj.field_c != 0) {
                 EmailFormatValidator.a(-20895, param0);
               } else {
                 FullscreenNoticeType.a(0, false, param2);
-                nj.a(0, 0, param0, 0);
+                nj.drawRasterToCanvas(0, 0, param0, 0);
               }
             }
           } else {
@@ -132,8 +132,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             field_O = (int[]) null;
           }
           while (var2_intLifetime1 < vd.field_f) {
-            if (param1.field_b == we.field_i[var2_intLifetime1].field_b) {
-              dupTemp$3 = we.field_i[var2_intLifetime1].a((byte) -116);
+            if (param1.field_b == AsyncUrlDownload.field_i[var2_intLifetime1].field_b) {
+              dupTemp$3 = AsyncUrlDownload.field_i[var2_intLifetime1].a((byte) -116);
               o.field_j[dupTemp$3] = o.field_j[dupTemp$3] + 1;
             }
             var2_intLifetime1++;
@@ -143,8 +143,8 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var2_intLifetime2 = 0;
           for (var3 = 0; vd.field_f > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (param1.field_b == we.field_i[var3].field_b) {
-              var4 = we.field_i[var3].a((byte) -116);
+            if (param1.field_b == AsyncUrlDownload.field_i[var3].field_b) {
+              var4 = AsyncUrlDownload.field_i[var3].a((byte) -116);
               if (o.field_j[var4] > tc.field_l) {
                 o.field_j[var4] = o.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -153,13 +153,13 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              we.field_i[incrementValue$2] = we.field_i[var3];
+              AsyncUrlDownload.field_i[incrementValue$2] = AsyncUrlDownload.field_i[var3];
             }
           }
           vd.field_f = var2_intLifetime2;
           fieldTemp$1 = vd.field_f;
           vd.field_f = vd.field_f + 1;
-          we.field_i[fieldTemp$1] = param1;
+          AsyncUrlDownload.field_i[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

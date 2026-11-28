@@ -1333,7 +1333,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseFrozenInBlock");
                 if (null != var2) {
-                  vk.field_d = FullscreenStatusDialog.a(var2, -125);
+                  DisplayMode.field_d = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "deathCauseEatenByPinniped");
                 if (null != var2) {
@@ -1445,7 +1445,7 @@ final class lg {
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialOreInBoulder,0,0");
                 if (var2 != null) {
-                  lf.field_i[0][0] = FullscreenStatusDialog.a(var2, -121);
+                  AsyncUrlDownload.field_i[0][0] = FullscreenStatusDialog.a(var2, -121);
                 }
                 var2 = ByteArrayPoolSupport.b(-1, "tutorialLava,0,0");
                 if (var2 != null) {

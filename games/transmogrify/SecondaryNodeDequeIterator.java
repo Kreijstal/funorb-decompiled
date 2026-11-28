@@ -16,7 +16,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        he var3_ref_he = null;
+        PendingServiceAcknowledgement var3_ref_he = null;
         QueuedPayloadRequest var4 = null;
         int var4_int = 0;
         Object var5 = null;
@@ -48,7 +48,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               NamedSpriteLoader.closeGameConnection(1);
             }
           } else {
-            var3_ref_he = (he) (NetworkArchiveRequest.field_A.beginForward((byte) -95));
+            var3_ref_he = (PendingServiceAcknowledgement) (NetworkArchiveRequest.field_A.beginForward((byte) -95));
             if (var3_ref_he == null) {
               NamedSpriteLoader.closeGameConnection(param0 ^ 5);
               return;

@@ -371,9 +371,9 @@ public final class Chess extends NetworkGameClient {
                     DropTargetWidgetContainer.field_P = true;
                     if (ArchiveSourceManager.field_i) {
                       ad.field_d = id.field_b;
-                      ChessBoardState.a(qk.field_h, false, 28333, 8);
+                      ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, 8);
                     } else {
-                      ChessBoardState.a(qk.field_h, false, 28333, 0);
+                      ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, 0);
                     }
                     de.a(-31645);
                     ae.field_e[IntrusiveDeque.field_f].a((byte) 122, false, 0);
@@ -406,7 +406,7 @@ public final class Chess extends NetworkGameClient {
           if (9 == wg.field_B) {
             de.a(-31645);
             r.field_bc = false;
-            qk.field_h = 8;
+            AsyncUrlDownload.field_h = 8;
             ad.field_d = tk.field_h.readString(0);
             continue;
           }
@@ -415,7 +415,7 @@ public final class Chess extends NetworkGameClient {
             hg.a(MouseInputHandler.field_a.length, 1024, AccountServiceResult.a(false), ak.roundUpPowerOfTwo(8, 1045), IntrusiveNode.b((byte) 19), ak.roundUpPowerOfTwo(2000, 1045), true, 150, SecondaryNodeDeque.a(11520), ai.field_h);
             il.a(ArchiveSourceManager.b(63910), sj.a((byte) -57), (byte) 15);
             SocketConnector.field_f = true;
-            qk.field_h = -2;
+            AsyncUrlDownload.field_h = -2;
             DisplayNameSelectionPanel.field_O = 0;
             DequeWidgetContainer.field_D = false;
             pk.field_j = true;
@@ -433,7 +433,7 @@ public final class Chess extends NetworkGameClient {
               DropTargetWidgetContainer.field_P = true;
               DefaultTextWidgetRenderer.field_h = false;
               ArchiveSourceManager.field_i = false;
-              qk.field_h = 0;
+              AsyncUrlDownload.field_h = 0;
             }
             fi.field_a = false;
             r.field_bc = false;
@@ -464,7 +464,7 @@ public final class Chess extends NetworkGameClient {
                 DequeWidgetContainer.field_D = false;
                 BufferedRandomAccessFile.field_q = true;
                 DisplayNameSelectionPanel.field_O = 0;
-                qk.field_h = -2;
+                AsyncUrlDownload.field_h = -2;
                 DefaultTextWidgetRenderer.field_h = false;
                 SocketConnector.field_f = true;
                 ArchiveSourceManager.field_i = false;
@@ -586,7 +586,7 @@ public final class Chess extends NetworkGameClient {
             rf.b(-111);
             ConfirmedEmailAvailabilityValidator.i(-39);
             ph.a(-7125);
-            qk.field_h = -1;
+            AsyncUrlDownload.field_h = -1;
             DequeWidgetContainer.field_D = true;
           } else {
             pd.field_Lb = var8;
@@ -596,10 +596,10 @@ public final class Chess extends NetworkGameClient {
             TriangleRasterizer.setProjectionCenter(370, 240 + ec.c((byte) -63));
             var10 = BoundedRandomAccessFile.a(var8.field_B.field_f, 0, var8.field_B.field_k);
             if (var10 != -2) {
-              qk.field_h = 3;
+              AsyncUrlDownload.field_h = 3;
               var8.field_d = 75;
             } else {
-              qk.field_h = -1;
+              AsyncUrlDownload.field_h = -1;
             }
           }
           fi.field_a = false;
@@ -685,14 +685,14 @@ public final class Chess extends NetworkGameClient {
           cg.a(-12, (java.awt.Canvas) (var6));
           return;
         }
-        if (qk.field_h == IntrusiveDeque.field_f) {
+        if (AsyncUrlDownload.field_h == IntrusiveDeque.field_f) {
           DualLinkNode.a(SocketConnector.field_e, IntrusiveDeque.field_f, (byte) -86, true);
         } else {
           MusicPatchNode.field_w.setCameraOrbit(-0.1, (double)r.field_Eb / 300.0, true);
           if (nc.field_T < 16) {
             DualLinkNode.a(SocketConnector.field_e, IntrusiveDeque.field_f, (byte) -86, false);
           } else {
-            DualLinkNode.a(DequeWidgetContainer.field_D, qk.field_h, (byte) -86, false);
+            DualLinkNode.a(DequeWidgetContainer.field_D, AsyncUrlDownload.field_h, (byte) -86, false);
           }
         }
         if (!SocketConnector.field_e ||
@@ -730,7 +730,7 @@ public final class Chess extends NetworkGameClient {
           v.field_j.drawString(ie.field_a + " fps; " + var4 + "MiB", 30, 70, 267386880, -1);
         }
         sf.b(16777215);
-        MusicPatch.a(0, (byte) 98, (java.awt.Canvas) (var6), 0);
+        MusicPatch.drawRasterToCanvas(0, (byte) 98, (java.awt.Canvas) (var6), 0);
     }
 
     private final void loadChessBoardAndPieceModels(int param0) {
@@ -1333,19 +1333,19 @@ public final class Chess extends NetworkGameClient {
                   RegistrationAgreementPane.a(cb.field_e, -102, 3);
                 }
                 ResourceArchive.dismissMessageDialog(5);
-                qk.field_h = FullscreenStatusDialog.field_bb;
+                AsyncUrlDownload.field_h = FullscreenStatusDialog.field_bb;
                 if (FullscreenFocusCanvas.field_d) {
                   SpriteGeometry.a(false, 15);
                 }
                 if (Bzip2State.field_l) {
-                  ChessBoardState.a(qk.field_h, false, 28333, -4);
+                  ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, -4);
                 }
-                if (CachedArchiveSource.a(qk.field_h, true)) {
+                if (CachedArchiveSource.a(AsyncUrlDownload.field_h, true)) {
                   de.a(-31645);
                 }
               }
               var3 = IntrusiveDeque.field_f;
-              ChessBoardState.a(qk.field_h, false, 28333, var3);
+              ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var3);
               n.field_e = GzipInflater.field_d;
               nc.field_T = 31;
             } else {
@@ -1369,7 +1369,7 @@ public final class Chess extends NetworkGameClient {
           var3 = 0;
           var4 = 0;
           if (!param0) {
-            if (IntrusiveDeque.field_f != qk.field_h) {
+            if (IntrusiveDeque.field_f != AsyncUrlDownload.field_h) {
               nc.field_T = nc.field_T + 1;
               if (nc.field_T == 32) {
                 de.a(-31645);
@@ -1465,25 +1465,25 @@ public final class Chess extends NetworkGameClient {
             NumericDateInputWidget.a(var7, 65);
           }
         }
-        if (-3 == qk.field_h) {
+        if (-3 == AsyncUrlDownload.field_h) {
           cb.field_e = null;
           var9 = new String[]{vg.field_b, mm.field_c};
           MatchingFieldValidator.field_p = new ChessMatchSession(false, 0, var9, 0, 0, false);
-          qk.field_h = -1;
+          AsyncUrlDownload.field_h = -1;
           DequeWidgetContainer.field_D = true;
         }
-        if (-4 == qk.field_h) {
+        if (-4 == AsyncUrlDownload.field_h) {
           EditableTextField.field_U.writeCipheredByte(9, -87);
           r.field_bc = true;
-          qk.field_h = IntrusiveDeque.field_f;
+          AsyncUrlDownload.field_h = IntrusiveDeque.field_f;
         }
         var3Lifetime1 = 107 / ((param1 + 51) / 45);
-        if (qk.field_h == -5) {
+        if (AsyncUrlDownload.field_h == -5) {
           if (null != pd.field_Rb) {
             ConfirmedEmailAvailabilityValidator.a(11, pd.field_Rb.g((byte) -121), 28113);
           }
           fi.field_a = true;
-          qk.field_h = IntrusiveDeque.field_f;
+          AsyncUrlDownload.field_h = IntrusiveDeque.field_f;
         }
     }
 
@@ -1559,7 +1559,7 @@ public final class Chess extends NetworkGameClient {
         NetworkGameClient.f(-113);
         ae.clearStaticReferences(122);
         GameAppletShell.a((byte) -53);
-        qk.clearStaticReferences(true);
+        AsyncUrlDownload.clearStaticReferences(true);
         MouseInputHandler.b(1);
         MouseWheelInput.clearStaticReferences((byte) 30);
         SoftwareRasterizer.clearStaticReferences();
@@ -1741,7 +1741,7 @@ public final class Chess extends NetworkGameClient {
         NanoFrameTimer.clearStaticReferences(64);
         ImageProducerRasterBuffer.clearDeclaredStaticReferences(23);
         de.clearStaticReferences((byte) -120);
-        tm.resetStaticState((byte) 76);
+        DisplayMode.resetStaticState((byte) 76);
         SynthesizerVoice.clearStaticReferences();
         MidiNoteMask.resetStaticState(5239);
         cl.clearStaticReferences(12);
@@ -1898,7 +1898,7 @@ public final class Chess extends NetworkGameClient {
             for (var3Lifetime1 = 0; var3Lifetime1 < 12; var3Lifetime1++) {
               ae.field_e[var3Lifetime1] = new aa(var3Lifetime1);
             }
-            qk.field_h = 0;
+            AsyncUrlDownload.field_h = 0;
             IntrusiveDeque.field_f = 0;
             DateInputWidget.setTargetFrameRate(true, 50);
             if (PcmOutputWorker.a(-3)) {

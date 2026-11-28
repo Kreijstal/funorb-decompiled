@@ -52,10 +52,10 @@ final class p {
           var2 = var28.readUnsignedByte((byte) 114);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(17277);
-            var4 = (de) (qa.field_d.beginBackward((byte) -117));
+            var4 = (de) (AsyncUrlDownload.field_d.beginBackward((byte) -117));
             while (var4 != null) {
               if (~var3 != ~var4.field_k) {
-                var4 = (de) (qa.field_d.nextBackward((byte) 63));
+                var4 = (de) (AsyncUrlDownload.field_d.nextBackward((byte) 63));
                 continue;
               }
               break;

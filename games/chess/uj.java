@@ -308,7 +308,7 @@ final class uj extends IntrusiveNode {
             var5.unlink(-2193);
             return;
           }
-          fg.a((Throwable) null, (byte) -77, "LR1: " + tm.b((byte) -127));
+          fg.a((Throwable) null, (byte) -77, "LR1: " + DisplayMode.b((byte) -127));
           ImageProducerRasterBuffer.d(65280);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

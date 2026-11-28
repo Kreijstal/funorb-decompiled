@@ -20,7 +20,7 @@ final class ProgressDialog extends ResizableModalDialog {
           fc.field_q = param6;
           DelegatingCanvas.field_c = param7;
           sa.field_g = param3;
-          wg.field_e = param4;
+          AsyncUrlDownload.field_e = param4;
           fl.field_d = param8;
           MusicPatchEnvelope.field_i = param0;
           kb.field_b = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

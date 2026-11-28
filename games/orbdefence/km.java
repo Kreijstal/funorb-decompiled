@@ -15,7 +15,7 @@ final class km {
     }
 
     final static void a(int param0) {
-        wl.setAppletStartupMarker(uj.b((byte) -120), (byte) 67);
+        wl.setAppletStartupMarker(AsyncUrlDownload.b((byte) -120), (byte) 67);
         if (param0 != 16711935) {
           km.a(83);
         }

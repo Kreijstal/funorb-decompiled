@@ -3,7 +3,7 @@
  */
 final class vh implements uj {
     static String field_e;
-    static gj field_f;
+    static EmailValidationError field_f;
     static Sprite field_c;
     static String[][] field_b;
     static String[] field_h;
@@ -71,7 +71,7 @@ final class vh implements uj {
         field_e = "Creating your account";
         field_b = new String[][]{null, new String[]{"Oil: The black stuff's oil. Watch out! It's harder to swim through than water, and burns if exposed to flame."}};
         field_h = new String[]{"The torch lights up dark areas in the volcano and can let you see through to hidden areas. It doesn't work well underwater, though.", "Illuminate the Super Volcano and peer through to hidden areas. It doesn't work well underwater, though."};
-        field_f = new gj();
+        field_f = new EmailValidationError();
         field_d = "Names cannot start or end with space or underscore";
     }
 }

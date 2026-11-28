@@ -21,7 +21,7 @@ final class rc {
         og.field_c = (byte[][]) null;
         int var1 = 4 % ((param0 - 27) / 33);
         ModalDialog.field_H = null;
-        gg.field_d = null;
+        AsyncUrlDownload.field_d = null;
         of.field_g = null;
     }
 

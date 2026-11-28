@@ -153,14 +153,14 @@ final class h {
                         var18 = -var17 + (dj.field_b - 1);
                       }
                       if (0 > var17) {
-                        s.a(param2, -1, var16Lifetime2, param7, var17 + var18);
+                        RadialSelectorWidget.a(param2, -1, var16Lifetime2, param7, var17 + var18);
                       } else {
-                        s.a(param2, -1, var17 + var16Lifetime2, param7, var18);
+                        RadialSelectorWidget.a(param2, -1, var17 + var16Lifetime2, param7, var18);
                       }
                     } else {
                       if (var17 >= 0 &&
                         var17 < dj.field_b) {
-                        s.a(param2, param6 ^ 13611, var17 + var16Lifetime2, param7, var18);
+                        RadialSelectorWidget.a(param2, param6 ^ 13611, var17 + var16Lifetime2, param7, var18);
                       }
                     }
                   }
@@ -232,16 +232,16 @@ final class h {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < dj.field_b) {
-                    s.a(param2, param6 + 13611, var16Lifetime1 + var15Lifetime1, param7, var17Lifetime1);
+                    RadialSelectorWidget.a(param2, param6 + 13611, var16Lifetime1 + var15Lifetime1, param7, var17Lifetime1);
                   }
                 } else {
                   if (var16Lifetime1 + var17Lifetime1 >= dj.field_b) {
                     var17Lifetime1 = -1 + (dj.field_b - var16Lifetime1);
                   }
                   if (0 <= var16Lifetime1) {
-                    s.a(param2, -1, var15Lifetime1 + var16Lifetime1, param7, var17Lifetime1);
+                    RadialSelectorWidget.a(param2, -1, var15Lifetime1 + var16Lifetime1, param7, var17Lifetime1);
                   } else {
-                    s.a(param2, -1, var15Lifetime1, param7, var17Lifetime1 + var16Lifetime1);
+                    RadialSelectorWidget.a(param2, -1, var15Lifetime1, param7, var17Lifetime1 + var16Lifetime1);
                   }
                 }
               }

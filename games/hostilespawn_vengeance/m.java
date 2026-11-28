@@ -48,7 +48,7 @@ final class m extends IntrusiveNode {
           RuntimeException var15_ref = null;
           String var16 = null;
           try {
-            sc.field_g = new CipherPacketBuffer(param7);
+            AsyncUrlDownload.field_g = new CipherPacketBuffer(param7);
             s.field_b = new CipherPacketBuffer(param4);
             GzipDecompressor.field_b = param8;
             uj.field_k = param2;

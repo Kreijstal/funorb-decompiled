@@ -81,21 +81,21 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             this.onTextChanged((EditableTextField) null, -75);
           }
           if (var4 < 1890) {
-            stackIn_5_0 = qk.field_b;
+            stackIn_5_0 = AsyncUrlDownload.field_b;
             return stackIn_5_0;
           }
           if (var4 > var5 - 3) {
-            stackIn_8_0 = qk.field_b;
+            stackIn_8_0 = AsyncUrlDownload.field_b;
             return stackIn_8_0;
           }
           if (!tn.a(var2_int, var3, param0 - 25046, var4)) {
-            stackIn_11_0 = qk.field_b;
+            stackIn_11_0 = AsyncUrlDownload.field_b;
             return stackIn_11_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = (NumberFormatException) (Object) decompiledCaughtException;
-          return qk.field_b;
+          return AsyncUrlDownload.field_b;
         }
         return ProxyAuthenticationRequiredException.field_a;
     }

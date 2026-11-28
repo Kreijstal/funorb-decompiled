@@ -95,7 +95,7 @@ final class MixedSupport017 {
                 stackIntegerLocal8 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal9 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                 ((SceneWidget) (Object) stackSceneWidgetLocal7).performAction1767(stackIntegerLocal8, stackBooleanLocal9);
-                stackSceneWidgetLocal10 = NetworkSupport008.sceneWidgetState0093;
+                stackSceneWidgetLocal10 = AsyncUrlDownload.sceneWidgetState0093;
                 stackIntegerLocal11 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal12 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                 ((SceneWidget) (Object) stackSceneWidgetLocal10).performAction1767(stackIntegerLocal11, stackBooleanLocal12);
@@ -105,7 +105,7 @@ final class MixedSupport017 {
                 stackIntegerLocal14 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal15 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                 ((SceneWidget) (Object) stackSceneWidgetLocal13).performAction1767(stackIntegerLocal14, stackBooleanLocal15);
-                stackSceneWidgetLocal16 = NetworkSupport008.sceneWidgetState0093;
+                stackSceneWidgetLocal16 = AsyncUrlDownload.sceneWidgetState0093;
                 stackIntegerLocal17 = integerArgument2 ^ 1141039778;
                 stackBooleanLocal18 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                 ((SceneWidget) (Object) stackSceneWidgetLocal16).performAction1767(stackIntegerLocal17, stackBooleanLocal18);
@@ -117,7 +117,7 @@ final class MixedSupport017 {
                   stackIntegerLocal26 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal27 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                   ((SceneWidget) (Object) stackSceneWidgetLocal25).performAction1767(stackIntegerLocal26, stackBooleanLocal27);
-                  stackSceneWidgetLocal28 = NetworkSupport008.sceneWidgetState0093;
+                  stackSceneWidgetLocal28 = AsyncUrlDownload.sceneWidgetState0093;
                   stackIntegerLocal29 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal30 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                   ((SceneWidget) (Object) stackSceneWidgetLocal28).performAction1767(stackIntegerLocal29, stackBooleanLocal30);
@@ -127,7 +127,7 @@ final class MixedSupport017 {
                   stackIntegerLocal20 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal21 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                   ((SceneWidget) (Object) stackSceneWidgetLocal19).performAction1767(stackIntegerLocal20, stackBooleanLocal21);
-                  stackSceneWidgetLocal22 = NetworkSupport008.sceneWidgetState0093;
+                  stackSceneWidgetLocal22 = AsyncUrlDownload.sceneWidgetState0093;
                   stackIntegerLocal23 = integerArgument2 ^ 1141039778;
                   stackBooleanLocal24 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
                   ((SceneWidget) (Object) stackSceneWidgetLocal22).performAction1767(stackIntegerLocal23, stackBooleanLocal24);
@@ -152,7 +152,7 @@ final class MixedSupport017 {
             stackIntegerLocal50 = integerArgument2 ^ 1141039778;
             stackBooleanLocal51 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
             ((SceneWidget) (Object) stackSceneWidgetLocal49).performAction1767(stackIntegerLocal50, stackBooleanLocal51);
-            stackSceneWidgetLocal52 = NetworkSupport008.sceneWidgetState0093;
+            stackSceneWidgetLocal52 = AsyncUrlDownload.sceneWidgetState0093;
             stackIntegerLocal53 = integerArgument2 ^ 1141039778;
             stackBooleanLocal54 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
             ((SceneWidget) (Object) stackSceneWidgetLocal52).performAction1767(stackIntegerLocal53, stackBooleanLocal54);
@@ -162,7 +162,7 @@ final class MixedSupport017 {
             stackIntegerLocal56 = integerArgument2 ^ 1141039778;
             stackBooleanLocal57 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
             ((SceneWidget) (Object) stackSceneWidgetLocal55).performAction1767(stackIntegerLocal56, stackBooleanLocal57);
-            stackSceneWidgetLocal58 = NetworkSupport008.sceneWidgetState0093;
+            stackSceneWidgetLocal58 = AsyncUrlDownload.sceneWidgetState0093;
             stackIntegerLocal59 = integerArgument2 ^ 1141039778;
             stackBooleanLocal60 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
             ((SceneWidget) (Object) stackSceneWidgetLocal58).performAction1767(stackIntegerLocal59, stackBooleanLocal60);
@@ -174,7 +174,7 @@ final class MixedSupport017 {
               stackIntegerLocal38 = integerArgument2 ^ 1141039778;
               stackBooleanLocal39 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
               ((SceneWidget) (Object) stackSceneWidgetLocal37).performAction1767(stackIntegerLocal38, stackBooleanLocal39);
-              stackSceneWidgetLocal40 = NetworkSupport008.sceneWidgetState0093;
+              stackSceneWidgetLocal40 = AsyncUrlDownload.sceneWidgetState0093;
               stackIntegerLocal41 = integerArgument2 ^ 1141039778;
               stackBooleanLocal42 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
               ((SceneWidget) (Object) stackSceneWidgetLocal40).performAction1767(stackIntegerLocal41, stackBooleanLocal42);
@@ -184,7 +184,7 @@ final class MixedSupport017 {
               stackIntegerLocal44 = integerArgument2 ^ 1141039778;
               stackBooleanLocal45 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
               ((SceneWidget) (Object) stackSceneWidgetLocal43).performAction1767(stackIntegerLocal44, stackBooleanLocal45);
-              stackSceneWidgetLocal46 = NetworkSupport008.sceneWidgetState0093;
+              stackSceneWidgetLocal46 = AsyncUrlDownload.sceneWidgetState0093;
               stackIntegerLocal47 = integerArgument2 ^ 1141039778;
               stackBooleanLocal48 = (booleanArgument1) && (!NanoFrameTimer.booleanState0028);
               ((SceneWidget) (Object) stackSceneWidgetLocal46).performAction1767(stackIntegerLocal47, stackBooleanLocal48);

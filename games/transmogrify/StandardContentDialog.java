@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StandardContentDialog extends ContentTransitionDialog {
-    static tf field_db;
+    static DynamicTextParameterType field_db;
     static SoftwareMesh[] field_eb;
     static String[] field_cb;
 
@@ -371,7 +371,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     }
 
     static {
-        field_db = new tf(8, 0, 4, 1);
+        field_db = new DynamicTextParameterType(8, 0, 4, 1);
         field_cb = new String[]{null, "To store your progress, you<nbsp>must", "To store your score, you<nbsp>must", "To store your score and progress, you<nbsp>must", "To store your achievements, you<nbsp>must", "To store your achievements and progress, you<nbsp>must", "To store your achievements and score, you<nbsp>must", "To store your achievements, score and progress, you<nbsp>must"};
     }
 }

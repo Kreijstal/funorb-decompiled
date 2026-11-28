@@ -1008,7 +1008,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
               }
             }
             if (frameRemainderLocal20) {
-              characterArrayLocal1 = NetworkSupport008.characterArrayState0007;
+              characterArrayLocal1 = AsyncUrlDownload.characterArrayState0007;
               integerLocal2 = 0;
               while (true) {
                 stackIntegerLocal15 = ~characterArrayLocal1.length;

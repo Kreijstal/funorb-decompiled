@@ -6,7 +6,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     private EditableTextField field_j;
     static volatile int field_k;
 
-    final static boolean g(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -98,7 +98,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static ResourceArchive a(byte param0, int param1) {
+    final static ResourceArchive openGameArchive(byte param0, int param1) {
         if (param0 == -82) {
           return mh.openCachedArchive(-26159, false, true, false, 1, param1);
         }

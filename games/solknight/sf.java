@@ -34,13 +34,13 @@ final class sf {
     final static Sprite b(int param0) {
         int var4_int = 0;
         int var5 = SolKnight.field_L ? 1 : 0;
-        int var1 = sa.field_l[0] * uj.field_b[0];
+        int var1 = sa.field_l[0] * DisplayMode.field_b[0];
         byte[] var2 = jc.field_c[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var4_int < var1; var4_int++) {
           var3[var4_int] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd(255, (int) var2[var4_int])];
         }
-        Sprite var4 = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[param0], qf.field_d[0], sa.field_l[0], uj.field_b[0], var3);
+        Sprite var4 = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[param0], qf.field_d[0], sa.field_l[0], DisplayMode.field_b[0], var3);
         og.a((byte) -97);
         return var4;
     }
@@ -246,7 +246,7 @@ final class sf {
         }
         RasterBuffer.field_e[GzipDecompressor.field_c] = GzipDecompressor.field_c;
         IntHashTable.field_c[GzipDecompressor.field_c] = param0;
-        if (param0 > be.field_I) {
+        if (param0 > RadialSelectorWidget.field_I) {
           EmailFormatValidator.field_o = param0;
         }
         if (LoginPanel.field_G > param0) {

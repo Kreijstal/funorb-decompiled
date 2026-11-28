@@ -71,7 +71,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             this.field_C = new InteractiveWidget[var3_int + 1];
             if (param1 != 17036) {
               var7 = (java.net.URL) null;
-              NameSuggestionsPanel.a((java.applet.Applet) null, (byte) -123, (java.net.URL) null);
+              NameSuggestionsPanel.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (byte) -123, (java.net.URL) null);
             }
             for (var5 = 0; var5 < var3_int; var5++) {
               this.field_C[var5] = new InteractiveWidget(this.field_y[var5], (WidgetEventListener) (this));
@@ -161,7 +161,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (0 > param9) {
               if (param2 != 99) {
                 var17 = (java.net.URL) null;
-                NameSuggestionsPanel.a((java.applet.Applet) null, (byte) -5, (java.net.URL) null);
+                NameSuggestionsPanel.applyAppletSessionSettingsToUrl((java.applet.Applet) null, (byte) -5, (java.net.URL) null);
               }
               return;
             }
@@ -199,7 +199,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         field_B = null;
     }
 
-    final static java.net.URL a(java.applet.Applet param0, byte param1, java.net.URL param2) {
+    final static java.net.URL applyAppletSessionSettingsToUrl(java.applet.Applet param0, byte param1, java.net.URL param2) {
         Object var3 = null;
         Object var4 = null;
         int var5 = 0;
@@ -224,7 +224,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var4 = TintedButtonSprites.field_e;
           }
           var5 = 46 % ((param1 + 42) / 44);
-          stackIn_8_0 = fd.rewriteAppletUrlContext(-1, (String) (var4), 130, param2, (String) (var3));
+          stackIn_8_0 = MenuPageLayouts.rewriteAppletUrlContext(-1, (String) (var4), 130, param2, (String) (var3));
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -255,7 +255,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, int param2) {
         int var3 = param2 >>> 31;
         if (param0 != 15) {
           NameSuggestionsPanel.clearStaticReferences(125);

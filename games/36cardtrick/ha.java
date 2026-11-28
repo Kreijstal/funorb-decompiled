@@ -89,7 +89,7 @@ final class ha {
           var9 = Main.field_T;
           try {
             if (null == cb.field_j &&
-              !md.a(113, param3)) {
+              !DisplayMode.a(113, param3)) {
               stackIn_6_0 = -1;
               return stackIn_6_0;
             }

@@ -128,14 +128,14 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static nc a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_8_0 = null;
-        nc stackIn_13_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -163,7 +163,7 @@ final class ArchiveSourceManager {
             break;
           }
           stackIn_8_0 = null;
-          return (nc) (stackIn_8_0);
+          return (EmailValidationError) (stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

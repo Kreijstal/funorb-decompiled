@@ -346,7 +346,7 @@ final class ja {
             if (PacketBuffer.field_k != null) {
               lb.a(true);
             }
-            tl.openSubscriptionPage((byte) -102, uj.b((byte) -120));
+            tl.openSubscriptionPage((byte) -102, AsyncUrlDownload.b((byte) -120));
           }
           if (1 == var2) {
             rh.a((byte) 119, 0, false);
@@ -1194,7 +1194,7 @@ final class ja {
             if (PacketBuffer.field_k != null) {
               lb.a(!param1);
             }
-            ja.a(-99, uj.b((byte) -120));
+            ja.a(-99, AsyncUrlDownload.b((byte) -120));
           }
         }
         if (param1) {

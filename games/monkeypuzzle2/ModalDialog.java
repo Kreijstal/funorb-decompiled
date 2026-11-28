@@ -62,7 +62,7 @@ abstract class ModalDialog extends WidgetContainer {
           hj.field_L = true;
           fk.field_a = true;
           wg.field_j.closeAllDialogs(param0 ^ -29);
-          vi.a(eg.field_f, 12345, false);
+          vi.a(DisplayMode.field_f, 12345, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

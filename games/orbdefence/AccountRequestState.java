@@ -1025,7 +1025,7 @@ final class AccountRequestState {
           }
           var2Lifetime176 = ViewportSizingController.loadGameTextBytes(1, "tutorialoff");
           if (var2Lifetime176 != null) {
-            db.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime176, -12465);
+            DisplayMode.field_c = ProxyAuthenticationRequiredException.a(var2Lifetime176, -12465);
           }
           var2Lifetime177 = ViewportSizingController.loadGameTextBytes(1, "levelnames,0");
           if (var2Lifetime177 != null) {

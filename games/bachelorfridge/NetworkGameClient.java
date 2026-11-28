@@ -606,8 +606,8 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (lf.field_d == null) {
                 lf.field_d = new JaggrabDownloader(DiveBomberEvent.field_r, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (lf.field_d.b((byte) 126)) {
-                var7 = lf.field_d.a(-11514);
+              if (lf.field_d.pollDownloadCompletion((byte) 126)) {
+                var7 = lf.field_d.getDownloadedResponse(-11514);
                 if (var7 == null) {
                   var10 = (String) null;
                   EventAnimation.a(-1, (String) null);

@@ -26,7 +26,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, 104);
           this.field_N = null;
           if (this.field_s) {
-            var5_int = -this.x - param2 + ef.field_j;
+            var5_int = -this.x - param2 + DisplayMode.field_j;
             var6 = MouseWheelInput.field_b - param1 - this.y;
             this.field_N = this.findHotspotAt(2, var5_int, var6);
           }

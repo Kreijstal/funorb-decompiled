@@ -187,9 +187,9 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 13) {
             try {
               if (q.field_d == null) {
-                q.field_d = new v(DebouncedFieldValidator.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                q.field_d = new AsyncUrlDownload(DebouncedFieldValidator.field_d, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (q.field_d.a(14709)) {
+              if (q.field_d.pollDownloadCompletion(14709)) {
                 var12 = q.field_d.b(-4);
                 if (var12 != null) {
                   var7 = AgeValidator.decodeCp1252String(var12.position, (byte) 97, 0, var12.payload);
@@ -327,7 +327,7 @@ abstract class NetworkGameClient extends GameApplet {
         var5 = stellarshard.field_B;
         if (null != TextHotspotBounds.field_m) {
           if (null == RichTextLayout.field_f) {
-            var6 = v.a(true);
+            var6 = AsyncUrlDownload.a(true);
             var4 = var6.getSize();
             TextHotspotBounds.field_m.setRequestedSize((byte) 81, var4.width, var4.height);
           }
@@ -474,12 +474,12 @@ abstract class NetworkGameClient extends GameApplet {
           am.field_i = fl.field_c;
           PcmResampler.field_d = false;
           hc.a(am.field_g, TextFieldValidator.field_i, ArchiveProvider.field_e, TextLineMetrics.field_f, (byte) -88);
-          if (v.field_b ||
+          if (AsyncUrlDownload.field_b ||
             null != IterableNodeHashTable.field_g) {
-            stackIn_100_0 = !(v.field_b);
+            stackIn_100_0 = !(AsyncUrlDownload.field_b);
             stackIn_102_1 = -1;
             stackIn_102_2 = IterableNodeHashTable.field_g;
-            stackIn_103_3 = !(v.field_b);
+            stackIn_103_3 = !(AsyncUrlDownload.field_b);
             IterableNodeHashTable.a(stackIn_100_0, stackIn_102_1, stackIn_102_2, stackIn_103_3);
           }
           if (wi.field_a) {
@@ -701,7 +701,7 @@ abstract class NetworkGameClient extends GameApplet {
             } else {
               if (var2 != 3) {
                 if (var2 == 4) {
-                  v.a((byte) -125);
+                  AsyncUrlDownload.a((byte) -125);
                 } else {
                   if (5 == var2) {
                     nf.a((byte) 84);

@@ -16,21 +16,21 @@ final class ed extends np {
     private int field_V;
     static String field_W;
 
-    final static ab a(int param0, String param1) {
+    final static EmailValidationError a(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        ab var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        ab stackIn_4_0 = null;
-        ab stackIn_8_0 = null;
-        ab stackIn_11_0 = null;
-        ab stackIn_14_0 = null;
-        ab stackIn_19_0 = null;
-        ab stackIn_22_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_8_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_14_0 = null;
+        EmailValidationError stackIn_19_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -53,7 +53,7 @@ final class ed extends np {
           }
           var4 = var3;
           if (param0 >= -3) {
-            stackIn_14_0 = (ab) null;
+            stackIn_14_0 = (EmailValidationError) null;
             return stackIn_14_0;
           }
           var5 = 0;
@@ -63,7 +63,7 @@ final class ed extends np {
               return stackIn_22_0;
             }
             var6 = var4[var5];
-            var7 = TextFieldValidator.a(0, var6);
+            var7 = TextFieldValidator.validateEmailDomainLabel(0, var6);
             if (var7 == null) {
               var5++;
               continue;
@@ -275,7 +275,7 @@ final class ed extends np {
         if (!param0) {
           ed.a(96, 83, -11, (byte) -90, -63);
         }
-        return tl.field_l;
+        return AsyncUrlDownload.field_l;
     }
 
     final void c(int param0, int param1) {

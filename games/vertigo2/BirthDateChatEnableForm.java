@@ -94,25 +94,25 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         b var17 = null;
         var15 = Vertigo2.field_L ? 1 : 0;
         try {
-          stackIn_3_0 = ao.field_O.field_Lb;
+          stackIn_3_0 = RadialSelectorWidget.field_O.field_Lb;
           stackIn_3_1 = 3 * (Archive.field_f + 2) * param2;
           stackIn_3_2 = 2;
           stackIn_3_3 = param0;
-          stackIn_4_4 = (ao.field_O.field_Lb == AlphaWidgetContainer.field_M);
+          stackIn_4_4 = (RadialSelectorWidget.field_O.field_Lb == AlphaWidgetContainer.field_M);
           var3_int = ((od) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -83, Archive.field_f + 2) ? 1 : 0;
           if (param1 >= -126) {
             return;
           }
-          var4 = ao.field_O.field_Mb.field_M;
+          var4 = RadialSelectorWidget.field_O.field_Mb.field_M;
           if (ba.field_d != 2 &&
             ba.field_d != 1) {
-            ao.field_O.field_Lb.field_Lb.field_S = mq.field_t;
-            ao.field_O.field_lb = false;
-            DelegatingCanvas.a(0, ao.field_O.field_Mb);
+            RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = mq.field_t;
+            RadialSelectorWidget.field_O.field_lb = false;
+            DelegatingCanvas.a(0, RadialSelectorWidget.field_O.field_Mb);
             return;
           }
-          ao.field_O.field_Lb.field_Lb.field_S = null;
-          ao.field_O.field_lb = true;
+          RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = null;
+          RadialSelectorWidget.field_O.field_lb = true;
           var5 = null;
           var6 = (tp) (var4.beginBackward((byte) 100));
           while (var6 != null) {
@@ -125,7 +125,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               var7 = 1;
               var6.i(-2147483648);
             }
-            var6.field_Fb = ao.field_O.field_Mb.field_Fb;
+            var6.field_Fb = RadialSelectorWidget.field_O.field_Mb.field_Fb;
             var6.field_Jb.a(85, var6.field_Fb, Archive.field_f, 0, 0);
             var8 = 0;
             if (null != var6.field_Ib &&
@@ -155,7 +155,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               var6.field_kb = Archive.field_f - var6.field_db;
             }
             if (var7 != 0) {
-              ao.field_O.field_Mb.a((byte) 84, (UiPanel) (var5), var6, 2);
+              RadialSelectorWidget.field_O.field_Mb.a((byte) 84, (UiPanel) (var5), var6, 2);
             }
             if (null != var6.field_Ob &&
               var6.field_Ob.field_pb) {
@@ -167,7 +167,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               }
             }
             if (var6.field_tb != 0) {
-              oq.a(ao.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
+              oq.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
               var16 = un.field_Lb;
               var13_ref_String = eq.field_B;
               var16.field_n.a(var13_ref_String, 7, 0);
@@ -179,14 +179,14 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             var5 = var6;
             var6 = (tp) (var4.nextBackward(75));
           }
-          if (ao.field_O.field_Hb.field_tb != 0) {
-            rc.field_d = new un(ao.field_O.field_Hb.field_ob, ao.field_O.field_Hb.field_C, ao.field_O.field_Hb.field_Fb, ao.field_O.field_Hb.field_db, DualLinkNode.field_r, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          if (RadialSelectorWidget.field_O.field_Hb.field_tb != 0) {
+            rc.field_d = new un(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
             AccountNameAvailabilityValidator.field_n = 2;
           }
-          if (ao.field_O.field_Kb.field_tb == 0) {
+          if (RadialSelectorWidget.field_O.field_Kb.field_tb == 0) {
             return;
           }
-          rc.field_d = new un(ao.field_O.field_Kb.field_ob, ao.field_O.field_Kb.field_C, ao.field_O.field_Kb.field_Fb, ao.field_O.field_Kb.field_db, qc.field_y, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, qc.field_y, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
           AccountNameAvailabilityValidator.field_n = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

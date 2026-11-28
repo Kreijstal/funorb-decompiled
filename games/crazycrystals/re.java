@@ -587,7 +587,7 @@ final class re extends ue {
           var2 = 95;
           incrementValue$10 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$10] = (ik) ((Object) new mh(690, var2, 180, ai.field_n, 2));
+          this.field_d[incrementValue$10] = (ik) ((Object) new mh(690, var2, 180, AsyncUrlDownload.field_n, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$11 = var1_int;

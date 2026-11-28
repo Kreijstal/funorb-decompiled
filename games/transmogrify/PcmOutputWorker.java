@@ -4,7 +4,7 @@
 final class PcmOutputWorker implements Runnable {
     volatile boolean field_a;
     volatile AudioOutput[] field_f;
-    static tf field_e;
+    static DynamicTextParameterType field_e;
     PlatformTaskDispatcher field_b;
     volatile boolean field_d;
     static String field_c;
@@ -50,7 +50,7 @@ final class PcmOutputWorker implements Runnable {
     }
 
     static {
-        field_e = new tf(6, 0, 4, 2);
+        field_e = new DynamicTextParameterType(6, 0, 4, 2);
         field_c = "If you do nothing the game will revert to normal view in <%0> second.";
     }
 }

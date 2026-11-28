@@ -54,10 +54,10 @@ final class al {
 
     final static fh[] b(boolean param0) {
         if (param0) {
-          return new fh[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, hf.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, tg.field_f, kb.field_l, DebouncedFieldValidator.field_b, kc.field_a, ek.field_a};
+          return new fh[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, tg.field_f, kb.field_l, DebouncedFieldValidator.field_b, kc.field_a, ek.field_a};
         }
         field_f = -27;
-        return new fh[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, hf.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, tg.field_f, kb.field_l, DebouncedFieldValidator.field_b, kc.field_a, ek.field_a};
+        return new fh[]{TextLayout.field_d, PcmOutputWorker.field_b, AccountRequestState.field_d, CachedArchiveSource.field_h, StripedProgressWidget.field_A, DisplayMode.field_h, qi.field_b, IntrusiveNodeHashTable.field_b, ArchiveRequest.field_t, tg.field_f, kb.field_l, DebouncedFieldValidator.field_b, kc.field_a, ek.field_a};
     }
 
     final static boolean a(int param0) {

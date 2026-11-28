@@ -134,21 +134,21 @@ abstract class ByteArrayStore {
             }
             wd.a((byte) 36, var5, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              bc.a(false, var14);
+              bc.readPackedScoreRow(false, var14);
               if (var6_intLifetime1 == 0) {
                 SocketArchiveNetworkClient.a(sa.field_a, nl.field_b, TextFieldValidator.field_h, -23576, var6_intLifetime1, Crc32Table.field_c);
               } else {
                 SocketArchiveNetworkClient.a(sa.field_a, nl.field_b, TextFieldValidator.field_h, param0 ^ 12691, var6_intLifetime1, Crc32Table.field_c);
               }
             }
-            rf.a(-23243, var5);
+            AsyncUrlDownload.sortAndLimitScoreRows(-23243, var5);
             var6 = new String[2][var5];
             var18 = new int[2][var5 * 4];
             var8 = DirectByteArrayStore.field_f;
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
-              var11 = re.field_c[var9];
+              var11 = GameMenuScreen.field_c[var9];
               var6[0][var10] = ad.field_i[var11];
               var18[0][4 * var10] = ConfirmedEmailAvailabilityValidator.field_n[var11];
               var18[0][1 + var10 * 4] = ProxySocketConnector.field_h[var11];
@@ -166,7 +166,7 @@ abstract class ByteArrayStore {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var8 > var9Lifetime1) {
-              var11Lifetime1 = re.field_c[var5 + var9Lifetime1];
+              var11Lifetime1 = GameMenuScreen.field_c[var5 + var9Lifetime1];
               var6[1][var13] = ad.field_i[var11Lifetime1];
               var18[1][var13 * 4] = ConfirmedEmailAvailabilityValidator.field_n[var11Lifetime1];
               var18[1][1 + 4 * var13] = ProxySocketConnector.field_h[var11Lifetime1];

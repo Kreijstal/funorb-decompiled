@@ -103,34 +103,34 @@ final class nl {
           ArchiveRequest.field_B[bk.d(23196)].a(0, 0, 102);
           SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
           aa.field_j.draw(120, 76);
-          if (ef.field_j >= 120 &&
+          if (DisplayMode.field_j >= 120 &&
             MouseWheelInput.field_b >= 76 &&
-            220 >= ef.field_j) {
+            220 >= DisplayMode.field_j) {
             if (MouseWheelInput.field_b > 104) {
               if (!ArchiveRequest.field_B[7].field_d) {
                 return;
               }
               DiskCacheWorker.field_e.draw(20, 76);
-              if (ef.field_j >= 20 &&
+              if (DisplayMode.field_j >= 20 &&
                 MouseWheelInput.field_b >= 76 &&
-                120 >= ef.field_j &&
+                120 >= DisplayMode.field_j &&
                 MouseWheelInput.field_b <= 104) {
                 SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
               }
               qh.field_b.draw(520, 76);
-              if (ef.field_j < 520) {
+              if (DisplayMode.field_j < 520) {
                 return;
               }
               if (MouseWheelInput.field_b < 76) {
                 return;
               }
-              if (ef.field_j > 620) {
+              if (DisplayMode.field_j > 620) {
                 return;
               }
               if (MouseWheelInput.field_b > 104) {
                 return;
               }
-              if (ef.field_j < 0) {
+              if (DisplayMode.field_j < 0) {
                 return;
               }
               SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
@@ -142,24 +142,24 @@ final class nl {
             return;
           }
           DiskCacheWorker.field_e.draw(20, 76);
-          if (ef.field_j >= 20 &&
+          if (DisplayMode.field_j >= 20 &&
             MouseWheelInput.field_b >= 76 &&
-            120 >= ef.field_j) {
+            120 >= DisplayMode.field_j) {
             if (MouseWheelInput.field_b > 104) {
               qh.field_b.draw(520, 76);
-              if (ef.field_j < 520) {
+              if (DisplayMode.field_j < 520) {
                 return;
               }
               if (MouseWheelInput.field_b < 76) {
                 return;
               }
-              if (ef.field_j > 620) {
+              if (DisplayMode.field_j > 620) {
                 return;
               }
               if (MouseWheelInput.field_b > 104) {
                 return;
               }
-              if (ef.field_j < 0) {
+              if (DisplayMode.field_j < 0) {
                 return;
               }
               SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
@@ -168,11 +168,11 @@ final class nl {
             SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
           }
           qh.field_b.draw(520, 76);
-          if (ef.field_j >= 520 &&
+          if (DisplayMode.field_j >= 520 &&
             MouseWheelInput.field_b >= 76 &&
-            ef.field_j <= 620 &&
+            DisplayMode.field_j <= 620 &&
             MouseWheelInput.field_b <= 104 &&
-            ef.field_j >= 0) {
+            DisplayMode.field_j >= 0) {
             SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
             return;
           }
@@ -182,21 +182,21 @@ final class nl {
         ArchiveRequest.field_B[bk.d(23196)].a(0, 0, 102);
         SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
         aa.field_j.draw(120, 76);
-        if (ef.field_j < 120) {
+        if (DisplayMode.field_j < 120) {
           if (ArchiveRequest.field_B[7].field_d) {
             DiskCacheWorker.field_e.draw(20, 76);
-            if (ef.field_j >= 20 &&
+            if (DisplayMode.field_j >= 20 &&
               MouseWheelInput.field_b >= 76 &&
-              120 >= ef.field_j &&
+              120 >= DisplayMode.field_j &&
               MouseWheelInput.field_b <= 104) {
               SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
             }
             qh.field_b.draw(520, 76);
-            if (ef.field_j >= 520 &&
+            if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
-              ef.field_j <= 620 &&
+              DisplayMode.field_j <= 620 &&
               MouseWheelInput.field_b <= 104 &&
-              ef.field_j >= 0) {
+              DisplayMode.field_j >= 0) {
               SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
             }
           }
@@ -205,39 +205,39 @@ final class nl {
         if (MouseWheelInput.field_b < 76) {
           if (ArchiveRequest.field_B[7].field_d) {
             DiskCacheWorker.field_e.draw(20, 76);
-            if (ef.field_j >= 20 &&
+            if (DisplayMode.field_j >= 20 &&
               MouseWheelInput.field_b >= 76 &&
-              120 >= ef.field_j &&
+              120 >= DisplayMode.field_j &&
               MouseWheelInput.field_b <= 104) {
               SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
             }
             qh.field_b.draw(520, 76);
-            if (ef.field_j >= 520 &&
+            if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
-              ef.field_j <= 620 &&
+              DisplayMode.field_j <= 620 &&
               MouseWheelInput.field_b <= 104 &&
-              ef.field_j >= 0) {
+              DisplayMode.field_j >= 0) {
               SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
             }
           }
           return;
         }
-        if (220 >= ef.field_j) {
+        if (220 >= DisplayMode.field_j) {
           if (MouseWheelInput.field_b > 104) {
             if (ArchiveRequest.field_B[7].field_d) {
               DiskCacheWorker.field_e.draw(20, 76);
-              if (ef.field_j >= 20 &&
+              if (DisplayMode.field_j >= 20 &&
                 MouseWheelInput.field_b >= 76 &&
-                120 >= ef.field_j &&
+                120 >= DisplayMode.field_j &&
                 MouseWheelInput.field_b <= 104) {
                 SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
               }
               qh.field_b.draw(520, 76);
-              if (ef.field_j >= 520 &&
+              if (DisplayMode.field_j >= 520 &&
                 MouseWheelInput.field_b >= 76 &&
-                ef.field_j <= 620 &&
+                DisplayMode.field_j <= 620 &&
                 MouseWheelInput.field_b <= 104 &&
-                ef.field_j >= 0) {
+                DisplayMode.field_j >= 0) {
                 SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
               }
             }
@@ -249,16 +249,16 @@ final class nl {
           return;
         }
         DiskCacheWorker.field_e.draw(20, 76);
-        if (ef.field_j >= 20 &&
+        if (DisplayMode.field_j >= 20 &&
           MouseWheelInput.field_b >= 76 &&
-          120 >= ef.field_j) {
+          120 >= DisplayMode.field_j) {
           if (MouseWheelInput.field_b > 104) {
             qh.field_b.draw(520, 76);
-            if (ef.field_j >= 520 &&
+            if (DisplayMode.field_j >= 520 &&
               MouseWheelInput.field_b >= 76 &&
-              ef.field_j <= 620 &&
+              DisplayMode.field_j <= 620 &&
               MouseWheelInput.field_b <= 104 &&
-              ef.field_j >= 0) {
+              DisplayMode.field_j >= 0) {
               SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);
             }
             return;
@@ -266,19 +266,19 @@ final class nl {
           SoftwareRasterizer.fillRectangleAlpha(20, 76, 100, 28, 16777215, 128);
         }
         qh.field_b.draw(520, 76);
-        if (ef.field_j < 520) {
+        if (DisplayMode.field_j < 520) {
           return;
         }
         if (MouseWheelInput.field_b < 76) {
           return;
         }
-        if (ef.field_j > 620) {
+        if (DisplayMode.field_j > 620) {
           return;
         }
         if (MouseWheelInput.field_b > 104) {
           return;
         }
-        if (ef.field_j < 0) {
+        if (DisplayMode.field_j < 0) {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(520, 76, 100, 28, 16777215, 128);

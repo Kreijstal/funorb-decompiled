@@ -38,11 +38,11 @@ final class bn extends TileEffect {
             if (!CreatureActor.d((byte) 27)) {
               SoftwareRasterizer.clear();
               rha.a(240, false, 320);
-              IncomingEvent.a(0, -83, param1, 0);
+              IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);
             } else {
               if (0 == jv.field_j) {
                 rda.a(0, param2, false);
-                IncomingEvent.a(0, -76, param1, 0);
+                IncomingEvent.drawRasterToCanvas(0, -76, param1, 0);
               } else {
                 jq.a(param1, -128);
               }

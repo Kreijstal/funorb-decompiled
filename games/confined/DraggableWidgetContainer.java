@@ -150,7 +150,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_H)).field_L) &&
             1 == this.field_o) {
             var5_int = IndexedSpriteState.field_l + (-this.field_N - param2);
-            var6 = -param3 - this.field_R + jh.field_R;
+            var6 = -param3 - this.field_R + RadialSelectorWidget.field_R;
             if (this.field_q != var5_int ||
               var6 != this.field_m) {
               this.field_q = var5_int;

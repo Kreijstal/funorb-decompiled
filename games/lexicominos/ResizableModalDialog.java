@@ -127,7 +127,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         Lexicominos.field_I.draw(-90 + (this.field_j + param2), param0 + 10);
         ac.a(true, param0 + 35, LoginPanel.field_I, param2 + 5, this.field_j - 10);
-        ac.a(true, -22 + param0 + this.field_v, we.field_i, param2, this.field_j);
+        ac.a(true, -22 + param0 + this.field_v, DisplayMode.field_i, param2, this.field_j);
         var6Lifetime2 = 127;
         var5Lifetime2 = 169;
         var4Lifetime2 = -79 + this.field_v;

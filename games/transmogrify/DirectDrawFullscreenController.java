@@ -34,7 +34,7 @@ final class DirectDrawFullscreenController implements com.ms.directX.IEnumModesC
         }
     }
 
-    final void a(int param0, java.awt.Frame param1) {
+    final void restoreWindowedDisplayMode(int param0, java.awt.Frame param1) {
         if (param0 != -16986) {
           return;
         }
@@ -42,7 +42,7 @@ final class DirectDrawFullscreenController implements com.ms.directX.IEnumModesC
         this.field_a.setCooperativeLevel((java.awt.Component) ((Object) param1), 8);
     }
 
-    final void a(int param0, int param1, int param2, java.awt.Frame param3, int param4, int param5) {
+    final void enterExclusiveFullscreen(int param0, int param1, int param2, java.awt.Frame param3, int param4, int param5) {
         com.ms.awt.WComponentPeer var7 = null;
         int var8 = 0;
         com.ms.awt.WComponentPeer var7Lifetime1;
@@ -73,7 +73,7 @@ final class DirectDrawFullscreenController implements com.ms.directX.IEnumModesC
         param3.requestFocus();
     }
 
-    final int[] a(byte param0) {
+    final int[] listDisplayModes(byte param0) {
         this.field_a.enumDisplayModes(0, (com.ms.directX.DDSurfaceDesc) null, (com.ms.com.IUnknown) null, (com.ms.directX.IEnumModesCallback) (this));
         field_b = new int[field_c];
         int var2 = -52 % ((43 - param0) / 52);

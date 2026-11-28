@@ -71,7 +71,7 @@ public final class OrbDefence extends NetworkGameClient {
                     lb.a(true);
                   }
                   if (2 == var2) {
-                    ja.a(-106, uj.b((byte) -120));
+                    ja.a(-106, AsyncUrlDownload.b((byte) -120));
                   }
                 }
               } else {
@@ -110,7 +110,7 @@ public final class OrbDefence extends NetworkGameClient {
             f.a(4, var3_ref_ha, (byte) -4);
           }
         }
-        while (uj.a(tg.field_b, -16)) {
+        while (AsyncUrlDownload.a(tg.field_b, -16)) {
           this.dispatchCommonPacket((byte) -115);
         }
         bh.a(0, -1);
@@ -365,7 +365,7 @@ public final class OrbDefence extends NetworkGameClient {
         if (PacketBuffer.field_k != null) {
           lb.a(true);
         }
-        uj.c((byte) 63);
+        AsyncUrlDownload.c((byte) 63);
     }
 
     final void clearClientResources(boolean param0) {
@@ -380,7 +380,7 @@ public final class OrbDefence extends NetworkGameClient {
         NetworkGameClient.clearStaticReferences(-97);
         ui.clearStaticReferences(-10013);
         GameAppletShell.b(13695);
-        uj.clearStaticReferences(0);
+        AsyncUrlDownload.clearStaticReferences(0);
         MouseInputListener.a(8);
         MouseWheelInput.clearStaticReferences(121);
         SoftwareRasterizer.clearStaticReferences();
@@ -529,7 +529,7 @@ public final class OrbDefence extends NetworkGameClient {
         ProxyAuthenticationRequiredException.clearStaticReferences(48);
         NanoFrameTimer.clearDeclaredStaticReferences((byte) -22);
         ImageProducerRasterBuffer.b((byte) 68);
-        db.clearStaticReferences(-101);
+        DisplayMode.clearStaticReferences(-101);
         MidiNoteMask.c(12);
         od.b((byte) -87);
         ok.clearStaticReferences((byte) 104);
@@ -725,7 +725,7 @@ public final class OrbDefence extends NetworkGameClient {
           RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var3.field_k], var4, RegistrationAgreementPane.field_I.field_H + 439, 0, 0);
           RegistrationAgreementPane.field_I.drawCentred(gj.field_j[var3.field_k], var4, 440 + RegistrationAgreementPane.field_I.field_H, 15610879, -1);
         }
-        kg.a(0, (byte) -83, 0, var7);
+        kg.drawRasterToCanvas(0, (byte) -83, 0, var7);
         return;
     }
 
@@ -1084,7 +1084,7 @@ public final class OrbDefence extends NetworkGameClient {
           DirectByteStorage.field_d = true;
         }
         if (!df.field_f) {
-          MusicPatchPcmStream.field_n[25] = db.field_c;
+          MusicPatchPcmStream.field_n[25] = DisplayMode.field_c;
         } else {
           MusicPatchPcmStream.field_n[25] = TextHotspotBounds.field_m;
         }

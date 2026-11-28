@@ -16,7 +16,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!ej.a(false, var5)) {
+          if (!AsyncUrlDownload.a(false, var5)) {
             stackIn_3_0 = ef.field_b;
             return stackIn_3_0;
           }

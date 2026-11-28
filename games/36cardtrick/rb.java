@@ -13,9 +13,9 @@ final class rb extends mi {
     final fe a(byte param0) {
         if (param0 != -24) {
           rb.clearDeclaredStaticReferences(-84);
-          return h.field_I;
+          return MarkerSliderWidget.field_I;
         }
-        return h.field_I;
+        return MarkerSliderWidget.field_I;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

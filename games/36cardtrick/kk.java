@@ -191,7 +191,7 @@ final class kk {
     final static void a(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
-        mg var5 = null;
+        SoftwareMeshGeometry var5 = null;
         int[] var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
@@ -210,7 +210,7 @@ final class kk {
           var3 = var10.readUnsignedByte(param0 ^ -16903);
           var10.beginBitAccess(true);
           PcmOutputWorker.field_b = hk.a(param0 + 17076, var10);
-          NodeHashTableIterator.field_a = new mg[var3];
+          NodeHashTableIterator.field_a = new SoftwareMeshGeometry[var3];
           sk.field_b = new int[var3][];
           var4 = 0;
           if (param0 != -16998) {
@@ -225,11 +225,11 @@ final class kk {
           var4Lifetime1 = var9;
           while (var9 < var3) {
             var5 = NodeHashTableIterator.field_a[var9];
-            var5.a(6, 6, param0 + 10328, 1, 6);
+            var5.scaleVertices(6, 6, param0 + 10328, 1, 6);
             var5.a((byte) 124);
             var6 = new int[]{var5.field_f + var5.field_e >> 1, var5.field_u + var5.field_s >> 1, var5.field_i + var5.field_z >> 1};
             sk.field_b[var9] = var6;
-            var5.a(false, -var6[0], -var6[1], -var6[2]);
+            var5.translateVertices(false, -var6[0], -var6[1], -var6[2]);
             var9++;
           }
           return;

@@ -108,7 +108,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 ImageProducerRasterBuffer.a((byte) -121);
                                 return;
                               }
-                              fg.a((Throwable) null, (byte) -77, "MGS1: " + tm.b((byte) -124));
+                              fg.a((Throwable) null, (byte) -77, "MGS1: " + DisplayMode.b((byte) -124));
                               ImageProducerRasterBuffer.d(65280);
                               return;
                             }
@@ -133,7 +133,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        fg.a((Throwable) null, (byte) -77, "MGS2: " + tm.b((byte) -125));
+        fg.a((Throwable) null, (byte) -77, "MGS2: " + DisplayMode.b((byte) -125));
         ImageProducerRasterBuffer.d(65280);
         return;
     }
@@ -757,10 +757,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 13) {
             try {
               if (ki.field_M == null) {
-                ki.field_M = new qk(MatchingFieldValidator.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                ki.field_M = new AsyncUrlDownload(MatchingFieldValidator.field_l, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (ki.field_M.a(17)) {
-                var12 = ki.field_M.b(-120);
+              if (ki.field_M.pollDownloadCompletion(17)) {
+                var12 = ki.field_M.getDownloadedResponse(-120);
                 if (var12 != null) {
                   var7 = gh.decodeCp1252String(var12.data, 0, -161, var12.position);
                   FullscreenStatusDialog.a(var7, (byte) 107);

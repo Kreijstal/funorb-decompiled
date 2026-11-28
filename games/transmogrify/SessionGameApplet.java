@@ -107,7 +107,7 @@ abstract class SessionGameApplet extends GameApplet {
         if (CheckboxRenderer.field_p) {
           return -1;
         }
-        var2 = GameScenarioRepository.advanceGameLoginHandshake(this.field_n, 56, mc.a((byte) 102), this.field_x, true, DiskCacheWorker.b(param0 ^ -73));
+        var2 = GameScenarioRepository.advanceGameLoginHandshake(this.field_n, 56, mc.getPendingLoginSecret((byte) 102), this.field_x, true, DiskCacheWorker.b(param0 ^ -73));
         if (var2 == -1) {
           return -1;
         }
@@ -116,7 +116,7 @@ abstract class SessionGameApplet extends GameApplet {
           if (!AccountRequestState.field_b) {
             this.showErrorPage((byte) -95, "reconnect");
           }
-          je.a(-11);
+          je.refreshLoginScreenState(-11);
           AppletSessionCookieWriter.showLoginFailure(var2, -89, Transmogrify.field_B);
           CheckboxRenderer.field_p = true;
           qf.field_b = lk.correctedCurrentTimeMillis(0) + 15000L;
@@ -127,7 +127,7 @@ abstract class SessionGameApplet extends GameApplet {
         }
         if (AlphaWidgetContainer.field_y == 11 &&
           tb.field_a == 0) {
-          BoundedRandomAccessFile.d(-4690);
+          BoundedRandomAccessFile.showPostLoginMessage(-4690);
         }
         return var2;
     }
@@ -176,7 +176,7 @@ abstract class SessionGameApplet extends GameApplet {
         StartupMenuSupport.field_a = param4;
         ic.field_a = param5;
         ArchiveNetworkClient.field_q = param3;
-        q.field_d = param0;
+        EmailValidationError.field_d = param0;
         BoundedRandomAccessFile.field_d = param7;
         this.initializePacketLengths(true);
         StandardContentDialog.q(param1 ^ param1);
@@ -304,10 +304,10 @@ abstract class SessionGameApplet extends GameApplet {
             SoundCache.a(false, 2);
           }
           if (c.field_e[2]) {
-            tf.resendQueuedScoreRequests(3, false);
+            DynamicTextParameterType.resendQueuedScoreRequests(3, false);
           }
           if (c.field_e[3]) {
-            ImageProducerRasterBuffer.a((byte) -98, 4);
+            ImageProducerRasterBuffer.resendQueuedAchievementRequests((byte) -98, 4);
           }
           if (c.field_e[4]) {
             GameSubmissionSupport.flushPendingGameSubmissions(false, 5);
@@ -415,13 +415,13 @@ abstract class SessionGameApplet extends GameApplet {
         var5 = Transmogrify.field_A ? 1 : 0;
         if (GameMenuScreen.field_b != null) {
           if (null == StartupLogoCompositor.field_c) {
-            var6 = DelegatingCanvas.b(param0 - 28270);
+            var6 = DelegatingCanvas.getActiveFrameOrAppletContainer(param0 - 28270);
             var4 = var6.getSize();
             GameMenuScreen.field_b.setRequestedSize(var4.height, var4.width, 123);
           }
           GameMenuScreen.field_b.updateViewport(0);
         }
-        fd.applyQueuedKeyChanges(true);
+        MenuPageLayouts.applyQueuedKeyChanges(true);
         IterableNodeHashTable.a((byte) 126);
         if (param0 != 10017) {
           this.field_p = -31;
@@ -437,10 +437,10 @@ abstract class SessionGameApplet extends GameApplet {
           var3 = 1200 * CheckboxRenderer.getTargetFramesPerSecond(-70);
           if (this.field_t ||
             !(il.b((byte) -20) <= var3) &&
-            !(var3 >= UiWidget.d(param0 ^ -30510))) {
+            !(var3 >= UiWidget.getLoginWaitTicks(param0 ^ -30510))) {
             this.field_t = false;
             NamedSpriteLoader.closeGameConnection(1);
-            je.a(-11);
+            je.refreshLoginScreenState(-11);
             AppletSessionCookieWriter.showLoginFailure(2, 88, IndexedSpriteState.field_a);
             IndexedSpriteState.clearDeclaredStaticReferences(true);
             CheckboxRenderer.field_p = true;
@@ -456,7 +456,7 @@ abstract class SessionGameApplet extends GameApplet {
             tb.field_a == 0 &&
             AlphaWidgetContainer.field_y == 11 &&
             !ValidatedTextField.e(false)) {
-            BoundedRandomAccessFile.d(-4690);
+            BoundedRandomAccessFile.showPostLoginMessage(-4690);
           }
           if (tb.field_a != -1 &&
             tb.field_a != 0) {
@@ -467,7 +467,7 @@ abstract class SessionGameApplet extends GameApplet {
           tb.field_a != 0) {
           if (ResizableModalDialog.field_L >= 10) {
             if (10 <= AlphaWidgetContainer.field_y) {
-              je.a(-11);
+              je.refreshLoginScreenState(-11);
               if (3 == tb.field_a) {
                 AppletSessionCookieWriter.showLoginFailure(256, -102, uc.field_e);
               } else {
@@ -528,10 +528,10 @@ abstract class SessionGameApplet extends GameApplet {
         }
         if (ResizableModalDialog.field_L == 1) {
           if (NodeHashTableIterator.field_f != 0) {
-            LoginFieldValue.field_a = MatchingFieldValidator.a((byte) -82, ArchiveNetworkClient.field_q);
+            LoginFieldValue.field_a = MatchingFieldValidator.openGameArchive((byte) -82, ArchiveNetworkClient.field_q);
           }
           RasterBuffer.field_c = SocketConnector.openStartupArchive(true, (byte) 77, 1, ic.field_a, false);
-          CheckboxRenderer.field_e = SocketConnector.openStartupArchive(true, (byte) 77, 1, q.field_d, false);
+          CheckboxRenderer.field_e = SocketConnector.openStartupArchive(true, (byte) 77, 1, EmailValidationError.field_d, false);
           DelayedPcmStream.field_n = SocketConnector.openStartupArchive(true, (byte) 77, 1, StartupMenuSupport.field_a, false);
           AccountNameAvailabilityValidator.field_k = RasterBuffer.field_c;
           ResizableModalDialog.field_L = 2;
@@ -587,7 +587,7 @@ abstract class SessionGameApplet extends GameApplet {
         }
         if (10 == ResizableModalDialog.field_L) {
           if (NodeHashTableIterator.field_f != 0) {
-            LoginCredentialType.field_d = MatchingFieldValidator.a((byte) -82, BoundedRandomAccessFile.field_d);
+            LoginCredentialType.field_d = MatchingFieldValidator.openGameArchive((byte) -82, BoundedRandomAccessFile.field_d);
           }
           ResizableModalDialog.field_L = 11;
         }
@@ -621,7 +621,7 @@ abstract class SessionGameApplet extends GameApplet {
         if (!param1 &&
           TintedButtonSprites.field_c) {
           AchievementNotice.a(AchievementNotice.field_k, (byte) 111);
-          this.a(false);
+          this.recreateGameCanvas(false);
           RasterBuffer.a(AchievementNotice.field_k, param0 + 3844);
         }
         if (c.field_e[8]) {
@@ -671,17 +671,17 @@ abstract class SessionGameApplet extends GameApplet {
           if (var4 == 1) {
             var5_int = ConfirmedEmailAvailabilityValidator.a(CachedArchiveSource.getStoredLoginFieldValue(70), ReflectionCheckRequest.createCurrentLoginFieldValue(-45), (byte) -113);
             if (var5_int != -1) {
-              he.handleAccountCreationResult(DialWidget.field_F, (byte) 89, Transmogrify.field_B, var5_int);
+              PendingServiceAcknowledgement.handleAccountCreationResult(DialWidget.field_F, (byte) 89, Transmogrify.field_B, var5_int);
               Transmogrify.field_B = null;
               DialWidget.field_F = null;
             }
             var11 = RichTextWidget.d(true);
             if (var11 != null) {
-              sc.applyNameValidationResult(var11.booleanValue(), -24522);
+              DisplayNameValidationCallback.applyNameValidationResult(var11.booleanValue(), -24522);
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = ProxySocketConnector.advanceAccountLogin(this.field_n, RichTextWidget.h(44), mc.a((byte) 102), 2, wk.a((byte) -124), ArchiveIndex.isRegistrationEmailOptInEnabled(param0 ^ 2616), DiskCacheWorker.b(76));
+            var5_intLifetime1 = ProxySocketConnector.advanceAccountLogin(this.field_n, RichTextWidget.h(44), mc.getPendingLoginSecret((byte) 102), 2, wk.a((byte) -124), ArchiveIndex.isRegistrationEmailOptInEnabled(param0 ^ 2616), DiskCacheWorker.b(76));
             if (var5_intLifetime1 != -1) {
               ArchiveIndex.handleAccountServiceResponse(var5_intLifetime1, (byte) 33, Transmogrify.field_B, DialWidget.field_F);
               Transmogrify.field_B = null;
@@ -697,14 +697,14 @@ abstract class SessionGameApplet extends GameApplet {
             if (param2) {
               CheckboxRenderer.field_p = false;
             } else {
-              var5_intLifetime2 = GameScenarioRepository.advanceGameLoginHandshake(this.field_n, -122, mc.a((byte) 102), this.field_x, false, DiskCacheWorker.b(param0 ^ -2582));
+              var5_intLifetime2 = GameScenarioRepository.advanceGameLoginHandshake(this.field_n, -122, mc.getPendingLoginSecret((byte) 102), this.field_x, false, DiskCacheWorker.b(param0 ^ -2582));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   AppletSessionCookieWriter.showLoginFailure(var5_intLifetime2, param0 ^ -2617, Transmogrify.field_B);
                   Transmogrify.field_B = null;
                 } else {
                   PendingAchievementProgressRequest.field_i = EmailLoginCredentials.field_j;
-                  BoundedRandomAccessFile.d(-4690);
+                  BoundedRandomAccessFile.showPostLoginMessage(-4690);
                   AlphaWidgetContainer.field_y = 10;
                   RegistrationAgreementPane.field_x = false;
                 }

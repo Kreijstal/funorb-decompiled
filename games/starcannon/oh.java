@@ -60,11 +60,11 @@ final class oh {
         StringBuilder stackIn_37_1 = null;
         String stackIn_38_2 = null;
         RuntimeException decompiledCaughtException = null;
-        jk[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
-        jk[] var9 = null;
+        DisplayMode[] var9 = null;
         PlatformTask var10 = null;
         try {
           if (param5 >= -91) {
@@ -75,7 +75,7 @@ final class oh {
             return (java.awt.Frame) (stackIn_4_0);
           }
           if (0 == param2) {
-            var9 = el.a(false, param1);
+            var9 = RadialSelectorWidget.enumerateDisplayModes(false, param1);
             var6 = var9;
             if (var6 == null) {
               return null;

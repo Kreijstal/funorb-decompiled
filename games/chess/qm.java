@@ -459,7 +459,7 @@ final class qm {
           if (6 == IntrusiveDeque.field_f &&
             vk.field_b == 0) {
             IntrusiveDeque.field_f = 0;
-            ChessBoardState.a(qk.field_h, false, 28333, 0);
+            ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, 0);
           }
         }
     }

@@ -366,20 +366,20 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static db[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var6 = 0;
-        db[] stackIn_3_0 = null;
-        db[] stackIn_9_0 = null;
-        db[] stackIn_14_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_9_0 = null;
+        DisplayMode[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        db[] var4 = null;
+        DisplayMode[] var4 = null;
         int var5 = 0;
-        db var7 = null;
+        DisplayMode var7 = null;
         int var8 = 0;
         PlatformTask var9 = null;
         int[] var10 = null;
@@ -387,7 +387,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         var8 = OrbDefence.field_D ? 1 : 0;
         try {
           if (!param0.isFullscreenAvailable((byte) -120)) {
-            stackIn_3_0 = new db[]{};
+            stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           var9 = param0.requestDisplayModes((byte) 31);
@@ -395,16 +395,16 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             hb.sleepMillis(10L, 103);
           }
           if (var9.status == 2) {
-            stackIn_9_0 = new db[]{};
+            stackIn_9_0 = new DisplayMode[]{};
             return stackIn_9_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new db[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           var5 = 16 / ((param1 + 29) / 44);
           for (var6 = 0; var6 < var4.length; var6++) {
-            var7 = new db();
+            var7 = new DisplayMode();
             var4[var6] = var7;
             var7.field_d = var3[var6 << 2];
             var7.field_b = var3[1 + (var6 << 2)];

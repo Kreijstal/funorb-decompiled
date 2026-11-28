@@ -69,7 +69,7 @@ final class pf {
           pf.b((byte) 22);
         }
         var1.a(SoftwareRasterizer.field_e, SoftwareRasterizer.field_i, SoftwareRasterizer.field_a, -12131, SoftwareRasterizer.field_j, SoftwareRasterizer.field_l, SoftwareRasterizer.field_b, SoftwareRasterizer.field_k);
-        ak.field_i.addLast(var1, 114);
+        DisplayMode.field_i.addLast(var1, 114);
     }
 
     final static void a(int param0, boolean param1, p param2, int param3) {

@@ -4,7 +4,7 @@
 import java.io.*;
 
 abstract class PuzzleTile {
-    static jp field_d;
+    static EmailValidationError field_d;
     private int field_a;
     private int field_b;
     static int[] field_c;
@@ -243,7 +243,7 @@ abstract class PuzzleTile {
         RuntimeException var6 = null;
         try {
           if (param4 != -35) {
-            field_d = (jp) null;
+            field_d = (EmailValidationError) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -694,7 +694,7 @@ abstract class PuzzleTile {
 
     static {
         int var0 = 0;
-        field_d = new jp();
+        field_d = new EmailValidationError();
         field_c = new int[16];
         for (var0 = 0; var0 < 16; var0++) {
           field_c[var0] = 393989 * var0;

@@ -283,7 +283,7 @@ final class GrowableIntArray {
               var13.field_b.a((byte) -12, var14, 16);
             } else {
               var11 = pi.field_d;
-              var12 = MatchingFieldValidator.substituteIndexedPlaceholders(tm.field_b, new String[]{param0}, (byte) -71);
+              var12 = MatchingFieldValidator.substituteIndexedPlaceholders(DisplayMode.field_b, new String[]{param0}, (byte) -71);
               var11.field_b.a((byte) -12, var12, 15);
             }
           }

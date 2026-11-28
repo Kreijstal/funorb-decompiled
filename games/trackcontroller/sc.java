@@ -20,12 +20,12 @@ final class sc extends kd {
         StringBuilder stackIn_41_1 = null;
         String stackIn_42_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ji[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        ji[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = TrackController.field_F ? 1 : 0;
         try {
@@ -34,7 +34,7 @@ final class sc extends kd {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param1 == 0) {
-            var10 = rf.a(param0, false);
+            var10 = rf.enumerateDisplayModes(param0, false);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

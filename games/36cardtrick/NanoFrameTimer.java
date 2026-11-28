@@ -5,7 +5,7 @@ final class NanoFrameTimer extends FrameTimer {
     private long field_n;
     private long field_g;
     static int field_f;
-    static nc field_j;
+    static EmailValidationError field_j;
     static long field_m;
     private int field_k;
     private long[] field_i;
@@ -233,6 +233,6 @@ final class NanoFrameTimer extends FrameTimer {
     }
 
     static {
-        field_j = new nc();
+        field_j = new EmailValidationError();
     }
 }

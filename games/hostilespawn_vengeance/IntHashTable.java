@@ -63,7 +63,7 @@ final class IntHashTable {
           if (param0 != 1) {
             IntHashTable.a((byte) -86);
           }
-          var14 = sc.field_g;
+          var14 = AsyncUrlDownload.field_g;
           var2 = var14.readUnsignedByte(32270);
           var3 = (qj) (DraggableWidgetContainer.field_G.beginForward(-83));
           while (var3 != null) {

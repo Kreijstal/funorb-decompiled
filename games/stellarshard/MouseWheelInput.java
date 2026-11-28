@@ -65,7 +65,7 @@ abstract class MouseWheelInput {
         field_d = (Sprite[][]) null;
     }
 
-    final static void a(PacketBuffer param0, int param1) {
+    final static void readPackedScoreRow(PacketBuffer param0, int param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;

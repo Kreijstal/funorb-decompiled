@@ -83,12 +83,12 @@ final class MenuSelectionInput {
           ArrayBlockSupport.fillInts(GameAppletShell.field_b, 0, 307200, -1);
           for (var1_int = 0; 41 > var1_int; var1_int += 40) {
             var2 = og.field_f[var1_int][0];
-            var3 = we.field_b[var1_int][0];
+            var3 = DisplayMode.field_b[var1_int][0];
             var4 = SecondaryNodeDeque.field_f[var1_int][0];
             var5 = 0;
             for (var6 = 1; var6 < 10; var6++) {
               var7 = og.field_f[var1_int][var6];
-              var8 = we.field_b[var1_int][var6];
+              var8 = DisplayMode.field_b[var1_int][var6];
               var9 = SecondaryNodeDeque.field_f[var1_int][var6];
               var10 = ce.field_c[-1 + var6];
               var11 = var7 - (var2 - 1);

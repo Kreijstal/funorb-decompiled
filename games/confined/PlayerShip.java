@@ -559,7 +559,7 @@ final class PlayerShip extends MovingTunnelEntity {
                 var12_double = var12_double + (this.field_L * var3[8] + (this.field_G * var3[7] + var3[6] * this.field_K)) * 1280.0;
               }
               var6 = ((double)IndexedSpriteState.field_l - var10_doubleLifetime1) * 0.02127659574468085;
-              var8 = 0.02127659574468085 * ((double)jh.field_R - var12_double);
+              var8 = 0.02127659574468085 * ((double)RadialSelectorWidget.field_R - var12_double);
               if (var6 < -1.0) {
                 var8 = var8 / -var6;
                 var6 = -1.0;

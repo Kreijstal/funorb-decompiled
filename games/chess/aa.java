@@ -99,7 +99,7 @@ final class aa {
         var2 = this.c(param0 ^ -40);
         if (nc.field_T != 0 &&
           16 <= nc.field_T) {
-          stackIn_5_0 = qk.field_h;
+          stackIn_5_0 = AsyncUrlDownload.field_h;
         } else {
           stackIn_5_0 = this.field_c;
         }
@@ -129,7 +129,7 @@ final class aa {
           var3 == 6 ||
           var3 == 4 ||
           5 == var3 &&
-          (0 == qk.field_h ||
+          (0 == AsyncUrlDownload.field_h ||
           pg.field_s == 0) ||
           var3 == 8) {
           MusicPatchNode.field_w.h(param0 ^ -113);
@@ -142,7 +142,7 @@ final class aa {
             11 != var3 &&
             var3 != 1 &&
             var3 != 9 && (5 != var3 ||
-            0 == qk.field_h ||
+            0 == AsyncUrlDownload.field_h ||
             pg.field_s == 0)) {
             if (3 == var3 ||
               var3 == 10) {
@@ -334,16 +334,16 @@ final class aa {
             var2 = stackIn_16_0;
             stackIn_19_0 = (var2 == 0) ? -1 : -5;
             var3 = stackIn_19_0;
-            ChessBoardState.a(qk.field_h, false, 28333, var3);
+            ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var3);
             if ((var4 != 0) &&
               (7 != IntrusiveDeque.field_f)) {
               var2 = pg.field_s;
-              ChessBoardState.a(qk.field_h, false, 28333, var2);
+              ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           } else {
             if (7 != IntrusiveDeque.field_f) {
               var2 = pg.field_s;
-              ChessBoardState.a(qk.field_h, false, 28333, var2);
+              ChessBoardState.a(AsyncUrlDownload.field_h, false, 28333, var2);
             }
           }
         }
@@ -815,7 +815,7 @@ final class aa {
         int var3 = 0;
         if (ArchiveSourceManager.field_i) {
           var3 = param1 ? 1 : 0;
-          ChessBoardState.a(qk.field_h, var3 != 0, 28333, -5);
+          ChessBoardState.a(AsyncUrlDownload.field_h, var3 != 0, 28333, -5);
         }
         if (DefaultTextWidgetRenderer.field_h) {
           la.a(11, (byte) -60, 0);
@@ -1030,7 +1030,7 @@ final class aa {
                           if (!this.field_e.isClickOrConfirmRequested((byte) 34)) {
                             break regionExit1;
                           }
-                          qk.field_h = -3;
+                          AsyncUrlDownload.field_h = -3;
                           ph.a(-7125);
                           if (var11 == 0) {
                             break regionExit2;
@@ -1060,7 +1060,7 @@ final class aa {
                           }
                           if (!PcmOutputWorker.a(-3)) {
                             var9 = param0 ? 1 : 0;
-                            ChessBoardState.a(qk.field_h, var9 != 0, 28333, -4);
+                            ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, -4);
                             if (var11 == 0) {
                               break regionExit2;
                             }
@@ -1094,7 +1094,7 @@ final class aa {
                           break regionExit2;
                         }
                         var9 = param0 ? 1 : 0;
-                        ChessBoardState.a(qk.field_h, var9 != 0, 28333, -1);
+                        ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, -1);
                         if (var11 == 0) {
                           break regionExit2;
                         }
@@ -1123,7 +1123,7 @@ final class aa {
                         break regionExit2;
                       }
                       var9 = param0 ? 1 : 0;
-                      ChessBoardState.a(qk.field_h, var9 != 0, 28333, 0);
+                      ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
                       DequeWidgetContainer.field_D = false;
                       if (var11 == 0) {
                         break regionExit2;
@@ -1153,7 +1153,7 @@ final class aa {
                       break regionExit1;
                     }
                     var9 = param0 ? 1 : 0;
-                    ChessBoardState.a(qk.field_h, var9 != 0, 28333, 0);
+                    ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, 28333, 0);
                     UiWidget.field_o = true;
                     if (var11 == 0) {
                       break regionExit2;
@@ -1183,7 +1183,7 @@ final class aa {
                     break regionExit1;
                   }
                   var9 = param0 ? 1 : 0;
-                  ChessBoardState.a(qk.field_h, var9 != 0, param1 + 28331, 6);
+                  ChessBoardState.a(AsyncUrlDownload.field_h, var9 != 0, param1 + 28331, 6);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1210,7 +1210,7 @@ final class aa {
                     break regionExit1;
                   }
                   var9Lifetime3 = param0 ? 1 : 0;
-                  ChessBoardState.a(qk.field_h, var9Lifetime3 != 0, param1 ^ 28335, 5);
+                  ChessBoardState.a(AsyncUrlDownload.field_h, var9Lifetime3 != 0, param1 ^ 28335, 5);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1237,7 +1237,7 @@ final class aa {
                   }
                   var9Lifetime2 = pg.field_s;
                   var10 = param0 ? 1 : 0;
-                  ChessBoardState.a(qk.field_h, var10 != 0, 28333, var9Lifetime2);
+                  ChessBoardState.a(AsyncUrlDownload.field_h, var10 != 0, 28333, var9Lifetime2);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1262,7 +1262,7 @@ final class aa {
                     break regionExit2;
                   }
                   var9Lifetime1 = param0 ? 1 : 0;
-                  ChessBoardState.a(qk.field_h, var9Lifetime1 != 0, 28333, 4);
+                  ChessBoardState.a(AsyncUrlDownload.field_h, var9Lifetime1 != 0, 28333, 4);
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1457,7 +1457,7 @@ final class aa {
                     break regionExit1;
                   }
                   BufferedRandomAccessFile.field_q = true;
-                  qk.field_h = 0;
+                  AsyncUrlDownload.field_h = 0;
                   DequeWidgetContainer.field_D = false;
                   if (var11 == 0) {
                     break regionExit2;
@@ -1477,7 +1477,7 @@ final class aa {
                     break regionExit1;
                   }
                   MatchingFieldValidator.field_p.h(28);
-                  qk.field_h = -1;
+                  AsyncUrlDownload.field_h = -1;
                   if (var11 == 0) {
                     break regionExit2;
                   }
@@ -1628,7 +1628,7 @@ final class aa {
                   break regionExit2;
                 }
                 MatchingFieldValidator.field_p.field_t.a(-1, false, -1);
-                qk.field_h = -1;
+                AsyncUrlDownload.field_h = -1;
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -1689,7 +1689,7 @@ final class aa {
         if (AccountNameAvailabilityValidator.i(23156) != null &&
           param1 != 0) {
           AccountNameAvailabilityValidator.i(23156).field_l = param1;
-          qk.field_h = -1;
+          AsyncUrlDownload.field_h = -1;
           AccountNameAvailabilityValidator.i(23156).a(AccountNameAvailabilityValidator.i(23156).field_u, -111);
         }
     }

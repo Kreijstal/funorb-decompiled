@@ -239,16 +239,16 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static bp a(String param0, int param1) {
+    final static EmailValidationError validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
         int var5 = 0;
-        bp var6 = null;
-        bp stackIn_4_0 = null;
-        bp stackIn_7_0 = null;
-        bp stackIn_11_0 = null;
+        EmailValidationError var6 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -264,7 +264,7 @@ class InteractiveWidget extends UiWidget {
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(1 + var2_int);
             var5 = 15 / ((param1 - 64) / 33);
-            var6 = ka.a(var3, (byte) -10);
+            var6 = ka.validateEmailLocalPart(var3, (byte) -10);
             if (var6 == null) {
               return SoundCache.a((byte) -97, var4);
             }

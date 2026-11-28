@@ -71,11 +71,11 @@ final class ej {
           if (tj.field_a >= nl.field_c[fleas.field_E].length) {
             var1_int = -1 + nl.field_c[fleas.field_E].length;
           }
-          var2 = hf.field_e.length * var1_int / ia.field_m[fleas.field_E].length;
+          var2 = DisplayMode.field_e.length * var1_int / ia.field_m[fleas.field_E].length;
           if (param0 != -39) {
             return;
           }
-          BufferedRandomAccessFile.a(0, hf.field_e[var2]);
+          BufferedRandomAccessFile.a(0, DisplayMode.field_e[var2]);
           StripedProgressWidget.field_D.field_k = false;
           si.field_y.field_k = true;
           EditableTextField.field_U = false;

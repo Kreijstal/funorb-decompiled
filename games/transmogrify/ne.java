@@ -6,7 +6,7 @@ final class ne {
     static String field_c;
     static int field_b;
 
-    final static void a(int param0) {
+    final static void advanceBackgroundAnimation(int param0) {
         int var1 = 0;
         int var2 = Transmogrify.field_A ? 1 : 0;
         int var1Lifetime1;
@@ -71,7 +71,7 @@ final class ne {
         var1Lifetime4 = 60 % ((-44 - param0) / 35);
     }
 
-    final static void a(byte param0, AchievementNotice param1, int param2) {
+    final static void writeAchievementSubmission(byte param0, AchievementNotice param1, int param2) {
         int var4 = 0;
         BitPacketBuffer var5 = LoginPanel.field_D;
         var5.writeCipheredByte(false, param2);

@@ -5,7 +5,7 @@ final class hf extends IntrusiveNode {
     static int field_r;
     static String field_p;
     static String field_s;
-    static lf field_u;
+    static AsyncUrlDownload field_u;
     int field_o;
     static int field_t;
     static ul field_q;

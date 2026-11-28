@@ -79,7 +79,7 @@ final class AgeValidator extends TextFieldValidator {
             var9 = param0;
             var10 = param5;
             for (var11 = param3; var11 < param2; var11++) {
-              var12 = re.field_c[var11];
+              var12 = GameMenuScreen.field_c[var11];
               if (param4) {
                 stackIn_23_0 = ConfirmedEmailAvailabilityValidator.field_n[var12];
               } else {
@@ -87,10 +87,10 @@ final class AgeValidator extends TextFieldValidator {
               }
               var13 = stackIn_23_0;
               if (var7_int < var13) {
-                re.field_c[var11] = re.field_c[var8];
+                GameMenuScreen.field_c[var11] = GameMenuScreen.field_c[var8];
                 incrementValue$0 = var8;
                 var8++;
-                re.field_c[incrementValue$0] = var12;
+                GameMenuScreen.field_c[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -106,11 +106,11 @@ final class AgeValidator extends TextFieldValidator {
           }
           for (var7_intLifetime1 = -1 + param2; var7_intLifetime1 > param3; var7_intLifetime1--) {
             for (var8Lifetime1 = param3; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = re.field_c[var8Lifetime1];
-              var10Lifetime1 = re.field_c[1 + var8Lifetime1];
+              var9Lifetime1 = GameMenuScreen.field_c[var8Lifetime1];
+              var10Lifetime1 = GameMenuScreen.field_c[1 + var8Lifetime1];
               if (oa.a(-29680, var9Lifetime1, param4, var10Lifetime1)) {
-                re.field_c[var8Lifetime1] = var10Lifetime1;
-                re.field_c[1 + var8Lifetime1] = var9Lifetime1;
+                GameMenuScreen.field_c[var8Lifetime1] = var10Lifetime1;
+                GameMenuScreen.field_c[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }

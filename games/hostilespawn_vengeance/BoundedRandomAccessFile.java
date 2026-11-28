@@ -166,7 +166,7 @@ final class BoundedRandomAccessFile {
             }
             if (rc.field_a == MouseInput.field_h &&
               re.c((byte) 33, 1)) {
-              var6_int = sc.field_g.readUnsignedByte(32270);
+              var6_int = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               if (var6_int != 0) {
                 jd.field_q = -1;
                 ImageProducerRasterBuffer.field_k = var6_int;
@@ -174,21 +174,21 @@ final class BoundedRandomAccessFile {
               } else {
                 rc.field_a = dc.field_e;
               }
-              sc.field_g.field_i = 0;
+              AsyncUrlDownload.field_g.field_i = 0;
             }
             if (dc.field_e == rc.field_a &&
               re.c((byte) 33, 8)) {
-              NetworkGameClient.field_y = sc.field_g.readLong(10818);
-              sc.field_g.field_i = 0;
+              NetworkGameClient.field_y = AsyncUrlDownload.field_g.readLong(10818);
+              AsyncUrlDownload.field_g.field_i = 0;
               ln.a(AchievementNotification.field_i, (byte) -73, param1, param0, param2);
               rc.field_a = ArchiveNetworkClient.field_q;
             }
             boolean decompiledFrameRemainder0 = true;
             if (ArchiveNetworkClient.field_q == rc.field_a &&
               re.c((byte) 33, 1)) {
-              var6_intLifetime1 = sc.field_g.readUnsignedByte(32270);
+              var6_intLifetime1 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               ImageProducerRasterBuffer.field_k = var6_intLifetime1;
-              sc.field_g.field_i = 0;
+              AsyncUrlDownload.field_g.field_i = 0;
               fl.field_b = null;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
@@ -211,12 +211,12 @@ final class BoundedRandomAccessFile {
             }
             if (rc.field_a == ValidationStatusIcon.field_N &&
               eb.a(13372)) {
-              ib.field_d = sc.field_g.readLong(10818);
-              MatchingFieldValidator.field_q = sc.field_g.readUnsignedByte(32270);
-              sc.field_g.readUnsignedByte(32270);
-              ResizableModalDialog.field_S = sc.field_g.readUnsignedShort(8);
-              var12 = sc.field_g.readNullableString((byte) 28);
-              var7 = sc.field_g.readUnsignedByte(32270);
+              ib.field_d = AsyncUrlDownload.field_g.readLong(10818);
+              MatchingFieldValidator.field_q = AsyncUrlDownload.field_g.readUnsignedByte(32270);
+              AsyncUrlDownload.field_g.readUnsignedByte(32270);
+              ResizableModalDialog.field_S = AsyncUrlDownload.field_g.readUnsignedShort(8);
+              var12 = AsyncUrlDownload.field_g.readNullableString((byte) 28);
+              var7 = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               if ((1 & var7) != 0) {
                 SoundCache.storeClientRandomSeed(-6);
               }
@@ -229,19 +229,19 @@ final class BoundedRandomAccessFile {
                 }
               }
               if (sd.field_u) {
-                sc.field_g.readUnsignedByte(32270);
-                sc.field_g.readUnsignedByte(32270);
-                sc.field_g.readInt(8195);
-                l.field_a = sc.field_g.readUnsignedShort(8);
+                AsyncUrlDownload.field_g.readUnsignedByte(32270);
+                AsyncUrlDownload.field_g.readUnsignedByte(32270);
+                AsyncUrlDownload.field_g.readInt(8195);
+                l.field_a = AsyncUrlDownload.field_g.readUnsignedShort(8);
                 qj.field_h = new byte[l.field_a];
                 for (var8 = 0; l.field_a > var8; var8++) {
-                  qj.field_h[var8] = sc.field_g.readSignedByte(0);
+                  qj.field_h[var8] = AsyncUrlDownload.field_g.readSignedByte(0);
                 }
               }
-              qg.field_r = sc.field_g.readString(32);
+              qg.field_r = AsyncUrlDownload.field_g.readString(32);
               var13 = (CharSequence) ((Object) qg.field_r);
               GameAppletShell.field_c = mf.a(false, var13);
-              ca.field_a = sc.field_g.readUnsignedByte(32270);
+              ca.field_a = AsyncUrlDownload.field_g.readUnsignedByte(32270);
               rc.field_a = MouseInput.field_d;
               if (AchievementNotification.field_i.a(false) == ArchiveProvider.field_a) {
                 ub.field_b.rememberLoginMethod((byte) -126, BufferedRandomAccessFile.c(-1));
@@ -277,7 +277,7 @@ final class BoundedRandomAccessFile {
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 he.field_s[var8Lifetime1] = he.field_s[var8Lifetime1] + 50;
               }
-              sc.field_g.setCipherSeed(he.field_s, 8);
+              AsyncUrlDownload.field_g.setCipherSeed(he.field_s, 8);
               stackIn_79_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_79_0;
             }
@@ -293,7 +293,7 @@ final class BoundedRandomAccessFile {
               if (7 == ImageProducerRasterBuffer.field_k) {
                 ImageProducerRasterBuffer.field_k = 3;
               }
-              km.field_x = sc.field_g.readString(32);
+              km.field_x = AsyncUrlDownload.field_g.readString(32);
               AlphaWidgetContainer.field_C = false;
               stackIn_90_0 = ImageProducerRasterBuffer.field_k;
               return stackIn_90_0;

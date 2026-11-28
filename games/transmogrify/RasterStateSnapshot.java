@@ -34,7 +34,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
                 RasterStateSnapshot.openAppletRelativePage((java.applet.Applet) null, 40, (String) null);
               }
               var3 = new java.net.URL(param0.getCodeBase(), param2);
-              var3 = NameSuggestionsPanel.a(param0, (byte) -118, var3);
+              var3 = NameSuggestionsPanel.applyAppletSessionSettingsToUrl(param0, (byte) -118, var3);
               ViewportSizingController.openExternalUrl((byte) 68, param0, true, var3.toString());
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -174,7 +174,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             }
           }
           if (!TintedButtonSprites.field_d) {
-            ne.a(39);
+            ne.advanceBackgroundAnimation(39);
           }
           if (param0 < 22) {
             field_l = (String) null;

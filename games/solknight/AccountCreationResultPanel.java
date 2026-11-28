@@ -61,7 +61,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var4 = ce.field_a;
               }
             } else {
-              var4 = pc.field_d;
+              var4 = EmailValidationError.field_d;
               if (null != this.field_vb) {
                 this.field_vb.onNameSuggestionsRefreshRequested((byte) 22);
               }

@@ -4,7 +4,7 @@
 import java.util.*;
 
 abstract class hk extends pb {
-    static jp field_d;
+    static EmailValidationError field_d;
     static PcmSample field_e;
 
     hk() {
@@ -123,6 +123,6 @@ abstract class hk extends pb {
     }
 
     static {
-        field_d = new jp();
+        field_d = new EmailValidationError();
     }
 }

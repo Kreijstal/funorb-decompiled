@@ -139,7 +139,7 @@ final class nj extends DefaultTextWidgetRenderer {
         return bd.field_d;
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         int var2_intLifetime1;
         int var2_intLifetime2;
@@ -249,7 +249,7 @@ final class nj extends DefaultTextWidgetRenderer {
         try {
           IterableNodeHashTable.field_d = new le(param0);
           tn.field_m = param3;
-          tm.field_d = param2;
+          DisplayMode.field_d = param2;
           bi.a(115);
           if (param1 != -17) {
             field_t = -112;

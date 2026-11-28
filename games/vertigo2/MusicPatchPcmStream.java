@@ -389,7 +389,7 @@ final class MusicPatchPcmStream extends PcmStream {
             stackIn_25_0 = 121;
             stackIn_25_1 = MusicPatch.field_y[var9Lifetime1];
             stackIn_26_2 = !(ClientException.field_f[var9Lifetime1] < 0);
-            var10Lifetime1 = ao.a(stackIn_25_0, stackIn_25_1, stackIn_26_2);
+            var10Lifetime1 = RadialSelectorWidget.a(stackIn_25_0, stackIn_25_1, stackIn_26_2);
             if (ClientException.field_f[var9Lifetime1] != -1) {
               var10Lifetime1 = var10Lifetime1 + hc.field_a * 2;
             }

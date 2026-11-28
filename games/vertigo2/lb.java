@@ -70,7 +70,7 @@ final class lb {
           LevelTile.field_q.a(114, -4 + (-GrowableIntArray.field_k + wi.field_g.field_Fb - 80), 18, Archive.field_f + 2, 0);
           DefaultTextWidgetRenderer.field_f.a(param1 ^ 14013, 82 + GrowableIntArray.field_k, 18, 2 + Archive.field_f, -82 + (wi.field_g.field_Fb - GrowableIntArray.field_k));
           h.field_D.a(-Archive.field_f + (wi.field_g.field_db - 2 - 20), 20, wi.field_g.field_Fb, 2, 1, 0, GrowableIntArray.field_k, 2 + Archive.field_f + 20);
-          ao.field_O.a(GrowableIntArray.field_k, true, 2, 20);
+          RadialSelectorWidget.field_O.a(GrowableIntArray.field_k, true, 2, 20);
           return;
         }
     }
@@ -92,7 +92,7 @@ final class lb {
         UiPanel[] var4 = null;
         try {
           var3 = new String[]{param0, uo.field_j, dm.field_Ib};
-          var4 = new UiPanel[]{param1, wi.field_g, (UiPanel) ((Object) ao.field_O)};
+          var4 = new UiPanel[]{param1, wi.field_g, (UiPanel) ((Object) RadialSelectorWidget.field_O)};
           this.field_b = new kl(0L, qr.field_m, var3, ArchiveProvider.field_d, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');

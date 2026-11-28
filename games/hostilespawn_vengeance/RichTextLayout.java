@@ -206,7 +206,7 @@ final class RichTextLayout extends TextLayout {
         int[] var12 = null;
         var8 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var10 = sc.field_g;
+          var10 = AsyncUrlDownload.field_g;
           var2 = var10.readUnsignedByte(32270);
           var3 = var10.readUnsignedByte(32270);
           if (param0 != 65) {

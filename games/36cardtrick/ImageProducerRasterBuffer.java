@@ -44,13 +44,13 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               var3_int = 1;
               ii.field_a = false;
             }
-            IndexedSpriteState.drawStartupProgressBar(StandardContentDialog.r(-6545), var3_int != 0, (byte) -96, aj.field_p, TextLayout.a(-1));
+            IndexedSpriteState.drawStartupProgressBar(StandardContentDialog.r(-6545), var3_int != 0, (byte) -96, TooltipStyle.field_p, TextLayout.a(-1));
             return;
           }
           if (!lc.a((byte) -82)) {
             SoftwareRasterizer.clearRaster();
-            mg.a(320, 207, 240);
-            ll.a(0, (byte) 115, param0, 0);
+            SoftwareMeshGeometry.a(320, 207, 240);
+            ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
             return;
           }
           if (cd.field_e != 0) {
@@ -58,7 +58,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             return;
           }
           StandardContentDialog.a(false, (byte) 55, param2);
-          ll.a(0, (byte) 115, param0, 0);
+          ll.drawRasterToCanvas(0, (byte) 115, param0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -196,7 +196,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         RuntimeException var2_ref = null;
         var5 = Main.field_T;
         try {
-          if (null == rf.field_d) {
+          if (null == AsyncUrlDownload.field_d) {
             return null;
           }
           if (param1 == null) {
@@ -212,7 +212,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
             stackIn_10_0 = null;
             return (aa) (stackIn_10_0);
           }
-          var3 = (aa) (rf.field_d.a(-78, (long)var2.hashCode()));
+          var3 = (aa) (AsyncUrlDownload.field_d.a(-78, (long)var2.hashCode()));
           if (param0 != 0) {
             stackIn_13_0 = (aa) null;
             return stackIn_13_0;
@@ -224,7 +224,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (aa) (rf.field_d.a(26847));
+            var3 = (aa) (AsyncUrlDownload.field_d.a(26847));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

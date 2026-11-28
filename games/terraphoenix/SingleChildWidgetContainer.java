@@ -192,7 +192,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (80 != var5_int) {
             return false;
           }
-          if (bh.field_e[81]) {
+          if (AsyncUrlDownload.field_e[81]) {
             stackIn_13_0 = this.focusPreviousChild(param2 + 87, param1);
           } else {
             stackIn_13_0 = this.focusNextChild(param1, 0);

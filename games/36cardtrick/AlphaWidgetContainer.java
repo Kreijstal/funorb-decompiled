@@ -27,7 +27,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static nc b(String param0, byte param1) {
+    final static EmailValidationError validateEmailDomain(String param0, byte param1) {
         int var6 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -35,13 +35,13 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         int var4 = 0;
         String[] var5 = null;
         String var7 = null;
-        nc var8 = null;
+        EmailValidationError var8 = null;
         int var9 = 0;
-        nc stackIn_3_0 = null;
-        nc stackIn_7_0 = null;
-        nc stackIn_11_0 = null;
-        nc stackIn_17_0 = null;
-        nc stackIn_20_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
+        EmailValidationError stackIn_17_0 = null;
+        EmailValidationError stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -66,7 +66,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           var5 = var3;
           for (var6 = 0; var5.length > var6; var6++) {
             var7 = var5[var6];
-            var8 = sj.a(var7, (byte) 8);
+            var8 = sj.validateEmailDomainLabel(var7, (byte) 8);
             if (var8 != null) {
               stackIn_17_0 = var8;
               return stackIn_17_0;

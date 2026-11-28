@@ -121,7 +121,7 @@ final class GrowableIntArray {
           var44 = 0;
           var13Lifetime1 = var44;
           while (var44 < FullscreenStatusDialog.field_jb) {
-            var14Lifetime1 = tl.field_i[var44];
+            var14Lifetime1 = DisplayMode.field_i[var44];
             var15Lifetime1 = param5.field_z[var14Lifetime1];
             var16 = param5.field_m[var14Lifetime1];
             var17 = param5.field_J[var14Lifetime1];

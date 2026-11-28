@@ -191,7 +191,7 @@ final class sn {
         if (param0 <= 2) {
           return;
         }
-        ki.field_f = param1;
+        DisplayMode.field_f = param1;
     }
 
     static {

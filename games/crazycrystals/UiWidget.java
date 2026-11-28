@@ -711,7 +711,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 <= 84) {
             UiWidget.g(-54);
           }
-          stackIn_3_0 = ai.a(param2, false, (String) null, 0, param0, (byte) 84, 0);
+          stackIn_3_0 = AsyncUrlDownload.a(param2, false, (String) null, 0, param0, (byte) 84, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

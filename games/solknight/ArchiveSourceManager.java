@@ -213,7 +213,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static pc a(String param0, int param1) {
+    final static EmailValidationError a(String param0, int param1) {
         int var6 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -221,13 +221,13 @@ final class ArchiveSourceManager {
         String[] var4 = null;
         String[] var5 = null;
         String var7 = null;
-        pc var8 = null;
+        EmailValidationError var8 = null;
         int var9 = 0;
-        pc stackIn_3_0 = null;
-        pc stackIn_7_0 = null;
-        pc stackIn_10_0 = null;
-        pc stackIn_16_0 = null;
-        pc stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -252,7 +252,7 @@ final class ArchiveSourceManager {
           var5 = var4;
           for (var6 = 0; var6 < var5.length; var6++) {
             var7 = var5[var6];
-            var8 = rg.a((byte) 118, var7);
+            var8 = rg.validateEmailDomainLabel((byte) 118, var7);
             if (var8 != null) {
               stackIn_16_0 = var8;
               return stackIn_16_0;

@@ -6,7 +6,7 @@ final class MicrosoftDisplayController implements com.ms.directX.IEnumModesCallb
     private static int field_c;
     private com.ms.directX.DirectDraw field_b;
 
-    final int[] a(int param0) {
+    final int[] listDisplayModes(int param0) {
         this.field_b.enumDisplayModes(0, (com.ms.directX.DDSurfaceDesc) null, (com.ms.com.IUnknown) null, (com.ms.directX.IEnumModesCallback) (this));
         field_a = new int[field_c];
         field_c = 0;
@@ -41,7 +41,7 @@ final class MicrosoftDisplayController implements com.ms.directX.IEnumModesCallb
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3, java.awt.Frame param4, int param5) {
+    final void enterExclusiveFullscreen(byte param0, int param1, int param2, int param3, java.awt.Frame param4, int param5) {
         int var8 = 0;
         int var8Lifetime1;
         param4.setVisible(true);
@@ -68,7 +68,7 @@ final class MicrosoftDisplayController implements com.ms.directX.IEnumModesCallb
         param4.requestFocus();
     }
 
-    final void a(int param0, java.awt.Frame param1) {
+    final void restoreWindowedDisplayMode(int param0, java.awt.Frame param1) {
         this.field_b.restoreDisplayMode();
         this.field_b.setCooperativeLevel((java.awt.Component) ((Object) param1), 8);
         if (param0 >= -5) {

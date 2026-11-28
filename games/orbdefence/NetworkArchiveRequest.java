@@ -144,7 +144,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         de.a(-121, kf.field_a);
         wi.c();
         SoftwareRasterizer.clearRaster();
-        bj.j(97);
+        RadialSelectorWidget.j(97);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_l, 0, 256 - var5);
           ValidatedTextField.g((byte) -105);

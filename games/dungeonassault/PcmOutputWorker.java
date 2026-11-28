@@ -76,7 +76,7 @@ final class PcmOutputWorker implements Runnable {
             if (ba.field_f == 2) {
               pe.field_l = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), ByteArrayPoolSupport.field_f);
               var2 = new PacketBuffer(13);
-              AccountRegistrationPanel.a(ri.field_b, var2, CombatState.field_a, param0 + 127, j.field_J);
+              AccountRegistrationPanel.a(ri.field_b, var2, CombatState.field_a, param0 + 127, RadialSelectorWidget.field_J);
               var2.writeByte(6, 15);
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
               pe.field_l.queueWrite(var2.payload, false, 0, 13);

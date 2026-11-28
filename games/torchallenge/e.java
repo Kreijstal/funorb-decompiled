@@ -50,19 +50,19 @@ final class e extends IntrusiveNode {
           var2_int = 0;
           var3 = 0;
           for (var4 = 0; var4 < 3; var4++) {
-            vj.field_d[var4] = new Sprite(we.field_m[1 + var4].fullWidth + param1 * 2, 2 * param1 + we.field_m[var4 + 1].fullHeight);
-            if (we.field_m[1 + var4].fullWidth > var2_int) {
-              var2_int = we.field_m[var4 + 1].fullWidth;
+            vj.field_d[var4] = new Sprite(AsyncUrlDownload.field_m[1 + var4].fullWidth + param1 * 2, 2 * param1 + AsyncUrlDownload.field_m[var4 + 1].fullHeight);
+            if (AsyncUrlDownload.field_m[1 + var4].fullWidth > var2_int) {
+              var2_int = AsyncUrlDownload.field_m[var4 + 1].fullWidth;
             }
-            if (var3 < we.field_m[var4 + 1].fullHeight) {
-              var3 = we.field_m[1 + var4].fullHeight;
+            if (var3 < AsyncUrlDownload.field_m[var4 + 1].fullHeight) {
+              var3 = AsyncUrlDownload.field_m[1 + var4].fullHeight;
             }
             vj.field_d[var4].bindAsRenderTarget();
             if (0 == var4) {
               SoftwareRasterizer.saveClip(DebouncedFieldValidator.field_f);
               SoftwareRasterizer.intersectClip(0, 0, -(2 * param1) + SoftwareRasterizer.width, SoftwareRasterizer.height);
             }
-            we.field_m[1 + var4].drawMask(param1, param1, 16777215);
+            AsyncUrlDownload.field_m[1 + var4].drawMask(param1, param1, 16777215);
             if (var4 == 0) {
               SoftwareRasterizer.restoreClip(DebouncedFieldValidator.field_f);
             }

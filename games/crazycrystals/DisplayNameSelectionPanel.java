@@ -27,7 +27,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ba.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, ai.field_h.field_o, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ba.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(gg.field_a, var1, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(hb.field_i, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(GameAppletShell.field_k, (WidgetEventListener) null);
@@ -149,7 +149,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param0, 120 + param5, 25, param4, false, 120, 3, ai.field_h, 16777215, param2);
+          var11 = new LabeledWidgetContainer(20, param0, 120 + param5, 25, param4, false, 120, 3, AsyncUrlDownload.field_h, 16777215, param2);
           this.addChild(var11, 29);
           var10 = -20 / ((13 - param3) / 40);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(-88), param1, 126, var11.field_f + param0, param5 + 25, param6);
@@ -309,7 +309,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             for (var6 = 0; var6 < var5; var6++) {
               boolean decompiledFrameCompleted0 = true;
               if (param3.field_i == param2.field_k[param0][var6] &&
-                ai.a((byte) 82, param2.field_i[param0][var6])) {
+                AsyncUrlDownload.a((byte) 82, param2.field_i[param0][var6])) {
                 for (var7 = 0; var4_int > var7; var7++) {
                   if (param3.field_p[var7] != param2.field_l[param0][var6 * var4_int + var7]) {
                     decompiledFrameCompleted0 = false;

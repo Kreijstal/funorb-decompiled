@@ -105,7 +105,7 @@ class UiWidget extends IntrusiveNode {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = j.a((byte) 116, var4, param1).getFile();
+              var3 = RadialSelectorWidget.a((byte) 116, var4, param1).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", param1, param0 ^ -15735, new Object[]{"home", var3 + "home.ws"});
               if (param0 != -106) {
                 UiWidget.a(true, (String) null, 27L, (java.applet.Applet) null, (String) null);

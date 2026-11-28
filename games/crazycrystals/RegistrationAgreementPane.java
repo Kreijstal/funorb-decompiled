@@ -102,7 +102,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_C.field_i = (WidgetRenderer) ((Object) new ve());
           var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(106), this.getAgreementLinkClosingTag(64)}, cc.field_d, 3);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(ai.field_h, 0, 0, 0, 0, 16777215, -1, 3, 0, ai.field_h.field_o, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(AsyncUrlDownload.field_h, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
           this.field_B = new RichTextWidget(var7, var4);
           this.field_B.field_t = "";
           this.field_B.setHotspotTooltip(47, hp.field_r, 0);

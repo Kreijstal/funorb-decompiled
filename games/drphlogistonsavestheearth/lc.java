@@ -302,7 +302,7 @@ final class lc extends IntrusiveNode {
     }
 
     final static void a(byte param0) {
-        fl.field_i = false;
+        DisplayMode.field_i = false;
         int var1 = 51 % ((-60 - param0) / 37);
         LabeledWidgetContainer.field_N.readUnsignedByte(31760);
     }

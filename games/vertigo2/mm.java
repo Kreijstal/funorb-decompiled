@@ -57,7 +57,7 @@ final class mm {
             }
           } else {
             if (param0.field_s != 4) {
-              if (~param0.field_b != ~ao.field_N) {
+              if (~param0.field_b != ~RadialSelectorWidget.field_N) {
                 var2_intLifetime1 = PasswordValidator.field_q[param0.field_s];
               } else {
                 var2_intLifetime1 = gg.field_n[param0.field_s];

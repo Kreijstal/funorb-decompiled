@@ -17,7 +17,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void c(int param0) {
+    final static void resetOverlayState(int param0) {
         SocketArchiveNetworkClient.field_v = null;
         ModalDialogHost.field_y = 0;
         MouseInputHandler.field_d = -1;
@@ -25,11 +25,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         lk.field_c = false;
     }
 
-    public static void a(int param0) {
+    public static void clearFullscreenCanvasStaticReferences(int param0) {
         field_d = null;
         field_e = null;
         if (param0 != -1) {
-          FullscreenFocusCanvas.c(3);
+          FullscreenFocusCanvas.resetOverlayState(3);
         }
     }
 
@@ -42,12 +42,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static void b(int param0) {
+    final static void showPostLoginMessageDialog(int param0) {
         ResourceArchive.field_f.closeAllDialogs(31410);
         if (null == QueuedPayloadRequest.field_m) {
           QueuedPayloadRequest.field_m = new ProgressDialog(ResourceArchive.field_f, tg.field_c);
           if (param0 >= -9) {
-            FullscreenFocusCanvas.a(54);
+            FullscreenFocusCanvas.clearFullscreenCanvasStaticReferences(54);
             ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
             return;
           }
@@ -58,14 +58,14 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
           return;
         }
-        FullscreenFocusCanvas.a(54);
+        FullscreenFocusCanvas.clearFullscreenCanvasStaticReferences(54);
         ResourceArchive.field_f.showDialog((UiWidget) (QueuedPayloadRequest.field_m), (byte) -71);
     }
 
     public final void paint(java.awt.Graphics param0) {
     }
 
-    final void a(int param0, PlatformTaskDispatcher param1) {
+    final void exitFullscreen(int param0, PlatformTaskDispatcher param1) {
         if (param0 > -96) {
           return;
         }

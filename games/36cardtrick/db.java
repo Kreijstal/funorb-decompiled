@@ -129,15 +129,15 @@ final class db implements WidgetRenderer {
           var17 = new PacketBuffer(param1);
           var18 = var17;
           var18.position = -2 + param1.length;
-          cf.field_c = var18.readUnsignedShort((byte) 72);
-          hb.field_a = new int[cf.field_c];
-          kb.field_c = new int[cf.field_c];
-          EmailFormatValidator.field_k = new byte[cf.field_c][];
-          NetworkArchiveRequest.field_q = new int[cf.field_c];
-          FullscreenNoticeType.field_b = new int[cf.field_c];
-          InteractiveWidget.field_y = new boolean[cf.field_c];
-          vd.field_r = new byte[cf.field_c][];
-          var18.position = -(8 * cf.field_c) + param1.length - 7;
+          SpriteTextureProvider.field_c = var18.readUnsignedShort((byte) 72);
+          hb.field_a = new int[SpriteTextureProvider.field_c];
+          kb.field_c = new int[SpriteTextureProvider.field_c];
+          EmailFormatValidator.field_k = new byte[SpriteTextureProvider.field_c][];
+          NetworkArchiveRequest.field_q = new int[SpriteTextureProvider.field_c];
+          FullscreenNoticeType.field_b = new int[SpriteTextureProvider.field_c];
+          InteractiveWidget.field_y = new boolean[SpriteTextureProvider.field_c];
+          vd.field_r = new byte[SpriteTextureProvider.field_c][];
+          var18.position = -(8 * SpriteTextureProvider.field_c) + param1.length - 7;
           ConfirmedEmailAvailabilityValidator.field_l = var18.readUnsignedShort((byte) 72);
           if (!param0) {
             var16 = (byte[]) null;
@@ -145,19 +145,19 @@ final class db implements WidgetRenderer {
           }
           FrameTimer.field_a = var18.readUnsignedShort((byte) 72);
           var3 = 1 + (255 & var18.readUnsignedByte(27));
-          for (var4 = 0; var4 < cf.field_c; var4++) {
+          for (var4 = 0; var4 < SpriteTextureProvider.field_c; var4++) {
             kb.field_c[var4] = var17.readUnsignedShort((byte) 72);
           }
-          for (var4Lifetime1 = 0; cf.field_c > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; SpriteTextureProvider.field_c > var4Lifetime1; var4Lifetime1++) {
             FullscreenNoticeType.field_b[var4Lifetime1] = var18.readUnsignedShort((byte) 72);
           }
-          for (var4Lifetime2 = 0; cf.field_c > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; SpriteTextureProvider.field_c > var4Lifetime2; var4Lifetime2++) {
             NetworkArchiveRequest.field_q[var4Lifetime2] = var18.readUnsignedShort((byte) 72);
           }
-          for (var4Lifetime3 = 0; cf.field_c > var4Lifetime3; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; SpriteTextureProvider.field_c > var4Lifetime3; var4Lifetime3++) {
             hb.field_a[var4Lifetime3] = var18.readUnsignedShort((byte) 72);
           }
-          var18.position = param1.length + (-7 - cf.field_c * 8 - 3 * (var3 - 1));
+          var18.position = param1.length + (-7 - SpriteTextureProvider.field_c * 8 - 3 * (var3 - 1));
           ImageProducerRasterBuffer.field_i = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             ImageProducerRasterBuffer.field_i[var4Lifetime4] = var18.readUnsignedMedium(true);
@@ -166,7 +166,7 @@ final class db implements WidgetRenderer {
             }
           }
           var18.position = 0;
-          for (var4Lifetime5 = 0; cf.field_c > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; SpriteTextureProvider.field_c > var4Lifetime5; var4Lifetime5++) {
             regionExit1: {
               var5 = NetworkArchiveRequest.field_q[var4Lifetime5];
               var6 = hb.field_a[var4Lifetime5];

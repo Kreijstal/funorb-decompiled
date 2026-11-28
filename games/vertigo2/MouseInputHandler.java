@@ -52,7 +52,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (as.field_b != null) {
-            cl.field_f = 0;
+            DisplayMode.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "sa.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -74,10 +74,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             gk.correctedCurrentTimeMillis(85);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               kc.field_a = 1;
-              cl.field_f = 1;
+              DisplayMode.field_f = 1;
             } else {
               kc.field_a = 2;
-              cl.field_f = 2;
+              DisplayMode.field_f = 2;
             }
             var2_int = param0.getModifiers();
             ej.field_f = true;
@@ -188,7 +188,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (as.field_b != null) {
             SecondaryNodeDequeIterator.field_a = 0;
-            cl.field_f = 0;
+            DisplayMode.field_f = 0;
             ej.field_f = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {

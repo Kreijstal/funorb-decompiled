@@ -4,7 +4,7 @@
 final class qa {
     static String[] field_d;
     static qb field_a;
-    static gg field_b;
+    static AsyncUrlDownload field_b;
     static boolean field_e;
     static int field_c;
 
@@ -77,7 +77,7 @@ final class qa {
             String var3 = (String) null;
             qa.a((byte) 93, (String) null);
           }
-          jk.field_b = param1;
+          DisplayMode.field_b = param1;
           fd.a(12, 0);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "qa.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

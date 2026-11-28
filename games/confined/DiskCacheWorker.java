@@ -358,7 +358,7 @@ final class DiskCacheWorker implements Runnable {
           field_a = -14L;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (!tl.field_g) {
+        if (!DisplayMode.field_g) {
           stackIn_6_0 = !param0;
           if (!CachedArchiveSource.a(stackIn_6_0)) {
             stackIn_9_0 = false;

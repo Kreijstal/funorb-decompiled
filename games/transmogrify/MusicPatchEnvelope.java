@@ -103,7 +103,7 @@ final class MusicPatchEnvelope {
         AchievementNotice var8 = new AchievementNotice(param4, param2, param3, param1, param0, param5);
         int var9 = -40 % ((param7 - 6) / 59);
         ArchiveRequest.field_r.addLast(var8, -107);
-        ne.a((byte) 7, var8, param6);
+        ne.writeAchievementSubmission((byte) 7, var8, param6);
         return var8;
     }
 

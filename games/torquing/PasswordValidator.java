@@ -45,7 +45,7 @@ final class PasswordValidator extends TextFieldValidator {
             this.field_n = (EditableTextField) null;
           }
           var5 = var4;
-          if (va.b(var5, 25326)) {
+          if (RadialSelectorWidget.b(var5, 25326)) {
             stackIn_8_0 = dj.field_b;
             return stackIn_8_0;
           }

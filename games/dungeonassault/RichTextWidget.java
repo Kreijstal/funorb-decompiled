@@ -205,7 +205,7 @@ class RichTextWidget extends InteractiveWidget {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  tl.a(127);
+                  AsyncUrlDownload.a(127);
                   ResourceArchive.field_e = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
@@ -293,7 +293,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (pd.field_A == DropTargetWidgetContainer.field_K &&
               AccountNameAvailabilityValidator.d((byte) -60)) {
-              tl.a(-17);
+              AsyncUrlDownload.a(-17);
               if (hc.field_c == 7 &&
                 !ResourceArchive.field_e) {
                 ResourceArchive.field_e = true;

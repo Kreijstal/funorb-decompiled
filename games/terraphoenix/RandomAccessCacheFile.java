@@ -164,7 +164,7 @@ final class RandomAccessCacheFile {
           ga.field_j = ga.field_j + 1;
           if (BufferedSocket.field_k == -1 &&
             -1 == ll.field_a) {
-            BufferedSocket.field_k = ef.field_j;
+            BufferedSocket.field_k = DisplayMode.field_j;
             ll.field_a = MouseWheelInput.field_b;
           }
           boolean decompiledFrameRemainder0 = true;

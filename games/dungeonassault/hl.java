@@ -10,7 +10,7 @@ abstract class hl {
     static int[] field_e;
     static String field_d;
     static int field_f;
-    static tl field_i;
+    static AsyncUrlDownload field_i;
     static String field_k;
     static String field_j;
 

@@ -243,7 +243,7 @@ final class rc {
         byte[] var13 = null;
         var6 = HostileSpawn.field_I ? 1 : 0;
         try {
-          var9 = sc.field_g;
+          var9 = AsyncUrlDownload.field_g;
           var2 = var9.readUnsignedByte(32270);
           if (var2 != 0) {
             if (var2 == 1) {

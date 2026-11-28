@@ -36,15 +36,15 @@ final class rn implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        ri var12 = null;
+        MarkerSliderWidget var12 = null;
         var11 = Torquing.field_u;
         try {
-          if (!(param4 instanceof ri)) {
+          if (!(param4 instanceof MarkerSliderWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param4);
           }
-          var12 = (ri) (stackIn_4_0);
+          var12 = (MarkerSliderWidget) (stackIn_4_0);
           SoftwareRasterizer.fillRectangle(param2 + param4.x, param1 + param4.y, param4.width, param4.height, this.field_i);
           if (var12 != null) {
           }
@@ -55,8 +55,8 @@ final class rn implements WidgetRenderer {
           var8 = param4.x + param2 + var12.field_F;
           var9 = var12.field_C + (param1 + param4.y);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_g);
-          for (var10 = var12.a(0) - 1; 0 <= var10; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var7 * var12.b(var10, 0) / var12.a((byte) -108), var9, this.field_k, this.field_h);
+          for (var10 = var12.getMarkerCount(0) - 1; 0 <= var10; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var7 * var12.getMarkerValue(var10, 0) / var12.getMaximumValue((byte) -108), var9, this.field_k, this.field_h);
           }
           if (this.field_c == null) {
             return;

@@ -230,7 +230,7 @@ final class wj {
               if (7 == qk.field_b) {
                 qk.field_b = 3;
               }
-              bh.field_d = LevelEditor.field_j.readString(-1);
+              AsyncUrlDownload.field_d = LevelEditor.field_j.readString(-1);
               RichTextWidget.field_Q = false;
               stackIn_85_0 = qk.field_b;
               return stackIn_85_0;
@@ -238,9 +238,9 @@ final class wj {
             if (null == ig.field_e) {
               if (RichTextWidget.field_Q) {
                 if (30000L >= IterableNodeHashTable.b(1)) {
-                  bh.field_d = RegistrationAgreementPane.field_I;
+                  AsyncUrlDownload.field_d = RegistrationAgreementPane.field_I;
                 } else {
-                  bh.field_d = qk.field_f;
+                  AsyncUrlDownload.field_d = qk.field_f;
                 }
                 RichTextWidget.field_Q = false;
                 stackIn_95_0 = 3;

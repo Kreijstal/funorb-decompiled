@@ -1074,7 +1074,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(62, "tocustomersupport");
                 if (var2 != null) {
-                  gj.field_b = FullscreenStatusDialog.a(var2, -122);
+                  EmailValidationError.field_b = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9288, "changedisplayname");
                 if (null != var2) {
@@ -1684,7 +1684,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(param0 ^ -9294, "create_passwordvalid");
                 if (null != var2) {
-                  gj.field_c = FullscreenStatusDialog.a(var2, 21);
+                  EmailValidationError.field_c = FullscreenStatusDialog.a(var2, 21);
                 }
                 var2 = PasswordValidator.a(-123, "create_emailvalid");
                 if (null != var2) {
@@ -1895,7 +1895,7 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(104, "unpacking_levels");
                 if (var2 != null) {
-                  s.field_T = FullscreenStatusDialog.a(var2, -122);
+                  RadialSelectorWidget.field_T = FullscreenStatusDialog.a(var2, -122);
                 }
                 var2 = PasswordValidator.a(param0 ^ -9308, "unpacking_languages");
                 if (null != var2) {
@@ -2801,11 +2801,11 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(param0 - 9378, "rating_mode_name,0");
                 if (null != var2) {
-                  gj.field_a[0] = FullscreenStatusDialog.a(var2, -119);
+                  EmailValidationError.field_a[0] = FullscreenStatusDialog.a(var2, -119);
                 }
                 var2 = PasswordValidator.a(param0 - 9239, "rating_mode_name,1");
                 if (null != var2) {
-                  gj.field_a[1] = FullscreenStatusDialog.a(var2, 103);
+                  EmailValidationError.field_a[1] = FullscreenStatusDialog.a(var2, 103);
                 }
                 var2 = PasswordValidator.a(-104, "rating_mode_long_name,0");
                 if (var2 != null) {
@@ -2969,31 +2969,31 @@ final class li implements uj {
                 }
                 var2 = PasswordValidator.a(-111, "mustlogin_alternate,1");
                 if (var2 != null) {
-                  gj.field_d[1] = FullscreenStatusDialog.a(var2, -123);
+                  EmailValidationError.field_d[1] = FullscreenStatusDialog.a(var2, -123);
                 }
                 var2 = PasswordValidator.a(-108, "mustlogin_alternate,2");
                 if (var2 != null) {
-                  gj.field_d[2] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9299));
+                  EmailValidationError.field_d[2] = FullscreenStatusDialog.a(var2, DefaultTextWidgetRenderer.bitwiseXor(param0, -9299));
                 }
                 var2 = PasswordValidator.a(65, "mustlogin_alternate,3");
                 if (var2 != null) {
-                  gj.field_d[3] = FullscreenStatusDialog.a(var2, 49);
+                  EmailValidationError.field_d[3] = FullscreenStatusDialog.a(var2, 49);
                 }
                 var2 = PasswordValidator.a(75, "mustlogin_alternate,4");
                 if (var2 != null) {
-                  gj.field_d[4] = FullscreenStatusDialog.a(var2, -125);
+                  EmailValidationError.field_d[4] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = PasswordValidator.a(-116, "mustlogin_alternate,5");
                 if (null != var2) {
-                  gj.field_d[5] = FullscreenStatusDialog.a(var2, 17);
+                  EmailValidationError.field_d[5] = FullscreenStatusDialog.a(var2, 17);
                 }
                 var2 = PasswordValidator.a(-109, "mustlogin_alternate,6");
                 if (null != var2) {
-                  gj.field_d[6] = FullscreenStatusDialog.a(var2, -125);
+                  EmailValidationError.field_d[6] = FullscreenStatusDialog.a(var2, -125);
                 }
                 var2 = PasswordValidator.a(106, "mustlogin_alternate,7");
                 if (null != var2) {
-                  gj.field_d[7] = FullscreenStatusDialog.a(var2, -127);
+                  EmailValidationError.field_d[7] = FullscreenStatusDialog.a(var2, -127);
                 }
                 var2 = PasswordValidator.a(-115, "subscription_cost_monthly,0");
                 if (var2 != null) {

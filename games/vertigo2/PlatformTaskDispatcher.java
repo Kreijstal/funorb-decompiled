@@ -280,7 +280,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (!this.microsoftJvm) {
                           var8.result = Class.forName("AwtFullscreenDisplay").getMethod("listmodes", new Class[]{}).invoke(this.field_c, new Object[]{});
                         } else {
-                          var8.result = this.field_i.a((byte) -99);
+                          var8.result = this.field_i.listDisplayModes((byte) -99);
                         }
                         break;
                       case 6:
@@ -290,7 +290,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         if (!this.microsoftJvm) {
                           Class.forName("AwtFullscreenDisplay").getMethod("enter", new Class[]{java.awt.Frame.class, Integer.TYPE, Integer.TYPE, Integer.TYPE, Integer.TYPE}).invoke(this.field_c, new Object[]{var14, new Integer(var8.intArgument >>> 16), new Integer(var8.intArgument & 65535), new Integer(var8.secondaryIntArgument >> 16), new Integer(var8.secondaryIntArgument & 65535)});
                         } else {
-                          this.field_i.a(var8.intArgument >>> 16, var8.secondaryIntArgument & 65535, (byte) -70, var8.secondaryIntArgument >> 16, 65535 & var8.intArgument, var14);
+                          this.field_i.enterExclusiveFullscreen(var8.intArgument >>> 16, var8.secondaryIntArgument & 65535, (byte) -70, var8.secondaryIntArgument >> 16, 65535 & var8.intArgument, var14);
                         }
                         break;
                       case 16:
@@ -361,7 +361,7 @@ final class PlatformTaskDispatcher implements Runnable {
                         break;
                       case 7:
                         if (this.microsoftJvm) {
-                          this.field_i.a((java.awt.Frame) (var8.objectArgument), 0);
+                          this.field_i.restoreWindowedDisplayMode((java.awt.Frame) (var8.objectArgument), 0);
                         } else {
                           Class.forName("AwtFullscreenDisplay").getMethod("exit", new Class[]{}).invoke(this.field_c, new Object[]{});
                         }

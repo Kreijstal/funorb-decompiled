@@ -163,7 +163,7 @@ final class wi {
           }
           p.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           pd.field_d = new DiskCacheWorker(param6);
-          fl.field_a = new ArchiveSourceManager(p.field_a, pd.field_d);
+          DisplayMode.field_a = new ArchiveSourceManager(p.field_a, pd.field_d);
         } catch (RuntimeException runtimeException) {
           throw ie.wrapClientException((Throwable) ((Object) runtimeException), "wi.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }

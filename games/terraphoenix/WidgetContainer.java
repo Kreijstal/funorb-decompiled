@@ -609,7 +609,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var6 != 80) {
             return false;
           }
-          if (bh.field_e[81]) {
+          if (AsyncUrlDownload.field_e[81]) {
             stackIn_16_0 = this.focusPreviousChild(48, param1);
           } else {
             stackIn_16_0 = this.focusNextChild(param1, (byte) 88);

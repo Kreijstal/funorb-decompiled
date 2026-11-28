@@ -18,7 +18,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     static String field_o;
     int field_b;
     static int field_l;
-    static va field_q;
+    static EmailValidationError field_q;
     int field_m;
     static PcmSample field_n;
     static int field_c;
@@ -728,7 +728,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         field_o = null;
         field_l = 50;
         field_t = "This creates a powerful#defensive force field#around your ship.";
-        field_q = new va();
+        field_q = new EmailValidationError();
         field_c = 0;
     }
 }

@@ -139,7 +139,7 @@ final class sf implements cl {
             }
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(j.a((byte) 124, var2, param1), "_top");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 124, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

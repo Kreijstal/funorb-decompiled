@@ -271,7 +271,7 @@ final class vb extends il {
           vb.e(64);
         }
         for (var2 = 0; var2 < nb.field_c; var2++) {
-          var3 = uj.field_b[var2] * sa.field_l[var2];
+          var3 = DisplayMode.field_b[var2] * sa.field_l[var2];
           var21 = jc.field_c[var2];
           if (!rg.field_e[var2]) {
             var10 = new int[var3];
@@ -279,7 +279,7 @@ final class vb extends il {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var22);
+            var1[var2] = new Sprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], DisplayMode.field_b[var2], var22);
           } else {
             var16 = uf.field_s[var2];
             var12 = var16;
@@ -291,7 +291,7 @@ final class vb extends il {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = ProxySocketConnector.bitwiseOr(GuestPlayConfirmationForm.field_H[WhirlpoolHasher.bitwiseAnd((int) var21[var7], 255)], WhirlpoolHasher.bitwiseAnd((int) var16[var7], 255) << 24);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], uj.field_b[var2], var17));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(MouseInputHandler.field_a, we.field_e, IndexedSpriteState.field_h[var2], qf.field_d[var2], sa.field_l[var2], DisplayMode.field_b[var2], var17));
           }
         }
         og.a((byte) -97);

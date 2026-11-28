@@ -292,15 +292,15 @@ final class ValidationStatusWidget extends RichTextWidget {
               MouseWheelInput.field_b < var1_int + ig.field_a.field_t) {
               var2Lifetime5 = (40 * MessageKeys.a(2, ClientException.field_e << 4) >> 16) + 40;
               if (0 < var2Lifetime5) {
-                if (ef.field_j > -ig.field_a.field_r + 269 &&
-                  ef.field_j < 269) {
+                if (DisplayMode.field_j > -ig.field_a.field_r + 269 &&
+                  DisplayMode.field_j < 269) {
                   ig.field_a.drawAdditive(-1 + (-ig.field_a.field_q + 269), var1_int - 1, var2Lifetime5);
                   ig.field_a.drawAdditive(269 - ig.field_a.field_q + 1, -1 + var1_int, var2Lifetime5);
                   ig.field_a.drawAdditive(268 - ig.field_a.field_q, var1_int + 1, var2Lifetime5);
                   ig.field_a.drawAdditive(1 + (269 - ig.field_a.field_q), var1_int + 1, var2Lifetime5);
                 } else {
-                  if (ef.field_j > 586) {
-                    if (ef.field_j >= ig.field_a.field_r + 586) {
+                  if (DisplayMode.field_j > 586) {
+                    if (DisplayMode.field_j >= ig.field_a.field_r + 586) {
                       mh.a((byte) -85);
                       wg.field_l[vi.field_q].draw(269, 340);
                       return;

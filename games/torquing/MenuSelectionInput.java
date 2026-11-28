@@ -499,7 +499,7 @@ final class MenuSelectionInput {
               return;
             }
             if (this.field_f <= 0) {
-              this.field_f = bp.field_d;
+              this.field_f = EmailValidationError.field_d;
               this.field_c = this.field_b;
             }
             this.field_f = this.field_f - 1;
@@ -637,7 +637,7 @@ final class MenuSelectionInput {
             return;
           }
           if (this.field_f <= 0) {
-            this.field_f = bp.field_d;
+            this.field_f = EmailValidationError.field_d;
             this.field_c = this.field_b;
           }
           this.field_f = this.field_f - 1;

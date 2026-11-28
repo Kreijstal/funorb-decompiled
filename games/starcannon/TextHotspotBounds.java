@@ -20,7 +20,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           }
           int var2_int = -70 / ((-59 - param1) / 54);
           w.a(o.field_b, (byte) 86, kb.field_a, nb.field_a);
-          dd.a(param0, 0, 0, -23466);
+          dd.drawRasterToCanvas(param0, 0, 0, -23466);
         } catch (RuntimeException runtimeException) {
           throw sd.wrapClientException((Throwable) ((Object) runtimeException), "oi.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

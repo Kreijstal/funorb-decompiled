@@ -19,14 +19,14 @@ class EditableTextField extends InteractiveWidget {
     private final void moveCaret(byte param0, int param1) {
         if (param0 == 19) {
           this.field_K = param1;
-          if (!bh.field_e[81]) {
+          if (!AsyncUrlDownload.field_e[81]) {
             this.field_T = this.field_K;
           }
           return;
         }
         this.field_Q = -34L;
         this.field_K = param1;
-        if (!bh.field_e[81]) {
+        if (!AsyncUrlDownload.field_e[81]) {
           this.field_T = this.field_K;
         }
     }
@@ -344,7 +344,7 @@ class EditableTextField extends InteractiveWidget {
           }
           if (this.listener instanceof TextWidgetRenderer) {
             var7 = (TextWidgetRenderer) ((Object) this.listener);
-            var6 = var7.findTextOffsetAtScreenPosition(ef.field_j, -3477, MouseWheelInput.field_b, (UiWidget) (this), param1, param2);
+            var6 = var7.findTextOffsetAtScreenPosition(DisplayMode.field_j, -3477, MouseWheelInput.field_b, (UiWidget) (this), param1, param2);
             if (var6 != -1) {
               if (this.field_O &&
                 var6 < this.field_L &&
@@ -470,7 +470,7 @@ class EditableTextField extends InteractiveWidget {
             ta.a(54);
           }
           pg.a(ed.field_d, SoundCache.field_f, TutorialController.field_e, 101);
-          AccountNameAvailabilityValidator.a(0, param1, 0, (byte) 116);
+          AccountNameAvailabilityValidator.drawRasterToCanvas(0, param1, 0, (byte) 116);
         } catch (RuntimeException runtimeException) {
           throw qk.wrapException((Throwable) ((Object) runtimeException), "ej.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -490,7 +490,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3, param4, param5, param6) &&
             this.listener instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.listener)).findTextOffsetAtScreenPosition(ef.field_j, -3477, MouseWheelInput.field_b, (UiWidget) (this), param2, param3);
+            var8_int = ((TextWidgetRenderer) ((Object) this.listener)).findTextOffsetAtScreenPosition(DisplayMode.field_j, -3477, MouseWheelInput.field_b, (UiWidget) (this), param2, param3);
             stackIn_5_1 = 19;
             if (var8_int != -1) {
               stackIn_6_2 = var8_int;
@@ -617,7 +617,7 @@ class EditableTextField extends InteractiveWidget {
                 if (param3 == 97) {
                   if (this.field_K < this.text.length()) {
                     stackIn_66_1 = 19;
-                    if (bh.field_e[82]) {
+                    if (AsyncUrlDownload.field_e[82]) {
                       stackIn_67_2 = this.findNextWordBoundary(1);
                     } else {
                       stackIn_67_2 = 1 + this.field_K;
@@ -638,17 +638,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(-79);
                     return true;
                   }
-                  if (bh.field_e[82] &&
+                  if (AsyncUrlDownload.field_e[82] &&
                     param3 == 65) {
                     this.cutSelection(param2 ^ -18399);
                     return true;
                   }
-                  if (bh.field_e[82] &&
+                  if (AsyncUrlDownload.field_e[82] &&
                     param3 == 66) {
                     this.copySelection(param2 - 31);
                     return true;
                   }
-                  if (bh.field_e[82] &&
+                  if (AsyncUrlDownload.field_e[82] &&
                     67 == param3) {
                     this.pasteClipboardText((byte) -85);
                     return true;
@@ -657,7 +657,7 @@ class EditableTextField extends InteractiveWidget {
               } else {
                 if (this.field_K > 0) {
                   stackIn_37_1 = 19;
-                  if (!bh.field_e[82]) {
+                  if (!AsyncUrlDownload.field_e[82]) {
                     stackIn_38_2 = -1 + this.field_K;
                   } else {
                     stackIn_38_2 = this.findPreviousWordBoundary(-1);

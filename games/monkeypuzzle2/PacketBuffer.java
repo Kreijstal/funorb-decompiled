@@ -416,13 +416,13 @@ class PacketBuffer extends IntrusiveNode {
             if (!ub.b(true)) {
               SoftwareRasterizer.clearRaster();
               ByteArrayPoolSupport.a(-21639, 320, 240);
-              oh.a(0, (byte) 76, 0, param0);
+              oh.drawRasterToCanvas(0, (byte) 76, 0, param0);
             } else {
               if (k.field_g != 0) {
                 LoginPanel.a(param0, (byte) -114);
               } else {
                 MouseWheelInput.a(192, false, param2);
-                oh.a(0, (byte) 15, 0, param0);
+                oh.drawRasterToCanvas(0, (byte) 15, 0, param0);
               }
             }
           } else {

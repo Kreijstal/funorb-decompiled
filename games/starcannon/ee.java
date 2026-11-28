@@ -37,12 +37,12 @@ final class ee {
                 TextHotspotBounds.a(param1, (byte) 67);
               } else {
                 ai.a(param2, false, (byte) 114);
-                dd.a(param1, 0, 0, -23466);
+                dd.drawRasterToCanvas(param1, 0, 0, -23466);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               lh.a(240, (byte) -95, 320);
-              dd.a(param1, 0, 0, param0 - 23786);
+              dd.drawRasterToCanvas(param1, 0, 0, param0 - 23786);
             }
           }
           if (param0 == 320) {

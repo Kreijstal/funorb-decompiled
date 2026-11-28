@@ -192,7 +192,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         }
         try {
           c.a(sa.field_b, 127, hk.field_d, LabeledWidgetContainer.field_G);
-          nj.a(0, 0, param1, param0 + 20895);
+          nj.drawRasterToCanvas(0, 0, param1, param0 + 20895);
         } catch (RuntimeException runtimeException) {
           throw oj.wrapException((Throwable) ((Object) runtimeException), "il.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

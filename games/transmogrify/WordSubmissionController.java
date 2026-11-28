@@ -303,26 +303,26 @@ final class WordSubmissionController {
               if (var6Lifetime1 == 2) {
                 jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[11]);
                 jj.playSoundEffect((byte) 95, 256, FullscreenFocusCanvas.field_d[8]);
-                GameApplet.a(256, FullscreenFocusCanvas.field_d[11], (byte) 125, 40);
-                GameApplet.a(0, FullscreenFocusCanvas.field_d[8], (byte) 127, 40);
+                GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[11], (byte) 125, 40);
+                GameApplet.playSoundEffect(0, FullscreenFocusCanvas.field_d[8], (byte) 127, 40);
               } else {
                 if (3 == var6Lifetime1) {
                   jj.playSoundEffect((byte) 90, 0, FullscreenFocusCanvas.field_d[9]);
-                  GameApplet.a(256, FullscreenFocusCanvas.field_d[9], (byte) 125, 40);
+                  GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[9], (byte) 125, 40);
                 } else {
                   if (var6Lifetime1 == 4) {
                     jj.playSoundEffect((byte) 85, 0, FullscreenFocusCanvas.field_d[12]);
-                    GameApplet.a(256, FullscreenFocusCanvas.field_d[12], (byte) 125, 40);
+                    GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[12], (byte) 125, 40);
                   } else {
                     if (var6Lifetime1 == 5) {
                       jj.playSoundEffect((byte) 105, 0, FullscreenFocusCanvas.field_d[10]);
-                      GameApplet.a(256, FullscreenFocusCanvas.field_d[10], (byte) 127, 40);
+                      GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[10], (byte) 127, 40);
                     } else {
                       if (var6Lifetime1 > 0) {
                         jj.playSoundEffect((byte) 115, 0, FullscreenFocusCanvas.field_d[12]);
                         jj.playSoundEffect((byte) 119, 256, FullscreenFocusCanvas.field_d[10]);
-                        GameApplet.a(256, FullscreenFocusCanvas.field_d[12], (byte) 127, 40);
-                        GameApplet.a(0, FullscreenFocusCanvas.field_d[10], (byte) 126, 40);
+                        GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[12], (byte) 127, 40);
+                        GameApplet.playSoundEffect(0, FullscreenFocusCanvas.field_d[10], (byte) 126, 40);
                       }
                     }
                   }
@@ -330,7 +330,7 @@ final class WordSubmissionController {
               }
             } else {
               jj.playSoundEffect((byte) 78, 0, FullscreenFocusCanvas.field_d[11]);
-              GameApplet.a(256, FullscreenFocusCanvas.field_d[11], (byte) 127, 40);
+              GameApplet.playSoundEffect(256, FullscreenFocusCanvas.field_d[11], (byte) 127, 40);
             }
             if (n.submittedWordCount > 1 &&
               0 == var6Lifetime1) {

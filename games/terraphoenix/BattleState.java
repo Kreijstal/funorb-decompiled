@@ -677,7 +677,7 @@ final class BattleState {
                   null != var5.unit &&
                   var5.unit.field_C == 0 &&
                   var5.unit.field_Z != null) {
-                  var3 = ef.field_a + var5.unit.field_Z.b(1);
+                  var3 = DisplayMode.field_a + var5.unit.field_Z.b(1);
                 }
                 if (null != var5 && (null != var5.unit &&
                   var5.unit.field_C != 0 &&
@@ -1237,8 +1237,8 @@ final class BattleState {
                 if (this.field_L == 1) {
                   param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_ref.field_g].field_j + " " + IndexedSpriteState.field_a;
                 }
-                if (ef.field_j >= 324 &&
-                  ef.field_j <= 354 &&
+                if (DisplayMode.field_j >= 324 &&
+                  DisplayMode.field_j <= 354 &&
                   var4 >= 50 &&
                   80 >= var4 &&
                   var5_ref.field_c < var5_ref.a(true) &&
@@ -1324,8 +1324,8 @@ final class BattleState {
                 if (this.field_L == 1) {
                   param0.field_Eb[0] = SecondaryNodeDequeIterator.field_b + od.field_c[var5_refLifetime1.field_g].field_j + " " + IndexedSpriteState.field_a;
                 }
-                if (!(ef.field_j >= 481) ||
-                  !(ef.field_j <= 511) ||
+                if (!(DisplayMode.field_j >= 481) ||
+                  !(DisplayMode.field_j <= 511) ||
                   var4 < 50 ||
                   var4 > 80 ||
                   !(var5_refLifetime1.field_c < var5_refLifetime1.a(true)) ||
@@ -1634,7 +1634,7 @@ final class BattleState {
           }
           if (decompiledFrameCompleted1) {
             if (this.field_J &&
-              param1 == ef.field_h && (!ConfirmedEmailAvailabilityValidator.field_o ||
+              param1 == DisplayMode.field_h && (!ConfirmedEmailAvailabilityValidator.field_o ||
               this.field_B >= 9)) {
               lg.field_c = 16 * (this.field_q.field_F + this.field_q.field_H) - this.field_q.field_E * 48;
               sj.field_b = 32 * (this.field_q.field_F - this.field_q.field_H);
@@ -4251,8 +4251,8 @@ final class BattleState {
                               7 != ((oh) (var9_refLifetime2)).field_g &&
                               ((oh) (var9_refLifetime2)).field_c < ((oh) (var9_refLifetime2)).a(true)) {
                               nb.field_d[7].draw(324, 50 + var8);
-                              if (ef.field_j >= 324 &&
-                                ef.field_j <= 354 &&
+                              if (DisplayMode.field_j >= 324 &&
+                                DisplayMode.field_j <= 354 &&
                                 MouseWheelInput.field_b >= var8 + 50 &&
                                 80 + var8 >= MouseWheelInput.field_b) {
                                 nb.field_d[15].draw(324, 50 + var8);
@@ -4338,8 +4338,8 @@ final class BattleState {
                             if (((oh) (var9_refLifetime2)).field_c <= 0 &&
                               3.14 >= mm.field_f) {
                               SoftwareRasterizer.fillRectangleAlpha(478, var8 + 50, 30, 30, 16711680, 128);
-                              if (-464 + (var10_int + 478) <= ef.field_j &&
-                                -464 + (508 + var10_int) >= ef.field_j &&
+                              if (-464 + (var10_int + 478) <= DisplayMode.field_j &&
+                                -464 + (508 + var10_int) >= DisplayMode.field_j &&
                                 MouseWheelInput.field_b >= (var8 + 50) &&
                                 MouseWheelInput.field_b <= (var8 + 80)) {
                                 nb.field_d[15].draw(478, var8 + 50);
@@ -4514,10 +4514,10 @@ final class BattleState {
                       var11_intLifetime1Lifetime1--;
                     }
                     var8 = 384;
-                    if (var4Lifetime1Lifetime1 + (-th.field_i.field_r + var14Lifetime1) <= ef.field_j &&
+                    if (var4Lifetime1Lifetime1 + (-th.field_i.field_r + var14Lifetime1) <= DisplayMode.field_j &&
                       MouseWheelInput.field_b >= 365 &&
                       394 >= MouseWheelInput.field_b &&
-                      ef.field_j <= (var14Lifetime1 + var4Lifetime1Lifetime1) && (!ConfirmedEmailAvailabilityValidator.field_o ||
+                      DisplayMode.field_j <= (var14Lifetime1 + var4Lifetime1Lifetime1) && (!ConfirmedEmailAvailabilityValidator.field_o ||
                       this.field_B >= 7)) {
                       this.client.field_Eb = new String[1];
                       this.client.field_Eb[0] = SecondaryNodeDequeIterator.field_b + this.units[var11_intLifetime1Lifetime1].field_Z.b(1);
@@ -4617,8 +4617,8 @@ final class BattleState {
                 AccountRequestState.field_f.drawRightAligned("Hold shift and use <lt> and > to change interupttus", 630, var10_intLifetime2, 16777215, 0);
                 var10_intLifetime2 += 12;
                 AccountRequestState.field_f.drawRightAligned("Press / to kill this unit", 630, var10_intLifetime2, 16777215, 0);
-                if (bh.field_e[IntrusiveNode.field_b]) {
-                  if (bh.field_e[81]) {
+                if (AsyncUrlDownload.field_e[IntrusiveNode.field_b]) {
+                  if (AsyncUrlDownload.field_e[81]) {
                     ((BattleUnit) (var9_refLifetime1)).field_q = ((BattleUnit) (var9_refLifetime1)).field_q - 1;
                     if (((BattleUnit) (var9_refLifetime1)).field_q < -((BattleUnit) (var9_refLifetime1)).field_v) {
                       ((BattleUnit) (var9_refLifetime1)).field_q = -((BattleUnit) (var9_refLifetime1)).field_v;
@@ -4646,8 +4646,8 @@ final class BattleState {
                   }
                 }
                 var10_intLifetime2 += 12;
-                if (bh.field_e[SecondaryNodeDequeIterator.field_e]) {
-                  if (!bh.field_e[81]) {
+                if (AsyncUrlDownload.field_e[SecondaryNodeDequeIterator.field_e]) {
+                  if (!AsyncUrlDownload.field_e[81]) {
                     ((BattleUnit) (var9_refLifetime1)).field_jb = ((BattleUnit) (var9_refLifetime1)).field_jb + 1;
                     if (((BattleUnit) (var9_refLifetime1)).field_v < ((BattleUnit) (var9_refLifetime1)).field_jb) {
                       ((BattleUnit) (var9_refLifetime1)).field_jb = ((BattleUnit) (var9_refLifetime1)).field_v;
@@ -4675,7 +4675,7 @@ final class BattleState {
                   }
                 }
                 if (25 > nd.field_k) {
-                  if (bh.field_e[42]) {
+                  if (AsyncUrlDownload.field_e[42]) {
                     ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = ((BattleUnit) (var9_refLifetime1)).field_nb.field_g - 1;
                     if (((BattleUnit) (var9_refLifetime1)).field_nb.field_g == 17) {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 16;
@@ -4691,7 +4691,7 @@ final class BattleState {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 18;
                     }
                   }
-                  if (bh.field_e[43]) {
+                  if (AsyncUrlDownload.field_e[43]) {
                     ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = ((BattleUnit) (var9_refLifetime1)).field_nb.field_g + 1;
                     if (17 == ((BattleUnit) (var9_refLifetime1)).field_nb.field_g) {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 18;
@@ -4708,7 +4708,7 @@ final class BattleState {
                     nd.field_k = 25;
                   }
                 }
-                decompiledFrameRemainder2 = !(!bh.field_e[73]);
+                decompiledFrameRemainder2 = !(!AsyncUrlDownload.field_e[73]);
                 if (decompiledFrameRemainder2) {
                   ((BattleUnit) (var9_refLifetime1)).field_d = 5;
                   ((BattleUnit) (var9_refLifetime1)).field_A = 0;
@@ -4724,25 +4724,25 @@ final class BattleState {
                   var10_intLifetime2 += 12;
                 }
                 var11 = null;
-                if (bh.field_e[25]) {
+                if (AsyncUrlDownload.field_e[25]) {
                   var11 = new BattleUnit(0, this.client.field_Bb);
                 }
-                if (bh.field_e[16]) {
+                if (AsyncUrlDownload.field_e[16]) {
                   var11 = new BattleUnit(1, this.client.field_Bb);
                 }
-                if (bh.field_e[17]) {
+                if (AsyncUrlDownload.field_e[17]) {
                   var11 = new BattleUnit(2, this.client.field_Bb);
                 }
-                if (bh.field_e[18]) {
+                if (AsyncUrlDownload.field_e[18]) {
                   var11 = new BattleUnit(3, this.client.field_Bb);
                 }
-                if (bh.field_e[19]) {
+                if (AsyncUrlDownload.field_e[19]) {
                   var11 = new BattleUnit(4, this.client.field_Bb);
                 }
-                if (bh.field_e[20]) {
+                if (AsyncUrlDownload.field_e[20]) {
                   var11 = new BattleUnit(5, this.client.field_Bb);
                 }
-                if (bh.field_e[21]) {
+                if (AsyncUrlDownload.field_e[21]) {
                   var11 = new BattleUnit(6, this.client.field_Bb);
                 }
                 if (null != var11) {

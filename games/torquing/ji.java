@@ -229,7 +229,7 @@ final class ji {
             oc.a((byte) 105);
           }
           SocketJs5Transport.a(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, ob.field_b);
-          ni.a(param1, 0, 0, 122);
+          ni.drawRasterToCanvas(param1, 0, 0, 122);
           if (param0 != -99) {
             field_a = (int[]) null;
           }

@@ -292,7 +292,7 @@ public final class Torquing extends NetworkGameClient {
           ok.clearDeclaredStaticReferences(param0 + 9);
           TextFieldValidator.clearStaticReferences(param0 - 4);
           bf.clearStaticReferences(3);
-          va.clearStaticReferences(true);
+          RadialSelectorWidget.clearStaticReferences(true);
           om.a(param0 - 4);
           tp.clearStaticReferences(121);
           ro.resetStaticState((byte) 123);
@@ -407,7 +407,7 @@ public final class Torquing extends NetworkGameClient {
           ak.b(-1507);
           cp.b(param0 + 2092666600);
           ll.resetStaticState((byte) 81);
-          bp.clearStaticReferences(false);
+          EmailValidationError.clearStaticReferences(false);
           this.field_i = null;
           this.field_t = null;
         } catch (RuntimeException runtimeException) {
@@ -649,8 +649,8 @@ public final class Torquing extends NetworkGameClient {
                           NameSuggestionsPanel.field_D.tryLoadAllGroups(-19375)) {
                           if (n.field_q.ensureIndexLoaded(-12749) &&
                             n.field_q.tryLoadAllGroups(-19375)) {
-                            if (bp.field_c.ensureIndexLoaded(-12749) &&
-                              bp.field_c.tryLoadAllGroups(param1 ^ 19403)) {
+                            if (EmailValidationError.field_c.ensureIndexLoaded(-12749) &&
+                              EmailValidationError.field_c.tryLoadAllGroups(param1 ^ 19403)) {
                               if (vd.field_e.ensureIndexLoaded(-12749) &&
                                 vd.field_e.tryLoadAllGroups(param1 - 19273)) {
                                 if (DisplayNameSelectionPanel.field_C.ensureIndexLoaded(-12749) &&
@@ -681,7 +681,7 @@ public final class Torquing extends NetworkGameClient {
                               IsaacPacketBuffer.a(26.0f, param1 ^ 59, c.a(17, fn.field_a, "", WidgetContainer.field_A, vd.field_e));
                               return false;
                             }
-                            IsaacPacketBuffer.a(23.0f, param1 ^ 41, c.a(17, fn.field_a, "", WidgetContainer.field_A, bp.field_c));
+                            IsaacPacketBuffer.a(23.0f, param1 ^ 41, c.a(17, fn.field_a, "", WidgetContainer.field_A, EmailValidationError.field_c));
                             return false;
                           }
                           IsaacPacketBuffer.a(20.0f, param1 + 110, AccountNameAvailabilityValidator.a(pg.field_a, n.field_q, mb.field_c, (byte) 33));
@@ -993,35 +993,35 @@ public final class Torquing extends NetworkGameClient {
             cf.a(6639);
             return false;
           }
-          if (null != bp.field_c) {
+          if (null != EmailValidationError.field_c) {
             IsaacPacketBuffer.a(35.0f, param1 ^ -29, jo.field_a);
             this.renderFrame((byte) 73);
-            LoginRequestBuilder.field_a = new SoundCache(bp.field_c, vd.field_e);
-            DisplayNameSelectionPanel.field_F[26] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_bounce").toPcmSample();
-            DisplayNameSelectionPanel.field_F[19] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_collect").toPcmSample();
-            DisplayNameSelectionPanel.field_F[12] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_equip_shield").toPcmSample();
-            DisplayNameSelectionPanel.field_F[9] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_equip_spikes").toPcmSample();
-            DisplayNameSelectionPanel.field_F[13] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_explode").toPcmSample();
-            DisplayNameSelectionPanel.field_F[10] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_gyroscope").toPcmSample();
-            DisplayNameSelectionPanel.field_F[25] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_land_hard").toPcmSample();
-            DisplayNameSelectionPanel.field_F[27] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_playfield_tilts").toPcmSample();
-            DisplayNameSelectionPanel.field_F[6] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_powerup").toPcmSample();
-            DisplayNameSelectionPanel.field_F[0] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_roll_normal_1").toPcmSample();
-            DisplayNameSelectionPanel.field_F[1] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_roll_spiky_1").toPcmSample();
-            DisplayNameSelectionPanel.field_F[23] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_select").toPcmSample();
-            DisplayNameSelectionPanel.field_F[16] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_shieldhit").toPcmSample();
-            DisplayNameSelectionPanel.field_F[11] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_skid_alt").toPcmSample();
-            DisplayNameSelectionPanel.field_F[15] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_squash").toPcmSample();
-            DisplayNameSelectionPanel.field_F[20] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_tick").toPcmSample();
-            DisplayNameSelectionPanel.field_F[28] = SynthesizedSoundEffect.loadByName(bp.field_c, "", "torq_jump2").toPcmSample();
-            var3_intLifetime1 = bp.field_c.getGroupIdByName(-1, "");
-            var50 = LoginRequestBuilder.field_a.getSoundEffectByGroup(bp.field_c.getFileIdByName("torq_whistle", -107, var3_intLifetime1), var3_intLifetime1, (byte) -84);
+            LoginRequestBuilder.field_a = new SoundCache(EmailValidationError.field_c, vd.field_e);
+            DisplayNameSelectionPanel.field_F[26] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_bounce").toPcmSample();
+            DisplayNameSelectionPanel.field_F[19] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_collect").toPcmSample();
+            DisplayNameSelectionPanel.field_F[12] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_equip_shield").toPcmSample();
+            DisplayNameSelectionPanel.field_F[9] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_equip_spikes").toPcmSample();
+            DisplayNameSelectionPanel.field_F[13] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_explode").toPcmSample();
+            DisplayNameSelectionPanel.field_F[10] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_gyroscope").toPcmSample();
+            DisplayNameSelectionPanel.field_F[25] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_land_hard").toPcmSample();
+            DisplayNameSelectionPanel.field_F[27] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_playfield_tilts").toPcmSample();
+            DisplayNameSelectionPanel.field_F[6] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_powerup").toPcmSample();
+            DisplayNameSelectionPanel.field_F[0] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_roll_normal_1").toPcmSample();
+            DisplayNameSelectionPanel.field_F[1] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_roll_spiky_1").toPcmSample();
+            DisplayNameSelectionPanel.field_F[23] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_select").toPcmSample();
+            DisplayNameSelectionPanel.field_F[16] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_shieldhit").toPcmSample();
+            DisplayNameSelectionPanel.field_F[11] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_skid_alt").toPcmSample();
+            DisplayNameSelectionPanel.field_F[15] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_squash").toPcmSample();
+            DisplayNameSelectionPanel.field_F[20] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_tick").toPcmSample();
+            DisplayNameSelectionPanel.field_F[28] = SynthesizedSoundEffect.loadByName(EmailValidationError.field_c, "", "torq_jump2").toPcmSample();
+            var3_intLifetime1 = EmailValidationError.field_c.getGroupIdByName(-1, "");
+            var50 = LoginRequestBuilder.field_a.getSoundEffectByGroup(EmailValidationError.field_c.getFileIdByName("torq_whistle", -107, var3_intLifetime1), var3_intLifetime1, (byte) -84);
             var63 = new byte[var50.data.length];
             var51 = var63;
             var5_ref_byte__ = var51;
             ArrayBlockSupport.copyByteRange(var50.data, 0, var5_ref_byte__, 0, var63.length);
             DisplayNameSelectionPanel.field_F[5] = new PcmSample(var50.sampleRate, var63, var50.loopStart, var50.loopEnd, var50.field_l);
-            bp.field_c = null;
+            EmailValidationError.field_c = null;
             cf.a(6639);
             return false;
           }
@@ -1668,7 +1668,7 @@ public final class Torquing extends NetworkGameClient {
             stackIn_5_0 = k.field_d;
           }
           var2 = stackIn_5_0;
-          if (sf.a(-1)) {
+          if (DisplayMode.a(-1)) {
             boolean decompiledFrameRemainder0 = true;
             stackIn_9_0 = var2;
             if (TranslucentSpriteLayer.field_i == null) {
@@ -1737,7 +1737,7 @@ public final class Torquing extends NetworkGameClient {
               stackIn_57_0 = (TranslucentSpriteLayer.field_i != null) || (ae.field_ib);
               oo.a(stackIn_57_0, -25564);
             }
-            ni.a((java.awt.Canvas) (var2), 0, 0, -122);
+            ni.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -122);
             return;
           }
           IsaacPacketBuffer.a(100.0f, 11, ci.field_d);
@@ -1827,7 +1827,7 @@ public final class Torquing extends NetworkGameClient {
             w.field_F = false;
           }
           var2_int = 0;
-          if (!sf.a(-1)) {
+          if (!DisplayMode.a(-1)) {
             if (!ee.field_s) {
               RandomAccessCacheFile.a(-16513, da.field_g);
               if (this.advanceGameAssetLoading(true, (byte) -102)) {
@@ -1908,7 +1908,7 @@ public final class Torquing extends NetworkGameClient {
             }
           } else {
             this.updateLoginFlow(param0 + 126);
-            if (sf.a(-1)) {
+            if (DisplayMode.a(-1)) {
               if (ResourceArchive.isClientStartupReady(true) &&
                 !ee.field_s) {
                 discarded$0 = this.advanceGameAssetLoading(false, (byte) -102);
@@ -2325,7 +2325,7 @@ public final class Torquing extends NetworkGameClient {
           NameSuggestionsPanel.field_D = vg.a(-27646, 3);
           DisplayNameSelectionPanel.field_C = vg.a(-27646, 4);
           vd.field_e = vg.a(-27646, 5);
-          bp.field_c = vg.a(param0 - 54064, 6);
+          EmailValidationError.field_c = vg.a(param0 - 54064, 6);
           TooltipPanel.field_l = vg.a(-27646, 8);
           he.field_b = vg.a(-27646, 12);
           eg.field_t = vg.a(-27646, 13);

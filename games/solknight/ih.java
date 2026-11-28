@@ -24,8 +24,8 @@ final class ih {
           if (fj.field_i == 11) {
             AccountServiceResult.a((byte) -128);
           }
-          uj.a(SecondaryNodeDequeIterator.field_e, pe.field_m, ib.field_o, (byte) -77);
-          uf.a((byte) 99, 0, 0, param1);
+          DisplayMode.a(SecondaryNodeDequeIterator.field_e, pe.field_m, ib.field_o, (byte) -77);
+          uf.drawRasterToCanvas((byte) 99, 0, 0, param1);
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "ih.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

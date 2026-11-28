@@ -101,14 +101,14 @@ final class mo {
         }
     }
 
-    final static ab a(String param0, boolean param1) {
-        ab stackIn_4_0 = null;
-        ab stackIn_7_0 = null;
-        ab stackIn_11_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, boolean param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_11_0 = null;
         int stackIn_20_0 = 0;
-        ab stackIn_24_0 = null;
-        ab stackIn_40_0 = null;
-        ab stackIn_45_0 = null;
+        EmailValidationError stackIn_24_0 = null;
+        EmailValidationError stackIn_40_0 = null;
+        EmailValidationError stackIn_45_0 = null;
         RuntimeException stackIn_51_0 = null;
         StringBuilder stackIn_51_1 = null;
         String stackIn_52_2 = null;

@@ -166,7 +166,7 @@ final class fa {
 
     final static void a(int param0) {
         String var2 = (String) null;
-        ak.a(false, (String) null, "");
+        DisplayMode.a(false, (String) null, "");
         if (param0 != 5109) {
           field_e = (RgbSprite) null;
         }

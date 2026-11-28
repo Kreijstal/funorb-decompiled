@@ -149,7 +149,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime12 = DualLinkNode.a("hint_controls", -523);
           if (null != var2Lifetime12) {
-            ej.field_b = ta.a(32200, var2Lifetime12);
+            AsyncUrlDownload.field_b = ta.a(32200, var2Lifetime12);
           }
           var2Lifetime13 = DualLinkNode.a("hint_move_push", param0 ^ -522);
           if (null != var2Lifetime13) {

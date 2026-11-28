@@ -341,7 +341,7 @@ final class BufferedRandomAccessFile {
           return;
         }
         try {
-          oc.attachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 6);
+          WidgetStyleDefinition.attachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 6);
           qa.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 119);
           if (Main.field_V != null) {
             Main.field_V.attach(0, (java.awt.Component) ((Object) param0));

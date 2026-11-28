@@ -204,11 +204,11 @@ final class eb {
         if (un.field_Hb == bf.field_b) {
           return AccountRegistrationPanel.field_S;
         }
-        if (!cl.field_c.a((byte) -108)) {
-          return cl.field_c.d((byte) 121);
+        if (!DisplayMode.field_c.a((byte) -108)) {
+          return DisplayMode.field_c.d((byte) 121);
         }
         if (ArrayWidgetContainer.field_F == bf.field_b) {
-          return cl.field_c.d((byte) 119);
+          return DisplayMode.field_c.d((byte) 119);
         }
         if (param0 != -1) {
           field_h = -125;

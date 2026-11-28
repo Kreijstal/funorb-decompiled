@@ -46,7 +46,7 @@ class kj extends cj {
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         sa.field_d = param1;
-        mg.field_q = param4;
+        SoftwareMeshGeometry.field_q = param4;
         if (param3 > -79) {
           return;
         }
@@ -62,7 +62,7 @@ class kj extends cj {
         int var6;
         var6 = Main.field_T;
         var2 = 0;
-        var3 = h.field_F;
+        var3 = MarkerSliderWidget.field_F;
         if (var3 >= 5) {
           if (105 <= var3) {
             if (120 > var3) {

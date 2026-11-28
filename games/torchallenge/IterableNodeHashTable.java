@@ -217,7 +217,7 @@ final class IterableNodeHashTable implements Iterable {
           MusicPatchPcmStream.field_p = RawPcmStream.createForPlaybackRate(var1, 100, var2);
           MusicPatchPcmStream.field_p.setLoopCount(-1);
           MusicPatchPcmStream.field_p.setLoopBounds(0, var1.field_k.length);
-          ok.field_a = we.a(MusicPatchPcmStream.field_p, 6222);
+          ok.field_a = AsyncUrlDownload.a(MusicPatchPcmStream.field_p, 6222);
           return;
         }
     }

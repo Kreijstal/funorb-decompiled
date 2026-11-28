@@ -516,7 +516,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ej.a(false, (CharSequence) ((Object) var4)) &&
+                      if (AsyncUrlDownload.a(false, (CharSequence) ((Object) var4)) &&
                         !(uk.a((CharSequence) ((Object) var4), 10) >= 10)) {
                         this.showErrorPage("wrongjava", (byte) 100);
                         decompiledFrameRemainder3 = (var5 != 0);

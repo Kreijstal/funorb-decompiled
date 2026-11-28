@@ -34,12 +34,12 @@ final class IntrusiveNodeHashTable {
             } else {
               var6 = ki.measureSelectedFontTextWidthWithIntGuard(-18, true, MatchingFieldValidator.field_s[var3_int]);
               var7 = -(var6 >> 1) + AccountRegistrationPanel.field_ab;
-              var4 = var4 + uc.field_Y;
+              var4 = var4 + RadialSelectorWidget.field_Y;
               if (kg.a((byte) -121, var4, var6 + (ni.field_i << 1), var7 - ni.field_i, param1, param0, (ai.field_a << 1) + IntrusiveDeque.field_f)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;
               }
-              var4 = var4 + (IntrusiveDeque.field_f + (uc.field_Y + (ai.field_a << 1)));
+              var4 = var4 + (IntrusiveDeque.field_f + (RadialSelectorWidget.field_Y + (ai.field_a << 1)));
             }
             var3_int++;
           }

@@ -1,0 +1,68 @@
+/*
+ * Decompiled by CFR-JS 0.4.0.
+ */
+final class EmailValidationError {
+    static int[] field_a;
+    static String field_b;
+
+    final static ak a(int param0, int param1, int param2, int param3, int param4) {
+        Object var5;
+        ak var5_ref;
+        int var6;
+        ak var7;
+        ak var8;
+        ak var5_refLifetime1;
+        ak var5_refLifetime2;
+        var5 = null;
+        var6 = CrazyCrystals.field_B;
+        if (param1 >= 114) {
+          var5_ref = (ak) (hd.field_d.beginForward(32073));
+          while (var5_ref != null) {
+            if (param0 == var5_ref.field_g) {
+              return var5_ref;
+            }
+            var5_ref = (ak) (hd.field_d.nextForward(false));
+          }
+          var7 = new ak();
+          var7.field_j = param4;
+          var7.field_h = param3;
+          var7.field_g = param0;
+          hd.field_d.addLast(0, var7);
+          BufferedSocket.a(var7, param2, false);
+          return var7;
+        }
+        field_b = (String) null;
+        var5_refLifetime1 = (ak) (hd.field_d.beginForward(32073));
+        while (var5_refLifetime1 != null) {
+          if (param0 == var5_refLifetime1.field_g) {
+            return var5_refLifetime1;
+          }
+          var5_refLifetime1 = (ak) (hd.field_d.nextForward(false));
+        }
+        var8 = new ak();
+        var5_refLifetime2 = var8;
+        var8.field_j = param4;
+        var8.field_h = param3;
+        var8.field_g = param0;
+        hd.field_d.addLast(0, var8);
+        BufferedSocket.a(var8, param2, false);
+        return var8;
+    }
+
+    public final String toString() {
+        throw new IllegalStateException();
+    }
+
+    public static void clearStaticReferences(byte param0) {
+        field_a = null;
+        field_b = null;
+        if (param0 < 102) {
+          EmailValidationError.clearStaticReferences((byte) 44);
+        }
+    }
+
+    static {
+        field_a = new int[8192];
+        field_b = "Push the rock to kill this spider.";
+    }
+}

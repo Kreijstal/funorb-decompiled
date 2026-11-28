@@ -26,7 +26,7 @@ final class op {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                tl.a(117);
+                AsyncUrlDownload.a(117);
               }
               ac.field_B.position = 0;
             }
@@ -165,7 +165,7 @@ final class op {
               if (248 == var9Lifetime1) {
                 np.setAppletStartupMarker((byte) -126, DebouncedFieldValidator.c(true));
                 SocketArchiveNetworkClient.field_v = DebouncedFieldValidator.field_f;
-                tl.a(-84);
+                AsyncUrlDownload.a(-84);
                 ResourceArchive.field_e = false;
                 stackIn_34_0 = var9Lifetime1;
                 return stackIn_34_0;
@@ -191,7 +191,7 @@ final class op {
                 for (var12 = 0; var11 > var12; var12++) {
                   mf.field_c[var12] = IntHashTable.field_c.readPrefixedString(-21030);
                 }
-                tl.a(-60);
+                AsyncUrlDownload.a(-60);
                 ResourceArchive.field_e = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -208,7 +208,7 @@ final class op {
                 AccountCreationResultPanel.writeAppletSettingsCookie(true, var9_ref_String, DebouncedFieldValidator.c(true));
               }
             }
-            tl.a(-59);
+            AsyncUrlDownload.a(-59);
             ResourceArchive.field_e = false;
             stackIn_54_0 = hc.field_c;
             return stackIn_54_0;

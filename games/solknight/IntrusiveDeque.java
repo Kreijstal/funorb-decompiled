@@ -273,7 +273,7 @@ final class IntrusiveDeque {
           if (!PasswordValidator.h(250)) {
             SoftwareRasterizer.clearRaster();
             EditableTextField.b(240, 320, 18);
-            uf.a((byte) 99, 0, 0, param0);
+            uf.drawRasterToCanvas((byte) 99, 0, 0, param0);
             return;
           }
           if (fj.field_i != 0) {
@@ -281,7 +281,7 @@ final class IntrusiveDeque {
             return;
           }
           nh.a((byte) -101, false, param2);
-          uf.a((byte) 99, 0, 0, param0);
+          uf.drawRasterToCanvas((byte) 99, 0, 0, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -139,7 +139,7 @@ final class ProgressDialog extends ResizableModalDialog {
           ae.field_a = new int[var3][];
           StandardContentDialog.field_eb = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            StandardContentDialog.field_eb[var4] = nb.decodeLogoMesh(param1, var9);
+            StandardContentDialog.field_eb[var4] = DisplayMode.decodeLogoMesh(param1, var9);
           }
           var11.endBitAccess(0);
           var10 = 0;

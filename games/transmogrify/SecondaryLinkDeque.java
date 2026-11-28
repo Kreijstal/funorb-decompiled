@@ -23,7 +23,7 @@ final class SecondaryLinkDeque {
     }
 
     final static void openAccountPromptFromMenu(int param0) {
-        he.resetAccountDialogState((byte) 115);
+        PendingServiceAcknowledgement.resetAccountDialogState((byte) 115);
         lb.field_d = true;
         AccountRegistrationPanel.field_I = true;
         ResourceArchive.field_f.closeAllDialogs(param0 ^ -12743);

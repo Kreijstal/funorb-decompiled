@@ -169,7 +169,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     final static void a(int param0, boolean param1, String param2, String param3) {
         try {
           TextLayout.field_b = param2;
-          ja.field_b = param3;
+          DisplayMode.field_b = param3;
           if (param0 >= -57) {
             field_s = (Sprite[]) null;
           }

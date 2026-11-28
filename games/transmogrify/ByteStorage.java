@@ -117,7 +117,7 @@ abstract class ByteStorage {
         }
         if (null == GameMenuScreen.field_b &&
           GameScenarioRepository.field_b) {
-          tf.showGameOverlay((byte) 46, param1, var2);
+          DynamicTextParameterType.showGameOverlay((byte) 46, param1, var2);
         }
         if (param0) {
           return;

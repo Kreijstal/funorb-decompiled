@@ -8,7 +8,7 @@ final class he {
     static int field_d;
     static int field_b;
     static long field_a;
-    static ej field_c;
+    static AsyncUrlDownload field_c;
     static LevelView[] field_f;
 
     final static void a(int param0, int param1, int param2, int param3) {

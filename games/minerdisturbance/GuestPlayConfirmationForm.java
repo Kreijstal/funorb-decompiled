@@ -538,7 +538,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         PasswordValidator.field_i[2] = wi.field_u;
         PasswordValidator.field_i[8] = DequeWidgetContainer.field_D;
         PasswordValidator.field_i[17] = tl.field_n;
-        PasswordValidator.field_i[5] = lf.field_i;
+        PasswordValidator.field_i[5] = AsyncUrlDownload.field_i;
         PasswordValidator.field_i[1] = AccountServiceResult.field_b;
         PasswordValidator.field_i[3] = vi.field_c;
         PasswordValidator.field_i[param0] = MusicPatchNode.field_K;

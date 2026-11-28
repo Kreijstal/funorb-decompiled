@@ -1030,7 +1030,7 @@ public final class Vertigo2 extends GameShell {
           NanoFrameTimer.clearDeclaredStaticReferences(116);
           ImageProducerRasterBuffer.clearDeclaredStaticReferences(-48);
           gb.a(19199);
-          cl.clearStaticReferences((byte) 124);
+          DisplayMode.clearStaticReferences((byte) 124);
           fm.a((byte) 72);
           oi.clearStaticReferences((byte) 88);
           AnimationSkeleton.clearStaticReferences(-26523);
@@ -1039,7 +1039,7 @@ public final class Vertigo2 extends GameShell {
           sj.clearStaticReferences(110);
           AnimationFrame.clearStaticReferences();
           WhirlpoolHasher.clearStaticReferences(4);
-          ao.clearStaticReferences(0);
+          RadialSelectorWidget.clearStaticReferences(0);
           jf.clearStaticReferences(false);
           kk.a(true);
           aq.clearStaticReferences(-121);
@@ -1317,7 +1317,7 @@ public final class Vertigo2 extends GameShell {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, 0, var5Lifetime2);
             }
           }
-          ByteStorage.a(0, (byte) -88, var8, 0);
+          ByteStorage.drawRasterToCanvas(0, (byte) -88, var8, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

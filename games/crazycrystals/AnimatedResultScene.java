@@ -94,7 +94,7 @@ abstract class AnimatedResultScene extends ResultScene {
           kb.field_g = kb.field_g + 12;
         }
         nj.field_k = FloatingScoreLabel.field_a[0].length;
-        pa.a(FloatingScoreLabel.field_a, 0, 0, (byte) -45);
+        RadialSelectorWidget.a(FloatingScoreLabel.field_a, 0, 0, (byte) -45);
         nj.field_k = 0;
         this.field_c = this.field_c.updatePhase(param0 + 37);
         if (null == this.field_c) {

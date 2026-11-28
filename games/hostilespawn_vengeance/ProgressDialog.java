@@ -27,12 +27,12 @@ final class ProgressDialog extends ResizableModalDialog {
         String var2Lifetime1;
         if (param0) {
           var2 = (String) null;
-          ak.a(false, (String) null, fj.field_Sb);
+          DisplayMode.a(false, (String) null, fj.field_Sb);
           return;
         }
         field_fb = (RgbSprite[]) null;
         var2Lifetime1 = (String) null;
-        ak.a(false, (String) null, fj.field_Sb);
+        DisplayMode.a(false, (String) null, fj.field_Sb);
     }
 
     final void drawDialogBackground(int param0, int param1, int param2) {

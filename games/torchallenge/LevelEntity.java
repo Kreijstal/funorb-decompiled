@@ -1842,7 +1842,7 @@ final class LevelEntity {
           }
           this.field_jb = false;
           this.field_mb = true;
-          if (!ja.a((byte) 121, this.field_L) && (!this.field_c ||
+          if (!DisplayMode.a((byte) 121, this.field_L) && (!this.field_c ||
             this.field_a <= 0 ||
             this.field_Q <= 0) && (!this.field_N ||
             this.field_a >= 0 ||
@@ -2474,7 +2474,7 @@ final class LevelEntity {
                 ec.field_e = true;
                 this.field_L = 0;
                 this.field_D = 0;
-                we.field_f = 100;
+                AsyncUrlDownload.field_f = 100;
               }
               decompiledFrameRemainder10 = false;
             }
@@ -3135,7 +3135,7 @@ final class LevelEntity {
           }
           if (decompiledFrameRemainder1) {
             if (AccountNameAvailabilityValidator.field_r != 2) {
-              if (!ja.a((byte) 104, this.field_L) && (this.field_L != 0 ||
+              if (!DisplayMode.a((byte) 104, this.field_L) && (this.field_L != 0 ||
                 AccountNameAvailabilityValidator.field_r != 17)) {
                 ContentTransitionDialog.field_jb = (-this.field_p + AccountServiceResult.field_k) / PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int];
                 if (ContentTransitionDialog.field_jb >= -1 + NetworkArchiveRequest.field_x[AccountNameAvailabilityValidator.field_r][var3_int] &&
@@ -3150,7 +3150,7 @@ final class LevelEntity {
                 decompiledFrameRemainder1 = (AccountNameAvailabilityValidator.field_r == 1);
                 if ((decompiledFrameRemainder1) &&
                   (decompiledFrameRemainder1 = ((AccountServiceResult.field_k - this.field_p) % PcmOutputWorker.field_k[AccountNameAvailabilityValidator.field_r][var3_int] == 0)) &&
-                  (decompiledFrameRemainder1 = !(!ja.field_e[var3_int][ContentTransitionDialog.field_jb]))) {
+                  (decompiledFrameRemainder1 = !(!DisplayMode.field_e[var3_int][ContentTransitionDialog.field_jb]))) {
                   wh.a(vj.field_c, 3, -103);
                   decompiledFrameRemainder1 = (var7 != 0);
                 }
@@ -3789,7 +3789,7 @@ final class LevelEntity {
                   }
                   var21 = this.field_G;
                   if (ec.field_e) {
-                    var21 = we.field_f;
+                    var21 = AsyncUrlDownload.field_f;
                   }
                   var22 = 50;
                   if (ec.field_e) {
@@ -5609,7 +5609,7 @@ final class LevelEntity {
           }
           var3_int = AccountRegistrationPanel.field_T[param1];
           this.field_fb = lb.field_q[var3_int];
-          this.field_mb = ja.field_j[var3_int][this.variant];
+          this.field_mb = DisplayMode.field_j[var3_int][this.variant];
           this.field_gb = be.field_c[var3_int];
           this.field_jb = MusicPatchNode.field_r[var3_int][this.variant];
           if (0 == this.field_a) {
@@ -6239,7 +6239,7 @@ final class LevelEntity {
         try {
           var2_int = -5 / ((param0 - 71) / 49);
           ArchiveSourceManager.field_g = 0;
-          we.field_j = 0;
+          AsyncUrlDownload.field_j = 0;
           if (fh.field_e != 0) {
             if (1 == fh.field_e) {
               this.L(64);
@@ -6254,7 +6254,7 @@ final class LevelEntity {
           if (2 == this.field_L ||
             0 == this.field_L &&
             this.field_eb) {
-            we.field_j = 3;
+            AsyncUrlDownload.field_j = 3;
             decompiledFrameRemainder1 = (var4 != 0);
           }
           if (decompiledFrameRemainder1) {
@@ -6264,7 +6264,7 @@ final class LevelEntity {
                 fh.field_e != 0) {
                 if (this.field_L == 12 && (this.field_Q > 0 ||
                   this.field_g == 4)) {
-                  we.field_j = 4;
+                  AsyncUrlDownload.field_j = 4;
                   decompiledFrameRemainder1 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder1) {
@@ -6281,46 +6281,46 @@ final class LevelEntity {
                           0 != this.field_Q) {
                           if (this.field_L == 0 &&
                             this.field_Q != 0) {
-                            we.field_j = 1;
+                            AsyncUrlDownload.field_j = 1;
                             decompiledFrameRemainder1 = (var4 != 0);
                           }
                           if (decompiledFrameRemainder1) {
                             if (this.field_L == 3) {
-                              we.field_j = 8;
+                              AsyncUrlDownload.field_j = 8;
                               decompiledFrameRemainder1 = (var4 != 0);
                             }
                             if (decompiledFrameRemainder1) {
                               if (4 == this.field_L) {
-                                we.field_j = 9;
+                                AsyncUrlDownload.field_j = 9;
                                 decompiledFrameRemainder1 = (var4 != 0);
                               }
                               if (decompiledFrameRemainder1) {
                                 if (this.field_L != 5) {
                                   if (this.field_L == 10) {
-                                    we.field_j = 11;
+                                    AsyncUrlDownload.field_j = 11;
                                     decompiledFrameRemainder1 = (var4 != 0);
                                   }
                                   if (decompiledFrameRemainder1) {
                                     if (this.field_L == 8) {
                                       if ((fh.field_e != 1) &&
                                         (decompiledFrameRemainder1 = (2 == fh.field_e))) {
-                                        we.field_j = 15;
+                                        AsyncUrlDownload.field_j = 15;
                                         decompiledFrameRemainder1 = (var4 != 0);
                                       }
                                       if (decompiledFrameRemainder1) {
-                                        we.field_j = 14;
+                                        AsyncUrlDownload.field_j = 14;
                                         decompiledFrameRemainder1 = (var4 != 0);
                                       }
                                     }
                                     if ((decompiledFrameRemainder1) &&
                                       (decompiledFrameRemainder1 = (this.field_L == 13))) {
-                                      we.field_j = 7;
+                                      AsyncUrlDownload.field_j = 7;
                                       decompiledFrameRemainder1 = (var4 != 0);
                                     }
                                   }
                                 }
                                 if (decompiledFrameRemainder1) {
-                                  we.field_j = 10;
+                                  AsyncUrlDownload.field_j = 10;
                                   decompiledFrameRemainder1 = (var4 != 0);
                                 }
                               }
@@ -6328,12 +6328,12 @@ final class LevelEntity {
                           }
                         }
                         if (decompiledFrameRemainder1) {
-                          we.field_j = 0;
+                          AsyncUrlDownload.field_j = 0;
                           decompiledFrameRemainder1 = (var4 != 0);
                         }
                       }
                       if (decompiledFrameRemainder1) {
-                        we.field_j = 12;
+                        AsyncUrlDownload.field_j = 12;
                         decompiledFrameRemainder1 = (this.field_L == 0);
                         if ((decompiledFrameRemainder1) &&
                           (decompiledFrameRemainder1 = (!(this.field_j) ||
@@ -6344,39 +6344,39 @@ final class LevelEntity {
                       }
                     }
                     if (decompiledFrameRemainder1) {
-                      we.field_j = 6;
+                      AsyncUrlDownload.field_j = 6;
                       if (var4 != 0) {
-                        we.field_j = 5;
-                        we.field_j = 13;
-                        we.field_j = 2;
+                        AsyncUrlDownload.field_j = 5;
+                        AsyncUrlDownload.field_j = 13;
+                        AsyncUrlDownload.field_j = 2;
                       }
                     }
                   } else {
-                    we.field_j = 5;
+                    AsyncUrlDownload.field_j = 5;
                     if (var4 != 0) {
-                      we.field_j = 13;
-                      we.field_j = 2;
+                      AsyncUrlDownload.field_j = 13;
+                      AsyncUrlDownload.field_j = 2;
                     }
                   }
                 }
               } else {
-                we.field_j = 13;
+                AsyncUrlDownload.field_j = 13;
                 if (var4 != 0) {
-                  we.field_j = 2;
+                  AsyncUrlDownload.field_j = 2;
                 }
               }
             } else {
-              we.field_j = 2;
+              AsyncUrlDownload.field_j = 2;
             }
           }
-          if (we.field_j != this.field_g) {
-            this.field_g = we.field_j;
+          if (AsyncUrlDownload.field_j != this.field_g) {
+            this.field_g = AsyncUrlDownload.field_j;
             this.field_p = AccountServiceResult.field_k;
           }
           boolean decompiledFrameRemainder0 = true;
-          if (we.field_j != 3) {
-            if (we.field_j == 2) {
-              if (AccountServiceResult.field_k - this.field_p - TextLineMetrics.field_f[we.field_j][fh.field_e] <= 0) {
+          if (AsyncUrlDownload.field_j != 3) {
+            if (AsyncUrlDownload.field_j == 2) {
+              if (AccountServiceResult.field_k - this.field_p - TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e] <= 0) {
                 ArchiveSourceManager.field_g = 0;
                 decompiledFrameRemainder0 = (var4 != 0);
               }
@@ -6386,21 +6386,21 @@ final class LevelEntity {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (ja.a((byte) 101, this.field_L) ||
+              if (DisplayMode.a((byte) 101, this.field_L) ||
                 0 == this.field_L &&
-                we.field_j == 12) {
+                AsyncUrlDownload.field_j == 12) {
                 ArchiveSourceManager.field_g = this.field_kb;
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if (decompiledFrameRemainder0) {
-                ArchiveSourceManager.field_g = (AccountServiceResult.field_k - this.field_p) / TextLineMetrics.field_f[we.field_j][fh.field_e];
-                if ((-1 + kk.field_h[we.field_j][fh.field_e]) <= ArchiveSourceManager.field_g &&
-                  !jh.field_b[we.field_j][fh.field_e]) {
-                  ArchiveSourceManager.field_g = kk.field_h[we.field_j][fh.field_e] - 1;
+                ArchiveSourceManager.field_g = (AccountServiceResult.field_k - this.field_p) / TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e];
+                if ((-1 + kk.field_h[AsyncUrlDownload.field_j][fh.field_e]) <= ArchiveSourceManager.field_g &&
+                  !jh.field_b[AsyncUrlDownload.field_j][fh.field_e]) {
+                  ArchiveSourceManager.field_g = kk.field_h[AsyncUrlDownload.field_j][fh.field_e] - 1;
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  ArchiveSourceManager.field_g = ArchiveSourceManager.field_g % kk.field_h[we.field_j][fh.field_e];
+                  ArchiveSourceManager.field_g = ArchiveSourceManager.field_g % kk.field_h[AsyncUrlDownload.field_j][fh.field_e];
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
               }
@@ -6418,16 +6418,16 @@ final class LevelEntity {
                 this.field_v = false;
                 this.field_p = AccountServiceResult.field_k;
               }
-              if ((AccountServiceResult.field_k - this.field_p) > TextLineMetrics.field_f[we.field_j][fh.field_e]) {
+              if ((AccountServiceResult.field_k - this.field_p) > TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e]) {
                 this.field_eb = false;
               }
               ArchiveSourceManager.field_g = 1;
             }
           }
-          if (we.field_j == 1) {
+          if (AsyncUrlDownload.field_j == 1) {
             var3 = pi.field_g[fh.field_e][ArchiveSourceManager.field_g] ? 1 : 0;
             if (var3 != 0 &&
-              0 == (-this.field_p + AccountServiceResult.field_k) % TextLineMetrics.field_f[we.field_j][fh.field_e]) {
+              0 == (-this.field_p + AccountServiceResult.field_k) % TextLineMetrics.field_f[AsyncUrlDownload.field_j][fh.field_e]) {
               IndexedSpriteState.b(fh.field_e, 1, 3);
             }
           }
@@ -9840,7 +9840,7 @@ final class LevelEntity {
           this.field_K = bf.field_f[vj.field_c];
           this.field_M = eb.field_s[vj.field_c];
           qf.field_f = NetworkArchiveRequest.field_E[vj.field_c];
-          we.a(qf.field_f, this.field_M, 73);
+          AsyncUrlDownload.a(qf.field_f, this.field_M, 73);
           this.field_C = UiComponent.field_n[vj.field_c];
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -10191,15 +10191,15 @@ final class LevelEntity {
           var6_int = stackIn_5_0;
           var7 = lh.field_q[fh.field_e];
           var8 = lh.field_C[fh.field_e];
-          if (we.field_j < 0) {
-            we.field_j = 0;
+          if (AsyncUrlDownload.field_j < 0) {
+            AsyncUrlDownload.field_j = 0;
           }
           if (ArchiveSourceManager.field_g < 0) {
             ArchiveSourceManager.field_g = 0;
           }
           param0 = -(var8 - this.field_I >> 1);
-          var9 = ok.field_c[we.field_j][fh.field_e];
-          if (we.field_j == 15) {
+          var9 = ok.field_c[AsyncUrlDownload.field_j][fh.field_e];
+          if (AsyncUrlDownload.field_j == 15) {
             var11 = AccountServiceResult.field_i[this.field_L][fh.field_e];
             var12_int = ga.field_s[fh.field_e][var11];
             if (this.field_kb == var12_int - 1) {
@@ -10237,14 +10237,14 @@ final class LevelEntity {
             SoftwareRasterizer.saveClip(bf.field_l);
             vd.field_d[fh.field_e].bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
-            g.field_i[we.field_j][fh.field_e][ArchiveSourceManager.field_g].drawFlippedHorizontal(0, 0);
+            g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawFlippedHorizontal(0, 0);
             SectorCacheStore.field_f.bindAsTarget(123);
             SoftwareRasterizer.restoreClip(bf.field_l);
           }
           boolean decompiledFrameRemainder0 = true;
           if (this.field_G <= 0 ||
-            we.field_j == 7) {
-            if (we.field_j == 7) {
+            AsyncUrlDownload.field_j == 7) {
+            if (AsyncUrlDownload.field_j == 7) {
               FrameTimer.field_a[fh.field_e].bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               if (var6_int != 0) {
@@ -10252,7 +10252,7 @@ final class LevelEntity {
               }
               if (var6_int == 0 ||
                 var17 != 0) {
-                g.field_i[we.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
+                g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
               }
               SectorCacheStore.field_f.bindAsTarget(124);
               this.a(FrameTimer.field_a[fh.field_e], param1, param0 + param4, 89);
@@ -10264,7 +10264,7 @@ final class LevelEntity {
                 decompiledFrameRemainder0 = (var17 != 0);
               }
               if (decompiledFrameRemainder0) {
-                g.field_i[we.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(param0 + param4, param1, var8, var7);
+                g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(param0 + param4, param1, var8, var7);
                 decompiledFrameRemainder0 = (var17 != 0);
               }
             }
@@ -10294,7 +10294,7 @@ final class LevelEntity {
             FrameTimer.field_a[fh.field_e].bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             if (var6_int == 0) {
-              g.field_i[we.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
+              g.field_i[AsyncUrlDownload.field_j][fh.field_e][ArchiveSourceManager.field_g].drawScaled(0, 0, var8, var7);
             }
             if (var6_int != 0 ||
               var17 != 0) {
@@ -10338,7 +10338,7 @@ final class LevelEntity {
             }
           }
           var11Lifetime3 = 37 % ((param3 - 34) / 35);
-          if (we.field_j == 14) {
+          if (AsyncUrlDownload.field_j == 14) {
             var12 = ca.field_a[ArchiveSourceManager.field_g];
             if (var12 == null) {
               return;

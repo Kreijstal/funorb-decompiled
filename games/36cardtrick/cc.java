@@ -24,7 +24,7 @@ final class cc {
         }
         if (var2 >= 128 &&
           var2 < 160) {
-          var3 = se.field_K[-128 + var2];
+          var3 = RadialSelectorWidget.field_K[-128 + var2];
           if (var3 == 0) {
             var3 = 63;
           }

@@ -119,7 +119,7 @@ final class ud {
               }
               var3 = var3 + param0;
             }
-            sk.a(param2 ^ param2, var3);
+            AsyncUrlDownload.a(param2 ^ param2, var3);
             var7 = tj.a(":", var3, "%3a", (byte) -66);
             var8 = tj.a("@", var7, "%40", (byte) -66);
             var9 = tj.a("&", var8, "%26", (byte) -66);

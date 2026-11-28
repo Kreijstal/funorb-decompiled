@@ -851,10 +851,10 @@ final class mc {
           var3 = 345 - (SecondaryNodeDeque.field_d.field_x >> 1);
           var4 = 320 + (SecondaryNodeDeque.field_d.field_x >> 1) - 25;
           while (var3 < var4) {
-            SoftwareRasterizer.addRadialGlow(var3 << 4, this.field_v + 42 << 4, 800, var2, s.field_I);
+            SoftwareRasterizer.addRadialGlow(var3 << 4, this.field_v + 42 << 4, 800, var2, RadialSelectorWidget.field_I);
             var3 += 50;
           }
-          SoftwareRasterizer.addRadialGlow(var4 << 4, 42 + this.field_v << 4, 800, var2, s.field_I);
+          SoftwareRasterizer.addRadialGlow(var4 << 4, 42 + this.field_v << 4, 800, var2, RadialSelectorWidget.field_I);
         }
         var2Lifetime1 = wc.field_c[ah.field_f][0].field_A;
         var3Lifetime1 = wc.field_c[ah.field_f][0].field_x;

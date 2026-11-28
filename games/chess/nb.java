@@ -259,7 +259,7 @@ final class nb extends ci {
               var13.field_m = true;
               var13.unlink(-2193);
             } else {
-              fg.a((Throwable) null, (byte) -77, "A1: " + tm.b((byte) -122));
+              fg.a((Throwable) null, (byte) -77, "A1: " + DisplayMode.b((byte) -122));
               ImageProducerRasterBuffer.d(65280);
             }
           } else {

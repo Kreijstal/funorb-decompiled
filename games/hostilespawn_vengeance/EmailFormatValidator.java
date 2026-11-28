@@ -71,7 +71,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           var3_int = 21 % ((param0 + 24) / 35);
           if (this.getValidationStatus(param1, (byte) 91) != bi.field_d) {
-            return ak.field_g;
+            return DisplayMode.field_g;
           }
           stackIn_3_0 = CipherPacketBuffer.field_z;
           return stackIn_3_0;

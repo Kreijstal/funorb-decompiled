@@ -5,7 +5,7 @@ import java.io.*;
 
 final class UpdateServerConnector {
     static byte[][] field_e;
-    static q field_a;
+    static EmailValidationError field_a;
     static String field_d;
     static int field_c;
     static Sprite[] field_b;
@@ -128,6 +128,6 @@ final class UpdateServerConnector {
 
     static {
         field_e = new byte[250][];
-        field_a = new q();
+        field_a = new EmailValidationError();
     }
 }

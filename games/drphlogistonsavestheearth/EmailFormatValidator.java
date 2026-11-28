@@ -32,7 +32,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param0 < 47) {
             field_q = (BinaryBitmapFont) null;
           }
-          stackIn_6_0 = fl.field_e;
+          stackIn_6_0 = DisplayMode.field_e;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

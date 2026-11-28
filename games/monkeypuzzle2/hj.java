@@ -1451,7 +1451,7 @@ final class hj {
           if (TextLayout.field_a == 3) {
             stackIn_45_0 = (this.field_ib >= 170) ? 1 : 0;
             var2_intLifetime1 = stackIn_45_0;
-            var3Lifetime1 = -qa.field_i.field_n + (this.field_ib - 220);
+            var3Lifetime1 = -AsyncUrlDownload.field_i.field_n + (this.field_ib - 220);
             fe.field_f[this.field_c].drawWithOpacity(0, 0, 100);
             var4Lifetime1 = 255 * (-11 + this.field_ib) / 306;
             if (var4Lifetime1 > 100) {
@@ -1472,7 +1472,7 @@ final class hj {
               SoftwareRasterizer.addRadialGlow(5120, (DebouncedFieldValidator.field_d.field_m >> 1) + this.field_ib << 4, DebouncedFieldValidator.field_d.field_m << 4, -var6 + 50, cf.field_a);
             }
             if (var2_intLifetime1 != 0) {
-              SoftwareRasterizer.addRadialGlow(320 - qa.field_i.field_m << 4, var3Lifetime1 - (-(qa.field_i.field_n >> 1) + 8) << 4, qa.field_i.field_m << 4, 50, DialogMessagePane.field_D);
+              SoftwareRasterizer.addRadialGlow(320 - AsyncUrlDownload.field_i.field_m << 4, var3Lifetime1 - (-(AsyncUrlDownload.field_i.field_n >> 1) + 8) << 4, AsyncUrlDownload.field_i.field_m << 4, 50, DialogMessagePane.field_D);
             }
             if (var6 < 50) {
               var7_int = 145;
@@ -1498,7 +1498,7 @@ final class hj {
               ac.field_a.setAsRasterTarget((byte) 110);
             }
             if (var2_intLifetime1 != 0) {
-              qa.field_i.draw(-qa.field_i.field_m + 320 - (qa.field_i.field_m >> 1), var3Lifetime1);
+              AsyncUrlDownload.field_i.draw(-AsyncUrlDownload.field_i.field_m + 320 - (AsyncUrlDownload.field_i.field_m >> 1), var3Lifetime1);
             }
           } else {
             if (TextLayout.field_a == 0) {

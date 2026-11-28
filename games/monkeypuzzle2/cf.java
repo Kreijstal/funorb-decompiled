@@ -47,8 +47,8 @@ final class cf {
         if (param0 != 16) {
           cf.a((byte) 37);
         }
-        var1 = new Sprite[eg.field_c];
-        for (var2 = 0; var2 < eg.field_c; var2++) {
+        var1 = new Sprite[DisplayMode.field_c];
+        for (var2 = 0; var2 < DisplayMode.field_c; var2++) {
           var3 = da.field_c[var2] * StandardContentDialog.field_ab[var2];
           var21 = cb.field_b[var2];
           if (!j.field_d[var2]) {

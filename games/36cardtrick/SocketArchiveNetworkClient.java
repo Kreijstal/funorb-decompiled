@@ -268,7 +268,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param3 != -23576) {
           field_o = 23;
         }
-        re.field_c[DirectByteArrayStore.field_f] = DirectByteArrayStore.field_f;
+        GameMenuScreen.field_c[DirectByteArrayStore.field_f] = DirectByteArrayStore.field_f;
         ConfirmedEmailAvailabilityValidator.field_n[DirectByteArrayStore.field_f] = param1;
         if (NameSuggestionsPanel.field_F < param1) {
           ah.field_d = param1;

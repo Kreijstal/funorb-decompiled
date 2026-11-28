@@ -58,19 +58,19 @@ final class gb {
         return null;
     }
 
-    final static we[] a(byte param0, PlatformTaskDispatcher param1) {
+    final static DisplayMode[] enumerateDisplayModes(byte param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        we[] stackIn_6_0 = null;
-        we[] stackIn_13_0 = null;
-        we[] stackIn_18_0 = null;
+        DisplayMode[] stackIn_6_0 = null;
+        DisplayMode[] stackIn_13_0 = null;
+        DisplayMode[] stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        we[] var4 = null;
-        we var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTaskDispatcher var8 = null;
         PlatformTask var9 = null;
@@ -80,10 +80,10 @@ final class gb {
         try {
           if (param0 >= -66) {
             var8 = (PlatformTaskDispatcher) null;
-            gb.a((byte) 108, (PlatformTaskDispatcher) null);
+            gb.enumerateDisplayModes((byte) 108, (PlatformTaskDispatcher) null);
           }
           if (!param1.isFullscreenAvailable(0)) {
-            stackIn_6_0 = new we[]{};
+            stackIn_6_0 = new DisplayMode[]{};
             return stackIn_6_0;
           }
           var9 = param1.requestDisplayModes((byte) 127);
@@ -91,15 +91,15 @@ final class gb {
             BufferedSocket.sleepMillis(0, 10L);
           }
           if (2 == var9.status) {
-            stackIn_13_0 = new we[]{};
+            stackIn_13_0 = new DisplayMode[]{};
             return stackIn_13_0;
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new we[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           for (var5 = 0; var5 < var4.length; var5++) {
-            var6 = new we();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_a = var3[var5 << 2];
             var6.field_e = var3[1 + (var5 << 2)];

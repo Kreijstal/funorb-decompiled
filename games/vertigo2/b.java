@@ -30,7 +30,7 @@ final class b {
         int var6 = 0;
         String var7 = null;
         try {
-          if (null != this.field_k && ((ao.field_N != this.field_o ||
+          if (null != this.field_k && ((RadialSelectorWidget.field_N != this.field_o ||
             param1 == 2) &&
             2 == ba.field_d)) {
             var7 = this.a(true);
@@ -205,7 +205,7 @@ final class b {
     final void c(int param0) {
         String var3 = null;
         if (null != this.field_k &&
-          this.field_o != ao.field_N) {
+          this.field_o != RadialSelectorWidget.field_N) {
           var3 = this.a(true);
           String var2 = var3;
           this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, as.field_c, -121), 17, 0);
@@ -490,7 +490,7 @@ final class b {
           this.field_j = -69;
           return;
         }
-        if (ao.field_N == this.field_o) {
+        if (RadialSelectorWidget.field_N == this.field_o) {
           if (param0 == 0) {
             return;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MicrosoftDirectSoundBackend implements CallbackContract001 {
+final class MicrosoftDirectSoundBackend implements AudioBackendMarker {
     private com.ms.directX.DSBufferDesc[] dSBufferDescArrayState0001;
     private com.ms.directX.DSCursors[] dSCursorsArrayState0001;
 

@@ -20,7 +20,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           return;
         }
         dc.a((byte) -100);
-        g.a((byte) -128, 4);
+        RadialSelectorWidget.a((byte) -128, 4);
     }
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {

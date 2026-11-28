@@ -442,10 +442,10 @@ abstract class GameShell extends GameApplet {
           if (13 == var4) {
             try {
               if (null == he.field_c) {
-                he.field_c = new ej(rg.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                he.field_c = new AsyncUrlDownload(rg.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (he.field_c.a((byte) 77)) {
-                var12 = he.field_c.a(-5);
+              if (he.field_c.pollDownloadCompletion((byte) 77)) {
+                var12 = he.field_c.getDownloadedResponse(-5);
                 if (var12 == null) {
                   var9 = (String) null;
                   kd.a((String) null, (byte) 110);

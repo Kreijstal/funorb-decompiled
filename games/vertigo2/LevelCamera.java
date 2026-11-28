@@ -375,7 +375,7 @@ final class LevelCamera {
         if (param0) {
           return false;
         }
-        return gd.field_j.field_hc == ao.field_N ? true : false;
+        return gd.field_j.field_hc == RadialSelectorWidget.field_N ? true : false;
     }
 
     final void advanceCameraMotion(int param0) {

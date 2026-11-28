@@ -143,7 +143,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_2_0);
           }
           var5 = var4;
-          if (vj.a(-23424, var5)) {
+          if (vj.isPasswordLengthInvalid(-23424, var5)) {
             stackIn_6_0 = ValidationStatusWidget.field_I;
             return stackIn_6_0;
           }
@@ -160,7 +160,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_18_0;
           }
           if (~var6.length() >= param0) {
-            stackIn_33_0 = q.field_g;
+            stackIn_33_0 = EmailValidationError.field_g;
             return stackIn_33_0;
           }
           if (AccountNameValidationResult.excludesTextAndItsReverse((byte) 19, var5, var6)) {
@@ -171,7 +171,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_26_0 = IntrusiveDeque.field_c;
             return stackIn_26_0;
           }
-          if (!TextFieldValidator.a(var6, (byte) 119, var5)) {
+          if (!TextFieldValidator.containsNameOrReverse(var6, (byte) 119, var5)) {
             stackIn_31_0 = ValidationStatusWidget.field_I;
             return stackIn_31_0;
           }

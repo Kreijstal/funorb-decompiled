@@ -9,7 +9,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static String field_q;
     static int field_t;
     static int[] field_u;
-    static cf field_p;
+    static SpriteTextureProvider field_p;
 
     final byte[] getData(boolean param0) {
         if (this.field_n) {

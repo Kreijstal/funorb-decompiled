@@ -272,7 +272,7 @@ final class ni extends IntrusiveNode {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1, int param2, int param3) {
+    final static void drawRasterToCanvas(java.awt.Canvas param0, int param1, int param2, int param3) {
         java.awt.Graphics var4 = null;
         int var5 = 0;
         RuntimeException stackIn_6_0 = null;

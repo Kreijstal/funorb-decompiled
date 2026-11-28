@@ -15,7 +15,7 @@ final class dm {
         if (AccountNameAvailabilityValidator.field_n < 10) {
           return false;
         }
-        if (!tl.field_l) {
+        if (!AsyncUrlDownload.field_l) {
           return !SecondaryNodeDeque.a((byte) -125) ? true : false;
         }
         return false;

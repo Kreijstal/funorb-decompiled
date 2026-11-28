@@ -38,7 +38,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (fe.field_a != param0) {
             fe.field_a = param0;
             if (null != ProxyAuthenticationRequiredException.field_a) {
-              ProxyAuthenticationRequiredException.field_a.a(param0 * 64 / 80);
+              ProxyAuthenticationRequiredException.field_a.setMusicVolume(param0 * 64 / 80);
             }
             return;
           }
@@ -47,7 +47,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         if (fe.field_a != param0) {
           fe.field_a = param0;
           if (null != ProxyAuthenticationRequiredException.field_a) {
-            ProxyAuthenticationRequiredException.field_a.a(param0 * 64 / 80);
+            ProxyAuthenticationRequiredException.field_a.setMusicVolume(param0 * 64 / 80);
           }
           return;
         }

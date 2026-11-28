@@ -210,7 +210,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_66_0 = Main.a(-49, var2.charAt(var3));
+                      stackIn_66_0 = Main.isAsciiDigit(-49, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -700,7 +700,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           field_f = null;
           if (param0 != -67) {
-            GameApplet.a(102, 66, -111, -47, 21, -43, (mg) null, 86);
+            GameApplet.a(102, 66, -111, -47, 21, -43, (SoftwareMeshGeometry) null, 86);
           }
           field_c = null;
           return;
@@ -797,7 +797,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
     public final void windowIconified(java.awt.event.WindowEvent param0) {
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, mg param6, int param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, SoftwareMeshGeometry param6, int param7) {
         int stackIn_25_0 = 0;
         int[] stackIn_28_0 = null;
         int stackIn_29_1 = 0;
@@ -812,7 +812,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         StringBuilder stackIn_83_1 = null;
         String stackIn_84_2 = null;
         RuntimeException decompiledCaughtException = null;
-        mg var8 = null;
+        SoftwareMeshGeometry var8 = null;
         int[] var8_array = null;
         RuntimeException var8_ref = null;
         byte[] var9 = null;
@@ -948,11 +948,11 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               stackIn_64_0 = null;
             }
             var21 = stackIn_64_0;
-            var22 = se.field_F[var15Lifetime1];
+            var22 = RadialSelectorWidget.field_F[var15Lifetime1];
             var23 = AgeValidator.field_j[var15Lifetime1];
-            var24 = se.field_F[var16];
+            var24 = RadialSelectorWidget.field_F[var16];
             var25 = AgeValidator.field_j[var16];
-            var26 = se.field_F[var17];
+            var26 = RadialSelectorWidget.field_F[var17];
             var27 = AgeValidator.field_j[var17];
             if (var19 == var18 &&
               var20 == var19) {

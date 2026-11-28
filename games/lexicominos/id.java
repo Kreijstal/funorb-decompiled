@@ -18,7 +18,7 @@ class id extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, int param1, boolean param2, UiWidget param3, int param4) {
         try {
           if (param2) {
-            ae.a(true, param3.field_j, param3.field_o + param0, param3.field_v, param1 + param3.field_t);
+            RadialSelectorWidget.a(true, param3.field_j, param3.field_o + param0, param3.field_v, param1 + param3.field_t);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -286,7 +286,7 @@ class id extends DefaultTextWidgetRenderer {
           }
           me.field_v = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D;
           gd.field_o = -(var3_intLifetime1 >> 1) + CrossfadingMidiPcmStream.field_D + var3_intLifetime1;
-          ByteArrayPoolSupport.field_b = (oh.field_b + we.field_l << 1) * RichTextWidget.field_H.field_h;
+          ByteArrayPoolSupport.field_b = (oh.field_b + DisplayMode.field_l << 1) * RichTextWidget.field_H.field_h;
           for (var5Lifetime2 = 0; var5Lifetime2 < MouseWheelInput.field_g.length; var5Lifetime2++) {
             stackIn_112_0 = ByteArrayPoolSupport.field_b;
             if (ni.field_a[var5Lifetime2] < 0) {
@@ -307,12 +307,12 @@ class id extends DefaultTextWidgetRenderer {
             } else {
               var8Lifetime2 = FullscreenStatusDialog.a(MouseWheelInput.field_g[var5Lifetime3], true, 0);
               var9 = -(var8Lifetime2 >> 1) + CrossfadingMidiPcmStream.field_D;
-              var6Lifetime3 = var6Lifetime3 + we.field_l;
+              var6Lifetime3 = var6Lifetime3 + DisplayMode.field_l;
               wd.field_a[var5Lifetime3] = new int[4];
               wd.field_a[var5Lifetime3][0] = -jh.field_e + var9;
               wd.field_a[var5Lifetime3][1] = var6Lifetime3;
               wd.field_a[var5Lifetime3][2] = (jh.field_e << 1) + var8Lifetime2;
-              var6Lifetime3 = var6Lifetime3 + (fb.field_g + we.field_l + (oh.field_b << 1));
+              var6Lifetime3 = var6Lifetime3 + (fb.field_g + DisplayMode.field_l + (oh.field_b << 1));
               wd.field_a[var5Lifetime3][3] = fb.field_g + (oh.field_b << 1);
             }
             var5Lifetime3++;

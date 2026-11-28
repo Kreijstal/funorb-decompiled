@@ -5,7 +5,7 @@ class np extends rj {
     static String field_G;
     static String[] field_z;
     static rj field_M;
-    static ab field_E;
+    static EmailValidationError field_E;
     static ResourceArchive field_A;
     private int[] field_L;
     static boolean field_D;
@@ -400,6 +400,6 @@ class np extends rj {
         field_C = new String[]{null, "Each dungeon room may contain a <%monster>, a <%trap>, or a <%guardian>. These different types of rooms will be explained as you encounter them.<br><br><%command>Continue exploring the dungeon. Move your party towards the hoard room.</col>"};
         field_D = false;
         field_I = new int[6];
-        field_E = new ab();
+        field_E = new EmailValidationError();
     }
 }

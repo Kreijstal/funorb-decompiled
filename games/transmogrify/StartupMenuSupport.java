@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class StartupMenuSupport {
-    static q field_d;
+    static EmailValidationError field_d;
     static int field_a;
     static int field_f;
     static int[] field_c;
@@ -81,7 +81,7 @@ final class StartupMenuSupport {
     }
 
     static {
-        field_d = new q();
+        field_d = new EmailValidationError();
         field_c = new int[]{0, 21, 21, 21, 8, 9, 10, 11, 11, 16, 17, 18, 17, 18, 17, 18, 17, 24, 25, 26, 27, 26, 25, 28, 29, 28, 25, 30, 24, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25, 26, 27, 26, 25, 28, 29, 28, 25};
         field_b = "Player names can be up to 12 letters, numbers and underscores";
         field_f = -1;

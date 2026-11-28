@@ -267,12 +267,12 @@ final class GameEntity {
           }
         }
         if (12 == this.kind &&
-          a.entities[0] != null) {
+          DisplayMode.entities[0] != null) {
           this.field_i = this.field_i + 1;
           this.field_j = 0;
           if (this.field_i > 50) {
-            var2_double = a.entities[0].x - this.x;
-            var4 = a.entities[0].y - this.y;
+            var2_double = DisplayMode.entities[0].x - this.x;
+            var4 = DisplayMode.entities[0].y - this.y;
             var6 = (int)(Math.atan2(var4, -var2_double) * 128.0 / 3.141592653589793);
             var6 = var6 - this.heading;
             if (var6 < -128) {
@@ -292,9 +292,9 @@ final class GameEntity {
             }
           }
           if (this.field_i > 100 &&
-            null != a.entities[0]) {
-            var2_doubleLifetime6 = this.x - a.entities[0].x;
-            var4Lifetime7 = -a.entities[0].y + this.y;
+            null != DisplayMode.entities[0]) {
+            var2_doubleLifetime6 = this.x - DisplayMode.entities[0].x;
+            var4Lifetime7 = -DisplayMode.entities[0].y + this.y;
             var6Lifetime6 = 128;
             if (var2_doubleLifetime6 != 0.0 ||
               var4Lifetime7 != 0.0) {
@@ -307,8 +307,8 @@ final class GameEntity {
               ll.field_c.playSample(sb.field_e[8], 100, var6Lifetime6 * pk.field_h / 78);
             }
             this.field_i = 0;
-            var4Lifetime7Lifetime1 = a.entities[0].y - this.y;
-            var2_doubleLifetime6Lifetime1 = a.entities[0].x - this.x;
+            var4Lifetime7Lifetime1 = DisplayMode.entities[0].y - this.y;
+            var2_doubleLifetime6Lifetime1 = DisplayMode.entities[0].x - this.x;
             var7 = Math.sqrt(var4Lifetime7Lifetime1 * var4Lifetime7Lifetime1 + var2_doubleLifetime6Lifetime1 * var2_doubleLifetime6Lifetime1);
             var9 = new vl(3, this);
             var9.field_a = var4Lifetime7Lifetime1 * 4.0 / var7;
@@ -319,15 +319,15 @@ final class GameEntity {
           }
         }
         if (this.kind == 7 &&
-          a.entities[0] != null) {
+          DisplayMode.entities[0] != null) {
           this.field_j = 5;
           this.field_i = this.field_i + 1;
           if (this.field_i > 100) {
             this.field_i = this.field_i - 100;
           }
           if (0 == this.field_i % 10) {
-            var2_doubleLifetime1 = -a.entities[0].x + this.x;
-            var4Lifetime1 = -a.entities[0].y + this.y;
+            var2_doubleLifetime1 = -DisplayMode.entities[0].x + this.x;
+            var4Lifetime1 = -DisplayMode.entities[0].y + this.y;
             var6Lifetime1 = 128;
             if (var2_doubleLifetime1 != 0.0 ||
               var4Lifetime1 != 0.0) {
@@ -342,15 +342,15 @@ final class GameEntity {
           }
         }
         if (this.kind == 6 &&
-          a.entities[0] != null) {
+          DisplayMode.entities[0] != null) {
           this.field_j = 5;
           this.field_i = this.field_i + 1;
           if (100 < this.field_i) {
             this.field_i = this.field_i - 100;
           }
           if (this.field_i % 10 == 0) {
-            var2_doubleLifetime2 = this.x - a.entities[0].x;
-            var4Lifetime2 = -a.entities[0].y + this.y;
+            var2_doubleLifetime2 = this.x - DisplayMode.entities[0].x;
+            var4Lifetime2 = -DisplayMode.entities[0].y + this.y;
             var6Lifetime2 = 128;
             if (0.0 != var2_doubleLifetime2 ||
               0.0 != var4Lifetime2) {
@@ -365,14 +365,14 @@ final class GameEntity {
           }
         }
         if (this.kind == 14 &&
-          null != a.entities[0]) {
+          null != DisplayMode.entities[0]) {
           this.velocityY = this.velocityY * 0.99;
           this.velocityX = this.velocityX * 0.99;
           this.field_j = this.field_i / 50;
           for (var2 = 0; var2 < 1000; var2++) {
-            if (null != a.entities[var2] &&
-              a.entities[var2].kind != 14) {
-              var11 = a.entities[var2];
+            if (null != DisplayMode.entities[var2] &&
+              DisplayMode.entities[var2].kind != 14) {
+              var11 = DisplayMode.entities[var2];
               var4Lifetime3 = this.x - var11.x;
               if (480.0 < var4Lifetime3) {
                 var4Lifetime3 = var4Lifetime3 - 960.0;
@@ -458,8 +458,8 @@ final class GameEntity {
           if (this.field_i % 10 != 0) {
             if ((this.field_i % 5 == 0) &&
               (!(7500 >= this.field_i))) {
-              var2_doubleLifetime3 = -a.entities[0].x + this.x;
-              var4Lifetime3Lifetime2 = this.y - a.entities[0].y;
+              var2_doubleLifetime3 = -DisplayMode.entities[0].x + this.x;
+              var4Lifetime3Lifetime2 = this.y - DisplayMode.entities[0].y;
               var6Lifetime3 = 128;
               if (var2_doubleLifetime3 != 0.0 ||
                 var4Lifetime3Lifetime2 != 0.0) {
@@ -473,8 +473,8 @@ final class GameEntity {
               }
             }
           } else {
-            var2_doubleLifetime3 = -a.entities[0].x + this.x;
-            var4Lifetime3Lifetime2 = this.y - a.entities[0].y;
+            var2_doubleLifetime3 = -DisplayMode.entities[0].x + this.x;
+            var4Lifetime3Lifetime2 = this.y - DisplayMode.entities[0].y;
             var6Lifetime3 = 128;
             if (var2_doubleLifetime3 != 0.0 ||
               var4Lifetime3Lifetime2 != 0.0) {
@@ -489,12 +489,12 @@ final class GameEntity {
           }
         }
         if (this.kind == 13 &&
-          a.entities[0] != null) {
+          DisplayMode.entities[0] != null) {
           this.field_i = this.field_i + 1;
           this.field_j = 16;
           if (0 == this.field_i % 10) {
-            var2_doubleLifetime4 = -a.entities[0].x + this.x;
-            var4Lifetime4 = this.y - a.entities[0].y;
+            var2_doubleLifetime4 = -DisplayMode.entities[0].x + this.x;
+            var4Lifetime4 = this.y - DisplayMode.entities[0].y;
             var6Lifetime4 = 128;
             if (0.0 != var2_doubleLifetime4 ||
               0.0 != var4Lifetime4) {
@@ -508,8 +508,8 @@ final class GameEntity {
             }
           }
           if (this.field_i > 100) {
-            var2_doubleLifetime4Lifetime1 = -this.x + a.entities[0].x;
-            var4Lifetime4Lifetime1 = a.entities[0].y - this.y;
+            var2_doubleLifetime4Lifetime1 = -this.x + DisplayMode.entities[0].x;
+            var4Lifetime4Lifetime1 = DisplayMode.entities[0].y - this.y;
             var6_doubleLifetime1 = Math.sqrt(var4Lifetime4Lifetime1 * var4Lifetime4Lifetime1 + var2_doubleLifetime4Lifetime1 * var2_doubleLifetime4Lifetime1);
             this.velocityY = this.velocityY + var4Lifetime4Lifetime1 * 0.1 / var6_doubleLifetime1;
             if (this.field_i > 150) {
@@ -524,10 +524,10 @@ final class GameEntity {
             this.field_j = this.field_j + 1;
             if (this.field_i % 10 == 0) {
               stackIn_195_0 = null;
-              stackIn_195_1 = a.entities[0];
+              stackIn_195_1 = DisplayMode.entities[0];
               if (stackIn_195_0 != stackIn_195_1) {
-                var2_doubleLifetime5 = this.x - a.entities[0].x;
-                var4Lifetime5 = this.y - a.entities[0].y;
+                var2_doubleLifetime5 = this.x - DisplayMode.entities[0].x;
+                var4Lifetime5 = this.y - DisplayMode.entities[0].y;
                 var6Lifetime5 = 128;
                 if (0.0 != var2_doubleLifetime5 ||
                   var4Lifetime5 != 0.0) {
@@ -550,9 +550,9 @@ final class GameEntity {
               }
             }
             if (this.field_i % 10 == 5 &&
-              a.entities[0] != null) {
-              var2_doubleLifetime5Lifetime1 = this.x - a.entities[0].x;
-              var4Lifetime5Lifetime1 = -a.entities[0].y + this.y;
+              DisplayMode.entities[0] != null) {
+              var2_doubleLifetime5Lifetime1 = this.x - DisplayMode.entities[0].x;
+              var4Lifetime5Lifetime1 = -DisplayMode.entities[0].y + this.y;
               var6Lifetime5Lifetime1 = 128;
               if (var2_doubleLifetime5Lifetime1 != 0.0 ||
                 var4Lifetime5Lifetime1 != 0.0) {
@@ -719,7 +719,7 @@ final class GameEntity {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        fg.field_M = param0;
+        RadialSelectorWidget.field_M = param0;
         mc.field_a = param3;
         if (param1 != -29770) {
           String var6 = (String) null;
@@ -1524,16 +1524,16 @@ final class GameEntity {
         var30 = stellarshard.field_B;
         for (var2 = 0; var2 < 1000; var2++) {
           boolean decompiledFrameRemainder0 = true;
-          if (a.entities[var2] != null && (!a.entities[var2].a((byte) -109) ||
+          if (DisplayMode.entities[var2] != null && (!DisplayMode.entities[var2].a((byte) -109) ||
             this.kind == -1) && (!this.a((byte) -48) ||
-            a.entities[var2].kind == -1) && gj.a(a.entities[var2], 0, false, this)) {
-            if ((a.entities[var2].kind == -1) &&
-              (decompiledFrameRemainder0 = !(a.entities[var2].field_g <= 0)) &&
+            DisplayMode.entities[var2].kind == -1) && gj.a(DisplayMode.entities[var2], 0, false, this)) {
+            if ((DisplayMode.entities[var2].kind == -1) &&
+              (decompiledFrameRemainder0 = !(DisplayMode.entities[var2].field_g <= 0)) &&
               (decompiledFrameRemainder0 = (StripedProgressWidget.field_H != 2))) {
               decompiledFrameRemainder0 = (4 != StripedProgressWidget.field_H);
             }
             if (decompiledFrameRemainder0) {
-              var3 = a.entities[var2];
+              var3 = DisplayMode.entities[var2];
               var4 = -var3.x + this.x;
               var6 = -var3.y + this.y;
               if (var4 != 0.0 ||
@@ -1547,9 +1547,9 @@ final class GameEntity {
                 var20 = var3.velocityY * var12 + var3.velocityX * var10;
                 if (var20 > var18) {
                   if (!this.a((byte) -113) &&
-                    !a.entities[var2].a((byte) -41)) {
+                    !DisplayMode.entities[var2].a((byte) -41)) {
                     this.a(100, this.kind);
-                    this.a(100, a.entities[var2].kind);
+                    this.a(100, DisplayMode.entities[var2].kind);
                     var22 = (double)var3.mass * var20 + (double)this.mass * var18;
                     var24 = var18 + -var20;
                     var26 = 0.0;
@@ -1604,7 +1604,7 @@ final class GameEntity {
                     IndexedSpriteState.a(var3, false);
                   }
                   if (!this.a((byte) -85) &&
-                    !a.entities[var2].a((byte) -105)) {
+                    !DisplayMode.entities[var2].a((byte) -105)) {
                     if (0.0 < var14) {
                       this.field_j = this.field_j - 1;
                     }
@@ -1976,9 +1976,9 @@ final class GameEntity {
                 var8 = 1;
                 var9_int = 0;
                 for (var10_int = 0; var10_int < 1000; var10_int++) {
-                  if (a.entities[var10_int] != null) {
+                  if (DisplayMode.entities[var10_int] != null) {
                     var9_int++;
-                    if (a.entities[var10_int].a((byte) -55)) {
+                    if (DisplayMode.entities[var10_int].a((byte) -55)) {
                       var8 = 0;
                     }
                   }
@@ -1993,7 +1993,7 @@ final class GameEntity {
                       var10.field_c = 16;
                       var10.y = this.y;
                       var10.x = this.x;
-                      a.entities[ValidatedTextField.e((byte) 63)] = var10;
+                      DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var10;
                     }
                   } else {
                     q.field_a = q.field_a + 1;
@@ -2002,7 +2002,7 @@ final class GameEntity {
                     var10.field_c = 16;
                     var10.y = this.y;
                     var10.x = this.x;
-                    a.entities[ValidatedTextField.e((byte) 63)] = var10;
+                    DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var10;
                   }
                 }
               }
@@ -2016,7 +2016,7 @@ final class GameEntity {
               b.a(var8_ref_qe.field_c, 6);
               var8_ref_qe.field_c = 8;
             }
-            a.entities[ValidatedTextField.e((byte) 63)] = var8_ref_qe;
+            DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var8_ref_qe;
           }
         }
         if (var3 > 0) {
@@ -2036,7 +2036,7 @@ final class GameEntity {
             }
             var12.velocityX = var12.velocityX + (double)this.mass * this.velocityX / (double)(var3 * var12.mass);
             var12.velocityY = var12.velocityY + this.velocityY * (double)this.mass / (double)(var3 * var12.mass);
-            a.entities[ValidatedTextField.e((byte) 63)] = var12;
+            DisplayMode.entities[ValidatedTextField.e((byte) 63)] = var12;
           }
         }
     }
@@ -2049,9 +2049,9 @@ final class GameEntity {
           this.velocityX = 0.12426570427502562;
         }
         if (MouseWheelInput.field_e &&
-          a.entities[0] != null) {
-          var3 = this.x - a.entities[0].x;
-          var5 = -a.entities[0].y + this.y;
+          DisplayMode.entities[0] != null) {
+          var3 = this.x - DisplayMode.entities[0].x;
+          var5 = -DisplayMode.entities[0].y + this.y;
           var7 = 128;
           if (var3 != 0.0 ||
             var5 != 0.0) {

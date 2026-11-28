@@ -67,12 +67,12 @@ final class oc extends IntrusiveNode {
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
         RuntimeException decompiledCaughtException = null;
-        cl[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        cl[] var10 = null;
+        DisplayMode[] var10 = null;
         AsyncRequest var11 = null;
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -80,7 +80,7 @@ final class oc extends IntrusiveNode {
             return null;
           }
           if (param1 == 0) {
-            var10 = an.a(8315, param3);
+            var10 = an.enumerateDisplayModes(8315, param3);
             var6 = var10;
             if (var6 == null) {
               return null;

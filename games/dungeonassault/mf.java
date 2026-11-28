@@ -128,7 +128,7 @@ final class mf {
             }
             var2 = 1;
           }
-          d.field_g.updatePointerSelection(-7734, ab.a(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), ab.a(-776726687, hj.field_S, eh.field_h));
+          d.field_g.updatePointerSelection(-7734, EmailValidationError.a(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), EmailValidationError.a(-776726687, hj.field_S, eh.field_h));
           if (d.field_g.isActivationRequested(77)) {
             var1_int = 1;
           }
@@ -195,14 +195,14 @@ final class mf {
             if (TextLayout.a(true)) {
               if (AccountNameAvailabilityValidator.field_n == 0) {
                 mj.a(false, param1, false);
-                ob.a(0, -84, param2, 0);
+                ob.drawRasterToCanvas(0, -84, param2, 0);
               } else {
                 g.a(param2, 18131);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               ah.a(false, 320, 240);
-              ob.a(0, -97, param2, 0);
+              ob.drawRasterToCanvas(0, -97, param2, 0);
             }
           } else {
             var3_int = 0;
@@ -210,7 +210,7 @@ final class mf {
               im.field_d = false;
               var3_int = 1;
             }
-            BufferedRandomAccessFile.drawStartupProgressBar(tl.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
+            BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

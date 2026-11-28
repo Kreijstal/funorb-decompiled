@@ -92,7 +92,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           } else {
             if (var2 != 0 &&
-              q.field_a != 2) {
+              EmailValidationError.field_a != 2) {
               i.a(false);
             }
           }
@@ -100,11 +100,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             field_W = (String) null;
           }
           if (0 == var3 &&
-            q.field_a == 2) {
+            EmailValidationError.field_a == 2) {
             var4 = -c.field_c + lk.correctedCurrentTimeMillis(0);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
-              tf.showGameOverlay((byte) 79, true, 5);
+              DynamicTextParameterType.showGameOverlay((byte) 79, true, 5);
               var3 = 2;
             }
           }

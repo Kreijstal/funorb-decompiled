@@ -181,7 +181,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           }
           if (dn.field_a != -1) {
             var1_int = dn.field_a;
-            g.a((byte) 122, -1);
+            RadialSelectorWidget.a((byte) 122, -1);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }
@@ -222,7 +222,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = g.a(param4, param3, (byte) 30, param2, param5, param0);
+          var8 = RadialSelectorWidget.a(param4, param3, (byte) 30, param2, param5, param0);
           var6 = var8;
           if (var8 == null) {
             return null;

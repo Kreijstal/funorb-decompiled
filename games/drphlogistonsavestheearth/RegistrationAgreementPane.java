@@ -151,14 +151,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           }
           if (0 != param0) {
             if (param0 == 1) {
-              nd.a(-1, "privacy.ws");
+              RadialSelectorWidget.a(-1, "privacy.ws");
             } else {
               if (2 == param0) {
-                nd.a(-1, "conduct.ws");
+                RadialSelectorWidget.a(-1, "conduct.ws");
               }
             }
           } else {
-            nd.a(-1, "terms.ws");
+            RadialSelectorWidget.a(-1, "terms.ws");
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -513,7 +513,7 @@ final class we implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        be var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -524,12 +524,12 @@ final class we implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param4 instanceof be) {
+          if (param4 instanceof RadialSelectorWidget) {
             stackIn_3_0 = (UiWidget) (param4);
           } else {
             stackIn_3_0 = null;
           }
-          var14 = (be) (stackIn_3_0);
+          var14 = (RadialSelectorWidget) (stackIn_3_0);
           SoftwareRasterizer.fillRectangle(param4.field_m + param3, param1 + param4.field_j, param4.field_t, param4.field_x, this.field_f);
           if (param0 <= 113) {
             we.normalizeAccountNameCharacter(-104, 'P');

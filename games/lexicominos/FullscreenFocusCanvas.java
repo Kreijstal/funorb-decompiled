@@ -216,7 +216,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         int var7Lifetime1;
         p.field_d[pf.field_o] = param4;
         ff.field_a[pf.field_o] = pf.field_o;
-        we.field_g[pf.field_o] = param2;
+        DisplayMode.field_g[pf.field_o] = param2;
         if (rb.field_a >= param2) {
           if (param2 < DisplayNameSelectionPanel.field_D) {
             TextLayout.field_d = param2;

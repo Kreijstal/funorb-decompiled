@@ -103,8 +103,8 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           RichTextLayout.sceneWidgetState0020.performAction1764(42 + MixedSupport139.integerState0855, 0, ComponentContainer.integerState0377 - integerArgument2, 18, -40 + (-2 + RenderingSupport006.sceneWidgetState0056.integerState0896 - MixedSupport139.integerState0855));
           ValidationStatus.sceneWidgetPart008State0006.performAction1122(6, ComponentContainer.integerState0377 + 22, MixedSupport139.integerState0855, 0, -2 + (-ComponentContainer.integerState0377 + RenderingSupport006.sceneWidgetState0056.integerState0915) - 20, RenderingSupport006.sceneWidgetState0056.integerState0896, 2);
           ComponentDecorator.sceneWidgetState0078.performAction1764(IsaacRandom.sceneWidgetState0023.integerState0896, 0, -40 + IsaacRandom.sceneWidgetState0023.integerState0915, 40, 0);
-          MixedSupport042.sceneWidgetState0033.performAction1764(NetworkSupport008.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
-          MixedSupport106.sceneWidgetState0102.performAction1764(NetworkSupport008.sceneWidgetState0093.integerState0896, 0, 30, -2 + NetworkSupport008.sceneWidgetState0093.integerState0915 - 70, 0);
+          MixedSupport042.sceneWidgetState0033.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 0, 30, 0);
+          MixedSupport106.sceneWidgetState0102.performAction1764(AsyncUrlDownload.sceneWidgetState0093.integerState0896, 0, 30, -2 + AsyncUrlDownload.sceneWidgetState0093.integerState0915 - 70, 0);
           integerLocal9 = MixedSupport063.integerState0336 + 3;
           if (UiComponentPart002.integerArrayState0014.length < 2) {
             integerLocal9--;
@@ -189,7 +189,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
                     MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1][0].setBoundsAndLayoutChildren(integerLocal11, 2, integerLocal15, integerLocal13, 38, MixedSupport063.integerState0335, 500);
                     integerLocal15 += 40;
                   }
-                  integerLocal18 = 2 + (-integerLocal15 - 5) + NetworkSupport008.sceneWidgetState0093.integerState0896;
+                  integerLocal18 = 2 + (-integerLocal15 - 5) + AsyncUrlDownload.sceneWidgetState0093.integerState0896;
                   integerLocal19 = MixedSupport103.sceneWidgetPart009ArrayArrayState0001[integerLocal1].length - 1;
                   for (integerLocal2 = 0; integerLocal19 > integerLocal2; integerLocal2++) {
                     integerLocal21 = integerLocal18 * integerLocal2 / integerLocal19;

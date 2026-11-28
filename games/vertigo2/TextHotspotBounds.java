@@ -74,7 +74,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
-          if (!cl.field_c.a((byte) -79)) {
+          if (!DisplayMode.field_c.a((byte) -79)) {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }

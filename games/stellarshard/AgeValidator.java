@@ -21,7 +21,7 @@ final class AgeValidator extends TextFieldValidator {
           if (this.getValidationStatus((byte) 98, param1) != qj.field_c) {
             return null;
           }
-          stackIn_3_0 = a.field_g;
+          stackIn_3_0 = DisplayMode.field_g;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

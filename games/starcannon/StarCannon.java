@@ -1077,7 +1077,7 @@ public final class StarCannon extends NetworkGameClient {
         if (param2) {
           var4++;
         }
-        return el.field_A[var4];
+        return RadialSelectorWidget.field_A[var4];
     }
 
     final void n(int param0) {
@@ -1604,7 +1604,7 @@ public final class StarCannon extends NetworkGameClient {
                   re.a(0);
                 }
                 if (var2 == 3) {
-                  NanoFrameTimer.a(240, 12, 22, jk.field_f, 18, 320, jk.field_f, 12, a.field_b, param0 - 331, 12, true);
+                  NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, a.field_b, param0 - 331, 12, true);
                 }
                 if (var2 == 4) {
                   vc.a(0, (byte) 60, 0);
@@ -1795,7 +1795,7 @@ public final class StarCannon extends NetworkGameClient {
         if (ProxySocketConnector.field_f == null) {
           ma.a(sj.field_C, -13923, 80.0f);
           this.renderClientFrame((byte) 22);
-          gg.field_f = SecondaryNodeDequeIterator.a("smlships", 126, "", ValidationStatusIcon.field_F);
+          AsyncUrlDownload.field_f = SecondaryNodeDequeIterator.a("smlships", 126, "", ValidationStatusIcon.field_F);
           AccountNameAvailabilityValidator.field_j = SecondaryNodeDequeIterator.a("destroyer", -121, "", ValidationStatusIcon.field_F);
           FullscreenFocusCanvas.field_e = SecondaryNodeDequeIterator.a("cruiser", param1 ^ -1484, "", ValidationStatusIcon.field_F);
           gf.field_a = SecondaryNodeDequeIterator.a("cannoneer", 116, "", ValidationStatusIcon.field_F);
@@ -1818,13 +1818,13 @@ public final class StarCannon extends NetworkGameClient {
           AlphaWidgetContainer.field_B = SecondaryNodeDequeIterator.a("explosion", 120, "", ValidationStatusIcon.field_F);
           LabeledWidgetContainer.field_z = SecondaryNodeDequeIterator.a("explosionb", -63, "", ValidationStatusIcon.field_F);
           oh.field_d = SecondaryNodeDequeIterator.a("explosionc", -105, "", ValidationStatusIcon.field_F);
-          el.field_H = new Sprite[5];
+          RadialSelectorWidget.field_H = new Sprite[5];
           for (var4_intLifetime2 = 0; var4_intLifetime2 < 5; var4_intLifetime2++) {
             dupTemp$0 = new Sprite(32, 32);
-            el.field_H[var4_intLifetime2] = dupTemp$0;
+            RadialSelectorWidget.field_H[var4_intLifetime2] = dupTemp$0;
             var17 = dupTemp$0;
             var17.bindAsRenderTarget();
-            gg.field_f[-var4_intLifetime2 + 24].drawFlippedVertical(0, 0);
+            AsyncUrlDownload.field_f[-var4_intLifetime2 + 24].drawFlippedVertical(0, 0);
             var17.trimTransparentBorders();
           }
           DisplayNameSelectionPanel.field_y.setAsRasterTarget(param1 + 1333);
@@ -1862,7 +1862,7 @@ public final class StarCannon extends NetworkGameClient {
           pk.field_e = DequeWidgetContainer.a("", 41, "main_border", ValidationStatusIcon.field_F);
           NanoFrameTimer.field_i = DequeWidgetContainer.a("", 45, "main_inner", ValidationStatusIcon.field_F);
           rd.field_p = SecondaryNodeDequeIterator.a("menu_border", param1 ^ -1532, "", ValidationStatusIcon.field_F);
-          jk.field_f = SecondaryNodeDequeIterator.a("menu_innerborder", 98, "", ValidationStatusIcon.field_F);
+          DisplayMode.field_f = SecondaryNodeDequeIterator.a("menu_innerborder", 98, "", ValidationStatusIcon.field_F);
           var18 = SecondaryNodeDequeIterator.a("headers", 117, "", ValidationStatusIcon.field_F);
           fh.field_r[0] = var18[0];
           fh.field_r[3] = var18[3];
@@ -1946,8 +1946,8 @@ public final class StarCannon extends NetworkGameClient {
         li.a(sc.field_a, (byte) -100);
         var21 = DequeWidgetContainer.a("basic", 104, "orbcoin", FrameTimer.field_f);
         var6 = a.field_b.field_p + a.field_b.field_q;
-        el.field_J = new Sprite(var6, var6);
-        el.field_J.bindAsRenderTarget();
+        RadialSelectorWidget.field_J = new Sprite(var6, var6);
+        RadialSelectorWidget.field_J.bindAsRenderTarget();
         var21.drawDownscaledAreaAveraged(0, 0, var6, var6);
         j.field_c = SecondaryNodeDequeIterator.a("achievements_lrg", param1 + 1366, "", ValidationStatusIcon.field_F);
         var5_ref = null;
@@ -1967,7 +1967,7 @@ public final class StarCannon extends NetworkGameClient {
         bf.field_w = 0;
         ha.field_c = 0;
         MouseWheelSource.field_c = -1;
-        jk.field_j = 0;
+        DisplayMode.field_j = 0;
         eg.field_l = 128;
         ua.field_c = -2;
         ha.field_d = 0;
@@ -2240,9 +2240,9 @@ public final class StarCannon extends NetworkGameClient {
                 var7 = -300 + (var6_int * 20 - (var11.field_i.length - var3) * 1000 / var11.field_j);
                 if (var7 > 0) {
                   AccountCreationResultPanel.field_tb = eg.a(29723, var7, ah.field_a);
-                  jk.field_k.addChildStream(AccountCreationResultPanel.field_tb);
+                  DisplayMode.field_k.addChildStream(AccountCreationResultPanel.field_tb);
                 } else {
-                  jk.field_k.addChildStream(ah.field_a);
+                  DisplayMode.field_k.addChildStream(ah.field_a);
                 }
               }
               if (ha.field_d <= 0) {
@@ -2800,7 +2800,7 @@ public final class StarCannon extends NetworkGameClient {
               if (hc.field_e.equalsIgnoreCase("donefor")) {
                 AccountRequestState.field_d = 1000;
                 a.field_a = true;
-                jk.field_j = 0;
+                DisplayMode.field_j = 0;
               }
               if (hc.field_e.equalsIgnoreCase("xebeams")) {
                 hh.field_c = 1;
@@ -3194,7 +3194,7 @@ public final class StarCannon extends NetworkGameClient {
         NetworkGameClient.clearStaticReferences((byte) 39);
         ClientException.b((byte) 70);
         GameApplet.c(1719);
-        gg.clearStaticReferences((byte) 121);
+        AsyncUrlDownload.clearStaticReferences((byte) 121);
         MouseInput.clearStaticReferences(true);
         MouseWheelSource.clearStaticReferences(15686);
         SoftwareRasterizer.clearStaticReferences();
@@ -3340,7 +3340,7 @@ public final class StarCannon extends NetworkGameClient {
         ProxyAuthenticationRequiredException.clearStaticReferences(-11434);
         NanoFrameTimer.b(-22720);
         ImageProducerRasterBuffer.clearStaticReferences(0);
-        jk.clearStaticReferences(-124);
+        DisplayMode.clearStaticReferences(-124);
         WhirlpoolHasher.clearStaticReferences(-109);
         LabeledWidgetContainer.clearStaticReferences((byte) -95);
         EditableTextField.clearStaticReferences((byte) 73);
@@ -3354,7 +3354,7 @@ public final class StarCannon extends NetworkGameClient {
         TextFieldValidator.d((byte) 100);
         vg.clearStaticReferences(-117);
         RegistrationAgreementPane.clearStaticReferences(0);
-        el.clearStaticReferences((byte) 115);
+        RadialSelectorWidget.clearStaticReferences((byte) 115);
         sj.clearStaticReferences((byte) 126);
         SoundFilter.clearStaticReferences();
         li.clearStaticReferences(-23);
@@ -3573,14 +3573,14 @@ public final class StarCannon extends NetworkGameClient {
         if (gh.f(-23093)) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
           SoftwareRasterizer.fillRectangle(-12 + (-(ClientException.a(6940) / 2) + 320), -12 - wc.d(20) / 2 + 240, 24 + ClientException.a(6940), 24 + wc.d(20), 0);
-          fg.a(32513, jk.field_f, 12, 12);
+          fg.a(32513, DisplayMode.field_f, 12, 12);
         }
         if (BoundedRandomAccessFile.a(false) &&
           !gh.f(param0 ^ -23075)) {
           stackIn_88_0 = (MenuSelectionInput.field_a != null);
           jf.a(stackIn_88_0, param0 ^ 106);
         }
-        dd.a((java.awt.Canvas) (var2), 0, 0, -23466);
+        dd.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, -23466);
         return;
     }
 
@@ -3603,9 +3603,9 @@ public final class StarCannon extends NetworkGameClient {
         AudioOutput.configureAudio(22050, false, 10);
         nb.field_f = AudioOutput.createOutput(nb.field_e, (java.awt.Component) ((Object) DialogMessagePane.field_E), 0, 512);
         ea.field_d = AudioOutput.createOutput(nb.field_e, (java.awt.Component) ((Object) DialogMessagePane.field_E), 1, 22050);
-        jk.field_k = new PcmStreamMixer();
+        DisplayMode.field_k = new PcmStreamMixer();
         ArchiveProvider.field_f = new PcmStreamMixer();
-        nb.field_f.setRootStream(jk.field_k);
+        nb.field_f.setRootStream(DisplayMode.field_k);
         ea.field_d.setRootStream(ArchiveProvider.field_f);
         RichTextLayout.field_m = 0;
         bi.field_b = false;
@@ -3720,7 +3720,7 @@ public final class StarCannon extends NetworkGameClient {
                 field_z = ff.field_o;
               }
               if (gh.f(-23093)) {
-                NanoFrameTimer.a(240, 12, 22, jk.field_f, 18, 320, jk.field_f, 12, a.field_b, -11, 12, false);
+                NanoFrameTimer.a(240, 12, 22, DisplayMode.field_f, 18, 320, DisplayMode.field_f, 12, a.field_b, -11, 12, false);
               }
               TextLineMetrics.field_e = 3;
               ValidationStatusWidget.field_L = field_z;

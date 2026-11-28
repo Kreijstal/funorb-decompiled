@@ -33,11 +33,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             if (!StatefulWidgetStyle.isStartupLogoAnimationFinished(true)) {
               SoftwareRasterizer.clearRaster();
               StartupLogoCompositor.drawStartupLogoAnimation(320, 240, (byte) 116);
-              DelegatingCanvas.a(0, 0, (byte) 110, param2);
+              DelegatingCanvas.drawRasterToCanvas(0, 0, (byte) 110, param2);
             } else {
               if (AlphaWidgetContainer.field_y == 0) {
                 SocketConnector.drawModalBackdrop(false, param0, -124);
-                DelegatingCanvas.a(0, 0, (byte) 104, param2);
+                DelegatingCanvas.drawRasterToCanvas(0, 0, (byte) 104, param2);
               } else {
                 LoadingCanvasPresenter.paintLoadingScreen(false, param2);
               }
@@ -151,7 +151,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (!param0) {
             field_B = (String) null;
           }
-          stackIn_3_0 = tg.a(-54, false, param1);
+          stackIn_3_0 = tg.getDisplayNameValidationError(-54, false, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

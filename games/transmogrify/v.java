@@ -39,7 +39,7 @@ final class v {
               var5Lifetime4 = var7;
               var5Lifetime5 = var7;
               if (param0 != 0) {
-                v.a(28);
+                v.clearCookieDateCalendar(28);
               }
               if (param1.length() != 0) {
                 var5Lifetime6 = var7 + "; Expires=" + SoftwareMesh.formatCookieExpiryDate(lk.correctedCurrentTimeMillis(0) + 94608000000L, (byte) -122) + "; Max-Age=" + 94608000L;
@@ -105,7 +105,7 @@ final class v {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadStartupLogoFinalFrame(byte param0, ResourceArchive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -130,7 +130,7 @@ final class v {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearCookieDateCalendar(int param0) {
         field_a = null;
         if (param0 != 17320) {
           java.applet.Applet var2 = (java.applet.Applet) null;
@@ -155,7 +155,7 @@ final class v {
                 var3 = (java.applet.Applet) null;
                 v.openSupportPage((byte) -68, (java.applet.Applet) null);
               }
-              param1.getAppletContext().showDocument(NameSuggestionsPanel.a(param1, (byte) -95, var2), "_top");
+              param1.getAppletContext().showDocument(NameSuggestionsPanel.applyAppletSessionSettingsToUrl(param1, (byte) -95, var2), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -4,7 +4,7 @@
 final class sl extends pn {
     ea field_o;
     static int field_q;
-    static jp field_m;
+    static EmailValidationError field_m;
     boolean field_p;
     static String[] field_r;
     static String field_n;
@@ -690,7 +690,7 @@ final class sl extends pn {
 
     static {
         field_n = "Warning: if you quit, you will lose any game you are in the middle of!";
-        field_m = new jp();
+        field_m = new EmailValidationError();
         field_u = "Password is valid";
         field_t = true;
     }

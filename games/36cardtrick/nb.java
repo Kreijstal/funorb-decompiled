@@ -164,9 +164,9 @@ final class nb implements WidgetRenderer {
         }
     }
 
-    final static mg a(byte param0, BitPacketBuffer param1) {
+    final static SoftwareMeshGeometry a(byte param0, BitPacketBuffer param1) {
         int var7 = 0;
-        mg stackIn_23_0 = null;
+        SoftwareMeshGeometry stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -175,7 +175,7 @@ final class nb implements WidgetRenderer {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        mg var5 = null;
+        SoftwareMeshGeometry var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = Main.field_T;
@@ -186,7 +186,7 @@ final class nb implements WidgetRenderer {
           }
           var3 = TextLineMetrics.a((byte) -115, param1) ? 1 : 0;
           var4 = TextLineMetrics.a((byte) -117, param1) ? 1 : 0;
-          var5 = new mg();
+          var5 = new SoftwareMeshGeometry();
           var5.field_C = (short)param1.readBits(16, -1);
           var5.field_r = ResizableModalDialog.a(param1, 16, 21, var5.field_r);
           var5.field_b = ResizableModalDialog.a(param1, 16, 21, var5.field_b);

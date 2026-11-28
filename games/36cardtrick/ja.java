@@ -12,7 +12,7 @@ final class ja {
 
     final static String a(int param0) {
         if (hh.field_g == ResizableModalDialog.field_P) {
-          return lh.field_c;
+          return MenuSelectionState.field_c;
         }
         if (!wh.field_a.a(640)) {
           return wh.field_a.d(640);

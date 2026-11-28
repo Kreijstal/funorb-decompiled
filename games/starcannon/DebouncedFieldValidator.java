@@ -40,7 +40,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 <= 47) {
           return (String) null;
         }
-        return jk.field_b;
+        return DisplayMode.field_b;
     }
 
     abstract String evaluateValidationMessage(int param0);

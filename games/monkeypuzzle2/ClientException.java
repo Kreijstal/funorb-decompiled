@@ -18,14 +18,14 @@ final class ClientException extends RuntimeException {
         this.field_b = param0;
     }
 
-    final static am a(String param0, boolean param1) {
-        am stackIn_3_0 = null;
-        am stackIn_6_0 = null;
-        am stackIn_10_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, boolean param1) {
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_10_0 = null;
         int stackIn_19_0 = 0;
-        am stackIn_23_0 = null;
-        am stackIn_36_0 = null;
-        am stackIn_41_0 = null;
+        EmailValidationError stackIn_23_0 = null;
+        EmailValidationError stackIn_36_0 = null;
+        EmailValidationError stackIn_41_0 = null;
         RuntimeException stackIn_47_0 = null;
         StringBuilder stackIn_47_1 = null;
         String stackIn_48_2 = null;

@@ -163,18 +163,18 @@ final class PasswordValidator extends TextFieldValidator {
           var5 = -15 % ((-49 - param0) / 62);
           var4 = param1.toLowerCase();
           if (var4.length() == 0) {
-            stackIn_3_0 = qk.field_b;
+            stackIn_3_0 = AsyncUrlDownload.field_b;
             return stackIn_3_0;
           }
           if (!DelegatingCanvas.a(83, var3, var4)) {
-            stackIn_7_0 = qk.field_b;
+            stackIn_7_0 = AsyncUrlDownload.field_b;
             return stackIn_7_0;
           }
           if (!this.containsEmailComponent((byte) -94, param1)) {
             stackIn_12_0 = ProxyAuthenticationRequiredException.field_a;
             return stackIn_12_0;
           }
-          stackIn_10_0 = qk.field_b;
+          stackIn_10_0 = AsyncUrlDownload.field_b;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

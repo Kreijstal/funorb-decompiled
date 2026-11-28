@@ -24,12 +24,12 @@ final class in {
         StringBuilder stackIn_43_1 = null;
         String stackIn_44_2 = null;
         RuntimeException decompiledCaughtException = null;
-        tm[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        tm[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = Chess.field_G;
         try {
@@ -37,7 +37,7 @@ final class in {
             return null;
           }
           if (param0 == 0) {
-            var10 = ud.a(624968802, param2);
+            var10 = ud.enumerateDisplayModes(624968802, param2);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

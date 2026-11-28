@@ -4,7 +4,7 @@
 final class og {
     static Sprite field_b;
     static int field_e;
-    static tf field_d;
+    static DynamicTextParameterType field_d;
     static CoverageBitmapFont field_a;
     static String[] field_c;
 
@@ -140,6 +140,6 @@ final class og {
     static {
         field_e = -1;
         field_c = new String[]{null, "to discard it and<nbsp>continue.", "to discard it and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue.", "to discard them and<nbsp>continue."};
-        field_d = new tf(1, 2, 2, 0);
+        field_d = new DynamicTextParameterType(1, 2, 2, 0);
     }
 }

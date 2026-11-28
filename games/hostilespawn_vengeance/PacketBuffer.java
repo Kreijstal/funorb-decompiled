@@ -530,7 +530,7 @@ class PacketBuffer extends IntrusiveNode {
           if (param0 != 64) {
             field_l = -119L;
           }
-          var28 = sc.field_g;
+          var28 = AsyncUrlDownload.field_g;
           var2 = var28.readUnsignedByte(32270);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort(8);

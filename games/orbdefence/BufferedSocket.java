@@ -79,7 +79,7 @@ final class BufferedSocket implements Runnable {
           param1.removeMouseListener(nk.field_q);
           param1.removeMouseMotionListener(nk.field_q);
           param1.removeFocusListener(nk.field_q);
-          db.field_f = 0;
+          DisplayMode.field_f = 0;
         } catch (RuntimeException runtimeException) {
           throw DraggableWidgetContainer.wrapClientException((Throwable) ((Object) runtimeException), "cb.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

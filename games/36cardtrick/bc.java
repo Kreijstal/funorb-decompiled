@@ -5,7 +5,7 @@ final class bc {
     static int field_a;
     static String field_b;
 
-    final static void a(int param0) {
+    final static void clearLoginFlagAndConsumePacketByte(int param0) {
         SoundCache.field_b = false;
         if (param0 != -464379825) {
           field_a = 5;
@@ -24,7 +24,7 @@ final class bc {
         }
     }
 
-    final static void a(boolean param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(boolean param0, PacketBuffer param1) {
         TextFieldValidator.field_h = param1.readUnsignedShort((byte) 72) << 5;
         int var2_int = param1.readUnsignedByte(-128);
         TextFieldValidator.field_h = TextFieldValidator.field_h + (var2_int >> 3);

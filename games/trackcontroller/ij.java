@@ -404,7 +404,7 @@ final class ij implements WidgetRenderer {
             mj.field_b[1] = 0;
             ac.field_c[1] = 2;
             mj.field_b[3] = 1;
-            LabeledWidgetContainer.field_I[2] = ji.field_d;
+            LabeledWidgetContainer.field_I[2] = DisplayMode.field_d;
             LabeledWidgetContainer.field_I[4] = uh.field_d;
             LabeledWidgetContainer.field_I[3] = uk.field_e;
             LabeledWidgetContainer.field_I[5] = "";

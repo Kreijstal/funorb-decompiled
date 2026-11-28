@@ -64,7 +64,7 @@ final class QueuedServiceRequest extends IntrusiveNode {
         }
         try {
           CacheEntry.field_l.setValidationResult(false, false);
-          DequeWidgetContainer.a(param0, param1, param2, 2394342);
+          DequeWidgetContainer.loadCommonInterfaceAssets(param0, param1, param2, 2394342);
           GameSubmissionSupport.initializeClientMenu(81);
           IntHashTable.field_a = RichTextLayout.field_n;
           ArchiveRequest.field_v = RichTextLayout.field_n;

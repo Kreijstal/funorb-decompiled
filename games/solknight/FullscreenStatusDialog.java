@@ -32,7 +32,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 this.field_x = this.field_x + 20;
               }
             } else {
-              if (pc.field_c == param1) {
+              if (EmailValidationError.field_c == param1) {
                 this.field_x = this.field_x + 30;
                 var3 = vh.field_b;
               }

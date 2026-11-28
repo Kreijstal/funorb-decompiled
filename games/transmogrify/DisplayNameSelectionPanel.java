@@ -177,7 +177,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_D = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(MenuSelectionInput.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuTheme.field_h.field_y, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(bj.field_P, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(WidgetStyleDefinition.field_P, var1, (WidgetEventListener) null);
         this.field_x = new InteractiveWidget(Transmogrify.field_E, (WidgetEventListener) null);
         this.field_w = new InteractiveWidget(SliderWidget.field_D, (WidgetEventListener) null);
         this.field_D.field_j = mf.field_a;
@@ -315,7 +315,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param1 >= -41) {
             field_z = 13;
           }
-          stackIn_3_0 = q.isValidDisplayName(param0, false, 85);
+          stackIn_3_0 = EmailValidationError.isValidDisplayName(param0, false, 85);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

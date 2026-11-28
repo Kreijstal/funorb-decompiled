@@ -27,7 +27,7 @@ public final class Confined extends NetworkGameClient {
           NetworkGameClient.b((byte) 82);
           ClientException.a(3);
           GameAppletShell.b(32575);
-          pk.clearStaticReferences(param0 - 13733);
+          AsyncUrlDownload.clearStaticReferences(param0 - 13733);
           MouseWheelInput.a((byte) 81);
           SoftwareRasterizer.clearStaticReferences();
           mg.resetStaticState((byte) -121);
@@ -222,7 +222,7 @@ public final class Confined extends NetworkGameClient {
           NanoFrameTimer.clearStaticReferences(-93);
           ImageProducerRasterBuffer.clearStaticReferences(-45);
           vl.clearStaticReferences(-14578);
-          tl.clearStaticReferences((byte) 123);
+          DisplayMode.clearStaticReferences((byte) 123);
           dc.clearStaticReferences(12259);
           nm.h(3981);
           r.clearStaticReferences(107);
@@ -241,7 +241,7 @@ public final class Confined extends NetworkGameClient {
           TextFieldValidator.d(96);
           ol.clearStaticReferences(0);
           RegistrationAgreementPane.clearStaticReferences((byte) -81);
-          jh.clearStaticReferences(true);
+          RadialSelectorWidget.clearStaticReferences(true);
           nj.clearDeclaredStaticReferences((byte) -93);
           SoundFilter.clearStaticReferences();
           fb.clearStaticReferences(false);
@@ -301,7 +301,7 @@ public final class Confined extends NetworkGameClient {
           TextHotspotBounds.clearStaticReferences(-11650);
           fi.resetStaticState((byte) -125);
           DebouncedFieldValidator.clearStaticReferences(true);
-          va.clearStaticReferences(param0 - 312);
+          EmailValidationError.clearStaticReferences(param0 - 312);
           this.field_y = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -770,8 +770,8 @@ public final class Confined extends NetworkGameClient {
             if (null != ji.field_e) {
               ji.field_e.drawHighscoresMenu((byte) 62);
             }
-            if (va.field_b != null) {
-              va.field_b.drawHelpMenu((byte) -124);
+            if (EmailValidationError.field_b != null) {
+              EmailValidationError.field_b.drawHelpMenu((byte) -124);
             }
           }
           if (vl.field_b) {
@@ -791,7 +791,7 @@ public final class Confined extends NetworkGameClient {
           if (0 < FullscreenNoticeType.field_e) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, FullscreenNoticeType.field_e * 256 / 20);
           }
-          ll.a(0, 0, (java.awt.Canvas) (var2), -107);
+          ll.drawRasterToCanvas(0, 0, (java.awt.Canvas) (var2), -107);
           if (param0 != 51200) {
             field_L = true;
           }
@@ -905,22 +905,22 @@ public final class Confined extends NetworkGameClient {
             jk.field_c[2].scaleToRadius(256);
             jk.field_c[3].scaleToRadius(256);
             var2_doubleLifetime1Lifetime1 = 0.5 / (double)jk.field_c[4].scaleToRadius(256);
-            GameMenuDialog.scaleArrayInPlace((byte) -90, var2_doubleLifetime1Lifetime1, tl.field_a[4]);
+            GameMenuDialog.scaleArrayInPlace((byte) -90, var2_doubleLifetime1Lifetime1, DisplayMode.field_a[4]);
             var2_doubleLifetime1Lifetime2 = 0.5 / (double)jk.field_c[5].scaleToRadius(256);
-            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime2, tl.field_a[5]);
+            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime2, DisplayMode.field_a[5]);
             var2_doubleLifetime1Lifetime3 = 0.5 / (double)jk.field_c[6].scaleToRadius(256);
-            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime3, tl.field_a[6]);
+            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime3, DisplayMode.field_a[6]);
             var2_doubleLifetime1Lifetime4 = 0.5 / (double)jk.field_c[7].scaleToRadius(256);
-            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime4, tl.field_a[7]);
+            GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime4, DisplayMode.field_a[7]);
             jk.field_c[8].scaleToRadius(204);
             var2_doubleLifetime1Lifetime5 = 0.3 / (double)jk.field_c[9].scaleToRadius(153);
-            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_doubleLifetime1Lifetime5, tl.field_a[9]);
+            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_doubleLifetime1Lifetime5, DisplayMode.field_a[9]);
             var2_doubleLifetime1Lifetime6 = 0.3 / (double)jk.field_c[10].scaleToRadius(153);
-            GameMenuDialog.scaleArrayInPlace((byte) -113, var2_doubleLifetime1Lifetime6, tl.field_a[10]);
+            GameMenuDialog.scaleArrayInPlace((byte) -113, var2_doubleLifetime1Lifetime6, DisplayMode.field_a[10]);
             var2_doubleLifetime1Lifetime7 = 0.3 / (double)jk.field_c[11].scaleToRadius(153);
-            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime7, tl.field_a[11]);
+            GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime7, DisplayMode.field_a[11]);
             var2_doubleLifetime1Lifetime8 = 0.3 / (double)jk.field_c[12].scaleToRadius(153);
-            GameMenuDialog.scaleArrayInPlace((byte) -125, var2_doubleLifetime1Lifetime8, tl.field_a[12]);
+            GameMenuDialog.scaleArrayInPlace((byte) -125, var2_doubleLifetime1Lifetime8, DisplayMode.field_a[12]);
             var4Lifetime1 = 0;
             boolean decompiledNaturalLoopExit0 = false;
             while (!(decompiledNaturalLoopExit0 = (var4Lifetime1 >= 13))) {
@@ -930,7 +930,7 @@ public final class Confined extends NetworkGameClient {
               if (var7 == 0) {
                 if (stackIn_18_0) {
                   jk.field_c[var4Lifetime1].rotateY180();
-                  var5_ref_double__ = tl.field_a[var4Lifetime1];
+                  var5_ref_double__ = DisplayMode.field_a[var4Lifetime1];
                   if (var5_ref_double__ != null) {
                     var6 = 0;
                     while (var5_ref_double__.length > var6) {
@@ -986,7 +986,7 @@ public final class Confined extends NetworkGameClient {
                 while (tf.field_b[var2_int] > var5) {
                   var6Lifetime1 = GameCanvas.field_a.getFileIdByName(0, si.field_e[var2_int] + "attack" + (var5 + 1), param0 ^ 19);
                   tf.field_n[var2_int][var5] = var6Lifetime1;
-                  tf.field_c[var2_int][var5] = va.bitwiseAnd((int) NetworkGameClient.field_u.getFile((byte) -2, 0, var6Lifetime1)[0], 255);
+                  tf.field_c[var2_int][var5] = EmailValidationError.bitwiseAnd((int) NetworkGameClient.field_u.getFile((byte) -2, 0, var6Lifetime1)[0], 255);
                   li.field_m.a(var4Lifetime2, 61, var6Lifetime1, 192);
                   var5++;
                 }
@@ -994,7 +994,7 @@ public final class Confined extends NetworkGameClient {
                 while (MovingTunnelEntity.field_I[var2_int] > var5Lifetime1) {
                   var6Lifetime1Lifetime1 = GameCanvas.field_a.getFileIdByName(0, si.field_e[var2_int] + "ready" + (var5Lifetime1 + 1), -114);
                   MovingTunnelEntity.field_H[var2_int][var5Lifetime1] = var6Lifetime1Lifetime1;
-                  MovingTunnelEntity.field_O[var2_int][var5Lifetime1] = va.bitwiseAnd((int) NetworkGameClient.field_u.getFile((byte) -2, 0, var6Lifetime1Lifetime1)[0], 255);
+                  MovingTunnelEntity.field_O[var2_int][var5Lifetime1] = EmailValidationError.bitwiseAnd((int) NetworkGameClient.field_u.getFile((byte) -2, 0, var6Lifetime1Lifetime1)[0], 255);
                   li.field_m.a(var4Lifetime2, 61, var6Lifetime1Lifetime1, 192);
                   var5Lifetime1++;
                 }
@@ -1058,9 +1058,9 @@ public final class Confined extends NetworkGameClient {
                 TextHotspotBounds.field_t = nm.a(ih.field_d, "interface_icons", param0 + 96, "");
                 dn.field_c = nm.a(ih.field_d, "interface_bars", 1, "");
                 gd.field_t = nm.a(ih.field_d, "interface_confined_decoration", 1, "");
-                cj.field_a = va.a(126, nm.a(ih.field_d, "menu_frame", 1, ""));
-                AcceleratingProjectile.field_T = va.a(123, nm.a(ih.field_d, "menu_button_frame", 1, ""));
-                lh.field_c = va.a(param0 ^ -44, nm.a(ih.field_d, "menu_button_frame_raised", 1, ""));
+                cj.field_a = EmailValidationError.a(126, nm.a(ih.field_d, "menu_frame", 1, ""));
+                AcceleratingProjectile.field_T = EmailValidationError.a(123, nm.a(ih.field_d, "menu_button_frame", 1, ""));
+                lh.field_c = EmailValidationError.a(param0 ^ -44, nm.a(ih.field_d, "menu_button_frame_raised", 1, ""));
                 ui.field_a = ProgressMessageDialog.a(false, "normal_key", "", ih.field_d);
                 DraggableWidgetContainer.field_J = ProgressMessageDialog.a(false, "wide_key", "", ih.field_d);
                 MatchingFieldValidator.field_j = ProgressMessageDialog.a(false, "arrow_keys", "", ih.field_d);
@@ -1123,7 +1123,7 @@ public final class Confined extends NetworkGameClient {
             MouseWheelInput.field_a = SynthesizedSoundEffect.loadByName(jd.field_b, "", "wing-pod-explode").toPcmSample();
             ne.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "boss-on-fire").toPcmSample();
             GameCanvas.field_d = SynthesizedSoundEffect.loadByName(jd.field_b, "", "power-up-collected").toPcmSample();
-            tl.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shield-fizzle").toPcmSample();
+            DisplayMode.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shield-fizzle").toPcmSample();
             fh.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "enemy-shield-fizzle").toPcmSample();
             hc.field_p = SynthesizedSoundEffect.loadByName(jd.field_b, "", "invincibility-fizzle").toPcmSample();
             TextHotspotBounds.field_o = SynthesizedSoundEffect.loadByName(jd.field_b, "", "friend-shield-lost").toPcmSample();
@@ -1529,7 +1529,7 @@ public final class Confined extends NetworkGameClient {
                   }
                   if ((decompiledFrameRemainder1) &&
                     (decompiledFrameCompleted1)) {
-                    va.field_b.updateHelpMenu(0);
+                    EmailValidationError.field_b.updateHelpMenu(0);
                     decompiledFrameRemainder1 = (var3 != 0);
                   }
                 }

@@ -59,7 +59,7 @@ final class ji {
         int var17 = 0;
         int var18 = 0;
         try {
-          DiskArchiveRequest.field_p = new cf(param1);
+          DiskArchiveRequest.field_p = new SpriteTextureProvider(param1);
           TriangleRasterizer.useRasterClip();
           TriangleRasterizer.setTextureProvider(DiskArchiveRequest.field_p);
           TriangleRasterizer.rebuildPaletteWithGamma(1.0f);
@@ -84,15 +84,15 @@ final class ji {
           var19.addFace(var4, var5, var3, (byte) 1, (byte) -1, (short) 63, (short) -1);
           var19.addFace(var9, var10, var7, (byte) 1, (byte) -1, (short) 63, (short) -1);
           var19.addFace(var7, var10, var8, (byte) 1, (byte) -1, (short) 63, (short) -1);
-          cf.field_d = var19.addTextureTriangle((short) var3, (short) var11, (short) var12);
+          SpriteTextureProvider.field_d = var19.addTextureTriangle((short) var3, (short) var11, (short) var12);
           db.field_p = var19.addTextureTriangle((short) var8, (short) var15, (short) var18);
           AccountRequestState.field_a = var19.addTextureTriangle((short) var13, (short) var16, (short) var5);
           StripedProgressWidget.field_H = var19.addTextureTriangle((short) var14, (short) var17, (short) var10);
-          ModalDialog.field_F = var19.addFace(var3, var5, var7, (byte) 1, cf.field_d, (short) 0, (short) 0);
+          ModalDialog.field_F = var19.addFace(var3, var5, var7, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           if (param0 >= -87) {
             ji.a(-42);
           }
-          od.field_a = var19.addFace(var7, var5, var9, (byte) 1, cf.field_d, (short) 0, (short) 0);
+          od.field_a = var19.addFace(var7, var5, var9, (byte) 1, SpriteTextureProvider.field_d, (short) 0, (short) 0);
           ArchiveSourceManager.field_d = var19.addFace(var4, var10, var6, (byte) 1, db.field_p, (short) 1, (short) 1);
           oj.field_c = var19.addFace(var8, var10, var4, (byte) 1, db.field_p, (short) 1, (short) 1);
           ResizableModalDialog.field_O = (SoftwareModelMesh) (var19.createModel(127, 65535, -1, 0, 0));

@@ -964,6 +964,14 @@
       "renamedSymbol": "C:WidgetRenderer"
     },
     {
+      "symbol": "C:ja",
+      "originalName": "ja",
+      "to": "DisplayMode",
+      "evidence": "Represents a fullscreen display mode decoded from a four-int platform tuple of width, height, color depth and refresh rate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:DisplayMode"
+    },
+    {
       "symbol": "C:jb",
       "originalName": "jb",
       "to": "PcmScheduledEvent",
@@ -1452,6 +1460,14 @@
       "renamedSymbol": "C:ValidatedTextField"
     },
     {
+      "symbol": "C:rg",
+      "originalName": "rg",
+      "to": "AudioBackendMarker",
+      "evidence": "Empty marker interface implemented by the legacy DirectSound audio backend.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AudioBackendMarker"
+    },
+    {
       "symbol": "C:rh",
       "originalName": "rh",
       "to": "PalettedBitmapFont",
@@ -1628,6 +1644,14 @@
       "renamedSymbol": "C:SoundCache"
     },
     {
+      "symbol": "C:uc",
+      "originalName": "uc",
+      "to": "RadialSelectorWidget",
+      "evidence": "Projects pointer coordinates onto a discrete circular control and wraps the selected step into the configured range.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:RadialSelectorWidget"
+    },
+    {
       "symbol": "C:ud",
       "originalName": "ud",
       "to": "ViewportResizeListener",
@@ -1746,6 +1770,14 @@
       "evidence": "Defines the status and feedback queries, edit timestamp notification, and missing-input check shared by the field validators.",
       "confidence": "reviewed",
       "renamedSymbol": "C:FieldValidator"
+    },
+    {
+      "symbol": "C:we",
+      "originalName": "we",
+      "to": "AsyncUrlDownload",
+      "evidence": "Runs a bounded URL download on a worker, retaining the asynchronous connection and read state and the resulting packet buffer.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AsyncUrlDownload"
     },
     {
       "symbol": "C:wg",
@@ -6097,7 +6129,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-purpose review: Clears 4 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ja.clearStaticReferences(I)V"
+      "renamedSymbol": "M:DisplayMode.clearStaticReferences(I)V"
     },
     {
       "symbol": "M:jb.a()V",
@@ -8916,6 +8948,14 @@
       "renamedSymbol": "M:ni.substituteIndexedPlaceholders([Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;"
     },
     {
+      "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+      "originalName": "a",
+      "to": "drawRasterToCanvas",
+      "evidence": "Source-purpose review: Gets the canvas graphics, draws the current raster and requests a repaint if drawing fails.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V"
+    },
+    {
       "symbol": "M:nk.a(I)V",
       "originalName": "a",
       "to": "clearStaticReferences",
@@ -9050,6 +9090,14 @@
       "evidence": "Complete cleanup statement proof reviewed: 3 null writes to 3 declared own static reference fields; only parameter guards, returns and braces otherwise. Own-field qualification and absent parameter/default-local shadow establish every target. Preserve partial/duplicate cleanup and order. Published pre-rename body SHA256 b78950a31fc64c882e0435f4d2b56d55b467395be42cef43123e868a1bb9c608.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ob.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:ob.a(ILuf;)V",
+      "originalName": "a",
+      "to": "readPackedScoreRow",
+      "evidence": "Source-purpose review: Reads the four packed values in a scoreboard row, combining bit fragments spread across the packet bytes.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ob.readPackedScoreRow(ILPacketBuffer;)V"
     },
     {
       "symbol": "M:oc.a()V",
@@ -11145,7 +11193,7 @@
       "to": "clearDeclaredStaticReferences",
       "evidence": "Source-purpose review: Clears 2 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:uc.clearDeclaredStaticReferences(I)V"
+      "renamedSymbol": "M:RadialSelectorWidget.clearDeclaredStaticReferences(I)V"
     },
     {
       "symbol": "M:uc.a(IIIIIILee;)Z",
@@ -11153,7 +11201,15 @@
       "to": "pointerPressed",
       "evidence": "Source-purpose review: Hit-tests a button press and processes it for the widget. Interactive controls override it to trigger activation.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:uc.pointerPressed(IIIIIILUiComponent;)Z"
+      "renamedSymbol": "M:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z"
+    },
+    {
+      "symbol": "M:uc.a(ILuj;)[Lja;",
+      "originalName": "a",
+      "to": "enumerateDisplayModes",
+      "evidence": "Source-purpose review: Waits for the platform query and unpacks each supported fullscreen display mode from its four-int record.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;"
     },
     {
       "symbol": "M:ud.a(III)V",
@@ -12233,7 +12289,23 @@
       "to": "throwUnchecked",
       "evidence": "Complete declaration/body verified against exact source-reviewed private static<T extends Throwable> RuntimeException helper with throws T and body throw(T)throwable. Preserve generic exception signature, original Throwable identity, null behavior, annotation and every explicit type argument/call site; do not wrap or convert checked exceptions.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:we.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+      "renamedSymbol": "M:AsyncUrlDownload.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;"
+    },
+    {
+      "symbol": "M:we.a(Z)Z",
+      "originalName": "a",
+      "to": "pollDownloadCompletion",
+      "evidence": "Source-purpose review: Polls the connection and worker tasks and reports completion or a terminal failure.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AsyncUrlDownload.pollDownloadCompletion(Z)Z"
+    },
+    {
+      "symbol": "M:we.b(I)Luf;",
+      "originalName": "b",
+      "to": "getDownloadedResponse",
+      "evidence": "Source-purpose review: Returns the response buffer only after the asynchronous worker reports success.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AsyncUrlDownload.getDownloadedResponse(I)LPacketBuffer;"
     },
     {
       "symbol": "M:wf.a(B)V",
@@ -14307,9 +14379,9 @@
     },
     {
       "symbol": "C:ja",
-      "renamedSymbol": "C:ja",
+      "renamedSymbol": "C:DisplayMode",
       "originalName": "ja",
-      "renamedName": "ja",
+      "renamedName": "DisplayMode",
       "declaration": {
         "file": "ja.java",
         "start": 50,
@@ -15528,9 +15600,9 @@
     },
     {
       "symbol": "C:rg",
-      "renamedSymbol": "C:rg",
+      "renamedSymbol": "C:AudioBackendMarker",
       "originalName": "rg",
-      "renamedName": "rg",
+      "renamedName": "AudioBackendMarker",
       "declaration": {
         "file": "rg.java",
         "start": 48,
@@ -15913,9 +15985,9 @@
     },
     {
       "symbol": "C:uc",
-      "renamedSymbol": "C:uc",
+      "renamedSymbol": "C:RadialSelectorWidget",
       "originalName": "uc",
-      "renamedName": "uc",
+      "renamedName": "RadialSelectorWidget",
       "declaration": {
         "file": "uc.java",
         "start": 50,
@@ -16221,9 +16293,9 @@
     },
     {
       "symbol": "C:we",
-      "renamedSymbol": "C:we",
+      "renamedSymbol": "C:AsyncUrlDownload",
       "originalName": "we",
-      "renamedName": "we",
+      "renamedName": "AsyncUrlDownload",
       "declaration": {
         "file": "we.java",
         "start": 69,
@@ -27760,7 +27832,7 @@
     },
     {
       "symbol": "F:ja.field_a:I",
-      "renamedSymbol": "F:ja.field_a:I",
+      "renamedSymbol": "F:DisplayMode.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -27771,7 +27843,7 @@
     },
     {
       "symbol": "F:ja.field_b:Ljava/lang/String;",
-      "renamedSymbol": "F:ja.field_b:Ljava/lang/String;",
+      "renamedSymbol": "F:DisplayMode.field_b:Ljava/lang/String;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -27782,7 +27854,7 @@
     },
     {
       "symbol": "F:ja.field_c:I",
-      "renamedSymbol": "F:ja.field_c:I",
+      "renamedSymbol": "F:DisplayMode.field_c:I",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -27793,7 +27865,7 @@
     },
     {
       "symbol": "F:ja.field_d:I",
-      "renamedSymbol": "F:ja.field_d:I",
+      "renamedSymbol": "F:DisplayMode.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -27804,7 +27876,7 @@
     },
     {
       "symbol": "F:ja.field_e:[[Z",
-      "renamedSymbol": "F:ja.field_e:[[Z",
+      "renamedSymbol": "F:DisplayMode.field_e:[[Z",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -27815,7 +27887,7 @@
     },
     {
       "symbol": "F:ja.field_f:I",
-      "renamedSymbol": "F:ja.field_f:I",
+      "renamedSymbol": "F:DisplayMode.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -27826,7 +27898,7 @@
     },
     {
       "symbol": "F:ja.field_g:Lam;",
-      "renamedSymbol": "F:ja.field_g:Lam;",
+      "renamedSymbol": "F:DisplayMode.field_g:Lam;",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -27837,7 +27909,7 @@
     },
     {
       "symbol": "F:ja.field_h:I",
-      "renamedSymbol": "F:ja.field_h:I",
+      "renamedSymbol": "F:DisplayMode.field_h:I",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -27848,7 +27920,7 @@
     },
     {
       "symbol": "F:ja.field_i:I",
-      "renamedSymbol": "F:ja.field_i:I",
+      "renamedSymbol": "F:DisplayMode.field_i:I",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -27859,7 +27931,7 @@
     },
     {
       "symbol": "F:ja.field_j:[[Z",
-      "renamedSymbol": "F:ja.field_j:[[Z",
+      "renamedSymbol": "F:DisplayMode.field_j:[[Z",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -39475,7 +39547,7 @@
     },
     {
       "symbol": "F:tc.field_o:Lwe;",
-      "renamedSymbol": "F:tc.field_o:Lwe;",
+      "renamedSymbol": "F:tc.field_o:LAsyncUrlDownload;",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -40652,7 +40724,7 @@
     },
     {
       "symbol": "F:uc.field_O:I",
-      "renamedSymbol": "F:uc.field_O:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_O:I",
       "originalName": "field_O",
       "renamedName": "field_O",
       "declaration": {
@@ -40663,7 +40735,7 @@
     },
     {
       "symbol": "F:uc.field_P:I",
-      "renamedSymbol": "F:uc.field_P:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_P:I",
       "originalName": "field_P",
       "renamedName": "field_P",
       "declaration": {
@@ -40674,7 +40746,7 @@
     },
     {
       "symbol": "F:uc.field_Q:I",
-      "renamedSymbol": "F:uc.field_Q:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_Q:I",
       "originalName": "field_Q",
       "renamedName": "field_Q",
       "declaration": {
@@ -40685,7 +40757,7 @@
     },
     {
       "symbol": "F:uc.field_R:Ljava/lang/String;",
-      "renamedSymbol": "F:uc.field_R:Ljava/lang/String;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_R:Ljava/lang/String;",
       "originalName": "field_R",
       "renamedName": "field_R",
       "declaration": {
@@ -40696,7 +40768,7 @@
     },
     {
       "symbol": "F:uc.field_S:I",
-      "renamedSymbol": "F:uc.field_S:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_S:I",
       "originalName": "field_S",
       "renamedName": "field_S",
       "declaration": {
@@ -40707,7 +40779,7 @@
     },
     {
       "symbol": "F:uc.field_T:Ljava/lang/String;",
-      "renamedSymbol": "F:uc.field_T:Ljava/lang/String;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_T:Ljava/lang/String;",
       "originalName": "field_T",
       "renamedName": "field_T",
       "declaration": {
@@ -40718,7 +40790,7 @@
     },
     {
       "symbol": "F:uc.field_U:I",
-      "renamedSymbol": "F:uc.field_U:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_U:I",
       "originalName": "field_U",
       "renamedName": "field_U",
       "declaration": {
@@ -40729,7 +40801,7 @@
     },
     {
       "symbol": "F:uc.field_V:I",
-      "renamedSymbol": "F:uc.field_V:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_V:I",
       "originalName": "field_V",
       "renamedName": "field_V",
       "declaration": {
@@ -40740,7 +40812,7 @@
     },
     {
       "symbol": "F:uc.field_W:I",
-      "renamedSymbol": "F:uc.field_W:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_W:I",
       "originalName": "field_W",
       "renamedName": "field_W",
       "declaration": {
@@ -40751,7 +40823,7 @@
     },
     {
       "symbol": "F:uc.field_X:I",
-      "renamedSymbol": "F:uc.field_X:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_X:I",
       "originalName": "field_X",
       "renamedName": "field_X",
       "declaration": {
@@ -40762,7 +40834,7 @@
     },
     {
       "symbol": "F:uc.field_Y:I",
-      "renamedSymbol": "F:uc.field_Y:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_Y:I",
       "originalName": "field_Y",
       "renamedName": "field_Y",
       "declaration": {
@@ -43556,7 +43628,7 @@
     },
     {
       "symbol": "F:we.field_a:Ljava/io/DataInputStream;",
-      "renamedSymbol": "F:we.field_a:Ljava/io/DataInputStream;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_a:Ljava/io/DataInputStream;",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -43567,7 +43639,7 @@
     },
     {
       "symbol": "F:we.field_b:Luj;",
-      "renamedSymbol": "F:we.field_b:LPlatformTaskDispatcher;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_b:LPlatformTaskDispatcher;",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -43578,7 +43650,7 @@
     },
     {
       "symbol": "F:we.field_c:[[Ljava/lang/String;",
-      "renamedSymbol": "F:we.field_c:[[Ljava/lang/String;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_c:[[Ljava/lang/String;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -43589,7 +43661,7 @@
     },
     {
       "symbol": "F:we.field_d:Luf;",
-      "renamedSymbol": "F:we.field_d:LPacketBuffer;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_d:LPacketBuffer;",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -43600,7 +43672,7 @@
     },
     {
       "symbol": "F:we.field_e:[[Lka;",
-      "renamedSymbol": "F:we.field_e:[[LSprite;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_e:[[LSprite;",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -43611,7 +43683,7 @@
     },
     {
       "symbol": "F:we.field_f:I",
-      "renamedSymbol": "F:we.field_f:I",
+      "renamedSymbol": "F:AsyncUrlDownload.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -43622,7 +43694,7 @@
     },
     {
       "symbol": "F:we.field_g:Lmi;",
-      "renamedSymbol": "F:we.field_g:LPlatformTask;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_g:LPlatformTask;",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -43633,7 +43705,7 @@
     },
     {
       "symbol": "F:we.field_h:Ljava/net/URL;",
-      "renamedSymbol": "F:we.field_h:Ljava/net/URL;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_h:Ljava/net/URL;",
       "originalName": "field_h",
       "renamedName": "field_h",
       "declaration": {
@@ -43644,7 +43716,7 @@
     },
     {
       "symbol": "F:we.field_i:[Lbf;",
-      "renamedSymbol": "F:we.field_i:[Lbf;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_i:[Lbf;",
       "originalName": "field_i",
       "renamedName": "field_i",
       "declaration": {
@@ -43655,7 +43727,7 @@
     },
     {
       "symbol": "F:we.field_j:I",
-      "renamedSymbol": "F:we.field_j:I",
+      "renamedSymbol": "F:AsyncUrlDownload.field_j:I",
       "originalName": "field_j",
       "renamedName": "field_j",
       "declaration": {
@@ -43666,7 +43738,7 @@
     },
     {
       "symbol": "F:we.field_k:Lmi;",
-      "renamedSymbol": "F:we.field_k:LPlatformTask;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_k:LPlatformTask;",
       "originalName": "field_k",
       "renamedName": "field_k",
       "declaration": {
@@ -43677,7 +43749,7 @@
     },
     {
       "symbol": "F:we.field_l:[I",
-      "renamedSymbol": "F:we.field_l:[I",
+      "renamedSymbol": "F:AsyncUrlDownload.field_l:[I",
       "originalName": "field_l",
       "renamedName": "field_l",
       "declaration": {
@@ -43688,7 +43760,7 @@
     },
     {
       "symbol": "F:we.field_m:[Lka;",
-      "renamedSymbol": "F:we.field_m:[LSprite;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_m:[LSprite;",
       "originalName": "field_m",
       "renamedName": "field_m",
       "declaration": {
@@ -43699,7 +43771,7 @@
     },
     {
       "symbol": "F:we.field_n:Lmi;",
-      "renamedSymbol": "F:we.field_n:LPlatformTask;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_n:LPlatformTask;",
       "originalName": "field_n",
       "renamedName": "field_n",
       "declaration": {
@@ -43710,7 +43782,7 @@
     },
     {
       "symbol": "F:we.field_o:[Lge;",
-      "renamedSymbol": "F:we.field_o:[LIndexedSprite;",
+      "renamedSymbol": "F:AsyncUrlDownload.field_o:[LIndexedSprite;",
       "originalName": "field_o",
       "renamedName": "field_o",
       "declaration": {
@@ -43721,7 +43793,7 @@
     },
     {
       "symbol": "F:we.field_p:I",
-      "renamedSymbol": "F:we.field_p:I",
+      "renamedSymbol": "F:AsyncUrlDownload.field_p:I",
       "originalName": "field_p",
       "renamedName": "field_p",
       "declaration": {
@@ -99491,7 +99563,7 @@
     },
     {
       "symbol": "L:ja.a(B)V#0",
-      "renamedSymbol": "L:ja.a(B)V#0",
+      "renamedSymbol": "L:DisplayMode.a(B)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -99502,7 +99574,7 @@
     },
     {
       "symbol": "L:ja.a(I)V#0",
-      "renamedSymbol": "L:ja.clearStaticReferences(I)V#0",
+      "renamedSymbol": "L:DisplayMode.clearStaticReferences(I)V#0",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -99513,7 +99585,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -99524,7 +99596,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
       "originalName": "stackIn_7_0",
       "renamedName": "stackIn_7_0",
       "declaration": {
@@ -99535,7 +99607,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
       "originalName": "stackIn_10_0",
       "renamedName": "stackIn_10_0",
       "declaration": {
@@ -99546,7 +99618,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#3",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#3",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#3",
       "originalName": "stackIn_10_1",
       "renamedName": "stackIn_10_1",
       "declaration": {
@@ -99557,7 +99629,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#4",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#4",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#4",
       "originalName": "stackIn_11_2",
       "renamedName": "stackIn_11_2",
       "declaration": {
@@ -99568,7 +99640,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#5",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#5",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#5",
       "originalName": "stackIn_13_1",
       "renamedName": "stackIn_13_1",
       "declaration": {
@@ -99579,7 +99651,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#6",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#6",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#6",
       "originalName": "stackIn_14_2",
       "renamedName": "stackIn_14_2",
       "declaration": {
@@ -99590,7 +99662,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#7",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#7",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -99601,7 +99673,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#8",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#8",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#8",
       "originalName": "var3_ref",
       "renamedName": "var3_ref",
       "declaration": {
@@ -99612,7 +99684,7 @@
     },
     {
       "symbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#9",
-      "renamedSymbol": "L:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#9",
+      "renamedSymbol": "L:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -132117,7 +132189,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#0",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#0",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -132128,7 +132200,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#1",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#1",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#1",
       "originalName": "var4_ref",
       "renamedName": "var4_ref",
       "declaration": {
@@ -132139,7 +132211,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#2",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#2",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#2",
       "originalName": "var4_ref2",
       "renamedName": "var4_ref2",
       "declaration": {
@@ -132150,7 +132222,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#3",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#3",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#3",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -132161,7 +132233,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#4",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#4",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#4",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -132172,7 +132244,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#5",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#5",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#5",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -132183,7 +132255,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#6",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#6",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#6",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -132194,7 +132266,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#7",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#7",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -132205,7 +132277,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#8",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#8",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#8",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -132216,7 +132288,7 @@
     },
     {
       "symbol": "L:nj.a(IILjava/awt/Canvas;I)V#9",
-      "renamedSymbol": "L:nj.a(IILjava/awt/Canvas;I)V#9",
+      "renamedSymbol": "L:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#9",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -134603,7 +134675,7 @@
     },
     {
       "symbol": "L:ob.a(ILuf;)V#0",
-      "renamedSymbol": "L:ob.a(ILPacketBuffer;)V#0",
+      "renamedSymbol": "L:ob.readPackedScoreRow(ILPacketBuffer;)V#0",
       "originalName": "var2_int",
       "renamedName": "var2_int",
       "declaration": {
@@ -134614,7 +134686,7 @@
     },
     {
       "symbol": "L:ob.a(ILuf;)V#1",
-      "renamedSymbol": "L:ob.a(ILPacketBuffer;)V#1",
+      "renamedSymbol": "L:ob.readPackedScoreRow(ILPacketBuffer;)V#1",
       "originalName": "var2_intLifetime1",
       "renamedName": "var2_intLifetime1",
       "declaration": {
@@ -134625,7 +134697,7 @@
     },
     {
       "symbol": "L:ob.a(ILuf;)V#2",
-      "renamedSymbol": "L:ob.a(ILPacketBuffer;)V#2",
+      "renamedSymbol": "L:ob.readPackedScoreRow(ILPacketBuffer;)V#2",
       "originalName": "var2_intLifetime2",
       "renamedName": "var2_intLifetime2",
       "declaration": {
@@ -134636,7 +134708,7 @@
     },
     {
       "symbol": "L:ob.a(ILuf;)V#3",
-      "renamedSymbol": "L:ob.a(ILPacketBuffer;)V#3",
+      "renamedSymbol": "L:ob.readPackedScoreRow(ILPacketBuffer;)V#3",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -190329,7 +190401,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIIIIZI)V#0",
-      "renamedSymbol": "L:uc.a(IIIIIIIIZI)V#0",
+      "renamedSymbol": "L:RadialSelectorWidget.a(IIIIIIIIZI)V#0",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -190340,7 +190412,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIIIIZI)V#1",
-      "renamedSymbol": "L:uc.a(IIIIIIIIZI)V#1",
+      "renamedSymbol": "L:RadialSelectorWidget.a(IIIIIIIIZI)V#1",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -190351,7 +190423,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIIIIZI)V#2",
-      "renamedSymbol": "L:uc.a(IIIIIIIIZI)V#2",
+      "renamedSymbol": "L:RadialSelectorWidget.a(IIIIIIIIZI)V#2",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -190362,7 +190434,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#0",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#0",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#0",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -190373,7 +190445,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#1",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#1",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#1",
       "originalName": "stackIn_18_1",
       "renamedName": "stackIn_18_1",
       "declaration": {
@@ -190384,7 +190456,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#2",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#2",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#2",
       "originalName": "stackIn_19_2",
       "renamedName": "stackIn_19_2",
       "declaration": {
@@ -190395,7 +190467,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#3",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#3",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#3",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -190406,7 +190478,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#4",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#4",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#4",
       "originalName": "var8_int",
       "renamedName": "var8_int",
       "declaration": {
@@ -190417,7 +190489,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#5",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#5",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#5",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -190428,7 +190500,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#6",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#6",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#6",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -190439,7 +190511,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#7",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#7",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#7",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -190450,7 +190522,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#8",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#8",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#8",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -190461,7 +190533,7 @@
     },
     {
       "symbol": "L:uc.a(IIIIIILee;)Z#9",
-      "renamedSymbol": "L:uc.pointerPressed(IIIIIILUiComponent;)Z#9",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#9",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -190472,7 +190544,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#0",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#0",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -190483,7 +190555,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#1",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#1",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#1",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -190494,7 +190566,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#10",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#10",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#10",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -190505,7 +190577,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#11",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#11",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#11",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -190516,7 +190588,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#12",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#12",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#12",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -190527,7 +190599,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#13",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#13",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#13",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -190538,7 +190610,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#14",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#14",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#14",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -190549,7 +190621,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#15",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#15",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#15",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -190560,7 +190632,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#16",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#16",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#16",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -190571,7 +190643,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#2",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#2",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#2",
       "originalName": "stackIn_12_0",
       "renamedName": "stackIn_12_0",
       "declaration": {
@@ -190582,7 +190654,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#3",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#3",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#3",
       "originalName": "stackIn_17_0",
       "renamedName": "stackIn_17_0",
       "declaration": {
@@ -190593,7 +190665,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#4",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#4",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#4",
       "originalName": "stackIn_20_0",
       "renamedName": "stackIn_20_0",
       "declaration": {
@@ -190604,7 +190676,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#5",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#5",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#5",
       "originalName": "stackIn_20_1",
       "renamedName": "stackIn_20_1",
       "declaration": {
@@ -190615,7 +190687,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#6",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#6",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#6",
       "originalName": "stackIn_21_2",
       "renamedName": "stackIn_21_2",
       "declaration": {
@@ -190626,7 +190698,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#7",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#7",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -190637,7 +190709,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#8",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#8",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#8",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -190648,7 +190720,7 @@
     },
     {
       "symbol": "L:uc.a(ILuj;)[Lja;#9",
-      "renamedSymbol": "L:uc.a(ILPlatformTaskDispatcher;)[Lja;#9",
+      "renamedSymbol": "L:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#9",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -190659,7 +190731,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#0",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#0",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -190670,7 +190742,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#1",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#1",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#1",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -190681,7 +190753,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#2",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#2",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#2",
       "originalName": "stackIn_22_0",
       "renamedName": "stackIn_22_0",
       "declaration": {
@@ -190692,7 +190764,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#3",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#3",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#3",
       "originalName": "stackIn_22_1",
       "renamedName": "stackIn_22_1",
       "declaration": {
@@ -190703,7 +190775,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#4",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#4",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#4",
       "originalName": "stackIn_23_2",
       "renamedName": "stackIn_23_2",
       "declaration": {
@@ -190714,7 +190786,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#5",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#5",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -190725,7 +190797,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#6",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#6",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#6",
       "originalName": "var4_ref",
       "renamedName": "var4_ref",
       "declaration": {
@@ -190736,7 +190808,7 @@
     },
     {
       "symbol": "L:uc.a(Lej;IZI)V#7",
-      "renamedSymbol": "L:uc.a(LMusicTrack;IZI)V#7",
+      "renamedSymbol": "L:RadialSelectorWidget.a(LMusicTrack;IZI)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -203122,7 +203194,7 @@
     },
     {
       "symbol": "L:we.<init>(Luj;Ljava/net/URL;I)V#0",
-      "renamedSymbol": "L:we.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#0",
+      "renamedSymbol": "L:AsyncUrlDownload.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -203133,7 +203205,7 @@
     },
     {
       "symbol": "L:we.a(III)I#0",
-      "renamedSymbol": "L:we.a(III)I#0",
+      "renamedSymbol": "L:AsyncUrlDownload.a(III)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -203144,7 +203216,7 @@
     },
     {
       "symbol": "L:we.a(III)I#1",
-      "renamedSymbol": "L:we.a(III)I#1",
+      "renamedSymbol": "L:AsyncUrlDownload.a(III)I#1",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -203155,7 +203227,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#0",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#0",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -203166,7 +203238,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#1",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#1",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#1",
       "originalName": "var2_ref",
       "renamedName": "var2_ref",
       "declaration": {
@@ -203177,7 +203249,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#2",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#2",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#2",
       "originalName": "stackIn_3_0",
       "renamedName": "stackIn_3_0",
       "declaration": {
@@ -203188,7 +203260,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#3",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#3",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#3",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -203199,7 +203271,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#4",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#4",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#4",
       "originalName": "stackIn_6_1",
       "renamedName": "stackIn_6_1",
       "declaration": {
@@ -203210,7 +203282,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#5",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#5",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#5",
       "originalName": "stackIn_7_2",
       "renamedName": "stackIn_7_2",
       "declaration": {
@@ -203221,7 +203293,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#6",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#6",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -203232,7 +203304,7 @@
     },
     {
       "symbol": "L:we.a(Lnc;I)Le;#7",
-      "renamedSymbol": "L:we.a(LRawPcmStream;I)Le;#7",
+      "renamedSymbol": "L:AsyncUrlDownload.a(LRawPcmStream;I)Le;#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -203243,7 +203315,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#0",
-      "renamedSymbol": "L:we.a(Z)Z#0",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#0",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -203254,7 +203326,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#1",
-      "renamedSymbol": "L:we.a(Z)Z#1",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -203265,7 +203337,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#2",
-      "renamedSymbol": "L:we.a(Z)Z#2",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#2",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -203276,7 +203348,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#3",
-      "renamedSymbol": "L:we.a(Z)Z#3",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#3",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -203287,7 +203359,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#4",
-      "renamedSymbol": "L:we.a(Z)Z#4",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#4",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -203298,7 +203370,7 @@
     },
     {
       "symbol": "L:we.a(Z)Z#5",
-      "renamedSymbol": "L:we.a(Z)Z#5",
+      "renamedSymbol": "L:AsyncUrlDownload.pollDownloadCompletion(Z)Z#5",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -203309,7 +203381,7 @@
     },
     {
       "symbol": "L:we.b(I)Luf;#0",
-      "renamedSymbol": "L:we.b(I)LPacketBuffer;#0",
+      "renamedSymbol": "L:AsyncUrlDownload.getDownloadedResponse(I)LPacketBuffer;#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -203320,7 +203392,7 @@
     },
     {
       "symbol": "L:we.finalize()V#0",
-      "renamedSymbol": "L:we.finalize()V#0",
+      "renamedSymbol": "L:AsyncUrlDownload.finalize()V#0",
       "originalName": "exception",
       "renamedName": "exception",
       "declaration": {
@@ -203331,7 +203403,7 @@
     },
     {
       "symbol": "L:we.finalize()V#1",
-      "renamedSymbol": "L:we.finalize()V#1",
+      "renamedSymbol": "L:AsyncUrlDownload.finalize()V#1",
       "originalName": "exception",
       "renamedName": "exception",
       "declaration": {
@@ -203342,7 +203414,7 @@
     },
     {
       "symbol": "L:we.finalize()V#2",
-      "renamedSymbol": "L:we.finalize()V#2",
+      "renamedSymbol": "L:AsyncUrlDownload.finalize()V#2",
       "originalName": "exception",
       "renamedName": "exception",
       "declaration": {
@@ -203353,7 +203425,7 @@
     },
     {
       "symbol": "L:we.run()V#0",
-      "renamedSymbol": "L:we.run()V#0",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#0",
       "originalName": "var1_int",
       "renamedName": "var1_int",
       "declaration": {
@@ -203364,7 +203436,7 @@
     },
     {
       "symbol": "L:we.run()V#1",
-      "renamedSymbol": "L:we.run()V#1",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#1",
       "originalName": "var1",
       "renamedName": "var1",
       "declaration": {
@@ -203375,7 +203447,7 @@
     },
     {
       "symbol": "L:we.run()V#2",
-      "renamedSymbol": "L:we.run()V#2",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -203386,7 +203458,7 @@
     },
     {
       "symbol": "L:we.run()V#3",
-      "renamedSymbol": "L:we.run()V#3",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -203397,7 +203469,7 @@
     },
     {
       "symbol": "L:we.run()V#4",
-      "renamedSymbol": "L:we.run()V#4",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -203408,7 +203480,7 @@
     },
     {
       "symbol": "L:we.run()V#5",
-      "renamedSymbol": "L:we.run()V#5",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#5",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -203419,7 +203491,7 @@
     },
     {
       "symbol": "L:we.run()V#6",
-      "renamedSymbol": "L:we.run()V#6",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -203430,7 +203502,7 @@
     },
     {
       "symbol": "L:we.run()V#7",
-      "renamedSymbol": "L:we.run()V#7",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#7",
       "originalName": "decompiledUncheckedException",
       "renamedName": "decompiledUncheckedException",
       "declaration": {
@@ -203441,7 +203513,7 @@
     },
     {
       "symbol": "L:we.run()V#8",
-      "renamedSymbol": "L:we.run()V#8",
+      "renamedSymbol": "L:AsyncUrlDownload.run()V#8",
       "originalName": "decompiledCheckedException",
       "renamedName": "decompiledCheckedException",
       "declaration": {
@@ -217466,7 +217538,7 @@
     },
     {
       "symbol": "M:ja.a(B)V",
-      "renamedSymbol": "M:ja.a(B)V",
+      "renamedSymbol": "M:DisplayMode.a(B)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -217477,7 +217549,7 @@
     },
     {
       "symbol": "M:ja.a(BI)Z",
-      "renamedSymbol": "M:ja.a(BI)Z",
+      "renamedSymbol": "M:DisplayMode.a(BI)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -217488,7 +217560,7 @@
     },
     {
       "symbol": "M:ja.a(I)V",
-      "renamedSymbol": "M:ja.clearStaticReferences(I)V",
+      "renamedSymbol": "M:DisplayMode.clearStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -217499,7 +217571,7 @@
     },
     {
       "symbol": "M:ja.a(Ljava/lang/String;ILjava/lang/String;)Z",
-      "renamedSymbol": "M:ja.a(Ljava/lang/String;ILjava/lang/String;)Z",
+      "renamedSymbol": "M:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -223527,9 +223599,9 @@
     },
     {
       "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
-      "renamedSymbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+      "renamedSymbol": "M:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawRasterToCanvas",
       "declaration": {
         "file": "nj.java",
         "start": 6428,
@@ -223934,9 +224006,9 @@
     },
     {
       "symbol": "M:ob.a(ILuf;)V",
-      "renamedSymbol": "M:ob.a(ILPacketBuffer;)V",
+      "renamedSymbol": "M:ob.readPackedScoreRow(ILPacketBuffer;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "readPackedScoreRow",
       "declaration": {
         "file": "ob.java",
         "start": 3228,
@@ -231271,9 +231343,9 @@
     },
     {
       "symbol": "M:uc.<init>()V",
-      "renamedSymbol": "M:uc.<init>()V",
+      "renamedSymbol": "M:RadialSelectorWidget.<init>()V",
       "originalName": "uc",
-      "renamedName": "uc",
+      "renamedName": "RadialSelectorWidget",
       "declaration": {
         "file": "uc.java",
         "start": 7607,
@@ -231282,7 +231354,7 @@
     },
     {
       "symbol": "M:uc.a(I)V",
-      "renamedSymbol": "M:uc.clearDeclaredStaticReferences(I)V",
+      "renamedSymbol": "M:RadialSelectorWidget.clearDeclaredStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearDeclaredStaticReferences",
       "declaration": {
@@ -231293,7 +231365,7 @@
     },
     {
       "symbol": "M:uc.a(IIIIIIIIZI)V",
-      "renamedSymbol": "M:uc.a(IIIIIIIIZI)V",
+      "renamedSymbol": "M:RadialSelectorWidget.a(IIIIIIIIZI)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -231304,7 +231376,7 @@
     },
     {
       "symbol": "M:uc.a(IIIIIILee;)Z",
-      "renamedSymbol": "M:uc.pointerPressed(IIIIIILUiComponent;)Z",
+      "renamedSymbol": "M:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z",
       "originalName": "a",
       "renamedName": "pointerPressed",
       "declaration": {
@@ -231315,9 +231387,9 @@
     },
     {
       "symbol": "M:uc.a(ILuj;)[Lja;",
-      "renamedSymbol": "M:uc.a(ILPlatformTaskDispatcher;)[Lja;",
+      "renamedSymbol": "M:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "enumerateDisplayModes",
       "declaration": {
         "file": "uc.java",
         "start": 2261,
@@ -231326,7 +231398,7 @@
     },
     {
       "symbol": "M:uc.a(Lej;IZI)V",
-      "renamedSymbol": "M:uc.a(LMusicTrack;IZI)V",
+      "renamedSymbol": "M:RadialSelectorWidget.a(LMusicTrack;IZI)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -234076,7 +234148,7 @@
     },
     {
       "symbol": "M:we.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
-      "renamedSymbol": "M:we.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
+      "renamedSymbol": "M:AsyncUrlDownload.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
       "originalName": "$cfr$sneakyThrow",
       "renamedName": "throwUnchecked",
       "declaration": {
@@ -234087,9 +234159,9 @@
     },
     {
       "symbol": "M:we.<init>(Luj;Ljava/net/URL;I)V",
-      "renamedSymbol": "M:we.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V",
+      "renamedSymbol": "M:AsyncUrlDownload.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V",
       "originalName": "we",
-      "renamedName": "we",
+      "renamedName": "AsyncUrlDownload",
       "declaration": {
         "file": "we.java",
         "start": 7452,
@@ -234098,7 +234170,7 @@
     },
     {
       "symbol": "M:we.a(I)V",
-      "renamedSymbol": "M:we.a(I)V",
+      "renamedSymbol": "M:AsyncUrlDownload.a(I)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -234109,7 +234181,7 @@
     },
     {
       "symbol": "M:we.a(III)I",
-      "renamedSymbol": "M:we.a(III)I",
+      "renamedSymbol": "M:AsyncUrlDownload.a(III)I",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -234120,7 +234192,7 @@
     },
     {
       "symbol": "M:we.a(Lnc;I)Le;",
-      "renamedSymbol": "M:we.a(LRawPcmStream;I)Le;",
+      "renamedSymbol": "M:AsyncUrlDownload.a(LRawPcmStream;I)Le;",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -234131,9 +234203,9 @@
     },
     {
       "symbol": "M:we.a(Z)Z",
-      "renamedSymbol": "M:we.a(Z)Z",
+      "renamedSymbol": "M:AsyncUrlDownload.pollDownloadCompletion(Z)Z",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "pollDownloadCompletion",
       "declaration": {
         "file": "we.java",
         "start": 2540,
@@ -234142,9 +234214,9 @@
     },
     {
       "symbol": "M:we.b(I)Luf;",
-      "renamedSymbol": "M:we.b(I)LPacketBuffer;",
+      "renamedSymbol": "M:AsyncUrlDownload.getDownloadedResponse(I)LPacketBuffer;",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "getDownloadedResponse",
       "declaration": {
         "file": "we.java",
         "start": 7886,
@@ -234153,7 +234225,7 @@
     },
     {
       "symbol": "M:we.b(Z)Z",
-      "renamedSymbol": "M:we.b(Z)Z",
+      "renamedSymbol": "M:AsyncUrlDownload.b(Z)Z",
       "originalName": "b",
       "renamedName": "b",
       "declaration": {
@@ -234164,7 +234236,7 @@
     },
     {
       "symbol": "M:we.finalize()V",
-      "renamedSymbol": "M:we.finalize()V",
+      "renamedSymbol": "M:AsyncUrlDownload.finalize()V",
       "originalName": "finalize",
       "renamedName": "finalize",
       "declaration": {
@@ -234175,7 +234247,7 @@
     },
     {
       "symbol": "M:we.run()V",
-      "renamedSymbol": "M:we.run()V",
+      "renamedSymbol": "M:AsyncUrlDownload.run()V",
       "originalName": "run",
       "renamedName": "run",
       "declaration": {
@@ -259574,7 +259646,7 @@
     },
     {
       "symbol": "P:ja.a(B)V#0",
-      "renamedSymbol": "P:ja.a(B)V#0",
+      "renamedSymbol": "P:DisplayMode.a(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259585,7 +259657,7 @@
     },
     {
       "symbol": "P:ja.a(BI)Z#0",
-      "renamedSymbol": "P:ja.a(BI)Z#0",
+      "renamedSymbol": "P:DisplayMode.a(BI)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259596,7 +259668,7 @@
     },
     {
       "symbol": "P:ja.a(BI)Z#1",
-      "renamedSymbol": "P:ja.a(BI)Z#1",
+      "renamedSymbol": "P:DisplayMode.a(BI)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259607,7 +259679,7 @@
     },
     {
       "symbol": "P:ja.a(I)V#0",
-      "renamedSymbol": "P:ja.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:DisplayMode.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259618,7 +259690,7 @@
     },
     {
       "symbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
-      "renamedSymbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
+      "renamedSymbol": "P:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -259629,7 +259701,7 @@
     },
     {
       "symbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
-      "renamedSymbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
+      "renamedSymbol": "P:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -259640,7 +259712,7 @@
     },
     {
       "symbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
-      "renamedSymbol": "P:ja.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
+      "renamedSymbol": "P:DisplayMode.a(Ljava/lang/String;ILjava/lang/String;)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -276547,7 +276619,7 @@
     },
     {
       "symbol": "P:nj.a(IILjava/awt/Canvas;I)V#0",
-      "renamedSymbol": "P:nj.a(IILjava/awt/Canvas;I)V#0",
+      "renamedSymbol": "P:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -276558,7 +276630,7 @@
     },
     {
       "symbol": "P:nj.a(IILjava/awt/Canvas;I)V#1",
-      "renamedSymbol": "P:nj.a(IILjava/awt/Canvas;I)V#1",
+      "renamedSymbol": "P:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -276569,7 +276641,7 @@
     },
     {
       "symbol": "P:nj.a(IILjava/awt/Canvas;I)V#2",
-      "renamedSymbol": "P:nj.a(IILjava/awt/Canvas;I)V#2",
+      "renamedSymbol": "P:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -276580,7 +276652,7 @@
     },
     {
       "symbol": "P:nj.a(IILjava/awt/Canvas;I)V#3",
-      "renamedSymbol": "P:nj.a(IILjava/awt/Canvas;I)V#3",
+      "renamedSymbol": "P:nj.drawRasterToCanvas(IILjava/awt/Canvas;I)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -277449,7 +277521,7 @@
     },
     {
       "symbol": "P:ob.a(ILuf;)V#0",
-      "renamedSymbol": "P:ob.a(ILPacketBuffer;)V#0",
+      "renamedSymbol": "P:ob.readPackedScoreRow(ILPacketBuffer;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -277460,7 +277532,7 @@
     },
     {
       "symbol": "P:ob.a(ILuf;)V#1",
-      "renamedSymbol": "P:ob.a(ILPacketBuffer;)V#1",
+      "renamedSymbol": "P:ob.readPackedScoreRow(ILPacketBuffer;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -295313,7 +295385,7 @@
     },
     {
       "symbol": "P:uc.a(I)V#0",
-      "renamedSymbol": "P:uc.clearDeclaredStaticReferences(I)V#0",
+      "renamedSymbol": "P:RadialSelectorWidget.clearDeclaredStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -295324,7 +295396,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#0",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#0",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -295335,7 +295407,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#1",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#1",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -295346,7 +295418,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#2",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#2",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -295357,7 +295429,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#3",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#3",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -295368,7 +295440,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#4",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#4",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -295379,7 +295451,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#5",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#5",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -295390,7 +295462,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#6",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#6",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -295401,7 +295473,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#7",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#7",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#7",
       "originalName": "param7",
       "renamedName": "param7",
       "declaration": {
@@ -295412,7 +295484,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#8",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#8",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#8",
       "originalName": "param8",
       "renamedName": "param8",
       "declaration": {
@@ -295423,7 +295495,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIIIIZI)V#9",
-      "renamedSymbol": "P:uc.a(IIIIIIIIZI)V#9",
+      "renamedSymbol": "P:RadialSelectorWidget.a(IIIIIIIIZI)V#9",
       "originalName": "param9",
       "renamedName": "param9",
       "declaration": {
@@ -295434,7 +295506,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#0",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#0",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -295445,7 +295517,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#1",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#1",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -295456,7 +295528,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#2",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#2",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -295467,7 +295539,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#3",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#3",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -295478,7 +295550,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#4",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#4",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -295489,7 +295561,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#5",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#5",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -295500,7 +295572,7 @@
     },
     {
       "symbol": "P:uc.a(IIIIIILee;)Z#6",
-      "renamedSymbol": "P:uc.pointerPressed(IIIIIILUiComponent;)Z#6",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIIIIILUiComponent;)Z#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -295511,7 +295583,7 @@
     },
     {
       "symbol": "P:uc.a(ILuj;)[Lja;#0",
-      "renamedSymbol": "P:uc.a(ILPlatformTaskDispatcher;)[Lja;#0",
+      "renamedSymbol": "P:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -295522,7 +295594,7 @@
     },
     {
       "symbol": "P:uc.a(ILuj;)[Lja;#1",
-      "renamedSymbol": "P:uc.a(ILPlatformTaskDispatcher;)[Lja;#1",
+      "renamedSymbol": "P:RadialSelectorWidget.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -295533,7 +295605,7 @@
     },
     {
       "symbol": "P:uc.a(Lej;IZI)V#0",
-      "renamedSymbol": "P:uc.a(LMusicTrack;IZI)V#0",
+      "renamedSymbol": "P:RadialSelectorWidget.a(LMusicTrack;IZI)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -295544,7 +295616,7 @@
     },
     {
       "symbol": "P:uc.a(Lej;IZI)V#1",
-      "renamedSymbol": "P:uc.a(LMusicTrack;IZI)V#1",
+      "renamedSymbol": "P:RadialSelectorWidget.a(LMusicTrack;IZI)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -295555,7 +295627,7 @@
     },
     {
       "symbol": "P:uc.a(Lej;IZI)V#2",
-      "renamedSymbol": "P:uc.a(LMusicTrack;IZI)V#2",
+      "renamedSymbol": "P:RadialSelectorWidget.a(LMusicTrack;IZI)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -295566,7 +295638,7 @@
     },
     {
       "symbol": "P:uc.a(Lej;IZI)V#3",
-      "renamedSymbol": "P:uc.a(LMusicTrack;IZI)V#3",
+      "renamedSymbol": "P:RadialSelectorWidget.a(LMusicTrack;IZI)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -301231,7 +301303,7 @@
     },
     {
       "symbol": "P:we.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
-      "renamedSymbol": "P:we.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
+      "renamedSymbol": "P:AsyncUrlDownload.throwUnchecked(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;#0",
       "originalName": "throwable",
       "renamedName": "throwable",
       "declaration": {
@@ -301242,7 +301314,7 @@
     },
     {
       "symbol": "P:we.<init>(Luj;Ljava/net/URL;I)V#0",
-      "renamedSymbol": "P:we.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#0",
+      "renamedSymbol": "P:AsyncUrlDownload.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301253,7 +301325,7 @@
     },
     {
       "symbol": "P:we.<init>(Luj;Ljava/net/URL;I)V#1",
-      "renamedSymbol": "P:we.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#1",
+      "renamedSymbol": "P:AsyncUrlDownload.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -301264,7 +301336,7 @@
     },
     {
       "symbol": "P:we.<init>(Luj;Ljava/net/URL;I)V#2",
-      "renamedSymbol": "P:we.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#2",
+      "renamedSymbol": "P:AsyncUrlDownload.<init>(LPlatformTaskDispatcher;Ljava/net/URL;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -301275,7 +301347,7 @@
     },
     {
       "symbol": "P:we.a(I)V#0",
-      "renamedSymbol": "P:we.a(I)V#0",
+      "renamedSymbol": "P:AsyncUrlDownload.a(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301286,7 +301358,7 @@
     },
     {
       "symbol": "P:we.a(III)I#0",
-      "renamedSymbol": "P:we.a(III)I#0",
+      "renamedSymbol": "P:AsyncUrlDownload.a(III)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301297,7 +301369,7 @@
     },
     {
       "symbol": "P:we.a(III)I#1",
-      "renamedSymbol": "P:we.a(III)I#1",
+      "renamedSymbol": "P:AsyncUrlDownload.a(III)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -301308,7 +301380,7 @@
     },
     {
       "symbol": "P:we.a(III)I#2",
-      "renamedSymbol": "P:we.a(III)I#2",
+      "renamedSymbol": "P:AsyncUrlDownload.a(III)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -301319,7 +301391,7 @@
     },
     {
       "symbol": "P:we.a(Lnc;I)Le;#0",
-      "renamedSymbol": "P:we.a(LRawPcmStream;I)Le;#0",
+      "renamedSymbol": "P:AsyncUrlDownload.a(LRawPcmStream;I)Le;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301330,7 +301402,7 @@
     },
     {
       "symbol": "P:we.a(Lnc;I)Le;#1",
-      "renamedSymbol": "P:we.a(LRawPcmStream;I)Le;#1",
+      "renamedSymbol": "P:AsyncUrlDownload.a(LRawPcmStream;I)Le;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -301341,7 +301413,7 @@
     },
     {
       "symbol": "P:we.a(Z)Z#0",
-      "renamedSymbol": "P:we.a(Z)Z#0",
+      "renamedSymbol": "P:AsyncUrlDownload.pollDownloadCompletion(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301352,7 +301424,7 @@
     },
     {
       "symbol": "P:we.b(I)Luf;#0",
-      "renamedSymbol": "P:we.b(I)LPacketBuffer;#0",
+      "renamedSymbol": "P:AsyncUrlDownload.getDownloadedResponse(I)LPacketBuffer;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -301363,7 +301435,7 @@
     },
     {
       "symbol": "P:we.b(Z)Z#0",
-      "renamedSymbol": "P:we.b(Z)Z#0",
+      "renamedSymbol": "P:AsyncUrlDownload.b(Z)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302247,7 +302319,7 @@
       "original": "TorChallenge.java",
       "renamed": "TorChallenge.java",
       "inputSha256": "75ee103948c5b44b7d6c6b36d6bd8d90cc0cbf95e347b07e992ad199fc73c86c",
-      "outputSha256": "174c1f0ce159c455c3e0d04cfdb447d07c5fdc02ecd8bab19a9ef9f62cf5662b",
+      "outputSha256": "6a72fff9010602cf08cf86940d269759b00b134512b568bf354bcf9b0c0d9fee",
       "edits": [
         {
           "start": 78,
@@ -303200,11 +303272,25 @@
           "renamed": "ProgressMessageDialog"
         },
         {
+          "start": 7185,
+          "end": 7187,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 7202,
           "end": 7204,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 7221,
+          "end": 7223,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 7268,
@@ -303221,6 +303307,13 @@
           "renamed": "SingleChildWidgetContainer"
         },
         {
+          "start": 7332,
+          "end": 7334,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 7378,
           "end": 7380,
           "symbol": "C:ic",
@@ -303228,11 +303321,25 @@
           "renamed": "SingleChildWidgetContainer"
         },
         {
+          "start": 7406,
+          "end": 7408,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 7451,
           "end": 7453,
           "symbol": "C:ic",
           "original": "ic",
           "renamed": "SingleChildWidgetContainer"
+        },
+        {
+          "start": 7479,
+          "end": 7481,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 7524,
@@ -304131,6 +304238,13 @@
           "original": "L68",
           "renamed": "scanLoop5",
           "kind": "label"
+        },
+        {
+          "start": 20346,
+          "end": 20348,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 20383,
@@ -305376,6 +305490,13 @@
           "renamed": "GrowableIntArray"
         },
         {
+          "start": 31330,
+          "end": 31331,
+          "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
+        },
+        {
           "start": 31573,
           "end": 31574,
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
@@ -305444,6 +305565,13 @@
           "symbol": "C:lg",
           "original": "lg",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 32511,
+          "end": 32513,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 32762,
@@ -313054,6 +313182,13 @@
           "renamed": "GameApplet"
         },
         {
+          "start": 79445,
+          "end": 79447,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 79468,
           "end": 79470,
           "symbol": "C:mj",
@@ -314391,6 +314526,13 @@
           "renamed": "ImageProducerRasterBuffer"
         },
         {
+          "start": 83098,
+          "end": 83100,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 83101,
           "end": 83102,
           "symbol": "M:ja.a(I)V",
@@ -314592,6 +314734,13 @@
           "symbol": "M:qh.f(B)V",
           "original": "f",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 83525,
+          "end": 83527,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 83528,
@@ -315110,7 +315259,7 @@
       "original": "a.java",
       "renamed": "a.java",
       "inputSha256": "7d53977633293faac89a03e287fca6e8d25072917e4c7a835d11ac962a896d12",
-      "outputSha256": "b38b10aa6d8b6175e6c330db58f7552320d714b9efdb297de472807d2a4097bd",
+      "outputSha256": "1a76b752101a87709bedbed739b86338de107c071f582d6481e1d37ef8dcbeca",
       "edits": [
         {
           "start": 212,
@@ -315125,6 +315274,20 @@
           "symbol": "C:uf",
           "original": "uf",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 572,
+          "end": 574,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 609,
+          "end": 611,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         }
       ]
     },
@@ -316842,7 +317005,7 @@
       "original": "aj.java",
       "renamed": "aj.java",
       "inputSha256": "3b1290d2441a3404820e0c01f7f554517e76c30ec912591432e3d982d9cc1b95",
-      "outputSha256": "1fcf356a69ac5c6a4b1d6bf9e9ec8cff08d3e14df10a86abbf8819d9a6157995",
+      "outputSha256": "5743f423c4130abad809a94e8936f185e86a6c2f46b8a429bb78ffb51f665238",
       "edits": [
         {
           "start": 66,
@@ -317027,6 +317190,13 @@
           "renamed": "readString"
         },
         {
+          "start": 5509,
+          "end": 5510,
+          "symbol": "M:ob.a(ILuf;)V",
+          "original": "a",
+          "renamed": "readPackedScoreRow"
+        },
+        {
           "start": 5584,
           "end": 5586,
           "symbol": "C:dd",
@@ -317048,6 +317218,13 @@
           "renamed": "StandardContentDialog"
         },
         {
+          "start": 5640,
+          "end": 5642,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 5704,
           "end": 5706,
           "symbol": "C:dd",
@@ -317067,6 +317244,13 @@
           "symbol": "C:jf",
           "original": "jf",
           "renamed": "StandardContentDialog"
+        },
+        {
+          "start": 5769,
+          "end": 5771,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 5961,
@@ -317361,7 +317545,7 @@
       "original": "ak.java",
       "renamed": "SecondaryNodeDeque.java",
       "inputSha256": "05a41adb8e9335092ca494b52551371c9e967815fd16c99014691bd5ee1079ac",
-      "outputSha256": "b4540ee808a35b44e44e5d7f176a01d9f6d98cba324c954221459698fb4aab14",
+      "outputSha256": "be27bb62b07ddbfc636761751aee4a6e20115f0f1b8fda2824cdb8372852cf00",
       "edits": [
         {
           "start": 71,
@@ -317495,6 +317679,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 1148,
+          "end": 1150,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1196,
@@ -318064,7 +318255,7 @@
       "original": "b.java",
       "renamed": "ModalDialog.java",
       "inputSha256": "284b512fe6a774505cffa4d6ed5fbbf4dc44f297ef7de5034370668f5abd9a8d",
-      "outputSha256": "403a60bd9a5122c83c8066c8f18cdaa629272a9f2e45a3359e9b51a5f1c09534",
+      "outputSha256": "c5da93740746fe8267955a9fb0d333ad4320f50f2ab99ef2cd6ffc28499f3d1b",
       "edits": [
         {
           "start": 53,
@@ -318394,6 +318585,13 @@
           "symbol": "M:qg.a(IIII)V",
           "original": "a",
           "renamed": "intersectClip"
+        },
+        {
+          "start": 2865,
+          "end": 2867,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2892,
@@ -321887,7 +322085,7 @@
       "original": "bh.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "1db95eb7c78ad041af46b67ac377284b3151405445605c25016af3cf1971bb41",
-      "outputSha256": "4392808f60d6199edc33a6ec08a0f441894877886befa360ee91269f83380d37",
+      "outputSha256": "8fc3584f37cc835eff0616ee3aab14680fbc98178827238f1c071cce8cdb9e3a",
       "edits": [
         {
           "start": 50,
@@ -322210,6 +322408,13 @@
           "symbol": "C:bc",
           "original": "bc",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 11339,
+          "end": 11341,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 11945,
@@ -323366,7 +323571,7 @@
       "original": "cb.java",
       "renamed": "cb.java",
       "inputSha256": "173a17ade6f72d851c8b6badc33b39cfbd36c2996ea7b4c4f6541fd22d1b9394",
-      "outputSha256": "fe1f6a1acfe777537b167c9f35aa65fbe44bad9e42b217b3cb42721ed83db7c9",
+      "outputSha256": "1b54ef7c23cc6bfd24b325b5ea814aa0cf4adda727a16c4539600e0f08684023",
       "edits": [
         {
           "start": 232,
@@ -323556,6 +323761,13 @@
           "symbol": "F:qe.field_F:I",
           "original": "field_F",
           "renamed": "type"
+        },
+        {
+          "start": 2875,
+          "end": 2877,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 2901,
@@ -325496,7 +325708,7 @@
       "original": "ck.java",
       "renamed": "ck.java",
       "inputSha256": "3eb9b6c69130f8c56b4ecd2e88476c0683d70b1beb8a21961695b5df4cd72358",
-      "outputSha256": "a23371aecb3dc486036c8d2411641cc915dd1d71066635bbcb71b6edd6494b37",
+      "outputSha256": "a89c0a2d72ebff33b06b82546eb944405be4dcda33637c844ab5cc8a759cb130",
       "edits": [
         {
           "start": 159,
@@ -325511,6 +325723,13 @@
           "symbol": "M:ck.b(I)V",
           "original": "b",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 648,
+          "end": 650,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 667,
@@ -325771,7 +325990,7 @@
       "original": "d.java",
       "renamed": "GameClientBase.java",
       "inputSha256": "8443c19d2c67381a8acc39347a187416244edea6f4af87a7cd41d41afb5a08f3",
-      "outputSha256": "f97fb4504185a67ef43a49f0a57369d2510dddf7b943c4985ad847f6fb889cca",
+      "outputSha256": "dc4dacd43bf972df52107f2c3dad26af3b838d9ab840d1e44c440a0da0ea244c",
       "edits": [
         {
           "start": 53,
@@ -325996,6 +326215,13 @@
           "symbol": "C:kc",
           "original": "kc",
           "renamed": "ConfirmedEmailAvailabilityValidator"
+        },
+        {
+          "start": 4021,
+          "end": 4023,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 4455,
@@ -326299,11 +326525,25 @@
           "renamed": "IntrusiveDeque"
         },
         {
+          "start": 6687,
+          "end": 6689,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 6732,
           "end": 6733,
           "symbol": "C:v",
           "original": "v",
           "renamed": "ResizableModalDialog"
+        },
+        {
+          "start": 6759,
+          "end": 6761,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 6771,
@@ -326726,6 +326966,13 @@
           "renamed": "initializePacketLengths"
         },
         {
+          "start": 12920,
+          "end": 12922,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 12960,
           "end": 12961,
           "symbol": "M:d.a(BILjava/lang/String;)V",
@@ -327055,11 +327302,32 @@
           "renamed": "reloadAppletPage"
         },
         {
+          "start": 17859,
+          "end": 17861,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 17862,
           "end": 17864,
           "symbol": "C:sh",
           "original": "sh",
           "renamed": "ArchiveRequest"
+        },
+        {
+          "start": 17982,
+          "end": 17983,
+          "symbol": "M:we.a(Z)Z",
+          "original": "a",
+          "renamed": "pollDownloadCompletion"
+        },
+        {
+          "start": 18028,
+          "end": 18029,
+          "symbol": "M:we.b(I)Luf;",
+          "original": "b",
+          "renamed": "getDownloadedResponse"
         },
         {
           "start": 18177,
@@ -329164,7 +329432,7 @@
       "original": "de.java",
       "renamed": "de.java",
       "inputSha256": "14ceb701c91b6007fd96524df89d31fc16854ce6433bb63118652c5278687984",
-      "outputSha256": "481a6f2aeec6d17fec849a81c9d4495b77bb2325d48ecb308c621b360958a9d1",
+      "outputSha256": "efa55e18a33337787dc8e359a72a4f40e58e29bd71a13d74979917a69d5a8ad4",
       "edits": [
         {
           "start": 66,
@@ -329557,6 +329825,13 @@
           "symbol": "C:ma",
           "original": "ma",
           "renamed": "TextFieldValidator"
+        },
+        {
+          "start": 5037,
+          "end": 5039,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 5048,
@@ -336505,7 +336780,7 @@
       "original": "e.java",
       "renamed": "e.java",
       "inputSha256": "9a7ffd6de76c30c1824b1889e61459f807b8532601a2b67b9067a4520f374a60",
-      "outputSha256": "80c3ea9ebd89d4cc13e8c7cb6318e191a8eac70f5ce0dd036ad88b61de32bcff",
+      "outputSha256": "04bbe3d266decf0ef69814f8ca2330e9a4ee92516f5ea52ed1abf97bcc8f6526",
       "edits": [
         {
           "start": 81,
@@ -336585,11 +336860,25 @@
           "renamed": "Sprite"
         },
         {
+          "start": 1365,
+          "end": 1367,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1386,
           "end": 1393,
           "symbol": "F:tg.field_q:I",
           "original": "field_q",
           "renamed": "fullWidth"
+        },
+        {
+          "start": 1421,
+          "end": 1423,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1442,
@@ -336599,11 +336888,25 @@
           "renamed": "fullHeight"
         },
         {
+          "start": 1468,
+          "end": 1470,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1489,
           "end": 1496,
           "symbol": "F:tg.field_q:I",
           "original": "field_q",
           "renamed": "fullWidth"
+        },
+        {
+          "start": 1536,
+          "end": 1538,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1557,
@@ -336613,11 +336916,25 @@
           "renamed": "fullWidth"
         },
         {
+          "start": 1603,
+          "end": 1605,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1624,
           "end": 1631,
           "symbol": "F:tg.field_v:I",
           "original": "field_v",
           "renamed": "fullHeight"
+        },
+        {
+          "start": 1656,
+          "end": 1658,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1677,
@@ -336695,6 +337012,13 @@
           "symbol": "F:qg.field_f:I",
           "original": "field_f",
           "renamed": "height"
+        },
+        {
+          "start": 1887,
+          "end": 1889,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1908,
@@ -337293,7 +337617,7 @@
       "original": "ed.java",
       "renamed": "IsaacRandom.java",
       "inputSha256": "dfe610111ca4c554ad3747810e79bed2296ad0a374c0b2c2b815533ad81977e2",
-      "outputSha256": "b1fdb9550da6495d3091ef8e5aa4c9448c6241d30ff01a1204d64b8355300b4f",
+      "outputSha256": "29ead5dc2198fcf82403e8a5dd40c7a1a161c29af0f913c86b5b4326bfae09ad",
       "edits": [
         {
           "start": 50,
@@ -337469,6 +337793,48 @@
           "symbol": "F:qe.field_o:I",
           "original": "field_o",
           "renamed": "x"
+        },
+        {
+          "start": 8090,
+          "end": 8092,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 8120,
+          "end": 8122,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 8133,
+          "end": 8135,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 8339,
+          "end": 8341,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 8369,
+          "end": 8371,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 8485,
+          "end": 8487,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 8926,
@@ -347666,7 +348032,7 @@
       "original": "fd.java",
       "renamed": "IterableNodeHashTable.java",
       "inputSha256": "9b855bed19c9f3892215e0e8040850f7d431b9db04dd7121bfaa6ccb7627b385",
-      "outputSha256": "8eb2f77f96e2335c30d415a30f6a4761b2011485d638d2397554cd3249be1a30",
+      "outputSha256": "21a896520c2ac0d2e5bd61f500f3b60566baa207980068f8040ca6d1fd1dab7a",
       "edits": [
         {
           "start": 71,
@@ -348248,6 +348614,13 @@
           "symbol": "M:nc.e(II)V",
           "original": "e",
           "renamed": "setLoopBounds"
+        },
+        {
+          "start": 7202,
+          "end": 7204,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 7207,
@@ -350117,7 +350490,7 @@
       "original": "fl.java",
       "renamed": "SocketArchiveNetworkClient.java",
       "inputSha256": "cffd8e42d736293ee0a4fea57b080e51ec05e73fcec7de05e21568892d10eff0",
-      "outputSha256": "b039397b1bedb4ddc5467cb68e4fcf97ecbbc8c94c3c70f852342b42b27fa082",
+      "outputSha256": "fe8728966958a5738b702304648fea3cb2450afda42122c0680f6f0ed8f8a8d9",
       "edits": [
         {
           "start": 69,
@@ -350419,6 +350792,13 @@
           "symbol": "C:lg",
           "original": "lg",
           "renamed": "TextLayout"
+        },
+        {
+          "start": 6296,
+          "end": 6298,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 6371,
@@ -351035,7 +351415,7 @@
       "original": "g.java",
       "renamed": "g.java",
       "inputSha256": "d0401d2ec242bda136dfbf5e4a2b764590f634616ec85e4b0e69defc21fc5a2a",
-      "outputSha256": "111de2f602d28c23361b1a3375c5f9d4582b58662f71f8466a1e36aa0cb526d6",
+      "outputSha256": "fec9cea1e825b0d692d5fb6b7ea5a0e9629322238652af3a5bf861b70b60f3e9",
       "edits": [
         {
           "start": 63,
@@ -351127,6 +351507,27 @@
           "symbol": "C:ee",
           "original": "ee",
           "renamed": "UiComponent"
+        },
+        {
+          "start": 3507,
+          "end": 3509,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3802,
+          "end": 3804,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3816,
+          "end": 3818,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3840,
@@ -352815,7 +353216,7 @@
       "original": "gj.java",
       "renamed": "gj.java",
       "inputSha256": "451f65d50d492b3b3f3bd31e99abda37bb507fb26268443a3405e480c5cf0911",
-      "outputSha256": "ee82a3cfd2543096adf15d446e8908080d55623bcf908ee1f780809e491595ce",
+      "outputSha256": "30b94ca886586b90e7cfa09d5c11dd991fb2a880955d66303bc49ae596a9a7c4",
       "edits": [
         {
           "start": 91,
@@ -353180,6 +353581,13 @@
           "symbol": "C:nd",
           "original": "nd",
           "renamed": "RandomAccessCacheFile"
+        },
+        {
+          "start": 6555,
+          "end": 6557,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 6617,
@@ -353763,6 +354171,13 @@
           "renamed": "DebouncedFieldValidator"
         },
         {
+          "start": 13199,
+          "end": 13201,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 13289,
           "end": 13291,
           "symbol": "C:dg",
@@ -353840,11 +354255,25 @@
           "renamed": "MatchingFieldValidator"
         },
         {
+          "start": 14214,
+          "end": 14216,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 14280,
           "end": 14282,
           "symbol": "C:dg",
           "original": "dg",
           "renamed": "AccountRegistrationPanel"
+        },
+        {
+          "start": 14603,
+          "end": 14605,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 14636,
@@ -354296,7 +354725,7 @@
       "original": "ha.java",
       "renamed": "IntrusiveNodeHashTable.java",
       "inputSha256": "14542734e81d39c159cd2737808f01627bbd2799eaa38c1184bae45e17f9139b",
-      "outputSha256": "68871df47fbea58a17301dd4e2bd513fa6f6bb5c9f5dfb2475bfd2dd99d53b54",
+      "outputSha256": "87ede892733f3733217b26d29e57b92acac8748cc8ac1bab520741a2831b85f1",
       "edits": [
         {
           "start": 50,
@@ -354376,6 +354805,13 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 1086,
+          "end": 1088,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 1221,
           "end": 1223,
           "symbol": "C:sl",
@@ -354388,6 +354824,13 @@
           "symbol": "C:sl",
           "original": "sl",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 1367,
+          "end": 1369,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1714,
@@ -357820,7 +358263,7 @@
       "original": "hk.java",
       "renamed": "hk.java",
       "inputSha256": "73727c7689fd3019ae2fb1faab02afd31ae11802366d55935ae484a5f03f6734",
-      "outputSha256": "34a81d5e64ebdba1b9ffc640a55522fe41d9e5dd1d99648d214f284743eb8564",
+      "outputSha256": "32201232c9feac013a817ffbe5cc68056373b53f3a7adc8e04e8de7d3d79a108",
       "edits": [
         {
           "start": 407,
@@ -357928,6 +358371,13 @@
           "renamed": "IntrusiveNode"
         },
         {
+          "start": 1877,
+          "end": 1879,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1882,
           "end": 1884,
           "symbol": "C:tg",
@@ -357954,6 +358404,13 @@
           "symbol": "C:da",
           "original": "da",
           "renamed": "IntrusiveNode"
+        },
+        {
+          "start": 2214,
+          "end": 2216,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2219,
@@ -358734,7 +359191,7 @@
       "original": "ib.java",
       "renamed": "DisplayNameSelectionPanel.java",
       "inputSha256": "0f34130e8b761c81b1a79e70ef61e28c9fe5fe33bfeb7b7fcf0a952595735974",
-      "outputSha256": "e233267daa2e7aef230d7a1a95cc7b507a3cd3921ffbe76ea9c96049ddffe510",
+      "outputSha256": "d23519bc32823faaf3d4ea19f7956e170b86a355a9f3d4ed7f52b9fd945df1d7",
       "edits": [
         {
           "start": 50,
@@ -358835,6 +359292,13 @@
           "renamed": "ResizableModalDialog"
         },
         {
+          "start": 934,
+          "end": 935,
+          "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
+        },
+        {
           "start": 1028,
           "end": 1030,
           "symbol": "C:il",
@@ -358847,6 +359311,13 @@
           "symbol": "C:ll",
           "original": "ll",
           "renamed": "FullscreenNoticeType"
+        },
+        {
+          "start": 1132,
+          "end": 1133,
+          "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 1347,
@@ -358910,6 +359381,55 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 4901,
+          "end": 4903,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 4968,
+          "end": 4970,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 5415,
+          "end": 5417,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 5464,
+          "end": 5466,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 5829,
+          "end": 5831,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 5860,
+          "end": 5862,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 6031,
+          "end": 6033,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 6540,
@@ -361287,7 +361807,7 @@
       "original": "ih.java",
       "renamed": "GuestPlayConfirmationForm.java",
       "inputSha256": "67677d80b53b1f20a116e36450fc271373b113bfed172290ae57ce7c3d5b4a9e",
-      "outputSha256": "fcca28e09abb2d4839964e482bd8aa77698ee1cc46b176c23b86d64215e6d8c2",
+      "outputSha256": "b435c7d8ff59c7d8baa30eff13eb2fe3fe354f473278a3e09244b4e0b4bfddc1",
       "edits": [
         {
           "start": 50,
@@ -361568,6 +362088,13 @@
           "symbol": "C:ng",
           "original": "ng",
           "renamed": "InteractiveWidget"
+        },
+        {
+          "start": 3493,
+          "end": 3495,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 3517,
@@ -363790,7 +364317,7 @@
       "original": "il.java",
       "renamed": "EmailFormatValidator.java",
       "inputSha256": "a3237282a7dd8169c3d3afe74831b76b8c18bc72d9cdbcad99ae5d2f478791ff",
-      "outputSha256": "a7a39dc1c420286d38772fc967f12215e5fa487b811119178857647f60cac77e",
+      "outputSha256": "e9ef72750720d05ebff9c672cc23b2ea4463716f2fc6c44cd15cab685449a8dc",
       "edits": [
         {
           "start": 50,
@@ -364003,6 +364530,13 @@
           "renamed": "LabeledWidgetContainer"
         },
         {
+          "start": 6318,
+          "end": 6319,
+          "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
+        },
+        {
           "start": 6424,
           "end": 6425,
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
@@ -364049,10 +364583,17 @@
     },
     {
       "original": "ja.java",
-      "renamed": "ja.java",
+      "renamed": "DisplayMode.java",
       "inputSha256": "c7c8ac9e4ddda35a66978066d343e4f6fb61edebc0a9abe47bc8d2e68914d943",
-      "outputSha256": "95813bcaf3b778ddfabaffa6c06c92d5272ad024c5dbae120036641a098e730c",
+      "outputSha256": "536722d8180a33fc6f3457bda1c6cf360211ea8dd16fdb3173fbe8bba7f2c5f9",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
         {
           "start": 574,
           "end": 575,
@@ -364073,6 +364614,13 @@
           "symbol": "M:df.a(Ljava/lang/String;CLjava/lang/String;B)Ljava/lang/String;",
           "original": "a",
           "renamed": "replaceCharacter"
+        },
+        {
+          "start": 1353,
+          "end": 1355,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2203,
@@ -378765,8 +379313,15 @@
       "original": "kf.java",
       "renamed": "kf.java",
       "inputSha256": "bc8524347623311139fafa00e57acae88e21e80f5d3c5396e70a61522a62842c",
-      "outputSha256": "e446838e0716b5cf88e47414fac21a9022e590b6c3e47f8215f2ecac24fc52a7",
+      "outputSha256": "d2799536009758e4d2c75b8152d37092705056af532a260575c119638cbb14d2",
       "edits": [
+        {
+          "start": 540,
+          "end": 542,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
         {
           "start": 880,
           "end": 882,
@@ -380017,7 +380572,7 @@
       "original": "kj.java",
       "renamed": "DequeWidgetContainer.java",
       "inputSha256": "6883ffcbdcb564cc3be029582d31209ced21c02c3bb790812bb74cb75656ff89",
-      "outputSha256": "01728d5b6b6ba7009aee4106a9e97fadc7be581ca77e2df99a77547ed3939de1",
+      "outputSha256": "33b8346d7066284f9941b58439e5e6eec0ea377fe5d64838a14e422baeebcbe9",
       "edits": [
         {
           "start": 65,
@@ -380167,6 +380722,13 @@
           "renamed": "ConfirmedEmailAvailabilityValidator"
         },
         {
+          "start": 2545,
+          "end": 2547,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 2607,
           "end": 2608,
           "symbol": "C:b",
@@ -380181,11 +380743,39 @@
           "renamed": "CrossfadingMidiPcmStream"
         },
         {
+          "start": 2630,
+          "end": 2632,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 2653,
           "end": 2655,
           "symbol": "C:di",
           "original": "di",
           "renamed": "CachedArchiveSource"
+        },
+        {
+          "start": 2677,
+          "end": 2679,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2700,
+          "end": 2702,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2713,
+          "end": 2715,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2878,
@@ -384055,7 +384645,7 @@
       "original": "lg.java",
       "renamed": "TextLayout.java",
       "inputSha256": "0e8776bd3015a3017e0300c9a9d0f92c06dce9e9032926c0f2aa1bf28cfc271b",
-      "outputSha256": "a2b9c8c535819fb270c870c73277b803e2d325889cadfc5380ed3eb829c417fd",
+      "outputSha256": "62b0a2028a0eef555d28572445263c8a789e56c60f487b2cd6013d0bc449e22c",
       "edits": [
         {
           "start": 53,
@@ -384287,6 +384877,13 @@
           "symbol": "C:ej",
           "original": "ej",
           "renamed": "MusicTrack"
+        },
+        {
+          "start": 8637,
+          "end": 8639,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 8752,
@@ -387029,7 +387626,7 @@
       "original": "m.java",
       "renamed": "GrowableIntArray.java",
       "inputSha256": "59c7d6a8be865ae77cd368b5bdd4984659ac461bb70de226195a9edf87b88ceb",
-      "outputSha256": "14bb6035848f876c4ada80a0c1c3e29e88529eb178f49f754d413529d72a0fe7",
+      "outputSha256": "3278352be209cbc7d8a0c72462ab26b0d96af53bd85f4ea2cea72ee710581da0",
       "edits": [
         {
           "start": 50,
@@ -387242,6 +387839,13 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 4276,
+          "end": 4278,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 4314,
           "end": 4316,
           "symbol": "C:ui",
@@ -387275,6 +387879,13 @@
           "symbol": "C:sl",
           "original": "sl",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 4917,
+          "end": 4919,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 4977,
@@ -387368,6 +387979,13 @@
           "renamed": "stringWidth"
         },
         {
+          "start": 6544,
+          "end": 6546,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 6618,
           "end": 6620,
           "symbol": "C:ib",
@@ -387387,6 +388005,13 @@
           "symbol": "M:eg.a(Ljava/lang/String;)I",
           "original": "a",
           "renamed": "stringWidth"
+        },
+        {
+          "start": 6679,
+          "end": 6681,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 6713,
@@ -389508,7 +390133,7 @@
       "original": "mh.java",
       "renamed": "mh.java",
       "inputSha256": "467908c8bdc08d838da2d6cf8f945f899d68bf5e892a30bc6c72cedfc4380ab6",
-      "outputSha256": "a2a228e9c8a0ec5f9db7d52dc895785748b229aad59548b35d698a992db0eb70",
+      "outputSha256": "cc20399ecb074d4c3bfb595a180e02b32043b0ca6e637a7ae2ddfa90ae9d2de1",
       "edits": [
         {
           "start": 222,
@@ -389623,6 +390248,13 @@
           "renamed": "DefaultTextWidgetRenderer"
         },
         {
+          "start": 5983,
+          "end": 5985,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 6763,
           "end": 6764,
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
@@ -389727,7 +390359,7 @@
       "original": "mj.java",
       "renamed": "GameKeyHandler.java",
       "inputSha256": "6a3b5ee51cdb1de481428753a1b05339ebb41c74403c796c6edc3d5e5e60ef08",
-      "outputSha256": "38e61f8dba3135e5473e874331e9f83dfd37ebde07092b38fe3361c1121b08b8",
+      "outputSha256": "ea64eef74cee233b65a7dcabf112eb0659df3e7543eb6f0bcb7ce5d5e3eec674",
       "edits": [
         {
           "start": 50,
@@ -389763,6 +390395,13 @@
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 619,
+          "end": 621,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 649,
@@ -389910,6 +390549,13 @@
           "symbol": "C:b",
           "original": "b",
           "renamed": "ModalDialog"
+        },
+        {
+          "start": 4969,
+          "end": 4971,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 5007,
@@ -390732,7 +391378,7 @@
       "original": "na.java",
       "renamed": "na.java",
       "inputSha256": "8cba991944190fe3fe75577c3623dfb118b665185a4e5579f2c675ed14948777",
-      "outputSha256": "e5a28ca758096a0a027fc79e70a430a0961006cb09780f8e3bf1d075115ca9b7",
+      "outputSha256": "629f1b5f65c06a9a4548ddcc01a7f95477ede3e0b26b673f57246919c37437ac",
       "edits": [
         {
           "start": 96,
@@ -390880,6 +391526,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 2451,
+          "end": 2453,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2660,
@@ -394470,7 +395123,7 @@
       "original": "nh.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "d81444d63d552398a4fb9e189b5dbd0681146fee5c21c02c9061951d374c4b2f",
-      "outputSha256": "33142c0346920359d1a93a5a307808b16a0bc4a694af1add95c0bfcaca007dd8",
+      "outputSha256": "299b98ff77379f82e7541d5395825b8508e395815c6f7c0bc6ae94d89746031c",
       "edits": [
         {
           "start": 50,
@@ -394893,6 +395546,13 @@
           "renamed": "EditableTextField"
         },
         {
+          "start": 6476,
+          "end": 6478,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 6506,
           "end": 6508,
           "symbol": "C:nh",
@@ -395242,7 +395902,7 @@
       "original": "nj.java",
       "renamed": "nj.java",
       "inputSha256": "a8cbedf75817b35d7992af8184c9e7220cf1b02c647a672a864f98506feb56fd",
-      "outputSha256": "859fe29a9824dd81ae5286dbafde8894f4cd6873d323e45b8df0b3a8581600a7",
+      "outputSha256": "fdae399abfd1a64e615894f1ebb9f67925d7bfbe8747ff45cca0f884bc668f2f",
       "edits": [
         {
           "start": 96,
@@ -395768,6 +396428,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 6428,
+          "end": 6429,
+          "symbol": "M:nj.a(IILjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 6617,
@@ -397497,7 +398164,7 @@
       "original": "ob.java",
       "renamed": "ob.java",
       "inputSha256": "5a85b55e73781eb2f66956ffb9422dc6ef98b6b2d929101fe47e4753e14c8a49",
-      "outputSha256": "0939eeba86082383c6732392e1eecccba65704f6767649f393a923f0fdee85a1",
+      "outputSha256": "fafe21080ee7e090bef66bae6d7802c8e9200fa1d28c55d6b655eb22b3f57af0",
       "edits": [
         {
           "start": 281,
@@ -397584,6 +398251,13 @@
           "renamed": "close"
         },
         {
+          "start": 3228,
+          "end": 3229,
+          "symbol": "M:ob.a(ILuf;)V",
+          "original": "a",
+          "renamed": "readPackedScoreRow"
+        },
+        {
           "start": 3242,
           "end": 3244,
           "symbol": "C:uf",
@@ -397640,6 +398314,27 @@
           "renamed": "readUnsignedByte"
         },
         {
+          "start": 3794,
+          "end": 3796,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3852,
+          "end": 3854,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3865,
+          "end": 3867,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 3886,
           "end": 3887,
           "symbol": "M:uf.j(I)I",
@@ -397659,6 +398354,20 @@
           "symbol": "C:jf",
           "original": "jf",
           "renamed": "StandardContentDialog"
+        },
+        {
+          "start": 4014,
+          "end": 4016,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 4027,
+          "end": 4029,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 4076,
@@ -401462,7 +402171,7 @@
       "original": "oj.java",
       "renamed": "oj.java",
       "inputSha256": "b192b8b6f715ffcd53f7fc6115f76184479910602ea9180eb0bcfc10c7a26875",
-      "outputSha256": "7ad031443bea27f72ce43fd96b3a78afde47498410a4f30af1de0100a698ba19",
+      "outputSha256": "7c22579b6aecdff8a006f02d26ceef4438fc965ee70767f2820323faaa88d121",
       "edits": [
         {
           "start": 92,
@@ -401589,6 +402298,13 @@
           "symbol": "C:dl",
           "original": "dl",
           "renamed": "MusicPatchNode"
+        },
+        {
+          "start": 2542,
+          "end": 2544,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 2625,
@@ -406610,6 +407326,13 @@
           "renamed": "MusicPatchNode"
         },
         {
+          "start": 104288,
+          "end": 104290,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 104361,
           "end": 104363,
           "symbol": "C:dl",
@@ -407687,7 +408410,7 @@
       "original": "ol.java",
       "renamed": "ol.java",
       "inputSha256": "9052359415d863de47c1555d0171b0153abc02ffdf949e4332f7649377ad9c7b",
-      "outputSha256": "6ddb94edf738f50b46004dda1ac77f6e525b49370836e72c83808c5542f002f4",
+      "outputSha256": "f1a45496a916087cda22c0306304f3249a24228c6481379c2148e16e5ad9deb5",
       "edits": [
         {
           "start": 471,
@@ -407723,6 +408446,13 @@
           "symbol": "C:fe",
           "original": "fe",
           "renamed": "PcmSample"
+        },
+        {
+          "start": 1215,
+          "end": 1217,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1220,
@@ -407807,7 +408537,7 @@
       "original": "p.java",
       "renamed": "p.java",
       "inputSha256": "0b32856281fb78e6c38c15d808562d1406bd056857b426cddc5f24d97ddcf96f",
-      "outputSha256": "e1335ccb60b566dcb7599f99cce6e7af631e9b7f60a12a14a3912c5ca50f3504",
+      "outputSha256": "17cbec5d1966d9ee7c376b5938b863be854b685255df370176cbb00ab3645709",
       "edits": [
         {
           "start": 275,
@@ -408125,6 +408855,20 @@
           "renamed": "payload"
         },
         {
+          "start": 4330,
+          "end": 4332,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 4356,
+          "end": 4358,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 4369,
           "end": 4371,
           "symbol": "C:md",
@@ -408200,6 +408944,20 @@
           "symbol": "C:sl",
           "original": "sl",
           "renamed": "IntrusiveDeque"
+        },
+        {
+          "start": 4997,
+          "end": 4999,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 5023,
+          "end": 5025,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 5036,
@@ -409127,7 +409885,7 @@
       "original": "pd.java",
       "renamed": "GameScreen.java",
       "inputSha256": "1fc4b6a63dfb1422e8f73d2aef6f3a3d86b163dd84b569f0812d5d481661368f",
-      "outputSha256": "6e9a7c3b0dd3cfbd67861c9adbc69ace0b81945bbb556fd21de6192e80af08f1",
+      "outputSha256": "19566e7cd4a37deb46ed0235a9c96df6ca7b3644f981c9532b1ee37c780cbfb3",
       "edits": [
         {
           "start": 50,
@@ -411172,6 +411930,13 @@
           "renamed": "drawNineSlice"
         },
         {
+          "start": 27213,
+          "end": 27215,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 27251,
           "end": 27253,
           "symbol": "C:qg",
@@ -412278,6 +413043,13 @@
           "renamed": "drawNineSlice"
         },
         {
+          "start": 54618,
+          "end": 54620,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 54652,
           "end": 54654,
           "symbol": "C:qg",
@@ -412486,6 +413258,13 @@
           "symbol": "M:ka.b(III)V",
           "original": "b",
           "renamed": "drawAdditiveWithIntensity"
+        },
+        {
+          "start": 56878,
+          "end": 56880,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 56930,
@@ -413928,6 +414707,13 @@
           "symbol": "C:sh",
           "original": "sh",
           "renamed": "ArchiveRequest"
+        },
+        {
+          "start": 93449,
+          "end": 93451,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 93776,
@@ -417112,6 +417898,13 @@
           "renamed": "DebouncedFieldValidator"
         },
         {
+          "start": 191953,
+          "end": 191955,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 191970,
           "end": 191972,
           "symbol": "C:lj",
@@ -417602,6 +418395,13 @@
           "renamed": "drawNineSlice"
         },
         {
+          "start": 199012,
+          "end": 199014,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 199179,
           "end": 199181,
           "symbol": "C:qg",
@@ -417747,6 +418547,13 @@
           "symbol": "C:bg",
           "original": "bg",
           "renamed": "LabeledWidgetContainer"
+        },
+        {
+          "start": 200654,
+          "end": 200656,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 200743,
@@ -418022,6 +418829,13 @@
           "renamed": "ValidationStatusWidget"
         },
         {
+          "start": 203419,
+          "end": 203421,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 203481,
           "end": 203483,
           "symbol": "C:cd",
@@ -418246,6 +419060,34 @@
           "renamed": "drawTransparent"
         },
         {
+          "start": 205253,
+          "end": 205255,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 205389,
+          "end": 205391,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 205525,
+          "end": 205527,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 205662,
+          "end": 205664,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 205737,
           "end": 205739,
           "symbol": "C:tf",
@@ -418372,6 +419214,13 @@
           "renamed": "ValidationStatusWidget"
         },
         {
+          "start": 206987,
+          "end": 206989,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 207083,
           "end": 207085,
           "symbol": "C:ka",
@@ -418496,6 +419345,34 @@
           "symbol": "M:ka.g(II)V",
           "original": "g",
           "renamed": "drawTransparent"
+        },
+        {
+          "start": 207920,
+          "end": 207922,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 208056,
+          "end": 208058,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 208192,
+          "end": 208194,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 208329,
+          "end": 208331,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 208404,
@@ -421641,6 +422518,27 @@
           "renamed": "screenId"
         },
         {
+          "start": 251671,
+          "end": 251673,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 251749,
+          "end": 251751,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 252014,
+          "end": 252016,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 252054,
           "end": 252061,
           "symbol": "F:pd.field_e:I",
@@ -421653,6 +422551,13 @@
           "symbol": "F:pd.field_e:I",
           "original": "field_e",
           "renamed": "screenId"
+        },
+        {
+          "start": 252310,
+          "end": 252312,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 252444,
@@ -422486,6 +423391,13 @@
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 269080,
+          "end": 269082,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 269139,
@@ -424930,7 +425842,7 @@
       "original": "pj.java",
       "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "4f0fbe961a4779e69ab88265395858d695871a6954a4d2a80d97907ed182e56d",
-      "outputSha256": "684eead189e2d95df6674b6305f5202e4a07ac345b0eda020f91d1901f38a27f",
+      "outputSha256": "ea86f8d34edad5718f8b4ca01fa4a602c6bad036097c7117e4fc461a1631d173",
       "edits": [
         {
           "start": 50,
@@ -424938,6 +425850,13 @@
           "symbol": "C:pj",
           "original": "pj",
           "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "symbol": "C:rg",
+          "original": "rg",
+          "renamed": "AudioBackendMarker"
         },
         {
           "start": 180,
@@ -426079,7 +426998,7 @@
       "original": "qe.java",
       "renamed": "LevelEntity.java",
       "inputSha256": "93703e6086d35cd924a14524fb5b822fe6102969f6cdd5e6c63214f8b95cb2a8",
-      "outputSha256": "55c5c1e37eda751a79427d0fd4e47906131a6fc53d0a7c723200d195b4a589ae",
+      "outputSha256": "0b02ecae00950e1109e5e41ed371e3d51455c36be4ce2de9a38b01c6358b7a5a",
       "edits": [
         {
           "start": 50,
@@ -428199,6 +429118,13 @@
           "renamed": "wrapException"
         },
         {
+          "start": 62534,
+          "end": 62536,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 63140,
           "end": 63142,
           "symbol": "C:mj",
@@ -429006,6 +429932,13 @@
           "renamed": "x"
         },
         {
+          "start": 86604,
+          "end": 86606,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 87478,
           "end": 87480,
           "symbol": "C:qe",
@@ -429699,6 +430632,13 @@
           "renamed": "AccountNameAvailabilityValidator"
         },
         {
+          "start": 110475,
+          "end": 110477,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 110547,
           "end": 110548,
           "symbol": "C:i",
@@ -429865,6 +430805,13 @@
           "symbol": "C:i",
           "original": "i",
           "renamed": "AccountNameAvailabilityValidator"
+        },
+        {
+          "start": 111393,
+          "end": 111395,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 111414,
@@ -430698,6 +431645,13 @@
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 133761,
+          "end": 133763,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 135176,
@@ -432109,6 +433063,13 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 199388,
+          "end": 199390,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 199414,
           "end": 199421,
           "symbol": "F:qe.field_V:I",
@@ -432557,11 +433518,200 @@
           "renamed": "ArchiveSourceManager"
         },
         {
+          "start": 222257,
+          "end": 222259,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 222670,
+          "end": 222672,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 223057,
+          "end": 223059,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 223847,
+          "end": 223849,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 224102,
+          "end": 224104,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 224367,
+          "end": 224369,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 224704,
+          "end": 224706,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 225156,
+          "end": 225158,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 225405,
+          "end": 225407,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 225782,
+          "end": 225784,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 226084,
+          "end": 226086,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 226409,
+          "end": 226411,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 226621,
+          "end": 226623,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227154,
+          "end": 227156,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227233,
+          "end": 227235,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227273,
+          "end": 227275,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227314,
+          "end": 227316,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227423,
+          "end": 227425,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227498,
+          "end": 227500,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227537,
+          "end": 227539,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227652,
+          "end": 227654,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227720,
+          "end": 227722,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227805,
+          "end": 227807,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227861,
+          "end": 227863,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 227918,
+          "end": 227920,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 227957,
           "end": 227959,
           "symbol": "C:ef",
           "original": "ef",
           "renamed": "AccountServiceResult"
+        },
+        {
+          "start": 228047,
+          "end": 228049,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 228082,
+          "end": 228084,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 228119,
@@ -432578,6 +433728,13 @@
           "renamed": "TextLineMetrics"
         },
         {
+          "start": 228158,
+          "end": 228160,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 228206,
           "end": 228208,
           "symbol": "C:oa",
@@ -432590,6 +433747,20 @@
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 228524,
+          "end": 228526,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 228611,
+          "end": 228613,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 228647,
@@ -432620,6 +433791,20 @@
           "renamed": "TextLineMetrics"
         },
         {
+          "start": 228865,
+          "end": 228867,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 228927,
+          "end": 228929,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 228955,
           "end": 228957,
           "symbol": "C:oa",
@@ -432627,11 +433812,25 @@
           "renamed": "ArchiveSourceManager"
         },
         {
+          "start": 228999,
+          "end": 229001,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 229044,
           "end": 229046,
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 229068,
+          "end": 229070,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 229241,
@@ -432646,6 +433845,13 @@
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 229278,
+          "end": 229280,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 229621,
@@ -432676,11 +433882,25 @@
           "renamed": "TextLineMetrics"
         },
         {
+          "start": 229933,
+          "end": 229935,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 230029,
           "end": 230031,
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 230085,
+          "end": 230087,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 230146,
@@ -432702,6 +433922,13 @@
           "symbol": "C:qi",
           "original": "qi",
           "renamed": "TextLineMetrics"
+        },
+        {
+          "start": 230257,
+          "end": 230259,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 230298,
@@ -438603,6 +439830,13 @@
           "renamed": "NetworkArchiveRequest"
         },
         {
+          "start": 358292,
+          "end": 358294,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 358353,
           "end": 358355,
           "symbol": "C:ee",
@@ -438757,6 +439991,20 @@
           "renamed": "wrapException"
         },
         {
+          "start": 369678,
+          "end": 369680,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 369708,
+          "end": 369710,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 369750,
           "end": 369752,
           "symbol": "C:oa",
@@ -438769,6 +440017,20 @@
           "symbol": "C:oa",
           "original": "oa",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 369884,
+          "end": 369886,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 369923,
+          "end": 369925,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 369963,
@@ -438925,6 +440187,13 @@
           "renamed": "clearRaster"
         },
         {
+          "start": 371499,
+          "end": 371501,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 371523,
           "end": 371525,
           "symbol": "C:oa",
@@ -438967,6 +440236,20 @@
           "renamed": "restoreClip"
         },
         {
+          "start": 371716,
+          "end": 371718,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 371751,
+          "end": 371753,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 371784,
           "end": 371786,
           "symbol": "C:jl",
@@ -439000,6 +440283,13 @@
           "symbol": "M:ka.d(IIII)V",
           "original": "d",
           "renamed": "drawScaled"
+        },
+        {
+          "start": 372036,
+          "end": 372038,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 372060,
@@ -439042,6 +440332,13 @@
           "symbol": "M:ka.d(IIII)V",
           "original": "d",
           "renamed": "drawScaled"
+        },
+        {
+          "start": 372593,
+          "end": 372595,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 372617,
@@ -439098,6 +440395,13 @@
           "symbol": "M:qg.b()V",
           "original": "b",
           "renamed": "clearRaster"
+        },
+        {
+          "start": 373842,
+          "end": 373844,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 373866,
@@ -439315,6 +440619,13 @@
           "symbol": "M:ka.d(IIIII)V",
           "original": "d",
           "renamed": "drawScaledAdditive"
+        },
+        {
+          "start": 375675,
+          "end": 375677,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 375726,
@@ -447637,10 +448948,18 @@
     },
     {
       "original": "rg.java",
-      "renamed": "rg.java",
+      "renamed": "AudioBackendMarker.java",
       "inputSha256": "196f60bb9c75c8749759d81ad761b9d64ad0ff293333f1b3ebc99c400364eab1",
-      "outputSha256": "196f60bb9c75c8749759d81ad761b9d64ad0ff293333f1b3ebc99c400364eab1",
-      "edits": []
+      "outputSha256": "80755ec43dc2c6c552cc12093c93917cef1a95a873d511f588c8e8da00a99982",
+      "edits": [
+        {
+          "start": 48,
+          "end": 50,
+          "symbol": "C:rg",
+          "original": "rg",
+          "renamed": "AudioBackendMarker"
+        }
+      ]
     },
     {
       "original": "rh.java",
@@ -449621,7 +450940,7 @@
       "original": "s.java",
       "renamed": "MidiNoteMask.java",
       "inputSha256": "e243c02067a8f103f61bc346ed8a48189b4a03e04656aa85724398011ac3f02f",
-      "outputSha256": "e08f68616906f25707888c4e2b63cd02656bb7d3052e61fdac248260b302b252",
+      "outputSha256": "5e6a386406dab27caa31219d8a0980786c88017ba6b5f54bfa8b8c933b232143",
       "edits": [
         {
           "start": 69,
@@ -449797,6 +451116,13 @@
           "symbol": "F:uf.field_q:I",
           "original": "field_q",
           "renamed": "position"
+        },
+        {
+          "start": 3335,
+          "end": 3337,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3376,
@@ -450854,7 +452180,7 @@
       "original": "sh.java",
       "renamed": "ArchiveRequest.java",
       "inputSha256": "0e6bf5f0d6b4222b92083c237095b1bb17f4fa904692967c68987d19ad92cf50",
-      "outputSha256": "2bac1ffd9729ab526242f11a4c831bf33cf85e82eff40ed9737040e6e7dcfaa7",
+      "outputSha256": "0249a02e3562211829b0d727c5b2d97c212109b8167be7e248e4ca78ac0277de",
       "edits": [
         {
           "start": 53,
@@ -450925,6 +452251,13 @@
           "symbol": "C:kc",
           "original": "kc",
           "renamed": "ConfirmedEmailAvailabilityValidator"
+        },
+        {
+          "start": 1546,
+          "end": 1548,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1572,
@@ -455997,7 +457330,7 @@
       "original": "t.java",
       "renamed": "t.java",
       "inputSha256": "574dc3a0820563c5cfbfb02ee4cb38b0e01b51fd56429ad2617a8be2c7c679d0",
-      "outputSha256": "a6d25c8b78401639a42070750757e6d9c7697dce04229000273cd574abbcd8d7",
+      "outputSha256": "bdeaae611d58e7266b485adbad6c184e11c5baf53577a2a2388e42c10b4d656a",
       "edits": [
         {
           "start": 68,
@@ -456028,11 +457361,53 @@
           "renamed": "wrapException"
         },
         {
+          "start": 1416,
+          "end": 1418,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1455,
+          "end": 1457,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1484,
           "end": 1486,
           "symbol": "C:dd",
           "original": "dd",
           "renamed": "ImageProducerRasterBuffer"
+        },
+        {
+          "start": 1505,
+          "end": 1507,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1556,
+          "end": 1558,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1607,
+          "end": 1609,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1657,
+          "end": 1659,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1687,
@@ -456042,11 +457417,39 @@
           "renamed": "AccountServiceResult"
         },
         {
+          "start": 1755,
+          "end": 1757,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1806,
+          "end": 1808,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1835,
           "end": 1837,
           "symbol": "C:og",
           "original": "og",
           "renamed": "MouseWheelInput"
+        },
+        {
+          "start": 1856,
+          "end": 1858,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 1905,
+          "end": 1907,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 1934,
@@ -456056,11 +457459,25 @@
           "renamed": "ImageProducerRasterBuffer"
         },
         {
+          "start": 1955,
+          "end": 1957,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1984,
           "end": 1986,
           "symbol": "C:si",
           "original": "si",
           "renamed": "ModalDialogHost"
+        },
+        {
+          "start": 2005,
+          "end": 2007,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2035,
@@ -456070,11 +457487,32 @@
           "renamed": "DequeWidgetContainer"
         },
         {
+          "start": 2056,
+          "end": 2058,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 2085,
           "end": 2087,
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 2106,
+          "end": 2108,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2156,
+          "end": 2158,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2186,
@@ -456084,11 +457522,81 @@
           "renamed": "ResourceArchive"
         },
         {
+          "start": 2207,
+          "end": 2209,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2258,
+          "end": 2260,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2321,
+          "end": 2323,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2383,
+          "end": 2385,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2434,
+          "end": 2436,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 2464,
           "end": 2466,
           "symbol": "C:ui",
           "original": "ui",
           "renamed": "DebouncedFieldValidator"
+        },
+        {
+          "start": 2485,
+          "end": 2487,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2536,
+          "end": 2538,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2590,
+          "end": 2592,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2644,
+          "end": 2646,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 2698,
+          "end": 2700,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2728,
@@ -456098,11 +457606,25 @@
           "renamed": "MidiNoteMask"
         },
         {
+          "start": 2751,
+          "end": 2753,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 2780,
           "end": 2781,
           "symbol": "C:s",
           "original": "s",
           "renamed": "MidiNoteMask"
+        },
+        {
+          "start": 2803,
+          "end": 2805,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2832,
@@ -456637,7 +458159,7 @@
       "original": "tc.java",
       "renamed": "tc.java",
       "inputSha256": "66a16dcb7da5377b324b2d25630352c7d3abe827e8ee03a63c134ebb42d47a88",
-      "outputSha256": "2de3e3bd622477ea68fa219d3558fd2e1d929a5c260e27cbebef0b30c07ad79c",
+      "outputSha256": "7188cec3275c292560e15be6f261d2ce3c07c320a3626ade2d933c9948a094b1",
       "edits": [
         {
           "start": 61,
@@ -456647,11 +458169,25 @@
           "renamed": "IntrusiveNode"
         },
         {
+          "start": 141,
+          "end": 143,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 473,
           "end": 475,
           "symbol": "C:tf",
           "original": "tf",
           "renamed": "ArchiveIndex"
+        },
+        {
+          "start": 504,
+          "end": 506,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 629,
@@ -457353,7 +458889,7 @@
       "original": "te.java",
       "renamed": "te.java",
       "inputSha256": "9c115eb70ad2487ed9511bf9acc277b4c2df32654ae700ee33f0755469e38a4a",
-      "outputSha256": "363c67988ff0f775a034c9f098d36126cfeb8e0d1dfba4a16aba9cb9a2b55a1a",
+      "outputSha256": "35636d66a32e3b680b8673af95d98d663a1356c5a2b0712105bfab41582e6d5a",
       "edits": [
         {
           "start": 66,
@@ -457459,6 +458995,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 2859,
+          "end": 2861,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2872,
@@ -459945,10 +461488,17 @@
     },
     {
       "original": "uc.java",
-      "renamed": "uc.java",
+      "renamed": "RadialSelectorWidget.java",
       "inputSha256": "fb1b6beb37adbc96efbe6ebf4c94d481a4c451f544b3084e9ec7a6319036fe13",
-      "outputSha256": "da1c941299c50e358fdbfa96b416db3077b0aa68e78b4f0d1ee6b68b056b52df",
+      "outputSha256": "d118aea64ac18833c81577d1100a08b0ae2e0db280abad5f4a84d0fe73f70dcc",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
         {
           "start": 61,
           "end": 63,
@@ -460076,6 +461626,13 @@
           "renamed": "MusicTrack"
         },
         {
+          "start": 1318,
+          "end": 1320,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 1324,
           "end": 1326,
           "symbol": "C:ej",
@@ -460097,11 +461654,60 @@
           "renamed": "clearDeclaredStaticReferences"
         },
         {
+          "start": 2256,
+          "end": 2258,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2261,
+          "end": 2262,
+          "symbol": "M:uc.a(ILuj;)[Lja;",
+          "original": "a",
+          "renamed": "enumerateDisplayModes"
+        },
+        {
           "start": 2275,
           "end": 2277,
           "symbol": "C:uj",
           "original": "uj",
           "renamed": "PlatformTaskDispatcher"
+        },
+        {
+          "start": 2318,
+          "end": 2320,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2351,
+          "end": 2353,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2385,
+          "end": 2387,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2668,
+          "end": 2670,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2694,
+          "end": 2696,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2740,
@@ -460116,6 +461722,13 @@
           "symbol": "M:uj.a(B)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
+        },
+        {
+          "start": 2939,
+          "end": 2941,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 3015,
@@ -460139,6 +461752,13 @@
           "renamed": "sleepMillis"
         },
         {
+          "start": 3140,
+          "end": 3142,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 3143,
           "end": 3144,
           "symbol": "M:uc.a(I)V",
@@ -460153,11 +461773,32 @@
           "renamed": "status"
         },
         {
+          "start": 3230,
+          "end": 3232,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 3315,
           "end": 3322,
           "symbol": "F:mi.field_g:Ljava/lang/Object;",
           "original": "field_g",
           "renamed": "result"
+        },
+        {
+          "start": 3393,
+          "end": 3395,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 3494,
+          "end": 3496,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 4256,
@@ -460249,6 +461890,20 @@
           "symbol": "M:nc.e(II)V",
           "original": "e",
           "renamed": "setLoopBounds"
+        },
+        {
+          "start": 7462,
+          "end": 7464,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
+          "start": 7607,
+          "end": 7609,
+          "symbol": "M:uc.<init>()V",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
         }
       ]
     },
@@ -460881,7 +462536,7 @@
       "original": "uf.java",
       "renamed": "PacketBuffer.java",
       "inputSha256": "c1fdef7f192c678df2022d3bb4b7d67b4fc5be65a7067876cda1d847f36ea557",
-      "outputSha256": "59f34c2b93a927a0974a1a688c598841fa09f1fb8e1a86141ebf9e5ec5f71515",
+      "outputSha256": "61af2c5fda59638aa2c0dc93938bfd726483993739a147d477a4275a9ace1ec7",
       "edits": [
         {
           "start": 44,
@@ -461715,6 +463370,13 @@
           "symbol": "C:qi",
           "original": "qi",
           "renamed": "TextLineMetrics"
+        },
+        {
+          "start": 10445,
+          "end": 10447,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
         },
         {
           "start": 10477,
@@ -468037,7 +469699,7 @@
       "original": "v.java",
       "renamed": "ResizableModalDialog.java",
       "inputSha256": "e3c342e51a2343cd9447a99ca739fe83744c9f6e6c437d4db82328539cb91cfb",
-      "outputSha256": "73a047963f94144f70ef93a6b576ab1638d37da0dea6f7b4abe2f88b170def92",
+      "outputSha256": "da8364a751f9df38046aed448681023d5d1a0863284e6e5f34fea18d5c820342",
       "edits": [
         {
           "start": 53,
@@ -469041,6 +470703,20 @@
           "renamed": "PlatformTaskDispatcher"
         },
         {
+          "start": 14780,
+          "end": 14782,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 14891,
+          "end": 14893,
+          "symbol": "C:ja",
+          "original": "ja",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 14918,
           "end": 14920,
           "symbol": "C:mi",
@@ -469053,6 +470729,20 @@
           "symbol": "M:uj.a(B)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
+        },
+        {
+          "start": 15169,
+          "end": 15171,
+          "symbol": "C:uc",
+          "original": "uc",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 15172,
+          "end": 15173,
+          "symbol": "M:uc.a(ILuj;)[Lja;",
+          "original": "a",
+          "renamed": "enumerateDisplayModes"
         },
         {
           "start": 15903,
@@ -470609,7 +472299,7 @@
       "original": "vj.java",
       "renamed": "vj.java",
       "inputSha256": "cc2713ab169e1d82850ac175c819347d7533a85afdb47d9bd4d96e4d148193ca",
-      "outputSha256": "a861ea2bd68a079e5f6aa0aabd61d07f6f2c7a9f0169898a1f967fe19ea518b9",
+      "outputSha256": "647253f81a55c4bf000e3a53142ace1496c604c502c3e3f82671c4f1997ce3df",
       "edits": [
         {
           "start": 66,
@@ -470843,6 +472533,13 @@
           "renamed": "IndexedSprite"
         },
         {
+          "start": 1871,
+          "end": 1873,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1888,
           "end": 1890,
           "symbol": "C:ge",
@@ -470862,6 +472559,13 @@
           "symbol": "C:ge",
           "original": "ge",
           "renamed": "IndexedSprite"
+        },
+        {
+          "start": 1968,
+          "end": 1970,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 2512,
@@ -472589,10 +474293,17 @@
     },
     {
       "original": "we.java",
-      "renamed": "we.java",
+      "renamed": "AsyncUrlDownload.java",
       "inputSha256": "79d03f7fbde8c1244e7ac1010b3920f37059e61856e6709715f035933ba9426f",
-      "outputSha256": "c671e23bfcd0002476b9acaee6773716a45c90708d676fd898691fedcac98308",
+      "outputSha256": "7f84c00e6c5b8084c739fad83d55b1830f2ef189b099c68a4f941a4f2c97ed00",
       "edits": [
+        {
+          "start": 69,
+          "end": 71,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
         {
           "start": 106,
           "end": 108,
@@ -472692,6 +474403,13 @@
           "renamed": "addLast"
         },
         {
+          "start": 1792,
+          "end": 1794,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 1827,
           "end": 1829,
           "symbol": "C:mj",
@@ -472711,6 +474429,13 @@
           "symbol": "M:oj.a(Ljava/lang/Throwable;Ljava/lang/String;)Ljd;",
           "original": "a",
           "renamed": "wrapException"
+        },
+        {
+          "start": 2540,
+          "end": 2541,
+          "symbol": "M:we.a(Z)Z",
+          "original": "a",
+          "renamed": "pollDownloadCompletion"
         },
         {
           "start": 2927,
@@ -472874,6 +474599,13 @@
           "renamed": "payload"
         },
         {
+          "start": 5773,
+          "end": 5775,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 5794,
           "end": 5810,
           "symbol": "M:we.$cfr$sneakyThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;",
@@ -472888,6 +474620,13 @@
           "renamed": "payload"
         },
         {
+          "start": 6781,
+          "end": 6783,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 6913,
           "end": 6914,
           "symbol": "M:si.f(B)Lb;",
@@ -472900,6 +474639,13 @@
           "symbol": "M:si.f(B)Lb;",
           "original": "f",
           "renamed": "getTopOpenDialog"
+        },
+        {
+          "start": 7452,
+          "end": 7454,
+          "symbol": "M:we.<init>(Luj;Ljava/net/URL;I)V",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 7455,
@@ -472930,11 +474676,25 @@
           "renamed": "PacketBuffer"
         },
         {
+          "start": 7886,
+          "end": 7887,
+          "symbol": "M:we.b(I)Luf;",
+          "original": "b",
+          "renamed": "getDownloadedResponse"
+        },
+        {
           "start": 8190,
           "end": 8192,
           "symbol": "C:ka",
           "original": "ka",
           "renamed": "Sprite"
+        },
+        {
+          "start": 8331,
+          "end": 8333,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 8362,
@@ -474193,7 +475953,7 @@
       "original": "wk.java",
       "renamed": "DropTargetWidgetContainer.java",
       "inputSha256": "908c77c1fa2be95a4d62b138b823302cb55cdbdc8b6efb266883797f688e093c",
-      "outputSha256": "11129c5ee9c0a69cf010c6e07b6aed342eb79bba51ea166c2bbd8240204183a1",
+      "outputSha256": "7f4db8c383607fd4f6b41068fe8fe59f54f5f821de40490780e9e2a6648c87c5",
       "edits": [
         {
           "start": 50,
@@ -474595,6 +476355,13 @@
           "renamed": "drawAdditiveWithIntensity"
         },
         {
+          "start": 6461,
+          "end": 6463,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
+        },
+        {
           "start": 6570,
           "end": 6571,
           "symbol": "M:ka.g(II)V",
@@ -474677,6 +476444,13 @@
           "symbol": "M:ka.b(III)V",
           "original": "b",
           "renamed": "drawAdditiveWithIntensity"
+        },
+        {
+          "start": 7277,
+          "end": 7279,
+          "symbol": "C:we",
+          "original": "we",
+          "renamed": "AsyncUrlDownload"
         },
         {
           "start": 7415,
@@ -476692,10 +478466,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/torchallenge"
     },
-    "rulesSha256": "82d539fba385c15a5a7c76995d0acd52ec56f61d1e33adc62d852c34809201d6",
+    "rulesSha256": "5dcc0ed16d7c4454a2d8a69a19d50dba3ef4fa0709aaf0bac335a63ff39c1c7b",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "14fdf7de6f9637c72d4ea046e941bc190e6b0245efbdc109791500ac47474a65",
-    "outputTreeSha256": "e9470fc20000cd792955aa7058cf03c19885c082836aceb583472d7ca1931a04",
+    "outputTreeSha256": "601d62464a0c53b5c9bb490431998070e4e5ecec0d76ac01cb3e8279bc55d592",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

@@ -89,7 +89,7 @@ final class rg {
               if (ne.field_d) {
                 param0 = cb.field_r;
               } else {
-                param0 = al.field_d;
+                param0 = DisplayMode.field_d;
               }
               mk.field_b.setAccountAndClearPassword(DialogMessagePane.field_G, (byte) 61);
             }

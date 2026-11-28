@@ -220,10 +220,10 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 13) {
             try {
               if (jl.field_e == null) {
-                jl.field_e = new ai(ResultScene.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                jl.field_e = new AsyncUrlDownload(ResultScene.field_a, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (jl.field_e.b(0)) {
-                var12 = jl.field_e.a((byte) -111);
+              if (jl.field_e.pollDownloadCompletion(0)) {
+                var12 = jl.field_e.getDownloadedResponse((byte) -111);
                 if (var12 == null) {
                   var9 = (String) null;
                   ag.a((String) null, 48);
@@ -372,25 +372,25 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void initializePacketLengths(boolean param0) {
-        ai.field_c[16] = -1;
-        ai.field_c[18] = 1;
-        ai.field_c[5] = -1;
-        ai.field_c[8] = -2;
-        ai.field_c[11] = -1;
-        ai.field_c[3] = -1;
-        ai.field_c[13] = -1;
-        ai.field_c[10] = -1;
+        AsyncUrlDownload.field_c[16] = -1;
+        AsyncUrlDownload.field_c[18] = 1;
+        AsyncUrlDownload.field_c[5] = -1;
+        AsyncUrlDownload.field_c[8] = -2;
+        AsyncUrlDownload.field_c[11] = -1;
+        AsyncUrlDownload.field_c[3] = -1;
+        AsyncUrlDownload.field_c[13] = -1;
+        AsyncUrlDownload.field_c[10] = -1;
         if (param0) {
           return;
         }
-        ai.field_c[2] = -2;
-        ai.field_c[17] = -1;
-        ai.field_c[9] = -1;
-        ai.field_c[12] = -1;
-        ai.field_c[7] = -1;
-        ai.field_c[1] = 16;
-        ai.field_c[6] = -2;
-        ai.field_c[4] = -1;
+        AsyncUrlDownload.field_c[2] = -2;
+        AsyncUrlDownload.field_c[17] = -1;
+        AsyncUrlDownload.field_c[9] = -1;
+        AsyncUrlDownload.field_c[12] = -1;
+        AsyncUrlDownload.field_c[7] = -1;
+        AsyncUrlDownload.field_c[1] = 16;
+        AsyncUrlDownload.field_c[6] = -2;
+        AsyncUrlDownload.field_c[4] = -1;
     }
 
     private final void c(boolean param0) {
@@ -489,7 +489,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           var3 = sm.d((byte) 24) * 1200;
           if (this.field_q ||
             !(var3 >= mi.e((byte) 125)) &&
-            !(var3 >= al.a(false))) {
+            !(var3 >= DisplayMode.a(false))) {
             this.field_q = false;
             jj.a(4);
             tn.e((byte) -128);

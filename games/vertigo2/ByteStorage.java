@@ -41,7 +41,7 @@ abstract class ByteStorage {
         field_b = null;
     }
 
-    final static void a(int param0, byte param1, java.awt.Canvas param2, int param3) {
+    final static void drawRasterToCanvas(int param0, byte param1, java.awt.Canvas param2, int param3) {
         java.awt.Graphics var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -216,9 +216,9 @@ abstract class ByteStorage {
                 SoundCache.field_f.readUnsignedByte(param0 - 24440);
                 SoundCache.field_f.readUnsignedByte(-11);
                 SoundCache.field_f.readInt(true);
-                ao.field_H = SoundCache.field_f.readUnsignedShort((byte) -11);
-                SectorCacheStore.field_d = new byte[ao.field_H];
-                for (var8 = 0; var8 < ao.field_H; var8++) {
+                RadialSelectorWidget.field_H = SoundCache.field_f.readUnsignedShort((byte) -11);
+                SectorCacheStore.field_d = new byte[RadialSelectorWidget.field_H];
+                for (var8 = 0; var8 < RadialSelectorWidget.field_H; var8++) {
                   SectorCacheStore.field_d[var8] = SoundCache.field_f.readSignedByte(96);
                 }
               }
@@ -267,7 +267,7 @@ abstract class ByteStorage {
             }
             if (param0 != 24429) {
               var10 = (java.awt.Canvas) null;
-              ByteStorage.a(-113, (byte) 112, (java.awt.Canvas) null, 37);
+              ByteStorage.drawRasterToCanvas(-113, (byte) 112, (java.awt.Canvas) null, 37);
             }
             if (ProxyAuthenticationRequiredException.field_d == hj.field_f &&
               dl.b((byte) 103)) {
@@ -297,8 +297,8 @@ abstract class ByteStorage {
                 stackIn_104_0 = 3;
                 return stackIn_104_0;
               }
-              var6_intLifetime2 = cl.field_d;
-              cl.field_d = DisplayNameSelectionPanel.field_P;
+              var6_intLifetime2 = DisplayMode.field_d;
+              DisplayMode.field_d = DisplayNameSelectionPanel.field_P;
               DisplayNameSelectionPanel.field_P = var6_intLifetime2;
               gn.field_d = true;
             }

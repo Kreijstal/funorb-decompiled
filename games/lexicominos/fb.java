@@ -102,9 +102,9 @@ final class fb implements WidgetRenderer {
           !(param2 <= p.field_d.length)) {
           p.field_d = new int[param2 * 2];
         }
-        if (we.field_g == null ||
-          !(we.field_g.length >= param2)) {
-          we.field_g = new int[param2 * 2];
+        if (DisplayMode.field_g == null ||
+          !(DisplayMode.field_g.length >= param2)) {
+          DisplayMode.field_g = new int[param2 * 2];
         }
         if (DropTargetWidgetContainer.field_D == null ||
           !(param2 <= DropTargetWidgetContainer.field_D.length)) {

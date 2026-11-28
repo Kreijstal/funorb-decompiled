@@ -10,7 +10,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static MidiPcmStream field_D;
     static TintedButtonSprites field_x;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, boolean param5, String param6, int param7, int param8, byte param9) {
+    final static void drawTintedButtonWithLabel(int param0, int param1, int param2, int param3, int param4, boolean param5, String param6, int param7, int param8, byte param9) {
         int var10_int = 0;
         int var11 = 0;
         int var13 = 0;
@@ -94,7 +94,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           return -ic.field_b + ProxyAuthenticationRequiredException.field_a;
         }
         String var2 = (String) null;
-        GuestPlayConfirmationForm.a(80, 5, -66, 13, 33, false, (String) null, -125, -49, (byte) -7);
+        GuestPlayConfirmationForm.drawTintedButtonWithLabel(80, 5, -66, 13, 33, false, (String) null, -125, -49, (byte) -7);
         return -ic.field_b + ProxyAuthenticationRequiredException.field_a;
     }
 

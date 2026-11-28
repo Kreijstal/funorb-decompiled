@@ -43,7 +43,7 @@ final class ll {
         ArchiveProvider.field_d = 0;
         ProgressMessageDialog.field_ob = new QuickChatMenu(2);
         if (param0 == 49) {
-          ProgressMessageDialog.field_ob.a(-1, param1, kk.a(param0 + 10423, ef.field_j, MouseWheelInput.field_b), param0 - 134);
+          ProgressMessageDialog.field_ob.a(-1, param1, kk.a(param0 + 10423, DisplayMode.field_j, MouseWheelInput.field_b), param0 - 134);
           return;
         }
     }

@@ -166,11 +166,11 @@ final class ik extends IntrusiveNode {
         int var13 = 0;
         int var7 = 0;
         this.field_p = -1;
-        int var3 = 5 + va.a(6, (byte) 122, hg.field_e);
+        int var3 = 5 + RadialSelectorWidget.a(6, (byte) 122, hg.field_e);
         this.field_o = new int[var3];
         this.field_m = new int[var3];
         this.field_s = new int[var3];
-        this.field_o[0] = va.a(25, (byte) 125, hg.field_e) + 25;
+        this.field_o[0] = RadialSelectorWidget.a(25, (byte) 125, hg.field_e) + 25;
         boolean[] var4 = new boolean[var3];
         for (var5 = 1; var5 < var3; var5++) {
           var6 = -1 + var5 >> 1;
@@ -185,13 +185,13 @@ final class ik extends IntrusiveNode {
           }
           var4[var5] = var7 != 0;
           var8 = this.field_o[var6];
-          this.field_o[var5] = (var8 >> 1) + va.a(var8 - (var8 >> 1), (byte) 127, hg.field_e);
+          this.field_o[var5] = (var8 >> 1) + RadialSelectorWidget.a(var8 - (var8 >> 1), (byte) 127, hg.field_e);
           if (this.field_o[var5] < 2) {
             this.field_o[var5] = 2;
           }
           var9 = this.field_o[var5];
-          var10 = var8 + (-var9 + va.a((var9 >> 1) + var9, (byte) 125, hg.field_e));
-          var11 = va.a(512, (byte) 125, hg.field_e);
+          var10 = var8 + (-var9 + RadialSelectorWidget.a((var9 >> 1) + var9, (byte) 125, hg.field_e));
+          var11 = RadialSelectorWidget.a(512, (byte) 125, hg.field_e);
           if (var7 != 0) {
             var11 += 256;
           } else {
@@ -202,12 +202,12 @@ final class ik extends IntrusiveNode {
           this.field_s[var5] = var12 + this.field_s[var6];
           this.field_m[var5] = var13 + this.field_m[var6];
         }
-        this.field_q = param0 + va.a(param1 - param0, (byte) 123, hg.field_e);
-        if (va.a(2, (byte) 120, hg.field_e) == 0) {
+        this.field_q = param0 + RadialSelectorWidget.a(param1 - param0, (byte) 123, hg.field_e);
+        if (RadialSelectorWidget.a(2, (byte) 120, hg.field_e) == 0) {
           this.field_q = -this.field_q;
         }
-        this.field_r = va.a(128, (byte) 120, hg.field_e) + 128;
-        this.field_n = (int)Math.sqrt((double)va.a(230400, (byte) 121, hg.field_e));
+        this.field_r = RadialSelectorWidget.a(128, (byte) 120, hg.field_e) + 128;
+        this.field_n = (int)Math.sqrt((double)RadialSelectorWidget.a(230400, (byte) 121, hg.field_e));
     }
 
     static {

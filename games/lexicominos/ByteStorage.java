@@ -102,7 +102,7 @@ abstract class ByteStorage {
             for (var11 = param1; param6 > var11; var11++) {
               var12 = ff.field_a[var11];
               if (param2) {
-                stackIn_25_0 = we.field_g[var12];
+                stackIn_25_0 = DisplayMode.field_g[var12];
               } else {
                 stackIn_25_0 = oj.field_j[var12];
               }

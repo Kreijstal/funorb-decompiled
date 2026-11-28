@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class u {
-    static tf field_c;
+    static DynamicTextParameterType field_c;
     static int field_d;
     static int field_b;
     static AudioOutput field_a;
@@ -185,6 +185,6 @@ final class u {
     }
 
     static {
-        field_c = new tf(12, 0, 1, 0);
+        field_c = new DynamicTextParameterType(12, 0, 1, 0);
     }
 }

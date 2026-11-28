@@ -1474,8 +1474,8 @@ final class LevelSession {
     private final void b(byte param0, int param1) {
         FullscreenFocusCanvas.field_e.drawSilhouette(0, 0, 1907987);
         int var3 = -87 / ((-57 - param0) / 40);
-        if (nd.field_M >= 0) {
-          FullscreenFocusCanvas.field_e.drawWithOpacity(0, 0, nd.field_M);
+        if (RadialSelectorWidget.field_M >= 0) {
+          FullscreenFocusCanvas.field_e.drawWithOpacity(0, 0, RadialSelectorWidget.field_M);
         }
     }
 
@@ -3344,7 +3344,7 @@ final class LevelSession {
               ResourceArchive.field_f[var2] = ResourceArchive.field_f[var2] + 0.6;
               stackIn_8_0 = compareDoublesNaNResultNegative(ResourceArchive.field_f[var2], 305.0);
               if (stackIn_8_0 > 0) {
-                nd.field_M = 256;
+                RadialSelectorWidget.field_M = 256;
                 this.a((int)ResourceArchive.field_f[var2], -84, (int)IterableNodeHashTable.field_f[var2]);
                 IterableNodeHashTable.field_f[var2] = (double)(hi.a(640, 4, this.field_l) - 100);
                 ResourceArchive.field_f[var2] = (double)(-hi.a(1720, 4, this.field_l));
@@ -3511,7 +3511,7 @@ final class LevelSession {
         boolean decompiledFrameRemainder0 = true;
         if (stackIn_7_0 == stackIn_7_1 &&
           hi.a(100, 4, this.field_l) < 1) {
-          nd.field_M = 255;
+          RadialSelectorWidget.field_M = 255;
           DrPhlogistonSavesTheEarth.field_K = 255;
           var2 = 0;
           var3 = 0;
@@ -3533,8 +3533,8 @@ final class LevelSession {
         else {
           DrPhlogistonSavesTheEarth.field_K = DrPhlogistonSavesTheEarth.field_K - 10;
         }
-        if (nd.field_M > 64) {
-          nd.field_M = nd.field_M - 10;
+        if (RadialSelectorWidget.field_M > 64) {
+          RadialSelectorWidget.field_M = RadialSelectorWidget.field_M - 10;
         }
         return;
     }

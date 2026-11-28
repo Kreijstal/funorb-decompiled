@@ -303,7 +303,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return null;
           }
           var2_int = -11 % ((29 - param1) / 41);
-          var3 = new BinaryBitmapFont(param0, fc.field_d, field_H, gg.field_d, gh.field_C, og.field_c);
+          var3 = new BinaryBitmapFont(param0, fc.field_d, field_H, AsyncUrlDownload.field_d, gh.field_C, og.field_c);
           rc.b((byte) -49);
           stackIn_4_0 = var3;
           return stackIn_4_0;

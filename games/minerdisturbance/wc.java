@@ -60,12 +60,12 @@ final class wc implements uj {
                 IsaacRandom.a(-752960408, param1);
               } else {
                 ArchiveIndex.a(false, -47, param2);
-                LoginPanel.a(param1, 0, 0, 310);
+                LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);
               }
             } else {
               SoftwareRasterizer.clearRaster();
               GzipDecompressor.a(10853, 320, 240);
-              LoginPanel.a(param1, 0, 0, 310);
+              LoginPanel.drawRasterToCanvas(param1, 0, 0, 310);
             }
           } else {
             var3_int = 0;

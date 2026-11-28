@@ -276,7 +276,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               ug.field_a.b(-91);
               pn.b((byte) -17);
             }
-            LoginPanel.a((java.awt.Canvas) (var2), 0, 0, 310);
+            LoginPanel.drawRasterToCanvas((java.awt.Canvas) (var2), 0, 0, 310);
             return;
           }
           pa.a(true, ec.field_f, 100.0f);
@@ -1142,7 +1142,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           ge.field_e = TextHotspotBounds.a(1, 5);
           ne.field_L = TextHotspotBounds.a(param0 ^ 23, 6);
           id.field_c = TextHotspotBounds.a(param0 - 21, 11);
-          im.a(NetworkGameClient.field_q, (byte) 82, s.field_P);
+          im.a(NetworkGameClient.field_q, (byte) 82, RadialSelectorWidget.field_P);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1159,7 +1159,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         var3 = field_ab;
         try {
           this.field_K = false;
-          vk.field_a = cm.field_o;
+          DisplayMode.field_a = cm.field_o;
           this.a(3, a.field_c);
           this.field_T = BufferedSocket.a((byte) -73, sl.field_u[ViewportSizingController.field_h].length);
           ViewportSizingController.field_h = 15;
@@ -1476,7 +1476,7 @@ public final class MinerDisturbance extends NetworkGameClient {
               fn.a(33, 222, 3);
             }
             if (je.field_J &&
-              gj.a(18740, 0)) {
+              EmailValidationError.a(18740, 0)) {
               fn.a(32, 223, 3);
             }
             MidiPcmStream.field_Z = 0;
@@ -3925,7 +3925,7 @@ public final class MinerDisturbance extends NetworkGameClient {
         var4 = field_ab;
         try {
           if (AgeValidator.field_j >= 2) {
-            lf.a(-673, ce.field_d);
+            AsyncUrlDownload.a(-673, ce.field_d);
             ug.field_a = new bf();
             var2 = ug.field_a.e(-27555);
             var3 = 0;
@@ -4190,10 +4190,10 @@ public final class MinerDisturbance extends NetworkGameClient {
                 bl.field_w = jn.a("highscore_arrow", -29553, "", fl.field_f);
                 h.field_c = jn.a("highscore_arrow_highlight", -29553, "", fl.field_f);
                 ff.field_f = jn.a("highscore_plaque", -29553, "", fl.field_f);
-                s.field_L = new Sprite[3];
-                s.field_L[0] = jn.a("scroll_top", -29553, "", fl.field_f);
-                s.field_L[1] = jn.a("scroll_middle", -29553, "", fl.field_f);
-                s.field_L[2] = jn.a("scroll_bottom", -29553, "", fl.field_f);
+                RadialSelectorWidget.field_L = new Sprite[3];
+                RadialSelectorWidget.field_L[0] = jn.a("scroll_top", -29553, "", fl.field_f);
+                RadialSelectorWidget.field_L[1] = jn.a("scroll_middle", -29553, "", fl.field_f);
+                RadialSelectorWidget.field_L[2] = jn.a("scroll_bottom", -29553, "", fl.field_f);
                 ck.field_a = jn.a("seismograph_base", -29553, "", fl.field_f);
                 DraggableWidgetContainer.field_O = jn.a("seismograph_grid", -29553, "", fl.field_f);
                 ResourceArchive.field_e.setAsRasterTarget((byte) -45);
@@ -4721,7 +4721,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           wd.clearStaticReferences(param0 - 98);
           PacketBuffer.clearStaticReferences(109);
           ClientException.resetStaticState((byte) 84);
-          lf.clearStaticReferences(false);
+          AsyncUrlDownload.clearStaticReferences(false);
           MouseWheelInput.clearStaticReferences((byte) 124);
           de.clearStaticReferences((byte) 34);
           fi.clearStaticReferences((byte) 125);
@@ -4880,11 +4880,11 @@ public final class MinerDisturbance extends NetworkGameClient {
           NanoFrameTimer.b(param0 ^ 11);
           ImageProducerRasterBuffer.d(16711680);
           o.clearStaticReferences(param0 - 23642);
-          vk.clearStaticReferences(119);
+          DisplayMode.clearStaticReferences(119);
           tm.a((byte) -107);
           SynthesizerVoice.clearStaticReferences();
           WhirlpoolHasher.clearStaticReferences(-31434);
-          s.clearDeclaredStaticReferences(param0 - 117);
+          RadialSelectorWidget.clearDeclaredStaticReferences(param0 - 117);
           ne.a(2);
           nh.clearStaticReferences((byte) -76);
           SoundFilter.clearStaticReferences();
@@ -4970,7 +4970,7 @@ public final class MinerDisturbance extends NetworkGameClient {
           FullscreenNoticeType.clearStaticReferences((byte) 125);
           jb.clearDeclaredStaticReferences(110);
           il.clearDeclaredStaticReferences(-128);
-          gj.clearStaticReferences(param0 ^ 29749);
+          EmailValidationError.clearStaticReferences(param0 ^ 29749);
           this.field_s = null;
           this.field_L = null;
           this.field_Q = null;
@@ -5337,7 +5337,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                       decompiledFrameRemainder11 = (var15 != 0);
                     }
                     if (decompiledFrameRemainder11) {
-                      var9_ref_String = vk.field_d;
+                      var9_ref_String = DisplayMode.field_d;
                       decompiledFrameRemainder11 = (var15 != 0);
                     }
                   }
@@ -5918,9 +5918,9 @@ public final class MinerDisturbance extends NetworkGameClient {
         int var14Lifetime1Lifetime1;
         var25 = field_ab;
         try {
-          var3 = 596 - (s.field_L[1].field_x >> 1);
-          s.field_L[0].draw(var3, -s.field_L[0].field_A + 76);
-          SoftwareRasterizer.setClip(var3, 76, s.field_L[1].field_x + 580, 76 - (-this.field_G + this.field_W));
+          var3 = 596 - (RadialSelectorWidget.field_L[1].field_x >> 1);
+          RadialSelectorWidget.field_L[0].draw(var3, -RadialSelectorWidget.field_L[0].field_A + 76);
+          SoftwareRasterizer.setClip(var3, 76, RadialSelectorWidget.field_L[1].field_x + 580, 76 - (-this.field_G + this.field_W));
           var4 = 76 + this.field_G;
           var5 = -li.field_c + (32 * NanoFrameTimer.field_k + sk.field_d / 10);
           var6 = -ClientException.field_d + (hf.field_t * 32 + IsaacRandom.field_i / 10);
@@ -5984,8 +5984,8 @@ public final class MinerDisturbance extends NetworkGameClient {
               var8 = 0;
               break;
             }
-            s.field_L[1].drawOpaque(var3, -this.field_W + var8);
-            var8 = var8 + s.field_L[1].field_A;
+            RadialSelectorWidget.field_L[1].drawOpaque(var3, -this.field_W + var8);
+            var8 = var8 + RadialSelectorWidget.field_L[1].field_A;
           } while (var25 == 0);
           var9Lifetime1 = 0;
           if (!param0) {
@@ -6092,7 +6092,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                 SoftwareRasterizer.fillCircle(580 + (NanoFrameTimer.field_k + 2), -this.field_W + (hf.field_t + 76), 2, 16777215);
                 SoftwareRasterizer.drawCircleOutline(NanoFrameTimer.field_k + 580 + 2, 76 - this.field_W + hf.field_t, 3, 0);
                 SoftwareRasterizer.resetClip();
-                s.field_L[2].draw(var3, Math.max(this.field_G - this.field_W, 0) + 76);
+                RadialSelectorWidget.field_L[2].draw(var3, Math.max(this.field_G - this.field_W, 0) + 76);
                 stackIn_112_0 = var7;
               }
               if (stackIn_112_0 != 0) {
@@ -6211,7 +6211,7 @@ public final class MinerDisturbance extends NetworkGameClient {
                             if (param1 > -77) {
                               this.g((byte) -103);
                             }
-                            pa.a(true, s.field_T, 95.0f);
+                            pa.a(true, RadialSelectorWidget.field_T, 95.0f);
                             this.renderClientFrame(false);
                             var3 = new PacketBuffer(id.field_c.getFileByName("volcano.csv", 0, ""));
                             var4 = new PacketBuffer(id.field_c.getFileByName("supervolcano.csv", 0, ""));

@@ -77,7 +77,7 @@ final class re {
         return param0 & param1;
     }
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int floorDivideByPositiveDivisor(int param0, int param1, boolean param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (!param2) {

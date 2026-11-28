@@ -372,6 +372,14 @@
       "renamedSymbol": "C:LevelRenderer"
     },
     {
+      "symbol": "C:ao",
+      "originalName": "ao",
+      "to": "RadialSelectorWidget",
+      "evidence": "Projects pointer coordinates onto a discrete circular control and wraps the selected step into the configured range.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:RadialSelectorWidget"
+    },
+    {
       "symbol": "C:ar",
       "originalName": "ar",
       "to": "ViewportSizingController",
@@ -474,6 +482,14 @@
       "evidence": "UiWidget owning an IntrusiveDeque of child widgets.",
       "confidence": "reviewed",
       "renamedSymbol": "C:WidgetContainer"
+    },
+    {
+      "symbol": "C:cl",
+      "originalName": "cl",
+      "to": "DisplayMode",
+      "evidence": "Represents a fullscreen display mode decoded from a four-int platform tuple of width, height, color depth and refresh rate.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:DisplayMode"
     },
     {
       "symbol": "C:cm",
@@ -1780,6 +1796,14 @@
       "renamedSymbol": "C:MouseWheelHandler"
     },
     {
+      "symbol": "C:vn",
+      "originalName": "vn",
+      "to": "AudioBackendMarker",
+      "evidence": "Empty marker interface implemented by the legacy DirectSound audio backend.",
+      "confidence": "reviewed",
+      "renamedSymbol": "C:AudioBackendMarker"
+    },
+    {
       "symbol": "C:vp",
       "originalName": "vp",
       "to": "IntrusiveDequeCursor",
@@ -2388,6 +2412,30 @@
       "renamedSymbol": "M:Vertigo2.loadSoundEffects(I)V"
     },
     {
+      "symbol": "M:a.a(B)[I",
+      "originalName": "a",
+      "to": "listDisplayModes",
+      "evidence": "Source-purpose review: Counts the supported DirectDraw modes, allocates the result array and fills it in a second enumeration pass.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeEnumerator.listDisplayModes(B)[I"
+    },
+    {
+      "symbol": "M:a.a(IIBIILjava/awt/Frame;)V",
+      "originalName": "a",
+      "to": "enterExclusiveFullscreen",
+      "evidence": "Source-purpose review: Configures the window style and cooperative level before entering the requested exclusive display mode.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V"
+    },
+    {
+      "symbol": "M:a.a(Ljava/awt/Frame;I)V",
+      "originalName": "a",
+      "to": "restoreWindowedDisplayMode",
+      "evidence": "Source-purpose review: Restores the previous DirectDraw mode and sets the frame back to normal cooperative mode.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DisplayModeEnumerator.restoreWindowedDisplayMode(Ljava/awt/Frame;I)V"
+    },
+    {
       "symbol": "M:aa.m(I)V",
       "originalName": "m",
       "to": "clearStaticReferences",
@@ -2716,6 +2764,14 @@
       "renamedSymbol": "M:LevelRenderer.resetAvatarAndBlastEffects(B)V"
     },
     {
+      "symbol": "M:an.a(ILjj;)[Lcl;",
+      "originalName": "a",
+      "to": "enumerateDisplayModes",
+      "evidence": "Source-purpose review: Waits for the platform query and unpacks each supported fullscreen display mode from its four-int record.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;"
+    },
+    {
       "symbol": "M:an.a(JZ)V",
       "originalName": "a",
       "to": "sleepIgnoringInterrupts",
@@ -2729,7 +2785,7 @@
       "to": "pointerPressed",
       "evidence": "Source-purpose review: Hit-tests a button press and processes it for the widget. Interactive controls override it to trigger activation.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ao.pointerPressed(IIILUiWidget;IBI)Z"
+      "renamedSymbol": "M:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z"
     },
     {
       "symbol": "M:ao.h(I)V",
@@ -2737,7 +2793,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:ao.clearStaticReferences(I)V"
+      "renamedSymbol": "M:RadialSelectorWidget.clearStaticReferences(I)V"
     },
     {
       "symbol": "M:ap.a(ILr;I)Lal;",
@@ -4249,7 +4305,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:cl.clearStaticReferences(B)V"
+      "renamedSymbol": "M:DisplayMode.clearStaticReferences(B)V"
     },
     {
       "symbol": "M:cm.a(Lpn;IIB)V",
@@ -5146,6 +5202,14 @@
       "evidence": "Source-reviewed pure cleanup: only owned static reference null assignments, primitive parameter guards, return and braces after inert default locals. Each reference ownership and no-shadow binding proved against the current source/dictionary; guard order, partial cleanup and arithmetic-free predicates preserved. No scalar clearing or helper calls introduced.",
       "confidence": "reviewed",
       "renamedSymbol": "M:ByteStorage.clearStaticReferences(I)V"
+    },
+    {
+      "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+      "originalName": "a",
+      "to": "drawRasterToCanvas",
+      "evidence": "Source-purpose review: Gets the canvas graphics, draws the current raster and requests a repaint if drawing fails.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V"
     },
     {
       "symbol": "M:dh.a([BZ)V",
@@ -11620,6 +11684,14 @@
       "renamedSymbol": "M:JaggrabClient.canParseDecimalInt(Ljava/lang/CharSequence;I)Z"
     },
     {
+      "symbol": "M:qb.b(I)Z",
+      "originalName": "b",
+      "to": "pollDownloadCompletion",
+      "evidence": "Source-purpose review: Polls the connection and worker tasks and reports completion or a terminal failure.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:JaggrabClient.pollDownloadCompletion(I)Z"
+    },
+    {
       "symbol": "M:qc.h(I)V",
       "originalName": "h",
       "to": "clearStaticReferences",
@@ -16278,9 +16350,9 @@
     },
     {
       "symbol": "C:ao",
-      "renamedSymbol": "C:ao",
+      "renamedSymbol": "C:RadialSelectorWidget",
       "originalName": "ao",
-      "renamedName": "ao",
+      "renamedName": "RadialSelectorWidget",
       "declaration": {
         "file": "ao.java",
         "start": 50,
@@ -16685,9 +16757,9 @@
     },
     {
       "symbol": "C:cl",
-      "renamedSymbol": "C:cl",
+      "renamedSymbol": "C:DisplayMode",
       "originalName": "cl",
-      "renamedName": "cl",
+      "renamedName": "DisplayMode",
       "declaration": {
         "file": "cl.java",
         "start": 50,
@@ -20645,9 +20717,9 @@
     },
     {
       "symbol": "C:vn",
-      "renamedSymbol": "C:vn",
+      "renamedSymbol": "C:AudioBackendMarker",
       "originalName": "vn",
-      "renamedName": "vn",
+      "renamedName": "AudioBackendMarker",
       "declaration": {
         "file": "vn.java",
         "start": 48,
@@ -22449,7 +22521,7 @@
     },
     {
       "symbol": "F:ao.field_H:I",
-      "renamedSymbol": "F:ao.field_H:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_H:I",
       "originalName": "field_H",
       "renamedName": "field_H",
       "declaration": {
@@ -22460,7 +22532,7 @@
     },
     {
       "symbol": "F:ao.field_I:I",
-      "renamedSymbol": "F:ao.field_I:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_I:I",
       "originalName": "field_I",
       "renamedName": "field_I",
       "declaration": {
@@ -22471,7 +22543,7 @@
     },
     {
       "symbol": "F:ao.field_J:I",
-      "renamedSymbol": "F:ao.field_J:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_J:I",
       "originalName": "field_J",
       "renamedName": "field_J",
       "declaration": {
@@ -22482,7 +22554,7 @@
     },
     {
       "symbol": "F:ao.field_K:I",
-      "renamedSymbol": "F:ao.field_K:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_K:I",
       "originalName": "field_K",
       "renamedName": "field_K",
       "declaration": {
@@ -22493,7 +22565,7 @@
     },
     {
       "symbol": "F:ao.field_L:I",
-      "renamedSymbol": "F:ao.field_L:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_L:I",
       "originalName": "field_L",
       "renamedName": "field_L",
       "declaration": {
@@ -22504,7 +22576,7 @@
     },
     {
       "symbol": "F:ao.field_M:I",
-      "renamedSymbol": "F:ao.field_M:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_M:I",
       "originalName": "field_M",
       "renamedName": "field_M",
       "declaration": {
@@ -22515,7 +22587,7 @@
     },
     {
       "symbol": "F:ao.field_N:J",
-      "renamedSymbol": "F:ao.field_N:J",
+      "renamedSymbol": "F:RadialSelectorWidget.field_N:J",
       "originalName": "field_N",
       "renamedName": "field_N",
       "declaration": {
@@ -22526,7 +22598,7 @@
     },
     {
       "symbol": "F:ao.field_O:Ldm;",
-      "renamedSymbol": "F:ao.field_O:Ldm;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_O:Ldm;",
       "originalName": "field_O",
       "renamedName": "field_O",
       "declaration": {
@@ -22537,7 +22609,7 @@
     },
     {
       "symbol": "F:ao.field_P:Ljava/lang/String;",
-      "renamedSymbol": "F:ao.field_P:Ljava/lang/String;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_P:Ljava/lang/String;",
       "originalName": "field_P",
       "renamedName": "field_P",
       "declaration": {
@@ -22548,7 +22620,7 @@
     },
     {
       "symbol": "F:ao.field_Q:[Ljava/lang/String;",
-      "renamedSymbol": "F:ao.field_Q:[Ljava/lang/String;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_Q:[Ljava/lang/String;",
       "originalName": "field_Q",
       "renamedName": "field_Q",
       "declaration": {
@@ -22559,7 +22631,7 @@
     },
     {
       "symbol": "F:ao.field_R:Ljava/lang/String;",
-      "renamedSymbol": "F:ao.field_R:Ljava/lang/String;",
+      "renamedSymbol": "F:RadialSelectorWidget.field_R:Ljava/lang/String;",
       "originalName": "field_R",
       "renamedName": "field_R",
       "declaration": {
@@ -22570,7 +22642,7 @@
     },
     {
       "symbol": "F:ao.field_S:I",
-      "renamedSymbol": "F:ao.field_S:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_S:I",
       "originalName": "field_S",
       "renamedName": "field_S",
       "declaration": {
@@ -22581,7 +22653,7 @@
     },
     {
       "symbol": "F:ao.field_T:I",
-      "renamedSymbol": "F:ao.field_T:I",
+      "renamedSymbol": "F:RadialSelectorWidget.field_T:I",
       "originalName": "field_T",
       "renamedName": "field_T",
       "declaration": {
@@ -26541,7 +26613,7 @@
     },
     {
       "symbol": "F:cl.field_a:I",
-      "renamedSymbol": "F:cl.field_a:I",
+      "renamedSymbol": "F:DisplayMode.field_a:I",
       "originalName": "field_a",
       "renamedName": "field_a",
       "declaration": {
@@ -26552,7 +26624,7 @@
     },
     {
       "symbol": "F:cl.field_b:I",
-      "renamedSymbol": "F:cl.field_b:I",
+      "renamedSymbol": "F:DisplayMode.field_b:I",
       "originalName": "field_b",
       "renamedName": "field_b",
       "declaration": {
@@ -26563,7 +26635,7 @@
     },
     {
       "symbol": "F:cl.field_c:Lbk;",
-      "renamedSymbol": "F:cl.field_c:Lbk;",
+      "renamedSymbol": "F:DisplayMode.field_c:Lbk;",
       "originalName": "field_c",
       "renamedName": "field_c",
       "declaration": {
@@ -26574,7 +26646,7 @@
     },
     {
       "symbol": "F:cl.field_d:I",
-      "renamedSymbol": "F:cl.field_d:I",
+      "renamedSymbol": "F:DisplayMode.field_d:I",
       "originalName": "field_d",
       "renamedName": "field_d",
       "declaration": {
@@ -26585,7 +26657,7 @@
     },
     {
       "symbol": "F:cl.field_e:I",
-      "renamedSymbol": "F:cl.field_e:I",
+      "renamedSymbol": "F:DisplayMode.field_e:I",
       "originalName": "field_e",
       "renamedName": "field_e",
       "declaration": {
@@ -26596,7 +26668,7 @@
     },
     {
       "symbol": "F:cl.field_f:I",
-      "renamedSymbol": "F:cl.field_f:I",
+      "renamedSymbol": "F:DisplayMode.field_f:I",
       "originalName": "field_f",
       "renamedName": "field_f",
       "declaration": {
@@ -26607,7 +26679,7 @@
     },
     {
       "symbol": "F:cl.field_g:I",
-      "renamedSymbol": "F:cl.field_g:I",
+      "renamedSymbol": "F:DisplayMode.field_g:I",
       "originalName": "field_g",
       "renamedName": "field_g",
       "declaration": {
@@ -63996,7 +64068,7 @@
     },
     {
       "symbol": "L:a.a(B)[I#0",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(B)[I#0",
+      "renamedSymbol": "L:DisplayModeEnumerator.listDisplayModes(B)[I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -64007,7 +64079,7 @@
     },
     {
       "symbol": "L:a.a(B)[I#1",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(B)[I#1",
+      "renamedSymbol": "L:DisplayModeEnumerator.listDisplayModes(B)[I#1",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -64018,7 +64090,7 @@
     },
     {
       "symbol": "L:a.a(IIBIILjava/awt/Frame;)V#0",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#0",
+      "renamedSymbol": "L:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#0",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -64029,7 +64101,7 @@
     },
     {
       "symbol": "L:a.a(IIBIILjava/awt/Frame;)V#1",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#1",
+      "renamedSymbol": "L:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#1",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -64040,7 +64112,7 @@
     },
     {
       "symbol": "L:a.a(IIBIILjava/awt/Frame;)V#2",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#2",
+      "renamedSymbol": "L:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#2",
       "originalName": "var7Lifetime1",
       "renamedName": "var7Lifetime1",
       "declaration": {
@@ -64051,7 +64123,7 @@
     },
     {
       "symbol": "L:a.a(IIBIILjava/awt/Frame;)V#3",
-      "renamedSymbol": "L:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#3",
+      "renamedSymbol": "L:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#3",
       "originalName": "var8Lifetime1",
       "renamedName": "var8Lifetime1",
       "declaration": {
@@ -71960,7 +72032,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#0",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#0",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#0",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -71971,7 +72043,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#1",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#1",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#1",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -71982,7 +72054,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#10",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#10",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#10",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -71993,7 +72065,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#11",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#11",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#11",
       "originalName": "var6",
       "renamedName": "var6",
       "declaration": {
@@ -72004,7 +72076,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#12",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#12",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#12",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -72015,7 +72087,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#13",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#13",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#13",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -72026,7 +72098,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#14",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#14",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#14",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -72037,7 +72109,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#15",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#15",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#15",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -72048,7 +72120,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#16",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#16",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#16",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -72059,7 +72131,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#17",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#17",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#17",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -72070,7 +72142,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#2",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#2",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#2",
       "originalName": "stackIn_13_0",
       "renamedName": "stackIn_13_0",
       "declaration": {
@@ -72081,7 +72153,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#3",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#3",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#3",
       "originalName": "stackIn_18_0",
       "renamedName": "stackIn_18_0",
       "declaration": {
@@ -72092,7 +72164,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#4",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#4",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#4",
       "originalName": "stackIn_21_0",
       "renamedName": "stackIn_21_0",
       "declaration": {
@@ -72103,7 +72175,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#5",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#5",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#5",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -72114,7 +72186,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#6",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#6",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#6",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -72125,7 +72197,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#7",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#7",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -72136,7 +72208,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#8",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#8",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#8",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -72147,7 +72219,7 @@
     },
     {
       "symbol": "L:an.a(ILjj;)[Lcl;#9",
-      "renamedSymbol": "L:an.a(ILPlatformTaskDispatcher;)[Lcl;#9",
+      "renamedSymbol": "L:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#9",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73137,7 +73209,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#0",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#0",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#0",
       "originalName": "stackIn_21_0",
       "renamedName": "stackIn_21_0",
       "declaration": {
@@ -73148,7 +73220,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#1",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#1",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#1",
       "originalName": "stackIn_21_1",
       "renamedName": "stackIn_21_1",
       "declaration": {
@@ -73159,7 +73231,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#10",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#10",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -73170,7 +73242,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#2",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#2",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#2",
       "originalName": "stackIn_22_2",
       "renamedName": "stackIn_22_2",
       "declaration": {
@@ -73181,7 +73253,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#3",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#3",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#3",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -73192,7 +73264,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#4",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#4",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#4",
       "originalName": "var8_int",
       "renamedName": "var8_int",
       "declaration": {
@@ -73203,7 +73275,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#5",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#5",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#5",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -73214,7 +73286,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#6",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#6",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#6",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -73225,7 +73297,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#7",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#7",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#7",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -73236,7 +73308,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#8",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#8",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#8",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -73247,7 +73319,7 @@
     },
     {
       "symbol": "L:ao.a(IIILiq;IBI)Z#9",
-      "renamedSymbol": "L:ao.pointerPressed(IIILUiWidget;IBI)Z#9",
+      "renamedSymbol": "L:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#9",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -73258,7 +73330,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#0",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#0",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#0",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73269,7 +73341,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#1",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#1",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#1",
       "originalName": "stackIn_4_0",
       "renamedName": "stackIn_4_0",
       "declaration": {
@@ -73280,7 +73352,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#2",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#2",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#2",
       "originalName": "stackIn_6_0",
       "renamedName": "stackIn_6_0",
       "declaration": {
@@ -73291,7 +73363,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#3",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#3",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#3",
       "originalName": "stackIn_9_0",
       "renamedName": "stackIn_9_0",
       "declaration": {
@@ -73302,7 +73374,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#4",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#4",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#4",
       "originalName": "stackIn_9_1",
       "renamedName": "stackIn_9_1",
       "declaration": {
@@ -73313,7 +73385,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#5",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#5",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#5",
       "originalName": "stackIn_10_2",
       "renamedName": "stackIn_10_2",
       "declaration": {
@@ -73324,7 +73396,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#6",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#6",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#6",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -73335,7 +73407,7 @@
     },
     {
       "symbol": "L:ao.a(ILjava/lang/String;Z)I#7",
-      "renamedSymbol": "L:ao.a(ILjava/lang/String;Z)I#7",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILjava/lang/String;Z)I#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -73346,7 +73418,7 @@
     },
     {
       "symbol": "L:ao.a(ILr;)V#0",
-      "renamedSymbol": "L:ao.a(ILArchive;)V#0",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILArchive;)V#0",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -73357,7 +73429,7 @@
     },
     {
       "symbol": "L:ao.a(ILr;)V#1",
-      "renamedSymbol": "L:ao.a(ILArchive;)V#1",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILArchive;)V#1",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -73368,7 +73440,7 @@
     },
     {
       "symbol": "L:ao.a(ILr;)V#2",
-      "renamedSymbol": "L:ao.a(ILArchive;)V#2",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILArchive;)V#2",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -73379,7 +73451,7 @@
     },
     {
       "symbol": "L:ao.a(ILr;)V#3",
-      "renamedSymbol": "L:ao.a(ILArchive;)V#3",
+      "renamedSymbol": "L:RadialSelectorWidget.a(ILArchive;)V#3",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -95071,7 +95143,7 @@
     },
     {
       "symbol": "L:cl.a(IIBI[III)V#0",
-      "renamedSymbol": "L:cl.a(IIBI[III)V#0",
+      "renamedSymbol": "L:DisplayMode.a(IIBI[III)V#0",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -95082,7 +95154,7 @@
     },
     {
       "symbol": "L:cl.a(IIBI[III)V#1",
-      "renamedSymbol": "L:cl.a(IIBI[III)V#1",
+      "renamedSymbol": "L:DisplayMode.a(IIBI[III)V#1",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -95093,7 +95165,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#0",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#0",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#0",
       "originalName": "var7_int",
       "renamedName": "var7_int",
       "declaration": {
@@ -95104,7 +95176,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#1",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#1",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#1",
       "originalName": "var8",
       "renamedName": "var8",
       "declaration": {
@@ -95115,7 +95187,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#10",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#10",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#10",
       "originalName": "var20",
       "renamedName": "var20",
       "declaration": {
@@ -95126,7 +95198,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#11",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#11",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#11",
       "originalName": "var21",
       "renamedName": "var21",
       "declaration": {
@@ -95137,7 +95209,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#12",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#12",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#12",
       "originalName": "var22",
       "renamedName": "var22",
       "declaration": {
@@ -95148,7 +95220,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#13",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#13",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#13",
       "originalName": "var23",
       "renamedName": "var23",
       "declaration": {
@@ -95159,7 +95231,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#14",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#14",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#14",
       "originalName": "var24",
       "renamedName": "var24",
       "declaration": {
@@ -95170,7 +95242,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#15",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#15",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#15",
       "originalName": "var25",
       "renamedName": "var25",
       "declaration": {
@@ -95181,7 +95253,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#16",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#16",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#16",
       "originalName": "var27",
       "renamedName": "var27",
       "declaration": {
@@ -95192,7 +95264,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#17",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#17",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#17",
       "originalName": "var28",
       "renamedName": "var28",
       "declaration": {
@@ -95203,7 +95275,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#18",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#18",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#18",
       "originalName": "var29",
       "renamedName": "var29",
       "declaration": {
@@ -95214,7 +95286,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#19",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#19",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#19",
       "originalName": "var30",
       "renamedName": "var30",
       "declaration": {
@@ -95225,7 +95297,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#2",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#2",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#2",
       "originalName": "var9",
       "renamedName": "var9",
       "declaration": {
@@ -95236,7 +95308,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#20",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#20",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#20",
       "originalName": "var31",
       "renamedName": "var31",
       "declaration": {
@@ -95247,7 +95319,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#21",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#21",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#21",
       "originalName": "var32",
       "renamedName": "var32",
       "declaration": {
@@ -95258,7 +95330,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#22",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#22",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#22",
       "originalName": "var35",
       "renamedName": "var35",
       "declaration": {
@@ -95269,7 +95341,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#23",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#23",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#23",
       "originalName": "stackIn_22_0",
       "renamedName": "stackIn_22_0",
       "declaration": {
@@ -95280,7 +95352,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#24",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#24",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#24",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -95291,7 +95363,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#25",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#25",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#25",
       "originalName": "var7",
       "renamedName": "var7",
       "declaration": {
@@ -95302,7 +95374,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#26",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#26",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#26",
       "originalName": "var20Lifetime1",
       "renamedName": "var20Lifetime1",
       "declaration": {
@@ -95313,7 +95385,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#27",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#27",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#27",
       "originalName": "var21Lifetime1",
       "renamedName": "var21Lifetime1",
       "declaration": {
@@ -95324,7 +95396,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#28",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#28",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#28",
       "originalName": "var22Lifetime1",
       "renamedName": "var22Lifetime1",
       "declaration": {
@@ -95335,7 +95407,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#29",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#29",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#29",
       "originalName": "var23Lifetime1",
       "renamedName": "var23Lifetime1",
       "declaration": {
@@ -95346,7 +95418,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#3",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#3",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#3",
       "originalName": "var10",
       "renamedName": "var10",
       "declaration": {
@@ -95357,7 +95429,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#30",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#30",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#30",
       "originalName": "var24Lifetime1",
       "renamedName": "var24Lifetime1",
       "declaration": {
@@ -95368,7 +95440,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#31",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#31",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#31",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -95379,7 +95451,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#4",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#4",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#4",
       "originalName": "var11",
       "renamedName": "var11",
       "declaration": {
@@ -95390,7 +95462,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#5",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#5",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#5",
       "originalName": "var12",
       "renamedName": "var12",
       "declaration": {
@@ -95401,7 +95473,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#6",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#6",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#6",
       "originalName": "var13",
       "renamedName": "var13",
       "declaration": {
@@ -95412,7 +95484,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#7",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#7",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#7",
       "originalName": "var14",
       "renamedName": "var14",
       "declaration": {
@@ -95423,7 +95495,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#8",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#8",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#8",
       "originalName": "var16",
       "renamedName": "var16",
       "declaration": {
@@ -95434,7 +95506,7 @@
     },
     {
       "symbol": "L:cl.a(IIIIBII)V#9",
-      "renamedSymbol": "L:cl.a(IIIIBII)V#9",
+      "renamedSymbol": "L:DisplayMode.a(IIIIBII)V#9",
       "originalName": "var17",
       "renamedName": "var17",
       "declaration": {
@@ -103838,7 +103910,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#0",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#0",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#0",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -103849,7 +103921,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#1",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#1",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#1",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIn_8_0",
       "declaration": {
@@ -103860,7 +103932,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#2",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#2",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#2",
       "originalName": "stackIn_8_1",
       "renamedName": "stackIn_8_1",
       "declaration": {
@@ -103871,7 +103943,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#3",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#3",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#3",
       "originalName": "stackIn_9_2",
       "renamedName": "stackIn_9_2",
       "declaration": {
@@ -103882,7 +103954,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#4",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#4",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#4",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -103893,7 +103965,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#5",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#5",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#5",
       "originalName": "var4_ref",
       "renamedName": "var4_ref",
       "declaration": {
@@ -103904,7 +103976,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#6",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#6",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#6",
       "originalName": "var4_ref2",
       "renamedName": "var4_ref2",
       "declaration": {
@@ -103915,7 +103987,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#7",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#7",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#7",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -103926,7 +103998,7 @@
     },
     {
       "symbol": "L:dh.a(IBLjava/awt/Canvas;I)V#8",
-      "renamedSymbol": "L:ByteStorage.a(IBLjava/awt/Canvas;I)V#8",
+      "renamedSymbol": "L:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#8",
       "originalName": "decompiledCaughtParameter1",
       "renamedName": "decompiledCaughtParameter1",
       "declaration": {
@@ -207337,7 +207409,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#0",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#0",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#0",
       "originalName": "decompiledRegionSelector0",
       "renamedName": "decompiledRegionSelector0",
       "declaration": {
@@ -207348,7 +207420,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#1",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#1",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#1",
       "originalName": "decompiledCaughtException",
       "renamedName": "decompiledCaughtException",
       "declaration": {
@@ -207359,7 +207431,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#2",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#2",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#2",
       "originalName": "var2",
       "renamedName": "var2",
       "declaration": {
@@ -207370,7 +207442,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#3",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#3",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#3",
       "originalName": "var3",
       "renamedName": "var3",
       "declaration": {
@@ -207381,7 +207453,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#4",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#4",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#4",
       "originalName": "var4",
       "renamedName": "var4",
       "declaration": {
@@ -207392,7 +207464,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#5",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#5",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#5",
       "originalName": "var5",
       "renamedName": "var5",
       "declaration": {
@@ -207403,7 +207475,7 @@
     },
     {
       "symbol": "L:qb.b(I)Z#6",
-      "renamedSymbol": "L:JaggrabClient.b(I)Z#6",
+      "renamedSymbol": "L:JaggrabClient.pollDownloadCompletion(I)Z#6",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "decompiledCaughtParameter0",
       "declaration": {
@@ -263349,9 +263421,9 @@
     },
     {
       "symbol": "M:a.a(B)[I",
-      "renamedSymbol": "M:DisplayModeEnumerator.a(B)[I",
+      "renamedSymbol": "M:DisplayModeEnumerator.listDisplayModes(B)[I",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "listDisplayModes",
       "declaration": {
         "file": "a.java",
         "start": 2624,
@@ -263360,9 +263432,9 @@
     },
     {
       "symbol": "M:a.a(IIBIILjava/awt/Frame;)V",
-      "renamedSymbol": "M:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V",
+      "renamedSymbol": "M:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "enterExclusiveFullscreen",
       "declaration": {
         "file": "a.java",
         "start": 1258,
@@ -263371,9 +263443,9 @@
     },
     {
       "symbol": "M:a.a(Ljava/awt/Frame;I)V",
-      "renamedSymbol": "M:DisplayModeEnumerator.a(Ljava/awt/Frame;I)V",
+      "renamedSymbol": "M:DisplayModeEnumerator.restoreWindowedDisplayMode(Ljava/awt/Frame;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "restoreWindowedDisplayMode",
       "declaration": {
         "file": "a.java",
         "start": 1014,
@@ -264350,9 +264422,9 @@
     },
     {
       "symbol": "M:an.a(ILjj;)[Lcl;",
-      "renamedSymbol": "M:an.a(ILPlatformTaskDispatcher;)[Lcl;",
+      "renamedSymbol": "M:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "enumerateDisplayModes",
       "declaration": {
         "file": "an.java",
         "start": 13981,
@@ -264427,9 +264499,9 @@
     },
     {
       "symbol": "M:ao.<init>()V",
-      "renamedSymbol": "M:ao.<init>()V",
+      "renamedSymbol": "M:RadialSelectorWidget.<init>()V",
       "originalName": "ao",
-      "renamedName": "ao",
+      "renamedName": "RadialSelectorWidget",
       "declaration": {
         "file": "ao.java",
         "start": 2455,
@@ -264438,7 +264510,7 @@
     },
     {
       "symbol": "M:ao.a(IIILiq;IBI)Z",
-      "renamedSymbol": "M:ao.pointerPressed(IIILUiWidget;IBI)Z",
+      "renamedSymbol": "M:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z",
       "originalName": "a",
       "renamedName": "pointerPressed",
       "declaration": {
@@ -264449,7 +264521,7 @@
     },
     {
       "symbol": "M:ao.a(ILjava/lang/String;Z)I",
-      "renamedSymbol": "M:ao.a(ILjava/lang/String;Z)I",
+      "renamedSymbol": "M:RadialSelectorWidget.a(ILjava/lang/String;Z)I",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -264460,7 +264532,7 @@
     },
     {
       "symbol": "M:ao.a(ILr;)V",
-      "renamedSymbol": "M:ao.a(ILArchive;)V",
+      "renamedSymbol": "M:RadialSelectorWidget.a(ILArchive;)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -264471,7 +264543,7 @@
     },
     {
       "symbol": "M:ao.h(I)V",
-      "renamedSymbol": "M:ao.clearStaticReferences(I)V",
+      "renamedSymbol": "M:RadialSelectorWidget.clearStaticReferences(I)V",
       "originalName": "h",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -268090,7 +268162,7 @@
     },
     {
       "symbol": "M:cl.a(B)V",
-      "renamedSymbol": "M:cl.clearStaticReferences(B)V",
+      "renamedSymbol": "M:DisplayMode.clearStaticReferences(B)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -268101,7 +268173,7 @@
     },
     {
       "symbol": "M:cl.a(IIBI[III)V",
-      "renamedSymbol": "M:cl.a(IIBI[III)V",
+      "renamedSymbol": "M:DisplayMode.a(IIBI[III)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -268112,7 +268184,7 @@
     },
     {
       "symbol": "M:cl.a(IIIIBII)V",
-      "renamedSymbol": "M:cl.a(IIIIBII)V",
+      "renamedSymbol": "M:DisplayMode.a(IIIIBII)V",
       "originalName": "a",
       "renamedName": "a",
       "declaration": {
@@ -269949,9 +270021,9 @@
     },
     {
       "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
-      "renamedSymbol": "M:ByteStorage.a(IBLjava/awt/Canvas;I)V",
+      "renamedSymbol": "M:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V",
       "originalName": "a",
-      "renamedName": "a",
+      "renamedName": "drawRasterToCanvas",
       "declaration": {
         "file": "dh.java",
         "start": 997,
@@ -289023,9 +289095,9 @@
     },
     {
       "symbol": "M:qb.b(I)Z",
-      "renamedSymbol": "M:JaggrabClient.b(I)Z",
+      "renamedSymbol": "M:JaggrabClient.pollDownloadCompletion(I)Z",
       "originalName": "b",
-      "renamedName": "b",
+      "renamedName": "pollDownloadCompletion",
       "declaration": {
         "file": "qb.java",
         "start": 2713,
@@ -299759,7 +299831,7 @@
     },
     {
       "symbol": "P:a.a(B)[I#0",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(B)[I#0",
+      "renamedSymbol": "P:DisplayModeEnumerator.listDisplayModes(B)[I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -299770,7 +299842,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#0",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#0",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -299781,7 +299853,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#1",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#1",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -299792,7 +299864,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#2",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#2",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -299803,7 +299875,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#3",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#3",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -299814,7 +299886,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#4",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#4",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -299825,7 +299897,7 @@
     },
     {
       "symbol": "P:a.a(IIBIILjava/awt/Frame;)V#5",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(IIBIILjava/awt/Frame;)V#5",
+      "renamedSymbol": "P:DisplayModeEnumerator.enterExclusiveFullscreen(IIBIILjava/awt/Frame;)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -299836,7 +299908,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/awt/Frame;I)V#0",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(Ljava/awt/Frame;I)V#0",
+      "renamedSymbol": "P:DisplayModeEnumerator.restoreWindowedDisplayMode(Ljava/awt/Frame;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -299847,7 +299919,7 @@
     },
     {
       "symbol": "P:a.a(Ljava/awt/Frame;I)V#1",
-      "renamedSymbol": "P:DisplayModeEnumerator.a(Ljava/awt/Frame;I)V#1",
+      "renamedSymbol": "P:DisplayModeEnumerator.restoreWindowedDisplayMode(Ljava/awt/Frame;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302003,7 +302075,7 @@
     },
     {
       "symbol": "P:an.a(ILjj;)[Lcl;#0",
-      "renamedSymbol": "P:an.a(ILPlatformTaskDispatcher;)[Lcl;#0",
+      "renamedSymbol": "P:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302014,7 +302086,7 @@
     },
     {
       "symbol": "P:an.a(ILjj;)[Lcl;#1",
-      "renamedSymbol": "P:an.a(ILPlatformTaskDispatcher;)[Lcl;#1",
+      "renamedSymbol": "P:an.enumerateDisplayModes(ILPlatformTaskDispatcher;)[LDisplayMode;#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302179,7 +302251,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#0",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#0",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302190,7 +302262,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#1",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#1",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302201,7 +302273,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#2",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#2",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302212,7 +302284,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#3",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#3",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -302223,7 +302295,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#4",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#4",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -302234,7 +302306,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#5",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#5",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -302245,7 +302317,7 @@
     },
     {
       "symbol": "P:ao.a(IIILiq;IBI)Z#6",
-      "renamedSymbol": "P:ao.pointerPressed(IIILUiWidget;IBI)Z#6",
+      "renamedSymbol": "P:RadialSelectorWidget.pointerPressed(IIILUiWidget;IBI)Z#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -302256,7 +302328,7 @@
     },
     {
       "symbol": "P:ao.a(ILjava/lang/String;Z)I#0",
-      "renamedSymbol": "P:ao.a(ILjava/lang/String;Z)I#0",
+      "renamedSymbol": "P:RadialSelectorWidget.a(ILjava/lang/String;Z)I#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302267,7 +302339,7 @@
     },
     {
       "symbol": "P:ao.a(ILjava/lang/String;Z)I#1",
-      "renamedSymbol": "P:ao.a(ILjava/lang/String;Z)I#1",
+      "renamedSymbol": "P:RadialSelectorWidget.a(ILjava/lang/String;Z)I#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302278,7 +302350,7 @@
     },
     {
       "symbol": "P:ao.a(ILjava/lang/String;Z)I#2",
-      "renamedSymbol": "P:ao.a(ILjava/lang/String;Z)I#2",
+      "renamedSymbol": "P:RadialSelectorWidget.a(ILjava/lang/String;Z)I#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -302289,7 +302361,7 @@
     },
     {
       "symbol": "P:ao.a(ILr;)V#0",
-      "renamedSymbol": "P:ao.a(ILArchive;)V#0",
+      "renamedSymbol": "P:RadialSelectorWidget.a(ILArchive;)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -302300,7 +302372,7 @@
     },
     {
       "symbol": "P:ao.a(ILr;)V#1",
-      "renamedSymbol": "P:ao.a(ILArchive;)V#1",
+      "renamedSymbol": "P:RadialSelectorWidget.a(ILArchive;)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -302311,7 +302383,7 @@
     },
     {
       "symbol": "P:ao.h(I)V#0",
-      "renamedSymbol": "P:ao.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:RadialSelectorWidget.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -312266,7 +312338,7 @@
     },
     {
       "symbol": "P:cl.a(B)V#0",
-      "renamedSymbol": "P:cl.clearStaticReferences(B)V#0",
+      "renamedSymbol": "P:DisplayMode.clearStaticReferences(B)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -312277,7 +312349,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#0",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#0",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -312288,7 +312360,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#1",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#1",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -312299,7 +312371,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#2",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#2",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -312310,7 +312382,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#3",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#3",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -312321,7 +312393,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#4",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#4",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -312332,7 +312404,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#5",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#5",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -312343,7 +312415,7 @@
     },
     {
       "symbol": "P:cl.a(IIBI[III)V#6",
-      "renamedSymbol": "P:cl.a(IIBI[III)V#6",
+      "renamedSymbol": "P:DisplayMode.a(IIBI[III)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -312354,7 +312426,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#0",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#0",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -312365,7 +312437,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#1",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#1",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -312376,7 +312448,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#2",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#2",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -312387,7 +312459,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#3",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#3",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -312398,7 +312470,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#4",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#4",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#4",
       "originalName": "param4",
       "renamedName": "param4",
       "declaration": {
@@ -312409,7 +312481,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#5",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#5",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#5",
       "originalName": "param5",
       "renamedName": "param5",
       "declaration": {
@@ -312420,7 +312492,7 @@
     },
     {
       "symbol": "P:cl.a(IIIIBII)V#6",
-      "renamedSymbol": "P:cl.a(IIIIBII)V#6",
+      "renamedSymbol": "P:DisplayMode.a(IIIIBII)V#6",
       "originalName": "param6",
       "renamedName": "param6",
       "declaration": {
@@ -316919,7 +316991,7 @@
     },
     {
       "symbol": "P:dh.a(IBLjava/awt/Canvas;I)V#0",
-      "renamedSymbol": "P:ByteStorage.a(IBLjava/awt/Canvas;I)V#0",
+      "renamedSymbol": "P:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -316930,7 +317002,7 @@
     },
     {
       "symbol": "P:dh.a(IBLjava/awt/Canvas;I)V#1",
-      "renamedSymbol": "P:ByteStorage.a(IBLjava/awt/Canvas;I)V#1",
+      "renamedSymbol": "P:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#1",
       "originalName": "param1",
       "renamedName": "param1",
       "declaration": {
@@ -316941,7 +317013,7 @@
     },
     {
       "symbol": "P:dh.a(IBLjava/awt/Canvas;I)V#2",
-      "renamedSymbol": "P:ByteStorage.a(IBLjava/awt/Canvas;I)V#2",
+      "renamedSymbol": "P:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#2",
       "originalName": "param2",
       "renamedName": "param2",
       "declaration": {
@@ -316952,7 +317024,7 @@
     },
     {
       "symbol": "P:dh.a(IBLjava/awt/Canvas;I)V#3",
-      "renamedSymbol": "P:ByteStorage.a(IBLjava/awt/Canvas;I)V#3",
+      "renamedSymbol": "P:ByteStorage.drawRasterToCanvas(IBLjava/awt/Canvas;I)V#3",
       "originalName": "param3",
       "renamedName": "param3",
       "declaration": {
@@ -364263,7 +364335,7 @@
     },
     {
       "symbol": "P:qb.b(I)Z#0",
-      "renamedSymbol": "P:JaggrabClient.b(I)Z#0",
+      "renamedSymbol": "P:JaggrabClient.pollDownloadCompletion(I)Z#0",
       "originalName": "param0",
       "renamedName": "param0",
       "declaration": {
@@ -389292,7 +389364,7 @@
       "original": "Vertigo2.java",
       "renamed": "Vertigo2.java",
       "inputSha256": "0e67a564a5a14b1cf55576867caa09211b25073b113329d3352d2c6864116644",
-      "outputSha256": "956c110e980f572490c66f8422ccbfa1cdb40df54080886f07d7471dfcd139e5",
+      "outputSha256": "c3c2a87c3353a03de7990b96297f0873df6a1c7768d5d4035ae95f94ba81b7d6",
       "edits": [
         {
           "start": 74,
@@ -395735,6 +395807,13 @@
           "renamed": "clearDeclaredStaticReferences"
         },
         {
+          "start": 38786,
+          "end": 38788,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 38789,
           "end": 38790,
           "symbol": "M:cl.a(B)V",
@@ -395803,6 +395882,13 @@
           "symbol": "M:bd.c(I)V",
           "original": "c",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 39000,
+          "end": 39002,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 39003,
@@ -397028,6 +397114,13 @@
           "symbol": "C:dh",
           "original": "dh",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 46750,
+          "end": 46751,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 46998,
@@ -399296,7 +399389,7 @@
       "original": "a.java",
       "renamed": "DisplayModeEnumerator.java",
       "inputSha256": "3c94605ec4fefe16550148d1b2596d8bc7800153de9d00e6c9e80416b81bed76",
-      "outputSha256": "3e6a7c72d205d0ed74a30caa7e14c3d09030314815012bc06bef6da23723a5a0",
+      "outputSha256": "312580d910406cd68383473f38df4b899d1232c63dcb7790443f5dd14529d6e3",
       "edits": [
         {
           "start": 50,
@@ -399304,6 +399397,27 @@
           "symbol": "C:a",
           "original": "a",
           "renamed": "DisplayModeEnumerator"
+        },
+        {
+          "start": 1014,
+          "end": 1015,
+          "symbol": "M:a.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "restoreWindowedDisplayMode"
+        },
+        {
+          "start": 1258,
+          "end": 1259,
+          "symbol": "M:a.a(IIBIILjava/awt/Frame;)V",
+          "original": "a",
+          "renamed": "enterExclusiveFullscreen"
+        },
+        {
+          "start": 2624,
+          "end": 2625,
+          "symbol": "M:a.a(B)[I",
+          "original": "a",
+          "renamed": "listDisplayModes"
         },
         {
           "start": 3241,
@@ -400039,7 +400153,7 @@
       "original": "ah.java",
       "renamed": "ah.java",
       "inputSha256": "7f3d91c053c59e0ca3434903a059a62df51a7dcc09853c37d3864a057b7f9190",
-      "outputSha256": "6464eab50b18786da65ca2e12e79a1115f78d3800f24eb4e9afd5d3d5b8ea182",
+      "outputSha256": "6cafd1518431973ea7f410172754069f63deb25b46bd5d0a04aa49058cf3b201",
       "edits": [
         {
           "start": 198,
@@ -400670,6 +400784,13 @@
           "symbol": "C:ji",
           "original": "ji",
           "renamed": "TextureOperator"
+        },
+        {
+          "start": 48205,
+          "end": 48207,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 48662,
@@ -405645,7 +405766,7 @@
       "original": "an.java",
       "renamed": "an.java",
       "inputSha256": "2324b48e44a0e501946f4bdf51532b7d6bf1e023286f6d2c6b37b32b45ece4ca",
-      "outputSha256": "309929640a84f86f293bb6b561f69febf066aee14f7495aeb4de096a826f332c",
+      "outputSha256": "6cfdb17cc72eefaf4f22636a4d38b0ae884b0dba029a7be61e95c874937127e7",
       "edits": [
         {
           "start": 321,
@@ -406131,11 +406252,60 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 13976,
+          "end": 13978,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 13981,
+          "end": 13982,
+          "symbol": "M:an.a(ILjj;)[Lcl;",
+          "original": "a",
+          "renamed": "enumerateDisplayModes"
+        },
+        {
           "start": 13995,
           "end": 13997,
           "symbol": "C:jj",
           "original": "jj",
           "renamed": "PlatformTaskDispatcher"
+        },
+        {
+          "start": 14038,
+          "end": 14040,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 14071,
+          "end": 14073,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 14105,
+          "end": 14107,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 14388,
+          "end": 14390,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 14414,
+          "end": 14416,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 14460,
@@ -406157,6 +406327,13 @@
           "symbol": "M:jj.a(I)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
+        },
+        {
+          "start": 14683,
+          "end": 14685,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 14787,
@@ -406208,11 +406385,32 @@
           "renamed": "status"
         },
         {
+          "start": 15034,
+          "end": 15036,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 15119,
           "end": 15126,
           "symbol": "F:wk.field_d:Ljava/lang/Object;",
           "original": "field_d",
           "renamed": "result"
+        },
+        {
+          "start": 15199,
+          "end": 15201,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 15300,
+          "end": 15302,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 16062,
@@ -406297,6 +406495,13 @@
           "symbol": "C:dh",
           "original": "dh",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 16925,
+          "end": 16926,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 17541,
@@ -406589,10 +406794,17 @@
     },
     {
       "original": "ao.java",
-      "renamed": "ao.java",
+      "renamed": "RadialSelectorWidget.java",
       "inputSha256": "eebdab16e93948e37ef7989e01a04d12a489911afd8b454eacb2b3466b3c3097",
-      "outputSha256": "ee7a8f46c9b683766e213cd0e18f0c010546d5da9c72238bf3d8eb98099e79f6",
+      "outputSha256": "69cb0af35815500d3792e27d070c33eb9ce0b2e8e2ee172cbec6ce39126daf6b",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
         {
           "start": 61,
           "end": 62,
@@ -406734,6 +406946,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 2455,
+          "end": 2457,
+          "symbol": "M:ao.<init>()V",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 2536,
           "end": 2537,
           "symbol": "M:ao.h(I)V",
@@ -406774,6 +406993,13 @@
           "symbol": "C:r",
           "original": "r",
           "renamed": "Archive"
+        },
+        {
+          "start": 3464,
+          "end": 3466,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3474,
@@ -407513,7 +407739,7 @@
       "original": "b.java",
       "renamed": "b.java",
       "inputSha256": "ee4c5d2cb85ff7a133d47571bff9ff1293ad78f9f97f4b89746963aacc975afc",
-      "outputSha256": "a909f382511d80529de6980eb7d44e93f977ef93bc225b9e3c9b285b997ddd3f",
+      "outputSha256": "e2d751632debd2eb69a0c436906e42b74dabb1f99022b2466e359ba0fe1349c7",
       "edits": [
         {
           "start": 58,
@@ -407535,6 +407761,13 @@
           "symbol": "C:cr",
           "original": "cr",
           "renamed": "UiPanel"
+        },
+        {
+          "start": 873,
+          "end": 875,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1082,
@@ -407761,6 +407994,13 @@
           "renamed": "substituteIndexedPlaceholders"
         },
         {
+          "start": 7078,
+          "end": 7080,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 7187,
           "end": 7188,
           "symbol": "M:Vertigo2.a([Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
@@ -407913,6 +408153,13 @@
           "symbol": "M:b.b(I)V",
           "original": "b",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 15583,
+          "end": 15585,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 15898,
@@ -413233,7 +413480,7 @@
       "original": "bk.java",
       "renamed": "bk.java",
       "inputSha256": "12adba22fbbc7458a81ecaf0c1181106548821ecb68d78d810cadd79551ff740",
-      "outputSha256": "1d0530fb5f79c2eaf4fd19dd2cab0f424165c56849a97c0780523169530e2bcf",
+      "outputSha256": "b6806b2fe4a30e88b37fd6c561b6280e4a55c45909e974e6edc565b4fe11e51a",
       "edits": [
         {
           "start": 986,
@@ -413290,6 +413537,13 @@
           "symbol": "C:al",
           "original": "al",
           "renamed": "MusicPatch"
+        },
+        {
+          "start": 1756,
+          "end": 1758,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1948,
@@ -414764,7 +415018,7 @@
       "original": "bp.java",
       "renamed": "bp.java",
       "inputSha256": "4ac3c33645e49faacb43bc1037caff1a08e3417e71f3351fd826c39031a0ee52",
-      "outputSha256": "0791b3fa36a17ac4b18683b98c576adecce79bb3be6b13d6a1ca0401d49cdcab",
+      "outputSha256": "aef8044f91b4278b71e92e103e53158bfb9e4ef0a999effb9b8e3483adcd536d",
       "edits": [
         {
           "start": 61,
@@ -414830,11 +415084,25 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 1040,
+          "end": 1041,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
+        },
+        {
           "start": 1252,
           "end": 1254,
           "symbol": "C:dh",
           "original": "dh",
           "renamed": "ByteStorage"
+        },
+        {
+          "start": 1255,
+          "end": 1256,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 1983,
@@ -415586,7 +415854,7 @@
       "original": "bs.java",
       "renamed": "bs.java",
       "inputSha256": "77e48666fa2b6a553b2a111acdef5f5dba08ab31f9f34b038ca9784af5396aad",
-      "outputSha256": "d7cbbd8b60ccf417e44315d858d7e667cfb55980d2566127d8caeb840586583c",
+      "outputSha256": "01f08515a956d97b006dca0c2f0f2846dd84582bec30bc830cf5406b8a834a5e",
       "edits": [
         {
           "start": 61,
@@ -415897,6 +416165,13 @@
           "renamed": "StripedProgressWidget"
         },
         {
+          "start": 6538,
+          "end": 6540,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 6574,
           "end": 6576,
           "symbol": "C:sl",
@@ -416044,11 +416319,32 @@
           "renamed": "AccountRequestState"
         },
         {
+          "start": 7343,
+          "end": 7345,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 7374,
           "end": 7376,
           "symbol": "C:ee",
           "original": "ee",
           "renamed": "AccountRequestState"
+        },
+        {
+          "start": 7410,
+          "end": 7412,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 7450,
+          "end": 7452,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 7594,
@@ -418226,7 +418522,7 @@
       "original": "ce.java",
       "renamed": "ce.java",
       "inputSha256": "b5e4b047792448cec2a57b67f987bf76c2d2a688a8c16a849eb157515efbb9c0",
-      "outputSha256": "bc61ba39751200acc5426f15db64836aa83f0317c0170a8bf52aa737612af6fb",
+      "outputSha256": "d6c1078dea997c549c1cbb28c96129977faa14e80122718af1a30ef42e0923ce",
       "edits": [
         {
           "start": 204,
@@ -418269,6 +418565,13 @@
           "symbol": "M:jj.a(IILjava/lang/String;)Lwk;",
           "original": "a",
           "renamed": "requestSocket"
+        },
+        {
+          "start": 1659,
+          "end": 1661,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 1706,
@@ -421003,10 +421306,17 @@
     },
     {
       "original": "cl.java",
-      "renamed": "cl.java",
+      "renamed": "DisplayMode.java",
       "inputSha256": "7fbb76a4a63efb64d8648c7b6d6a291474a5586c02ce9c63d8fd00d1ce80a9f0",
-      "outputSha256": "9c8483144b2a200a620010eef0f02baf216dd8a3bcca032f423c941addf4ec2a",
+      "outputSha256": "551c1946766b5b31937b0a68e3d83e6dbad00a506113b3a8c1dec46b0e8bc692",
       "edits": [
+        {
+          "start": 50,
+          "end": 52,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
         {
           "start": 227,
           "end": 228,
@@ -421048,6 +421358,13 @@
           "symbol": "C:oj",
           "original": "oj",
           "renamed": "NameSuggestionsPanel"
+        },
+        {
+          "start": 5411,
+          "end": 5413,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 5488,
@@ -421105,7 +421422,7 @@
       "original": "cn.java",
       "renamed": "LevelCamera.java",
       "inputSha256": "86a7ad12aabb042e64ad9f8dd6e98041d0e2763b2be2349deff35c1a4ce00a24",
-      "outputSha256": "fce9bf5c3ce950c8313364c9c9d264bf9ffd57227f2a28a36256e40570542e4a",
+      "outputSha256": "95bcfe21505b36628da3a628a7c461ebd8abdb03cc35e93bcb5ed9da2e57b240",
       "edits": [
         {
           "start": 69,
@@ -421330,6 +421647,13 @@
           "symbol": "M:cn.b(Z)Z",
           "original": "b",
           "renamed": "isLocalPlayerLobbyHost"
+        },
+        {
+          "start": 12526,
+          "end": 12528,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 12575,
@@ -427909,7 +428233,7 @@
       "original": "dg.java",
       "renamed": "ClientException.java",
       "inputSha256": "653a07f5fa6a1500c2ed1053edf39cef8d910d23c3b51b995e3a16723a6bd527",
-      "outputSha256": "6ee26add3ae5d30b6413bfd3728ecb24c5753bff5fd5d2b7fba83405ddf474f6",
+      "outputSha256": "70f3dae21ce68eb0ed5de2136b31af757f8e948f5b96301f551b1480f3dd18e2",
       "edits": [
         {
           "start": 50,
@@ -428311,6 +428635,13 @@
           "renamed": "isLocalPlayerLobbyHost"
         },
         {
+          "start": 10812,
+          "end": 10814,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 10951,
           "end": 10953,
           "symbol": "C:ia",
@@ -428528,6 +428859,13 @@
           "renamed": "nextBackward"
         },
         {
+          "start": 14341,
+          "end": 14343,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 14473,
           "end": 14474,
           "symbol": "M:Vertigo2.a([Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
@@ -428743,7 +429081,7 @@
       "original": "dh.java",
       "renamed": "ByteStorage.java",
       "inputSha256": "2dccd81d02bf3edff0109b4341586f08ba1216a45304ba3554a6c1de78c152dc",
-      "outputSha256": "0b0ff7690af297b6983cae86716398193b2ed63597bf9f5593bbc96ca3b715e9",
+      "outputSha256": "fa2b6425f316954c9e2cd3ce8218e45e4a604ba3c278127726085e8b31092edf",
       "edits": [
         {
           "start": 53,
@@ -428779,6 +429117,13 @@
           "symbol": "M:dh.a(I)V",
           "original": "a",
           "renamed": "clearStaticReferences"
+        },
+        {
+          "start": 997,
+          "end": 998,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
         },
         {
           "start": 1520,
@@ -429138,6 +429483,13 @@
           "renamed": "readInt"
         },
         {
+          "start": 7989,
+          "end": 7991,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 8002,
           "end": 8004,
           "symbol": "C:id",
@@ -429157,6 +429509,20 @@
           "symbol": "C:qh",
           "original": "qh",
           "renamed": "SectorCacheStore"
+        },
+        {
+          "start": 8066,
+          "end": 8068,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 8117,
+          "end": 8119,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 8157,
@@ -429369,6 +429735,13 @@
           "renamed": "ByteStorage"
         },
         {
+          "start": 10209,
+          "end": 10210,
+          "symbol": "M:dh.a(IBLjava/awt/Canvas;I)V",
+          "original": "a",
+          "renamed": "drawRasterToCanvas"
+        },
+        {
           "start": 10288,
           "end": 10290,
           "symbol": "C:rg",
@@ -429395,6 +429768,20 @@
           "symbol": "C:qg",
           "original": "qg",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 11233,
+          "end": 11235,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 11259,
+          "end": 11261,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 11272,
@@ -432240,7 +432627,7 @@
       "original": "eb.java",
       "renamed": "eb.java",
       "inputSha256": "7ec18e050079c2f93b595dc5960a4549140621b62a280884b0d50ecc8be882ad",
-      "outputSha256": "69fd585ac5061102b47a9ce0afdd0e60dd7fabbc20a93e786b1fa3253380cfa0",
+      "outputSha256": "a7b4a125d3bbfcd2acf59e72456a3fc9fc6781ce53b51559a8e3a512fea87b0a",
       "edits": [
         {
           "start": 92,
@@ -432432,11 +432819,32 @@
           "renamed": "AccountRegistrationPanel"
         },
         {
+          "start": 7094,
+          "end": 7096,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 7140,
+          "end": 7142,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 7188,
           "end": 7190,
           "symbol": "C:um",
           "original": "um",
           "renamed": "ArrayWidgetContainer"
+        },
+        {
+          "start": 7233,
+          "end": 7235,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 7348,
@@ -435533,7 +435941,7 @@
       "original": "ee.java",
       "renamed": "AccountRequestState.java",
       "inputSha256": "97170019d5db085645f808cb42ce7e3d71a008cd9bbfc4a6ccdf999d96dd98fe",
-      "outputSha256": "08f5b2bb2b4c2e1041c8180f4ca78c9e97980965aac230d8a33b1ffcc35b5cf1",
+      "outputSha256": "073be9d17280f24bdd7668a0667778f4e9273e5c1ecf5e34b0210875f1dae325",
       "edits": [
         {
           "start": 50,
@@ -435849,6 +436257,13 @@
           "symbol": "M:ee.a(Ljava/awt/Component;I)V",
           "original": "a",
           "renamed": "detachMouseListeners"
+        },
+        {
+          "start": 8873,
+          "end": 8875,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 8962,
@@ -442995,7 +443410,7 @@
       "original": "f.java",
       "renamed": "f.java",
       "inputSha256": "501d4e38b3580b26a5afa19d28d0c35aa3bcc490a6e38f660f88e4b1aedb60fe",
-      "outputSha256": "5ec062a3d95a0a3ebe74434057b47e6f71489cc10d5d499c9c0f46bc6572f47b",
+      "outputSha256": "cca5f8be08b6e5118f29be0b5ac129c42857009645d69d4d7ed34139e56dd2e3",
       "edits": [
         {
           "start": 79,
@@ -443038,6 +443453,13 @@
           "symbol": "C:kr",
           "original": "kr",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 1031,
+          "end": 1033,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 1236,
@@ -465208,7 +465630,7 @@
       "original": "hf.java",
       "renamed": "MicrosoftDirectSoundBackend.java",
       "inputSha256": "d252a587fd89c0f992bd0768f673c2893bde41671d3f16486e07b573fe57fe1f",
-      "outputSha256": "e6cc265e57f4eb44109dfb4e0b58274be532c51b70a53f1bdc2c65a0d84acb50",
+      "outputSha256": "7acb5d493b0f131c8682462c5d2938ae8e703da88be0b636bee0a8113d9a387e",
       "edits": [
         {
           "start": 50,
@@ -465216,6 +465638,13 @@
           "symbol": "C:hf",
           "original": "hf",
           "renamed": "MicrosoftDirectSoundBackend"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "symbol": "C:vn",
+          "original": "vn",
+          "renamed": "AudioBackendMarker"
         },
         {
           "start": 180,
@@ -465484,7 +465913,7 @@
       "original": "hi.java",
       "renamed": "BlastDebrisModel.java",
       "inputSha256": "8dc46f2361bdafb2cdc106045bbaca45b84504d7cb6b69be510aab6de728c600",
-      "outputSha256": "d8f21f3f2d904153840a389544082429dd120b46f0f0651b99d7b2b7ffbca304",
+      "outputSha256": "f5aeab0445e0ae9e3857d41763e9fcc865e9a5fa80940ceb77c0f6e6b4d8e69d",
       "edits": [
         {
           "start": 50,
@@ -465800,6 +466229,13 @@
           "symbol": "M:hi.b(I)Lcr;",
           "original": "b",
           "renamed": "getIgnoreListContent"
+        },
+        {
+          "start": 7729,
+          "end": 7731,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 7780,
@@ -468090,7 +468526,7 @@
       "original": "hr.java",
       "renamed": "hr.java",
       "inputSha256": "64e967a4a3d1ec84479396b62e5fa0b482c719629c2f3e02f70ca6b346f46cde",
-      "outputSha256": "f69e43b1b929bcc4814093c24c7e03d5116dadc3df02df46d174752c8636e918",
+      "outputSha256": "04d8db4cab76ed93872201118642f5fa4445b0c3c347bd213e2221d1da26972f",
       "edits": [
         {
           "start": 61,
@@ -468161,6 +468597,13 @@
           "symbol": "C:uk",
           "original": "uk",
           "renamed": "CachedArchiveSource"
+        },
+        {
+          "start": 2140,
+          "end": 2142,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2185,
@@ -470428,7 +470871,7 @@
       "original": "ig.java",
       "renamed": "SocketConnector.java",
       "inputSha256": "457a48022f5bf80ff9aa0f750f383bd9aff26c14d4a8cec7c82f790dc74870bf",
-      "outputSha256": "4acf31bf7932eba042a339315b5ef9fe721b844a46d5df08845c79d18cd21432",
+      "outputSha256": "4284b5345d9b7019db8d48d6791f75c257b5842ba5ccc840048822b2e61e4445",
       "edits": [
         {
           "start": 72,
@@ -470604,6 +471047,34 @@
           "symbol": "C:ig",
           "original": "ig",
           "renamed": "SocketConnector"
+        },
+        {
+          "start": 3944,
+          "end": 3946,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 3999,
+          "end": 4001,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 4040,
+          "end": 4042,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 4106,
+          "end": 4108,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 4576,
@@ -475415,7 +475886,7 @@
       "original": "jj.java",
       "renamed": "PlatformTaskDispatcher.java",
       "inputSha256": "a96d0fc2720a39fb74cdbbf6d6ef9036818bcc47bb141420e2ba4f8c4fac0917",
-      "outputSha256": "7014fc793ab8f6ecd9a9656b6dc61465d799e25bb5a3b91dabda53a88073f22b",
+      "outputSha256": "39ebcc09df2dae09a1dfe90df78bd3c31069a1f176b48e50458ee1c1dd300df2",
       "edits": [
         {
           "start": 69,
@@ -476189,6 +476660,13 @@
           "renamed": "result"
         },
         {
+          "start": 9992,
+          "end": 9993,
+          "symbol": "M:a.a(B)[I",
+          "original": "a",
+          "renamed": "listDisplayModes"
+        },
+        {
           "start": 10196,
           "end": 10203,
           "symbol": "F:wk.field_d:Ljava/lang/Object;",
@@ -476237,6 +476715,13 @@
           "symbol": "F:wk.field_c:I",
           "original": "field_c",
           "renamed": "secondaryIntArgument"
+        },
+        {
+          "start": 10717,
+          "end": 10718,
+          "symbol": "M:a.a(IIBIILjava/awt/Frame;)V",
+          "original": "a",
+          "renamed": "enterExclusiveFullscreen"
         },
         {
           "start": 10724,
@@ -476541,6 +477026,13 @@
           "symbol": "F:jj.field_u:Z",
           "original": "field_u",
           "renamed": "microsoftJvm"
+        },
+        {
+          "start": 15043,
+          "end": 15044,
+          "symbol": "M:a.a(Ljava/awt/Frame;I)V",
+          "original": "a",
+          "renamed": "restoreWindowedDisplayMode"
         },
         {
           "start": 15068,
@@ -479440,7 +479932,7 @@
       "original": "kd.java",
       "renamed": "GameShell.java",
       "inputSha256": "83b921cd5f93d27a77d64dfea9b9233263c723b78a7d85233d98fee8f5d8e391",
-      "outputSha256": "51ccdab0ecce96af1d8d888a6053f0e702a4c80ff3fefea3aa96ed60b47760f6",
+      "outputSha256": "3b3ae239cd065751ec9c5867b83fcb5dd9d525629dfbbcb18398e9364acc72b8",
       "edits": [
         {
           "start": 53,
@@ -480428,6 +480920,13 @@
           "symbol": "C:qb",
           "original": "qb",
           "renamed": "JaggrabClient"
+        },
+        {
+          "start": 11704,
+          "end": 11705,
+          "symbol": "M:qb.b(I)Z",
+          "original": "b",
+          "renamed": "pollDownloadCompletion"
         },
         {
           "start": 11818,
@@ -486563,7 +487062,7 @@
       "original": "lb.java",
       "renamed": "lb.java",
       "inputSha256": "8dd7b7dbf21e5e8a4e52bea6a4dfd3aafba3bf99b965cc2882714f89a96630fe",
-      "outputSha256": "6438cbbce96c0dbc17bb4426ec97b1db649d5bc7e642db7c52008ae902e9df4f",
+      "outputSha256": "07ea0bed3b73fe4361e373b934d82aef926a29d98132b927445e9fbcb268b77f",
       "edits": [
         {
           "start": 159,
@@ -486727,6 +487226,13 @@
           "renamed": "Archive"
         },
         {
+          "start": 2545,
+          "end": 2547,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 2558,
           "end": 2560,
           "symbol": "C:re",
@@ -486781,6 +487287,13 @@
           "symbol": "C:cr",
           "original": "cr",
           "renamed": "UiPanel"
+        },
+        {
+          "start": 3272,
+          "end": 3274,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3340,
@@ -491092,7 +491605,7 @@
       "original": "ln.java",
       "renamed": "ln.java",
       "inputSha256": "7143370b267b856cfa04067e1372908ac258ff86944c7e6c6831b62eeac81b16",
-      "outputSha256": "8582fcda8a231dbc403e033f8cedab4eb98cc99072d05c32d31160d8a6743201",
+      "outputSha256": "b859f87d67a4b2d471154f8b8dd471cafcf2573b70c25210ccf3ae82004e65da",
       "edits": [
         {
           "start": 117,
@@ -491128,6 +491641,13 @@
           "symbol": "C:er",
           "original": "er",
           "renamed": "Sprite"
+        },
+        {
+          "start": 618,
+          "end": 620,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 1100,
@@ -498201,7 +498721,7 @@
       "original": "mm.java",
       "renamed": "mm.java",
       "inputSha256": "4071e67763cf8e9f0164d28ee905106eb5e8800f963aa27bfc2d57645676c53f",
-      "outputSha256": "74b598ae0009d9761f903f6b811c8092a0e120091267778397847bbda422906d",
+      "outputSha256": "af8da958a5575b4f08008f820ddca77be91876c1f04a9f17554bb98e85ce2fa3",
       "edits": [
         {
           "start": 185,
@@ -498279,6 +498799,13 @@
           "symbol": "C:wc",
           "original": "wc",
           "renamed": "PasswordValidator"
+        },
+        {
+          "start": 1871,
+          "end": 1873,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1921,
@@ -499529,7 +500056,7 @@
       "original": "mr.java",
       "renamed": "mr.java",
       "inputSha256": "3bd952e02d2a187a35dc696bc7b92197a51164c869c29fca295c80f8f8a43f10",
-      "outputSha256": "d507806e0089aec594a6767bfcd853c7b8db2c456fcc4fdfe8887b68371272db",
+      "outputSha256": "44c5f4a0ea7846c071639f1dd59206a25b5176b3f9ae46b896e43eb1f292003d",
       "edits": [
         {
           "start": 94,
@@ -499551,6 +500078,13 @@
           "symbol": "C:cf",
           "original": "cf",
           "renamed": "SecondaryNodeDequeIterator"
+        },
+        {
+          "start": 347,
+          "end": 349,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 369,
@@ -501504,7 +502038,7 @@
       "original": "nf.java",
       "renamed": "nf.java",
       "inputSha256": "6607918addd6f7204b159a54955ca8122253f8c42882b6dfbbb5d2c12fe510b6",
-      "outputSha256": "3bb463d48d71780e5511b14df6654b356a05a541689e8442bef2d7bf4a845d80",
+      "outputSha256": "ede09d58bfe11e6380e79952ce3bc389f81d6ce622891bb8b80db1c6052fa712",
       "edits": [
         {
           "start": 61,
@@ -501547,6 +502081,13 @@
           "symbol": "C:cj",
           "original": "cj",
           "renamed": "WidgetContainer"
+        },
+        {
+          "start": 2470,
+          "end": 2472,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2575,
@@ -507695,7 +508236,7 @@
       "original": "oc.java",
       "renamed": "oc.java",
       "inputSha256": "29ba59de4a9cb87e6c3bad0aa6c2351816038240b5cfd88a151477a4f000bbf9",
-      "outputSha256": "a7b67a780e7bd5c47c8b67676c47128c8596bffcf75e8853b2e0cdf79fba4120",
+      "outputSha256": "b050ab6ddae032413273fa30061bc767a01eb4a53a2d74fc6507545457c23f1d",
       "edits": [
         {
           "start": 61,
@@ -507754,6 +508295,20 @@
           "renamed": "PlatformTaskDispatcher"
         },
         {
+          "start": 1686,
+          "end": 1688,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 1838,
+          "end": 1840,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 1865,
           "end": 1867,
           "symbol": "C:wk",
@@ -507766,6 +508321,13 @@
           "symbol": "M:jj.a(I)Z",
           "original": "a",
           "renamed": "isFullscreenAvailable"
+        },
+        {
+          "start": 2059,
+          "end": 2060,
+          "symbol": "M:an.a(ILjj;)[Lcl;",
+          "original": "a",
+          "renamed": "enumerateDisplayModes"
         },
         {
           "start": 2793,
@@ -511062,7 +511624,7 @@
       "original": "oj.java",
       "renamed": "NameSuggestionsPanel.java",
       "inputSha256": "4933d744b73b77d487b0db2070e506f939598d70cc7f1fe4b6b191bebaa9934e",
-      "outputSha256": "c48ce0542979c4439a4236a4599bdab9041f8b5261669c5117076b8d4379bdc9",
+      "outputSha256": "0a26e84132e227259a2867552d156dff1e8659c556b6e198c931bc08b8b299ff",
       "edits": [
         {
           "start": 50,
@@ -511441,6 +512003,41 @@
           "symbol": "F:iq.field_n:I",
           "original": "field_n",
           "renamed": "width"
+        },
+        {
+          "start": 8779,
+          "end": 8781,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 8845,
+          "end": 8847,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 8983,
+          "end": 8985,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 9181,
+          "end": 9183,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 9664,
+          "end": 9666,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         }
       ]
     },
@@ -516650,7 +517247,7 @@
       "original": "pk.java",
       "renamed": "TextHotspotBounds.java",
       "inputSha256": "a8eab2c66b9e5baacf3bfd0accff92d83b24bd17ae05802e8b2e27fd4c4e1773",
-      "outputSha256": "f08f2d8fc173a5eea08a17317d2205166630d3b2c99ae58b5b3779d4904659e9",
+      "outputSha256": "2184a58441dca079e18a3fb8d59c881085ddde1b21eef743e754bd02e0126bfe",
       "edits": [
         {
           "start": 50,
@@ -516798,6 +517395,13 @@
           "symbol": "C:um",
           "original": "um",
           "renamed": "ArrayWidgetContainer"
+        },
+        {
+          "start": 2061,
+          "end": 2063,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 2545,
@@ -519082,7 +519686,7 @@
       "original": "qb.java",
       "renamed": "JaggrabClient.java",
       "inputSha256": "a339247cac6c136d1f8f93e8a87f7c9b4e415319504ebf6cb6b20525e303d74e",
-      "outputSha256": "0b06632c75fa24d39494a2a23eed648cf8e94df348e63617473da788c0011ae6",
+      "outputSha256": "4be4ecbc9907a988e48d26ebf821bdbd5d813c012b34da27ad0f1eb24d4653b0",
       "edits": [
         {
           "start": 69,
@@ -519223,6 +519827,13 @@
           "symbol": "C:ed",
           "original": "ed",
           "renamed": "PacketBuffer"
+        },
+        {
+          "start": 2713,
+          "end": 2714,
+          "symbol": "M:qb.b(I)Z",
+          "original": "b",
+          "renamed": "pollDownloadCompletion"
         },
         {
           "start": 3145,
@@ -522727,7 +523338,7 @@
       "original": "qk.java",
       "renamed": "qk.java",
       "inputSha256": "9e7169fe629d619205fbafd2b8c9b85cc4366344093467bdd0e13899d210657e",
-      "outputSha256": "4899f0519428418f69b5b2fc53e2e4456a92acf5335a99d65503c4b26681c0c6",
+      "outputSha256": "29f714d52035d4d87c02645a5e66a7e101c3de902da3f1d7580804cefa0ccdc1",
       "edits": [
         {
           "start": 144,
@@ -522735,6 +523346,13 @@
           "symbol": "M:qk.b(Z)V",
           "original": "b",
           "renamed": "clearDeclaredStaticReferences"
+        },
+        {
+          "start": 412,
+          "end": 414,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 1263,
@@ -522847,7 +523465,7 @@
       "original": "ql.java",
       "renamed": "BirthDateChatEnableForm.java",
       "inputSha256": "a916e898e50c855ba7ab3757a076caa43e098ea9fe45a93ac22b589d3a99df03",
-      "outputSha256": "2e0b5328a7930e29ffa788e3814d338305b0ed60e8e325cde30cd7310ca02b68",
+      "outputSha256": "f7f46967a6ed20d6b1f15096b88e871166c40c49022f76219aa500c9a02ca8e9",
       "edits": [
         {
           "start": 50,
@@ -523186,11 +523804,25 @@
           "renamed": "IntrusiveDeque"
         },
         {
+          "start": 3254,
+          "end": 3256,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 3304,
           "end": 3305,
           "symbol": "C:r",
           "original": "r",
           "renamed": "Archive"
+        },
+        {
+          "start": 3413,
+          "end": 3415,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3436,
@@ -523207,11 +523839,53 @@
           "renamed": "Archive"
         },
         {
+          "start": 3662,
+          "end": 3664,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3767,
+          "end": 3769,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3830,
+          "end": 3832,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 3871,
           "end": 3873,
           "symbol": "C:tg",
           "original": "tg",
           "renamed": "DelegatingCanvas"
+        },
+        {
+          "start": 3879,
+          "end": 3881,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3943,
+          "end": 3945,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 3998,
+          "end": 4000,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 4077,
@@ -523247,6 +523921,13 @@
           "symbol": "C:el",
           "original": "el",
           "renamed": "IterableNodeHashTable"
+        },
+        {
+          "start": 4481,
+          "end": 4483,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 4558,
@@ -523291,6 +523972,13 @@
           "renamed": "Archive"
         },
         {
+          "start": 5681,
+          "end": 5683,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 5715,
           "end": 5717,
           "symbol": "C:cr",
@@ -523312,6 +524000,13 @@
           "renamed": "NumericDateInputWidget"
         },
         {
+          "start": 6100,
+          "end": 6102,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 6382,
           "end": 6384,
           "symbol": "C:sd",
@@ -523324,6 +524019,41 @@
           "symbol": "M:nj.b(I)Lli;",
           "original": "b",
           "renamed": "nextBackward"
+        },
+        {
+          "start": 6589,
+          "end": 6591,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 6658,
+          "end": 6660,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 6688,
+          "end": 6690,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 6717,
+          "end": 6719,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 6747,
+          "end": 6749,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 6777,
@@ -523352,6 +524082,41 @@
           "symbol": "C:hk",
           "original": "hk",
           "renamed": "AccountNameAvailabilityValidator"
+        },
+        {
+          "start": 6880,
+          "end": 6882,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 6979,
+          "end": 6981,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 7009,
+          "end": 7011,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 7038,
+          "end": 7040,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
+          "start": 7068,
+          "end": 7070,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 7122,
@@ -527610,7 +528375,7 @@
       "original": "rc.java",
       "renamed": "rc.java",
       "inputSha256": "2ffd237e8ed9820abe79382c59bad5f9efb7f3743a0e60b9286de4e0153144be",
-      "outputSha256": "ff6ae16e4bb36b3e08b4269518b6d9ddc00aa1fe2d25b6881c79b3cf528c899b",
+      "outputSha256": "de202c0817c24fa56a6df3ce72b61551a4953b519bad4c88c39badc3cf5a0bcc",
       "edits": [
         {
           "start": 746,
@@ -527653,6 +528418,13 @@
           "symbol": "C:va",
           "original": "va",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 1151,
+          "end": 1153,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1186,
@@ -528073,6 +528845,13 @@
           "symbol": "C:va",
           "original": "va",
           "renamed": "DefaultTextWidgetRenderer"
+        },
+        {
+          "start": 5686,
+          "end": 5688,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 5719,
@@ -533398,7 +534177,7 @@
       "original": "rq.java",
       "renamed": "MusicPatchPcmStream.java",
       "inputSha256": "d3dc272bb7bb64433ecc1b37b80acaae3dbe41c09cf7e28f12e691266e2238b3",
-      "outputSha256": "076db239d00fd28d95cb9f6b9d60b2edb6b60a6a71f7156c65666ed3712b4744",
+      "outputSha256": "5ad7c5903fbcc323224c375976d8049b33b29f253193f842874d9f0f1320442d",
       "edits": [
         {
           "start": 50,
@@ -534332,6 +535111,13 @@
           "renamed": "ClientException"
         },
         {
+          "start": 14996,
+          "end": 14998,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 15060,
           "end": 15062,
           "symbol": "C:dg",
@@ -535060,7 +535846,7 @@
       "original": "sa.java",
       "renamed": "MouseInputHandler.java",
       "inputSha256": "61f65f7becbe95db81def8f90ec125ce51f2ab715c14c17f1dccc3a82137c537",
-      "outputSha256": "caa3aa5c61356c87d76c7cec3347ae783a9c5b74e65a7fe8d9a1650b066c6acd",
+      "outputSha256": "2b648f3724aa7198d9e587de7f389fa4fb979bbbfbbe223b40b04d8f0e672d54",
       "edits": [
         {
           "start": 50,
@@ -535112,6 +535898,13 @@
           "renamed": "wrapClientException"
         },
         {
+          "start": 1972,
+          "end": 1974,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
           "start": 2073,
           "end": 2074,
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
@@ -535138,6 +535931,20 @@
           "symbol": "M:gk.a(I)J",
           "original": "a",
           "renamed": "correctedCurrentTimeMillis"
+        },
+        {
+          "start": 2825,
+          "end": 2827,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 2906,
+          "end": 2908,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 3746,
@@ -535194,6 +536001,13 @@
           "symbol": "C:cf",
           "original": "cf",
           "renamed": "SecondaryNodeDequeIterator"
+        },
+        {
+          "start": 6764,
+          "end": 6766,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 7589,
@@ -538378,7 +539192,7 @@
       "original": "so.java",
       "renamed": "so.java",
       "inputSha256": "da04f94025d52de44228ca08f628de496731fbee976d7496562a61c3ea3f7a2e",
-      "outputSha256": "1e987afbbf799b82ce306d7e42caf0ef5e4a120497a2b69fd79d2c5e5a4e7366",
+      "outputSha256": "556886c6004276132bf4ee947efb11deb79e9a2da4d35b49ae6251853b73af52",
       "edits": [
         {
           "start": 61,
@@ -538421,6 +539235,13 @@
           "symbol": "C:kr",
           "original": "kr",
           "renamed": "ArchiveSourceManager"
+        },
+        {
+          "start": 1000,
+          "end": 1002,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1118,
@@ -539348,7 +540169,7 @@
       "original": "t.java",
       "renamed": "DiskCacheWorker.java",
       "inputSha256": "ad4e4a35f58e3f9eaa435dcfd79a13de4edcd505dadfb0bd482952ed578c0e5d",
-      "outputSha256": "d028cc4245b4a95c726cefbdcb236c7ddd05d9beae772424c7d74561937582d1",
+      "outputSha256": "bf7a9acf5572afea833dd4b78ce3dc7b9a110dcf9d346571cfb648c40a08b2cb",
       "edits": [
         {
           "start": 50,
@@ -539629,6 +540450,13 @@
           "symbol": "C:jl",
           "original": "jl",
           "renamed": "IntrusiveNodeHashTable"
+        },
+        {
+          "start": 6362,
+          "end": 6364,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 6635,
@@ -541872,7 +542700,7 @@
       "original": "td.java",
       "renamed": "td.java",
       "inputSha256": "6497ec01c791cdf493eedb6476eee53a956a9783da1bef07cc3f8b21bf145825",
-      "outputSha256": "1c201752bd26841f86d790fc80a2a6ab7d737710cd37de7d05df7a4e5502e5bd",
+      "outputSha256": "08334d5e34bccb680aad5ab5424593b78d8fc753e0b3613069baa379339557cb",
       "edits": [
         {
           "start": 64,
@@ -541910,6 +542738,13 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 609,
+          "end": 611,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 634,
           "end": 636,
           "symbol": "C:iq",
@@ -541917,11 +542752,25 @@
           "renamed": "UiWidget"
         },
         {
+          "start": 1011,
+          "end": 1013,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 1044,
           "end": 1046,
           "symbol": "C:iq",
           "original": "iq",
           "renamed": "UiWidget"
+        },
+        {
+          "start": 1140,
+          "end": 1142,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1212,
@@ -544239,7 +545088,7 @@
       "original": "tn.java",
       "renamed": "tn.java",
       "inputSha256": "988f4d5f4c2de81f269bd22ba9fb15b6ae316ab84deb9aa26f502b36bf383260",
-      "outputSha256": "c6908caf13ffd0fb1d678cf732ddaf2f32aafe3eca22f827489d5e2a650b08b6",
+      "outputSha256": "f3eafa9c67f1f1849e24f996748ec310b6616d1fae9bfc109910d566f844e6d4",
       "edits": [
         {
           "start": 124,
@@ -544317,6 +545166,13 @@
           "symbol": "M:wn.a(Ljava/lang/Throwable;Ljava/lang/String;)Ldg;",
           "original": "a",
           "renamed": "wrapClientException"
+        },
+        {
+          "start": 2784,
+          "end": 2786,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 3024,
@@ -544662,7 +545518,7 @@
       "original": "tq.java",
       "renamed": "tq.java",
       "inputSha256": "e857da9791b8fa7feba1553519c4c28cfd769b1f8f5ac5b67a6582bed8419cdb",
-      "outputSha256": "047580123ee98f576696e8d5ab412c5357b71c2b77433aa72155493d7b1d0b65",
+      "outputSha256": "9070682ea304c9b5d41b018a756b4ec5fa5cc78e46082f89c56bf694387b7724",
       "edits": [
         {
           "start": 1049,
@@ -545407,6 +546263,13 @@
           "renamed": "readVarInt"
         },
         {
+          "start": 12448,
+          "end": 12450,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 12463,
           "end": 12465,
           "symbol": "C:ed",
@@ -545804,7 +546667,7 @@
       "original": "tr.java",
       "renamed": "GameplayScreen.java",
       "inputSha256": "ed347f2e50898ba4433633fc493a53b92e0dbf6204b4c2fe140137d85155619a",
-      "outputSha256": "373cf0f0b1a5ceef2e9a3ab714a60c90002ac31fb7ee5c7421a18fa4aac0fdbd",
+      "outputSha256": "781217ca25a28cc09986916fd3560fe1df87d0d1252c63ac55b693402df0991f",
       "edits": [
         {
           "start": 50,
@@ -547277,6 +548140,13 @@
           "symbol": "M:Vertigo2.a([Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;",
           "original": "a",
           "renamed": "substituteIndexedPlaceholders"
+        },
+        {
+          "start": 26849,
+          "end": 26851,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 27478,
@@ -551106,7 +551976,7 @@
       "original": "uh.java",
       "renamed": "uh.java",
       "inputSha256": "d520bd7b6b06338d9315115ebf480285a7227f711e56def1dd1f7f4c09a70f1a",
-      "outputSha256": "f48dfc771b46f23f250ca38ddb453c54538f7fc525f3be55b1313bacbefddc3e",
+      "outputSha256": "e774cb32d46b2d9c1b9ce59bbda22bb0a359aca130d2c14654ffe8fd9591821b",
       "edits": [
         {
           "start": 82,
@@ -551310,6 +552180,13 @@
           "symbol": "C:wq",
           "original": "wq",
           "renamed": "AlphaWidgetContainer"
+        },
+        {
+          "start": 1394,
+          "end": 1396,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 1631,
@@ -556521,7 +557398,7 @@
       "original": "uo.java",
       "renamed": "uo.java",
       "inputSha256": "2213d7de800cda6a70c5ee19cd52ce8cc0b0f5a29e0a9adb462be0e342e88494",
-      "outputSha256": "6c5dbe13a00a33ea26f26fc87b08e3c3cacfc07f0e5bb02be333836d7c17f0a3",
+      "outputSha256": "b201fee2f7d4406c159fc478fcd60f2819f34dafa9ba876bb21c0be20c0d21c1",
       "edits": [
         {
           "start": 94,
@@ -557035,6 +557912,13 @@
           "renamed": "UiPanel"
         },
         {
+          "start": 6799,
+          "end": 6801,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 7265,
           "end": 7267,
           "symbol": "C:cr",
@@ -557264,6 +558148,13 @@
           "symbol": "C:r",
           "original": "r",
           "renamed": "Archive"
+        },
+        {
+          "start": 15954,
+          "end": 15956,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
         },
         {
           "start": 16005,
@@ -563417,10 +564308,18 @@
     },
     {
       "original": "vn.java",
-      "renamed": "vn.java",
+      "renamed": "AudioBackendMarker.java",
       "inputSha256": "0ea30f37d90b95e8530ddd8ae93a1872129183bf5c8002595828584a1066440d",
-      "outputSha256": "0ea30f37d90b95e8530ddd8ae93a1872129183bf5c8002595828584a1066440d",
-      "edits": []
+      "outputSha256": "80755ec43dc2c6c552cc12093c93917cef1a95a873d511f588c8e8da00a99982",
+      "edits": [
+        {
+          "start": 48,
+          "end": 50,
+          "symbol": "C:vn",
+          "original": "vn",
+          "renamed": "AudioBackendMarker"
+        }
+      ]
     },
     {
       "original": "vo.java",
@@ -565155,7 +566054,7 @@
       "original": "wc.java",
       "renamed": "PasswordValidator.java",
       "inputSha256": "12bbd792fa9dddd0694290f1713e0351b3c6380595dc58127c696fed4b1c696f",
-      "outputSha256": "dc8f6af97c94a5758e9aa841a342a69ae3c1a986dc4b2380f9027fa99e2f7282",
+      "outputSha256": "763a3ebefbdd91947b2ea81280650a26af88d3d1b37645a4bf1eff1abf0c2a54",
       "edits": [
         {
           "start": 50,
@@ -570660,6 +571559,13 @@
           "renamed": "ArchiveNetworkClient"
         },
         {
+          "start": 103166,
+          "end": 103168,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 103235,
           "end": 103237,
           "symbol": "C:tk",
@@ -572192,7 +573098,7 @@
       "original": "we.java",
       "renamed": "StripedProgressWidget.java",
       "inputSha256": "6b055d3f9aef2a9de0c37e6f528dc3b5abbdc94d0f89223fa3573daed448a60b",
-      "outputSha256": "bd4ca29181fc9e7dce7a3c5f74699021ec4904e770d70407f84cf4721ab1091f",
+      "outputSha256": "3e3404450f61063242ed568ccea319ada9ebd699c1ea31010d210aba0da6d281",
       "edits": [
         {
           "start": 50,
@@ -572426,6 +573332,13 @@
           "renamed": "ClientException"
         },
         {
+          "start": 4193,
+          "end": 4195,
+          "symbol": "C:ao",
+          "original": "ao",
+          "renamed": "RadialSelectorWidget"
+        },
+        {
           "start": 4203,
           "end": 4205,
           "symbol": "C:al",
@@ -572466,6 +573379,20 @@
           "symbol": "C:r",
           "original": "r",
           "renamed": "Archive"
+        },
+        {
+          "start": 5192,
+          "end": 5194,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 5235,
+          "end": 5237,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 5339,
@@ -574245,7 +575172,7 @@
       "original": "wn.java",
       "renamed": "wn.java",
       "inputSha256": "d73c82cdc61f82084daa80e8d78f80076ac6dd9bbac96a3bf65d8c45b05b7c3d",
-      "outputSha256": "d71ab2871f9596ea8b67c1b39b29eb774dc666067c759fe1faab2c6562a0e88f",
+      "outputSha256": "4cd203735119b2a8e8b9f1519d9eaa23a5ca1bf61e8d540bb01e54ad913ae1c9",
       "edits": [
         {
           "start": 145,
@@ -575408,6 +576335,20 @@
           "symbol": "C:qg",
           "original": "qg",
           "renamed": "DraggableWidgetContainer"
+        },
+        {
+          "start": 21174,
+          "end": 21176,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
+        },
+        {
+          "start": 21198,
+          "end": 21200,
+          "symbol": "C:cl",
+          "original": "cl",
+          "renamed": "DisplayMode"
         },
         {
           "start": 21211,
@@ -577306,10 +578247,10 @@
       "commit": "32e4691aae4850122db80d30c2db96a06b6b4029",
       "subdirectory": "games/vertigo2"
     },
-    "rulesSha256": "d19a9a5ec353709ac5546ffdf8640fcd063f9b5ac102e11a36f496baba3550b2",
+    "rulesSha256": "c5dc9b739d3e72e6ce2288cf1aad67344765463f89bbfd0559c024aeba74cdd5",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
-    "outputTreeSha256": "1575afe7de761711b539c1a5a657ed446ac0387d2efb5f301e192ba56ff4b410",
+    "outputTreeSha256": "5b36b64149ded5d49b2a3ac3db58f362f06db31692beddb0a4634796b4108024",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

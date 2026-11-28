@@ -227,9 +227,9 @@ final class sg {
           this.field_l = param1;
           this.field_b = -1;
           this.field_r = 3;
-          var4.a(0, (byte) -76).c(15658734, 2).a(el.b(10066329, 22396, 7829367, 8947848), (byte) -74);
-          var4.a(1, (byte) -76).a(el.b(10066329, 22396, 13421772, 11184810), (byte) -74);
-          var4.a(3, (byte) -76).a(el.b(7829367, 22396, 10066329, 8947848), (byte) -74).b(1, -86).a(256, 1);
+          var4.a(0, (byte) -76).c(15658734, 2).a(RadialSelectorWidget.b(10066329, 22396, 7829367, 8947848), (byte) -74);
+          var4.a(1, (byte) -76).a(RadialSelectorWidget.b(10066329, 22396, 13421772, 11184810), (byte) -74);
+          var4.a(3, (byte) -76).a(RadialSelectorWidget.b(7829367, 22396, 10066329, 8947848), (byte) -74).b(1, -86).a(256, 1);
           var5 = new Sprite[9];
           var17 = new ArgbSprite(32, 32);
           var19 = var17;
@@ -251,7 +251,7 @@ final class sg {
           discarded$1 = new ci(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new w();
           var18.copyStyleTo(-121, var8);
-          var8.a(0, (byte) -76).a(el.b(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);
+          var8.a(0, (byte) -76).a(RadialSelectorWidget.b(7829367, 22396, 10066329, 15658734), (byte) -74).c(1118481, 2).a((byte) -104, -1);
           var8.a(4, (byte) -76).a(-120, true).a(var5, (byte) -74);
           this.field_c = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];

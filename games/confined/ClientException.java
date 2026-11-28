@@ -75,10 +75,10 @@ final class ClientException extends RuntimeException {
             ji.field_e.field_e > 0) {
             var2_int = var2_int != 0 & ji.field_e.advanceClosingAnimation(false) ? 1 : 0;
           }
-          if (null != va.field_b &&
-            va.field_b != param0 &&
-            va.field_b.field_e > 0) {
-            var2_int = var2_int != 0 & va.field_b.advanceClosingAnimation(false) ? 1 : 0;
+          if (null != EmailValidationError.field_b &&
+            EmailValidationError.field_b != param0 &&
+            EmailValidationError.field_b.field_e > 0) {
+            var2_int = var2_int != 0 & EmailValidationError.field_b.advanceClosingAnimation(false) ? 1 : 0;
           }
           if (var2_int != 0) {
             if (param0 != null &&
@@ -100,10 +100,10 @@ final class ClientException extends RuntimeException {
             ji.field_e.field_e == 0) {
             ji.field_e = null;
           }
-          if (va.field_b != null &&
+          if (EmailValidationError.field_b != null &&
             !IntrusiveNodeHashTable.field_k &&
-            va.field_b.field_e == 0) {
-            va.field_b = null;
+            EmailValidationError.field_b.field_e == 0) {
+            EmailValidationError.field_b = null;
           }
           if (null != hh.field_d &&
             !ByteStorage.field_e) {

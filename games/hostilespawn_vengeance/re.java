@@ -274,7 +274,7 @@ final class re {
             }
             if (var5 != 0 ||
               var9 != 0) {
-              ValidationStatusWidget.field_Z.drawString(g.field_N.toUpperCase(), 260, 140, 16776960, -1);
+              ValidationStatusWidget.field_Z.drawString(RadialSelectorWidget.field_N.toUpperCase(), 260, 140, 16776960, -1);
             }
             var7 = bh.field_g[var4Lifetime1];
             if (var6Lifetime1 != 0) {
@@ -511,9 +511,9 @@ final class re {
           if (param2 >= -114) {
             this.a(-24, 74, -79, 78, -101);
           }
-          param0 = SectorCacheStore.a(20, param0, 10179);
+          param0 = SectorCacheStore.floorDivideByPositiveDivisor(20, param0, 10179);
           var8 = de.a(19926, 11, param0);
-          var9 = SectorCacheStore.a(11, param0, 10179);
+          var9 = SectorCacheStore.floorDivideByPositiveDivisor(11, param0, 10179);
           var10 = null;
           var11 = bm.field_c;
           if (var8 >= 10) {
@@ -1149,7 +1149,7 @@ final class re {
             stackIn_52_1 = var21;
           }
           if (stackIn_52_0 < stackIn_52_1) {
-            dd.field_o[6] = ak.field_c;
+            dd.field_o[6] = DisplayMode.field_c;
             if (this.field_d == 6) {
               this.field_C.field_b = dd.field_o[this.field_d].length;
             }
@@ -2229,7 +2229,7 @@ final class re {
           int var2_int = 0;
           IOException var2 = null;
           Throwable decompiledCaughtException = null;
-          if (param1 <= sc.field_g.field_i) {
+          if (param1 <= AsyncUrlDownload.field_g.field_i) {
             return true;
           }
           if (null == UiWidget.field_t) {
@@ -2238,16 +2238,16 @@ final class re {
           try {
             var2_int = UiWidget.field_t.availableBytes((byte) 120);
             if (var2_int > 0) {
-              if (var2_int > (param1 - sc.field_g.field_i)) {
-                var2_int = -sc.field_g.field_i + param1;
+              if (var2_int > (param1 - AsyncUrlDownload.field_g.field_i)) {
+                var2_int = -AsyncUrlDownload.field_g.field_i + param1;
               }
-              UiWidget.field_t.readFully(-1, sc.field_g.field_n, sc.field_g.field_i, var2_int);
+              UiWidget.field_t.readFully(-1, AsyncUrlDownload.field_g.field_n, AsyncUrlDownload.field_g.field_i, var2_int);
               bb.field_c = hn.correctedCurrentTimeMillis((byte) 80);
-              sc.field_g.field_i = sc.field_g.field_i + var2_int;
-              if (sc.field_g.field_i < param1) {
+              AsyncUrlDownload.field_g.field_i = AsyncUrlDownload.field_g.field_i + var2_int;
+              if (AsyncUrlDownload.field_g.field_i < param1) {
                 return false;
               }
-              sc.field_g.field_i = 0;
+              AsyncUrlDownload.field_g.field_i = 0;
               return true;
             }
             if (0 > var2_int ||
@@ -2986,7 +2986,7 @@ final class re {
         var3 = this.a(il.field_c[6], u.field_c, var3, ClientLookupTables.field_b, (byte) 80, il.field_c[5]);
         var3 = this.a(FullscreenNoticeType.field_f, param0 + 8, var3);
         var3 = this.a((RgbSprite) null, ValidationStatusWidget.field_S, var3, (String) null, (byte) 80, il.field_c[7]);
-        var3 = this.a(il.field_c[10], g.field_K, var3, ln.field_p, (byte) 80, il.field_c[8]);
+        var3 = this.a(il.field_c[10], RadialSelectorWidget.field_K, var3, ln.field_p, (byte) 80, il.field_c[8]);
         var3 = this.a((RgbSprite) null, MouseWheelInput.field_a, var3, (String) null, (byte) 80, il.field_c[9]);
         var3 = this.a((RgbSprite) null, eh.field_h, var3, (String) null, (byte) 80, km.field_A[0]);
         var3 = this.a((RgbSprite) null, ga.field_c, var3, (String) null, (byte) 80, pi.field_b);
@@ -3947,7 +3947,7 @@ final class re {
               5 == VolumeRampingMidiPcmStream.field_U[1]) {
               var4 = DropTargetWidgetContainer.field_E;
               if (0 >= VolumeRampingMidiPcmStream.field_ib[2]) {
-                var4 = g.field_O;
+                var4 = RadialSelectorWidget.field_O;
               }
             }
           }
@@ -4944,7 +4944,7 @@ final class re {
         }
         dd.field_o[6] = BufferedSocket.field_d;
         if (ib.a((byte) -72)) {
-          dd.field_o[6] = ak.field_c;
+          dd.field_o[6] = DisplayMode.field_c;
           dd.field_o[4] = oj.field_y;
         }
         this.field_C.field_b = dd.field_o[this.field_d].length;

@@ -244,7 +244,7 @@ class PacketBuffer extends IntrusiveNode {
         Object var1 = null;
         var1 = nk.field_q;
         synchronized (var1) {
-          of.field_G = db.field_f;
+          of.field_G = DisplayMode.field_f;
           nl.field_d = nl.field_d + 1;
           ua.field_a = bl.field_g;
           if (param0 >= -13) {

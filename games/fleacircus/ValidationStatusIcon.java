@@ -2721,7 +2721,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = ad.a("fs_button_members", 0);
                 if (var2 != null) {
-                  md.field_M = ab.a(0, var2);
+                  RadialSelectorWidget.field_M = ab.a(0, var2);
                 }
                 var2 = ad.a("fs_unavailable", 0);
                 if (null != var2) {

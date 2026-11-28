@@ -5,7 +5,7 @@ final class QueuedPayloadRequest extends IntrusiveNode {
     byte[] field_k;
     int field_j;
     static int field_l;
-    static tf field_g;
+    static DynamicTextParameterType field_g;
     static int field_h;
     static ProgressDialog field_m;
     static boolean field_i;
@@ -83,7 +83,7 @@ final class QueuedPayloadRequest extends IntrusiveNode {
 
     static {
         field_l = -17;
-        field_g = new tf(10, 2, 2, 0);
+        field_g = new DynamicTextParameterType(10, 2, 2, 0);
         field_i = false;
     }
 }

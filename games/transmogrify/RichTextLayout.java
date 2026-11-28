@@ -324,7 +324,7 @@ final class RichTextLayout extends TextLayout {
           }
           if (param0.field_l != 0 ||
             param0.field_f != 0) {
-            for (var2_int = 0; q.field_b > var2_int; var2_int++) {
+            for (var2_int = 0; EmailValidationError.field_b > var2_int; var2_int++) {
               var3 = GameSubmissionSupport.field_a[var2_int];
               if (2 == var3.field_i &&
                 var3.field_l == param0.field_l &&

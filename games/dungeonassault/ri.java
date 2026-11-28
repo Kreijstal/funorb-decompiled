@@ -5,7 +5,7 @@ final class ri {
     private static int[] field_a;
     static RgbSprite field_g;
     static String field_c;
-    static ab field_e;
+    static EmailValidationError field_e;
     static RgbSprite[] field_d;
     static int field_b;
     static String field_f;
@@ -160,6 +160,6 @@ final class ri {
         var7[1] = mp.bitwiseOr(var7[1], 256);
         int[] var8 = field_a;
         var8[1] = mp.bitwiseOr(var8[1], 512);
-        field_e = new ab();
+        field_e = new EmailValidationError();
     }
 }

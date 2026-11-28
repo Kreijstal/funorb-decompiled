@@ -8,7 +8,7 @@ final class jl {
     static RgbSprite field_b;
     static int[] field_c;
     static int field_d;
-    static ai field_e;
+    static AsyncUrlDownload field_e;
 
     final static boolean a(int param0) {
         if (param0 != 100) {

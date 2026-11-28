@@ -289,7 +289,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           fieldTemp$1 = ProxySocketConnector.field_h;
           ProxySocketConnector.field_h = ProxySocketConnector.field_h + 1;
           if (fieldTemp$1 > 50) {
-            al.field_f = true;
+            DisplayMode.field_f = true;
             ProxySocketConnector.field_h = ProxySocketConnector.field_h - 50;
             DialogMessagePane.field_D.setSize(SocketArchiveNetworkClient.field_r, rh.field_f);
             DialogMessagePane.field_D.setVisible(true);
@@ -502,7 +502,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DialogMessagePane.field_D.requestFocus();
           mb.field_d = true;
           sl.field_t = true;
-          al.field_f = true;
+          DisplayMode.field_f = true;
           em.field_f = false;
           bd.field_m = lo.correctedCurrentTimeMillis((byte) 95);
           return;
@@ -541,7 +541,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == BoundedRandomAccessFile.field_h &&
             !kf.field_g) {
-            al.field_f = true;
+            DisplayMode.field_f = true;
             if (DialogMessagePane.field_H &&
               -bd.field_m + lo.correctedCurrentTimeMillis((byte) -23) > 1000L) {
               var2 = param0.getClipBounds();
@@ -781,7 +781,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           sl.field_t = true;
-          al.field_f = true;
+          DisplayMode.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

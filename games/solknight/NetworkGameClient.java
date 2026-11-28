@@ -443,10 +443,10 @@ abstract class NetworkGameClient extends GameApplet {
           if (var4 == 13) {
             try {
               if (null == wi.field_j) {
-                wi.field_j = new na(wh.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+                wi.field_j = new AsyncUrlDownload(wh.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (wi.field_j.a((byte) -106)) {
-                var12 = wi.field_j.a(true);
+              if (wi.field_j.pollDownloadCompletion((byte) -106)) {
+                var12 = wi.field_j.getDownloadedResponse(true);
                 if (var12 != null) {
                   var7 = vd.decodeCp1252String(var12.payload, 0, var12.position, 160);
                   GameApplet.a(var7, false);
@@ -895,7 +895,7 @@ abstract class NetworkGameClient extends GameApplet {
             var5.field_s = InteractiveWidget.a(-1, param0, 16, var5.field_s);
           }
           if (wa.a(param0, (byte) -127)) {
-            var5.field_k = be.a((byte) 63, var5.field_k, param0, 16);
+            var5.field_k = RadialSelectorWidget.a((byte) 63, var5.field_k, param0, 16);
             var6 = 0;
             for (var7 = 0; var5.field_k.length > var7; var7++) {
               if (var6 < (var5.field_k[var7] & 255)) {

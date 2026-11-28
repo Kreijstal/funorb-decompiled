@@ -49,9 +49,9 @@ final class vj {
           DiskCacheWorker.a(param3, "commonui", (byte) -114, "dropdown");
           var5 = mh.a(32, param3, "screen_options", "commonui");
           c.field_d = new IndexedSprite[4];
-          we.field_o = new IndexedSprite[4];
+          AsyncUrlDownload.field_o = new IndexedSprite[4];
           lc.field_o = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{c.field_d, we.field_o, lc.field_o};
+          var6 = new IndexedSprite[][]{c.field_d, AsyncUrlDownload.field_o, lc.field_o};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

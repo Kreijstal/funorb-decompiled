@@ -49,7 +49,7 @@ final class ke {
     }
 
     final static void a(String param0, byte param1) {
-        System.out.println("Error: " + eg.a("\n", 4, "%0a", param0));
+        System.out.println("Error: " + DisplayMode.a("\n", 4, "%0a", param0));
         if (param1 < 7) {
           field_a = false;
         }

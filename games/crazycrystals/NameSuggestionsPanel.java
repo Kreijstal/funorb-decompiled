@@ -262,7 +262,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (param3 != 0) {
           return;
         }
-        BitmapFont var5 = ai.field_h;
+        BitmapFont var5 = AsyncUrlDownload.field_h;
         if (null != this.field_B) {
           var5.drawParagraph(IntrusiveDeque.field_b, this.field_r + param2, this.field_j + param0, this.field_g, 20, 16777215, -1, 0, 0, var5.field_u + var5.field_o);
         }
@@ -308,7 +308,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
               this.field_B[var4_int] = gd.a((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new ok(ai.field_h, 0, 1);
+            var4 = new ok(AsyncUrlDownload.field_h, 0, 1);
             this.field_D = new InteractiveWidget[var3_int + 1];
             for (var5 = param1; var3_int > var5; var5++) {
               this.field_D[var5] = new InteractiveWidget(this.field_B[var5], (WidgetEventListener) (this));

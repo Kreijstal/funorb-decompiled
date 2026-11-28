@@ -163,7 +163,7 @@ final class rd extends id {
         double[] var10 = var11;
         double[] var2 = var10;
         this.field_Eb.a((byte) 20, var12);
-        double[] var3 = tl.field_a[this.field_Sb];
+        double[] var3 = DisplayMode.field_a[this.field_Sb];
         if (param0 != 96) {
           rd.clearDeclaredStaticReferences(-108);
         }
@@ -480,7 +480,7 @@ final class rd extends id {
         double var8Lifetime1;
         this.field_Eb.a((byte) 49, var10);
         if (param0 > 15) {
-          var3 = tl.field_a[this.field_Sb];
+          var3 = DisplayMode.field_a[this.field_Sb];
           var4 = var3[this.field_Fb];
           var6 = var3[this.field_Fb + 1];
           var8 = var3[this.field_Fb + 2];
@@ -488,7 +488,7 @@ final class rd extends id {
           return (TunnelEntity) ((Object) new vm(this.field_A, (MovingTunnelEntity) (this), var10, var4, var6, var8, this.field_Y, this.field_db));
         }
         this.a(-0.20656177354580776, 0.5060040522939452, 0.05774250501221265, 0.8961713050329917, (byte) 20);
-        var3Lifetime1 = tl.field_a[this.field_Sb];
+        var3Lifetime1 = DisplayMode.field_a[this.field_Sb];
         var4Lifetime1 = var3Lifetime1[this.field_Fb];
         var6Lifetime1 = var3Lifetime1[this.field_Fb + 1];
         var8Lifetime1 = var3Lifetime1[this.field_Fb + 2];

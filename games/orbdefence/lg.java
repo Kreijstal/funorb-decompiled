@@ -52,7 +52,7 @@ final class lg {
             var6 = var6 | 16;
           }
           uk.field_b.writeByte(var6, -37);
-          var7 = tc.readSavedAppletSettings((byte) -41, uj.b((byte) -120));
+          var7 = tc.readSavedAppletSettings((byte) -41, AsyncUrlDownload.b((byte) -120));
           if (var7 == null) {
             var7 = "";
           }

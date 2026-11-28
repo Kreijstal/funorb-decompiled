@@ -22,7 +22,7 @@ final class of {
         field_f = null;
     }
 
-    final static void b(int param0) {
+    final static void populateLocalizedMenuLabels(int param0) {
         de.field_c[21] = SectorCacheStore.field_c;
         de.field_c[19] = ArchiveSourceManager.field_a;
         de.field_c[12] = SecondaryNodeDeque.field_f;
@@ -39,7 +39,7 @@ final class of {
         de.field_c[18] = ValidationStatusWidget.field_M;
         de.field_c[2] = CacheEntry.field_m;
         de.field_c[9] = SpriteState.field_q;
-        de.field_c[7] = he.endGameLabel;
+        de.field_c[7] = PendingServiceAcknowledgement.endGameLabel;
         de.field_c[14] = aa.field_h;
         de.field_c[1] = IntrusiveNode.field_e;
         de.field_c[param0] = i.field_e;

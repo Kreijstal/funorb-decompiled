@@ -13,7 +13,7 @@ final class oj implements WidgetRenderer {
     private int field_k;
     private int field_m;
     private int field_f;
-    static bp field_l;
+    static EmailValidationError field_l;
     private int field_j;
     static String field_a;
 
@@ -110,7 +110,7 @@ final class oj implements WidgetRenderer {
           var30 = var29;
           var11 = var29.field_M[param5];
           if (!param4) {
-            field_l = (bp) null;
+            field_l = (EmailValidationError) null;
           }
           var12 = var29.field_M[param6];
           var13 = var29.field_M[param8];
@@ -257,7 +257,7 @@ final class oj implements WidgetRenderer {
     }
 
     static {
-        field_l = new bp();
+        field_l = new EmailValidationError();
         field_a = "Please enter your age in years";
     }
 }

@@ -401,7 +401,7 @@ public final class BachelorFridge extends NetworkGameClient {
             -1 != gd.field_m) {
             TextLayout.field_c[kr.field_vb].draw(CreatureProfileDialog.field_p - TextLayout.field_c[kr.field_vb].field_t, gd.field_m - TextLayout.field_c[kr.field_vb].field_u);
           }
-          IncomingEvent.a(0, -106, var2, 0);
+          IncomingEvent.drawRasterToCanvas(0, -106, var2, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -839,7 +839,7 @@ public final class BachelorFridge extends NetworkGameClient {
         pha.releaseStatics(true);
         NanoGameClock.releaseStatics(42);
         ImageProducerRasterBuffer.releaseStatics((byte) 81);
-        lba.clearStaticReferences((byte) -68);
+        DisplayMode.clearStaticReferences((byte) -68);
         IconButtonMenuScreen.releaseIconMenuStatics((byte) -97);
         LabeledWidgetContainer.clearStaticReferences((byte) -111);
         ValidatedTextField.k(-9063);

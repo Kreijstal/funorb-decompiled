@@ -225,7 +225,7 @@ final class hc {
           }
           fc.a(param0, (byte) -102, param20);
           jl.a(param12, param5, param2, -20, param18, param9);
-          el.a(param10, param11, param4, true);
+          RadialSelectorWidget.a(param10, param11, param4, true);
           eg.a(param14, param6, (byte) -68, param7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

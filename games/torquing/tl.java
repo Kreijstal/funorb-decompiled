@@ -178,7 +178,7 @@ final class tl extends eh {
         var4.field_k = new int[param2];
         var4.field_m = param1;
         to.field_s.addFirst((byte) 54, var4);
-        va.a(var4, (byte) 119, param0);
+        RadialSelectorWidget.a(var4, (byte) 119, param0);
         return var4;
     }
 

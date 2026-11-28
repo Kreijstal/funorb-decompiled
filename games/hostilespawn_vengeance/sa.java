@@ -60,7 +60,7 @@ final class sa {
             return stackIn_21_0;
           }
           if (ln.field_a.field_o[param1] > 0 &&
-            0 == ak.field_b[ln.field_a.field_o[param1]].field_a) {
+            0 == DisplayMode.field_b[ln.field_a.field_o[param1]].field_a) {
             var2_int = 25;
           }
           if ((RichTextWidget.field_I & 2) == 0) {
@@ -71,7 +71,7 @@ final class sa {
           }
           if (ln.field_a.field_o[param1] != -1 &&
             (ln.field_a.field_o[param1] & 255) != 0 &&
-            0 < ak.field_b[ln.field_a.field_o[param1]].field_a) {
+            0 < DisplayMode.field_b[ln.field_a.field_o[param1]].field_a) {
             var2_int = 25;
           }
           if (0 > var2_int) {

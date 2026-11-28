@@ -39,9 +39,9 @@ final class wd {
               var4_ref_ei.field_j < var2_long) {
               var4_ref_ei.unlink(-115);
               jd.field_q = var4_ref_ei.field_r.length;
-              sc.field_g.field_i = 0;
+              AsyncUrlDownload.field_g.field_i = 0;
               for (var5_int = 0; var5_int < jd.field_q; var5_int++) {
-                sc.field_g.field_n[var5_int] = var4_ref_ei.field_r[var5_int];
+                AsyncUrlDownload.field_g.field_n[var5_int] = var4_ref_ei.field_r[var5_int];
               }
               DebouncedFieldValidator.field_f = ArchiveRequest.field_u;
               ArchiveRequest.field_u = ne.field_o;
@@ -55,12 +55,12 @@ final class wd {
           }
           while (true) {
             if (tc.field_a < 0) {
-              sc.field_g.field_i = 0;
+              AsyncUrlDownload.field_g.field_i = 0;
               if (!re.c((byte) 33, 1)) {
                 return false;
               }
-              tc.field_a = sc.field_g.readCipheredByte(param0 - 23214);
-              sc.field_g.field_i = 0;
+              tc.field_a = AsyncUrlDownload.field_g.readCipheredByte(param0 - 23214);
+              AsyncUrlDownload.field_g.field_i = 0;
               jd.field_q = param1[tc.field_a];
             }
             if (!eb.a(13372)) {
@@ -83,7 +83,7 @@ final class wd {
             }
             var5 = new DelayedPacket(var2_long + (long)var4, tc.field_a, new byte[jd.field_q]);
             for (var6 = 0; jd.field_q > var6; var6++) {
-              var5.field_r[var6] = sc.field_g.field_n[var6];
+              var5.field_r[var6] = AsyncUrlDownload.field_g.field_n[var6];
             }
             Bzip2State.field_u.addLast(var5, 111);
             tc.field_a = -1;

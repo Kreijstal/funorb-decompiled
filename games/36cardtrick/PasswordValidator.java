@@ -72,7 +72,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (MouseWheelInput.a(param1, var5)) {
-            stackIn_6_0 = s.field_b;
+            stackIn_6_0 = TextJustification.field_b;
             return stackIn_6_0;
           }
           if (hi.a(var5, 0)) {
@@ -103,7 +103,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_27_0;
           }
           if (!DequeWidgetContainer.a(var6, var5, -1)) {
-            stackIn_32_0 = s.field_b;
+            stackIn_32_0 = TextJustification.field_b;
             return stackIn_32_0;
           }
           stackIn_30_0 = DraggableWidgetContainer.field_F;

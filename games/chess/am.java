@@ -258,7 +258,7 @@ final class am {
               return;
             }
             if (var2 != 4) {
-              fg.a((Throwable) null, (byte) -77, "F1: " + tm.b((byte) -128));
+              fg.a((Throwable) null, (byte) -77, "F1: " + DisplayMode.b((byte) -128));
               ImageProducerRasterBuffer.d(65280);
               return;
             }

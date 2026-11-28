@@ -2,12 +2,12 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wn extends am {
-    static bp field_s;
+    static EmailValidationError field_s;
 
     public static void clearStaticReferences(int param0) {
         field_s = null;
         if (param0 != 0) {
-          field_s = (bp) null;
+          field_s = (EmailValidationError) null;
         }
     }
 
@@ -24,6 +24,6 @@ final class wn extends am {
     }
 
     static {
-        field_s = new bp();
+        field_s = new EmailValidationError();
     }
 }

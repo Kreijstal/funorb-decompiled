@@ -32,7 +32,7 @@ final class ob {
           if (param1 != -13339) {
             field_b = (vb) null;
           }
-          if (fl.a(param0, param2, param3, (byte) -98)) {
+          if (DisplayMode.a(param0, param2, param3, (byte) -98)) {
             stackIn_6_0 = IntrusiveDeque.b((byte) -22);
             return stackIn_6_0;
           }

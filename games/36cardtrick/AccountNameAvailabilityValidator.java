@@ -156,7 +156,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!bi.a(var4, (byte) 28)) {
+          if (!bi.isValidDisplayName(var4, (byte) 28)) {
             stackIn_3_0 = ArchiveProvider.field_b;
             return stackIn_3_0;
           }
@@ -297,7 +297,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         var0 = var15;
         while (var15 <= 10) {
             var1 = (var15 - 1) * 8;
-            field_o[var15] = ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(rl.bitwiseAnd(field_k[5][5 + var1], 16711680L), ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(rl.bitwiseAnd(71776119061217280L, field_k[1][1 + var1]), rl.bitwiseAnd(-72057594037927936L, field_k[0][var1])), rl.bitwiseAnd(field_k[2][2 + var1], 280375465082880L)), rl.bitwiseAnd(field_k[3][3 + var1], 1095216660480L)), rl.bitwiseAnd(field_k[4][var1 + 4], 4278190080L))), rl.bitwiseAnd(field_k[6][6 + var1], 65280L)), rl.bitwiseAnd(255L, field_k[7][7 + var1]));
+            field_o[var15] = ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(field_k[5][5 + var1], 16711680L), ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(ji.bitwiseXor(UiFontTextWidgetRenderer.bitwiseAnd(71776119061217280L, field_k[1][1 + var1]), UiFontTextWidgetRenderer.bitwiseAnd(-72057594037927936L, field_k[0][var1])), UiFontTextWidgetRenderer.bitwiseAnd(field_k[2][2 + var1], 280375465082880L)), UiFontTextWidgetRenderer.bitwiseAnd(field_k[3][3 + var1], 1095216660480L)), UiFontTextWidgetRenderer.bitwiseAnd(field_k[4][var1 + 4], 4278190080L))), UiFontTextWidgetRenderer.bitwiseAnd(field_k[6][6 + var1], 65280L)), UiFontTextWidgetRenderer.bitwiseAnd(255L, field_k[7][7 + var1]));
             var15++;
         }
     }

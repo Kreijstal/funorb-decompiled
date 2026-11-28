@@ -123,7 +123,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = te.field_i;
             return stackIn_21_0;
           }
-          if (hf.a((byte) -67, var6, var7)) {
+          if (DisplayMode.a((byte) -67, var6, var7)) {
             stackIn_25_0 = el.field_B;
             return stackIn_25_0;
           }

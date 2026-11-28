@@ -21,7 +21,7 @@ final class jl {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(j.a((byte) 104, var2, param0), "_top");
+              param0.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 104, var2, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref2 = (Exception) (Object) decompiledCaughtException;

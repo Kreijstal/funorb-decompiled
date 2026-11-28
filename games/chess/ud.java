@@ -16,7 +16,7 @@ final class ud {
           v.field_a = var1;
           if (param0 != 2) {
             var3 = (PlatformTaskDispatcher) null;
-            ud.a(-100, (PlatformTaskDispatcher) null);
+            ud.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
             return var1 + cl.field_b;
           }
           return var1 + cl.field_b;
@@ -26,7 +26,7 @@ final class ud {
           return var1 + cl.field_b;
         }
         var3Lifetime1 = (PlatformTaskDispatcher) null;
-        ud.a(-100, (PlatformTaskDispatcher) null);
+        ud.enumerateDisplayModes(-100, (PlatformTaskDispatcher) null);
         return var1 + cl.field_b;
     }
 
@@ -38,19 +38,19 @@ final class ud {
         field_d = null;
     }
 
-    final static tm[] a(int param0, PlatformTaskDispatcher param1) {
+    final static DisplayMode[] enumerateDisplayModes(int param0, PlatformTaskDispatcher param1) {
         int var5 = 0;
-        tm[] stackIn_4_0 = null;
-        tm[] stackIn_10_0 = null;
-        tm[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_4_0 = null;
+        DisplayMode[] stackIn_10_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        tm[] var4 = null;
-        tm var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTaskDispatcher var8 = null;
         PlatformTask var9 = null;
@@ -59,7 +59,7 @@ final class ud {
         var7 = Chess.field_G;
         try {
           if (!param1.isFullscreenAvailable(true)) {
-            stackIn_4_0 = new tm[]{};
+            stackIn_4_0 = new DisplayMode[]{};
             return stackIn_4_0;
           }
           var9 = param1.requestDisplayModes(param0 - 624985114);
@@ -67,19 +67,19 @@ final class ud {
             bc.sleepMillis(10L, (byte) 95);
           }
           if (var9.status == 2) {
-            stackIn_10_0 = new tm[]{};
+            stackIn_10_0 = new DisplayMode[]{};
             return stackIn_10_0;
           }
           if (param0 != 624968802) {
             var8 = (PlatformTaskDispatcher) null;
-            ud.a(42, (PlatformTaskDispatcher) null);
+            ud.enumerateDisplayModes(42, (PlatformTaskDispatcher) null);
           }
           var11 = (int[]) (var9.result);
           var10 = var11;
           var3 = var10;
-          var4 = new tm[var11.length >> 2];
+          var4 = new DisplayMode[var11.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new tm();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_g = var3[var5 << 2];
             var6.field_e = var3[1 + (var5 << 2)];

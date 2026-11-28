@@ -22,7 +22,7 @@ final class BufferedSocket implements Runnable {
     final void checkWriteError(int param0) throws IOException {
         if (param0 != 22685) {
           PlatformTaskDispatcher var3 = (PlatformTaskDispatcher) null;
-          BufferedSocket.a((PlatformTaskDispatcher) null, -81);
+          BufferedSocket.enumerateDisplayModes((PlatformTaskDispatcher) null, -81);
         }
         if (this.field_c) {
           return;
@@ -340,19 +340,19 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static sf[] a(PlatformTaskDispatcher param0, int param1) {
+    final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, int param1) {
         int var5 = 0;
-        sf[] stackIn_3_0 = null;
-        sf[] stackIn_12_0 = null;
-        sf[] stackIn_17_0 = null;
+        DisplayMode[] stackIn_3_0 = null;
+        DisplayMode[] stackIn_12_0 = null;
+        DisplayMode[] stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         int[] var3 = null;
-        sf[] var4 = null;
-        sf var6 = null;
+        DisplayMode[] var4 = null;
+        DisplayMode var6 = null;
         int var7 = 0;
         PlatformTask var8 = null;
         int[] var9 = null;
@@ -360,7 +360,7 @@ final class BufferedSocket implements Runnable {
         var7 = Torquing.field_u;
         try {
           if (!param0.isFullscreenAvailable((byte) 13)) {
-            stackIn_3_0 = new sf[]{};
+            stackIn_3_0 = new DisplayMode[]{};
             return stackIn_3_0;
           }
           if (param1 > -10) {
@@ -371,15 +371,15 @@ final class BufferedSocket implements Runnable {
             ValidationStatusIcon.sleepMillis(1976, 10L);
           }
           if (2 == var8.status) {
-            stackIn_12_0 = new sf[]{};
+            stackIn_12_0 = new DisplayMode[]{};
             return stackIn_12_0;
           }
           var10 = (int[]) (var8.result);
           var9 = var10;
           var3 = var9;
-          var4 = new sf[var10.length >> 2];
+          var4 = new DisplayMode[var10.length >> 2];
           for (var5 = 0; var4.length > var5; var5++) {
-            var6 = new sf();
+            var6 = new DisplayMode();
             var4[var5] = var6;
             var6.field_d = var3[var5 << 2];
             var6.field_c = var3[(var5 << 2) + 1];

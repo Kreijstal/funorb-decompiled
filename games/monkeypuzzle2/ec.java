@@ -5,7 +5,7 @@ import java.util.*;
 
 final class ec {
     static String field_c;
-    static qa field_e;
+    static AsyncUrlDownload field_e;
     static ResourceArchive field_a;
     static Calendar field_b;
     static int field_d;

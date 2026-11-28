@@ -188,7 +188,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var7Lifetime2 = cg.field_g;
           }
           var7Lifetime2.drawAdditiveWithIntensity(var1_int - var6, -var6 + var2, 256);
-          var14 = we.field_m[1 + var3Lifetime1];
+          var14 = AsyncUrlDownload.field_m[1 + var3Lifetime1];
           var7Lifetime3 = var14;
           if (var5 >= 0) {
             var14.drawTransparent(var1_int, var2);
@@ -209,7 +209,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var7Lifetime4 = cg.field_g;
           }
           var7Lifetime4.drawAdditiveWithIntensity(-var6 + var1_intLifetime1, -var6 + var2Lifetime1, 256);
-          var16 = we.field_m[var4Lifetime1 + 1];
+          var16 = AsyncUrlDownload.field_m[var4Lifetime1 + 1];
           var7Lifetime5 = var16;
           if (!param0) {
             var11 = (String[]) null;

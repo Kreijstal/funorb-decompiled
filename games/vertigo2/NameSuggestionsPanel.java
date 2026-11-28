@@ -221,20 +221,20 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         tj.a(new int[]{2, 31, 5, 12, 13}, 460, 36, 180, (byte) -65, 3, 180);
         tj.a(new int[]{2, 31, 5, 13}, 460, 36, 180, (byte) -69, 4, 180);
         tj.a(new int[]{23, 7}, 632, 36, 392, (byte) -120, 5, 115);
-        cl.a(430, 192, (byte) 83, 220, new int[]{23, 8}, 620, 6);
-        cl.a(430, 150, (byte) 124, 320, new int[]{25, 26, 8}, 620, 7);
+        DisplayMode.a(430, 192, (byte) 83, 220, new int[]{23, 8}, 620, 6);
+        DisplayMode.a(430, 150, (byte) 124, 320, new int[]{25, 26, 8}, 620, 7);
         tj.a(new int[]{23, 7}, 440, 30, 200, (byte) -110, 8, 320);
-        cl.a(430, 150, (byte) 84, 245, new int[]{3, 7}, 620, 9);
+        DisplayMode.a(430, 150, (byte) 84, 245, new int[]{3, 7}, 620, 9);
         tj.a(new int[]{23, 24}, 440, 100, 200, (byte) -86, 10, 240);
         tj.a(new int[]{7}, 460, 30, 180, (byte) -119, 11, 400);
-        cl.a(430, 300, (byte) 126, 20, new int[]{7, 28, 23}, 620, 13);
+        DisplayMode.a(430, 300, (byte) 126, 20, new int[]{7, 28, 23}, 620, 13);
         tj.a(new int[]{27}, 440, 30, 200, (byte) -80, 14, 400);
         tj.a(new int[]{27}, 440, 30, 200, (byte) -110, 15, 400);
         tj.a(new int[]{27}, 440, 30, 200, (byte) -91, 20, 400);
         tj.a(new int[]{27}, 440, 30, 200, (byte) -117, 16, 400);
         tj.a(new int[]{20, 21, 6, 30, 8}, 440, 36, 200, (byte) -84, 17, 175);
         tj.a(new int[]{20, 21, 30, 8}, 440, 36, 200, (byte) -116, 18, 175);
-        cl.a(430, 300, (byte) 81, 20, new int[]{7, 33}, 620, 19);
+        DisplayMode.a(430, 300, (byte) 81, 20, new int[]{7, 33}, 620, 19);
         tj.a(new int[]{0, 32, 7}, 440, 36, 200, (byte) -127, 21, 210);
     }
 }

@@ -116,7 +116,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             MatchingFieldValidator.g((byte) 66);
           }
           for (var1_int = 0; 1000 > var1_int; var1_int++) {
-            a.entities[var1_int] = null;
+            DisplayMode.entities[var1_int] = null;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 3000; var1_intLifetime1++) {
             wk.field_b[var1_intLifetime1] = null;

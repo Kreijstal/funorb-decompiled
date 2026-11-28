@@ -76,7 +76,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_3_0 = (IntrusiveDequeIterator.a(param1, 2993) != null) ? 0 : 1;
+          stackIn_3_0 = (IntrusiveDequeIterator.validateEmailAddress(param1, 2993) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param0 != 95) {
             stackIn_5_0 = (rc) null;
@@ -149,7 +149,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           TextLayout.field_a = param0;
         }
         if (!(param0 <= rc.field_c)) {
-          vb.field_a = param0;
+          MenuPageTransitions.field_a = param0;
         }
         bh.field_a[MatchingFieldValidator.field_l] = param3;
         AccountRequestState.field_a[MatchingFieldValidator.field_l] = param2;
@@ -161,8 +161,8 @@ final class EmailFormatValidator extends TextFieldValidator {
         int var7 = var6 == 0 ? 0 : param3 * 1000 / var6;
         tb.field_d[MatchingFieldValidator.field_l] = var7;
         MatchingFieldValidator.field_l = MatchingFieldValidator.field_l + 1;
-        if (!(vb.field_a >= var7)) {
-          vb.field_a = var7;
+        if (!(MenuPageTransitions.field_a >= var7)) {
+          MenuPageTransitions.field_a = var7;
         }
         if (var7 < TextLayout.field_a) {
           TextLayout.field_a = var7;

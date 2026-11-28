@@ -167,8 +167,8 @@ final class eh {
           if (null != GameLoadRequest.field_h) {
             GameLoadRequest.field_h.close(-2025316960);
           }
-          if (fd.field_d != null) {
-            fd.field_d.shutdown(-20444);
+          if (MenuPageLayouts.field_d != null) {
+            MenuPageLayouts.field_d.shutdown(-20444);
           }
           if (LoginCredentials.field_b != null) {
             try {

@@ -4,7 +4,7 @@
 final class MatchingFieldValidator extends TextFieldValidator {
     private EditableTextField field_l;
     static AccountRequestState field_p;
-    static pc field_o;
+    static EmailValidationError field_o;
     static String field_j;
     static String field_m;
     static String field_k;
@@ -581,7 +581,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     static {
         field_p = new AccountRequestState();
-        field_o = new pc();
+        field_o = new EmailValidationError();
         field_m = "IO error - unable to communicate reliably with the data server. Please check any firewall/antivirus/filtering software.";
         field_j = "Email (Login):";
         field_k = "We closed the connection because the game was left unattended for 20 minutes. Please feel free to reconnect immediately if you are there.";

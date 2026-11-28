@@ -64,14 +64,14 @@ final class ql {
         aj.field_c.field_j = 0;
     }
 
-    final static gj a(boolean param0, String param1) {
+    final static EmailValidationError a(boolean param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_9_0 = null;
-        gj stackIn_12_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -99,7 +99,7 @@ final class ql {
             break;
           }
           stackIn_9_0 = null;
-          return (gj) (stackIn_9_0);
+          return (EmailValidationError) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;

@@ -305,7 +305,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (param2 != 3) {
             if (param2 == 4) {
-              var6.addActionButton(s.field_a, 8, -14);
+              var6.addActionButton(TextJustification.field_a, 8, -14);
             } else {
               if (param2 != 6) {
                 if (param2 != 9) {

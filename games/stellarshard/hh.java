@@ -35,7 +35,7 @@ final class hh implements WidgetRenderer {
     }
 
     public final void paintWidget(boolean param0, int param1, int param2, UiWidget param3, int param4) {
-        fg var14 = null;
+        RadialSelectorWidget var14 = null;
         int var7 = 0;
         int var8 = 0;
         int var13 = 0;
@@ -49,7 +49,7 @@ final class hh implements WidgetRenderer {
           return;
         }
         try {
-          var14 = !(param3 instanceof fg) ? null : (fg) (param3);
+          var14 = !(param3 instanceof RadialSelectorWidget) ? null : (RadialSelectorWidget) (param3);
           if (var14 == null) {
           }
           SoftwareRasterizer.fillRectangle(param1 + param3.field_w, param2 + param3.field_k, param3.field_p, param3.field_t, this.field_h);

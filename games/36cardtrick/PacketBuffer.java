@@ -187,7 +187,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void a(java.applet.Applet param0, byte param1) {
-        h.writeAppletSessionCookie(param0, (byte) 52, "");
+        MarkerSliderWidget.writeAppletSessionCookie(param0, (byte) 52, "");
         if (param1 < 4) {
           return;
         }

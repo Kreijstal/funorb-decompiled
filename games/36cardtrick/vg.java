@@ -58,7 +58,7 @@ final class vg {
           }
           if (null != param0.field_a) {
           }
-          lh.a(7743, param0);
+          MenuSelectionState.a(7743, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

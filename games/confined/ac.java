@@ -20,7 +20,7 @@ final class ac {
         KeyboardInput.field_a = null;
         bj.field_m = param0 ? true : false;
         da.field_e = null;
-        va.field_b = null;
+        EmailValidationError.field_b = null;
         IntrusiveNodeHashTable.field_k = false;
         ji.field_e = null;
         ByteStorage.field_e = false;

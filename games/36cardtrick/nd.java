@@ -2,16 +2,16 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class nd extends DefaultTextWidgetRenderer {
-    private oc field_p;
-    private oc[] field_q;
+    private WidgetStyleDefinition field_p;
+    private WidgetStyleDefinition[] field_q;
 
     final void a(RgbSprite param0, byte param1) {
-        oc[] var3 = null;
+        WidgetStyleDefinition[] var3 = null;
         int var4 = 0;
         int var5 = 0;
-        oc var6 = null;
+        WidgetStyleDefinition var6 = null;
         int var7 = 0;
-        oc[] var8 = null;
+        WidgetStyleDefinition[] var8 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -46,9 +46,9 @@ final class nd extends DefaultTextWidgetRenderer {
     }
 
     final void a(RgbSprite[] param0, int param1) {
-        oc[] var3 = null;
+        WidgetStyleDefinition[] var3 = null;
         int var4 = 0;
-        oc var5 = null;
+        WidgetStyleDefinition var5 = null;
         int var6 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -60,7 +60,7 @@ final class nd extends DefaultTextWidgetRenderer {
           var3 = this.field_q;
           var4 = 0;
           if (param1 > -118) {
-            this.field_q = (oc[]) null;
+            this.field_q = (WidgetStyleDefinition[]) null;
           }
           while (var4 < var3.length) {
             var5 = var3[var4];
@@ -84,12 +84,12 @@ final class nd extends DefaultTextWidgetRenderer {
         }
     }
 
-    final oc a(byte param0, int param1) {
+    final WidgetStyleDefinition a(byte param0, int param1) {
         if (param0 != -1) {
           UiWidget var4 = (UiWidget) null;
           this.paintWidget(8, (UiWidget) null, 72, -15, true);
         }
-        oc dupTemp$0 = new oc();
+        WidgetStyleDefinition dupTemp$0 = new WidgetStyleDefinition();
         this.field_q[param1] = dupTemp$0;
         return dupTemp$0;
     }
@@ -97,7 +97,7 @@ final class nd extends DefaultTextWidgetRenderer {
     final void a(boolean param0, int param1, RgbSprite[] param2) {
         int var4_int = param1;
         if (this.field_q[var4_int] == null) {
-          this.field_q[var4_int] = new oc();
+          this.field_q[var4_int] = new WidgetStyleDefinition();
         }
         if (!param0) {
           return;
@@ -111,17 +111,17 @@ final class nd extends DefaultTextWidgetRenderer {
 
     private final void a(boolean param0, boolean param1, nd param2) {
         int var4_int = 0;
-        oc dupTemp$0 = null;
-        oc stackIn_9_0 = null;
+        WidgetStyleDefinition dupTemp$0 = null;
+        WidgetStyleDefinition stackIn_9_0 = null;
         int stackIn_9_1 = 0;
-        oc stackIn_10_2 = null;
+        WidgetStyleDefinition stackIn_10_2 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        oc var5 = null;
-        oc var6 = null;
+        WidgetStyleDefinition var5 = null;
+        WidgetStyleDefinition var6 = null;
         int var7 = 0;
         var7 = Main.field_T;
         try {
@@ -139,13 +139,13 @@ final class nd extends DefaultTextWidgetRenderer {
                 stackIn_9_0 = var5;
                 stackIn_9_1 = -59;
                 if (var6 == null) {
-                  dupTemp$0 = new oc();
+                  dupTemp$0 = new WidgetStyleDefinition();
                   param2.field_q[var4_int] = dupTemp$0;
                   stackIn_10_2 = dupTemp$0;
                 } else {
                   stackIn_10_2 = var6;
                 }
-                ((oc) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
+                ((WidgetStyleDefinition) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
               }
             }
             return;
@@ -167,11 +167,11 @@ final class nd extends DefaultTextWidgetRenderer {
     }
 
     public nd() {
-        this.field_q = new oc[6];
-        this.field_p = new oc();
-        oc dupTemp$0 = new oc();
+        this.field_q = new WidgetStyleDefinition[6];
+        this.field_p = new WidgetStyleDefinition();
+        WidgetStyleDefinition dupTemp$0 = new WidgetStyleDefinition();
         this.field_q[0] = dupTemp$0;
-        oc var1 = dupTemp$0;
+        WidgetStyleDefinition var1 = dupTemp$0;
         var1.a((byte) 44);
     }
 
@@ -191,13 +191,13 @@ final class nd extends DefaultTextWidgetRenderer {
         String stackIn_33_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        oc var7 = null;
-        oc var9 = null;
+        WidgetStyleDefinition var7 = null;
+        WidgetStyleDefinition var9 = null;
         InteractiveWidget var10 = null;
-        oc var11 = null;
-        oc var12 = null;
-        oc var13 = null;
-        oc var14 = null;
+        WidgetStyleDefinition var11 = null;
+        WidgetStyleDefinition var12 = null;
+        WidgetStyleDefinition var13 = null;
+        WidgetStyleDefinition var14 = null;
         try {
           if (param1 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiWidget) (param1);

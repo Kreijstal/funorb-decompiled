@@ -7,7 +7,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int field_a;
     static int field_b;
 
-    final static BinaryBitmapFont a(byte[] param0, int param1, IndexedSprite[] param2) {
+    final static BinaryBitmapFont createBitmapFontFromGlyphSprites(byte[] param0, int param1, IndexedSprite[] param2) {
         int var9 = 0;
         int[] var3 = null;
         RuntimeException var3_ref = null;
@@ -94,9 +94,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(int param0, int param1, Sprite[] param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, Sprite[] param9, boolean param10) {
+    final static void requestLoginScreenRefresh(int param0, int param1, Sprite[] param2, int param3, int param4, int param5, BitmapFont param6, int param7, int param8, Sprite[] param9, boolean param10) {
         try {
-          je.a(-11);
+          je.refreshLoginScreenState(-11);
           if (param10) {
             field_a = -111;
           }
@@ -105,7 +105,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static int a(int param0, LoginFieldValue param1, byte param2, String param3, int param4, boolean param5, LoginFieldValue param6) {
+    final static int advanceAccountLoginExchange(int param0, LoginFieldValue param1, byte param2, String param3, int param4, boolean param5, LoginFieldValue param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_7_0 = 0;
@@ -179,7 +179,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 var11_ref_String = "";
               }
               LoginPanel.field_D.writeString(92, var11_ref_String);
-              bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -123, d.field_d);
+              WidgetStyleDefinition.writeEncryptedLoginPayload(kb.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -123, d.field_d);
               LoginPanel.field_D.backpatchShortLength(-109, LoginPanel.field_D.position - var10);
             } else {
               d.field_d.position = 0;
@@ -202,7 +202,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
               LoginPanel.field_D.writeByte(6389, 16);
               LoginPanel.field_D.position = LoginPanel.field_D.position + 1;
               var9 = LoginPanel.field_D.position;
-              bj.writeEncryptedLoginPayload(kb.field_p, q.field_f, LoginPanel.field_D, (byte) -108, d.field_d);
+              WidgetStyleDefinition.writeEncryptedLoginPayload(kb.field_p, EmailValidationError.field_f, LoginPanel.field_D, (byte) -108, d.field_d);
               LoginPanel.field_D.backpatchByteLength((byte) -42, -var9 + LoginPanel.field_D.position);
             }
             rb.flushGamePacketBuffer(-1, -377);
@@ -270,7 +270,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           if (null == LoginCredentialType.field_b) {
             if (MusicPatchPcmStream.field_k) {
-              if (mc.b(true) <= 30000L) {
+              if (mc.getMillisSinceLastPacketRead(true) <= 30000L) {
                 Transmogrify.field_B = AlternateUsernameLoginCredentials.field_s;
               } else {
                 Transmogrify.field_B = LoadingCanvasPresenter.field_h;

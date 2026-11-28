@@ -310,7 +310,7 @@ final class ib {
         if (0 < param2) {
           this.field_g = param2;
           this.field_n = cj.field_h[this.field_g];
-          this.field_m = nd.field_R[this.field_g];
+          this.field_m = RadialSelectorWidget.field_R[this.field_g];
           if (this.field_g == 7) {
             this.c((byte) 65);
           }
@@ -397,7 +397,7 @@ final class ib {
           }
         }
         this.field_n = cj.field_h[this.field_g];
-        this.field_m = nd.field_R[this.field_g];
+        this.field_m = RadialSelectorWidget.field_R[this.field_g];
         if (this.field_g == 7) {
           this.c((byte) 65);
         }

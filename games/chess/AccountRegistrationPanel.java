@@ -356,7 +356,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return true;
           }
           var5 = var3.getValidationStatus(21314);
-          if (qk.field_b == var5) {
+          if (AsyncUrlDownload.field_b == var5) {
             return false;
           }
           if (in.field_g == var5) {

@@ -23,19 +23,19 @@ class ChessBoardState {
         int var4_int = 0;
         RuntimeException var4 = null;
         try {
-          qk.field_h = param3;
+          AsyncUrlDownload.field_h = param3;
           pg.field_s = param0;
           nc.field_T = 0;
           if (param2 != 28333) {
             ChessBoardState.c(-83);
           }
-          if (qk.field_h == 0) {
-            pg.field_s = qk.field_h;
+          if (AsyncUrlDownload.field_h == 0) {
+            pg.field_s = AsyncUrlDownload.field_h;
             DequeWidgetContainer.field_D = false;
           }
-          if (CachedArchiveSource.a(qk.field_h, true)) {
+          if (CachedArchiveSource.a(AsyncUrlDownload.field_h, true)) {
             var4_int = 0;
-            ae.field_e[qk.field_h].a((byte) 123, param1, var4_int);
+            ae.field_e[AsyncUrlDownload.field_h].a((byte) 123, param1, var4_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

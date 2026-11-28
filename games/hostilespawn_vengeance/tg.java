@@ -63,7 +63,7 @@ final class tg {
           le.c((byte) 113);
           return;
         }
-        CipherPacketBuffer var2 = sc.field_g;
+        CipherPacketBuffer var2 = AsyncUrlDownload.field_g;
         var2.readInt(8195);
         var2.readInt(8195);
         var2.readInt(8195);

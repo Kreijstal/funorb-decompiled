@@ -53,12 +53,12 @@ final class af extends DampedProjectile {
         StringBuilder stackIn_42_1 = null;
         String stackIn_43_2 = null;
         RuntimeException decompiledCaughtException = null;
-        tl[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
-        tl[] var10 = null;
+        DisplayMode[] var10 = null;
         PlatformTask var11 = null;
         var9 = Confined.field_J ? 1 : 0;
         try {
@@ -67,7 +67,7 @@ final class af extends DampedProjectile {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param0 == 0) {
-            var10 = hh.a(param4, 94);
+            var10 = hh.enumerateDisplayModes(param4, 94);
             var6 = var10;
             if (var6 == null) {
               stackIn_8_0 = null;

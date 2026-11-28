@@ -63,7 +63,7 @@ final class hr extends TextureOperator {
         if (param0 > -85) {
           field_D = -44;
         }
-        if (!cl.field_c.a((byte) -86)) {
+        if (!DisplayMode.field_c.a((byte) -86)) {
           return CachedArchiveSource.field_u;
         }
         return ArchiveIndex.field_u;

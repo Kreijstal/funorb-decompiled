@@ -38,7 +38,7 @@ final class lg implements WidgetRenderer {
             }
             return;
           }
-          hg.field_S.processPointerInput(NameSuggestionsPanel.field_P, fl.field_f, true, 0);
+          hg.field_S.processPointerInput(NameSuggestionsPanel.field_P, DisplayMode.field_f, true, 0);
           hg.field_S.advanceDialogs(false);
           while (th.a(-109)) {
             hg.field_S.processKeyInput(di.field_c, sj.field_g, 121);
@@ -76,7 +76,7 @@ final class lg implements WidgetRenderer {
         int var11 = 0;
         int var12 = 0;
         int var13 = 0;
-        nd var14 = null;
+        RadialSelectorWidget var14 = null;
         UiWidget stackIn_3_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -86,12 +86,12 @@ final class lg implements WidgetRenderer {
         int var11Lifetime1;
         int var12Lifetime1;
         try {
-          if (param2 instanceof nd) {
+          if (param2 instanceof RadialSelectorWidget) {
             stackIn_3_0 = (UiWidget) (param2);
           } else {
             stackIn_3_0 = null;
           }
-          var14 = (nd) (stackIn_3_0);
+          var14 = (RadialSelectorWidget) (stackIn_3_0);
           if (var14 != null) {
           }
           SoftwareRasterizer.fillRectangle(param4 + param2.field_o, param3 + param2.field_m, param2.field_w, param2.field_k, this.field_e);

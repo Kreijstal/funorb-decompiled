@@ -48,7 +48,7 @@ final class tb {
         if (!MusicPatch.field_t.tryLoadAllGroups((byte) 68)) {
           return PcmOutputWorker.field_a + " - " + MusicPatch.field_t.getArchiveLoadPercent((byte) 95) + "%";
         }
-        return tl.field_J;
+        return MarkerSliderWidget.field_J;
     }
 
     public static void clearStaticReferences(byte param0) {

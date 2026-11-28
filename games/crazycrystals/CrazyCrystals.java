@@ -156,7 +156,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder2 = true;
           SecondaryIntrusiveDeque.field_d = SecondaryIntrusiveDeque.field_d + 1;
-          pa.a(tm.field_d, w.field_f, ia.field_i, (byte) -26);
+          RadialSelectorWidget.a(tm.field_d, w.field_f, ia.field_i, (byte) -26);
           if (!uh.field_n) {
             boolean decompiledFrameRemainder1 = true;
             if (qh.field_o.isEmpty() ||
@@ -350,7 +350,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     rc.a(1, LevelProgressUpdate.field_h, b.field_a, 240, je.field_j, 15, fp.field_a);
                   }
                 }
-                if (ai.a(100, 0) &&
+                if (AsyncUrlDownload.a(100, 0) &&
                   uo.field_o - MusicPatch.field_h == 12) {
                   rc.a(1, LevelProgressUpdate.field_h, b.field_a, 239, je.field_j, 16, fp.field_a);
                 }
@@ -550,7 +550,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           NetworkGameClient.f((byte) 78);
           ub.clearStaticReferences(true);
           GameAppletShell.e(5);
-          ai.clearStaticReferences(8076);
+          AsyncUrlDownload.clearStaticReferences(8076);
           MouseInputHandler.a(true);
           MouseWheelInput.clearStaticReferences(-122);
           SoftwareRasterizer.clearStaticReferences();
@@ -739,7 +739,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           NanoFrameTimer.b((byte) 118);
           ImageProducerRasterBuffer.clearStaticReferences((byte) -125);
           df.clearStaticReferences(-20012);
-          al.a(param0 + 31664);
+          DisplayMode.a(param0 + 31664);
           ma.clearStaticReferences(125);
           MidiNoteMask.clearDeclaredStaticReferences(param0 + 14137);
           MusicPatch.a((byte) 55);
@@ -768,7 +768,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           TextFieldValidator.clearStaticReferences((byte) -96);
           fj.clearStaticReferences(param0 ^ 45);
           RegistrationAgreementPane.clearStaticReferences(true);
-          pa.resetStaticState((byte) -104);
+          RadialSelectorWidget.resetStaticState((byte) -104);
           dq.clearStaticReferences((byte) -69);
           SoundFilter.clearStaticReferences();
           kj.clearStaticReferences(-99);
@@ -868,7 +868,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           TextHotspotBounds.a((byte) -56);
           oi.clearStaticReferences((byte) 118);
           DebouncedFieldValidator.clearStaticReferences(param0 + 261);
-          jp.clearStaticReferences((byte) 120);
+          EmailValidationError.clearStaticReferences((byte) 120);
           this.field_u = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -938,7 +938,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           var2 = gd.c(128);
           if (aj.e((byte) 114)) {
-            MusicPatchNode.a(al.a((byte) 2), var2, (byte) -59);
+            MusicPatchNode.a(DisplayMode.a((byte) 2), var2, (byte) -59);
             return;
           }
           if (!DualLinkNode.field_i) {
@@ -1026,7 +1026,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             an.field_q.drawRightAligned(-var3Lifetime1 + var4Lifetime1 + " kB / " + var4Lifetime1 + " kB", 636, 16, 16777215, -1);
             an.field_q.drawRightAligned(PauseMenu.field_j + " fps", 636, 30, 16777215, -1);
           }
-          bq.a(var2, 0, 0, 4);
+          bq.drawRasterToCanvas(var2, 0, 0, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1153,7 +1153,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                             if (!param0) {
                               return;
                             }
-                            IsaacRandom.field_e = new int[][]{new int[]{MouseWheelInput.field_g, vp.field_b, kp.field_j, tg.field_b}, new int[]{rk.field_d, pa.field_E, MatchingFieldValidator.field_i, ji.field_t}, new int[]{96, 97, 98, 99}};
+                            IsaacRandom.field_e = new int[][]{new int[]{MouseWheelInput.field_g, vp.field_b, kp.field_j, tg.field_b}, new int[]{rk.field_d, RadialSelectorWidget.field_E, MatchingFieldValidator.field_i, ji.field_t}, new int[]{96, 97, 98, 99}};
                             fq.field_x = new MidiPcmStream();
                             fq.field_x.setChannelProgram(128, 9, (byte) -103);
                             gf.field_c.setRootStream(fq.field_x);
@@ -1387,7 +1387,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             this.renderClientFrame(-125);
             var3_array = FullscreenNoticeType.a(-1, "sprites_lasers", "", ResultScenePhase.field_d);
             jl.field_b = var3_array[3];
-            ai.field_b = var3_array[5];
+            AsyncUrlDownload.field_b = var3_array[5];
             Bzip2State.field_e = var3_array[1];
             ResizableModalDialog.field_M = var3_array[2];
             ce.field_eb = var3_array[4];
@@ -1405,7 +1405,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             RichTextWidget.field_C = var3_array[4];
             ba.field_j = var3_array[6];
             ag.field_c = new RgbSprite[12];
-            al.field_h = new RgbSprite[12];
+            DisplayMode.field_h = new RgbSprite[12];
             MusicPatchEnvelope.field_d = new RgbSprite[12];
             AccountCreationResultPanel.field_qb = new RgbSprite[12];
             var3_array = FullscreenNoticeType.a(-1, "sprites_spider", "", ResultScenePhase.field_d);
@@ -1435,7 +1435,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               var4++;
             } while (var13 == 0);
             while (var4 < 12) {
-              al.field_h[var4] = var3_array[var4 + 36];
+              DisplayMode.field_h[var4] = var3_array[var4 + 36];
               var4++;
               if (var13 != 0) {
                 return;
@@ -1444,10 +1444,10 @@ public final class CrazyCrystals extends NetworkGameClient {
             vp.a(118);
             return;
           }
-          if (null == pa.field_H) {
+          if (null == RadialSelectorWidget.field_H) {
             td.a(40.0f, oi.field_b, false);
             this.renderClientFrame(-127);
-            pa.field_H = ArchiveRequest.a("sprites_spider_bright", ResultScenePhase.field_d, 10, "");
+            RadialSelectorWidget.field_H = ArchiveRequest.a("sprites_spider_bright", ResultScenePhase.field_d, 10, "");
             ArchiveRequest.field_p = new RgbSprite[4][4];
             var3_array = FullscreenNoticeType.a(-1, "sprites_spider_web", "", ResultScenePhase.field_d);
             var4 = 0;
@@ -1471,7 +1471,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                 return;
               }
             }
-            al.field_a = ArchiveRequest.a("sprites_bomb", ResultScenePhase.field_d, 10, "");
+            DisplayMode.field_a = ArchiveRequest.a("sprites_bomb", ResultScenePhase.field_d, 10, "");
             vp.a(104);
             return;
           }
@@ -1914,7 +1914,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               }
             }
             while (true) {
-              if (CachedArchiveSource.a(ai.field_c, 64)) {
+              if (CachedArchiveSource.a(AsyncUrlDownload.field_c, 64)) {
                 this.dispatchCommonPacket(-124);
                 if (var5 == 0) {
                   continue;

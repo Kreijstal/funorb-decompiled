@@ -100,7 +100,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (var7 != 0) {
               if (var7 >= 128 &&
                 var7 < 160) {
-                var8 = se.field_K[var7 - 128];
+                var8 = RadialSelectorWidget.field_K[var7 - 128];
                 if (0 == var8) {
                   var8 = 63;
                 }

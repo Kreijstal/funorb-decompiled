@@ -234,7 +234,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           var2Lifetime31 = wf.a("easy", -19073);
           if (var2Lifetime31 != null) {
-            rf.field_e = GzipInflater.a(var2Lifetime31, (byte) 127);
+            AsyncUrlDownload.field_e = GzipInflater.a(var2Lifetime31, (byte) 127);
           }
           var2Lifetime32 = wf.a("hard", -19073);
           if (var2Lifetime32 != null) {

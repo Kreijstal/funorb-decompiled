@@ -45,9 +45,9 @@ final class GameSessionPacketDecoder {
         var4 = stackIn_11_0;
         kb.field_o = var8.readString(12248);
         if (var4 != 0) {
-          fd.field_i = var8.readString(param1 ^ 12241);
+          MenuPageLayouts.field_i = var8.readString(param1 ^ 12241);
         } else {
-          fd.field_i = kb.field_o;
+          MenuPageLayouts.field_i = kb.field_o;
         }
         if (CheckboxStyle.field_a == 1) {
           var8.readUnsignedShort((byte) -90);
@@ -67,7 +67,7 @@ final class GameSessionPacketDecoder {
         try {
           var9 = DraggableWidgetContainer.field_C.loadScenario(1, var5);
           LogoPoseCalculator.field_c = var9.joinScenarioText((byte) -127);
-          if (!fd.field_i.equals(NodeHashTableIterator.field_a)) {
+          if (!MenuPageLayouts.field_i.equals(NodeHashTableIterator.field_a)) {
             stackIn_25_0 = var9.field_m;
           } else {
             stackIn_25_0 = null;

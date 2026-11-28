@@ -177,20 +177,20 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         return null;
     }
 
-    final static gj a(String param0, boolean param1) {
+    final static EmailValidationError validateEmailDomain(String param0, boolean param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        gj var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        gj stackIn_3_0 = null;
-        gj stackIn_6_0 = null;
-        gj stackIn_9_0 = null;
-        gj stackIn_16_0 = null;
-        gj stackIn_19_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_6_0 = null;
+        EmailValidationError stackIn_9_0 = null;
+        EmailValidationError stackIn_16_0 = null;
+        EmailValidationError stackIn_19_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -222,7 +222,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
               return stackIn_19_0;
             }
             var6 = var4[var5];
-            var7 = ProgressMessageDialog.a(var6, true);
+            var7 = ProgressMessageDialog.validateEmailDomainLabel(var6, true);
             if (var7 == null) {
               var5++;
               continue;

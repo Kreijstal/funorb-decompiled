@@ -12,13 +12,13 @@ final class jj {
         StringBuilder stackIn_40_1 = null;
         String stackIn_41_2 = null;
         RuntimeException decompiledCaughtException = null;
-        sf[] var6 = null;
+        DisplayMode[] var6 = null;
         RuntimeException var6_ref = null;
         int var7_int = 0;
         java.awt.Frame var7 = null;
         int var9 = 0;
         PlatformTaskDispatcher var10 = null;
-        sf[] var11 = null;
+        DisplayMode[] var11 = null;
         PlatformTask var12 = null;
         var9 = Torquing.field_u;
         try {
@@ -27,7 +27,7 @@ final class jj {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param4 == 0) {
-            var11 = BufferedSocket.a(param0, -33);
+            var11 = BufferedSocket.enumerateDisplayModes(param0, -33);
             var6 = var11;
             if (var6 == null) {
               return null;

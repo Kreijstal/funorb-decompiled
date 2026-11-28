@@ -253,7 +253,7 @@ final class bf {
             break;
           }
           if (var3 == null) {
-            tl.a(param0 ^ -19664);
+            AsyncUrlDownload.a(param0 ^ -19664);
             return;
           }
           var4 = var15.readUnsignedByte(true);
@@ -265,7 +265,7 @@ final class bf {
             }
             MusicPatchPcmStream.a(param0 + 12087, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              dj.a(var15, (byte) 123);
+              dj.readPackedScoreRow(var15, (byte) 123);
               if (var6_intLifetime1 != 0) {
                 oc.a(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, fm.field_g, SectorCacheStore.field_e);
               } else {

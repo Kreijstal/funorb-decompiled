@@ -173,17 +173,17 @@ final class BoundedRandomAccessFile {
             if (null != DiskCacheWorker.field_a &&
               DiskCacheWorker.field_a.focusLost) {
               PcmOutputWorker.exitFullscreenAndRestoreFocus(true);
-              s.field_d.showDialog(new FullscreenStatusDialog(s.field_d, BufferedRandomAccessFile.field_b), (byte) -15);
+              TextJustification.field_d.showDialog(new FullscreenStatusDialog(TextJustification.field_d, BufferedRandomAccessFile.field_b), (byte) -15);
             }
             return;
           }
-          s.field_d.processPointerInput((byte) -116, hk.field_b, e.field_c, true);
-          s.field_d.advanceDialogs(-2054);
+          TextJustification.field_d.processPointerInput((byte) -116, hk.field_b, e.field_c, true);
+          TextJustification.field_d.advanceDialogs(-2054);
           if (param0) {
             return;
           }
           while (GzipInflater.b((byte) -114)) {
-            s.field_d.processKeyInput(fd.field_n, 34, tb.field_d);
+            TextJustification.field_d.processKeyInput(fd.field_n, 34, tb.field_d);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

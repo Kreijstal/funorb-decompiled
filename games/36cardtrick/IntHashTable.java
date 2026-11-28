@@ -110,7 +110,7 @@ final class IntHashTable {
         field_c = null;
     }
 
-    final static void a(dh param0, int param1, int param2) {
+    final static void a(AchievementSubmission param0, int param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {

@@ -91,7 +91,7 @@ public final class SolKnight extends NetworkGameClient {
               ConfirmedEmailAvailabilityValidator.field_q = kb.a(4, (byte) 106);
             }
           }
-          if (na.field_b) {
+          if (AsyncUrlDownload.field_b) {
             if (null != ConfirmedEmailAvailabilityValidator.field_q) {
               if (ConfirmedEmailAvailabilityValidator.field_q.field_k) {
                 SecondaryNodeDequeIterator.field_d = SecondaryNodeDequeIterator.field_d & ~ConfirmedEmailAvailabilityValidator.field_q.field_m;
@@ -155,10 +155,10 @@ public final class SolKnight extends NetworkGameClient {
               mh.a(8192);
             }
             if (var2_int == FullscreenNoticeType.field_d) {
-              na.field_b = true;
+              AsyncUrlDownload.field_b = true;
             }
           }
-          if (na.field_b &&
+          if (AsyncUrlDownload.field_b &&
             !NameSuggestionsPanel.field_I.isMidiReady(144)) {
             ValidationStatusWidget.a((byte) -96, 0, true);
           }
@@ -206,7 +206,7 @@ public final class SolKnight extends NetworkGameClient {
           NetworkGameClient.clearStaticReferences((byte) -99);
           ClientException.resetStaticState((byte) 125);
           GameApplet.d((byte) -41);
-          na.a(-13357);
+          AsyncUrlDownload.a(-13357);
           MouseWheelInput.b(18609);
           SoftwareRasterizer.clearStaticReferences();
           Archive.clearStaticReferences(-127);
@@ -346,7 +346,7 @@ public final class SolKnight extends NetworkGameClient {
           ProxyAuthenticationRequiredException.clearStaticReferences(-107);
           NanoFrameTimer.clearStaticReferences(-108);
           ImageProducerRasterBuffer.b(768);
-          uj.clearStaticReferences(1);
+          DisplayMode.clearStaticReferences(1);
           MidiNoteMask.clearDeclaredStaticReferences(-120);
           WhirlpoolHasher.clearStaticReferences(-18120);
           MusicPatch.a((byte) 124);
@@ -364,7 +364,7 @@ public final class SolKnight extends NetworkGameClient {
           TextFieldValidator.clearDeclaredStaticReferences(30514);
           nb.clearStaticReferences(19161);
           RegistrationAgreementPane.i(-28528);
-          be.a(-3);
+          RadialSelectorWidget.a(-3);
           hh.clearStaticReferences((byte) 54);
           SoundFilter.clearStaticReferences();
           fb.a(true);
@@ -423,7 +423,7 @@ public final class SolKnight extends NetworkGameClient {
           TextHotspotBounds.a(26333);
           qf.a(10351);
           DebouncedFieldValidator.clearStaticReferences(350);
-          pc.clearStaticReferences((byte) -121);
+          EmailValidationError.clearStaticReferences((byte) -121);
           this.field_x = null;
         } catch (RuntimeException runtimeException) {
           throw MusicPatch.wrapClientException((Throwable) ((Object) runtimeException), "SolKnight.G(" + param0 + ')');
@@ -919,7 +919,7 @@ public final class SolKnight extends NetworkGameClient {
             IntrusiveDeque.a((java.awt.Canvas) (stackIn_9_0), stackIn_9_1, stackIn_10_2);
             return;
           }
-          if (!na.field_b) {
+          if (!AsyncUrlDownload.field_b) {
             ih.a(param0 ^ -31842, (java.awt.Canvas) (var2));
             return;
           }
@@ -999,7 +999,7 @@ public final class SolKnight extends NetworkGameClient {
               var5Lifetime1 = 480 - var6Lifetime1;
             }
             var7Lifetime1 = SocketConnector.field_g.stringWidth(BufferedCacheFile.field_m[var4.field_h]);
-            uj.a(60 + var7Lifetime1, 70, -60 - var7Lifetime1 + 640 >> 1, ContentTransitionDialog.field_fb, var5Lifetime1, 2);
+            DisplayMode.a(60 + var7Lifetime1, 70, -60 - var7Lifetime1 + 640 >> 1, ContentTransitionDialog.field_fb, var5Lifetime1, 2);
             IterableNodeHashTable.field_f[var4.field_h].drawQuarterSize(304, 10 + SocketConnector.field_g.field_s + (SocketConnector.field_g.field_F + var5Lifetime1));
             SocketConnector.field_g.drawCentred(BufferedCacheFile.field_m[var4.field_h], 320, var5Lifetime1 + SocketConnector.field_g.field_F + 8, 16776960, 1);
           }
@@ -1023,7 +1023,7 @@ public final class SolKnight extends NetworkGameClient {
             }
             IndexedSpriteState.a(stackIn_79_0, stackIn_80_1);
           }
-          uf.a((byte) 99, 0, 0, (java.awt.Canvas) (var2));
+          uf.drawRasterToCanvas((byte) 99, 0, 0, (java.awt.Canvas) (var2));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

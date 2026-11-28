@@ -189,7 +189,7 @@ final class bs extends UiPanel {
         try {
           qr.field_q = tn.a("display_name_changed", param0, -99, "basic");
           h.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
-          ao.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, eq.field_B);
+          RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, eq.field_B);
           wi.field_g = new UiPanel(0L, (UiPanel) null);
           IterableNodeHashTable.field_a = new UiPanel(0L, AccountRequestState.field_b);
           IterableNodeHashTable.field_a.field_O = 1;
@@ -206,9 +206,9 @@ final class bs extends UiPanel {
           h.field_D.field_Lb.field_Lb.field_ab = 1;
           var3 = h.field_D.field_Lb.field_Lb;
           var3.field_O = 1;
-          ao.field_O.field_Lb.field_Lb.a(AccountRequestState.field_b, -114);
-          var4 = ao.field_O.field_Lb.field_Lb;
-          ao.field_O.field_Lb.field_Lb.field_ab = 1;
+          RadialSelectorWidget.field_O.field_Lb.field_Lb.a(AccountRequestState.field_b, -114);
+          var4 = RadialSelectorWidget.field_O.field_Lb.field_Lb;
+          RadialSelectorWidget.field_O.field_Lb.field_Lb.field_ab = 1;
           var4.field_O = 1;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

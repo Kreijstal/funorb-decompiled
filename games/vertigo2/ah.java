@@ -1180,7 +1180,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -116, "CONTROLS_1P");
                 if (null != var2) {
-                  ao.field_R = in.a(0, var2);
+                  RadialSelectorWidget.field_R = in.a(0, var2);
                 }
                 var2 = en.a((byte) -54, "BLOCKS_1");
                 if (var2 != null) {

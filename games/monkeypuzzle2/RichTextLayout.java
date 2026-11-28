@@ -81,7 +81,7 @@ final class RichTextLayout extends TextLayout {
           return stackIn_15_0;
         }
         var3 = (String) null;
-        RichTextLayout.a(-19, (String) null);
+        RichTextLayout.validateEmailAddress(-19, (String) null);
         if (param1 >= 4096) {
           if (param1 < 6144) {
             stackIn_9_0 = -tj.field_b[param1 - 4096];
@@ -371,16 +371,16 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static am a(int param0, String param1) {
+    final static EmailValidationError validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
         String var4 = null;
-        am var5 = null;
-        am stackIn_4_0 = null;
-        am stackIn_7_0 = null;
-        am stackIn_10_0 = null;
-        am stackIn_14_0 = null;
+        EmailValidationError var5 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -395,7 +395,7 @@ final class RichTextLayout extends TextLayout {
             }
             var3 = param1.substring(0, var2_int);
             var4 = param1.substring(1 + var2_int);
-            var5 = ClientException.a(var3, false);
+            var5 = ClientException.validateEmailLocalPart(var3, false);
             if (var5 != null) {
               stackIn_10_0 = var5;
               return stackIn_10_0;
@@ -445,7 +445,7 @@ final class RichTextLayout extends TextLayout {
               WhirlpoolHasher.field_e = new int[param2 * 2];
               if (param0 != 2) {
                 var4 = (String) null;
-                RichTextLayout.a(-117, (String) null);
+                RichTextLayout.validateEmailAddress(-117, (String) null);
               }
               if (jc.field_a == null ||
                 !(jc.field_a.length >= param2)) {
@@ -475,7 +475,7 @@ final class RichTextLayout extends TextLayout {
               if (WhirlpoolHasher.field_e.length >= param2) {
                 if (param0 != 2) {
                   var4 = (String) null;
-                  RichTextLayout.a(-117, (String) null);
+                  RichTextLayout.validateEmailAddress(-117, (String) null);
                 }
                 if (jc.field_a == null ||
                   !(jc.field_a.length >= param2)) {
@@ -505,7 +505,7 @@ final class RichTextLayout extends TextLayout {
                 WhirlpoolHasher.field_e = new int[param2 * 2];
                 if (param0 != 2) {
                   var4 = (String) null;
-                  RichTextLayout.a(-117, (String) null);
+                  RichTextLayout.validateEmailAddress(-117, (String) null);
                 }
                 if (jc.field_a == null ||
                   !(jc.field_a.length >= param2)) {
@@ -547,7 +547,7 @@ final class RichTextLayout extends TextLayout {
         }
         if (param0 != 2) {
           var4Lifetime1 = (String) null;
-          RichTextLayout.a(-117, (String) null);
+          RichTextLayout.validateEmailAddress(-117, (String) null);
           if (jc.field_a == null ||
             !(jc.field_a.length >= param2)) {
             jc.field_a = new int[param2 * 2];

@@ -83,7 +83,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param1.equals(this.field_p)) {
             var3 = DirectByteStorage.a((byte) 45, param1);
             if (!var3.a(false)) {
-              stackIn_8_0 = nd.field_P;
+              stackIn_8_0 = RadialSelectorWidget.field_P;
               return stackIn_8_0;
             }
             this.field_p = param1;
@@ -128,7 +128,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           if (this.getValidationStatus(8192, param1) != u.field_b) {
-            return fl.field_e;
+            return DisplayMode.field_e;
           }
           stackIn_10_0 = ce.field_c;
           return stackIn_10_0;

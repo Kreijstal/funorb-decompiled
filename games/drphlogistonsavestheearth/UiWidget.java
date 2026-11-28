@@ -931,7 +931,7 @@ class UiWidget extends IntrusiveNode {
               var9.endBitAccess(-124);
               break;
             }
-            r.field_c[var4] = tl.a(var8, (byte) 105);
+            r.field_c[var4] = MarkerSliderWidget.a(var8, (byte) 105);
             var4++;
           } while (var7 == 0);
           var4 = 0;

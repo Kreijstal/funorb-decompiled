@@ -9,7 +9,7 @@ final class NodeHashTableIterator implements Iterator {
     private IntrusiveNode lastReturned;
     static sg field_e;
     private IntrusiveNode nextNode;
-    static mg[] field_a;
+    static SoftwareMeshGeometry[] field_a;
     static char[] field_f;
 
     final static AccountServiceResult createAccountSuccessResult(int param0, boolean param1) {

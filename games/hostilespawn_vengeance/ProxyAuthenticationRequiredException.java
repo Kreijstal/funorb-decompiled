@@ -396,7 +396,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         int var9Lifetime1;
         try {
           bh.field_a = jd.a((byte) 33, "commonui", param3, "frame_top");
-          g.field_G = jd.a((byte) 33, "commonui", param3, "frame_bottom");
+          RadialSelectorWidget.field_G = jd.a((byte) 33, "commonui", param3, "frame_bottom");
           TextInputField.field_ab = MouseInput.a("commonui", 116, "jagex_logo_grey", param3);
           km.field_y = jd.a((byte) 33, "commonui", param3, "button");
           cf.field_u = DelayedPacket.loadNamedRgbSprites(param3, 113, "commonui", "validation");
@@ -406,10 +406,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var17 = new RgbSprite(param2.getFileByName("", "button.gif", param0 ^ 0), (java.awt.Component) ((Object) GameAppletShell.field_h));
           qm.a("commonui", 0, "dropdown", param3);
           var5 = ArchiveSourceManager.a(true, "commonui", param3, "screen_options");
-          ak.field_h = new IndexedSprite[4];
+          DisplayMode.field_h = new IndexedSprite[4];
           nl.field_e = new IndexedSprite[4];
           dd.field_n = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{nl.field_e, ak.field_h, dd.field_n};
+          var6 = new IndexedSprite[][]{nl.field_e, DisplayMode.field_h, dd.field_n};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

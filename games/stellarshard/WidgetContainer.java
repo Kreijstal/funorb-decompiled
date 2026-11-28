@@ -1569,7 +1569,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(91, "tocustomersupport");
                 if (var2 != null) {
-                  a.field_d = GuestPlayConfirmationForm.a(0, var2);
+                  DisplayMode.field_d = GuestPlayConfirmationForm.a(0, var2);
                 }
                 var2 = ca.a(126, "changedisplayname");
                 if (null != var2) {
@@ -2167,7 +2167,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
                 }
                 var2 = ca.a(108, "create_alert_invalidage");
                 if (null != var2) {
-                  a.field_g = GuestPlayConfirmationForm.a(param1 - 1, var2);
+                  DisplayMode.field_g = GuestPlayConfirmationForm.a(param1 - 1, var2);
                 }
                 var2 = ca.a(99, "create_alert_yearrange");
                 if (null != var2) {

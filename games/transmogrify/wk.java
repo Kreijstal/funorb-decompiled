@@ -77,7 +77,7 @@ final class wk {
               var5 = IterableNodeHashTable.a(';', var4, 0);
               var6 = 0;
               if (param1 != -45) {
-                wk.b((byte) 74);
+                wk.showFullscreenFocusFailure((byte) 74);
               }
               while (var5.length > var6) {
                 var7 = var5[var6].indexOf('=');
@@ -120,11 +120,11 @@ final class wk {
         throw new IllegalStateException();
     }
 
-    final static void b(byte param0) {
+    final static void showFullscreenFocusFailure(byte param0) {
         if (!FullscreenStatusDialog.c(true)) {
           return;
         }
-        tf.showGameOverlay((byte) 77, false, 4);
+        DynamicTextParameterType.showGameOverlay((byte) 77, false, 4);
         if (param0 > -88) {
           CharSequence[] var2 = (CharSequence[]) null;
           wk.joinText(96, (CharSequence[]) null);

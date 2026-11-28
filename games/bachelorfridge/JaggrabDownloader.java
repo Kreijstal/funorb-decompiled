@@ -91,7 +91,7 @@ final class JaggrabDownloader implements Runnable {
         this.field_k = null;
     }
 
-    final synchronized boolean b(byte param0) {
+    final synchronized boolean pollDownloadCompletion(byte param0) {
         int decompiledRegionSelector0 = 0;
         Throwable decompiledCaughtException = null;
         IOException var2 = null;
@@ -184,7 +184,7 @@ final class JaggrabDownloader implements Runnable {
         return false;
     }
 
-    final PacketBuffer a(int param0) {
+    final PacketBuffer getDownloadedResponse(int param0) {
         if (param0 != -11514) {
           JaggrabDownloader.releaseStatics((byte) 18);
           if (this.field_e == 3) {

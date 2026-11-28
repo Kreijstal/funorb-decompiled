@@ -46,7 +46,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         int var13Lifetime1;
         var19 = CrazyCrystals.field_B;
         try {
-          ai.field_j = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          AsyncUrlDownload.field_j = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = rn.field_o.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -58,17 +58,17 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var5 = var4_ref_jg.field_j + var4_ref_jg.field_x >> 1;
             var6 = var4_ref_jg.field_E + var4_ref_jg.field_C >> 1;
             var7 = var4_ref_jg.field_p + var4_ref_jg.field_e >> 1;
-            var8 = ai.field_j[9] >> 2;
-            var9 = ai.field_j[10] >> 2;
-            var10_int = ai.field_j[11] >> 2;
+            var8 = AsyncUrlDownload.field_j[9] >> 2;
+            var9 = AsyncUrlDownload.field_j[10] >> 2;
+            var10_int = AsyncUrlDownload.field_j[11] >> 2;
             var11 = kf.field_a[5] * var10_int + var8 * kf.field_a[3] + var9 * kf.field_a[4] >> 14;
             var12 = var9 * kf.field_a[7] + (var8 * kf.field_a[6] + var10_int * kf.field_a[8]) >> 14;
             var13 = kf.field_a[10] * var9 + (var8 * kf.field_a[9] + var10_int * kf.field_a[11]) >> 14;
             var2[var3] = var13 * var7 + (var11 * var5 + var12 * var6) >> 16;
           }
-          var3Lifetime1 = ai.field_j[9] >> 8;
-          var4 = ai.field_j[10] >> 8;
-          var5Lifetime1 = ai.field_j[11] >> 8;
+          var3Lifetime1 = AsyncUrlDownload.field_j[9] >> 8;
+          var4 = AsyncUrlDownload.field_j[10] >> 8;
+          var5Lifetime1 = AsyncUrlDownload.field_j[11] >> 8;
           var6Lifetime1 = sn.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = rl.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
@@ -106,7 +106,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
             for (var18 = 0; var18 < 3; var18++) {
               kf.field_a[var18] = kf.field_a[var18] + je.field_d[var15][var18];
             }
-            ArchiveRequest.a(ai.field_j, var17, 9, false, false, kf.field_a, true);
+            ArchiveRequest.a(AsyncUrlDownload.field_j, var17, 9, false, false, kf.field_a, true);
             tg.rasterizeLitModelFaces(var9Lifetime1, var7Lifetime1, var12Lifetime1, -9206, var14, var8Lifetime1, var17, var13Lifetime1);
           }
           return;

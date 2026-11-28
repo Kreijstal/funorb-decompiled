@@ -9,7 +9,7 @@ final class qia {
         if (param0 != 23716) {
           return false;
         }
-        if (lba.field_c == this) {
+        if (DisplayMode.field_c == this) {
           return true;
         }
         if (this == gca.field_f) {

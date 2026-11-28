@@ -23,9 +23,9 @@ final class a {
         }
         if (param0 < 124) {
           a.a((byte) -113);
-          return ja.field_b;
+          return DisplayMode.field_b;
         }
-        return ja.field_b;
+        return DisplayMode.field_b;
     }
 
     static {

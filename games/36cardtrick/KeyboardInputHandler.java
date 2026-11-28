@@ -29,7 +29,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (AccountCreationResultPanel.field_rb >= 0 &&
               var2_int >= 0) {
-              oc.field_h[AccountCreationResultPanel.field_rb] = var2_int;
+              WidgetStyleDefinition.field_h[AccountCreationResultPanel.field_rb] = var2_int;
               AccountCreationResultPanel.field_rb = 1 + AccountCreationResultPanel.field_rb & 127;
               if (field_b == AccountCreationResultPanel.field_rb) {
                 AccountCreationResultPanel.field_rb = -1;
@@ -117,7 +117,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             }
             if (AccountCreationResultPanel.field_rb >= 0 &&
               var2_int >= 0) {
-              oc.field_h[AccountCreationResultPanel.field_rb] = ~var2_int;
+              WidgetStyleDefinition.field_h[AccountCreationResultPanel.field_rb] = ~var2_int;
               AccountCreationResultPanel.field_rb = AccountCreationResultPanel.field_rb + 1 & 127;
               if (field_b == AccountCreationResultPanel.field_rb) {
                 AccountCreationResultPanel.field_rb = -1;

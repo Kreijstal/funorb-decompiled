@@ -71,7 +71,7 @@ final class jn extends IntrusiveNode {
             }
             pn.a(var4, 11760, var5);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              fg.a((byte) -86, (PacketBuffer) (var14));
+              fg.readPackedScoreRow((byte) -86, (PacketBuffer) (var14));
               if (var6_intLifetime1 != 0) {
                 WhirlpoolHasher.a(fl.field_c, tk.field_h, var6_intLifetime1, true, ah.field_b, ArchiveProvider.field_b);
               } else {

@@ -57,9 +57,9 @@ final class MusicPatchNode extends IntrusiveNode {
           }
           if (eq.field_j < 10) {
             var3_int = 0;
-            if (al.field_f) {
+            if (DisplayMode.field_f) {
               var3_int = 1;
-              al.field_f = false;
+              DisplayMode.field_f = false;
             }
             ContentTransitionDialog.drawStartupProgressBar(rn.d(-3), param2 + 60, MatchingFieldValidator.e((byte) -110), cf.field_e, var3_int != 0);
             return;
@@ -67,7 +67,7 @@ final class MusicPatchNode extends IntrusiveNode {
           if (!ji.f(250)) {
             SoftwareRasterizer.clearRaster();
             AwtRasterBuffer.a(240, param2 ^ -72, 320);
-            bq.a(param1, 0, 0, 4);
+            bq.drawRasterToCanvas(param1, 0, 0, 4);
             return;
           }
           if (0 != hp.field_s) {
@@ -75,7 +75,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return;
           }
           AccountRegistrationPanel.a(param0, (byte) 107, false);
-          bq.a(param1, 0, 0, 4);
+          bq.drawRasterToCanvas(param1, 0, 0, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
