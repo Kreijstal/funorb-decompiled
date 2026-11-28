@@ -15,12 +15,12 @@ final class DualLinkNodeDeque {
         FullscreenStatusDialog.field_P = false;
         if (param0 == 8192) {
           AsyncAssetDownload.field_b = -1;
-          oc.field_b = null;
+          MeshFaceBucketState.field_b = null;
           return;
         }
         field_f = (int[]) null;
         AsyncAssetDownload.field_b = -1;
-        oc.field_b = null;
+        MeshFaceBucketState.field_b = null;
     }
 
     final int size(byte param0) {

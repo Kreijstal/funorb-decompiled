@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc {
+final class MeshFaceBucketState {
     static int[] field_a;
     static String field_c;
     static String field_b;
@@ -10,7 +10,7 @@ final class oc {
     public static void clearStaticReferences(boolean param0) {
         field_b = null;
         if (param0) {
-          oc.clearStaticReferences(true);
+          MeshFaceBucketState.clearStaticReferences(true);
           field_a = null;
           field_c = null;
           return;

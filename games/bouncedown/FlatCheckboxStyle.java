@@ -144,7 +144,7 @@ final class FlatCheckboxStyle implements WidgetRenderer {
             jc.field_g.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              bi.field_l = new String[-100 + var9Lifetime1];
+              LoginMenuResources.field_l = new String[-100 + var9Lifetime1];
               CheckboxStyle.field_a = kb.field_b;
             } else {
               if (var9Lifetime1 == 248) {
@@ -173,9 +173,9 @@ final class FlatCheckboxStyle implements WidgetRenderer {
               var11 = jc.field_g.readUnsignedShort(-1640531527);
               jc.field_g.position = 0;
               if (IsaacRandom.pollIncomingPacketBytes(var11, 3)) {
-                var12 = bi.field_l.length;
+                var12 = LoginMenuResources.field_l.length;
                 for (var13 = 0; var12 > var13; var13++) {
-                  bi.field_l[var13] = jc.field_g.readPrefixedString(true);
+                  LoginMenuResources.field_l[var13] = jc.field_g.readPrefixedString(true);
                 }
                 kc.closeGameConnection((byte) 18);
                 ClientClock.field_a = false;

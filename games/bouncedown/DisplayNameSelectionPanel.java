@@ -16,7 +16,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private ValidatedTextField field_E;
     static volatile int field_H;
 
-    final static void l(int param0) {
+    final static void releaseKeyboardInput(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -98,7 +98,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         field_F = null;
     }
 
-    final static BinaryBitmapFont a(int param0, ResourceArchive param1, String param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadBitmapFontByName(int param0, ResourceArchive param1, String param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -185,7 +185,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(SectorCacheStore.field_d, var1, (WidgetEventListener) null);
         this.field_z = new InteractiveWidget(ClientException.field_b, (WidgetEventListener) null);
         this.field_D = new InteractiveWidget(qa.field_g, (WidgetEventListener) null);
-        this.field_E.field_q = ej.field_e;
+        this.field_E.field_q = AccountServiceResponseHandler.field_e;
         this.field_E.setFieldValidator(new AccountNameAvailabilityValidator(this.field_E), true);
         this.field_z.field_y = false;
         this.field_z.field_j = (WidgetRenderer) ((Object) new SpriteButtonStyle());
@@ -296,7 +296,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static boolean g(byte param0) {
+    final static boolean pollKeyEvent(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
@@ -386,7 +386,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return true;
           }
           if (param3 != -14565) {
-            DisplayNameSelectionPanel.l(8);
+            DisplayNameSelectionPanel.releaseKeyboardInput(8);
           }
           if (98 == param2) {
             stackIn_7_0 = this.focusPreviousChild((byte) -81, param0);

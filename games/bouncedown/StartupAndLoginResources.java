@@ -40,7 +40,7 @@ class StartupAndLoginResources extends DualLinkNode {
             var1 = LoginFormResources.field_c.getAccountIdentifier(0);
           }
           if (var1.length() == 0) {
-            var1 = DraggableWidgetContainer.j(44);
+            var1 = DraggableWidgetContainer.getCachedAccountName(44);
           }
           if (var1.length() == 0) {
             var1 = ResizableModalDialog.field_H;
@@ -52,7 +52,7 @@ class StartupAndLoginResources extends DualLinkNode {
           var1 = LoginFormResources.field_c.getAccountIdentifier(0);
         }
         if (var1.length() == 0) {
-          var1 = DraggableWidgetContainer.j(44);
+          var1 = DraggableWidgetContainer.getCachedAccountName(44);
         }
         if (var1.length() == 0) {
           var1 = ResizableModalDialog.field_H;

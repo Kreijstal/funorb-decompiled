@@ -112,7 +112,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         int var1 = -119 % ((param0 + 35) / 46);
         ee.field_c = true;
         DisplayNameSelectionPanel.field_N.closeAllDialogs(-20281);
-        AppletShell.a(false, FlatCheckboxStyle.field_o, -1);
+        AppletShell.showLoginProgressDialog(false, FlatCheckboxStyle.field_o, -1);
     }
 
     DelayedIncomingPacket(long param0, int param1, byte[] param2) {

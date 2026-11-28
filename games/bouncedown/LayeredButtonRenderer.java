@@ -118,7 +118,7 @@ final class LayeredButtonRenderer extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          IntrusiveNode.a(param1.field_k + (param1.field_r + param4), param1.field_m + (param0 + param1.field_i), param0 + param1.field_i, param1.field_r + param4, -19852);
+          IntrusiveNode.pushRasterClip(param1.field_k + (param1.field_r + param4), param1.field_m + (param0 + param1.field_i), param0 + param1.field_i, param1.field_r + param4, -19852);
           if (var10 != null) {
             param3 = param3 & var10.field_y;
           }

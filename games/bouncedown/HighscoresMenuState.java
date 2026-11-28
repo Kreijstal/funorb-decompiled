@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class HighscoresMenuState {
     static int field_c;
     static int field_a;
     static String[] field_e;
@@ -16,7 +16,7 @@ final class bk {
           field_e = null;
           return;
         }
-        bk.clearStaticReferences(77);
+        HighscoresMenuState.clearStaticReferences(77);
         field_b = null;
         field_d = null;
         field_e = null;

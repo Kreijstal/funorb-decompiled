@@ -210,7 +210,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_K = new InteractiveWidget(SoundCache.field_g, (WidgetEventListener) null);
             this.field_I.field_y = false;
           } else {
-            this.field_D = new InteractiveWidget(bi.field_k, (WidgetEventListener) null);
+            this.field_D = new InteractiveWidget(LoginMenuResources.field_k, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (!this.field_B) {
@@ -220,7 +220,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = bi.field_i;
+              stackIn_18_3 = LoginMenuResources.field_i;
             }
             this.field_K = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_C) {
@@ -260,7 +260,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var9 = ImageProducerRasterBuffer.a(DiskCacheWorker.b(0), (byte) -90);
           if (EmailFormatValidator.field_k != var9) {
             if (LeaderboardPlayerRecord.field_g == var9) {
-              var8 = dl.field_a;
+              var8 = LoginRetryState.field_a;
             }
           } else {
             var8 = AsyncAssetDownload.field_j;
@@ -369,10 +369,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(boolean param0) {
-        if (ArchiveProvider.a(1) ||
+        if (ArchiveProvider.isReconnectFlowActive(1) ||
           !(this.field_I.field_h.length() <= 0) &&
           !(0 >= this.field_z.field_h.length())) {
-          AccountServiceResult.a(-8742, this.field_I.field_h, this.field_z.field_h);
+          AccountServiceResult.submitLoginCredentials(-8742, this.field_I.field_h, this.field_z.field_h);
         }
         if (param0) {
           this.field_J = true;

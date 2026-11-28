@@ -166,7 +166,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (param0 != -11) {
           SocketArchiveNetworkClient.clearStaticReferences((byte) 123);
         }
-        stackIn_7_0 = (ContentTransitionDialog.field_U >= 10) && (!pg.field_c) && (!ej.b(-27));
+        stackIn_7_0 = (ContentTransitionDialog.field_U >= 10) && (!pg.field_c) && (!AccountServiceResponseHandler.isAtAuthenticatedConnectionStage(-27));
         return stackIn_7_0;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dl {
+final class LoginRetryState {
     static boolean field_b;
     static String field_a;
 
@@ -12,7 +12,7 @@ final class dl {
         field_a = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean scheduleLoginRetryAfterDisconnect(byte param0) {
         wb.field_b = true;
         if (param0 == -75) {
           EmailFormatValidator.field_n = ClientClock.correctedCurrentTimeMillis(110) + 15000L;

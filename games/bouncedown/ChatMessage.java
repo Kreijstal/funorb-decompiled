@@ -19,7 +19,7 @@ final class ChatMessage {
           field_e = (int[]) null;
         }
         if (MultiplayerLeaderboardRequest.field_g == DialWidget.field_B) {
-          return ej.field_b;
+          return AccountServiceResponseHandler.field_b;
         }
         return SingleChildWidgetContainer.field_w;
     }

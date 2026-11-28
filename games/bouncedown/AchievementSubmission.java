@@ -32,10 +32,10 @@ final class AchievementSubmission extends IntrusiveNode {
               HuffmanDecoder.field_b = false;
               var3_int = 1;
             }
-            IntrusiveNode.a(var3_int != 0, IntHashTable.field_d, -24, BouncedownMenu.getClientLoadingStatusText((byte) -26), LogoMesh.getClientLoadingProgressPercent((byte) -105));
+            IntrusiveNode.drawStartupProgressBar(var3_int != 0, IntHashTable.field_d, -24, BouncedownMenu.getClientLoadingStatusText((byte) -26), LogoMesh.getClientLoadingProgressPercent((byte) -105));
             return;
           }
-          if (!ProxyAuthenticationRequiredException.c(250)) {
+          if (!ProxyAuthenticationRequiredException.isStartupLogoAnimationFinished(250)) {
             SoftwareRasterizer.clearRaster();
             BufferedSocket.a(240, (byte) -66, 320);
             LayeredButtonRenderer.paintRasterToCanvas(param0, 0, 0, -25971);

@@ -76,7 +76,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(PacketBuffer param0, byte param1, int param2, PlatformTaskDispatcher param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, byte param1, int param2, PlatformTaskDispatcher param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -197,7 +197,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
                 var18.field_i[var5] = -5;
               }
             }
-            ob.field_c.addLast(1, var18);
+            ReflectionCheckQueue.field_c.addLast(1, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -309,11 +309,11 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         this.field_G = this.field_r;
         this.field_C = this.field_i;
         if (param0 >= -21) {
-          DraggableWidgetContainer.a((byte) 10, 120);
+          DraggableWidgetContainer.sortLeaderboardRows((byte) 10, 120);
         }
     }
 
-    final static String j(int param0) {
+    final static String getCachedAccountName(int param0) {
         if (param0 != 44) {
           DraggableWidgetContainer.clearStaticReferences(19);
         }
@@ -323,7 +323,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         return ja.field_b;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void sortLeaderboardRows(byte param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;

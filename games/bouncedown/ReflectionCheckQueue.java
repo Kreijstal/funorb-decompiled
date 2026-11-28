@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class ReflectionCheckQueue {
     static IntrusiveDeque field_c;
     static String field_b;
     static int field_d;

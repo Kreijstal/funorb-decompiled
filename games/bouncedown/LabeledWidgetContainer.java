@@ -167,7 +167,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void j(int param0) {
+    final static void handleGameServiceResponsePacket(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -189,7 +189,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         try {
           var12 = jc.field_g;
           if (param0 != 1790) {
-            LabeledWidgetContainer.d((byte) 109);
+            LabeledWidgetContainer.clearLeaderboardPanelState((byte) 109);
           }
           var2 = var12.readUnsignedByte((byte) -92);
           if (0 == var2) {
@@ -246,7 +246,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void openSupportPage(byte param0, java.applet.Applet param1) {
         try {
           java.net.URL var2 = null;
           Exception var2_ref = null;
@@ -287,7 +287,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void d(byte param0) {
+    final static void clearLeaderboardPanelState(byte param0) {
         IntrusiveDequeCursor.field_f = false;
         int var1 = -60 % ((-45 - param0) / 61);
         StrongCacheEntry.field_r = null;

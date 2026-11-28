@@ -7,7 +7,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int param0, boolean param1);
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, boolean param4) {
+    final static void initializeLoginMenu(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3, boolean param4) {
         try {
           if (param0 != 1) {
             field_b = 63;
@@ -15,7 +15,7 @@ abstract class ArchiveProvider {
           ViewportSizingController.field_k = LayeredWidgetStyle.createNameCheckRequest(2, "");
           ViewportSizingController.field_k.complete(false, (byte) -48);
           DialogMessagePane.a(param2, 118, param3, param1);
-          ProxyAuthenticationRequiredException.a(param0 ^ 127);
+          ProxyAuthenticationRequiredException.prepareAndOpenLoginDialog(param0 ^ 127);
           RichTextWidget.field_F = wj.field_a;
           DialWidget.field_B = wj.field_a;
         } catch (RuntimeException runtimeException) {
@@ -23,7 +23,7 @@ abstract class ArchiveProvider {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isReconnectFlowActive(int param0) {
         if (param0 != 1) {
           return true;
         }
@@ -32,12 +32,12 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    final static void a(byte param0) {
+    final static void closeClientConnectionsAndInput(byte param0) {
         QuickChatCommandType.exitFullscreenAndRestoreFocus(true);
         if (MusicPatchEnvelope.field_h != null) {
           ContentTransitionDialog.a(MusicPatchEnvelope.field_h, (byte) 86);
         }
-        DisplayNameSelectionPanel.l(8927);
+        DisplayNameSelectionPanel.releaseKeyboardInput(8927);
         LoginScreenData.releaseMouseInput(-660);
         ReflectionCheck.closeClientCacheResources((byte) 48);
         if (!PasswordFieldStyle.hasActiveGameConnection(true)) {

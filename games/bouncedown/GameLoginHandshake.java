@@ -155,7 +155,7 @@ final class GameLoginHandshake {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(true, new Object[]{WhirlpoolHasher.a(l.field_b, 7)}, DiskCacheWorker.b(0), "zap");
+                  JavaScriptBridge.callWithArguments(true, new Object[]{WhirlpoolHasher.decodeBase37DisplayName(l.field_b, 7)}, DiskCacheWorker.b(0), "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

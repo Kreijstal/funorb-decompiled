@@ -322,7 +322,7 @@ final class EmailFormatValidator extends TextFieldValidator {
               }
               stackIn_72_0[stackIn_72_1] = stackIn_75_2;
             }
-            gd.field_a = ClientClock.correctedCurrentTimeMillis(109);
+            KeyDisplayNames.field_a = ClientClock.correctedCurrentTimeMillis(109);
           }
           cf.field_f.field_f = CipherPacketBuffer.field_n.length;
           if (param1 != -25698) {
@@ -356,8 +356,8 @@ final class EmailFormatValidator extends TextFieldValidator {
             }
           }
           AwtRasterBuffer.field_a = (SoftwareMeshFaceRenderer.field_a + ConfirmedEmailAvailabilityValidator.field_m << 1) * cf.field_f.field_f;
-          TextHotspotBounds.field_p = var3_intLifetime1 + bi.field_h - (var3_intLifetime1 >> 1);
-          AchievementDescriptions.field_b = bi.field_h - (var3_intLifetime1 >> 1);
+          TextHotspotBounds.field_p = var3_intLifetime1 + LoginMenuResources.field_h - (var3_intLifetime1 >> 1);
+          AchievementDescriptions.field_b = LoginMenuResources.field_h - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < DropTargetWidgetContainer.field_E.length; var4Lifetime2++) {
             stackIn_115_0 = AwtRasterBuffer.field_a;
             if (IterableNodeHashTable.field_a[var4Lifetime2] >= 0) {
@@ -376,7 +376,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = SectorCacheStore.measureMenuTextWidth(true, DropTargetWidgetContainer.field_E[var4Lifetime3], true);
               var5Lifetime3 = var5Lifetime3 + SoftwareMeshFaceRenderer.field_a;
-              var8Lifetime1 = -(var7Lifetime2 >> 1) + bi.field_h;
+              var8Lifetime1 = -(var7Lifetime2 >> 1) + LoginMenuResources.field_h;
               NetworkArchiveRequest.field_r[var4Lifetime3] = new int[4];
               NetworkArchiveRequest.field_r[var4Lifetime3][0] = -GameClient.field_z + var8Lifetime1;
               NetworkArchiveRequest.field_r[var4Lifetime3][1] = var5Lifetime3;

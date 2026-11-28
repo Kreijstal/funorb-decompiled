@@ -20,7 +20,7 @@ final class AppletNavigation {
           return null;
         }
         if (ClientTypeLists.field_c < AccountCreationResultPanel.field_lb + IntrusiveDequeCursor.field_b) {
-          return oc.field_b;
+          return MeshFaceBucketState.field_b;
         }
         if (param0 != -1) {
           return (String) null;
@@ -54,7 +54,7 @@ final class AppletNavigation {
             !ChatMessage.field_b.equals(param0.getParameter("session"))) {
             var4 = ChatMessage.field_b;
           }
-          stackIn_10_0 = bi.rewriteAppletUrlPath(param1, (byte) -107, -1, (String) (var3), (String) (var4));
+          stackIn_10_0 = LoginMenuResources.rewriteAppletUrlPath(param1, (byte) -107, -1, (String) (var3), (String) (var4));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -240,7 +240,7 @@ final class BouncedownMenuEntry {
                           if (param0 != 0) {
                             return;
                           }
-                          ProxyAuthenticationRequiredException.d(-6144);
+                          ProxyAuthenticationRequiredException.resetToInitialLoginDialog(-6144);
                           MusicPatch.field_j = 3;
                         }
                       } else {
@@ -319,7 +319,7 @@ final class BouncedownMenuEntry {
             QuickChatPhraseDefinition.field_w = 0;
             this.field_k.field_b = false;
             l.field_c = l.field_c - ClientClock.field_c;
-            bk.field_c = var4;
+            HighscoresMenuState.field_c = var4;
             ta.field_c = 1.0;
             PcmResampler.field_g = true;
             LoginFormResources.field_b = 1;
@@ -690,7 +690,7 @@ final class BouncedownMenuEntry {
                 10 != this.field_i &&
                 this.field_i != 13 && (this.field_i != 4 ||
                 this.field_m != 1 ||
-                var6Lifetime1 != bk.field_d) && this.field_i != 14) {
+                var6Lifetime1 != HighscoresMenuState.field_d) && this.field_i != 14) {
                 if (this.field_i == 11 &&
                   !SpriteButtonStyle.isOfflineMode(767564065)) {
                   var7Lifetime2 = WeightedObjectCache.field_f.stringWidth(MenuOverlay.field_d[1]);
@@ -824,7 +824,7 @@ final class BouncedownMenuEntry {
           }
         }
         if (12 == this.field_i) {
-          ej.field_a.draw(-(ej.field_a.field_t / 2) + 320, -430 + this.field_g);
+          AccountServiceResponseHandler.field_a.draw(-(AccountServiceResponseHandler.field_a.field_t / 2) + 320, -430 + this.field_g);
           discarded$1 = new RgbSprite(32, 32);
           ClientClock.field_b = -1;
           var7Lifetime3 = 140;

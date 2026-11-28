@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bi extends IntrusiveNode {
+final class LoginMenuResources extends IntrusiveNode {
     static String[] field_l;
     static RgbSprite field_j;
     static String field_i;
@@ -9,7 +9,7 @@ final class bi extends IntrusiveNode {
     static int field_h;
     static String field_k;
 
-    private bi() throws Throwable {
+    private LoginMenuResources() throws Throwable {
         throw new Error();
     }
 

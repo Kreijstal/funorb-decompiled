@@ -18,9 +18,9 @@ final class BouncedownClientSupport {
           if (wb.field_a > param1) {
             wb.field_a = 2;
           }
-          bk.field_a = 3 & param0;
-          if (bk.field_a > 2) {
-            bk.field_a = 2;
+          HighscoresMenuState.field_a = 3 & param0;
+          if (HighscoresMenuState.field_a > 2) {
+            HighscoresMenuState.field_a = 2;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -193,7 +193,7 @@ final class BouncedownClientSupport {
           }
           var2Lifetime22 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "music");
           if (var2Lifetime22 != null) {
-            ob.field_b = c.decodeCp1252Bytes(0, var2Lifetime22);
+            ReflectionCheckQueue.field_b = c.decodeCp1252Bytes(0, var2Lifetime22);
           }
           var2Lifetime23 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "sound");
           if (null != var2Lifetime23) {
@@ -333,7 +333,7 @@ final class BouncedownClientSupport {
           }
           var2Lifetime57 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "p3");
           if (null != var2Lifetime57) {
-            bk.field_b = c.decodeCp1252Bytes(0, var2Lifetime57);
+            HighscoresMenuState.field_b = c.decodeCp1252Bytes(0, var2Lifetime57);
           }
           var2Lifetime58 = AccountNameAvailabilityValidator.loadGameTextBytes((byte) 48, "arr");
           var3 = 44 % ((param1 - 23) / 59);

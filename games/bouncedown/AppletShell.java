@@ -15,7 +15,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
     public static boolean field_a;
     public static int field_f;
 
-    final static void a(int param0, int param1, int param2, PacketBuffer param3, int param4) {
+    final static void writeConnectionHandshake(int param0, int param1, int param2, PacketBuffer param3, int param4) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -194,7 +194,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 if (var2.width < ImageProducerRasterBuffer.field_k) {
                   return;
                 }
-                if (var2.height < ej.field_d) {
+                if (var2.height < AccountServiceResponseHandler.field_d) {
                   return;
                 }
               }
@@ -217,7 +217,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearAppletShellReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -239,7 +239,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
 
     public abstract void init();
 
-    final synchronized void d(int param0) {
+    final synchronized void recreateAppletCanvas(int param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -288,12 +288,12 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           MusicPatchEnvelope.field_h.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == SoundCache.field_h);
           if (!decompiledSharedTail0) {
-            MusicPatchEnvelope.field_h.setLocation(NanoFrameTimer.field_e, ob.field_d);
+            MusicPatchEnvelope.field_h.setLocation(NanoFrameTimer.field_e, ReflectionCheckQueue.field_d);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = SoundCache.field_h.getInsets();
-            MusicPatchEnvelope.field_h.setLocation(var3.left + NanoFrameTimer.field_e, ob.field_d + var3.top);
+            MusicPatchEnvelope.field_h.setLocation(var3.left + NanoFrameTimer.field_e, ReflectionCheckQueue.field_d + var3.top);
           }
           MusicPatchEnvelope.field_h.addFocusListener((java.awt.event.FocusListener) (this));
           MusicPatchEnvelope.field_h.requestFocus();
@@ -479,7 +479,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
 
     abstract void renderClientFrame(int param0);
 
-    final static void a(boolean param0, String param1, int param2) {
+    final static void showLoginProgressDialog(boolean param0, String param1, int param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -540,10 +540,10 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                 this.initializeClient((byte) -74);
               }
               jc.field_i = param5;
-              ej.field_d = param5;
+              AccountServiceResponseHandler.field_d = param5;
               MidiNoteMask.field_i = param6;
               ImageProducerRasterBuffer.field_k = param6;
-              ob.field_d = 0;
+              ReflectionCheckQueue.field_d = 0;
               NameSuggestionsPanel.field_E = param4;
               og.field_c = this;
               ResourceArchive.field_j = DiskCacheWorker.b(0);
@@ -631,7 +631,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var2.length() > var3) {
-                      stackIn_66_0 = MouseWheelInput.a(-49, var2.charAt(var3));
+                      stackIn_66_0 = MouseWheelInput.isAsciiDigit(-49, var2.charAt(var3));
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -702,7 +702,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
                   }
                 }
                 NineSliceSprite.detectMaxHeapMegabytes(-117);
-                this.d(12955);
+                this.recreateAppletCanvas(12955);
                 SlimeCollisionSupport.field_d = LeaderboardPlayerRecord.createAwtRasterBuffer(MidiNoteMask.field_i, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), jc.field_i, (byte) 41);
                 this.initializeClient((byte) -6);
                 ToggleButton.field_D = ByteArrayPoolSupport.a(10000);
@@ -771,7 +771,7 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
           }
           try {
             if (param1 >= -10) {
-              this.d(40);
+              this.recreateAppletCanvas(40);
             }
             this.disposeClient((byte) -111);
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -850,12 +850,12 @@ public abstract class AppletShell extends java.applet.Applet implements Runnable
             boolean decompiledSharedTail0 = (null != SoundCache.field_h &&
               null == IntrusiveNode.field_b);
             if (!decompiledSharedTail0) {
-              MusicPatchEnvelope.field_h.setLocation(NanoFrameTimer.field_e, ob.field_d);
+              MusicPatchEnvelope.field_h.setLocation(NanoFrameTimer.field_e, ReflectionCheckQueue.field_d);
               decompiledSharedTail0 = (Bounce.field_N != 0);
             }
             if (decompiledSharedTail0) {
               var6 = SoundCache.field_h.getInsets();
-              MusicPatchEnvelope.field_h.setLocation(var6.left + NanoFrameTimer.field_e, ob.field_d + var6.top);
+              MusicPatchEnvelope.field_h.setLocation(var6.left + NanoFrameTimer.field_e, ReflectionCheckQueue.field_d + var6.top);
             }
           }
           this.renderClientFrame(4);

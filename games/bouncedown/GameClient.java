@@ -62,7 +62,7 @@ abstract class GameClient extends AppletShell {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.i((byte) 50);
+                                this.handleOpenBrowserUrlPacket((byte) 50);
                                 return;
                               }
                               if (var2 == 18) {
@@ -78,7 +78,7 @@ abstract class GameClient extends AppletShell {
                             RichTextWidget.a(param0 ^ 1, var3);
                           }
                         } else {
-                          DraggableWidgetContainer.a(jc.field_g, (byte) -125, LeaderboardQueries.field_d, DebouncedFieldValidator.field_e);
+                          DraggableWidgetContainer.decodeAndQueueReflectionCheck(jc.field_g, (byte) -125, LeaderboardQueries.field_d, DebouncedFieldValidator.field_e);
                         }
                       } else {
                         this.readSessionCookieUpdate((byte) 101);
@@ -93,7 +93,7 @@ abstract class GameClient extends AppletShell {
                   ConfirmedEmailAvailabilityValidator.b(false);
                 }
               } else {
-                LabeledWidgetContainer.j(1790);
+                LabeledWidgetContainer.handleGameServiceResponsePacket(1790);
               }
             }
           } else {
@@ -118,14 +118,14 @@ abstract class GameClient extends AppletShell {
         }
     }
 
-    private final void i(byte param0) {
+    private final void handleOpenBrowserUrlPacket(byte param0) {
         int var2 = jc.field_g.readUnsignedByte((byte) -81);
         int var3 = (var2 & 1) != 0 ? 1 : 0;
         int var4 = LeaderboardQueries.field_d - 1;
         byte[] var5 = new byte[var4];
         jc.field_g.readCipheredBytes(var4, 8, 0, var5);
         if (param0 <= 42) {
-          this.a(false);
+          this.setPacketOneEnabled(false);
         }
         AccountNameAvailabilityValidator.openExternalUrl(true, DiskCacheWorker.b(0), c.decodeCp1252Bytes(0, var5), var3 != 0);
     }
@@ -164,12 +164,12 @@ abstract class GameClient extends AppletShell {
         LoginNameValue.captureMouseInput((byte) -91);
         if (!LoginPanel.k(-31077) &&
           ContentTransitionDialog.field_U != 11) {
-          WhirlpoolHasher.a((byte) -65);
+          WhirlpoolHasher.updateLoadingDialogInput((byte) -65);
         }
         if (AgeValidator.field_k != null) {
           va.field_a = AgeValidator.field_k.pollRotation(-83);
         }
-        if (ej.b(-4)) {
+        if (AccountServiceResponseHandler.isAtAuthenticatedConnectionStage(-4)) {
           var3 = 1200 * AccountNameAvailabilityValidator.getTickRate(-118);
           if (this.field_o ||
             !(var3 >= FullscreenFocusCanvas.getKeyboardIdleTicks(31083)) &&
@@ -179,7 +179,7 @@ abstract class GameClient extends AppletShell {
             va.returnToLobby(2);
             ConfirmedEmailAvailabilityValidator.a(PcmResampler.field_a, true, 2);
             Slime.evaluateDivisionGuard(-20);
-            dl.field_b = true;
+            LoginRetryState.field_b = true;
             EmailFormatValidator.field_n = ClientClock.correctedCurrentTimeMillis(126) + 15000L;
           }
         }
@@ -239,7 +239,7 @@ abstract class GameClient extends AppletShell {
                   ConfirmedEmailAvailabilityValidator.a(StartupLogoResources.field_d, true, 256);
                 }
               }
-              dl.field_b = true;
+              LoginRetryState.field_b = true;
             }
           }
         }
@@ -247,7 +247,7 @@ abstract class GameClient extends AppletShell {
           0 != cf.field_e ||
           SocketArchiveNetworkClient.e(-11)) &&
           EmailFormatValidator.field_n <= ClientClock.correctedCurrentTimeMillis(116)) {
-          dl.field_b = false;
+          LoginRetryState.field_b = false;
           if (cf.field_e != -1 &&
             0 != cf.field_e) {
             cf.field_e = -1;
@@ -296,7 +296,7 @@ abstract class GameClient extends AppletShell {
           ViewportSizingController.clearStaticReferences(16);
           WhirlpoolHasher.field_e = false;
           IntrusiveDequeCursor.field_c = NodeHashTableIterator.field_d;
-          ArchiveProvider.a(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, LayeredWidgetStyle.field_b, EditableTextField.field_B);
+          ArchiveProvider.initializeLoginMenu(1, IntrusiveDequeCursor.field_e, WhirlpoolHasher.field_i, LayeredWidgetStyle.field_b, EditableTextField.field_B);
           if (FullscreenCanvasFactory.field_a ||
             BouncedownMenu.field_k != null) {
             stackIn_98_0 = 4;
@@ -359,7 +359,7 @@ abstract class GameClient extends AppletShell {
         if (!param0 &&
           AwtRasterBuffer.field_f) {
           ContentTransitionDialog.a(MusicPatchEnvelope.field_h, (byte) 110);
-          this.d(12955);
+          this.recreateAppletCanvas(12955);
           l.attachCanvasInputListeners(0, MusicPatchEnvelope.field_h);
         }
         if (ImageProducerRasterBuffer.field_m[8]) {
@@ -367,7 +367,7 @@ abstract class GameClient extends AppletShell {
         }
     }
 
-    private final void a(boolean param0) {
+    private final void setPacketOneEnabled(boolean param0) {
         ImageProducerRasterBuffer.field_m[1] = param0;
     }
 
@@ -378,7 +378,7 @@ abstract class GameClient extends AppletShell {
         if (!SocketArchiveNetworkClient.e(-11)) {
           return -1;
         }
-        if (dl.field_b) {
+        if (LoginRetryState.field_b) {
           return -1;
         }
         int var2 = GameLoginHandshake.pollGameLogin((byte) -37, this.field_C, LoginHandshakeStage.getLoginTextForState((byte) -112), ChatMessage.getLoginPassword(param0 - 50), this.field_p, true);
@@ -398,7 +398,7 @@ abstract class GameClient extends AppletShell {
         }
         va.returnToLobby(2);
         ConfirmedEmailAvailabilityValidator.a(ImageProducerRasterBuffer.field_o, true, var2);
-        dl.field_b = true;
+        LoginRetryState.field_b = true;
         EmailFormatValidator.field_n = 15000L + ClientClock.correctedCurrentTimeMillis(-61);
         if (param0 != 1) {
           this.field_o = true;
@@ -410,10 +410,10 @@ abstract class GameClient extends AppletShell {
         ImageProducerRasterBuffer.field_m[param0] = true;
     }
 
-    final void a(boolean param0, boolean param1, int param2, boolean param3, boolean param4) {
+    final void configureIncomingPacketHandlers(boolean param0, boolean param1, int param2, boolean param3, boolean param4) {
         this.enableDefaultPacketHandlers(false, false);
         if (param3) {
-          this.a(true);
+          this.setPacketOneEnabled(true);
         }
         if (param0) {
           this.enablePacketTwo(0);
@@ -436,7 +436,7 @@ abstract class GameClient extends AppletShell {
         this.setBackground(java.awt.Color.black);
         Slime.field_a = this.field_y;
         pd.a(true, Slime.field_a);
-        WhirlpoolHasher.a(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
+        WhirlpoolHasher.initializeGameConnectionState(this.field_r, this.field_v, param6, this.field_D, this.field_u, this.field_m, 25342, 5000, this.field_x, this.field_q, param3, DebouncedFieldValidator.field_e, 5000, Slime.field_a);
         rk.initializeArchiveNetwork(param3, this.field_q, this.field_r, 0, this.field_v, Slime.field_a, DebouncedFieldValidator.field_e, this.field_u, this.field_x);
         PacketBuffer.initializeKeyCodeMappings(param5 - 8717);
         AgeValidator.field_k = AlternateUsernameLoginCredentials.createMouseWheelInput(0);
@@ -502,8 +502,8 @@ abstract class GameClient extends AppletShell {
           if (var4 == 1) {
             var5_int = ReflectionCheck.pollLoginCredentials(QuickChatPhraseDefinition.createLoginNameInput(32768), AwtRasterBuffer.a(30923), (byte) 99);
             if (var5_int != -1) {
-              ej.a(var5_int, bi.field_l, ImageProducerRasterBuffer.field_o, 255);
-              bi.field_l = null;
+              AccountServiceResponseHandler.handleAccountServiceResponse(var5_int, LoginMenuResources.field_l, ImageProducerRasterBuffer.field_o, 255);
+              LoginMenuResources.field_l = null;
               ImageProducerRasterBuffer.field_o = null;
             }
             var11 = ClientClock.consumeLoginResponseFlag(1);
@@ -514,8 +514,8 @@ abstract class GameClient extends AppletShell {
           if (var4 == 2) {
             var5_intLifetime1 = LeaderboardQuery.pollAccountCreation(AchievementDescriptions.getLoginNameForAccountFlow(-102), CheckboxStyle.isEmailUpdatesOptedIn((byte) 48), BoundedRandomAccessFile.getAccountAge(1), LoginHandshakeStage.getLoginTextForState((byte) -128), 85, this.field_C, ChatMessage.getLoginPassword(-71));
             if (-1 != var5_intLifetime1) {
-              BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, bi.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
-              bi.field_l = null;
+              BufferedRandomAccessFile.applyAccountCreationResponse((byte) -52, LoginMenuResources.field_l, var5_intLifetime1, ImageProducerRasterBuffer.field_o);
+              LoginMenuResources.field_l = null;
               ImageProducerRasterBuffer.field_o = null;
             }
           }
@@ -526,7 +526,7 @@ abstract class GameClient extends AppletShell {
               IntrusiveDequeCursor.d(0);
             }
             if (param0) {
-              dl.field_b = false;
+              LoginRetryState.field_b = false;
             } else {
               var5_intLifetime2 = GameLoginHandshake.pollGameLogin((byte) -37, this.field_C, LoginHandshakeStage.getLoginTextForState((byte) -108), ChatMessage.getLoginPassword(-95), this.field_p, false);
               if (var5_intLifetime2 != -1) {
@@ -566,7 +566,7 @@ abstract class GameClient extends AppletShell {
             fl.clearAppletSession(8192, DiskCacheWorker.b(0));
           }
           if (var4 == 9) {
-            LabeledWidgetContainer.a((byte) -117, DiskCacheWorker.b(0));
+            LabeledWidgetContainer.openSupportPage((byte) -117, DiskCacheWorker.b(0));
           }
           if (var4 == 10) {
             ReflectionCheck.field_p.writeCipheredByte(true, 17);
@@ -722,7 +722,7 @@ abstract class GameClient extends AppletShell {
         }
     }
 
-    final void g(int param0) {
+    final void tickAccountUi(int param0) {
         int discarded$1 = 0;
         int discarded$2 = 0;
         int var3 = Bounce.field_N;
@@ -731,7 +731,7 @@ abstract class GameClient extends AppletShell {
         } else {
           if (LeaderboardQuery.field_k < 10) {
           } else {
-            if (!ProxyAuthenticationRequiredException.c(param0 ^ 250)) {
+            if (!ProxyAuthenticationRequiredException.isStartupLogoAnimationFinished(param0 ^ 250)) {
               BouncedownClientSupport.advanceLoginLogoAnimation((byte) -105);
             } else {
               if (0 != ContentTransitionDialog.field_U) {

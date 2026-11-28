@@ -10,28 +10,28 @@ final class AccountServiceResult {
     String message;
     boolean field_a;
 
-    public static void a(byte param0) {
+    public static void clearAccountFormText(byte param0) {
         field_b = null;
         if (param0 > -31) {
-          AccountServiceResult.b((byte) 118);
+          AccountServiceResult.markCurrentAppletStartup((byte) 118);
           field_e = null;
           return;
         }
         field_e = null;
     }
 
-    final static void b(byte param0) {
+    final static void markCurrentAppletStartup(byte param0) {
         ta.setAppletStartupMarker((byte) -118, DiskCacheWorker.b(0));
         if (param0 >= -60) {
           field_e = (String) null;
         }
     }
 
-    final static void a(int param0, String param1, String param2) {
+    final static void submitLoginCredentials(int param0, String param1, String param2) {
         try {
           MarkerSliderWidget.startLoginWithCredentials(param2, false, param1, 0);
           if (param0 != -8742) {
-            AccountServiceResult.a((byte) -58);
+            AccountServiceResult.clearAccountFormText((byte) -58);
           }
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "rg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');

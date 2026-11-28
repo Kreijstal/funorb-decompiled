@@ -350,7 +350,7 @@ final class BufferedSocket implements Runnable {
         if (200 < SocketConnector.field_a) {
           var5 = (-SocketConnector.field_a + 250 << 8) / 50;
         }
-        QuickChatPhraseCache.setSpriteRasterTarget(bi.field_j, 1);
+        QuickChatPhraseCache.setSpriteRasterTarget(LoginMenuResources.field_j, 1);
         SoftwareRasterViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         BufferedRandomAccessFile.renderClientLogo(0);
@@ -359,7 +359,7 @@ final class BufferedSocket implements Runnable {
         }
         LoginNameValue.restoreRasterTarget(-121);
         if (SocketConnector.field_a < 150) {
-          bi.field_j.drawHalfSize(var3, var4);
+          LoginMenuResources.field_j.drawHalfSize(var3, var4);
         } else {
           LoginCredentialsFactory.field_c.drawWithOpacity(15 + var3, 10 + var4, var5);
         }

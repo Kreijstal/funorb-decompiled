@@ -60,7 +60,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!DelayedIncomingPacket.isAsciiLetter((char) var3, (byte) 56) &&
-              !MouseWheelInput.a(-49, (char) var3)) {
+              !MouseWheelInput.isAsciiDigit(-49, (char) var3)) {
               return true;
             }
           }

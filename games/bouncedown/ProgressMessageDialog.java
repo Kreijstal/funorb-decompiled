@@ -65,7 +65,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var6.addActionButton(DebouncedFieldValidator.field_f, 8, (byte) 97);
             }
           } else {
-            var6.addActionButton(oc.field_c, 7, (byte) 60);
+            var6.addActionButton(MeshFaceBucketState.field_c, 7, (byte) 60);
           }
           this.replaceContent(10768, var6);
           return;

@@ -16,7 +16,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (null != this.field_q) {
-            StripedProgressWidget.a(DialogMessagePane.field_C - (this.field_M - this.field_k), true, StripedProgressWidget.field_y);
+            StripedProgressWidget.setTooltipAnchor(DialogMessagePane.field_C - (this.field_M - this.field_k), true, StripedProgressWidget.field_y);
             return this.field_q;
           }
           return null;
@@ -25,7 +25,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (null != this.field_q) {
-          StripedProgressWidget.a(DialogMessagePane.field_C - (this.field_M - this.field_k), true, StripedProgressWidget.field_y);
+          StripedProgressWidget.setTooltipAnchor(DialogMessagePane.field_C - (this.field_M - this.field_k), true, StripedProgressWidget.field_y);
           return this.field_q;
         }
         return null;
@@ -97,7 +97,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             if (param1 != 100) {
               return;
             }
-            ej.a(param1 ^ 0, var3);
+            AccountServiceResponseHandler.printClientError(param1 ^ 0, var3);
             var7 = SingleChildWidgetContainer.a(param1 - 57, ":", "%3a", var3);
             var8 = SingleChildWidgetContainer.a(15, "@", "%40", var7);
             var9 = SingleChildWidgetContainer.a(88, "&", "%26", var8);
@@ -171,7 +171,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           var2 = 0;
           if (QuickChatPhraseDefinition.field_u == 2) {
-            var3_long = ClientClock.correctedCurrentTimeMillis(-23) - gd.field_a;
+            var3_long = ClientClock.correctedCurrentTimeMillis(-23) - KeyDisplayNames.field_a;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -226,7 +226,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
               var6 = Integer.toString(var2);
             }
             var7Lifetime1 = SectorCacheStore.measureMenuTextWidth(!(var4 < 0), var6, true);
-            var8Lifetime1 = bi.field_h - (var7Lifetime1 >> 1);
+            var8Lifetime1 = LoginMenuResources.field_h - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               var1_int = var1_int + SoftwareMeshFaceRenderer.field_a;
               if (cf.field_f.field_b != var4) {

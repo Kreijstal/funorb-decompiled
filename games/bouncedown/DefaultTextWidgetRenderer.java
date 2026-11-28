@@ -168,7 +168,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var14.field_a[1 + var7].field_f;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            IntrusiveNode.a(param4 + param0.field_r + param0.field_k, param0.field_m + param0.field_i + param3, param3 + param0.field_i, param0.field_r + param4, -19852);
+            IntrusiveNode.pushRasterClip(param4 + param0.field_r + param0.field_k, param0.field_m + param0.field_i + param3, param3 + param0.field_i, param0.field_r + param4, -19852);
             SpriteGeometry.field_m.drawLine(var10, var11, this.field_j, false, var10, var12);
             LoginNameValue.restoreRasterTarget(-124);
           }
@@ -308,7 +308,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var12Lifetime1;
         var13 = Bounce.field_N;
         try {
-          IntrusiveNode.a(param3.field_k + (param3.field_r + param4), param3.field_m + (param3.field_i + param6), param3.field_i + param6, param3.field_r + param4, -19852);
+          IntrusiveNode.pushRasterClip(param3.field_k + (param3.field_r + param4), param3.field_m + (param3.field_i + param6), param3.field_i + param6, param3.field_r + param4, -19852);
           var9_int = this.getTextAreaWidth(param3, (byte) -55);
           if (param2 != 41) {
             this.field_b = (BitmapFont) null;
@@ -536,7 +536,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, 0);
             var11 = var18.getLineIndexForTextOffset(var9, 0);
-            IntrusiveNode.a(param1.field_k + param1.field_r + param0, param1.field_i + (param2 + param1.field_m), param1.field_i + param2, param1.field_r + param0, -19852);
+            IntrusiveNode.pushRasterClip(param1.field_k + param1.field_r + param0, param1.field_i + (param2 + param1.field_m), param1.field_i + param2, param1.field_r + param0, -19852);
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_a[var12];
               if (var12 == var10) {

@@ -78,7 +78,7 @@ final class QuickChatCommandType {
           if (null != var46.field_v &&
             var46.field_w > 1) {
             var62 = var46.field_v;
-            TextLayout.sortMeshFacesByPriority(oc.field_a, 0, -113, 0, var62);
+            TextLayout.sortMeshFacesByPriority(MeshFaceBucketState.field_a, 0, -113, 0, var62);
           } else {
             LeaderboardPlayerRecord.compactMeshFaceBuckets(-15);
           }

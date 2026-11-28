@@ -28,12 +28,12 @@ final class BufferedRandomAccessFile {
 
     final static int[] buildLogoRotationTransform(int param0, boolean param1, int param2) {
         int var3 = AlphaWidgetContainer.a(param0, true);
-        int var4 = ProxyAuthenticationRequiredException.a(-822, param0);
+        int var4 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, param0);
         if (param1) {
           field_g = (String) null;
         }
         int var5 = AlphaWidgetContainer.a(param2, true);
-        int var6 = ProxyAuthenticationRequiredException.a(-822, param2);
+        int var6 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, param2);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -126,7 +126,7 @@ final class BufferedRandomAccessFile {
             var6_int = param0.indexOf("<%", var5);
             if (0 <= var6_int) {
               for (var5 = var6_int + 2; var3_int > var5; var5++) {
-                if (MouseWheelInput.a(-49, param0.charAt(var5))) {
+                if (MouseWheelInput.isAsciiDigit(-49, param0.charAt(var5))) {
                   continue;
                 }
                 break;
@@ -162,7 +162,7 @@ final class BufferedRandomAccessFile {
               return stackIn_27_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var5Lifetime1 < var3_int; var5Lifetime1++) {
-              if (MouseWheelInput.a(-49, param0.charAt(var5Lifetime1))) {
+              if (MouseWheelInput.isAsciiDigit(-49, param0.charAt(var5Lifetime1))) {
                 continue;
               }
               break;
@@ -665,7 +665,7 @@ final class BufferedRandomAccessFile {
           var6Lifetime1 = SocketConnector.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = AlphaWidgetContainer.a(var6Lifetime1, true) >> 8;
-          var9Lifetime1 = ProxyAuthenticationRequiredException.a(-822, var6Lifetime1) >> 8;
+          var9Lifetime1 = ProxyAuthenticationRequiredException.cosineFixedPoint(-822, var6Lifetime1) >> 8;
           if (DialogMessagePane.field_C != -1 &&
             StripedProgressWidget.field_y != -1) {
             var7Lifetime1 = -320 + DialogMessagePane.field_C;

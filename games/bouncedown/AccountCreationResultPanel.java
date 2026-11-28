@@ -93,7 +93,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  AccountServiceResult.b((byte) -128);
+                  AccountServiceResult.markCurrentAppletStartup((byte) -128);
                 }
                 var4 = ih.field_P;
                 this.field_nb = true;
@@ -124,7 +124,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
             if (param2.statusCode == 3) {
-              var5.addActionButton(oc.field_c, 7, (byte) 80);
+              var5.addActionButton(MeshFaceBucketState.field_c, 7, (byte) 80);
             } else {
               if (param2.statusCode == 6) {
                 var5.addActionButton(IntHashTable.field_c, 9, (byte) 93);

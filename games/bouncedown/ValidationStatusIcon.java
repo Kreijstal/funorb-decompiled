@@ -318,7 +318,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             DialWidgetRenderer.field_f = FullscreenCanvasFactory.createFullscreenCanvas(0, 640, DebouncedFieldValidator.field_e, 127, 0, 480);
           } else {
             DialWidgetRenderer.field_f = ViewportControllerSupport.field_b.enterFullscreen((byte) 105);
-            bi.notifyBrowserResize(0, 2);
+            LoginMenuResources.notifyBrowserResize(0, 2);
           }
           if (null == DialWidgetRenderer.field_f) {
             var2 = 3;

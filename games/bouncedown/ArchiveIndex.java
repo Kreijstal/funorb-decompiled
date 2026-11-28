@@ -256,7 +256,7 @@ final class ArchiveIndex {
         if (param0) {
           return false;
         }
-        return dl.a((byte) -75);
+        return LoginRetryState.scheduleLoginRetryAfterDisconnect((byte) -75);
     }
 
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {

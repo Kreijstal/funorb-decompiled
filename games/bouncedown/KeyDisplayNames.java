@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class KeyDisplayNames {
     static long field_a;
     static String[] field_b;
 

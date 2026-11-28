@@ -234,7 +234,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G = new ToggleButton("", (WidgetEventListener) null, var1 != 0);
         this.field_D = new InteractiveWidget(MarkerSliderRenderer.field_l, (WidgetEventListener) null);
         this.field_K = new InteractiveWidget(AccountServiceResult.field_e, (WidgetEventListener) null);
-        this.field_F.field_q = ej.field_e;
+        this.field_F.field_q = AccountServiceResponseHandler.field_e;
         this.field_B.field_q = ta.field_d;
         this.field_C.field_q = BufferedSocket.field_c;
         this.field_A.field_q = AccountServiceResult.field_b;

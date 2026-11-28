@@ -75,7 +75,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException var1_ref = null;
         var4 = Bounce.field_N;
         try {
-          var5 = oc.field_a;
+          var5 = MeshFaceBucketState.field_a;
           var1 = var5;
           if (param0 != -121) {
             AccountNameAvailabilityValidator.clearFacePriorityOffsets((byte) -95);

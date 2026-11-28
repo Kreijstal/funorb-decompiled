@@ -5,18 +5,18 @@ abstract class MouseWheelInput {
     static ModalDialogHost field_b;
     static int field_a;
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiDigit(int param0, char param1) {
         CharSequence var3;
         boolean stackIn_6_0 = false;
         if (param0 != -49) {
           var3 = (CharSequence) null;
-          MouseWheelInput.a(-21, (CharSequence) null, true, -109);
+          MouseWheelInput.parseIntegerWithRadix(-21, (CharSequence) null, true, -109);
         }
         stackIn_6_0 = (param1 >= 48) && (param1 <= 57);
         return stackIn_6_0;
     }
 
-    final static RgbSprite[] a(int param0, int param1, ResourceArchive param2, boolean param3) {
+    final static RgbSprite[] loadSpriteFrames(int param0, int param1, ResourceArchive param2, boolean param3) {
         RuntimeException var4 = null;
         RgbSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -50,16 +50,16 @@ abstract class MouseWheelInput {
 
     abstract void detach(int param0, java.awt.Component param1);
 
-    public static void a(byte param0) {
+    public static void clearLoadingPanelReference(byte param0) {
         field_b = null;
         if (param0 != 53) {
-          MouseWheelInput.a(126, 'ﾑ');
+          MouseWheelInput.isAsciiDigit(126, 'ﾑ');
         }
     }
 
     abstract int pollRotation(int param0);
 
-    final static int a(int param0, CharSequence param1, boolean param2, int param3) {
+    final static int parseIntegerWithRadix(int param0, CharSequence param1, boolean param2, int param3) {
         int var8 = 0;
         int stackIn_39_0 = 0;
         RuntimeException stackIn_42_0 = null;
@@ -81,7 +81,7 @@ abstract class MouseWheelInput {
             param0 <= 36) {
             if (param3 != 48) {
               var12 = (CharSequence) null;
-              MouseWheelInput.a(40, (CharSequence) null, false, -22);
+              MouseWheelInput.parseIntegerWithRadix(40, (CharSequence) null, false, -22);
             }
             var4_int = 0;
             var5 = 0;

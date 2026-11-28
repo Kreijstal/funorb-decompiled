@@ -66,7 +66,7 @@ final class LeaderboardQuery extends IntrusiveNode {
           var23 = null;
           var12 = Bounce.field_N;
           try {
-            var14 = (ReflectionCheck) (ob.field_c.beginForward((byte) -83));
+            var14 = (ReflectionCheck) (ReflectionCheckQueue.field_c.beginForward((byte) -83));
             var19 = var14;
             if (param0 != -97) {
               var13 = (String) null;

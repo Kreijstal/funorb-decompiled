@@ -173,7 +173,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           }
           ArchiveLoadProgress.field_b = param2;
           SingleChildWidgetContainer.field_w = param0;
-          AppletShell.a(param1, ProgressMessageDialog.field_jb, -1);
+          AppletShell.showLoginProgressDialog(param1, ProgressMessageDialog.field_jb, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -224,7 +224,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (var2 == 0) {
             if (null == ProxyAuthenticationRequiredException.field_b) {
               ProxyAuthenticationRequiredException.field_b = new DualLinkNodeHashTable(128);
-              bi.field_g = 0;
+              LoginMenuResources.field_g = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte((byte) -128) != 1) ? 0 : 1;
             var3_int = stackIn_11_0;
@@ -247,8 +247,8 @@ final class MarkerSliderWidget extends InteractiveWidget {
             if (null == var5) {
               var5 = new SocialListEntry();
               ProxyAuthenticationRequiredException.field_b.put((long)var7.hashCode(), var5, -24);
-              fieldTemp$0 = bi.field_g;
-              bi.field_g = bi.field_g + 1;
+              fieldTemp$0 = LoginMenuResources.field_g;
+              LoginMenuResources.field_g = LoginMenuResources.field_g + 1;
               var5.field_mb = fieldTemp$0;
               PasswordFieldStyle.field_v.addLast(1, var5);
             }

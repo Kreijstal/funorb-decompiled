@@ -107,7 +107,7 @@ final class hf {
             if (ih.field_X == 2) {
               AccountRequestState.field_a = new BufferedSocket((java.net.Socket) (DiskArchiveRequest.field_q.result), RichTextWidget.field_G);
               var2 = new PacketBuffer(13);
-              AppletShell.a(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, GraphicsLoadingStatus.field_c);
+              AppletShell.writeConnectionHandshake(LeaderboardQueries.field_c, 6, AccountRequestState.field_e, var2, GraphicsLoadingStatus.field_c);
               var2.writeByte(15, (byte) 98);
               var2.writeInt(Bzip2State.field_s, (byte) 40);
               AccountRequestState.field_a.queueWrite(13, var2.payload, 0, 0);
@@ -172,7 +172,7 @@ final class hf {
           stackIn_4_2 = !(param0);
           ((ModalDialogHost) (Object) stackIn_3_0).processPointerInput(stackIn_3_1, stackIn_4_2, true, ee.field_b);
           DisplayNameSelectionPanel.field_N.advanceDialogs((byte) 111);
-          while (DisplayNameSelectionPanel.g((byte) -15)) {
+          while (DisplayNameSelectionPanel.pollKeyEvent((byte) -15)) {
             DisplayNameSelectionPanel.field_N.processKeyInput((byte) -109, ArchiveLoadStep.field_f, ResourceArchive.field_d);
           }
           if (IterableNodeHashTable.field_g != -1) {

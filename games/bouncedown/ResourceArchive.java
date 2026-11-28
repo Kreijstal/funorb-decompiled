@@ -118,9 +118,9 @@ final class ResourceArchive {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(oc.field_b));
+            decompiledFrameRemainder0 = !(param1.equals(MeshFaceBucketState.field_b));
           } else {
-            decompiledFrameRemainder0 = (null == oc.field_b);
+            decompiledFrameRemainder0 = (null == MeshFaceBucketState.field_b);
           }
           if (decompiledFrameRemainder0) {
             if (!FullscreenStatusDialog.field_P) {
@@ -152,7 +152,7 @@ final class ResourceArchive {
             }
             AsyncAssetDownload.field_b = DialWidgetRenderer.field_d;
           }
-          oc.field_b = param1;
+          MeshFaceBucketState.field_b = param1;
           if (!FullscreenStatusDialog.field_P &&
             ClientTypeLists.field_c < IntrusiveDequeCursor.field_b &&
             MenuSelectionInput.field_j) {

@@ -85,7 +85,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static String a(long param0, int param1) {
+    final static String decodeBase37DisplayName(long param0, int param1) {
         long var7 = 0L;
         int var9 = 0;
         int var10 = 0;
@@ -158,7 +158,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(byte param0) {
+    final static void updateLoadingDialogInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -177,7 +177,7 @@ final class WhirlpoolHasher {
           }
           MouseWheelInput.field_b.processPointerInput(GrowableIntArray.field_f, true, true, MusicPatchNode.field_t);
           MouseWheelInput.field_b.advanceDialogs((byte) 120);
-          while (DisplayNameSelectionPanel.g((byte) -15)) {
+          while (DisplayNameSelectionPanel.pollKeyEvent((byte) -15)) {
             MouseWheelInput.field_b.processKeyInput((byte) -90, ArchiveLoadStep.field_f, ResourceArchive.field_d);
           }
           return;
@@ -260,7 +260,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(String param0, int param1, boolean param2, long param3, int param4, boolean param5, int param6, int param7, int param8, int param9, int param10, PlatformTaskDispatcher param11, int param12, int param13) {
+    final static void initializeGameConnectionState(String param0, int param1, boolean param2, long param3, int param4, boolean param5, int param6, int param7, int param8, int param9, int param10, PlatformTaskDispatcher param11, int param12, int param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -272,7 +272,7 @@ final class WhirlpoolHasher {
           RuntimeException var15_ref = null;
           try {
             if (param6 != 25342) {
-              WhirlpoolHasher.a((byte) 46);
+              WhirlpoolHasher.updateLoadingDialogInput((byte) 46);
             }
             jc.field_g = new CipherPacketBuffer(param7);
             ReflectionCheck.field_p = new CipherPacketBuffer(param12);

@@ -17,7 +17,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
         int var4 = 0;
         Object var5 = null;
         int var6 = 0;
-        bi var8 = null;
+        LoginMenuResources var8 = null;
         CipherPacketBuffer var9 = null;
         byte[] var13 = null;
         RuntimeException decompiledCaughtException = null;
@@ -29,7 +29,7 @@ final class AchievementStatusRequest extends IntrusiveNode {
           }
           var2 = var9.readUnsignedByte((byte) -125);
           if (0 == var2) {
-            var8 = (bi) (GameClient.field_n.beginForward((byte) -123));
+            var8 = (LoginMenuResources) (GameClient.field_n.beginForward((byte) -123));
             if (var8 == null) {
               kc.closeGameConnection((byte) 18);
               return;

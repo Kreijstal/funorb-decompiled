@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej {
+final class AccountServiceResponseHandler {
     static String field_b;
     static RgbSprite field_a;
     static int field_d;
     static String field_c;
     static String field_e;
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         System.out.println("Error: " + SingleChildWidgetContainer.a(param0 ^ 123, "%0a", "\n", param1));
         if (param0 != 100) {
           field_d = -84;
         }
     }
 
-    final static void a(int param0, String[] param1, String param2, int param3) {
+    final static void handleAccountServiceResponse(int param0, String[] param1, String param2, int param3) {
         String[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -76,7 +76,7 @@ final class ej {
         field_c = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isAtAuthenticatedConnectionStage(int param0) {
         if (param0 >= 0) {
           field_b = (String) null;
           if (NodeHashTableIterator.field_a == null) {

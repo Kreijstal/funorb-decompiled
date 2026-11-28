@@ -22,7 +22,7 @@ final class SocialListEntry extends ih {
           if (param0 != 102) {
             return false;
           }
-          var4 = (ReflectionCheck) (ob.field_c.beginForward((byte) -46));
+          var4 = (ReflectionCheck) (ReflectionCheckQueue.field_c.beginForward((byte) -46));
           var1 = var4;
           if (var1 == null) {
             return false;

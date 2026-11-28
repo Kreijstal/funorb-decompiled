@@ -241,7 +241,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, ob.field_a, ArchiveLoadProgress.field_e, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, ReflectionCheckQueue.field_a, ArchiveLoadProgress.field_e, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_E = new IntrusiveDeque();
     }
 

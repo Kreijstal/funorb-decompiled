@@ -32,7 +32,7 @@ final class DiskCacheWorker implements Runnable {
           var1_int = 0;
           var3 = 115 % ((param0 - 53) / 58);
           var2 = 0;
-          while (DisplayNameSelectionPanel.g((byte) -15)) {
+          while (DisplayNameSelectionPanel.pollKeyEvent((byte) -15)) {
             cf.field_f.handleMenuSelectionKey((byte) 110);
             if (cf.field_f.hasSelectionActivationInput(-1)) {
               var1_int = 1;
@@ -52,17 +52,17 @@ final class DiskCacheWorker implements Runnable {
             var4 = CipherPacketBuffer.field_n[cf.field_f.field_b];
             if (var4 == 2 ||
               var4 == 5) {
-              LabeledWidgetContainer.d((byte) 105);
+              LabeledWidgetContainer.clearLeaderboardPanelState((byte) 105);
             }
           } else {
             if (var2 != 0 &&
               QuickChatPhraseDefinition.field_u != 2) {
-              LabeledWidgetContainer.d((byte) 52);
+              LabeledWidgetContainer.clearLeaderboardPanelState((byte) 52);
             }
           }
           if (0 == var4 &&
             QuickChatPhraseDefinition.field_u == 2) {
-            var5 = ClientClock.correctedCurrentTimeMillis(84) - gd.field_a;
+            var5 = ClientClock.correctedCurrentTimeMillis(84) - KeyDisplayNames.field_a;
             var7 = (int)((-var5 + 10999L) / 1000L);
             if (0 >= var7) {
               EmailFormatValidator.a(true, -25698, 5);

@@ -112,7 +112,7 @@ final class SoftwareMeshFaceRenderer {
                         if (param2.field_w > 0 &&
                           null != param2.field_v) {
                           dupTemp$0 = param2.field_v[var8];
-                          oc.field_a[dupTemp$0] = oc.field_a[dupTemp$0] + 1;
+                          MeshFaceBucketState.field_a[dupTemp$0] = MeshFaceBucketState.field_a[dupTemp$0] + 1;
                         }
                         lb.field_b = lb.field_b + 1;
                         break;
@@ -133,9 +133,9 @@ final class SoftwareMeshFaceRenderer {
             param2.field_v != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(oc.field_a.length <= var9Lifetime1)) {
-              var10Lifetime1 = oc.field_a[var9Lifetime1];
-              oc.field_a[var9Lifetime1] = var8Lifetime1;
+            while (!(MeshFaceBucketState.field_a.length <= var9Lifetime1)) {
+              var10Lifetime1 = MeshFaceBucketState.field_a[var9Lifetime1];
+              MeshFaceBucketState.field_a[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -287,7 +287,7 @@ final class SoftwareMeshFaceRenderer {
                         if (param2.field_w > 0 &&
                           null != param2.field_v) {
                           dupTemp$0 = param2.field_v[var8];
-                          oc.field_a[dupTemp$0] = oc.field_a[dupTemp$0] + 1;
+                          MeshFaceBucketState.field_a[dupTemp$0] = MeshFaceBucketState.field_a[dupTemp$0] + 1;
                         }
                         lb.field_b = lb.field_b + 1;
                         break;
@@ -308,9 +308,9 @@ final class SoftwareMeshFaceRenderer {
             param2.field_v != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(oc.field_a.length <= var9Lifetime1)) {
-              var10Lifetime1 = oc.field_a[var9Lifetime1];
-              oc.field_a[var9Lifetime1] = var8Lifetime1;
+            while (!(MeshFaceBucketState.field_a.length <= var9Lifetime1)) {
+              var10Lifetime1 = MeshFaceBucketState.field_a[var9Lifetime1];
+              MeshFaceBucketState.field_a[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

@@ -20,7 +20,7 @@ final class StripedProgressWidget extends UiWidget {
     private int field_G;
     private RgbSprite field_B;
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void setTooltipAnchor(int param0, boolean param1, int param2) {
         DebouncedFieldValidator.field_c = param0;
         DialWidgetRenderer.field_d = param2;
         if (!param1) {
@@ -44,7 +44,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.field_i + param1;
         this.drawStripeTexture(this.field_z[0], var5, (byte) -23, var6);
         if (this.field_F < 65536) {
-          IntrusiveNode.a(this.field_k + var5, this.field_m + var6, var6, (this.field_k * this.field_F >> 16) + var5, -19852);
+          IntrusiveNode.pushRasterClip(this.field_k + var5, this.field_m + var6, var6, (this.field_k * this.field_F >> 16) + var5, -19852);
           this.drawStripeTexture(this.field_z[1], var5, (byte) -108, var6);
           LoginNameValue.restoreRasterTarget(-121);
         }
@@ -178,7 +178,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Bounce.field_N;
         try {
           var5_int = this.field_k + param1;
-          IntrusiveNode.a(var5_int - this.field_M.field_s, this.field_m + param3, param3, this.field_M.field_s + param1, -19852);
+          IntrusiveNode.pushRasterClip(var5_int - this.field_M.field_s, this.field_m + param3, param3, this.field_M.field_s + param1, -19852);
           for (var6 = param1 - this.field_w; var6 < var5_int; var6 = var6 + param0.field_s) {
             param0.draw(var6, param3);
           }

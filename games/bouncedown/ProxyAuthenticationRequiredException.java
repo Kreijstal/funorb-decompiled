@@ -8,11 +8,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static DualLinkNodeHashTable field_b;
     static int field_c;
 
-    final static boolean c(int param0) {
+    final static boolean isStartupLogoAnimationFinished(int param0) {
         if (param0 == 250) {
           return 250 < SocketConnector.field_a ? true : false;
         }
-        ProxyAuthenticationRequiredException.c(84);
+        ProxyAuthenticationRequiredException.isStartupLogoAnimationFinished(84);
         return 250 < SocketConnector.field_a ? true : false;
     }
 
@@ -24,7 +24,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return param0 & param1;
     }
 
-    final static int a(int param0, int param1) {
+    final static int cosineFixedPoint(int param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -63,7 +63,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return stackIn_5_0;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int[] param5, int param6, int param7, int param8, int param9) {
+    final static void blendInterpolatedRgbSpan(int param0, int param1, int param2, byte param3, int param4, int[] param5, int param6, int param7, int param8, int param9) {
         int var16 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -121,7 +121,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void prepareAndOpenLoginDialog(int param0) {
         SpriteGeometry.field_m = GzipDecompressor.a((byte) 67);
         DisplayNameSelectionPanel.field_N = new ModalDialogHost();
         l.openLoginDialogWithOptions(true, true, 43);
@@ -131,7 +131,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static void d(int param0) {
+    final static void resetToInitialLoginDialog(int param0) {
         if (!pg.field_c) {
           throw new IllegalStateException();
         }

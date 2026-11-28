@@ -100,7 +100,7 @@ final class l {
         if (param1 < 126) {
           field_d = (long[]) null;
         }
-        bi.field_h = param2;
+        LoginMenuResources.field_h = param2;
         LoginHandshakeStage.field_a = param0;
     }
 

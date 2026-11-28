@@ -61,7 +61,7 @@ final class pg {
           cg.field_a = param3;
           LoginPanel.field_L = null;
           DialWidget.field_B = MultiplayerLeaderboardRequest.field_g;
-          ej.field_b = param5;
+          AccountServiceResponseHandler.field_b = param5;
           BouncedownClientSupport.field_a = param6;
           RegistrationAgreementPane.field_z = param4;
           return true;

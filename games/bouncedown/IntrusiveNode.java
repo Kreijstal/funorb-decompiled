@@ -22,7 +22,7 @@ class IntrusiveNode {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedAppletReferences(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 > 99) {
@@ -30,11 +30,11 @@ class IntrusiveNode {
           return;
         }
         String var2 = (String) null;
-        IntrusiveNode.a(false, (java.awt.Color) null, 3, (String) null, 98);
+        IntrusiveNode.drawStartupProgressBar(false, (java.awt.Color) null, 3, (String) null, 98);
         field_e = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void pushRasterClip(int param0, int param1, int param2, int param3, int param4) {
         RasterStateStack.pushRasterState(true);
         SoftwareRasterizer.intersectClip(param3, param2, param0, param1);
         if (param4 != -19852) {
@@ -52,7 +52,7 @@ class IntrusiveNode {
         return true;
     }
 
-    final static void a(boolean param0, java.awt.Color param1, int param2, String param3, int param4) {
+    final static void drawStartupProgressBar(boolean param0, java.awt.Color param1, int param2, String param3, int param4) {
         Exception exception = null;
         Exception var5 = null;
         RuntimeException var5_ref = null;

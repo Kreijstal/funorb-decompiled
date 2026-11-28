@@ -104,12 +104,12 @@ public final class Bounce extends GameClient {
           LoginCredentialsFactory.resetStaticState(87);
           GameClient.clearStaticReferences((byte) 115);
           ClientException.clearStaticReferences((byte) 72);
-          AppletShell.e((byte) 118);
+          AppletShell.clearAppletShellReferences((byte) 118);
           AsyncAssetDownload.clearStaticReferences(false);
-          MouseWheelInput.a((byte) 53);
+          MouseWheelInput.clearLoadingPanelReference((byte) 53);
           SoftwareRasterizer.clearStaticReferences();
           ResourceArchive.clearStaticReferences(false);
-          ob.clearStaticReferences(640);
+          ReflectionCheckQueue.clearStaticReferences(640);
           PacketBuffer.clearStaticReferences((byte) -127);
           MenuOverlay.clearStaticReferences(true);
           CredentialPacketEncoder.clearStaticReferences(true);
@@ -120,7 +120,7 @@ public final class Bounce extends GameClient {
           GameLoginHandshake.resetStaticState(76);
           ChatMessage.clearStaticReferences(37);
           va.resetStaticState(2);
-          ej.clearStaticReferences(-64);
+          AccountServiceResponseHandler.clearStaticReferences(-64);
           AchievementDescriptions.clearStaticReferences((byte) 25);
           pg.clearStaticReferences(false);
           FrameTimer.clearStaticReferences((byte) -112);
@@ -139,7 +139,7 @@ public final class Bounce extends GameClient {
           SoundCache.clearStaticReferences(118);
           AudioOutput.clearStaticReferences();
           BouncedownMenu.clearStaticReferences(4);
-          IntrusiveNode.a((byte) 110);
+          IntrusiveNode.clearSharedAppletReferences((byte) 110);
           CipherPacketBuffer.clearStaticReferences(0);
           og.clearStaticReferences((byte) 106);
           f.clearStaticReferences(-7355);
@@ -173,16 +173,16 @@ public final class Bounce extends GameClient {
           MenuSelectionInput.clearStaticReferences((byte) -122);
           StartupAndLoginResources.clearAudioAndLoginSharedReferences(false);
           NineSliceSprite.clearStaticText((byte) -59);
-          oc.clearStaticReferences(false);
+          MeshFaceBucketState.clearStaticReferences(false);
           BitmapFont.clearStaticReferences();
           DualLinkNode.clearStaticReferences((byte) 115);
           IndexedSpriteState.clearStaticReferences(111);
           BouncedownMenuEntry.clearStaticReferences(-74);
-          bk.clearStaticReferences(-23);
+          HighscoresMenuState.clearStaticReferences(-23);
           AppletNavigation.clearSharedReferences(-1);
           hd.clearStaticReferences(233);
           KeyboardListenerBinding.clearStaticReferences((byte) 90);
-          gd.resetStaticState(255);
+          KeyDisplayNames.resetStaticState(255);
           LoginCredentials.clearStaticReferences(2);
           SpriteGeometry.clearStaticReferences(65);
           IsaacRandom.clearStaticReferences((byte) -30);
@@ -218,7 +218,7 @@ public final class Bounce extends GameClient {
           Bzip2State.resetStaticState((byte) 105);
           ReflectionCheck.resetStaticState(false);
           ByteArrayPoolSupport.clearStaticReferences(true);
-          dl.clearStaticReferences((byte) 94);
+          LoginRetryState.clearStaticReferences((byte) 94);
           FlatCheckboxStyle.clearStaticReferences(119);
           LayeredButtonRenderer.clearStaticReferences(0);
           DialWidgetRenderer.clearStaticReferences((byte) 42);
@@ -290,7 +290,7 @@ public final class Bounce extends GameClient {
           AchievementStatusRequest.clearStaticReferences(false);
           AchievementSubmission.clearAchievementSharedReferences(-196);
           AccountRequestState.releaseStatics((byte) -114);
-          AccountServiceResult.a((byte) -75);
+          AccountServiceResult.clearAccountFormText((byte) -75);
           NameCheckRequest.clearStaticReferences((byte) -101);
           LoginHandshakeStage.clearChatMetadataAndChecksum(32578);
           DelayedIncomingPacket.clearStaticReferences((byte) -87);
@@ -299,7 +299,7 @@ public final class Bounce extends GameClient {
           UsernameLoginCredentials.clearStaticReferences((byte) 11);
           EmailLoginCredentials.clearStaticReferences((byte) -86);
           FullscreenNoticeType.clearStaticReferences(-65);
-          bi.clearStaticReferences(false);
+          LoginMenuResources.clearStaticReferences(false);
           gf.clearStaticReferences(false);
           id.clearStaticReferences((byte) -72);
           jc.resetStaticState(true);
@@ -563,7 +563,7 @@ public final class Bounce extends GameClient {
               StripedProgressWidget.field_y <= 16 + var7 &&
               this.field_L &&
               1 == SectorCacheStore.field_e) {
-              ProxyAuthenticationRequiredException.d(-6144);
+              ProxyAuthenticationRequiredException.resetToInitialLoginDialog(-6144);
               MusicPatch.field_j = 2;
             }
             var5Lifetime1 = ResourceArchive.field_e.stringWidth(ProgressDialog.field_T);
@@ -585,7 +585,7 @@ public final class Bounce extends GameClient {
             }
           }
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (!DisplayNameSelectionPanel.g((byte) -15)))) {
+          while (!(decompiledNaturalLoopExit0 = (!DisplayNameSelectionPanel.pollKeyEvent((byte) -15)))) {
             if (ArchiveLoadStep.field_f == 49) {
               stackIn_225_0 = !(InteractiveWidget.field_x);
               InteractiveWidget.field_x = stackIn_225_0;
@@ -653,7 +653,7 @@ public final class Bounce extends GameClient {
             stackIn_307_1 = qf.field_b;
             if (var10 == 0) {
               if (stackIn_307_0 == stackIn_307_1) {
-                ProxyAuthenticationRequiredException.d(-6144);
+                ProxyAuthenticationRequiredException.resetToInitialLoginDialog(-6144);
                 MusicPatch.field_j = 2;
               }
               if (qf.field_b != 1) {
@@ -899,7 +899,7 @@ public final class Bounce extends GameClient {
             MusicPatchEnvelope.field_h.requestFocus();
           }
           if (LoginPanel.k(-31077)) {
-            this.g(0);
+            this.tickAccountUi(0);
             if (!hi.isAccountMenuAvailable((byte) -118)) {
               return;
             }
@@ -1162,7 +1162,7 @@ public final class Bounce extends GameClient {
             DialWidgetRenderer.field_f = null;
             MusicPatchEnvelope.field_h.requestFocus();
           }
-          ArchiveProvider.a((byte) 18);
+          ArchiveProvider.closeClientConnectionsAndInput((byte) 18);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1327,11 +1327,11 @@ public final class Bounce extends GameClient {
           }
           AgeValidator.setLoadingProgress(LeaderboardSubmission.field_i, -75, 99.0f);
           this.renderClientFrame(4);
-          ResourceArchive.field_e = DisplayNameSelectionPanel.a(param1 ^ -3135, va.field_c, "b12", StartupLogoResources.field_a, "");
-          SpriteButtonStyle.field_s = DisplayNameSelectionPanel.a(-1, va.field_c, "comic20", StartupLogoResources.field_a, "");
-          WeightedObjectCache.field_f = DisplayNameSelectionPanel.a(-1, va.field_c, "newfont", StartupLogoResources.field_a, "");
+          ResourceArchive.field_e = DisplayNameSelectionPanel.loadBitmapFontByName(param1 ^ -3135, va.field_c, "b12", StartupLogoResources.field_a, "");
+          SpriteButtonStyle.field_s = DisplayNameSelectionPanel.loadBitmapFontByName(-1, va.field_c, "comic20", StartupLogoResources.field_a, "");
+          WeightedObjectCache.field_f = DisplayNameSelectionPanel.loadBitmapFontByName(-1, va.field_c, "newfont", StartupLogoResources.field_a, "");
           l.field_e = SpriteArchiveLoader.loadSpriteByName("title", StartupLogoResources.field_a, "", 0);
-          ej.field_a = SpriteArchiveLoader.loadSpriteByName("title_achievements", StartupLogoResources.field_a, "", param1 - 3134);
+          AccountServiceResponseHandler.field_a = SpriteArchiveLoader.loadSpriteByName("title_achievements", StartupLogoResources.field_a, "", param1 - 3134);
           AccountRequestState.field_b = SpriteArchiveLoader.loadSpriteByName("title_highscores", StartupLogoResources.field_a, "", 0);
           MenuSelectionInput.field_k = SpriteArchiveLoader.loadSpriteByName("title_instructions", StartupLogoResources.field_a, "", 0);
           ConfirmedEmailAvailabilityValidator.field_p = SectorCacheStore.loadNamedSpriteFrames(StartupLogoResources.field_a, "", (byte) -13, "frame");
@@ -1409,7 +1409,7 @@ public final class Bounce extends GameClient {
         LoginCredentialsFactory.field_d = AudioOutput.createOutput(DebouncedFieldValidator.field_e, (java.awt.Component) ((Object) MusicPatchEnvelope.field_h), 1, 22050);
         EmailFormatValidator.field_l = new PcmStreamMixer();
         f.field_a.setRootStream(EmailFormatValidator.field_l);
-        bk.field_c = 1;
+        HighscoresMenuState.field_c = 1;
         SlimeCollisionSupport.field_a = new int[1];
         QuickChatCommandType.field_b = null;
         AchievementStatusRequest.field_l = new MidiPcmStream();
@@ -1421,7 +1421,7 @@ public final class Bounce extends GameClient {
           LoginCredentialsFactory.field_d.setRootStream(AchievementStatusRequest.field_l);
           ToggleButton.field_C = 0.0;
           WeightedCacheEntry.field_n = 0;
-          this.a(true, false, 22422, false, false);
+          this.configureIncomingPacketHandlers(true, false, 22422, false, false);
         } catch (RuntimeException runtimeException) {
           throw CipherPacketBuffer.wrapClientException((Throwable) ((Object) runtimeException), "Bounce.EA(" + param0 + ')');
         }
@@ -1774,11 +1774,11 @@ public final class Bounce extends GameClient {
           }
           if (decompiledFrameRemainder1) {
             SoftwareRasterizer.fillRectangleAlpha(var3, 0, 512, 480, 0, 112);
-            if (bk.field_c == 1) {
+            if (HighscoresMenuState.field_c == 1) {
             }
-            if (3 != bk.field_c) {
+            if (3 != HighscoresMenuState.field_c) {
             }
-            if (bk.field_c == 2) {
+            if (HighscoresMenuState.field_c == 2) {
             }
             SoftwareRasterizer.resetClip();
             if (null != MusicPatchPcmStream.field_o &&

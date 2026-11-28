@@ -63,7 +63,7 @@ final class ta {
         int var2;
         java.applet.Applet var3;
         var2 = Bounce.field_N;
-        ej.field_c = null;
+        AccountServiceResponseHandler.field_c = null;
         LoginCredentials.field_b = false;
         if (param0 <= 86) {
           var3 = (java.applet.Applet) null;
@@ -75,11 +75,11 @@ final class ta {
           var1 = nb.field_d;
           if (var1 > 0) {
             if (var1 != 1) {
-              ej.field_c = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DiskArchiveRequest.field_v, new String[]{Integer.toString(var1)}, (byte) -126);
+              AccountServiceResponseHandler.field_c = BufferedRandomAccessFile.replaceIndexedTextPlaceholders(DiskArchiveRequest.field_v, new String[]{Integer.toString(var1)}, (byte) -126);
             } else {
-              ej.field_c = pg.field_d;
+              AccountServiceResponseHandler.field_c = pg.field_d;
             }
-            ej.field_c = rk.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) ej.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
+            AccountServiceResponseHandler.field_c = rk.concatenateText(true, new CharSequence[]{(CharSequence) ((Object) AccountServiceResponseHandler.field_c), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) NameSuggestionsPanel.field_G)});
           }
           BouncedownMenuEntry.field_a.closeDialog(true);
           kb.showUnreadMessagesDialog(808);

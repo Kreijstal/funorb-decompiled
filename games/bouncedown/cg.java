@@ -1050,7 +1050,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 94, "toserverlist");
                 if (var2 != null) {
-                  oc.field_c = c.decodeCp1252Bytes(0, var2);
+                  MeshFaceBucketState.field_c = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 109, "tocustomersupport");
                 if (null != var2) {
@@ -1066,7 +1066,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 106, "justplay");
                 if (var2 != null) {
-                  bi.field_i = c.decodeCp1252Bytes(0, var2);
+                  LoginMenuResources.field_i = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 125, "justplay_excl");
                 if (var2 != null) {
@@ -1074,7 +1074,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 98, "login");
                 if (var2 != null) {
-                  bi.field_k = c.decodeCp1252Bytes(param0 + 99, var2);
+                  LoginMenuResources.field_k = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 108, "goback");
                 if (var2 != null) {
@@ -1342,51 +1342,51 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 125, "monthnames,0");
                 if (var2 != null) {
-                  bk.field_e[0] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[0] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 109, "monthnames,1");
                 if (null != var2) {
-                  bk.field_e[1] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[1] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 119, "monthnames,2");
                 if (null != var2) {
-                  bk.field_e[2] = c.decodeCp1252Bytes(param0 + 99, var2);
+                  HighscoresMenuState.field_e[2] = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 98, "monthnames,3");
                 if (var2 != null) {
-                  bk.field_e[3] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[3] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 85, "monthnames,4");
                 if (var2 != null) {
-                  bk.field_e[4] = c.decodeCp1252Bytes(param0 + 99, var2);
+                  HighscoresMenuState.field_e[4] = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 104, "monthnames,5");
                 if (null != var2) {
-                  bk.field_e[5] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[5] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 107, "monthnames,6");
                 if (var2 != null) {
-                  bk.field_e[6] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[6] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 89, "monthnames,7");
                 if (var2 != null) {
-                  bk.field_e[7] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[7] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 99, "monthnames,8");
                 if (null != var2) {
-                  bk.field_e[8] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[8] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "monthnames,9");
                 if (null != var2) {
-                  bk.field_e[9] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[9] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 104, "monthnames,10");
                 if (null != var2) {
-                  bk.field_e[10] = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_e[10] = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 100, "monthnames,11");
                 if (null != var2) {
-                  bk.field_e[11] = c.decodeCp1252Bytes(param0 + 99, var2);
+                  HighscoresMenuState.field_e[11] = c.decodeCp1252Bytes(param0 + 99, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 102, "create_welcome");
                 if (var2 != null) {
@@ -1482,7 +1482,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 121, "login_username");
                 if (var2 != null) {
-                  dl.field_a = c.decodeCp1252Bytes(0, var2);
+                  LoginRetryState.field_a = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 101, "login_email");
                 if (null != var2) {
@@ -1526,7 +1526,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 126, "create_displayname_tooltip");
                 if (var2 != null) {
-                  ej.field_e = c.decodeCp1252Bytes(0, var2);
+                  AccountServiceResponseHandler.field_e = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 87, "create_displayname_hint");
                 if (var2 != null) {
@@ -1914,7 +1914,7 @@ final class cg {
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 97, "highscores");
                 if (null != var2) {
-                  bk.field_d = c.decodeCp1252Bytes(0, var2);
+                  HighscoresMenuState.field_d = c.decodeCp1252Bytes(0, var2);
                 }
                 var2 = AgeValidator.loadClientTextBytes((byte) 124, "rankings");
                 if (null != var2) {
